@@ -577,33 +577,58 @@
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
+    }
+    .lesson-prologue {
+      margin-top: 5px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
+    }
+    .prologue-kicker {
+      display: inline;
+      font-size: 6.4pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      margin-right: 6px;
+    }
+    .prologue-txt {
+      display: inline;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #000000;
+      margin: 0;
     }
 
     .prose-wrap {
@@ -678,7 +703,7 @@
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -708,6 +733,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -891,7 +948,7 @@
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
@@ -999,7 +1056,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
+      <span>HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
       <span class="pg">Page 1 / 16</span>
     </footer>
   </section>
@@ -1116,7 +1173,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Medical Renaissance · Key Figures &amp; Terminology Dossier</span>
+      <span>HistoryStep · The Medical Renaissance · Key Figures &amp; Terminology Dossier</span>
       <span class="pg">Page 2 / 16</span>
     </footer>
   </section>
@@ -1136,7 +1193,7 @@
       </div>
       <p class="spine-lead">Printing, Vesalius, Dissolution of the Monasteries, Harvey, Sydenham, and the 1665 Great Plague.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1146,12 +1203,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Gutenberg &amp; Caxton’s Printing Press Breaks Church Monopoly</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Gutenberg &amp; Caxton’s Printing Press Breaks Church Monopoly</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Moveable-type printing spreads identical anatomical woodcuts and new medical debates across Europe independently of monastic scribes.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Moveable-type printing spreads identical anatomical woodcuts and new medical debates across Europe independently of monastic scribes.</p>
         </div>
       </div>
 
@@ -1162,12 +1219,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Henry VIII’s Dissolution of the Monasteries Closes Hospitals</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Henry VIII’s Dissolution of the Monasteries Closes Hospitals</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Closing monasteries wipes out most English hospital beds; civic charities and pest houses slowly reopen St Bart’s and St Thomas’s for curable sick.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Closing monasteries wipes out most English hospital beds; civic charities and pest houses slowly reopen St Bart’s and St Thomas’s for curable sick.</p>
         </div>
       </div>
 
@@ -1178,12 +1235,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Andreas Vesalius Publishes On the Fabric of the Human Body</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Andreas Vesalius Publishes On the Fabric of the Human Body</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Dissecting executed criminals at Padua with Renaissance artists, Vesalius proves human jaws have one bone, livers do not have five lobes, and septums lack pores.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Dissecting executed criminals at Padua with Renaissance artists, Vesalius proves human jaws have one bone, livers do not have five lobes, and septums lack pores.</p>
         </div>
       </div>
 
@@ -1194,12 +1251,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Thomas Geminus Prints Compendiosa in London</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Thomas Geminus Prints Compendiosa in London</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Copperplate engravings bring Vesalius’s anatomical drawings to English barber-surgeons, inspiring hands-on human dissection.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Copperplate engravings bring Vesalius’s anatomical drawings to English barber-surgeons, inspiring hands-on human dissection.</p>
         </div>
       </div>
 
@@ -1210,12 +1267,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">William Harvey Publishes De Motu Cordis (Circulation of Blood)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">William Harvey Publishes De Motu Cordis (Circulation of Blood)</span>
             <span class="ms-stage-tag">Enquiry 4</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Using cold-blooded animals, vein ligatures, and maths, Royal Physician Harvey proves the heart pumps a fixed volume of blood in a one-way circuit.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Using cold-blooded animals, vein ligatures, and maths, Royal Physician Harvey proves the heart pumps a fixed volume of blood in a one-way circuit.</p>
         </div>
       </div>
 
@@ -1226,12 +1283,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Royal Society Founded ("Nullius in Verba") &amp; Hooke’s Micrographia</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Royal Society Founded ("Nullius in Verba") &amp; Hooke’s Micrographia</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">King Charles II grants a Royal Charter to scientists publishing Philosophical Transactions; Robert Hooke’s microscope reveals tiny cells and flea structures.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">King Charles II grants a Royal Charter to scientists publishing Philosophical Transactions; Robert Hooke’s microscope reveals tiny cells and flea structures.</p>
         </div>
       </div>
 
@@ -1242,12 +1299,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">The Great Plague of London Kills ~100,000 People</span>
+            <span class="ms-title" style="font-size: 7.8pt;">The Great Plague of London Kills ~100,000 People</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Mayor Lawrence’s strict Plague Orders lock victims in red-crossed houses with watchmen, ban public gatherings, burn tar fires, and cull 40,000 dogs/cats.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Mayor Lawrence’s strict Plague Orders lock victims in red-crossed houses with watchmen, ban public gatherings, burn tar fires, and cull 40,000 dogs/cats.</p>
         </div>
       </div>
 
@@ -1258,12 +1315,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Thomas Sydenham Publishes Observationes Medicae</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Thomas Sydenham Publishes Observationes Medicae</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">The "English Hippocrates" classifies scarlet fever and measles as distinct species by symptoms rather than humours, treating malaria with cinchona bark.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">The "English Hippocrates" classifies scarlet fever and measles as distinct species by symptoms rather than humours, treating malaria with cinchona bark.</p>
         </div>
       </div>
 
@@ -1274,12 +1331,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Antonie van Leeuwenhoek Observes "Animalcules" (Bacteria)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Antonie van Leeuwenhoek Observes "Animalcules" (Bacteria)</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Improved single-lens microscopes spot microscopic organisms in plaque, though nobody yet links them to causing human disease.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Improved single-lens microscopes spot microscopic organisms in plaque, though nobody yet links them to causing human disease.</p>
         </div>
       </div>
 
@@ -1290,19 +1347,19 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Deathbed Treatment of King Charles II Shows Continuity</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Deathbed Treatment of King Charles II Shows Continuity</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Despite Harvey and Vesalius, royal physicians bleed Charles II of 24 ounces, blister his scalp, and administer crushed human skull—proving cures lagged behind ideas.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Despite Harvey and Vesalius, royal physicians bleed Charles II of 24 ounces, blister his scalp, and administer crushed human skull—proving cures lagged behind ideas.</p>
         </div>
       </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Medical Renaissance · Master Chronological Spine</span>
+      <span>HistoryStep · The Medical Renaissance · Master Chronological Spine</span>
       <span class="pg">Page 3 / 16</span>
     </footer>
   </section>
@@ -1354,43 +1411,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did the invention of printing and the scientific method challenge 1,500 years of medical orthodoxy?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Around 1500, cheap printed books and curious scholars began loosening the Church’s long grip on medical books. Yet questioning ancient Greek authors in London’s new scientific clubs still took decades to help ordinary sickbeds.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Printing Press and the Information Revolution</span>
+              <span class="block-title" style="font-size: 10.25pt;">The Printing Press and the Information Revolution</span>
               <span class="block-date">c1440–c1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 10.9px;">During the Medical Renaissance from 1500 to 1700, new print technology transformed the transmission of ideas across Europe. Around 1440 in Mainz, German goldsmith <strong>Johannes Gutenberg</strong> invented his movable metal-type <strong>printing press</strong> for rapid book production. Followed by English merchant William Caxton opening Westminster's first commercial press in 1476, secular print workshops ended slow hand-copying inside Catholic monastic scriptoria.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Mechanical printing soon reshaped how European universities debated <strong>disease</strong> and human illness. Because identical printed editions eliminated copyist transcription errors made by tired monk scribes, accurate <strong>woodcut</strong> anatomy diagrams circulated in thousands of copies across borders. Affordable printed textbooks permanently broke monastery control over which medical ideas could spread across Europe.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">During the Medical Renaissance from 1500 to 1700, new print technology transformed the <strong>transmission of ideas</strong> across Europe. Around 1440 in Germany, <strong>Johannes Gutenberg</strong> built the <strong>printing press</strong> using movable metal type. In 1476, William Caxton opened England's first print shop in Westminster, ending slow hand-copying by monks.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Printed books soon changed how doctors debated <strong>disease and illness</strong>. Because print made identical pages without tired scribes' copying errors, clear <strong>woodcut</strong> body drawings spread in thousands of copies. Cheap printed books broke Church control over which medical ideas reached readers.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did printing break the clerical monopoly on medical learning?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>1.</strong> Why did printing break the clerical monopoly on medical learning?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Renaissance Humanism: Questioning Ancient Authority</span>
+              <span class="block-title" style="font-size: 10.25pt;">Renaissance Humanism: Questioning Ancient Authority</span>
               <span class="block-date">c1500</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 10.9px;">Alongside printing, <strong>Renaissance Humanism</strong> prized direct human observation over blind Church deference, encouraging scholars to question medieval dogma. After the fall of Constantinople in 1453, scholars recovered ancient Greek medical scrolls and translated them afresh in Italy. Comparing Greek originals against medieval copies revealed that centuries of careless medieval Latin translations had distorted classical teachings.</p>
-<p class="prose-p" style="font-size: 13.55pt; line-height: 1.71; margin-bottom: 0px;">Uncovering those copyist mistakes revived empirical curiosity across Italian and northern European medical faculties. Rather than treating ancient Latin books as untouchable truth, medical humanists urged physicians to test Galen's anatomical claims through <strong>direct human dissection</strong> rather than blind acceptance. That bold questioning mindset laid the intellectual foundation for a <strong>scientific approach</strong> to medicine.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">Alongside printing, <strong>Renaissance Humanism</strong> prized fresh study of the real world over blind faith in Church rules. After Constantinople fell in 1453, scholars brought old Greek medical scrolls to Italy. Comparing Greek books with medieval Latin copies showed that centuries of poor copying had twisted old teachings.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Finding those mistakes sparked new curiosity across Europe's medical schools. Instead of treating old books as untouchable truth, doctors began testing Galen's ideas through <strong>direct human dissection</strong>. This questioning mindset paved the way for a <strong>scientific approach</strong> to medicine.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did humanism inspire physicians to challenge Galen?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>2.</strong> How did humanism inspire physicians to challenge Galen?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: The Royal Society and the Spirit of Nullius in Verba · Stage 4: Philosophical Transactions and Empirical Peer Review · Stage 5: Early Microscopes and Microscopic Anatomy</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society</span>
+      <span>HistoryStep · Enquiry 01: The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society</span>
       <span class="pg">Page 4 / 16</span>
     </footer>
   </section>
@@ -1404,61 +1468,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 2: THE MEDICAL RENAISSANCE IN ENGLAND (c1500–c1700)</div>
-          <h2 class="hdr-h2">The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1660–1676</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Royal Society and the Spirit of Nullius in Verba</span>
+              <span class="block-title" style="font-size: 10.33pt;">The Royal Society and the Spirit of Nullius in Verba</span>
               <span class="block-date">1660</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">In November <strong>1660</strong>, natural philosophers Christopher Wren, Robert Boyle, and John Wilkins met at Gresham College in London to found the <strong>Royal Society</strong>. Their new academy promoted repeatable laboratory tests and practical demonstrations over bookish medieval debate. Two years later, in 1662, <strong>King Charles II</strong> granted an official Royal Charter, giving experimental science royal endorsement and prestige.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Crucially, the work of the Royal Society rested on its famous Latin motto, <strong><em>Nullius in Verba</em></strong>, meaning 'Take nobody's word for it'. Fellows insisted that physical proof had to replace blind trust in ancient Galen or Aristotle. Every medical or chemical claim now had to be demonstrated openly before witnesses through <strong>repeatable experiments</strong>.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">In November <strong>1660</strong>, thinkers Christopher Wren, Robert Boyle, and John Wilkins met in London to start the <strong>Royal Society</strong>. Their group pushed hands-on tests over dusty book debates. In 1662, <strong>King Charles II</strong> gave them a Royal Charter, lending royal backing to new science.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Crucially, the <strong>work of the Royal Society</strong> lived by its Latin motto, <strong>Nullius in Verba</strong>, meaning "Take nobody's word for it." Fellows argued that real proof must replace blind trust in Galen. Every medical claim had to be shown openly through <strong>repeatable tests</strong> before live witnesses.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why was experimental observation central to the Royal Society?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>3.</strong> Why was experimental observation central to the Royal Society?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Philosophical Transactions and Empirical Peer Review</span>
+              <span class="block-title" style="font-size: 10.33pt;">Philosophical Transactions and Empirical Peer Review</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">To share new findings beyond London, energetic Royal Society secretary Henry Oldenburg launched <strong><em>Philosophical Transactions</em></strong> in <strong>1665</strong>. Serving as the world's first continuous scientific journal, it created a regular printed channel for European research. Written in clear English and Latin, the monthly periodical sped up the transmission of ideas far faster than heavy, costly folio textbooks.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Oldenburg also raised scientific rigour by submitting papers to independent expert committees for <strong>peer evaluation</strong> before publication to filter out untested claims. Early issues printed detailed laboratory trials on <strong>blood transfusions</strong>, respiration, and microscopic tissue structures, letting distant European scholars replicate experiments within weeks. Open print debate steadily replaced isolated medieval secrecy across Europe.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">To spread news beyond London, Royal Society secretary Henry Oldenburg started <strong>Philosophical Transactions</strong> in <strong>1665</strong>. As the world's first science journal, it gave researchers a regular printed forum. Written in clear English and Latin, monthly issues sped up the <strong>transmission of ideas</strong> far faster than thick, pricey textbooks.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Oldenburg also had expert panels check papers before print to weed out weak claims. Early issues shared trials on <strong>blood transfusions</strong>, breathing, and magnified tissues so distant thinkers could repeat tests within weeks. Open print debate slowly replaced medieval secrecy.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did scientific journals speed up the exchange of medical knowledge?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>4.</strong> How did scientific journals speed up the exchange of medical knowledge?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Early Microscopes and Microscopic Anatomy</span>
+              <span class="block-title" style="font-size: 10.33pt;">Early Microscopes and Microscopic Anatomy</span>
               <span class="block-date">1665–1680s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Skilled seventeenth-century lens grinders also built stronger compound microscopes to peer beyond naked human sight. In 1665, Royal Society experimenter <strong>Robert Hooke</strong> published <strong><em>Micrographia</em></strong>, revealing magnified fleas and cork plant cells—coining the biological term cell. During the 1670s, Dutch cloth merchant <strong>Antony van Leeuwenhoek</strong> spotted tiny bacteria in pond water and tooth plaque, calling them animalcules.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Yet early glass lenses suffered from <strong>chromatic blurring</strong>—fuzzy colour fringes at high magnification—preventing doctors from tracking tiny microbes clearly inside human tissue. Because no seventeenth-century physician connected animalcules to causing illness, miasma and the <strong>Four Humours</strong> continued dominating bedside treatment. Print shops, royal labs, and glass lenses had shattered old censorship, yet cures lagged behind.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 8.9px;">Skilled Dutch and English lens makers also built stronger microscopes to see beyond the naked eye. In 1665, <strong>Robert Hooke</strong> published <strong>Micrographia</strong>, showing huge drawings of fleas and tiny cork plant units he named cells. In the 1670s, <strong>Antony van Leeuwenhoek</strong> spotted tiny germs in pond water and tooth plaque.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.69; margin-bottom: 0px;">Yet early glass lenses blurred edges with fuzzy colour rings, stopping doctors from tracking germs inside human flesh. Because nobody linked those tiny specks to sickness, miasma and the <strong>Four Humours</strong> still ruled bedside care. Print and lenses broke old rules, yet cures lagged behind.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did 17th-century microscopes fail to transform medical treatment?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>5.</strong> Why did 17th-century microscopes fail to transform medical treatment?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society</span>
+      <span>HistoryStep · Enquiry 01: The New Spirit of Enquiry: Humanism, The Printing Press &amp; The Royal Society</span>
       <span class="pg">Page 5 / 16</span>
     </footer>
   </section>
@@ -1510,43 +1574,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did Thomas Sydenham's focus on direct observation challenge traditional medical practice?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">For centuries, elite physicians diagnosed fevers from Latin theory and urine flasks without touching a sweating patient. By trading dusty horoscopes for careful bedside case notes and bark remedies, one London doctor broke sharply with ancient routine.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Thomas Sydenham: The Art of Bedside Observation</span>
+              <span class="block-title" style="font-size: 10.23pt;">Thomas Sydenham: The Art of Bedside Observation</span>
               <span class="block-date">1660s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">In mid-seventeenth-century London, practical physician <strong>Dr Thomas Sydenham</strong> pioneered a scientific approach to improving <strong>diagnosis</strong>. Insisting true medical skill came from sickrooms rather than Galenic books or star charts, he observed diseases directly instead of guessing humours. Medical knowledge, Sydenham declared, had to be learned directly at the patient’s bedside among suffering London families.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Sitting beside hundreds of feverish London sickbeds, Sydenham tracked pulse, skin tone, breathing, and fever patterns to capture how real illnesses progressed day by day. Observing that human bodies often healed without aggressive interference, he urged doctors to observe natural healing without intervening with unnecessary purges. Careful daily <strong>case notes</strong> curbed harmful over-treatment at the <strong>bedside</strong>.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 13.2px;">In seventeenth-century London, English doctor <strong>Thomas Sydenham</strong> built a <strong>scientific approach</strong> to <strong>improving diagnosis</strong>. Claiming true skill came from sickrooms rather than Galen's books or star charts, he studied real illnesses closely instead of guessing humours. Medical skill, Sydenham insisted, had to be learned at the patient's <strong>bedside</strong>.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">Sitting beside hundreds of feverish Londoners, Sydenham tracked pulse, skin colour, breathing, and fever swings day by day. Seeing bodies often recover on their own, he urged doctors to watch natural healing instead of rushing harsh purges. Careful daily <strong>case notes</strong> curbed harmful over-treatment.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Sydenham believe bedside observation surpassed textbook learning?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>1.</strong> Why did Sydenham believe bedside observation surpassed textbook learning?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Empirical Therapeutics: Cinchona Bark for Malaria</span>
+              <span class="block-title" style="font-size: 10.23pt;">Empirical Therapeutics: Cinchona Bark for Malaria</span>
               <span class="block-date">1666–1670s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">Sydenham also championed remedies whose clinical results worked in practice rather than matching ancient humoral theory. Treating <strong>ague</strong>—seventeenth-century England's name for shivering malaria fevers—he popularised <strong>cinchona bark</strong> containing natural <strong>quinine</strong>, imported by merchants from Peru in South America. Orthodox Galenic physicians objected fiercely because the foreign bark fitted into no classical humoral category.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Yet imported cinchona bark reliably halted recurring ague fevers without bleeding, purging, or cooling foods, undermining traditional humoral rebalancing rules. Proving one specific remedy cured one specific disease, Sydenham also mixed liquid <strong>laudanum</strong> by dissolving opium in Spanish sherry for reliable pain relief. Practical clinical outcomes at the sickbed were beginning to outweigh ancient authority.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 13.2px;">Sydenham also backed cures that worked in real sickrooms rather than fitting Galen's rules. To treat <strong>ague</strong>, England's name for shivering malaria fevers, he used <strong>cinchona bark</strong> from Peru in South America. Rich in natural <strong>quinine</strong>, the foreign bark angered old doctors because it fitted no humoral rule.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">Yet cinchona bark stopped recurring ague fevers cleanly without bleeding or purging. Proving one target drug cured one disease, Sydenham also mixed <strong>laudanum</strong> from opium and sherry to ease pain. Real sickbed results were starting to beat ancient books.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did cinchona bark for malaria challenge traditional humoral balance?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>2.</strong> Why did cinchona bark for malaria challenge traditional humoral balance?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: The Cool Therapy for Smallpox Fevers · Stage 4: Disease Classification and Observationes Medicae · Stage 5: Conservative Resistance and the Limits of Sydenham's Impact</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: Thomas Sydenham &amp; The Art of Bedside Observation</span>
+      <span>HistoryStep · Enquiry 02: Thomas Sydenham &amp; The Art of Bedside Observation</span>
       <span class="pg">Page 6 / 16</span>
     </footer>
   </section>
@@ -1560,61 +1631,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 2: THE MEDICAL RENAISSANCE IN ENGLAND (c1500–c1700)</div>
-          <h2 class="hdr-h2">Thomas Sydenham &amp; The Art of Bedside Observation — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Thomas Sydenham &amp; The Art of Bedside Observation — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1670–1680</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Cool Therapy for Smallpox Fevers</span>
+              <span class="block-title" style="font-size: 10.2pt;">The Cool Therapy for Smallpox Fevers</span>
               <span class="block-date">c1670s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Close bedside observation next led Sydenham to challenge orthodox cures for raging smallpox epidemics. Traditional Galenic doctors relied on the <strong>sweating method</strong> in sealed rooms under heavy blankets and poured down hot spiced cordials. Piling thick quilts high in airless bedrooms trapped body heat, often triggering severe dehydration and <strong>fatal heatstroke</strong> in delirious smallpox patients.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Trusting bedside evidence instead, Sydenham introduced his calm <strong>cool therapy</strong> regimen to bring raging smallpox fevers down safely. He threw open shuttered windows for fresh bedroom ventilation, removing heavy quilts and serving light broths alongside cool <strong>barley water</strong>. Kept cool and well hydrated, smallpox patients survived far more often until natural immunity cleared the infection.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Close bedside watching next led Sydenham to challenge standard cures during fierce smallpox outbreaks. Old-school doctors used the <strong>sweating method</strong>, trapping sick patients under thick quilts in shut, airless rooms and pouring hot spiced drinks down them. Trapping body heat often caused severe thirst and <strong>fatal heatstroke</strong>.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Trusting sickroom proof instead, Sydenham started his gentle <strong>cool therapy</strong> plan to bring fevers down safely. He threw bedroom windows open for fresh air, stripped off heavy blankets, and served light broths with cool <strong>barley water</strong>. Kept cool and hydrated, far more smallpox patients survived.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did Sydenham’s cool treatment drastically cut smallpox deaths?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> Why did Sydenham’s cool treatment drastically cut smallpox deaths?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Disease Classification and Observationes Medicae</span>
+              <span class="block-title" style="font-size: 10.2pt;">Disease Classification and Observationes Medicae</span>
               <span class="block-date">1676</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Sydenham's boldest step in improving diagnosis borrowed <strong>medical botany taxonomy</strong>—the scientific grouping of plants—to classify illnesses into families and species. Treating diseases as uniform external entities, he proved different sufferers with the same illness showed identical core symptoms. That discovery destroyed Galen's ancient claim that every patient had a wholly unique personal <strong>humoral imbalance</strong>.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">In <strong>1676</strong>, Sydenham published his landmark Latin clinical textbook <strong><em>Observationes Medicae</em></strong>, detailing smallpox, dysentery, and gout with sharp bedside precision. Founding accurate differential diagnosis, he separated <strong>measles and scarlet fever</strong> as distinct diseases for the very first time. Medical students across Britain and Europe relied on his handbook at the sickbed for two hundred years.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Sydenham's boldest step in <strong>improving diagnosis</strong> grouped illnesses into clear families, much like plants in a garden book. Showing that different patients with the same illness shared core signs broke Galen's old claim. Every sick person did not just have a one-off <strong>humoral mix</strong>.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">In <strong>1676</strong>, Sydenham published <strong>Observationes Medicae</strong>, setting out clear bedside signs for smallpox, dysentery, and gout. He separated <strong>measles and scarlet fever</strong> as two distinct illnesses for the first time. Medical students across Britain and Europe used his handbook for two hundred years.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did classifying diseases challenge traditional individual humoral theory?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> How did classifying diseases challenge traditional individual humoral theory?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Conservative Resistance and the Limits of Sydenham's Impact</span>
+              <span class="block-title" style="font-size: 10.2pt;">Conservative Resistance and the Limits of Sydenham's Impact</span>
               <span class="block-date">1680s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Nevertheless, Sydenham's outspoken attacks on bookish Latin tradition provoked stubborn opposition inside the <strong>Royal College of Physicians</strong>, London's elite doctors' guild. Conservative Fellows repeatedly blocked Sydenham's senior fellowship while Oxford and Cambridge kept examining Galenic texts. Conservative university resistance caused a very slow professional shift, leaving provincial English doctors wedded to <strong>classical Latin</strong> authorities.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Lacking any microscope proof of bacteria, Sydenham himself still blamed <strong>atmospheric miasma</strong> for epidemic outbreaks and could not identify microbial causes. For non-feverish complaints, he even continued prescribing traditional <strong>purging</strong>, so everyday British healers kept bleeding and purging patients for another century. Sydenham had taught doctors to watch the sickbed closely, even if everyday cures barely changed.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Even so, Sydenham's sharp attacks on Latin book-learning angered London's elite <strong>Royal College of Physicians</strong>. Traditional fellows blocked his top fellowship, while Oxford and Cambridge kept teaching Galen's books. Stubborn resistance in medical schools slowed change, leaving most country doctors tied to old <strong>Latin</strong> rules.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Without clear microscope proof of bacteria, Sydenham still blamed <strong>bad air</strong> (miasma) for spreading plagues. For non-feverish illnesses, he even kept ordering traditional <strong>purging</strong>, so everyday British doctors went on bleeding and purging patients for another hundred years.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did medical treatments remain mostly medieval despite Sydenham?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> Why did medical treatments remain mostly medieval despite Sydenham?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: Thomas Sydenham &amp; The Art of Bedside Observation</span>
+      <span>HistoryStep · Enquiry 02: Thomas Sydenham &amp; The Art of Bedside Observation</span>
       <span class="pg">Page 7 / 16</span>
     </footer>
   </section>
@@ -1666,43 +1737,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did Andreas Vesalius succeed in overturning 1,400 years of Galenic anatomical authority?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Renaissance printers could spread ideas fast, yet human anatomy remained trapped inside 1,400-year-old mistakes borrowed from monkey and pig dissections. Taking the scalpel personally in Padua shattered ancient textbooks—even while university rivals cried heresy.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.6px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Andreas Vesalius and Anatomical Dissection at Padua</span>
+              <span class="block-title" style="font-size: 10.23pt;">Andreas Vesalius and Anatomical Dissection at Padua</span>
               <span class="block-date">1537</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">Major improvements in <strong>medical training</strong> began in <strong>1537</strong>, when twenty-two-year-old Flemish anatomist <strong>Andreas Vesalius</strong> became Professor of Surgery and Anatomy at the University of Padua in Italy. Medieval professors read Latin from high chairs while barber-surgeons cut below. Vesalius broke that divide: he performed direct personal dissections with his own hands inside the crowded Padua dissection theatre.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Letting medical students inspect internal organs up close replaced blind faith in ancient texts with direct sight. Checking human corpses supplied by Venetian judges against Galenic books, Vesalius challenged <strong>around 300 errors</strong> in classical anatomy. Because Roman law forbade human dissection, Galen had dissected <strong>apes, dogs, and pigs</strong>, mapping animal organs onto human bodies.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.79; margin-bottom: 14.6px;">Major <strong>improvements in medical training</strong> began in <strong>1537</strong>, when twenty-two-year-old <strong>Andreas Vesalius</strong> became Professor of Surgery and Anatomy at Padua in Italy. Old professors read Latin from high chairs while barbers cut below. Vesalius broke that habit by cutting bodies open with his own hands in front of crowded student benches.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.79; margin-bottom: 0px;">Letting students inspect real organs up close replaced blind book faith with direct sight. Checking human corpses from Venetian courts against Galen's books, Vesalius proved <strong>around 300 errors</strong>. Because Rome had banned human cutting, Galen had cut <strong>apes, dogs, and pigs</strong> instead.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was a professor dissecting human bodies revolutionary in 1537?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>1.</strong> Why was a professor dissecting human bodies revolutionary in 1537?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">De Humani Corporis Fabrica: A Printing Masterpiece</span>
+              <span class="block-title" style="font-size: 10.23pt;">De Humani Corporis Fabrica: A Printing Masterpiece</span>
               <span class="block-date">1543</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 12px;">In <strong>1543</strong>, twenty-eight-year-old Vesalius published his monumental anatomical masterpiece, <strong><em>De Humani Corporis Fabrica</em></strong>, or <em>On the Fabric of the Human Body</em>. Printed in Swiss Basel by master humanist printer Johannes Oporinus, the folio volume reproduced identical, error-free anatomical plates across Europe. Detailed Latin commentary linked directly to numbered diagrams so students anywhere could study accurate human anatomy.</p>
-<p class="prose-p" style="font-size: 13.9pt; line-height: 1.75; margin-bottom: 0px;">Inside stood <strong>over two hundred</strong> woodcuts drafted by skilled Renaissance artists from Venetian painter Titian's studio, showing layered muscles, nerves, and bones with lifelike precision. Dissected musclemen posed upright against Italian hills, peeling back skin and tendons stage by stage. Combining fine art, human dissection, and print set a permanent visual benchmark for Renaissance medical training.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.79; margin-bottom: 14.6px;">In <strong>1543</strong>, twenty-eight-year-old Vesalius published his landmark book, <strong>De Humani Corporis Fabrica</strong> (<em>On the Fabric of the Human Body</em>). Printed in Basel by Johannes Oporinus, the large volume spread identical, clean body charts across Europe. Clear notes linked straight to numbered drawings so students everywhere could study true human anatomy.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.79; margin-bottom: 0px;">Inside stood <strong>over two hundred</strong> fine woodcuts drawn by skilled artists from Titian's workshop, showing layered muscles, nerves, and bones in lifelike poses. Mixing great art, <strong>human dissection</strong>, and print set a bold new standard for Renaissance medical training.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why was The Fabrica considered a masterpiece of Renaissance science?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>2.</strong> Why was The Fabrica considered a masterpiece of Renaissance science?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Correcting Ancient Dogma: Jawbone, Septum and Sternum · Stage 4: Academic Backlash and Resignation from Padua · Stage 5: English Dissemination: Thomas Geminus and Surgical Training</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Andreas Vesalius &amp; The Anatomical Revolution</span>
+      <span>HistoryStep · Enquiry 03: Andreas Vesalius &amp; The Anatomical Revolution</span>
       <span class="pg">Page 8 / 16</span>
     </footer>
   </section>
@@ -1716,61 +1794,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 2: THE MEDICAL RENAISSANCE IN ENGLAND (c1500–c1700)</div>
-          <h2 class="hdr-h2">Andreas Vesalius &amp; The Anatomical Revolution — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Andreas Vesalius &amp; The Anatomical Revolution — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1543–1553</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Correcting Ancient Dogma: Jawbone, Septum and Sternum</span>
+              <span class="block-title" style="font-size: 10.18pt;">Correcting Ancient Dogma: Jawbone, Septum and Sternum</span>
               <span class="block-date">1543</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Through firsthand human dissection, Vesalius systematically overturned Galen's most famous animal-based claims. First, he proved the human lower jawbone was a <strong>single fused bone</strong> rather than two halves, overturning Galen's claim derived from dogs and pigs. Next, he demonstrated the human breastbone, or <strong>sternum</strong>, had <strong>three segments</strong> rather than seven, exposing Galen's reliance on dissecting monkeys.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Most decisive of all for physiology was his close examination of the human heart's dividing wall, or <strong>septum</strong>. Galen had taught that blood seeped from right to left through unseen holes, yet Vesalius proved the septum was solid muscular tissue with zero invisible pores. Proving blood could not cross the septum directly paved the way for <strong>William Harvey</strong>.</p>
+              <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.7px;">Through cutting real human bodies, Vesalius proved Galen's famous mistakes one by one. First, he showed the human lower jaw was <strong>one solid bone</strong>, not two halves as in dogs and pigs. Next, he showed the breastbone, or <strong>sternum</strong>, had <strong>three parts</strong> rather than seven, exposing Galen's study of apes.</p>
+<p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Most vital of all was the heart's central dividing wall, or <strong>septum</strong>. Galen claimed blood seeped across through tiny unseen holes, yet Vesalius proved the wall was solid muscle with zero pores. Showing blood could not cross directly paved the way for <strong>William Harvey</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did human dissection prove Galen had relied on apes, pigs, and dogs?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>3.</strong> How did human dissection prove Galen had relied on apes, pigs, and dogs?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Academic Backlash and Resignation from Padua</span>
+              <span class="block-title" style="font-size: 10.18pt;">Academic Backlash and Resignation from Padua</span>
               <span class="block-date">1544</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Challenging fifteen centuries of revered classical texts unleashed fierce Galenist attacks from traditionalist university professors who treated Galen as untouchable. In Paris, Vesalius's former anatomy tutor Jacobus Sylvius condemned twenty-eight-year-old Vesalius for arrogant heresy. Refusing to admit Galen erred, Sylvius stubbornly claimed human anatomy had degenerated since Roman times.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Exhausted by relentless academic slander and personal hostility from conservative colleagues, an embittered Vesalius resigned from Padua and burned many unpublished research notes in <strong>1544</strong>. Leaving university dissection halls behind for good, he became royal court physician to Holy Roman <strong>Emperor Charles V</strong> in Madrid. There he spent his remaining career treating imperial courtiers rather than publishing new anatomical treatises.</p>
+              <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.7px;">Challenging fifteen centuries of trusted Latin books sparked fierce anger from Galenist professors who treated ancient books as sacred. In Paris, Vesalius's former teacher Jacobus Sylvius mocked him as arrogant and mad. Refusing to admit Galen was wrong, Sylvius claimed human bodies must have shrunk since Roman times.</p>
+<p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Worn down by bitter attacks from rival teachers, Vesalius quit Padua in <strong>1544</strong> and burned many unpublished notes. Leaving university halls behind, he became royal court doctor to <strong>Emperor Charles V</strong> in Madrid, spending his later years treating rich courtiers instead of writing new books.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Galenist attacks drive Vesalius to resign from Padua in 1544?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>4.</strong> Why did Galenist attacks drive Vesalius to resign from Padua in 1544?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">English Dissemination: Thomas Geminus and Surgical Training</span>
+              <span class="block-title" style="font-size: 10.18pt;">English Dissemination: Thomas Geminus and Surgical Training</span>
               <span class="block-date">1545–1553</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Even so, the impact of Vesalius in England spread rapidly through Tudor London print workshops. In 1545, royal engraver Thomas Geminus copied Vesalius's illustrations onto sharp <strong>engraved copperplates</strong> in his manual <em>Compendiosa</em>, spreading affordable, accurate diagrams across Tudor London. In 1553, scholar Nicholas Udall translated the text into English so non-Latinate barber-surgeons could study human anatomy.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Backed by <strong>King Henry VIII</strong>, who united London's <strong>Company of Barber-Surgeons</strong> in 1540, Vesalian plates guided annual public dissections of executed felons for London trainees. Although accurate anatomy did not cure infectious fevers overnight, surgical knowledge advanced steadily. Stepping down from the Padua lecture chair to hold the scalpel himself, Vesalius proved even Galen answered to human evidence.</p>
+              <p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 8.7px;">Even so, the <strong>impact in England of Vesalius</strong> spread quickly through busy London print shops. In 1545, royal engraver Thomas Geminus copied Vesalius's plates onto sharp <strong>copperplates</strong> in his book <em>Compendiosa</em>. In 1553, Nicholas Udall translated the guide into English so local barber-surgeons who lacked Latin could read it.</p>
+<p class="prose-p" style="font-size: 13.35pt; line-height: 1.68; margin-bottom: 0px;">Backed by <strong>King Henry VIII</strong>, who united London's <strong>Company of Barber-Surgeons</strong> in 1540, Vesalius's drawings guided yearly dissections of executed criminals for trainees. While better anatomy did not cure fevers overnight, surgeons learned far more accurately how the body worked.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.35pt;"><strong>5.</strong> How did Compendiosa (1545) spread Vesalius’s anatomy to London barber-surgeons?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Andreas Vesalius &amp; The Anatomical Revolution</span>
+      <span>HistoryStep · Enquiry 03: Andreas Vesalius &amp; The Anatomical Revolution</span>
       <span class="pg">Page 9 / 16</span>
     </footer>
   </section>
@@ -1822,43 +1900,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did William Harvey's discovery of blood circulation meet fierce medical resistance?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Before 1628, European doctors still taught Galen’s claim that the liver brewed fresh blood nonstop and burned it up like fuel. Careful experiments on animal hearts soon overturned fourteen centuries of dogma—though stubborn patients fled the doctor who proved it.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">William Harvey and Dissecting Cold-Blooded Animals</span>
+              <span class="block-title" style="font-size: 10.29pt;">William Harvey and Dissecting Cold-Blooded Animals</span>
               <span class="block-date">c1615</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Born in Kent, English royal physician <strong>William Harvey</strong> trained at Padua under Italian anatomist <strong>Girolamo Fabricius</strong>, who had discovered tiny flap-like <strong>venous valves</strong> inside human veins. Fabricius thought those flaps merely slowed blood down. Building on his tutor's work back in London, Harvey recognised valves existed for ensuring one-way blood flow toward the heart.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Because warm-blooded mammal hearts beat too fast for the naked eye, Harvey dissected cold-blooded <strong>frogs, toads, and snakes</strong> in live experiments. Their slow-beating hearts allowed systolic pumping contractions to be observed clearly as each rhythmic squeeze pushed blood outward. Disproving the heart as a passive heat furnace, Harvey proved it was an <strong>active muscular pump</strong> expelling blood into arteries.</p>
+              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.78; margin-bottom: 14.6px;">Born in Kent, English royal doctor <strong>William Harvey</strong> studied at Padua under <strong>Girolamo Fabricius</strong>, who had spotted tiny flap-like <strong>valves</strong> inside veins. Fabricius thought those flaps just slowed blood down. Back in London, Harvey saw the flaps forced one-way blood flow back toward the heart.</p>
+<p class="prose-p" style="font-size: 14.4pt; line-height: 1.78; margin-bottom: 0px;">Warm-blooded animal hearts beat far too fast for the eye to follow, so Harvey cut open live cold-blooded <strong>frogs, toads, and snakes</strong>. Watching their slow beats showed each squeeze pushed blood outward. Disproving Galen's idea of a passive heat stove, Harvey proved the heart worked like a <strong>muscular pump</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did Harvey study cold-blooded animals to understand the human heart?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>1.</strong> Why did Harvey study cold-blooded animals to understand the human heart?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Mechanical Pump and Mathematical Proof of Circulation</span>
+              <span class="block-title" style="font-size: 10.29pt;">The Mechanical Pump and Mathematical Proof of Circulation</span>
               <span class="block-date">1620s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Next, Harvey used quantitative <strong>mathematical calculations</strong> to prove the discovery of the <strong>circulation of the blood</strong> beyond reasonable doubt. Measuring human heart ventricles, he calculated two ounces of blood left the heart with each beat. Across seventy beats per minute, the heart pumped <strong>over five hundred pints</strong> of blood hourly—three times adult body weight.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Digested food could never produce that vast quantity of fresh blood continually without bursting every artery apart. Harvey's maths permanently refuted Galen's ancient claim that the <strong>liver</strong> continuously manufactured fresh blood from food burned up as bodily fuel. Instead, Harvey proved the exact same blood moved through the body by circulating continuously in an <strong>endless closed loop</strong>.</p>
+              <p class="prose-p" style="font-size: 14.4pt; line-height: 1.78; margin-bottom: 14.6px;">Next, Harvey used simple <strong>maths</strong> to prove the <strong>circulation of the blood</strong> beyond doubt. Measuring heart chambers, he worked out that two ounces of blood left the heart on each beat. Across seventy beats a minute, the heart pumped <strong>over five hundred pints</strong> an hour, three times an adult's body weight.</p>
+<p class="prose-p" style="font-size: 14.4pt; line-height: 1.78; margin-bottom: 0px;">Digested food could never make that huge flood of new blood without bursting every artery open. Harvey's figures shattered Galen's old claim that the <strong>liver</strong> endlessly made fresh blood from food. Instead, Harvey proved the exact same blood moved around the body in an <strong>endless closed loop</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did mathematical calculations prove Galen’s theory impossible?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.4pt;"><strong>2.</strong> How did mathematical calculations prove Galen’s theory impossible?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: De Motu Cordis (1628) and the Tourniquet Experiment · Stage 4: Professional Scepticism and the Limits of Immediate Impact · Stage 5: Completing the Circulatory Puzzle: Marcello Malpighi</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: William Harvey &amp; The Circulation of the Blood</span>
+      <span>HistoryStep · Enquiry 04: William Harvey &amp; The Circulation of the Blood</span>
       <span class="pg">Page 10 / 16</span>
     </footer>
   </section>
@@ -1872,61 +1957,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 2: THE MEDICAL RENAISSANCE IN ENGLAND (c1500–c1700)</div>
-          <h2 class="hdr-h2">William Harvey &amp; The Circulation of the Blood — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">William Harvey &amp; The Circulation of the Blood — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1628–1661</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">De Motu Cordis (1628) and the Tourniquet Experiment</span>
+              <span class="block-title" style="font-size: 10.2pt;">De Motu Cordis (1628) and the Tourniquet Experiment</span>
               <span class="block-date">1628</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">In <strong>1628</strong>, Harvey published his landmark Latin treatise <em>De Motu Cordis</em> in Frankfurt so European scholars could test his proof. Inside, he set out the forearm tight-ligature <strong>tourniquet test</strong> to demonstrate arterial and venous flow on a living arm. Tying a tight cord round a volunteer's upper arm cut deep arterial flow until the hand became cold and pulse-less.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Loosening the ligature slightly let arterial blood rush into the forearm while blocking surface veins, causing forearm veins to swell visibly. Harvey then pressed a finger backward along a swollen arm vein away from the heart. <strong>Venous valves</strong> blocked blood from flowing backward, proving visibly to every witness that veins carried blood solely toward the central heart.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">In <strong>1628</strong>, Harvey published his Latin book <em>De Motu Cordis</em> in Frankfurt so scholars across Europe could test his proof. Inside, he set out a clear <strong>tourniquet test</strong> on a living arm. Tying a tight cord round a volunteer's upper arm cut deep artery flow until the hand turned cold without a pulse.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Loosening the cord slightly let artery blood rush into the forearm while still blocking surface veins, making veins swell up. Pressing a finger backward down a swollen vein away from the heart hit <strong>one-way valves</strong>, proving visibly that veins carried blood strictly back toward the heart.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Harvey’s 1628 forearm ligature test prove one-way venous flow?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> How did Harvey’s 1628 forearm ligature test prove one-way venous flow?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Professional Scepticism and the Limits of Immediate Impact</span>
+              <span class="block-title" style="font-size: 10.2pt;">Professional Scepticism and the Limits of Immediate Impact</span>
               <span class="block-date">1630s–1650s</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">Despite repeatable physical proof, conservative doctors clung to fifteen centuries of revered Galenic authority across Europe. Traditionalist critics mocked Harvey as a <strong>circulator</strong>, a sneering Latin pun meaning wandering quack or street charlatan. Worse still, anxious London aristocrats feared a doctor accused of rejecting Galen, so he lost wealthy private clients from his thriving London practice.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">Across Europe, conservative medical schools in Paris and London took <strong>nearly fifty years</strong> to adopt blood circulation into university degrees. Nor did Harvey's physiological breakthrough improve sickbed cures straight away. Doctors still lacked knowledge of germs or <strong>blood groups</strong> and kept bleeding patients for fevers, leaving everyday humoral treatments unchanged across England for generations.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Despite clear physical proof, conservative doctors clung to fifteen centuries of Galen's teaching. Critics mocked Harvey as a <strong>circulator</strong>, a sneering Latin word for a travelling street quack. Worse still, rich London patients feared a doctor who defied Galen, costing Harvey much of his private income.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Medical schools in Paris and London took <strong>nearly fifty years</strong> to teach blood circulation in degrees. Nor did Harvey's discovery improve sickbed cures straight away. Doctors still knew nothing of germs or <strong>blood groups</strong> and kept bleeding sick patients for generations.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was Harvey’s discovery fiercely rejected by established doctors?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> Why was Harvey’s discovery fiercely rejected by established doctors?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Completing the Circulatory Puzzle: Marcello Malpighi</span>
+              <span class="block-title" style="font-size: 10.2pt;">Completing the Circulatory Puzzle: Marcello Malpighi</span>
               <span class="block-date">1661</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 5.9px;">One nagging anatomical gap also remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through <strong>capillaries</strong>. Instead, he could only hypothesise that tiny arterial streams finished by soaking through invisible sponge-like flesh before gathering back into small veins to reach the heart. Conservative critics seized on that unseen link.</p>
-<p class="prose-p" style="font-size: 12.5pt; line-height: 1.56; margin-bottom: 0px;">In <strong>1661</strong>, four years after Harvey's death, Italian anatomist Marcello Malpighi examined thin living frog lungs under a new compound microscope. There he observed delicate <strong>microscopic capillary vessels</strong> connecting arteries straight to veins inside continuous tubes. Malpighi's lens completed and vindicated Harvey's circulatory model, yet doctors without germ theory carried on bleeding those very veins.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">One puzzle still remained in 1628: lacking strong microscopes, Harvey could not see how blood crossed from arteries into veins through <strong>capillaries</strong>. He could only guess that tiny artery streams soaked through sponge-like flesh before gathering back into small veins. Rival doctors attacked that missing link.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">In <strong>1661</strong>, four years after Harvey died, Italian doctor <strong>Marcello Malpighi</strong> studied thin living frog lungs under a stronger microscope. He spotted tiny <strong>capillary</strong> tubes linking arteries straight to veins in one unbroken path. Malpighi's lens proved Harvey right, though doctors still went on bleeding those veins.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why was the discovery of capillaries the final proof Harvey was right?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> Why was the discovery of capillaries the final proof Harvey was right?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: William Harvey &amp; The Circulation of the Blood</span>
+      <span>HistoryStep · Enquiry 04: William Harvey &amp; The Circulation of the Blood</span>
       <span class="pg">Page 11 / 16</span>
     </footer>
   </section>
@@ -1978,43 +2063,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“Why did the Great Plague of 1665 reveal the severe limitations of Renaissance medical progress?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">More than a century after Renaissance breakthroughs in anatomy and blood flow, deadly pestilence returned to London in 1665. Locked doors, red crosses, and smoking herb fires soon showed how far everyday cures still lagged behind new science.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Great Plague Strikes London: St Giles and Royal Flight</span>
+              <span class="block-title" style="font-size: 10.35pt;">The Great Plague Strikes London: St Giles and Royal Flight</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">In spring <strong>1665</strong>, bubonic pestilence struck England's capital again in the <strong>Great Plague in London</strong>. Starting in overcrowded timber slums in <strong>St Giles parish</strong> outside the city walls, raw sewage and uncollected street rubbish bred black rats carrying plague-infected fleas. Sweltering summer heat rapidly turned the impoverished suburban outbreak into a terrifying city-wide disaster.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">To escape urban contagion as weekly deaths climbed, <strong>King Charles II</strong> and his courtiers fled with wealthy merchants to rural estates in Oxford and Salisbury. Over thirty qualified physicians and parish priests abandoned London too. Trapped inside guarded city gates, over four hundred thousand poor Londoners were left behind to face the epidemic without medical care.</p>
+              <p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 14.1px;">In spring <strong>1665</strong>, bubonic plague struck England's capital again in the <strong>Great Plague in London</strong>. Starting in crowded wooden slums in <strong>St Giles</strong> outside the city walls, open sewage and street rubbish bred black rats carrying plague fleas. Warm summer weather soon turned the local outbreak into a city-wide crisis.</p>
+<p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 0px;">As weekly death tolls soared, <strong>King Charles II</strong> and his court fled with rich merchants to country towns like Oxford and Salisbury. Over thirty doctors and parish priests abandoned London too. Trapped inside guarded gates, four hundred thousand poor Londoners faced the <strong>plague</strong> without medical help.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did the rich flee London while the poor suffered catastrophic mortality?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.55pt;"><strong>1.</strong> Why did the rich flee London while the poor suffered catastrophic mortality?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Supernatural Fears and Humoral Continuity</span>
+              <span class="block-title" style="font-size: 10.35pt;">Supernatural Fears and Humoral Continuity</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Across <strong>1665</strong>, approaches to plague prevention and treatment showed striking continuity with the Middle Ages. Knowing nothing of <em>Yersinia pestis</em> bacteria or rat fleas, Londoners clung to the wrath of God and poisonous <strong>miasma</strong>. Terrified citizens read planetary alignments, comets, and solar eclipses in the night sky as signs of divine vengeance.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Although Vesalius and Harvey had transformed anatomy, everyday care in the community and in London's few hospitals still offered no cure for infectious fevers. Physicians wore herb-stuffed <strong>beaked masks</strong> and sold plague water alongside scented <strong>herbal pomanders</strong>. Desperate folk healers even strapped the plucked warm rumps of live pigeons onto blackened buboes.</p>
+              <p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 14.1px;">Across <strong>1665</strong>, <strong>continuity</strong> in <strong>prevention, treatment and care</strong> showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of <em>Yersinia pestis</em> bacteria or rat fleas, Londoners still blamed God's anger and <strong>miasma</strong> (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p>
+<p class="prose-p" style="font-size: 14.55pt; line-height: 1.75; margin-bottom: 0px;">Although Vesalius and Harvey had reshaped anatomy, care <strong>within the community</strong> and in <strong>hospitals</strong> offered no cure for deadly fevers. Plague doctors wore herb-stuffed <strong>beaked masks</strong> and sold herbal <strong>pomanders</strong>, while folk healers strapped plucked live pigeons onto swollen buboes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did citizens in London still rely on miasma, pomanders, and pigeons?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.55pt;"><strong>2.</strong> Why did citizens in London still rely on miasma, pomanders, and pigeons?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 13 (PART II)</span><span class="bridge-text">Stage 3: Civic Regulation: Quarantines, Red Crosses and Pest Houses · Stage 4: Misguided Prevention: Animal Culls and Tobacco Fires · Stage 5: The Dead Carts and the Great Demographic Toll</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05: Continuity in Treatment &amp; The Great Plague of London</span>
+      <span>HistoryStep · Enquiry 05: Continuity in Treatment &amp; The Great Plague of London</span>
       <span class="pg">Page 12 / 16</span>
     </footer>
   </section>
@@ -2028,61 +2120,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · ERA 2: THE MEDICAL RENAISSANCE IN ENGLAND (c1500–c1700)</div>
-          <h2 class="hdr-h2">Continuity in Treatment &amp; The Great Plague of London — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Continuity in Treatment &amp; The Great Plague of London — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1665</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Civic Regulation: Quarantines, Red Crosses and Pest Houses</span>
+              <span class="block-title" style="font-size: 10.28pt;">Civic Regulation: Quarantines, Red Crosses and Pest Houses</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Where responses to the Great Plague in London went far beyond <strong>1348</strong> rules was in strict civic attempts to prevent its spread. Under the Lord Mayor's <strong>Plague Orders</strong>, infected houses were nailed shut from outside for <strong>forty days</strong>, legally trapping sick and healthy residents together. Paid, appointed armed street watchmen guarded bolted doors day and night.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Every quarantined doorway carried a <strong>red cross</strong> and 'Lord Have Mercy Upon Us!' painted clearly a foot high in red, while female parish Searchers logged night burials. Outside London's walls, aldermen built wooden <strong>parish pest houses</strong> in open fields to separate contagious victims. Yet severe bed shortages meant most sufferers remained locked inside crowded tenements.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 9.9px;">Where responses to the <strong>Great Plague in London</strong> went far beyond 1348 rules was in strict town attempts to prevent its spread. Under the Lord Mayor's <strong>Plague Orders</strong>, infected homes were nailed shut from outside for <strong>forty days</strong>, locking sick and healthy people together while armed watchmen guarded doors day and night.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 0px;">Every shut door bore a painted <strong>red cross</strong> with "Lord Have Mercy Upon Us!", while female Searchers logged night burials. Outside the walls, officials built wooden <strong>pest houses</strong> in open fields to isolate sick victims, though shortages meant most sufferers stayed locked inside crowded tenements.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the Lord Mayor’s quarantine orders and watchmen top 1348 rules?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>3.</strong> How did the Lord Mayor’s quarantine orders and watchmen top 1348 rules?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 16.8px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Misguided Prevention: Animal Culls and Tobacco Fires</span>
+              <span class="block-title" style="font-size: 10.28pt;">Misguided Prevention: Animal Culls and Tobacco Fires</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Misguided faith in <strong>miasma</strong> also drove civic officials into a tragic public-health mistake. Blaming household pet fur and foul air for spreading plague, the Lord Mayor ordered the mass slaughter of <strong>200,000 dogs and cats</strong> across London. Wiping out the city's rat-hunters eliminated the natural predators of flea-carrying black rats, letting rodents multiply unchecked.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Wasting effort fighting harmless smells instead of fleas, officials burned <strong>coal, pitch, and sulphur</strong> in smoky street braziers at busy road junctions day and night. Anxious parents and schoolmasters even pushed children and adults into smoking <strong>tobacco</strong> continuously in clay pipes, trusting pungent smoke to ward off poisoned summer air across London.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 9.9px;">Misguided belief in <strong>miasma</strong> also led town leaders into a tragic mistake. Blaming household pets and dirty fur for spreading bad air, the Lord Mayor ordered the killing of <strong>200,000 dogs and cats</strong> across London. Wiping out the city's rat-hunters let flea-carrying black rats breed faster than ever.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 0px;">Wasting effort fighting harmless smells instead of fleas, officials burned <strong>coal, pitch, and sulphur</strong> in smoky street fires at road junctions day and night. Parents and teachers even pushed children into smoking <strong>tobacco</strong> in clay pipes, hoping strong smoke blocked foul summer air.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was slaughtering cats and dogs a tragic medical mistake?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>4.</strong> Why was slaughtering cats and dogs a tragic medical mistake?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">The Dead Carts and the Great Demographic Toll</span>
+              <span class="block-title" style="font-size: 10.28pt;">The Dead Carts and the Great Demographic Toll</span>
               <span class="block-date">1665</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">At the epidemic's terrible peak in September 1665, London's toll surpassed <strong>eight thousand deaths</strong> per week. With parish churchyards filled to bursting, municipal <strong>London dead carts</strong> with tolling handbells rolled through midnight streets as drivers shouted "Bring out your dead!" Unclaimed corpses were tipped by torchlight into deep mass burial trenches dug at Aldgate and Holywell Mount.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Weekly parish <strong>Bills of Mortality</strong> recorded <strong>over 100,000 plague deaths</strong>—nearly a quarter of London's population—before cold December weather killed off the fleas. Every parish clerk tallied those grim weekly burials by hand. Only winter frost killing the fleas finally silenced London's dead carts, exposing how little Renaissance medical science could yet achieve against epidemic disease.</p>
+              <p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 9.9px;">At the height of the outbreak in September 1665, London lost <strong>over eight thousand lives</strong> a week. With churchyards overflowing, <strong>dead carts</strong> with ringing bells rolled down midnight streets as drivers shouted, "Bring out your dead!" Bodies were tipped by torchlight into deep mass pits at Aldgate and Holywell Mount.</p>
+<p class="prose-p" style="font-size: 13.55pt; line-height: 1.73; margin-bottom: 0px;">Weekly parish <strong>Bills of Mortality</strong> logged <strong>over 100,000 deaths</strong>, nearly a quarter of London's people, before cold December frost killed the fleas. Winter weather ended the crisis where Renaissance medicine could not, showing how little treatment had changed since 1348.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> What did 100,000 plague deaths in 1665 reveal about Renaissance medicine?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.55pt;"><strong>5.</strong> What did 100,000 plague deaths in 1665 reveal about Renaissance medicine?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05: Continuity in Treatment &amp; The Great Plague of London</span>
+      <span>HistoryStep · Enquiry 05: Continuity in Treatment &amp; The Great Plague of London</span>
       <span class="pg">Page 13 / 16</span>
     </footer>
   </section>
@@ -2222,7 +2314,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Medical Renaissance · Historical Vocabulary Bank</span>
+      <span>HistoryStep · The Medical Renaissance · Historical Vocabulary Bank</span>
       <span class="pg">Page 14 / 16</span>
     </footer>
   </section>
@@ -2253,7 +2345,7 @@
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
           <ol class="quiz-ol" start="1" style="font-size: 11.3pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">Who developed the movable metal-type printing press in Mainz around 1440?</li><li style="margin-bottom: 5px;">In what year did William Caxton establish England's first commercial printing press at Westminster?</li><li style="margin-bottom: 5px;">Whose centuries-old monopoly over written manuscript production was broken by the printing press?</li><li style="margin-bottom: 5px;">How did mass-printed editions improve the accuracy of medical textbooks compared with hand-copied manuscripts?</li><li style="margin-bottom: 5px;">Which major event in 1453 helped scatter classical Greek manuscripts into Western European scholarship?</li><li style="margin-bottom: 0px;">How did medical humanists urge Renaissance physicians to test ancient Galenic anatomical claims?</li>
+            <li style="margin-bottom: 5px;">Who developed the movable metal-type printing press in Mainz around 1440?</li><li style="margin-bottom: 5px;">How did movable metal-type printing combine with critical scholar inquiry to challenge old medical dogma?</li><li style="margin-bottom: 5px;">Whose centuries-old monopoly over written manuscript production was broken by the printing press?</li><li style="margin-bottom: 5px;">How did mass-printed editions improve the accuracy of medical textbooks compared with hand-copied manuscripts?</li><li style="margin-bottom: 5px;">Which major event in 1453 helped scatter classical Greek manuscripts into Western European scholarship?</li><li style="margin-bottom: 0px;">How did medical humanists urge Renaissance physicians to test ancient Galenic anatomical claims?</li>
           </ol>
         </div>
 
@@ -2263,7 +2355,7 @@
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
           <ol class="quiz-ol" start="7" style="font-size: 11.3pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">How did Dr Thomas Sydenham urge seventeenth-century physicians to learn about illness?</li><li style="margin-bottom: 5px;">Where did Thomas Sydenham insist true medical knowledge had to be gained instead of university libraries?</li><li style="margin-bottom: 5px;">Which physical signs did Sydenham monitor and log across hundreds of clinical cases?</li><li style="margin-bottom: 5px;">How did Sydenham believe doctors should treat the body's natural healing processes?</li><li style="margin-bottom: 5px;">From which natural science did Sydenham borrow principles to classify diseases into families and species?</li><li style="margin-bottom: 0px;">Which two illnesses did Sydenham successfully distinguish for the first time through differential diagnosis?</li>
+            <li style="margin-bottom: 5px;">How did Dr Thomas Sydenham urge seventeenth-century physicians to learn about illness?</li><li style="margin-bottom: 5px;">What did Sydenham discover by tracking pulse, skin colour, and fever patterns day by day?</li><li style="margin-bottom: 5px;">Which physical signs did Sydenham monitor and log across hundreds of clinical cases?</li><li style="margin-bottom: 5px;">How did Sydenham believe doctors should treat the body's natural healing processes?</li><li style="margin-bottom: 5px;">What everyday model did Sydenham copy when grouping illnesses into families?</li><li style="margin-bottom: 0px;">Which two illnesses did Sydenham successfully distinguish for the first time through differential diagnosis?</li>
           </ol>
         </div>
 
@@ -2273,14 +2365,14 @@
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
           <ol class="quiz-ol" start="13" style="font-size: 11.3pt; line-height: 1.49;">
-            <li style="margin-bottom: 5px;">At which Italian university was Andreas Vesalius appointed Professor of Surgery and Anatomy in 1537?</li><li style="margin-bottom: 5px;">How did Vesalius break with medieval university custom inside the Padua dissection theatre?</li><li style="margin-bottom: 5px;">Roughly how many of Galen's anatomical errors did Vesalius challenge through human dissection?</li><li style="margin-bottom: 5px;">Why had Galen made hundreds of false assumptions about human anatomy in ancient Rome?</li><li style="margin-bottom: 5px;">What monumental anatomical textbook did twenty-eight-year-old Andreas Vesalius publish in 1543?</li><li style="margin-bottom: 0px;">Which master printer in Basel printed De Humani Corporis Fabrica in 1543?</li>
+            <li style="margin-bottom: 5px;">At which Italian university was Andreas Vesalius appointed Professor of Surgery and Anatomy in 1537?</li><li style="margin-bottom: 5px;">How did Vesalius break with medieval university custom inside the Padua dissection theatre?</li><li style="margin-bottom: 5px;">Roughly how many of Galen's anatomical errors did Vesalius challenge through human dissection?</li><li style="margin-bottom: 5px;">Why had Galen made hundreds of false assumptions about human anatomy in ancient Rome?</li><li style="margin-bottom: 5px;">What monumental anatomical textbook did twenty-eight-year-old Andreas Vesalius publish in 1543?</li><li style="margin-bottom: 0px;">How did combining personal human dissection with Basel printing reshape Renaissance medical training?</li>
           </ol>
         </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Medical Renaissance · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · The Medical Renaissance · Knowledge Retrieval Quiz</span>
       <span class="pg">Page 15 / 16</span>
     </footer>
   </section>
@@ -2311,7 +2403,7 @@
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
           <ol class="quiz-ol" start="19" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">Under which Padua anatomist did William Harvey study, learning about tiny flap valves inside veins?</li><li style="margin-bottom: 5.9px;">What true mechanical purpose did Harvey suspect venous valves served inside human veins?</li><li style="margin-bottom: 5.9px;">Why did William Harvey dissect cold-blooded frogs, toads, and snakes to study cardiac motion?</li><li style="margin-bottom: 5.9px;">What did Harvey prove the heart actually was, overturning the idea that it was a heat-producing furnace?</li><li style="margin-bottom: 5.9px;">In Harvey's quantitative calculation, how much blood did each beat of the heart expel?</li><li style="margin-bottom: 0px;">At seventy beats per minute, over how many pints of blood did Harvey calculate the heart pumped per hour?</li>
+            <li style="margin-bottom: 5.9px;">Under which Padua anatomist did William Harvey study, learning about tiny flap valves inside veins?</li><li style="margin-bottom: 5.9px;">What true mechanical purpose did Harvey suspect venous valves served inside human veins?</li><li style="margin-bottom: 5.9px;">Why did William Harvey dissect cold-blooded frogs, toads, and snakes to study cardiac motion?</li><li style="margin-bottom: 5.9px;">What did Harvey prove the heart actually was, overturning the idea that it was a heat-producing furnace?</li><li style="margin-bottom: 5.9px;">How did measuring heart output mathematically disprove the classical organ model of fresh blood?</li><li style="margin-bottom: 0px;">At seventy beats per minute, over how many pints of blood did Harvey calculate the heart pumped per hour?</li>
           </ol>
         </div>
 
@@ -2321,14 +2413,14 @@
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
           <ol class="quiz-ol" start="25" style="font-size: 12.15pt; line-height: 1.54;">
-            <li style="margin-bottom: 5.9px;">In which impoverished suburban parish outside London's walls did the 1665 Great Plague outbreak begin?</li><li style="margin-bottom: 5.9px;">What rodents and parasites multiplied in 1665 London's raw sewage and rubbish heaps to spread plague?</li><li style="margin-bottom: 5.9px;">Where did King Charles II and his royal court flee as weekly plague deaths escalated in 1665?</li><li style="margin-bottom: 5.9px;">Over how many poor Londoners were left behind in the capital with minimal medical support in 1665?</li><li style="margin-bottom: 5.9px;">What two causes did most citizens blame for the 1665 Great Plague, showing continuity with medieval beliefs?</li><li style="margin-bottom: 0px;">Which celestial events were interpreted in 1665 as signs of God's vengeance upon sinful London?</li>
+            <li style="margin-bottom: 5.9px;">In which impoverished suburban parish outside London's walls did the 1665 Great Plague outbreak begin?</li><li style="margin-bottom: 5.9px;">What rodents and parasites multiplied in 1665 London's raw sewage and rubbish heaps to spread plague?</li><li style="margin-bottom: 5.9px;">Where did King Charles II and his royal court flee as weekly plague deaths escalated in 1665?</li><li style="margin-bottom: 5.9px;">How did royal flight and strict quarantine rules deepen hardship for London's poor in 1665?</li><li style="margin-bottom: 5.9px;">What two causes did most citizens blame for the 1665 Great Plague, showing continuity with medieval beliefs?</li><li style="margin-bottom: 0px;">Which celestial events were interpreted in 1665 as signs of God's vengeance upon sinful London?</li>
           </ol>
         </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Medical Renaissance · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · The Medical Renaissance · Knowledge Retrieval Quiz</span>
       <span class="pg">Page 16 / 16</span>
     </footer>
   </section>

@@ -266,6 +266,25 @@ function verifyImages() {
                 }
               });
             }
+            if (Array.isArray(b.plate_tabs)) {
+              b.plate_tabs.forEach((tab, tIdx) => {
+                const tabImg = tab && typeof tab.image === 'string' ? tab.image.trim() : '';
+                if (!tabImg) return;
+                const cleanTab = tabImg.split('?')[0];
+                pushBlockImage(`Plate Tab ${bIdx + 1}.${tIdx + 1}`, cleanTab);
+                if (tabImg.includes('placeholder.jpg') || tabImg.includes('default_person.jpg')) {
+                  console.error(`❌ CRITICAL ERROR: Placeholder image detected in ${jf} Lesson ${l.id || l.title} Plate Tab ${bIdx + 1}.${tIdx + 1}: ${tabImg}`);
+                  errors++;
+                }
+                if (!/^https?:\/\//i.test(cleanTab)) {
+                  const resolvedTab = path.join(ROOT_DIR, 'public', cleanTab.replace(/^\/+/, ''));
+                  if (!fs.existsSync(resolvedTab) || !fs.statSync(resolvedTab).isFile()) {
+                    console.error(`❌ CRITICAL ERROR (Missing Plate Tab Image in public/ in ${jf} ${l.id || l.title}): ${tabImg}`);
+                    errors++;
+                  }
+                }
+              });
+            }
           });
           (l.sources || []).forEach(s => {
             const srcImg = s.image || s.src;

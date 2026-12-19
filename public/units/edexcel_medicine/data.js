@@ -25230,18 +25230,10 @@ export default {
             "<p><span class=\"para-ref\">[5.1]</span> Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond **antiseptics** to **aseptic surgery**. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p>",
             "<p><span class=\"para-ref\">[5.2]</span> Clean tiled rooms boiled steel knives inside **steam sterilisers** at 140°C before every operation. Staff scrubbed hands and wore **rubber gloves**, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p>"
           ],
-          "slide_compare": {
-            "title": "c.1840 \"Chamber of Terror\" ↔ c.1895 Germ-Free Aseptic Theatre",
-            "before": {
-              "image": "/images/med_svg_surgery_1840_terror.svg",
-              "label": "c.1840: Pain & 45–50% Sepsis Mortality"
-            },
-            "after": {
-              "image": "/images/med_svg_surgery_1895_aseptic.svg",
-              "label": "c.1895: Anaesthesia + Aseptic Sterility (<5% Sepsis)"
-            },
-            "caption": "Drag the divider to compare an 1840s pre-anaesthetic amputation theatre (unwashed frock coats, sawdust floor, conscious patient) with an 1890s aseptic operating theatre (regulated anaesthetic inhaler, steam autoclave, sterile gowns, masks, and Halsted rubber gloves)."
-          }
+          "image": "/images/aqa_health_people/l09_b5_aseptic_theatre_1890s.jpg",
+          "caption": "Nurses inside Theatre D at St Bartholomew's Hospital, London (1890s) — washable glazed tiles, metal operating table, clean starched aprons, and steam steriliser (Wellcome Collection).",
+          "image_caption": "Nurses inside Theatre D at St Bartholomew's Hospital, London (1890s) — washable glazed tiles, metal operating table, clean starched aprons, and steam steriliser (Wellcome Collection).",
+          "image_alt": "Late-19th-century archival photograph of three nurses in crisp white aprons beside a metal operating table inside a spotless white-tiled aseptic operating theatre at St Bartholomew's Hospital, London."
         }
       ],
       "vocab": [
@@ -28827,7 +28819,7 @@ export default {
               "title": "Source C: Reconstruction of Watson and Crick’s 1953 DNA Double Helix Demonstration Model",
               "caption": "Museum reconstruction of James Watson and Francis Crick’s 1953 three-dimensional metal-rod and base-plate molecular model of the DNA double helix, showing complementary purine and pyrimidine base rungs twisting around twin sugar-phosphate backbones.",
               "desc": "Museum photograph of a full-scale three-dimensional wire-and-metal-plate molecular reconstruction of Watson and Crick’s 1953 Cavendish Laboratory DNA double helix model.",
-              "citation": "Museum für Naturkunde / Cavendish 1953 DNA Double Helix Replica (CC BY-SA 4.0, Wikimedia Commons).",
+              "citation": "Replica of Watson & Crick’s 1953 Cavendish DNA model — macro close-up (Flocci Nivis, CC BY 4.0, Wikimedia Commons).",
               "provenance": "Full-scale museum wire-and-plate molecular reconstruction of Watson and Crick’s April 1953 Cavendish Laboratory DNA double helix model.",
               "question_badge": "Turning Point & Limits",
               "question_type": "Turning Point & Limits",
@@ -28837,11 +28829,11 @@ export default {
               "teacher_notes": {
                 "source_context": "Full-scale museum reconstruction of James Watson and Francis Crick’s April 1953 Cavendish Laboratory DNA double-helix demonstration model. Built originally in Cambridge using Rosalind Franklin’s Photo 51 X-ray measurements and Erwin Chargaff’s chemical ratios, 3D physical modelling allowed Watson and Crick to verify complementary base pairing visually. Class Discussion: Why did unlocking the exact physical geometry of DNA in Source C revolutionise the diagnosis of genetic disorders decades before doctors could cure them?"
               },
-              "image": "/images/dna_structure.jpg",
-              "image_alt": "Museum display photograph of a 3D metal-plate and rod reconstruction of James Watson and Francis Crick’s 1953 DNA double helix model mounted inside an exhibition case.",
-              "image_url": "/images/dna_structure.jpg",
-              "src": "/images/dna_structure.jpg",
-              "source": "/images/dna_structure.jpg",
+              "image": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
+              "image_alt": "Macro close-up photograph of a metal-plate and brass-rod replica of Watson and Crick’s 1953 DNA double helix model showing laboratory clamps and hand-labelled G, A, and T base plates.",
+              "image_url": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
+              "src": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
+              "source": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
               "hinge_question": "Why did unlocking the exact physical geometry of DNA in Source C revolutionise the diagnosis of genetic disorders decades before doctors could cure them?",
               "target_stage": 3,
               "evidential_move": "Models Base-Paired Double Helix Structure",
@@ -28854,10 +28846,30 @@ export default {
             "<p><span class=\"para-ref\">[3.1]</span> Using Franklin's clear image and measurements, **James Watson** and **Francis Crick** built tall wire-and-metal models in Cambridge. Rather than mixing liquids in test tubes, they tested how atoms fitted together in space. In 1953, they showed DNA formed a **double helix** like a twisted ladder.</p>",
             "<p><span class=\"para-ref\">[3.2]</span> Better still, they cracked how DNA copies itself through **base-pairing**, where each chemical rung pairs strictly with one partner. Unzipping the two strands turned each half into a fresh copying pattern for new cells. Printing their short paper in **Nature** in April 1953 revealed life's code.</p>"
           ],
-          "image": "/images/med_svg_dna_to_genomics.svg",
-          "caption": "Timeline diagram tracing modern genetics from Watson, Crick, Franklin, and Wilkins’s 1953 double-helix DNA model through the Human Genome Project (1990–2003) to targeted gene screening.",
-          "image_caption": "Timeline diagram tracing modern genetics from Watson, Crick, Franklin, and Wilkins’s 1953 double-helix DNA model through the Human Genome Project (1990–2003) to targeted gene screening.",
-          "image_alt": "Infographic progression diagram tracing modern genetics from Rosalind Franklin, James Watson, and Francis Crick’s 1953 DNA double-helix base-pairing model to the Human Genome Project (1990–2003) and clinical gene screening"
+          "image": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_pencil_sketch.jpg",
+          "caption": "Francis Crick’s original 1953 pencil sketch of the DNA double helix, showing the two twisting strands linked by horizontal base-pair rungs. (Wellcome Collection L0051225, CC BY 4.0)",
+          "image_caption": "Francis Crick’s original 1953 pencil sketch of the DNA double helix, showing the two twisting strands linked by horizontal base-pair rungs. (Wellcome Collection L0051225, CC BY 4.0)",
+          "image_alt": "Francis Crick’s original 1953 pencil sketch of the right-handed DNA double helix on archival paper.",
+          "plate_tabs": [
+            {
+              "label": "1953 Sketch",
+              "image": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_pencil_sketch.jpg",
+              "caption": "Francis Crick’s original 1953 pencil sketch of the DNA double helix, showing the two twisting strands linked by horizontal base-pair rungs. (Wellcome Collection L0051225, CC BY 4.0)",
+              "image_alt": "Francis Crick’s original 1953 pencil sketch of the right-handed DNA double helix on archival paper."
+            },
+            {
+              "label": "Draft Figures",
+              "image": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_draft_figures.jpg",
+              "caption": "Watson and Crick’s 1953 handwritten draft figures: Fig. 2 sketches the double helix while Fig. 4 maps Adenine–Thymine and Guanine–Cytosine base pairing. (Wellcome Collection L0032989, CC BY 4.0)",
+              "image_alt": "Handwritten 1953 draft sheet with Figures 1 to 4 showing DNA strands, the double helix (Fig. 2), and Adenine–Thymine and Guanine–Cytosine base pairs (Fig. 4)."
+            },
+            {
+              "label": "1953 Base Plate",
+              "image": "/images/edexcel_medicine/kt4/med_kt4_1_b3_science_museum_adenine_plate.jpg",
+              "caption": "Original 1953 aluminium adenine (A) template and brass bond rods from Crick and Watson’s Cavendish Laboratory model, showing hand-inked atom numbers. (Science Museum London 1977-310, CC BY-SA 2.0)",
+              "image_alt": "Studio photograph on a neutral light backdrop of the original 1953 aluminium adenine (A) cutout base-plate template with hand-inked atom numbers and brass rods."
+            }
+          ]
         },
         {
           "act": 4,
@@ -28971,7 +28983,11 @@ export default {
             "title": "Genetic Diagnosis Breakthroughs vs The Clinical Treatment Gap",
             "placement": "post_stage_5",
             "prose_hash": "b3d7206b6e27"
-          }
+          },
+          "image": "/images/edexcel_medicine/kt4/med_kt4_1_b5_dna_3d_helix_model.jpg",
+          "caption": "Clean three-dimensional colour-coded scale model of the DNA double helix, showing the twisted sugar-phosphate strands and paired chemical bases that modern genetic screening tests read. (Wikimedia Commons, CC BY-SA 4.0)",
+          "image_caption": "Clean three-dimensional colour-coded scale model of the DNA double helix, showing the twisted sugar-phosphate strands and paired chemical bases that modern genetic screening tests read. (Wikimedia Commons, CC BY-SA 4.0)",
+          "image_alt": "Colour-coded 3D ball-and-stick molecular scale model of the DNA double helix standing on a clean white backdrop."
         }
       ],
       "vocab": [
@@ -29254,7 +29270,7 @@ export default {
           "title": "Source C: Reconstruction of Watson and Crick’s 1953 DNA Double Helix Demonstration Model",
           "caption": "Museum reconstruction of James Watson and Francis Crick’s 1953 three-dimensional metal-rod and base-plate molecular model of the DNA double helix, showing complementary purine and pyrimidine base rungs twisting around twin sugar-phosphate backbones.",
           "desc": "Museum photograph of a full-scale three-dimensional wire-and-metal-plate molecular reconstruction of Watson and Crick’s 1953 Cavendish Laboratory DNA double helix model.",
-          "citation": "Museum für Naturkunde / Cavendish 1953 DNA Double Helix Replica (CC BY-SA 4.0, Wikimedia Commons).",
+          "citation": "Replica of Watson & Crick’s 1953 Cavendish DNA model — macro close-up (Flocci Nivis, CC BY 4.0, Wikimedia Commons).",
           "provenance": "Full-scale museum wire-and-plate molecular reconstruction of Watson and Crick’s April 1953 Cavendish Laboratory DNA double helix model.",
           "question_badge": "Turning Point & Limits",
           "question_type": "Turning Point & Limits",
@@ -29264,11 +29280,11 @@ export default {
           "teacher_notes": {
             "source_context": "Full-scale museum reconstruction of James Watson and Francis Crick’s April 1953 Cavendish Laboratory DNA double-helix demonstration model. Built originally in Cambridge using Rosalind Franklin’s Photo 51 X-ray measurements and Erwin Chargaff’s chemical ratios, 3D physical modelling allowed Watson and Crick to verify complementary base pairing visually. Class Discussion: Why did unlocking the exact physical geometry of DNA in Source C revolutionise the diagnosis of genetic disorders decades before doctors could cure them?"
           },
-          "image": "/images/dna_structure.jpg",
-          "image_alt": "Museum display photograph of a 3D metal-plate and rod reconstruction of James Watson and Francis Crick’s 1953 DNA double helix model mounted inside an exhibition case.",
-          "image_url": "/images/dna_structure.jpg",
-          "src": "/images/dna_structure.jpg",
-          "source": "/images/dna_structure.jpg",
+          "image": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
+          "image_alt": "Macro close-up photograph of a metal-plate and brass-rod replica of Watson and Crick’s 1953 DNA double helix model showing laboratory clamps and hand-labelled G, A, and T base plates.",
+          "image_url": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
+          "src": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
+          "source": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg",
           "hinge_question": "Why did unlocking the exact physical geometry of DNA in Source C revolutionise the diagnosis of genetic disorders decades before doctors could cure them?",
           "target_stage": 3,
           "evidential_move": "Models Base-Paired Double Helix Structure",

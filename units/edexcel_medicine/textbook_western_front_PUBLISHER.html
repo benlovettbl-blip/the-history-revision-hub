@@ -577,33 +577,58 @@
     }
 
     .eq-bar {
-      margin-top: 5px;
+      margin-top: 6px;
       background: var(--acc-tint);
       border: 1px solid var(--acc-soft);
-      border-left: 3.5px solid var(--acc);
+      border-left: 4px solid var(--acc);
       border-radius: 4px;
-      padding: 3.5px 8px;
+      padding: 5.5px 10px;
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 9px;
     }
     .eq-pill {
       background: var(--acc);
       color: #ffffff;
-      font-size: 6.3pt;
+      font-size: 7.0pt;
       font-weight: 900;
       letter-spacing: 0.07em;
-      padding: 1.5px 6px;
+      padding: 2.5px 7px;
       border-radius: 3px;
       white-space: nowrap;
     }
     .eq-txt {
       font-family: 'Playfair Display', Georgia, serif;
       font-style: italic;
-      font-weight: 700;
-      font-size: 9.0pt;
+      font-weight: 800;
+      font-size: 11.4pt;
       color: var(--navy);
-      line-height: 1.25;
+      line-height: 1.24;
+    }
+    .lesson-prologue {
+      margin-top: 5px;
+      padding: 4px 2px 5px 9px;
+      border-left: 2.5px solid #000000;
+      border-bottom: 1px solid #cbd5e1;
+      background: transparent;
+    }
+    .prologue-kicker {
+      display: inline;
+      font-size: 6.4pt;
+      font-weight: 900;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #000000;
+      margin-right: 6px;
+    }
+    .prologue-txt {
+      display: inline;
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.3pt;
+      line-height: 1.34;
+      color: #000000;
+      margin: 0;
     }
 
     .prose-wrap {
@@ -678,7 +703,7 @@
       font-size: 9.2pt;
       color: var(--acc-dark);
       margin-bottom: 4.5px;
-      line-height: 1.28;
+      line-height: 1.32;
     }
     .spread-stage-q-bottom {
       break-before: avoid;
@@ -708,6 +733,38 @@
     .page-lesson-ks2 .block-prose .prose-p { text-align: left; hyphens: none; }
     .block-prose .prose-p:last-child { margin-bottom: 0; break-after: avoid; page-break-after: avoid; }
     .block-prose strong { font-weight: 700; color: #0b1324; }
+    .verso-bridge {
+      margin-top: auto;
+      padding: 5px 10px;
+      background: #f8fafc;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      border-left: 3px solid var(--navy, #0f172a);
+      border-radius: 3px;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 28px;
+    }
+    .verso-bridge .bridge-pill {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: var(--navy, #0f172a);
+      padding: 2px 6px;
+      border-radius: 2px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .verso-bridge .bridge-text {
+      font-size: 7.4pt;
+      font-weight: 600;
+      color: var(--muted, #334155);
+      line-height: 1.25;
+      overflow: hidden;
+    }
 
     /* ================= REFERENCE DOSSIER & VOCAB PAGES ================= */
     .ref-sec-label {
@@ -891,7 +948,7 @@
   <section class="page textbook-page page-cover" id="page-1" data-page="1">
     <div class="cover-body-wrap" style="flex: 1 1 0%; padding-bottom: 12px;">
       <div class="cover-top-bar">
-        <span>THE HISTORY REVISION HUB · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
+        <span>HISTORYSTEP · <span class="school-brand-target" data-department-name="The History Department">The History Department</span></span>
         <span>PURE NARRATIVE CLASSROOM TEXTBOOK · STAGE 1–5 EDITION</span>
       </div>
 
@@ -1009,7 +1066,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
+      <span>HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)</span>
       <span class="pg">Page 1 / 16</span>
     </footer>
   </section>
@@ -1126,7 +1183,7 @@
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Western Front, 1914–18 · Key Figures &amp; Terminology Dossier</span>
+      <span>HistoryStep · The Western Front, 1914–18 · Key Figures &amp; Terminology Dossier</span>
       <span class="pg">Page 2 / 16</span>
     </footer>
   </section>
@@ -1146,7 +1203,7 @@
       </div>
       <p class="spine-lead">From pre-war X-rays and blood groups to Ypres gas attacks, the Somme, Arras tunnels, and Cambrai’s blood bank.</p>
 
-      <div class="ms-list">
+      <div class="ms-list" style="gap: 3px;">
         <div class="ms-line"></div>
         
       <div class="ms-row">
@@ -1156,12 +1213,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">1</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Pre-War Foundations: Röntgen’s X-Rays &amp; Landsteiner’s Blood Groups</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Pre-War Foundations: Röntgen’s X-Rays &amp; Landsteiner’s Blood Groups</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Wilhelm Röntgen discovers X-rays (1895) and Karl Landsteiner identifies A, B, O blood groups (1901)—though blood still clots instantly outside the body.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Wilhelm Röntgen discovers X-rays (1895) and Karl Landsteiner identifies A, B, O blood groups (1901)—though blood still clots instantly outside the body.</p>
         </div>
       </div>
 
@@ -1172,12 +1229,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">2</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">First Battle of Ypres &amp; Waterlogged Flanders Trenches</span>
+            <span class="ms-title" style="font-size: 7.8pt;">First Battle of Ypres &amp; Waterlogged Flanders Trenches</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">BEF holds the Ypres Salient surrounded on three sides by higher German ridges; winter waterlogging causes 20,000+ cases of painful Trench Foot.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">BEF holds the Ypres Salient surrounded on three sides by higher German ridges; winter waterlogging causes 20,000+ cases of painful Trench Foot.</p>
         </div>
       </div>
 
@@ -1188,12 +1245,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">3</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Second Battle of Ypres: First German Chlorine Gas Attack</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Second Battle of Ypres: First German Chlorine Gas Attack</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Germans release 168 tons of suffocating chlorine gas; soldiers improvise urine-soaked cotton pads before hypo helmets and Small Box Respirators (1916).</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Germans release 168 tons of suffocating chlorine gas; soldiers improvise urine-soaked cotton pads before hypo helmets and Small Box Respirators (1916).</p>
         </div>
       </div>
 
@@ -1204,12 +1261,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">4</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Brodie Steel Helmet &amp; Widespread Rollout of Thomas Splint</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Brodie Steel Helmet &amp; Widespread Rollout of Thomas Splint</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Steel helmets cut fatal head wounds by 80%; Robert Jones trains stretcher-bearers in the Thomas splint, slashing compound femur deaths from 80% to &lt;20%.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Steel helmets cut fatal head wounds by 80%; Robert Jones trains stretcher-bearers in the Thomas splint, slashing compound femur deaths from 80% to &lt;20%.</p>
         </div>
       </div>
 
@@ -1220,12 +1277,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">5</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Wound Excision (Débridement) &amp; Carrel-Dakin Antiseptic Solution</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Wound Excision (Débridement) &amp; Carrel-Dakin Antiseptic Solution</span>
             <span class="ms-stage-tag">Enquiry 5</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Manured soil causes deadly gas gangrene that Lister’s surface antiseptics cannot stop; surgeons cut away dead tissue and irrigate wounds via rubber tubes.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Manured soil causes deadly gas gangrene that Lister’s surface antiseptics cannot stop; surgeons cut away dead tissue and irrigate wounds via rubber tubes.</p>
         </div>
       </div>
 
@@ -1236,12 +1293,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">6</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Lewisohn’s Sodium Citrate &amp; Rous-Turner Citrate-Glucose</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Lewisohn’s Sodium Citrate &amp; Rous-Turner Citrate-Glucose</span>
             <span class="ms-stage-tag">Enquiry 6</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Sodium citrate stops blood clotting and citrate-glucose refrigeration keeps bottled blood usable for up to four weeks.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Sodium citrate stops blood clotting and citrate-glucose refrigeration keeps bottled blood usable for up to four weeks.</p>
         </div>
       </div>
 
@@ -1252,12 +1309,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">7</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Battle of the Somme Overwhelms the Evacuation Chain</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Battle of the Somme Overwhelms the Evacuation Chain</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">57,470 British casualties on Day 1 (nearly 20,000 dead) strain Regimental Aid Posts, Dressing Stations, Casualty Clearing Stations, and ambulance trains.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">57,470 British casualties on Day 1 (nearly 20,000 dead) strain Regimental Aid Posts, Dressing Stations, Casualty Clearing Stations, and ambulance trains.</p>
         </div>
       </div>
 
@@ -1268,12 +1325,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">8</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Battle of Arras Underground Quarry Hospital</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Battle of Arras Underground Quarry Hospital</span>
             <span class="ms-stage-tag">Enquiry 1</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Allied tunnelers link medieval chalk caves beneath Arras into an electric-lit underground hospital for 700 beds with piped water and operating theatres.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Allied tunnelers link medieval chalk caves beneath Arras into an electric-lit underground hospital for 700 beds with piped water and operating theatres.</p>
         </div>
       </div>
 
@@ -1284,12 +1341,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">9</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Passchendaele (Third Ypres), Mustard Gas &amp; Cushing’s Magnet</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Passchendaele (Third Ypres), Mustard Gas &amp; Cushing’s Magnet</span>
             <span class="ms-stage-tag">Enquiry 3</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Liquid-blistering mustard gas strikes in July 1917; American neurosurgeon Harvey Cushing cuts brain-wound mortality from ~60% to 29% using surgical magnets.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Liquid-blistering mustard gas strikes in July 1917; American neurosurgeon Harvey Cushing cuts brain-wound mortality from ~60% to 29% using surgical magnets.</p>
         </div>
       </div>
 
@@ -1300,12 +1357,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">10</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Harold Gillies Opens Queen’s Hospital, Sidcup (Facial Plastic Surgery)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Harold Gillies Opens Queen’s Hospital, Sidcup (Facial Plastic Surgery)</span>
             <span class="ms-stage-tag">Enquiry 6</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">New Zealand surgeon Gillies pioneers pedicle skin-graft tubes reconstructing the shattered jaws and faces of over 5,000 servicemen.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">New Zealand surgeon Gillies pioneers pedicle skin-graft tubes reconstructing the shattered jaws and faces of over 5,000 servicemen.</p>
         </div>
       </div>
 
@@ -1316,12 +1373,12 @@
         <div class="ms-dot-col">
           <span class="ms-dot">11</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Battle of Cambrai: Oswald Robertson’s First "Blood Bank"</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Battle of Cambrai: Oswald Robertson’s First "Blood Bank"</span>
             <span class="ms-stage-tag">Enquiry 6</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">US Army Captain Oswald Robertson stores 22 units of Universal Donor Type O blood in ice-packed ammunition boxes ahead of the Cambrai tank offensive.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">US Army Captain Oswald Robertson stores 22 units of Universal Donor Type O blood in ice-packed ammunition boxes ahead of the Cambrai tank offensive.</p>
         </div>
       </div>
 
@@ -1332,19 +1389,19 @@
         <div class="ms-dot-col">
           <span class="ms-dot">12</span>
         </div>
-        <div class="ms-card" style="padding: 4px 9px;">
+        <div class="ms-card" style="padding: 3.2px 8px;">
           <div class="ms-card-top">
-            <span class="ms-title">Lice Confirmed as Cause of Trench Fever (Delousing Stations)</span>
+            <span class="ms-title" style="font-size: 7.8pt;">Lice Confirmed as Cause of Trench Fever (Delousing Stations)</span>
             <span class="ms-stage-tag">Enquiry 2</span>
           </div>
-          <p class="ms-desc" style="font-size: 7.2pt;">Medical commissions prove body lice faeces transmit debilitating 5-day Trench Fever; bathhouses and hot-ironing seams cut front-line sickness.</p>
+          <p class="ms-desc" style="font-size: 7.2pt; line-height: 1.28;">Medical commissions prove body lice faeces transmit debilitating 5-day Trench Fever; bathhouses and hot-ironing seams cut front-line sickness.</p>
         </div>
       </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Western Front, 1914–18 · Master Chronological Spine</span>
+      <span>HistoryStep · The Western Front, 1914–18 · Master Chronological Spine</span>
       <span class="pg">Page 3 / 16</span>
     </footer>
   </section>
@@ -1396,43 +1453,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did the geography of the British sector and trench design shape medical challenges on the Western Front?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Wounded British soldiers in Belgium faced more than enemy bullets—they fought inside flooded clay trenches circled by German guns on high ridges. Shell-torn roads, cramped dugouts, and massive offensives turned every medical rescue into a race against geography.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.1px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Flanders Terrain &amp; The Ypres Salient</span>
+              <span class="block-title" style="font-size: 10.11pt;">Flanders Terrain &amp; The Ypres Salient</span>
               <span class="block-date">Ypres &amp; Flanders Mud</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">From autumn 1914, troops in the British sector of the <strong>Western Front</strong> defended the <strong>Ypres salient</strong> in Flanders, western Belgium. Jutting outward as a vulnerable bulge into enemy territory, the salient exposed British soldiers to shellfire from three directions. German forces occupied surrounding high ground like <strong>Passchendaele Ridge</strong> on three sides, directing accurate observed artillery straight down into British trenches.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Constant artillery bombardment shattered local farmland drainage ditches across the low-lying Flanders plain. Heavy autumn rain around <strong>Passchendaele</strong> and Ypres turned Flanders clay into thick <strong>liquid mud</strong> that filled deep shell craters and drowned wounded men. Stretcher-bearer squads sank waist-deep in mire while rescuing casualties, turning every carry across cratered ground into an agonising ordeal.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 12.8px;">From autumn 1914, troops in the British sector of the <strong>Western Front</strong> held the <strong>Ypres salient</strong> in Flanders, Belgium. Bulging outward into German lines, the salient exposed British soldiers to shellfire from three sides. German forces looked down from higher ground on <strong>Passchendaele Ridge</strong>, directing artillery straight into British trenches.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 0px;">Heavy shelling smashed farmland drains across the low-lying Flanders terrain. When autumn rains fell, clay soil turned into thick <strong>liquid mud</strong> that flooded shell craters and drowned wounded men. Stretcher bearers sank waist-deep in mire while rescuing casualties, turning every carry into an exhausting struggle.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did Ypres high ground and Flanders mud complicate medical rescue?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>1.</strong> How did Ypres high ground and Flanders mud complicate medical rescue?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Organisation of the Trench System</span>
+              <span class="block-title" style="font-size: 10.11pt;">Organisation of the Trench System</span>
               <span class="block-date">Trench Design</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 11.5px;">Across the <strong>theatre of war</strong> in Flanders and northern France, careful organisation of the <strong>trench system</strong> structured British defences in depth. Three parallel trench lines—frontline, <strong>support</strong>, and <strong>reserve</strong>—ran roughly parallel behind No Man’s Land. Frontline battalions held positions closest to enemy shelling, while relief companies waited in deeper support and reserve lines ready to reinforce.</p>
-<p class="prose-p" style="font-size: 13.75pt; line-height: 1.73; margin-bottom: 0px;">Narrow <strong>communication trenches</strong> ran backward between those parallel lines so fresh infantry, ammunition, and stretchers could move under earth cover. Because ditches stayed tight, muddy, and sharp-angled to limit blast damage, carrying six-foot-long canvas stretchers around narrow bends proved intensely difficult. Trench organisation shaped every step of medical evacuation before casualties reached rear dressing posts.</p>
+              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 12.8px;">Across the <strong>theatre of war</strong> in Flanders and northern France, careful <strong>organisation</strong> shaped the British <strong>trench system</strong> in depth. Three parallel trench lines stretched behind No Man's Land: frontline, support, and reserve trenches. Battalions held the front line closest to enemy fire, while relief troops waited in deeper support and reserve dugouts.</p>
+<p class="prose-p" style="font-size: 13.95pt; line-height: 1.72; margin-bottom: 0px;">Narrow <strong>communication trenches</strong> ran back between these parallel lines so fresh soldiers, rations, and stretchers could move under earth cover. Because ditches were tight, muddy, and built with sharp corners to block shell blasts, carrying six-foot stretchers around bends slowed evacuation badly.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did parallel trench lines and narrow corners slow stretcher evacuation?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.95pt;"><strong>2.</strong> How did parallel trench lines and narrow corners slow stretcher evacuation?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 5 (PART II)</span><span class="bridge-text">Stage 3: The Trench System &amp; Evacuation Bottlenecks · Stage 4: Arras Underground Hospital: Thompson’s Cave · Stage 5: Mass Battles: The Somme &amp; Cambrai</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: The Theatre of War: The British Sector, Trench Geography &amp; Battles</span>
+      <span>HistoryStep · Enquiry 01: The Theatre of War: The British Sector, Trench Geography &amp; Battles</span>
       <span class="pg">Page 4 / 16</span>
     </footer>
   </section>
@@ -1446,61 +1510,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · THE BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)</div>
-          <h2 class="hdr-h2">The Theatre of War: The British Sector, Trench Geography &amp; Battles — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Theatre of War: The British Sector, Trench Geography &amp; Battles — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Evacuation Bottlenecks</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 9.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Trench System &amp; Evacuation Bottlenecks</span>
+              <span class="block-title" style="font-size: 10.2pt;">The Trench System &amp; Evacuation Bottlenecks</span>
               <span class="block-date">Evacuation Bottlenecks</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 5.3px;">Each British defensive sector arranged the frontline, <strong>support</strong>, and reserve trenches in three parallel lines stretching back from No Man's Land. Fresh relief battalions, hot food rations, and ammunition moved forward along narrow zig-zag <strong>communication trenches</strong>. Those narrow ditches formed the sole link funnelling all movement between fighting lines and rear roads.</p>
-<p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 0px;">Heavy German shelling and shattered transport and communications infrastructure delayed urgent <strong>medical treatment</strong> across muddy terrain. Incoming relief troops choked narrow, waterlogged communication trenches and collided directly with outgoing stretchers round tight corners. Shell damage and deep mud created <strong>acute bottlenecks</strong>, so exhausting four-man carries took four to six agonising hours to cover just a few hundred muddy yards.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Each British sector relied on that three-line <strong>trench system</strong> to rotate tired soldiers safely out of danger. Fresh relief troops, hot food, and ammunition marched forward along narrow zig-zag <strong>communication trenches</strong> linking front dugouts to rear supply roads.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Yet nonstop German shelling battered local roads and railways, breaking <strong>transport and communications infrastructure</strong> when urgent <strong>medical treatment</strong> could not wait. Incoming relief troops crammed into flooded ditches and collided with outgoing stretcher squads at tight corners. Broken tracks and deep mud stretched short carries to four to six hours.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did narrow communication trenches create acute bottlenecks for stretchers?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> Why did narrow communication trenches create acute bottlenecks for stretchers?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 9.8px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Arras Underground Hospital: Thompson’s Cave</span>
+              <span class="block-title" style="font-size: 10.2pt;">Arras Underground Hospital: Thompson’s Cave</span>
               <span class="block-date">Arras Underground</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 5.3px;">Further south in northern France, dry <strong>chalk hills</strong> around <strong>Arras</strong> offered completely different ground from waterlogged Flanders clay. While ordinary mud dugouts collapsed during heavy rains, Arras’s firm white chalk allowed army engineers to build deep, dry subterranean rooms beneath the battered town. Operating underground shielded fragile surgical work from nonstop German artillery barrages overhead.</p>
-<p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 0px;">Inside <strong>Thompson’s Cave</strong>, just 800 yards behind the frontline, Royal Army Medical Corps engineers built the <strong>underground hospital at Arras</strong>. Bombproof chambers held 700 beds, dedicated operating theatres, and waiting wards linked to a mortuary. Supplied with generator-driven <strong>electric lighting</strong> and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Further south in northern France, dry <strong>chalk hills</strong> around <strong>Arras</strong> gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">Inside <strong>Thompson's Cave</strong>, 800 yards behind the front line, army teams built the <strong>underground hospital at Arras</strong>. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with <strong>electric lighting</strong> and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Thompson’s Cave give Arras surgeons safer working conditions?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> Why did Thompson’s Cave give Arras surgeons safer working conditions?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Mass Battles: The Somme &amp; Cambrai</span>
+              <span class="block-title" style="font-size: 10.2pt;">Mass Battles: The Somme &amp; Cambrai</span>
               <span class="block-date">Somme &amp; Cambrai</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 5.3px;">Giant industrial offensives placed unprecedented triage strain on casualty clearing lines. On <strong>1 July 1916</strong>, the opening day of <strong>the Somme</strong>, British forces suffered <strong>57,470 casualties</strong> before nightfall. That sudden flood of wounded men swamped aid posts and ambulance trains, exposing exhausted stretcher bearers and overwhelmed frontline evacuation networks.</p>
-<p class="prose-p" style="font-size: 12.25pt; line-height: 1.53; margin-bottom: 0px;">In November 1917 at <strong>Cambrai</strong>, British commanders attacked with over <strong>four hundred tanks</strong> and surprise artillery without prolonged preliminary warning. Sudden tank assaults generated thousands of mass casualties overnight. Triage pressure across these giant battles drove upgraded motor transport, forward surgical hubs, and the world's first <strong>stored blood depot</strong> at Cambrai. From Ypres's mud to Cambrai's tanks, battlefield geography forced army medicine to adapt at breakneck speed.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 8.3px;">Huge battles soon overwhelmed frontline aid posts with far more casualties than early plans expected. On <strong>1 July 1916</strong>, the first day of <strong>the Somme</strong>, British forces suffered <strong>57,470 casualties</strong> before nightfall. That sudden tide of wounded men swamped stretcher bearers, aid posts, and ambulance trains.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.66; margin-bottom: 0px;">In November 1917 at <strong>Cambrai</strong>, British forces attacked with over <strong>four hundred tanks</strong> in a surprise assault. Mass casualties across both battles forced the army to reform medical evacuation with faster motor ambulances, forward surgical hubs, and stored blood at Cambrai.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did Somme and Cambrai casualties force medical evacuation reforms?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> Why did Somme and Cambrai casualties force medical evacuation reforms?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 01: The Theatre of War: The British Sector, Trench Geography &amp; Battles</span>
+      <span>HistoryStep · Enquiry 01: The Theatre of War: The British Sector, Trench Geography &amp; Battles</span>
       <span class="pg">Page 5 / 16</span>
     </footer>
   </section>
@@ -1552,43 +1616,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did the horrific physical environment of the trenches create widespread non-combat medical crises?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Long before enemy shells landed, freezing rain, flooded dugouts, and swarming pests drained the fighting strength of British infantry. Keeping battalions fit for duty tested everyday army sanitation just as harshly as frontline hospitals.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.4px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">The Flanders Mud &amp; Trench Foot</span>
+              <span class="block-title" style="font-size: 10.09pt;">The Flanders Mud &amp; Trench Foot</span>
               <span class="block-date">Mud &amp; Trench Foot</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 11.9px;">Beyond enemy gunfire, filthy living conditions inside the <strong>trench environment</strong> on the Western Front caused widespread ill health that required urgent medical treatment. In winter <strong>1914–1915</strong>, British soldiers stood for days in Flanders ditches filled with freezing, waterlogged mud, plunging lower limbs into prolonged hypothermia. Heavy leather boots and tightly wound woollen <strong>puttees</strong> soaked up icy water and constricted lower-leg blood vessels severely.</p>
-<p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 0px;">Starved of warm circulation, toes and heels turned pale white, swelled painfully inside tight boots, and lost all feeling. Swollen numb <strong>trench foot</strong> tissue rotted into gangrene across over twenty thousand British soldiers during the first winter of the war. Faced with spreading rot, military surgeons had to carry out <strong>surgical amputation</strong> to prevent fatal blood poisoning.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">Beyond enemy gunfire, filthy conditions inside the <strong>trench environment</strong> caused widespread ill health requiring urgent medical treatment. During the freezing winter of <strong>1914–1915</strong>, British soldiers stood for days in waterlogged Flanders ditches. Heavy leather boots and tightly wrapped wool <strong>puttees</strong> soaked up icy water and cut off warm blood flow to the feet.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Starved of circulation, toes and heels swelled painfully inside tight boots and lost all feeling. <strong>Trench foot</strong> tissue soon rotted into <strong>gangrene</strong> across over twenty thousand British soldiers that first winter. Surgeons often had to amputate limbs to stop fatal blood poisoning.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did prolonged cold water immersion destroy tissue and produce gangrene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>1.</strong> How did freezing mud and tight boots cause trench foot and gangrene?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Preventing Trench Foot: Whale Oil &amp; The Buddy System</span>
+              <span class="block-title" style="font-size: 10.09pt;">Preventing Trench Foot: Whale Oil &amp; The Buddy System</span>
               <span class="block-date">Prevention &amp; Whale Oil</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 11.9px;">Alarmed that preventable cold injuries drained frontline rifle strength, army commanders enforced strict daily discipline from spring 1915. Battalions issued ten gallons of <strong>whale oil</strong> daily so every soldier rubbed his skin with a thick water-repellent barrier. Officers also supplied three pairs of dry socks per man and ran twice-daily <strong>foot inspections</strong> and changing into dry socks along duckboarded ditches.</p>
-<p class="prose-p" style="font-size: 13.85pt; line-height: 1.74; margin-bottom: 0px;">Under a mandatory <strong>buddy system</strong>, paired soldiers examined, dried, and massaged each other's feet daily to restore warm circulation and spot early numbness before frostbite started. Commanding officers faced disciplinary <strong>court-martial</strong> whenever unit trench-foot rates spiked. Strict daily officer inspections slashed trench foot dramatically across the British sector by 1917.</p>
+              <p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 12.2px;">Alarmed that cold injuries drained frontline rifle strength, army leaders enforced strict daily routines from spring 1915. Battalions issued ten gallons of <strong>whale oil</strong> a day so men rubbed a thick waterproof barrier onto their skin. Officers also supplied three pairs of dry socks per man along raised duckboard paths.</p>
+<p class="prose-p" style="font-size: 13.9pt; line-height: 1.7; margin-bottom: 0px;">Under a strict <strong>buddy system</strong>, paired soldiers dried and rubbed each other's feet twice daily to keep blood flowing and spot early numbness. Commanding officers faced <strong>court-martial</strong> if unit rates rose. Mandatory daily foot checks succeeded where advice failed, slashing trench foot by 1917.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did mandatory officer inspections succeed where voluntary advice had failed?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.9pt;"><strong>2.</strong> Why did mandatory officer inspections succeed where voluntary advice had failed?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 7 (PART II)</span><span class="bridge-text">Stage 3: Trench Fever, Body Lice &amp; Delousing · Stage 4: Sanitation, Dysentery &amp; Water Chlorination · Stage 5: Shell Shock &amp; Psychological Trauma</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses</span>
+      <span>HistoryStep · Enquiry 02: The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses</span>
       <span class="pg">Page 6 / 16</span>
     </footer>
   </section>
@@ -1602,61 +1673,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · THE BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)</div>
-          <h2 class="hdr-h2">The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Lice &amp; Trench Fever</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Trench Fever, Body Lice &amp; Delousing</span>
+              <span class="block-title" style="font-size: 10pt;">Trench Fever, Body Lice &amp; Delousing</span>
               <span class="block-date">Lice &amp; Trench Fever</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Crowded earth dugouts also bred relentless <strong>body lice</strong> in warm woollen uniform seams, spreading bacteria when lice faeces were scratched into skin. Nearly every frontline soldier harboured lice, and scratching itchy bites rubbed <em>Bartonella quintana</em> bacteria into broken skin, disabling up to 15 percent of frontline troops across France and Belgium.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Initially labelled Pyrexia of Unknown Origin (PUO), <strong>trench fever</strong> triggered high fevers, pounding headaches, and shooting shin pains lasting six to eight weeks that sidelined soldiers repeatedly. Once researchers proved lice droppings transmitted the microbe in 1918, Royal Army Medical Corps teams expanded mobile <strong>delousing steam baths</strong> and chemical fumigation wagons baking uniforms. High-temperature steam autoclaves killed hidden lice eggs inside woollen seams.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Crowded earth dugouts also bred relentless <strong>body lice</strong> inside warm wool uniform seams, spreading <strong>trench fever</strong> through frontline units. Nearly every soldier carried lice in his clothes. Scratching itchy bites rubbed infected <strong>lice droppings</strong> into broken skin, laying up fifteen percent of frontline troops across France and Belgium.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;"><strong>Trench fever</strong> brought high fevers, pounding headaches, and sharp shin pains that kept men off duty for up to eight weeks. Once doctors proved in 1918 that body lice carried the germ, medical teams expanded mobile <strong>delousing steam baths</strong> and hot wagons that killed hidden lice eggs.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did body lice cause trench fever, and how did steam baths fight it?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>3.</strong> How did body lice cause trench fever, and how did steam baths fight it?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 13.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Sanitation, Dysentery &amp; Water Chlorination</span>
+              <span class="block-title" style="font-size: 10pt;">Sanitation, Dysentery &amp; Water Chlorination</span>
               <span class="block-date">Sanitation &amp; Dysentery</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Warm summer weather brought equally dangerous gut infections across crowded frontline sectors. Overflowing latrines, unwashed hands, and flies feeding on excrement and corpses spread <strong>bacterial dysentery</strong> through soldiers' rations. Victims suffered bloody diarrhoea, violent vomiting, high fever, and severe dehydration that threatened whole infantry battalions.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Specialised RAMC Sanitary Sections fought camp epidemics by digging latrine pits carefully behind support lines. Pits were dug five feet deep, disinfected daily with <strong>chloride of lime</strong>, and sealed when left to trap faecal germs underground. Engineers also enforced universal <strong>water chlorination</strong> using chlorine tablets inside wheeled water carts, while standing orders strictly banned drinking contaminated puddle water collected inside battlefield shell holes.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Warm summer weather brought equally dangerous stomach illnesses across crowded frontline camps. Overflowing latrines, unwashed hands, and flies feeding on human waste and corpses spread <strong>dysentery</strong> onto soldiers' rations. Sick men endured bloody diarrhoea, violent vomiting, fever, and severe water loss that weakened whole battalions.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Army sanitary teams fought camp outbreaks by digging five-foot latrine pits behind support lines. Soldiers disinfected pits daily with <strong>chloride of lime</strong> and sealed old pits under earth to trap germs. Engineers also enforced <strong>water chlorination</strong> in wheeled water carts and banned drinking dirty water from shell holes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did strict sanitation and chemical water chlorination prevent epidemics?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>4.</strong> How did strict sanitation and chemical water chlorination prevent epidemics?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Shell Shock &amp; Psychological Trauma</span>
+              <span class="block-title" style="font-size: 10pt;">Shell Shock &amp; Psychological Trauma</span>
               <span class="block-date">Shell Shock (NYDN)</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 5.5px;">Days-long concussive artillery shelling and terrifying dugout burials also caused over eighty thousand British soldiers to suffer psychological <strong>shell-shock</strong> breakdowns. Cautious military authorities initially coded cases on medical cards as <strong>Not Yet Diagnosed (Nervous)</strong>—NYDN—to avoid spreading panic along fighting frontline battalions.</p>
-<p class="prose-p" style="font-size: 12.35pt; line-height: 1.54; margin-bottom: 0px;">Despite showing zero external wounds, traumatised sufferers endured uncontrollable tremors, limb paralysis, mutism, and terrifying nightmares. Early commanders punished breakdowns harshly as cowardice, yet army attitudes shifted partly toward <strong>forward rest centres</strong> near the front. Specialist hospitals like <strong>Craiglockhart</strong> in Edinburgh pioneered compassionate rest and talking therapies. Whale oil, steam baths, and chlorinated water tamed physical trench diseases, even as shell shock exposed unseen mental wounds.</p>
+              <p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 8px;">Days of nonstop artillery shelling and terrifying dugout cave-ins caused over eighty thousand British soldiers to suffer <strong>shell-shock</strong> breakdowns. Cautious army leaders initially marked cases on medical cards as <strong>Not Yet Diagnosed (Nervous)</strong>, or NYDN, to stop panic spreading through frontline battalions.</p>
+<p class="prose-p" style="font-size: 13pt; line-height: 1.65; margin-bottom: 0px;">Despite showing no visible wounds, shaken men endured constant shaking, lost speech, nightmares, and paralysed limbs. Early commanders punished breakdowns harshly as cowardice, yet army attitudes shifted slowly toward <strong>forward rest centres</strong>. Specialist hospitals like <strong>Craiglockhart</strong> in Edinburgh pioneered quiet rest and talking care while mud and lice were tamed.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did army responses to shell shock shift toward Craiglockhart care?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13pt;"><strong>5.</strong> How did army responses to shell shock shift toward Craiglockhart care?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 02: The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses</span>
+      <span>HistoryStep · Enquiry 02: The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses</span>
       <span class="pg">Page 7 / 16</span>
     </footer>
   </section>
@@ -1708,43 +1779,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did industrialised weaponry and manured soil create terrifying new forms of wound trauma and infection?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Modern industrial war in 1914 unleashed shattered metal, poisoned clouds, and deep manure-soaked dirt never seen in peacetime hospitals. Faced with torn limbs, blistering gas, and fatal gangrene, army medics had to improvise new helmets, masks, and wound care under fire.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.9px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Artillery Firepower &amp; Jagged Shrapnel Trauma</span>
+              <span class="block-title" style="font-size: 9.99pt;">Artillery Firepower &amp; Jagged Shrapnel Trauma</span>
               <span class="block-date">1914–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">Industrial weapons transformed the nature of wounds from <strong>rifles and explosives</strong> along the Western Front. Across the war, <strong>artillery</strong> inflicted fifty-eight percent of all British wounds, while rifle bullets and machine guns caused thirty-nine percent. Bursting high-explosive shells hurled jagged metal casing fragments and hundreds of steel or lead balls at supersonic speed across firebays.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Shattering limb bones into compound fractures on impact, high-velocity <strong>shrapnel</strong> dragged muddy uniform fabric and trench dirt deep into torn muscle pockets. Whenever jagged casing splinters severed femoral or brachial arteries, wounded soldiers suffered catastrophic arterial haemorrhage and fatal <strong>hypovolaemic shock</strong> from sudden blood loss. Without tight tourniquets clamped under fire, injured men bled to death within minutes.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.68; margin-bottom: 11.5px;">Industrial weapons transformed the nature of wounds from <strong>rifles and explosives</strong> along the Western Front. Across the war, <strong>artillery</strong> inflicted fifty-eight percent of all British wounds, while rifle bullets and machine guns caused thirty-nine percent. Bursting high-explosive shells sprayed jagged metal splinters and steel balls at deadly speed across the trenches.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.68; margin-bottom: 0px;">Shattering leg and arm bones on impact, fast <strong>shrapnel</strong> dragged muddy uniform cloth and trench dirt deep inside torn muscle. Whenever jagged splinters severed major limb arteries, wounded men suffered rapid <strong>blood loss</strong> and fatal shock. Without tight <strong>tourniquets</strong> clamped under fire, injured soldiers bled to death within minutes.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why did jagged shrapnel fragments cause far worse infections than rifle bullets?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>1.</strong> Why did jagged shrapnel fragments cause far worse infections than rifle bullets?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Soil Bacteria &amp; The Gas Gangrene Crisis</span>
+              <span class="block-title" style="font-size: 9.99pt;">Soil Bacteria &amp; The Gas Gangrene Crisis</span>
               <span class="block-date">1914–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 11.4px;">Even survivable shrapnel cuts rapidly turned lethal through <strong>wound infection</strong> because centuries of crop farming had enriched the farmland with animal manure fertiliser across northern France and Flanders. Heavily fertilised damp clay soil teemed with <em>Clostridium tetani</em>, causing <strong>tetanus</strong>, and <em>Clostridium perfringens</em>, causing <strong>gas gangrene</strong>, in every muddy crater.</p>
-<p class="prose-p" style="font-size: 13.7pt; line-height: 1.72; margin-bottom: 0px;">Driven deep into blood-starved wounds alongside manured mud and khaki wool, those bacilli multiplied fast because they were <strong>anaerobic microbes</strong> thriving inside oxygen-deprived muscle pockets. Foul-smelling gas bubbles and toxins rotted living flesh black within forty-eight hours. Simple surface dressings could not stop them, forcing surgeons to perform radical emergency <strong>debridement</strong> of dead and infected tissue or limb amputation.</p>
+              <p class="prose-p" style="font-size: 13.65pt; line-height: 1.68; margin-bottom: 11.5px;">Even a small shrapnel cut could turn deadly once <strong>wound infection</strong> began. For centuries, farmers across northern France and Flanders had spread animal manure over their fields. That damp clay soil was packed with harmful <strong>bacteria</strong> for both <strong>tetanus</strong> and <strong>gas gangrene</strong>.</p>
+<p class="prose-p" style="font-size: 13.65pt; line-height: 1.68; margin-bottom: 0px;">Dragged deep into torn muscle on muddy khaki wool, those germs multiplied rapidly in dark, airless wounds starved of fresh blood. Within forty-eight hours, foul gas bubbles swelled beneath the skin and rotted living flesh black. Surface washes failed, forcing surgeons to cut away dead tissue or <strong>amputate</strong> the limb.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why was Clostridium welchii so lethal in deep, airless shrapnel wounds?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.65pt;"><strong>2.</strong> Why did bacteria in Flanders farmland soil cause such deadly wound infections?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 9 (PART II)</span><span class="bridge-text">Stage 3: Chemical Warfare: Chlorine &amp; Phosgene · Stage 4: Head Trauma &amp; The Brodie Steel Helmet · Stage 5: Mustard Gas &amp; The Small Box Respirator</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection</span>
+      <span>HistoryStep · Enquiry 03: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection</span>
       <span class="pg">Page 8 / 16</span>
     </footer>
   </section>
@@ -1758,61 +1836,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · THE BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)</div>
-          <h2 class="hdr-h2">Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1915–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Chemical Warfare: Chlorine &amp; Phosgene</span>
+              <span class="block-title" style="font-size: 10.15pt;">Chemical Warfare: Chlorine &amp; Phosgene</span>
               <span class="block-date">Apr–Dec 1915</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Frontline troops also endured terrifying effects of <strong>gas attacks</strong>, starting in April 1915 during the <strong>Second Battle of Ypres</strong> when German troops opened cylinders of greenish-yellow <strong>chlorine gas</strong>. Blown across No Man's Land, inhaled chlorine killed soldiers by reacting with bodily water to form hydrochloric acid so lungs flooded with fluid, drowning men internally.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Caught without gas masks in April 1915, defenceless Allied soldiers pressed <strong>urine-soaked cloth pads</strong> using ammonia to neutralise acidic chlorine over their faces before fabric anti-gas hoods arrived. Worse followed in December 1915 with colourless <strong>phosgene gas</strong>. It was six times more lethal and delayed fatal lung collapse for forty-eight hours after seemingly unharmed men returned to duty.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">Frontline soldiers also endured terrifying <strong>gas attacks</strong>, beginning in April 1915 during the <strong>Second Battle of Ypres</strong>. German troops opened cylinders of greenish-yellow <strong>chlorine gas</strong>. Drifting across No Man's Land, inhaled chlorine met moisture in the lungs and formed burning acid, drowning men inside their own flooded lungs.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">Caught without masks in April 1915, Allied troops held <strong>urine-soaked cloth pads</strong> over their faces because ammonia neutralised chlorine until fabric gas hoods arrived. Worse came in December 1915 with colourless <strong>phosgene gas</strong>. Six times deadlier, it caused sudden lung collapse two days after an attack.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did the rapid evolution of chemical respirators counter suffocating gases?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> How did the rapid evolution of chemical respirators counter suffocating gases?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 12px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Head Trauma &amp; The Brodie Steel Helmet</span>
+              <span class="block-title" style="font-size: 10.15pt;">Head Trauma &amp; The Brodie Steel Helmet</span>
               <span class="block-date">Late 1915–1916</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">Static trench warfare also brought increased numbers of <strong>head injuries</strong> because sandbagged earthworks shielded soldiers' torsos while heads peered above parapets to watch enemy lines. In 1914, British infantry wore <strong>soft peaked cloth caps</strong> that gave zero overhead protection against falling shrapnel balls and flying timber splinters. Field ambulances soon overflowed with fatal skull fractures.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">From late <strong>1915</strong>, the War Office issued the pressed-steel <strong>Brodie helmet</strong> across all frontline infantry battalions. Stamped from a single sheet of hardened manganese steel with a wide sloped rim, the bowl helmet deflected descending shell splinters cleanly. Wearing steel helmets delivered an estimated <strong>eighty percent reduction</strong> in fatal penetrating head trauma across British frontline sectors.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">Static trench fighting also caused far more <strong>head injuries</strong> because sandbags shielded soldiers' bodies while heads peered over the top to watch enemy lines. In 1914, British infantry wore <strong>soft cloth caps</strong> that gave no protection against falling shrapnel balls and flying wood splinters, leaving aid posts flooded with fatal skull wounds.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">From late <strong>1915</strong>, the army issued the pressed-steel <strong>Brodie helmet</strong> across frontline battalions. Stamped from one sheet of hard steel with a wide sloped brim, the helmet deflected falling shell splinters cleanly, cutting fatal head wounds by around <strong>eighty percent</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did introducing the steel Brodie helmet in 1915 cut fatal head wounds?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> How did introducing the steel Brodie helmet in 1915 cut fatal head wounds?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Mustard Gas &amp; The Small Box Respirator</span>
+              <span class="block-title" style="font-size: 10.15pt;">Mustard Gas &amp; The Small Box Respirator</span>
               <span class="block-date">1917–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 6.3px;">In <strong>July 1917</strong> at Ypres, German artillery escalated chemical warfare again with <strong>mustard gas</strong>. Exploding rounds scattered an oily liquid in shells that soaked uniforms, blistering skin and blinding eyes while searing airways. Odourless oily droplets lingered in muddy craters for days, forcing medical units to set up special washing and uniform decontamination posts.</p>
-<p class="prose-p" style="font-size: 12.7pt; line-height: 1.58; margin-bottom: 0px;">Issued from <strong>1916</strong>, the <strong>Small Box Respirator</strong> linked a tight rubber mask by hose to a chest tin filled with charcoal and chemical neutralisers to protect soldiers' lungs. All poison gas caused under three percent of total British wartime fatalities. Steel helmets and respirators blunted gas and overhead shrapnel, yet deep manure-contaminated wounds kept every casualty racing fatal infection.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">In <strong>July 1917</strong> at Ypres, German guns fired an even crueller chemical weapon called <strong>mustard gas</strong>. Exploding shells scattered an oily liquid that soaked through uniforms, raising huge blisters on skin, blinding eyes, and searing airways. Scentless drops lingered in muddy craters for days, forcing medics to set up special <strong>washing posts</strong> for soaked clothing.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">Issued from <strong>1916</strong>, the <strong>Small Box Respirator</strong> linked a tight rubber mask by hose to a chest tin filled with charcoal filters. All poison gas caused under three percent of British deaths, yet manure-soaked shrapnel wounds remained a deadly threat.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why was mustard gas far harder to counter than chlorine or phosgene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> Why was mustard gas far harder to counter than chlorine or phosgene?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 03: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection</span>
+      <span>HistoryStep · Enquiry 03: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection</span>
       <span class="pg">Page 9 / 16</span>
     </footer>
   </section>
@@ -1864,43 +1942,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did the Chain of Evacuation move wounded soldiers from frontline trenches to hospitals?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">When thousands of wounded men fell in a single morning’s attack, even the best surgery meant nothing if they bled out in the mud. Getting casualties alive from front trenches to safe wards became a race against time.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Stretcher Bearers &amp; Frontline Retrieval</span>
+              <span class="block-title" style="font-size: 10.25pt;">Stretcher Bearers &amp; Frontline Retrieval</span>
               <span class="block-date">Stretcher Bearers</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">Lifesaving medical treatment on the Western Front depended on the work of the <strong>RAMC</strong> and nurses operating a rapid, staged <strong>chain of evacuation</strong>. Frontline rescue started with battalion <strong>stretcher bearers</strong>—only sixteen men per battalion working in four-man stretcher squads, reinforced during muddy Somme and Passchendaele battles by Royal Army Medical Corps squads.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across muddy shell craters and barbed wire. Hauling heavy stretchers through clogged ditches turned every carry into an exhausting ordeal. Working on the spot, bearers began administering <strong>morphine</strong> and applying basic field dressings before carrying casualties 200 yards back to the <strong>Regimental Aid Post</strong> (RAP).</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">Saving lives on the Western Front depended on the <strong>RAMC</strong> and trained <strong>nurses</strong> running a rapid <strong>chain of evacuation</strong>. Frontline rescue began with battalion <strong>stretcher bearers</strong>, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave <strong>morphine</strong> for pain and basic bandages before carrying casualties 200 yards back to the <strong>aid post</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was stretcher-bearer retrieval under fire so slow and exhausting?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>1.</strong> Why was stretcher-bearer retrieval under fire so slow and exhausting?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Regimental Aid Posts: First Aid Under Fire</span>
+              <span class="block-title" style="font-size: 10.25pt;">Regimental Aid Posts: First Aid Under Fire</span>
               <span class="block-date">Regimental Aid Posts</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 12.5px;">First among the stages of treatment in the chain of evacuation stood the frontline <strong>Regimental Aid Post</strong>—an aid post sited within 200 yards of firing trenches. Sheltered inside a reinforced dugout, ruined farm cellar, or sandbagged bunker shuddering under shellfire, each post was staffed by a single <strong>battalion medical officer</strong> and medical orderlies.</p>
-<p class="prose-p" style="font-size: 14.05pt; line-height: 1.76; margin-bottom: 0px;">Lacking clean electric lighting, running water, or sterile theatres, the RAP could not carry out internal surgery and focused on stopping immediate <strong>blood loss</strong> before shock turned fatal. Orderlies applied emergency <strong>tourniquets</strong>, field dressings, limb splints, and morphine injections by dim lantern light. Lightly wounded men returned to duty while critical casualties moved swiftly rearward.</p>
+              <p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 13.4px;">The first of the <strong>stages</strong> in the <strong>chain of evacuation</strong> was the <strong>Regimental Aid Post</strong> (RAP), an aid post set within 200 yards of fighting trenches. Sheltered inside a dugout or ruined cellar shaking under shellfire, each post was staffed by one <strong>battalion doctor</strong> and a handful of medical orderlies.</p>
+<p class="prose-p" style="font-size: 14.3pt; line-height: 1.73; margin-bottom: 0px;">Without bright lights or clean operating rooms, the RAP could not do internal surgery. Orderlies focused on stopping heavy <strong>blood loss</strong> and shock using tight bandages, splints, and morphine by dim lantern light. Lightly hurt men returned to fight while serious cases moved rearward.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why did Regimental Aid Posts treat bleeding and shock instead of operating?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.3pt;"><strong>2.</strong> Why did Regimental Aid Posts treat bleeding and shock instead of operating?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 11 (PART II)</span><span class="bridge-text">Stage 3: Advanced Dressing Stations &amp; Field Ambulances · Stage 4: Casualty Clearing Stations &amp; Surgical Triage · Stage 5: Base Hospitals, Ambulance Trains &amp; Coastal Evacuation</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS</span>
+      <span>HistoryStep · Enquiry 04: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS</span>
       <span class="pg">Page 10 / 16</span>
     </footer>
   </section>
@@ -1914,61 +1999,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · THE BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)</div>
-          <h2 class="hdr-h2">The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Dressing Stations</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Advanced Dressing Stations &amp; Field Ambulances</span>
+              <span class="block-title" style="font-size: 10.13pt;">Advanced Dressing Stations &amp; Field Ambulances</span>
               <span class="block-date">Dressing Stations</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Roughly half a mile behind the line stood tented <strong>Advanced Dressing Stations</strong> (ADS), forward posts staffed by mobile RAMC <strong>Field Ambulances</strong>. Running triage inside marquees or cellars, each dressing station treated shock with hot drinks and redressed wounds. Orderlies also injected preventative <strong>anti-tetanus serum</strong> to halt deadly lockjaw across incoming casualties.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Rearward transport in the chain of evacuation combined <strong>horse and motor ambulances</strong>, keeping six-horse wagons where deep shell mud bogged heavy wheels down. Introduced on paved French roads from early <strong>1915</strong>, fleets of motor ambulances transformed survival. Fast motor convoys cut journey times over paved roads and prevented horse-wagon jolting from reopening deep wounds.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Around half a mile behind the line stood <strong>Advanced Dressing Stations</strong>, staffed by mobile RAMC <strong>Field Ambulances</strong>. Working inside large tents or cellars, each <strong>dressing station</strong> treated shock with hot sweet tea. Medics changed bloody bandages and gave <strong>anti-tetanus serum</strong> to stop lockjaw before men moved back.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Transport in the evacuation chain combined <strong>horse and motor ambulances</strong>. Six-horse wagons pulled wounded men across deep mud where heavy trucks sank. From early <strong>1915</strong>, fleets of <strong>motor ambulances</strong> sped along paved French roads, cutting travel times and stopping bumpy rides from reopening deep wounds.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did Advanced Dressing Stations and motor ambulances speed triage?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>3.</strong> How did Advanced Dressing Stations and motor ambulances speed triage?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 14.4px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Casualty Clearing Stations &amp; Surgical Triage</span>
+              <span class="block-title" style="font-size: 10.13pt;">Casualty Clearing Stations &amp; Surgical Triage</span>
               <span class="block-date">Casualty Clearing</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Sited seven to twelve miles behind the front near <strong>railway junctions</strong> beyond ordinary field guns stood the <strong>Casualty Clearing Station</strong> (CCS). Staffed by RAMC doctors alongside trained <strong>QAIMNS military nurses</strong> and VAD assistants, each CCS could hold up to a thousand men. Nurses comforted shocked patients, monitored infections, and prepared theatres round the clock.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Medical officers at the CCS operated strict <strong>three-way triage</strong>, dividing arrivals into walking wounded, minor cases returning to duty, and critical emergencies needing immediate <strong>life-saving surgery</strong>. CCS teams stabilised haemorrhagic shock and treated urgent chest or abdominal wounds within hours, whereas the most complex reconstructive operations moved further back.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Seven to twelve miles behind the front near railway lines stood the <strong>Casualty Clearing Station</strong> (CCS). Staffed by RAMC surgeons, trained <strong>QAIMNS military nurses</strong>, and <strong>FANY</strong> volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Doctors at the CCS ran strict <strong>three-way triage</strong>, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing <strong>life-saving surgery</strong>. Operating close to the front stopped deadly wound infections before men travelled any further.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> How did Casualty Clearing Stations use triage and nurses to save urgent cases?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>4.</strong> How did Casualty Clearing Stations use triage and nurses to save urgent cases?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Base Hospitals, Ambulance Trains &amp; Coastal Evacuation</span>
+              <span class="block-title" style="font-size: 10.13pt;">Base Hospitals, Ambulance Trains &amp; Coastal Evacuation</span>
               <span class="block-date">Base Hospitals &amp; Trains</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 6.9px;">Once stabilised, severe casualties travelled onward to giant multi-thousand-bed coastal <strong>Base Hospitals</strong> at Boulogne, Le Havre, and Rouen. Here RAMC specialists and skilled <strong>QAIMNS and VAD nurses</strong> performed <strong>major operations</strong>, treated deep complicated infections, and grouped patients into specialist orthopaedic, neurological, and gas wards.</p>
-<p class="prose-p" style="font-size: 12.95pt; line-height: 1.61; margin-bottom: 0px;">Alongside heated ambulance trains, converted hospital <strong>canal barges</strong> glided smoothly along calm waterways that spared head and abdominal wounds painful bumps. Permanently disabled casualties returned home to Britain aboard <strong>hospital ships</strong> for long-term recovery. Coordinated medical and nursing care at every stage cut battlefield mortality sharply.</p>
+              <p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 8.5px;">Once steady enough to travel, badly wounded soldiers rode onward to giant <strong>Base Hospitals</strong> on the French coast at Boulogne, Le Havre, and Rouen. Here RAMC specialists and skilled <strong>nurses</strong> performed major operations, fought stubborn infections, and ran separate wards for broken bones, head wounds, and gas burns.</p>
+<p class="prose-p" style="font-size: 13.25pt; line-height: 1.67; margin-bottom: 0px;">Alongside heated ambulance trains, smooth <strong>canal barges</strong> glided quietly along waterways so severe head and chest wounds were spared painful road bumps. Men too badly hurt to fight again sailed home to Britain aboard <strong>hospital ships</strong> for long-term recovery.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why were major surgery and specialist wards run at coastal Base Hospitals?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.25pt;"><strong>5.</strong> Why were major surgery and specialist wards run at coastal Base Hospitals?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 04: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS</span>
+      <span>HistoryStep · Enquiry 04: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS</span>
       <span class="pg">Page 11 / 16</span>
     </footer>
   </section>
@@ -2020,43 +2105,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did pioneering surgical techniques and mechanical innovations conquer the crisis of compound fractures and wound sepsis?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Clean peacetime hospital routines collapsed in the muddy trenches of 1914, where stitched shrapnel cuts turned deadly within hours. Under relentless shellfire, military surgeons invented salt-drip washes, mobile X-ray vans, and steel leg splints that cut death rates dramatically.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8.15mm; padding-top: 0.6px;">
         
-          <div class="block-section spread-block" style="margin-bottom: 12.7px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Wound Debridement &amp; Surgical Excision</span>
+              <span class="block-title" style="font-size: 10.13pt;">Wound Debridement &amp; Surgical Excision</span>
               <span class="block-date">Wound Debridement</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">By the early <strong>twentieth century</strong>, civilian hospitals understood bacterial infection and had moved towards <strong>aseptic surgery</strong>, yet sterile city habits failed inside manure-soaked Flanders trenches. In <strong>1914</strong>, carbolic acid burned healthy tissue, and stitching trapped anaerobic bacteria inside deep wounds, harming protective white blood cells without reaching deep shrapnel pockets.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Forced into urgent experiments in surgery and medicine, frontline surgeons pioneered new techniques in the treatment of wounds and infection. Operating under general anaesthetic, teams adopted deep <strong>surgical debridement</strong>, excising necrotic (dead) muscle and contaminated fragments of dirty uniform. Keeping wounds unstitched, surgeons left them open to <strong>atmospheric oxygen</strong> for forty-eight hours before delayed closure.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 12.9px;">By the <strong>early twentieth century</strong>, city hospitals understood germs and had moved toward <strong>aseptic surgery</strong>, yet clean peacetime habits broke down in Flanders mud. In <strong>1914</strong>, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 0px;">Urgent <strong>experiments in surgery and medicine</strong> brought new <strong>techniques</strong> in the <strong>treatment of wounds</strong> and infection. Frontline surgeons adopted <strong>wound debridement</strong>, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic. They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> Why was surgical excision of dead tissue more effective than chemical antiseptics?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>1.</strong> Why was surgical excision of dead tissue more effective than chemical antiseptics?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">The Carrel-Dakin Antiseptic Irrigation Method</span>
+              <span class="block-title" style="font-size: 10.13pt;">The Carrel-Dakin Antiseptic Irrigation Method</span>
               <span class="block-date">Carrel-Dakin Tubes</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 12.2px;">Deep jagged lacerations sitting right beside major arteries risked fatal bleeding if cut wide open, demanding a safe internal chemical wash instead. In <strong>1915</strong>, French surgeon Alexis Carrel and English biochemist <strong>Henry Dakin</strong> solved that urgent surgical dilemma at Compiègne by designing continuous antiseptic wound irrigation.</p>
-<p class="prose-p" style="font-size: 13.95pt; line-height: 1.75; margin-bottom: 0px;">Their <strong>Carrel-Dakin method</strong> flushed deep cavities with sterilised mild <strong>sodium hypochlorite</strong> antiseptic solution—a carefully diluted, neutral bleach calculated not to burn living flesh. Unlike harsh carbolic acid, it killed virulent anaerobic bacteria without destroying healthy white blood cells. Gravity-fed fluid flowed continuously through small perforated rubber tubes stitched into the wound. Flushing toxins away every two hours saved tens of thousands of shattered limbs.</p>
+              <p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 12.9px;">Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid wash instead. In <strong>1915</strong>, French surgeon Alexis Carrel and English chemist <strong>Henry Dakin</strong> solved this surgical dilemma with steady wound washing.</p>
+<p class="prose-p" style="font-size: 14pt; line-height: 1.72; margin-bottom: 0px;">Their <strong>Carrel-Dakin method</strong> flushed deep cavities with a mild, freshly mixed <strong>bleach solution</strong> that did not burn living skin. Unlike harsh carbolic acid, it killed soil germs while sparing healthy white blood cells. Gravity fed the wash through thin rubber tubes every two hours, saving tens of thousands of shattered limbs.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> How did continuous chemical irrigation solve the problem of deep wound infection?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14pt;"><strong>2.</strong> How did continuous chemical irrigation solve the problem of deep wound infection?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 13 (PART II)</span><span class="bridge-text">Stage 3: The Thomas Splint Revolution · Stage 4: Mobile X-Ray Units &amp; Radiology · Stage 5: Tactical Limits of Battlefield X-Rays</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05: Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays</span>
+      <span>HistoryStep · Enquiry 05: Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays</span>
       <span class="pg">Page 12 / 16</span>
     </footer>
   </section>
@@ -2070,61 +2162,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · THE BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)</div>
-          <h2 class="hdr-h2">Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays — Continued (Stages 3–5)</h2>
         </div>
-        <div class="hdr-dt" style="background: var(--navy);">Thomas Splint</div>
+        <div class="hdr-dt" style="background: var(--navy);">1914–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">The Thomas Splint Revolution</span>
+              <span class="block-title" style="font-size: 10.2pt;">The Thomas Splint Revolution</span>
               <span class="block-date">Thomas Splint</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Compound fractures of the thigh bone proved catastrophically deadly early in the war: <strong>eighty percent</strong> of British soldiers with broken femurs died in 1914–1915 from blood loss and shock. During bumpy stretcher carries down zig-zag ditches, powerful thigh muscle spasms pulled jagged bone ends past each other, tearing the <strong>femoral artery</strong> and triggering massive haemorrhage.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">In December <strong>1915</strong>, Welsh orthopaedic surgeon <strong>Robert Jones</strong> mandated the <strong>Thomas splint</strong> across Western Front medical units. Designed earlier by his uncle Hugh Owen Thomas, the rigid steel frame pulled the injured leg taut via traction. Immobilising sharp bone ends in transit stopped arterial tearing, and survival surged from 20% up to 82% by 1916.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Broken thigh bones were terribly deadly early in the war: <strong>eighty percent</strong> of British troops with shattered thigh bones died in 1914–1915 from blood loss and shock. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main <strong>thigh artery</strong>.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">In December <strong>1915</strong>, Welsh surgeon <strong>Robert Jones</strong> rolled out the <strong>Thomas splint</strong> across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady. Stopping jagged bone movement raised survival from 20% to <strong>82%</strong> by 1916.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> How did rigid traction prevent fatal haemorrhage and shock from broken femurs?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>3.</strong> How did the Thomas splint stop broken thigh bones causing fatal blood loss?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 11.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 15px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Mobile X-Ray Units &amp; Radiology</span>
+              <span class="block-title" style="font-size: 10.2pt;">Mobile X-Ray Units &amp; Radiology</span>
               <span class="block-date">Mobile X-Rays</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Building on Wilhelm Röntgen's 1895 development of <strong>X-rays</strong>, military doctors stopped probing wounds blindly with metal forceps. Blind probing proved lethal because surgeons risked tearing deep arteries or pushing soil bacteria deeper into flesh. Instead, the RAMC expanded the use of <strong>mobile X-ray units</strong>, deploying fleets of mobile X-ray vans mounted in light trucks to Casualty Clearing Stations.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Powered by <strong>dynamo generators</strong> linked to truck engines, radiographers exposed two angled shadow plates before surgery began. Dual plates helped teams pinpoint the exact depth and trajectory of <strong>buried metal fragments</strong> inside torn muscle. Accurate pre-operative location saved thousands of lives because it shortened operating times, prevented tissue damage, and helped stop gas gangrene.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Building on Wilhelm Röntgen's 1895 <strong>development of x-rays</strong>, military doctors stopped poking blindly into wounds with metal probes. Blind probing risked tearing major blood vessels or pushing soil germs deeper into flesh. Instead, the RAMC brought fleets of <strong>mobile x-ray units</strong> mounted inside light trucks straight to Casualty Clearing Stations.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">Powered by truck-engine generators, staff took two angled X-ray shadow plates before surgery began. These clear images revealed the exact depth and path of buried metal fragments, cutting operating times and helping stop deadly <strong>gas gangrene</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why was locating shrapnel on an X-ray vital before operating on gas gangrene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>4.</strong> Why was locating shrapnel on an X-ray vital before operating on gas gangrene?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Tactical Limits of Battlefield X-Rays</span>
+              <span class="block-title" style="font-size: 10.2pt;">Tactical Limits of Battlefield X-Rays</span>
               <span class="block-date">Radiography Limits</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 6px;">Under relentless Somme and Passchendaele casualty surges, however, battlefield radiology hit frustrating technical limits. Busy operators had to pause repeatedly for cooling because fragile <strong>glass X-ray tubes</strong> overheated quickly and risked cracking after several scans. Meanwhile, delicate glass <strong>photographic plates</strong> shattered in transit whenever light trucks bounced across shell-pitted French roads.</p>
-<p class="prose-p" style="font-size: 12.55pt; line-height: 1.57; margin-bottom: 0px;">Long photographic exposure times also caused <strong>screening delays</strong> while thousands of wounded men arrived under fire outside crowded operating huts. Worst of all, X-ray beams passed straight through <strong>non-metallic debris</strong> such as soil, wood splinters, and muddy uniform cloth. Because hidden woollen scraps still bred lethal gas gangrene, surgeons still had to explore every deep shrapnel wound manually during debridement.</p>
+              <p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 8.8px;">Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits. Busy operators had to stop scans repeatedly to cool fragile <strong>glass X-ray tubes</strong> that overheated quickly and risked cracking after several scans. Delicate glass photo plates also shattered when trucks bounced over shell-torn French roads.</p>
+<p class="prose-p" style="font-size: 13.4pt; line-height: 1.68; margin-bottom: 0px;">Long picture wait times slowed work outside crowded operating huts. Worst of all, X-ray beams passed straight through <strong>non-metal items</strong> like soil, wood splinters, and muddy cloth. Surgeons still had to explore every deep wound by hand because hidden wool scraps still bred deadly <strong>gas gangrene</strong>.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> Why did undetected cloth fragments remain the primary cause of post-op gangrene?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.4pt;"><strong>5.</strong> Why did undetected cloth fragments remain the primary cause of post-op gangrene?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 05: Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays</span>
+      <span>HistoryStep · Enquiry 05: Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays</span>
       <span class="pg">Page 13 / 16</span>
     </footer>
   </section>
@@ -2176,43 +2268,50 @@
         <span class="eq-pill">KEY ENQUIRY</span>
         <span class="eq-txt">“How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?”</span>
       </div>
+      
+      <div class="lesson-prologue">
+        <span class="prologue-kicker">THE BIG PICTURE</span>
+        <p class="prologue-txt">Countless Allied infantry bled to death in 1914 long before reaching any operating table behind the trenches. Battlefield urgency soon drove bottled donor storage, delicate head operations, and pioneering facial repair that transformed post-war medicine.</p>
+      </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 13.3px;">
+          <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 1</span>
-              <span class="block-title">Haemorrhagic Shock &amp; Sodium Citrate</span>
+              <span class="block-title" style="font-size: 10.23pt;">Haemorrhagic Shock &amp; Sodium Citrate</span>
               <span class="block-date">1914–1915</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Severe arterial bleeding killed thousands of Western Front casualties through haemorrhagic shock before surgery could begin. In <strong>1914</strong>, battlefield <strong>blood transfusions</strong> were rare because doctors used <strong>direct syringe-and-tube transfusion</strong> with the donor present beside the casualty. Blood clotted swiftly inside metal needles and glass syringes, turning emergency resuscitation into a race against time.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Lifesaving developments in the <strong>storage of blood</strong> began in <strong>1915</strong>, after Belgian doctor Albert Hustin and American physician <strong>Richard Lewisohn</strong> tested anticoagulants. Lewisohn proved <strong>0.2% sodium citrate</strong> stopped clotting outside human veins without poisoning patients. Separating donor from recipient at last let medics collect blood into sterile flasks for later indirect transfusion.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 13.2px;">Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In <strong>1914</strong>, early <strong>blood transfusions</strong> were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">Lifesaving advances in the <strong>storage of blood</strong> began in <strong>1915</strong>. Belgian doctor Albert Hustin and American doctor <strong>Richard Lewisohn</strong> tested clot-stoppers. Lewisohn proved <strong>sodium citrate</strong> stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>1.</strong> How did sodium citrate liberate blood transfusion from donor-to-patient tubing?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>1.</strong> How did sodium citrate liberate blood transfusion from donor-to-patient tubing?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 2</span>
-              <span class="block-title">Glucose Refrigeration &amp; Extended Blood Storage</span>
+              <span class="block-title" style="font-size: 10.23pt;">Glucose Refrigeration &amp; Extended Blood Storage</span>
               <span class="block-date">1916–1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 12.8px;">Also in <strong>1915</strong>, New York physician <strong>Richard Weil</strong> proved citrated blood could be stored refrigerated for up to <strong>two days</strong> before breaking down. While that 48-hour shelf life helped nearby operations, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives. In <strong>1916</strong>, researchers Peyton Rous and J. R. Turner cracked cellular starvation.</p>
-<p class="prose-p" style="font-size: 14.15pt; line-height: 1.77; margin-bottom: 0px;">Rous and Turner discovered that adding a <strong>citrate-dextrose</strong> glucose mixture nourished red blood cells outside the body inside chilled insulated iceboxes. Refrigerated citrated-glucose blood remained safe for emergency transfusion for <strong>up to four weeks</strong>. Medical depots could finally stockpile universal donor blood before big offensives instead of hunting walking-wounded donors mid-battle.</p>
+              <p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 13.2px;">Also in <strong>1915</strong>, New York doctor <strong>Richard Weil</strong> proved citrated blood kept safely inside a fridge for <strong>two days</strong> before spoiling. That forty-eight-hour window helped nearby operating huts. However, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives.</p>
+<p class="prose-p" style="font-size: 14.25pt; line-height: 1.73; margin-bottom: 0px;">In <strong>1916</strong>, researchers Peyton Rous and J. R. Turner solved cell breakdown. They added <strong>citrate and sugar</strong> (glucose) to feed red blood cells inside chilled iceboxes. Refrigerated blood stayed fresh for <strong>up to four weeks</strong>, letting army depots store universal Type O blood before major attacks.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>2.</strong> Why was glucose addition essential to prevent red blood cell breakdown?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 14.25pt;"><strong>2.</strong> Why was glucose addition essential to prevent red blood cell breakdown?</div>
           </div>
       </div>
     </div>
 
+    <div class="verso-bridge"><span class="bridge-pill">CONTINUES ON PAGE 15 (PART II)</span><span class="bridge-text">Stage 3: Captain Oswald Robertson &amp; The Cambrai Blood Depot · Stage 4: Harvey Cushing &amp; Specialised Brain Surgery · Stage 5: Harold Gillies &amp; Plastic Reconstruction</span></div>
+
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 06: Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction</span>
+      <span>HistoryStep · Enquiry 06: Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction</span>
       <span class="pg">Page 14 / 16</span>
     </footer>
   </section>
@@ -2226,61 +2325,61 @@
         </div>
         <div class="hdr-tt" style="border-bottom-color: var(--navy);">
           <div class="hdr-kt">MEDICINE IN BRITAIN · THE BRITISH SECTOR OF THE WESTERN FRONT (1914–1918)</div>
-          <h2 class="hdr-h2">Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction — Escalation &amp; Consequences</h2>
+          <h2 class="hdr-h2">Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction — Continued (Stages 3–5)</h2>
         </div>
         <div class="hdr-dt" style="background: var(--navy);">1917–1918</div>
       </div>
     </div>
 
     <div class="prose-wrap">
-      <div class="prose-columns">
+      <div class="prose-columns" style="column-gap: 8mm;">
         
-          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 3</span>
-              <span class="block-title">Captain Oswald Robertson &amp; The Cambrai Blood Depot</span>
+              <span class="block-title" style="font-size: 10.15pt;">Captain Oswald Robertson &amp; The Cambrai Blood Depot</span>
               <span class="block-date">Nov 1917</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 5.7px;">In autumn <strong>1917</strong>, Canadian-American RAMC medical officer <strong>Captain Oswald Robertson</strong> combined Lewisohn's citrate and Rous-Turner glucose for the creation of a <strong>blood bank</strong> for the Battle of Cambrai. Preparing ahead of November's surprise tank offensive, Robertson bled healthy universal Type O donors behind British lines.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 0px;">Robertson stockpiled twenty-two citrated-glucose glass bottles packed inside <strong>iced ammunition boxes</strong> insulated with sawdust at a forward resuscitation station. During the November battle, he transfused twenty critically shocked casualties suffering catastrophic blood loss who had been deemed beyond surgical help. Remarkably, <strong>eleven of the twenty</strong> severely wounded casualties survived, proving pre-stored battlefield blood banks saved hopeless cases.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">In autumn <strong>1917</strong>, RAMC officer <strong>Captain Oswald Robertson</strong> combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a <strong>blood bank</strong> for the <strong>Battle of Cambrai</strong>. Working ahead of November's surprise tank assault, Robertson collected universal Type O blood from healthy donors behind British lines.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">Robertson packed twenty-two glass bottles inside <strong>iced wooden boxes</strong> lined with sawdust at a forward aid post. During the Battle of Cambrai, he gave blood to twenty dying casualties who seemed past saving. <strong>Eleven of the twenty</strong> men survived, proving stored battlefield blood banks saved hopeless cases.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>3.</strong> Why did pre-stored blood transform surgical survival during surprise assaults?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>3.</strong> Why did pre-stored blood transform surgical survival during surprise assaults?</div>
           </div>
 
-          <div class="block-section spread-block" style="margin-bottom: 10.5px;">
+          <div class="block-section spread-block" style="margin-bottom: 15.2px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 4</span>
-              <span class="block-title">Harvey Cushing &amp; Specialised Brain Surgery</span>
+              <span class="block-title" style="font-size: 10.15pt;">Harvey Cushing &amp; Specialised Brain Surgery</span>
               <span class="block-date">1917–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 5.7px;">Penetrating skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely treated as hopeless cases early in the war. Operating at a Passchendaele Casualty Clearing Station in <strong>1917</strong>, pioneering American neurosurgeon <strong>Harvey Cushing</strong> transformed survival. Rather than risking ether or chloroform, Cushing operated slowly under <strong>local injections</strong> to avoid dangerous brain swelling and haemorrhage caused by general anaesthesia.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 0px;">Sliding <strong>surgical electromagnets</strong> gently down cranial wound tracks, Cushing drew deep steel shrapnel splinters out of fragile neural tissue without tearing surrounding brain matter. Suctioning dead tissue carefully and sealing delicate cerebral vessels with silver clips cut Cushing's battlefield brain-surgery mortality from fifty-four percent down to <strong>twenty-nine percent</strong> across three months.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in <strong>1917</strong>, American brain surgeon <strong>Harvey Cushing</strong> transformed survival. Instead of ether or chloroform, Cushing used <strong>local pain injections</strong> so patients stayed awake without dangerous brain swelling.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">Sliding fine <strong>surgical magnets</strong> gently down wound tracks, Cushing drew deep steel splinters out of soft brain tissue. He suctioned damaged flesh and sealed tiny vessels with silver clips. His careful skill cut brain-surgery deaths from 54% down to <strong>29%</strong> in three months.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>4.</strong> Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>4.</strong> Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?</div>
           </div>
 
           <div class="block-section spread-block" style="margin-bottom: 0px;">
             <div class="block-hdr">
               <span class="stage-pill">STAGE 5</span>
-              <span class="block-title">Harold Gillies &amp; Plastic Reconstruction</span>
+              <span class="block-title" style="font-size: 10.15pt;">Harold Gillies &amp; Plastic Reconstruction</span>
               <span class="block-date">1917–1918</span>
             </div>
             
             <div class="block-prose">
-              <p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 5.7px;">High-velocity rifle bullets and jagged shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench parapets. In <strong>1917</strong>, New Zealand surgeon <strong>Harold Gillies</strong> opened <strong>Queen's Hospital</strong> in Sidcup, Kent, performing over eleven thousand operations on disfigured servicemen alongside dental surgeons and mask-makers.</p>
-<p class="prose-p" style="font-size: 12.4pt; line-height: 1.55; margin-bottom: 0px;">To stop skin grafts rotting from infection, Gillies invented <strong>tubed pedicle</strong> skin grafting, stitching healthy chest or forehead skin into a hollow living tube. Preserving natural blood flow worked because it kept <strong>blood vessels alive</strong> while stitched to the wounded face until new facial vessels grew. Severing the tube restored speech, eating, and human dignity. Born amid Flanders mud, wartime blood banks, neurosurgery, and living grafts reshaped civilian hospitals after 1918.</p>
+              <p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 9px;">Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In <strong>1917</strong>, New Zealand surgeon <strong>Harold Gillies</strong> opened <strong>Queen's Hospital</strong> in Sidcup, Kent. There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers.</p>
+<p class="prose-p" style="font-size: 13.3pt; line-height: 1.7; margin-bottom: 0px;">To stop skin grafts rotting, Gillies invented <strong>tubed pedicle</strong> grafting, stitching chest or forehead skin into a living tube. Keeping the flap attached preserved live <strong>blood flow</strong> until new facial vessels grew. Wartime blood banks, brain surgery, and living grafts reshaped peacetime medicine after 1918.</p>
             </div>
-            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 5px; margin-bottom: 0; padding-top: 4px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22);"><strong>5.</strong> How did the tubed pedicle technique prevent skin grafts from rotting and dying?</div>
+            <div class="spread-stage-q spread-stage-q-bottom" style="margin-top: 6px; margin-bottom: 0px; padding-top: 5px; border-top: 0.75px dashed rgba(15, 23, 42, 0.22); font-size: 13.3pt;"><strong>5.</strong> How did the tubed pedicle technique prevent skin grafts from rotting and dying?</div>
           </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · Enquiry 06: Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction</span>
+      <span>HistoryStep · Enquiry 06: Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction</span>
       <span class="pg">Page 15 / 16</span>
     </footer>
   </section>
@@ -2303,72 +2402,72 @@
         <b>Classroom &amp; Homework Retrieval Protocol:</b> Test your partner aloud or write full-sentence answers in your exercise book using the page references shown. Zero answers are printed so this classroom textbook remains reusable all year.
       </div>
 
-      <div class="quiz-grid quiz-grid-2col" style="gap: 7.5px;">
+      <div class="quiz-grid quiz-grid-2col" style="gap: 7.6px;">
         
-        <div class="quiz-card" style="padding: 7.9px 12px;">
+        <div class="quiz-card" style="padding: 8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.98pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Theatre of War: The British Sector, Trench Geography &amp; Battles</span>
+            <span class="quiz-card-tt" style="font-size: 9pt;"><span class="quiz-e-pill">E1</span> Enquiry 01: The Theatre of War: The British Sector, Trench Geography &amp; Battles</span>
             <span class="quiz-card-loc">pp. 4–5</span>
           </div>
-          <ol class="quiz-ol" start="1" style="font-size: 9.35pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.1px;">Which vulnerable bulge in the Allied line in western Belgium did British troops defend from autumn 1914?</li><li style="margin-bottom: 3.1px;">Why could German artillery bombard British trenches in the Ypres Salient so accurately day and night?</li><li style="margin-bottom: 3.1px;">What impact did autumn rain and shattered drainage have on Flanders clay around Ypres?</li><li style="margin-bottom: 3.1px;">How did heavy autumn rain transform Flanders clay around Passchendaele, hindering casualty rescue?</li><li style="margin-bottom: 0px;">How were British trenches organised in depth across the Western Front?</li>
+          <ol class="quiz-ol" start="1" style="font-size: 9.4pt; line-height: 1.39;">
+            <li style="margin-bottom: 3.2px;">Which vulnerable bulge in the Allied line in western Belgium did British troops defend from autumn 1914?</li><li style="margin-bottom: 3.2px;">Why could German artillery bombard British trenches in the Ypres Salient so accurately day and night?</li><li style="margin-bottom: 3.2px;">What impact did autumn rain and shattered drainage have on Flanders clay around Ypres?</li><li style="margin-bottom: 3.2px;">Why did Flanders clay and sharp trench bends turn casualty rescue into an agonising ordeal?</li><li style="margin-bottom: 0px;">How were British trenches organised in depth across the Western Front?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.9px 12px;">
+        <div class="quiz-card" style="padding: 8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.98pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses</span>
+            <span class="quiz-card-tt" style="font-size: 9pt;"><span class="quiz-e-pill">E2</span> Enquiry 02: The Trench Environment: Mud, Vermin &amp; Non-Combat Illnesses</span>
             <span class="quiz-card-loc">pp. 6–7</span>
           </div>
-          <ol class="quiz-ol" start="6" style="font-size: 9.35pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.1px;">What trench conditions in winter 1914–1915 caused widespread trench foot among British troops?</li><li style="margin-bottom: 3.1px;">Which items of uniform soaked up icy water and tightly constricted blood flow in soldiers' lower legs?</li><li style="margin-bottom: 3.1px;">Over how many British soldiers were hospitalised with trench foot during the first winter of the war?</li><li style="margin-bottom: 3.1px;">When untreated trench foot progressed to rotting tissue and gangrene, what surgery was often required?</li><li style="margin-bottom: 0px;">What waterproof grease was every British soldier ordered to rub into his feet daily against trench foot?</li>
+          <ol class="quiz-ol" start="6" style="font-size: 9.4pt; line-height: 1.39;">
+            <li style="margin-bottom: 3.2px;">What trench conditions in winter 1914–1915 caused widespread trench foot among British troops?</li><li style="margin-bottom: 3.2px;">Which items of uniform soaked up icy water and tightly constricted blood flow in soldiers' lower legs?</li><li style="margin-bottom: 3.2px;">How did strict battalion foot routines cut cold-weather gangrene rates dramatically by 1917?</li><li style="margin-bottom: 3.2px;">When untreated trench foot progressed to rotting tissue and gangrene, what surgery was often required?</li><li style="margin-bottom: 0px;">What waterproof grease was every British soldier ordered to rub into his feet daily against trench foot?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.9px 12px;">
+        <div class="quiz-card" style="padding: 8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.98pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection</span>
+            <span class="quiz-card-tt" style="font-size: 9pt;"><span class="quiz-e-pill">E3</span> Enquiry 03: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks &amp; Infection</span>
             <span class="quiz-card-loc">pp. 8–9</span>
           </div>
-          <ol class="quiz-ol" start="11" style="font-size: 9.35pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.1px;">What proportion of all Western Front wounds was caused by artillery compared with bullets and machine guns?</li><li style="margin-bottom: 3.1px;">What lethal projectiles did exploding shrapnel shells hurl into trenches at supersonic speed?</li><li style="margin-bottom: 3.1px;">What contaminated material did high-velocity shrapnel carry deep into torn muscle beds?</li><li style="margin-bottom: 3.1px;">What life-threatening emergency occurred within minutes if shrapnel severed femoral or brachial arteries?</li><li style="margin-bottom: 0px;">Why was the damp clay soil of northern France and Flanders heavily saturated with lethal bacteria?</li>
+          <ol class="quiz-ol" start="11" style="font-size: 9.4pt; line-height: 1.39;">
+            <li style="margin-bottom: 3.2px;">What proportion of all Western Front wounds was caused by artillery compared with bullets and machine guns?</li><li style="margin-bottom: 3.2px;">What lethal projectiles did exploding shrapnel shells hurl into trenches at supersonic speed?</li><li style="margin-bottom: 3.2px;">Why did jagged artillery shells cause far deadlier infections than clean civilian injuries?</li><li style="margin-bottom: 3.2px;">What life-threatening emergency occurred within minutes if shrapnel severed major limb arteries?</li><li style="margin-bottom: 0px;">Why was the damp clay soil of northern France and Flanders heavily saturated with lethal bacteria?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.9px 12px;">
+        <div class="quiz-card" style="padding: 8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.98pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS</span>
+            <span class="quiz-card-tt" style="font-size: 9pt;"><span class="quiz-e-pill">E4</span> Enquiry 04: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations &amp; CCS</span>
             <span class="quiz-card-loc">pp. 10–11</span>
           </div>
-          <ol class="quiz-ol" start="16" style="font-size: 9.35pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.1px;">What battlefield hazards did stretcher bearers brave to recover wounded soldiers from No Man's Land?</li><li style="margin-bottom: 3.1px;">What immediate first aid did stretcher bearers give before carrying men 200 yards back to the RAP?</li><li style="margin-bottom: 3.1px;">To which frontline medical post 200 yards behind the frontline did stretcher bearers carry casualties first?</li><li style="margin-bottom: 3.1px;">Where was a frontline Regimental Aid Post typically sheltered?</li><li style="margin-bottom: 0px;">Who staffed a battalion's Regimental Aid Post under constant enemy shellfire?</li>
+          <ol class="quiz-ol" start="16" style="font-size: 9.4pt; line-height: 1.39;">
+            <li style="margin-bottom: 3.2px;">What battlefield hazards did stretcher bearers brave to recover wounded soldiers from No Man's Land?</li><li style="margin-bottom: 3.2px;">What immediate first aid did stretcher bearers give before carrying men 200 yards back to the RAP?</li><li style="margin-bottom: 3.2px;">Why could frontline medical posts within 200 yards of fighting trenches not perform internal surgery?</li><li style="margin-bottom: 3.2px;">Where was a frontline Regimental Aid Post typically sheltered?</li><li style="margin-bottom: 0px;">Who staffed a battalion's Regimental Aid Post under constant enemy shellfire?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.9px 12px;">
+        <div class="quiz-card" style="padding: 8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.98pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays</span>
+            <span class="quiz-card-tt" style="font-size: 9pt;"><span class="quiz-e-pill">E5</span> Enquiry 05: Surgical Breakthroughs: The Thomas Splint, Wound Debridement &amp; Mobile X-Rays</span>
             <span class="quiz-card-loc">pp. 12–13</span>
           </div>
-          <ol class="quiz-ol" start="21" style="font-size: 9.35pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.1px;">Why did traditional carbolic antiseptics and immediate wound stitching fail on the Western Front in 1914?</li><li style="margin-bottom: 3.1px;">What aggressive surgical procedure did frontline surgeons adopt to save limbs from gas gangrene?</li><li style="margin-bottom: 3.1px;">After surgical debridement, how long were wounds left open before delayed primary closure?</li><li style="margin-bottom: 3.1px;">What contaminated foreign material had to be cut away alongside dead muscle around bullet tracks?</li><li style="margin-bottom: 0px;">Which two scientists developed continuous antiseptic wound irrigation in 1915?</li>
+          <ol class="quiz-ol" start="21" style="font-size: 9.4pt; line-height: 1.39;">
+            <li style="margin-bottom: 3.2px;">Why did traditional carbolic antiseptics and immediate wound stitching fail on the Western Front in 1914?</li><li style="margin-bottom: 3.2px;">What aggressive surgical procedure did frontline surgeons adopt to save limbs from gas gangrene?</li><li style="margin-bottom: 3.2px;">After surgical debridement, how long were wounds left open before delayed primary closure?</li><li style="margin-bottom: 3.2px;">Why did frontline wound debridement outperform 1914 carbolic acid and immediate stitching?</li><li style="margin-bottom: 0px;">Which two scientists developed continuous antiseptic wound irrigation in 1915?</li>
           </ol>
         </div>
 
-        <div class="quiz-card" style="padding: 7.9px 12px;">
+        <div class="quiz-card" style="padding: 8px 12px;">
           <div class="quiz-card-hdr">
-            <span class="quiz-card-tt" style="font-size: 8.98pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction</span>
+            <span class="quiz-card-tt" style="font-size: 9pt;"><span class="quiz-e-pill">E6</span> Enquiry 06: Lifesaving Innovations: Blood Storage, Brain Surgery &amp; Plastic Reconstruction</span>
             <span class="quiz-card-loc">pp. 14–15</span>
           </div>
-          <ol class="quiz-ol" start="26" style="font-size: 9.35pt; line-height: 1.39;">
-            <li style="margin-bottom: 3.1px;">Why were blood transfusions rare and impractical at chaotic frontline aid posts in 1914?</li><li style="margin-bottom: 3.1px;">Which American physician discovered in 1915 the safe concentration of sodium citrate for indirect transfusions?</li><li style="margin-bottom: 3.1px;">What exact chemical concentration did Richard Lewisohn establish to stop blood clotting without toxicity?</li><li style="margin-bottom: 3.1px;">How did sodium citrate immediately transform emergency resuscitation on the Western Front?</li><li style="margin-bottom: 0px;">Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?</li>
+          <ol class="quiz-ol" start="26" style="font-size: 9.4pt; line-height: 1.39;">
+            <li style="margin-bottom: 3.2px;">Why were blood transfusions rare and impractical at chaotic frontline aid posts in 1914?</li><li style="margin-bottom: 3.2px;">Which American physician discovered in 1915 the safe concentration of sodium citrate for indirect transfusions?</li><li style="margin-bottom: 3.2px;">How did combining anticoagulants with glucose nourishment make blood stockpiling possible before big offensives?</li><li style="margin-bottom: 3.2px;">How did sodium citrate immediately transform emergency resuscitation on the Western Front?</li><li style="margin-bottom: 0px;">Before 1916, how quickly did citrated blood deteriorate as red blood cells broke down?</li>
           </ol>
         </div>
       </div>
     </div>
 
     <footer class="ftr">
-      <span>The History Revision Hub · The Western Front, 1914–18 · Knowledge Retrieval Quiz</span>
+      <span>HistoryStep · The Western Front, 1914–18 · Knowledge Retrieval Quiz</span>
       <span class="pg">Page 16 / 16</span>
     </footer>
   </section>

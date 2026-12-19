@@ -1032,7 +1032,7 @@ export function renderLesson(lesson) {
           );
         }
 
-        hasPupilStudyTools = studyItems.length > 0;
+        hasPupilStudyTools = studyItems.some((html) => !html.includes('hh-hide-mobile-pupil'));
         return `<div id="hh-lesson-resources-popover" popover="auto" class="header-native-popover hh-lesson-menu-popover no-print">
           ${printItems.length ? `<div class="hh-menu-print-group"><div class="hh-menu-group-label">Print &amp; PDFs</div>${printItems.join('')}<div class="hh-menu-group-divider"></div></div>` : ''}
           ${studyItems.length ? `<div class="hh-menu-group-label">Study Tools</div>${studyItems.join('')}<div class="hh-menu-group-divider"></div>` : ''}
@@ -1080,7 +1080,7 @@ export function renderLesson(lesson) {
             <i class="fa-solid fa-share-nodes" style="color: #059669;"></i>
           </button>
           <button type="button" class="hh-bar-btn${hasPupilStudyTools ? '' : ' hh-bar-files-print-only'}" popovertarget="hh-lesson-resources-popover" title="PDFs, Companions &amp; Share">
-            <i class="fa-solid fa-folder-open" style="color: #0284c7;"></i> <span class="hh-bar-lbl-desktop">Resources</span><span class="hh-bar-lbl-mobile">Files</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
+            <i class="fa-solid fa-folder-open" style="color: #0284c7;"></i> <span class="hh-bar-lbl-desktop">Resources</span><span class="hh-bar-lbl-mobile">Tools</span> <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem;"></i>
           </button>
           ${resourcesMenuHtml}
           ${staffMenuHtml}
@@ -5981,10 +5981,14 @@ export function renderLesson(lesson) {
           typeof block.concept_widget === 'object' &&
           (block.concept_widget.type || block.concept_widget.layout),
       );
+      const plateTabs = Array.isArray(block.plate_tabs)
+        ? block.plate_tabs.filter((t) => t && typeof t.image === 'string' && t.image.trim())
+        : [];
+      const hasPlateTabs = plateTabs.length >= 2;
       const hasPureVisual = Boolean(
         !hasStageHookMap &&
           !hasSlideCompare &&
-          effectiveImage &&
+          (effectiveImage || hasPlateTabs) &&
           (!block.image_context || isCme),
       );
       const hasSideMedia = hasPureVisual || hasStageHookMap || hasSlideCompare;
@@ -6302,7 +6306,8 @@ export function renderLesson(lesson) {
         const rawContent = (block.content || block.text || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
         const rawWordCount = rawContent.split(/\s+/).filter(Boolean).length;
         const hasMultipleParagraphs = /<br\s*\/?>\s*<br\s*\/?>|<\/p>\s*<p>/i.test(block.content || block.text || '');
-        const isSvgPlate = /\.svg(?:[?#]|$)/i.test(effectiveImage);
+        const primaryPlateSrc = hasPlateTabs ? plateTabs[0].image.trim() : effectiveImage;
+        const isSvgPlate = /\.svg(?:[?#]|$)/i.test(primaryPlateSrc);
         const isCompactNarrative = !isSvgPlate && (!hasMultipleParagraphs || rawWordCount < 165);
         const plateMaxImgHeight = isSvgPlate ? '360px' : isCompactNarrative ? '295px' : '310px';
         const plateFlexBasis = isSvgPlate ? '380px' : isCompactNarrative ? '320px' : '360px';
@@ -6316,25 +6321,116 @@ export function renderLesson(lesson) {
           ? ''
           : ` style="display: flex; gap: 18px; align-items: flex-start; margin-bottom: 6px; ${isReversed ? 'flex-direction: row-reverse;' : ''}"`;
 
-        const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
-        const rawPlateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
-        const plateMatchedMp = findMasterpieceByExactImagePath(effectiveImage);
-        const plateTour =
-          rawPlateTour &&
-          !(
-            (rawPlateTour.mode === 'portrait_audio' || rawPlateTour.mode === 'cameo_intro') &&
-            plateMatchedMp &&
-            lessonMasterpieces.some((mp) => mp.id === plateMatchedMp.id)
-          )
-            ? rawPlateTour
-            : null;
-        const visualPlateHtml = `
-          <div class="${plateClass}" style="${legacyPlateInlineStyle}">
-            <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
-            ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
-            ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
-          </div>
-        `;
+        let visualPlateHtml = '';
+        if (hasPlateTabs) {
+          const plateTabsId = `hh-plate-tabs-${String((lesson && lesson.id) || 'lesson').replace(/[^a-zA-Z0-9_-]/g, '-')}-${index}`;
+          const tabBtnsHtml = plateTabs
+            .map((tab, tIdx) => {
+              const tabLabel = String(tab.label || `Plate ${tIdx + 1}`).trim();
+              return `<button type="button" class="stage-hook-mode-btn hh-plate-tab-btn${tIdx === 0 ? ' is-active' : ''}" role="tab" id="${plateTabsId}-tab-${tIdx}" aria-selected="${tIdx === 0 ? 'true' : 'false'}" aria-controls="${plateTabsId}-pane-${tIdx}" tabindex="${tIdx === 0 ? '0' : '-1'}" data-plate-tab-idx="${tIdx}">${escSpineHtml(tabLabel)}</button>`;
+            })
+            .join('');
+          const tabPanesHtml = plateTabs
+            .map((tab, tIdx) => {
+              const tabImg = tab.image.trim();
+              const tabAlt = tab.image_alt || tab.alt || tab.label || effectiveAlt;
+              const tabCaption = tab.caption || tab.image_caption || '';
+              const tabIsSvg = /\.svg(?:[?#]|$)/i.test(tabImg);
+              const tabMaxH = tabIsSvg ? '360px' : plateMaxImgHeight;
+              const tabSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}_tab_${tIdx + 1}`;
+              const rawTabTour = getSourceTourForAsset(tabImg, tabSlotId);
+              const tabMatchedMp = findMasterpieceByExactImagePath(tabImg);
+              const tabTour =
+                rawTabTour &&
+                !(
+                  (rawTabTour.mode === 'portrait_audio' || rawTabTour.mode === 'cameo_intro') &&
+                  tabMatchedMp &&
+                  lessonMasterpieces.some((mp) => mp.id === tabMatchedMp.id)
+                )
+                  ? rawTabTour
+                  : null;
+              return `
+                <div class="hh-plate-tab-pane${tIdx === 0 ? '' : ' is-hidden'}" id="${plateTabsId}-pane-${tIdx}" role="tabpanel" aria-labelledby="${plateTabsId}-tab-${tIdx}" data-plate-tab-pane="${tIdx}"${tIdx === 0 ? '' : ' hidden="hidden"'}>
+                  <img class="archival-image" src="${getAssetUrl(tabImg)}" alt="${escAttrSafe(tabAlt)}" ${index > 0 || tIdx > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${tabMaxH}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${tabTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${tabTour ? 'open-source-tour' : 'open-modal'}" ${tabTour ? `data-tour-id="${tabTour.id}"` : ''} data-src="${getAssetUrl(tabImg)}">
+                  ${tabTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${tabTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
+                  ${tabCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(tabCaption)}</div>` : ''}
+                </div>
+              `;
+            })
+            .join('');
+
+          window.postRenderHooks.push(() => {
+            const wrap = document.getElementById(plateTabsId);
+            if (!wrap || wrap.dataset.plateTabsBound === '1') return;
+            wrap.dataset.plateTabsBound = '1';
+            const btns = Array.from(wrap.querySelectorAll('[data-plate-tab-idx]'));
+            const panes = Array.from(wrap.querySelectorAll('[data-plate-tab-pane]'));
+            const activateTab = (targetIdx, focusBtn = false) => {
+              btns.forEach((b) => {
+                const active = Number(b.getAttribute('data-plate-tab-idx')) === targetIdx;
+                b.classList.toggle('is-active', active);
+                b.setAttribute('aria-selected', active ? 'true' : 'false');
+                b.setAttribute('tabindex', active ? '0' : '-1');
+                if (active && focusBtn) b.focus();
+              });
+              panes.forEach((p) => {
+                const show = Number(p.getAttribute('data-plate-tab-pane')) === targetIdx;
+                p.classList.toggle('is-hidden', !show);
+                if (show) {
+                  p.removeAttribute('hidden');
+                } else {
+                  p.setAttribute('hidden', 'hidden');
+                }
+              });
+            };
+            btns.forEach((btn, idx) => {
+              btn.addEventListener('click', () => activateTab(idx, false));
+              btn.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                  e.preventDefault();
+                  const dir = e.key === 'ArrowRight' ? 1 : -1;
+                  const nextIdx = (idx + dir + btns.length) % btns.length;
+                  activateTab(nextIdx, true);
+                } else if (e.key === 'Home') {
+                  e.preventDefault();
+                  activateTab(0, true);
+                } else if (e.key === 'End') {
+                  e.preventDefault();
+                  activateTab(btns.length - 1, true);
+                }
+              });
+            });
+          });
+
+          visualPlateHtml = `
+            <div class="${plateClass} has-plate-tabs" id="${plateTabsId}" style="${legacyPlateInlineStyle}">
+              <div class="stage-hook-mode-bar hh-plate-tabs-bar no-print" role="tablist" aria-label="Archival visual plates">
+                ${tabBtnsHtml}
+              </div>
+              ${tabPanesHtml}
+            </div>
+          `;
+        } else {
+          const plateSlotId = `${unitId || window.currentUnitId || ''}_${(lesson && lesson.id) || `lesson_${(window.currentLessonIndex || 0) + 1}`}_plate_${index + 1}`;
+          const rawPlateTour = getSourceTourForAsset(effectiveImage, plateSlotId);
+          const plateMatchedMp = findMasterpieceByExactImagePath(effectiveImage);
+          const plateTour =
+            rawPlateTour &&
+            !(
+              (rawPlateTour.mode === 'portrait_audio' || rawPlateTour.mode === 'cameo_intro') &&
+              plateMatchedMp &&
+              lessonMasterpieces.some((mp) => mp.id === plateMatchedMp.id)
+            )
+              ? rawPlateTour
+              : null;
+          visualPlateHtml = `
+            <div class="${plateClass}" style="${legacyPlateInlineStyle}">
+              <img class="archival-image" src="${getAssetUrl(effectiveImage)}" alt="${escAttrSafe(effectiveAlt)}" ${index > 0 ? 'loading="lazy" ' : ''}decoding="async" style="max-width: 100%; max-height: ${plateMaxImgHeight}; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.12); border: 1px solid #cbd5e1; cursor: ${plateTour ? 'pointer' : 'zoom-in'}; display: block; margin: 0 auto;" data-action="${plateTour ? 'open-source-tour' : 'open-modal'}" ${plateTour ? `data-tour-id="${plateTour.id}"` : ''} data-src="${getAssetUrl(effectiveImage)}">
+              ${plateTour ? `<div style="margin-top: 8px;"><button type="button" data-action="open-source-tour" data-tour-id="${plateTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 13px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 8px rgba(15,23,42,0.16);"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
+              ${effectiveCaption ? `<div class="narrative-plate-caption" style="font-size: 0.80rem; color: #475569; margin-top: 9px; font-style: italic; line-height: 1.42; max-width: 44ch; user-select: none;">${formatVisualPlateCaption(effectiveCaption)}</div>` : ''}
+            </div>
+          `;
+        }
         topNarrativeHtml = `
           ${isHeaderUnified ? headerBlockHtml : ''}
           <div class="narrative-visual-row${isReversed ? ' row-reversed' : ''}${isSvgPlate ? ' has-svg-plate' : ''}"${legacyRowInlineStyle}>

@@ -392,6 +392,21 @@ for (const [unitKey, unitData] of unitsToAudit.entries()) {
             );
           }
         }
+        if (Array.isArray(b.plate_tabs)) {
+          b.plate_tabs.forEach((tab, tIdx) => {
+            if (tab && isLocalAssetPath(tab.image)) {
+              inspectImage(
+                tab.image,
+                unitKey,
+                unitTitle,
+                lTitle,
+                `Plate Tab ${bIdx + 1}.${tIdx + 1}`,
+                tab.caption || tab.label || '',
+                true,
+              );
+            }
+          });
+        }
         if (b.concept_widget && Array.isArray(b.concept_widget.items)) {
           b.concept_widget.items.forEach((cwItem, cwIdx) => {
             if (cwItem && isLocalAssetPath(cwItem.portrait)) {

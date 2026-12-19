@@ -9090,7 +9090,7 @@
       "key_stage": "GCSE (Edexcel Paper 1)",
       "unit_title": "Medicine in Britain, c.1250–present & The Western Front",
       "total_lessons": 26,
-      "total_sources": 410,
+      "total_sources": 415,
       "sources": [
         {
           "lesson_num": 19,
@@ -14552,10 +14552,80 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Pink_coil_spring_spectacles,_National_Health_Service_issue,_Wellcome_L0059061.jpg",
           "asset_path": "/images/edexcel_medicine/museum/museum_06_nhs_coil_spring_spectacles.jpg"
+        },
+        {
+          "lesson_num": 16,
+          "lesson_title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+          "source_id": "Lesson 16 Narrative Plate 3 (Tab 1)",
+          "artifact_title": "Pencil Sketch of the DNA Double Helix by Francis Crick",
+          "date": "1953",
+          "creator": "Francis Harry Compton Crick (1916–2004)",
+          "repository": "Wellcome Collection, London (via Wikimedia Commons)",
+          "accession_id": "Wellcome Collection L0051225",
+          "rights_status": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Pencil_sketch_of_the_DNA_double_helix_by_Francis_Crick_Wellcome_L0051225.jpg",
+          "asset_path": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_pencil_sketch.jpg"
+        },
+        {
+          "lesson_num": 16,
+          "lesson_title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+          "source_id": "Lesson 16 Narrative Plate 3 (Tab 2)",
+          "artifact_title": "Draft Figures 1–4 from the Second Watson and Crick Paper on DNA",
+          "date": "1953",
+          "creator": "Francis Crick & James D. Watson",
+          "repository": "Wellcome Collection, London (via Wikimedia Commons)",
+          "accession_id": "Wellcome Collection L0032989",
+          "rights_status": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Draft_figures_1_-_4_from_second_Watson_and_Crick_paper_Wellcome_L0032989.jpg",
+          "asset_path": "/images/edexcel_medicine/kt4/med_kt4_1_b3_crick_1953_draft_figures.jpg"
+        },
+        {
+          "lesson_num": 16,
+          "lesson_title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+          "source_id": "Lesson 16 Narrative Plate 3 (Tab 3)",
+          "artifact_title": "Original 1953 Aluminium Adenine (A) Base-Plate Template from Crick and Watson’s DNA Model",
+          "date": "1953",
+          "creator": "Francis Crick & James D. Watson (Cavendish Laboratory)",
+          "repository": "Science Museum, London (via Wikimedia Commons)",
+          "accession_id": "Science Museum Object 1977-310 / Commons 9660573227",
+          "rights_status": "Creative Commons Attribution-ShareAlike 2.0 (CC BY-SA 2.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Template_from_Crick_and_Watson%E2%80%99s_DNA_molecular_model,_1953._(9660573227).jpg",
+          "asset_path": "/images/edexcel_medicine/kt4/med_kt4_1_b3_science_museum_adenine_plate.jpg"
+        },
+        {
+          "lesson_num": 16,
+          "lesson_title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+          "source_id": "Lesson 16 Source C",
+          "artifact_title": "Macro Close-Up of Replica 1953 DNA Double Helix Metal Model Plates and Clamps",
+          "date": "2025 (replica of 1953 Cavendish model)",
+          "creator": "Flocci Nivis (photographer)",
+          "repository": "Wikimedia Commons",
+          "accession_id": "20251019_Replica_DNA_double_helix_model_Berlin_04.jpg",
+          "rights_status": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:20251019_Replica_DNA_double_helix_model_Berlin_04.jpg",
+          "asset_path": "/images/edexcel_medicine/kt4/med_kt4_1_s3_dna_model_metal_closeup.jpg"
+        },
+        {
+          "lesson_num": 16,
+          "lesson_title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+          "source_id": "Lesson 16 Narrative Plate 5",
+          "artifact_title": "Three-Dimensional Colour-Coded DNA Double Helix Molecular Scale Model",
+          "date": "2020",
+          "creator": "Luxs96 (photographer)",
+          "repository": "Wikimedia Commons",
+          "accession_id": "DNA_scale_model.png",
+          "rights_status": "Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:DNA_scale_model.png",
+          "asset_path": "/images/edexcel_medicine/kt4/med_kt4_1_b5_dna_3d_helix_model.jpg"
         }
       ],
       "exam_board": "Pearson Edexcel GCSE (9–1) Option 11",
-      "total_registered_sources": 398
+      "total_registered_sources": 415
     },
     "eee": {
       "unit_title": "Paper 2: Early Elizabethan England, 1558-88",
@@ -104822,9 +104892,9 @@
     }
   },
   "total_units": 63,
-  "total_sources": 7495,
+  "total_sources": 7500,
   "total_lessons": 571,
-  "total_registered_sources": 7495,
+  "total_registered_sources": 7500,
   "last_audit": "2026-12-19",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",

@@ -107,7 +107,6 @@
     <!-- Epicentre Cholera Mortality Radial Halo and Equidistant Catchment Boundary -->
     <circle cx="600" cy="390" r="188" fill="url(#choleraHeat)"/>
     <circle cx="600" cy="390" r="192" fill="none" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="7 5" stroke-opacity="0.65"/>
-    <text x="742" y="232" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="800" fill="#b91c1c" transform="rotate(26 742 232)">SNOW'S NEAREST-WALK PUMP BOUNDARY</text>
 
     <!-- ================= STREET LABELS (PLACED CLEANLY AWAY FROM PINS) ================= -->
     <text x="640" y="90" text-anchor="middle" class="st-major">OXFORD STREET</text>
@@ -116,7 +115,7 @@
     <text x="560" y="660" text-anchor="middle" class="st-major">BREWER STREET</text>
 
     <text x="486" y="394" text-anchor="middle" class="st-minor" fill="#0f172a" style="fill: #0f172a;">BROAD STREET</text>
-    <text x="716" y="142" text-anchor="middle" class="st-minor" transform="rotate(90 716 142)">POLAND ST</text>
+    <text x="716" y="124" text-anchor="middle" class="st-minor" font-size="9" style="font-size: 9px;" transform="rotate(90 716 124)">POLAND ST</text>
     <text x="892" y="252" text-anchor="middle" class="st-minor" transform="rotate(90 892 252)">BERWICK ST</text>
     <text x="594" y="576" text-anchor="middle" class="st-minor" transform="rotate(90 594 576)">LEXINGTON ST</text>
     <text x="420" y="336" text-anchor="middle" class="st-minor" transform="rotate(90 420 336)">MARSHALL ST</text>
@@ -195,6 +194,8 @@
       <text x="648" y="150" text-anchor="middle" class="poi-hdr" fill="#065f46">POLAND ST WORKHOUSE</text>
       <text x="648" y="260" text-anchor="middle" class="poi-sub" fill="#047857">535 inmates · Private well · Only 5 deaths</text>
     </g>
+    <!-- Nearest-Walk Boundary Label on Open Bottom-Right Arc (Clear of All Boxes & Tally Bars) -->
+    <text x="744" y="556" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9.2" font-weight="800" fill="#b91c1c" paint-order="stroke fill" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" transform="rotate(-41 744 556)">SNOW'S NEAREST-WALK PUMP BOUNDARY</text>
 
     <!-- ================= HOTSPOT 4: LION BREWERY AT (816, 375) = x:68%, y:50% ================= -->
     <g id="hotspot-brewery">
@@ -215,9 +216,9 @@
       <line x1="540" y1="428" x2="600" y2="390" stroke="#dc2626" stroke-width="3.2" stroke-dasharray="4 3"/>
       <circle cx="540" cy="428" r="19" fill="#ef4444" fill-opacity="0.18" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4 3"/>
       <circle cx="540" cy="428" r="6" fill="#991b1b" stroke="#ffffff" stroke-width="1.5"/>
-      <!-- Label Placed Cleanly Below-Left (y=466) Clear of Pin! -->
-      <text x="518" y="467" text-anchor="middle" class="poi-hdr" fill="#991b1b">40 BROAD ST CESSPIT</text>
-      <text x="518" y="480" text-anchor="middle" class="poi-sub" fill="#7f1d1d">Leaking brick lining — 3 ft from well!</text>
+      <!-- Label Placed Cleanly Below-Left (y=463) Clear of Pin and Golden Square! -->
+      <text x="524" y="463" text-anchor="middle" class="poi-hdr" fill="#991b1b">40 BROAD ST CESSPIT</text>
+      <text x="524" y="475" text-anchor="middle" class="poi-sub" fill="#7f1d1d">Leaking brick lining — 3 ft from well!</text>
     </g>
 
     <!-- ================= HOTSPOT 1: BROAD STREET WATER PUMP AT (600, 390) = x:50%, y:52% ================= -->
@@ -235,9 +236,9 @@
 
     <!-- ================= HOTSPOT 5: TOP-LEFT INSET BOX — HAMPSTEAD OUTLIER AT (264, 180) = x:22%, y:24% ================= -->
     <g id="hotspot-hampstead-inset" filter="url(#cardShadow)">
-      <rect x="166" y="102" width="232" height="156" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
-      <rect x="166" y="102" width="232" height="26" rx="7" fill="#78350f"/>
-      <text x="282" y="119" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9.8" font-weight="800" letter-spacing="0.8" fill="#fde68a">OUTLIER CASE · HAMPSTEAD (4 MILES NW)</text>
+      <rect x="156" y="102" width="252" height="156" rx="8" fill="#fffbeb" stroke="#b45309" stroke-width="2"/>
+      <rect x="156" y="102" width="252" height="26" rx="7" fill="#78350f"/>
+      <text x="282" y="119" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="9" font-weight="800" letter-spacing="0.35" fill="#fde68a">OUTLIER CASE · HAMPSTEAD (4 MILES NW)</text>
       <text x="282" y="143" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-size="10.2" font-weight="800" fill="#451a03">Widow Susannah Eley &amp; Niece</text>
 
       <!-- Target Landmark Centered Exactly at (264, 180) with Clear Margin Around It! -->

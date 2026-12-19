@@ -781,7 +781,8 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     gap: 4px;
   }
 
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-menu-print-group {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-menu-print-group,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .hh-hide-mobile-pupil {
     display: none !important;
   }
 
@@ -825,8 +826,9 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
 
     body.hh-lesson-route-active .lesson-launchpad-container .launchpad-tabs-group {
       flex-wrap: nowrap !important;
-      overflow-x: hidden !important;
-      justify-content: space-between;
+      overflow-x: auto !important;
+      justify-content: flex-start;
+      scroll-padding-right: 16px;
       gap: 2px !important;
       -webkit-overflow-scrolling: touch;
       scrollbar-width: none;
@@ -1081,10 +1083,65 @@ body.dark-mode .ocr-para-pill {
   }
 }
 
+/* ==========================================================================
+   9. Multi-Tab Archival Visual Plate Switcher (block.plate_tabs)
+   ========================================================================== */
+.narrative-visual-plate.has-plate-tabs {
+  gap: 0;
+}
+
+.hh-plate-tabs-bar {
+  align-self: center !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 100%;
+  margin-bottom: 10px;
+}
+
+.hh-plate-tab-btn {
+  white-space: nowrap;
+}
+
+.hh-plate-tab-btn:focus-visible {
+  outline: 2px solid #0284c7;
+  outline-offset: 2px;
+}
+
+.hh-plate-tab-pane {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hh-plate-tab-pane.is-hidden {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  .hh-plate-tabs-bar {
+    gap: 4px;
+    padding: 4px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .hh-plate-tab-btn {
+    flex: 1 1 auto;
+    padding: 6px 8px;
+    font-size: 0.72rem;
+    min-height: 32px;
+    text-align: center;
+  }
+}
+
 @media print {
   .sticky-lesson-header.hh-lesson-bar-v2,
   .hh-mobile-stage-strip,
-  .hh-lesson-menu-popover {
+  .hh-lesson-menu-popover,
+  .hh-plate-tabs-bar,
+  .hh-plate-tab-pane.is-hidden {
     display: none !important;
   }
 }
