@@ -222,9 +222,10 @@ export class StepIntoEngine {
     this.fitAspectFrames();
 
     // Load initial stand calmly (show its opening visual cue or first photo)
+    const startBeatIdx = Math.max(0, Number(options.initialBeatIdx) || 0);
     this.preloadStandPhotos(startIdx);
     this.preloadStandPhotos(startIdx + 1);
-    this.enterStand(startIdx, { beatIdx: 0, fromUserJump: false, autoPlay: false });
+    this.enterStand(startIdx, { beatIdx: startBeatIdx, fromUserJump: false, autoPlay: false });
   }
 
   _later(fn, ms) {
@@ -1216,8 +1217,8 @@ export class StepIntoEngine {
     const beat = beats[this.state.beatIdx];
     const cues = this.getBeatCues(stand, beat);
 
-    // On initial static load (paused), land directly on the beat's photo unless it's an intro overview stand
-    if (!autoPlay && !fromUserJump && !stand.isIntro && (cues[0]?.view === 'region' || cues[0]?.view === 'map')) {
+    // On initial static load (paused), land directly on the beat's photo unless it's an intro overview stand or targeted regional epilogue
+    if (!autoPlay && !fromUserJump && !stand.isIntro && !cues[0]?.targetPin && (cues[0]?.view === 'region' || cues[0]?.view === 'map')) {
       const firstPhoto = this.getStandPhotos(stand)[0];
       if (firstPhoto) {
         this.showPhoto(stand, firstPhoto.id, { camera: null });

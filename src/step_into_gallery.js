@@ -54,6 +54,7 @@ export async function openStepIntoPlayer(placeId = 'ypres', options = {}) {
   }
 
   const standIdx = Math.max(0, Number(options.standIdx) || 0);
+  const beatIdx = Math.max(0, Number(options.beatIdx) || 0);
   const backLabel = options.backLabel || 'Back';
 
   closeStepIntoPlayer();
@@ -92,6 +93,7 @@ export async function openStepIntoPlayer(placeId = 'ypres', options = {}) {
 
     activePlayerInstance = new StepIntoEngine(mountEl, data, {
       initialStandIdx: standIdx,
+      initialBeatIdx: beatIdx,
       backLabel,
       onExit: () => closeStepIntoPlayer(),
     });

@@ -40,6 +40,7 @@ export const STEP_INTO_CATALOG = [
         lesson_6: { standIdx: 3, label: 'Step Into: Swiss Cottage Tube Shelter' },
         lesson_7: { standIdx: 5, label: 'Step Into: Dig for Victory Allotments' },
         lesson_10: { standIdx: 6, label: 'Step Into: VE Day in Whitehall (1945)' },
+        lesson_11: { standIdx: 6, beatIdx: 3, label: 'Step Into: Windermere Children Epilogue (1945)' },
       },
     },
   },
@@ -114,6 +115,7 @@ export function getStepIntoForLesson(unitId, lessonId) {
       return {
         place,
         standIdx: Number(match.standIdx) || 0,
+        beatIdx: Number(match.beatIdx) || 0,
         label: match.label || place.title,
       };
     }

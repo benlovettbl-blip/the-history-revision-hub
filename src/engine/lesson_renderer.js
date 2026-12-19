@@ -1263,7 +1263,7 @@ export function renderLesson(lesson) {
   const rawStepIntoLink = !isTrip ? getStepIntoForLesson(window.currentUnitId || unitId, lesson?.id) : null;
   const stepIntoLink = rawStepIntoLink && (!isKs2 || rawStepIntoLink.place?.ks2Safe === true) ? rawStepIntoLink : null;
   const heroStepIntoPillHtml = stepIntoLink
-    ? `<button type="button" class="lesson-hero-inline-pill hh-hero-stepinto-pill no-print" onclick="event.stopPropagation(); window.hhOpenStepInto && window.hhOpenStepInto('${stepIntoLink.place.id}', { standIdx: ${stepIntoLink.standIdx}, backLabel: 'Back to Lesson' });" title="Launch interactive spatial location tour for this enquiry" style="border-color: rgba(245, 158, 11, 0.55); background: rgba(15, 23, 42, 0.88); color: #fef3c7;">
+    ? `<button type="button" class="lesson-hero-inline-pill hh-hero-stepinto-pill no-print" onclick="event.stopPropagation(); window.hhOpenStepInto && window.hhOpenStepInto('${stepIntoLink.place.id}', { standIdx: ${stepIntoLink.standIdx}, beatIdx: ${stepIntoLink.beatIdx || 0}, backLabel: 'Back to Lesson' });" title="Launch interactive spatial location tour for this enquiry" style="border-color: rgba(245, 158, 11, 0.55); background: rgba(15, 23, 42, 0.88); color: #fef3c7;">
         <i class="fa-solid fa-location-dot" aria-hidden="true" style="color: #f59e0b;"></i>
         <span>${stepIntoLink.label}</span>
       </button>`
