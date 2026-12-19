@@ -1215,5 +1215,4370 @@
         "text": "Official cables recorded tonnage and strategy. This dial records only eight-fifteen."
       }
     ]
+  },
+  "aor_06": {
+    "hash": "7319bdbc392dd42f",
+    "engine": "gemini_studio",
+    "durationSec": 48.59,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "52bd3364057b",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "7860fc6ef168",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "63bae15d6006",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "36688d79fa25",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Stamp Over the Ear",
+        "startSec": 0,
+        "endSec": 12.14,
+        "scale": 2,
+        "originX": 48,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Drop this penny on a wooden shop counter and it rings just like every other coin from Edward the Seventh’s reign. Yet somebody clamped it steady and hammered iron letter-punches straight across the monarch’s ear."
+      },
+      {
+        "id": "b2",
+        "label": "Running Out of Room",
+        "startSec": 12.89,
+        "endSec": 24.41,
+        "scale": 2.4,
+        "originX": 30,
+        "originY": 28,
+        "spotlight": {
+          "xPct": 31.5,
+          "yPct": 24.5,
+          "rxPct": 4,
+          "ryPct": 4.2,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Notice how tight the lettering grew along the top border. Whoever struck the V misjudged the metal curve, colliding straight into the Latin titles before forcing W down near the chin."
+      },
+      {
+        "id": "b3",
+        "label": "Why Coinage Beat Arrests",
+        "startSec": 25.16,
+        "endSec": 39.03,
+        "scale": 2.25,
+        "originX": 46,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Struck around nineteen-thirteen during fierce suffrage protests, it turned market stalls into silent debates. Police could confiscate banners on the street, yet no government could easily recall millions of bronze coins."
+      },
+      {
+        "id": "b4",
+        "label": "Still Spending, Still Speaking",
+        "startSec": 39.78,
+        "endSec": 48.09,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Only about a dozen genuine examples survive inside museum cabinets today, though nobody knows whose workshop hammer left the mark."
+      }
+    ]
+  },
+  "aus_04": {
+    "hash": "e6c5f6b9b1ea0778",
+    "engine": "gemini_studio",
+    "durationSec": 58.62,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "fd5cc559dca5",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "ef66e6d731ab",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "655cf3a85061",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "f9f514e2b53a",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Tiny Shells, Steady Hands",
+        "startSec": 0,
+        "endSec": 15.49,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Before a single bead could rest against dark silk, Palawa women waded cool coastal shallows for tiny shells, rubbed away their chalky coats, and pierced each one without cracking it."
+      },
+      {
+        "id": "b2",
+        "label": "Calm Eyes in the Studio",
+        "startSec": 16.24,
+        "endSec": 33.44,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Sitting upright in a late-Victorian studio, Fanny Cochrane Smith chose to wear those gleaming necklaces over formal dress. After surviving exile on Flinders Island, she farmed near Hobart and raised eleven children."
+      },
+      {
+        "id": "b3",
+        "label": "Her Own Ink Below",
+        "startSec": 34.19,
+        "endSec": 48.48,
+        "scale": 2.3,
+        "originX": 51,
+        "originY": 96,
+        "spotlight": {
+          "xPct": 51.5,
+          "yPct": 96.2,
+          "rxPct": 22,
+          "ryPct": 2.3,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Down at the bottom edge sits her own cursive signature. In eighteen-ninety-nine, she also sang traditional language songs onto spinning wax cylinders, preserving spoken sound as well as craft."
+      },
+      {
+        "id": "b4",
+        "label": "Beyond the Studio Frame",
+        "startSec": 49.23,
+        "endSec": 58.12,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Colonial officials claimed her people had vanished, yet this quiet portrait answers them without raising her voice."
+      }
+    ]
+  },
+  "fbe_06": {
+    "hash": "ab33b3fac3f20b5e",
+    "engine": "gemini_studio",
+    "durationSec": 47.9,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "b3be2ec72e0a",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "b901f66ff22e",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "e7450d80d917",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "8300955b721e",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Blue Glass on the Tea Table",
+        "startSec": 0,
+        "endSec": 12.13,
+        "scale": 1.9,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Imagine lifting silver tongs out of a cool, heavy bowl like this while pouring afternoon tea. Rich cobalt glass caught the parlour firelight so no guest could miss the gilded message."
+      },
+      {
+        "id": "b2",
+        "label": "Gilding Rubbed Thin",
+        "startSec": 12.88,
+        "endSec": 26.33,
+        "scale": 2.25,
+        "originX": 25,
+        "originY": 52,
+        "spotlight": {
+          "xPct": 21,
+          "yPct": 52,
+          "rxPct": 6.5,
+          "ryPct": 7.5,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Check that first capital S where two centuries of washing and thumbs rubbed the gold leaf almost bare. Campaigners such as Elizabeth Heyrick turned grocery shopping into protest long before women could vote."
+      },
+      {
+        "id": "b3",
+        "label": "What the Label Left Out",
+        "startSec": 27.08,
+        "endSec": 39.05,
+        "scale": 1.95,
+        "originX": 54,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Yet even this proud slogan carried a catch. Sugar from Bengal avoided Caribbean plantations, though East India Company estates still trapped workers in harsh, poorly paid labour."
+      },
+      {
+        "id": "b4",
+        "label": "Empty Bowls, Shaking Plantations",
+        "startSec": 39.8,
+        "endSec": 47.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Paired with Caribbean resistance, everyday tea tables forced London to confront who paid the human price for sweetness."
+      }
+    ]
+  },
+  "gw1_05": {
+    "hash": "dfa3e1964c9c50bd",
+    "engine": "gemini_studio",
+    "durationSec": 50.35,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "8093ce121a2f",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "8fed279a3396",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "f43275050dfa",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "6f001fe8124c",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Built for Sunshine, Not Safety",
+        "startSec": 0,
+        "endSec": 12.21,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Nothing on this passenger car was armoured. No roof, no steel doors, just a tall brass windscreen and wide open seats built so royal crowds could wave in fine weather."
+      },
+      {
+        "id": "b2",
+        "label": "Earlier That Morning",
+        "startSec": 12.96,
+        "endSec": 26.63,
+        "scale": 2,
+        "originX": 11,
+        "originY": 30,
+        "spotlight": null,
+        "text": "On the wall photograph to the left, the Archduke stands in his feathered helmet beside Duchess Sophie before the final drive. Hours earlier, a grenade had already bounced off their folded cloth hood."
+      },
+      {
+        "id": "b3",
+        "label": "Stalled Outside the Shop",
+        "startSec": 27.38,
+        "endSec": 39.75,
+        "scale": 2.1,
+        "originX": 86,
+        "originY": 34,
+        "spotlight": null,
+        "text": "That mural sign behind the radiator marks Schiller’s delicatessen. When the chauffeur mistook the route and ground slowly backwards on heavy gears, the open cabin stopped right beside the pavement."
+      },
+      {
+        "id": "b4",
+        "label": "Metal Keeps Only One Minute",
+        "startSec": 40.5,
+        "endSec": 49.85,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Vienna’s museum preserves this exact frame, yet the real road to war ran through secret telegrams and ultimatums far from Sarajevo."
+      }
+    ]
+  },
+  "gw2_02": {
+    "hash": "272c812192e9f93c",
+    "engine": "gemini_studio",
+    "durationSec": 44.69,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "8f4e4e7d33c1",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "0db7f8beba05",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "fab4bd07c3e4",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "e12b145a0cad",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Cold Metal Between Dry Lips",
+        "startSec": 0,
+        "endSec": 12.59,
+        "scale": 2.15,
+        "originX": 22,
+        "originY": 57,
+        "spotlight": null,
+        "text": "Clamp your lips over that dented spout and you taste wet brass beneath flaking silver plate. Originally made for city bobbies and football pitches, it relied on one rattling pea to shriek above mud and rain."
+      },
+      {
+        "id": "b2",
+        "label": "Tied to a Wrist or Button",
+        "startSec": 13.34,
+        "endSec": 24.43,
+        "scale": 2.2,
+        "originX": 87,
+        "originY": 46,
+        "spotlight": null,
+        "text": "That thick split ring kept it clipped to a lanyard so a slipping hand never lost it inside a dark dugout. Buried phone wires snapped under shellfire, leaving tiny whistles to signal attacks."
+      },
+      {
+        "id": "b3",
+        "label": "Numbered in Birmingham",
+        "startSec": 25.18,
+        "endSec": 35.5,
+        "scale": 2.2,
+        "originX": 68,
+        "originY": 66,
+        "spotlight": {
+          "xPct": 72.5,
+          "yPct": 72.5,
+          "rxPct": 9,
+          "ryPct": 5,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Follow the curve under the rose petals to the stamped factory design number. Carried by New Zealand officer Daniel Reardon, its sharp edge survived far longer than his wooden trench line."
+      },
+      {
+        "id": "b4",
+        "label": "Outgrown by New Tactics",
+        "startSec": 36.25,
+        "endSec": 44.19,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "By nineteen-eighteen, tanks and creeping barrages replaced lone whistle blasts, though this silent disc still carries the weight of zero hour."
+      }
+    ]
+  },
+  "ind_04": {
+    "hash": "fbb9b30526e7bd47",
+    "engine": "gemini_studio",
+    "durationSec": 51.17,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "8b3723497dee",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "78896a04cf8a",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "22357bc2fd8e",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "0e66f032d30d",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Two Holes for a Kitchen Nail",
+        "startSec": 0,
+        "endSec": 13.35,
+        "scale": 2.35,
+        "originX": 51,
+        "originY": 19,
+        "spotlight": {
+          "xPct": 51,
+          "yPct": 16.5,
+          "rxPct": 5.5,
+          "ryPct": 2.2,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Slip a length of kitchen twine through these two rim holes and this glaze-bright saucer becomes a defiant home poster. No magistrate’s spy peering through a cottage window could tear down cheap crockery."
+      },
+      {
+        "id": "b2",
+        "label": "White Dresses & Fallen Scales",
+        "startSec": 14.1,
+        "endSec": 29.41,
+        "scale": 2.15,
+        "originX": 46,
+        "originY": 60,
+        "spotlight": null,
+        "text": "In purple transfer ink, the potter placed women right beneath the horse’s hooves beside crushed weighing scales. At St Peter’s Field in eighteen-nineteen, female weavers marched in pale summer dresses demanding affordable bread and fair votes."
+      },
+      {
+        "id": "b3",
+        "label": "A Clipped Motto",
+        "startSec": 30.16,
+        "endSec": 41.11,
+        "scale": 2.15,
+        "originX": 52,
+        "originY": 80,
+        "spotlight": null,
+        "text": "Notice how the bottom slogan runs off the curved black rim mid-thought. When Parliament’s Six Acts taxed radical pamphlets out of reach, Staffordshire workshops sold sympathy on glazed clay instead."
+      },
+      {
+        "id": "b4",
+        "label": "Outlasting Censorship",
+        "startSec": 41.86,
+        "endSec": 50.67,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Newspapers faded into chimney smoke within weeks, yet glazed ceramic keeps every angry brushstroke bright two centuries later."
+      }
+    ]
+  },
+  "med_eng_02": {
+    "hash": "f8400f6073a2ac4d",
+    "engine": "gemini_studio",
+    "durationSec": 55.65,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "9eb648a3a428",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "e6d2772c1695",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "ddb318fbed50",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "39761ce8d015",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Amber Glue & Rough Grain",
+        "startSec": 0,
+        "endSec": 15.46,
+        "scale": 2.15,
+        "originX": 35,
+        "originY": 68,
+        "spotlight": null,
+        "text": "Snap a dry hazel wand lengthways and no two splinters ever tear alike. That rough inner grain — patched here with amber museum glue — was medieval England’s unbeatable password against crooked bookkeeping."
+      },
+      {
+        "id": "b2",
+        "label": "Notches Anyone Could Read",
+        "startSec": 16.21,
+        "endSec": 31.48,
+        "scale": 2.25,
+        "originX": 70,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Deep thumb-wide gouges stood for huge sums, thin knife-slits for pennies. Most villagers could never spell a word of Latin, yet anyone at a shire court could count those stepped cuts along the top edge."
+      },
+      {
+        "id": "b3",
+        "label": "String-Holes & Treasury Files",
+        "startSec": 32.23,
+        "endSec": 44.94,
+        "scale": 2.2,
+        "originX": 16,
+        "originY": 30,
+        "spotlight": {
+          "xPct": 15.6,
+          "yPct": 29,
+          "rxPct": 3,
+          "ryPct": 5,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Square holes let clerks thread bundles onto leather thongs inside the Treasury, while the taxpayer carried the matching half home. Pressed together months later, every jagged ridge had to lock."
+      },
+      {
+        "id": "b4",
+        "label": "Silent Feelings in the Grain",
+        "startSec": 45.69,
+        "endSec": 55.15,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Wood proves that royal money changed hands cleanly, though it never records whether the sheriff’s demand left a village proud or angry."
+      }
+    ]
+  },
+  "mwc_05": {
+    "hash": "9a7307edc9f4ca39",
+    "engine": "gemini_studio",
+    "durationSec": 55.84,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "d1b87cd3fa67",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "37a4caddd448",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "534d067ea934",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "3a34dc21c899",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Carved Without a Single Join",
+        "startSec": 0,
+        "endSec": 15.14,
+        "scale": 2.3,
+        "originX": 52,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Run your eye up those four delicate ivory arches crowning the lid. They look bent like soft wire, yet a master sculptor in coastal Sierra Leone carved every thin strut straight out of cool, dense elephant tusk."
+      },
+      {
+        "id": "b2",
+        "label": "Locked Up Like Gold",
+        "startSec": 15.89,
+        "endSec": 29.43,
+        "scale": 2.15,
+        "originX": 51,
+        "originY": 44,
+        "spotlight": null,
+        "text": "European nobles wanted grand lidded dishes because fine salt cost a fortune at banquets. Crosshatched basketwork and crisp rosette flowers let wealthy Lisbon hosts dazzle guests across candlelit tables."
+      },
+      {
+        "id": "b3",
+        "label": "Guardians Around the Base",
+        "startSec": 30.18,
+        "endSec": 44.69,
+        "scale": 2.25,
+        "originX": 52,
+        "originY": 83,
+        "spotlight": null,
+        "text": "Down near the foot, however, local artistry takes command. Armed standing warriors face climbing crocodiles below coiled serpents — West African imagery carved to order long before Atlantic enslavement twisted coastal trade."
+      },
+      {
+        "id": "b4",
+        "label": "Two Worlds in One Tusk",
+        "startSec": 45.44,
+        "endSec": 55.34,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Holding this smooth pedestal reminds us that fifteenth-century African workshops exported luxury craft as sought-after equals across ocean routes."
+      }
+    ]
+  },
+  "mrp_05": {
+    "hash": "27e357d204b382fa",
+    "engine": "gemini_studio",
+    "durationSec": 53.23,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "c1a1b96b6ee3",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "d1c0aaae6e8e",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "97000df4e9c8",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "ed2bc3c389eb",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Where Did the King’s Face Go?",
+        "startSec": 0,
+        "endSec": 13.72,
+        "scale": 2,
+        "originX": 33,
+        "originY": 40,
+        "spotlight": null,
+        "text": "For nearly a thousand years, silver in England carried a ruler’s profile on one side. Suddenly, in a market pocket of sixteen-fifty-three, shoppers stared at a plain wreath encircling Saint George’s cross."
+      },
+      {
+        "id": "b2",
+        "label": "Roman Twelve, Plain English",
+        "startSec": 14.47,
+        "endSec": 28.63,
+        "scale": 2.05,
+        "originX": 76,
+        "originY": 42,
+        "spotlight": {
+          "xPct": 75.5,
+          "yPct": 22,
+          "rxPct": 6.5,
+          "ryPct": 5,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Flip to the reverse and Roman numerals stamp twelve pence above paired shields of England and Ireland. Royalist tavern jokesters quickly mocked those side-by-side shields as a pair of leather breeches."
+      },
+      {
+        "id": "b3",
+        "label": "Clues in the Scuffed Rim",
+        "startSec": 29.38,
+        "endSec": 41.7,
+        "scale": 2.1,
+        "originX": 78,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Look at the nibbled outer edge where clipped silver shaved away weight. Around the border, English replaced Latin to declare God With Us, turning every loaf of bread into republican news."
+      },
+      {
+        "id": "b4",
+        "label": "Found in Kentish Soil",
+        "startSec": 42.45,
+        "endSec": 52.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Lost outdoors in Kent centuries ago, this battered disc proves Parliament’s message travelled fast, even while villagers quietly argued over lost church feasts."
+      }
+    ]
+  },
+  "was_06": {
+    "hash": "d73b9423919264dd",
+    "engine": "gemini_studio",
+    "durationSec": 48.7,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "aca9452253d1",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "e3e5033fd11d",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "b18162ce6fbb",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "ba335698b2b8",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "An Empty Tap Opening",
+        "startSec": 0,
+        "endSec": 10.71,
+        "scale": 2.3,
+        "originX": 49,
+        "originY": 91,
+        "spotlight": {
+          "xPct": 49,
+          "yPct": 91.5,
+          "rxPct": 8,
+          "ryPct": 4.2,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Start down at that dark empty socket near the stoneware base. Once a brass tap sat screwed inside, dripping cool, clear drinking water straight into Victorian kitchen jugs."
+      },
+      {
+        "id": "b2",
+        "label": "Why Clear Water Still Killed",
+        "startSec": 11.46,
+        "endSec": 25.68,
+        "scale": 2,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Earlier sand filters caught brown mud and grit, making tap water look spotless while letting lethal germs slip right through. That raised white plaque advertises a Paris breakthrough sealed inside: unglazed porcelain."
+      },
+      {
+        "id": "b3",
+        "label": "Royal Branding for Everyday Homes",
+        "startSec": 26.43,
+        "endSec": 38.14,
+        "scale": 2.05,
+        "originX": 49,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Beneath grapevine garlands, a lion and unicorn stamp official respectability onto domestic science. Sold from Houndsditch in London for homes and army barracks, it turned lab theory into daily habit."
+      },
+      {
+        "id": "b4",
+        "label": "Invisible Victory on a Sideboard",
+        "startSec": 38.89,
+        "endSec": 48.2,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "No microscope sat on the breakfast table, yet tiny porcelain pores quietly outsmarted cholera and typhoid inside an ordinary glazed jar."
+      }
+    ]
+  },
+  "ks2egypt_03": {
+    "hash": "e70d7e63e9a4bf23",
+    "engine": "gemini_studio",
+    "durationSec": 38.43,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "266f8976a1cf",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "afaded9a73b5",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "c07935588b3e",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Two Dry Blocks of Colour",
+        "startSec": 0,
+        "endSec": 13.5,
+        "scale": 2.3,
+        "originX": 24,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Imagine opening a three-thousand-year-old pencil case and finding the ink still inside. These hard black soot and red earth cakes stayed dry so they never spilled in a travel bag."
+      },
+      {
+        "id": "b2",
+        "label": "Chewed Reed Brushes",
+        "startSec": 14.25,
+        "endSec": 28.26,
+        "scale": 2.2,
+        "originX": 55,
+        "originY": 61,
+        "spotlight": null,
+        "text": "Beside the wooden slot lie thin river reeds with dark stained tips. Before writing, a scribe chewed the end soft, dipped it in water, and painted crisp lines onto papyrus."
+      },
+      {
+        "id": "b3",
+        "label": "A High Priest’s Name",
+        "startSec": 29.01,
+        "endSec": 37.93,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Carved for a temple priest named Smendes, this neat kit belonged to one of the tiny handful of Egyptians ever taught to read and write."
+      }
+    ]
+  },
+  "ks2ag_06": {
+    "hash": "6fdf39d2efde4dfa",
+    "engine": "gemini_studio",
+    "durationSec": 40.71,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "324aecc2e127",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "52a94a2cc27f",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "968fa3c8bc7a",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Lumpy Green Rock?",
+        "startSec": 0,
+        "endSec": 13.62,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 46,
+        "spotlight": null,
+        "text": "At first glance, this crusty green lump looks like an old stone from the bottom of the sea. Yet hidden inside that four-spoked bronze ring sits an ancient Greek machine."
+      },
+      {
+        "id": "b2",
+        "label": "Tiny Cut Gear Teeth",
+        "startSec": 14.37,
+        "endSec": 30,
+        "scale": 2.4,
+        "originX": 65,
+        "originY": 65,
+        "spotlight": {
+          "xPct": 68,
+          "yPct": 38,
+          "rxPct": 9,
+          "ryPct": 11,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Over two thousand years ago, a skilled engineer hand-cut tiny brass teeth that clicked together smoothly. Turning one side handle tracked the moon, warned of eclipses, and counted down to the next Olympic Games."
+      },
+      {
+        "id": "b3",
+        "label": "X-Rays Unlock a Shipwreck",
+        "startSec": 30.75,
+        "endSec": 40.21,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Seawater rotted away its wooden box, so scientists used hospital X-rays to read tiny hidden Greek letters inside."
+      }
+    ]
+  },
+  "ks2asv_04": {
+    "hash": "b49b3417c2d61432",
+    "engine": "gemini_studio",
+    "durationSec": 37.62,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "80b6316074bb",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "418bb86404cc",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "3c1dc842d6d3",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Big Eyes in the Middle",
+        "startSec": 0,
+        "endSec": 13.29,
+        "scale": 2.45,
+        "originX": 49,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Two huge staring eyes meet yours right from the centre of this shiny silver cloak pin. That person stands for Sight, the sense Anglo-Saxon scholars prized above all others."
+      },
+      {
+        "id": "b2",
+        "label": "Spot the Other Four Senses",
+        "startSec": 14.04,
+        "endSec": 26.49,
+        "scale": 2.1,
+        "originX": 35,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Around the middle sit four playful clues: Taste puts a hand to their mouth, Touch rubs their palms, Smell sniffs a tall leaf, and Hearing listens intently."
+      },
+      {
+        "id": "b3",
+        "label": "Silver, Shadow & Mystery",
+        "startSec": 27.24,
+        "endSec": 37.12,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because nobody recorded where it was dug up, we still do not know which workshop crafted it, only that Alfred’s England treasured learning as well as shields."
+      }
+    ]
+  },
+  "ks2cp_04": {
+    "hash": "0c41602788d1d45a",
+    "engine": "gemini_studio",
+    "durationSec": 37.23,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "31533004a292",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "a66cd76413a9",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "e88e959781ce",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Grumpy Face on the Neck",
+        "startSec": 0,
+        "endSec": 12.6,
+        "scale": 2.35,
+        "originX": 53,
+        "originY": 30,
+        "spotlight": null,
+        "text": "Run your fingers over this speckled brown jug and it feels bumpy like dried orange peel. High on its narrow neck, a scowling bearded face glares straight back out of the clay."
+      },
+      {
+        "id": "b2",
+        "label": "From Tavern Wine to Hidden Charm",
+        "startSec": 13.35,
+        "endSec": 27.17,
+        "scale": 2.1,
+        "originX": 62,
+        "originY": 60,
+        "spotlight": null,
+        "text": "German potters fired thousands of tough jugs like this for London inns. Yet worried Stuart families reused empty bottles as secret charms, stuffing them with bent pins and hiding them under hearthstones."
+      },
+      {
+        "id": "b3",
+        "label": "What Court Papers Miss",
+        "startSec": 27.92,
+        "endSec": 36.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Old trial books tell us about famous judges, yet humble buried bottles show how frightened ordinary villagers felt when illness struck."
+      }
+    ]
+  },
+  "ks2baghdad_06": {
+    "hash": "7da10046879fb974",
+    "engine": "gemini_studio",
+    "durationSec": 41.33,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "907d4f4b174f",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "f1808a946bbd",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "81565752c3c8",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Sky You Could Hold",
+        "startSec": 0,
+        "endSec": 14.46,
+        "scale": 2.1,
+        "originX": 51,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Hold this hollow brass ball in both palms and you are holding the whole night sky. Over a thousand gleaming silver pinhead dots mark bright stars inside finely drawn constellations."
+      },
+      {
+        "id": "b2",
+        "label": "Spinning the Seasons",
+        "startSec": 15.21,
+        "endSec": 29.76,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": {
+          "xPct": 49.9,
+          "yPct": 48.2,
+          "rxPct": 3,
+          "ryPct": 4.2,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Astronomers slid a thin metal rod straight through that dark pole hole so the sphere could spin smoothly. Crisp Arabic writing near the top honours Baghdad’s famous star-mapper, al-Sufi."
+      },
+      {
+        "id": "b3",
+        "label": "Ideas That Outlived a Siege",
+        "startSec": 30.51,
+        "endSec": 40.83,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Crafted twenty-seven years after invaders wrecked Baghdad’s libraries, this brass sphere proves Golden Age science travelled far and kept shining."
+      }
+    ]
+  },
+  "ks2lhd_03": {
+    "hash": "fe97ee4425fb439a",
+    "engine": "gemini_studio",
+    "durationSec": 31.2,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "6351e6864e65",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "8d8e76d3be41",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "b23fef86e1a9",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Feel the Warning in the Dark",
+        "startSec": 0,
+        "endSec": 12.24,
+        "scale": 2.25,
+        "originX": 44,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Close your eyes in a pitch-black Victorian bedroom and picture reaching for cough medicine. These sharp vertical glass ridges warned sleepy fingers instantly before anyone even lit a candle."
+      },
+      {
+        "id": "b2",
+        "label": "One Corner Counter",
+        "startSec": 12.99,
+        "endSec": 23.14,
+        "scale": 2.2,
+        "originX": 72,
+        "originY": 41,
+        "spotlight": {
+          "xPct": 71,
+          "yPct": 41,
+          "rxPct": 20,
+          "ryPct": 10,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "A torn blue-bordered paper label still shows a corner chemist’s neat ink. The same wooden counter sold soothing syrups right beside dangerous cleaning acids."
+      },
+      {
+        "id": "b3",
+        "label": "Saved by Clever Glass",
+        "startSec": 23.89,
+        "endSec": 30.7,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Without the missing shop ledger we cannot name the street, yet one clever glass mould kept careless hands safe."
+      }
+    ]
+  },
+  "ks2maya_05": {
+    "hash": "f25c1b3621e4b3a2",
+    "engine": "gemini_studio",
+    "durationSec": 36.28,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "356388a866dc",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "40796e042031",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "b5960ada85a6",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Swirling Storm Scrolls",
+        "startSec": 0,
+        "endSec": 14.58,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Wide as a modern pizza tray, this deep-rimmed feast dish swirls with fine dark ink. Right at the bottom centre rises Chahk, the Maya rain god, surrounded by curling storm clouds."
+      },
+      {
+        "id": "b2",
+        "label": "Dot-and-Bar Maths",
+        "startSec": 15.33,
+        "endSec": 27.05,
+        "scale": 2.35,
+        "originX": 38,
+        "originY": 30,
+        "spotlight": {
+          "xPct": 28,
+          "yPct": 35.5,
+          "rxPct": 4.5,
+          "ryPct": 4.5,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Up on the left, neat picture-signs sit beside bar-and-dot numbers. Trained scribes brushed them with steady hands because timely storms saved every maize harvest."
+      },
+      {
+        "id": "b3",
+        "label": "Missing Kitchen Bowls",
+        "startSec": 27.8,
+        "endSec": 35.78,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Wealthy nobles ate from painted platters like this one, leaving ordinary farmers’ plain clay bowls out of the palace picture."
+      }
+    ]
+  },
+  "ks2rom_05": {
+    "hash": "5397fab2ba04408d",
+    "engine": "gemini_studio",
+    "durationSec": 39.88,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "0e6be7462fb4",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "b99392a6e488",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "9d45496c40e9",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Saved by River Mud",
+        "startSec": 0,
+        "endSec": 13.12,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Soggy London river mud saved this wooden notebook long after its black beeswax melted away. Whoever wrote pressed so hard that faint scratches still cross the pale grain."
+      },
+      {
+        "id": "b2",
+        "label": "Pointy Tip & Flat Eraser",
+        "startSec": 13.87,
+        "endSec": 27.19,
+        "scale": 2.25,
+        "originX": 80,
+        "originY": 77,
+        "spotlight": null,
+        "text": "Below sits its clever double-ended iron pen. One sharp point carved neat Latin letters, while the flat paddle on the left smoothed wax mistakes clean like a rubber."
+      },
+      {
+        "id": "b3",
+        "label": "A Roman IOU",
+        "startSec": 27.94,
+        "endSec": 39.38,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Dated January in the year fifty-seven, it records two formerly enslaved men trading in early Londinium, though their exact goods remain a mystery."
+      }
+    ]
+  },
+  "ks2_s2i_04": {
+    "hash": "2311036f7b243ea6",
+    "engine": "gemini_studio",
+    "durationSec": 30.77,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "541a2f1adb49",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "1581795ede30",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "5b1167773aed",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Squashed Like Gold Paper",
+        "startSec": 0,
+        "endSec": 10.91,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Modern farm ploughs crushed this gleaming cup sideways beneath a Kent field. Once, a Bronze Age craftworker patiently hammered it smoothly out of a single solid lump of gold."
+      },
+      {
+        "id": "b2",
+        "label": "Diamond Handle Rivets",
+        "startSec": 11.66,
+        "endSec": 21.83,
+        "scale": 2.45,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 16.5,
+          "rxPct": 9,
+          "ryPct": 4.5,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Right along the crumpled top rim sparkle tiny diamond-shaped gold washers that held its strap handle. Similar ribbed cups turned up across the sea in France and Germany."
+      },
+      {
+        "id": "b3",
+        "label": "A Shiny Mirror Below",
+        "startSec": 22.58,
+        "endSec": 30.27,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even flattened and battered, its mirror-bright reflection proves prehistoric Britain shared rare treasures across ancient sea routes."
+      }
+    ]
+  },
+  "ks2vic_04": {
+    "hash": "eb9dd09c45320d5b",
+    "engine": "gemini_studio",
+    "durationSec": 36.17,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "bab6d8394500",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "6ce4dd2c8aae",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "0d847a5d8c92",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Running Out of Space!",
+        "startSec": 0,
+        "endSec": 11.76,
+        "scale": 2.35,
+        "originX": 76,
+        "originY": 55,
+        "spotlight": {
+          "xPct": 77.8,
+          "yPct": 52,
+          "rxPct": 4,
+          "ryPct": 2.2,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Check the right-hand edge of this stitched poem and you can catch a ten-year-old running out of room. Eliza squeezed tiny letters above the line to finish words like engage and reward."
+      },
+      {
+        "id": "b2",
+        "label": "Beside the Little Deer",
+        "startSec": 12.51,
+        "endSec": 25.58,
+        "scale": 2.15,
+        "originX": 52,
+        "originY": 79,
+        "spotlight": null,
+        "text": "Down near the small stitched deer sits her proud signature: Eliza Ann Griffiths, aged ten, eighteen-thirty-eight, showing off neat rows of alphabets and flowers."
+      },
+      {
+        "id": "b3",
+        "label": "Who Missed Out on School",
+        "startSec": 26.33,
+        "endSec": 35.67,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Fine linen belonged to families who could pay school fees, while millions of poorer children worked long shifts in mills and mines."
+      }
+    ]
+  },
+  "edmed_01": {
+    "hash": "195ad6bc5887f54a",
+    "engine": "gemini_studio",
+    "durationSec": 64.56,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "6ef0bf882ed0",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "ac2a88ee18e4",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "2e448c61a4c2",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "de5290967782",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Struck Like a Church Bell",
+        "startSec": 0,
+        "endSec": 18.6,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Tap this thick brass rim with a knuckle and it rings dull and heavy, closer to a parish bell than a kitchen bowl. In fifteenth-century Austria, the very foundries that cast cathedral bells poured molten metal into moulds for wealthy pharmacy benches."
+      },
+      {
+        "id": "b2",
+        "label": "Sacred Arches Over Everyday Grinding",
+        "startSec": 19.35,
+        "endSec": 40.73,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Twin pointed arches turn ordinary crushing work into quiet devotion. On the left stands the Virgin holding her child; on the right, a haloed abbot grips his pastoral staff, reminding monastic carers that herbal pastes succeeded only through prayer."
+      },
+      {
+        "id": "b3",
+        "label": "Two-Handed Grip for Stubborn Roots",
+        "startSec": 41.48,
+        "endSec": 53.55,
+        "scale": 2.35,
+        "originX": 14,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Those rope-twisted square handles let an apprentice brace the heavy vessel firm while pounding dried bark, resin, and pungent spices into soothing ointments."
+      },
+      {
+        "id": "b4",
+        "label": "What Fine Brass Leaves Unseen",
+        "startSec": 54.3,
+        "endSec": 63.96,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Museum shelves preserve abbey metalwork, leaving behind no trace of the cheap wooden bowls village healers carried to cottages."
+      }
+    ]
+  },
+  "edmed_02": {
+    "hash": "30c0f8c253fe695d",
+    "engine": "gemini_studio",
+    "durationSec": 57.48,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "ebd90e17d5f0",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "baea2a826ea1",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "99775f5b4a7b",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "c8c24c30a485",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Red Clay Under White Enamel",
+        "startSec": 0,
+        "endSec": 14.83,
+        "scale": 2.35,
+        "originX": 62,
+        "originY": 83,
+        "spotlight": {
+          "xPct": 65.5,
+          "yPct": 83.2,
+          "rxPct": 5.5,
+          "ryPct": 2.8,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Check the chipped foot rim near the bottom right, where warm red earthenware peeks through glossy tin enamel. Beneath that porcelain-white sheen sits humble English pottery, dressed up to impress anxious London customers."
+      },
+      {
+        "id": "b2",
+        "label": "Abbreviated Trade Secrets",
+        "startSec": 15.58,
+        "endSec": 30.56,
+        "scale": 2.2,
+        "originX": 52,
+        "originY": 51,
+        "spotlight": null,
+        "text": "Shortened Latin letters kept curious shoppers guessing while projecting learned guild authority. Inside sat sweet preserved wild petals stirred with sugar, meant to quiet coughing fits, sleepless nights, and sharp chest pain."
+      },
+      {
+        "id": "b3",
+        "label": "Old Stock in a Changing Century",
+        "startSec": 31.31,
+        "endSec": 46.9,
+        "scale": 2.1,
+        "originX": 54,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Above the cobalt ribbon perches a painted songbird and overflowing fruit basket. Even while Thomas Sydenham championed close bedside notes in Restoration London, corner druggists kept selling centuries-old classical mixtures beside exotic imported bark."
+      },
+      {
+        "id": "b4",
+        "label": "Countertop Profit vs Cottage Remedies",
+        "startSec": 47.65,
+        "endSec": 56.88,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Handsome display jars document commercial remedies bought by townspeople who could pay, rarely the simple garden infusions rural families brewed free."
+      }
+    ]
+  },
+  "edmed_03": {
+    "hash": "248a34fa0acb4fae",
+    "engine": "gemini_studio",
+    "durationSec": 60.66,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "79709cc55e5b",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "55a2e26e0707",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "283946758b73",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "dde76414dab4",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Tiny Metal-Lined Ear Channel",
+        "startSec": 0,
+        "endSec": 15.81,
+        "scale": 2.55,
+        "originX": 82,
+        "originY": 24,
+        "spotlight": {
+          "xPct": 82.8,
+          "yPct": 24.4,
+          "rxPct": 3,
+          "ryPct": 4.2,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Centre your eye inside that narrow brass-rimmed hole carved straight through smooth hardwood. Pressing the wide flat end against one ear turned faint breaths and muffled clicks into sharp, unmistakable sounds."
+      },
+      {
+        "id": "b2",
+        "label": "Politeness, Hygiene & Distance",
+        "startSec": 16.56,
+        "endSec": 33.16,
+        "scale": 2.05,
+        "originX": 52,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Three turned wooden sections lock firmly together along neat raised rings. After René Laennec rolled paper in eighteen-sixteen, wooden tubes saved physicians from leaning directly onto feverish skin, keeping modesty intact while improving ward hygiene."
+      },
+      {
+        "id": "b3",
+        "label": "Naming Disease Before Curing It",
+        "startSec": 33.91,
+        "endSec": 49.24,
+        "scale": 2.2,
+        "originX": 22,
+        "originY": 80,
+        "spotlight": null,
+        "text": "Once carried by French doctor Paul Gachet, this cylinder marks a crucial nineteenth-century leap. Physicians could finally separate bronchitis from deadly consumption at the bedside rather than discovering answers only after death."
+      },
+      {
+        "id": "b4",
+        "label": "Clearer Ears, Empty Cabinets",
+        "startSec": 49.99,
+        "endSec": 60.06,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Sharp listening still outpaced effective medicine. Until antibiotics and safe chest surgery arrived, hearing fluid clearly seldom altered the ending."
+      }
+    ]
+  },
+  "edmed_05": {
+    "hash": "55b3dff555ad3e61",
+    "engine": "gemini_studio",
+    "durationSec": 60.98,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "6849065c8baa",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "4f8433cbf630",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "173923122287",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "ae592f36f478",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Thirty Milligrams of Dust",
+        "startSec": 0,
+        "endSec": 13.95,
+        "scale": 2.5,
+        "originX": 22,
+        "originY": 72,
+        "spotlight": {
+          "xPct": 22.8,
+          "yPct": 72,
+          "rxPct": 3.5,
+          "ryPct": 5.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Scarcely enough to cover a fingernail, that pale crust sealed inside blown glass changed global medicine. Freeze-dried into stable powder, it stopped delicate mould medicine spoiling on warm hospital shelves."
+      },
+      {
+        "id": "b2",
+        "label": "Dated 27 April 1946",
+        "startSec": 14.7,
+        "endSec": 31.48,
+        "scale": 2.15,
+        "originX": 36,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Look closely at the crisp fountain-pen ink beside Hampstead’s laboratory address. By nineteen-forty-six, factories on both sides of the Atlantic churned out vast batches, forcing state scientists to issue official yardsticks fixing exact safe strength."
+      },
+      {
+        "id": "b3",
+        "label": "Posted in Cardboard Armour",
+        "startSec": 32.23,
+        "endSec": 48.55,
+        "scale": 2,
+        "originX": 66,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Beside the fragile glass tube rests its sturdy brown postal sleeve bearing matching instructions: keep dry, freeze cold. Scientific breakthroughs never win alone until reliable supply chains, refrigeration, and testing stand behind them."
+      },
+      {
+        "id": "b4",
+        "label": "The Shadow of Resistance",
+        "startSec": 49.3,
+        "endSec": 60.38,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Ampoule forty-three celebrated the triumph of magic bullets, years before reckless over-prescribing helped drug-resistant bacteria fight back across modern wards."
+      }
+    ]
+  },
+  "edmed_06": {
+    "hash": "e0b370563684d4e6",
+    "engine": "gemini_studio",
+    "durationSec": 50.7,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "6576b42e6ae3",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "a17b976fd429",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "bbe081e39fda",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "3035afe51736",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Wire Hooks Behind the Ears",
+        "startSec": 0,
+        "endSec": 12.85,
+        "scale": 2.25,
+        "originX": 35,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Curved spring wire loops grip tightly behind the ears so machinists, bus conductors, and grandparents could lean over workbenches without glasses slipping loose. Utility design favoured durability over high-street fashion."
+      },
+      {
+        "id": "b2",
+        "label": "Pale Pink Plastic & Steel Hinges",
+        "startSec": 13.6,
+        "endSec": 27.54,
+        "scale": 2.2,
+        "originX": 58,
+        "originY": 72,
+        "spotlight": null,
+        "text": "Riveted plain metal hinges clamp translucent rose plastic together cheaply enough for mass production. When free clinics opened in July nineteen-forty-eight, queues stretched down streets as working families finally replaced borrowed magnifiers."
+      },
+      {
+        "id": "b3",
+        "label": "Exposed Demand & 1951 Charges",
+        "startSec": 28.29,
+        "endSec": 39.88,
+        "scale": 2.05,
+        "originX": 45,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Earlier health insurance paid doctors mainly for male wage-earners, leaving optical care out of reach. Within three years, surging spectacle and denture bills pushed Westminster into introducing patient charges."
+      },
+      {
+        "id": "b4",
+        "label": "The Cost of Universal Care",
+        "startSec": 40.63,
+        "endSec": 50.1,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Ordinary frames make welfare policy tangible, though no quiet display shelf captures the fierce British Medical Association opposition that nearly blocked the service."
+      }
+    ]
+  },
+  "wng_01": {
+    "hash": "589157952c167c0b",
+    "engine": "gemini_studio",
+    "durationSec": 55.17,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "2a7728e07c6d",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "bc8cd11ab8ba",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "6c14d46abb1e",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "b297544615f0",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "No Metal Clink in Your Pocket",
+        "startSec": 0,
+        "endSec": 14.49,
+        "scale": 2.15,
+        "originX": 25,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Tip this disc into your palm and it clicks softly like a terracotta tile, never bright copper or silver. By nineteen-twenty-one, rising prices made real metal coins worth more melted in scrap yards than spent on morning fares."
+      },
+      {
+        "id": "b2",
+        "label": "Royal Kilns Stamp Crossed Swords",
+        "startSec": 15.24,
+        "endSec": 30.49,
+        "scale": 2.5,
+        "originX": 75,
+        "originY": 84,
+        "spotlight": {
+          "xPct": 75,
+          "yPct": 85.2,
+          "rxPct": 3.5,
+          "ryPct": 4.8,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Tucked right between the winged figure’s feet sit two tiny crossed swords, the proud trademark of Saxony’s royal porcelain works. Overnight, luxury teapot makers fired emergency tram tokens in tough brown stoneware."
+      },
+      {
+        "id": "b3",
+        "label": "Two Years Before the Wheelbarrows",
+        "startSec": 31.24,
+        "endSec": 45.46,
+        "scale": 2.05,
+        "originX": 75,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Many revision books jump straight to nineteen-twenty-three hyperinflation. Yet Hamburg’s elevated railway already needed forty-pfennig clay substitutes two summers earlier, exposing how shaky public faith in Weimar money had become."
+      },
+      {
+        "id": "b4",
+        "label": "Early Strain, Not Yet Collapse",
+        "startSec": 46.21,
+        "endSec": 54.57,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Fired clay marks the earliest tremor of Germany’s currency crisis, well before the Ruhr occupation triggered runaway printing presses."
+      }
+    ]
+  },
+  "wng_02": {
+    "hash": "8c61d75c288a485e",
+    "engine": "gemini_studio",
+    "durationSec": 69.54,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "0f37a08e228a",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "f562efe19925",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "2a03b18f7e9e",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "4589f947206e",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Two Fingers Swearing an Oath",
+        "startSec": 0,
+        "endSec": 17.56,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Raised inside a clean modernist arch, an open right hand takes a courtroom vow. Instead of eagles or kings, Weimar’s ten-year silver coin begs citizens directly to keep loyalty to their young democratic constitution."
+      },
+      {
+        "id": "b2",
+        "label": "Why Democracies Rarely Have to Plead",
+        "startSec": 18.31,
+        "endSec": 38.53,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Confident governments celebrate prosperity; insecure ones carve loyalty pleas around every rim. Even after Dawes loans and Locarno treaties calmed the mid-twenties, monarchists, communists, and extreme nationalists still refused to accept parliamentary rule."
+      },
+      {
+        "id": "b3",
+        "label": "August 1929: Eleven Weeks Left",
+        "startSec": 39.28,
+        "endSec": 57.44,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 84,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 83,
+          "rxPct": 22,
+          "ryPct": 6.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Below the horizontal line sits Karlsruhe’s mintmark beneath eleventh of August, nineteen-twenty-nine. Within two months, Foreign Minister Gustav Stresemann lay dead, and Wall Street’s October crash pulled foreign credit straight out from under German banks."
+      },
+      {
+        "id": "b4",
+        "label": "Silver Hopes Against Rising Fear",
+        "startSec": 58.19,
+        "endSec": 68.94,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Issued in the final sunlit summer of recovery, this cool metal tribute captures what ministers hoped would endure rather than what voters endured next."
+      }
+    ]
+  },
+  "wng_03": {
+    "hash": "cc0b013f4ee90dae",
+    "engine": "gemini_studio",
+    "durationSec": 52.88,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "991830be136c",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "a47b8b396eaf",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "4511c47f238a",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "f74af9e3990b",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Twenty-Two Boxes, One Pencil Mark",
+        "startSec": 0,
+        "endSec": 15.36,
+        "scale": 2.45,
+        "originX": 72,
+        "originY": 16,
+        "spotlight": {
+          "xPct": 72.3,
+          "yPct": 14.5,
+          "rxPct": 4.2,
+          "ryPct": 3.2,
+          "delaySec": 1,
+          "holdSec": 3.8
+        },
+        "text": "Before glancing down the dense black print, catch the pale crossed pencil mark inside circle two. Someone in south-west Germany walked into a polling booth in November nineteen-thirty-two and chose the Social Democrats right below Adolf Hitler’s name."
+      },
+      {
+        "id": "b2",
+        "label": "Fractured Into Single Grievances",
+        "startSec": 16.11,
+        "endSec": 31.5,
+        "scale": 2.15,
+        "originX": 46,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Run past row nine-a for the Unemployed Front, then wait until row twenty-seven for Inflation Victims. Proportional voting let tiny angry movements peel seats away from moderate coalitions, paralysing debate inside Berlin."
+      },
+      {
+        "id": "b3",
+        "label": "A Vote Falling Short of Power",
+        "startSec": 32.25,
+        "endSec": 42.35,
+        "scale": 2.1,
+        "originX": 45,
+        "originY": 12,
+        "spotlight": null,
+        "text": "Despite topping line one, Hitler’s party actually lost thirty-four Reichstag seats compared with July, leaving it far short of an outright majority as winter approached."
+      },
+      {
+        "id": "b4",
+        "label": "What Paper Ballots Never Show",
+        "startSec": 43.1,
+        "endSec": 52.28,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Democracy did not end inside this voting booth. It collapsed behind closed doors weeks later when conservative elites bargained Hitler into office."
+      }
+    ]
+  },
+  "wng_05": {
+    "hash": "975f6ebd898428a8",
+    "engine": "gemini_studio",
+    "durationSec": 57.33,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "61014054768e",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "7b9b3dfcc38f",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "4da807b88d1e",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "bc8f590dad88",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Smiling Jester on Cold Coats",
+        "startSec": 0,
+        "endSec": 13.95,
+        "scale": 2.25,
+        "originX": 48,
+        "originY": 34,
+        "spotlight": null,
+        "text": "At thumbnail size on a damp wool lapel, this stitched orange harlequin strumming a lute looks harmless, even jolly. Yet neighbours checked each other’s winter coats for tiny metal badges every single month."
+      },
+      {
+        "id": "b2",
+        "label": "Charity Turned Loyalty Test",
+        "startSec": 14.7,
+        "endSec": 30.31,
+        "scale": 2.2,
+        "originX": 35,
+        "originY": 62,
+        "spotlight": null,
+        "text": "The little rhyme urges passers-by to soften another person’s suffering. In reality, rearmament devoured tax revenue, forcing factory wage deductions and noisy street collectors to plug gaps for coal, bread, and soup kitchens."
+      },
+      {
+        "id": "b3",
+        "label": "Refusal Looked Like Dissent",
+        "startSec": 31.06,
+        "endSec": 45.65,
+        "scale": 2.35,
+        "originX": 35,
+        "originY": 80,
+        "spotlight": {
+          "xPct": 34.5,
+          "yPct": 78.5,
+          "rxPct": 22,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Stamped beneath the stitched initials sits nineteen-thirty-five to thirty-six. Skipping a donation rarely brought arrest directly, yet walking home bare-lapelled risked sharp questions from watchful block wardens."
+      },
+      {
+        "id": "b4",
+        "label": "The Limits of Lapel Propaganda",
+        "startSec": 46.4,
+        "endSec": 56.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Cheerful embroidery exposes hidden hardship behind economic boom slogans, though fabric alone cannot record those left completely outside official relief queues."
+      }
+    ]
+  },
+  "wng_06": {
+    "hash": "8886e8cf0ab1b5d4",
+    "engine": "gemini_studio",
+    "durationSec": 64.73,
+    "backdropStyle": "solemn_dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "8bd08e191e8f",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "d5178d0338f7",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "76dede275664",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "c28dbc475f57",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Stettin · 3 April 1939",
+        "startSec": 0,
+        "endSec": 12.82,
+        "scale": 2.25,
+        "originX": 62,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Third of April, nineteen-thirty-nine. Inside the thick stem of a capital J, a Stettin police clerk inked the date beside the printed word Reisepass."
+      },
+      {
+        "id": "b2",
+        "label": "An Added Name in the Margin",
+        "startSec": 14.62,
+        "endSec": 33.37,
+        "scale": 2.2,
+        "originX": 68,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Squeezed tightly into the left margin before Siegfried Jacobsberg sits the mandatory name Israel. After Swiss officials asked for an unmistakable border mark, this stamp warned foreign consulates to turn refugees away."
+      },
+      {
+        "id": "b3",
+        "label": "Crossed-Out Family Lines",
+        "startSec": 35.57,
+        "endSec": 51.07,
+        "scale": 2.1,
+        "originX": 73,
+        "originY": 65,
+        "spotlight": null,
+        "text": "Below his signature, the printed lines for wife and children are struck through with straight pencil strokes. Two months later, he sailed alone toward Shanghai, one of the few ports asking no visa."
+      },
+      {
+        "id": "b4",
+        "label": "Paper That Closed Most Doors",
+        "startSec": 52.27,
+        "endSec": 63.23,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Stamp, fee seal, and ink line — ordinary office stationery narrowing one man’s world down to a single open harbour."
+      }
+    ]
+  },
+  "eee_01": {
+    "hash": "8debbe4e746378bf",
+    "engine": "gemini_studio",
+    "durationSec": 70.11,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "63883e0f72cf",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "31ff281350eb",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "51e1cf5df4e0",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "63bf5f04b47f",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Four Tiny London Punches",
+        "startSec": 0,
+        "endSec": 20.03,
+        "scale": 2.45,
+        "originX": 57,
+        "originY": 28,
+        "spotlight": {
+          "xPct": 56.8,
+          "yPct": 27.6,
+          "rxPct": 8,
+          "ryPct": 3,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Pressed neat and tiny beneath that floral band sit four assay marks struck at Goldsmiths’ Hall. Together they pin down a London workshop and one exact year, fifteen-eighty-four to eighty-five, proving bishops actively policed parish equipment."
+      },
+      {
+        "id": "b2",
+        "label": "Deep Enough for a Whole Village",
+        "startSec": 20.78,
+        "endSec": 39.82,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Notice how unusually deep and straight-sided this goblet rises. Earlier Catholic chalices stayed shallow because only priests drank the wine; after fifteen-fifty-nine, reformers ordered congregations to share the cup, sending churchwardens straight to silversmiths."
+      },
+      {
+        "id": "b3",
+        "label": "Outward Obedience, Hidden Conscience",
+        "startSec": 40.57,
+        "endSec": 57.84,
+        "scale": 2.1,
+        "originX": 49,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Hefting this weighted pedestal kept communion steady in nervous hands along rural altar rails. Yet buying approved metalwork never guaranteed inner faith — families could pay quietly to avoid twelve-pence Sunday fines."
+      },
+      {
+        "id": "b4",
+        "label": "What Parish Silver Keeps Quiet",
+        "startSec": 58.59,
+        "endSec": 69.51,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Engraved lettering records what South Moreton obeyed in public, leaving behind zero whisper of what villagers prayed behind closed shutters."
+      }
+    ]
+  },
+  "eee_02": {
+    "hash": "e700a176a28caa3c",
+    "engine": "gemini_studio",
+    "durationSec": 58.9,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "c853a958f4f8",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "4dd36c6864fe",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "2984f492837c",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "018ba6039cd6",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "An Empty Front Frame",
+        "startSec": 0,
+        "endSec": 16.54,
+        "scale": 2.35,
+        "originX": 48,
+        "originY": 62,
+        "spotlight": {
+          "xPct": 48,
+          "yPct": 62.5,
+          "rxPct": 9.5,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.8
+        },
+        "text": "Zero royal lion, zero Scottish thistle, zero initials fill that square silver frame on the front. People often call this Mary, Queen of Scots’ murder-plot box, yet its blank plaque carries no proof connecting it directly to fifteen-sixty-eight."
+      },
+      {
+        "id": "b2",
+        "label": "Delicate Metalwork, Real Security",
+        "startSec": 17.29,
+        "endSec": 33.65,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 25,
+        "spotlight": null,
+        "text": "Parisian smiths pierced twisting foliage across its domed lid decades before Mary fled south to England. Beneath that showy shimmer sits a heavy iron lock mechanism and intricate key displayed neatly on the cloth below."
+      },
+      {
+        "id": "b3",
+        "label": "Elizabeth’s Nineteen-Year Trap",
+        "startSec": 34.4,
+        "endSec": 48.36,
+        "scale": 2.1,
+        "originX": 62,
+        "originY": 89,
+        "spotlight": null,
+        "text": "When Scottish lords waved supposed love letters accusing Mary of murdering Darnley, Elizabeth refused either verdict. Acquitting her invited Catholic plots; condemning an anointed queen threatened every throne in Europe."
+      },
+      {
+        "id": "b4",
+        "label": "A Legend Outliving the Letters",
+        "startSec": 49.11,
+        "endSec": 58.3,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "The original letters vanished long ago, leaving historians with an exquisite French chest and an argument nobody can conclusively settle."
+      }
+    ]
+  },
+  "eee_03": {
+    "hash": "ca6cb61e53c37407",
+    "engine": "gemini_studio",
+    "durationSec": 48.25,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "a93a6b33b54b",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "9eb9cdccc0ba",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "b68f4689fade",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "a4a68fbe701f",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Cracked Edge From Hammered Silver",
+        "startSec": 0,
+        "endSec": 12.54,
+        "scale": 2.45,
+        "originX": 19,
+        "originY": 25,
+        "spotlight": {
+          "xPct": 17.5,
+          "yPct": 24.5,
+          "rxPct": 3.5,
+          "ryPct": 4.5,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Notice the jagged split biting straight through the top-left border. Struck by heavy hand-hammers in fifteen-fifty-eight, thick silver blanks cracked under pressure — and so did Philip the Second’s fragile partnership with England."
+      },
+      {
+        "id": "b2",
+        "label": "Spain’s King Claiming England",
+        "startSec": 13.29,
+        "endSec": 26.7,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Circle above his bearded brow and read abbreviated Latin pairing Spain right beside England. Married to Mary Tudor until her death that November, Philip actually proposed to Elizabeth and begged Rome to spare her excommunication."
+      },
+      {
+        "id": "b3",
+        "label": "The Powder Keg Across the Channel",
+        "startSec": 27.45,
+        "endSec": 40.35,
+        "scale": 2.15,
+        "originX": 78,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Down the right rim runs his Dutch title, Duke of Guelders. Trade rivalries, privateer raids, and English backing for Dutch Protestant rebels slowly turned wary allies of fifteen-fifty-eight into bitter wartime foes."
+      },
+      {
+        "id": "b4",
+        "label": "Hindsight Plays Tricks",
+        "startSec": 41.1,
+        "endSec": 47.65,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Knowing the Armada sailed thirty years later hides how desperately both monarchs once tried to avoid open war."
+      }
+    ]
+  },
+  "eee_05": {
+    "hash": "a39d1b20a85bd999",
+    "engine": "gemini_studio",
+    "durationSec": 59.33,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "5e1ffc88dfdc",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "005d74a89207",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "40fcd4f91e3e",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "ed0efc89c342",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Six Hinges Around One Stem",
+        "startSec": 0,
+        "endSec": 17.31,
+        "scale": 2.45,
+        "originX": 49,
+        "originY": 72,
+        "spotlight": {
+          "xPct": 49,
+          "yPct": 72.5,
+          "rxPct": 16,
+          "ryPct": 4.5,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Tiny silver barrels cluster beneath the belly like petals waiting to uncurl. Unscrew the top knob and each engraved wedge flips open outward like orange segments, exposing secret compartments packed with costly Eastern aromatics."
+      },
+      {
+        "id": "b2",
+        "label": "Holding Sweet Air to Your Nose",
+        "startSec": 18.06,
+        "endSec": 33.18,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Suspended from a silk girdle or neck chain, this cool sphere barely filled a palm. Believing foul breezes carried plague, affluent gentry pressed clove, musk, and ambergris right beneath their nostrils through crowded Tudor alleys."
+      },
+      {
+        "id": "b3",
+        "label": "Rising Population, Two Tudor Worlds",
+        "startSec": 33.93,
+        "endSec": 49.38,
+        "scale": 2.1,
+        "originX": 48,
+        "originY": 60,
+        "spotlight": null,
+        "text": "Every scrolling leaf required skilled engraving and imported spices beyond a labourer’s yearly wages. Meanwhile, enclosure and soaring rents pushed landless families into those very streets carrying zero protection."
+      },
+      {
+        "id": "b4",
+        "label": "Rich Metal, Silent Poverty",
+        "startSec": 50.13,
+        "endSec": 58.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "London museum vaults preserve fragrant silver, leaving almost no trace of the harsh parish rules governing destitute strangers."
+      }
+    ]
+  },
+  "eee_06": {
+    "hash": "e6b98d100961943a",
+    "engine": "gemini_studio",
+    "durationSec": 54.66,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "1cae14cf388e",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "50c171f3f0a1",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "3b8063748961",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "e55253d7fbbd",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Smaller Than a Sugar Cube",
+        "startSec": 0,
+        "endSec": 15.02,
+        "scale": 2.3,
+        "originX": 25,
+        "originY": 20,
+        "spotlight": {
+          "xPct": 22.5,
+          "yPct": 9.5,
+          "rxPct": 11,
+          "ryPct": 6.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Check the centimetre bar to the left and feel how startlingly tiny this smoking bowl really is. Its neatly notched chalky rim holds barely a pinch because early Virginia tobacco arrived rare and eye-wateringly expensive."
+      },
+      {
+        "id": "b2",
+        "label": "Stamped Under the Heel",
+        "startSec": 15.77,
+        "endSec": 29.92,
+        "scale": 2.3,
+        "originX": 45,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Below sits an enlarged view of the flat resting heel, embossed with a delicate floral mark. London makers moulded cheap throwaway stems by the thousands, adapting Algonquian customs brought back from Raleigh’s voyages."
+      },
+      {
+        "id": "b3",
+        "label": "Failed Colony, Lasting Habit",
+        "startSec": 30.67,
+        "endSec": 43.41,
+        "scale": 2,
+        "originX": 65,
+        "originY": 40,
+        "spotlight": null,
+        "text": "Roanoke itself ended in abandonment and mystery after violent clashes with the Secotan people. Yet snapped river mud fragments like this prove Atlantic exploration quickly hooked ordinary English consumers."
+      },
+      {
+        "id": "b4",
+        "label": "Three Decades of Caution",
+        "startSec": 44.16,
+        "endSec": 54.06,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because identical moulds served pipemakers for thirty years, this single broken fragment can date a changing fashion without pinpointing an exact reign."
+      }
+    ]
+  },
+  "cme_01": {
+    "hash": "cf27d11fda3acd21",
+    "engine": "gemini_studio",
+    "durationSec": 68.15,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "89e1ccb10fa8",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "fd1f28a969b7",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "cbf34c51b849",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "7bfc3c1cf0f3",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Twin Dates Below One Branch",
+        "startSec": 0,
+        "endSec": 19,
+        "scale": 2.4,
+        "originX": 25,
+        "originY": 74,
+        "spotlight": {
+          "xPct": 24.8,
+          "yPct": 76.2,
+          "rxPct": 9.5,
+          "ryPct": 4.2,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Side by side on either side of a slim wooden stem sit two matching numerals: nineteen-thirty-five in Western digits and Eastern Arabic. London’s Royal Mint designed every curve to appear balanced inside every Jerusalem shopkeeper’s till."
+      },
+      {
+        "id": "b2",
+        "label": "Three Scripts, Rival Promises",
+        "startSec": 19.75,
+        "endSec": 40.15,
+        "scale": 2.15,
+        "originX": 25,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Yet the curved lettering around the border exposes Britain’s impossible tightrope. English, Arabic, and Hebrew share one tiny silver rim, reflecting competing wartime pledges made to Arab leaders seeking independence and Zionist advocates seeking a national home."
+      },
+      {
+        "id": "b3",
+        "label": "One Hundred Mils in Daily Trade",
+        "startSec": 40.9,
+        "endSec": 57.31,
+        "scale": 2.05,
+        "originX": 75,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Flip to the reverse and value speaks plainly in the same trio of languages. Families buying bread or bus tickets handled Mandate authority daily, even as anger over land sales and immigration grew sharper outside city markets."
+      },
+      {
+        "id": "b4",
+        "label": "Calm Silver Before the Revolt",
+        "startSec": 58.06,
+        "endSec": 67.55,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Peaceful leaves on cool metal hide how violently those tensions erupted across Palestine during the Arab Revolt the very next year."
+      }
+    ]
+  },
+  "cme_02": {
+    "hash": "1b5ce9ab56cf7b0f",
+    "engine": "gemini_studio",
+    "durationSec": 54.77,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "a76b39adc9f0",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "5dea6d97a2fc",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "15f104b97132",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "7d00d716e645",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Softened by Real Pockets",
+        "startSec": 0,
+        "endSec": 14.8,
+        "scale": 2.1,
+        "originX": 46,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Count the white grid of folds splitting this slate-blue paper soft as cloth. Unlike crisp museum proofs locked flat in vaults, someone carried this five-hundred-mil note through markets during the bitter fighting of nineteen-forty-eight."
+      },
+      {
+        "id": "b2",
+        "label": "Printed Before a Name Existed",
+        "startSec": 15.55,
+        "endSec": 29.04,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 68,
+        "spotlight": null,
+        "text": "Read the bold English title across the lower half: still no mention of Israel anywhere. Hurried onto New York printing presses before Britain left in May, the provisional bank kept familiar mil units so pay packets stayed usable."
+      },
+      {
+        "id": "b3",
+        "label": "Signatures at Tel Aviv",
+        "startSec": 29.79,
+        "endSec": 42.36,
+        "scale": 2.35,
+        "originX": 48,
+        "originY": 86,
+        "spotlight": {
+          "xPct": 49.5,
+          "yPct": 84.5,
+          "rxPct": 11,
+          "ryPct": 3.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Beneath those two bank directors’ printed names lies a fractured financial map. Within months, neighbouring territories split into Jordanian dinars across the West Bank and Egyptian pounds inside Gaza."
+      },
+      {
+        "id": "b4",
+        "label": "Half of One Year",
+        "startSec": 43.11,
+        "endSec": 54.17,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Paper money records young state institutions holding together under war, while staying silent on over seven hundred thousand Palestinians displaced during al-Nakba."
+      }
+    ]
+  },
+  "cme_03": {
+    "hash": "a44460d9d9d6763d",
+    "engine": "gemini_studio",
+    "durationSec": 53.59,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "0f8f8db9ed46",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "a70f125916e5",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "c0c1c352a0c1",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "7b97460cb352",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Blue World in Rough Brass",
+        "startSec": 0,
+        "endSec": 15.12,
+        "scale": 2.35,
+        "originX": 45,
+        "originY": 55,
+        "spotlight": {
+          "xPct": 45.2,
+          "yPct": 55.2,
+          "rxPct": 7.5,
+          "ryPct": 10.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Sandblasted brass frames a glossy sky-blue enamel world map, bright enough to catch desert glare on a soldier’s khaki tunic. This modest pin belonged to history’s very first armed international peacekeeping buffer."
+      },
+      {
+        "id": "b2",
+        "label": "Born Out of Suez Humiliation",
+        "startSec": 15.87,
+        "endSec": 30.87,
+        "scale": 2.05,
+        "originX": 44,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Proposed by Canadian diplomat Lester Pearson after nineteen-fifty-six’s disastrous invasion of Egypt, multinational troops arrived from Canada, India, Scandinavia, and Yugoslavia to stand gently between rival armies across Sinai."
+      },
+      {
+        "id": "b3",
+        "label": "Permission Was Always Fragile",
+        "startSec": 31.62,
+        "endSec": 43.51,
+        "scale": 2,
+        "originX": 60,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Notice its name never promised permanent occupation. Resting on frosted museum acrylic in Quebec today, this badge belonged to a mission stationed strictly by Egyptian host consent."
+      },
+      {
+        "id": "b4",
+        "label": "When the Buffer Disappeared",
+        "startSec": 44.26,
+        "endSec": 52.99,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "In May nineteen-sixty-seven, Cairo ordered blue helmets home, removing the thin truce line just days before the Six-Day War began."
+      }
+    ]
+  },
+  "cme_04": {
+    "hash": "96ecb74520d06d81",
+    "engine": "gemini_studio",
+    "durationSec": 48.82,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "b7e3064dd951",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "573fcd23b78c",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "d325c0bf91d0",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "acdfb714a65d",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Under the Inspector’s Glass",
+        "startSec": 0,
+        "endSec": 12.47,
+        "scale": 2.25,
+        "originX": 51,
+        "originY": 58,
+        "spotlight": {
+          "xPct": 53,
+          "yPct": 68.5,
+          "rxPct": 11.5,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Two hands steady a dark magnifier over rows of freshly printed George Washington portraits. Notice the blank lines awaiting a driver’s signature and licence plate number, untouched by ballpoint ink or petrol-station shears."
+      },
+      {
+        "id": "b2",
+        "label": "October 1973 Reaches America",
+        "startSec": 13.22,
+        "endSec": 27.93,
+        "scale": 2,
+        "originX": 30,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Photographed in Washington during January nineteen-seventy-four, these uncut sheets expose sudden superpower anxiety. After American airlifts supplied Israel during the Yom Kippur War, Arab oil exporters slashed output and quadrupled crude prices."
+      },
+      {
+        "id": "b3",
+        "label": "Stored Away, Never Spent",
+        "startSec": 28.68,
+        "endSec": 39.18,
+        "scale": 2,
+        "originX": 74,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Crucially, drivers never actually queued to tear these coupons apart. Officials locked millions away as emergency insurance while Henry Kissinger shuttled rapidly between Middle Eastern capitals."
+      },
+      {
+        "id": "b4",
+        "label": "What Printing Plates Hide",
+        "startSec": 39.93,
+        "endSec": 48.22,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Press cameras caught Western fuel panic cleanly, though Washington printing halls stayed far removed from the Suez battlefield that forced diplomacy open."
+      }
+    ]
+  },
+  "cme_05": {
+    "hash": "442fcb41917d08ae",
+    "engine": "gemini_studio",
+    "durationSec": 55.46,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "a195f0555cd3",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "0d5fbe4832b6",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "e7b44e13cdbd",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "7622102273ee",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Spot the Missing Blue Emblem",
+        "startSec": 0,
+        "endSec": 12.45,
+        "scale": 2.15,
+        "originX": 25,
+        "originY": 72,
+        "spotlight": {
+          "xPct": 25,
+          "yPct": 72.5,
+          "rxPct": 16,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Orange, black, and white ribbon replaces familiar United Nations sky-blue. Search the bronze dove clutching olive twigs closely and you will spot zero world-body seal anywhere on this desert medal."
+      },
+      {
+        "id": "b2",
+        "label": "Bypassing a Soviet Veto",
+        "startSec": 13.2,
+        "endSec": 29.41,
+        "scale": 2.05,
+        "originX": 25,
+        "originY": 28,
+        "spotlight": null,
+        "text": "After Camp David produced the nineteen-seventy-nine Egypt–Israel treaty, Moscow threatened to block any United Nations Sinai force. Egypt, Israel, and Washington improvised an independent mission instead, launching weeks before final Israeli withdrawal."
+      },
+      {
+        "id": "b3",
+        "label": "Bold Words on the Reverse",
+        "startSec": 30.16,
+        "endSec": 42.79,
+        "scale": 2.2,
+        "originX": 75,
+        "originY": 73,
+        "spotlight": null,
+        "text": "Flip to the back and stacked capitals promise United in Service for Peace. Notice the plain safety-pin clasp mounted high on the fabric behind, awaiting an unnamed peacekeeper’s uniform."
+      },
+      {
+        "id": "b4",
+        "label": "Border Calm, Wider Deadlock",
+        "startSec": 43.54,
+        "endSec": 54.86,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Sinai’s treaty line held remarkably steady, yet this bright bronze disc leaves unresolved the assassination of Anwar Sadat and Palestinian self-rule beyond the border."
+      }
+    ]
+  },
+  "fbe_01": {
+    "hash": "45b692ffd7a5f7a0",
+    "engine": "gemini_studio",
+    "durationSec": 62.04,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "3e5d0fec9c4f",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "30f698e336a2",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "a7682d13fc12",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "5f6d72da3dcf",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Washable Painting on Cloth",
+        "startSec": 0,
+        "endSec": 17.31,
+        "scale": 2.15,
+        "originX": 46,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Rub a damp finger across bright European linen of this era and dyes often streaked muddy grey. Yet South Indian cotton kept these crimson blooms and indigo leaves crisp through decades of hot soapy washdays."
+      },
+      {
+        "id": "b2",
+        "label": "Three Styles, One Workshop",
+        "startSec": 18.06,
+        "endSec": 35.76,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 80,
+        "spotlight": null,
+        "text": "Coromandel artisans merged Persian sacred trees, Chinese rock mounds, and English garden roses copied from merchants’ pattern books. Weeks of beeswax masking and plant chemistry locked every colour straight into the fibres."
+      },
+      {
+        "id": "b3",
+        "label": "Riots in London’s Loom Streets",
+        "startSec": 36.51,
+        "endSec": 52.17,
+        "scale": 2.25,
+        "originX": 90,
+        "originY": 10,
+        "spotlight": null,
+        "text": "Notice the floral urn turning each corner symmetrical. British households craved imported calico so fiercely that angry wool weavers rioted, forcing Parliament to ban Indian cotton prints outright."
+      },
+      {
+        "id": "b4",
+        "label": "Bans That Sparked Machines",
+        "startSec": 52.92,
+        "endSec": 61.54,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Those trade bans backfired into an industrial race, driving British inventors to mechanise cotton spinning at home."
+      }
+    ]
+  },
+  "fbe_02": {
+    "hash": "b3a482199b589e1a",
+    "engine": "gemini_studio",
+    "durationSec": 58.49,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "917c3698f55e",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "6b9e9b3bc5a8",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "28a6bbf228da",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "37b58835b955",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Smaller Than a Shirt Button",
+        "startSec": 0,
+        "endSec": 15.09,
+        "scale": 2.55,
+        "originX": 29,
+        "originY": 85,
+        "spotlight": {
+          "xPct": 29.3,
+          "yPct": 87.2,
+          "rxPct": 4.2,
+          "ryPct": 5.5,
+          "delaySec": 1,
+          "holdSec": 3.6
+        },
+        "text": "Barely bigger than a peppercorn, a tiny elephant carrying a stone turret hides beneath King James the Second’s chin. Royal Mint engravers stamped that badge whenever West African gold landed at the Tower of London."
+      },
+      {
+        "id": "b2",
+        "label": "A Royal Family Business",
+        "startSec": 15.84,
+        "endSec": 31.23,
+        "scale": 2.05,
+        "originX": 26,
+        "originY": 44,
+        "spotlight": null,
+        "text": "James himself had headed the Royal African Company before taking the throne. Gold bullion sailed north on the same company network that fortified Cape Coast Castle and trafficked enslaved Africans across the Atlantic."
+      },
+      {
+        "id": "b3",
+        "label": "Four Crowns on the Reverse",
+        "startSec": 31.98,
+        "endSec": 47.36,
+        "scale": 2.05,
+        "originX": 74,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Turn the heavy gleaming coin over and crossed sceptres link England, Scotland, France, and Ireland beneath sixteen-eighty-six. Ordinary British wealth depended openly on overseas forts backed by royal charter."
+      },
+      {
+        "id": "b4",
+        "label": "A Word That Outlived the Coin",
+        "startSec": 48.11,
+        "endSec": 57.99,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Britain stopped minting guineas centuries ago, yet their name still echoes inside auctions, lawyers’ fees, and classic horse races."
+      }
+    ]
+  },
+  "fbe_03": {
+    "hash": "5a90a43c99ce5e23",
+    "engine": "gemini_studio",
+    "durationSec": 52.46,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "fbb868893d30",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "fe333460cfa3",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "0087225e85ab",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "2016176b9e28",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Clip, Snap, Tea Is Served",
+        "startSec": 0,
+        "endSec": 13.64,
+        "scale": 2.35,
+        "originX": 51,
+        "originY": 89,
+        "spotlight": null,
+        "text": "Slide your fingers through the smooth silver rings and snap those shell-shaped jaws shut. Before sugar came poured from paper bags, hosts pinched brittle white lumps straight off tall hard cones."
+      },
+      {
+        "id": "b2",
+        "label": "Polite Hands, Fivefold Boom",
+        "startSec": 14.39,
+        "endSec": 28.23,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 40,
+        "spotlight": {
+          "xPct": 50.8,
+          "yPct": 41,
+          "rxPct": 11,
+          "ryPct": 5.2,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "At the tight central pivot, a faded silversmith’s mark catches soft daylight. Cool sterling silver turned hot tea into polite Georgian theatre, even as English sugar consumption jumped fivefold across one century."
+      },
+      {
+        "id": "b3",
+        "label": "Far Beyond the Parlour Rug",
+        "startSec": 28.98,
+        "endSec": 43.5,
+        "scale": 2.1,
+        "originX": 49,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Keeping those dainty jaws full depended on brutal cane plantations thousands of miles away. In Jamaica’s misty Blue Mountains, escaped Maroons led by Queen Nanny fought British soldiers to a seventeen-thirty-nine peace treaty."
+      },
+      {
+        "id": "b4",
+        "label": "Sweetness and Hidden Steel",
+        "startSec": 44.25,
+        "endSec": 51.96,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Drawing-room silver never reveals the scalding boiling houses or mountain battles that made afternoon tea cheap."
+      }
+    ]
+  },
+  "fbe_04": {
+    "hash": "e744ab533c0b0f43",
+    "engine": "gemini_studio",
+    "durationSec": 57.52,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "c561e01b1dfd",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "6ccfe8e2f4b9",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "50c6ab6c4603",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "0f949876e550",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Red Letters on Warm Cream Clay",
+        "startSec": 0,
+        "endSec": 14.74,
+        "scale": 2.2,
+        "originX": 48,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Picture gripping this round creamware pot over a Boston table, steam rising beside bold red brush-strokes cheering Stamp Act Repealed. Surprisingly, an English potter fired it on the opposite side of the Atlantic."
+      },
+      {
+        "id": "b2",
+        "label": "Why English Merchants Panicked",
+        "startSec": 15.49,
+        "endSec": 31.68,
+        "scale": 2.15,
+        "originX": 78,
+        "originY": 35,
+        "spotlight": null,
+        "text": "Follow that twig-shaped spout sculpted like bark. When American colonists refused British paper and ceramics until taxes dropped, unsold crates stacked high in Staffordshire and Liverpool, pushing desperate traders to lobby Parliament."
+      },
+      {
+        "id": "b3",
+        "label": "A Quick Win, Not Peace",
+        "startSec": 32.43,
+        "endSec": 48.24,
+        "scale": 2,
+        "originX": 48,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Beneath its floral lid painted in matching crimson, celebratory tea stayed sweet only briefly. Westminster quickly passed the Declaratory Act, insisting London still ruled colonies in every single case whatsoever."
+      },
+      {
+        "id": "b4",
+        "label": "Storm Clouds Behind the Wreath",
+        "startSec": 48.99,
+        "endSec": 57.02,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Nine short years after merchants toasted repeal, fresh taxes turned colonial tea tables straight into open rebellion."
+      }
+    ]
+  },
+  "fbe_05": {
+    "hash": "d1e4f25695838144",
+    "engine": "gemini_studio",
+    "durationSec": 51.12,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "16788bb8835b",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "463f7dcb7ac1",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "7ca80de29aa8",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "49e8acdd91e6",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Rubbed Bare Right Down the Fold",
+        "startSec": 0,
+        "endSec": 13.11,
+        "scale": 2.4,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 47,
+          "rxPct": 11,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "A thick horizontal crease slices directly through the sunburst centre, rubbing the printed motto We Are One almost faint. Someone folded this rough rag-paper square tight inside a pocket during seventeen-seventy-six."
+      },
+      {
+        "id": "b2",
+        "label": "Paper Standing In for Gold",
+        "startSec": 13.86,
+        "endSec": 28.48,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Cut off from royal silver, Congress gambled Washington’s army boots and gunpowder on ink promises ringed by thirteen interlocking colony names. Counterfeiters and blockades soon crushed its value into a bitter slang joke."
+      },
+      {
+        "id": "b3",
+        "label": "Who Stood Outside the Chain?",
+        "startSec": 29.23,
+        "endSec": 42.5,
+        "scale": 2.15,
+        "originX": 48,
+        "originY": 83,
+        "spotlight": null,
+        "text": "Below sits the printers’ clean mark in Philadelphia. Yet every link represented white-led colonies alone, leaving out Black Loyalists seeking freedom behind British lines and Indigenous nations defending western homelands."
+      },
+      {
+        "id": "b4",
+        "label": "Unity Printed, Not Yet Won",
+        "startSec": 43.25,
+        "endSec": 50.62,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Thirteen inked rings spoke bravely of one cause, though French ships and hard winters decided whether paper survived."
+      }
+    ]
+  },
+  "uscr_01": {
+    "hash": "8d1c6f3cee25900e",
+    "engine": "gemini_studio",
+    "durationSec": 60.41,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "679e7052fb61",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "1d242216e7bf",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "278ae8faaf73",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "0096b8736082",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Holiday Book With a Warning",
+        "startSec": 0,
+        "endSec": 17.32,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 92,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 93.2,
+          "rxPct": 34,
+          "ryPct": 2.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Slip this thin paperback into your glovebox and it looks like any cheap nineteen-fifties holiday brochure. Drop straight to the bottom margin, though, and six calm words turn cheerful tourism into a warning: you may need it."
+      },
+      {
+        "id": "b2",
+        "label": "Postmen Mapping Safe Doors",
+        "startSec": 18.07,
+        "endSec": 37.21,
+        "scale": 2,
+        "originX": 46,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Behind that green-tinted street scene stood Harlem postman Victor Hugo Green. Every year since nineteen-thirty-six, letter carriers and Black families swapped reliable names of safe cafés, petrol pumps, and guesthouses across Jim Crow roads."
+      },
+      {
+        "id": "b3",
+        "label": "1954: Law vs Open Highway",
+        "startSec": 37.96,
+        "endSec": 52.12,
+        "scale": 2.15,
+        "originX": 14,
+        "originY": 8,
+        "spotlight": null,
+        "text": "Printed in the exact year Supreme Court judges struck down segregated schools in Brown versus Board, this pocket edition proved paper verdicts could not instantly open locked motel doors after dark."
+      },
+      {
+        "id": "b4",
+        "label": "Freedom Measured Mile by Mile",
+        "startSec": 52.87,
+        "endSec": 59.91,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Only when Civil Rights laws ended legal segregation did this little safety map finally go out of print."
+      }
+    ]
+  },
+  "uscr_02": {
+    "hash": "7ac382a96d8c2ecf",
+    "engine": "gemini_studio",
+    "durationSec": 54.44,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "d635e8d95695",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "ec8a4753e25f",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "bd7a70efbf04",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "8726ad3650aa",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "The Row-Five Myth",
+        "startSec": 0,
+        "endSec": 12.98,
+        "scale": 2.1,
+        "originX": 66,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Most stories picture Rosa Parks defying a whites-only front seat. Look down the glowing glass windows instead: she actually took row five in the unreserved middle section until the driver shifted the coloured sign backwards."
+      },
+      {
+        "id": "b2",
+        "label": "An Ordinary Commuter Ad",
+        "startSec": 13.73,
+        "endSec": 29.57,
+        "scale": 2.25,
+        "originX": 73,
+        "originY": 55,
+        "spotlight": {
+          "xPct": 73.5,
+          "yPct": 54,
+          "rxPct": 6.5,
+          "ryPct": 9,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Bold blue letters ask commuters why they should fight traffic. After Parks’s arrest, Jo Ann Robinson’s team printed fifty-two thousand leaflets overnight, turning Black riders — over seventy percent of ticket sales — onto rain-soaked pavements and church carpools."
+      },
+      {
+        "id": "b3",
+        "label": "Thirty Years as a Field Shed",
+        "startSec": 30.32,
+        "endSec": 45.18,
+        "scale": 2,
+        "originX": 22,
+        "originY": 68,
+        "spotlight": null,
+        "text": "Riveted steel hides an unlikely afterlife. Retired in the seventies, coach twenty-eight-fifty-seven sat rusting as an Alabama storage shed before museum curators verified its serial number and hauled it indoors."
+      },
+      {
+        "id": "b4",
+        "label": "Discipline Behind One Seat",
+        "startSec": 45.93,
+        "endSec": 53.94,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Three hundred eighty-one days of empty vinyl seats turned a private evening ride into a turning point for America."
+      }
+    ]
+  },
+  "uscr_03": {
+    "hash": "500623e58dcdd599",
+    "engine": "gemini_studio",
+    "durationSec": 51.64,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "e783734d125c",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "4093452c9508",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "8383ff7bc492",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "09fa305b02a0",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Scuffed Wood Under Swivel Stools",
+        "startSec": 0,
+        "endSec": 14.18,
+        "scale": 2.25,
+        "originX": 35,
+        "originY": 84,
+        "spotlight": null,
+        "text": "Dark heel marks band the lower wooden wall right below four bolted stools. Thousands of ordinary feet kicked that varnish while ordering coffee, until four nineteen-year-olds sat silently on the first of February, nineteen-sixty."
+      },
+      {
+        "id": "b2",
+        "label": "Receipts in Their Pockets",
+        "startSec": 14.93,
+        "endSec": 27.6,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Minutes earlier, Woolworth’s happily took those freshmen’s cash at the stationery counter next door. Keeping paper receipts in their blazer pockets, they exposed an absurd rule welcoming Black money while refusing them a stool."
+      },
+      {
+        "id": "b3",
+        "label": "Dressed Sharp, Returning Daily",
+        "startSec": 28.35,
+        "endSec": 43.33,
+        "scale": 2,
+        "originX": 65,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Empty chrome rails gleam quietly today inside Washington’s museum. During nineteen-sixty, polite students returned in rotating shifts, calmly enduring insults until falling takings pushed sit-ins across fifty Southern towns."
+      },
+      {
+        "id": "b4",
+        "label": "A New Generation Steps Forward",
+        "startSec": 44.08,
+        "endSec": 51.14,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Those four stools helped launch a bold youth-led movement that stopped waiting patiently for courtrooms alone."
+      }
+    ]
+  },
+  "uscr_05": {
+    "hash": "623c72fedabd6f18",
+    "engine": "gemini_studio",
+    "durationSec": 53.81,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "0d211190bbda",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "e212991f0c33",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "9231a80c4a49",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "0e172df2c543",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Over Fifty Pens for One Signature",
+        "startSec": 0,
+        "endSec": 14.76,
+        "scale": 2.3,
+        "originX": 54,
+        "originY": 39,
+        "spotlight": {
+          "xPct": 53.5,
+          "yPct": 39,
+          "rxPct": 11.5,
+          "ryPct": 3.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "White capital letters mark a cheap clear plastic pen resting against black velvet. Presidents lift a fresh nib after nearly every tiny ink stroke so campaigners can carry real fragments of new law home."
+      },
+      {
+        "id": "b2",
+        "label": "Awarded to a Fearless Reporter",
+        "startSec": 15.51,
+        "endSec": 30.46,
+        "scale": 2.15,
+        "originX": 24,
+        "originY": 39,
+        "spotlight": null,
+        "text": "Lyndon Johnson handed this exact Esterbrook barrel to Ethel Payne, a pioneering Black journalist whose dispatches carried Southern voter intimidation straight onto Northern breakfast tables long before Selma’s bridge marches forced Congress to act."
+      },
+      {
+        "id": "b3",
+        "label": "Fixing a Broken 1870 Promise",
+        "startSec": 31.21,
+        "endSec": 44.46,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 62,
+        "spotlight": null,
+        "text": "The typed label cites enforcing the Fifteenth Amendment passed back in eighteen-seventy. For almost ninety-five years, rigged literacy tests kept under three percent of Selma’s Black adults registered to vote."
+      },
+      {
+        "id": "b4",
+        "label": "Ink That Changed Ballots Overnight",
+        "startSec": 45.21,
+        "endSec": 53.31,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Within three summers, federal examiners helped lift Mississippi’s Black voter registration from under seven percent to almost sixty."
+      }
+    ]
+  },
+  "uscr_06": {
+    "hash": "21ee1e9bd7e84a78",
+    "engine": "gemini_studio",
+    "durationSec": 51.55,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "ecec3c4e5f62",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "de4771e91e6e",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "f1917812dff5",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "debd0a92f71e",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Borrowed Playbook Across the Atlantic",
+        "startSec": 0,
+        "endSec": 15.46,
+        "scale": 2.15,
+        "originX": 35,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Stamped in fading purple ink on roll paper, this date-adjacent nineteen-sixties slip mirrors the tickets boycotted across Bristol in nineteen-sixty-three. When eighteen-year-old Guy Bailey was barred from a bus interview, local leaders borrowed Montgomery’s strategy directly."
+      },
+      {
+        "id": "b2",
+        "label": "Five Organisers, Four Months Walking",
+        "startSec": 16.21,
+        "endSec": 29.59,
+        "scale": 2.1,
+        "originX": 70,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Paul Stephenson, Roy Hackett, Owen Henry, Audley Evans, and Prince Brown rallied Caribbean residents and university students to leave seats empty. Every skipped purple ticket drained company takings day after day."
+      },
+      {
+        "id": "b3",
+        "label": "One Remarkable Afternoon",
+        "startSec": 30.34,
+        "endSec": 43.41,
+        "scale": 2.05,
+        "originX": 58,
+        "originY": 80,
+        "spotlight": null,
+        "text": "Notice the small print forbidding transfers, yet silent hiring bans never appeared on company cards. On twenty-eighth of August, nineteen-sixty-three — the very afternoon of King’s Washington speech — Bristol ended its colour bar."
+      },
+      {
+        "id": "b4",
+        "label": "Paving Britain’s First Race Law",
+        "startSec": 44.16,
+        "endSec": 51.05,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "A local bus dispute soon fed straight into Westminster debates, shaping Britain’s very first Race Relations Act two years later."
+      }
+    ]
+  },
+  "iww2_01": {
+    "hash": "61f6f7e62b7da3ea",
+    "engine": "gemini_studio",
+    "durationSec": 60.78,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "917da5dcd326",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "5ccedadb5aed",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "1b68009f3398",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "74c06bfa0623",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Red Star Among Palace Flowers",
+        "startSec": 0,
+        "endSec": 15.06,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 52,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 52,
+          "rxPct": 12.5,
+          "ryPct": 11.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Gold edging and delicate garden blossoms look ready for a Tsar’s afternoon tea. Yet dead centre sits a blazing red banner stamping Communist Youth initials inside a golden five-pointed star."
+      },
+      {
+        "id": "b2",
+        "label": "Leftover Royal Stock",
+        "startSec": 15.81,
+        "endSec": 34.59,
+        "scale": 2.05,
+        "originX": 30,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Rather than smashing white blanks left piled inside Petrograd’s former Imperial factory, Bolshevik designers simply painted slogans straight over them. Smooth, heavy porcelain suddenly carried revolutionary lessons around its curved gilded border."
+      },
+      {
+        "id": "b3",
+        "label": "Sold Abroad for Cash",
+        "startSec": 35.34,
+        "endSec": 49.35,
+        "scale": 2.05,
+        "originX": 72,
+        "originY": 76,
+        "spotlight": null,
+        "text": "In nineteen-twenty-five, hand-painted propaganda ware stayed far too expensive for ordinary Soviet kitchens. Many dishes actually sailed to foreign collectors so Moscow could raise hard cash."
+      },
+      {
+        "id": "b4",
+        "label": "Art That Proves Ambition, Not Belief",
+        "startSec": 50.1,
+        "endSec": 60.28,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Shining china shows how fiercely new leaders tried to reshape everyday culture, never whether working families swallowed the slogan."
+      }
+    ]
+  },
+  "iww2_02": {
+    "hash": "a8919be7b1225c17",
+    "engine": "gemini_studio",
+    "durationSec": 53.09,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "6a64a05eba6b",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "53f6ef55ffd8",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "bbf218cd97ce",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "68f95817b7f0",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Stiff Rubber Against Pale Wood",
+        "startSec": 0,
+        "endSec": 14.4,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Notice the thick creased wrist of that waterproof anti-gas glove gripping the turned wooden handle. Swung hard in a circle, slatted pine blades snapped repeatedly against notched teeth, shrieking louder than city traffic."
+      },
+      {
+        "id": "b2",
+        "label": "An Official 1941 Demonstration",
+        "startSec": 15.15,
+        "endSec": 31.86,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "This image is a wartime Ministry of Information photograph rather than a glass-case relic. Planners raised it stark against blank sky so citizens recognised immediately which sharp clatter signalled poison gas instead of ordinary air-raid sirens."
+      },
+      {
+        "id": "b3",
+        "label": "Haunted by Earlier Wars",
+        "startSec": 32.61,
+        "endSec": 44.15,
+        "scale": 2,
+        "originX": 46,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Memories of First World War mustard gas, paired with thirties newsreels from Abyssinia and Spain, pushed Britain to hand out thirty-eight million civilian gas masks before fighting even began."
+      },
+      {
+        "id": "b4",
+        "label": "Prepared for the Wrong Weapon",
+        "startSec": 44.9,
+        "endSec": 52.59,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Chemical bombs never struck British cities, leaving millions of wooden rattles quiet while fire-bombs and high explosives fell instead."
+      }
+    ]
+  },
+  "iww2_03": {
+    "hash": "02ff92dd6cd73931",
+    "engine": "gemini_studio",
+    "durationSec": 57.62,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "953a6e227d21",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "b5b67f5dd373",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "9a97c54dd6de",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "294a68ae1d38",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Eight Drilled Copper Chambers",
+        "startSec": 0,
+        "endSec": 16.7,
+        "scale": 2.45,
+        "originX": 35,
+        "originY": 56,
+        "spotlight": {
+          "xPct": 35.5,
+          "yPct": 55.5,
+          "rxPct": 8,
+          "ryPct": 11.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Small enough to rest inside one cupped palm, this darkened copper ring hides eight neat holes orbiting a silver core. Built in Birmingham in nineteen-forty, it threw out powerful invisible microwaves at stunningly short wavelengths."
+      },
+      {
+        "id": "b2",
+        "label": "Ink Maths Right Underneath",
+        "startSec": 17.45,
+        "endSec": 35.36,
+        "scale": 2.2,
+        "originX": 70,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Beside its glass connectors lie handwritten sketches dated August nineteen-forty-one, measuring exact nine-point-one centimetre waves. Shrinking bulky coastal radar masts into compact nose cones let crews finally hunt tiny U-boat periscopes through Atlantic fog."
+      },
+      {
+        "id": "b3",
+        "label": "Across the Sea in a Black Box",
+        "startSec": 36.11,
+        "endSec": 47.29,
+        "scale": 2,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Months later, a secret British mission carried an early model across the Atlantic inside a plain black box so American factories could mass-produce thousands alongside Allied aircraft."
+      },
+      {
+        "id": "b4",
+        "label": "More Than Lab Metal",
+        "startSec": 48.04,
+        "endSec": 57.12,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Silent copper tells only half the tale, leaving out the plotters, pilots, and convoy sailors who turned raw blips into saved ships."
+      }
+    ]
+  },
+  "iww2_04": {
+    "hash": "7b18f24d597394c3",
+    "engine": "gemini_studio",
+    "durationSec": 50.31,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "a37115a14546",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "3c16b1007768",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "694165c0dc07",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "80d418e50ba4",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "A Child’s Toy Repurposed",
+        "startSec": 0,
+        "endSec": 12.35,
+        "scale": 2.15,
+        "originX": 55,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Rest one thumb inside that smooth oval dimple and press down sharp. Originally sold by a Birmingham firm as a harmless playground noise-maker, this little brass shell dropped straight into flooded French fields on D-Day."
+      },
+      {
+        "id": "b2",
+        "label": "The Spring That Answered Back",
+        "startSec": 13.1,
+        "endSec": 28.07,
+        "scale": 2.3,
+        "originX": 58,
+        "originY": 62,
+        "spotlight": {
+          "xPct": 56.5,
+          "yPct": 60,
+          "rxPct": 11.5,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Underneath sits the dark steel blade with its circular snap-bubble. When clouds and flak scattered Allied paratroopers across dark hedgerows, shouting English passwords risked bullets; one metallic click-clack awaited two clicks in reply."
+      },
+      {
+        "id": "b3",
+        "label": "Unclaimed Brass",
+        "startSec": 28.82,
+        "endSec": 40.86,
+        "scale": 2.05,
+        "originX": 30,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Scuffed corners hint at real fingers, though this photographed piece carries no soldier’s name or battalion tag. Historians prize its ingenious simplicity alongside far wider wartime planning."
+      },
+      {
+        "id": "b4",
+        "label": "Big Campaigns Behind Tiny Signals",
+        "startSec": 41.61,
+        "endSec": 49.81,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Pocket clickers helped lone troopers regroup after midnight, backed by years of Allied Atlantic victories and relentless Eastern Front fighting."
+      }
+    ]
+  },
+  "iww2_05": {
+    "hash": "8925a71c79eface3",
+    "engine": "gemini_studio",
+    "durationSec": 55.23,
+    "backdropStyle": "parchment_paper",
+    "beatHashes": {
+      "b1": {
+        "hash": "0075fcc8a73c",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "1c6a287a0375",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "e66684079cce",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "1b3d45172e69",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Microfilm Mail From Perth",
+        "startSec": 0,
+        "endSec": 15.64,
+        "scale": 2.15,
+        "originX": 52,
+        "originY": 12,
+        "spotlight": null,
+        "text": "Diagonal striped borders kept this Australian Airgraph easy to spot inside busy sorting offices. Clerks photographed handwritten forms onto tiny film rolls so sixteen hundred letters weighed barely five ounces aboard cramped cargo planes."
+      },
+      {
+        "id": "b2",
+        "label": "“Too Expensive, Dear”",
+        "startSec": 16.39,
+        "endSec": 30.64,
+        "scale": 2.3,
+        "originX": 46,
+        "originY": 83,
+        "spotlight": {
+          "xPct": 45,
+          "yPct": 83,
+          "rxPct": 34,
+          "ryPct": 5.5,
+          "delaySec": 1,
+          "holdSec": 3.8
+        },
+        "text": "Zoom down near the bottom sign-off to hear Edith Wilson’s warm maternal voice in November nineteen-forty-three. Thanking her airman son for a parcel, she gently scolds him not to buy any more stockings because they cost far too much."
+      },
+      {
+        "id": "b3",
+        "label": "Three Hundred Million Connections",
+        "startSec": 31.39,
+        "endSec": 43.45,
+        "scale": 2,
+        "originX": 52,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Over three hundred thirty million microfilm letters linked families across Australia, India, Kenya, Canada, Britain, and Egypt, keeping everyday affection alive amidst world war."
+      },
+      {
+        "id": "b4",
+        "label": "Voices Missing From the Postbag",
+        "startSec": 44.2,
+        "endSec": 54.73,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Preserved Dominion mail shines with family warmth, yet archives rarely hold equal letters from Bengali famine victims or unequal colonial volunteers."
+      }
+    ]
+  },
+  "pwb_01": {
+    "hash": "3e205c1dcbd11173",
+    "engine": "gemini_studio",
+    "durationSec": 54.17,
+    "backdropStyle": "parchment_blend",
+    "beatHashes": {
+      "b1": {
+        "hash": "da6b06c830b2",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "7ce11621193b",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "eb63111eaba0",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "2bd202f64b1e",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Tiny Rust Spots on Celluloid",
+        "startSec": 0,
+        "endSec": 14.06,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 55,
+        "spotlight": {
+          "xPct": 49.5,
+          "yPct": 55.5,
+          "rxPct": 11,
+          "ryPct": 14.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Faint brown flecks bloom behind the shiny cream button where metal backing rusted over a century. Small enough to pin onto a dark wool coat lapel, it turned quiet Edwardian commuters into walking campaign posters."
+      },
+      {
+        "id": "b2",
+        "label": "Three Colours With a Code",
+        "startSec": 14.81,
+        "endSec": 30.73,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Organiser Emmeline Pethick-Lawrence picked this exact satin trio back in nineteen-oh-eight: regal purple for dignity, crisp white for purity, emerald green for hope. Movement shops stitched matching ribbons onto scarves, sashes, and even teacups."
+      },
+      {
+        "id": "b3",
+        "label": "Missing Name, Bigger Picture",
+        "startSec": 31.48,
+        "endSec": 44.6,
+        "scale": 2.05,
+        "originX": 28,
+        "originY": 55,
+        "spotlight": null,
+        "text": "No handwritten label inside tells us whose hat or coat once carried these pleated folds. Nor can one militant union badge weigh peaceful suffragists’ rallies alongside wartime munitions work."
+      },
+      {
+        "id": "b4",
+        "label": "Five Years Before 1918",
+        "startSec": 45.35,
+        "endSec": 53.67,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Even partial votes in nineteen-eighteen arrived only after decades of quiet everyday visibility just like this ribbon."
+      }
+    ]
+  },
+  "pwb_02": {
+    "hash": "e747387caa449056",
+    "engine": "gemini_studio",
+    "durationSec": 59.97,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "aa96143fb966",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "25d12f7d1199",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "3295d3c7db9c",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "9dcadccbe021",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "One Code Linking Both Books",
+        "startSec": 0,
+        "endSec": 16.37,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 49,
+          "rxPct": 11,
+          "ryPct": 3.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Spot the inked square box on the upright food book, mirrored down on the clothing booklet below. Every single British household ran off matching registration codes dividing scarce butter, meat, tea, and winter coats."
+      },
+      {
+        "id": "b2",
+        "label": "Fair Shares Before Beveridge",
+        "startSec": 17.12,
+        "endSec": 33.41,
+        "scale": 2.1,
+        "originX": 35,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Stamped in west London during July nineteen-forty-two, this neat official photograph captures wartime fairness five months before William Beveridge sketched his famous plan against poverty, disease, and squalor."
+      },
+      {
+        "id": "b3",
+        "label": "What Staged Daylight Hides",
+        "startSec": 34.16,
+        "endSec": 50.42,
+        "scale": 2.05,
+        "originX": 46,
+        "originY": 76,
+        "spotlight": null,
+        "text": "Crisp Ministry shadows make rationing look effortless. Yet tidy publicity prints leave out black-market rumours, weary corner-shop queues, and bitter arguments with doctors before Britain’s health service opened six years later."
+      },
+      {
+        "id": "b4",
+        "label": "Habits That Outlived the War",
+        "startSec": 51.17,
+        "endSec": 59.47,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Once ordinary voters watched fair state planning feed a nation equally, few wished to return to pre-war scarcity."
+      }
+    ]
+  },
+  "pwb_03": {
+    "hash": "cb6571936accc4c4",
+    "engine": "gemini_studio",
+    "durationSec": 66.83,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "f07402052909",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "6d6caa5ed050",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "334b8f36e70f",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "347de5d27a75",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Two Oval Windows in Navy Cloth",
+        "startSec": 0,
+        "endSec": 15.93,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 11,
+        "spotlight": {
+          "xPct": 68,
+          "yPct": 10.5,
+          "rxPct": 13,
+          "ryPct": 4.2,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Peeking through die-cut card above gilded royal arms sits a faded stamp from fourth September nineteen-forty-five. This textured navy cover represents the exact passport shared across Britain and its colonies after the war."
+      },
+      {
+        "id": "b2",
+        "label": "Eight Hundred Million Citizens",
+        "startSec": 16.68,
+        "endSec": 35.22,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Short of nurses, drivers, and builders, Parliament confirmed one shared citizenship in nineteen-forty-eight. Caribbean pioneers arriving aboard the Empire Windrush disembarked at Tilbury holding full legal rights to settle, work, and vote."
+      },
+      {
+        "id": "b3",
+        "label": "Paper Promise vs Lodging Doors",
+        "startSec": 35.97,
+        "endSec": 56.15,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 88,
+        "spotlight": null,
+        "text": "Down in the lower oval sits Mrs Nash’s teal-ink signature, though her own journeys remain unrecorded. Sadly, no British law stopped landlords or employers turning Black newcomers away, inspiring pardner savings clubs and Notting Hill’s first Caribbean carnival."
+      },
+      {
+        "id": "b4",
+        "label": "What One Cover Cannot Hold",
+        "startSec": 56.9,
+        "endSec": 66.33,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Gilt covers preserve official status on paper, never the courage of families forced to build welcoming communities themselves."
+      }
+    ]
+  },
+  "pwb_05": {
+    "hash": "4ab7bc6209ecf63f",
+    "engine": "gemini_studio",
+    "durationSec": 56.34,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "aba836306e5e",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "5ec1c22549ef",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "5ca198706144",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "9c80be221e12",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "One Tiny Pinhole in White Metal",
+        "startSec": 0,
+        "endSec": 15.2,
+        "scale": 2.45,
+        "originX": 23,
+        "originY": 68,
+        "spotlight": {
+          "xPct": 23.2,
+          "yPct": 67.2,
+          "rxPct": 3.5,
+          "ryPct": 3.5,
+          "delaySec": 1,
+          "holdSec": 3.5
+        },
+        "text": "Catch that speck-sized hole near the top rim of the white ribbed drum below left. Zero computer chips sat inside: nuclear-era planners trusted a bare pinhole to survive shockwaves that would fry modern electronics."
+      },
+      {
+        "id": "b2",
+        "label": "Four Curved Grids Facing Compass Points",
+        "startSec": 15.95,
+        "endSec": 31.1,
+        "scale": 2.15,
+        "originX": 43,
+        "originY": 26,
+        "spotlight": null,
+        "text": "Peel the weatherproof hood away and curved graph cards face north, south, east, and west. Any atomic flash would burn one charred dot straight onto sensitive paper, letting hidden bunker crews measure blast distance."
+      },
+      {
+        "id": "b3",
+        "label": "Protected Bunkers, Exposed Streets",
+        "startSec": 31.85,
+        "endSec": 47.62,
+        "scale": 2.05,
+        "originX": 62,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Twenty-nine secret headquarters opened beneath quiet British towns for sixty volunteers each. Meanwhile, ordinary households received leaflets suggesting they shelter behind unscrewed wooden doors, sparking huge anti-nuclear marches."
+      },
+      {
+        "id": "b4",
+        "label": "Challenging the Illusion",
+        "startSec": 48.37,
+        "endSec": 55.84,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Thirty thousand women linking hands around Greenham Common answered official secrecy with plain human resolve."
+      }
+    ]
+  },
+  "pwb_06": {
+    "hash": "b34e3e20e2b7177b",
+    "engine": "gemini_studio",
+    "durationSec": 52.13,
+    "backdropStyle": "dark",
+    "beatHashes": {
+      "b1": {
+        "hash": "ad2cd0791b43",
+        "engine": "gemini_studio"
+      },
+      "b2": {
+        "hash": "d887fd35fc7d",
+        "engine": "gemini_studio"
+      },
+      "b3": {
+        "hash": "51c89cddcebd",
+        "engine": "gemini_studio"
+      },
+      "b4": {
+        "hash": "a95be5504cd8",
+        "engine": "gemini_studio"
+      }
+    },
+    "compiledBeats": [
+      {
+        "id": "b1",
+        "label": "Three Short Words in Loud Black",
+        "startSec": 0,
+        "endSec": 14.06,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 58,
+        "spotlight": null,
+        "text": "No tiny paragraph was ever needed on a windy picket line. Printed thick across sunny yellow tin, three blunt words summed up what one hundred forty thousand miners feared losing during the pit closures of nineteen-eighty-four."
+      },
+      {
+        "id": "b2",
+        "label": "Spare Change Keeping Kitchens Warm",
+        "startSec": 14.81,
+        "endSec": 26.98,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Red curved letters circle the union name along the top. Every coin dropped for badges like this bought potatoes, fuel, and parcels for families living twelve long months without wages."
+      },
+      {
+        "id": "b3",
+        "label": "An Unexpected Alliance",
+        "startSec": 27.73,
+        "endSec": 41.25,
+        "scale": 2.05,
+        "originX": 50,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Buckets shook far beyond coalfield valleys. In London, queer activists formed Lesbians and Gays Support the Miners to back Welsh pit villages, leading to miners marching right at the front of London Pride in nineteen-eighty-five."
+      },
+      {
+        "id": "b4",
+        "label": "One Pin Inside Many Struggles",
+        "startSec": 42,
+        "endSec": 51.63,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Mass-produced badges never record individual wearers, yet they echo wider rights campaigns stretching from Dagenham machinists to disability activists."
+      }
+    ]
   }
 }
