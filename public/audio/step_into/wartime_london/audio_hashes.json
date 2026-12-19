@@ -135,11 +135,11 @@
       "updatedAt": "2026-12-18T13:05:59.662Z"
     },
     "s02_b1": {
-      "hash": "9e9666a6245b1306",
-      "bytes": 68300,
+      "hash": "59530f69fd217537",
+      "bytes": 114476,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:05:59.875Z"
+      "updatedAt": "2026-12-19T21:05:30.067Z"
     },
     "s02_b3": {
       "hash": "5de01023fb12dbe1",
@@ -149,11 +149,11 @@
       "updatedAt": "2026-12-18T13:06:00.127Z"
     },
     "s03_b1": {
-      "hash": "1cb85fc49688dbc3",
-      "bytes": 110924,
+      "hash": "dfe9f98bfc684dc3",
+      "bytes": 114476,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T23:27:06.863Z"
+      "updatedAt": "2026-12-19T21:05:30.414Z"
     },
     "s03_b3": {
       "hash": "5ae724916d509c3e",
@@ -191,11 +191,11 @@
       "updatedAt": "2026-12-18T13:06:01.552Z"
     },
     "s06_b1": {
-      "hash": "3020b27f93d7bcca",
-      "bytes": 96428,
+      "hash": "7c313166bd0c698f",
+      "bytes": 126284,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:06:01.809Z"
+      "updatedAt": "2026-12-19T21:05:30.865Z"
     },
     "s06_b2": {
       "hash": "a9714453ba30494e",
@@ -231,6 +231,13 @@
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
       "updatedAt": "2026-12-18T23:27:06.413Z"
+    },
+    "s06_b4": {
+      "hash": "acdecb0c466eb0ea",
+      "bytes": 105644,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-19T21:05:31.168Z"
     }
   }
 }

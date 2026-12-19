@@ -104786,6 +104786,34 @@
         {
           "lesson_num": 2,
           "lesson_title": "Site 2: Tower Bridge & The East End Docks",
+          "source_id": "7 Sept 1940 Blitz (Aligned)",
+          "artifact_title": "View looking east along the River Thames past Tower Bridge during the September 1940 London Docks Blitz (aligned crop for Then & Now dissolve)",
+          "date": "1940-09-07",
+          "creator": "Imperial War Museum / Ministry of Information",
+          "repository": "Imperial War Museum / Public Archive",
+          "accession_id": "/images/step_into/wartime_london/thames_docks_blitz_1940_aligned.jpg",
+          "rights_status": "Public domain — Commercial Educational Use Permitted",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/",
+          "asset_path": "/images/step_into/wartime_london/thames_docks_blitz_1940_aligned.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "Site 2: Tower Bridge & The East End Docks",
+          "source_id": "Looking East Today (Aligned)",
+          "artifact_title": "Modern view looking east from London Bridge along the River Thames toward Tower Bridge, HMS Belfast, and modern Docklands skyline (pixel-aligned to 1940 Blitz)",
+          "date": "2024-08-04",
+          "creator": "Amanda Slater",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Tower Bridge from London Bridge 2024-08-04.jpg",
+          "rights_status": "CC BY-SA 2.0 — Commercial Educational Use Permitted",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_London_Bridge_2024-08-04.jpg",
+          "asset_path": "/images/step_into/wartime_london/tower_bridge_today_aligned.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "Site 2: Tower Bridge & The East End Docks",
           "source_id": "Looking East Today",
           "artifact_title": "Modern view looking east along the River Thames past Tower Bridge toward Canary Wharf and former East End Docklands",
           "date": "2015-09-19 13:51:01",
@@ -104936,6 +104964,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Foreign_Office_and_Cenotaph,_Whitehall.jpg",
           "asset_path": "/images/step_into/wartime_london/whitehall_cenotaph_today_south.jpg"
+        },
+        {
+          "lesson_num": 7,
+          "lesson_title": "Epilogue: The Windermere Children (August 1945)",
+          "source_id": "Lake Windermere",
+          "artifact_title": "Peaceful view looking south across Lake Windermere and green Cumbria fells from a dry-stone wall and wooden stile",
+          "date": "2014-01-17",
+          "creator": "Jorge Franganillo",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Windermere (11993840005).jpg",
+          "rights_status": "CC BY 2.0 — Commercial Educational Use Permitted",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Windermere_(11993840005).jpg",
+          "asset_path": "/images/step_into/wartime_london/lake_windermere_cumbria.jpg"
         }
       ]
     },

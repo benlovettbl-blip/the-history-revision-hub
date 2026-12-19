@@ -6,7 +6,7 @@
   "placeName": "Wartime London",
   "eraPill": "1938 · 1940–45 · Today",
   "themeSentence": "Follow six real London places along the River Thames — from evacuation platforms and burning docks to deep Tube tunnels, St Paul's, Kensington Gardens, and VE Day.",
-  "completionSummary": "You have travelled across Wartime London from Liverpool Street evacuation trains and burning East End docks to deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall.",
+  "completionSummary": "You have travelled across Wartime London from Liverpool Street evacuation trains and burning East End docks to deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall — ending with the Windermere Children welcoming new beginnings in August 1945.",
   "stageProfile": "ks2",
   "ageBand": "7-11",
   "ks2Safe": true,
@@ -369,7 +369,8 @@
           "label": "7 Sept 1940 Blitz",
           "eraLabel": "1940 Blitz",
           "inEraSwitch": true,
-          "src": "/images/step_into/wartime_london/thames_docks_blitz_1940.jpg",
+          "alignedFadeSec": 2.4,
+          "src": "/images/step_into/wartime_london/thames_docks_blitz_1940_aligned.jpg",
           "alt": "View looking east along the River Thames past Tower Bridge as thick smoke billows from burning East End docks on 7 September 1940",
           "credit": "Imperial War Museum / Public Domain"
         },
@@ -378,9 +379,10 @@
           "label": "Looking East Today",
           "eraLabel": "Today",
           "inEraSwitch": true,
-          "src": "/images/step_into/wartime_london/tower_bridge_today_east.jpg",
-          "alt": "Modern view looking east along the River Thames past Tower Bridge toward Canary Wharf and former East End Docklands",
-          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          "alignedFadeSec": 2.4,
+          "src": "/images/step_into/wartime_london/tower_bridge_today_aligned.jpg",
+          "alt": "Modern view looking east from London Bridge along the River Thames toward Tower Bridge, HMS Belfast, and modern Docklands skyline",
+          "credit": "Amanda Slater · Wikimedia Commons (CC BY-SA 2.0)"
         }
       ],
       "audio": {
@@ -388,7 +390,7 @@
           {
             "speaker": "guide",
             "label": "1. Following the Silver River",
-            "text": "Walk a mile south from Liverpool Street to the riverbank, and face east toward Tower Bridge. Families covered every window with thick blackout curtains, yet bombers could still spot moonlight shining on this huge curved river.",
+            "text": "In September 1939 those rescue and evacuation trains raced against time — because one year later, the bombs arrived. Walk a mile south from Liverpool Street to the riverbank, facing east toward Tower Bridge. Families covered every window with thick blackout curtains, yet bombers could still spot moonlight shining on this huge curved river.",
             "voiceKey": "ks2_storyteller_female",
             "audioSrc": "/audio/step_into/wartime_london/s02_b1.mp3",
             "visualCues": [
@@ -434,14 +436,14 @@
                 "photoId": "1940",
                 "camera": {
                   "from": [
-                    60,
-                    50,
-                    1
+                    42,
+                    48,
+                    1.12
                   ],
                   "to": [
-                    38,
-                    42,
-                    1.16
+                    50,
+                    50,
+                    1
                   ]
                 }
               }
@@ -457,17 +459,35 @@
               {
                 "atPct": 0,
                 "view": "photo",
-                "photoId": "today",
+                "photoId": "1940",
                 "camera": {
                   "from": [
-                    44,
-                    52,
+                    50,
+                    50,
                     1
                   ],
                   "to": [
-                    64,
-                    48,
-                    1.12
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "atPct": 10,
+                "view": "photo",
+                "photoId": "today",
+                "fadeDurSec": 4.2,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
                   ]
                 }
               }
@@ -523,7 +543,7 @@
           {
             "speaker": "guide",
             "label": "1. Sleeping on Tube Platforms",
-            "text": "When air raids hit those burning docks, people needed somewhere deep and safe to sleep. Let's travel north-west across London to Swiss Cottage — far from the river, where deep Underground stations lay thirty metres below ground. Every night when sirens wailed, families marched down these escalators to three-tier bunks bolted against the curved Bakerloo tiles.",
+            "text": "When raids hit the docks night after night, nearly eighty deep Tube stations across London turned into underground shelters for over 170,000 people. We're heading north-west to Swiss Cottage because one of the clearest wartime photographs shows families travelling down deep escalators to sleep in three-tier bunks beside curved tiles you can still see today.",
             "voiceKey": "ks2_storyteller_female",
             "audioSrc": "/audio/step_into/wartime_london/s03_b1.mp3",
             "visualCues": [
@@ -957,6 +977,14 @@
           "src": "/images/step_into/wartime_london/whitehall_cenotaph_today_south.jpg",
           "alt": "Modern view looking south down Whitehall past The Cenotaph with the Foreign Office on the right",
           "credit": "Wikimedia Commons (CC BY-SA 2.0)"
+        },
+        {
+          "id": "windermere",
+          "label": "Lake Windermere",
+          "inEraSwitch": false,
+          "src": "/images/step_into/wartime_london/lake_windermere_cumbria.jpg",
+          "alt": "Peaceful view looking south across Lake Windermere and green Cumbria fells from a dry-stone wall and wooden stile",
+          "credit": "Jorge Franganillo · Wikimedia Commons (CC BY 2.0)"
         }
       ],
       "audio": {
@@ -964,7 +992,7 @@
           {
             "speaker": "guide",
             "label": "1. Flags Over Whitehall",
-            "text": "Our final stop brings us east along St James's Park to Whitehall on the eighth of May 1945 — VE Day, Victory in Europe. People climbed lampposts and leaned from stone balconies to celebrate six long years of blackout ending at last.",
+            "text": "Those long years of rationing, blackouts, and nights underground finally ended in the spring of 1945. From Kensington Gardens we jump three years forward and travel east along St James's Park to Whitehall on the eighth of May 1945 — VE Day, Victory in Europe. People climbed lampposts and leaned from stone balconies to celebrate at last.",
             "voiceKey": "ks2_storyteller_female",
             "audioSrc": "/audio/step_into/wartime_london/s06_b1.mp3",
             "visualCues": [
@@ -1045,6 +1073,52 @@
                     24,
                     48,
                     1.12
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "4. Epilogue: The Windermere Children",
+            "breadcrumbSub": "Epilogue · The Windermere Children (Aug 1945)",
+            "hideRadar": true,
+            "text": "Yet the story of children in the Second World War did not end in London. Three months after VE Day, in August 1945, Britain welcomed three hundred young Jewish survivors of the Holocaust — known as the Windermere Children — flying them north to the peaceful shores of Lake Windermere to heal, play, and begin new lives.",
+            "voiceKey": "ks2_storyteller_female",
+            "audioSrc": "/audio/step_into/wartime_london/s06_b4.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "region",
+                "fromScale": 2.0,
+                "zoomTo": 1.35,
+                "anchorX": 46.07,
+                "anchorY": 39.61,
+                "durSec": 5.5,
+                "targetPin": {
+                  "x": 46.07,
+                  "y": 39.61,
+                  "label": "Lake Windermere · Aug 1945"
+                },
+                "routeFrom": [
+                  53.57,
+                  67.88
+                ]
+              },
+              {
+                "atPct": 54,
+                "view": "photo",
+                "photoId": "windermere",
+                "camera": {
+                  "from": [
+                    52,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    46,
+                    46,
+                    1.08
                   ]
                 }
               }

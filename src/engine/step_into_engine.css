@@ -111,6 +111,50 @@
   animation: siPulseRing 1.9s ease-out infinite;
 }
 
+.si-region-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.si-region-target-ring {
+  opacity: 0;
+  transition: opacity 0.45s ease;
+}
+
+.si-region-target-ring.is-visible {
+  opacity: 1;
+}
+
+.si-region-callout {
+  position: absolute;
+  transform: translate(18px, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(9, 14, 26, 0.92);
+  border: 1.5px solid var(--si-gold-bright);
+  color: #fde68a;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.62);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.55s ease;
+  z-index: 4;
+}
+
+.si-region-callout.is-visible {
+  opacity: 1;
+}
+
 /* Layer 2: Living Base Map */
 .si-layer-map {
   padding: 58px 20px 118px;

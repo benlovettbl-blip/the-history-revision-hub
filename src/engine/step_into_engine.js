@@ -313,6 +313,7 @@ export class StepIntoEngine {
     const anchorX = Number(mapCfg.regionAnchorX ?? mapCfg.regionYpresX ?? 50);
     const anchorY = Number(mapCfg.regionAnchorY ?? mapCfg.regionYpresY ?? 35);
     const vw = +(this._mapAspect * 100).toFixed(2);
+    const rVw = +(this._regionAspect * 100).toFixed(2);
 
     // Full journey dotted path across real sites (skip intro stand)
     const fullRoutePathsHtml = [];
@@ -404,7 +405,12 @@ export class StepIntoEngine {
             <div class="si-region-fit" data-si-fit="region">
               <div class="si-region-canvas" data-el="regionCanvas" style="transform-origin:${anchorX}% ${anchorY}%;transform:scale(1);">
                 <img class="si-region-img" src="${esc(regionImg)}" alt="${esc(mapCfg.regionAlt || 'Regional location map')}" draggable="false" />
-                <span class="si-region-ring" style="left:${anchorX}%;top:${anchorY}%;" aria-hidden="true"></span>
+                <svg class="si-region-svg" viewBox="0 0 ${rVw} 100" preserveAspectRatio="none" aria-hidden="true">
+                  <path class="si-route-active" data-el="regionRoute" d="" />
+                </svg>
+                <span class="si-region-ring" data-el="regionBaseRing" style="left:${anchorX}%;top:${anchorY}%;" aria-hidden="true"></span>
+                <span class="si-region-ring si-region-target-ring" data-el="regionTargetRing" style="left:${anchorX}%;top:${anchorY}%;" aria-hidden="true"></span>
+                <div class="si-region-callout" data-el="regionCallout"></div>
               </div>
             </div>
           </div>
@@ -515,6 +521,10 @@ export class StepIntoEngine {
     this._els = {
       regionLayer: this.root.querySelector('[data-layer="region"]'),
       regionCanvas: this.root.querySelector('[data-el="regionCanvas"]'),
+      regionRoute: this.root.querySelector('[data-el="regionRoute"]'),
+      regionBaseRing: this.root.querySelector('[data-el="regionBaseRing"]'),
+      regionTargetRing: this.root.querySelector('[data-el="regionTargetRing"]'),
+      regionCallout: this.root.querySelector('[data-el="regionCallout"]'),
       mapLayer: this.root.querySelector('[data-layer="map"]'),
       mapCanvas: this.root.querySelector('[data-el="mapCanvas"]'),
       activeRoute: this.root.querySelector('[data-el="activeRoute"]'),
@@ -708,7 +718,8 @@ export class StepIntoEngine {
     this._els.photoLayer?.classList.toggle('is-active', viewName === 'photo');
     this._els.elevLayer?.classList.toggle('is-active', viewName === 'elevation');
 
-    const showRadar = viewName === 'photo' || viewName === 'elevation';
+    const curBeat = this.stands[this.state.standIdx]?.audio?.beats?.[this.state.beatIdx];
+    const showRadar = (viewName === 'photo' || viewName === 'elevation') && !curBeat?.hideRadar;
     this._els.radarStamp?.classList.toggle('is-visible', showRadar);
     this._els.credit?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.credit.textContent));
 
@@ -720,12 +731,63 @@ export class StepIntoEngine {
     }
   }
 
-  showRegionLayer({ zoomTo = 1.9, durSec = 6.5 } = {}) {
+  showRegionLayer({ fromScale = 1, zoomTo = 1.9, durSec = 6.5, anchorX = null, anchorY = null, targetPin = null, routeFrom = null } = {}) {
     this.setActiveLayer('region');
     const c = this._els.regionCanvas;
     if (!c) return;
+    const mapCfg = this.data.mapConfig || {};
+    const ax = anchorX ?? Number(mapCfg.regionAnchorX ?? mapCfg.regionYpresX ?? 50);
+    const ay = anchorY ?? Number(mapCfg.regionAnchorY ?? mapCfg.regionYpresY ?? 35);
+    c.style.transformOrigin = `${ax}% ${ay}%`;
     c.style.transition = 'none';
-    c.style.transform = 'scale(1)';
+    c.style.transform = `scale(${Number(fromScale) || 1})`;
+
+    const routeEl = this._els.regionRoute;
+    const targetRing = this._els.regionTargetRing;
+    const callout = this._els.regionCallout;
+    if (targetPin && Number.isFinite(Number(targetPin.x)) && Number.isFinite(Number(targetPin.y))) {
+      const tx = Number(targetPin.x);
+      const ty = Number(targetPin.y);
+      if (targetRing) {
+        targetRing.style.left = `${tx}%`;
+        targetRing.style.top = `${ty}%`;
+        targetRing.classList.add('is-visible');
+      }
+      if (callout) {
+        callout.textContent = targetPin.label || '';
+        callout.style.left = `${tx}%`;
+        callout.style.top = `${ty}%`;
+        callout.classList.toggle('is-visible', Boolean(targetPin.label));
+      }
+      if (routeEl && Array.isArray(routeFrom) && routeFrom.length === 2) {
+        const fx = Number(routeFrom[0]);
+        const fy = Number(routeFrom[1]);
+        const midX = (fx + tx) / 2 - 2.2;
+        const midY = (fy + ty) / 2;
+        routeEl.setAttribute('d', buildSmoothCurvePath([[fx, fy], [midX, midY], [tx, ty]], this._regionAspect));
+        try {
+          const len = routeEl.getTotalLength();
+          routeEl.style.transition = 'none';
+          routeEl.style.strokeDasharray = `${len}`;
+          routeEl.style.strokeDashoffset = `${len}`;
+          routeEl.style.opacity = '1';
+          void routeEl.getBoundingClientRect();
+          requestAnimationFrame(() => {
+            routeEl.style.transition = 'stroke-dashoffset 1.6s cubic-bezier(0.22, 1, 0.36, 1)';
+            routeEl.style.strokeDashoffset = '0';
+          });
+        } catch (_) {
+          routeEl.style.opacity = '1';
+        }
+      } else if (routeEl) {
+        routeEl.style.opacity = '0';
+      }
+    } else {
+      targetRing?.classList.remove('is-visible');
+      callout?.classList.remove('is-visible');
+      if (routeEl) routeEl.style.opacity = '0';
+    }
+
     void c.offsetWidth;
     requestAnimationFrame(() => {
       c.style.transition = `transform ${Math.max(1.2, durSec)}s cubic-bezier(0.22, 1, 0.36, 1)`;
@@ -1004,10 +1066,17 @@ export class StepIntoEngine {
 
   updateEraButtons() {
     const stand = this.stands[this.state.standIdx];
+    const curBeat = stand?.audio?.beats?.[this.state.beatIdx];
     const eraPhotos = this.getStandPhotos(stand).filter((p) => p.inEraSwitch);
     const wrap = this._els.eraSwitch;
     if (!wrap) return;
-    if (this.state.activeView === 'map' || this.state.activeView === 'region' || stand?.isIntro || eraPhotos.length < 2) {
+    if (
+      this.state.activeView === 'map' ||
+      this.state.activeView === 'region' ||
+      stand?.isIntro ||
+      curBeat?.hideRadar ||
+      eraPhotos.length < 2
+    ) {
       wrap.classList.add('is-hidden');
       this._lastEraKey = '';
       wrap.innerHTML = '';
@@ -1036,10 +1105,17 @@ export class StepIntoEngine {
     const siteCount = this.stands.filter((s) => !s.isIntro).length || this.stands.length;
 
     if (this._els.siteSub && stand) {
-      this._els.siteSub.textContent = stand.isIntro
-        ? stand.breadcrumbSub || 'Overview · Before We Begin'
-        : `Site ${stand.order} of ${siteCount} · ${stand.shortTitle}`;
+      this._els.siteSub.textContent = beat?.breadcrumbSub
+        ? beat.breadcrumbSub
+        : stand.isIntro
+          ? stand.breadcrumbSub || 'Overview · Before We Begin'
+          : `Site ${stand.order} of ${siteCount} · ${stand.shortTitle}`;
     }
+
+    this._els.radarStamp?.classList.toggle(
+      'is-visible',
+      (this.state.activeView === 'photo' || this.state.activeView === 'elevation') && !beat?.hideRadar,
+    );
 
     if (this._els.captions) {
       const text = beat?.caption || beat?.text || '';
@@ -1084,7 +1160,15 @@ export class StepIntoEngine {
   executeCue(stand, cue, { beatDurSec = 10, isInitialJump = false } = {}) {
     if (!cue) return;
     if (cue.view === 'region') {
-      this.showRegionLayer({ zoomTo: isInitialJump ? 1 : (cue.zoomTo || 1.9), durSec: cue.durSec || Math.max(3, beatDurSec * 0.55) });
+      this.showRegionLayer({
+        fromScale: isInitialJump ? 1 : (cue.fromScale ?? 1),
+        zoomTo: isInitialJump ? (cue.targetPin ? (cue.zoomTo || 1.35) : 1) : (cue.zoomTo || 1.9),
+        durSec: cue.durSec || Math.max(3, beatDurSec * 0.55),
+        anchorX: cue.anchorX ?? null,
+        anchorY: cue.anchorY ?? null,
+        targetPin: cue.targetPin || null,
+        routeFrom: cue.routeFrom || null,
+      });
     } else if (cue.view === 'map') {
       this.showMapLayer({
         focus: cue.mapFocus || null,
