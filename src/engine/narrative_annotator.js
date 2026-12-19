@@ -104,6 +104,38 @@ const AMBIGUOUS_SINGLE_SURNAMES = new Set([
   'blake',
 ]);
 
+// Generic collective, institutional, place, and epithet nouns that must never be
+// auto-extracted as standalone single-word person surnames (full names still match).
+const NON_SURNAME_TRAILING_WORDS = new Set([
+  'poor', 'women', 'men', 'people', 'workers', 'labourers', 'residents', 'citizens',
+  'soldiers', 'sailors', 'nurses', 'doctors', 'surgeons', 'patients', 'children', 'youth',
+  'students', 'refugees', 'migrants', 'immigrants', 'peasants', 'vagrants', 'villagers',
+  'martyrs', 'objectors', 'plotters', 'conspirators', 'rebels', 'tribes', 'nations',
+  'authorities', 'reformers', 'activists', 'protesters', 'campaigners', 'volunteers',
+  'spinners', 'weavers', 'miners', 'farmers', 'families', 'craftworkers', 'historians',
+  'witnesses', 'champions', 'loyalists', 'hunter-gatherers', 'merchants', 'traders',
+  'slaves', 'servants', 'prisoners', 'convicts', 'victims', 'survivors', 'writers',
+  'poets', 'artists', 'scientists', 'inventors', 'explorers', 'pioneers', 'leaders',
+  'rulers', 'monarchs', 'kings', 'queens', 'lords', 'nobles', 'bishops', 'priests',
+  'monks', 'nuns', 'clergy', 'troops', 'forces', 'police', 'officers', 'detectives',
+  'constables', 'magistrates', 'judges', 'lawyers', 'ministers', 'politicians',
+  'committee', 'council', 'movement', 'party', 'union', 'league', 'church', 'court',
+  'order', 'group', 'faction', 'class', 'community', 'society', 'association',
+  'organisation', 'organization', 'foundation', 'institute', 'commission', 'corps',
+  'division', 'brigade', 'regiment', 'battalion', 'fleet', 'navy', 'army', 'guard',
+  'militia', 'watch', 'service', 'bureau', 'office', 'agency', 'press', 'media',
+  'public', 'state', 'crown', 'empire', 'kingdom', 'republic', 'government',
+  'parliament', 'assembly', 'congress', 'senate', 'house', 'school', 'college',
+  'hospital', 'prison', 'camp', 'company', 'confederacy', 'alliance', 'entente',
+  'pact', 'trust', 'archive', 'apparatus', 'pipeline', 'rights', 'nine', 'street',
+  'centurion', 'archer', 'mourning', 'dissolutions', 'scots', 'scotland', 'england',
+  'wales', 'ireland', 'britain', 'france', 'spain', 'germany', 'russia', 'egypt',
+  'athens', 'york', 'lincoln', 'normandy', 'mercia', 'northumbria', 'canterbury',
+  'winchester', 'spitalfields', 'sandwich', 'macedon', 'pergamon', 'aquitaine',
+  'conqueror', 'great', 'younger', 'elder', 'silent', 'simple', 'confessor',
+  'martyr', 'reformer', 'rufus', 'lackland', 'wake', 'aethling',
+]);
+
 // Non-agent book/statute/generic aliases in legacy unit JSONs that should NOT render as Person/Org pills
 const NON_ENTITY_ALIAS_PATTERNS = [
   /\bAct\b/i,
@@ -335,14 +367,19 @@ function buildUnitDossierMatchers(unitData, unitId = 'unit') {
         // Candidate surname extraction for non-royal human individuals
         if (!isOrg && !ROYAL_OR_PEER_PREFIX.test(noHonours) && !ROYAL_OR_PEER_PREFIX.test(strippedHonorific)) {
           const baseForSurname = nickMatch ? `${nickMatch[1]} ${nickMatch[3]}` : strippedHonorific;
+          const hasInvalidSurnameContext =
+            /[()]/.test(baseForSurname) ||
+            /\b(?:of|the|and|in|at|for|from|on|by|with|to)\b/i.test(baseForSurname) ||
+            /\b(?:II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI)\b/.test(baseForSurname);
           const parts = baseForSurname.split(/\s+/).filter(Boolean);
-          if (parts.length >= 2) {
+          if (!hasInvalidSurnameContext && parts.length >= 2) {
             const lastWord = parts[parts.length - 1].replace(/^von$/i, '');
             if (
               lastWord &&
               lastWord.length >= 4 &&
               /^[A-ZÄÖÜÉÈ][a-zA-Zäöüßéè'-]+$/.test(lastWord) &&
-              !AMBIGUOUS_SINGLE_SURNAMES.has(lastWord.toLowerCase())
+              !AMBIGUOUS_SINGLE_SURNAMES.has(lastWord.toLowerCase()) &&
+              !NON_SURNAME_TRAILING_WORDS.has(lastWord.toLowerCase())
             ) {
               surnameCandidates.push(lastWord);
               const sKey = lastWord.toLowerCase();
@@ -365,14 +402,15 @@ function buildUnitDossierMatchers(unitData, unitId = 'unit') {
       }
 
       // 2. Handle compound dual-person cards e.g. "Howard Florey & Ernst Chain", "James Watson & Francis Crick"
-      if (!isOrg && rawName.includes('&')) {
-        rawName.split(/\s*&\s*/).forEach((half) => addCleanPersonPhrase(half));
+      const baseNameForSplit = parenMatch ? parenMatch[1].trim() : rawName;
+      if (!isOrg && baseNameForSplit.includes('&')) {
+        baseNameForSplit.split(/\s*&\s*/).forEach((half) => addCleanPersonPhrase(half));
       } else if (!isOrg) {
-        addCleanPersonPhrase(rawName);
+        addCleanPersonPhrase(baseNameForSplit);
       } else {
         // Organisation: add full name (if not a multi-entity "&" title)
-        if (!rawName.includes('&')) {
-          addCleanPersonPhrase(rawName);
+        if (!baseNameForSplit.includes('&')) {
+          addCleanPersonPhrase(baseNameForSplit);
         }
       }
 
