@@ -469,6 +469,91 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'ocr-ancient',
     board: 'OCR',
   },
+
+  // =========================================================================
+  // CAMBRIDGE IGCSE HISTORY (0470 / 0977 — 5 UNITS)
+  // =========================================================================
+  cie_20c_core: {
+    paperPrefix: 'Core B',
+    title: '20th Century International Relations (1919–1989)',
+    shortTitle: '20th Century International Relations',
+    stage: 'cie-igcse',
+    board: 'Cambridge IGCSE',
+  },
+  cie_ww1: {
+    paperPrefix: 'Depth A',
+    title: 'The First World War (1914–1918)',
+    shortTitle: 'The First World War',
+    stage: 'cie-igcse',
+    board: 'Cambridge IGCSE',
+  },
+  cie_germany: {
+    paperPrefix: 'Depth B',
+    title: 'Germany (1918–1945)',
+    shortTitle: 'Germany (1918–1945)',
+    stage: 'cie-igcse',
+    board: 'Cambridge IGCSE',
+  },
+  cie_russia: {
+    paperPrefix: 'Depth C',
+    title: 'Russia (1905–1941)',
+    shortTitle: 'Russia (1905–1941)',
+    stage: 'cie-igcse',
+    board: 'Cambridge IGCSE',
+  },
+  cie_usa: {
+    paperPrefix: 'Depth D',
+    title: 'The USA (1919–1941)',
+    shortTitle: 'The USA (1919–1941)',
+    stage: 'cie-igcse',
+    board: 'Cambridge IGCSE',
+  },
+
+  // =========================================================================
+  // PEARSON EDEXCEL INTERNATIONAL GCSE HISTORY (4HI1 — 6 UNITS)
+  // =========================================================================
+  igcse_edexcel_germany: {
+    paperPrefix: 'Paper 1 · Opt 3',
+    title: 'Germany: Development of Dictatorship (1918–1945)',
+    shortTitle: 'Germany: Dictatorship',
+    stage: 'edexcel-igcse',
+    board: 'Edexcel IGCSE',
+  },
+  igcse_edexcel_cold_war: {
+    paperPrefix: 'Paper 1 · Opt 6',
+    title: 'A World Divided: Superpower Relations (1943–1972)',
+    shortTitle: 'Superpower Relations',
+    stage: 'edexcel-igcse',
+    board: 'Edexcel IGCSE',
+  },
+  igcse_edexcel_ussr: {
+    paperPrefix: 'Paper 1 · Opt 5',
+    title: 'Dictatorship & Conflict in the USSR (1924–1953)',
+    shortTitle: 'Dictatorship in the USSR',
+    stage: 'edexcel-igcse',
+    board: 'Edexcel IGCSE',
+  },
+  igcse_edexcel_usa: {
+    paperPrefix: 'Paper 2 · Opt A4',
+    title: 'The USA (1918–1941)',
+    shortTitle: 'The USA (1918–1941)',
+    stage: 'edexcel-igcse',
+    board: 'Edexcel IGCSE',
+  },
+  igcse_edexcel_medicine: {
+    paperPrefix: 'Paper 2 · Opt B2',
+    title: 'Changes in Medicine (c. 1848–c. 1948)',
+    shortTitle: 'Changes in Medicine',
+    stage: 'edexcel-igcse',
+    board: 'Edexcel IGCSE',
+  },
+  igcse_edexcel_ww1: {
+    paperPrefix: 'Paper 2 · Opt A1',
+    title: 'The Origins & Course of the First World War (1905–1918)',
+    shortTitle: 'First World War (1905–1918)',
+    stage: 'edexcel-igcse',
+    board: 'Edexcel IGCSE',
+  },
 };
 
 const UNIT_ID_ALIASES = {

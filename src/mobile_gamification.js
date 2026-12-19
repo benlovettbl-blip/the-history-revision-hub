@@ -1284,6 +1284,11 @@ if (typeof window !== 'undefined') {
   window.hhAwardXp = awardXp;
   window.hhGetLessonShield = getLessonMasteryShield;
   window.hhRenderReceiptCardHTML = renderShareableReceiptHTML;
-  window.hhOpenProgressBackupModal = openProgressBackupModal;
+  window.hhOpenProgressBackupModal = () => {
+    if (typeof window.openDevicePortabilityDialog === 'function') {
+      return window.openDevicePortabilityDialog();
+    }
+    return openProgressBackupModal();
+  };
   window.hhShareRevisionReceipt = shareRevisionSummaryPayload;
 }

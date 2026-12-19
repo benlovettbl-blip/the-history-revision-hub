@@ -123,6 +123,24 @@
 /cambridge-igcse-first-world-war-1914-1918*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/edexcel-igcse-germany-1918-1945*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/edexcel-igcse-cold-war-1943-1972*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/edexcel-igcse-ussr-1924-1953*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/edexcel-igcse-usa-1918-1941*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/edexcel-igcse-medicine-1848-1948*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/edexcel-igcse-first-world-war-1905-1918*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /reading/*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
@@ -220,6 +238,9 @@
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /ks2-local-history-detective*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/ks1-great-fire-of-london*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
 /chess*

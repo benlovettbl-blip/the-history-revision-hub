@@ -330,8 +330,13 @@ export function syncStaffUiState() {
           </div>
         `;
       }
-    } else if (verifiedStaffMount.innerHTML) {
-      verifiedStaffMount.innerHTML = '';
+    } else if (!verifiedStaffMount.querySelector('#nav-sidebar-staff-login')) {
+      verifiedStaffMount.innerHTML = `
+        <div class="nav-item" id="nav-sidebar-staff-login" onclick="window.toggleVerifiedStaffLogin && window.toggleVerifiedStaffLogin()" style="opacity: 0.78">
+          <i class="fa-solid fa-lock" style="color: #94a3b8"></i>
+          <span>Staff Login</span>
+        </div>
+      `;
     }
   }
   if (typeof applySchoolBrandingAndNavGuards === 'function') {
@@ -342,6 +347,7 @@ export function syncStaffUiState() {
   const staffAuthLabel = document.getElementById('btn-header-staff-auth-label');
   if (staffAuthBtn) {
     if (staffVerified) {
+      staffAuthBtn.style.display = 'inline-flex';
       staffAuthBtn.title = 'Signed in as Staff — click to sign out';
       staffAuthBtn.setAttribute('aria-label', 'Signed in as Staff — click to sign out');
       staffAuthBtn.style.borderColor = 'rgba(16, 185, 129, 0.5)';
@@ -355,6 +361,7 @@ export function syncStaffUiState() {
         staffAuthLabel.textContent = 'Staff';
       }
     } else {
+      staffAuthBtn.style.display = 'none';
       staffAuthBtn.title = 'Staff Login — Unlock Homework Studio & Teacher Diary';
       staffAuthBtn.setAttribute('aria-label', 'Staff Login');
       staffAuthBtn.style.borderColor = 'transparent';

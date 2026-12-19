@@ -3,19 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>HistoryStep | UK KS2, KS3 &amp; GCSE History Revision</title>
+    <title>HistoryStep | UK KS1, KS2, KS3, GCSE &amp; IGCSE History Revision</title>
     <meta
       name="description"
-      content="Interactive UK History learning and revision platform for Key Stage 2, Key Stage 3, and GCSE History (Edexcel, AQA &amp; OCR)—featuring primary sources, studio audio read-alouds, retrieval quizzes, and revision games."
+      content="Interactive UK and International History learning and revision platform for KS1, KS2, KS3, GCSE, and IGCSE (Edexcel, AQA, OCR &amp; Cambridge)—featuring primary sources, studio audio read-alouds, retrieval quizzes, and printable booklets."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://historystep.co.uk/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="HistoryStep" />
-    <meta property="og:title" content="HistoryStep | UK KS2, KS3 &amp; GCSE History Revision" />
+    <meta property="og:title" content="HistoryStep | UK KS1, KS2, KS3, GCSE &amp; IGCSE History Revision" />
     <meta
       property="og:description"
-      content="Interactive UK History lessons, primary source enquiries, audio read-aloud companions, and retrieval quizzes for KS2, KS3, and GCSE History (Edexcel, AQA &amp; OCR)."
+      content="Interactive History lessons, primary source enquiries, studio audio read-alouds, and retrieval quizzes across KS1, KS2, KS3, GCSE, and IGCSE (Edexcel, AQA, OCR &amp; Cambridge)."
     />
     <meta property="og:url" content="https://historystep.co.uk/" />
     <script type="application/ld+json">
@@ -132,6 +132,7 @@
       }
       body:not(.hh-staff-verified) .hh-hw-trigger-btn,
       body:not(.hh-staff-verified) #btn-header-homework-studio,
+      body:not(.hh-staff-verified) #btn-header-staff-auth,
       body:not(.hh-staff-verified) #nav-homework-studio,
       body:not(.hh-staff-verified) #nav-cover-studio {
         display: none !important;
@@ -681,7 +682,7 @@
             onclick="window.openKeywordSearch && window.openKeywordSearch()"
           >
             <i class="fa-solid fa-magnifying-glass search-icon"></i>
-            <span class="search-placeholder">Search lessons, PDFs, keywords...</span>
+            <span class="search-placeholder">Search courses &amp; lessons...</span>
             <kbd class="search-kbd-shortcut">Ctrl K</kbd>
           </div>
           <!-- Accessibility & Theme Controls Toolbar -->
@@ -880,7 +881,7 @@
               onclick="window.toggleVerifiedStaffLogin && window.toggleVerifiedStaffLogin()"
               title="Staff Login — Unlock Homework Studio &amp; Teacher Diary"
               aria-label="Staff Login"
-              style="border-color: transparent; background: transparent; color: #94a3b8; opacity: 0.65; padding: 6px 8px;"
+              style="display: none; border-color: transparent; background: transparent; color: #94a3b8; opacity: 0.65; padding: 6px 8px;"
             >
               <i class="fa-solid fa-lock" id="btn-header-staff-auth-icon"></i>
               <span class="btn-text" id="btn-header-staff-auth-label" style="display: none">Staff</span>

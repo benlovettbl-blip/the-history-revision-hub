@@ -415,7 +415,7 @@ export function renderDashboard() {
   `;
 
   let html = `
-    <div class="homepage-dashboard-container ${pinnedFocusClass} ${pinnedList.length > 0 ? 'has-pinned-courses' : ''} ${parts.isReturning ? 'hh-dash-returning' : 'hh-dash-cold'} ${initialKs2Calm ? 'hh-dash-ks2-calm' : ''}">
+    <div class="homepage-dashboard-container ${pinnedFocusClass} ${pinnedList.length > 0 ? 'has-pinned-courses' : ''} ${parts.isReturning ? 'hh-dash-returning' : 'hh-dash-cold'} ${parts.hasColdStarter && !isLockedPrimaryDash ? 'hh-has-cold-starter' : ''} ${initialKs2Calm ? 'hh-dash-ks2-calm' : ''}">
       ${schoolBannerHtml}
       <div class="hh-dash-layout">
         <div class="hh-dash-main">
@@ -481,6 +481,17 @@ export function renderDashboard() {
       ocr_foundations_of_rome: 'center 52%',
       richard_and_john: 'center 38%',
       water_and_sanitation: 'center 45%',
+      cie_20c_core: 'center 42%',
+      cie_germany: 'center 35%',
+      cie_russia: 'center 25%',
+      cie_usa: 'center 45%',
+      cie_ww1: 'center 50%',
+      igcse_edexcel_germany: 'center 35%',
+      igcse_edexcel_cold_war: 'center 22%',
+      igcse_edexcel_ussr: 'center 18%',
+      igcse_edexcel_usa: 'center 45%',
+      igcse_edexcel_medicine: 'center 42%',
+      igcse_edexcel_ww1: 'center 50%',
     };
     const bgPos = String(unit.cover_image_position || positionFallbacks[unit.id] || 'center 22%').replace(/\bcentre\b/gi, 'center');
 
@@ -763,7 +774,7 @@ export function renderDashboard() {
             <div style="flex-grow: 1; min-width: 0;">
               <span class="hh-card-inline-stage-tag" data-badge="KS3 • Statutory Local Study" aria-hidden="true" style="background: rgba(17, 94, 89, 0.95);"></span>
               <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: 'Playfair Display', serif; min-height: 2.5em;" title="Local History Detective Toolkit &amp; Regional Packs">Local History Detective Toolkit &amp; Regional Packs</h4>
-              <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="DfE statutory KS3 Local History bridge (place-names, 1880s OS maps, High Street clues, 1881 Census, War Memorials &amp; oral history) plus opt-in Regional Local History Packs.">&ldquo;DfE statutory KS3 Local History bridge (place-names, 1880s OS maps, High Street clues, 1881 Census, War Memorials &amp; oral history) plus opt-in Regional Local History Packs.&rdquo;</p>
+              <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="How can place-names, historic OS maps, census records, and war memorials unlock the history on our own doorstep?">&ldquo;How can place-names, historic OS maps, census records, and war memorials unlock the history on our own doorstep?&rdquo;</p>
             </div>
             <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
               <span style="color: var(--text-muted, #64748b); font-size: 0.72rem; font-weight: 600;">
@@ -1222,7 +1233,7 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     if (navDashboardLabel) navDashboardLabel.textContent = 'Dashboard';
     const searchPlaceholder = document.querySelector('#header-search-bar .search-placeholder');
     if (searchPlaceholder) {
-      searchPlaceholder.textContent = 'Search keywords, lessons...';
+      searchPlaceholder.textContent = 'Search courses & lessons...';
     }
 
     // Restore persisted dashboard filter

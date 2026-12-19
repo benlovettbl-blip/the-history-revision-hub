@@ -13,6 +13,7 @@ import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
 import { getGalleryCuratorStamps } from './engine/museum_archive.js';
+import { ALL_PILOT_UNIT_IDS, getAllExhibitIds } from './data/unit_relics.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -363,6 +364,8 @@ function getStageLabelForFilter(mode) {
     gcse: 'Edexcel GCSE (1HI0)',
     'aqa-gcse': 'AQA GCSE (8145)',
     'ocr-ancient': 'OCR Ancient History (J198)',
+    'cie-igcse': 'Cambridge IGCSE (0470/0977)',
+    'igcse-edexcel': 'Edexcel IGCSE (4HI1)',
     p1: 'Edexcel Paper 1',
     p2: 'Edexcel Paper 2',
     p3: 'Edexcel Paper 3',
@@ -448,6 +451,17 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
     ocr_foundations_of_rome: 'center 52%',
     richard_and_john: 'center 38%',
     water_and_sanitation: 'center 45%',
+    cie_20c_core: 'center 42%',
+    cie_germany: 'center 35%',
+    cie_russia: 'center 25%',
+    cie_usa: 'center 45%',
+    cie_ww1: 'center 50%',
+    igcse_edexcel_germany: 'center 35%',
+    igcse_edexcel_cold_war: 'center 22%',
+    igcse_edexcel_ussr: 'center 18%',
+    igcse_edexcel_usa: 'center 45%',
+    igcse_edexcel_medicine: 'center 42%',
+    igcse_edexcel_ww1: 'center 50%',
   };
   const thumbPos = String(liveUnit.cover_image_position || posFallbacks[uId] || 'center 22%').replace(/\bcentre\b/gi, 'center');
   return { fullThumbUrl, thumbUrl, thumbPos };
@@ -511,6 +525,7 @@ export function refreshDashboardPersonalShelves() {
   dash.classList.toggle('hh-dash-returning', parts.isReturning);
   dash.classList.toggle('hh-dash-cold', !parts.isReturning);
   dash.classList.toggle('has-pinned-courses', parts.pinnedCount > 0);
+  dash.classList.toggle('hh-has-cold-starter', Boolean(parts.hasColdStarter));
 
   const starterSlot = document.getElementById('hh-cold-starter-slot');
   if (starterSlot) starterSlot.innerHTML = parts.coldStarterInnerHtml;
@@ -1166,10 +1181,16 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
   ).length;
   const aqaCount = units.filter((u) => String(u.id || '').startsWith('aqa_')).length;
   const ocrCount = units.filter((u) => String(u.id || '').startsWith('ocr_')).length;
-  const hasAnyGcse = edexcelCount + aqaCount + ocrCount > 0;
-  const hasKs3 = units.some((u) => !String(u.id || '').startsWith('ks1_') && !String(u.id || '').startsWith('ks2_') && COURSE_MAP.get(u.id)?.group === 'ks3');
-  const hasKs2 = units.some((u) => String(u.id || '').startsWith('ks2_'));
-  const hasKs1 = units.some((u) => String(u.id || '').startsWith('ks1_'));
+  const cieCount = units.filter((u) => String(u.id || '').startsWith('cie_')).length;
+  const igcseEdexcelCount = units.filter((u) => String(u.id || '').startsWith('igcse_edexcel_')).length;
+  const gcseTotalCount = edexcelCount + aqaCount + ocrCount + cieCount + igcseEdexcelCount;
+  const hasAnyGcse = gcseTotalCount > 0;
+  const ks3Count = units.filter((u) => !String(u.id || '').startsWith('ks1_') && !String(u.id || '').startsWith('ks2_') && COURSE_MAP.get(u.id)?.group === 'ks3').length;
+  const ks2Count = units.filter((u) => String(u.id || '').startsWith('ks2_')).length;
+  const ks1Count = units.filter((u) => String(u.id || '').startsWith('ks1_')).length;
+  const hasKs3 = ks3Count > 0;
+  const hasKs2 = ks2Count > 0;
+  const hasKs1 = ks1Count > 0;
 
   // Band 0 (Cold Visitors Only): Friendly 2-click Stage → Exam Board starter card
   let coldStarterInnerHtml = '';
@@ -1178,25 +1199,37 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
       const stageBtns = [
         hasAnyGcse
           ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="gcse" onclick="window.hhPickStarterStage && window.hhPickStarterStage('gcse', this)">
-              <span class="hh-starter-stage-title">GCSE</span>
-              <span class="hh-starter-stage-sub">Edexcel &middot; AQA &middot; OCR</span>
+              <span class="hh-starter-stage-top">
+                <span class="hh-starter-stage-title">GCSE &amp; IGCSE</span>
+                <span class="hh-starter-stage-cnt">${gcseTotalCount}</span>
+              </span>
+              <span class="hh-starter-stage-sub">Edexcel &middot; AQA &middot; OCR &middot; CIE</span>
             </button>`
           : '',
         hasKs3
           ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="ks3" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ks3', this)">
-              <span class="hh-starter-stage-title">Key Stage 3</span>
+              <span class="hh-starter-stage-top">
+                <span class="hh-starter-stage-title">Key Stage 3</span>
+                <span class="hh-starter-stage-cnt">${ks3Count}</span>
+              </span>
               <span class="hh-starter-stage-sub">Years 7&ndash;9</span>
             </button>`
           : '',
         hasKs2
           ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="ks2" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ks2', this)">
-              <span class="hh-starter-stage-title">Key Stage 2</span>
+              <span class="hh-starter-stage-top">
+                <span class="hh-starter-stage-title">Key Stage 2</span>
+                <span class="hh-starter-stage-cnt">${ks2Count}</span>
+              </span>
               <span class="hh-starter-stage-sub">Ages 7&ndash;11</span>
             </button>`
           : '',
         hasKs1
           ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="ks1" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ks1', this)">
-              <span class="hh-starter-stage-title">Key Stage 1</span>
+              <span class="hh-starter-stage-top">
+                <span class="hh-starter-stage-title">Key Stage 1</span>
+                <span class="hh-starter-stage-cnt">${ks1Count}</span>
+              </span>
               <span class="hh-starter-stage-sub">Ages 5&ndash;7</span>
             </button>`
           : '',
@@ -1220,6 +1253,16 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
               <strong>OCR J198 Ancient</strong><span>${ocrCount} units</span>
             </button>`
           : '',
+        cieCount > 0
+          ? `<button type="button" class="hh-starter-board-btn is-cie" onclick="window.hhPickStarterStage && window.hhPickStarterStage('cie-igcse', this)">
+              <strong>Cambridge IGCSE</strong><span>${cieCount} units</span>
+            </button>`
+          : '',
+        igcseEdexcelCount > 0
+          ? `<button type="button" class="hh-starter-board-btn is-igcse-edexcel" onclick="window.hhPickStarterStage && window.hhPickStarterStage('igcse-edexcel', this)">
+              <strong>Edexcel 4HI1</strong><span>${igcseEdexcelCount} units</span>
+            </button>`
+          : '',
         `<button type="button" class="hh-starter-board-btn is-search" onclick="window.openKeywordSearch && window.openKeywordSearch()">
           <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
           <span>Not sure? Search topic</span>
@@ -1233,7 +1276,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
           <div class="hh-starter-head">
             <div class="hh-starter-copy">
               <h1 class="hh-starter-heading" id="hh-starter-heading">Find your History course</h1>
-              <p class="hh-starter-sub">Free interactive UK History lessons, audio stories &amp; GCSE revision &mdash; no login required.</p>
+              <p class="hh-starter-sub">Interactive History lessons, studio audio &amp; exam revision &mdash; no login required.</p>
             </div>
             <button type="button" class="hh-util-btn primary hh-starter-choose-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pick exact courses to save on this device">
               <i class="fa-solid fa-sliders" aria-hidden="true"></i>
@@ -1299,9 +1342,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
                 </button>`
               : ''
           }
-          <button type="button" class="hh-util-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
-            <i class="fa-solid fa-cloud-arrow-up"></i>
-            <span>Backup</span>
+          <button type="button" class="hh-util-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Carry progress with an offline Save Code / QR or manage device storage">
+            <i class="fa-solid fa-qrcode"></i>
+            <span>Save Code</span>
           </button>
         </div>
       </div>
@@ -1316,6 +1359,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
           <div class="hh-lp-eyebrow">
             <i class="fa-solid fa-book-open" style="color: #059669;"></i>
             <span>Continue Learning</span>
+            ${gStats.streak > 0 ? `<span class="hh-lp-streak-pill hh-util-streak-std"><i class="fa-solid fa-fire" aria-hidden="true"></i> ${gStats.streak}d streak</span>` : ''}
           </div>
           <div class="hh-lp-title" title="${escapeHtml(lastLesson.lessonTitle)}">${escapeHtml(lastLesson.lessonTitle)}</div>
           <div class="hh-lp-sub">${escapeHtml(lastLesson.unitTitle)}</div>
@@ -1521,7 +1565,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
   }
   const pinnedShelfHtml = !isLockedKs2 ? `<div id="hh-pinned-shelf-slot">${pinnedShelfInnerHtml}</div>` : '';
 
-  // Right Rail Card 1: The Museum & Calm Study Progress (no misplaced Choose Courses button!)
+  // Right Rail Card 1: The Museum (Material Archive showcase with live dynamic counts)
+  const museumTotalObjects = getAllExhibitIds().length;
+  const museumTotalUnits = ALL_PILOT_UNIT_IDS.length;
   const progressRailCardHtml = `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
         <div class="hh-rail-card-head">
@@ -1530,14 +1576,14 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
           </span>
           <span class="hh-rail-badge" id="hh-rail-museum-count">
-            <span class="hh-util-streak-std">192 objects</span>
+            <span class="hh-util-streak-std">${museumTotalObjects} objects</span>
             <span class="hh-util-streak-ks2">${exploredCount} explored</span>
           </span>
         </div>
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
             <strong>The Material Archive</strong>
-            <span>${gStats.streak > 0 ? `${gStats.streak}-day study streak &bull; ` : ''}Inspect real historical objects, tailored stories &amp; Audio Close-Looks across 32 units.</span>
+            <span>Inspect real historical objects, tailored stories &amp; Audio Close-Looks across ${museumTotalUnits} units.</span>
           </div>
           <div class="hh-util-streak-ks2">
             <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>
@@ -1551,13 +1597,6 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
           <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
             <i class="fa-solid fa-landmark"></i> Open Museum
           </button>
-          ${
-            isReturning
-              ? `<button type="button" class="hh-rail-link-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
-                  <i class="fa-solid fa-cloud-arrow-up"></i> Backup
-                </button>`
-              : ''
-          }
         </div>
       </div>
     `;
@@ -1747,7 +1786,7 @@ export function openQuickCoursePickerDialog({
   const savedStage = resolveModalStageFromDashFilter(getSavedDashFilterRaw());
   let activeStage = gcseOnly
     ? 'all-gcse'
-    : ['edexcel', 'aqa', 'ocr', 'cie'].includes(savedStage)
+    : ['edexcel', 'aqa', 'ocr', 'cie', 'igcse_edexcel'].includes(savedStage)
       ? 'gcse'
       : savedStage;
   const allowedCourses = CANONICAL_COURSES.filter(
@@ -1761,13 +1800,24 @@ export function openQuickCoursePickerDialog({
   dialog.setAttribute('closedby', 'any');
   dialog.setAttribute('aria-labelledby', 'hh-qcp-title');
 
+  const boardPresence = {
+    'all-gcse': true,
+    edexcel: allowedCourses.some((c) => c.group === 'gcse' && !c.id.startsWith('aqa_') && !c.id.startsWith('ocr_') && !c.id.startsWith('cie_') && !c.id.startsWith('igcse_edexcel_')),
+    aqa: allowedCourses.some((c) => c.id.startsWith('aqa_')),
+    ocr: allowedCourses.some((c) => c.id.startsWith('ocr_')),
+    cie: allowedCourses.some((c) => c.id.startsWith('cie_')),
+    igcse_edexcel: allowedCourses.some((c) => c.id.startsWith('igcse_edexcel_')),
+  };
   const tabsHtml = gcseOnly
     ? [
         { k: 'all-gcse', lbl: 'All GCSE' },
         { k: 'edexcel', lbl: 'Edexcel' },
         { k: 'aqa', lbl: 'AQA' },
         { k: 'ocr', lbl: 'OCR' },
+        { k: 'cie', lbl: 'Cambridge' },
+        { k: 'igcse_edexcel', lbl: 'Edexcel 4HI1' },
       ]
+        .filter((t) => boardPresence[t.k])
         .map(
           (t) =>
             `<button type="button" role="tab" class="hh-pin-stage-pill ${t.k === activeStage ? 'active' : ''}" aria-selected="${t.k === activeStage ? 'true' : 'false'}" data-qcp-stage="${t.k}">${t.lbl}</button>`,
@@ -3067,6 +3117,9 @@ if (typeof window !== 'undefined') {
   window.hhTriggerAppInstall = triggerAppInstall;
   window.hhToggleMobileDarkMode = toggleMobileDarkMode;
   window.hhOpenProgressBackupModal = async () => {
+    if (typeof window.openDevicePortabilityDialog === 'function') {
+      return window.openDevicePortabilityDialog();
+    }
     const mod = await import('./mobile_gamification.js');
     if (typeof mod.openProgressBackupModal === 'function') {
       return mod.openProgressBackupModal();

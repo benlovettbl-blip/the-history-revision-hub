@@ -432,8 +432,8 @@ function seoCoursePagesPlugin() {
             .filter(Boolean)
             .join(', ');
           const rawMetaDesc = enquiryQ
-            ? `${enquiryQ} Free ${route.keyStage} History revision notes, primary sources, model answers & quiz${stageSummarySnippet ? `: ${stageSummarySnippet}` : ''}.`
-            : `${rawLessonTitle} — Free ${route.examBoard} revision notes, primary sources, stepped model answers & retrieval quiz.`;
+            ? `${enquiryQ} ${route.keyStage} History revision notes, primary sources, model answers & quiz${stageSummarySnippet ? `: ${stageSummarySnippet}` : ''}.`
+            : `${rawLessonTitle} — ${route.examBoard} revision notes, primary sources, stepped model answers & retrieval quiz.`;
           const lessonMetaDesc =
             rawMetaDesc.length > 160 ? `${rawMetaDesc.slice(0, 157).trim()}...` : rawMetaDesc;
 
