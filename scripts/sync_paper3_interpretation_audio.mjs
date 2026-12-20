@@ -8,8 +8,9 @@
  *    `weimar_nazi_germany` (8 canonical + 4 unseen mocks = 24 MP3s) and `usa` (7 canonical +
  *    13 unseen mocks = 40 MP3s).
  *  - Pairs two contrasting Studio Historian voices (`male_historian` vs `female_historian`)
- *    on every clash, matching named historian gender wherever cited (Fulbrook, Boak, Heschel,
- *    McGuire, Evans, Kershaw, Friedländer, Lewis, Sitkoff, Appy, Pach).
+ *    on every clash using thematic view badges (strictly anonymous — never attaching living
+ *    historians' names to synthetic GCSE practice extracts, avoiding CDPA 1988 s.84 false
+ *    attribution).
  *  - Uses 50%-off Gemini Batch-TTS (`gemini-3.8-flash-tts:batchGenerateContent`) with SHA-256
  *    `audio_hashes.json` tracking ($0.00 delta checks on repeat runs) and writes acoustic
  *    sentence `timings.json` to `/audio/sources/<unit>/timings.json`.
@@ -29,28 +30,28 @@ const ROOT = path.resolve(__dirname, '..');
 
 export const PAPER3_INTERPRETATION_UNITS = new Set(['weimar_nazi_germany', 'usa', 'russia_soviet_union']);
 
-// Explicit contrasting two-historian casting for canonical lessons (gender-matched to real cited scholars)
+// Explicit contrasting two-historian casting for canonical lessons (strictly anonymous thematic view badges)
 const CANONICAL_CLASH_CAST = {
   // Weimar & Nazi Germany (8 clashes = 16 extracts)
   'weimar_nazi_germany:lesson_1_2:1': {
     voiceKey: 'male_historian',
-    style: 'authoritative, analytical Cambridge historian arguing political violence and army disloyalty threatened Weimar most',
-    badge: 'Historian 1 · Richard J. Evans',
+    style: 'authoritative, analytical British historian arguing political violence and army disloyalty threatened Weimar most',
+    badge: 'Historian 1 · Political Violence View',
   },
   'weimar_nazi_germany:lesson_1_2:2': {
     voiceKey: 'female_historian',
     style: 'incisive, measured British historian arguing economic catastrophe and 1923 hyperinflation shook Weimar far deeper',
-    badge: 'Historian 2 · Mary Fulbrook',
+    badge: 'Historian 2 · Economic Crisis View',
   },
   'weimar_nazi_germany:lesson_1_4:1': {
     voiceKey: 'male_historian',
     style: 'engaged, analytical modern historian arguing the Weimar Republic brought genuine social and political liberation to women',
-    badge: 'Historian 1 · Eric D. Weitz',
+    badge: 'Historian 1 · Liberation View',
   },
   'weimar_nazi_germany:lesson_1_4:2': {
     voiceKey: 'female_historian',
     style: 'sharp, sceptical social historian arguing the New Woman was an urban myth masking low-paid reality and backlash',
-    badge: 'Historian 2 · Helen Boak',
+    badge: 'Historian 2 · Traditionalist Backlash View',
   },
   'weimar_nazi_germany:lesson_2_3:1': {
     voiceKey: 'female_historian',
@@ -60,12 +61,12 @@ const CANONICAL_CLASH_CAST = {
   'weimar_nazi_germany:lesson_2_3:2': {
     voiceKey: 'male_historian',
     style: 'forceful, incisive historian arguing Goebbels’s propaganda, Hitler’s appeal, and SA street power set the Nazis apart',
-    badge: 'Historian 2 · Richard J. Evans',
+    badge: 'Historian 2 · Propaganda & SA View',
   },
   'weimar_nazi_germany:lesson_2_4:1': {
     voiceKey: 'male_historian',
     style: 'weighty, structural British historian arguing Weimar parliamentary paralysis and Article 48 made collapse systemic',
-    badge: 'Historian 1 · Ian Kershaw',
+    badge: 'Historian 1 · Democratic Collapse View',
   },
   'weimar_nazi_germany:lesson_2_4:2': {
     voiceKey: 'female_historian',
@@ -80,17 +81,17 @@ const CANONICAL_CLASH_CAST = {
   'weimar_nazi_germany:lesson_3_3:2': {
     voiceKey: 'male_historian',
     style: 'sober, authoritative historian arguing Gestapo surveillance, block wardens, and camp terror enforced conformity',
-    badge: 'Historian 2 · Richard J. Evans',
+    badge: 'Historian 2 · Gestapo Terror View',
   },
   'weimar_nazi_germany:lesson_3_4:1': {
     voiceKey: 'male_historian',
     style: 'earnest ecclesiastical historian arguing Catholic and Confessing Church resistance blocked total Nazification',
-    badge: 'Historian 1 · Ernst Helmreich',
+    badge: 'Historian 1 · Church Resistance View',
   },
   'weimar_nazi_germany:lesson_3_4:2': {
     voiceKey: 'female_historian',
     style: 'critical, searching modern historian arguing institutional church conformity and silence betrayed persecuted minorities',
-    badge: 'Historian 2 · Heschel & Ericksen',
+    badge: 'Historian 2 · Conformity & Silence View',
   },
   'weimar_nazi_germany:lesson_4_3:1': {
     voiceKey: 'female_historian',
@@ -100,12 +101,12 @@ const CANONICAL_CLASH_CAST = {
   'weimar_nazi_germany:lesson_4_3:2': {
     voiceKey: 'male_historian',
     style: 'rigorous, critical labour historian arguing crushed unions, wage deductions, and longer hours eroded living standards',
-    badge: 'Historian 2 · Tim Mason',
+    badge: 'Historian 2 · Workers’ Rights View',
   },
   'weimar_nazi_germany:lesson_4_4:1': {
     voiceKey: 'male_historian',
     style: 'solemn, authoritative historian arguing Kristallnacht was directed entirely from above by Goebbels and the SA',
-    badge: 'Historian 1 · Saul Friedländer',
+    badge: 'Historian 1 · State Pogrom View',
   },
   'weimar_nazi_germany:lesson_4_4:2': {
     voiceKey: 'female_historian',
@@ -117,12 +118,12 @@ const CANONICAL_CLASH_CAST = {
   'usa:lesson_1_3:1': {
     voiceKey: 'female_historian',
     style: 'compelling, incisive modern historian arguing organised working-class Black women built and sustained Montgomery',
-    badge: 'Historian 1 · Danielle L. McGuire',
+    badge: 'Historian 1 · Grassroots Organising View',
   },
   'usa:lesson_1_3:2': {
     voiceKey: 'male_historian',
     style: 'measured, authoritative biographer arguing Martin Luther King’s moral leadership and federal court strategy won victory',
-    badge: 'Historian 2 · David L. Lewis',
+    badge: 'Historian 2 · National Leadership View',
   },
   'usa:lesson_1_4:1': {
     voiceKey: 'male_historian',
@@ -137,7 +138,7 @@ const CANONICAL_CLASH_CAST = {
   'usa:lesson_2_4:1': {
     voiceKey: 'male_historian',
     style: 'empathetic social historian arguing northern ghetto poverty, housing segregation, and police brutality sparked urban unrest',
-    badge: 'Historian 1 · Harvard Sitkoff',
+    badge: 'Historian 1 · Economic Despair View',
   },
   'usa:lesson_2_4:2': {
     voiceKey: 'female_historian',
@@ -147,7 +148,7 @@ const CANONICAL_CLASH_CAST = {
   'usa:lesson_3_3:1': {
     voiceKey: 'male_historian',
     style: 'critical military-social historian arguing US search-and-destroy attrition and defoliants alienated rural Vietnamese peasants',
-    badge: 'Historian 1 · Christian G. Appy',
+    badge: 'Historian 1 · Flawed Strategy View',
   },
   'usa:lesson_3_3:2': {
     voiceKey: 'female_historian',
@@ -167,7 +168,7 @@ const CANONICAL_CLASH_CAST = {
   'usa:lesson_4_1:1': {
     voiceKey: 'male_historian',
     style: 'vivid media historian arguing uncensored nightly television news turned Vietnam into an unwinnable living-room war',
-    badge: 'Historian 1 · Chester Pach',
+    badge: 'Historian 1 · Television Media View',
   },
   'usa:lesson_4_1:2': {
     voiceKey: 'female_historian',

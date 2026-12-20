@@ -5393,10 +5393,10 @@ window.UNIT_DATA = {
         {
           "id": "aqa_conflict_interwar_l4_source_e",
           "letter": "E",
-          "title": "Historian Margaret MacMillan on the Peacemakers of 1919 (2001)",
+          "title": "Modern Historical Assessment of the Peacemakers of 1919",
           "type": "text",
-          "provenance": "Adapted from historian Margaret MacMillan’s modern reassessment of the 1919 Paris Peace Conference (2001).",
-          "citation": "Adapted from historian Margaret MacMillan’s modern reassessment of the 1919 Paris Peace Conference (2001).",
+          "provenance": "From a modern historical reassessment of the 1919 Paris Peace Conference.",
+          "citation": "From a modern historical reassessment of the 1919 Paris Peace Conference.",
           "question_badge": "Modern Historical Judgement",
           "question_type": "Modern Historical Judgement",
           "question": "Why does Source E reject the claim that Versailles directly caused the Second World War?",
@@ -5411,10 +5411,10 @@ window.UNIT_DATA = {
           "text": "The peacemakers did not have a blank slate. They worked amid collapsing empires, starving cities, and clashing democracies. Blaming Versailles alone for 1939 lets Hitler, the Great Depression, and the statesmen of the 1930s off far too lightly.",
           "content": "The peacemakers did not have a blank slate. They worked amid collapsing empires, starving cities, and clashing democracies. Blaming Versailles alone for 1939 lets Hitler, the Great Depression, and the statesmen of the 1930s off far too lightly.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sE.mp3",
-          "studio_voice_label": "Historian Margaret MacMillan on…",
+          "studio_voice_label": "Modern Historical View · 1919 Peacemakers",
           "target_stage": 5,
           "evidential_move": "Weighs 1919 Chaos Against 1930s Failures",
-          "story_bridge": "Read Margaret MacMillan’s 2001 verdict to separate what the 1919 treaty actually did from later 1930s crises like the Great Depression."
+          "story_bridge": "Read this modern historical verdict to separate what the 1919 treaty actually did from later 1930s crises like the Great Depression."
         }
       ],
       "vocab": [

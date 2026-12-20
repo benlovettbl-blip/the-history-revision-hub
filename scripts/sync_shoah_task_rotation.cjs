@@ -55,17 +55,17 @@ const l3Task = {
 const l4Interpretations = [
   {
     id: "shoah_l4_interpretation_1_browning",
-    author: "Christopher Browning",
-    work: "Ordinary Men: Reserve Police Battalion 101 and the Final Solution in Poland (1992)",
+    author: "Summary of Christopher Browning’s argument",
+    work: "Based on Ordinary Men: Reserve Police Battalion 101 and the Final Solution in Poland (1992)",
     focus: "Situational Conformity & Peer Pressure",
-    extract: "What is clear is that the men of Reserve Police Battalion 101 were not forced to kill under threat of death. At Józefów, Major Wilhelm Trapp explicitly gave them the option to step out if they felt not up to the task. Yet over eighty percent chose to shoot. They were ordinary middle-aged working-class reservists from Hamburg, not fanatical SS ideologues. They were driven primarily by group conformity, situational peer pressure, the desire not to leave the dirty work to their comrades, and fear of seeming cowardly. In the brutalized wartime environment, the authority of the uniform and solidarity with their peers overcame their moral conscience."
+    extract: "In Ordinary Men (1992), historian Christopher Browning argues that the men of Reserve Police Battalion 101 were not forced to kill under threat of death. At Józefów, Major Wilhelm Trapp explicitly gave them the option to step out if they felt unable to take part, yet over eighty per cent chose to shoot. Browning contends that these middle-aged working-class reservists from Hamburg were not fanatical SS ideologues, but were driven primarily by group conformity, situational peer pressure, reluctance to leave the task to comrades, and fear of appearing cowardly in a brutalised wartime environment."
   },
   {
     id: "shoah_l4_interpretation_2_goldhagen",
-    author: "Daniel Goldhagen",
-    work: "Hitler's Willing Executioners: Ordinary Germans and the Holocaust (1996)",
+    author: "Summary of Daniel Goldhagen’s argument",
+    work: "Based on Hitler’s Willing Executioners: Ordinary Germans and the Holocaust (1996)",
     focus: "Cultural & Eliminationist Antisemitism",
-    extract: "The perpetrators of Battalion 101 did not shoot because of peer pressure or administrative obedience. They shot because they believed it was right. For generations, German political culture had been saturated with a virulent, deeply rooted 'eliminationist antisemitism' that viewed Jewish people as demonic enemies of the German nation. Ordinary Germans killed Jewish men, women, and children willingly, enthusiastically, and without moral remorse because they genuinely believed that the extermination of the Jewish people was necessary for Germany's survival. Ideological conviction, not peer pressure, was the decisive driving force."
+    extract: "In Hitler’s Willing Executioners (1996), historian Daniel Goldhagen rejects peer pressure or administrative obedience as the primary explanation for Battalion 101. Instead, Goldhagen argues that generations of deeply rooted ‘eliminationist antisemitism’ in German political culture led ordinary Germans to view Jewish people as mortal racial enemies. On this view, perpetrators killed Jewish men, women, and children willingly because ideological conviction—not conformity—was the decisive driving force."
   }
 ];
 
