@@ -105332,7 +105332,7 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Pepys_diary_shorthand.png",
           "asset_path": "/units/ks1_great_fire_of_london/assets/pepys_diary_shorthand_page.jpg",
-          "verified_visual_notes": "Clean black-and-white engraved sample of Samuel Pepys’s Thomas Shelton shorthand diary script."
+          "verified_visual_notes": "Clean black-and-white engraved sample of Samuel Pepys's Thomas Shelton shorthand diary script framed on a warm cream mat (aspect ratio 2.2:1) for clear Word Bank and card legibility."
         },
         {
           "lesson_num": 6,
@@ -105368,31 +105368,31 @@
           "lesson_num": 6,
           "lesson_title": "KS1 Pilot: The Great Fire of London (1666)",
           "source_id": "Plate 27",
-          "artifact_title": "File:St Pauls Cathedral and Millennium Bridge.jpg",
-          "date": "2007 photograph (London)",
-          "creator": "Alexandre Buisse ( Nattfodd )",
+          "artifact_title": "St Paul's Cathedral, London (exterior view)",
+          "date": "2010 photograph (London)",
+          "creator": "David Iliff (Diliff)",
           "repository": "Wikimedia Commons",
-          "accession_id": "File:St Pauls Cathedral and Millennium Bridge.jpg",
+          "accession_id": "File:St Paul's Cathedral, London, England - Jan 2010.jpg",
           "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
           "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:St_Pauls_Cathedral_and_Millennium_Bridge.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral,_London,_England_-_Jan_2010.jpg",
           "asset_path": "/units/ks1_great_fire_of_london/assets/st_pauls_cathedral_modern.jpg",
-          "verified_visual_notes": "Modern view of Sir Christopher Wren’s stone St Paul’s Cathedral dome from Millennium Bridge across the River Thames."
+          "verified_visual_notes": "Unobstructed exterior view of Sir Christopher Wren's white Portland stone St Paul's Cathedral and dome framed by gardens and church tower; zero bridge girders blocking the facade."
         },
         {
           "lesson_num": 6,
           "lesson_title": "KS1 Pilot: The Great Fire of London (1666)",
           "source_id": "Plate 28",
-          "artifact_title": "File:The Shambles ^ Little Shambles, York - geograph.org.uk - 3481373.jpg",
-          "date": "2013 photograph (York)",
-          "creator": "Derek Voller",
+          "artifact_title": "Overhanging timber-framed houses, The Shambles, York (upper-storey crop)",
+          "date": "Modern photograph cropped to historic timber-framed upper storeys",
+          "creator": "Wikimedia Commons contributor (CC BY-SA 4.0)",
           "repository": "Geograph Britain & Ireland / Wikimedia Commons",
-          "accession_id": "File:The Shambles ^ Little Shambles, York - geograph.org.uk - 3481373.jpg",
-          "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted)",
+          "accession_id": "File:Shambles York 04.jpg",
+          "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted)",
           "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:The_Shambles_%5E_Little_Shambles,_York_-_geograph.org.uk_-_3481373.jpg",
+          "source_url": "https://commons.wikimedia.org/wiki/File:Shambles_York_04.jpg",
           "asset_path": "/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg",
-          "verified_visual_notes": "The Shambles, York — narrow cobbled English street lined with overhanging timber-framed buildings."
+          "verified_visual_notes": "Tight upper-storey crop of overhanging timber-framed houses leaning closely across The Shambles lane in York; zero modern shop signs or tourists."
         }
       ]
     },
@@ -128386,10 +128386,10 @@
     }
   },
   "total_units": 75,
-  "total_sources": 7655,
+  "total_sources": 9170,
   "total_lessons": 571,
   "total_registered_sources": 7655,
-  "last_audit": "2026-12-19",
+  "last_audit": "2026-12-20",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",
     "date": "1939 (Original GIS Vector Cartography)",

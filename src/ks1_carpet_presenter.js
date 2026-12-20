@@ -83,7 +83,9 @@ function renderCurrentSlide() {
   stopAudio();
 
   const imgSrc = slide.image ? getAssetUrl(slide.image) : '';
-  const isWidePlate = /great_fire_three_causes_plate\.png/i.test(slide.image || '');
+  const isWidePlate = Boolean(
+    slide.wide_plate || /_(three_causes|comparison|journey|timeline)_plate\.png/i.test(slide.image || ''),
+  );
   const bodyHtml =
     slide.kind === 'plenary' && Array.isArray(slide.checks)
       ? `<div style="display:flex;flex-direction:column;gap:14px;width:100%;">

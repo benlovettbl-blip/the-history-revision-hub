@@ -75,6 +75,373 @@ window.ks1_great_fire_of_london_data = {
       "GDS": "Compares 1666 firefighting with today, notes why diaries like Pepys’s help historians, and explains how the new brick rules kept London safer."
     }
   },
+  "ks1_print_spec": {
+    "palette": {
+      "primary": "#c2410c",
+      "dark": "#7c2d12",
+      "teal": "#0f766e",
+      "tealDark": "#134e4a",
+      "accentBg": "#fef3c7",
+      "accentBorder": "#d97706",
+      "cream": "#FDF8EE"
+    },
+    "table_cards": {
+      "pack1_title": "Laminated Table Pack 1: Sort Old (1666) & Today",
+      "pack1_sub": "Print once • Laminate • Cut on dashed lines",
+      "sort_cards": [
+        [
+          "Wooden Street",
+          "timber_street_tudor_england.jpg",
+          "1666"
+        ],
+        [
+          "Old London Bridge",
+          "old_london_bridge_1600s.jpg",
+          "1666"
+        ],
+        [
+          "Leather Fire Bucket",
+          "leather_fire_bucket_historic.jpg",
+          "1666"
+        ],
+        [
+          "Red Fire Engine",
+          "modern_uk_fire_engine.jpg",
+          "Today"
+        ],
+        [
+          "Tall Glass City",
+          "modern_london_skyline_thames.jpg",
+          "Today"
+        ],
+        [
+          "Stone St Paul’s",
+          "st_pauls_cathedral_modern.jpg",
+          "Today"
+        ]
+      ],
+      "pack2_title": "Laminated Table Pack 2: Order the 4 Fire Days",
+      "pack2_sub": "Shuffle & order Sunday → Wednesday",
+      "sequence_cards": [
+        [
+          "Sunday 2 Sept",
+          "Fire starts after midnight in Farriner’s bakery on Pudding Lane.",
+          "bakery_oven_historical.jpg"
+        ],
+        [
+          "Monday 3 Sept",
+          "Wind pushes flames fast. Families escape by boat on the Thames.",
+          "cover_great_fire_london.jpg"
+        ],
+        [
+          "Tuesday 4 Sept",
+          "Old St Paul’s burns. Men pull down houses to make firebreaks.",
+          "hollar_burning_old_st_pauls_ycba.jpg"
+        ],
+        [
+          "Wednesday 5 Sept",
+          "The wind drops! Firebreaks work and flames nearly stop.",
+          "hollar_map_london_gutted_1666.jpg"
+        ]
+      ],
+      "hoop_labels": [
+        [
+          "1666",
+          "Long ago — before anyone alive was born!"
+        ],
+        [
+          "BOTH",
+          "Things we still find in London then AND now!"
+        ],
+        [
+          "TODAY",
+          "Modern London — right now!"
+        ]
+      ],
+      "clue_cards": [
+        [
+          "Clue 1: Pepys’s Diary",
+          "pepys_diary_shorthand_page.jpg",
+          "What secret code is this?"
+        ],
+        [
+          "Clue 2: Burn Map",
+          "hollar_map_london_gutted_1666.jpg",
+          "Point to the white burnt space."
+        ],
+        [
+          "Clue 3: Pudding Lane Plaque",
+          "london_fire_plaque_pudding_lane.jpg",
+          "Find Thomas Faryner’s name!"
+        ],
+        [
+          "Clue 4: 1600s Fire Tools",
+          "fire_squirt_english_historic.jpg",
+          "Spot buckets, ladders, and hooks!"
+        ]
+      ]
+    },
+    "glue_ins": [
+      {
+        "family": "circle_and_match",
+        "heading": "London Long Ago (1666)",
+        "task_1": "**1. Circle 3 clues** that show London in 1666 was long ago (square church tower, packed roofs, and tall church spires).",
+        "hero_image": "hollar_old_st_pauls_detail.jpg",
+        "hero_alt": "Old St Paul's detail",
+        "hero_caption": "Wenceslaus Hollar’s close-up drawing of Old St Paul’s and crowded London before the fire (1666)",
+        "task_2": "**2. Draw a line** from each picture dot (●) to the matching word dot (●).",
+        "match_pairs": [
+          {
+            "image": "timber_street_tudor_england.jpg",
+            "alt": "Wooden street",
+            "label": "hot bakery oven"
+          },
+          {
+            "image": "old_london_bridge_1600s.jpg",
+            "alt": "Old London Bridge",
+            "label": "wooden street"
+          },
+          {
+            "image": "bakery_oven_historical.jpg",
+            "alt": "Bread oven",
+            "label": "river & bridge"
+          }
+        ],
+        "word_bank": [
+          "wood",
+          "narrow",
+          "river",
+          "boats"
+        ],
+        "sentence_prompt": "**3. Finish the sentence:** Long ago in 1666, London streets were",
+        "line_count": 2,
+        "line_height_mm": 12.5
+      },
+      {
+        "family": "tick_and_spot",
+        "heading": "A Spark in Pudding Lane",
+        "task_1": "**1. Tick the 3 clues** that made the Great Fire spread fast. (Watch out — 1 box is a trick!)",
+        "options": [
+          "Dry wooden houses",
+          "Red fire engines",
+          "Narrow crowded lanes",
+          "Strong east wind"
+        ],
+        "spot_image": "timber_street_tudor_england.jpg",
+        "spot_alt": "Narrow overhanging timber upper storeys",
+        "spot_heading": "Spot the Danger!",
+        "spot_text": "Look at these overhanging wooden roofs.\n\nCircle **2 spots** where a spark could jump across the narrow lane.",
+        "word_bank": [
+          "wood",
+          "wind",
+          "narrow",
+          "because",
+          "and"
+        ],
+        "sentence_prompt": "**2. Finish the sentence:** The fire spread fast **because**",
+        "line_count": 3,
+        "line_height_mm": 14
+      },
+      {
+        "family": "draw_and_bubble",
+        "heading": "Samuel Pepys’s Secret Diary",
+        "portrait_image": "samuel_pepys_portrait_1666.jpg",
+        "portrait_alt": "Samuel Pepys",
+        "task_1": "**Draw 1 thing** Samuel Pepys saw in 1666 — then fill his speech bubble!",
+        "draw_hint": "Draw here (smoke, boats on the Thames, or buried cheese!)",
+        "bubble_prompt": "**Samuel Pepys says:** “I looked out of my window and I saw …”",
+        "word_bank": [
+          "smoke",
+          "boats",
+          "Thames",
+          "diary",
+          "cheese"
+        ],
+        "line_count": 3,
+        "line_height_mm": 13.5
+      },
+      {
+        "family": "cut_and_order",
+        "heading": "Buckets, Hooks & Firebreaks!",
+        "task_1": "**Cut out the 4 days** below. Glue them inside boxes **1st → 4th**!",
+        "slot_labels": [
+          "1st",
+          "2nd",
+          "3rd",
+          "4th"
+        ],
+        "cards": [
+          {
+            "image": "hollar_burning_old_st_pauls_ycba.jpg",
+            "alt": "St Paul's burning",
+            "title": "Tuesday 4 Sept",
+            "text": "Old St Paul’s burns. Men make firebreaks.",
+            "contain": true
+          },
+          {
+            "image": "bakery_oven_historical.jpg",
+            "alt": "Bakery oven",
+            "title": "Sunday 2 Sept",
+            "text": "Spark starts on Pudding Lane."
+          },
+          {
+            "image": "hollar_map_london_gutted_1666.jpg",
+            "alt": "1666 burn map",
+            "title": "Wednesday 5 Sept",
+            "text": "Wind drops! Flames nearly stop.",
+            "contain": true
+          },
+          {
+            "image": "cover_great_fire_london.jpg",
+            "alt": "Boats fleeing",
+            "title": "Monday 3 Sept",
+            "text": "Wind blows fast. Families flee by boat."
+          }
+        ],
+        "talk_check": "**Talk Check:** Were leather buckets fast or slow? Circle:   **FAST**  /  **SLOW**",
+        "bonus_prompt": "**Bonus:** One tool that pulled roofs down was a **fire** _________________",
+        "scribe_label": "✎ Grown-up can help with scissors!"
+      },
+      {
+        "family": "sort_mat",
+        "heading": "Rebuilding a Brick City",
+        "task_1": "**1. Cut & glue** the 6 picture cards into **Before 1666** or **After 1666**!",
+        "left_label": "Before 1666",
+        "left_image": "timber_street_tudor_england.jpg",
+        "right_label": "After 1666",
+        "right_image": "red_clay_bricks_london.jpg",
+        "chips": [
+          {
+            "image": "timber_street_tudor_england.jpg",
+            "label": "Wood houses"
+          },
+          {
+            "image": "red_clay_bricks_london.jpg",
+            "label": "Brick & stone walls"
+          },
+          {
+            "image": "st_pauls_cathedral_modern.jpg",
+            "label": "New St Paul’s dome"
+          },
+          {
+            "image": "hollar_old_st_pauls_detail.jpg",
+            "label": "Narrow wooden lanes",
+            "contain": true
+          },
+          {
+            "image": "fire_hook_historic.jpg",
+            "label": "Fire hooks & buckets"
+          },
+          {
+            "image": "modern_uk_fire_engine.jpg",
+            "label": "Wider streets & brigades"
+          }
+        ],
+        "sentence_prompt": "**2. Finish:** New London was safer **because**",
+        "line_count": 2,
+        "line_height_mm": 12.5
+      },
+      {
+        "family": "star_plaque",
+        "heading": "Remembering 1666",
+        "badge_image": "monument_great_fire_london.jpg",
+        "badge_alt": "The Monument",
+        "task_1": "**Design your own Monument plaque!** Draw **1 picture** in the box and write your Star Fact from 1666.",
+        "draw_hint": "Draw your 1666 picture here!",
+        "fact_heading": "My Star Fact about the Great Fire:",
+        "line_count": 4,
+        "line_height_mm": 14.5,
+        "checklist": [
+          "I know the fire started on Pudding Lane in 1666.",
+          "I can tell 1 reason the fire spread fast.",
+          "I know homes today use brick and smoke alarms!"
+        ]
+      }
+    ],
+    "floorbook_bubbles": [
+      "“I noticed …”",
+      "“I wonder why …”",
+      "“This clue tells us …”",
+      "“Long ago was different because …”",
+      "“My favourite fact is …”"
+    ],
+    "ko": {
+      "cover_caption": "London in September 1666 — painted shortly after the fire",
+      "timeline_heading": "4-Day Timeline (September 1666)",
+      "timeline_boxes": [
+        [
+          "Sun 2 Sept",
+          "Fire starts on Pudding Lane"
+        ],
+        [
+          "Mon 3 Sept",
+          "Wind blows; flee by boat"
+        ],
+        [
+          "Tue 4 Sept",
+          "St Paul’s burns; firebreaks"
+        ],
+        [
+          "Wed 5 Sept",
+          "Wind drops; flames stop"
+        ]
+      ],
+      "key_people": [
+        "Thomas Farriner",
+        "Samuel Pepys",
+        "King Charles II",
+        "Christopher Wren"
+      ],
+      "home_prompt": "Can you spot a smoke alarm in our home? Where do firefighters keep us safe today?",
+      "era_card": [
+        "1666",
+        "Over **360 years ago** — long before anyone alive was born!"
+      ],
+      "oracy_stems": [
+        "“I think this is old because …”",
+        "“This clue shows me …”",
+        "“The fire spread fast because …”",
+        "“London changed after 1666 when …”",
+        "“Today is different from 1666 because …”"
+      ]
+    },
+    "storybook": {
+      "cover_badge": "Shared Class Reading-Corner Storybook • Year 2",
+      "cover_title": "The Great Fire of London",
+      "cover_caption": "London in September 1666 — painted shortly after the fire",
+      "timeline_heading": "September 1666 — Over 360 Years Ago!",
+      "timeline_intro": "No one alive today remembers 1666. It happened long before your grandparents were born. Follow these 8 story steps:",
+      "chapter_labels": [
+        "London Long Ago",
+        "Pudding Lane",
+        "Pepys’s Diary",
+        "Buckets & Firebreaks",
+        "Brick City",
+        "Remembering 1666"
+      ],
+      "three_ways_heading": "Three Ways Historians Know About 1666",
+      "three_ways": [
+        [
+          "Diaries",
+          "Samuel Pepys and John Evelyn wrote down what they saw."
+        ],
+        [
+          "Maps & Art",
+          "Wenceslaus Hollar drew London before and after 1666."
+        ],
+        [
+          "Places Today",
+          "St Paul’s, The Monument, and Pudding Lane’s plaque."
+        ]
+      ],
+      "partner_checks": [
+        "Why did the fire spread so fast on Pudding Lane?",
+        "What did Samuel Pepys bury in his garden?",
+        "How are our homes safer today than in 1666?"
+      ],
+      "back_note_title": "Stay Safe Note:"
+    }
+  },
   "lessons": [
     {
       "id": "gf_l01",
@@ -3322,7 +3689,8 @@ window.ks1_great_fire_of_london_data = {
       "syllables": "di · a · ry",
       "phonetic": "DY-uh-ree",
       "tier": "2",
-      "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg",
+      "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_shorthand_page.jpg",
+      "contain": true,
       "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_diary.mp3"
     },
     {

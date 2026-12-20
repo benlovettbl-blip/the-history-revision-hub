@@ -44,31 +44,29 @@ async function run() {
     path.join(SRC_DIR, 'hollar_old_st_pauls_detail.jpg'),
   );
 
-  // 2. Crop red_clay_bricks_london.jpg tightly to the pure warm red clay bricks (lower third, zero dead ivy roots!)
-  const tmpBrick = path.join(PUB_DIR, '_tmp_brick_crop.jpg');
+  // 2. Crop red_clay_bricks_london.jpg ONLY once if still uncropped (avoid destructive re-cropping!)
   const bMeta = await sharp(path.join(PUB_DIR, 'red_clay_bricks_london.jpg')).metadata();
-  const topY = Math.round(bMeta.height * 0.67);
-  await sharp(path.join(PUB_DIR, 'red_clay_bricks_london.jpg'))
-    .extract({ left: 0, top: topY, width: Math.min(bMeta.width, 960), height: bMeta.height - topY })
-    .resize({ width: 1000, kernel: 'lanczos3' })
-    .jpeg({ quality: 90 })
-    .toFile(tmpBrick);
-  fs.renameSync(tmpBrick, path.join(PUB_DIR, 'red_clay_bricks_london.jpg'));
-  fs.copyFileSync(
-    path.join(PUB_DIR, 'red_clay_bricks_london.jpg'),
-    path.join(SRC_DIR, 'red_clay_bricks_london.jpg'),
-  );
+  if (bMeta.height > 480) {
+    const tmpBrick = path.join(PUB_DIR, '_tmp_brick_crop.jpg');
+    const topY = Math.round(bMeta.height * 0.67);
+    await sharp(path.join(PUB_DIR, 'red_clay_bricks_london.jpg'))
+      .extract({ left: 0, top: topY, width: Math.min(bMeta.width, 960), height: bMeta.height - topY })
+      .resize({ width: 1000, kernel: 'lanczos3' })
+      .jpeg({ quality: 90 })
+      .toFile(tmpBrick);
+    fs.renameSync(tmpBrick, path.join(PUB_DIR, 'red_clay_bricks_london.jpg'));
+    fs.copyFileSync(
+      path.join(PUB_DIR, 'red_clay_bricks_london.jpg'),
+      path.join(SRC_DIR, 'red_clay_bricks_london.jpg'),
+    );
+  }
 
   // 3. Load self-hosted Lexend font
   const lexLat = fs.readFileSync(path.join(ROOT, 'public', 'fonts', 'lexend-normal-latin-doq2_v-6QU.woff2')).toString('base64');
   const lexExt = fs.readFileSync(path.join(ROOT, 'public', 'fonts', 'lexend-normal-latin-ext-2_v9aQU4Wc.woff2')).toString('base64');
 
   // 4. Prepare 3 real archival image crops for the 3 simultaneous causes
-  const cropTimber = await sharp(path.join(PUB_DIR, 'timber_street_tudor_england.jpg'))
-    .extract({ left: 40, top: 220, width: 688, height: 460 })
-    .jpeg({ quality: 88 })
-    .toBuffer();
-  const imgTimber = `data:image/jpeg;base64,${cropTimber.toString('base64')}`;
+  const imgTimber = await toDataUri(path.join(PUB_DIR, 'timber_street_tudor_england.jpg'), 820);
   const imgLanes = await toDataUri(path.join(PUB_DIR, 'old_london_bridge_1600s.jpg'), 820);
   const imgWind = await toDataUri(path.join(PUB_DIR, 'hollar_burning_old_st_pauls_ycba.jpg'), 820);
 
@@ -110,7 +108,7 @@ async function run() {
         <div class="card-body">
           <h2>Dry Timber &amp; Fuel</h2>
           <p>Houses had wooden frames and tarred roofs. A hot, dry summer left wood and hay ready to burn.</p>
-          <div class="credit">Source: The Shambles, York (CC BY-SA 2.0)</div>
+          <div class="credit">Source: The Shambles, York (CC BY-SA 4.0)</div>
         </div>
       </div>
 
