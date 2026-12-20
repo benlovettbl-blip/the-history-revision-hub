@@ -19489,7 +19489,9 @@ const crimePunishmentData = {
           "content": "Police had arrested a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. Professor Sir Alec Jeffreys’s DNA X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent. Without DNA profiling, he would have faced life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
           "target_stage": 4,
           "evidential_move": "Pairs Lab DNA Proof With Mass Policing",
-          "story_bridge": "Read this case study of the 1986–88 Pitchfork inquiry to see how DNA science cleared an innocent youth yet still required huge police legwork."
+          "story_bridge": "Read this case study of the 1986–88 Pitchfork inquiry to see how DNA science cleared an innocent youth yet still required huge police legwork.",
+          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sE.mp3",
+          "studio_voice_label": "Forensic Case Study · 1986–88"
         }
       ],
       "vocab": [
