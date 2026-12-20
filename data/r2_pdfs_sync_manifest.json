@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-20T16:18:42.229Z",
+  "updatedAt": "2026-12-20T16:27:20.993Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "24c2412c51c79d446695807a34b5d652b67be8d059f95cd786cb1c302244e1f4",
@@ -12177,172 +12177,172 @@
       "uploadedAt": "2026-12-20T12:57:28.666Z"
     },
     "pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_markscheme.pdf": {
-      "sha256": "110fe3fcfeaa0579a5b86967870e7d2e9730f564fa77170bf3cf757715e481c8",
-      "md5": "92aef74efae8eda9296680ce3ab2219f",
+      "sha256": "d92ca8fd9527afa8de3918747b27e2462562550dfe699408591236c2797179bb",
+      "md5": "5c4aa641e8dc4fa98f6fb84889f1bec0",
       "bytes": 127578,
-      "mtimeMs": 1797783492800,
-      "uploadedAt": "2026-12-20T16:18:41.577Z"
+      "mtimeMs": 1797784034298,
+      "uploadedAt": "2026-12-20T16:27:20.459Z"
     },
     "pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_markscheme.pdf": {
-      "sha256": "701b46c75a8304b541dbf3416876af5eee65cfcdde91c8c74c50e07d0e86cda8",
-      "md5": "c940e9351586b709153adaa4b2de0812",
+      "sha256": "af8ddd3469e865a7424b89cc50cea4bd542c8727bae9b7fd909c15831e5c747a",
+      "md5": "c566ad9e7d246312b35434f3a71b5114",
       "bytes": 130916,
-      "mtimeMs": 1797783492049,
-      "uploadedAt": "2026-12-20T16:18:41.565Z"
+      "mtimeMs": 1797784033532,
+      "uploadedAt": "2026-12-20T16:27:20.414Z"
     },
     "pdfs/mocks/ocr_alexander/ocr_alexander_mock_1_paper.pdf": {
-      "sha256": "c4620536fe68ed515f6324bde7ce07b9f11f89cfa4e517ea1614749c29de8ad6",
-      "md5": "b55ff7babdca1609dbd8b0ff5801749e",
+      "sha256": "b07b82bbab593b79827b5e4eaac7384cdd155faa07aca897a479d4a12eca500e",
+      "md5": "c1dd869e8850dbf5740f7ee8fe21f8af",
       "bytes": 726450,
-      "mtimeMs": 1797783491648,
-      "uploadedAt": "2026-12-20T16:18:41.745Z"
+      "mtimeMs": 1797784033147,
+      "uploadedAt": "2026-12-20T16:27:20.439Z"
     },
     "pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_markscheme.pdf": {
-      "sha256": "d6ebe0bbab5b726a47cb78e33083d7d0c9a1922fe824d19f480f7db2a0e516e0",
-      "md5": "07fd1a922f07fbbc65aa5115be56d826",
+      "sha256": "9409bd01690bd7e3f07bf15bbf060b9d5b95e1cd01acb90d2ac83fd74c036efd",
+      "md5": "ada8352472ca2062cdc2b5725307a18d",
       "bytes": 130981,
-      "mtimeMs": 1797783493514,
-      "uploadedAt": "2026-12-20T16:18:41.569Z"
+      "mtimeMs": 1797784035085,
+      "uploadedAt": "2026-12-20T16:27:20.422Z"
     },
     "pdfs/mocks/ocr_alexander/ocr_alexander_mock_2_paper.pdf": {
-      "sha256": "34f34dbe34415de5617a355637357018f3c0f3807a6bab64a70b3387720ca6d0",
-      "md5": "fd3173adc71da4b2dc8a91ec209dc9de",
+      "sha256": "76065799e72d7877ea13764dfd66fb154d52569e1c573eeeb000237eb2fca082",
+      "md5": "2d93415b3682697360dcd6d8b043ed45",
       "bytes": 1097732,
-      "mtimeMs": 1797783492445,
-      "uploadedAt": "2026-12-20T16:18:41.622Z"
+      "mtimeMs": 1797784033939,
+      "uploadedAt": "2026-12-20T16:27:20.555Z"
     },
     "pdfs/mocks/ocr_alexander/ocr_alexander_mock_3_paper.pdf": {
-      "sha256": "1291ed49f7d5296aeac1b89c653c618d3217b4a64476b71ba6a9021f763e0fe6",
-      "md5": "635f6a12c8b76b3fcd7d048373d45495",
+      "sha256": "f2d43a3749112e4e9cacab1f35f63365b0579cb8fb6cbea77da44bb9212db46a",
+      "md5": "b83474c8dd6f4ef575975bbf5aac0c30",
       "bytes": 564500,
-      "mtimeMs": 1797783493171,
-      "uploadedAt": "2026-12-20T16:18:41.804Z"
+      "mtimeMs": 1797784034705,
+      "uploadedAt": "2026-12-20T16:27:20.496Z"
     },
     "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_markscheme.pdf": {
-      "sha256": "a25967a0eb391d1060860c8fb3cf9bc1f5b24980c7f0c20ae51d1786c166dc7f",
-      "md5": "0d26bf63ec325ed4d173e95b6e2f663e",
+      "sha256": "14b5e411f762b22f7ca1efa728c8be0f2b5d8d74ce015424931d51dc54017e7f",
+      "md5": "c6bbef17ee63de411d93a2ca3e494307",
       "bytes": 132902,
-      "mtimeMs": 1797783495583,
-      "uploadedAt": "2026-12-20T16:18:41.765Z"
+      "mtimeMs": 1797784037221,
+      "uploadedAt": "2026-12-20T16:27:20.444Z"
     },
     "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_1_paper.pdf": {
-      "sha256": "759eadbb0ad834635ab0a6058ebc70e75939ef9cfa8d7fe4c6ae472be53855bc",
-      "md5": "149d272a2fec6e9ca9758485ab6c1599",
+      "sha256": "33c51a517d341e0a2ccf534006a0f04f78ce57436935c8c07f01d9d0fdd28f74",
+      "md5": "804647b62d3a3d4c1a4c88f17913f707",
       "bytes": 393185,
-      "mtimeMs": 1797783495217,
-      "uploadedAt": "2026-12-20T16:18:41.797Z"
+      "mtimeMs": 1797784036823,
+      "uploadedAt": "2026-12-20T16:27:20.451Z"
     },
     "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_markscheme.pdf": {
-      "sha256": "f9e6013763bc44ce99cc8e0c86003a1b45905737b8e870a8d105443e9c4e029f",
-      "md5": "497d3c5fb121e9857953b7244d28bb14",
+      "sha256": "2f395ff26e7a19c6e9f6d0b041dfad7669309a8d309c37bb7819ff2cfd9ceaf3",
+      "md5": "8392278bb998603e9d2e238c05e7f056",
       "bytes": 126870,
-      "mtimeMs": 1797783496332,
-      "uploadedAt": "2026-12-20T16:18:41.752Z"
+      "mtimeMs": 1797784037970,
+      "uploadedAt": "2026-12-20T16:27:20.640Z"
     },
     "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_markscheme.pdf": {
-      "sha256": "4a5d3edb63a6388976fd392669fb254cdd9bb59f14a6250c7a1b0969f2fca9e2",
-      "md5": "afe9033e6652c2bb8b9b1fd3a470c2cc",
-      "bytes": 134423,
-      "mtimeMs": 1797783497072,
-      "uploadedAt": "2026-12-20T16:18:41.846Z"
+      "sha256": "1859ff378ff86ad6d7f4854b265097bf000034669bcbb7925f23b15b664ac349",
+      "md5": "f4230bbb72b9b25d5c6478a19bc6971c",
+      "bytes": 134141,
+      "mtimeMs": 1797784038738,
+      "uploadedAt": "2026-12-20T16:27:20.625Z"
     },
     "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_2_paper.pdf": {
-      "sha256": "021ccfc3934a98e223011eb66eab84325dbf64596fd9d839ef65264235e10650",
-      "md5": "ed33ec4c749363f8e5cb9494f1c99dbd",
+      "sha256": "cc1b8a31bda2c9968e80c738aeed4f768a648b3a94f4dd31b75e7e29c499e9ed",
+      "md5": "e969ddf71720a69cb4db7f490f87460d",
       "bytes": 861633,
-      "mtimeMs": 1797783495960,
-      "uploadedAt": "2026-12-20T16:18:41.807Z"
+      "mtimeMs": 1797784037623,
+      "uploadedAt": "2026-12-20T16:27:20.818Z"
     },
     "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_markscheme.pdf": {
-      "sha256": "c305b97ec3183b676ba70e310b54cd7076205864410b81619669008f0d3823e4",
-      "md5": "a6c84c6246ca8f340e3e69575b53813f",
+      "sha256": "801abdbdc684e3175af4d62f2e0e4f76388bc712b581f8dda993a4680d1b13fc",
+      "md5": "ceee053cdaade6a1d19750eedc6ff011",
       "bytes": 129944,
-      "mtimeMs": 1797783488180,
-      "uploadedAt": "2026-12-20T16:18:41.905Z"
+      "mtimeMs": 1797784029874,
+      "uploadedAt": "2026-12-20T16:27:20.679Z"
     },
     "pdfs/mocks/ocr_cleopatra/ocr_cleopatra_mock_3_paper.pdf": {
-      "sha256": "b86af712a8bb4d6159cb23f4c87ec955de8fee626aef09b1a9f22bd8f1ed0353",
-      "md5": "edf9b2319a66fcfcd652a82264e8b642",
+      "sha256": "22b6bdfb4e572cf973089857c4410f9871093f732bf2cf3ba94ec0e22335fb0a",
+      "md5": "24938b9ce6d74519dfe7d1cbdd11d945",
       "bytes": 723231,
-      "mtimeMs": 1797783496713,
-      "uploadedAt": "2026-12-20T16:18:41.991Z"
+      "mtimeMs": 1797784038369,
+      "uploadedAt": "2026-12-20T16:27:20.697Z"
     },
     "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_1_paper.pdf": {
-      "sha256": "861d508c5f01e67155e4077e9badb0ba52516d21eaa345d0757ac97dc7086c0a",
-      "md5": "5d18f4d74dd2d244c8464c04ec5d5845",
+      "sha256": "9a0fa3d61f3241cf8bb3f6a1e162be12a22fe1a30e420ece6c210358530257b5",
+      "md5": "1b84534811e6e5c00bebfc3e532ca6e5",
       "bytes": 542375,
-      "mtimeMs": 1797783487762,
-      "uploadedAt": "2026-12-20T16:18:41.950Z"
+      "mtimeMs": 1797784029491,
+      "uploadedAt": "2026-12-20T16:27:20.665Z"
     },
     "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_paper.pdf": {
-      "sha256": "e5109d3c4ab5684bfcb458bf7018574034c29e4bb72fcbf814fe760a62856a3f",
-      "md5": "b1b0ebfa7c4d9363d29beb0203c6651e",
+      "sha256": "17aab60f369d066be3fa050dd682cd9984c0207039c9493923bb311146033c29",
+      "md5": "de00435042af35ee399d077d9cb3380b",
       "bytes": 302320,
-      "mtimeMs": 1797783488603,
-      "uploadedAt": "2026-12-20T16:18:42.003Z"
+      "mtimeMs": 1797784030286,
+      "uploadedAt": "2026-12-20T16:27:20.738Z"
     },
     "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_2_markscheme.pdf": {
-      "sha256": "1ee154967deea1bf9759e9edc9c75fcf8005267e02556582c67f4d7a11395471",
-      "md5": "ef27171f647046d9633d8a5d29edd18c",
+      "sha256": "b5050ccaf2c890b41dae857f5aaab4da5d35633c81cf3bab4920e04f8bf85372",
+      "md5": "e18ad5dde6044ef535b698a002f2473a",
       "bytes": 134773,
-      "mtimeMs": 1797783489001,
-      "uploadedAt": "2026-12-20T16:18:42.044Z"
+      "mtimeMs": 1797784030657,
+      "uploadedAt": "2026-12-20T16:27:20.714Z"
     },
     "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_markscheme.pdf": {
-      "sha256": "d1363f55cbd18b6d201034d3c1b53331e04bfba6bd8d987541797a847210057c",
-      "md5": "f61186c15675acfa5e21195ec5fb1402",
+      "sha256": "728ce91f1560e8d9a9e631ebe0561bcc15d204c234b0fd0d462fcf5310c0d22d",
+      "md5": "dc38a97f61eea83281bfa30cc522c083",
       "bytes": 140031,
-      "mtimeMs": 1797783489789,
-      "uploadedAt": "2026-12-20T16:18:41.981Z"
+      "mtimeMs": 1797784031417,
+      "uploadedAt": "2026-12-20T16:27:20.993Z"
     },
     "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_markscheme.pdf": {
-      "sha256": "f9478d6e5226db6e6a4f617dbfb9d69f7b44e8832adceeb4260686f714df707d",
-      "md5": "a34ecbe8cf423bb80130059d1403626f",
+      "sha256": "87b9afc6d2b09847c86c1408456cd5df27fe323ff34cc4a0bbfcdc5259041cc9",
+      "md5": "92c5429a37c35eaaa6c8ad66cdbaacf8",
       "bytes": 127269,
-      "mtimeMs": 1797783484201,
-      "uploadedAt": "2026-12-20T16:18:42.026Z"
+      "mtimeMs": 1797784026248,
+      "uploadedAt": "2026-12-20T16:27:20.862Z"
     },
     "pdfs/mocks/ocr_foundations_of_rome/ocr_foundations_of_rome_mock_3_paper.pdf": {
-      "sha256": "296bdbd668b328bd04c44e017ff1e35be6c736fb5b95840e009954e545851e9e",
-      "md5": "6679406442a005643b5650d4345f9d6e",
+      "sha256": "5e6f27e8628d13cbef42f3258f2f505876a23fb4d2790c0cd8a3e9f1caca6a0e",
+      "md5": "31ad795403a6ee5b18f9e6d3793b74f8",
       "bytes": 304609,
-      "mtimeMs": 1797783489420,
-      "uploadedAt": "2026-12-20T16:18:41.995Z"
+      "mtimeMs": 1797784031036,
+      "uploadedAt": "2026-12-20T16:27:20.807Z"
     },
     "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_markscheme.pdf": {
-      "sha256": "688734214bd98771a927a52fc43cc0d0e333c37b231baca6136504f1dd44bb21",
-      "md5": "dafd2064564c035c4a57d1cf619afe4f",
+      "sha256": "f757fbdedcff312e77e583402e40f047c07919760e6e6dee2b4879200c9719a6",
+      "md5": "2d214519cde7f325ed6433779708ccfb",
       "bytes": 129191,
-      "mtimeMs": 1797783485028,
-      "uploadedAt": "2026-12-20T16:18:42.115Z"
+      "mtimeMs": 1797784026972,
+      "uploadedAt": "2026-12-20T16:27:20.845Z"
     },
     "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_1_paper.pdf": {
-      "sha256": "8fcffa81e117f55264dc91f0568f0742efc3a4512ee23be9109cce508c3d80a8",
-      "md5": "4acc8037d1e84c2cf12a046256ddb40b",
+      "sha256": "312b00a476bf5c3e6552ae132296ee1009697e764007ed8ec8d70f4b50e23cd9",
+      "md5": "d6fe415adcb440cb46ce8884d5ac1a3c",
       "bytes": 908220,
-      "mtimeMs": 1797783483619,
-      "uploadedAt": "2026-12-20T16:18:42.122Z"
+      "mtimeMs": 1797784025725,
+      "uploadedAt": "2026-12-20T16:27:20.964Z"
     },
     "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_2_paper.pdf": {
-      "sha256": "4b5017fe353d0317552794b0ad616b270feb3c3d5ac736e64d5a5bb7257205d5",
-      "md5": "f0f05cb0859970c09b345035264827a2",
+      "sha256": "d7b520105a3510bff3c8cedc8963e5fa69667d644a92bf9025b3f8347b010f1b",
+      "md5": "2a63ade9819b3df61bc85cb81f98e8a6",
       "bytes": 544414,
-      "mtimeMs": 1797783484637,
-      "uploadedAt": "2026-12-20T16:18:42.161Z"
+      "mtimeMs": 1797784026616,
+      "uploadedAt": "2026-12-20T16:27:20.894Z"
     },
     "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_markscheme.pdf": {
-      "sha256": "4b5a6bbf275f1ab90ca497eafcd9161dcd744f6faf8d4bd3c869f964daa0dd5e",
-      "md5": "02e7f00e410c7e9a3b598a4e1e58e635",
+      "sha256": "b897bffd273ca4a2c25674a2efb1b148f9643cf07ca434917c89d3ea43ec2a27",
+      "md5": "a9c85e893a7583402c524b4eb75ccfce",
       "bytes": 127934,
-      "mtimeMs": 1797783485853,
-      "uploadedAt": "2026-12-20T16:18:42.164Z"
+      "mtimeMs": 1797784027674,
+      "uploadedAt": "2026-12-20T16:27:20.922Z"
     },
     "pdfs/mocks/ocr_persian_empire/ocr_persian_empire_mock_3_paper.pdf": {
-      "sha256": "a1fe643413fcc822b5069e0025b28f6d163b6d15ef6b5618a686aa85aeb26ebc",
-      "md5": "bd098d6700fb5018e8ee0fe34aff2a7d",
+      "sha256": "7b55babb0b16ddbb4f0aa4f9a8b969fa877eb0566965d05d238d629c17d16c4b",
+      "md5": "a9411fb2131a8f9257e975b48aadc1cb",
       "bytes": 428962,
-      "mtimeMs": 1797783485462,
-      "uploadedAt": "2026-12-20T16:18:42.166Z"
+      "mtimeMs": 1797784027330,
+      "uploadedAt": "2026-12-20T16:27:20.981Z"
     },
     "pdfs/mocks/russia_soviet_union/russia_soviet_union_mock_a_mark_scheme.pdf": {
       "sha256": "270d174308f99b04775fc1505d512224b181f08c3eb0e8a8c15d9a8c16bf4a0a",
