@@ -32,7 +32,7 @@ const AI_SHEEN_PATTERNS = [
 ];
 
 const OCR_CHAPTER_CITATION_RX =
-  /\b(?:Plutarch|Arrian|Diodorus(?:\s+Siculus)?|Herodotus|Livy|Suetonius|Dio|Cicero|Virgil|Horace|Tacitus|Polybius|Appian|Velleius|Thucydides|Xenophon|Aeschylus|Justin|Ctesias)\s+(?:Life\s+of\s+\w+\s+)?\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?/;
+  /\b(?:Plutarch|Arrian|Diodorus(?:\s+Siculus)?|Herodotus|Livy|Suetonius|(?:Cassius\s+)?Dio|Cicero|Virgil|Horace|Tacitus|Polybius|Appian|Velleius|Thucydides|Xenophon|Aeschylus|Justin|Ctesias)\s+(?:(?:Life\s+of\s+\w+|Alex\.|Ant\.|Caes\.|Pomp\.|Aug\.|Odes|Aeneid)\s+)?\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?/;
 
 const GOOGLE_FONTS_RX = /fonts\.(?:googleapis|gstatic)\.com/i;
 const SCHOOL_NAME_RX = /\bmeoncross\b/i;
@@ -519,6 +519,10 @@ function main() {
     if (OCR_CHAPTER_CITATION_RX.test(plain)) {
       const m = plain.match(OCR_CHAPTER_CITATION_RX);
       issues.push(`[ocr_chapter_citation] ${file}: ${m && m[0]}`);
+    }
+    if (/,,/.test(plain)) {
+      const m = plain.match(/.{0,20},,.{0,20}/);
+      issues.push(`[double_comma] ${file}: ${m && m[0]}`);
     }
   }
 

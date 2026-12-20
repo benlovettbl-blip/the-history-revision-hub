@@ -53,6 +53,7 @@ export const mock_exams = [
     has_mark_scheme: true,
     mark_scheme_url: 'cme_mock_b_mark_scheme.html',
     mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf',
+    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
@@ -97,6 +98,7 @@ export const mock_exams = [
     has_mark_scheme: true,
     mark_scheme_url: 'cme_mock_c_mark_scheme.html',
     mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf',
+    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
@@ -141,6 +143,7 @@ export const mock_exams = [
     has_mark_scheme: true,
     mark_scheme_url: 'cme_mock_d_mark_scheme.html',
     mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf',
+    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
@@ -185,6 +188,7 @@ export const mock_exams = [
     has_mark_scheme: true,
     mark_scheme_url: 'cme_mock_e_mark_scheme.html',
     mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf',
+    model_answers_pdf_url: '/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
@@ -222,9 +226,9 @@ export const mock_exams = [
   {
     id: 'cme_mock_radar',
     title: 'Predicted Radar Mock Paper (Unexamined Spec Gaps & Overdue Topic Forecast)',
-    paper_reference: '1HI0/22 (Paper 2)',
+    paper_reference: '1HI0/P5 (Paper 2)',
     total_marks: 32,
-    time_minutes: 50,
+    time_minutes: 55,
     has_mark_scheme: true,
     mark_scheme_url: 'cme_mock_radar_mark_scheme.html',
     questions: [

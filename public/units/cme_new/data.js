@@ -36,22 +36,54 @@ export default {
     {
       "id": "cme_mock_b",
       "title": "Predicted Mock Paper B",
-      "url": "cme_mock_b.html"
+      "url": "cme_mock_b.html",
+      "paper_pdf_url": "/pdfs/mocks/cme_new/cme_mock_b.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf",
+      "mark_scheme_pdf_url": "/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "cme_mock_b_mark_scheme.html",
+      "paper_reference": "1HI0/P5",
+      "total_marks": 32,
+      "time_minutes": 55
     },
     {
       "id": "cme_mock_c",
       "title": "Predicted Mock Paper C",
-      "url": "cme_mock_c.html"
+      "url": "cme_mock_c.html",
+      "paper_pdf_url": "/pdfs/mocks/cme_new/cme_mock_c.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf",
+      "mark_scheme_pdf_url": "/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "cme_mock_c_mark_scheme.html",
+      "paper_reference": "1HI0/P5",
+      "total_marks": 32,
+      "time_minutes": 55
     },
     {
       "id": "cme_mock_d",
       "title": "Predicted Mock Paper D",
-      "url": "cme_mock_d.html"
+      "url": "cme_mock_d.html",
+      "paper_pdf_url": "/pdfs/mocks/cme_new/cme_mock_d.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf",
+      "mark_scheme_pdf_url": "/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "cme_mock_d_mark_scheme.html",
+      "paper_reference": "1HI0/P5",
+      "total_marks": 32,
+      "time_minutes": 55
     },
     {
       "id": "cme_mock_e",
       "title": "Predicted Mock Paper E",
-      "url": "cme_mock_e.html"
+      "url": "cme_mock_e.html",
+      "paper_pdf_url": "/pdfs/mocks/cme_new/cme_mock_e.pdf",
+      "model_answers_pdf_url": "/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf",
+      "mark_scheme_pdf_url": "/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf",
+      "has_mark_scheme": true,
+      "mark_scheme_url": "cme_mock_e_mark_scheme.html",
+      "paper_reference": "1HI0/P5",
+      "total_marks": 32,
+      "time_minutes": 55
     },
     {
       "id": "cme_mock_radar",
@@ -59,7 +91,7 @@ export default {
       "url": "cme_mock_radar.html",
       "has_mark_scheme": true,
       "mark_scheme_url": "cme_mock_radar_mark_scheme.html",
-      "paper_reference": "1HI0/22 (Paper 2)",
+      "paper_reference": "1HI0/P5 (Paper 2)",
       "total_marks": 32,
       "time_minutes": 55
     },
