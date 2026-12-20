@@ -80,6 +80,7 @@ const IGCSE_EDEXCEL_UNITS = [
 
 const KS3_Y7_UNITS = new Set([
   'medieval_england',
+  'medieval_world_connected',
   'monarchy_religion_power',
   'water_and_sanitation',
   'first_british_empire',
@@ -87,6 +88,7 @@ const KS3_Y7_UNITS = new Set([
 ]);
 
 const KS3_Y8_UNITS = new Set([
+  'age_of_revolutions',
   'second_british_empire',
   'australia',
   'great_war',
@@ -94,8 +96,10 @@ const KS3_Y8_UNITS = new Set([
 ]);
 
 const KS3_Y9_UNITS = new Set([
+  'interwar_ww2',
   'the_shoah',
   'cold_war',
+  'us_civil_rights',
   'post_war_britain',
 ]);
 
@@ -123,6 +127,10 @@ const AI_SHEEN_PATTERNS = [
   { label: 'institutional monopoly', rx: /\binstitutional monopoly\b/i },
   { label: 'theological framework', rx: /\btheological framework\b/i },
 ];
+
+const EXPANDED_LLM_SHEEN_RX = /\b(nuanced|glittering|undeniably|unquestionably|wrecking ball|trailblazers?|(?<!Bayeux\s)tapestry|catalysed|catalyzed|galvanised|galvanized|cornerstone|bedrock|monolithic|indispensable)\b/gi;
+const OCR_CHAPTER_CITATION_RX = /\b(?:Plutarch|Arrian|Diodorus(?:\s+Siculus)?|Herodotus|Livy|Suetonius|Dio|Cicero|Virgil|Horace|Tacitus|Polybius|Appian|Velleius|Thucydides|Xenophon|Aeschylus|Justin|Ctesias)\s+(?:Life\s+of\s+\w+\s+)?\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?/;
+const LOWERCASE_AFTER_PERIOD_RX = /(?<!\.)(?<!\b[A-Z])(?<!\ba\.m)(?<!\bp\.m)(?<!\bD\.C)(?<!\bU\.S)(?<!\bU\.K)(?<!\b(?:e\.g|i\.e|vs|Mr|Mrs|Dr|St|No|Rev|Prof|Gen|Col|Capt|Lt|Sgt|Jr|Sr|c|p|pp|etc|fig|vol|ch|v))\.\s+[a-z]{2,}\b/;
 
 const KS3_EXTRA_SHEEN_PATTERNS = [
   { label: 'combined-arms', rx: /\bcombined-arms\b/i },
@@ -438,6 +446,8 @@ function main() {
     let structFails = 0;
     let tierOrParityFails = 0;
     let unclassified = 0;
+    let bracketWarn = 0;
+    let expandedSheenWarn = 0;
 
     const stemBuckets = {};
     const sampleIssues = [];
@@ -651,6 +661,36 @@ function main() {
               issues.push(`ai_sheen(${sheenMatches.join(',')})`);
             }
 
+            // Phase 2A & 2B hard checks across ALL tiers (and root model): OCR chapter citations, lowercase-after-period, bracket_in_essay (>=8m), and expanded_llm_sheen
+            const allProseChecks = [
+              ...ordered.map((tierObj) => ({ label: tierObj.key, text: stripHtml(extractTierText(tierObj)) })),
+              ...(countWords(rootModelText) > 0 ? [{ label: 'root', text: stripHtml(rootModelText) }] : []),
+            ];
+            for (const entry of allProseChecks) {
+              const tPlain = entry.text;
+              if (String(unitId).startsWith('ocr_') && OCR_CHAPTER_CITATION_RX.test(tPlain)) {
+                structFails++;
+                issues.push(`ocr_chapter_citation(${entry.label})`);
+              }
+              if (LOWERCASE_AFTER_PERIOD_RX.test(tPlain)) {
+                structFails++;
+                issues.push(`lowercase_after_period(${entry.label})`);
+              }
+              if (marks >= 8 && /\([^)]+\)/.test(tPlain)) {
+                bracketWarn++;
+                structFails++;
+                issues.push(`bracket_in_essay(${entry.label})`);
+              }
+              EXPANDED_LLM_SHEEN_RX.lastIndex = 0;
+              if (EXPANDED_LLM_SHEEN_RX.test(tPlain)) {
+                expandedSheenWarn++;
+                aiSheenHits++;
+                const matched = [...new Set((tPlain.match(EXPANDED_LLM_SHEEN_RX) || []).map((m) => m.toLowerCase()))];
+                issues.push(`expanded_llm_sheen(${entry.label}:${matched.join(',')})`);
+              }
+              EXPANDED_LLM_SHEEN_RX.lastIndex = 0;
+            }
+
             // AQA SPaG placement check (SPaG +4 ONLY on 1B Q4 & 2A Q4; 0 on 1A Q6 & 2B Q4)
             if (String(unitId).startsWith('aqa_') && typeof spec.spag_marks === 'number') {
               const hasSpagField = typeof q.spag_marks === 'number';
@@ -820,6 +860,8 @@ function main() {
       structFails,
       tierOrParityFails,
       unclassified,
+      bracketWarn,
+      expandedSheenWarn,
       stemBuckets,
       sampleIssues,
     });
@@ -873,6 +915,11 @@ function main() {
   }
 
   console.log(`\nOVERALL: ${grandPass}/${grandTotal} questions pass all calibration gates.`);
+  const totalBracketWarn = unitSummaries.reduce((a, s) => a + (s.bracketWarn || 0), 0);
+  const totalSheenWarn = unitSummaries.reduce((a, s) => a + (s.expandedSheenWarn || 0), 0);
+  if (totalBracketWarn > 0 || totalSheenWarn > 0) {
+    console.log(`PHASE 2B HARD GATES: bracket_in_essay=${totalBracketWarn} | expanded_llm_sheen=${totalSheenWarn}`);
+  }
   if (strict && grandPass < grandTotal) {
     process.exit(1);
   }

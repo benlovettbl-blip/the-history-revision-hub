@@ -1,133 +1,382 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>igcse_edexcel_cold_war Complete Mastery Exam Pack</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>igcse_edexcel_cold_war Complete Mastery Exam Pack</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.7pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #0f766e; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #0f766e; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #0f766e; border-bottom: 1.5px solid #0f766e; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
+  .cover { border: 2px solid #0f172a; border-top: 8px solid #0f766e; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
+  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #0f766e; text-transform: uppercase; letter-spacing: 0.7px; }
+  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
+  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #0f766e; border-bottom: 1.5px solid #0f766e; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #0f766e; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #1d4ed8; background: #eff6ff; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #1e3a8a; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 8px 12px; margin: 6px 0 8px; font-size: 9pt; border-radius: 3px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #0f766e; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 5px 0 6px 18px; padding: 0; font-size: 9pt; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.3mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9pt; }
+  .meta-box strong { display: block; color: #0f766e; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
+  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
+  .notice { border-left: 3px solid #0f766e; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
+  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
+  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
+  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
+  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #0f766e; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
+  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
+  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #0f766e; background: #f1f5f9; border: 1px dashed #0f766e; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
+  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f766e; margin: 6px 0; letter-spacing: 1px; }
+  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
+  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
+  .lines { margin-top: 5px; }
+  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
+  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
+  .ms-table th { background: #0f766e; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #0f766e; font-weight: 700; }
+  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
+  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
+  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #0f766e; text-align: center; width: 8%; }
+  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
+  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
   .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-      <div class="cover"><div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)</div><h1>Complete 4HI1/01 Opt 6 Mastery Exam Pack</h1><p>3 Timed Practice Option Sets (30m each, 45 mins each) + Full Top-Band Mark Schemes &bull; Zero SPaG Marks</p>
-        <div class="meta-grid"><div class="meta-box"><strong>Total Assessments</strong>3 Sets + 3 Mark Schemes</div><div class="meta-box"><strong>Format</strong>6m / 8m / 16m (0 SPaG)</div><div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div></div>
-        <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div></div>
-      <section class="pb"><h2>Option Question Set A: Soviet Satellite States, Iron Curtain Speech &amp; Cominform (1945–49)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about Soviet control of Eastern Europe between 1945 and 1948? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> One by one, the fragile democracies of Eastern Europe vanished behind an iron curtain of rigged ballots and midnight arrests. Local communists seized police ministries, silenced rival newspapers, and drove popular non-communist ministers into exile or prison. Behind every takeover stood Moscow’s stern oversight, binding captive capitals tightly through Cominform orders and one-sided trade deals. Stalin called it security; trapped citizens experienced total domination.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
+  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)</div>
+    <h1>Complete 4HI1/01 Opt 6 Mastery Exam Pack</h1>
+    <p>A world divided: superpower relations, 1943–72 &bull; 3 Unseen Timed Practice Papers + Full Levels 1–4 Mark Schemes &bull; Zero SPaG Marks</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Total Assessments</strong>3 Unseen Papers + 3 Mark Schemes</div>
+      <div class="meta-box"><strong>Format</strong>6m / 8m / EITHER 16m (0 SPaG)</div>
+      <div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of the Iron Curtain speech (March 1946) on superpower relations.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="instructions">
+      <strong>Pack Contents:</strong>
+      <ul>
+        <li><strong>Mock 1 (Option Question Set A):</strong> Ideology, Tehran, Marshall Plan &amp; the Division of Europe (1943–1949) — Paper &amp; Mark Scheme</li><li><strong>Mock 2 (Option Question Set B):</strong> Peaceful Coexistence, Berlin Wall &amp; Cuban Missile Crisis (1953–1962) — Paper &amp; Mark Scheme</li><li><strong>Mock 3 (Option Question Set C):</strong> Prague Spring, Brezhnev Doctrine &amp; Superpower Détente (1968–1972) — Paper &amp; Mark Scheme</li>
+      </ul>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Cominform and Comecon</li><li>Ideological expansion</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set A</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about Soviet control of Eastern Europe between 1945 and 1948? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author presents a stark, condemning impression that Moscow destroyed Eastern European independence through calculated intimidation and deception. Metaphorical phrases—“vanished behind an iron curtain” and “captive capitals”—depict entire nations swallowed by an oppressive empire. Grim nouns like “rigged ballots”, “midnight arrests”, and “silenced rival newspapers” stress lawless coercion rather than popular consent.</p><p>Content selection sharpens this critical tone decisively. The writer highlights only communist intimidation, Cominform orders, and “one-sided trade deals” while omitting Soviet fears of future German invasion or genuine post-war support for land reform among poorer peasants. The blunt closing antithesis—“Stalin called it security; trapped citizens experienced total domination”—rejects Moscow’s justification outright and cements an overwhelming impression of ruthless dictatorship.</p></div>
+    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
+  </div>
+  <section class="pb">
+<h2>Option Question Set A: Ideology, Tehran, Marshall Plan &amp; the Division of Europe (1943–1949)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the relationship between the Big Three at the Tehran Conference in November 1943? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> At Tehran, Roosevelt, Churchill, and Stalin managed to pose smiling together for photographers, united by the urgent task of defeating Hitler. Behind the warm toasts, however, quiet suspicion lingered around the table. Stalin pressed impatiently for an Allied landing in France to relieve his exhausted armies, while Churchill worried openly about Soviet troops advancing too far into Eastern Europe. Cooperation existed, yet it rested on shared enemies rather than shared trust.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of the Truman Doctrine and Marshall Plan of 1947–48 on Europe and superpower relations.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Ideological differences between the USA and the USSR were more important than the Yalta and Potsdam conferences in causing the Cold War by 1946.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Capitalism and democracy versus Communism</li><li>Disagreements over Poland and Germany in 1945</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Berlin Airlift of 1948–49 was a greater success for the Western Allies than the creation of NATO in 1949.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Allied airlift flights supplying West Berlin</li><li>Formation of NATO and West Germany in 1949</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of the Iron Curtain speech (March 1946) on superpower relations.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One immediate effect of Winston Churchill’s March 1946 Iron Curtain speech in Fulton, Missouri, was fierce diplomatic escalation between East and West. Stalin responded furiously in the Soviet newspaper <em>Pravda</em>, accusing Churchill of acting as a “warmonger” and comparing his call for an Anglo-American alliance to Hitler’s racial theories. Convinced Western democracies were uniting aggressively against socialism, Moscow accelerated its tightening grip across Poland, Hungary, and Romania, establishing Cominform in 1947 to enforce absolute loyalty.</p><p>A second far-reaching effect was permanently shifting Western public and official opinion away from wartime partnership. Sitting beside President Truman, Churchill declared that an “iron curtain” had descended from Stettin in the Baltic to Trieste in the Adriatic, warning that communist “police governments” threatened democracy worldwide. His vivid phrase defined Cold War geography for decades and built domestic political support inside the USA and Britain for tough containment policies soon launched under the Truman Doctrine.</p></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set A: Ideology, Tehran, Marshall Plan &amp; the Division of Europe (1943–1949)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about the relationship between the Big Three at the Tehran Conference in November 1943? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives the impression that Big Three unity at Tehran was real on the surface but tense underneath. Words like &quot;smiling together&quot;, &quot;warm toasts&quot;, and &quot;united by the urgent task&quot; show genuine wartime cooperation while Hitler remained unbeaten. The opening acknowledges that the leaders worked hard to appear friendly in public.</p>
+      <p>However, the phrase &quot;Behind the warm toasts&quot; shifts the tone sharply towards caution. Phrases such as &quot;quiet suspicion lingered&quot;, &quot;pressed impatiently&quot;, and &quot;worried openly&quot; reveal growing clashes over military strategy and Eastern Europe. Finishing with &quot;shared enemies rather than shared trust&quot; shows the author’s balanced yet doubtful view: the alliance held together for practical survival, not lasting friendship.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>Between 1945 and 1949, Moscow established loyal communist governments across Poland, East Germany, Czechoslovakia, Hungary, Romania, and Bulgaria. Judging Stalin’s main motive requires separating genuine defensive security fears from ideological ambition and economic exploitation. Measured carefully, protecting Soviet borders initiated the buffer-zone strategy, yet Cominform, Comecon, and communist ideology rapidly pushed Soviet policy far beyond simple border defence.</p><p>First, deep historical trauma made security protection an unmistakable priority. Twice within three decades, invading armies had torn through Eastern Europe into Russia, culminating in roughly 27 million Soviet deaths during the Second World War. With American atomic weapons threatening global power, Stalin viewed loyal, communist-led border states as an indispensable shield against renewed Western or German aggression—a demand reinforced starkly when he backed friendly regimes across Poland and Romania.</p><p>Second, Cominform and Comecon reveal systematic political and economic empire-building. Launched in 1947 to counter US containment, Cominform ordered foreign communist parties to obey Moscow blindly, stamp out independent socialists, and reject Marshall Aid. Comecon (1949) then locked satellite trade and industry tightly into Soviet priorities, stripping local resources cheaply to rebuild Russia rather than fostering balanced Eastern European recovery. Such tight command went well past securing neutral friendly neighbours.</p><p>Third, ideological expansion reinforced Stalin’s determination to dominate Eastern Europe. Marxist-Leninist doctrine taught that capitalist democracies were inevitably hostile and destined to clash with socialism. Expanding one-party communist states—dramatically completed by the February 1948 coup in democratic Czechoslovakia—simultaneously spread Soviet ideology and eliminated independent voices capable of uniting with Washington.</p><p>Overall, I agree only partially with the statement. Judging by origin, terrible wartime suffering made protective buffer states Stalin’s urgent starting motive. Yet judged by the ruthless reality of Cominform, Comecon, rigged elections, political police, and crushed dissent across six nations by 1949, defensive security merged inseparably with authoritarian empire-building, political terror, secret policing, and strict ideological control across the Eastern Bloc. Stalin’s empire left millions trapped behind the Iron Curtain until the late 1980s.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set B: The Warsaw Pact &amp; Hungarian Uprising (1955–56)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about the Soviet suppression of the Hungarian Uprising in November 1956? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> For five dizzying days, Budapest tasted fragile freedom as joyful students tore down Stalin’s bronze statue and dreamed of open elections. Then dawn broke to the grinding roar of two hundred thousand Soviet troops and steel tank columns smashing barricades across the Danube. Outgunned teenagers hurled petrol bombs while desperate radio pleas begged the West for help that never came. Within days, crushing silence settled once more across Hungary.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of the Truman Doctrine and Marshall Plan of 1947–48 on Europe and superpower relations.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major effect was rapid economic recovery in Western Europe alongside a firm commitment to containment. President Truman pledged US support to free peoples resisting Communism, starting with $400 million for Greece and Turkey in 1947. George Marshall then offered roughly $13 billion in aid to rebuild war-damaged factories, farms, and cities. This strengthened Western European democracies and cut the appeal of local Communist parties in France and Italy.</p>
+      <p>A second effect was a much sharper division of Europe into two rival blocs. Stalin rejected Marshall Aid as dollar imperialism and banned Eastern European states such as Czechoslovakia and Poland from accepting US money. In response, he created Cominform in 1947 to tighten political control and Comecon in 1949 to bind Eastern economies together. As a result, cooperation ended completely and Europe split into hostile East and West.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of the Hungarian Uprising (1956) on Cold War relations.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Ideological differences between the USA and the USSR were more important than the Yalta and Potsdam conferences in causing the Cold War by 1946.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>By 1946, the wartime Grand Alliance between the USA and the USSR had broken down into bitter rivalry. Although Yalta and Potsdam brought serious disputes into the open, deep ideological differences were the underlying cause that stopped the two superpowers from trusting each other once Hitler was defeated.</p>
+      <p>Ideology split Washington and Moscow long before 1945. The USA believed in capitalist free markets, private property, and multi-party democracy. The USSR followed Marxist-Leninist Communism, with a single party, state-controlled industry, and tight censorship. Both sides believed their system was morally right and feared the other wanted to spread globally. After the 1917 Russian Revolution and Western support for the Whites, Soviet leaders never stopped suspecting capitalist states wanted to destroy Communism.</p>
+      <p>However, the Yalta and Potsdam conferences turned those quiet suspicions into open arguments. At Yalta in February 1945, Stalin promised free elections in Poland, yet by Potsdam in July 1945 Soviet troops still occupied Eastern Europe and a Communist-led government ruled Warsaw. They also clashed over reparations from Germany, while Truman replaced the friendlier Roosevelt and secretly tested the atomic bomb before telling Stalin bluntly at Potsdam.</p>
+      <p>A third trigger in 1946 was the exchange of warning reports and speeches that hardened attitudes. George Kennan’s Long Telegram in February 1946 told Washington that the USSR was expansionist and had to be contained, while Stalin’s Novikov Telegram pictured the USA as seeking world domination. Churchill’s Iron Curtain speech in March 1946 then publicly named the growing split across Europe.</p>
+      <p>Overall, I agree with the statement. Yalta, Potsdam, and the 1946 telegrams sparked the immediate diplomatic breakdown and set off the Cold War timeline. Yet without the deep clash between capitalist democracy and Soviet Communism, disputes over Poland or German reparations could probably have been negotiated without dividing Europe for forty years.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Hungary’s decision to leave the Warsaw Pact was the main reason Khrushchev invaded Hungary in 1956.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Khrushchev’s de-Stalinisation and control of Eastern Europe</li><li>International reaction and the Suez Crisis</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set B</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about the Soviet suppression of the Hungarian Uprising in November 1956? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author crafts a moving, deeply sympathetic impression portraying Hungary’s uprising as noble, tragic defiance annihilated by ruthless imperial force. Opening phrases—“dizzying days”, “fragile freedom”, and tearing down “Stalin’s bronze statue”—establish thrilling hope immediately. Brutal sensory contrast shatters that joy: “grinding roar”, “two hundred thousand Soviet troops”, and “steel tank columns smashing barricades” depict crushing, mechanical violence.</p><p>Content selection intensifies both admiration and tragedy. Spotlighting “outgunned teenagers” fighting with “petrol bombs” and “desperate radio pleas” that received help “that never came” criticises both Soviet cruelty and silent Western passivity, while omitting Moscow’s fear of losing its Warsaw Pact flank. The eerie closing line—“crushing silence settled once more”—leaves an indelible impression of tragic defeat.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘The Berlin Airlift of 1948–49 was a greater success for the Western Allies than the creation of NATO in 1949.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Stalin’s Berlin Blockade of June 1948 was the first major physical crisis of the Cold War. Both the Berlin Airlift and the creation of NATO damaged Soviet prestige and strengthened Western unity, yet NATO proved more important in the long term because it locked the USA into defending Europe militarily for decades.</p>
+      <p>The Berlin Airlift was a huge immediate victory for the Western Allies. When Stalin cut off road, rail, and canal links to West Berlin after the Western zones introduced the Deutschmark, Truman refused either to abandon Berlin or to start a war by forcing a tank convoy through. Instead, US and British planes flew around 275,000 flights carrying food, coal, and medicine into West Berlin for nearly eleven months. By May 1949, Stalin admitted defeat and lifted the blockade without a single direct battle, making the West look calm, determined, and generous.</p>
+      <p>On the other hand, the creation of NATO in April 1949 had much deeper strategic consequences. Twelve nations including the USA, Britain, France, and Canada signed a permanent peacetime alliance promising that an attack on one member meant an attack on all. This overturned traditional American isolationism and guaranteed US troops and nuclear protection stayed in Europe against any future Soviet move.</p>
+      <p>A third connected outcome was the permanent division of Germany itself. Confidence from the crisis helped the Western zones unite into the Federal Republic of Germany in May 1949, followed by the Soviet-backed German Democratic Republic in October. That political split fixed the Cold War frontline firmly inside Germany.</p>
+      <p>Overall, I disagree with the statement. The Berlin Airlift won the urgent battle of 1948–49 and turned West Berlin into a symbol of Western freedom. However, NATO changed global security permanently by uniting Western Europe and the USA under a single military shield, which shaped the Cold War right through to the 1990s.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of the Hungarian Uprising (1956) on Cold War relations.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One major effect of the Hungarian Uprising (November 1956) was decisively strengthening Soviet authority across the newly formed Warsaw Pact (1955). When reformer Imre Nagy declared Hungary neutral and withdrew from the alliance, Khrushchev feared a chain reaction destroying Moscow’s Eastern European shield. Deploying 200,000 troops killed roughly 2,500 Hungarians, drove 200,000 refugees into Austria, installed loyal communist János Kádár, and led to Nagy’s secret execution in 1958—terrifying neighbouring states into obedience for over a decade.</p><p>A second far-reaching effect was shattering any illusion that Western powers would liberate Eastern Europe by force. Despite earlier radio broadcasts urging resistance, President Eisenhower stayed out militarily—fearful of igniting nuclear war and distracted simultaneously by the Anglo-French Suez Crisis. Protesting purely through UN resolutions revealed Washington accepted Soviet dominance east of the Iron Curtain, damaging Western moral standing among disillusioned Eastern Europeans while freezing superpower divisions rigidly across Europe into the 1960s and beyond.</p></div>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set B: Peaceful Coexistence, Berlin Wall &amp; Cuban Missile Crisis (1953–1962)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the building of the Berlin Wall in August 1961? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> Berliners woke on Sunday 13 August 1961 to a shocking sight: rolls of sharp barbed wire slicing straight through streets, tram lines, and back gardens. Within days, concrete slabs replaced the wire, watched over by armed East German guards. Khrushchev boasted the barrier kept Western spies out, yet Western reporters noticed every rifle barrel faced inwards towards East Berliners desperate to leave. Overnight, a city became a concrete scar separating mothers from sons.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of the Cuban Missile Crisis of October 1962 on superpower relations.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Khrushchev’s decision to build the Berlin Wall in 1961 was a victory for the Soviet Union.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The refugee crisis leaving East Germany</li><li>International reaction and Cold War propaganda</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The arms race during the 1950s made the Cold War more dangerous than it had been in the 1940s.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The hydrogen bomb and long-range missiles</li><li>Khrushchev’s peaceful coexistence and summits</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Hungary’s decision to leave the Warsaw Pact was the main reason Khrushchev invaded Hungary in 1956.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>In November 1956, Nikita Khrushchev crushed Hungary’s brief democratic revolt just months after preaching “peaceful coexistence”. Judging the main cause requires weighing Nagy’s specific security challenge against broader bloc fear and international opportunity. Assessed carefully, leaving the Warsaw Pact supplied the unmistakable trigger, yet preserving one-party communist control alongside Western distraction over Suez sealed the invasion.</p><p>First, Imre Nagy’s withdrawal from the Warsaw Pact directly threatened Soviet military security. Created only a year earlier in 1955 to counter West Germany joining NATO, the alliance anchored Moscow’s defensive ring in Central Europe. When Nagy declared Hungarian neutrality on 1 November 1956 and appealed to the United Nations, Khrushchev faced losing a vital strategic corridor right beside capitalist Austria—an unacceptable breach that hardened Soviet hardliners overnight.</p><p>Second, Khrushchev’s de-Stalinisation and broader control of Eastern Europe created deep panic inside the Kremlin. Having denounced Stalin’s purges in his February 1956 Secret Speech, Khrushchev had unintentionally sparked unrest across Poland and student riots in Budapest. If Hungary legally abandoned one-party communist rule and restored free elections, rival satellite states—plus hardline leaders like China’s Mao Zedong—would question Soviet authority immediately. Invasion served as a brutal warning to every Eastern European capital.</p><p>Third, the international reaction and Suez Crisis sharply lowered the risk of intervention. At the exact moment Soviet tanks circled Budapest, Britain, France, and Israel were attacking Egypt over the Suez Canal, publicly splitting Western unity and distracting US diplomacy. Knowing nuclear deterrence prevented Eisenhower from marching into Hungary, Khrushchev acted swiftly and decisively with minimal international penalty beyond stern UN speeches.</p><p>Overall, I largely agree with the statement. Measured strictly by timing, Nagy crossing the Warsaw Pact red line forced Moscow’s hand immediately. Yet judged by underlying political necessity, stopping multiparty democracy from unraveling Moscow’s entire satellite empire—exploiting Western distraction during Suez—made Khrushchev’s ruthless assault almost unavoidable across Budapest and frightened neighbouring satellite capitals into quiet obedience. Ultimately, Nagy’s neutralist leap crossed Moscow’s absolute military red line while exposing the hollow limits of Western support.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set C: The Thaw — Hotline, Test Ban Treaty &amp; Non-Proliferation Treaty (1963–68)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about the Thaw agreements between 1963 and 1968? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> Shaken by how effortlessly October 1962 nearly ended civilisation, diplomats finally replaced shouting matches with quiet telephone lines and signed treaties. Direct teletype links hummed between Washington and Moscow, atmospheric mushroom clouds vanished from peaceful skies under the Test Ban Treaty, and pledges against spreading bombs raised cautious optimism. Yet beneath those inked signatures, underground nuclear silos kept multiplying quietly across both hemispheres.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set B: Peaceful Coexistence, Berlin Wall &amp; Cuban Missile Crisis (1953–1962)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about the building of the Berlin Wall in August 1961? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives a stark, critical impression of the Berlin Wall as a cruel trap rather than a protective shield. Opening with &quot;shocking sight&quot; and &quot;rolls of sharp barbed wire slicing straight through streets&quot; creates violence and sudden disruption, as though ordinary neighbourhoods were cut apart without warning.</p>
+      <p>The author also casts doubt on Soviet claims using irony and detail. Noting Khrushchev’s boast alongside Western reporters seeing &quot;every rifle barrel faced inwards&quot; exposes the wall as a way to stop East Germans escaping, not to keep spies out. The final image of a &quot;concrete scar separating mothers from sons&quot; adds strong emotional sympathy for trapped families. Leaving out Khrushchev’s fear of losing skilled workers strengthens this condemnation of Soviet rule.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of the Test Ban Treaty (1963) and Non-Proliferation Treaty (1968) on Cold War relations.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of the Cuban Missile Crisis of October 1962 on superpower relations.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major effect was a brief push towards calmer communication and arms control because both leaders had been terrified by nuclear war. Realising slow telegrams had nearly triggered disaster during the thirteen days, Washington and Moscow set up the direct Hotline link in June 1963. Soon afterwards, in August 1963, they signed the Limited Test Ban Treaty banning nuclear tests above ground, underwater, and in space.</p>
+      <p>A second effect was a shift in the personal fortunes of both leaders and a continued arms build-up. President Kennedy emerged looking firm and statesmanlike after securing the removal of Soviet missiles from Cuba, while Khrushchev looked weak after backing down publicly despite a secret deal removing US Jupiter missiles from Turkey. That humiliation helped rival Soviet leaders remove Khrushchev in 1964 and encouraged the USSR to build far more nuclear weapons to achieve equality.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Partial Test Ban Treaty (1963)</li><li>The Nuclear Non-Proliferation Treaty (1968)</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set C</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about the Thaw agreements between 1963 and 1968? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author conveys a balanced, cautiously optimistic impression celebrating real diplomatic progress shadowed by persistent nuclear danger. Initially, calm, relief-filled imagery—“quiet telephone lines”, “hummed between Washington and Moscow”, and “atmospheric mushroom clouds vanished from peaceful skies”—contrasts constructive treaties warmly against earlier “shouting matches” and the terrifying brink of October 1962.</p><p>Yet the closing sentence introduces sober realism: “Yet beneath those inked signatures, underground nuclear silos kept multiplying quietly across both hemispheres.” Describing expansion as “quietly multiplying” implies hidden danger endured untouched. Selecting early treaties alongside continuing silos—while omitting conflicts like Vietnam or the Prague Spring—creates an unmistakable impression of welcome progress that cooled tensions without ending rivalry.</p></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Khrushchev’s decision to build the Berlin Wall in 1961 was a victory for the Soviet Union.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>By 1961, East Germany was losing its population rapidly through West Berlin, pushing Khrushchev into extreme action. Judged purely as a practical move to stop the collapse of East Germany, the Berlin Wall solved an urgent problem for Moscow. Judged by world opinion and Cold War propaganda, however, it was a humiliating blow.</p>
+      <p>In practical economic terms, the wall clearly helped East Germany survive. Between 1949 and 1961, roughly 2.7 million to 3 million East Germans crossed to the West, many of them young doctors, engineers, teachers, and skilled factory workers. That brain drain was crippling East Germany’s economy and embarrassing Walter Ulbricht’s government. Once concrete went up in August 1961, the flow of refugees fell dramatically, giving East Germany a stable workforce to recover economically during the 1960s.</p>
+      <p>Strategically, the wall also avoided direct nuclear war with the USA. After Khrushchev’s harsh ultimatum in 1958 and the tense Vienna Summit with Kennedy in June 1961, many feared Soviet troops might seize West Berlin. Instead, building the wall inside East Berlin tested Western limits cautiously. Kennedy protested but refused to knock it down, saying privately that a wall was a lot better than a war.</p>
+      <p>On the other hand, in propaganda terms, the wall was a huge defeat for the Soviet Union. It proved to the entire world that Communism could only keep its own citizens inside by surrounding them with concrete, barbed wire, and guard towers. Kennedy turned it into a triumph during his famous 1963 visit to West Berlin, where cheering crowds greeted his solidarity with free Berliners.</p>
+      <p>Overall, I only partly agree with the statement. In the short term, the wall acted as an effective emergency fix that stabilised East Germany and eased immediate risk of war over Berlin. In the longer term, however, it became a lasting symbol of Soviet oppression that damaged Communist credibility until it fell in 1989.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of the Test Ban Treaty (1963) and Non-Proliferation Treaty (1968) on Cold War relations.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One immediate effect of the Partial Test Ban Treaty (August 1963) was reducing deadly environmental fallout while creating rare diplomatic momentum between rivals. Shocked by the Cuban Missile Crisis, the USA, USSR, and Britain agreed to prohibit nuclear explosions in the atmosphere, underwater, and in outer space. Although underground testing continued, halting visible mushroom clouds reassured anxious citizens worldwide and proved superpower agreements could stick reliably even amid deep ideological distrust.</p><p>A second far-reaching effect of the Nuclear Non-Proliferation Treaty (July 1968) was containing global nuclear spread and normalising arms-control talks. Signatory nuclear states pledged never to transfer atomic weapons to non-nuclear nations, while non-nuclear countries agreed not to build them in exchange for peaceful nuclear energy aid. Despite France and China refusing initially, the treaty strengthened mutual recognition that uncontrolled nuclear danger threatened both superpowers alike—directly clearing diplomatic channels for Richard Nixon and Leonid Brezhnev’s SALT 1 summit in 1972.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘The arms race during the 1950s made the Cold War more dangerous than it had been in the 1940s.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>During the 1950s, both the USA and the USSR raced to build deadlier nuclear weapons and faster delivery systems. Because each side gained the power to destroy entire continents within minutes, the risks were certainly terrifying. Yet the fear of mutual destruction also forced cautious leaders to try diplomacy, making the picture more mixed.</p>
+      <p>The nuclear arms race clearly raised the stakes sharply. The USA exploded its first hydrogen bomb in 1952, far more powerful than the bombs dropped on Japan, and the USSR tested its own in 1953. By 1957, Moscow launched Sputnik and tested the first intercontinental ballistic missile, meaning warheads could strike American cities directly in half an hour. As stockpiles grew, both superpowers lived under the doctrine of Mutually Assured Destruction, where one mistake could wipe out civilisation.</p>
+      <p>Tensions also deepened in Europe through opposing military alliances. West Germany joined NATO in 1955, prompting Khrushchev to create the Warsaw Pact the same year. That locked Eastern and Western Europe into heavily armed blocs, confirmed by the brutal Soviet crushing of the Hungarian Uprising in 1956 when the USA refused to risk nuclear war to intervene.</p>
+      <p>At the same time, the 1950s also saw cautious moves towards reducing direct danger. After Stalin died in 1953, Khrushchev talked about peaceful coexistence and criticised Stalin in 1956. Leaders met face to face at Geneva in 1955 and Khrushchev toured the USA in 1959, showing both sides wanted to talk rather than fight blindly, even if the U-2 spy plane crisis of 1960 ruined the Paris Summit.</p>
+      <p>Overall, I largely agree with the statement. The 1940s had serious flashpoints like the Berlin Blockade, yet only America held the bomb for most of the decade. By the late 1950s, hydrogen bombs, ballistic missiles, and armed alliances meant any miscalculation carried catastrophic global danger.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>Between 1963 and 1968, terrifying memories of the Cuban Missile Crisis pushed Washington and Moscow toward a cautious “Thaw”. Judging the most important step requires comparing emergency accident prevention against binding weapons treaties and global reach. Measured carefully, while the Hotline transformed rapid crisis management, the Non-Proliferation and Test Ban treaties delivered deeper, broader structural curbs on nuclear danger.</p><p>First, the Hotline (June 1963) solved the terrifying problem of slow crisis communication. During October 1962, leaders had relied on sluggish encrypted cables taking hours to translate—leaving deadly room for miscalculation. Installing a permanent direct teletype link between the White House and Kremlin let presidents talk instantly during emergencies (tested constructively during the 1967 Arab-Israeli War), protecting humanity directly against accidental catastrophe.</p><p>Second, the Partial Test Ban Treaty (August 1963) achieved sweeping environmental relief and psychological momentum. Signed by the USA, USSR, and Britain—and soon over a hundred nations—it outlawed testing in the atmosphere, underwater, and outer space. While underground detonations persisted and France and China abstained, halting radioactive fallout eased intense public terror worldwide and established durable proof that treaties between Cold War enemies could be signed and obeyed.</p><p>Third, the Nuclear Non-Proliferation Treaty (July 1968) delivered the broadest long-term security framework. Recognising that unchecked weapons spread would destabilise every region, nuclear powers pledged not to share atomic bombs while non-nuclear signatories foreswore building them. That remarkable landmark—signed even amid rising tension over Vietnam and Czechoslovakia—showed superpower common interest outlasted local disputes and directly opened negotiations for SALT 1.</p><p>Overall, I disagree slightly that the Hotline alone was the single most important step of 1963–68. For sheer emergency protection, nothing rivalled instant leader-to-leader communication; yet judged by binding international law, global participation, and lasting foundation for Détente, the Test Ban and Non-Proliferation treaties carried wider historic impact across the globe during the late 1960s and early 1970s. Together with the Hotline, they proved superpower rivals could build practical guardrails even while sharp ideological disagreements persisted.</p></div>
-    </div></section>
-    </body></html>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set C: Prague Spring, Brezhnev Doctrine &amp; Superpower Détente (1968–1972)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the Prague Spring reforms in Czechoslovakia in 1968? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> In the spring of 1968, Prague felt like a city waking from a long grey winter. Alexander Dubček lifted harsh censorship, promised citizens freedom to travel abroad, and spoke warmly of socialism with a human face. Writers debated openly in cafés while students cheered hopes of fair courts and honest trade unions. Yet in Moscow, Brezhnev watched every headline with growing alarm, convinced that one relaxed border would unravel the entire Warsaw Pact.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of the Moscow–Washington Hotline and Limited Test Ban Treaty of 1963 on superpower relations.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Mutual fear of nuclear war was the main reason both superpowers moved towards Détente between 1969 and 1972.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The cost of the nuclear arms race and Vietnam</li><li>Nixon’s visit to China and SALT 1</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Prague Spring of 1968 was more damaging to the Soviet Union than the Hungarian Uprising of 1956.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Brezhnev Doctrine and splits among Communists</li><li>Western criticism and loss of trust in Soviet rule</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    </div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set C: Prague Spring, Brezhnev Doctrine &amp; Superpower Détente (1968–1972)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about the Prague Spring reforms in Czechoslovakia in 1968? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives a hopeful, uplifting impression of the Prague Spring as a moment of fresh freedom. Opening with the simile &quot;like a city waking from a long grey winter&quot; suggests Communist rule before 1968 was dull and stifling. Warm language such as &quot;lifted harsh censorship&quot;, &quot;debated openly&quot;, and &quot;cheered hopes&quot; presents Dubček’s reforms as popular, peaceful, and supported by ordinary writers and students.</p>
+      <p>In the last sentence, the word &quot;Yet&quot; introduces threat and foreboding. Shifting straight to Brezhnev watching &quot;with growing alarm&quot; foreshadows the invasion, suggesting the reforms were doomed because Moscow feared losing control of the Warsaw Pact. Choosing to focus on joyful cafés and Moscow’s alarm without mentioning conservative Czechoslovak Communists opposing Dubček creates an impression of innocent optimism facing heavy Soviet fear.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of the Moscow–Washington Hotline and Limited Test Ban Treaty of 1963 on superpower relations.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One immediate effect was faster, safer communication between the White House and the Kremlin during emergencies. After the slow telegram delays of the Cuban Missile Crisis nearly triggered disaster in October 1962, both superpowers installed a direct teletype Hotline in June 1963. This allowed Kennedy and Khrushchev, and later presidents and premiers, to contact one another directly within minutes and reduce the risk of accidental nuclear war.</p>
+      <p>A second effect was the start of limited cooperation on controlling nuclear testing and rebuilding trust. Signed in August 1963 by the USA, USSR, and Britain, the Limited Test Ban Treaty outlawed nuclear explosions in the atmosphere, underwater, and in outer space, forcing tests underground and cutting dangerous radioactive fallout. Although both sides kept building missiles, the treaty paved the way for the 1968 Non-Proliferation Treaty and Détente.</p>
+    </div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Mutual fear of nuclear war was the main reason both superpowers moved towards Détente between 1969 and 1972.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between 1969 and 1972, the USA and USSR moved from tense rivalry towards Détente, marked by summits and major treaties. Fear of nuclear war after Cuba always sat in the background, yet economic pressures and clever triangular diplomacy with China were equally decisive in making Détente happen by 1972.</p>
+      <p>Nuclear fear clearly pushed both sides to talk. After the near-disaster of the Cuban Missile Crisis in 1962, leaders understood that unchecked missile growth increased the risk of accidental war. By 1969, the USSR had nearly caught up with the USA in missile numbers, meaning both sides accepted parity. Limiting launchers through the SALT 1 treaty of May 1972 helped reduce the danger of a sudden first strike while keeping deterrence steady.</p>
+      <p>Economic pressure also drove Washington and Moscow towards cooperation. For the USA, fighting the Vietnam War cost billions of dollars, fuelled inflation, and caused bitter protests at home. Nixon wanted to spend less on weapons and bring troops home honourably. For the USSR, spending heavily on tanks and missiles left consumer goods scarce, farming weak, and living standards stuck behind the West. Cutting the arms race promised savings and access to Western grain and technology.</p>
+      <p>A third decisive factor was Henry Kissinger and Richard Nixon’s opening to China. Because China and the USSR had fallen out badly by 1969, Nixon visited Beijing in February 1972 to improve US-Chinese relations. That worried Brezhnev deeply: fearing a US-Chinese alliance against Moscow, the Soviet leader grew far more eager to welcome Nixon to Moscow in May 1972 and sign SALT 1.</p>
+      <p>Overall, I only partly agree with the statement. Fear of nuclear war laid the groundwork back in the 1960s and encouraged arms treaties. However, the real timing of Détente between 1969 and 1972 was driven just as strongly by heavy economic costs, America’s trouble in Vietnam, and Nixon’s move towards China.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘The Prague Spring of 1968 was more damaging to the Soviet Union than the Hungarian Uprising of 1956.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Both the Hungarian Uprising of 1956 and the Prague Spring of 1968 ended with Soviet tanks restoring Communist rule. Comparing their damage to the USSR, Hungary caused worse bloodshed and shocked the world first, while Czechoslovakia exposed deeper, longer-lasting political splits inside the Communist movement itself.</p>
+      <p>In 1956, Hungary caused huge immediate outrage. Imre Nagy announced Hungary would leave the Warsaw Pact and hold free elections, prompting Khrushchev to invade Budapest in November. Around 20,000 Hungarians were killed in fierce street fighting and Nagy was later executed. That shattered Khrushchev’s claim of peaceful coexistence, alienated Western Communists who quit their parties in disgust, and damaged Soviet reputation worldwide.</p>
+      <p>Czechoslovakia in 1968 was less bloody because Dubček ordered no armed resistance, yet it severely undermined Communist unity. Roughly 500,000 Warsaw Pact troops rolled into Prague in August to stop reforms that stayed loyal to socialism. Worse for Moscow, the Brezhnev Doctrine openly admitted Soviet control depended on military force. Yugoslavia, Romania, and China sharply condemned Moscow’s bullying, and the split with China deepened into border clashes in 1969.</p>
+      <p>A third angle is how each crisis affected the Cold War timetable with the West. Hungary paused summit diplomacy briefly, while Prague delayed US-Soviet arms talks in 1968 before Nixon pushed ahead with Détente anyway. Inside Eastern Europe, however, Prague crushed the dream that Communism could reform peacefully from within, encouraging future underground movements to distrust the system completely.</p>
+      <p>Overall, I only slightly disagree with the statement. Judged by shock, casualties, and hypocrisy after de-Stalinisation, Hungary 1956 struck harder on the day. Yet judged by lasting damage to Communist unity—especially with China, Romania, and reform-minded citizens inside Eastern Europe—the Prague Spring of 1968 proved harder for Moscow to recover from.</p>
+    </div>
+  </div>
+
+</section>
+  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+</body>
+</html>

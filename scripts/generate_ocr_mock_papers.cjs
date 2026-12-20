@@ -3,10 +3,10 @@
  *
  * Compiles 12 Standalone Timed OCR GCSE (9–1) Ancient History (J198) Exam-Hall Mock Question Papers (8p each)
  * and 12 Separate Teacher Mark Schemes & Green-Quoted Level-5 WAGOLL PDFs across all 4 OCR courses:
- *   - ocr_persian_empire (J198/01 Section A — 65 Marks [60 + 5 SPaG], 65 mins, Q1–Q5*)
- *   - ocr_alexander (J198/01 Section D — 45 Marks [0 SPaG], 45 mins, Q16–Q20*)
- *   - ocr_foundations_of_rome (J198/02 Section A — 65 Marks [60 + 5 SPaG], 65 mins, Q1–Q5*; Q5* >= 2 eras)
- *   - ocr_cleopatra (J198/02 Section C — 45 Marks [0 SPaG], 45 mins, Q11–Q15*)
+ *   - ocr_persian_empire (J198/01 Section A — 60 Marks [55 + 5 SPaG], 66 mins, Q1–Q5*)
+ *   - ocr_alexander (J198/01 Section D — 45 Marks [0 SPaG], 54 mins, Q16–Q20*)
+ *   - ocr_foundations_of_rome (J198/02 Section A — 60 Marks [55 + 5 SPaG], 66 mins, Q1–Q5*; Q5* >= 2 eras)
+ *   - ocr_cleopatra (J198/02 Section C — 45 Marks [0 SPaG], 54 mins, Q11–Q15*)
  *
  * Strictly replaces the 4 temporary ocr_*_mock_pack.pdf bridge files and wires clean metadata into
  * data/ocr_*.json, public/data/ocr_*.json, units/ocr_<course>/data.js, and public/units/ocr_<course>/data.js.
@@ -20,7 +20,7 @@ const { OCR_DEPTH_META, ALEXANDER_MOCKS, CLEOPATRA_MOCKS } = require('./componen
 
 const ROOT = path.resolve(__dirname, '..');
 const PREVIEW_DIR =
-  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\4cc98485-3008-4d73-a35d-4d17247a466c\\scratch\\mock_previews';
+  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\bf029460-bb4c-4ab1-8e73-df30f3a2a5fa\\scratch\\mock_previews';
 
 function validateCourseData(meta, mocks) {
   if (!Array.isArray(mocks) || mocks.length !== 3) {
@@ -83,7 +83,7 @@ function wireUnitMetadata(meta, mocks) {
     mark_scheme_url: `/units/${meta.unitId}/${m.msId}.html`,
     mark_scheme_pdf_url: `/pdfs/mocks/${meta.unitId}/${m.msId}.pdf`,
     paper_reference: meta.paperCodeShort,
-    total_marks: meta.studyType === 'period' ? 65 : 45,
+    total_marks: meta.studyType === 'period' ? 60 : 45,
     time_minutes: meta.timeMins,
     spag_marks: meta.studyType === 'period' ? 5 : 0,
   }));

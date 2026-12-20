@@ -5,8 +5,8 @@
  * Separate Teacher Mark Scheme Compiler.
  *
  * Strictly adheres to:
- *  - OCR Period Study (J198/01 Sec A, J198/02 Sec A): 65 Marks (60 + 5 SPaG), 65 mins, Q1-Q5*
- *  - OCR Depth Study (J198/01 Sec D, J198/02 Sec C): 45 Marks (0 SPaG), 45 mins, Q16-Q20* / Q11-Q15*
+ *  - OCR Period Study (J198/01 Sec A, J198/02 Sec A): 60 Marks (55 + 5 SPaG), 66 mins, Q1-Q5*
+ *  - OCR Depth Study (J198/01 Sec D, J198/02 Sec C): 45 Marks (0 SPaG), 54 mins, Q16-Q20* / Q11-Q15*
  *  - Zero awarding-body trade dress / barcodes / registration marks
  *  - Non-endorsement footer ("HistoryStep • Independent Practice Paper • Not endorsed by OCR")
  *  - Green-Quoted Level-5 WAGOLLs (<mark class="ocr-quote-green">) in Teacher Mark Schemes ONLY
@@ -167,7 +167,7 @@ function buildPeriodPaperPages(meta, mock) {
           <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
             <div>
               <div style="font-size:13pt;font-weight:800;margin-bottom:2px;">${esc(mock.paperLabel)}</div>
-              <div style="font-size:8.8pt;color:#18181b;">Time allowed: 1 hour 5 minutes (65 minutes)</div>
+              <div style="font-size:8.8pt;color:#18181b;">Time allowed: 1 hour 6 minutes (66 minutes)</div>
             </div>
             <div style="border:1.5px solid #000;border-radius:6px;padding:4px 10px;text-align:right;background:#f4f4f5;">
               <div style="font-size:7pt;font-weight:700;text-transform:uppercase;">Syllabus alignment</div>
@@ -188,8 +188,8 @@ function buildPeriodPaperPages(meta, mock) {
           </div>
           <div style="width:120px;border:1.5px solid #000;border-radius:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:8pt;font-weight:700;text-align:center;padding:4px;">
             <div>Total Marks</div>
-            <div style="font-size:13.5pt;font-weight:900;">65</div>
-            <div style="font-size:7pt;">(60 + 5 SPaG)</div>
+            <div style="font-size:13.5pt;font-weight:900;">60</div>
+            <div style="font-size:7pt;">(55 + 5 SPaG)</div>
           </div>
         </div>
 
@@ -309,7 +309,7 @@ function buildPeriodPaperPages(meta, mock) {
         </div>
         <div style="border-top:2px solid #000;padding-top:8px;margin-top:6px;display:flex;justify-content:space-between;font-weight:900;font-size:9.5pt;">
           <div>END OF QUESTION PAPER</div>
-          <div>TOTAL MARKS FOR SECTION = 65 (60 + 5 SPaG)</div>
+          <div>TOTAL MARKS FOR SECTION = 60 (55 + 5 SPaG)</div>
         </div>
       </div>
       ${renderFooter(8, false)}
@@ -350,7 +350,7 @@ function buildDepthPaperPages(meta, mock) {
           <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:8px;">
             <div>
               <div style="font-size:13pt;font-weight:800;margin-bottom:2px;">${esc(mock.paperLabel)}</div>
-              <div style="font-size:8.8pt;color:#18181b;">Time allowed: 45 minutes</div>
+              <div style="font-size:8.8pt;color:#18181b;">Time allowed: 54 minutes</div>
             </div>
             <div style="border:1.5px solid #000;border-radius:6px;padding:4px 10px;text-align:right;background:#f4f4f5;">
               <div style="font-size:7pt;font-weight:700;text-transform:uppercase;">Syllabus alignment</div>

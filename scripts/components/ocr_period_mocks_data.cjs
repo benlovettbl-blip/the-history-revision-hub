@@ -2,8 +2,8 @@
  * scripts/components/ocr_period_mocks_data.cjs
  *
  * 3 Complete Standalone OCR J198 Period Study Mock Papers & Green-Quoted WAGOLLs each for:
- *   - ocr_persian_empire (J198/01 Section A — 65 Marks [60 + 5 SPaG], 65 mins)
- *   - ocr_foundations_of_rome (J198/02 Section A — 65 Marks [60 + 5 SPaG], 65 mins; Q5* >= 2 eras)
+ *   - ocr_persian_empire (J198/01 Section A — 60 Marks [55 + 5 SPaG], 66 mins)
+ *   - ocr_foundations_of_rome (J198/02 Section A — 60 Marks [55 + 5 SPaG], 66 mins; Q5* >= 2 eras)
  */
 
 const q = (s) => `<mark class="ocr-quote-green">“${s}”</mark>`;
@@ -17,8 +17,8 @@ const OCR_PERIOD_META = {
     studyType: 'period',
     twoEraRule: false,
     accent: '#0f172a',
-    marksBanner: '65 Marks (60 + 5 SPaG)',
-    timeMins: 65,
+    marksBanner: '60 Marks (55 + 5 SPaG)',
+    timeMins: 66,
   },
   ocr_foundations_of_rome: {
     unitId: 'ocr_foundations_of_rome',
@@ -28,8 +28,8 @@ const OCR_PERIOD_META = {
     studyType: 'period',
     twoEraRule: true,
     accent: '#7f1d1d',
-    marksBanner: '65 Marks (60 + 5 SPaG)',
-    timeMins: 65,
+    marksBanner: '60 Marks (55 + 5 SPaG)',
+    timeMins: 66,
   },
 };
 

@@ -1,48 +1,98 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 1 — 4HI1/01 Opt 6 (Early Enquiries)</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mock 1 — 4HI1/01 Opt 6 (Origins &amp; Early Cold War)</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.7pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #0f766e; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #0f766e; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #0f766e; border-bottom: 1.5px solid #0f766e; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
+  .cover { border: 2px solid #0f172a; border-top: 8px solid #0f766e; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
+  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #0f766e; text-transform: uppercase; letter-spacing: 0.7px; }
+  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
+  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #0f766e; border-bottom: 1.5px solid #0f766e; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #0f766e; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #1d4ed8; background: #eff6ff; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #1e3a8a; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 8px 12px; margin: 6px 0 8px; font-size: 9pt; border-radius: 3px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #0f766e; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 5px 0 6px 18px; padding: 0; font-size: 9pt; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.3mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9pt; }
+  .meta-box strong { display: block; color: #0f766e; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
+  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
+  .notice { border-left: 3px solid #0f766e; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
+  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
+  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
+  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
+  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #0f766e; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
+  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
+  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #0f766e; background: #f1f5f9; border: 1px dashed #0f766e; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
+  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f766e; margin: 6px 0; letter-spacing: 1px; }
+  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
+  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
+  .lines { margin-top: 5px; }
+  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #0f766e; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
+  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
+  .ms-table th { background: #0f766e; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #0f766e; font-weight: 700; }
+  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
+  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
+  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #0f766e; text-align: center; width: 8%; }
+  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
+  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
   .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-    <div class="cover"><div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)</div><h1>Mock 1 — 4HI1/01 Opt 6 (Early Enquiries)</h1><p>A world divided: superpower relations, 1943–72 • Pearson Edexcel 4HI1/01 Opt 6 (Paper 1 Depth Study) • Zero SPaG Marks</p>
-      <div class="meta-grid"><div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div><div class="meta-box"><strong>Suggested Time</strong>45 mins</div><div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 6 (2027–2029)</div></div>
-      <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div></div>
-    <h2>Option Question Set A: Soviet Satellite States, Iron Curtain Speech &amp; Cominform (1945–49)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about Soviet control of Eastern Europe between 1945 and 1948? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> One by one, the fragile democracies of Eastern Europe vanished behind an iron curtain of rigged ballots and midnight arrests. Local communists seized police ministries, silenced rival newspapers, and drove popular non-communist ministers into exile or prison. Behind every takeover stood Moscow’s stern oversight, binding captive capitals tightly through Cominform orders and one-sided trade deals. Stalin called it security; trapped citizens experienced total domination.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
+  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 6 (2027–2029)</div>
+    <h1>Mock 1 — 4HI1/01 Opt 6 (Origins &amp; Early Cold War)</h1>
+    <p>A world divided: superpower relations, 1943–72 &bull; Pearson Edexcel 4HI1/01 Opt 6 (Paper 1 Depth Study) &bull; Zero SPaG Marks</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
+      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
+      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/01 Opt 6 (2027–2029)</div>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of the Iron Curtain speech (March 1946) on superpower relations.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="instructions">
+      <strong>Instructions to Candidates:</strong>
+      <ul>
+        <li>Structure: (a) 6m + (b) 8m + EITHER (c)(i) OR (c)(ii) 16m = 30 Marks.</li>
+        <li>For part (c), answer <strong>EITHER (c)(i) OR (c)(ii)</strong>. Do not answer both.</li>
+        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
+        <li>Use the printed extracts/sources where directed and bring in accurate own knowledge.</li>
+      </ul>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Cominform and Comecon</li><li>Ideological expansion</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
+  </div>
+  <h2>Option Question Set A: Ideology, Tehran, Marshall Plan &amp; the Division of Europe (1943–1949)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the relationship between the Big Three at the Tehran Conference in November 1943? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> At Tehran, Roosevelt, Churchill, and Stalin managed to pose smiling together for photographers, united by the urgent task of defeating Hitler. Behind the warm toasts, however, quiet suspicion lingered around the table. Stalin pressed impatiently for an Allied landing in France to relieve his exhausted armies, while Churchill worried openly about Soviet troops advancing too far into Eastern Europe. Cooperation existed, yet it rested on shared enemies rather than shared trust.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of the Truman Doctrine and Marshall Plan of 1947–48 on Europe and superpower relations.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Ideological differences between the USA and the USSR were more important than the Yalta and Potsdam conferences in causing the Cold War by 1946.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Capitalism and democracy versus Communism</li><li>Disagreements over Poland and Germany in 1945</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Berlin Airlift of 1948–49 was a greater success for the Western Allies than the creation of NATO in 1949.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Allied airlift flights supplying West Berlin</li><li>Formation of NATO and West Germany in 1949</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Pearson Edexcel International GCSE (4HI1)</span><span>Zero SPaG Marks</span></div>
-  </body></html>
+
+  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+</body>
+</html>

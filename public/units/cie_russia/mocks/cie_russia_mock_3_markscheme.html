@@ -1,33 +1,60 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework Mark Scheme</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</title><style>
   @page { size: A4; margin: 12mm 13mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.8pt; line-height: 1.45; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.5pt; line-height: 1.44; }
   .cover { border: 2px solid #0f172a; border-top: 8px solid #b91c1c; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #b91c1c; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #b91c1c; border-bottom: 1.5px solid #b91c1c; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 8pt; font-weight: 800; color: #b91c1c; text-transform: uppercase; letter-spacing: 0.6px; }
+  h1 { font-family: Georgia, serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; }
+  h2 { font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: #b91c1c; border-bottom: 1.5px solid #b91c1c; padding-bottom: 3px; margin: 12px 0 6px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #b91c1c; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #b91c1c; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.5mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #b91c1c; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9.1pt; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
+  .meta-box strong { display: block; color: #b91c1c; font-size: 7.3pt; text-transform: uppercase; }
+  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #b91c1c; padding: 8px 11px; margin: 8px 0 11px; page-break-inside: avoid; background: #fef2f2; border-radius: 2px; }
+  .q-head { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #b91c1c; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.6pt; white-space: nowrap; flex-shrink: 0; }
+  .q-stem { font-family: Arial, Helvetica, sans-serif; font-size: 8.3pt; font-weight: 700; color: #1e293b; margin: 2px 0 6px; }
+  .lvl-table { width: 100%; border-collapse: collapse; margin: 4px 0 7px; font-family: Arial, Helvetica, sans-serif; font-size: 7.4pt; background: #fff; }
+  .lvl-table th, .lvl-table td { border: 1px solid #cbd5e1; padding: 3px 6px; text-align: left; vertical-align: top; }
+  .lvl-table th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
+  .model-lbl { font-family: Arial, Helvetica, sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase; color: #b91c1c; margin: 5px 0 2px; }
+  .ms-card p { margin: 3px 0 5px; font-size: 8.8pt; line-height: 1.42; }
+  .ind { font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #334155; background: #fff; border: 1px solid #e2e8f0; padding: 4px 7px; margin: 4px 0 6px; }
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: Arial, Helvetica, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
 </style></head><body>
-    <div class="cover"><div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) • Depth Study C (2027–2029)</div><h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1><p>Russia, 1905–41 • (a) 15m Account (AO1) + (b) 25m Discussion (AO2) • Zero SPaG Marks</p>
-      <div class="meta-grid"><div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div><div class="meta-box"><strong>Suggested Time</strong>1 hr</div><div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div></div>
-      <div class="notice"><strong>Independence Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. Independent commercial educational resource authored by HistoryStep — not endorsed by Cambridge International Education.</div></div>
-    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks • Zero SPaG)</h2>
-    <div class="ms-card"><div class="q-head"><span>(a) 15m Write an Account (AO1)</span><span class="mark-pill">15m • 0 SPaG</span></div><div><p>First, Stalin needed to halt chaotic labour turnover harming Five-Year Plan quotas. Exhausted by cramped barracks, rationing, and dangerous shifts, workers frequently drifted between factories hunting better conditions. December 1932 internal passports restricted city residence and stamped job changes, while denying passports to peasants stopped starving villagers flooding into towns.</p>
-<p>Second, growing danger of European war pushed total state discipline. By 1940, strict decrees punished twenty minutes’ lateness with pay cuts or prison and turned quitting without permission into a crime. With compliant trade unions focused purely on production, Stalin kept Soviet mines and tank plants running at ruthless wartime speed. Strict movement and labour laws turned economic modernisation into tight police control over workers’ and peasants’ daily lives.</p></div></div>
-    <div class="ms-card"><div class="q-head"><span>(b) 25m Discuss the Extent / Impact (AO2)</span><span class="mark-pill">25m • 0 SPaG</span></div><div><p>On the one hand, Stalinist modernisation delivered visible gains for certain groups—especially young urban workers. Official unemployment vanished, literacy surged past eighty per cent, free healthcare and subsidised canteens spread, and grand public landmarks like the glittering 1935 Moscow Metro and workers’ clubs built genuine pride. Meanwhile, millions of women broke into heavy industry, tractor driving, engineering, and medicine backed by state nurseries.</p>
-<p>On the other hand, everyday life worsened sharply in comfort, equality, and freedom for the majority. Urban families crammed into shared kommunalka flats or barracks under strict food rationing until 1935, while internal passports (1932) and harsh 1940 lateness laws curtailed freedom. Women endured unequal pay alongside the Great Retreat’s 1936 abortion ban and exhausting double shifts. Crucially, rural peasants faced catastrophic famine and virtual serfdom without passports, while ethnic minorities endured compulsory Russification and brutal 1937 deportations of 172,000 Soviet Koreans.</p>
-<p>Overall, I largely disagree with the statement. While Stalin brought literacy, jobs, and proud public monuments, chronic shortages, destroyed freedoms, famine, and terror meant life remained extraordinarily harsh for most Soviet citizens. A minority of loyal urban workers and skilled professionals gained real pride and mobility under Stalin. For most citizens—trapped by shortages, discipline, famine, terror, or forced deportation—everyday life stayed extraordinarily hard. On balance, genuine literacy and industrial pride cannot outweigh severe shortages, repression, famine, and terror experienced by most Soviet citizens.</p></div></div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE (0470/0977)</span><span>Zero SPaG Marks</span></div>
+    <div class="cover">
+      <div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) &bull; Depth Study C (2027–2029)</div>
+      <h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1>
+      <p style="font-family:Arial,Helvetica,sans-serif;font-size:9.8pt;color:#334155;margin:4px 0 0;">Russia, 1905–41 &bull; (a) 15m Account (AO1) + (b) 25m Discussion (AO2) &bull; Zero SPaG Marks</p>
+      <div class="meta-grid">
+        <div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div>
+        <div class="meta-box"><strong>Time Allowed</strong>1 hr</div>
+        <div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div>
+      </div>
+      <div class="notice"><strong>Independence &amp; Non-Endorsement Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. This original HistoryStep practice assessment is independently authored and is <strong>not endorsed by Cambridge International Education</strong>. Zero live exam paper wording is reproduced. Zero SPaG marks apply.</div>
+    </div>
+    
+    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks &bull; Zero SPaG)</h2>
+    <div class="ms-card">
+      <div class="q-head"><span>Part (a) &bull; Write an Account (AO1)</span><span class="mark-pill">15m &bull; 0 SPaG</span></div>
+      <div class="q-stem">Write an account of how Stalin’s policies changed everyday life for workers, peasants, women and ethnic minorities in the Soviet Union between 1928 and 1941.</div>
+      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Well-structured, detailed chronological account focused tightly on the prompt with accurate names, dates and developments.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Clear narrative showing accurate knowledge of the main events, though sequence or depth may be uneven in places.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>Simple or fragmented factual points with limited chronological structure.</td></tr></table>
+      <div class="ind"><strong>Indicative Content:</strong> Sequence Five-Year Plans, urban barracks and Magnitogorsk, internal passports in December 1932, collectivisation and the 1932–33 famine, the 1936 Great Retreat and 1937 minority deportations.</div>
+      <div class="model-lbl">Indicative Top-Band Answer (13–15/15)</div>
+      <p>Between 1928 and 1941, Joseph Stalin transformed almost every aspect of daily life inside the Soviet Union to drive rapid industrialisation. Under the First Five-Year Plan beginning in 1928, millions of villagers moved or were sent to huge new industrial towns like Magnitogorsk to build steelworks and factories. Living conditions were harsh, with crowded barracks, shared kommunalka flats, and rationing for bread, meat and soap until 1935. In December 1932, the government introduced internal passports to stop tired workers drifting between jobs, while denying passports to peasants tied them tightly to collective farms.</p>
+<p>In the countryside, collectivisation forced peasants onto state-run kolkhoz farms starting in 1929. Families who resisted had land seized, and millions classified as kulaks were deported to Siberia or executed. Unrealistic grain quotas stripped villages bare and triggered devastating famine across Ukraine and southern Russia in 1932 and 1933, killing millions.</p>
+<p>Family policy and minority rights shifted just as sharply. In the early 1930s, millions of women entered factories, medicine and engineering backed by state nurseries. However, in 1936 Stalin’s Great Retreat reversed earlier freedoms by banning abortion and making divorce harder to raise birth rates. Ethnic minorities faced growing Russification in schools, culminating in brutal 1937 deportations of around 172,000 Soviet Koreans. By 1940, harsh wartime labour decrees punished arriving twenty minutes late with pay cuts or prison, turning daily work into strict state discipline.</p>
+    </div>
+    <div class="ms-card">
+      <div class="q-head"><span>Part (b) &bull; Discuss Extent / Importance (AO2)</span><span class="mark-pill">25m &bull; 0 SPaG</span></div>
+      <div class="q-stem">Discuss the extent to which Soviet people benefited from Stalin’s social and economic policies between 1928 and 1941.</div>
+      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L5 (21–25m)</strong></td><td>Explains multiple facets or arguments using precise evidence, directly compares their importance, and sustains a supported judgement throughout.</td></tr><tr><td><strong>L4 (16–20m)</strong></td><td>Explains more than one facet clearly with strong factual support and reaches a reasoned overall conclusion.</td></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Explains one facet well or describes several without firm analysis. Single-facet answers are capped at 15 marks.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Describes relevant developments or makes basic assertions with limited explanation.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>General comments or brief factual recall with little focus on the question.</td></tr></table>
+      <div class="ind"><strong>Indicative Content:</strong> Multi-facet balance: gains in literacy, employment, healthcare, women’s entry to industry and the 1935 Moscow Metro vs kommunalka housing, rationing, internal passports, 1940 labour laws, Holodomor famine, double shifts, Russification and deportations.</div>
+      <div class="model-lbl">Indicative Top-Band Answer (21–25/25)</div>
+      <p>Assessing whether Soviet people benefited from Stalin’s policies between 1928 and 1941 requires weighing visible social modernisation against severe material hardship and lost freedoms. There is genuine evidence that certain groups—especially young urban workers—gained new opportunities. Official unemployment disappeared as heavy industry expanded rapidly during the 1930s. Mass literacy campaigns pushed basic reading and writing past eighty per cent, free healthcare and subsidised factory canteens became widespread, and proud landmarks such as the 1935 Moscow Metro gave city residents a sense of national progress. Meanwhile, millions of women entered heavy industry, tractor driving and technical colleges supported by state nurseries, breaking traditional barriers to paid work.</p>
+<p>For the majority of Soviet citizens, however, these gains came at a devastating cost. In towns, families squeezed into single rooms inside shared kommunalka flats with poor sanitation and chronic shortages of clothing and shoes. Strict rationing persisted until 1935, and December 1932 internal passports alongside tough 1940 labour laws stripped workers of basic freedom to move or change jobs. Women also endured unequal pay and exhausting double shifts, doing full factory hours before queueing for food and running homes after the 1936 ban on abortion.</p>
+<p>Conditions outside loyal urban circles were far worse. Collectivisation destroyed independent farming and caused the catastrophic 1932–33 famine, leaving surviving peasants virtually trapped on collective farms without passports. Ethnic minorities faced compulsory Russian language rules and terrifying mass deportations such as the 1937 removal of Soviet Koreans, while the Great Terror filled Gulag labour camps with innocent citizens.</p>
+<p>Overall, most Soviet citizens did not benefit overall between 1928 and 1941. Real advances in jobs, literacy and public pride improved life for a minority of loyal city dwellers, yet famine, cramped housing, crushed freedoms and police terror outweighed those gains for the majority.</p>
+    </div>
+    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE 0470/0977</span><span>Independent Practice Resource &bull; Zero SPaG Marks</span></div>
   </body></html>

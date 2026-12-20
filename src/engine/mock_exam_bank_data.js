@@ -81,7 +81,7 @@ const cieBankPromises = new Map();
 
 export function ensureCieMockBank(unitId) {
   const uid = String(unitId || '');
-  if (!uid.startsWith('cie_')) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
+  if (!uid.startsWith('cie_') && !uid.startsWith('igcse_edexcel_')) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
   if (cieBankPromises.has(uid)) return cieBankPromises.get(uid);
   let loader = null;
   if (uid === 'cie_20c_core') {
@@ -152,7 +152,7 @@ export function getLessonMockQuestions(unitId, lessonId) {
   // Kick off the lazy OCR / AQA load in the background; later lesson views pick it up.
   if (!ocrBankLoaded && String(unitId).startsWith('ocr_')) ensureOcrMockBank();
   if (String(unitId).startsWith('aqa_') && !UNIT_LESSON_MOCK_QUESTIONS[unitId]) ensureAqaMockBank(unitId);
-  if (String(unitId).startsWith('cie_') && !UNIT_LESSON_MOCK_QUESTIONS[unitId]) ensureCieMockBank(unitId);
+  if ((String(unitId).startsWith('cie_') || String(unitId).startsWith('igcse_edexcel_')) && !UNIT_LESSON_MOCK_QUESTIONS[unitId]) ensureCieMockBank(unitId);
   const unitMap = UNIT_LESSON_MOCK_QUESTIONS[unitId];
   if (!unitMap) return [];
   return unitMap[lessonId] || [];

@@ -1,133 +1,382 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>igcse_edexcel_ussr Complete Mastery Exam Pack</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>igcse_edexcel_ussr Complete Mastery Exam Pack</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.7pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #991b1b; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #991b1b; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #991b1b; border-bottom: 1.5px solid #991b1b; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
+  .cover { border: 2px solid #0f172a; border-top: 8px solid #991b1b; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
+  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #991b1b; text-transform: uppercase; letter-spacing: 0.7px; }
+  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
+  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #991b1b; border-bottom: 1.5px solid #991b1b; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #991b1b; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #1d4ed8; background: #eff6ff; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #1e3a8a; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 8px 12px; margin: 6px 0 8px; font-size: 9pt; border-radius: 3px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #991b1b; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 5px 0 6px 18px; padding: 0; font-size: 9pt; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.3mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9pt; }
+  .meta-box strong { display: block; color: #991b1b; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
+  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
+  .notice { border-left: 3px solid #991b1b; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
+  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
+  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
+  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
+  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #991b1b; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
+  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
+  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #991b1b; background: #f1f5f9; border: 1px dashed #991b1b; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
+  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #991b1b; margin: 6px 0; letter-spacing: 1px; }
+  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
+  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
+  .lines { margin-top: 5px; }
+  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #991b1b; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
+  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
+  .ms-table th { background: #991b1b; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #991b1b; font-weight: 700; }
+  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
+  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
+  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #991b1b; text-align: center; width: 8%; }
+  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
+  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
   .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-      <div class="cover"><div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 5 (2027–2029)</div><h1>Complete 4HI1/01 Opt 5 Mastery Exam Pack</h1><p>3 Timed Practice Option Sets (30m each, 45 mins each) + Full Top-Band Mark Schemes &bull; Zero SPaG Marks</p>
-        <div class="meta-grid"><div class="meta-box"><strong>Total Assessments</strong>3 Sets + 3 Mark Schemes</div><div class="meta-box"><strong>Format</strong>6m / 8m / 16m (0 SPaG)</div><div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div></div>
-        <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div></div>
-      <section class="pb"><h2>Option Question Set A: Collectivisation, Kulaks, Kolkhoz &amp; the Great Famine</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about the impact of collectivisation on Soviet peasants? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> From dawn to dusk, armed activists shouted orders across village squares while weeping families watched their last cow led toward the collective barn. Anyone daring to question the quota risked being stamped a rich kulak, stripped of home and grain, and crammed onto freezing freight trains rumbling east. Rather than feed the state, bitter farmers burned haystacks and slaughtered livestock overnight. Silence fell quickly across empty, starving fields.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
+  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 5 (2027–2029)</div>
+    <h1>Complete 4HI1/01 Opt 5 Mastery Exam Pack</h1>
+    <p>Dictatorship and conflict in the USSR, 1924–53 &bull; 3 Unseen Timed Practice Papers + Full Levels 1–4 Mark Schemes &bull; Zero SPaG Marks</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Total Assessments</strong>3 Unseen Papers + 3 Mark Schemes</div>
+      <div class="meta-box"><strong>Format</strong>6m / 8m / EITHER 16m (0 SPaG)</div>
+      <div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of collectivisation and the campaign against the kulaks (1928–34).</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="instructions">
+      <strong>Pack Contents:</strong>
+      <ul>
+        <li><strong>Mock 1 (Option Question Set A):</strong> Lenin’s Legacy, Leadership Struggle &amp; Five-Year Plans (1924–1941) — Paper &amp; Mark Scheme</li><li><strong>Mock 2 (Option Question Set B):</strong> Cult of Stalin, Education, Women &amp; Minorities (1924–1941) — Paper &amp; Mark Scheme</li><li><strong>Mock 3 (Option Question Set C):</strong> Operation Barbarossa, Post-War Recovery &amp; Stalin’s Final Years (1941–1953) — Paper &amp; Mark Scheme</li>
+      </ul>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Economic modernisation was the main reason Stalin introduced collectivisation in 1929.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Kulaks and control of the countryside</li><li>The Great Famine and food supply for cities</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set A</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about the impact of collectivisation on Soviet peasants? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author conveys a haunting, bitterly critical impression portraying collectivisation as violent destruction inflicted upon helpless village families. Sensory contrasts dominate the opening: “armed activists shouted orders” against “weeping families watched their last cow led toward the collective barn”, capturing sheer intimidation and heartbreak. Harsh verbs—“stamped”, “stripped”, and “crammed onto freezing freight trains”—depict dehumanising deportation disguised as class warfare against alleged “kulaks”.</p><p>Content selection intensifies this bleak tragedy decisively. Highlighting slaughtered livestock, burned haystacks, and “empty, starving fields” emphasises brutal human cost and peasant despair while omitting Moscow’s stated goal of exporting grain to buy modern factory machines. That disciplined focus leaves an indelible impression of cruel terror triggering ruinous famine rather than agricultural progress.</p></div>
+    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
+  </div>
+  <section class="pb">
+<h2>Option Question Set A: Lenin’s Legacy, Leadership Struggle &amp; Five-Year Plans (1924–1941)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about Joseph Stalin’s methods during the leadership struggle of 1924–29? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> While rivals like Trotsky delivered thrilling speeches to packed halls, Stalin worked patiently behind closed office doors. As General Secretary, he quietly hired loyal clerks, checked party files, and moved his supporters into key local committees. Whenever an opponent pushed too hard, Stalin simply shifted position to outmanoeuvre them before the next vote. By 1929, his dramatic rivals stood isolated and powerless while the quiet bureaucrat held the party firmly in his hands.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of Lenin’s Testament on the Communist Party leadership struggle after January 1924.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Leon Trotsky’s own mistakes were the main reason Stalin defeated his rivals by 1929.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Trotsky’s missed funeral and arrogance</li><li>Stalin’s role as General Secretary</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Stalin’s Five-Year Plans between 1928 and 1941 transformed the USSR into a modern industrial power despite terrible human cost.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Targets set by Gosplan for heavy industry</li><li>Living conditions and forced labour</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of collectivisation and the campaign against the kulaks (1928–34).</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One catastrophic effect of forced collectivisation and dekulakisation (1928–34) was unprecedented devastation across the Soviet countryside, peaking in the Great Famine (Holodomor) of 1932–33. Determined to crush rural resistance, NKVD squads and party activists arrested, executed, or deported roughly two million alleged kulaks to bleak Siberian settlements. Rather than surrender property, desperate farmers slaughtered over half the nation’s livestock—cattle, horses, sheep, and pigs—leaving fields unploughed and grain harvests sharply reduced. Relentless state requisitioning stripped starving villages bare, killing roughly five to seven million citizens across Ukraine, Kazakhstan, and southern Russia.</p><p>A second decisive effect was securing absolute Communist Party control over agriculture to support Stalin’s industrialisation drive. Although farm output remained stagnant for years, Kolkhoz collective farms tied peasants tightly to central quotas, internal passports, and Machine Tractor Stations. Even amid rural starvation, forced grain exports earned foreign currency to purchase Western steelworks machinery—achieving Stalin’s brutal political triumph over peasant independence at staggering human cost.</p></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set A: Lenin’s Legacy, Leadership Struggle &amp; Five-Year Plans (1924–1941)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about Joseph Stalin’s methods during the leadership struggle of 1924–29? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives the impression that Stalin was calm, patient, and clever compared with flashier rivals. Opening with the contrast between Trotsky’s &quot;thrilling speeches&quot; and Stalin working &quot;patiently behind closed office doors&quot; shows Stalin winning through quiet organisation rather than showmanship. Practical verbs like &quot;hired&quot;, &quot;checked&quot;, and &quot;moved&quot; present him as a careful planner who understood how the party machine worked.</p>
+      <p>Words such as &quot;outmanoeuvre&quot; and &quot;simply shifted position&quot; add a slightly calculating tone, suggesting Stalin put winning power ahead of fixed beliefs. Closing with his rivals &quot;isolated and powerless&quot; while &quot;the quiet bureaucrat&quot; took control emphasises how completely Stalin’s steady strategy triumphed. Focusing purely on office tactics while leaving out policy debates like Socialism in One Country reinforces the view of Stalin as a master organiser.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Economic modernisation was the main reason Stalin introduced collectivisation in 1929.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>In late 1929, Stalin abandoned Lenin’s cautious New Economic Policy to launch rapid forced collectivisation across Soviet villages. Judging his main motive requires weighing genuine economic modernisation goals against brutal political control over the countryside and urgent urban food supply needs. Assessed carefully, economic modernisation provided the urgent trigger, yet extending totalitarian party control over peasants and crushing kulaks proved equally fundamental.</p><p>First, economic modernisation was undeniably central to Stalin’s ambitions. Rapidly expanding factories under the First Five-Year Plan demanded foreign currency to buy Western steel presses, turbines, and engineers. Stalin believed inefficient small peasant strips could never yield huge harvests—whereas mechanised Kolkhoz farms using tractors would release surplus rural labour for booming industrial cities and guarantee steady grain exports.</p><p>Second, destroying kulaks and achieving total control of the countryside drove the campaign’s ruthless ideological fury. During the 1927–28 grain crisis, Stalin bitterly blamed better-off peasants (“kulaks”) for hoarding grain and holding socialism hostage. Collectivisation eliminated private rural ownership—the last rival power base outside Communist Party discipline. Labelling protesting farmers “enemies of the people” let the regime deport roughly two million citizens and lock surviving villagers behind internal passports and strict state oversight.</p><p>Third, securing food supply for industrial towns took brutal priority over peasant survival—culminating in the Great Famine of 1932–33. Even after livestock slaughter and bad weather slashed harvests, Stalin refused to lower requisition quotas. Armed brigades swept grain from starving Ukrainian and Kazakh cottages to keep city factory workers fed and export targets met, condemning roughly five to seven million rural people to starvation.</p><p>Overall, I agree largely that economic modernisation initiated collectivisation, because the Five-Year Plans desperately needed capital, grain, and workers. Yet judged by the terrifying violence used against kulaks and the deliberate indifference shown during the Great Famine, modernising farms was tightly fused with establishing absolute political control over the Soviet countryside. Together, hunger, deportation, and Kolkhoz discipline ended independent peasant life across the USSR while financing rapid heavy steel expansion in booming cities.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set B: Living &amp; Working Conditions: Towns vs Countryside</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about housing and daily living conditions in Soviet towns during the 1930s? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> Five cramped families shared a single wooden apartment kitchen, queuing sleepily each morning beside one dripping cold tap. Thin curtains divided wooden bunk beds while winter draughts rattled cracked windowpanes. Shop shelves stayed frustratingly bare for weeks, forcing weary mothers into endless queues for grey bread or patched winter boots. Yet downstairs, a proud poster announced gleaming palaces waiting just around the socialist corner.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of Lenin’s Testament on the Communist Party leadership struggle after January 1924.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major effect was that Stalin avoided immediate dismissal from his powerful post as General Secretary. Lenin’s Testament warned that Stalin had concentrated enormous power and suggested removing him. However, Lenin also criticised Trotsky, Zinoviev, and Kamenev for past mistakes. Fearful of looking weak and worried about Trotsky’s popularity, Zinoviev and Kamenev agreed to keep the Testament secret rather than publishing it at the Thirteenth Party Congress in May 1924.</p>
+      <p>A second effect was that secrecy strengthened Stalin’s position against his rivals. Because party members never read Lenin’s warning openly, Stalin stayed in office and continued appointing loyal supporters to voting committees. He also posed publicly as Lenin’s loyal pupil during the funeral, while using the Testament’s criticism of Trotsky to weaken him. By the time rivals tried to turn against Stalin later, he already controlled the votes needed to defeat them.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of industrialisation on living and working conditions in Soviet towns, 1928–41.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Leon Trotsky’s own mistakes were the main reason Stalin defeated his rivals by 1929.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>When Lenin died in January 1924, Leon Trotsky looked like the obvious successor because he had led the Red Army during the Civil War. Yet within five years Stalin had defeated every rival. Trotsky certainly damaged his own chances through serious errors, but Stalin’s control of the party machine mattered even more in securing total victory.</p>
+      <p>Trotsky made costly personal and political mistakes. He missed Lenin’s funeral in January 1924 after receiving the wrong date from Stalin, leaving Stalin to act as chief mourner and claim Lenin’s mantle. Trotsky also alienated fellow Bolsheviks with an arrogant manner, and he had joined the party only in 1917 after years as a Menshevik. Many party members feared he might use his command of the Red Army to become a military dictator like Napoleon.</p>
+      <p>However, Stalin’s position as General Secretary gave him a decisive practical advantage. From 1922, Stalin appointed regional party secretaries, controlled memberships, and influenced who became voting delegates at party congresses. During the Lenin Enrolment, thousands of new working-class recruits joined who owed their positions to Stalin’s office. Whenever rivals challenged him in votes, Stalin could rely on packed majorities to shout them down and expel them.</p>
+      <p>A third key factor was Stalin’s flexible choice of policies and alliances. He backed Socialism in One Country, which appealed to tired Russians far more than Trotsky’s risky call for Permanent Revolution abroad. Cleverly, he first teamed up with Zinoviev and Kamenev to isolate Trotsky, then allied with Bukharin to defeat the Left Opposition, and finally turned against Bukharin and the Right Opposition in 1928–29.</p>
+      <p>Overall, I disagree with the statement. Trotsky’s mistakes made it easier to isolate him, and rivals like Zinoviev and Kamenev badly underestimated Stalin. Even without Trotsky’s errors, though, Stalin’s control of appointments, patronage, and popular slogans like Socialism in One Country was the strongest reason he beat every opponent by 1929.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Life improved for most Soviet people in towns and countryside between 1924 and 1941.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Collectivisation and rural living conditions</li><li>Urban jobs, housing, and social welfare</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set B</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about housing and daily living conditions in Soviet towns during the 1930s? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author conveys a poignant, starkly critical impression exposing grinding urban deprivation hidden beneath empty propaganda promises. Intimate details create claustrophobia instantly: “Five cramped families”, “one dripping cold tap”, and “thin curtains” dividing bunks strip away dignity and privacy. Sensory discomfort—“winter draughts rattled cracked windowpanes” and “weary mothers” standing in “endless queues”—portrays ordinary women bearing relentless daily exhaustion.</p><p>Content selection sharpens this verdict brilliantly through closing irony. Juxtaposing “patched winter boots” and “frustratingly bare” shelves immediately against “a proud poster” announcing “gleaming palaces waiting just around the socialist corner” exposes cruel official dishonesty—while omitting new Moscow Metro stations or free clinics. That biting contrast leaves an unforgettable impression of hardship mocking utopian slogans.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘Stalin’s Five-Year Plans between 1928 and 1941 transformed the USSR into a modern industrial power despite terrible human cost.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>In 1928, Stalin launched the Five-Year Plans under Gosplan to turn a backward farming nation into an industrial giant able to defend itself against hostile capitalist states. Judged strictly by factory output and military survival, the plans achieved a massive transformation. Yet they also caused huge waste, poor quality, and immense human suffering.</p>
+      <p>Heavy industry expanded dramatically across the USSR. Coal, steel, oil, and electricity output rose sharply through gigantic new projects such as the steel city of Magnitogorsk, the Dnieper Dam, and the Moscow Metro. By 1941, the USSR produced far more machinery, tanks, tractors, and aircraft than in 1928. Moving new factories east of the Ural Mountains also proved vital when Germany invaded in 1941, helping Soviet industry outproduce Nazi Germany during the war.</p>
+      <p>On the other hand, Gosplan’s unrealistic targets created widespread chaos and waste. Managers faced arrest for missing quotas, so they often forged figures or rushed out faulty goods just to hit tonnage goals. Consumer goods such as shoes, clothes, and soap stayed painfully scarce, because Stalin poured money into heavy industry and defence rather than everyday comfort. Workers suffered strict discipline, internal passports from 1932, and harsh punishments for lateness or absenteeism.</p>
+      <p>The human cost fell hardest on forced labourers and ordinary families. Overcrowded barracks, poor safety, and rationing made city life harsh, even though slogans praised record-breaking workers like Alexei Stakhanov. Worse still, millions of prisoners in Gulag labour camps were worked to exhaustion in freezing mines and on projects such as the White Sea Canal, where thousands died from cold, hunger, and beatings.</p>
+      <p>Overall, I strongly agree with the statement. The plans were messy, wasteful, and cruelly enforced, and ordinary citizens paid heavily through cramped housing, shortages, and terror. Nevertheless, without that rapid industrial drive between 1928 and 1941, the USSR almost certainly could not have built the tanks and guns needed to defeat Nazi Germany.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of industrialisation on living and working conditions in Soviet towns, 1928–41.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One glaring effect of rapid industrialisation (1928–41) was catastrophic strain on urban housing and everyday living standards. Nearly thirty million rural migrants poured into booming cities such as Moscow, Leningrad, and Magnitogorsk far faster than construction crews built homes. Entire families squeezed inside single rooms of shared communal flats (<em>kommunalki</em>), queuing for communal stoves and cold taps, while real wages dipped sharply during the First Five-Year Plan and retail shops suffered persistent shortages of shoes, clothing, and fresh meat.</p><p>A second transformative effect was imposing severe workplace control paired with selective upward mobility. Determined to stop high worker turnover, the regime introduced internal passports, strict workbooks, and criminal penalties for absenteeism or arriving twenty minutes late. Yet industrialisation also opened free factory training, cheap canteen meals, and prestigious bonuses for skilled machinists or Stakhanovites—allowing loyal, ambitious newcomers to climb into respected technical careers completely closed to peasants before 1917.</p></div>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set B: Cult of Stalin, Education, Women &amp; Minorities (1924–1941)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the Cult of Stalin and propaganda in the USSR during the 1930s? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> Everywhere a Soviet citizen looked during the 1930s, Stalin stared calmly down from giant posters, factory walls, and classroom portraits. Newspapers called him the wise father of the nation and praised his genius in science, farming, and war. School textbooks carefully erased old Bolshevik heroes, turning Lenin and Stalin alone into the creators of the revolution. Even poets and composers dared write only cheerful praise, knowing a careless phrase could end a career or a life.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of Stalin’s policies on education and young people in the USSR between 1924 and 1941.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Great Purges weakened the Soviet Union more than they strengthened Stalin’s control between 1934 and 1941.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Removal of Red Army officers and skilled experts</li><li>Show trials and fear across the Communist Party</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Soviet women and families gained more than they lost under Stalin’s rule between 1924 and 1941.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Expansion of women’s jobs and nurseries</li><li>The Great Retreat, divorce laws and abortion ban</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Life improved for most Soviet people in towns and countryside between 1924 and 1941.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>Between the hopeful mid-1920s NEP and Germany’s June 1941 invasion, Stalin transformed Soviet towns and villages beyond recognition. Judging whether life genuinely improved requires balancing genuine welfare and employment gains against crushing urban scarcity and rural devastation. Assessed carefully, although a minority gained education and skilled jobs, life grew dramatically harsher and more precarious for most Soviet citizens.</p><p>First, urban jobs and social welfare delivered real progress for loyal newcomers. By the early 1930s, mass unemployment disappeared, while free healthcare clinics, literacy drives, subsidised factory canteens, and night colleges expanded opportunity sharply. Millions of rural youths climbed out of poverty into engineering, teaching, and skilled industrial posts—enjoying greater security once rationing eased briefly during the mid-1930s.</p><p>Second, urban housing, discipline, and terror sharply eroded daily quality of life. Booming migration packed whole families into cramped rooms of shared communal flats lacking basic privacy, heating, or clean water. Bare shop shelves forced exhausting queues for grey bread and sturdy boots, while internal passports and harsh absenteeism laws trapped workers at demanding benches beneath relentless Stakhanovite quotas and NKVD fear.</p><p>Third, collectivisation inflicted unmitigated disaster across the Soviet countryside. Compared with modest recovery under the 1920s NEP, peasants after 1929 lost independent plots, endured mass dekulakisation deportations, and suffered the cataclysmic Great Famine (1932–33) claiming roughly five to seven million lives. Treated practically as second-class citizens denied internal passports, collective farmers laboured for meagre wages while feeding urban centres first.</p><p>Overall, I strongly disagree that life improved for most people between 1924 and 1941. Measured strictly by literacy and heavy-industry jobs, undeniable gains appeared in towns; yet measured across basic comfort, food security, safety, and personal freedom—especially for the rural majority—suffering vastly outweighed improvement. Even where Soviet factories expanded modern opportunity for ambitious youths, harsh discipline, scarce food, and ruthless rural collectivisation made everyday life far harder for millions across both town and countryside. Measured honestly by human safety and living standards, Stalin’s industrial drive came at a staggering, unforgettable social cost.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set C: Stalingrad, Total War &amp; Soviet Victory (1942–45)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about Stalingrad during 1942–43? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> Inside shattered brick cellars and blackened tractor halls, opposing soldiers fought hand to hand for a single stairwell or twisted doorway. Overhead, freezing ash drifted down across starving defenders clinging stubbornly to a narrow sliver of riverbank. Then winter jaws snapped shut across the snowy steppe, trapping exhausted German invaders inside a tightening ring of Soviet steel. Stalingrad became the grim graveyard where Hitler’s myth of victory finally died.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set B: Cult of Stalin, Education, Women &amp; Minorities (1924–1941)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about the Cult of Stalin and propaganda in the USSR during the 1930s? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives the impression that the Cult of Stalin was overpowering, artificial, and backed by fear. Listing &quot;giant posters, factory walls, and classroom portraits&quot; shows Stalin’s image dominating both work and school life so citizens could not escape it. Exaggerated titles like &quot;wise father of the nation&quot; and praising his &quot;genius&quot; in every subject make the propaganda seem extreme and unrealistic.</p>
+      <p>The second half turns darker by showing censorship and intimidation. Mentioning textbooks that &quot;carefully erased old Bolshevik heroes&quot; highlights deliberate dishonesty and rewriting of history. The closing phrase &quot;end a career or a life&quot; tells the reader that writers offered &quot;cheerful praise&quot; out of terror, not genuine affection. Leaving out people who truly admired Stalin reinforces this impression of forced worship.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of total war and the victory at Stalingrad (1942–45).</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of Stalin’s policies on education and young people in the USSR between 1924 and 1941.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major effect was a sharp rise in basic literacy and technical skills needed for industry. The government made primary schooling compulsory and expanded secondary schools and technical colleges focusing on maths, science, and engineering. Teachers returned to strict discipline, regular exams, and uniforms so pupils became reliable factory workers and engineers. By the late 1930s, literacy rates rose dramatically compared with Tsarist times.</p>
+      <p>A second effect was intense political control over what young people believed. History lessons were rewritten to glorify Stalin and erase Trotsky, while organisations such as the Octobrists, Young Pioneers, and Komsomol filled free time with marches, camps, and Communist slogans. Youth groups encouraged fierce loyalty to the state, even praising children such as Pavlik Morozov for reporting parents to the authorities. This helped produce a generation raised to obey Stalin without questioning.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Stalingrad was the main reason the Soviet Union defeated Germany by 1945.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Total war production and women’s labour</li><li>Allied Lend-Lease aid and the Western Front</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set C</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about Stalingrad during 1942–43? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author conveys a powerful, intensely dramatic impression presenting Stalingrad as hellish endurance transforming into the war’s decisive graveyard for Germany. Claustrophobic combat imagery—“shattered brick cellars”, “blackened tractor halls”, and fighting for “a single stairwell or twisted doorway”—captures brutal attrition while “freezing ash” and “starving defenders” evoke unimaginable suffering.</p><p>Abruptly, the violent metaphor “winter jaws snapped shut” turns stubborn survival into lethal encirclement inside “a tightening ring of Soviet steel”. Content selection omits staggering Soviet civilian and military casualties to sharpen the narrative pivot—closing with the haunting verdict “grim graveyard where Hitler’s myth of victory finally died”, cementing an indelible impression of fatal German reversal.</p></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘The Great Purges weakened the Soviet Union more than they strengthened Stalin’s control between 1934 and 1941.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between 1934 and 1941, Stalin’s Great Purges swept through the Communist Party, army, industry, and ordinary society. Viewed strictly by Stalin’s personal grip on power, the purges made him practically untouchable. Viewed by the strength and safety of the USSR itself, however, they caused severe damage right before Nazi Germany invaded.</p>
+      <p>The purges clearly strengthened Stalin’s absolute control inside the party and state. Following Sergei Kirov’s murder in December 1934, three public show trials between 1936 and 1938 forced famous Old Bolsheviks such as Zinoviev, Kamenev, and Bukharin to confess to fake treason plots before execution. With every independent voice removed or intimidated, the Politburo and local committees obeyed Stalin without argument, while the NKVD crushed criticism through midnight arrests, informers, and Gulag labour camps.</p>
+      <p>However, the purges seriously weakened the USSR’s military defence. Roughly 35,000 officers—including three of five marshals such as Mikhail Tukhachevsky and almost every senior admiral—were shot, imprisoned, or dismissed between 1937 and 1938. Replacing skilled commanders with nervous, inexperienced loyalists left the Red Army badly led during the Winter War against Finland in 1939–40 and dangerously vulnerable when Hitler launched Operation Barbarossa in June 1941.</p>
+      <p>A third harmful effect hit Soviet industry, science, and everyday morale. Skilled engineers, factory managers, and railway experts were arrested on false sabotage charges when unrealistic Five-Year Plan targets were missed, encouraging remaining bosses to hide mistakes rather than take initiative. Families across the country lived in constant exhaustion and distrust, hurting cooperation across society.</p>
+      <p>Overall, I agree with the statement. The Great Purges clearly secured Stalin’s personal dictatorship by destroying rivals and terrifying the party into obedience. Yet judged by the health and safety of the Soviet Union as a nation, executing top generals, skilled engineers, and loyal citizens weakened the country gravely just before total war arrived in 1941.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of total war and the victory at Stalingrad (1942–45).</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One transformative military effect of Stalingrad (1942–43) was turning the entire Second World War decisively against Nazi Germany. Holding shattered ruins long enough for Zhukov’s Operation Uranus to encircle General Paulus’s Sixth Army shattered German confidence and destroyed nearly 300,000 Axis troops. Combined with massive victory at Kursk (July 1943), Stalingrad pushed Wehrmacht armies into relentless retreat—carrying the Red Army westward across Poland and Czechoslovakia into Berlin in May 1945 and elevating the USSR into one of two global superpowers.</p><p>A second profound effect was reshaping Soviet society through relentless total war sacrifice. Fighting required extraordinary home-front mobilisation: millions of women worked fourteen-hour shifts welding T-34 tanks and harvesting grain while surviving brutal rationing and freezing winters. Roughly 27 million Soviet citizens died, leaving demolished cities, orphaned children, and scarred survivors—generating fierce national pride in victory alongside absolute determination never again to leave Soviet borders open to invasion. Victory forged lasting superpower resolve.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘Soviet women and families gained more than they lost under Stalin’s rule between 1924 and 1941.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Stalin’s policies changed life for Soviet women and families sharply between 1924 and 1941. Women entered paid work, universities, and skilled professions in record numbers. Yet traditional family laws returned in the mid-1930s alongside exhausting double burdens at home and work, meaning losses weighed heavily alongside real gains.</p>
+      <p>In employment and education, women made genuine progress. Because the Five-Year Plans urgently needed millions of extra workers, the state encouraged women into factories, railways, farming, medicine, and engineering. Free nurseries and factory crèches expanded to help mothers work full-time, and by the late 1930s women formed roughly 40 per cent of the industrial workforce and a large share of doctors and teachers. Compared with strict Tsarist traditions, this brought new independence and opportunity.</p>
+      <p>However, Stalin’s Great Retreat in the 1930s rolled back earlier revolutionary freedoms. Alarmed by falling birth rates, rising homelessness among abandoned children, and unstable marriages, the government passed strict family laws in 1936. Divorce became expensive and much harder to get, abortion was banned except for serious medical reasons, and mothers were rewarded with bonuses for raising large families.</p>
+      <p>A third serious drawback was the unfair double burden combined with harsh living conditions. Although propaganda praised equal Soviet women, men rarely helped with housework, cooking, or standing in long queues for scarce bread and clothes. Women worked long shifts in demanding jobs before returning to cramped communal flats to raise children alone, while senior Communist Party leadership remained almost entirely male.</p>
+      <p>Overall, I disagree slightly with the statement. Women gained vital access to schooling, medical careers, and paid wages that transformed their role in society. Yet losing control over divorce and abortion while carrying both exhausting factory work and unpaid family duties meant most ordinary women lost at least as much freedom as they gained.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Stalingrad was the main reason the Soviet Union defeated Germany by 1945.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>By February 1943, the surrender of Germany’s battered Sixth Army at Stalingrad thrilled Allied capitals and stunned Berlin. Judging whether Stalingrad was the main reason the USSR defeated Germany requires separating the turning point in battle momentum from the industrial engine and Allied partnership powering victory to May 1945. Assessed carefully, Stalingrad was undeniably the decisive turning point, yet relentless total war production and Allied assistance sealed Germany’s total collapse.</p><p>First, the Battle of Stalingrad shattered Nazi invincibility permanently. Trapping roughly 300,000 Axis soldiers after months of brutal city fighting destroyed Hitler’s finest eastern army and cost vital oil ambitions in the Caucasus. Combined with Kursk five months later, Stalingrad handed strategic initiative irrevocably to the Red Army—sparking a fierce, unstoppable drive westward across Eastern Europe into the Reichstag by May 1945.</p><p>Second, total war production and women’s labour supplied the staggering firepower winning modern attrition warfare. Operating relocated Ural factories safely past Luftwaffe bombers, women, youths, and remaining men forged vast fleets of rugged T-34 tanks, Katyusha rockets, and aircraft under gruelling rationing. By 1944, Soviet industry effortlessly outbuilt Germany—replacing battlefield losses at speeds Hitler’s stretched empire simply could not match.</p><p>Third, Allied Lend-Lease aid and the Western Front accelerated collapse decisively. American Studebaker trucks, jeeps, radios, boots, and spam rations provided vital mobility enabling swift Red Army advances across vast plains. Meanwhile, Allied bombing raids crippled German fuel and aircraft factories while Italy (1943) and D-Day (1944) tore vital divisions away from the Eastern Front.</p><p>Overall, I agree largely that Stalingrad was the single greatest turning point proving Germany would lose. Yet measured across total victory by May 1945, battlefield triumph rested squarely upon ferocious Soviet total war production, immense human sacrifice, and indispensable Allied teamwork. Heroic street combat along the Volga broke Nazi momentum, yet factories and Allied trucks ensured Germany never recovered from that decisive turning point. Combined with brutal home-front sacrifice by millions of women and youths, Stalingrad launched the Soviet superpower rise dominating post-war Europe.</p></div>
-    </div></section>
-    </body></html>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set C: Operation Barbarossa, Post-War Recovery &amp; Stalin’s Final Years (1941–1953)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the evacuation of Soviet factories to the Ural Mountains during 1941–42? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> Under howling winds and constant threat from German bombers, Soviet workers performed an astonishing rescue. Entire assembly lines were unbolted piece by piece, chalked with numbers, and packed onto flatbed trains rolling eastwards towards the Ural Mountains. Stepping off in freezing mud where no factory roofs yet stood, exhausted men, women, and teenagers bolted machines back down in the open air and started turning out T-34 tanks within weeks.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of Operation Barbarossa and the early German invasion of 1941–42 on the Soviet Union.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Soviet industrial strength east of the Urals was more important than harsh winter weather in defeating Germany between 1941 and 1945.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Relocation of factories and T-34 tank production</li><li>The Russian winter and German overstretch</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Stalin successfully rebuilt the USSR while keeping total political control between 1945 and his death in 1953.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Fourth Five-Year Plan and heavy industry</li><li>Renewed purges and the Doctors’ Plot</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    </div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set C: Operation Barbarossa, Post-War Recovery &amp; Stalin’s Final Years (1941–1953)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about the evacuation of Soviet factories to the Ural Mountains during 1941–42? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives a deeply admiring impression of the evacuation as heroic, organised, and tough. Phrases like &quot;astonishing rescue&quot; and &quot;constant threat from German bombers&quot; set a dramatic tone right away, highlighting immense danger and bravery. Specific practical details such as machines &quot;unbolted piece by piece&quot; and &quot;chalked with numbers&quot; show impressive discipline and careful planning even during wartime panic.</p>
+      <p>The second half emphasises physical hardship paired with remarkable speed. Vivid images like &quot;freezing mud&quot;, &quot;no factory roofs yet stood&quot;, and working &quot;in the open air&quot; make conditions feel brutal for &quot;exhausted men, women, and teenagers&quot;. Ending with factories turning out T-34 tanks &quot;within weeks&quot; underlines determination and success. Omitting the confusion and losses along crowded railway lines keeps the impression firmly celebratory.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of Operation Barbarossa and the early German invasion of 1941–42 on the Soviet Union.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One devastating effect was massive loss of territory, lives, and economic resources in western Russia. German forces captured Ukraine’s vital farmland, major coal mines, and cities like Kiev, while surrounding Leningrad in a deadly siege that starved hundreds of thousands of civilians. Millions of Red Army soldiers were killed or taken prisoner during 1941, forcing Stalin to switch to total war rationing and ruthless discipline.</p>
+      <p>A second effect was the extraordinary evacuation of Soviet industry east of the Ural Mountains and a shift towards patriotism. Over 1,500 major factories were dismantled and moved by rail out of reach of German bombers, where workers rebuilt production quickly in freezing conditions. At the same time, Stalin stopped relying purely on Communist slogans, reopening some churches and appealing to Russian love for the Motherland to unite the population behind the war effort.</p>
+    </div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Soviet industrial strength east of the Urals was more important than harsh winter weather in defeating Germany between 1941 and 1945.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>When Germany invaded the USSR in June 1941, few outsiders expected Stalin’s army to survive. Weather certainly slowed Hitler’s attack in late 1941, yet Soviet industrial strength east of the Urals proved far more important across the whole war because factories supplied the weapons needed to push Germany all the way back to Berlin.</p>
+      <p>Moving Soviet industry east was decisive. Between 1941 and 1942, workers shipped over 1,500 factories by train to safe sites behind the Ural Mountains, far from German bombing raids. Guided by wartime central planning, factories churned out simple, reliable weapons in huge numbers, especially T-34 tanks, Katyusha rocket launchers, and IL-2 aircraft. By 1943, the USSR consistently outproduced Germany, enabling massive victories at Kursk and across Eastern Europe.</p>
+      <p>Harsh Russian winters definitely hurt the German invaders early on. German soldiers attacked in summer uniforms expecting victory before autumn, so freezing temperatures near Moscow in December 1941 jammed rifles, froze tank engines, and caused severe frostbite. Spring mud then bogged down trucks and supply wagons. Still, Soviet soldiers suffered in the same cold, and winter alone could not recapture occupied cities—it merely bought vital time in 1941.</p>
+      <p>A third key factor was Soviet leadership, human sacrifice, and Allied support. Stalin stayed in Moscow, listened increasingly to capable generals such as Georgy Zhukov, and demanded total sacrifice from civilians and soldiers at Stalingrad in 1942–43. Meanwhile, US Lend-Lease trucks, radios, steel, and food kept Soviet supply lines moving faster as the Red Army advanced west.</p>
+      <p>Overall, I strongly agree with the statement. The harsh winter helped stop Hitler from capturing Moscow in 1941 and worsened German supply problems. Over four gruelling years, however, industrial production east of the Urals—backed by determined leadership, massive sacrifice, and Allied aid—was what actually won the war.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘Stalin successfully rebuilt the USSR while keeping total political control between 1945 and his death in 1953.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Victory in 1945 left the USSR as a global superpower, yet roughly 27 million Soviet citizens were dead and western regions lay in ruins. Between 1945 and 1953, Stalin rebuilt heavy industry rapidly and kept total political power, though ordinary living standards stayed bleak and terror returned in fresh waves.</p>
+      <p>Industrial reconstruction was remarkably fast. Under the Fourth Five-Year Plan launched in 1946, Stalin focused again on coal, steel, railways, dams, and electricity, helped by machinery taken from occupied Germany and huge numbers of Gulag prisoners and German POWs. By 1950, heavy industrial output matched or passed pre-war 1940 levels, and Soviet scientists successfully tested their first atomic bomb in August 1949, securing superpower status.</p>
+      <p>Politically, Stalin crushed any hope that wartime unity would bring new freedom. Returning Red Army soldiers and former prisoners of war were viewed with suspicion and many were sent straight to labour camps lest Western ideas spread. Culture was tightened strictly under Andrei Zhdanov’s Zhdanovshchina campaign, censoring writers, artists, and musicians. Late purges such as the Leningrad Affair of 1949 and the antisemitic Doctors’ Plot of early 1953 showed Stalin still ruled through fear right up to his death in March 1953.</p>
+      <p>However, living conditions and farming told a much weaker story. Severe drought in 1946 caused terrible hunger in Ukraine and southern Russia, collective farms stayed short of workers and machinery, and ordinary families waited years for decent housing, shoes, or basic consumer goods while defence spending soaked up state funds.</p>
+      <p>Overall, I largely agree with the statement. Stalin clearly failed to deliver comfort or good harvests for everyday Soviet families after 1945. Yet judged strictly by rebuilding heavy industry, achieving nuclear power, and holding unbroken dictatorship through renewed terror, Stalin achieved both goals before his death in 1953.</p>
+    </div>
+  </div>
+
+</section>
+  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+</body>
+</html>

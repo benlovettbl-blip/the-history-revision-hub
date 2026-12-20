@@ -10,6 +10,7 @@
 | ID | Status | Scope / Asset | Why Pending / Deferred | Exact Command(s) to Run | Estimated Scope |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **TTS-KS1-01** | `⬜ OPTIONAL · EDGE NEURAL LIVE` | **`ks1_great_fire_of_london`** (KS1 Year 2 Pilot — `42` MP3s) | Live today on warm British Edge Neural TTS (`en-GB-SoniaNeural` `-8%` + `en-GB-RyanNeural` `-6%`, `$0.00`). Optional future upgrade to Gemini Studio TTS if desired. | `scripts/generate_ks1_great_fire_edge_audio.py` (or Studio wrapper) | `30` lesson + `12` source clips |
+| **TTS-CIE-01** | `⬜ PENDING` | **`cie_20c_core / lesson_11_sB`** (Source B Kampfgruppen Militia) | Stale `lesson_11_sB.mp3` pointer detached (`20 Dec 2026`) after Eyes-First fix corrected mislabelled Conrad Schumann caption to the real Bundesarchiv *Kampfgruppen* Brandenburg Gate photo. | Re-voice `cie_20c_core` Lesson 11 Source B via Studio TTS | `1` source clip |
 
 ---
 

@@ -1,133 +1,383 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>igcse_edexcel_medicine Complete Mastery Exam Pack</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>igcse_edexcel_medicine Complete Mastery Exam Pack</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.7pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #047857; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #047857; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #047857; border-bottom: 1.5px solid #047857; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
+  .cover { border: 2px solid #0f172a; border-top: 8px solid #047857; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
+  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #047857; text-transform: uppercase; letter-spacing: 0.7px; }
+  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
+  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #047857; border-bottom: 1.5px solid #047857; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #047857; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #1d4ed8; background: #eff6ff; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #1e3a8a; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 8px 12px; margin: 6px 0 8px; font-size: 9pt; border-radius: 3px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #047857; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 5px 0 6px 18px; padding: 0; font-size: 9pt; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.3mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #047857; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9pt; }
+  .meta-box strong { display: block; color: #047857; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
+  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
+  .notice { border-left: 3px solid #047857; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
+  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
+  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
+  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
+  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #047857; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
+  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
+  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #047857; background: #f1f5f9; border: 1px dashed #047857; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
+  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #047857; margin: 6px 0; letter-spacing: 1px; }
+  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
+  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
+  .lines { margin-top: 5px; }
+  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #047857; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
+  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
+  .ms-table th { background: #047857; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #047857; font-weight: 700; }
+  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
+  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
+  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #047857; text-align: center; width: 8%; }
+  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
+  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
   .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-      <div class="cover"><div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option B2 (2027–2029)</div><h1>Complete 4HI1/02 Opt B2 Mastery Exam Pack</h1><p>3 Timed Practice Option Sets (30m each, 45 mins each) + Full Top-Band Mark Schemes &bull; Zero SPaG Marks</p>
-        <div class="meta-grid"><div class="meta-box"><strong>Total Assessments</strong>3 Sets + 3 Mark Schemes</div><div class="meta-box"><strong>Format</strong>6m / 8m / 16m (0 SPaG)</div><div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div></div>
-        <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div></div>
-      <section class="pb"><h2>Option Question Set A: Cholera, the 1848 Act &amp; John Snow’s Broad Street Pump (1848–1854)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/02B (a): Explain Two Similarities/Differences (AO1/AO2)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>Explain two ways explanations of cholera in 1854 were different from explanations in 1875.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
+  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option B2 (2027–2029)</div>
+    <h1>Complete 4HI1/02 Opt B2 Mastery Exam Pack</h1>
+    <p>Changes in medicine, c1848–c1948 &bull; 3 Unseen Timed Practice Papers + Full Levels 1–4 Mark Schemes &bull; Zero SPaG Marks</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Total Assessments</strong>3 Unseen Papers + 3 Mark Schemes</div>
+      <div class="meta-box"><strong>Format</strong>6m / 8m / EITHER 16m (0 SPaG)</div>
+      <div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/02B (b): Explain Two Causes (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two causes of the slow acceptance of John Snow’s findings after 1854.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="instructions">
+      <strong>Pack Contents:</strong>
+      <ul>
+        <li><strong>Mock 1 (Option Question Set A):</strong> Nursing, Hospitals, Germ Theory &amp; Antiseptic Surgery (c1848–c1883) — Paper &amp; Mark Scheme</li><li><strong>Mock 2 (Option Question Set B):</strong> Vaccines, Liberal Reforms &amp; First World War Surgery (1875–1918) — Paper &amp; Mark Scheme</li><li><strong>Mock 3 (Option Question Set C):</strong> Penicillin, Immunisation, Welfare &amp; Modern Healthcare (1918–c1948) — Paper &amp; Mark Scheme</li>
+      </ul>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/02B (c): Breadth Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘John Snow’s discovery in 1854 was the main turning point in tackling cholera between 1848 and 1875.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>John Snow and the Broad Street pump</li><li>1848 Public Health Act and 1875 reforms</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set A</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; Explain two ways explanations of cholera in 1854 were different from explanations in 1875.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>First, medical understanding of cholera shifted decisively from guesswork to microbiology between 1854 and 1875. In 1854, despite John Snow brilliantly mapping deaths onto Soho’s Broad Street pump, the General Board of Health dismissed his finding and clung fiercely to miasma theory because no visible germ could be shown. By 1875, Pasteur’s 1861 Germ Theory and rising bacteriology made waterborne microbes widely accepted across European science.</p><p>Second, practical public action changed dramatically. In 1854, local officials briefly removed the Broad Street handle yet resisted costly nationwide drainage under laissez-faire politics. By 1875, after the 1858 Great Stink funded Bazalgette’s brick sewers, Parliament’s compulsory Second Public Health Act obliged councils to provide clean piped water and sewage disposal—ending London’s devastating cholera waves permanently.</p></div>
+    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
+  </div>
+  <section class="pb">
+<h2>Option Question Set A: Nursing, Hospitals, Germ Theory &amp; Antiseptic Surgery (c1848–c1883)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/02B (a): Explain Two Similarities/Differences (AO1/AO2)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>Explain two ways public health conditions in London in 1854 were different from conditions in 1875.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/02B (b): Explain Two Causes (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two causes of the opposition to anaesthetics and antiseptics in Britain between 1847 and 1875.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/02B (c)(i): Breadth Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Florence Nightingale did more than Joseph Lister to improve hospitals and surgery between 1848 and 1875.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Nightingale’s reforms in the Crimea and nursing training</li><li>Lister’s use of carbolic acid in surgery</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/02B (c)(ii): Breadth Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Edwin Chadwick and early public health campaigners achieved very little between 1848 and 1875.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The 1848 Public Health Act</li><li>The Great Stink of 1858 and Bazalgette’s sewers</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two causes of the slow acceptance of John Snow’s findings after 1854.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One decisive cause slowing acceptance of John Snow’s 1854 discovery was the absence of microbiological proof. Snow used brilliant detective mapping—showing workers at a local brewery drinking beer stayed healthy while neighbours using the Broad Street pump died fast. Yet without Germ Theory (1861) or Robert Koch isolating cholera bacteria (1883), Snow could not show the invisible killer inside the water, leaving sceptical peers unconvinced.</p><p>A second major barrier was entrenched belief in miasma paired with economic reluctance. Powerful medical committees and reformers like Chadwick had invested reputations in fighting bad smells rather than drinking water. Moreover, private London water companies feared massive lost profits, and ratepayers resisted financing expensive city-wide pipes and sewers—delaying decisive nationwide reform until the unbearable 1858 Great Stink and Pasteur’s scientific confirmation forced Parliament to act. In addition, Snow’s careful mapping defied decades of comforting habit: accepting dirty water meant forcing wealthy Parliament and powerful private water firms to fund vast underground reconstruction. Only after Pasteur explained living microbes and the 1858 Great Stink choked Westminster did lawmakers finally embrace the engineering Snow’s evidence demanded.</p></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set A: Nursing, Hospitals, Germ Theory &amp; Antiseptic Surgery (c1848–c1883)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; Explain two ways public health conditions in London in 1854 were different from conditions in 1875.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Explain Two Similarities/Differences [6 marks • AO1 2m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple statements about one or both periods with limited explicit comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Explains one clear similarity or difference backed by detail from both periods, or makes two unsupported assertions.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Explains two clear similarities or differences using relevant factual detail from both named periods.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two sharply framed, explicit comparisons supported throughout by precise, accurate evidence from both named periods.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: One valid comparison is capped at Level 2 (max 3/6). Both named periods must be used. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major difference was how sewage and waste were dealt with. In 1854, overflowing cesspools and open drains poured raw sewage straight into streets and the River Thames, contaminating drinking wells and helping spread deadly cholera around Broad Street. By 1875, Joseph Bazalgette’s vast network of underground brick sewers carried waste safely eastwards away from London’s water supply, greatly lowering outbreaks of waterborne disease.</p>
+      <p>A second difference was the legal power forcing councils to protect citizens’ health. In 1854, public health action depended on the weak, voluntary 1848 Public Health Act, and the General Board of Health lacked real authority over reluctant ratepayers. By 1875, the compulsory Public Health Act legally obliged local authorities to provide clean water, proper drains, paved streets, rubbish collection, and trained medical officers of health.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘John Snow’s discovery in 1854 was the main turning point in tackling cholera between 1848 and 1875.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>When cholera devastated Soho in August 1854, Dr John Snow mapped every fatality and convinced local guardians to remove the Broad Street pump handle. Judging whether 1854 was the main turning point between 1848 and 1875 requires weighing Snow’s pioneering deduction against Pasteur’s Germ Theory and compulsory government engineering. Assessed carefully, Snow identified the right culprit first, yet lasting victory over cholera came only when science and Parliament enforced clean water nationwide.</p><p>First, Snow’s 1854 discovery undeniably shattered the intellectual stalemate over cholera. Comparing deaths around the pump against healthy nearby brewery workers drinking beer—and tracking victims supplied by Southwark and Vauxhall river water—he assembled compelling evidence that dirty water, not foul air, carried cholera. Removing the handle saved lives immediately and launched modern public-health mapping.</p><p>Second, however, Snow’s immediate impact remained sharply restricted. Lacking Pasteur’s Germ Theory (1861) and Koch’s later isolation of the cholera microbe (1883), sceptical authorities dismissed Snow’s claim and continued promoting miasma throughout the late 1850s. Without accepted scientific proof, the weak 1848 Public Health Act lacked teeth to force reluctant councils into spending money.</p><p>Third, decisive practical conquest rested on engineering and compulsory law. The foul 1858 Great Stink finally shamed Parliament into funding Joseph Bazalgette’s monumental brick sewer system, ending London cholera epidemics cleanly after 1866. Nationally, the Second Public Health Act of 1875 compelled councils across Britain to supply pure water, inspect drains, and appoint medical officers.</p><p>Overall, I only partially agree that Snow’s 1854 discovery was the main turning point. Judged by detective brilliance and overturning old ideas, Snow stood first; yet judged by actually protecting millions of Victorian families permanently, Pasteur’s scientific confirmation and Parliament’s compulsory 1858–75 engineering proved far more decisive. Together, mapping, microbiology, and sewers conquered cholera cleanly. Historians rightly celebrate Snow’s Broad Street map as the birth of modern epidemiology: rather than arguing loosely about foul fog, he tested competing water suppliers methodically inside the same crowded streets. Even so, intellectual triumph alone could not dig eighty-three miles of brick tunnels until Parliament faced public panic and scientific consensus. Thus Snow provided the indispensable clue while engineering and legislation finished the victory over waterborne epidemics.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set B: Great Stink, Clean Water &amp; the 1875 Public Health Act (1858–1905)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/02B (a): Explain Two Similarities/Differences (AO1/AO2)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>Explain two ways public health in 1848 was different from public health in 1875.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two causes of the opposition to anaesthetics and antiseptics in Britain between 1847 and 1875.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Causes [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about the outcome with limited causal reasoning.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Describes causes with relevant detail, or explains only one cause fully.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct causes with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Focused, developed explanation of two distinct causes integrating precise historical evidence and clear links to the outcome.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: One explained cause alone is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One important cause was genuine safety fears and the problem of infection after pain-free operations. With chloroform, introduced by James Simpson in 1847, doctors struggled to judge the exact dose and healthy patients occasionally died suddenly, such as Hannah Greener in 1848. Furthermore, because patients lay still, surgeons tried longer, deeper operations without understanding germs, which actually pushed death rates from blood poisoning higher during the 1850s and 1860s.</p>
+      <p>A second cause was conservatism and distrust of new scientific theories among established surgeons. Many older doctors doubted Louis Pasteur’s Germ Theory of 1861 and dismissed Joseph Lister’s carbolic acid spray as messy, slow, and irritating to their hands and skin. Some also believed pain was natural during surgery or childbirth, and early religious objections questioned interfering with suffering until Queen Victoria used chloroform in 1853.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/02B (b): Explain Two Causes (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two causes of the 1875 Public Health Act.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Florence Nightingale did more than Joseph Lister to improve hospitals and surgery between 1848 and 1875.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between 1848 and 1875, British hospitals changed from dangerous places people feared into cleaner institutions guided by science. Both Florence Nightingale and Joseph Lister made huge breakthroughs, yet Nightingale transformed overall hospital care across the whole country first, while Lister’s antiseptic revolution solved the specific deadly problem inside operating theatres.</p>
+      <p>Florence Nightingale improved every aspect of daily hospital life. After travelling to Scutari during the Crimean War in 1854, she demanded clean drains, fresh water, good food, and scrubbed wards, cutting death rates sharply. Back in Britain, her Notes on Nursing in 1859 and the Nightingale School at St Thomas’ Hospital in 1860 turned nursing into a respected, trained profession. Her pavilion-plan hospital designs also brought better ventilation and space to new buildings nationwide.</p>
+      <p>However, Joseph Lister tackled surgical infection directly using Pasteur’s Germ Theory. Starting in 1865, Lister soaked dressings and instruments in carbolic acid and later used a carbolic spray to kill microbes around open wounds. At Glasgow Royal Infirmary, his amputation death rate fell dramatically from 46 per cent to 15 per cent within three years. That breakthrough allowed surgeons to move safely towards longer, more complex operations.</p>
+      <p>A third key development was the work of scientists and early anaesthetics that supported both reformers. James Simpson’s chloroform of 1847 ended agonising surgical pain, while Louis Pasteur’s Germ Theory of 1861 gave Lister the scientific proof explaining why rot and infection happened. Without Pasteur, Lister’s antiseptic method would not have had firm scientific backing.</p>
+      <p>Overall, I only slightly agree with the statement. By 1875, Lister’s carbolic acid was still resisted by some surgeons, whereas Nightingale’s nursing reforms and clean pavilion hospitals were already adopted widely across Britain. Even so, over the long run beyond 1875, Lister’s antiseptic principles—supported by Pasteur—unlocked safe modern surgery in ways cleanliness alone never could.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/02B (c): Breadth Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Clean water, sewers, and 1875 Act</li><li>Slum clearance and scientific discoveries</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set B</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; Explain two ways public health in 1848 was different from public health in 1875.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>First, compulsion transformed sanitary law between 1848 and 1875. Under the weak 1848 Public Health Act, towns only built drains if local taxpayers voluntarily requested a health board—meaning many booming industrial cities did nothing to keep rates low. By contrast, Disraeli’s 1875 Public Health Act forced every local authority nationwide by law to provide sewers, clean water, and waste removal.</p><p>Second, housing and city monitoring expanded sharply. In 1848, Britain possessed zero nationwide rules against shoddy slum building or poisoned food. By 1875, paired with the Artisans’ Dwellings Act enabling slum clearance, councils enforced proper building standards, paved streets, street lighting, food-safety checks, and appointed salaried Medical Officers of Health—dramatically lowering urban epidemic deaths.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘Edwin Chadwick and early public health campaigners achieved very little between 1848 and 1875.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Mid-nineteenth-century British towns suffered filthy slums, open sewage, and deadly cholera epidemics. Early public health reformers like Edwin Chadwick faced strong opposition from politicians and landlords who hated extra taxes and government interference. Early laws achieved limited immediate action, yet by 1875 their work laid the groundwork for a major turning point.</p>
+      <p>Initially, the 1848 Public Health Act had very limited impact because it was voluntary rather than compulsory. Inspired by Chadwick’s 1842 report linking dirt and poverty, the act created a General Board of Health and let towns set up local boards only if death rates were high or ratepayers agreed. Many councils refused to spend money, and Chadwick was dismissed in 1854 because laissez-faire attitudes stayed strong.</p>
+      <p>Nevertheless, serious progress came after the Great Stink of 1858. Hot summer weather turned the sewage-filled River Thames unbearable right outside Parliament. Politicians finally funded Joseph Bazalgette to build over 1,300 miles of underground brick sewers across London. Completed in the mid-1860s, those sewers carried waste away from drinking water and wiped out cholera outbreaks in London after 1866.</p>
+      <p>A third decisive shift arrived with scientific proof and wider voting rights. John Snow mapped the Broad Street cholera outbreak in 1854, and Pasteur’s Germ Theory of 1861 slowly undermined old miasma beliefs. Once working-class men won the vote in the 1867 Reform Act, politicians cared more about town sanitation, leading directly to the compulsory 1875 Public Health Act requiring clean water, drains, and medical officers.</p>
+      <p>Overall, I disagree with the statement. Between 1848 and 1854, Chadwick’s early reforms moved slowly because laws were voluntary. Yet his evidence, combined with the Great Stink, Bazalgette’s sewers, Snow’s work, and the compulsory 1875 Act, meant campaigners achieved major lasting progress by the end of the period.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two causes of the 1875 Public Health Act.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One critical cause driving the 1875 Public Health Act was irresistible scientific and practical proof. By the 1870s, Pasteur’s Germ Theory (1861) had discredited miasma guesswork, while Joseph Bazalgette’s massive London intercepting sewers—built after the unbearable 1858 Great Stink—had visibly ended repeated cholera epidemics in the capital, proving public-health engineering worked.</p><p>A second transformative cause was political change after the 1867 Reform Act. Extending voting rights to roughly one million working-class town men shattered old laissez-faire apathy. Conservative leader Benjamin Disraeli championed “Sanitas sanitatum” (“health of the people”) to win vital working-class votes—driving Parliament to pass both the compulsory 1875 Public Health Act and the Artisans’ Dwellings Act tackling slum clearance nationwide. Equally vital, rising civic pride encouraged growing industrial cities like Birmingham to borrow cheap government funds building clean reservoirs, paved streets, and council housing. By tying scientific certainty directly to working-class votes and municipal authority, Parliament finally buried decades of timid voluntary health boards permanently.</p></div>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set B: Vaccines, Liberal Reforms &amp; First World War Surgery (1875–1918)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/02B (a): Explain Two Similarities/Differences (AO1/AO2)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>Explain two ways government involvement in public health in 1875 was different from government involvement in 1914.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/02B (b): Explain Two Causes (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two causes of the rapid development of vaccines and chemical drugs between 1875 and 1909.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/02B (c)(i): Breadth Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The discovery of new vaccines and magic bullets was the most important medical advance between 1875 and 1914.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Pasteur’s vaccines and Ehrlich’s Salvarsan 606</li><li>Liberal Social Reforms between 1906 and 1914</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/02B (c)(ii): Breadth Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The need to save wounded soldiers was the main reason surgery improved during the First World War, 1914–18.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Thomas splint and blood transfusions</li><li>Mobile X-rays and Harold Gillies’ plastic surgery</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>In 1875, Benjamin Disraeli’s government passed Britain’s landmark compulsory Public Health Act. Judging whether that Act alone was the main reason urban health improved across 1858–1905 requires weighing national law against scientific discovery, London engineering, and persistent slum poverty. Assessed carefully, the 1875 Act was the most sweeping practical catalyst nationwide—turning Germ Theory into enforceable daily clean water—yet relied heavily upon science and ongoing slum reform.</p><p>First, the 1875 Act transformed Britain’s entire urban map permanently. Previously, towns chose voluntarily whether to spend taxes on drains. Compelling every council to deliver pure piped water, sealed sewers, regular refuse collection, paved streets, food checks, and salaried Medical Officers slashed deadly typhoid and cholera outbreaks steeply across industrial cities.</p><p>Second, scientific breakthroughs gave politicians both proof and urgency. Pasteur’s Germ Theory (1861) and Robert Koch’s isolation of tuberculosis (1882) and cholera (1883) ended miasma doubt—convincing sceptical ratepayers that clean water genuinely saved lives. At the same time, London’s giant intercepting sewers engineered by Joseph Bazalgette after the 1858 Great Stink offered an unmistakable real-world triumph.</p><p>Third, slum clearance and housing limits exposed remaining gaps. Although the 1875 Artisans’ Dwellings Act empowered councils to clear squalid back-to-backs, high rebuilding costs left millions living inside damp, overcrowded tenements with poor nutrition—explaining why poverty-linked sickness still demanded Liberal social reforms after 1906.</p><p>Overall, I agree largely that the 1875 Public Health Act was the main practical reason urban health improved between 1858 and 1905. Science explained the enemy and Bazalgette built the blueprint, yet compulsory parliamentary law finally carried clean water and sanitation into ordinary streets across Britain. Historians also point to the 1867 Reform Act as the silent lever enabling 1875’s sweep: newly enfranchised urban workers demanded clean water and safer housing rather than tax cuts alone. Lawmakers delivered enforceable national hygiene, yet rising wages and medical science proved essential allies finishing what statutes began. Only by linking Germ Theory, democratic votes, and enforceable municipal budgets did Britain conquer repeated Victorian epidemics.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set C: Penicillin: Fleming, Florey, Chain &amp; WWII Mass Production (1928–1945)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/02B (a): Explain Two Similarities/Differences (AO1/AO2)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>Explain two ways fighting infection in 1920 was different from 1948.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set B: Vaccines, Liberal Reforms &amp; First World War Surgery (1875–1918)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; Explain two ways government involvement in public health in 1875 was different from government involvement in 1914.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Explain Two Similarities/Differences [6 marks • AO1 2m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple statements about one or both periods with limited explicit comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Explains one clear similarity or difference backed by detail from both periods, or makes two unsupported assertions.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Explains two clear similarities or differences using relevant factual detail from both named periods.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two sharply framed, explicit comparisons supported throughout by precise, accurate evidence from both named periods.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: One valid comparison is capped at Level 2 (max 3/6). Both named periods must be used. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One clear difference was the shift from improving towns to supporting individual citizens directly. The 1875 Public Health Act forced local councils to provide clean water, proper drains, paved streets, and rubbish collection for everyone in a town. By 1914, following the Liberal Social Reforms, central government stepped directly into individual lives with free school meals from 1906, old age pensions from 1909, and sickness pay for workers through the 1911 National Insurance Act.</p>
+      <p>A second difference was the scale of central funding and national organisation. In 1875, improvements were paid for mostly through local council rates under the watchful eye of local sanitary inspectors. By 1914, Parliament used national taxes and compulsory contributions from workers, employers, and the state to fund welfare schemes nationwide, showing the end of strict laissez-faire ideas.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/02B (b): Explain Two Causes (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two causes of the mass production of penicillin during WWII.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two causes of the rapid development of vaccines and chemical drugs between 1875 and 1909.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Causes [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about the outcome with limited causal reasoning.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Describes causes with relevant detail, or explains only one cause fully.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct causes with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Focused, developed explanation of two distinct causes integrating precise historical evidence and clear links to the outcome.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: One explained cause alone is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major cause was the rivalry and breakthrough methods of Louis Pasteur and Robert Koch. Koch discovered how to stain bacteria with dyes, grow pure cultures on solid agar jelly, and prove which specific germ caused anthrax in 1876, tuberculosis in 1882, and cholera in 1883. Spurred on by Franco-German rivalry, Pasteur’s team accidentally discovered weakened chicken cholera germs in 1879 and created vaccines for anthrax in 1881 and rabies in 1885.</p>
+      <p>A second cause was systematic laboratory testing funded by governments and growing chemical industries. Inspired by Koch’s staining methods, Paul Ehrlich hunted for a chemical compound that would destroy specific germs without harming the body. Supported by German chemical expertise, Ehrlich and Sahachiro Hata tested hundreds of arsenic compounds before discovering Salvarsan 606 in 1909, the first magic bullet targeting syphilis.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/02B (c): Breadth Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Fleming was the main reason penicillin became a life-saving drug by 1948.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Fleming’s 1928 discovery</li><li>Florey, Chain, and WWII mass production</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set C</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; Explain two ways fighting infection in 1920 was different from 1948.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>First, the power to defeat internal bacterial infection transformed completely between 1920 and 1948. In 1920, beyond Salvarsan 606 for syphilis, doctors still lacked reliable chemical cures for pneumonia, meningitis, or septic wounds—leaving trivial gardening scratches potentially fatal. By 1948, following Fleming, Florey, and Chain’s breakthrough, pure penicillin cured previously lethal infections reliably inside days.</p><p>Second, the scale of production and access changed utterly. In 1920, delicate lab remedies stayed rare and expensive. By 1948—powered by huge American and British WWII fermentation tanks—penicillin was manufactured cheaply by the billion-dose batch and distributed freely to ordinary families across Britain’s brand-new National Health Service. Moreover, whereas peacetime patients in 1920 had no protection against septic blood poisoning during routine childbirth or surgery, free post-war penicillin transformed everyday hospital safety by 1948.</p></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘The discovery of new vaccines and magic bullets was the most important medical advance between 1875 and 1914.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between 1875 and 1914, medicine moved swiftly from understanding germs to preventing disease, curing specific infections, and protecting citizens through welfare. Vaccines and magic bullets were dramatic scientific milestones, yet early chemical cures remained limited, whereas the Liberal Social Reforms and better sanitation improved everyday health for millions immediately.</p>
+      <p>Vaccines and magic bullets clearly opened a new era of scientific medicine. Using Pasteur’s method of weakening germs, scientists produced vaccines against anthrax and rabies in the 1880s, helping stop deadly infections before symptoms appeared. In 1909, Paul Ehrlich and Sahachiro Hata developed Salvarsan 606, proving chemical drugs could target one microbe inside the human body without killing the patient. That discovery showed future scientists how antibiotics might work.</p>
+      <p>However, their practical impact before 1914 had real limits. Salvarsan 606 only treated syphilis, was toxic if given carelessly, and took painful injections. Ordinary families still feared killer diseases like tuberculosis, diphtheria, and measles, for which no mass chemical cure existed yet.</p>
+      <p>By contrast, the Liberal Social Reforms of 1906 to 1914 improved daily health across Britain on a huge scale. Shocked that roughly one-third of volunteers for the Boer War were physically unfit, and influenced by Booth and Rowntree’s poverty surveys, the Liberals passed free school meals in 1906, school medical checks in 1907, old age pensions in 1909, and the 1911 National Insurance Act providing sick pay and doctors for millions of low-paid workers.</p>
+      <p>A third key advance was aseptic surgery developing in the 1890s. Replacing messy carbolic sprays with sterilised instruments, surgical gloves, masks, and spotless operating theatres cut post-operative infections further and saved thousands of hospital patients every year.</p>
+      <p>Overall, I only partly agree with the statement. Scientifically, vaccines and Salvarsan 606 pointed straight towards modern medicine. Measured by how many ordinary lives improved straight away before 1914, though, the Liberal Social Reforms and aseptic surgery delivered broader immediate benefits across society.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two causes of the mass production of penicillin during WWII.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One essential cause turning Fleming’s 1928 accidental discovery into real medicine was the methodical Oxford teamwork of Howard Florey and Ernst Chain. Unlike Fleming, who lacked chemical funding to purify the unstable mould, Florey and Chain recruited biochemists—proving penicillin saved infected mice (1940) and dramatically improved policeman Albert Alexander’s deadly sepsis (1941) until limited supply ran out.</p><p>A second indispensable cause was Second World War urgency and massive US government investment. Britain’s bombed factories lacked capacity to scale complex fermentation tanks alone. Travelling to America in 1941, Florey secured sweeping government loans and cooperation from chemical firms plus corn-steep liquor breakthroughs—mass-producing millions of pure doses that saved tens of thousands of Allied troops from D-Day (1944) onward and entered civilian care rapidly by 1948. Crucially, penicillin’s wartime triumph also proved modern drug breakthroughs rarely belonged to lone geniuses inside small rooms. It united Scottish observation, Oxford biochemistry, deep US chemical engineering, and wartime state finance—forging the collaborative research-and-production blueprint behind virtually every life-saving medicine after 1945.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘The need to save wounded soldiers was the main reason surgery improved during the First World War, 1914–18.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The First World War created terrible injuries from machine guns, artillery shells, and mud infected with bacteria. Urgent wartime pressure certainly drove rapid innovation, yet pre-war scientific discoveries and strong government funding worked alongside battlefield necessity to transform surgery.</p>
+      <p>Battlefield necessity directly forced surgeons to invent fast, practical fixes. Broken thigh bones killed roughly 80 per cent of casualties early in the war through shock and blood loss until the Thomas splint was widely used from 1915, keeping legs straight and cutting deaths from femur fractures to about 20 per cent. Likewise, wound debridement removed dead tissue quickly to stop gas gangrene, while Harold Gillies developed skin grafts and jaw reconstruction at Queen’s Hospital in Sidcup to help disfigured soldiers rebuild their faces and lives.</p>
+      <p>However, wartime surgery depended heavily on pre-war science already in place before 1914. Karl Landsteiner had identified blood groups in 1901, which allowed wartime doctors like Geoffrey Keynes and Oswald Robertson to add sodium citrate and store blood inside mobile blood banks for the Battle of Cambrai in 1917. Similarly, Wilhelm Röntgen had discovered X-rays in 1895, allowing Marie Curie and Allied engineers to mount mobile X-ray units on vans near the front lines to locate hidden shrapnel accurately.</p>
+      <p>A third vital factor was massive government organisation and funding. In peacetime, hospitals often lacked cash and surgeons worked separately. During the war, the British army pooled surgeons, nurses, ambulances, and clearing stations into an organised chain of care, backing new ideas immediately with unlimited wartime budgets and sharing results rapidly across medical teams.</p>
+      <p>Overall, I largely agree with the statement. Pre-war science like blood groups and X-rays supplied the basic tools, so war did not invent everything from scratch. Even so, the sheer urgency of saving thousands of wounded soldiers—backed by army funding and coordination—pushed improvements forward far faster than peacetime ever would have done.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Fleming was the main reason penicillin became a life-saving drug by 1948.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>When Alexander Fleming noticed mould killing bacteria on a London lab dish in 1928, he stumbled onto humanity’s first great antibiotic. Judging whether Fleming was the main reason penicillin saved millions by 1948 requires weighing chance discovery against Oxford purification, wartime demand, and industrial funding. Assessed carefully, Fleming supplied the essential lucky spark—yet Florey, Chain, and Second World War government backing truly turned penicillin into life-saving mass medicine.</p><p>First, Fleming’s sharp observation in 1928 undeniably started everything. Rather than binning a ruined St Mary’s plate, he tested the mould’s juice, named it penicillin, and published findings in 1929. However, Fleming lacked chemistry skills and funding to extract pure medicine; concluding it broke down too fast, he moved on without testing infected patients.</p><p>Second, Howard Florey and Ernst Chain performed the truly decisive scientific rescue from 1939. Rediscovering Fleming’s old paper, their Oxford team built homemade production vessels, purified usable penicillin, cured dying mice (1940), and proved astonishing human effect on Albert Alexander (1941)—demonstrating penicillin was worth massive investment.</p><p>Third, Second World War urgency and huge US government funding achieved what no university lab could ever attempt. Convinced penicillin could save wounded Allied troops, US authorities funded pharmaceutical giants using deep fermentation tanks and corn-steep liquor. By D-Day (June 1944), factories shipped enough pure doses to treat every wounded Allied soldier, cutting sepsis mortality dramatically and launching civilian antibiotic care by 1948.</p><p>Overall, I disagree clearly that Fleming was the main reason penicillin succeeded. Judged purely by initial discovery, credit belongs to Fleming; yet judged by actually curing human disease worldwide, Florey and Chain’s determination plus US wartime mass production proved vastly more decisive. Historians also stress context: in peacetime 1929, neither private firms nor British ministers saw financial incentive to purify an unstable mould juice. Only total war—when septic wounds threatened hundreds of thousands of Allied troops—unlocked the emergency public funds turning a brilliant scientific clue into humanity’s first mass antibiotic. Credit belongs overwhelmingly to collective purification, funding, and industrial scaling rather than chance discovery alone.</p></div>
-    </div></section>
-    </body></html>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set C: Penicillin, Immunisation, Welfare &amp; Modern Healthcare (1918–c1948)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/02B (a): Explain Two Similarities/Differences (AO1/AO2)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>Explain two ways the treatment of infectious diseases in 1905 was different from treatment in 1948.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/02B (b): Explain Two Causes (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two causes of the mass production of penicillin during the Second World War.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/02B (c)(i): Breadth Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Second World War did more than the First World War to advance medicine and public health between 1914 and 1948.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Mass production of penicillin and the Beveridge Report</li><li>Trench surgery and blood banks in 1914–18</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/02B (c)(ii): Breadth Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Individual genius was more important than government action in improving medicine and public health between c1848 and c1948.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Pasteur, Koch, Lister and Fleming</li><li>The 1875 Public Health Act, Liberal Reforms and the NHS</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    </div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set C: Penicillin, Immunisation, Welfare &amp; Modern Healthcare (1918–c1948)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; Explain two ways the treatment of infectious diseases in 1905 was different from treatment in 1948.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Explain Two Similarities/Differences [6 marks • AO1 2m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple statements about one or both periods with limited explicit comparison.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3</td><td>Explains one clear similarity or difference backed by detail from both periods, or makes two unsupported assertions.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">4–5</td><td>Explains two clear similarities or differences using relevant factual detail from both named periods.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Two sharply framed, explicit comparisons supported throughout by precise, accurate evidence from both named periods.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: One valid comparison is capped at Level 2 (max 3/6). Both named periods must be used. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One huge difference was the arrival of mass-produced antibiotics. In 1905, doctors had no effective chemical drugs to cure common bacterial infections like pneumonia or blood poisoning, relying mainly on rest and nursing care. By 1948, following Fleming’s 1928 discovery and Florey and Chain’s wartime mass production of penicillin from 1941 onwards, doctors could cure deadly bacterial infections quickly and cheaply.</p>
+      <p>A second difference was who paid for and organised prevention and treatment. In 1905, working-class families often avoided doctors because fees were expensive, and vaccines existed for only a handful of diseases such as smallpox and rabies. By 1948, nationwide immunisation campaigns protected children against diphtheria, while the brand-new National Health Service provided free doctors, hospitals, and medicine to every citizen based on need rather than income.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two causes of the mass production of penicillin during the Second World War.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Causes [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about the outcome with limited causal reasoning.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Describes causes with relevant detail, or explains only one cause fully.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct causes with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Focused, developed explanation of two distinct causes integrating precise historical evidence and clear links to the outcome.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: One explained cause alone is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major cause was the scientific determination of Howard Florey and Ernst Chain at Oxford University. Although Alexander Fleming spotted the penicillin mould in 1928, he struggled to purify it and published his findings with little follow-up. Florey and Chain revisited his paper in 1938, successfully tested penicillin on mice and then on Albert Alexander in 1941, proving it worked powerfully against real infections inside the body.</p>
+      <p>A second cause was urgent Second World War demand combined with American industrial backing. British factories were busy making weapons and vulnerable to German bombing, so Florey flew to the USA in 1941. Realising penicillin would save thousands of wounded soldiers from infected injuries, the US government gave huge grants to pharmaceutical firms to grow mould in deep fermentation tanks, producing billions of units in time for D-Day in June 1944.</p>
+    </div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘The Second World War did more than the First World War to advance medicine and public health between 1914 and 1948.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Both World Wars accelerated medical progress dramatically between 1914 and 1948. The First World War drove brilliant advances in battlefield surgery, yet the Second World War went even further because mass-produced penicillin saved millions worldwide and wartime unity directly triggered the birth of the NHS.</p>
+      <p>The Second World War transformed both drugs and public health planning. US and British government funding enabled Florey and Chain’s penicillin to be mass-produced in time for D-Day in 1944, finally defeating bacterial wound infections in both soldiers and peacetime civilians afterwards. On the home front, evacuation exposed severe poverty and poor health among city children, strengthening demand for fairness. William Beveridge’s 1942 report calling to slay the Five Giants sold over 600,000 copies and laid the blueprint for the National Health Service launched in July 1948.</p>
+      <p>Even so, the First World War delivered huge breakthroughs in emergency surgery and blood care. Surgeons developed the Thomas splint, slashing deaths from broken thigh bones, perfected skin grafts through Harold Gillies’ plastic surgery, deployed mobile X-ray vans, and set up early stored blood banks using sodium citrate in 1917. Without those skills, wartime survival and later civilian trauma care would have been far weaker.</p>
+      <p>A third key factor was peacetime scientific research between the wars. Alexander Fleming first spotted penicillin in 1928, scientists developed better diphtheria immunisation, and the 1929 Local Government Act helped improve former poor-law hospitals, creating steady foundations before war broke out in 1939.</p>
+      <p>Overall, I largely agree with the statement. The First World War made major breakthroughs inside surgical wards and emergency care. However, the Second World War combined a life-saving antibiotic revolution with nationwide welfare reform in the Beveridge Report and NHS, bringing wider lasting improvements to ordinary British citizens.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘Individual genius was more important than government action in improving medicine and public health between c1848 and c1948.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Breadth Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements across the period with limited accurate detail and weak focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes developments or offers simple explanations with some detail; limited balance or weak coverage of the full date range.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though scope across the period or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects covering the full named period, integrating precise evidence with clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers covering fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Over the century from 1848 to 1948, life expectancy in Britain rose dramatically. Brilliant individuals uncovered vital scientific truths about germs and drugs, yet government action proved equally essential—and often more decisive in everyday life—because only the state had the money and laws to deliver discoveries to the entire population.</p>
+      <p>Individual scientists and doctors unlocked the key breakthroughs. John Snow traced cholera to the Broad Street pump in 1854, Florence Nightingale transformed nursing, Louis Pasteur proved Germ Theory in 1861, Robert Koch identified killer bacteria, Joseph Lister pioneered carbolic acid, Paul Ehrlich created Salvarsan 606, and Alexander Fleming noticed penicillin in 1928. Without original curiosity and laboratory skill, governments would have had nothing effective to fund or spread.</p>
+      <p>However, discoveries stayed limited until governments stepped in with laws and money. Edwin Chadwick’s 1848 Act worked weakly while voluntary, yet the compulsory 1875 Public Health Act forced councils nationwide to build clean water and sewer systems. Similarly, the Liberal Reforms of 1906–14 brought school meals and National Insurance, while US and British wartime funding turned Florey and Chain’s penicillin from a tiny lab sample into mass production. Above all, Aneurin Bevan and the Labour government launched the NHS in 1948, bringing free healthcare to millions despite initial resistance from doctors.</p>
+      <p>A third important force was war and changing public attitudes. Two World Wars pushed governments to fund emergency medicine rapidly, while wider voting rights in 1867, 1918, and 1928 meant politicians had to listen to ordinary families demanding safer water, cleaner homes, and fair healthcare.</p>
+      <p>Overall, I disagree with the statement. Individual brilliance discovered what caused disease and how to treat it. Yet across the whole century to 1948, government action turned those laboratory breakthroughs into sewers, vaccines, pensions, mass-produced penicillin, and free hospitals that actually saved millions of ordinary lives.</p>
+    </div>
+  </div>
+
+</section>
+  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+</body>
+</html>

@@ -46,9 +46,13 @@ export const mock_exams = [
   {
     id: 'cme_mock_b',
     title: 'Predicted Mock Paper B',
-    paper_reference: '1HI0/22 (Paper 2)',
+    paper_reference: '1HI0/P5 (Paper 2)',
     total_marks: 32,
-    time_minutes: 50,
+    time_minutes: 55,
+    paper_pdf_url: '/pdfs/mocks/cme_new/cme_mock_b.pdf',
+    has_mark_scheme: true,
+    mark_scheme_url: 'cme_mock_b_mark_scheme.html',
+    mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_b_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
@@ -76,7 +80,7 @@ export const mock_exams = [
         marks: 16,
         options: [
           "The importance of the refugee status of Palestinian Arabs for Israel's relations with Egypt.",
-          'The importance of disputes over the River Jordan waters for border tension between Israel and Syria.',
+          'The importance of Syria’s support for Fatah for border tension between Israel and Syria.',
           "The importance of Sadat's visit to Israel, 1977, for diplomatic negotiations.",
         ],
         lines_per_option: 24,
@@ -86,9 +90,13 @@ export const mock_exams = [
   {
     id: 'cme_mock_c',
     title: 'Predicted Mock Paper C',
-    paper_reference: '1HI0/22 (Paper 2)',
+    paper_reference: '1HI0/P5 (Paper 2)',
     total_marks: 32,
-    time_minutes: 50,
+    time_minutes: 55,
+    paper_pdf_url: '/pdfs/mocks/cme_new/cme_mock_c.pdf',
+    has_mark_scheme: true,
+    mark_scheme_url: 'cme_mock_c_mark_scheme.html',
+    mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_c_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
@@ -126,13 +134,17 @@ export const mock_exams = [
   {
     id: 'cme_mock_d',
     title: 'Predicted Mock Paper D',
-    paper_reference: '1HI0/22 (Paper 2)',
+    paper_reference: '1HI0/P5 (Paper 2)',
     total_marks: 32,
-    time_minutes: 50,
+    time_minutes: 55,
+    paper_pdf_url: '/pdfs/mocks/cme_new/cme_mock_d.pdf',
+    has_mark_scheme: true,
+    mark_scheme_url: 'cme_mock_d_mark_scheme.html',
+    mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_d_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',
-        text: 'Explain one consequence of disputes over the River Jordan waters.',
+        text: 'Explain one consequence of Syria’s support for Fatah (1964–67).',
         marks: 4,
         lines: 12,
       },
@@ -166,9 +178,13 @@ export const mock_exams = [
   {
     id: 'cme_mock_e',
     title: 'Predicted Mock Paper E',
-    paper_reference: '1HI0/22 (Paper 2)',
+    paper_reference: '1HI0/P5 (Paper 2)',
     total_marks: 32,
-    time_minutes: 50,
+    time_minutes: 55,
+    paper_pdf_url: '/pdfs/mocks/cme_new/cme_mock_e.pdf',
+    has_mark_scheme: true,
+    mark_scheme_url: 'cme_mock_e_mark_scheme.html',
+    mark_scheme_pdf_url: '/pdfs/mocks/cme_new/cme_mock_e_mark_scheme.pdf',
     questions: [
       {
         num: '1 (a)',

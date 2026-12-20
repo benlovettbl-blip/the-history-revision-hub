@@ -1,6 +1,6 @@
 {
-  "schema_version": 5,
-  "last_updated": "2026-12-19",
+  "schema_version": 6,
+  "last_updated": "2026-12-20",
   "purpose": "Permanent Examiner Calibration Memory Bank combining official Pearson Edexcel 1HI0, AQA 8145, OCR J198, Cambridge IGCSE 0470/0977, and Pearson Edexcel International GCSE 4HI1 marking/standardisation principles with triangulated real-world timed-exam calibration. Feeds automated GCSE/IGCSE/KS3 model-answer audit gates and client-side Coach guidance.",
   "confidentiality_note": "Contains strictly generic, abstracted exam-board methodology and word-count envelopes. Zero live exam paper text, candidate script quotes, or personal examiner details.",
   "standardisation_protocol": {
@@ -11,7 +11,10 @@
     }
   },
   "universal_prose_rules": {
-    "zero_ai_sheen": "Strictly ban academic/LLM thesaurus phrasing (e.g. 'etiology', 'manifestations of spiritual sickness', 'top-down relationship', 'overarching theological framework', 'baseline punishments', 'criminalising rural survival') AND robotic exam-rubric meta-phrases inside 12m/16m essays (never write 'Finally, from own knowledge,' or 'However, from own knowledge,'—use natural openings like 'A third and final reason why...', 'Furthermore,...', or 'However,...'). Every model answer must read like an articulate Year 11 pupil writing clearly under timed exam pressure.",
+    "zero_ai_sheen": "Strictly ban academic/LLM thesaurus phrasing (e.g. 'etiology', 'manifestations of spiritual sickness', 'top-down relationship', 'overarching theological framework', 'baseline punishments', 'criminalising rural survival', 'nuanced', 'glittering', 'undeniably', 'unquestionably', 'wrecking ball', 'trailblazers', 'tapestry', 'catalysed', 'galvanised', 'cornerstone', 'bedrock', 'monolithic', 'indispensable') AND robotic exam-rubric meta-phrases inside 12m/16m essays (never write 'Finally, from own knowledge,' or 'However, from own knowledge,'—use natural openings like 'A third and final reason why...', 'Furthermore,...', or 'However,...'). Every model answer must read like an articulate Year 11 pupil writing clearly under timed exam pressure.",
+    "zero_parentheses_in_essays": "Strictly ban parenthetical dates, quotes, and asides inside >=8m essay models. Write dates and quoted phrases naturally in running prose (e.g. 'in January 1919', NOT '(January 1919)'; 'phrases such as \"far more profoundly\"', NOT '(\"far more profoundly\")').",
+    "zero_ancient_chapter_citations": "In OCR J198 Ancient History, pupils must name ancient authors and works naturally ('Plutarch', 'Arrian', 'Diodorus', 'Herodotus', 'Livy'), NEVER book, chapter, or section citations ('Plutarch 2–3', 'Arrian 1.12', 'Diodorus 16.91–94').",
+    "concise_timed_realism": "Slightly shorter, plainer Year 11 prose is always better than over-polished or padded top-level essays. Anchored in teacher standardisation feedback on CIE 0470, Pearson Edexcel 4HI1, and AQA 8145.",
     "positive_marking_realism": "Calibrate against positive best-fit marking: full marks means consistently meeting the top-level descriptor, not writing a university essay. Mid-tiers must show authentic partial-credit patterns (e.g. chronological listing with thin linkage, or strong SFD without explicit wrap-up links/criteria) rather than artificial 30-50w stubs.",
     "spag_realism": "On +4 SPaG questions (Paper 1 Q5/6 and Paper 3 Q3d), 3/4 is the normal intermediate default; 4/4 requires consistent accuracy plus a wide range of genuine historical specialist terms across a developed response."
   },
@@ -308,8 +311,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:6, AO2:6 — 0 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 210, "max": 280, "note": "3 tightly linked paragraphs evaluating Bullet 1, Bullet 2 compared directly against Bullet 1, and their relationship + sustained yardstick judgement." },
-        "mid_tier": { "min": 140, "max": 210 },
+        "top_tier": { "min": 190, "max": 265, "note": "3 tightly linked paragraphs evaluating Bullet 1, Bullet 2 compared directly against Bullet 1, and their relationship + sustained yardstick judgement." },
+        "mid_tier": { "min": 125, "max": 195 },
         "low_tier": { "min": 70, "max": 130 }
       },
       "examiner_rules": [
@@ -371,8 +374,8 @@
       "spag_marks": 4,
       "marking_mode": "Level of Response (AO1:8, AO2:8 + 4 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 300, "max": 380, "note": "4 paragraphs: Named factor + limits, Alternative factor 1, Alternative factor 2/bridge, Sustained Judgement linking causes." },
-        "mid_tier": { "min": 200, "max": 300 },
+        "top_tier": { "min": 270, "max": 365, "note": "4 paragraphs: Named factor + limits, Alternative factor 1, Alternative factor 2/bridge, Sustained Judgement linking causes." },
+        "mid_tier": { "min": 180, "max": 275 },
         "low_tier": { "min": 90, "max": 180 }
       },
       "examiner_rules": [
@@ -432,8 +435,8 @@
       "spag_marks": 4,
       "marking_mode": "Level of Response (AO1:8, AO2:8 + 4 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 300, "max": 380, "note": "3-4 paragraphs covering the named factor + 1-2 rival spec factors across >=2 of the 4 chronological eras, weaving interactions throughout." },
-        "mid_tier": { "min": 200, "max": 300 },
+        "top_tier": { "min": 270, "max": 365, "note": "3-4 paragraphs covering the named factor + 1-2 rival spec factors across >=2 of the 4 chronological eras, weaving interactions throughout." },
+        "mid_tier": { "min": 180, "max": 275 },
         "low_tier": { "min": 90, "max": 180 }
       },
       "examiner_rules": [
@@ -478,8 +481,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO1:8, AO2:8 — 0 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 290, "max": 370, "note": "4 paragraphs integrating specific Historic Environment site details (design, location, function, people, culture) into each factor + substantiated judgement." },
-        "mid_tier": { "min": 190, "max": 290 },
+        "top_tier": { "min": 265, "max": 355, "note": "4 paragraphs integrating specific Historic Environment site details (design, location, function, people, culture) into each factor + substantiated judgement." },
+        "mid_tier": { "min": 175, "max": 265 },
         "low_tier": { "min": 90, "max": 180 }
       },
       "examiner_rules": [
@@ -560,8 +563,8 @@
       "spag_marks": 5,
       "marking_mode": "Level of Response (AO1:10, AO2:10, AO3:0 + 5 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 320, "max": 420, "note": "2-3 sentence intro defining judgement criteria + 3 thematic two-sided paragraphs weighing kings/eras + 3-4 sentence substantiated conclusion." },
-        "mid_tier": { "min": 220, "max": 310 },
+        "top_tier": { "min": 280, "max": 390, "note": "2-3 sentence intro defining judgement criteria + 3 thematic two-sided paragraphs weighing kings/eras + 3-4 sentence substantiated conclusion." },
+        "mid_tier": { "min": 190, "max": 280 },
         "low_tier": { "min": 100, "max": 200 }
       },
       "examiner_rules": [
@@ -608,7 +611,7 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (AO3:5 Limb 2 only — contextual reliability/accuracy)",
       "word_budget": {
-        "top_tier": { "min": 85, "max": 115, "note": "Two short balanced mini-paragraphs weighing strengths and limitations via medium/genre/date/purpose + cross-checking prescribed sources + 1-sentence verdict." },
+        "top_tier": { "min": 80, "max": 115, "note": "Two short balanced mini-paragraphs weighing strengths and limitations via medium/genre/date/purpose + cross-checking prescribed sources + 1-sentence verdict." },
         "mid_tier": { "min": 55, "max": 80 },
         "low_tier": { "min": 25, "max": 50 }
       },
@@ -640,8 +643,8 @@
       "spag_marks": 0,
       "marking_mode": "Level of Response (1:1:2 locked ratio — AO1:5, AO2:5, AO3:10, 0 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 300, "max": 400, "note": "2-3 sentence intro + 3 balanced thematic paragraphs weaving AO1 + AO2 + contextual evaluation comparing >=2 prescribed ancient sources from memory in every paragraph + 3-4 sentence conclusion." },
-        "mid_tier": { "min": 200, "max": 290 },
+        "top_tier": { "min": 270, "max": 370, "note": "2-3 sentence intro + 3 balanced thematic paragraphs weaving AO1 + AO2 + contextual evaluation comparing >=2 prescribed ancient sources from memory in every paragraph + 3-4 sentence conclusion." },
+        "mid_tier": { "min": 180, "max": 265 },
         "low_tier": { "min": 100, "max": 190 }
       },
       "examiner_rules": [
@@ -748,9 +751,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 1 Part (a) Recall & Describe (4m)"],
       "marking_mode": "Levels of Response (AO1: 4m; 1m per valid developed point)",
       "word_budget": {
-        "top_tier": { "min": 55, "max": 95, "note": "4/4 in ~5 mins: 4 accurate, concise factual points or 2 well-developed points with exact details." },
-        "mid_tier": { "min": 30, "max": 55, "note": "2-3/4: 2-3 valid points with brief detail." },
-        "low_tier": { "min": 15, "max": 30, "note": "1/4: simple generalised statement without precision." }
+        "top_tier": { "min": 45, "max": 85, "note": "4/4 in ~5 mins: 4 accurate, concise factual points or 2 well-developed points with exact details." },
+        "mid_tier": { "min": 25, "max": 55, "note": "2-3/4: 2-3 valid points with brief detail." },
+        "low_tier": { "min": 12, "max": 30, "note": "1/4: simple generalised statement without precision." }
       },
       "examiner_rules": [
         "Focus purely on factual recall and description (AO1) — zero need for analysis or conclusion.",
@@ -763,9 +766,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 1 Part (b) Explain Why (6m)"],
       "marking_mode": "Levels of Response (AO1+AO2: 6m; narrative capped at 3/6)",
       "word_budget": {
-        "top_tier": { "min": 115, "max": 180, "note": "6/6 in ~10 mins: 2 clearly explained reasons in 2 paragraphs with explicit causal links." },
-        "mid_tier": { "min": 65, "max": 115, "note": "3-4/6: describes reasons or develops only 1 full explanation." },
-        "low_tier": { "min": 30, "max": 60, "note": "1-2/6: simple narrative or unsupported statements." }
+        "top_tier": { "min": 95, "max": 155, "note": "6/6 in ~10 mins: 2 clearly explained reasons in 2 paragraphs with explicit causal links." },
+        "mid_tier": { "min": 55, "max": 100, "note": "3-4/6: describes reasons or develops only 1 full explanation." },
+        "low_tier": { "min": 25, "max": 55, "note": "1-2/6: simple narrative or unsupported statements." }
       },
       "examiner_rules": [
         "Two separate paragraphs, each explicitly linking the factual cause to the outcome named in the question.",
@@ -778,9 +781,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 1 Part (c) How far do you agree? (10m)"],
       "marking_mode": "Levels of Response (AO1+AO2: 10m; 1-sided capped at 6/10; L5 requires substantiated judgement)",
       "word_budget": {
-        "top_tier": { "min": 220, "max": 330, "note": "10/10 in ~18 mins: balanced explanation of BOTH sides plus a supported 'how far' judgement (3-4 paras)." },
-        "mid_tier": { "min": 130, "max": 205, "note": "5-7/10: explains one side well or touches both sides with weak/summary conclusion." },
-        "low_tier": { "min": 60, "max": 115, "note": "2-4/10: mostly descriptive or assertion-led." }
+        "top_tier": { "min": 175, "max": 255, "note": "10/10 in ~18 mins: concise balanced explanation of BOTH sides plus a supported 'how far' judgement (3 paras)." },
+        "mid_tier": { "min": 105, "max": 170, "note": "5-7/10: explains one side well or touches both sides with weak/summary conclusion." },
+        "low_tier": { "min": 45, "max": 95, "note": "2-4/10: mostly descriptive or assertion-led." }
       },
       "examiner_rules": [
         "Must explicitly explain arguments FOR and AGAINST the statement before reaching a reasoned conclusion.",
@@ -793,9 +796,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 2 Q1-Q4 Document Questions (7-8m)"],
       "marking_mode": "Levels of Response (AO3: 7-8m source inference, comparison, purpose, reliability, utility, surprise)",
       "word_budget": {
-        "top_tier": { "min": 150, "max": 235, "note": "7-8/8 in ~15 mins: direct source details/quotes paired with provenance, purpose, and contextual knowledge." },
-        "mid_tier": { "min": 85, "max": 145, "note": "4-5/8: explains surface message/comparison without full provenance evaluation." },
-        "low_tier": { "min": 40, "max": 80, "note": "1-3/8: paraphrases source or makes generic 'biased' claims." }
+        "top_tier": { "min": 125, "max": 200, "note": "7-8/8 in ~15 mins: direct source details/quotes paired with provenance, purpose, and contextual knowledge." },
+        "mid_tier": { "min": 70, "max": 130, "note": "4-5/8: explains surface message/comparison without full provenance evaluation." },
+        "low_tier": { "min": 35, "max": 75, "note": "1-3/8: paraphrases source or makes generic 'biased' claims." }
       },
       "examiner_rules": [
         "Always link provenance (who, when, audience, purpose) to historical context — never write generic bias boilerplate.",
@@ -808,9 +811,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 2 Q5 Synoptic Hypothesis Evaluation (9-12m)"],
       "marking_mode": "Levels of Response (AO3: test hypothesis across ALL provided sources)",
       "word_budget": {
-        "top_tier": { "min": 235, "max": 350, "note": "Top band in ~22 mins: tests ALL sources for and against the hypothesis with contextual check and clear judgement." },
-        "mid_tier": { "min": 135, "max": 220, "note": "Mid band: groups some sources accurately but omits evaluation or misses sources." },
-        "low_tier": { "min": 65, "max": 125, "note": "Low band: asserts agreement/disagreement using 1-2 sources or paraphrasing." }
+        "top_tier": { "min": 190, "max": 290, "note": "Top band in ~22 mins: tests ALL sources for and against the hypothesis with contextual check and clear judgement." },
+        "mid_tier": { "min": 110, "max": 185, "note": "Mid band: groups some sources accurately but omits evaluation or misses sources." },
+        "low_tier": { "min": 55, "max": 110, "note": "Low band: asserts agreement/disagreement using 1-2 sources or paraphrasing." }
       },
       "examiner_rules": [
         "Explicitly sort which sources SUPPORT and which sources CHALLENGE the hypothesis, citing letters and short quotes.",
@@ -823,9 +826,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 4 Part (a) Write an account (15m)"],
       "marking_mode": "Levels of Response (AO1: 15m sequenced factual narrative account)",
       "word_budget": {
-        "top_tier": { "min": 260, "max": 380, "note": "13-15/15 in ~22 mins: tightly focused, logically sequenced account with rich accurate detail." },
-        "mid_tier": { "min": 150, "max": 245, "note": "7-10/15: sound narrative with minor chronological gaps or uneven depth." },
-        "low_tier": { "min": 75, "max": 135, "note": "2-5/15: fragmented or general background points." }
+        "top_tier": { "min": 210, "max": 320, "note": "13-15/15 in ~22 mins: tightly focused, logically sequenced account with rich accurate detail." },
+        "mid_tier": { "min": 125, "max": 210, "note": "7-10/15: sound narrative with minor chronological gaps or uneven depth." },
+        "low_tier": { "min": 65, "max": 120, "note": "2-5/15: fragmented or general background points." }
       },
       "examiner_rules": [
         "Write in chronological order targeting the exact focus of the prompt rather than dumping the entire topic."
@@ -837,9 +840,9 @@
       "applies_to": ["Cambridge IGCSE 0470/0977 Paper 4 Part (b) Discuss impact/extent/importance (25m)"],
       "marking_mode": "Levels of Response (AO2: 25m; >1 facet required for L4/L5)",
       "word_budget": {
-        "top_tier": { "min": 420, "max": 580, "note": "21-25/25 in ~36 mins: 4+ analytical paragraphs exploring multiple facets with sustained, substantiated judgement." },
-        "mid_tier": { "min": 250, "max": 380, "note": "12-17/25: explains facets well but unbalanced or limited comparative conclusion." },
-        "low_tier": { "min": 120, "max": 215, "note": "5-10/25: assertion-led or descriptive single-angle response." }
+        "top_tier": { "min": 330, "max": 465, "note": "21-25/25 in ~36 mins: 4+ analytical paragraphs exploring multiple facets with sustained, substantiated judgement." },
+        "mid_tier": { "min": 200, "max": 310, "note": "12-17/25: explains facets well but unbalanced or limited comparative conclusion." },
+        "low_tier": { "min": 100, "max": 185, "note": "5-10/25: assertion-led or descriptive single-angle response." }
       },
       "examiner_rules": [
         "Must analyse more than one facet/factor — single-facet answers are capped at Level 3 (15/25)."
@@ -853,9 +856,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 1 Part (a) Extract Impression (6m)"],
       "marking_mode": "Levels of Response (AO4/AO3: 6m tone, language, content selection)",
       "word_budget": {
-        "top_tier": { "min": 105, "max": 165, "note": "5-6/6 in ~8 mins: explains impression via tone, language choice, and content selection with short quotes." },
-        "mid_tier": { "min": 60, "max": 100, "note": "3-4/6: infers impression using quotes without analysing tone or selection." },
-        "low_tier": { "min": 28, "max": 55, "note": "1-2/6: simple paraphrase of extract content." }
+        "top_tier": { "min": 85, "max": 140, "note": "5-6/6 in ~8 mins: explains impression via tone, language choice, and content selection with short quotes." },
+        "mid_tier": { "min": 50, "max": 85, "note": "3-4/6: infers impression using quotes without analysing tone or selection." },
+        "low_tier": { "min": 25, "max": 50, "note": "1-2/6: simple paraphrase of extract content." }
       },
       "examiner_rules": [
         "Focus solely on the provided extract — zero credit for arguing with the author using own knowledge."
@@ -867,9 +870,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 1 Part (b) Explain two effects (8m)"],
       "marking_mode": "Levels of Response (AO1+AO2: 8m; 1-effect cap = 4/8)",
       "word_budget": {
-        "top_tier": { "min": 150, "max": 225, "note": "7-8/8 in ~11 mins: 2 developed paragraphs explaining 2 distinct effects with accurate detail." },
-        "mid_tier": { "min": 85, "max": 145, "note": "4-5/8: describes effects or develops only 1 effect clearly." },
-        "low_tier": { "min": 40, "max": 80, "note": "1-3/8: simple general assertions." }
+        "top_tier": { "min": 125, "max": 195, "note": "7-8/8 in ~11 mins: 2 developed paragraphs explaining 2 distinct effects with accurate detail." },
+        "mid_tier": { "min": 70, "max": 125, "note": "4-5/8: describes effects or develops only 1 effect clearly." },
+        "low_tier": { "min": 35, "max": 70, "note": "1-3/8: simple general assertions." }
       },
       "examiner_rules": [
         "Must explain TWO distinct effects — a single effect is capped at 4/8."
@@ -881,9 +884,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 1 Part (c) & Paper 2B Part (c) Essay (16m)"],
       "marking_mode": "Levels of Response (AO1+AO2: 16m; 3 aspects required for L4; 0 SPaG)",
       "word_budget": {
-        "top_tier": { "min": 320, "max": 460, "note": "13-16/16 in ~24 mins: intro + 3 distinct aspects + reasoned judgement with justified criteria." },
-        "mid_tier": { "min": 190, "max": 295, "note": "7-11/16: develops 2 aspects or lacks clear criteria in conclusion." },
-        "low_tier": { "min": 90, "max": 165, "note": "3-6/16: simple narrative or assertion-led answer." }
+        "top_tier": { "min": 260, "max": 370, "note": "13-16/16 in ~24 mins: concise intro + 3 distinct aspects + reasoned judgement in plain Year 11 English." },
+        "mid_tier": { "min": 155, "max": 240, "note": "7-11/16: develops 2 aspects or lacks clear criteria in conclusion." },
+        "low_tier": { "min": 75, "max": 135, "note": "3-6/16: simple narrative or assertion-led answer." }
       },
       "examiner_rules": [
         "Must address THREE aspects (e.g., 2 stimulus points + 1 own aspect) to unlock Level 4 (13-16).",
@@ -896,9 +899,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 2A Part (a) Describe two features (6m)"],
       "marking_mode": "Levels of Response (AO1: 6m; 1-feature cap = 3/6)",
       "word_budget": {
-        "top_tier": { "min": 95, "max": 155, "note": "5-6/6 in ~8 mins: 2 clearly explained features with accurate contextual knowledge." },
-        "mid_tier": { "min": 55, "max": 90, "note": "3-4/6: identifies 2 features with limited detail or develops only 1." },
-        "low_tier": { "min": 25, "max": 50, "note": "1-2/6: simple general statement." }
+        "top_tier": { "min": 80, "max": 135, "note": "5-6/6 in ~8 mins: 2 clearly explained features with accurate contextual knowledge." },
+        "mid_tier": { "min": 45, "max": 80, "note": "3-4/6: identifies 2 features with limited detail or develops only 1." },
+        "low_tier": { "min": 22, "max": 48, "note": "1-2/6: simple general statement." }
       },
       "examiner_rules": [
         "One feature alone is capped at 3/6."
@@ -910,9 +913,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 2A Part (b) Cross-reference extent of support (8m)"],
       "marking_mode": "Levels of Response (AO3: 8m; both agreement and difference needed for 5+)",
       "word_budget": {
-        "top_tier": { "min": 155, "max": 235, "note": "6-8/8 in ~12 mins: cross-references sources showing BOTH agreement and difference plus clear extent judgement." },
-        "mid_tier": { "min": 90, "max": 145, "note": "3-5/8: compares sources but light on extent reasoning." },
-        "low_tier": { "min": 45, "max": 80, "note": "1-2/8: summarises sources separately without cross-referencing." }
+        "top_tier": { "min": 130, "max": 200, "note": "6-8/8 in ~12 mins: cross-references sources showing BOTH agreement and difference plus clear extent judgement." },
+        "mid_tier": { "min": 75, "max": 130, "note": "3-5/8: compares sources but light on extent reasoning." },
+        "low_tier": { "min": 40, "max": 75, "note": "1-2/8: summarises sources separately without cross-referencing." }
       },
       "examiner_rules": [
         "Must explicitly identify BOTH agreement and difference to access 5+ marks."
@@ -924,9 +927,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 2A Part (c) Evaluate interpretation (16m)"],
       "marking_mode": "Levels of Response (AO3 10m + AO4 6m; sources + contextual knowledge)",
       "word_budget": {
-        "top_tier": { "min": 320, "max": 460, "note": "13-16/16 in ~25 mins: analyses provided sources and extract alongside precise contextual knowledge for sustained judgement." },
-        "mid_tier": { "min": 190, "max": 295, "note": "7-11/16: uses sources and some context, but uneven evaluation." },
-        "low_tier": { "min": 90, "max": 165, "note": "3-6/16: paraphrases extract with limited context." }
+        "top_tier": { "min": 260, "max": 370, "note": "13-16/16 in ~25 mins: analyses provided sources and extract alongside precise contextual knowledge for sustained judgement." },
+        "mid_tier": { "min": 155, "max": 240, "note": "7-11/16: uses sources and some context, but uneven evaluation." },
+        "low_tier": { "min": 75, "max": 135, "note": "3-6/16: paraphrases extract with limited context." }
       },
       "examiner_rules": [
         "Integrate source differences and contextual knowledge directly to test the extract's interpretation."
@@ -938,9 +941,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 2B Part (a) Explain two similarities/differences (6m)"],
       "marking_mode": "Levels of Response (AO1 2m + AO2 4m; 1-comparison cap = 3/6)",
       "word_budget": {
-        "top_tier": { "min": 105, "max": 165, "note": "5-6/6 in ~8 mins: 2 explicit comparisons backed by specific facts from BOTH named periods." },
-        "mid_tier": { "min": 60, "max": 100, "note": "3-4/6: 1 strong comparison or weak detail on second period." },
-        "low_tier": { "min": 28, "max": 55, "note": "1-2/6: simple general claim." }
+        "top_tier": { "min": 85, "max": 140, "note": "5-6/6 in ~8 mins: 2 explicit comparisons backed by specific facts from BOTH named periods." },
+        "mid_tier": { "min": 50, "max": 85, "note": "3-4/6: 1 strong comparison or weak detail on second period." },
+        "low_tier": { "min": 25, "max": 50, "note": "1-2/6: simple general claim." }
       },
       "examiner_rules": [
         "Every comparison must cite specific factual detail from BOTH named time periods."
@@ -952,9 +955,9 @@
       "applies_to": ["Pearson Edexcel 4HI1 Paper 2B Part (b) Explain two causes (8m)"],
       "marking_mode": "Levels of Response (AO1 4m + AO2 4m; 1-cause cap = 4/8)",
       "word_budget": {
-        "top_tier": { "min": 150, "max": 225, "note": "6-8/8 in ~11 mins: 2 developed paragraphs explaining how two distinct causes led to the outcome." },
-        "mid_tier": { "min": 85, "max": 145, "note": "3-5/8: describes causes or explains only 1 cause fully." },
-        "low_tier": { "min": 40, "max": 80, "note": "1-2/8: simple narrative assertion." }
+        "top_tier": { "min": 125, "max": 195, "note": "6-8/8 in ~11 mins: 2 developed paragraphs explaining how two distinct causes led to the outcome." },
+        "mid_tier": { "min": 70, "max": 125, "note": "3-5/8: describes causes or explains only 1 cause fully." },
+        "low_tier": { "min": 35, "max": 70, "note": "1-2/8: simple narrative assertion." }
       },
       "examiner_rules": [
         "One cause alone cannot enter Level 3 (capped at 4/8)."

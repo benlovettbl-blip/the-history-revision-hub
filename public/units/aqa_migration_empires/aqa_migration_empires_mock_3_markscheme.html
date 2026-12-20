@@ -1,111 +1,582 @@
-<!DOCTYPE html><html lang="en-GB"><head><meta charset="UTF-8"><title>Mock 3 Mark Scheme</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mock 3 Mark Scheme — Britain: Migration, Empires and the People — HistoryStep</title>
   <style>
-    *, *:before, *:after { box-sizing: border-box; }
-    @page { size: A4 portrait; margin: 0; }
-    body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-    .mock-page {
-      width: 210mm; height: 297mm; max-height: 297mm;
-      overflow: hidden; page-break-after: always; break-after: page;
-      padding: 10mm 12mm 9mm 12mm; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-    .mock-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
-    .mock-footer { border-top: 1px solid #cbd5e1; padding-top: 3px; font-size: 7.6pt; color: #475569; display: flex; justify-content: space-between; }
-    .ruled-lines { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; }
-    .ruled-row { border-bottom: 0.9px solid #64748b; flex: 1; }
+    .ms-section {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .ms-section:last-of-type {
+      page-break-after: avoid !important;
+      break-after: avoid !important;
+    }
+    .ms-masthead {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 7.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #475569;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2.2px solid #0f284e;
+      padding-bottom: 6px;
+      margin-bottom: 9px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13.5pt;
+      font-weight: 900;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7.8pt;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .q-stem {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #0f284e;
+      padding: 7px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .descriptor-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+      font-size: 8.2pt;
+      line-height: 1.38;
+      break-inside: avoid;
+    }
+    .descriptor-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 6px 8px;
+      font-size: 7.8pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .descriptor-table td {
+      padding: 6px 8px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .lvl-cell {
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .marks-cell {
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    .indicative-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 8px 11px;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .box-label {
+      font-size: 7.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 4px;
+    }
+    .wagoll-box {
+      background: #fffdfb;
+      border: 1.2px solid #cbd5e1;
+      border-left: 4px solid #991b1b;
+      border-radius: 4px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 5px;
+      margin-bottom: 8px;
+      break-after: avoid;
+    }
+    .wagoll-badge {
+      font-size: 7.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .wagoll-wc {
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: #64748b;
+    }
+    .wagoll-prose {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.3pt;
+      line-height: 1.54;
+      color: #1e293b;
+    }
+    .wagoll-prose p {
+      margin: 0 0 8px 0;
+    }
+    .wagoll-prose p:last-child {
+      margin-bottom: 0;
+    }
+    .grade-box {
+      border: 1.2px solid #0f284e;
+      border-radius: 4px;
+      padding: 10px 12px;
+      background: #f8fafc;
+      margin-bottom: 12px;
+      break-inside: avoid;
+    }
+    .grade-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .grade-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 7px 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.8pt;
+    }
+    .grade-note {
+      margin: 8px 0 0 0;
+      font-size: 7.8pt;
+      color: #475569;
+    }
+    .disclaimer-box {
+      border: 1px solid #94a3b8;
+      background: #f1f5f9;
+      border-radius: 4px;
+      padding: 9px 12px;
+      font-size: 8pt;
+      line-height: 1.45;
+      color: #334155;
+      text-align: center;
+      margin-bottom: 12px;
+      break-inside: avoid;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 5px;
+      font-size: 7.4pt;
+      color: #475569;
+      display: flex;
+      justify-content: space-between;
+    }
+    .page-label {
+      font-weight: 800;
+      color: #0f172a;
+    }
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+        background: #ffffff;
+      }
+      .ms-section {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin: 0;
+      }
+      .page-break {
+        page-break-before: always;
+        break-before: page;
+      }
+    }
   </style>
-</head><body>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 1 (Source Utility)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">8 Marks (AO3)</span>
+</head>
+<body data-department-name="The History Department">
+
+  <section class="ms-section">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Migration, Empires & Identity</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 1 — Source Utility</h2>
+      <span class="marks-badge">8 Marks &bull; AO3 Source Analysis &amp; Evaluation</span>
+    </div>
+
+    <div class="q-stem">How useful is Source A to a historian studying Commonwealth migration to Britain after the Second World War (1948–1971)?</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">7–8 marks</td>
+        <td>Complex evaluation of Source A considering both content and specific provenance in context. Reaches a reasoned, well-supported judgement on utility directly tied to the enquiry.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">5–6 marks</td>
+        <td>Developed evaluation explaining how source content and/or provenance makes Source A useful, backed by relevant contextual knowledge. Reaches a simple overall judgement.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">3–4 marks</td>
+        <td>Simple evaluation of Source A’s content or provenance, with basic contextual support or general remarks about reliability and limits.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–2 marks</td>
+        <td>Basic statements describing details from Source A or making simple assertions about provenance without explanation.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Content:</strong> Shows the troopship HMT Empire Windrush arriving at Tilbury Docks on 22 June 1948 carrying 492 Caribbean passengers entering as British subjects under the 1948 British Nationality Act to fill urgent post-war jobs. <strong>Provenance:</strong> Daily Herald press archive photograph celebrating arrival in June 1948; genuine documentary record, yet an exterior hull view cannot show the colour bar, 1963 Bristol Bus Boycott, Claudia Jones’s activism or tightening 1962–71 immigration laws.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 8 / 8 Marks</span>
+        <span class="wagoll-wc">120 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">How useful is Source A to a historian studying Commonwealth migration to Britain after the Second World War (1948–1971)?</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–2m): Basic statements from content OR provenance alone.</li><li>Level 2 (3–4m): Simple evaluation of either source content OR provenance with limited context.</li><li>Level 3 (5–6m): Developed evaluation of BOTH content AND provenance using relevant knowledge.</li><li>Level 4 (7–8m): Complex judgement explaining how provenance/purpose interacts with content and contextual knowledge.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Content: Visualises the huge wartime-built vessel carrying hundreds of Caribbean citizens recruited to fill urgent post-war NHS, transport, and reconstruction shortages under the 1948 British Nationality Act. Provenance: Daily Herald press archive photograph taken in June 1948 celebrating post-war Commonwealth unity; authentic physical record of arrival, yet an exterior hull shot cannot capture the colour bar, Bristol Bus Boycott (1963), Claudia Jones’s activism, or tightening 1962–71 immigration laws.
+      <div class="wagoll-prose">
+        <p>Source A is very useful for showing the arrival and early hopes of post-war Commonwealth migration. HMT Empire Windrush docks at Tilbury on 22 June 1948 carrying 492 Caribbean passengers entering legally under the 1948 British Nationality Act. Because Britain faced acute NHS, transport and rebuilding shortages, citizens arrived expecting welcome and fair work in the "Mother Country".</p>
+        <p>The provenance adds value because this genuine Daily Herald photograph shows how the British press initially framed Windrush as positive post-war recovery. However, an exterior ship view cannot reveal later realities up to 1971, including the housing colour bar, the 1963 Bristol Bus Boycott, Claudia Jones’s activism, or stricter 1962–71 immigration laws. Overall, Source A is very useful for the 1948 arrival.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 1 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 2 (Significance)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">8 Marks (2 AO1 + 6 AO2)</span>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 1 of 4</span>
+    </div>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Migration, Empires & Identity</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 2 — Significance</h2>
+      <span class="marks-badge">8 Marks &bull; 2 AO1 + 6 AO2 Historical Significance</span>
+    </div>
+
+    <div class="q-stem">Explain the significance of the 1857 Indian Rebellion for British rule in India.</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">7–8 marks</td>
+        <td>Complex explanation analysing significance across both the short term at the time and the longer term over time, supported by accurate historical knowledge.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">5–6 marks</td>
+        <td>Developed explanation covering two or more clear aspects of significance, or strong short-term and long-term detail linked directly to the question.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">3–4 marks</td>
+        <td>Simple explanation identifying one area of impact or short-term significance, using basic supporting detail.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–2 marks</td>
+        <td>Basic narrative or descriptive recall about the event without clearly explaining why it was significant.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Short-term:</strong> Triggered by greased rifle cartridges and Dalhousie’s annexations; fierce fighting at Delhi, Kanpur and Jhansi under leaders like Rani Lakshmibai caused enormous bloodshed and reprisals. <strong>Long-term:</strong> Ended East India Company rule in 1858, began direct British Crown Raj rule with Victoria proclaimed Empress in 1877, reorganised the army and stimulated early Indian nationalism including Dadabhai Naoroji.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 8 / 8 Marks</span>
+        <span class="wagoll-wc">121 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">Explain the significance of the 1857 Indian Rebellion for British rule in India.</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–2m): Simple descriptive recall about the event without explaining significance.</li><li>Level 2 (3–4m): Simple evaluation identifying one area of impact or short-term significance.</li><li>Level 3 (5–6m): Developed explanation of significance across either immediate impact OR long-term impact.</li><li>Level 4 (7–8m): Complex explanation evaluating BOTH short-term and long-term demographic, imperial, or national significance.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Short-term: Sparked by greased rifle cartridges and Dalhousie’s annexations, fighting at Delhi, Kanpur, and Jhansi under Rani Lakshmibai cost tens of thousands of lives. Long-term: Abolished the East India Company in 1858, placed India under direct Crown Raj rule (Victoria Empress, 1877), reorganised Indian armies, and fuelled early Indian nationalism including Dadabhai Naoroji.
+      <div class="wagoll-prose">
+        <p>In the short term, the 1857 Indian Rebellion shook British power across northern India. Sparked by greased rifle cartridges and Lord Dalhousie’s annexations, fighting spread to Delhi, Kanpur and Jhansi under leaders like Rani Lakshmibai. Though crushed with harsh reprisals, the bloodshed proved a private trading company could no longer safely govern millions of people.</p>
+        <p>In the long term, 1857 transformed British rule. The 1858 Government of India Act abolished East India Company rule and placed India under the British Crown as the Raj, with Queen Victoria named Empress in 1877. Britain reorganised the army to keep firmer artillery control and promised religious tolerance, while anger over economic drain inspired Indian nationalists like Dadabhai Naoroji and the 1885 Indian National Congress.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 2 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 3 (Compare Two Events)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">8 Marks (4 AO1 + 4 AO2)</span>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 2 of 4</span>
+    </div>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Migration, Empires & Identity</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 3 — Compare Two Events</h2>
+      <span class="marks-badge">8 Marks &bull; 4 AO1 + 4 AO2 Second-Order Comparison</span>
+    </div>
+
+    <div class="q-stem">Explain two ways in which Cecil Rhodes’s expansion in South Africa (1880s–1890s) and East India Company rule in India (1757–1857) were similar.</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">7–8 marks</td>
+        <td>Complex comparison developing two clear thematic points across both events, anchored in the broader historical context of each period.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">5–6 marks</td>
+        <td>Developed explanation of two explicit similarities or differences with accurate supporting knowledge for both periods.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">3–4 marks</td>
+        <td>Simple comparison explaining one similarity or difference directly with supporting detail. Note: only one developed point caps at Level 2.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–2 marks</td>
+        <td>Basic statement of similarity or difference, or separate descriptions of each event with no real comparison.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Similarity 1 — Chartered monopoly wealth backed by private force:</strong> EIC under Robert Clive won Plassey in 1757 and took Bengal taxes, just as Rhodes’s British South Africa Company used Kimberley diamonds and gold wealth with private armed police. <strong>Similarity 2 — Fierce resistance forcing London intervention:</strong> Both caused costly conflict, from the 1857 Rebellion to the 1899–1902 Boer War and Emily Hobhouse’s camp exposures, pulling the British government into direct control.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 8 / 8 Marks</span>
+        <span class="wagoll-wc">120 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">Explain two ways in which Cecil Rhodes’s expansion in South Africa (1880s–1890s) and East India Company rule in India (1757–1857) were similar.</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–2m): Simple statement of similarity/difference or describes each event separately.</li><li>Level 2 (3–4m): Explains ONE point of similarity or difference directly with supporting detail.</li><li>Level 3 (5–6m): Explains TWO points of similarity/difference with clear supporting context.</li><li>Level 4 (7–8m): Complex comparative explanation identifying two sustained thematic threads across both periods.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Similarity 1 — Chartered Monopoly Wealth Before Military Force: Both the EIC under Robert Clive (Plassey 1757) and Rhodes’s British South Africa Company mixed private profit (Bengal taxes/muslin vs Kimberley diamonds/gold) with private armies. Similarity 2 — Violent Resistance &amp; Metropolitan Imperial Backlash: Both provoked fierce armed resistance (1857 Rebellion vs Boer War 1899–1902 and Emily Hobhouse’s camp exposures) forcing London governments to intervene.
+      <div class="wagoll-prose">
+        <p>One similarity between Cecil Rhodes in southern Africa and East India Company rule in India was using chartered companies backed by private force for profit. Under Robert Clive, the East India Company won Plassey in 1757 and took Bengal tax rights. Likewise, Rhodes used Kimberley diamonds, gold wealth and his British South Africa Company’s private armed police to seize vast southern African lands.</p>
+        <p>A second similarity was fierce resistance forcing direct British government control. Anger over annexations and Company abuses sparked the 1857 Rebellion, leading Parliament to establish Crown Raj rule in 1858. Similarly, Rhodes’s expansion fuelled tensions behind the 1899–1902 Boer War, where camps exposed by Emily Hobhouse caused uproar at home and dragged London into costly direct rule.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 3 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 4 (Thematic Essay)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">16 Marks (8 AO1 + 8 AO2)</span>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 3 of 4</span>
+    </div>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Migration, Empires & Identity</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 4 — Thematic Essay</h2>
+      <span class="marks-badge">16 Marks &bull; 8 AO1 + 8 AO2 Thematic Essay + 4 SPaG</span>
+    </div>
+
+    <div class="q-stem">Have ideas, such as imperialism and equality, been the main factor in changing Britain’s relationship with empires and migrants since c790? Explain your answer with reference to ideas and other factors.</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">13–16 marks</td>
+        <td>Complex evaluation weighing the named factor against other factors across at least two Parts of the specification. Explains how factors linked together over time and reaches a sustained judgement.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">9–12 marks</td>
+        <td>Developed evaluation explaining the named factor and other factors across more than one example or era, with relevant evidence and a reasoned conclusion.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">5–8 marks</td>
+        <td>Simple explanation of the named factor and/or alternative factors using limited examples or chronological range.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–4 marks</td>
+        <td>Basic recall or unsupported assertions about one factor with minimal chronological depth or linkage to the question.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Ideas:</strong> Racial hierarchy, Social Darwinism and Rhodes’s "civilising mission" vs Thomas Paine’s liberty, Equiano’s abolitionism, Gandhi and Nkrumah’s anti-colonial nationalism, Mangrove Nine civil rights and Eurosceptic sovereignty in 2016. <strong>Other factors:</strong> Science and technology like longships, railways, Suez Canal and jet airliners; Government like 1858 Raj, Berlin Conference, 1948 Nationality Act, 1973 EEC entry and Brexit. <strong>Judgement:</strong> Ideas justified empire and later helped dismantle it and demand equality, working alongside government power and technology.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 16 / 16 + 4 / 4 SPaG Marks</span>
+        <span class="wagoll-wc">355 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">Have ideas, such as imperialism and equality, been the main factor in changing Britain’s relationship with empires and migrants since c790? Explain your answer with reference to ideas and other factors.</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–4m): Basic recall/assertion about one factor with minimal chronological depth.</li><li>Level 2 (5–8m): Simple explanation of stated factor and/or alternative factors in one or two cases.</li><li>Level 3 (9–12m): Developed evaluation comparing stated factor vs other factors across 2+ Parts of specification.</li><li>Level 4 (13–16m): Complex multi-factor synthesis weighing relationships across time to reach a sustained judgement.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Weighs Ideas (Manifest racial hierarchy, Social Darwinism, Rhodes’s &quot;civilising mission&quot;, vs Paine’s liberty, Equiano’s abolitionism, Gandhi/Nkrumah anti-colonial nationalism, Mangrove Nine civil rights, Eurosceptic sovereignty in 2016) against Science &amp; Technology (Suez, railways, longships, jet airliners) and Government (1858 Raj, Berlin Conference, 1948 Nationality Act, 1973 EEC entry, Brexit). Sustained comparative judgement across Parts 1–4.
+      <div class="wagoll-prose">
+        <p>Ideas about imperialism and equality have repeatedly changed how Britain treated both overseas empires and migrants arriving at home since c790. In the nineteenth century, racist ideas such as Social Darwinism and Cecil Rhodes’s claim of a British "civilising mission" convinced many voters and politicians that Britain had the right and duty to rule African and Asian peoples. Those same ideas helped justify expansion during the Scramble for Africa. Yet opposing ideas of liberty and equality proved just as powerful over time. In the eighteenth century, Olaudah Equiano’s writings and Thomas Paine’s arguments helped turn public opinion against slavery. In the twentieth century, anti-colonial thinkers like Mahatma Gandhi and Kwame Nkrumah inspired millions to reject British rule, while activists such as the Mangrove Nine in 1970 pushed British society to live up to legal equality. More recently, ideas of national sovereignty strongly shaped the 2016 Brexit vote and debates over European migration.</p>
+        <p>However, ideas rarely reshaped empires or migration on their own without government power turning them into real policy. Parliament had to pass the 1833 Slavery Abolition Act, set up the direct Raj in 1858, carve borders at the 1884 Berlin Conference and pass the 1948 British Nationality Act. Likewise, Britain’s closer link with Europe came through the government joining the EEC in 1973 and later leaving after the 2016 referendum. Without state laws and treaties, ideas often remained just arguments.</p>
+        <p>Economic pressures and technology also changed relationships far more directly than speeches alone. Viking longships opened medieval settlement, while Victorian steamships, Indian railways and the 1869 Suez Canal allowed Britain to profit from far-flung colonies. In the twentieth century, cheaper jet airliners and post-war job shortages enabled rapid migration from the Caribbean, South Asia and Europe, connecting Britain to the wider world physically before attitudes had fully caught up.</p>
+        <p>Overall, ideas were not the only factor changing Britain’s links with empires and migrants, since technology made movement possible and governments set the legal rules. Still, ideas were hugely decisive in giving those actions direction, first justifying imperial expansion and then supplying the moral pressure that helped end empire and widen equality at home.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 4 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:10px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; SPaG &amp; Grading Thresholds</h2>
-        <span style="font-size:8pt;font-weight:900;color:#0f284e;">+4 SPaG Marks</span>
-      </div>
-      <div style="border:1.3px solid #cbd5e1;border-radius:4px;padding:10px 12px;font-size:8.6pt;line-height:1.45;">
-        <strong>Spelling, Punctuation &amp; Grammar (SPaG &mdash; up to 4 Marks on Q4):</strong>
-        <ul>
-          <li><strong>0 Marks:</strong> Meaning severely hindered or nothing relevant written.</li>
-          <li><strong>1 Mark (Threshold):</strong> Reasonable accuracy; basic historical vocabulary used clearly.</li>
-          <li><strong>2–3 Marks (Intermediate):</strong> Considerable accuracy; well-structured sentences and varied terminology.</li>
-          <li><strong>4 Marks (High):</strong> Consistent accuracy; sophisticated specialist terms (e.g., <em>Danelaw, mercantilism, diwani, Social Darwinism, decolonisation</em>) used with precision.</li>
-        </ul>
-      </div>
-      <div style="border:1.3px solid #0f284e;border-radius:4px;padding:10px 12px;background:#f8fafc;font-size:8.6pt;line-height:1.45;">
-        <strong>Indicative Paper 2A Practice Conversion Guide (Out of 44):</strong>
-        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px;">
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 9:</strong> 38–44</div>
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 7:</strong> 30–37</div>
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 5:</strong> 22–29</div>
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 4:</strong> 17–21</div>
-        </div>
-      </div>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 4 of 4</span>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 5 / 5</span></div>
-  </div></body></html>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; SPaG &amp; Indicative Grade Guide</span>
+    </div>
+
+    <div class="q-header">
+      <h2>SPaG Marking Grid &amp; Indicative Grade Guide</h2>
+      <span class="marks-badge">+4 SPaG Marks on Question 4</span>
+    </div>
+
+    <table class="descriptor-table" aria-label="SPaG Mark Descriptors">
+      <thead>
+        <tr>
+          <th style="width:16%;">Band</th>
+          <th style="width:13%;">Marks</th>
+          <th>Spelling, Punctuation &amp; Grammar Descriptor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+          <td class="lvl-cell" style="color:#166534;">High</td>
+          <td class="marks-cell">4 marks</td>
+          <td>Learners spell and punctuate with consistent accuracy; grammar and effective control of meaning are used accurately throughout; a wide range of specialist terms such as <em>decolonisation, Commonwealth, Raj, monopoly, nationalism, citizenship, sovereignty</em> is used with precision.</td>
+        </tr>
+        <tr style="background:#f0f9ff;">
+          <td class="lvl-cell" style="color:#075985;">Intermediate</td>
+          <td class="marks-cell">2–3 marks</td>
+          <td>Learners spell and punctuate with considerable accuracy; rules of grammar are used with general control of meaning; a good range of specialist terms is used appropriately. Note: 3/4 is the normal intermediate default.</td>
+        </tr>
+        <tr style="background:#fffbeb;">
+          <td class="lvl-cell" style="color:#92400e;">Threshold</td>
+          <td class="marks-cell">1 mark</td>
+          <td>Learners spell and punctuate with reasonable accuracy; rules of grammar are used with some control so meaning is generally clear; specialist terms are used appropriately where attempted.</td>
+        </tr>
+        <tr style="background:#f8fafc;">
+          <td class="lvl-cell" style="color:#334155;">No Marks</td>
+          <td class="marks-cell">0 marks</td>
+          <td>The learner writes nothing relevant, or errors in spelling, punctuation and grammar severely hinder meaning.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="grade-box">
+      <div class="box-label" style="color:#0f284e;margin-bottom:8px;">Indicative Practice Conversion Guide &mdash; Section A Out of 44 Marks</div>
+      <div class="grade-grid">
+        <div class="grade-card"><strong>Grade 9</strong><span>38–44</span></div>
+        <div class="grade-card"><strong>Grade 8</strong><span>34–37</span></div>
+        <div class="grade-card"><strong>Grade 7</strong><span>30–33</span></div>
+        <div class="grade-card"><strong>Grade 6</strong><span>26–29</span></div>
+        <div class="grade-card"><strong>Grade 5</strong><span>22–25</span></div>
+        <div class="grade-card"><strong>Grade 4</strong><span>17–21</span></div>
+      </div>
+      <p class="grade-note">These indicative thresholds are classroom practice guidance only and do not represent official AQA grade boundaries, which vary each examination series.</p>
+    </div>
+
+    <div class="disclaimer-box">
+      <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong><br>
+      AQA is a registered trademark of AQA Education. HistoryStep &bull; The History Revision Hub is an independent commercial educational resource and is not affiliated with, sponsored by, or endorsed by AQA Education.
+    </div>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">SPaG &amp; Grade Guide</span>
+    </div>
+  </section>
+</body>
+</html>

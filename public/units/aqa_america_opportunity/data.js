@@ -2665,7 +2665,7 @@ window.UNIT_DATA = {
             "question": "Q4. Describe two ways in which popular culture changed in America during the 1920s. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific facts, names, or figures [1m].",
             "examiner_tip": "AQA Paper 1A Q4 rewards speed and precision (target 65–85 words total): two tight two-sentence points are enough for 4/4.",
-            "model": "<p>One major change was the explosive growth of cinema and sound \"talkies\". Weekly ticket sales doubled to over one hundred million by 1929 after Warner Brothers released The Jazz Singer in 1927.</p><p>A second change was the nationwide spread of commercial radio and jazz. By 1929, ten million homes owned radios tuning into over six hundred stations broadcasting live baseball and Black jazz pioneers like Louis Armstrong.</p>",
+            "model": "<p><strong>Point 1:</strong> One major change was the explosive growth of cinema and sound \"talkies\". Weekly ticket sales doubled to over one hundred million by 1929 after Warner Brothers released The Jazz Singer in 1927.</p><p><strong>Point 2:</strong> A second change was the nationwide spread of commercial radio and jazz. By 1929, ten million homes owned radios tuning into over six hundred stations broadcasting live baseball and Black jazz pioneers like Louis Armstrong.</p>",
             "scaffolding": [
               "One problem/feature/achievement was... [name specific fact, date, or statistic].",
               "A second problem/feature/achievement was... [name specific fact, date, or statistic]."
@@ -5275,7 +5275,7 @@ window.UNIT_DATA = {
             "question": "Q4. Describe two ways in which African Americans experienced racism or racial tension during the 1920s. [4 marks]",
             "prompt": "Write two separate, crisp points (2 × 2 marks): identify a clear problem/feature/change [1m] and back it with specific facts, names, or figures [1m].",
             "examiner_tip": "AQA Paper 1A Q4 rewards speed and precision (target 65–85 words total): two tight two-sentence points are enough for 4/4.",
-            "model": "<p>One way was through southern Jim Crow laws and mob lynching. Laws enforced strict segregation across schools and buses, poll taxes denied voting rights, and mobs murdered over four hundred Black citizens in the 1920s.</p><p>A second way was terror from the revived Ku Klux Klan and northern housing barriers. The Klan grew to five million members burning crosses, while Great Migration newcomers in northern cities faced crowded ghettos and race riots.</p>",
+            "model": "<p><strong>Point 1:</strong> One way was through southern Jim Crow laws and mob lynching. Laws enforced strict segregation across schools and buses, poll taxes denied voting rights, and mobs murdered over four hundred Black citizens in the 1920s.</p><p><strong>Point 2:</strong> A second way was terror from the revived Ku Klux Klan and northern housing barriers. The Klan grew to five million members burning crosses, while Great Migration newcomers in northern cities faced crowded ghettos and race riots.</p>",
             "scaffolding": [
               "One problem/feature/achievement was... [name specific fact, date, or statistic].",
               "A second problem/feature/achievement was... [name specific fact, date, or statistic]."
@@ -7030,8 +7030,8 @@ window.UNIT_DATA = {
           "stage": 2,
           "act": 2,
           "type": "narrative",
-          "title": "Immediate Relief: The CCC, FERA & CWA",
-          "theme_heading": "Immediate Relief: The CCC, FERA & CWA",
+          "title": "Immediate Relief: The CCC & FERA",
+          "theme_heading": "Immediate Relief: The CCC & FERA",
           "act_title": "Stage 2: Immediate Relief: The CCC, FERA & CWA — How did Alphabet Agencies like FERA and the CCC aid relief?",
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Alongside saving banks, Roosevelt created relief bureaus nicknamed <strong>Alphabet Agencies</strong> after their three-letter initials. Harry Hopkins led the Federal Emergency Relief Administration (FERA). It rushed five hundred million dollars straight to states so soup kitchens stayed open and starving households received urgent clothes, blankets, and fuel.",
@@ -7153,7 +7153,7 @@ window.UNIT_DATA = {
           "step": 2,
           "date": "1933–1934",
           "para_ref": "[2.1–2.2]",
-          "title": "Immediate Relief: The CCC, FERA & CWA",
+          "title": "Immediate Relief: The CCC & FERA",
           "heading": "How did Alphabet Agencies like FERA and the CCC aid relief?",
           "question": "How did Alphabet Agencies like FERA and the CCC aid relief?",
           "questionHeading": "How did Alphabet Agencies like FERA and the CCC aid relief?",
@@ -7235,7 +7235,7 @@ window.UNIT_DATA = {
             "step": 2,
             "date": "1933–1934",
             "para_ref": "[2.1–2.2]",
-            "title": "Immediate Relief: The CCC, FERA & CWA",
+            "title": "Immediate Relief: The CCC & FERA",
             "actor": "Harry Hopkins, Unemployed Young Men & Relief Workers",
             "tag": "🌲 CONSERVATION WORK",
             "trigger": "Creating direct federal jobs and grants broke sharply with Republican reliance on local charity.",
@@ -10490,7 +10490,7 @@ window.UNIT_DATA = {
             "question": "Q5. In what ways were the lives of Americans affected by popular culture and wartime mobilisation between 1930 and 1945? Explain your answer. [8 marks]",
             "prompt": "Explain two or more developed ways lives changed, showing Level 4 complexity across contrasting social groups or over time.",
             "examiner_tip": "AQA Paper 1A Q5 rewards EFFECTS (\"in what ways affected\")—explaining causes alone earns zero credit! Contrast urban/rural, rich/poor, race, or gender groups for Level 4.",
-            "model": "<p>Throughout the bleak 1930s, affordable popular culture cushioned Depression hardship through shared national escapism. Around eighty-five million Americans paid twenty-five cents weekly for air-conditioned cinemas showing musicals, <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939), while ten-cent comics launched <em>Superman</em> in 1938. By 1939, eighty-two per cent of households owned radios for soap operas, live baseball, Orson Welles’s 1938 <em>The War of the Worlds</em>, and swing music—where Benny Goodman briefly put Black and white musicians onstage together.</p><p>From 1941, however, Second World War mobilisation transformed material living standards and social roles far more deeply. Backed by fifty billion dollars in Lend-Lease orders and full mobilisation after Pearl Harbor, converted plants created seventeen million jobs, doubled wages, and slashed unemployment from 14.6 per cent in 1940 to 1.2 per cent in 1944. Six million women became \"Rosie the Riveter\" workers—despite sixty per cent wages and 1945 layoffs—while Executive Order 8802, the Tuskegee Airmen, and the 1943 Detroit race riots fuelled the Double V civil rights campaign.</p>",
+            "model": "<p>Throughout the bleak 1930s, affordable popular culture cushioned Depression hardship through shared national escapism. Around eighty-five million Americans paid twenty-five cents weekly for air-conditioned cinemas showing musicals, <em>Snow White</em> in 1937 and <em>The Wizard of Oz</em> in 1939, while ten-cent comics launched <em>Superman</em> in 1938. By 1939, eighty-two per cent of households owned radios for soap operas, live baseball, Orson Welles’s 1938 <em>The War of the Worlds</em>, and swing music—where Benny Goodman briefly put Black and white musicians onstage together.</p><p>From 1941, however, Second World War mobilisation transformed material living standards and social roles far more deeply. Backed by fifty billion dollars in Lend-Lease orders and full mobilisation after Pearl Harbor, converted plants created seventeen million jobs, doubled wages, and slashed unemployment from 14.6 per cent in 1940 to 1.2 per cent in 1944. Six million women became \"Rosie the Riveter\" workers—despite sixty per cent wages and 1945 layoffs—while Executive Order 8802, the Tuskegee Airmen, and the 1943 Detroit race riots fuelled the Double V civil rights campaign.</p>",
             "scaffolding": [
               "Paragraph 1: Developed change or impact for one major group with exact evidence.",
               "Paragraph 2: Contrasting impact or experience for another group or later period."
@@ -10507,7 +10507,7 @@ window.UNIT_DATA = {
                 "title": "5/8 Developed Explanation",
                 "score": "5 / 8 Marks",
                 "level": "Level 3 (Developed Analysis)",
-                "text": "<p>Throughout the bleak 1930s, affordable popular culture lifted national morale through shared escapism. Roughly eighty-five million Americans weekly paid twenty-five cents to watch colourful films like <em>Snow White</em> (1937) and <em>The Wizard of Oz</em> (1939), while ten-cent comics introduced <em>Superman</em> in 1938. At home, eighty-two per cent of households owned radios by 1939 for soap operas, baseball, Orson Welles’s <em>War of the Worlds</em>, and swing bands led by Duke Ellington and Benny Goodman.</p><p>After 1941, wartime mobilisation transformed economic and social life far deeper, creating seventeen million jobs, cutting unemployment to 1.2 per cent by 1944, and drawing six million women and over a million Black migrants into defence industries despite unequal pay and 1943 Detroit riots.</p>",
+                "text": "<p>Throughout the bleak 1930s, affordable popular culture lifted national morale through shared escapism. Roughly eighty-five million Americans weekly paid twenty-five cents to watch colourful films like <em>Snow White</em> in 1937 and <em>The Wizard of Oz</em> in 1939, while ten-cent comics introduced <em>Superman</em> in 1938. At home, eighty-two per cent of households owned radios by 1939 for soap operas, baseball, Orson Welles’s <em>War of the Worlds</em>, and swing bands led by Duke Ellington and Benny Goodman.</p><p>After 1941, wartime mobilisation transformed economic and social life far deeper, creating seventeen million jobs, cutting unemployment to 1.2 per cent by 1944, and drawing six million women and over a million Black migrants into defence industries despite unequal pay and 1943 Detroit riots.</p>",
                 "verdict": "Level 3 (5/8) — Explains clear impacts with specific facts; show variation across groups or time for 8/8."
               },
               "tier_8m": {
@@ -10515,7 +10515,7 @@ window.UNIT_DATA = {
                 "score": "8 / 8 Marks",
                 "level": "Level 4 Top (Complex Impact)",
                 "badge": "Printed Workbook WAGOLL",
-                "text": "<p>Throughout the bleak 1930s, affordable popular culture cushioned Depression hardship through shared national escapism. Around eighty-five million Americans paid twenty-five cents weekly for air-conditioned cinemas showing musicals, <em>Snow White</em> (1937), and <em>The Wizard of Oz</em> (1939), while ten-cent comics launched <em>Superman</em> in 1938. By 1939, eighty-two per cent of households owned radios for soap operas, live baseball, Orson Welles’s 1938 <em>The War of the Worlds</em>, and swing music—where Benny Goodman briefly put Black and white musicians onstage together.</p><p>From 1941, however, Second World War mobilisation transformed material living standards and social roles far more deeply. Backed by fifty billion dollars in Lend-Lease orders and full mobilisation after Pearl Harbor, converted plants created seventeen million jobs, doubled wages, and slashed unemployment from 14.6 per cent in 1940 to 1.2 per cent in 1944. Six million women became \"Rosie the Riveter\" workers—despite sixty per cent wages and 1945 layoffs—while Executive Order 8802, the Tuskegee Airmen, and the 1943 Detroit race riots fuelled the Double V civil rights campaign.</p>",
+                "text": "<p>Throughout the bleak 1930s, affordable popular culture cushioned Depression hardship through shared national escapism. Around eighty-five million Americans paid twenty-five cents weekly for air-conditioned cinemas showing musicals, <em>Snow White</em> in 1937 and <em>The Wizard of Oz</em> in 1939, while ten-cent comics launched <em>Superman</em> in 1938. By 1939, eighty-two per cent of households owned radios for soap operas, live baseball, Orson Welles’s 1938 <em>The War of the Worlds</em>, and swing music—where Benny Goodman briefly put Black and white musicians onstage together.</p><p>From 1941, however, Second World War mobilisation transformed material living standards and social roles far more deeply. Backed by fifty billion dollars in Lend-Lease orders and full mobilisation after Pearl Harbor, converted plants created seventeen million jobs, doubled wages, and slashed unemployment from 14.6 per cent in 1940 to 1.2 per cent in 1944. Six million women became \"Rosie the Riveter\" workers—despite sixty per cent wages and 1945 layoffs—while Executive Order 8802, the Tuskegee Airmen, and the 1943 Detroit race riots fuelled the Double V civil rights campaign.</p>",
                 "verdict": "Level 4 Top (8/8) — Complex explanation demonstrating how impacts varied across contrasting American groups and over time."
               }
             }
@@ -14366,7 +14366,7 @@ window.UNIT_DATA = {
                 "title": "5/8 Developed Explanation",
                 "score": "5 / 8 Marks",
                 "level": "Level 3 (Developed Analysis)",
-                "text": "<p>Between 1965 and 1970, deadly urban riots exposed northern poverty while sparking fierce white backlash. In Watts (1965) and Detroit (1967), over thirty per cent youth unemployment, slum housing, and police friction erupted into riots killing thirty-four and forty-three people respectively across more than one hundred and fifty cities. Although the 1968 Kerner Report blamed white racism, frightening television pictures hardened white voters against civil rights concessions, even as Congress passed the 1968 Fair Housing Act after King’s murder.</p><p>Meanwhile, Black Power reshaped African American confidence and community aid. Inspired by Malcolm X and Stokely Carmichael, activists embraced \"Black is Beautiful\" pride and Black History courses, while the Black Panthers served twenty thousand daily school breakfasts and free health clinics before FBI COINTELPRO raids hit them.</p>",
+                "text": "<p>Between 1965 and 1970, deadly urban riots exposed northern poverty while sparking fierce white backlash. In Watts in 1965 and Detroit in 1967, over thirty per cent youth unemployment, slum housing, and police friction erupted into riots killing thirty-four and forty-three people respectively across more than one hundred and fifty cities. Although the 1968 Kerner Report blamed white racism, frightening television pictures hardened white voters against civil rights concessions, even as Congress passed the 1968 Fair Housing Act after King’s murder.</p><p>Meanwhile, Black Power reshaped African American confidence and community aid. Inspired by Malcolm X and Stokely Carmichael, activists embraced \"Black is Beautiful\" pride and Black History courses, while the Black Panthers served twenty thousand daily school breakfasts and free health clinics before FBI COINTELPRO raids hit them.</p>",
                 "verdict": "Level 3 (5/8) — Explains clear impacts with specific facts; show variation across groups or time for 8/8."
               },
               "tier_8m": {

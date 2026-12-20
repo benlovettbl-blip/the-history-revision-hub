@@ -412,7 +412,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "title": "3/12 Simple Assertions",
             "score": "3 / 12 Marks",
             "level": "Level 1 (General Statements)",
-            "text": "<p>Public attitudes changed because W.H. Russell wrote honest reports in The Times from the Crimean War, and Cardwell later abolished bad practices like flogging and buying commissions.</p>",
+            "text": "<p>Public attitudes changed because W. H. Russell wrote honest reports in The Times from the Crimean War, and Cardwell later abolished bad practices like flogging and buying commissions.</p>",
             "verdict": "Level 1 (3/12) — Valid general points; add precise Option 12 evidence and explicit causal links."
           },
           "tier_6m": {
@@ -499,7 +499,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           "rivalry between British commanders"
         ],
         "sourceExtract": "",
-        "modelAnswer": "<p>Heavy British cavalry losses at the Battle of Balaclava (during the tragic Charge of the Light Brigade on 25 October 1854) stemmed from poor terrain visibility, an ambiguous written command, and toxic aristocratic rivalry.</p><p>First, topography divided vision: sitting high on Sapoune Ridge, Lord Raglan spotted Russians removing captured naval guns from Causeway Heights, whereas Lord Lucan down in North Valley could see only the heavily defended Russian battery straight ahead.</p><p>Second, Raglan’s fourth hurried note omitted compass bearings or clear hill names, creating fatal ambiguity once delivered by Captain Louis Nolan.</p><p>Finally, bitter aristocratic feud crippled communication: Lucan and his brother-in-law Lord Cardigan loathed one another, so after Nolan snapped angrily toward the valley end, neither commander clarified the target before 670 horsemen rode into crossfire from three sides.</p>",
+        "modelAnswer": "<p>The tragic Charge of the Light Brigade on 25 October 1854 stemmed from poor terrain visibility, an ambiguous written command, and toxic aristocratic rivalry.</p><p>First, topography divided vision: sitting high on Sapoune Ridge, Lord Raglan spotted Russians removing captured naval guns from Causeway Heights, whereas Lord Lucan down in North Valley could see only the heavily defended Russian battery straight ahead.</p><p>Second, Raglan’s fourth hurried note omitted compass bearings or clear hill names, creating fatal ambiguity once delivered by Captain Louis Nolan.</p><p>Finally, bitter aristocratic feud crippled communication: Lucan and his brother-in-law Lord Cardigan loathed one another, so after Nolan snapped angrily toward the valley end, neither commander clarified the target before 670 horsemen rode into crossfire from three sides.</p>",
         "model_tiers": {
           "tier_3m": {
             "title": "3/12 Simple Assertions",
@@ -579,7 +579,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
           "DORA, rationing and censorship"
         ],
         "sourceExtract": "",
-        "modelAnswer": "<p>Total industrial warfare forced the British state to expand dramatically into private lives between 1914 and 1945 to sustain manpower, industrial output, and home-front morale.</p><p>First, manpower demands overwhelmed voluntary recruitment: the 1916 Military Service Acts and wider 1939–41 conscription drafted millions of men—and later unmarried women—while tribunals examined ~16,000 WW1 and ~60,000 WW2 Conscientious Objectors.</p><p>Second, economic survival demanded total resource planning through DORA (1914) and WW2 rationing, shifting civilian factories to shells, restricting pub hours, and converting parks and gardens under Dig for Victory.</p><p>Finally, fear of panic and espionage led ministers to censor letters, control BBC news, evacuate cities, and manage civilian morale directly.</p>",
+        "modelAnswer": "<p>Total industrial warfare forced the British state to expand dramatically into private lives between 1914 and 1945 to sustain manpower, industrial output, and home-front morale.</p><p>First, manpower demands overwhelmed voluntary recruitment: the 1916 Military Service Acts and wider 1939–41 conscription drafted millions of men—and later unmarried women—while tribunals examined ~16,000 WW1 and ~60,000 WW2 Conscientious Objectors.</p><p>Second, economic survival demanded total resource planning through DORA in 1914 and WW2 rationing, shifting civilian factories to shells, restricting pub hours, and converting parks and gardens under Dig for Victory.</p><p>Finally, fear of panic and espionage led ministers to censor letters, control BBC news, evacuate cities, and manage civilian morale directly.</p>",
         "model_tiers": {
           "tier_3m": {
             "title": "3/12 Simple Assertions",
@@ -600,7 +600,7 @@ export const MOCK_BANK_WARFARE_BRITISH_SOCIETY = {
             "score": "12 / 12 Marks",
             "level": "Level 4 Top (Pearson Benchmark)",
             "badge": "Edexcel Benchmark",
-            "text": "<p>Total industrial warfare forced the British state to expand dramatically into private lives between 1914 and 1945 to sustain manpower, industrial output, and home-front morale.</p><p>First, manpower demands overwhelmed voluntary recruitment: the 1916 Military Service Acts and wider 1939–41 conscription drafted millions of men—and later unmarried women—while tribunals examined ~16,000 WW1 and ~60,000 WW2 Conscientious Objectors.</p><p>Second, economic survival demanded total resource planning through DORA (1914) and WW2 rationing, shifting civilian factories to shells, restricting pub hours, and converting parks and gardens under Dig for Victory.</p><p>Finally, fear of panic and espionage led ministers to censor letters, control BBC news, evacuate cities, and manage civilian morale directly.</p>",
+            "text": "<p>Total industrial warfare forced the British state to expand dramatically into private lives between 1914 and 1945 to sustain manpower, industrial output, and home-front morale.</p><p>First, manpower demands overwhelmed voluntary recruitment: the 1916 Military Service Acts and wider 1939–41 conscription drafted millions of men—and later unmarried women—while tribunals examined ~16,000 WW1 and ~60,000 WW2 Conscientious Objectors.</p><p>Second, economic survival demanded total resource planning through DORA in 1914 and WW2 rationing, shifting civilian factories to shells, restricting pub hours, and converting parks and gardens under Dig for Victory.</p><p>Finally, fear of panic and espionage led ministers to censor letters, control BBC news, evacuate cities, and manage civilian morale directly.</p>",
             "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs integrating independent own knowledge beyond the stimulus."
           }
         },

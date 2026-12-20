@@ -1,33 +1,60 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework Mark Scheme</title><style>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</title><style>
   @page { size: A4; margin: 12mm 13mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.8pt; line-height: 1.45; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.5pt; line-height: 1.44; }
   .cover { border: 2px solid #0f172a; border-top: 8px solid #334155; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #334155; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #334155; border-bottom: 1.5px solid #334155; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  .kicker { font-family: Arial, Helvetica, sans-serif; font-size: 8pt; font-weight: 800; color: #334155; text-transform: uppercase; letter-spacing: 0.6px; }
+  h1 { font-family: Georgia, serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; }
+  h2 { font-family: Arial, Helvetica, sans-serif; font-size: 11pt; color: #334155; border-bottom: 1.5px solid #334155; padding-bottom: 3px; margin: 12px 0 6px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #334155; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #334155; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.5mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #334155; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9.1pt; }
-  .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
+  .meta-box strong { display: block; color: #334155; font-size: 7.3pt; text-transform: uppercase; }
+  .notice { border-left: 3px solid #b45309; background: #fffbeb; padding: 7px 10px; font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #78350f; margin-top: 12px; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #334155; padding: 8px 11px; margin: 8px 0 11px; page-break-inside: avoid; background: #f8fafc; border-radius: 2px; }
+  .q-head { display: flex; justify-content: space-between; font-family: Arial, Helvetica, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #334155; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.6pt; white-space: nowrap; flex-shrink: 0; }
+  .q-stem { font-family: Arial, Helvetica, sans-serif; font-size: 8.3pt; font-weight: 700; color: #1e293b; margin: 2px 0 6px; }
+  .lvl-table { width: 100%; border-collapse: collapse; margin: 4px 0 7px; font-family: Arial, Helvetica, sans-serif; font-size: 7.4pt; background: #fff; }
+  .lvl-table th, .lvl-table td { border: 1px solid #cbd5e1; padding: 3px 6px; text-align: left; vertical-align: top; }
+  .lvl-table th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
+  .model-lbl { font-family: Arial, Helvetica, sans-serif; font-size: 7.6pt; font-weight: 800; text-transform: uppercase; color: #334155; margin: 5px 0 2px; }
+  .ms-card p { margin: 3px 0 5px; font-size: 8.8pt; line-height: 1.42; }
+  .ind { font-family: Arial, Helvetica, sans-serif; font-size: 7.8pt; color: #334155; background: #fff; border: 1px solid #e2e8f0; padding: 4px 7px; margin: 4px 0 6px; }
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: Arial, Helvetica, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
 </style></head><body>
-    <div class="cover"><div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) • Depth Study A (2027–2029)</div><h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1><p>The First World War, 1914–18 • (a) 15m Account (AO1) + (b) 25m Discussion (AO2) • Zero SPaG Marks</p>
-      <div class="meta-grid"><div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div><div class="meta-box"><strong>Suggested Time</strong>1 hr</div><div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div></div>
-      <div class="notice"><strong>Independence Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. Independent commercial educational resource authored by HistoryStep — not endorsed by Cambridge International Education.</div></div>
-    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks • Zero SPaG)</h2>
-    <div class="ms-card"><div class="q-head"><span>(a) 15m Write an Account (AO1)</span><span class="mark-pill">15m • 0 SPaG</span></div><div><p>First, total military collapse left Germany with no viable route to continue fighting. After Ludendorff’s failed Spring Offensive drained elite troops, the Allied Hundred Days combined tanks, aircraft, and artillery to shatter enemy lines at Amiens and breach the mighty Hindenburg Line, triggering mass surrenders. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Berlin totally isolated against fresh American millions.</p>
-<p>Second, Germany’s home front exploded simultaneously. Years of Allied blockade hunger, 420,000+ civilian deaths, coal shortages, and lethal Spanish flu destroyed public loyalty. When admirals ordered a suicide fleet battle, the Kiel Mutiny unleashed nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November 1918—handing desperate civilian leaders no choice except signing the Compiègne Armistice two days later.</p></div></div>
-    <div class="ms-card"><div class="q-head"><span>(b) 25m Discuss the Extent / Impact (AO2)</span><span class="mark-pill">25m • 0 SPaG</span></div><div><p>On the one hand, internal revolution unmistakably pushed Germany directly across the finishing line into peace. Driven past breaking point by Britain’s naval blockade, over 420,000 civilian deaths, freezing coal shortages, and lethal Spanish flu, German patience snapped completely when admirals ordered a hopeless suicide sea battle. The resulting Kiel Mutiny ignited nationwide workers’ and soldiers’ councils within seventy-two hours, paralysing Berlin, forcing Kaiser Wilhelm II to abdicate on 9 November 1918, and handing new civilian ministers urgent pressure to stop bloodshed immediately.</p>
-<p>On the other hand, claiming revolution alone caused Germany’s defeat repeats the false post-war myth that politicians betrayed an undefeated army. In reality, General Ludendorff had already urged seeking an armistice back in late September 1918—more than a month before the Kiel Mutiny. After Germany’s Spring Offensive exhausted elite stormtroopers, the Allied Hundred Days combined tanks, aircraft, and pinpoint artillery to smash lines at Amiens and breach the concrete Hindenburg Line amid mass surrenders. Over two million fresh American troops eliminated any hope of holding out, while Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered sequentially by 3 November, exposing Germany’s borders completely.</p>
-<p>Overall, I strongly disagree with the statement. Military defeat on the Western Front, US reinforcement, and the collapse of Germany’s allies broke the empire first. Internal revolution—fuelled by the Allied blockade—simply removed the Kaiser and accelerated signing the 11 November 1918 Armistice.</p></div></div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE (0470/0977)</span><span>Zero SPaG Marks</span></div>
+    <div class="cover">
+      <div class="kicker">HistoryStep &bull; Cambridge IGCSE History (0470/0977) &bull; Depth Study A (2027–2029)</div>
+      <h1>Mock 3 — Paper 4 Alternative to Coursework — Mark Scheme</h1>
+      <p style="font-family:Arial,Helvetica,sans-serif;font-size:9.8pt;color:#334155;margin:4px 0 0;">The First World War, 1914–18 &bull; (a) 15m Account (AO1) + (b) 25m Discussion (AO2) &bull; Zero SPaG Marks</p>
+      <div class="meta-grid">
+        <div class="meta-box"><strong>Total Marks</strong>40 Marks (Zero SPaG)</div>
+        <div class="meta-box"><strong>Time Allowed</strong>1 hr</div>
+        <div class="meta-box"><strong>Cycle</strong>Practice Paper 4 (2027–2029)</div>
+      </div>
+      <div class="notice"><strong>Independence &amp; Non-Endorsement Notice:</strong> Cambridge IGCSE is a registered trademark of Cambridge University Press &amp; Assessment. This original HistoryStep practice assessment is independently authored and is <strong>not endorsed by Cambridge International Education</strong>. Zero live exam paper wording is reproduced. Zero SPaG marks apply.</div>
+    </div>
+    
+    <h2>Mark Scheme — Paper 4 Alternative to Coursework (40 Marks &bull; Zero SPaG)</h2>
+    <div class="ms-card">
+      <div class="q-head"><span>Part (a) &bull; Write an Account (AO1)</span><span class="mark-pill">15m &bull; 0 SPaG</span></div>
+      <div class="q-stem">Write an account of the events that led to Germany’s military collapse, the Kiel Mutiny and the November 1918 Armistice.</div>
+      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Well-structured, detailed chronological account focused tightly on the prompt with accurate names, dates and developments.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Clear narrative showing accurate knowledge of the main events, though sequence or depth may be uneven in places.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>Simple or fragmented factual points with limited chronological structure.</td></tr></table>
+      <div class="ind"><strong>Indicative Content:</strong> Sequence failure of Spring Offensive (March–July 1918), US troop arrival, Allied Hundred Days counter-offensive & Black Day of the German Army (8 Aug 1918), collapse of allies, Kiel Mutiny (late Oct–Nov 1918), Kaiser’s abdication (9 Nov) and Armistice (11 Nov 1918).</div>
+      <div class="model-lbl">Indicative Top-Band Answer (13–15/15)</div>
+      <p>Germany’s collapse in 1918 accelerated rapidly after the failure of Erich Ludendorff’s last-chance Spring Offensive. Starting in March 1918, German stormtroopers initially broke Allied lines using surprise artillery and infiltration tactics, pushing close to Paris by June. Yet supply lines overstretched, elite troops suffered heavy casualties, and the arrival of fresh American soldiers halted the advance at the Second Battle of the Marne in July.</p>
+<p>In August 1918, the Allies launched the Hundred Days counter-offensive. On 8 August—which Ludendorff called the Black Day of the German Army—British, Canadian and Australian forces supported by tanks and aircraft broke through near Amiens, forcing exhausted German units into continuous retreat across northern France. Simultaneously, Germany’s allies surrendered one by one, with Bulgaria quitting in September and Austria-Hungary and the Ottoman Empire collapsing by late October.</p>
+<p>Realising defeat was certain, Ludendorff urged a civilian government to seek peace based on Wilson’s Fourteen Points. When German naval commanders ordered the High Seas Fleet out for a final suicidal battle in late October 1918, sailors at Wilhelmshaven and Kiel mutinied, seizing ports and forming workers’ and soldiers’ councils that spread rapidly across German cities. Facing nationwide strikes and revolution, Kaiser Wilhelm II abdicated on 9 November and fled to Holland, leaving the new republican government to sign the Armistice in a railway carriage at Compiègne on 11 November 1918.</p>
+    </div>
+    <div class="ms-card">
+      <div class="q-head"><span>Part (b) &bull; Discuss Extent / Importance (AO2)</span><span class="mark-pill">25m &bull; 0 SPaG</span></div>
+      <div class="q-stem">Discuss the importance of the Allied naval blockade and home-front shortages in causing Germany’s defeat in 1918.</div>
+      <table class="lvl-table"><tr><th style="width:20%;">Level</th><th>Cambridge 0470/0977 Marking Descriptor (Zero SPaG)</th></tr><tr><td><strong>L5 (21–25m)</strong></td><td>Explains multiple facets or arguments using precise evidence, directly compares their importance, and sustains a supported judgement throughout.</td></tr><tr><td><strong>L4 (16–20m)</strong></td><td>Explains more than one facet clearly with strong factual support and reaches a reasoned overall conclusion.</td></tr><tr><td><strong>L3 (11–15m)</strong></td><td>Explains one facet well or describes several without firm analysis. Single-facet answers are capped at 15 marks.</td></tr><tr><td><strong>L2 (6–10m)</strong></td><td>Describes relevant developments or makes basic assertions with limited explanation.</td></tr><tr><td><strong>L1 (1–5m)</strong></td><td>General comments or brief factual recall with little focus on the question.</td></tr></table>
+      <div class="ind"><strong>Indicative Content:</strong> Multi-facet balance: Allied naval blockade causing Turnip Winter, malnutrition, disease, worker strikes and fleet morale collapse vs battlefield defeat after Spring Offensive, arrival of 2 million US troops, improved Allied combined-arms tactics & collapse of Austria-Hungary/Bulgaria/Ottomans.</div>
+      <div class="model-lbl">Indicative Top-Band Answer (21–25/25)</div>
+      <p>The Allied naval blockade and severe home-front shortages played a major role in weakening Germany’s capacity to fight by 1918. Beginning in 1914, the Royal Navy closed sea lanes supplying food, fertiliser and raw materials to Central Europe. By the freezing Turnip Winter of 1916 and 1917, rations had plunged to near starvation levels, forcing civilians to rely on animal fodder turnips and ersatz bread. Malnutrition lowered resistance to the 1918 Spanish flu epidemic, contributing to hundreds of thousands of civilian deaths, while shortages of rubber, oil and metals slowed weapons production and sparked bitter munitions strikes in January 1918. Hunger steadily drained public morale and fuelled the revolutionary anger that erupted during the Kiel Mutiny.</p>
+<p>However, shortages alone did not defeat the German army on the Western Front. Equally decisive was the failure of Ludendorff’s Spring Offensive, which exhausted Germany’s best reserves and left thin, demoralised divisions exposed when the Allies counter-attacked. By summer 1918, over one million fresh American troops had landed in France, giving the Allies overwhelming manpower just as Germany ran out of recruits. Better Allied coordination combining tanks, aircraft, accurate artillery and infantry shattered German defences from August onwards during the Hundred Days offensive, proving military defeat happened on the battlefield rather than only at home.</p>
+<p>The collapse of Germany’s allies also sealed defeat in autumn 1918. Once Bulgaria, the Ottoman Empire and Austria-Hungary signed armistices, Germany stood completely isolated and open to invasion from the south.</p>
+<p>Overall, the naval blockade was very important because it crippled civilian morale, starved the war economy and triggered revolution in November 1918. Yet battlefield defeat by stronger Allied forces and fresh American troops was just as decisive, making home-front exhaustion and military collapse inseparable causes of Germany’s defeat.</p>
+    </div>
+    <div class="ftr"><span>HistoryStep &bull; Aligned to Cambridge IGCSE 0470/0977</span><span>Independent Practice Resource &bull; Zero SPaG Marks</span></div>
   </body></html>

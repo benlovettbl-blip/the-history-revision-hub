@@ -1428,19 +1428,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (1–2m · Simple Source Clue)",
                 "text": "<p>Source A supports this because it shows US army soldiers standing next to Syngman Rhee while he makes a speech in Seoul. This shows the Americans were helping Rhee become leader of South Korea.</p>",
-                "verdict": "Spots US soldiers beside Rhee, but needs exact dates and Cold War division context."
+                "verdict": "Spots US soldiers beside Rhee, but needs exact dates and Cold War division context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source & Context",
                 "level": "Level 2 (3m · Source Clue + Context)",
                 "text": "<p>Source A supports this because uniformed US officers sit right behind Syngman Rhee at a public microphone in Seoul in October 1945. After Allied planners divided Korea at the 38th parallel, the United States backed anti-communist Rhee to lead South Korea by 1948 against Kim Il Sung in the North.</p>",
-                "verdict": "Links visual staging directly to the 38th parallel partition and 1948 rival states."
+                "verdict": "Links visual staging directly to the 38th parallel partition and 1948 rival states.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2 Model",
                 "level": "Level 2 Top (4/4m · Developed Visual Analysis & Context)",
                 "text": "<p>Source A clearly supports US influence because uniformed US commanders sit conspicuously behind Syngman Rhee under armed guard during his October 1945 Seoul address, projecting official American backing. Having split Korea along the 38th parallel in August 1945 to accept Japan’s surrender, US authorities favoured anti-communist exiles like Rhee, helping him establish the South Korean state in 1948.</p>",
-                "verdict": "Pairs precise visual details and staging with exact 1945–1948 Cold War division context."
+                "verdict": "Pairs precise visual details and staging with exact 1945–1948 Cold War division context.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source A clearly supports US influence because uniformed US commanders sit conspicuously behind Syngman Rhee under armed guard during his October 1945 Seoul address, projecting official American backing. Having split Korea along the 38th parallel in August 1945 to accept Japan’s surrender, US authorities favoured anti-communist exiles like Rhee, helping him establish the South Korean state in 1948.</p>",
@@ -1504,19 +1507,22 @@ export default {
                 "title": "3/8 Simple Sequence",
                 "level": "Level 1–2 (2–4m · Basic Retelling)",
                 "text": "<p>In 1945 Korea was split at the 38th parallel between North and South Korea. Kim Il Sung led the North and Syngman Rhee led the South. Then in 1949 China became communist under Mao Zedong. Finally North Korea invaded South Korea on 25 June 1950 with Soviet tanks and captured Seoul.</p>",
-                "verdict": "Recalls events in order, but needs clear cause-and-effect links."
+                "verdict": "Recalls events in order, but needs clear cause-and-effect links.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Clear Causal Account",
                 "level": "Level 3 (5–6m · Explained Sequence)",
                 "text": "<p>First, dividing Korea at the 38th parallel in 1945 turned a temporary line into two rival dictatorships by 1948: Kim Il Sung in the North and Syngman Rhee in the South. Neither accepted partition, so border clashes raised tensions.</p><p>Second, Mao Zedong’s October 1949 victory in China and the Soviet atomic bomb alarmed Washington, while encouraging Stalin to supply North Korea with T-34 tanks. When 90,000 North Korean troops crossed the 38th parallel on 25 June 1950 and took Seoul, the USA treated it as a test of containment, turning a Korean conflict into an international crisis.</p>",
-                "verdict": "Clearly links local division to superpower reactions and June 1950 intervention."
+                "verdict": "Clearly links local division to superpower reactions and June 1950 intervention.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m · Sustained Causal Chain)",
                 "text": "<p>Korea’s 1945 partition along the 38th parallel created an unstable confrontation because Cold War rivalry blocked nationwide elections. By 1948, Kim Il Sung’s communist regime in Pyongyang and Syngman Rhee’s US-backed government in Seoul both claimed the whole peninsula and fought deadly border skirmishes, locking local nationalism onto superpower competition.</p><p>Tension escalated into international war in 1949–1950 because wider shifts reshaped both sides’ plans. Mao Zedong’s victory in China and the first Soviet atomic bomb alarmed Washington under the Domino Theory and NSC-68, making any communist advance appear intolerable. Meanwhile, Dean Acheson’s 1950 speech omitting Korea from America’s defensive line convinced Stalin to arm Kim with T-34 tanks and seek Mao’s support. When 90,000 North Korean troops took Seoul in June 1950, Truman treated it as a direct challenge to containment.</p>",
-                "verdict": "Explains how Korean ambition, Asian Cold War shifts, and miscalculation produced a global crisis."
+                "verdict": "Explains how Korean ambition, Asian Cold War shifts, and miscalculation produced a global crisis.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>Korea’s 1945 partition along the 38th parallel created an unstable confrontation because Cold War rivalry blocked nationwide elections. By 1948, Kim Il Sung’s communist regime in Pyongyang and Syngman Rhee’s US-backed government in Seoul both claimed the whole peninsula and fought deadly border skirmishes, locking local nationalism onto superpower competition.</p><p>Tension escalated into international war in 1949–1950 because wider shifts reshaped both sides’ plans. Mao Zedong’s victory in China and the first Soviet atomic bomb alarmed Washington under the Domino Theory and NSC-68, making any communist advance appear intolerable. Meanwhile, Dean Acheson’s 1950 speech omitting Korea from America’s defensive line convinced Stalin to arm Kim with T-34 tanks and seek Mao’s support. When 90,000 North Korean troops took Seoul in June 1950, Truman treated it as a direct challenge to containment.</p>",
@@ -1600,19 +1606,22 @@ export default {
                 "title": "4/12 Basic Evaluation",
                 "level": "Level 1–2 (3–5m · Content Summary)",
                 "text": "<p>Source C is useful because it shows Kim Il Sung wanted to invade South Korea in 1950 after China became communist. Source D is also useful because it shows what Kim Il Sung looked like as North Korea’s leader. Together they show North Korea wanted to take over the South.</p>",
-                "verdict": "Takes both sources at face value with minimal provenance testing."
+                "verdict": "Takes both sources at face value with minimal provenance testing.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (7–9m · Content + Provenance + Context)",
                 "text": "<p>Source C is very useful because Ambassador Shtykov’s cable reveals Kim Il Sung’s timing right after Mao’s 1949 Chinese Communist Revolution, pressing Moscow for approval. Written privately inside Soviet diplomacy, it gives frank insight into Pyongyang’s pressure. However, Kim overstated South Korean backing to overcome Stalin’s deep fear of sparking war with Washington.</p><p>Source D is useful for showing how Kim built his own local Korean legitimacy as early as 1946 rather than acting purely on Stalin’s orders. Yet as a posed Soviet-zone portrait, it hides Pyongyang’s dependence on heavy Soviet T-34 tanks and military advisers in 1950. Together, both sources reveal Kim’s ambition, though US and Moscow records remain vital.</p>",
-                "verdict": "Evaluates both sources using provenance and historical context."
+                "verdict": "Evaluates both sources using provenance and historical context.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Sustained Analysis",
                 "level": "Level 4 (10–12m · Provenance & Context Synthesis)",
                 "text": "<p>Source C is highly useful for showing North Korean initiative behind the June 1950 offensive. Shtykov’s cable confirms that Kim Il Sung seized on Mao’s 1949 victory to demand Soviet support for “armed liberation”. Because this was a private dispatch from Pyongyang straight to Stalin rather than public propaganda, it carries high weight as evidence of Kim’s ambition. Yet historians must test Kim’s claim that South Koreans eagerly awaited him, since he had strong motives to play down the risk of US war and obtain Soviet T-34 tanks.</p><p>Source D balances Source C by revealing the local roots of Kim’s rule. Pictured speaking under Korean banners as early as 1946, Kim drew on real anti-Japanese credentials rather than acting only as a Moscow tool. Still, as a state portrait, it hides both Stalin’s strict conditions and Mao’s backing, plus border raids fought by both Kim and Rhee. Combined, Sources C and D vividly prove Pyongyang’s ambition, when weighed alongside Moscow and Washington records.</p>",
-                "verdict": "Weighs content, private vs public provenance, exaggeration, and 1946–50 context cleanly."
+                "verdict": "Weighs content, private vs public provenance, exaggeration, and 1946–50 context cleanly.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source C is highly useful for showing North Korean initiative behind the June 1950 offensive. Shtykov’s cable confirms that Kim Il Sung seized on Mao’s 1949 victory to demand Soviet support for “armed liberation”. Because this was a private dispatch from Pyongyang straight to Stalin rather than public propaganda, it carries high weight as evidence of Kim’s ambition. Yet historians must test Kim’s claim that South Koreans eagerly awaited him, since he had strong motives to play down the risk of US war and obtain Soviet T-34 tanks.</p><p>Source D balances Source C by revealing the local roots of Kim’s rule. Pictured speaking under Korean banners as early as 1946, Kim drew on real anti-Japanese credentials rather than acting only as a Moscow tool. Still, as a state portrait, it hides both Stalin’s strict conditions and Mao’s backing, plus border raids fought by both Kim and Rhee. Combined, Sources C and D vividly prove Pyongyang’s ambition, when weighed alongside Moscow and Washington records.</p>",
@@ -2945,19 +2954,22 @@ export default {
                 "title": "4/12 Basic Match",
                 "level": "Level 1–2 (3–5m · Content Only)",
                 "text": "<p>Source B is useful because it shows the UN agreed to help South Korea after North Korea invaded in June 1950. Source C is useful because it shows General MacArthur leading the Inchon landing in September 1950, looking very happy and confident as UN commander.</p><p>Together both sources tell us about UN leadership in Korea.</p>",
-                "verdict": "Summarises simple content from both sources without testing provenance or context."
+                "verdict": "Summarises simple content from both sources without testing provenance or context.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (7–9m · Content + Provenance + Context)",
                 "text": "<p>Source B is very useful for showing the official legal authority behind UN action in June 1950. Passed while the USSR boycotted the Security Council over China’s seat, Resolution 83 let President Truman rally sixteen allied nations, even though America supplied 90 per cent of foreign troops and money. Testing its wording also proves Washington originally promised only to “repel the armed attack”, not conquer North Korea.</p><p>Source C shows General MacArthur’s huge prestige off Inchon on 15 September 1950 after beating thirty-foot tides to free Seoul. Yet as an official US Navy photograph celebrating command success, it hides civilian suffering and his later overconfidence splitting columns toward China’s Yalu River.</p>",
-                "verdict": "Tests both sources carefully against provenance and 1950 events."
+                "verdict": "Tests both sources carefully against provenance and 1950 events.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Top Level 4 Analysis",
                 "level": "Level 4 (10–12m · Balanced Utility & Synthesis)",
                 "text": "<p>Source B is invaluable for revealing both the international authority and the strict original limits of UN intervention in Korea. Passed on 27 June 1950 only because the Soviet ambassador’s boycott prevented a Moscow veto, Resolution 83 allowed President Truman to rally sixteen nations behind South Korea. Yet comparing its text against 1950 realities exposes clear limitations: the United States still supplied 90 per cent of foreign troops, weapons and cash, and after Inchon’s triumph Washington stretched a resolution written solely to “repel the armed attack” into an offensive rollback drive across the 38th parallel.</p><p>Source C explains why Washington risked that shift by capturing General MacArthur’s commanding aura off Inchon on 15 September 1950. By defying naval warnings over thirty-foot tides and liberating Seoul within two weeks, MacArthur won immense authority. However, as an official Navy publicity portrait, Source C omits heavy Korean civilian displacement and MacArthur’s fatal overconfidence when he brushed off Premier Zhou Enlai’s clear warnings and divided UN columns along China’s Yalu River.</p>",
-                "verdict": "Integrates provenance, photographic purpose, and 1950 shifts into a sustained judgement."
+                "verdict": "Integrates provenance, photographic purpose, and 1950 shifts into a sustained judgement.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source B is invaluable for revealing both the international authority and the strict original limits of UN intervention in Korea. Passed on 27 June 1950 only because the Soviet ambassador’s boycott prevented a Moscow veto, Resolution 83 allowed President Truman to rally sixteen nations behind South Korea. Yet comparing its text against 1950 realities exposes clear limitations: the United States still supplied 90 per cent of foreign troops, weapons and cash, and after Inchon’s triumph Washington stretched a resolution written solely to “repel the armed attack” into an offensive rollback drive across the 38th parallel.</p><p>Source C explains why Washington risked that shift by capturing General MacArthur’s commanding aura off Inchon on 15 September 1950. By defying naval warnings over thirty-foot tides and liberating Seoul within two weeks, MacArthur won immense authority. However, as an official Navy publicity portrait, Source C omits heavy Korean civilian displacement and MacArthur’s fatal overconfidence when he brushed off Premier Zhou Enlai’s clear warnings and divided UN columns along China’s Yalu River.</p>",
@@ -3036,19 +3048,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source A shows US soldiers crossing a wide river in small boats without bridges because North Korean armies had pushed them far back into southern Korea in summer 1950.</p>",
-                "verdict": "Needs explicit Pusan Perimeter naming."
+                "verdict": "Needs explicit Pusan Perimeter naming.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source A supports this because US soldiers are paddling small canvas boats across the wide Naktong River in August 1950. North Korea’s Soviet-armed advance had wrecked bridges and trapped US and southern troops inside the Pusan Perimeter, forcing makeshift river crossings.</p>",
-                "verdict": "Good tie to the Pusan Perimeter and Naktong River."
+                "verdict": "Good tie to the Pusan Perimeter and Naktong River.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source A supports this because US infantrymen are crossing the wide Naktong River in fragile canvas assault boats without heavy bridging. By August 1950, North Korea’s Soviet-armed advance had pinned South Korean and US defenders inside the shrinking Pusan Perimeter, forcing outnumbered troops to plug gaps under US air cover until Inchon turned the tide.</p>",
-                "verdict": "Precise visual detail tied to exact August 1950 Pusan context."
+                "verdict": "Precise visual detail tied to exact August 1950 Pusan context.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source A supports this because US infantrymen are crossing the wide Naktong River in fragile canvas assault boats without heavy bridging. By August 1950, North Korea’s Soviet-armed advance had pinned South Korean and US defenders inside the shrinking Pusan Perimeter, forcing outnumbered troops to plug gaps under US air cover until Inchon turned the tide.</p>",
@@ -3111,19 +3126,22 @@ export default {
                 "title": "3/8 Sequence Only",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>In September 1950 General MacArthur surprised North Korean forces by landing US Marines behind enemy lines at Inchon despite high tides, trapping northern armies and freeing Seoul. Soon after, President Truman changed aim to rollback, so UN troops crossed the 38th parallel, took Pyongyang, and marched to China’s Yalu River in October 1950.</p>",
-                "verdict": "Accurate order, needs causal explanation."
+                "verdict": "Accurate order, needs causal explanation.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>General MacArthur’s September 1950 Inchon landings reversed the Korean War because 260 ships landed US Marines behind enemy lines, cutting North Korean supply lines stretching down to Pusan. Simultaneously breaking northwards from the Pusan Perimeter, UN and South Korean armies trapped northern divisions in a pincer and freed Seoul within two weeks.</p><p>However, swift victory transformed American political aims. Instead of stopping at the 38th parallel under containment, President Truman backed rollback across North Korea. UN troops captured Pyongyang in October and split across snowy mountains towards China’s Yalu River, ignoring Premier Zhou Enlai’s warnings and bringing 300,000 Chinese soldiers into combat.</p>",
-                "verdict": "Connects battlefield turnaround directly to political escalation."
+                "verdict": "Connects battlefield turnaround directly to political escalation.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Causal Chain",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>General MacArthur’s amphibious assault at Inchon on 15 September 1950 transformed near-defeat around Pusan into total UN initiative. Defying warnings over thirty-foot tides, deep mudflats and seawalls, 260 ships put US Marines ashore near Seoul, severing North Korean supply lines while defenders broke out from the Pusan Perimeter, trapping northern armies in a pincer and freeing Seoul within two weeks.</p><p>Crucially, military triumph triggered a decisive strategic shift. Tempted to destroy North Korean communism altogether, President Truman moved from containment at the 38th parallel to offensive rollback. In October 1950 UN forces seized Pyongyang and raced split columns right up to China’s Yalu River. By ignoring Premier Zhou Enlai’s diplomatic warnings via India, MacArthur left scattered troops wide open when 300,000 Chinese soldiers crossed secretly into the hills.</p>",
-                "verdict": "Explains both military reversal and unintended strategic overreach."
+                "verdict": "Explains both military reversal and unintended strategic overreach.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>General MacArthur’s amphibious assault at Inchon on 15 September 1950 transformed near-defeat around Pusan into total UN initiative. Defying warnings over thirty-foot tides, deep mudflats and seawalls, 260 ships put US Marines ashore near Seoul, severing North Korean supply lines while defenders broke out from the Pusan Perimeter, trapping northern armies in a pincer and freeing Seoul within two weeks.</p><p>Crucially, military triumph triggered a decisive strategic shift. Tempted to destroy North Korean communism altogether, President Truman moved from containment at the 38th parallel to offensive rollback. In October 1950 UN forces seized Pyongyang and raced split columns right up to China’s Yalu River. By ignoring Premier Zhou Enlai’s diplomatic warnings via India, MacArthur left scattered troops wide open when 300,000 Chinese soldiers crossed secretly into the hills.</p>",
@@ -4441,19 +4459,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m · Simple Quotation)",
                 "text": "<p>Source E opposes expanding the war because Truman says he does not want the conflict extended and is trying to stop a world war. He fired MacArthur for opposing his own government’s policy.</p>",
-                "verdict": "Quotes accurately, but lacks specific 1950–1951 contextual facts."
+                "verdict": "Quotes accurately, but lacks specific 1950–1951 contextual facts.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m · Quote + Context)",
                 "text": "<p>Source E opposes MacArthur’s plans because Truman warns “We are trying to prevent a world war—not to start one.” After China struck at Chosin, MacArthur urged bombing Chinese bases in Manchuria and preparing atomic weapons, which Truman feared would drag Russia into global war.</p>",
-                "verdict": "Connects quotation directly to Chinese entry and nuclear risks."
+                "verdict": "Connects quotation directly to Chinese entry and nuclear risks.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2 Model",
                 "level": "Level 2 Top (4/4m · Developed Source & Context)",
                 "text": "<p>Source E opposes MacArthur because Truman states he wants to stop “a world war” and cannot let a commander “publicly oppose” elected policy. After China’s People’s Volunteer Army attacked at Chosin, MacArthur demanded bombing Manchuria and preparing atomic bombs, risking Soviet entry under the 1950 Sino-Soviet pact. Truman therefore fired him on 11 April 1951 to guard limited war.</p>",
-                "verdict": "Integrates exact phrasing with Soviet pact context and April 1951 dismissal."
+                "verdict": "Integrates exact phrasing with Soviet pact context and April 1951 dismissal.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source E opposes MacArthur because Truman states he wants to stop “a world war” and cannot let a commander “publicly oppose” elected policy. After China’s People’s Volunteer Army attacked at Chosin, MacArthur demanded bombing Manchuria and preparing atomic bombs, risking Soviet entry under the 1950 Sino-Soviet pact. Truman therefore fired him on 11 April 1951 to guard limited war.</p>",
@@ -4516,19 +4537,22 @@ export default {
                 "title": "3/8 Narrative Order",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>In October 1950 China entered the Korean War under Marshal Peng Dehuai and attacked surrounded UN troops at the Chosin Reservoir, driving Allies back south and retaking Seoul. Then General MacArthur publicly urged bombing China and preparing atomic bombs, so President Truman dismissed him in April 1951.</p>",
-                "verdict": "Correct sequence, needs causes and effects."
+                "verdict": "Correct sequence, needs causes and effects.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>Chinese entry caused a military crisis because 300,000 People’s Volunteer Army soldiers crossed the Yalu in secret and struck split UN columns at the Chosin Reservoir in November 1950. Fighting in freezing conditions, UN troops retreated rapidly below the 38th parallel and lost Seoul again by January 1951.</p><p>This military shock triggered a severe political crisis in Washington. While General Ridgway held near the 38th parallel, General MacArthur publicly defied Truman’s limited-war peace plan by threatening China and raising nuclear strikes. Fearing a wider war with the USSR, Truman dismissed MacArthur in April 1951 to keep civilian control.</p>",
-                "verdict": "Links Chosin setback clearly to Washington’s command crisis."
+                "verdict": "Links Chosin setback clearly to Washington’s command crisis.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>Mao Zedong’s move sending Peng Dehuai’s People’s Volunteer Army across the Yalu River in October 1950 turned likely UN victory into an acute international crisis. Fearing US troops beside Manchuria’s industry, 300,000 Chinese soldiers marched by night and trapped split UN columns at Chosin Reservoir in sub-zero cold, forcing a long US retreat and losing Seoul by January 1951.</p><p>The crisis then shifted from Korea into Washington’s top command. Although Ridgway halted the slide near the 38th parallel in March 1951, MacArthur rejected limited war and urged bombing Manchuria and atomic weapons. By leaking public letters saying “There is no substitute for victory”, MacArthur wrecked Truman’s truce plans and risked dragging the USSR into World War Three. Backed by the Joint Chiefs, Truman sacked him on 11 April 1951, preserving civilian rule amid storm.</p>",
-                "verdict": "Connects battlefield panic at Chosin directly to global nuclear fears and constitutional rule."
+                "verdict": "Connects battlefield panic at Chosin directly to global nuclear fears and constitutional rule.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>Mao Zedong’s move sending Peng Dehuai’s People’s Volunteer Army across the Yalu River in October 1950 turned likely UN victory into an acute international crisis. Fearing US troops beside Manchuria’s industry, 300,000 Chinese soldiers marched by night and trapped split UN columns at Chosin Reservoir in sub-zero cold, forcing a long US retreat and losing Seoul by January 1951.</p><p>The crisis then shifted from Korea into Washington’s top command. Although Ridgway halted the slide near the 38th parallel in March 1951, MacArthur rejected limited war and urged bombing Manchuria and atomic weapons. By leaking public letters saying “There is no substitute for victory”, MacArthur wrecked Truman’s truce plans and risked dragging the USSR into World War Three. Backed by the Joint Chiefs, Truman sacked him on 11 April 1951, preserving civilian rule amid storm.</p>",
@@ -4611,19 +4635,22 @@ export default {
                 "title": "4/12 Content Summary",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source A is useful because it shows Mao Zedong wanted China to enter Korea in October 1950 to stop US armies reaching the Yalu River. Source C is useful because it shows Chinese soldiers hid under white snow sheets all day and attacked with grenades at midnight around Chosin to defeat US forces.</p>",
-                "verdict": "Summarises simple contents only without testing provenance."
+                "verdict": "Summarises simple contents only without testing provenance.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source A is very useful because it is a private telegram from Chairman Mao showing his genuine fears about US troops reaching China’s Manchuria border and encouraging domestic foes or Taiwan. Sent confidentially to Premier Zhou Enlai rather than published as wartime propaganda, it reflects Beijing’s real thinking, though it omits Mao’s delicate talks with Stalin and wary generals.</p><p>Source C is equally useful for revealing how Chinese People’s Volunteer Army troops countered superior US planes by carrying light dry rations, camouflaging in white sheets, and striking at midnight around Chosin. However, as one soldier’s personal memory, it leaves out heavy Chinese frostbite casualties and Soviet MiG-15 cover up north.</p>",
-                "verdict": "Strong use of private provenance, tactics, and omitted context."
+                "verdict": "Strong use of private provenance, tactics, and omitted context.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Sustained Analysis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source A gives priceless insight into Beijing’s strategic calculations at the October 1950 turning point as UN armies crossed northwards. Because this was a private internal telegram from Chairman Mao Zedong to Premier Zhou Enlai rather than public wartime propaganda, historians can trust its frank emphasis on guarding China’s Yalu River industrial border in Manchuria and deterring domestic opponents and Nationalist Taiwan. Even so, one secret telegram omits Mao’s urgent bargaining with Joseph Stalin over Soviet air support and sharp warning debates among senior Chinese generals worried about fighting a nuclear superpower.</p><p>Source C pairs effectively with Mao’s high-level dispatch by showing how People’s Volunteer Army infantry turned strategy into victory at Chosin. Specific grassroots details—carrying five days of dry flour and freezing beneath white snow sheets without campfires—explain how 300,000 lightly armed soldiers negated US bombers. While one scout’s oral history cannot measure China’s severe frostbite toll or Soviet MiG-15 fighter cover up north, combining Sources A and C clarifies both leadership motives and frontline skill.</p>",
-                "verdict": "Weighs confidential leadership source against soldier memoir with balanced judgement."
+                "verdict": "Weighs confidential leadership source against soldier memoir with balanced judgement.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source A gives priceless insight into Beijing’s strategic calculations at the October 1950 turning point as UN armies crossed northwards. Because this was a private internal telegram from Chairman Mao Zedong to Premier Zhou Enlai rather than public wartime propaganda, historians can trust its frank emphasis on guarding China’s Yalu River industrial border in Manchuria and deterring domestic opponents and Nationalist Taiwan. Even so, one secret telegram omits Mao’s urgent bargaining with Joseph Stalin over Soviet air support and sharp warning debates among senior Chinese generals worried about fighting a nuclear superpower.</p><p>Source C pairs effectively with Mao’s high-level dispatch by showing how People’s Volunteer Army infantry turned strategy into victory at Chosin. Specific grassroots details—carrying five days of dry flour and freezing beneath white snow sheets without campfires—explain how 300,000 lightly armed soldiers negated US bombers. While one scout’s oral history cannot measure China’s severe frostbite toll or Soviet MiG-15 fighter cover up north, combining Sources A and C clarifies both leadership motives and frontline skill.</p>",
@@ -5904,19 +5931,22 @@ export default {
                 "title": "6/16 + 2 SPaG Simple Factors",
                 "level": "Level 1–2 (4–8m)",
                 "text": "<p>Joseph Stalin died in March 1953, which helped end the Korean War because new Russian leaders told China and North Korea to agree to peace talks at Panmunjom and settle the prisoner argument.</p><p>However, Dwight Eisenhower was also important because he promised to go to Korea in the 1952 US election and hinted he might use nuclear bombs if peace failed. Also both armies were stuck in bloody trenches near the 38th parallel and losing thousands of troops, while North Korean towns lay in ruins. Therefore Stalin’s death mattered, but other reasons helped end the war too.</p>",
-                "verdict": "Identifies key 1953 factors, needs deeper POW detail and comparative judgement."
+                "verdict": "Identifies key 1953 factors, needs deeper POW detail and comparative judgement.",
+                "score": "6 / 16 Marks"
               },
               "tier_10m": {
                 "title": "11/16 + 3 SPaG Developed Essay",
                 "level": "Level 3 (9–12m)",
                 "text": "<p>Joseph Stalin’s death on 5 March 1953 was a crucial diplomatic turning point ending Panmunjom deadlock. Earlier, Stalin had quietly encouraged Mao Zedong and Kim Il Sung to drag out truce talks over voluntary repatriation of prisoners of war so American armies remained tied down in Asia. Once Stalin died, however, Moscow’s new collective leadership prioritised calming Cold War relations with the West and explicitly told Beijing and Pyongyang to accept neutral POW screening—breaking nearly two years of stalemate at Panmunjom.</p><p>On the other hand, Dwight D. Eisenhower’s November 1952 presidential election created sharp American pressure for an early finish. Exhausted by “Truman’s war”, 140,000 US casualties and rising costs, American voters backed Eisenhower’s promise to visit Korea. Once in office, he quietly warned Beijing through diplomatic channels that continued delays risked widened air raids or even atomic weapons.</p><p>Finally, bitter hill stalemate near the 38th parallel proved neither UN firepower nor Chinese manpower could achieve victory. Roughly three million Koreans had perished, cities like Pyongyang lay flattened under over 600,000 tons of US aerial bombs, and China struggled under heavy Soviet debts. Overall, while mutual exhaustion and Eisenhower’s pressure prepared all sides for peace, Stalin’s death directly removed Soviet opposition and unlocked the 27 July 1953 Armistice.</p>",
-                "verdict": "Well-explained multi-factor essay weighing Stalin’s death, US threats, and trench stalemate."
+                "verdict": "Well-explained multi-factor essay weighing Stalin’s death, US threats, and trench stalemate.",
+                "score": "11 / 16 Marks"
               },
               "tier_16m": {
                 "title": "16/16 + 4 SPaG Complex Judgement",
                 "level": "Level 4 (13–16m + 4 SPaG)",
                 "text": "<p>Joseph Stalin’s death on 5 March 1953 was arguably the decisive immediate trigger that ended the Korean War, because it abruptly removed Moscow’s opposition to compromise at Panmunjom. For nearly two years after truce talks opened in July 1951, Stalin had quietly encouraged North Korea and China to prolong negotiations over voluntary repatriation of prisoners of war, seeing a tied-down US army as useful while Soviet prestige stayed protected. Within weeks of Stalin’s death, however, the new Soviet leadership prioritised easing Cold War tensions with the West and explicitly pressed Mao Zedong and Kim Il Sung to accept neutral POW screening through Operation Big Switch.</p><p>Nevertheless, diplomatic change in Moscow only worked because deeper military exhaustion had worn down all combatants. Two years of bitter trench stalemate across fortified ridges like Pork Chop Hill near the 38th parallel proved neither UN firepower nor Chinese manpower could unite Korea. Roughly three million Koreans—mostly civilians—had perished, cities like Pyongyang lay flattened under over 600,000 tons of US aerial bombs, and China struggled under steep Soviet war debts alongside massive casualties. Mutual attrition convinced Beijing and Pyongyang that further delay offered no realistic gain.</p><p>Meanwhile, political pressure in America intensified sharply after Dwight D. Eisenhower won the November 1952 election pledging “I shall go to Korea”. Facing voter anger over 140,000 US casualties and rising spending, Eisenhower visited the front and signalled via Indian and diplomatic channels that continued deadlock risked widened bombing across Manchuria or even atomic strikes, raising the cost of refusal for Beijing—even though South Korean president Syngman Rhee’s refusal to sign nearly derailed the final truce.</p><p>In conclusion, trench stalemate and mutual war weariness created the underlying need for peace by 1953, while Eisenhower’s atomic warnings sharply increased urgency on Beijing. Yet Stalin’s death remained the vital catalyst: without Moscow’s sudden reversal ordering compromise over prisoners of war, Panmunjom could easily have remained deadlocked well past July 1953, even as division along the DMZ endured.</p>",
-                "verdict": "Interrelates Stalin’s death, mutual exhaustion, and Eisenhower’s pressure with precise evidence and explicit weighting."
+                "verdict": "Interrelates Stalin’s death, mutual exhaustion, and Eisenhower’s pressure with precise evidence and explicit weighting.",
+                "score": "16 / 16 Marks"
               }
             },
             "model_answer": "<p>Joseph Stalin’s death on 5 March 1953 was arguably the decisive immediate trigger that ended the Korean War, because it abruptly removed Moscow’s opposition to compromise at Panmunjom. For nearly two years after truce talks opened in July 1951, Stalin had quietly encouraged North Korea and China to prolong negotiations over voluntary repatriation of prisoners of war, seeing a tied-down US army as useful while Soviet prestige stayed protected. Within weeks of Stalin’s death, however, the new Soviet leadership prioritised easing Cold War tensions with the West and explicitly pressed Mao Zedong and Kim Il Sung to accept neutral POW screening through Operation Big Switch.</p><p>Nevertheless, diplomatic change in Moscow only worked because deeper military exhaustion had worn down all combatants. Two years of bitter trench stalemate across fortified ridges like Pork Chop Hill near the 38th parallel proved neither UN firepower nor Chinese manpower could unite Korea. Roughly three million Koreans—mostly civilians—had perished, cities like Pyongyang lay flattened under over 600,000 tons of US aerial bombs, and China struggled under steep Soviet war debts alongside massive casualties. Mutual attrition convinced Beijing and Pyongyang that further delay offered no realistic gain.</p><p>Meanwhile, political pressure in America intensified sharply after Dwight D. Eisenhower won the November 1952 election pledging “I shall go to Korea”. Facing voter anger over 140,000 US casualties and rising spending, Eisenhower visited the front and signalled via Indian and diplomatic channels that continued deadlock risked widened bombing across Manchuria or even atomic strikes, raising the cost of refusal for Beijing—even though South Korean president Syngman Rhee’s refusal to sign nearly derailed the final truce.</p><p>In conclusion, trench stalemate and mutual war weariness created the underlying need for peace by 1953, while Eisenhower’s atomic warnings sharply increased urgency on Beijing. Yet Stalin’s death remained the vital catalyst: without Moscow’s sudden reversal ordering compromise over prisoners of war, Panmunjom could easily have remained deadlocked well past July 1953, even as division along the DMZ endured.</p>",
@@ -5996,19 +6026,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source A has Chinese writing printed on the treaty page and is signed by Chinese leader Peng Dehuai alongside Kim Il Sung and an American general.</p>",
-                "verdict": "Needs 1950–53 context on China’s army."
+                "verdict": "Needs 1950–53 context on China’s army.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source A proves China’s vital role because the July 1953 Panmunjom truce text is printed in Chinese alongside Korean and English, and signed by Marshal Peng Dehuai, commander of China’s People’s Volunteer Army that had fought UN armies in Korea since October 1950.</p>",
-                "verdict": "Solid link between Peng Dehuai’s signature and China’s role."
+                "verdict": "Solid link between Peng Dehuai’s signature and China’s role.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source A shows China’s decisive role because the 27 July 1953 Panmunjom truce is printed in Chinese as well as Korean and signed by People’s Volunteer Army commander Peng Dehuai beside Kim Il Sung and UN chief Mark Clark. Since October 1950, Beijing had fought much of the land war, while South Korea’s Rhee boycotted signing.</p>",
-                "verdict": "Pairs script, signatories, and Rhee’s absence cleanly."
+                "verdict": "Pairs script, signatories, and Rhee’s absence cleanly.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source A shows China’s decisive role because the 27 July 1953 Panmunjom truce is printed in Chinese as well as Korean and signed by People’s Volunteer Army commander Peng Dehuai beside Kim Il Sung and UN chief Mark Clark. Since October 1950, Beijing had fought much of the land war, while South Korea’s Rhee boycotted signing.</p>",
@@ -6071,19 +6104,22 @@ export default {
                 "title": "3/8 List of Effects",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>The Korean War killed roughly three million Koreans and left North and South split along a guarded DMZ in July 1953 without a formal peace treaty. Meanwhile, the USA quadrupled military spending, formed SEATO in 1954, and China gained stronger military prestige across Asia.</p>",
-                "verdict": "States accurate results, needs causal links."
+                "verdict": "States accurate results, needs causal links.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>First, holding South Korea along the 1953 DMZ convinced Washington that firm containment worked against communism. As a result, the USA quadrupled annual defence spending, stationed permanent troops in South Korea, expanded aid to French forces in Indochina, and formed regional defence treaties like SEATO in 1954.</p><p>Second, fighting the UN superpower coalition to a draw boosted Mao Zedong’s communist China in world standing, yet excluded Beijing from the United Nations and fuelled friction over Soviet war debts—deepening Asian Cold War tension.</p>",
-                "verdict": "Clear cause-and-effect for both USA and China."
+                "verdict": "Clear cause-and-effect for both USA and China.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>Although the July 1953 Armistice restored borders close to the 38th parallel behind a guarded four-kilometre DMZ, Korea permanently militarised Asian Cold War rivalry. Convinced that firmness had saved South Korea and boosted United Nations prestige over the old League, Washington quadrupled annual defence budgets above $50 billion, kept US garrisons in South Korea, launched regional pacts like SEATO in 1954, and funded French forces fighting in Vietnam.</p><p>For communist powers, holding the US-led coalition to a draw strengthened Mao Zedong’s regime at home and established China as a major Asian power, despite massive human losses and three million Korean dead. Yet Beijing remained shut out of the UN for decades, while bitterness over Soviet weapon bills strained China–USSR trust—setting the stage directly for deeper Asian conflicts.</p>",
-                "verdict": "Demonstrates tight international cause-and-effect leading towards Vietnam."
+                "verdict": "Demonstrates tight international cause-and-effect leading towards Vietnam.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>Although the July 1953 Armistice restored borders close to the 38th parallel behind a guarded four-kilometre DMZ, Korea permanently militarised Asian Cold War rivalry. Convinced that firmness had saved South Korea and boosted United Nations prestige over the old League, Washington quadrupled annual defence budgets above $50 billion, kept US garrisons in South Korea, launched regional pacts like SEATO in 1954, and funded French forces fighting in Vietnam.</p><p>For communist powers, holding the US-led coalition to a draw strengthened Mao Zedong’s regime at home and established China as a major Asian power, despite massive human losses and three million Korean dead. Yet Beijing remained shut out of the UN for decades, while bitterness over Soviet weapon bills strained China–USSR trust—setting the stage directly for deeper Asian conflicts.</p>",
@@ -7415,19 +7451,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source B supports involvement because President Eisenhower warns that Asian countries are like dominoes that will all fall to communism if one falls, mentioning 450 million people lost.</p>",
-                "verdict": "Summarises Domino Theory without 1949–1954 context."
+                "verdict": "Summarises Domino Theory without 1949–1954 context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source B supports involvement because Eisenhower warns that knocking over one domino “will go over very quickly” after China’s 450 million people fell in 1949. Speaking weeks before France lost Dien Bien Phu in May 1954, he used Domino Theory to justify backing South Vietnam.</p>",
-                "verdict": "Pairs exact quotation with Mao’s 1949 win and Dien Bien Phu."
+                "verdict": "Pairs exact quotation with Mao’s 1949 win and Dien Bien Phu.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source B backs US involvement because President Eisenhower warns losing one state makes a “row of dominoes” collapse “very quickly”, citing China’s “450 million” lost in Mao’s 1949 triumph. Spoken just before Ho Chi Minh won Dien Bien Phu in 1954, this drove Washington to build SEATO and fund Ngo Dinh Diem with $1 billion.</p>",
-                "verdict": "Connects Domino rhetoric precisely to 1949–1954 context and US financial backing."
+                "verdict": "Connects Domino rhetoric precisely to 1949–1954 context and US financial backing.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source B backs US involvement because President Eisenhower warns losing one state makes a “row of dominoes” collapse “very quickly”, citing China’s “450 million” lost in Mao’s 1949 triumph. Spoken just before Ho Chi Minh won Dien Bien Phu in 1954, this drove Washington to build SEATO and fund Ngo Dinh Diem with $1 billion.</p>",
@@ -7490,23 +7529,26 @@ export default {
                 "title": "3/8 Narrative List",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>In May 1954 the Viet Minh beat France at Dien Bien Phu and the Geneva Accords split Vietnam at the 17th parallel. Then Ngo Dinh Diem ruled South Vietnam unfairly and cancelled the 1956 elections, so southern peasants formed the Vietcong in December 1960.</p>",
-                "verdict": "Correct chronology; needs clearer causal explanation."
+                "verdict": "Correct chronology; needs clearer causal explanation.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>Following Ho Chi Minh’s victory at Dien Bien Phu in May 1954, the Geneva Accords split Vietnam at the 17th parallel temporarily and promised 1956 national votes. Fearing under Domino Theory that Ho would win eighty per cent of votes, Eisenhower gave Diem US funds and backed him in cancelling those elections.</p><p>Once elections were blocked, Diem’s unpopular regime turned peaceful unrest into armed conflict. Returning land to rich landlords and mistreating the seventy per cent Buddhist majority drove angry southern peasants and Hanoi trail guns together as the Vietcong in December 1960.</p>",
-                "verdict": "Clearly connects cancelled 1956 votes and Diem’s policies to the Vietcong."
+                "verdict": "Clearly connects cancelled 1956 votes and Diem’s policies to the Vietcong.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
-                "text": "<p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p><p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front (Vietcong) in December 1960, turning political division into guerrilla war.</p>",
-                "verdict": "Interweaves Geneva hopes, Domino blocking, and village grievances cleanly."
+                "text": "<p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p><p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front, known as the Vietcong, in December 1960, turning political division into guerrilla war.</p>",
+                "verdict": "Interweaves Geneva hopes, Domino blocking, and village grievances cleanly.",
+                "score": "8 / 8 Marks"
               }
             },
-            "model_answer": "<p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p><p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front (Vietcong) in December 1960, turning political division into guerrilla war.</p>",
-            "model": "<p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p><p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front (Vietcong) in December 1960, turning political division into guerrilla war.</p>",
+            "model_answer": "<p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p><p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front, known as the Vietcong, in December 1960, turning political division into guerrilla war.</p>",
+            "model": "<p>Armed rebellion grew from the clash between Viet Minh hopes in 1954 and Cold War fears. After Giap crushed French rule at Dien Bien Phu in May 1954, Ho Chi Minh accepted temporary division along the 17th parallel at Geneva only because reunification votes were set for July 1956. Guided by Domino Theory, Washington gave Ngo Dinh Diem $1 billion and 900 advisers to cancel those polls once intelligence showed Ho would win easily.</p><p>Blocking peaceful unity then combined with Diem’s harsh rule across South Vietnam. Diem rigged polls, favoured rich Catholics, curbed Buddhists, restored landlords and used Ngo Dinh Nhu’s secret police to jail critics. Driven underground and aided by mountain trails reopened by Hanoi in 1959, rebels formed the National Liberation Front, known as the Vietcong, in December 1960, turning political division into guerrilla war.</p>",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 11 (Part 2)",
             "scaffolding": {
@@ -7585,19 +7627,22 @@ export default {
                 "title": "4/12 Basic Summary",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source C is useful because it shows Geneva only meant the 17th parallel to stay temporary until national elections in July 1956. Source D is useful because it shows Ngo Dinh Diem’s officials collected unfair rents and beat villagers in Ben Tre in 1959, explaining why southern peasants turned against Saigon.</p>",
-                "verdict": "Summarises both texts cleanly without provenance evaluation."
+                "verdict": "Summarises both texts cleanly without provenance evaluation.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source C is very useful as official diplomatic proof that the 17th parallel was legally temporary and tied directly to July 1956 national unity votes across Vietnam. Issued directly by delegates at the 1954 Geneva Conference, it proves why Ho Chi Minh’s victorious forces agreed to pause fighting after Dien Bien Phu. However, neither the USA nor Ngo Dinh Diem signed the Final Declaration, letting them block elections under Domino Theory fears.</p><p>Source D offers vital grassroots testimony from female organiser Nguyen Thi Dinh explaining why rural farmers hated Diem’s rent collectors and police by 1959, fuelling Vietcong recruitment. Although Dinh later became a senior NLF commander with motives to stress Saigon’s cruelty, independent records confirm widespread village repression across southern provinces under Diem.</p>",
-                "verdict": "Strong provenance analysis of non-signature and rebel memoir."
+                "verdict": "Strong provenance analysis of non-signature and rebel memoir.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Sustained Analysis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source C is vital for proving the legal root of Vietnamese bitterness after July 1954. Issued directly at the international Geneva Conference, its explicit wording that the 17th parallel demarcation line was merely “provisional” with national polls scheduled for July 1956 clarifies why the Viet Minh laid down arms after crushing French troops at Dien Bien Phu. Testing its diplomatic provenance exposes a critical enforcement gap: since neither Washington nor Ngo Dinh Diem signed the Final Declaration, President Eisenhower helped Diem cancel the 1956 vote once intelligence warned Ho Chi Minh would win around eighty per cent.</p><p>Source D balances treaty law with rare village testimony explaining why Diem lost rural support by 1959. Nguyen Thi Dinh’s memoir uncovers how restoring landlord back-rents and arresting peaceful villagers pushed southern farmers straight into armed revolt. Even though an NLF leader’s retrospective account skips Hanoi’s quiet 1959 decision to reopen Laos trails and NLF intimidation of village officials, pairing Sources C and D explains both broken Geneva promises and genuine rural grievances creating the Vietcong.</p>",
-                "verdict": "Synthesises treaty provenance, non-signature, and NLF village agency."
+                "verdict": "Synthesises treaty provenance, non-signature, and NLF village agency.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source C is vital for proving the legal root of Vietnamese bitterness after July 1954. Issued directly at the international Geneva Conference, its explicit wording that the 17th parallel demarcation line was merely “provisional” with national polls scheduled for July 1956 clarifies why the Viet Minh laid down arms after crushing French troops at Dien Bien Phu. Testing its diplomatic provenance exposes a critical enforcement gap: since neither Washington nor Ngo Dinh Diem signed the Final Declaration, President Eisenhower helped Diem cancel the 1956 vote once intelligence warned Ho Chi Minh would win around eighty per cent.</p><p>Source D balances treaty law with rare village testimony explaining why Diem lost rural support by 1959. Nguyen Thi Dinh’s memoir uncovers how restoring landlord back-rents and arresting peaceful villagers pushed southern farmers straight into armed revolt. Even though an NLF leader’s retrospective account skips Hanoi’s quiet 1959 decision to reopen Laos trails and NLF intimidation of village officials, pairing Sources C and D explains both broken Geneva promises and genuine rural grievances creating the Vietcong.</p>",
@@ -8950,19 +8995,22 @@ export default {
                 "title": "4/12 Basic Observation",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source A is useful because it shows US officials did not trust Diem’s brother Nhu in August 1963 and thought about replacing Diem. Source C is useful because it shows Congress gave President Johnson power to take “all necessary measures” in Vietnam in August 1964, which later let him send US troops there.</p>",
-                "verdict": "Accurate simple summary; needs provenance testing and deeper context."
+                "verdict": "Accurate simple summary; needs provenance testing and deeper context.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source A is very useful as confidential diplomatic proof showing how the 1963 Buddhist Crisis shattered Diem’s standing in Washington. Sent privately by top US officials to Ambassador Lodge in August 1963, Cable 243 proves American readiness to back generals overthrowing Diem if he refused to remove Nhu, leading directly to Diem’s November 1963 death and unstable Saigon military coups.</p><p>Source C is equally useful because it records the sweeping legal power—“all necessary measures”—that Congress handed Lyndon B. Johnson in August 1964. Yet this public statute assumes unprovoked North Vietnamese aggression in the Gulf of Tonkin while concealing USS Maddox captain doubts over whether any second 4 August strike even occurred. Together, both explain Saigon instability and Johnson’s legal blank cheque.</p>",
-                "verdict": "Evaluates both sources using provenance, gaps, and 1963–1965 context."
+                "verdict": "Evaluates both sources using provenance, gaps, and 1963–1965 context.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Top Level 4 Synthesis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source A is highly useful for uncovering a pivotal hidden turning point in Washington’s 1963 escalation. Because Cable 243 was a confidential State Department order to Ambassador Lodge rather than public spin, historians can trust its urgent tone: following Nhu’s violent temple raids during the 1963 Buddhist Crisis, US leaders quietly invited Saigon generals to install “alternative leadership”. Context shows why that gamble trapped America: Diem’s November 1963 overthrow and murder unleashed weak revolving coups that pushed President Johnson to take direct military charge.</p><p>Source C then exposes the legal lever enabling full combat deployment. Public Law 88-408 granted President Johnson blank-cheque authority to launch Operation Rolling Thunder and land Marines at Da Nang in March 1965 without any formal declaration of war. Testing Source C’s provenance exposes sharp omissions: passed 88–2 amid election pressure against Barry Goldwater, the statute hid covert South Vietnamese coastal raids backed by USS Maddox and captain John Herrick’s doubts over 4 August sonar ghosts. Combined, secret cables and public law explain both Saigon fragility and unchecked executive power.</p>",
-                "verdict": "Combines secret vs public provenance and covert context cleanly."
+                "verdict": "Combines secret vs public provenance and covert context cleanly.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source A is highly useful for uncovering a pivotal hidden turning point in Washington’s 1963 escalation. Because Cable 243 was a confidential State Department order to Ambassador Lodge rather than public spin, historians can trust its urgent tone: following Nhu’s violent temple raids during the 1963 Buddhist Crisis, US leaders quietly invited Saigon generals to install “alternative leadership”. Context shows why that gamble trapped America: Diem’s November 1963 overthrow and murder unleashed weak revolving coups that pushed President Johnson to take direct military charge.</p><p>Source C then exposes the legal lever enabling full combat deployment. Public Law 88-408 granted President Johnson blank-cheque authority to launch Operation Rolling Thunder and land Marines at Da Nang in March 1965 without any formal declaration of war. Testing Source C’s provenance exposes sharp omissions: passed 88–2 amid election pressure against Barry Goldwater, the statute hid covert South Vietnamese coastal raids backed by USS Maddox and captain John Herrick’s doubts over 4 August sonar ghosts. Combined, secret cables and public law explain both Saigon fragility and unchecked executive power.</p>",
@@ -9041,19 +9089,22 @@ export default {
                 "title": "2/4 Basic Reading",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source B shows Pentagon chief Robert McNamara sitting gravely beside uniformed generals because of the USS Maddox incident in August 1964.</p>",
-                "verdict": "Correct clue, needs full 1964 context."
+                "verdict": "Correct clue, needs full 1964 context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Link",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source B shows Secretary of Defense McNamara seated beside uniformed Joint Chiefs head General Earle Wheeler inside navy briefing rooms in August 1964, treating USS Maddox clashes as an urgent crisis to pass the Tonkin Resolution.</p>",
-                "verdict": "Clear tie between figures and August 1964 policy."
+                "verdict": "Clear tie between figures and August 1964 policy.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source B shows an urgent crisis because Secretary of Defense Robert McNamara sits gravely beside Joint Chiefs chairman General Earle Wheeler inside command briefing quarters. Following 2 August 1964 clashes involving USS Maddox and disputed 4 August radar tracks, Pentagon leaders projected firm certainty to win an 88–2 Senate vote on the Gulf of Tonkin Resolution.</p>",
-                "verdict": "Specific visual detail tied directly to Tonkin context."
+                "verdict": "Specific visual detail tied directly to Tonkin context.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source B shows an urgent crisis because Secretary of Defense Robert McNamara sits gravely beside Joint Chiefs chairman General Earle Wheeler inside command briefing quarters. Following 2 August 1964 clashes involving USS Maddox and disputed 4 August radar tracks, Pentagon leaders projected firm certainty to win an 88–2 Senate vote on the Gulf of Tonkin Resolution.</p>",
@@ -9116,19 +9167,22 @@ export default {
                 "title": "3/8 Narrative Order",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>President Kennedy sent 16,000 US advisers and backed the Strategic Hamlet Program in 1961–62. Then South Vietnamese generals killed Diem in November 1963. In August 1964 USS Maddox clashed in the Gulf of Tonkin, and in March 1965 US Marines landed at Da Nang.</p>",
-                "verdict": "Clear sequence; needs cause-and-effect links."
+                "verdict": "Clear sequence; needs cause-and-effect links.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>Under Kennedy, US advisers climbed from 900 to 16,000 while Strategic Hamlets backfired by uprooting peasants and helping Vietcong recruitment. Then the 1963 Buddhist Crisis led Washington via Cable 243 to accept Diem’s overthrow, leaving unstable Saigon generals in charge.</p><p>With South Vietnam faltering, Johnson seized on August 1964 USS Maddox reports to win the Gulf of Tonkin Resolution, gaining blank-cheque powers. After the 1965 Pleiku attack, Johnson launched Operation Rolling Thunder and landed combat Marines at Da Nang in March 1965.</p>",
-                "verdict": "Shows clear chain linking Saigon collapse to US escalation."
+                "verdict": "Shows clear chain linking Saigon collapse to US escalation.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>Each failure of South Vietnamese leadership pulled America deeper into Vietnam between 1961 and 1965. Fearing Cold War weakness, President Kennedy ordered an expansion of US advisers to 16,000 and backed Strategic Hamlets, which tore peasants from village graves and swelled NLF numbers. During the 1963 Buddhist Crisis, Cable 243 cleared the path for Diem’s November 1963 overthrow—making Washington tied to weak Saigon generals.</p><p>Needing strength in 1964 without formal war, Johnson used USS Maddox clashes and unverified 4 August radar tracks to pass the Gulf of Tonkin Resolution 88–2. Armed with blank-cheque powers as ARVN suffered strikes like Pleiku, Johnson launched Operation Rolling Thunder and landed 3,500 Marines at Da Nang in March 1965, shifting from advice to 184,000 combat troops by year’s end.</p>",
-                "verdict": "Explains how each crisis created political traps driving the next escalation."
+                "verdict": "Explains how each crisis created political traps driving the next escalation.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>Each failure of South Vietnamese leadership pulled America deeper into Vietnam between 1961 and 1965. Fearing Cold War weakness, President Kennedy ordered an expansion of US advisers to 16,000 and backed Strategic Hamlets, which tore peasants from village graves and swelled NLF numbers. During the 1963 Buddhist Crisis, Cable 243 cleared the path for Diem’s November 1963 overthrow—making Washington tied to weak Saigon generals.</p><p>Needing strength in 1964 without formal war, Johnson used USS Maddox clashes and unverified 4 August radar tracks to pass the Gulf of Tonkin Resolution 88–2. Armed with blank-cheque powers as ARVN suffered strikes like Pleiku, Johnson launched Operation Rolling Thunder and landed 3,500 Marines at Da Nang in March 1965, shifting from advice to 184,000 combat troops by year’s end.</p>",
@@ -10459,23 +10513,26 @@ export default {
                 "title": "6/16 + 2 SPaG Basic Factors",
                 "level": "Level 1–2 (6m)",
                 "text": "<p>The Vietcong used clever guerrilla tactics between 1965 and 1968. They wore peasant clothes without uniforms, set deadly bamboo punji booby traps, hid inside the deep Cu Chi tunnels, and got guns and rice down the Ho Chi Minh Trail on bicycles, making them very hard for American soldiers to defeat.</p><p>However, US tactics also backfired. Search and Destroy patrols burned homes in Zippo raids while Agent Orange ruined crops, which angered South Vietnamese villagers and helped the Vietcong recruit new fighters. Saigon’s weak governments also failed to win peasant trust. Overall, both Vietcong skill and US errors stopped America winning.</p>",
-                "verdict": "Accurate grasp of main factors; needs deeper evidence and structured weighing."
+                "verdict": "Accurate grasp of main factors; needs deeper evidence and structured weighing.",
+                "score": "6 / 16 Marks"
               },
               "tier_10m": {
                 "title": "11/16 + 3 SPaG Developed Essay",
                 "level": "Level 3 (11m)",
                 "text": "<p>Vietcong guerrilla tactics were hugely effective at neutralising overwhelming US firepower between 1965 and 1968. Outgunned in open battles, NLF units wore civilian black clothes, avoided pitched fights and ambushed small patrols before melting back into villages or underground Cu Chi tunnels. Hidden bamboo punji booby traps maimed patrolling US troops and steadily shattered morale, while thousands of porters along the Ho Chi Minh Trail through Laos and Cambodia moved Soviet guns and Chinese rice on bicycles despite constant US air strikes.</p><p>Nevertheless, flawed US tactics under General Westmoreland deepened American failure across rural South Vietnam. Search and Destroy sweeps judged gains through enemy body counts rather than holding villages safely, pushing anxious young infantrymen to burn thatched homes in Zippo raids alongside 25,000 civilian deaths a year. Worse still, twenty million gallons of toxic Agent Orange and chemical weapons ruined crops and sparked cancer while Operation Rolling Thunder failed to break rural North Vietnam—and instead forged fierce resilience shown in Dr Đặng Thùy Trâm’s hidden clinic diary.</p><p>Finally, deep corruption inside South Vietnam’s own governments meant US troops guarded weak rulers who lacked peasant loyalty after Diem’s fall. Overall, while Vietcong guerrilla skill and the Ho Chi Minh Trail posed a tough military puzzle, brutal US Zippo raids and chemical devastation ensured America lost rural hearts and minds.</p>",
-                "verdict": "Strong three-factor coverage linking guerrilla survival directly to US blunders."
+                "verdict": "Strong three-factor coverage linking guerrilla survival directly to US blunders.",
+                "score": "11 / 16 Marks"
               },
               "tier_16m": {
                 "title": "16/16 + 4 SPaG Complex Judgement",
                 "level": "Level 4 (16m + 4 SPaG)",
-                "text": "<p>Vietcong guerrilla warfare was undeniably the central reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p><p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p><p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p><p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>",
-                "verdict": "Sustained Level 4 evaluation weaving Vietcong tactics, Trail/clinic resolve, US blunders and Saigon fragility."
+                "text": "<p>Vietcong guerrilla warfare was clearly the main reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p><p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p><p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p><p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>",
+                "verdict": "Sustained Level 4 evaluation weaving Vietcong tactics, Trail/clinic resolve, US blunders and Saigon fragility.",
+                "score": "16 / 16 Marks"
               }
             },
-            "model_answer": "<p>Vietcong guerrilla warfare was undeniably the central reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p><p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p><p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p><p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>",
-            "model": "<p>Vietcong guerrilla warfare was undeniably the central reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p><p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p><p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p><p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>",
+            "model_answer": "<p>Vietcong guerrilla warfare was clearly the main reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p><p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p><p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p><p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>",
+            "model": "<p>Vietcong guerrilla warfare was clearly the main reason why 536,000 US soldiers failed to crush southern insurgency between 1965 and 1968. Knowing they could not match B-52 bombers, artillery or Huey helicopters in open battles, NLF fighters wore everyday black peasant clothes, struck small US patrols with deadly hidden booby traps such as bamboo punji stakes, and vanished back into deep underground bunker complexes like the Cu Chi tunnels outside Saigon. Even after fierce American sweeps, guerrilla units stayed supplied because determined young porters carried Soviet rifles and Chinese rice on strengthened bicycles down the Ho Chi Minh Trail across Laos and Cambodia, supported by devoted medical workers like Quang Ngai doctor Dr Đặng Thùy Trâm.</p><p>However, Vietcong endurance alone would not have defeated Washington had General Westmoreland’s own high-tech tactics not alienated southern villagers. Chasing attrition “body counts”, Search and Destroy sweeps dropped infantry briefly into hamlets by chopper without offering peasants lasting security. Unable to distinguish guerrillas from farmers, nervous soldiers burned whole thatched villages in cruel Zippo raids alongside roughly 25,000 civilian deaths each year. Meanwhile, US aircraft used chemical weapons—dropping burning napalm and twenty million gallons of toxic Agent Orange—destroying ancestral farmland and poisoning families while Operation Rolling Thunder dropped more explosives than World War Two without breaking an agrarian North. Far from forcing surrender, devastation pushed neutral rural families directly towards the NLF.</p><p>Compounding both factors was South Vietnam’s persistent political instability after Ngo Dinh Diem’s 1963 overthrow. Revolving Saigon generals and corrupt landlords failed to deliver honest land reform, leaving ARVN forces unable to secure rural villages once US helicopters flew away.</p><p>In conclusion, Vietcong guerrilla ingenuity set an asymmetric puzzle US generals never solved, yet American errors proved equally decisive: relying on indiscriminate Zippo raids, napalm and Agent Orange instead of rural protection eroded the exact civilian trust required to win.</p>",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 15 (Full Page)",
             "scaffolding": {
@@ -10551,19 +10608,22 @@ export default {
                 "title": "2/4 Basic Reading",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source A shows a huge US Air Force bomber dropping a big stream of bombs from high in the sky over Vietnam.</p>",
-                "verdict": "Correct basic observation; lacks Rolling Thunder context."
+                "verdict": "Correct basic observation; lacks Rolling Thunder context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source A shows an eight-engine US B-52 Stratofortress dropping dense rows of heavy bombs from high above clouds. Under Operation Rolling Thunder (1965–1968), US aircraft dropped more explosive tonnage on Vietnam than Allies dropped across all of World War Two.</p>",
-                "verdict": "Strong visual identification paired with exact bomb tonnage context."
+                "verdict": "Strong visual identification paired with exact bomb tonnage context.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source A proves Washington relied on huge air power because a giant eight-engine USAF B-52 bomber is carpet-dropping dozens of heavy bombs through cloud cover. Between 1965 and 1968 under Operation Rolling Thunder, US jets dropped more bomb tonnage on Vietnam than Allies used across all of WWII, yet jungle trails and Cu Chi tunnels stayed hard to break.</p>",
-                "verdict": "Precise visual analysis linked directly to Rolling Thunder scale and limits."
+                "verdict": "Precise visual analysis linked directly to Rolling Thunder scale and limits.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source A proves Washington relied on huge air power because a giant eight-engine USAF B-52 bomber is carpet-dropping dozens of heavy bombs through cloud cover. Between 1965 and 1968 under Operation Rolling Thunder, US jets dropped more bomb tonnage on Vietnam than Allies used across all of WWII, yet jungle trails and Cu Chi tunnels stayed hard to break.</p>",
@@ -10626,19 +10686,22 @@ export default {
                 "title": "3/8 Narrative List",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>The Vietcong avoided pitched battles, wore everyday peasant clothes, built deep underground Cu Chi tunnels, hid sharp punji booby traps, and carried weapons down the Ho Chi Minh Trail on bicycles to keep fighting US forces between 1965 and 1968.</p>",
-                "verdict": "Lists genuine tactics; needs clear cause-and-effect explanation."
+                "verdict": "Lists genuine tactics; needs clear cause-and-effect explanation.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>First, the Vietcong survived inside South Vietnam by avoiding big US battles and using strict guerrilla rules. Fighters hid behind peasant support codes, laid deadly punji booby traps and used deep Cu Chi tunnels to endure bombing and ambush patrols at night.</p><p>Second, North Vietnam kept fighters supplied along the Ho Chi Minh Trail through Laos and Cambodia using tough bicycles and repair crews under tree canopies, while medics like Dr Đặng Thùy Trâm kept clinics open despite Operation Rolling Thunder raids.</p>",
-                "verdict": "Clearly connects local camouflage to Trail supplies and medical resolve."
+                "verdict": "Clearly connects local camouflage to Trail supplies and medical resolve.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>Vietcong survival against 536,000 US troops depended on combining local cover with steady outside supply. Inside South Vietnam, NLF units followed strict village respect rules so peasants served as scouts and shelter, while tiny trapdoors concealed deep Cu Chi tunnels, workshops and clinics safe from B-52 raids and Huey sweeps. Hidden punji booby traps further slowed US patrols and wore down morale.</p><p>Meanwhile, local fighters stayed armed because thousands of porters kept the Ho Chi Minh Trail flowing through Laos and Cambodia. Pushing heavy Soviet rifles and Chinese aid on tough bicycles and backed by trail medics such as Dr Đặng Thùy Trâm, supply teams rebuilt bombed tracks nightly—keeping the NLF strong enough to launch the massive 1968 Tet Offensive.</p>",
-                "verdict": "Cohesive account tying grassroots camouflage to logistics and human resolve."
+                "verdict": "Cohesive account tying grassroots camouflage to logistics and human resolve.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>Vietcong survival against 536,000 US troops depended on combining local cover with steady outside supply. Inside South Vietnam, NLF units followed strict village respect rules so peasants served as scouts and shelter, while tiny trapdoors concealed deep Cu Chi tunnels, workshops and clinics safe from B-52 raids and Huey sweeps. Hidden punji booby traps further slowed US patrols and wore down morale.</p><p>Meanwhile, local fighters stayed armed because thousands of porters kept the Ho Chi Minh Trail flowing through Laos and Cambodia. Pushing heavy Soviet rifles and Chinese aid on tough bicycles and backed by trail medics such as Dr Đặng Thùy Trâm, supply teams rebuilt bombed tracks nightly—keeping the NLF strong enough to launch the massive 1968 Tet Offensive.</p>",
@@ -11970,19 +12033,22 @@ export default {
                 "title": "4/12 Content Summary",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source A is useful because it shows trusted newsman Walter Cronkite told American viewers in February 1968 that the Vietnam War was heading for stalemate. Source C is useful because it shows an American soldier setting fire to a peasant’s thatched house at My Lai, which later shocked voters when exposed in 1969.</p>",
-                "verdict": "Summarises basic messages without provenance testing or deeper context."
+                "verdict": "Summarises basic messages without provenance testing or deeper context.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source A is very useful for showing why mainstream “Middle America” turned against war after January 1968’s Tet Offensive. As America’s most trusted CBS anchor, Walter Cronkite calmly rejected upbeat White House boasts after Westmoreland had promised imminent victory, blowing open a wide credibility gap that pushed LBJ to bow out on 31 March.</p><p>Source C is equally useful because official Army photographer Ronald Haeberle took it on the ground at My Lai on 16 March 1968, proving US destruction of unarmed peasant homes. Suppressed by senior officers until Ronald Ridenhour and journalist Seymour Hersh exposed around 500 murders in November 1969, it shattered US moral standing. Paired together, both reveal strategic and moral collapse.</p>",
-                "verdict": "Solid provenance, broadcast weight, and 1968–1969 context."
+                "verdict": "Solid provenance, broadcast weight, and 1968–1969 context.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Top Level 4 Synthesis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source A is invaluable for showing how Tet destroyed Washington’s credibility among ordinary families, rather than just student protesters. Broadcast on prime-time CBS Television on 27 February 1968 straight after Cronkite visited battered Hue, his measured dismissal of “the optimists” tore open the credibility gap created by General Westmoreland’s 1967 victory forecasts and live Saigon US Embassy combat. Because Cronkite urged negotiated stalemate rather than surrender, his prestige spoke straight for Middle America—helping force President Johnson’s 31 March 1968 decision to open peace talks and step aside.</p><p>Source C adds gripping visual and institutional proof of public moral revulsion by late 1969. Taken on 16 March 1968 by Army photographer Ronald Haeberle, this frame proves Charlie Company torched peaceful peasant homes during Lieutenant William Calley’s killing of roughly 500 unarmed villagers—until Warrant Officer Hugh Thompson intervened. Its year-long cover-up is equally revealing: senior officers buried the massacre until Ronald Ridenhour wrote to Congress and Seymour Hersh published Haeberle’s shots in November 1969. Together, Sources A and C document both Tet’s strategic shock and My Lai’s lasting moral collapse.</p>",
-                "verdict": "Integrates broadcast origin, photo suppression history, and causation cleanly."
+                "verdict": "Integrates broadcast origin, photo suppression history, and causation cleanly.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source A is invaluable for showing how Tet destroyed Washington’s credibility among ordinary families, rather than just student protesters. Broadcast on prime-time CBS Television on 27 February 1968 straight after Cronkite visited battered Hue, his measured dismissal of “the optimists” tore open the credibility gap created by General Westmoreland’s 1967 victory forecasts and live Saigon US Embassy combat. Because Cronkite urged negotiated stalemate rather than surrender, his prestige spoke straight for Middle America—helping force President Johnson’s 31 March 1968 decision to open peace talks and step aside.</p><p>Source C adds gripping visual and institutional proof of public moral revulsion by late 1969. Taken on 16 March 1968 by Army photographer Ronald Haeberle, this frame proves Charlie Company torched peaceful peasant homes during Lieutenant William Calley’s killing of roughly 500 unarmed villagers—until Warrant Officer Hugh Thompson intervened. Its year-long cover-up is equally revealing: senior officers buried the massacre until Ronald Ridenhour wrote to Congress and Seymour Hersh published Haeberle’s shots in November 1969. Together, Sources A and C document both Tet’s strategic shock and My Lai’s lasting moral collapse.</p>",
@@ -12061,19 +12127,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source D proves soldiers had a choice because pilot Hugh Thompson landed his helicopter to protect villagers and told his crew to stop US soldiers shooting them.</p>",
-                "verdict": "Correct quote clue; needs My Lai context."
+                "verdict": "Correct quote clue; needs My Lai context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source D proves moral choice because Hugh Thompson landed between Charlie Company and civilians at My Lai on 16 March 1968, ordering his gunner to fire if Americans shot villagers—unlike Lieutenant Calley, who ordered ~500 civilians killed.</p>",
-                "verdict": "Direct contrast between Thompson and Calley."
+                "verdict": "Direct contrast between Thompson and Calley.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source D proves moral choice because Warrant Officer Hugh Thompson set his chopper down between US troops and trapped civilians, telling his crew to “open fire” on any soldier shooting villagers. On 16 March 1968 at My Lai, Lieutenant William Calley’s men killed ~500 unarmed villagers without hostile fire; Thompson’s rescue of ten survivors proved brutal orders could be refused.</p>",
-                "verdict": "Tight synthesis of quote, date, toll, and moral contrast."
+                "verdict": "Tight synthesis of quote, date, toll, and moral contrast.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source D proves moral choice because Warrant Officer Hugh Thompson set his chopper down between US troops and trapped civilians, telling his crew to “open fire” on any soldier shooting villagers. On 16 March 1968 at My Lai, Lieutenant William Calley’s men killed ~500 unarmed villagers without hostile fire; Thompson’s rescue of ten survivors proved brutal orders could be refused.</p>",
@@ -12136,19 +12205,22 @@ export default {
                 "title": "3/8 Sequence Only",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>In January 1968 the Vietcong attacked Saigon’s US Embassy and Hue during the Tet Offensive. Even though many Vietcong died, Walter Cronkite told Americans the war was a stalemate and President Johnson announced in March 1968 he would not seek re-election.</p>",
-                "verdict": "Accurate events; needs explanation of why military failure caused political shock."
+                "verdict": "Accurate events; needs explanation of why military failure caused political shock.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>On 31 January 1968, 70,000 fighters launched the Tet Offensive across South Vietnam, striking Saigon’s US Embassy and Hue. Although US forces inflicted ~40,000 heavy Vietcong losses, television film broke Westmoreland’s promises of looming victory, opening a sharp credibility gap.</p><p>This media shock turned Tet into a political turning point when CBS anchor Walter Cronkite called the war a stalemate in February 1968. Facing Eugene McCarthy’s challenge and demands for 206,000 more troops, Johnson cut northern raids, opened peace talks, and stepped aside on 31 March.</p>",
-                "verdict": "Well-explained causal bridge from battlefield television shock to LBJ’s exit."
+                "verdict": "Well-explained causal bridge from battlefield television shock to LBJ’s exit.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>The January 1968 Tet Offensive reshaped the Vietnam War not through communist military triumph, but by breaking US home-front trust. When 70,000 NLF and Hanoi troops broke the truce to strike over 100 targets—including Saigon’s US Embassy courtyard and Hue—US and ARVN troops inflicted roughly 40,000 insurgent deaths. Yet live television shattered Westmoreland’s late-1967 victory claims, exposing a wide credibility gap.</p><p>Within two months this shock drove dramatic political change in Washington. Once respected CBS anchor Walter Cronkite declared Vietnam “mired in stalemate” in February 1968, Johnson faced anti-war challenger Eugene McCarthy and a leaked request for 206,000 more soldiers. Seeing Middle America lost, Johnson stunned viewers on 31 March 1968 by trimming northern bombing, opening peace talks, and ruling out re-election—halting escalation under his presidency.</p>",
-                "verdict": "Connects battlefield paradox, TV credibility collapse, and political consequences cleanly."
+                "verdict": "Connects battlefield paradox, TV credibility collapse, and political consequences cleanly.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>The January 1968 Tet Offensive reshaped the Vietnam War not through communist military triumph, but by breaking US home-front trust. When 70,000 NLF and Hanoi troops broke the truce to strike over 100 targets—including Saigon’s US Embassy courtyard and Hue—US and ARVN troops inflicted roughly 40,000 insurgent deaths. Yet live television shattered Westmoreland’s late-1967 victory claims, exposing a wide credibility gap.</p><p>Within two months this shock drove dramatic political change in Washington. Once respected CBS anchor Walter Cronkite declared Vietnam “mired in stalemate” in February 1968, Johnson faced anti-war challenger Eugene McCarthy and a leaked request for 206,000 more soldiers. Seeing Middle America lost, Johnson stunned viewers on 31 March 1968 by trimming northern bombing, opening peace talks, and ruling out re-election—halting escalation under his presidency.</p>",
@@ -13503,19 +13575,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source B shows President Nixon smiling and shaking hands with Mao Zedong in 1972 so China would help end the Vietnam War.</p>",
-                "verdict": "Correct clue; lacks Sino-Soviet split & Moscow summit context."
+                "verdict": "Correct clue; lacks Sino-Soviet split & Moscow summit context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source B shows Nixon shaking hands warmly with Chairman Mao in Beijing in February 1972. Using the split between China and the USSR alongside his May 1972 Moscow summit, Nixon pushed Hanoi’s suppliers to urge peace in Paris.</p>",
-                "verdict": "Connects Beijing photo straight to Sino-Soviet split and Paris pressure."
+                "verdict": "Connects Beijing photo straight to Sino-Soviet split and Paris pressure.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source B shows superpower diplomacy because Nixon is shaking hands warmly with Mao Zedong in Beijing in February 1972. Exploiting the China–USSR split before signing SALT I in Moscow in May 1972, Nixon gave both powers a stake in US détente—squeezing North Vietnam ahead of Linebacker raids and Paris talks.</p>",
-                "verdict": "Tight synthesis of photo detail and 1972 triangular diplomacy."
+                "verdict": "Tight synthesis of photo detail and 1972 triangular diplomacy.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source B shows superpower diplomacy because Nixon is shaking hands warmly with Mao Zedong in Beijing in February 1972. Exploiting the China–USSR split before signing SALT I in Moscow in May 1972, Nixon gave both powers a stake in US détente—squeezing North Vietnam ahead of Linebacker raids and Paris talks.</p>",
@@ -13578,23 +13653,26 @@ export default {
                 "title": "3/8 Sequence List",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>Nixon launched Vietnamisation to withdraw US ground forces steadily while arming South Vietnam’s ARVN troops. At the same time, he ordered secret 1969 Operation Menu bombing on Cambodia, sent forces across Cambodia’s border in 1970, backed a 1971 Laos incursion, and heavily bombed Hanoi in December 1972.</p>",
-                "verdict": "Covers key actions in order; needs explanation of why drawdown drove expansion."
+                "verdict": "Covers key actions in order; needs explanation of why drawdown drove expansion.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>Under his policy of Vietnamisation, President Nixon cut US troops from 536,000 to below 30,000 by late 1972, aiming for “Peace with Honour”. Yet withdrawing infantry risked Saigon collapsing, so Nixon used hidden raids to hit Ho Chi Minh Trail bases outside Vietnam.</p><p>In March 1969 he launched secret Operation Menu B-52 raids in neutral Cambodia, followed by the April 1970 ground incursion and ARVN’s failed 1971 Laos incursion. Paired with 1972 Christmas Bombing, Nixon widened ruin across three states and angered US voters.</p>",
-                "verdict": "Explains the clear paradox linking US withdrawal to widened fighting."
+                "verdict": "Explains the clear paradox linking US withdrawal to widened fighting.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
-                "text": "<p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p><p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion (Lam Son 719). Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>",
-                "verdict": "Tight causal chain tying withdrawal risk, Trail borders, ARVN limits, and widened war."
+                "text": "<p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p><p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion, Lam Son 719. Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>",
+                "verdict": "Tight causal chain tying withdrawal risk, Trail borders, ARVN limits, and widened war.",
+                "score": "8 / 8 Marks"
               }
             },
-            "model_answer": "<p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p><p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion (Lam Son 719). Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>",
-            "model": "<p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p><p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion (Lam Son 719). Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>",
+            "model_answer": "<p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p><p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion, Lam Son 719. Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>",
+            "model": "<p>Nixon’s promise of “Peace with Honour” created a stark paradox between 1969 and 1972: pulling US foot soldiers home pushed him to widen air and border attacks to shield Saigon. Under Vietnamisation, US troop levels fell below 30,000 by 1972 while ARVN got modern gear. Yet because Trail camps sat across borders and ARVN suffered desertion, Nixon launched secret Operation Menu B-52 raids dropping 110,000 tons onto neutral Cambodia in March 1969.</p><p>When Trail supplies kept flowing, Nixon sent US and ARVN units into Cambodia in April 1970—sparking student strikes and Kent State—and backed ARVN’s panicked 1971 Laos incursion, Lam Son 719. Only Beijing and Moscow summits plus fierce 1972 Linebacker Christmas Bombing forced Paris talks back on track, leaving Cambodia shattered.</p>",
             "inWorkbook": true,
             "workbook_badge": "In Printed Workbook • Page 19 (Part 2)",
             "scaffolding": {
@@ -13673,19 +13751,22 @@ export default {
                 "title": "4/12 Content Match",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source A is useful because it shows President Nixon told Americans invading Cambodia in April 1970 was meant to shorten the Vietnam War and keep the USA strong. Source C is useful because it shows US bombing killed Cambodian villagers and cattle and drove young people to join the Khmer Rouge.</p>",
-                "verdict": "Summarises contents clearly without testing spin or hidden raids."
+                "verdict": "Summarises contents clearly without testing spin or hidden raids.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source A is revealing for exposing President Nixon’s Cold War public motive: fearing the United States looked like a “pitiful, helpless giant” while cutting US troop numbers, he claimed the April 1970 Cambodia raid shortened the war. Yet as a televised White House speech aimed at US voters, it deliberately concealed over a year of secret Operation Menu B-52 raids started in March 1969 using faked Air Force logs.</p><p>Source C supplies vital Cambodian eyewitness evidence absent from US files, showing unseen B-52 bombers destroyed peaceful farming villages and drove angry young survivors straight into Pol Pot’s brutal Khmer Rouge. Paired together, both reveal the stark gap between Nixon’s assurances and civilian ruin.</p>",
-                "verdict": "Strong evaluation of public spin vs civilian reality."
+                "verdict": "Strong evaluation of public spin vs civilian reality.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Top Level 4 Analysis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source A is revealing not as neutral factual reporting, but for showing how Nixon sold widening a withdrawal war to restless US voters. Speaking on live television on 30 April 1970, warning against acting like a “pitiful, helpless giant” exposes Nixon’s Madman Theory fears during Vietnamisation. Testing Source A’s provenance against 1969–70 facts uncovers stark deceit: Nixon firmly denied “expanding the war”, even while faked Air Force logs hid 3,600 secret Operation Menu raids over neutral Cambodia since March 1969—sparking furious US college strikes and the Kent State shootings days later.</p><p>Source C balances White House rhetoric with devastating human testimony omitted from US records. Sophal Leng’s oral history shows how silent, high-altitude B-52 strikes shattered rural families, flattened rice paddies and pushed traumatised survivors to join Pol Pot’s deadly Khmer Rouge. Though a villager’s memory skips North Vietnamese supply bases along Cambodia’s border, pairing Sources A and C uncovers both Nixon’s Cold War obsession and catastrophic civilian harm across Cambodia.</p>",
-                "verdict": "Synthesises public spin, faked logs, and civilian trauma without banned jargon."
+                "verdict": "Synthesises public spin, faked logs, and civilian trauma without banned jargon.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source A is revealing not as neutral factual reporting, but for showing how Nixon sold widening a withdrawal war to restless US voters. Speaking on live television on 30 April 1970, warning against acting like a “pitiful, helpless giant” exposes Nixon’s Madman Theory fears during Vietnamisation. Testing Source A’s provenance against 1969–70 facts uncovers stark deceit: Nixon firmly denied “expanding the war”, even while faked Air Force logs hid 3,600 secret Operation Menu raids over neutral Cambodia since March 1969—sparking furious US college strikes and the Kent State shootings days later.</p><p>Source C balances White House rhetoric with devastating human testimony omitted from US records. Sophal Leng’s oral history shows how silent, high-altitude B-52 strikes shattered rural families, flattened rice paddies and pushed traumatised survivors to join Pol Pot’s deadly Khmer Rouge. Though a villager’s memory skips North Vietnamese supply bases along Cambodia’s border, pairing Sources A and C uncovers both Nixon’s Cold War obsession and catastrophic civilian harm across Cambodia.</p>",
@@ -14992,19 +15073,22 @@ export default {
                 "title": "6/16 + 2 SPaG Basic Points",
                 "level": "Level 1–2 (6m)",
                 "text": "<p>Television brought the Vietnam War into American homes every night, shocking ordinary families. After the 1968 Tet Offensive, Kent State shootings in May 1970, and Daniel Ellsberg’s 1971 Pentagon Papers, millions protested against the war, joined by Muhammad Ali, Martin Luther King Jr and Vietnam veterans throwing away medals.</p><p>However, President Nixon still won a landslide re-election in 1972 with support from his Silent Majority and Hard Hat workers. Meanwhile, the Vietcong kept fighting through Cu Chi tunnels and the Ho Chi Minh Trail, and the war drained $168 billion. So both home protests and fighting in Vietnam forced the USA out.</p>",
-                "verdict": "Recognises both home front and Vietnam factors cleanly; needs sharper causal evaluation."
+                "verdict": "Recognises both home front and Vietnam factors cleanly; needs sharper causal evaluation.",
+                "score": "6 / 16 Marks"
               },
               "tier_10m": {
                 "title": "11/16 + 3 SPaG Developed Essay",
                 "level": "Level 3 (11m)",
                 "text": "<p>Media reporting and anti-war opposition played a powerful role in turning voters and Congress against the Vietnam War. Uncensored nightly television of burning villages and the January 1968 Tet Offensive opened a wide credibility gap, prompting trusted CBS anchor Walter Cronkite to call the war a stalemate and helping force LBJ aside. Meanwhile, anger over draft inequality pushed Muhammad Ali, Martin Luther King Jr and college protesters onto streets alongside Senator Fulbright’s televised hearings, while the May 1970 Kent State University shootings of four students and Daniel Ellsberg’s 1971 Pentagon Papers proved four presidents had misled voters—driving Congress to repeal the Gulf of Tonkin Resolution.</p><p>Nevertheless, domestic protest had clear limits and did not drive withdrawal alone. Militant groups waving Vietcong flags alienated working-class Hard Hat voters, enabling President Nixon to rally his Silent Majority and win a massive 49-state landslide in November 1972 while ordering heavy B-52 Operation Menu and Linebacker raids across Cambodia and North Vietnam.</p><p>At a deeper level, anti-war opposition only proved decisive because US forces failed on the ground in Vietnam. Vietcong guerrillas using Cu Chi tunnels and the Ho Chi Minh Trail denied US forces victory while draining $168 billion. Overall, battlefield stalemate produced exhaustion, while television coverage and protests ensured Congress cut funding by 1973.</p>",
-                "verdict": "Well-balanced essay contrasting media/protests against Silent Majority and stalemate."
+                "verdict": "Well-balanced essay contrasting media/protests against Silent Majority and stalemate.",
+                "score": "11 / 16 Marks"
               },
               "tier_16m": {
                 "title": "16/16 + 4 SPaG Complex Judgement",
                 "level": "Level 4 (16m + 4 SPaG)",
                 "text": "<p>Media reporting and anti-war protest were powerful limits on Washington, stripping presidents of public backing to sustain an open-ended Asian war. In America’s first uncensored “living-room war”, nightly television cameras brought Zippo raids, burned peasant villages and Tet’s January 1968 Saigon Embassy raid straight into family homes. Once trusted CBS anchor Walter Cronkite broadcast that Vietnam was “mired in stalemate”, Middle America broke with upbeat White House claims and pushed LBJ to open talks and decline re-election. Anger over unfair draft exemptions—voiced sharply by boxer Muhammad Ali and Martin Luther King Jr—soon combined with Senator J. William Fulbright’s televised Senate hearings, the shocking 4 May 1970 Kent State University shootings of four unarmed students by Ohio National Guardsmen, and Daniel Ellsberg’s 1971 Pentagon Papers leak exposing decades of presidential deceit. Together, these home-front blows shattered official trust and moved Congress to repeal the Gulf of Tonkin Resolution in 1971.</p><p>Even so, domestic protest had clear limits and could not compel immediate withdrawal by itself. Radical groups waving Vietcong flags alienated traditional blue-collar Hard Hat workers, letting President Richard Nixon rally his “Silent Majority” and crush anti-war Democrat George McGovern across 49 states in November 1972. Backed by those conservative voters, Nixon still launched massive Operation Menu raids over Cambodia and fierce Linebacker II Christmas Bombing onto Hanoi in December 1972 despite huge street marches.</p><p>Critically, anti-war opposition only proved decisive because US strategy failed inside Vietnam itself. Had Westmoreland swiftly crushed Vietcong guerrillas and sealed the Ho Chi Minh Trail, nightly television scenes would have looked encouraging rather than hopeless. Instead, Vietnamese nationalist commitment, underground Cu Chi tunnels, corrupt Saigon leaders and $168 billion in war inflation turned every televised year into fresh failure.</p><p>In conclusion, Vietcong resilience and Saigon fragility created the unwinnable stalemate on the ground, while uncensored television, draft protests, Kent State and the Pentagon Papers guaranteed taxpayers and Congress finally cut US involvement and Saigon funding by 1973–1975.</p>",
-                "verdict": "Interrelates battlefield stalemate as root cause with media/protests against Silent Majority counterweight."
+                "verdict": "Interrelates battlefield stalemate as root cause with media/protests against Silent Majority counterweight.",
+                "score": "16 / 16 Marks"
               }
             },
             "model_answer": "<p>Media reporting and anti-war protest were powerful limits on Washington, stripping presidents of public backing to sustain an open-ended Asian war. In America’s first uncensored “living-room war”, nightly television cameras brought Zippo raids, burned peasant villages and Tet’s January 1968 Saigon Embassy raid straight into family homes. Once trusted CBS anchor Walter Cronkite broadcast that Vietnam was “mired in stalemate”, Middle America broke with upbeat White House claims and pushed LBJ to open talks and decline re-election. Anger over unfair draft exemptions—voiced sharply by boxer Muhammad Ali and Martin Luther King Jr—soon combined with Senator J. William Fulbright’s televised Senate hearings, the shocking 4 May 1970 Kent State University shootings of four unarmed students by Ohio National Guardsmen, and Daniel Ellsberg’s 1971 Pentagon Papers leak exposing decades of presidential deceit. Together, these home-front blows shattered official trust and moved Congress to repeal the Gulf of Tonkin Resolution in 1971.</p><p>Even so, domestic protest had clear limits and could not compel immediate withdrawal by itself. Radical groups waving Vietcong flags alienated traditional blue-collar Hard Hat workers, letting President Richard Nixon rally his “Silent Majority” and crush anti-war Democrat George McGovern across 49 states in November 1972. Backed by those conservative voters, Nixon still launched massive Operation Menu raids over Cambodia and fierce Linebacker II Christmas Bombing onto Hanoi in December 1972 despite huge street marches.</p><p>Critically, anti-war opposition only proved decisive because US strategy failed inside Vietnam itself. Had Westmoreland swiftly crushed Vietcong guerrillas and sealed the Ho Chi Minh Trail, nightly television scenes would have looked encouraging rather than hopeless. Instead, Vietnamese nationalist commitment, underground Cu Chi tunnels, corrupt Saigon leaders and $168 billion in war inflation turned every televised year into fresh failure.</p><p>In conclusion, Vietcong resilience and Saigon fragility created the unwinnable stalemate on the ground, while uncensored television, draft protests, Kent State and the Pentagon Papers guaranteed taxpayers and Congress finally cut US involvement and Saigon funding by 1973–1975.</p>",
@@ -15084,19 +15168,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source B shows hard-hat shipyard workers smiling and leaning down from scaffolding to shake hands with President Nixon because many workers supported him against student marchers.</p>",
-                "verdict": "Correct observation; needs Silent Majority/1970 context."
+                "verdict": "Correct observation; needs Silent Majority/1970 context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source B shows hard-hat shipyard workers leaning from scaffolding to shake President Nixon’s hand in San Diego on 4 January 1972. Echoing 1970 New York Hard Hat rallies against anti-war students after Kent State, it proves blue-collar workers backed Nixon’s Silent Majority pledge of “Peace with Honour”.</p>",
-                "verdict": "Solid link between greeting, Hard Hat rallies, and Silent Majority."
+                "verdict": "Solid link between greeting, Hard Hat rallies, and Silent Majority.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted shipyard workers are leaning down from scaffolding to shake President Nixon’s hand warmly in San Diego on 4 January 1972. Following May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, blue-collar workers continued rallying behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
-                "verdict": "Visual proof grounded firmly in May 1970 Hard Hat vs student conflict."
+                "verdict": "Visual proof grounded firmly in May 1970 Hard Hat vs student conflict.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source B firmly refutes working-class anti-war unity because smiling, hard-hatted shipyard workers are leaning down from scaffolding to shake President Nixon’s hand warmly in San Diego on 4 January 1972. Following May 1970 New York street clashes against student marchers angered by Cambodia raids and Kent State, blue-collar workers continued rallying behind Nixon’s “Silent Majority” pledge of “Peace with Honour” over immediate withdrawal.</p>",
@@ -15159,19 +15246,22 @@ export default {
                 "title": "3/8 Narrative List",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>In 1967 Muhammad Ali and Martin Luther King spoke out against draft inequality and the war. Then the 1968 Tet Offensive shocked TV viewers. In May 1970 four students were killed at Kent State and in 1971 Daniel Ellsberg leaked the Pentagon Papers.</p>",
-                "verdict": "Lists major events; needs clear cause-and-effect links."
+                "verdict": "Lists major events; needs clear cause-and-effect links.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>Opposition grew from 1967 because college exemptions caused draft inequality hitting Black and working-class youth, inspiring Muhammad Ali, Martin Luther King Jr and mass marches. After TV news during Tet 1968 and Walter Cronkite’s verdict broke white-house credibility, mainstream voters lost trust.</p><p>By 1970–1971 dissent grew into political crisis. Nixon’s Cambodia raid sparked campus strikes and the May 1970 Kent State shootings of four students, while Daniel Ellsberg’s 1971 Pentagon Papers proved official lies—leading Congress to scrap the Tonkin Resolution.</p>",
-                "verdict": "Shows escalation from street protests to Congress repealing Tonkin."
+                "verdict": "Shows escalation from street protests to Congress repealing Tonkin.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>US anti-war opposition evolved from campus and civil rights protests into a deep political crisis between 1967 and 1971 as official claims clashed with stark truth. Led early by youths fighting draft inequality alongside Martin Luther King Jr and Muhammad Ali, opposition reached mainstream families when uncensored TV during 1968 Tet opened a wide credibility gap and forced LBJ aside.</p><p>Nixon’s promise of drawdown failed to end crisis once he invaded Cambodia in April 1970. Over 400 colleges closed in strikes, and Ohio National Guardsmen killed four unarmed students at Kent State on 4 May 1970—followed in 1971 by veterans throwing medals and Daniel Ellsberg leaking the Pentagon Papers. Proven presidential deceit led Congress to scrap the Gulf of Tonkin Resolution in 1971.</p>",
-                "verdict": "Tight causal progression from campus streets into congressional revolt."
+                "verdict": "Tight causal progression from campus streets into congressional revolt.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>US anti-war opposition evolved from campus and civil rights protests into a deep political crisis between 1967 and 1971 as official claims clashed with stark truth. Led early by youths fighting draft inequality alongside Martin Luther King Jr and Muhammad Ali, opposition reached mainstream families when uncensored TV during 1968 Tet opened a wide credibility gap and forced LBJ aside.</p><p>Nixon’s promise of drawdown failed to end crisis once he invaded Cambodia in April 1970. Over 400 colleges closed in strikes, and Ohio National Guardsmen killed four unarmed students at Kent State on 4 May 1970—followed in 1971 by veterans throwing medals and Daniel Ellsberg leaking the Pentagon Papers. Proven presidential deceit led Congress to scrap the Gulf of Tonkin Resolution in 1971.</p>",
@@ -16465,19 +16555,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source D shows Nguyễn Thị Bình signed the 1973 peace treaty and said her people fought for independence so foreign soldiers left Vietnam.</p>",
-                "verdict": "Correct summary; lacks 1973 Paris terms context."
+                "verdict": "Correct summary; lacks 1973 Paris terms context.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source D shows PRG diplomat Nguyễn Thị Bình signed the January 1973 Paris Accords saying they fought so “foreign armies leave our soil”. Indeed, the treaty ended US combat and pulled US troops out by March while leaving North Vietnamese forces inside South Vietnam.</p>",
-                "verdict": "Links quote and signature cleanly to Paris treaty terms."
+                "verdict": "Links quote and signature cleanly to Paris treaty terms.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source D proves revolutionaries saw the 27 January 1973 Paris Accords as winning “independence, sovereignty” and making “foreign armies leave”. Signing as PRG Foreign Minister beside Kissinger and Le Duc Tho gave southern insurgents formal recognition, while the deal forced US forces home by March without pushing North Vietnamese units out of the South.</p>",
-                "verdict": "Pairs exact words and official treaty status with key 1973 terms."
+                "verdict": "Pairs exact words and official treaty status with key 1973 terms.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source D proves revolutionaries saw the 27 January 1973 Paris Accords as winning “independence, sovereignty” and making “foreign armies leave”. Signing as PRG Foreign Minister beside Kissinger and Le Duc Tho gave southern insurgents formal recognition, while the deal forced US forces home by March without pushing North Vietnamese units out of the South.</p>",
@@ -16540,19 +16633,22 @@ export default {
                 "title": "3/8 Narrative Order",
                 "level": "Level 1–2 (3m)",
                 "text": "<p>In January 1973 the Paris Peace Accords pulled US forces home and freed 591 POWs. Then Nixon quit over Watergate in 1974 and Congress passed the War Powers Act. In 1975 North Vietnam invaded and took Saigon on 30 April during Operation Frequent Wind.</p>",
-                "verdict": "Accurate sequence; needs explanation of why the truce failed so rapidly."
+                "verdict": "Accurate sequence; needs explanation of why the truce failed so rapidly.",
+                "score": "3 / 8 Marks"
               },
               "tier_5m": {
                 "title": "5/8 Explained Account",
                 "level": "Level 3 (5–6m)",
                 "text": "<p>While the January 1973 Paris Peace Accords brought US troops home and freed 591 POWs in Operation Homecoming, they left over 100,000 North Vietnamese troops inside South Vietnam, exposing President Thieu once US air cover ended.</p><p>Soon Watergate forced Nixon to resign in 1974 while the 1973 War Powers Act and congressional aid cuts barred President Ford from restarting US bombing. Seeing Washington stay out at Phuoc Long, Hanoi launched its March 1975 Spring Offensive, crushing ARVN in 55 days and taking Saigon on 30 April after Operation Frequent Wind.</p>",
-                "verdict": "Clearly links treaty flaws and US domestic limits directly to the 55-day collapse."
+                "verdict": "Clearly links treaty flaws and US domestic limits directly to the 55-day collapse.",
+                "score": "5 / 8 Marks"
               },
               "tier_8m": {
                 "title": "8/8 Complex Linked Account",
                 "level": "Level 4 (7–8m)",
                 "text": "<p>The January 1973 Paris Peace Accords proved a fragile truce because they separated US withdrawal from Saigon’s safety. While Kissinger, Le Duc Tho and Nguyễn Thị Bình secured the exit of all US forces by March 1973 and returned 591 POWs in Operation Homecoming, over 100,000 NVA soldiers remained inside South Vietnam—leaving Thieu reliant on Nixon’s secret pledge to resume bombing if fighting flared.</p><p>Within two years Washington’s backing vanished. The Watergate scandal forced Nixon out by August 1974, while the 1973 War Powers Act and steep congressional aid cuts left ARVN short of fuel, shells and chopper parts. After Phuoc Long fell in January 1975 with zero US strikes, Hanoi’s March 1975 Spring Offensive broke ARVN in fifty-five days, forcing Operation Frequent Wind airlifts before tanks entered Saigon on 30 April 1975.</p>",
-                "verdict": "Tight domestic-international chain from 1973 signatures to 1975 palace gates."
+                "verdict": "Tight domestic-international chain from 1973 signatures to 1975 palace gates.",
+                "score": "8 / 8 Marks"
               }
             },
             "model_answer": "<p>The January 1973 Paris Peace Accords proved a fragile truce because they separated US withdrawal from Saigon’s safety. While Kissinger, Le Duc Tho and Nguyễn Thị Bình secured the exit of all US forces by March 1973 and returned 591 POWs in Operation Homecoming, over 100,000 NVA soldiers remained inside South Vietnam—leaving Thieu reliant on Nixon’s secret pledge to resume bombing if fighting flared.</p><p>Within two years Washington’s backing vanished. The Watergate scandal forced Nixon out by August 1974, while the 1973 War Powers Act and steep congressional aid cuts left ARVN short of fuel, shells and chopper parts. After Phuoc Long fell in January 1975 with zero US strikes, Hanoi’s March 1975 Spring Offensive broke ARVN in fifty-five days, forcing Operation Frequent Wind airlifts before tanks entered Saigon on 30 April 1975.</p>",
@@ -16635,19 +16731,22 @@ export default {
                 "title": "4/12 Basic Summary",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source B is useful because it shows American prisoners of war cheering on a plane flying home from Hanoi in February 1973, showing US families felt the war had ended. Source C is useful because it shows Congress passed the 1973 War Powers Act stopping presidents starting new wars easily.</p>",
-                "verdict": "Covers surface messages clearly without testing provenance or Saigon collapse."
+                "verdict": "Covers surface messages clearly without testing provenance or Saigon collapse.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source B is very useful for showing why American voters treated the Vietnam conflict as completely finished after March 1973: Operation Homecoming freed 591 prisoners of war to joyous airport welcomes, stripping domestic political support to restart combat for Saigon. As a celebratory official Air Force photograph, however, it obscures the critical treaty flaw that over 100,000 NVA soldiers remained inside South Vietnam.</p><p>Source C provides vital statutory proof explaining why Washington stood aside once talks collapsed. Passed over Nixon’s veto in November 1973, the War Powers Act—paired with Watergate and steep aid cuts starving ARVN of fuel and shells—stopped President Ford intervening during Hanoi’s 1975 Spring Offensive, alongside Saigon’s own deep corruption.</p>",
-                "verdict": "Evaluates both public closure and statutory constraints carefully."
+                "verdict": "Evaluates both public closure and statutory constraints carefully.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Top Level 4 Analysis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source B vividly captures the emotional turning point inside the United States after January 1973. Showing freed prisoners of war cheering aboard a US transport jet leaving Hanoi during Operation Homecoming, this official Pentagon photograph reflects how recovering “our boys” allowed ordinary Americans to move cleanly past Indochina. Testing its provenance uncovers Washington’s core priority at Paris: freeing 591 US captives and completing full US withdrawal by 29 March 1973, even while over 100,000 North Vietnamese troops stayed inside South Vietnam.</p><p>Source C then exposes the constitutional barrier sealing Saigon’s doom. Enacted over Nixon’s veto in November 1973 after years of Tonkin deceit, Cambodia bombing and the unfolding Watergate scandal, the War Powers Act required strict congressional backing within sixty days of combat moves. Paired with sharp congressional cuts to South Vietnamese funding that starved ARVN of fuel, shells and chopper parts, Source C clarifies why President Gerald Ford offered zero air strikes when Phuoc Long and Saigon fell in 1975. Naturally, US records overlook ARVN’s own panicked retreats and Hanoi’s swift offensive, yet together B and C explain why America stepped back.</p>",
-                "verdict": "Weighs emotional closure, statutory provenance, and Vietnamese battlefield gaps."
+                "verdict": "Weighs emotional closure, statutory provenance, and Vietnamese battlefield gaps.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source B vividly captures the emotional turning point inside the United States after January 1973. Showing freed prisoners of war cheering aboard a US transport jet leaving Hanoi during Operation Homecoming, this official Pentagon photograph reflects how recovering “our boys” allowed ordinary Americans to move cleanly past Indochina. Testing its provenance uncovers Washington’s core priority at Paris: freeing 591 US captives and completing full US withdrawal by 29 March 1973, even while over 100,000 North Vietnamese troops stayed inside South Vietnam.</p><p>Source C then exposes the constitutional barrier sealing Saigon’s doom. Enacted over Nixon’s veto in November 1973 after years of Tonkin deceit, Cambodia bombing and the unfolding Watergate scandal, the War Powers Act required strict congressional backing within sixty days of combat moves. Paired with sharp congressional cuts to South Vietnamese funding that starved ARVN of fuel, shells and chopper parts, Source C clarifies why President Gerald Ford offered zero air strikes when Phuoc Long and Saigon fell in 1975. Naturally, US records overlook ARVN’s own panicked retreats and Hanoi’s swift offensive, yet together B and C explain why America stepped back.</p>",
@@ -18012,19 +18111,22 @@ export default {
                 "title": "4/12 Content Summary",
                 "level": "Level 1–2 (4m)",
                 "text": "<p>Source B is useful because former Secretary of Defense Robert McNamara later admitted US leaders completely misunderstood Vietnamese nationalism during the Cold War. Source C is useful because Vietnamese writer Le Ly Hayslip shows ordinary farmers suffered badly from US bombing, helicopters and poisoned rice paddies and had to flee their homes.</p>",
-                "verdict": "Correct basic summary; lacks provenance checks and broader context."
+                "verdict": "Correct basic summary; lacks provenance checks and broader context.",
+                "score": "4 / 12 Marks"
               },
               "tier_8m": {
                 "title": "8/12 Developed Utility",
                 "level": "Level 3 (8m)",
                 "text": "<p>Source B is very useful because it comes from Robert McNamara, the US Secretary of Defense who directed escalation from 1961 to 1968, openly admitting Washington wrongly treated Vietnamese nationalism purely as Cold War Domino puppetry. Written decades later with 1995 hindsight, however, McNamara carefully downplays how he hid Gulf of Tonkin and pessimistic body-count doubts from Congress and American voters during 1964–1967.</p><p>Source C supplies vital Vietnamese village testimony showing how US choppers, bombs and toxic herbicides like Agent Orange drove off the exact rural farmers Washington aimed to win away from the Vietcong. Paired together, both expose political errors and tactical blunders, though Soviet/Chinese aid and US home protests also weighed heavily.</p>",
-                "verdict": "Evaluates provenance limits and clear causal context."
+                "verdict": "Evaluates provenance limits and clear causal context.",
+                "score": "8 / 12 Marks"
               },
               "tier_12m": {
                 "title": "12/12 Top Level 4 Synthesis",
                 "level": "Level 4 (12m)",
                 "text": "<p>Source B carries rare insider weight because Robert McNamara directed President Kennedy’s Strategic Hamlets, the August 1964 Gulf of Tonkin Resolution and Operation Rolling Thunder right through 1968. His 1995 confession that US leaders fatally underestimated “the power of nationalism” explains why Washington misread Hanoi’s 30-year nationalist commitment as merely Soviet Cold War expansion. Testing its 1995 memoir provenance exposes clear self-justification: writing decades after the Fall of Saigon, McNamara blames broad Cold War assumptions while downplaying how he masked gloomy body-count casualty figures and propped up corrupt Saigon rulers.</p><p>Source C connects McNamara’s confession directly to rural human devastation. Le Ly Hayslip’s civilian testimony reveals ordinary villagers trapped daily between Vietcong taxation and US helicopters, bombs and poisoned rice paddies—reflecting how Zippo raids, Agent Orange devastation and the My Lai Massacre shattered peasant trust and drove “boat people” refugees out to sea after 1975. Although neither source covers Soviet radar missiles, Walter Cronkite’s 1968 broadcast or Congress’s 1973 War Powers Act, together they pinpoint Washington’s fatal misreading.</p>",
-                "verdict": "Sustained Level 4 judgement balancing hindsight bias, rural experience, and omitted factors."
+                "verdict": "Sustained Level 4 judgement balancing hindsight bias, rural experience, and omitted factors.",
+                "score": "12 / 12 Marks"
               }
             },
             "model_answer": "<p>Source B carries rare insider weight because Robert McNamara directed President Kennedy’s Strategic Hamlets, the August 1964 Gulf of Tonkin Resolution and Operation Rolling Thunder right through 1968. His 1995 confession that US leaders fatally underestimated “the power of nationalism” explains why Washington misread Hanoi’s 30-year nationalist commitment as merely Soviet Cold War expansion. Testing its 1995 memoir provenance exposes clear self-justification: writing decades after the Fall of Saigon, McNamara blames broad Cold War assumptions while downplaying how he masked gloomy body-count casualty figures and propped up corrupt Saigon rulers.</p><p>Source C connects McNamara’s confession directly to rural human devastation. Le Ly Hayslip’s civilian testimony reveals ordinary villagers trapped daily between Vietcong taxation and US helicopters, bombs and poisoned rice paddies—reflecting how Zippo raids, Agent Orange devastation and the My Lai Massacre shattered peasant trust and drove “boat people” refugees out to sea after 1975. Although neither source covers Soviet radar missiles, Walter Cronkite’s 1968 broadcast or Congress’s 1973 War Powers Act, together they pinpoint Washington’s fatal misreading.</p>",
@@ -18103,19 +18205,22 @@ export default {
                 "title": "2/4 Basic Match",
                 "level": "Level 1 (2m)",
                 "text": "<p>Source A shows four fast US fighter bombers dropping long rows of heavy bombs over cloudy Vietnamese hills during Operation Rolling Thunder.</p>",
-                "verdict": "Accurately spots image details; needs context explaining limits."
+                "verdict": "Accurately spots image details; needs context explaining limits.",
+                "score": "2 / 4 Marks"
               },
               "tier_3m": {
                 "title": "3/4 Clear Source + Context",
                 "level": "Level 2 (3m)",
                 "text": "<p>Source A shows supersonic US F-105 Thunderchiefs dropping strings of bombs over misty mountain forest. Under Operation Rolling Thunder (1965–68), US jets dropped record tonnage, yet dispersed Ho Chi Minh Trail bicycles and Soviet SAMs prevented victory.</p>",
-                "verdict": "Connects formation directly to Rolling Thunder failure."
+                "verdict": "Connects formation directly to Rolling Thunder failure.",
+                "score": "3 / 4 Marks"
               },
               "tier_4m": {
                 "title": "4/4 Top Level 2",
                 "level": "Level 2 Top (4/4m)",
                 "text": "<p>Source A shows high-tech air reliance because four supersonic F-105 bombers are dropping rows of heavy bombs across forested hills. Yet despite dropping more bombs under Operation Rolling Thunder and Linebacker than Allies dropped in WWII, air power could not stop Soviet air defences, Cu Chi tunnels, or bicycle supplies down the Ho Chi Minh Trail.</p>",
-                "verdict": "Tight synthesis of visual formation with tactical and supply limits."
+                "verdict": "Tight synthesis of visual formation with tactical and supply limits.",
+                "score": "4 / 4 Marks"
               }
             },
             "model_answer": "<p>Source A shows high-tech air reliance because four supersonic F-105 bombers are dropping rows of heavy bombs across forested hills. Yet despite dropping more bombs under Operation Rolling Thunder and Linebacker than Allies dropped in WWII, air power could not stop Soviet air defences, Cu Chi tunnels, or bicycle supplies down the Ho Chi Minh Trail.</p>",
@@ -18178,19 +18283,22 @@ export default {
                 "title": "6/16 + 2 SPaG Simple Points",
                 "level": "Level 1–2 (6m)",
                 "text": "<p>South Vietnam’s leaders like Ngo Dinh Diem and Nguyen Van Thieu were often corrupt and deeply unpopular across rural villages, and many demoralised ARVN soldiers deserted rapidly when tested after 1973. That made it impossible for America to leave an independent southern state behind by April 1975.</p><p>However, Vietcong guerrilla tactics through underground Cu Chi tunnels and the Ho Chi Minh Trail backed by Soviet and Chinese supplies were also tough to beat, while uncensored US television news and campus protests turned taxpayers against spending $168 billion. Overall, Saigon’s weakness mattered alongside guerrilla skill and home opposition.</p>",
-                "verdict": "Touches major themes cleanly; needs explicit weighing and specific evidence."
+                "verdict": "Touches major themes cleanly; needs explicit weighing and specific evidence.",
+                "score": "6 / 16 Marks"
               },
               "tier_10m": {
                 "title": "11/16 + 3 SPaG Developed Essay",
                 "level": "Level 3 (11m)",
                 "text": "<p>Chronic weakness and corruption inside South Vietnamese regimes badly crippled US strategy from 1954 to 1975. Diem alienated seventy per cent Buddhist citizens and poor farmers by backing rich landlords and building fenced Strategic Hamlets, triggering the 1963 Buddhist Crisis and his November overthrow. Subsequent Saigon generals and Thieu failed to win rural loyalty, leading directly to ARVN panic during the 1971 Laos incursions and complete collapse within fifty-five days during Hanoi’s 1975 Spring Offensive.</p><p>Yet Vietcong guerrilla tactics, deep nationalist commitment and Soviet and Chinese supplies proved just as critical. Fighting a thirty-year independence war through underground Cu Chi tunnels and the Ho Chi Minh Trail, Hanoi absorbed Tet’s 40,000 losses and outlasted short 12-month US combat tours. Meanwhile, flawed US tactical weaknesses such as body-count Zippo raids, napalm, toxic Agent Orange devastation and the My Lai Massacre drove villagers away, while uncensored Tet TV, Kent State shootings, the 1971 Pentagon Papers and $168 billion in war inflation drove Congress to pass the 1973 War Powers Act and cut Saigon’s funds.</p><p>Overall, while guerrilla resolve and US home-front backlash drained Washington’s staying power, Saigon’s persistent inability to build village loyalty doomed South Vietnam the moment American air cover and cash stopped.</p>",
-                "verdict": "Strong multi-factor essay tying Saigon’s weakness to battlefield and home factors."
+                "verdict": "Strong multi-factor essay tying Saigon’s weakness to battlefield and home factors.",
+                "score": "11 / 16 Marks"
               },
               "tier_16m": {
                 "title": "16/16 + 4 SPaG Complex Judgement",
                 "level": "Level 4 (16m + 4 SPaG)",
                 "text": "<p>Weakness and corruption inside South Vietnam’s own governments was arguably the deepest structural flaw undercutting US policy across two decades. Once Ngo Dinh Diem cancelled the promised 1956 national elections with Eisenhower’s cash, Saigon ruled without rural legitimacy: favouring wealthy Catholic elites, restoring landlord back-rents against peasant farmers, attacking Buddhist pagodas in 1963, and rotating through unstable coups after Cable 243. Even after US arms supplied ARVN under President Nixon’s policy of Vietnamisation, corrupt officers and widespread desertion caused panicked collapse in the 1971 Laos incursions and defeat within fifty-five days during Hanoi’s 1975 Spring Offensive once US air power withdrew. Because Washington sought to preserve an independent southern ally, backing a hollow regime doomed containment at its core.</p><p>Even so, Saigon’s flaws worked alongside two powerful external pressures. First, Hanoi and the Vietcong fought a patient nationalist revolution using Cu Chi tunnels, hidden bamboo booby traps and Ho Chi Minh Trail bicycles supplied continuously by Soviet SAMs and Chinese aid. Unlike Korea’s narrow peninsula in 1950–1953, Vietnam’s long borders thwarted US naval and air sealing, while US tactical weaknesses—Search and Destroy Zippo raids, napalm, Agent Orange devastation and the 1968 My Lai Massacre—pushed neutral farmers straight into NLF ranks.</p><p>Second, America’s democratic home front placed strict limits on war endurance. Draining $168 billion amid 58,000 US military dead, uncensored Tet television footage, Walter Cronkite’s verdict, the 1970 Kent State shootings and Daniel Ellsberg’s leaked Pentagon Papers destroyed congressional trust. Repealing Tonkin, passing the 1973 War Powers Act and cutting South Vietnamese aid sealed Thieu’s fate after Watergate.</p><p>In conclusion, Vietcong resilience and destructive US mistakes shattered home-front backing, yet South Vietnam’s corruption and lack of popular support remained the root fatal flaw: unlike South Korea after 1953, Saigon never built a viable state capable of surviving without US armies.</p>",
-                "verdict": "Synthesises Korea vs Vietnam contrast with multi-factor interdependence seamlessly."
+                "verdict": "Synthesises Korea vs Vietnam contrast with multi-factor interdependence seamlessly.",
+                "score": "16 / 16 Marks"
               }
             },
             "model_answer": "<p>Weakness and corruption inside South Vietnam’s own governments was arguably the deepest structural flaw undercutting US policy across two decades. Once Ngo Dinh Diem cancelled the promised 1956 national elections with Eisenhower’s cash, Saigon ruled without rural legitimacy: favouring wealthy Catholic elites, restoring landlord back-rents against peasant farmers, attacking Buddhist pagodas in 1963, and rotating through unstable coups after Cable 243. Even after US arms supplied ARVN under President Nixon’s policy of Vietnamisation, corrupt officers and widespread desertion caused panicked collapse in the 1971 Laos incursions and defeat within fifty-five days during Hanoi’s 1975 Spring Offensive once US air power withdrew. Because Washington sought to preserve an independent southern ally, backing a hollow regime doomed containment at its core.</p><p>Even so, Saigon’s flaws worked alongside two powerful external pressures. First, Hanoi and the Vietcong fought a patient nationalist revolution using Cu Chi tunnels, hidden bamboo booby traps and Ho Chi Minh Trail bicycles supplied continuously by Soviet SAMs and Chinese aid. Unlike Korea’s narrow peninsula in 1950–1953, Vietnam’s long borders thwarted US naval and air sealing, while US tactical weaknesses—Search and Destroy Zippo raids, napalm, Agent Orange devastation and the 1968 My Lai Massacre—pushed neutral farmers straight into NLF ranks.</p><p>Second, America’s democratic home front placed strict limits on war endurance. Draining $168 billion amid 58,000 US military dead, uncensored Tet television footage, Walter Cronkite’s verdict, the 1970 Kent State shootings and Daniel Ellsberg’s leaked Pentagon Papers destroyed congressional trust. Repealing Tonkin, passing the 1973 War Powers Act and cutting South Vietnamese aid sealed Thieu’s fate after Watergate.</p><p>In conclusion, Vietcong resilience and destructive US mistakes shattered home-front backing, yet South Vietnam’s corruption and lack of popular support remained the root fatal flaw: unlike South Korea after 1953, Saigon never built a viable state capable of surviving without US armies.</p>",

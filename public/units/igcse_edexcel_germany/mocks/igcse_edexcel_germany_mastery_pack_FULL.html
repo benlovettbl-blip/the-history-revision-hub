@@ -1,133 +1,382 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>igcse_edexcel_germany Complete Mastery Exam Pack</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>igcse_edexcel_germany Complete Mastery Exam Pack</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.7pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #1d4ed8; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #1d4ed8; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #1d4ed8; border-bottom: 1.5px solid #1d4ed8; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
+  .cover { border: 2px solid #0f172a; border-top: 8px solid #1d4ed8; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
+  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #1d4ed8; text-transform: uppercase; letter-spacing: 0.7px; }
+  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
+  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #1d4ed8; border-bottom: 1.5px solid #1d4ed8; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #1d4ed8; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #1d4ed8; background: #eff6ff; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #1e3a8a; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 8px 12px; margin: 6px 0 8px; font-size: 9pt; border-radius: 3px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #1d4ed8; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 5px 0 6px 18px; padding: 0; font-size: 9pt; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.3mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9pt; }
+  .meta-box strong { display: block; color: #1d4ed8; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
+  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
+  .notice { border-left: 3px solid #1d4ed8; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
+  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
+  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
+  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
+  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #1d4ed8; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
+  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
+  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #1d4ed8; background: #f1f5f9; border: 1px dashed #1d4ed8; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
+  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #1d4ed8; margin: 6px 0; letter-spacing: 1px; }
+  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
+  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
+  .lines { margin-top: 5px; }
+  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #1d4ed8; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
+  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
+  .ms-table th { background: #1d4ed8; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #1d4ed8; font-weight: 700; }
+  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
+  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
+  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #1d4ed8; text-align: center; width: 8%; }
+  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
+  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
   .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-      <div class="cover"><div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 3 (2027–2029)</div><h1>Complete 4HI1/01 Opt 3 Mastery Exam Pack</h1><p>3 Timed Practice Option Sets (30m each, 45 mins each) + Full Top-Band Mark Schemes &bull; Zero SPaG Marks</p>
-        <div class="meta-grid"><div class="meta-box"><strong>Total Assessments</strong>3 Sets + 3 Mark Schemes</div><div class="meta-box"><strong>Format</strong>6m / 8m / 16m (0 SPaG)</div><div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div></div>
-        <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div></div>
-      <section class="pb"><h2>Option Question Set A: Stresemann’s Recovery, Foreign Policy &amp; Weimar Culture (1923–1929)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about Germany’s recovery during the Stresemann era (1924–29)? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> Between 1924 and 1929, Gustav Stresemann’s steady diplomacy lifted Germany out of isolation and breathed dazzling life back into its cities. American dollars under the Dawes Plan rebuilt factories, cinema halls glowed with bold expressionist films, and Berlin buzzed as Europe’s vibrant cultural capital. Yet beneath the bright lights, perceptive observers sensed uneasy fragility. Factories relied heavily on short-term foreign credit that could vanish overnight if Wall Street ever faltered.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
+  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/01) • Option 3 (2027–2029)</div>
+    <h1>Complete 4HI1/01 Opt 3 Mastery Exam Pack</h1>
+    <p>Germany: development of dictatorship, 1918–45 &bull; 3 Unseen Timed Practice Papers + Full Levels 1–4 Mark Schemes &bull; Zero SPaG Marks</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Total Assessments</strong>3 Unseen Papers + 3 Mark Schemes</div>
+      <div class="meta-box"><strong>Format</strong>6m / 8m / EITHER 16m (0 SPaG)</div>
+      <div class="meta-box"><strong>Cycle</strong>2027–2029 Syllabus</div>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of the Dawes Plan (1924) on Germany.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="instructions">
+      <strong>Pack Contents:</strong>
+      <ul>
+        <li><strong>Mock 1 (Option Question Set A):</strong> Early Weimar Republic, Uprisings &amp; the Munich Putsch (1918–1923) — Paper &amp; Mark Scheme</li><li><strong>Mock 2 (Option Question Set B):</strong> Goebbels, Censorship, Youth Indoctrination &amp; Racial Policy (1933–1939) — Paper &amp; Mark Scheme</li><li><strong>Mock 3 (Option Question Set C):</strong> Legal Dictatorship, Total War &amp; Occupied Europe (1933–1945) — Paper &amp; Mark Scheme</li>
+      </ul>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Germany experienced genuine economic and cultural recovery between 1924 and 1929.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Dawes Plan and Young Plan</li><li>Weimar culture</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set A</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about Germany’s recovery during the Stresemann era (1924–29)? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author conveys a nuanced impression of a glittering yet dangerously fragile recovery during 1924–29. Warm, admiring language opens the extract: “steady diplomacy” presents Stresemann as calm and capable, while “dazzling life”, “glowed”, and “vibrant cultural capital” capture exciting urban creativity and revived confidence across Berlin’s cinemas and streets.</p><p>Yet the sharp pivot word “Yet” reverses the tone entirely. Contrasting “bright lights” with “uneasy fragility” builds foreboding, suggesting prosperity remained surface deep. Content selection reinforces this balanced caution: the writer celebrates Dawes Plan rebuilding and culture while omitting nationalist anger, closing with Germany’s dependence on “short-term foreign credit” that could vanish “overnight”. That structure leaves an impression of real recovery shadowed by imminent collapse.</p></div>
+    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
+  </div>
+  <section class="pb">
+<h2>Option Question Set A: Early Weimar Republic, Uprisings &amp; the Munich Putsch (1918–1923)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about the Weimar Constitution and early republican government between 1919 and 1923? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> The new constitution drawn up at Weimar promised Germans real democracy for the first time, giving votes to every adult man and woman and guaranteeing basic freedoms. In practice, however, the republic struggled from birth. Proportional representation packed the Reichstag with squabbling small parties, so governments rose and fell almost every year. Whenever a crisis struck, presidents reached for Article 48 to pass laws alone, leaving ordinary voters tired of democratic politicians who seemed unable to protect them.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of the French and Belgian occupation of the Ruhr in January 1923 on Germany.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Political extremists posed a greater threat to the Weimar Republic between 1919 and 1923 than its economic problems.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Spartacist Uprising and Kapp Putsch</li><li>Reparations and hyperinflation</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Munich Putsch of November 1923 was a complete failure for Hitler and the Nazi Party.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The street battle in Munich and Hitler’s arrest</li><li>Hitler’s trial and the writing of Mein Kampf</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of the Dawes Plan (1924) on Germany.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One major effect of the Dawes Plan of 1924 was rapid industrial and financial recovery across Weimar Germany. Negotiated by Gustav Stresemann and US banker Charles Dawes, the deal linked annual reparations to Germany’s capacity to pay and unlocked 800 million gold marks in American loans. Combined with the new Rentenmark currency, these funds rebuilt modern factories, doubled industrial production between 1923 and 1928, boosted real wages, and sharply reduced unemployment.</p><p>A second crucial effect was diplomatic reconciliation paired with severe hidden vulnerability. By reassuring France and Belgium over future payments, the Dawes Plan secured the withdrawal of foreign troops from the Ruhr in 1925 and enabled the Locarno Pact and Germany’s 1926 entry into the League of Nations. Yet Stresemann privately warned Germany was “dancing on a volcano”. Because short-term US loans could be recalled instantly, the Wall Street Crash of October 1929 immediately dragged Germany into catastrophic depression.</p></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set A: Early Weimar Republic, Uprisings &amp; the Munich Putsch (1918–1923)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about the Weimar Constitution and early republican government between 1919 and 1923? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives the impression that the Weimar Constitution looked fair on paper but worked poorly in real life. At the start, positive wording such as &quot;real democracy for the first time&quot; and &quot;guaranteeing basic freedoms&quot; suggests genuine ambition and progress for ordinary Germans who had previously lived under the Kaiser.</p>
+      <p>However, the phrase &quot;In practice, however&quot; signals a clear shift towards a critical tone. Words like &quot;struggled from birth&quot; and &quot;squabbling small parties&quot; portray a weak, divided system where governments could not last. By ending with voters feeling &quot;tired of democratic politicians&quot; while presidents used Article 48 alone, the author leaves the impression that Weimar was fragile and losing public trust. Selecting coalition instability and Article 48 without mentioning Weimar’s survival against the Kapp Putsch strengthens this pessimistic view.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Germany experienced genuine economic and cultural recovery between 1924 and 1929.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>Between 1924 and 1929, Germany recovered dramatically from the chaos and misery of 1923. Yet deciding whether this truly constituted lasting recovery requires judging across two criteria: visible economic, diplomatic, and cultural progress versus long-term structural security. Measured carefully, Weimar enjoyed a bright urban and diplomatic revival built upon dangerously brittle financial foundations.</p><p>First, the Dawes Plan and Young Plan delivered real recovery alongside lethal dependency. The 1924 Dawes Plan stabilised reparations and injected 800 million gold marks of American loans, modernising factories and raising industrial output above 1913 levels by 1928. In 1929, the Young Plan further cut total reparations by 20 per cent and extended payments over 59 years. Nevertheless, prosperity excluded millions: farmers faced collapsing crop prices and heavy debt throughout the decade, small shopkeepers struggled against chain stores, and reliance on short-term US loans meant a single shock on Wall Street could trigger instant collapse.</p><p>Second, Weimar culture experienced exhilarating innovation that sharpened bitter social divides. Freed from strict imperial censorship, Bauhaus architects reshaped modern design, painters like Otto Dix challenged romantic war myths, and Berlin cinema starred icons such as Marlene Dietrich. Internationally, Stresemann signed the 1925 Locarno Pact guaranteeing western borders and led Germany into the League of Nations in 1926. Yet rural conservatives and traditional churches fiercely condemned jazz clubs, cabarets, and modern art as moral decay, deepening distrust between cosmopolitan cities and quiet provincial towns.</p><p>Third, underlying political stability remained surprisingly fragile despite quieter streets. Although prosperity shrank extremist votes—limiting the Nazi Party to just 2.6 per cent in May 1928—no moderate party ever won a lasting majority, coalitions kept fracturing over welfare budgets, and conservative monarchist Paul von Hindenburg won the presidency in 1925, placing an anti-democratic veteran atop the republic.</p><p>Overall, I agree only partially with the statement. Judged by diplomatic prestige and cultural brilliance, 1924–29 genuinely shone. Yet judged by economic durability and democratic consensus, Germany was indeed “dancing on a volcano”—enjoying borrowed, uneven prosperity rather than secure, lasting recovery for all citizens.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set B: The Police State, Courts &amp; Churches</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about the Nazi police state between 1933 and 1939? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> No ordinary German could be certain whether a casual grumble over bread prices might reach the Gestapo by nightfall. Though surprisingly small in number, Hitler’s secret police thrived on a venomous web of frightened neighbours, eager party wardens, and terrified whisperers. Courts ceased to shelter the innocent; judges swore loyalty to Nazi ideology while Dachau loomed silently behind every arrest. Fear quietly turned private households into instruments of state surveillance.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of the French and Belgian occupation of the Ruhr in January 1923 on Germany.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major effect of the Ruhr occupation was passive resistance and the collapse of industrial output. Because Germany fell behind on reparations deliveries, French and Belgian troops marched into the Ruhr coalfields and factories to take goods directly. Chancellor Wilhelm Cuno ordered workers to strike rather than cooperate. This halted production in Germany’s richest industrial region and cut tax revenue, pushing the government even deeper into debt.</p>
+      <p>A second effect was hyperinflation, which destroyed the savings of millions of Germans. To keep paying striking Ruhr workers and government bills, Weimar ministers printed huge amounts of paper money with nothing backing it. Prices spiralled out of control until a loaf of bread cost billions of marks by late 1923. Fixed-income pensioners and middle-class savers lost everything, while angry workers turned towards extreme parties such as the Nazis during the Munich Putsch in November 1923.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of the Nazi control of the legal system and police state between 1933 and 1939.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Political extremists posed a greater threat to the Weimar Republic between 1919 and 1923 than its economic problems.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between 1919 and 1923, the Weimar Republic faced both violent uprisings and severe economic shocks. Judging by how close each threat came to destroying the government permanently, economic problems posed the greater long-term danger because they damaged ordinary citizens’ loyalty and fed political extremism.</p>
+      <p>Political extremists certainly looked terrifying at first. In January 1919, Communist Spartacists tried to seize Berlin and start a revolution like Russia’s, forcing President Ebert to rely on Freikorps ex-soldiers to crush them. A year later, in March 1920, Wolfgang Kapp led Freikorps units into Berlin during the Kapp Putsch, and Ebert’s government had to flee temporarily. In November 1923, Hitler launched the Munich Putsch in Bavaria. Yet each rebellion failed relatively quickly because the republic survived through Freikorps force in 1919, a general strike by Berlin workers in 1920, and loyal army and police units in Munich in 1923.</p>
+      <p>By contrast, reparations and hyperinflation weakened the whole country at once. Under the Treaty of Versailles, Germany faced a bill of £6.6 billion set in 1921, which crippled confidence and caused the Ruhr crisis of 1923. Printing money to pay striking workers wiped out the value of the mark. Middle-class families who had worked hard and saved carefully saw their life savings disappear overnight, leaving them bitterly resentful towards Weimar politicians who had signed the peace treaty.</p>
+      <p>A third factor was the republic’s own constitutional weakness and lack of support from the old elite. Judges consistently gave harsh sentences to left-wing rebels while treating right-wing killers and Hitler leniently after the Munich Putsch. Many army officers and civil servants still disliked democracy and stayed loyal to the old empire.</p>
+      <p>Overall, I disagree with the statement. Although the Spartacist Uprising, Kapp Putsch, and Munich Putsch created immediate violence, each was defeated. Economic collapse, especially hyperinflation alongside weak backing from judges and officials, hurt far more ordinary Germans and poisoned trust in the republic for years to come.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘The Nazis completely succeeded in controlling the churches in Germany between 1933 and 1939.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Concordat (July 1933)</li><li>The Confessional Church</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set B</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about the Nazi police state between 1933 and 1939? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author builds an intensely menacing impression that Nazi terror penetrated everyday private life through psychological fear rather than sheer manpower. Opening with a relatable “casual grumble over bread prices” pulls readers straight into ordinary daily anxiety. Sharp negative diction—“venomous web”, “eager party wardens”, and “terrified whisperers”—highlights how betrayal by neighbours multiplied the Gestapo’s surprisingly small headcount far beyond uniformed patrols.</p><p>Personifying Dachau as having “loomed silently” behind every arrest heightens dread, implying unseen punishment haunted every kitchen table. Furthermore, describing courts that “ceased to shelter the innocent” while turning private homes into “instruments of state surveillance” deepens the bleak tone. Selecting informers, biased judges, and camps while omitting citizens who quietly grumbled unpunished intensifies the impression of inescapable state surveillance.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘The Munich Putsch of November 1923 was a complete failure for Hitler and the Nazi Party.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>In November 1923, Adolf Hitler tried to copy Mussolini’s March on Rome by seizing control of Bavaria and then marching on Berlin. Judged by its immediate aim of taking power in 1923, the putsch failed badly. However, judged by its impact on Hitler’s national fame and future strategy, it actually helped the Nazi Party in important ways.</p>
+      <p>In the short term, the putsch clearly ended in disaster. Bavarian leaders Gustav von Kahr and Otto von Lossow backed out of Hitler’s plan and called in armed police. When about 2,000 Nazis marched into Munich on 9 November, police opened fire, killing sixteen Nazis and injuring Hitler’s shoulder. Hitler fled, was arrested two days later, and the Nazi Party was temporarily banned. On the surface, the uprising looked chaotic and badly planned.</p>
+      <p>On the other hand, Hitler’s trial in early 1924 turned defeat into valuable publicity. Friendly nationalist judges let Hitler give long speeches attacking the Weimar government and the Treaty of Versailles. Newspapers across Germany reported his trial every day, transforming an obscure Bavarian agitator into a famous national figure. He received only a five-year sentence for treason and served just nine months comfortably inside Landsberg Prison.</p>
+      <p>A third important outcome was a complete change in Nazi strategy while Hitler was in prison. There he wrote Mein Kampf, setting out his core beliefs on Lebensraum, race, and ending Versailles. Crucially, he realised he could not overthrow the republic by street violence while the army stayed loyal. Instead, the Nazis would have to enter elections and win votes legally to destroy democracy from within.</p>
+      <p>Overall, I disagree that the Munich Putsch was a complete failure. Militarily it failed on the day, and the party weakened sharply while Stresemann brought stability from 1924. Yet the trial, publicity, and shift to legal politics gave Hitler the platform and plan that later helped him become Chancellor in 1933.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of the Nazi control of the legal system and police state between 1933 and 1939.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One devastating effect of Nazi legal control was the complete collapse of independent justice across Germany. From 1933, judges were forced into the Nazi League for the Maintenance of Law, Jewish lawyers were dismissed, and verdicts had to serve Hitler’s political will rather than neutral written statutes. In 1934, the regime created the People’s Court specifically to try political treason under loyal Nazi judges—handing down harsh prison sentences and executions without independent juries or right of appeal.</p><p>A second far-reaching effect was pervasive silence and self-censorship across daily German life. Although the Gestapo employed relatively few full-time officers, Nazi block wardens and fearful ordinary informers deluged it with denunciations over anti-Nazi jokes, grumbles over rations, or listening to foreign radio broadcasts. Backed by Heinrich Himmler’s SS and the terrifying threat of indefinite “protective custody” inside early concentration camps like Dachau and Buchenwald, fear forced millions of citizens into cautious outward conformity.</p></div>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set B: Goebbels, Censorship, Youth Indoctrination &amp; Racial Policy (1933–1939)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about Nazi propaganda under Joseph Goebbels between 1933 and 1939? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> Joseph Goebbels made sure Nazi messages followed Germans from breakfast until bedtime. Cheap People’s Receivers brought Hitler’s voice into millions of living rooms, while bold posters and stirring rallies made the party look united and unstoppable. Newspapers printed only approved stories, and foreign broadcasts were strictly forbidden. Even a quiet evening at the cinema ended with patriotic newsreels cheering Germany’s revival.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of Nazi persecution of Jewish people in Germany between 1933 and 1938.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Propaganda and censorship were more important than terror in keeping the Nazis in power between 1933 and 1939.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Ministry of Propaganda and mass rallies</li><li>The SS, Gestapo and concentration camps</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The main aim of Nazi policies towards women and workers between 1933 and 1939 was to prepare Germany for war.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Mother’s Cross and marriage loans</li><li>The German Labour Front and rearmament</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘The Nazis completely succeeded in controlling the churches in Germany between 1933 and 1939.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>Between 1933 and 1939, Nazi leaders strove relentlessly to pull Germany’s powerful Christian churches into Gleichschaltung, yet encountered enduring moral loyalty to God. Judging success by outward institutional intimidation versus total ideological capture shows that while the regime sharply curbed public church power, it never completely mastered religious belief or silenced courageous dissent.</p><p>First, the July 1933 Concordat brought temporary peace before sparking lasting friction across Catholic Germany. Hitler promised the Vatican that Catholic schools, worship, and youth leagues could operate freely provided bishops and priests stayed outside party politics. Within months, however, Nazi officials broke those guarantees—shutting Catholic schools, harassing clergy through trumped-up morality trials, censoring church newspapers, and banning Catholic youth clubs. Pope Pius XI struck back publicly in 1937 with his encyclical “With Burning Anxiety”, read aloud from pulpits nationwide, condemning Nazi racism and confirming Catholic allegiance lay beyond Berlin.</p><p>Second, Protestant resistance via the Confessional Church directly defied state takeover. When the regime merged Protestant groups into a pro-Nazi Reich Church under Reich Bishop Ludwig Müller—expelling the Old Testament and hanging swastikas near altars—roughly 6,000 pastors rallied around Martin Niemöller’s Confessional Church. Even after Gestapo arrests swept up over 800 pastors and imprisoned Niemöller inside Sachsenhausen and Dachau from 1937, underground seminaries led by Dietrich Bonhoeffer kept preaching independent Christian doctrine in quiet defiance.</p><p>Third, examining everyday conformity restores essential historical balance. Fear kept most ordinary worshippers outwardly compliant, the Ministry of Church Affairs censored sermons closely, and official Reich Church administrators cooperated readily with Nazi nationalism and propaganda. Open church defiance always remained a courageous minority rather than a nationwide revolt capable of challenging Hitler’s regime directly.</p><p>Overall, I disagree that the Nazis completely succeeded between 1933 and 1939. Measured strictly by outward political power, they silenced public church opposition, dismantled youth groups, and imprisoned outspoken clergy. Yet judged by complete control over conscience and faith, persistent Catholic criticism and the survival of the Confessional Church denied Hitler total mastery over Germany’s churches.</p></div>
-    </div></section>
-<section class="pb"><h2>Option Question Set C: Opposition, Non-Conformity &amp; Resistance (1933–1945)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4/AO3)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>What impression does the author give about opposition groups inside Nazi Germany during the Second World War? You must use Extract A to explain your answer.</div>
-      <div class="extract"><strong>Extract A:</strong> Defying Hitler inside wartime Germany demanded staggering bravery for pitifully small results. Student leaflets from Sophie Scholl’s White Rose fluttered down Munich’s atrium only hours before the Gestapo closed in, while teenage Edelweiss Pirates risked prison merely for camping freely. Even Colonel Stauffenberg’s carefully plotted July 1944 bomb missed its target by inches behind a heavy oak table leg. Terror silenced almost every rebellion swiftly, yet their courage preserved Germany’s moral conscience.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set B: Goebbels, Censorship, Youth Indoctrination &amp; Racial Policy (1933–1939)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about Nazi propaganda under Joseph Goebbels between 1933 and 1939? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author gives the impression that Nazi propaganda was constant, carefully controlled, and hard to escape. The opening phrase &quot;from breakfast until bedtime&quot; shows how Goebbels aimed to shape every part of daily life, not just political meetings. Positive-sounding words like &quot;stirring rallies&quot; and &quot;united and unstoppable&quot; show how propaganda deliberately projected strength and energy to win loyalty.</p>
+      <p>At the same time, the extract conveys strict censorship and lack of freedom. Mentioning that newspapers printed &quot;only approved stories&quot; and that foreign broadcasts were &quot;strictly forbidden&quot; suggests Germans were fed one controlled version of reality. Finishing with cinema newsreels reinforces how entertainment itself was turned into persuasion. By leaving out examples of citizens ignoring posters or joking privately about rallies, the author creates an impression of tight, almost total media control.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>Explain two effects of opposition movements inside Germany during the Second World War.</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of Nazi persecution of Jewish people in Germany between 1933 and 1938.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One major effect was the gradual exclusion of Jews from public life, jobs, and German citizenship. After the April 1933 boycott of Jewish shops, Jews were sacked from civil service and teaching posts. Then the Nuremberg Laws of September 1935 removed German citizenship from Jewish people and banned marriages between Jews and non-Jews. This left Jewish families legally isolated, poorer, and treated as second-class outsiders in their own homeland.</p>
+      <p>A second effect was a dramatic escalation into open violence and forced emigration during Kristallnacht in November 1938. Nazi stormtroopers attacked Jewish homes, shops, and synagogues across Germany, killing around 91 Jews and arresting roughly 30,000 Jewish men who were sent to concentration camps. Jewish communities were also fined one billion Reichsmarks to pay for the damage. As a result, fear spread rapidly and tens of thousands of Jews tried urgently to leave Germany before war broke out.</p>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(c) 4HI1/01 (c): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>‘Opposition to the Nazis between 1939 and 1945 was largely ineffective.’ How far do you agree? Explain your answer.</div>
-      <div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The White Rose and Edelweiss Pirates</li><li>The July Bomb Plot (1944)</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
-    </div></section>
-<section class="pb"><h2>Mark Scheme — Option Question Set C</h2>
-    <div class="ms-card">
-      <div class="q-head"><span>(a) &bull; What impression does the author give about opposition groups inside Nazi Germany during the Second World War? You must use Extract A to explain your answer.</span><span class="mark-pill">6m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>The author crafts a moving, deeply admiring impression of courageous moral resistance overwhelmed by brutal state terror. The stark opening contrast—“staggering bravery for pitifully small results”—sets both deep respect and tragic realism immediately. Delicate diction (“fluttered”) emphasises the vulnerability of Sophie Scholl’s White Rose beside the predatory menace of “the Gestapo closed in”.</p><p>Likewise, “merely for camping freely” exposes petty brutality against teenage Edelweiss Pirates, while Stauffenberg missing “by inches” behind a “heavy oak table leg” intensifies tragic irony. Selecting famous martyrs while omitting the regime’s wider public conformity culminates powerfully in “preserved Germany’s moral conscience”, leaving an impression of enduring moral triumph despite physical defeat.</p></div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘Propaganda and censorship were more important than terror in keeping the Nazis in power between 1933 and 1939.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between 1933 and 1939, Hitler kept tight control over Germany by mixing persuasion with fear. Both propaganda and terror mattered deeply, yet judged by how the regime stayed secure when people disagreed privately, propaganda worked best for building everyday support while terror served as the decisive backup that crushed open opposition.</p>
+      <p>Propaganda and censorship were very effective at shaping public attitudes. Under Joseph Goebbels, the Ministry of Propaganda controlled radio, newspapers, film, and art. Cheap Volksempfänger radios meant Hitler’s speeches reached millions of homes, while huge Nuremberg rallies showed discipline and national pride. Censorship stopped people reading criticism, and book burnings in May 1933 wiped out unapproved writers. By turning Hitler into a heroic leader who had restored jobs and pride, propaganda persuaded many Germans to accept the regime willingly.</p>
+      <p>However, terror kept people quiet when propaganda failed to convince them. The Gestapo only had a few thousand full-time officers, yet fear of neighbours reporting disloyal jokes made it seem all-knowing. Anyone arrested could be held in protective custody inside concentration camps like Dachau without a fair trial. Furthermore, Nazi control of courts meant judges swore loyalty to Hitler and the People’s Court handed down harsh sentences for treason, stopping organised resistance before it could grow.</p>
+      <p>A third important factor was real economic and foreign policy improvement for many non-Jewish Germans. Falling unemployment through public works, motorway building, and rearmament gave families pay packets again, while Strength Through Joy holidays and ending parts of Versailles won genuine approval that needed neither rallies nor arrests to feel real.</p>
+      <p>Overall, I only partly agree with the statement. Propaganda was more important day to day for winning enthusiastic support and keeping people loyal to Hitler. Even so, terror remained the final safety net because whenever persuasion wore thin, fear of the Gestapo and concentration camps stopped ordinary Germans from challenging Nazi rule.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(b) &bull; Explain two effects of opposition movements inside Germany during the Second World War.</span><span class="mark-pill">8m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>One grim effect of wartime opposition was a savage escalation in Nazi repression and distrust of the German army. When Hans and Sophie Scholl distributed White Rose leaflets condemning war crimes at Munich University in February 1943, Roland Freisler’s People’s Court executed them within days. Even more brutally, after Colonel von Stauffenberg’s failed 20 July 1944 assassination bomb, the Gestapo arrested around 7,000 suspects and executed roughly 5,000—tightening SS oversight across Germany’s military command and eliminating major internal plots permanently.</p><p>A second significant effect was proving rare open moral protest could disrupt specific policies and shatter claims of total national unity. Bishop Clemens von Galen’s blistering August 1941 sermons exposed the secret T4 murder of disabled Germans, creating such Catholic outrage that Hitler officially halted the programme to protect wartime morale. Meanwhile, working-class Edelweiss Pirates harried Hitler Youth patrols and sheltered deserters across bombed cities, keeping stubborn pockets of defiance alive until collapse in May 1945.</p></div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘The main aim of Nazi policies towards women and workers between 1933 and 1939 was to prepare Germany for war.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>From 1933 to 1939, Nazi policies transformed daily life for women and industrial workers across Germany. Some policies aimed to promote traditional Nazi beliefs about family and race, yet as rearmament gathered pace after 1936, preparing Germany for war became a central driving goal.</p>
+      <p>Policies towards workers clearly showed preparation for war. Trade unions were banned in May 1933 and replaced by the German Labour Front, which stopped strikes, kept wages low, and lengthened working hours. After 1936, Goering’s Four-Year Plan poured money into steel, oil, synthetic rubber, and weapons factories to make Germany self-sufficient and ready to fight. Unemployment fell sharply because men were drafted into the armed forces, arms factories, and the Reich Labour Service, which taught military-style discipline.</p>
+      <p>Policies towards women initially looked more focused on ideology and raising the birth rate, though that also linked to war. Marriage loans rewarded women who left jobs to become homemakers, and the Mother’s Cross honoured mothers with four, six, or eight children. The slogan Kinder, Küche, Kirche pushed women towards producing healthy future soldiers and mothers. Even so, ideology bent when war loomed: by 1938 and 1939, labour shortages in munitions factories pushed the Nazis to encourage women back into paid work.</p>
+      <p>A third aim was winning political loyalty and social stability after the Great Depression. Programmes like Strength Through Joy offered cheap theatre tickets and holidays so workers stayed grateful rather than supporting Communists or Socialists. That helped Hitler secure power at home before starting foreign expansion.</p>
+      <p>Overall, I largely agree with the statement. Ideology about race and traditional families mattered early on, especially for women. However, by the late 1930s, banning strikes, driving Four-Year Plan production, cutting unemployment through rearmament, and pulling women back into factories all point clearly to preparing Germany for war.</p>
     </div>
-    <div class="ms-card">
-      <div class="q-head"><span>(c) &bull; ‘Opposition to the Nazis between 1939 and 1945 was largely ineffective.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m • 0 SPaG</span></div>
-      <p><strong>Indicative Top-Band Exemplar:</strong></p>
-      <div><p>Assessing wartime opposition requires separating two clear criteria: toppling Hitler’s regime versus disrupting specific Nazi policies and preserving moral conscience. Judged strictly by overthrowing dictatorship, resistance was indeed largely ineffective; yet judged by selective policy impact, disruption, and enduring courage, it left meaningful marks inside Nazi Germany.</p><p>First, student and youth groups showed extraordinary bravery with minimal strategic reach. Between 1942 and 1943, Sophie and Hans Scholl’s White Rose secretly printed six leaflets denouncing Nazi crimes and urging passive sabotage, yet a caretaker betrayed them at Munich University and the People’s Court executed core leaders within days. Working-class Edelweiss Pirates rejected Hitler Youth discipline, sheltered army deserters, and fought patrols across bomb-damaged Cologne—provoking public hangings in 1944 without destabilising wartime rule or shortening the conflict.</p><p>Second, elite military conspiracy came closest to changing history yet collapsed fatally. On 20 July 1944, Colonel Claus von Stauffenberg planted a briefcase bomb inside the Wolf’s Lair hoping to trigger Operation Valkyrie and negotiate peace with the Allies. Only a thick oak table leg shielded Hitler from instant death. Swift counter-orders crushed the coup within hours, triggering roughly 7,000 arrests and 5,000 executions including senior plotters and civilian conspirators like pastor Dietrich Bonhoeffer.</p><p>Third, rare open religious protest delivered tangible restraint on regime policy. In August 1941, Bishop Clemens von Galen’s outspoken sermons exposed the secret T4 murder of disabled Germans to horrified congregations nationwide. Anxious to avoid bitter Catholic unrest during the invasion of the USSR, Hitler officially paused the T4 programme—demonstrating that unified moral outrage could still limit specific state atrocities even in wartime.</p><p>Overall, I largely agree with the statement. Against ruthless Gestapo surveillance, fragmented organisation, fear of betrayal, and wartime nationalism, opposition failed to shorten the war or remove Hitler before May 1945. Nevertheless, Bishop Galen’s brave protest and the enduring example of the White Rose prove ordinary Germans never yielded completely in cowardly silence under brutal Nazi wartime dictatorship.</p></div>
-    </div></section>
-    </body></html>
+  </div>
+
+</section>
+<section class="pb">
+<h2>Option Question Set C: Legal Dictatorship, Total War &amp; Occupied Europe (1933–1945)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/01 (a): Extract Impression (AO4)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>What impression does the author give about living conditions for German civilians during the later years of the Second World War, 1942–45? You must use Extract A to explain your answer.</div>
+    <div class="extract"><strong>Extract A:</strong> By 1943, the confident promises of early victories had vanished from German towns. Night after night, Allied bombers reduced proud streets to blackened rubble while tired families huddled inside damp cellars. Ration cards stretched barely far enough for potatoes and dark bread, and mothers waited in icy queues for scraps of fuel. Still, many civilians kept working quietly in ruined factories, too exhausted to rebel and terrified of the Soviet armies advancing from the east.<div class="prov">Practice extract: adapted historical overview for examination preparation.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/01 (b): Explain Two Effects (AO1/AO2)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>Explain two effects of the Reichstag Fire of February 1933 on Germany.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="choice-banner pb">Answer EITHER (c)(i) OR (c)(ii). Do NOT answer both questions.</div>
+<div class="q-block">
+      <div class="choice-label">EITHER</div>
+      <div class="q-head"><span>(c)(i) 4HI1/01 (c)(i): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘The Night of the Long Knives in June 1934 was more important than the Enabling Act of March 1933 in turning Hitler into a dictator.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>The Enabling Act and banning of opposition</li><li>The purge of Ernst Röhm and the SA</li></ul>You must also use information of your own.</div>
+      <div class="choice-or">— OR —</div>
+      <div class="choice-label">OR</div>
+      <div class="q-head"><span>(c)(ii) 4HI1/01 (c)(ii): Evaluation Essay (AO1/AO2)</span><span class="mark-pill">[16 marks]</span></div>
+      <div>‘Nazi rule in occupied Europe between 1939 and 1945 was driven more by economic exploitation than by racial ideology.’ How far do you agree? Explain your answer.</div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Slave labour and plundering of food and industry</li><li>The Holocaust and racial persecution</li></ul>You must also use information of your own.</div>
+      <div class="choice-tick">Indicate which question you are answering by marking a cross in the box:<span class="tick-box"></span><strong>(c)(i)</strong><span class="tick-box"></span><strong>(c)(ii)</strong></div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    </div>
+
+</section>
+<section class="pb">
+<h2>Mark Scheme — Option Question Set C: Legal Dictatorship, Total War &amp; Occupied Europe (1933–1945)</h2>
+<div class="ms-card">
+    <div class="q-head"><span>(a) &bull; What impression does the author give about living conditions for German civilians during the later years of the Second World War, 1942–45? You must use Extract A to explain your answer.</span><span class="mark-pill">6m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (a) Extract Impression [6 marks • AO4 • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised statements about the extract, mainly paraphrasing or copying details with limited focus on the author’s impression.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Explains an impression supported by selected details or short quotations from the extract, with some comment on language or tone.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5</td><td>Analyses how the author’s tone, language choices, and/or selection of content convey a clear overall impression, backed by precise textual evidence.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">6</td><td>Sustained analysis integrating tone, specific word choices, and content selection (including balance or omissions) to explain a sharply justified overall impression.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Note: Pearson 4HI1 published mark schemes group 6m into three broad levels; this 4-level teacher table separates secure (5m) from sustained (6m) analysis. Total: 6 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>The author creates a grim, exhausting impression of civilian life in late-war Germany. Contrasting &quot;confident promises of early victories&quot; with the word &quot;vanished&quot; immediately sets a mood of lost hope and collapse. Harsh imagery such as &quot;blackened rubble&quot;, &quot;damp cellars&quot;, and &quot;icy queues&quot; makes daily suffering feel physical and inescapable, showing that bombs and shortages hit ordinary families directly.</p>
+      <p>The closing sentence reinforces a mood of endurance driven by fear rather than enthusiasm. Describing people as &quot;too exhausted to rebel&quot; and &quot;terrified&quot; of Soviet troops explains why collapse did not bring mass revolt. By focusing strictly on hardship and fear without mentioning continued Nazi propaganda or loyal Hitler Youth fighters, the author leaves an overall impression of weary survival amid destruction.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(b) &bull; Explain two effects of the Reichstag Fire of February 1933 on Germany.</span><span class="mark-pill">8m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (b) Explain Two Effects [8 marks • AO1 4m + AO2 4m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–2</td><td>Simple or generalised comments about effects with limited accurate historical detail.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">3–4</td><td>Identifies and describes effects with relevant detail, or explains only one effect clearly.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">5–6</td><td>Explains two distinct effects with clear causal links and accurate contextual knowledge.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">7–8</td><td>Developed, focused explanation of two distinct effects using precise historical evidence and clear links back to the event.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Ceiling: A response explaining only one effect is capped at Level 2 (max 4/8). Total: 8 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>One immediate effect was the suspension of basic civil rights across Germany. Hitler blamed the fire on a Communist plot and persuaded President Hindenburg to sign the Reichstag Fire Decree on 28 February 1933. This emergency law abolished freedom of speech, the press, and assembly, and allowed police to arrest suspects without trial. As a result, the Nazis could legally crush Communist newspapers and stop rivals campaigning properly before the March election.</p>
+      <p>A second effect was a stronger Nazi result in the March 1933 Reichstag election, which paved the way for dictatorship. Around 4,000 Communists and opponents were locked up while SA stormtroopers intimidated voters in the streets. Although the Nazis still won 44 per cent rather than an overall majority, banning Communist deputies and allying with nationalist parties gave Hitler the power to pass the Enabling Act later in March.</p>
+    </div>
+  </div>
+<div class="pb"></div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(i) &bull; ‘The Night of the Long Knives in June 1934 was more important than the Enabling Act of March 1933 in turning Hitler into a dictator.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(i) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>Between March 1933 and August 1934, Hitler moved step by step from being an elected Chancellor to holding total power. Both the Enabling Act and the Night of the Long Knives were vital stages, yet the Enabling Act was slightly more important overall because it gave Hitler legal power to destroy democracy itself.</p>
+      <p>The Enabling Act of March 1933 completely ended parliamentary government. Passed by 444 votes to 94 while armed SA men surrounded the Kroll Opera House, it allowed Hitler’s cabinet to pass laws for four years without Reichstag approval or President Hindenburg’s signature. Using this law, Hitler banned trade unions in May 1933, outlawed all other political parties by July 1933, and abolished elected state governments. Without it, the Nazis would have remained trapped inside coalition politics.</p>
+      <p>Nevertheless, the Night of the Long Knives in June 1934 removed the last major threats to Hitler’s leadership. Ernst Röhm and the three-million-strong SA wanted a second revolution and hoped to absorb the regular German army. By ordering the SS to murder Röhm and around 85 to 100 rivals, including former Chancellor von Schleicher, Hitler silenced internal party criticism, elevated Himmler’s SS, and won the trust of cautious army generals.</p>
+      <p>A third key turning point came just weeks later when President Hindenburg died in August 1934. Hitler merged the offices of Chancellor and President into the single title of Führer, and every soldier swore a personal oath of unconditional loyalty to Hitler rather than to the constitution. That sealed military obedience permanently.</p>
+      <p>Overall, I disagree with the statement. The Night of the Long Knives secured Hitler’s grip over the party and won over the army, making his dictatorship safe from internal rivals. However, the Enabling Act created the legal foundation of the dictatorship in the first place by ending free parties, unions, and Reichstag power.</p>
+    </div>
+  </div>
+<div class="ms-card">
+    <div class="q-head"><span>(c)(ii) &bull; ‘Nazi rule in occupied Europe between 1939 and 1945 was driven more by economic exploitation than by racial ideology.’ How far do you agree? Explain your answer.</span><span class="mark-pill">16m &bull; 0 SPaG</span></div>
+    <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:7.6pt;font-weight:700;color:#334155;margin:4px 0 2px;">Level Descriptors — (c)(ii) Evaluation Essay [16 marks • AO1 6m + AO2 10m • 0 SPaG]</div>
+  <table class="ms-table">
+    <thead><tr><th>Level</th><th>Marks</th><th>Performance Descriptor</th></tr></thead>
+    <tbody>
+      <tr><td class="lvl">Level 1</td><td class="mk">1–4</td><td>Simple or generalised statements about the topic with limited accurate knowledge and little analytical focus on the statement.</td></tr><tr><td class="lvl">Level 2</td><td class="mk">5–8</td><td>Describes relevant events or offers basic explanations with some detail; limited balance or weak focus on the question judgement.</td></tr><tr><td class="lvl">Level 3</td><td class="mk">9–12</td><td>Explains arguments relating to the statement using accurate knowledge across two or more aspects; reaches a judgement, though criteria or a third aspect may be underdeveloped.</td></tr><tr><td class="lvl">Level 4</td><td class="mk">13–16</td><td>Sustained, balanced evaluation across at least three distinct aspects using precise contextual evidence and clear criteria to reach a justified overall judgement.</td></tr>
+    </tbody>
+  </table>
+  <p class="ms-note">Three-aspect rule: Answers addressing fewer than three distinct aspects are normally capped below top Level 4. Total: 16 marks, 0 SPaG.</p>
+    <div class="ms-ex-head">Indicative Year 11 Top-Band Exemplar</div>
+    <div class="ms-exemplar">
+      <p>As Germany conquered most of Europe between 1939 and 1942, Nazi occupation policies caused immense suffering from France to the Soviet Union. Economic looting was essential to keep Germany’s war machine running, yet in Eastern Europe especially, racial ideology proved just as powerful and often overrode economic sense.</p>
+      <p>Economic exploitation was certainly central to occupation policy. The Nazis seized coal, steel, machinery, and oil from conquered lands to supply German factories and armies. They also looted grain and livestock, especially from Ukraine and Poland, leaving millions of local civilians short of food while feeding German soldiers and citizens. On top of that, millions of foreign workers and prisoners of war were shipped to Germany as forced slave labour to replace German men fighting at the front.</p>
+      <p>However, racial ideology shaped who suffered most and led directly to mass murder. In western countries like Denmark or Norway, occupation was harsh but far less brutal than in the East. In Poland and the Soviet Union, Nazis viewed Slavs as inferior and planned to clear land for German settlement. Most horrifically, after the Wannsee Conference of January 1942, the Final Solution organised the systematic murder of six million Jews alongside Roma, disabled people, and Soviet prisoners in extermination camps such as Auschwitz-Birkenau and Treblinka.</p>
+      <p>A third factor was the need to crush growing resistance movements. As partisan fighters in Yugoslavia, Poland, and France attacked railways and German patrols, Nazi authorities reacted with brutal reprisals, executing innocent villagers and burning entire towns like Lidice in Czechoslovakia in 1942 to spread terror.</p>
+      <p>Overall, I disagree with the statement. Economic exploitation kept Germany supplied during total war, and Germany clearly looted every occupied country. Yet sending millions of productive Jewish workers and skilled craftspeople to death camps actually hurt the war economy, proving that racial ideology drove Nazi occupation at least as deeply as economic gain, and in the Holocaust far more ruthlessly.</p>
+    </div>
+  </div>
+
+</section>
+  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+</body>
+</html>

@@ -1,48 +1,91 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><title>Mock 1 — 4HI1/02 Opt A1 (Early Enquiries)</title><style>
-  @page { size: A4; margin: 12mm 13mm; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mock 1 — 4HI1/02 Opt A1 (Road to War, 1905–1914)</title>
+<style>
+  @page { size: A4; margin: 11mm 12mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Lora', Georgia, serif; color: #0f172a; margin: 0; font-size: 9.7pt; line-height: 1.44; }
-  .cover { border: 2px solid #0f172a; border-top: 8px solid #475569; padding: 16px 20px; border-radius: 4px; page-break-after: always; }
-  .kicker { font-family: 'Inter', Arial, sans-serif; font-size: 8pt; font-weight: 900; color: #475569; text-transform: uppercase; letter-spacing: 0.7px; }
-  h1 { font-family: 'Playfair Display', Georgia, serif; font-size: 20pt; margin: 6px 0 4px; color: #0f172a; }
-  h2 { font-family: 'Inter', Arial, sans-serif; font-size: 11.5pt; color: #475569; border-bottom: 1.5px solid #475569; padding-bottom: 3px; margin: 14px 0 6px; page-break-after: avoid; }
-  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Inter', Arial, sans-serif; font-size: 8.5pt; }
+  body { font-family: Georgia, 'Times New Roman', serif; color: #0f172a; margin: 0; font-size: 9.2pt; line-height: 1.42; }
+  .cover { border: 2px solid #0f172a; border-top: 8px solid #475569; padding: 18px 22px; border-radius: 4px; page-break-after: always; }
+  .kicker { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.8pt; font-weight: 800; color: #475569; text-transform: uppercase; letter-spacing: 0.7px; }
+  h1 { font-family: Georgia, 'Times New Roman', serif; font-size: 19pt; margin: 6px 0 4px; color: #0f172a; line-height: 1.2; }
+  h2 { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10.8pt; color: #475569; border-bottom: 1.5px solid #475569; padding-bottom: 3px; margin: 12px 0 7px; page-break-after: avoid; }
+  .meta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; }
   .meta-box { border: 1px solid #cbd5e1; border-radius: 3px; padding: 7px 10px; background: #f8fafc; }
-  .meta-box strong { display: block; color: #475569; font-size: 7.4pt; text-transform: uppercase; }
-  .notice { border-left: 3px solid #1d4ed8; background: #eff6ff; padding: 7px 10px; font-family: 'Inter', Arial, sans-serif; font-size: 7.8pt; color: #1e3a8a; margin-top: 12px; }
-  .extract { border: 1px solid #475569; background: #f8fafc; padding: 8px 12px; margin: 6px 0 8px; font-size: 9pt; border-radius: 3px; }
-  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 9px 12px; margin: 8px 0 12px; page-break-inside: avoid; }
-  .q-head { display: flex; justify-content: space-between; font-family: 'Inter', Arial, sans-serif; font-size: 8.4pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
-  .mark-pill { background: #475569; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.8pt; white-space: nowrap; flex-shrink: 0; }
-  .stim-list { margin: 5px 0 6px 18px; padding: 0; font-size: 9pt; }
-  .lines { margin-top: 6px; }
-  .line { height: 7.3mm; border-bottom: 0.9px solid #64748b; }
-  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #475569; padding: 8px 12px; margin: 8px 0; page-break-inside: avoid; background: #f8fafc; }
-  .ms-card p { margin: 4px 0; font-size: 9pt; }
+  .meta-box strong { display: block; color: #475569; font-size: 7.1pt; text-transform: uppercase; letter-spacing: 0.3px; }
+  .instructions { border: 1px solid #cbd5e1; background: #f8fafc; padding: 8px 12px; margin: 10px 0; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; line-height: 1.4; }
+  .instructions ul { margin: 4px 0 0 16px; padding: 0; }
+  .notice { border-left: 3px solid #475569; background: #f1f5f9; padding: 7px 10px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.5pt; color: #334155; margin-top: 12px; }
+  .extract { border: 1px solid #475569; background: #f8fafc; padding: 7px 11px; margin: 6px 0 8px; font-size: 8.7pt; line-height: 1.4; border-radius: 3px; }
+  .prov { font-size: 7.4pt; color: #475569; margin-top: 3px; font-style: italic; }
+  .q-block { border: 1px solid #cbd5e1; border-left: 4px solid #0f172a; border-radius: 3px; padding: 8px 11px; margin: 7px 0 11px; page-break-inside: avoid; }
+  .q-head { display: flex; justify-content: space-between; align-items: baseline; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 800; color: #0f172a; margin-bottom: 4px; gap: 8px; }
+  .mark-pill { background: #475569; color: #fff; padding: 1px 7px; border-radius: 2px; font-size: 7.4pt; white-space: nowrap; flex-shrink: 0; }
+  .stim-list { margin: 4px 0 5px 18px; padding: 0; font-size: 8.6pt; }
+  .choice-banner { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8pt; font-weight: 800; color: #475569; background: #f1f5f9; border: 1px dashed #475569; padding: 4px 9px; margin: 8px 0 6px; letter-spacing: 0.3px; }
+  .choice-label { font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #0f172a; background: #e2e8f0; display: inline-block; padding: 1px 8px; border-radius: 2px; margin: 4px 0; text-transform: uppercase; letter-spacing: 0.5px; }
+  .choice-or { text-align: center; font-family: 'Segoe UI', Arial, sans-serif; font-size: 8.2pt; font-weight: 900; color: #475569; margin: 6px 0; letter-spacing: 1px; }
+  .choice-tick { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.6pt; color: #334155; margin-top: 4px; }
+  .tick-box { display: inline-block; width: 10px; height: 10px; border: 1.1px solid #0f172a; vertical-align: -1px; margin: 0 3px 0 6px; }
+  .lines { margin-top: 5px; }
+  .line { height: 6.7mm; border-bottom: 0.8px solid #94a3b8; }
+  .ms-card { border: 1px solid #cbd5e1; border-left: 4px solid #475569; padding: 8px 11px; margin: 8px 0 11px; background: #f8fafc; page-break-inside: avoid; }
+  .ms-table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.45pt; line-height: 1.32; background: #ffffff; page-break-inside: avoid; }
+  .ms-table th { background: #475569; color: #fff; text-align: left; padding: 4px 6px; border: 1px solid #475569; font-weight: 700; }
+  .ms-table td { padding: 4px 6px; border: 1px solid #cbd5e1; vertical-align: top; }
+  .ms-table td.lvl { font-weight: 800; white-space: nowrap; color: #0f172a; width: 11%; }
+  .ms-table td.mk { font-weight: 700; white-space: nowrap; color: #475569; text-align: center; width: 8%; }
+  .ms-note { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7pt; color: #475569; font-style: italic; margin: 0 0 6px; }
+  .ms-ex-head { font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.7pt; font-weight: 800; color: #0f172a; margin: 6px 0 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .ms-exemplar p { margin: 3.5px 0; font-size: 8.65pt; line-height: 1.4; color: #0f172a; }
   .pb { page-break-before: always; }
-  .ftr { margin-top: 14px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Inter', Arial, sans-serif; font-size: 7.2pt; color: #64748b; display: flex; justify-content: space-between; }
-</style></head><body>
-    <div class="cover"><div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option A1 (2027–2029)</div><h1>Mock 1 — 4HI1/02 Opt A1 (Early Enquiries)</h1><p>The origins and course of the First World War, 1905–18 • Pearson Edexcel 4HI1/02 Opt A1 (Paper 2 Section A Investigation) • Zero SPaG Marks</p>
-      <div class="meta-grid"><div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div><div class="meta-box"><strong>Suggested Time</strong>45 mins</div><div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt A1 (2027–2029)</div></div>
-      <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div></div>
-    <h2>Option Question Set A: Moroccan Crises, Bosnian Crisis &amp; Balkan Wars (1905–13)</h2>
-    <div class="q-block">
-      <div class="q-head"><span>(a) 4HI1/02A (a): Describe Two Features (AO1)</span><span class="mark-pill">[6 marks]</span></div>
-      <div>Describe two features of the Moroccan crises (1905 and 1911).</div>
-      
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  .ftr { margin-top: 12px; border-top: 1px solid #cbd5e1; padding-top: 4px; font-family: 'Segoe UI', Arial, sans-serif; font-size: 7.1pt; color: #64748b; display: flex; justify-content: space-between; }
+  @media print { .cover { page-break-after: always; } .pb { page-break-before: always; } .ms-card, .ms-table, .q-block { page-break-inside: avoid; } }
+</style>
+</head>
+<body>
+  <div class="cover">
+    <div class="kicker">HistoryStep &bull; Pearson Edexcel International GCSE History (4HI1/02) • Option A1 (2027–2029)</div>
+    <h1>Mock 1 — 4HI1/02 Opt A1 (Road to War, 1905–1914)</h1>
+    <p>The origins and course of the First World War, 1905–18 &bull; Pearson Edexcel 4HI1/02 Opt A1 (Paper 2 Section A Investigation) &bull; Zero SPaG Marks</p>
+    <div class="meta-grid">
+      <div class="meta-box"><strong>Total Marks</strong>30 Marks (Zero SPaG)</div>
+      <div class="meta-box"><strong>Suggested Time</strong>45 minutes</div>
+      <div class="meta-box"><strong>Cycle</strong>Practice 4HI1/02 Opt A1 (2027–2029)</div>
     </div>
-    <div class="q-block">
-      <div class="q-head"><span>(b) 4HI1/02A (b): Cross-Reference Extent of Support (AO3)</span><span class="mark-pill">[8 marks]</span></div>
-      <div>How far does Source B support the evidence of Source A about the Balkan Crises (1908–13)?</div>
-      <div class="extract"><strong>Source A:</strong> Annexing Bosnia secures Austria’s southern frontier permanently and stops reckless Serbian agitators tearing apart our historic empire.<div style="font-size:7.6pt;color:#475569;margin-top:3px;"><em>Austro-Hungarian Foreign Ministry memo, 1908.</em></div></div><div class="extract"><strong>Source B:</strong> Austria’s grab for Bosnia lit a furious flame across Serbia and Russia; every Balkan victory now drags Europe closer to a general explosion.<div style="font-size:7.6pt;color:#475569;margin-top:3px;"><em>Russian press commentary, 1913.</em></div></div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="instructions">
+      <strong>Instructions to Candidates:</strong>
+      <ul>
+        <li>Structure: (a) 6m + (b) 8m + (c) 16m Compulsory Investigation = 30 Marks.</li>
+        <li>All three parts (a), (b), and (c) are compulsory.</li>
+        <li>There are <strong>zero SPaG marks</strong> on Pearson Edexcel International GCSE History (4HI1).</li>
+        <li>Use the printed extracts/sources where directed and bring in accurate own knowledge.</li>
+      </ul>
     </div>
-    <div class="q-block">
+    <div class="notice"><strong>Independence Notice:</strong> Pearson Edexcel IGCSE is a registered trademark of Pearson Education Limited. Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.</div>
+  </div>
+  <h2>Investigation Set A: Alliances, Naval Race, Sarajevo &amp; the July Crisis (1905–1914)</h2>
+<div class="q-block">
+    <div class="q-head"><span>(a) 4HI1/02A (a): Describe Two Features (AO1)</span><span class="mark-pill">[6 marks]</span></div>
+    <div>Describe two features of the Bosnian Crisis of 1908–09.</div>
+    
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block">
+    <div class="q-head"><span>(b) 4HI1/02A (b): Cross-Reference Extent of Support (AO3)</span><span class="mark-pill">[8 marks]</span></div>
+    <div>How far does Source B support the evidence of Source A about Germany’s actions during the July Crisis of 1914? Explain your answer.</div>
+    <div class="extract"><strong>Source A:</strong> Berlin urged Vienna to deal firmly with Serbian provocation before Russian armies grew too strong to stop. Germany promised loyal backing to its only dependable ally in a hostile Europe.<div class="prov">Practice source: adapted viewpoint reflecting German official thinking, July 1914.</div></div><div class="extract"><strong>Source B:</strong> Germany handed Austria a blank cheque to crush Serbia, brushing aside British calls for a peace conference. By mobilising swiftly and striking Belgium, Berlin turned a Balkan murder into a continental war.<div class="prov">Practice source: adapted viewpoint of a British diplomat, August 1914.</div></div>
+    <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+  </div>
+<div class="q-block pb">
       <div class="q-head"><span>(c) 4HI1/02A (c): Evaluate Interpretation (AO3/AO4)</span><span class="mark-pill">[16 marks]</span></div>
-      <div>Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (1905–11). How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</div>
-      <div class="extract"><strong>Extract C:</strong> Morocco humiliated Kaiser Wilhelm diplomatically, yet never threatened great-power collapse directly. By contrast, Austria’s Bosnian annexation and the Balkan Wars ignited fierce Slavic hatreds that directly triggered war in 1914.</div><div style="font-size:8.4pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Source A: 1908 Austrian memo justifying Bosnian annexation</li><li>Source B: 1913 Russian press warning Balkans risked European explosion</li></ul>You must also use information of your own.</div>
-      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div>Extract C suggests that the assassination at Sarajevo in June 1914 was the main cause of the First World War. How far do you agree with this interpretation? Use Extract C, Sources A and B and your own knowledge to explain your answer.</div>
+      <div class="extract"><strong>Extract C:</strong> Before June 1914, Europe had weathered several diplomatic crises without general war. It took the shocking murder of Archduke Franz Ferdinand in Sarajevo to light the fuse, dragging Austria, Russia, Germany, France, and Britain rapidly down an unstoppable slope into disaster.<div class="prov">Practice extract: adapted interpretation for examination preparation.</div></div>
+      <div style="font-size:8.2pt;margin-top:4px;"><em>You may use the following in your answer:</em><ul class="stim-list"><li>Source A: German defence of supporting Austria-Hungary</li><li>Source B: British diplomat blaming Germany’s blank cheque and Belgium invasion</li></ul>You must also use information of your own.</div>
+      <div class="lines"><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
     </div>
-    <div class="ftr"><span>HistoryStep &bull; Aligned to Pearson Edexcel International GCSE (4HI1)</span><span>Zero SPaG Marks</span></div>
-  </body></html>
+
+  <div class="ftr"><span>HistoryStep &bull; The History Revision Hub &bull; Aligned to Pearson Edexcel 4HI1</span><span>Zero SPaG Marks</span></div>
+</body>
+</html>

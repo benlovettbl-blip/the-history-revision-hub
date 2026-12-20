@@ -21,13 +21,13 @@ const { compilePaper3MockSuite } = require('./components/edexcel_paper3_mock_bui
 
 const ROOT = path.resolve(__dirname, '..');
 const PREVIEW_DIR =
-  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\4cc98485-3008-4d73-a35d-4d17247a466c\\scratch\\mock_previews';
+  'C:\\Users\\fives\\.gemini\\antigravity\\brain\\bf029460-bb4c-4ab1-8e73-df30f3a2a5fa\\scratch\\mock_previews';
 
 const META = {
   unitId: 'russia_soviet_union',
   syllabusCode: '1HI0/30',
   optionTitle: 'Option 30: Russia and the Soviet Union, 1917–41',
-  timeText: '1 hour 20 minutes',
+  timeText: '1 hour 30 minutes',
   msAccent: '#1e3a8a',
 };
 

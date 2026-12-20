@@ -1,111 +1,582 @@
-<!DOCTYPE html><html lang="en-GB"><head><meta charset="UTF-8"><title>Mock 3 Mark Scheme</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mock 3 Mark Scheme — Britain: Power and the People — HistoryStep</title>
   <style>
-    *, *:before, *:after { box-sizing: border-box; }
-    @page { size: A4 portrait; margin: 0; }
-    body { margin: 0; padding: 0; font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-    .mock-page {
-      width: 210mm; height: 297mm; max-height: 297mm;
-      overflow: hidden; page-break-after: always; break-after: page;
-      padding: 10mm 12mm 9mm 12mm; display: flex; flex-direction: column; justify-content: space-between; background: #ffffff;
+    *, *::before, *::after { box-sizing: border-box; }
+    @page { size: A4 portrait; margin: 12mm; }
+    body {
+      margin: 0 auto;
+      padding: 16px;
+      max-width: 210mm;
+      font-family: 'Inter', -apple-system, 'Segoe UI', Arial, sans-serif;
+      color: #0f172a;
+      background: #f1f5f9;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
     }
-    .mock-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
-    .mock-footer { border-top: 1px solid #cbd5e1; padding-top: 3px; font-size: 7.6pt; color: #475569; display: flex; justify-content: space-between; }
-    .ruled-lines { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: space-between; }
-    .ruled-row { border-bottom: 0.9px solid #64748b; flex: 1; }
+    .ms-section {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin-bottom: 18px;
+    }
+    .ms-section:last-of-type {
+      page-break-after: avoid !important;
+      break-after: avoid !important;
+    }
+    .ms-masthead {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 7.4pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #475569;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    .q-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 2.2px solid #0f284e;
+      padding-bottom: 6px;
+      margin-bottom: 9px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+    .q-header h2 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 13.5pt;
+      font-weight: 900;
+      color: #0f284e;
+      margin: 0;
+    }
+    .marks-badge {
+      background: #991b1b;
+      color: #ffffff;
+      font-size: 7.8pt;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .q-stem {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-left: 4px solid #0f284e;
+      padding: 7px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .descriptor-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 10px;
+      font-size: 8.2pt;
+      line-height: 1.38;
+      break-inside: avoid;
+    }
+    .descriptor-table th {
+      background: #0f284e;
+      color: #ffffff;
+      text-align: left;
+      padding: 6px 8px;
+      font-size: 7.8pt;
+      font-weight: 700;
+      border: 1px solid #0f284e;
+    }
+    .descriptor-table td {
+      padding: 6px 8px;
+      border: 1px solid #cbd5e1;
+      vertical-align: top;
+    }
+    .lvl-cell {
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .marks-cell {
+      font-weight: 700;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    .indicative-box {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 8px 11px;
+      font-size: 8.3pt;
+      line-height: 1.44;
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+    .box-label {
+      font-size: 7.4pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f284e;
+      margin-bottom: 4px;
+    }
+    .wagoll-box {
+      background: #fffdfb;
+      border: 1.2px solid #cbd5e1;
+      border-left: 4px solid #991b1b;
+      border-radius: 4px;
+      padding: 10px 14px;
+      margin-bottom: 10px;
+    }
+    .wagoll-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 5px;
+      margin-bottom: 8px;
+      break-after: avoid;
+    }
+    .wagoll-badge {
+      font-size: 7.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+    }
+    .wagoll-wc {
+      font-size: 7.4pt;
+      font-weight: 700;
+      color: #64748b;
+    }
+    .wagoll-prose {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.3pt;
+      line-height: 1.54;
+      color: #1e293b;
+    }
+    .wagoll-prose p {
+      margin: 0 0 8px 0;
+    }
+    .wagoll-prose p:last-child {
+      margin-bottom: 0;
+    }
+    .grade-box {
+      border: 1.2px solid #0f284e;
+      border-radius: 4px;
+      padding: 10px 12px;
+      background: #f8fafc;
+      margin-bottom: 12px;
+      break-inside: avoid;
+    }
+    .grade-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .grade-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 7px 10px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.8pt;
+    }
+    .grade-note {
+      margin: 8px 0 0 0;
+      font-size: 7.8pt;
+      color: #475569;
+    }
+    .disclaimer-box {
+      border: 1px solid #94a3b8;
+      background: #f1f5f9;
+      border-radius: 4px;
+      padding: 9px 12px;
+      font-size: 8pt;
+      line-height: 1.45;
+      color: #334155;
+      text-align: center;
+      margin-bottom: 12px;
+      break-inside: avoid;
+    }
+    .ms-footer {
+      border-top: 1px solid #cbd5e1;
+      padding-top: 5px;
+      font-size: 7.4pt;
+      color: #475569;
+      display: flex;
+      justify-content: space-between;
+    }
+    .page-label {
+      font-weight: 800;
+      color: #0f172a;
+    }
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+        background: #ffffff;
+      }
+      .ms-section {
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        margin: 0;
+      }
+      .page-break {
+        page-break-before: always;
+        break-before: page;
+      }
+    }
   </style>
-</head><body>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 1 (Source Utility)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">8 Marks (AO3)</span>
+</head>
+<body data-department-name="The History Department">
+
+  <section class="ms-section">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Protest, Parliament & Kingship</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 1 — Source Utility</h2>
+      <span class="marks-badge">8 Marks &bull; AO3 Source Analysis &amp; Evaluation</span>
+    </div>
+
+    <div class="q-stem">How useful is Source A to a historian studying methods used in the campaign for women’s suffrage before 1914?</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">7–8 marks</td>
+        <td>Complex evaluation of Source A considering both content and specific provenance in context. Reaches a reasoned, well-supported judgement on utility directly tied to the enquiry.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">5–6 marks</td>
+        <td>Developed evaluation explaining how source content and/or provenance makes Source A useful, backed by relevant contextual knowledge. Reaches a simple overall judgement.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">3–4 marks</td>
+        <td>Simple evaluation of Source A’s content or provenance, with basic contextual support or general remarks about reliability and limits.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–2 marks</td>
+        <td>Basic statements describing details from Source A or making simple assertions about provenance without explanation.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Content:</strong> Shows uniformed, disciplined marchers in central London carrying a banner celebrating "690 Imprisonments to Win Freedom for Women", blending respectable spectacle with pride in militant sacrifice. <strong>Provenance:</strong> Staged publicity photograph from 17 June 1911 ahead of King George V’s Coronation to pressure Liberal ministers; omits escalating 1912–13 arson, window-smashing and public backlash.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 8 / 8 Marks</span>
+        <span class="wagoll-wc">116 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">How useful is Source A to a historian studying methods used in the campaign for women’s suffrage before 1914?</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–2m): Basic statements from content OR provenance alone.</li><li>Level 2 (3–4m): Simple evaluation of either source content OR provenance with limited context.</li><li>Level 3 (5–6m): Developed evaluation of BOTH content AND provenance using relevant knowledge.</li><li>Level 4 (7–8m): Complex judgement explaining how provenance/purpose interacts with content and contextual knowledge.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Content: Highlights disciplined street spectacle uniting thousands of uniformed women alongside explicit martyrdom metrics (&quot;690 Imprisonments&quot;) balancing constitutional respectability with militant pride. Provenance: Staged publicity ahead of George V’s Coronation (June 1911) to pressure Liberal ministers; leaves out escalating 1912–13 window-smashing, arson, and public irritation prior to 1914.
+      <div class="wagoll-prose">
+        <p>Source A is very useful for showing how suffragettes mixed disciplined street theatre with pride in militant action. Orderly rows of women march through London with a banner reading "690 Imprisonments to Win Freedom for Women". By 1911, the WSPU used parades and colours to show respectable women sacrificed liberty for the vote, not only through speeches or petitions.</p>
+        <p>The provenance adds value because the photo was taken on 17 June 1911 before King George V’s Coronation, aiming to pressure Liberal ministers under press scrutiny. However, a staged march omits quieter Suffragist campaigning and later 1912–13 window-smashing and arson, which angered voters. Overall, Source A is very useful for showing 1911 publicity tactics alongside militant pride.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 1 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 2 (Significance)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">8 Marks (2 AO1 + 6 AO2)</span>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 1 of 4</span>
+    </div>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Protest, Parliament & Kingship</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 2 — Significance</h2>
+      <span class="marks-badge">8 Marks &bull; 2 AO1 + 6 AO2 Historical Significance</span>
+    </div>
+
+    <div class="q-stem">Explain the significance of the 1968 Ford strike in advancing women’s rights in Britain.</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">7–8 marks</td>
+        <td>Complex explanation analysing significance across both the short term at the time and the longer term over time, supported by accurate historical knowledge.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">5–6 marks</td>
+        <td>Developed explanation covering two or more clear aspects of significance, or strong short-term and long-term detail linked directly to the question.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">3–4 marks</td>
+        <td>Simple explanation identifying one area of impact or short-term significance, using basic supporting detail.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–2 marks</td>
+        <td>Basic narrative or descriptive recall about the event without clearly explaining why it was significant.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Short-term:</strong> 187 female sewing machinists led by Rose Boland stopped Ford exports for three weeks; Employment Secretary Barbara Castle brokered a rise to 92% of male rates and pushed through the 1970 Equal Pay Act. <strong>Long-term:</strong> Paved the way for the 1975 Sex Discrimination Act and the 1984 equal-value ruling, though gender pay gaps persisted.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 8 / 8 Marks</span>
+        <span class="wagoll-wc">125 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">Explain the significance of the 1968 Ford strike in advancing women’s rights in Britain.</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–2m): Simple descriptive recall about the event without explaining significance.</li><li>Level 2 (3–4m): Simple evaluation identifying one area of impact or short-term significance.</li><li>Level 3 (5–6m): Developed explanation of significance across either immediate impact OR long-term impact.</li><li>Level 4 (7–8m): Complex explanation evaluating BOTH short-term and long-term constitutional/social significance.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Short-term: 187 women under Rose Boland halted Ford exports, winning 92% parity via Barbara Castle and driving Parliament to pass the 1970 Equal Pay Act. Long-term: Triggered the 1975 Sex Discrimination Act and 1984 equal-value ruling, though low-paid workplace grading gaps endured.
+      <div class="wagoll-prose">
+        <p>In the short term, the 1968 Ford Dagenham strike forced ministers to treat unequal pay as an urgent issue. When 187 female sewing machinists led by Rose Boland walked out over unfair grading, they halted exports and drew strong press attention. Employment Secretary Barbara Castle backed them, securing 92 percent of male pay and helping steer the 1970 Equal Pay Act through Parliament.</p>
+        <p>In the long term, the strike built lasting legal rights for working women. The 1970 Act was followed by the 1975 Sex Discrimination Act banning unfair hiring, promotion and training. Continued campaigning by the Ford women also inspired the 1984 equal-value ruling. Although pay gaps still remained in some jobs, 1968 proved ordinary women could use union action to change national law.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 2 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 3 (Compare Two Events)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">8 Marks (4 AO1 + 4 AO2)</span>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 2 of 4</span>
+    </div>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Protest, Parliament & Kingship</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 3 — Compare Two Events</h2>
+      <span class="marks-badge">8 Marks &bull; 4 AO1 + 4 AO2 Second-Order Comparison</span>
+    </div>
+
+    <div class="q-stem">Explain two ways in which New Unionism (1888–1889) and the 1926 General Strike were different in their outcomes.</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">7–8 marks</td>
+        <td>Complex comparison developing two clear thematic points across both events, anchored in the broader historical context of each period.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">5–6 marks</td>
+        <td>Developed explanation of two explicit similarities or differences with accurate supporting knowledge for both periods.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">3–4 marks</td>
+        <td>Simple comparison explaining one similarity or difference directly with supporting detail. Note: only one developed point caps at Level 2.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–2 marks</td>
+        <td>Basic statement of similarity or difference, or separate descriptions of each event with no real comparison.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>Difference 1 — Rapid concessions vs complete defeat:</strong> Matchgirls led by Sarah Chapman in 1888 and London dockers led by Ben Tillett in 1889 won rapid employer concessions with public sympathy, whereas Stanley Baldwin’s OMS helped defeat the nine-day 1926 General Strike. <strong>Difference 2 — Union growth vs legal restriction:</strong> 1888–89 drove huge unskilled union expansion and Labour growth, while 1926 led to the restrictive 1927 Trade Disputes Act.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 8 / 8 Marks</span>
+        <span class="wagoll-wc">123 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">Explain two ways in which New Unionism (1888–1889) and the 1926 General Strike were different in their outcomes.</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–2m): Simple statement of similarity/difference or describes each event separately.</li><li>Level 2 (3–4m): Explains ONE point of similarity or difference directly with supporting detail.</li><li>Level 3 (5–6m): Explains TWO points of similarity/difference with clear supporting context.</li><li>Level 4 (7–8m): Complex comparative explanation identifying two sustained thematic threads across both periods.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Difference 1 — Immediate Victory vs Retreat: Matchgirls under Sarah Chapman (1888) and London dockers under Ben Tillett (1889) harnessed press sympathy and public donations to win rapid concessions, whereas Baldwin’s OMS broke the nine-day 1926 General Strike completely. Difference 2 — Expansion vs Legal Restriction: 1888–89 triggered a boom of half a million union members and Labour growth, whereas 1926 triggered the restrictive 1927 Trade Disputes Act.
+      <div class="wagoll-prose">
+        <p>One difference between New Unionism in 1888–89 and the 1926 General Strike was immediate success. Bryant and May matchgirls led by Sarah Chapman in 1888 won safer rules and better pay, and Ben Tillett’s London dockers in 1889 gained the "docker’s tanner" with strong public backing. By contrast, Stanley Baldwin’s OMS kept supplies moving during the nine-day 1926 strike, and the TUC called it off in defeat, leaving miners to face wage cuts alone.</p>
+        <p>A second difference was the long-term impact on union power. New Unionism added roughly half a million unskilled members and helped launch the Labour Party. Failure in 1926, however, led directly to the 1927 Trade Disputes Act banning sympathy strikes and cutting Labour funding, pushing unions back for years.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 3 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:8px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;align-items:baseline;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; Question 4 (Thematic Essay)</h2>
-        <span style="background:#991b1b;color:#fff;font-size:8pt;font-weight:900;padding:2px 8px;border-radius:3px;">16 Marks (8 AO1 + 8 AO2)</span>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 3 of 4</span>
+    </div>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; Paper 2 Section A: Protest, Parliament & Kingship</span>
+    </div>
+
+    <div class="q-header">
+      <h2>Question 4 — Thematic Essay</h2>
+      <span class="marks-badge">16 Marks &bull; 8 AO1 + 8 AO2 Thematic Essay + 4 SPaG</span>
+    </div>
+
+    <div class="q-stem">Has war been the main factor in changing the relationship between rulers and people in Britain since c1170? Explain your answer with reference to war and other factors.</div>
+
+    <table class="descriptor-table" aria-label="AQA Paper 2A Level Descriptors">
+      <thead>
+        <tr>
+          <th style="width:14%;">Level</th>
+          <th style="width:15%;">Marks</th>
+          <th>AQA Paper 2A Level Descriptor &amp; AO Focus</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+        <td class="lvl-cell" style="color:#166534;">Level 4</td>
+        <td class="marks-cell">13–16 marks</td>
+        <td>Complex evaluation weighing the named factor against other factors across at least two Parts of the specification. Explains how factors linked together over time and reaches a sustained judgement.</td>
+      </tr>
+<tr style="background:#f0f9ff;">
+        <td class="lvl-cell" style="color:#075985;">Level 3</td>
+        <td class="marks-cell">9–12 marks</td>
+        <td>Developed evaluation explaining the named factor and other factors across more than one example or era, with relevant evidence and a reasoned conclusion.</td>
+      </tr>
+<tr style="background:#fffbeb;">
+        <td class="lvl-cell" style="color:#92400e;">Level 2</td>
+        <td class="marks-cell">5–8 marks</td>
+        <td>Simple explanation of the named factor and/or alternative factors using limited examples or chronological range.</td>
+      </tr>
+<tr style="background:#f8fafc;">
+        <td class="lvl-cell" style="color:#334155;">Level 1</td>
+        <td class="marks-cell">1–4 marks</td>
+        <td>Basic recall or unsupported assertions about one factor with minimal chronological depth or linkage to the question.</td>
+      </tr>
+      </tbody>
+    </table>
+
+    <div class="indicative-box">
+      <div class="box-label">Indicative Content Notes</div>
+      <div><strong>War:</strong> Normandy and Bouvines defeats before 1215 Magna Carta; English Civil War and New Model Army 1642–49; American War of Independence 1775–83; WWI munitions women and soldiers in the 1918 Representation of the People Act; post-WWII Empire Windrush migration. <strong>Other factors:</strong> Economy like scutage, 1381 Poll Tax, 1926 General Strike and 1984 miners’ strike; Ideas like Magna Carta and equality acts; Individuals like Simon de Montfort, Thomas Paine and the Pankhursts. <strong>Judgement:</strong> War broke deadlocks and sped up change rapidly, yet economic pressure and protest ideas drove the deeper long-term shift.</div>
+    </div>
+
+    <div class="wagoll-box">
+      <div class="wagoll-meta">
+        <span class="wagoll-badge">Year 11 Timed Model Answer &bull; Level 4 &bull; 16 / 16 + 4 / 4 SPaG Marks</span>
+        <span class="wagoll-wc">358 words</span>
       </div>
-      <div style="font-size:9pt;font-weight:800;color:#0f172a;background:#f8fafc;border:1px solid #cbd5e1;padding:6px 9px;border-radius:4px;">Has war been the main factor in changing the relationship between rulers and people in Britain since c1170? Explain your answer with reference to war and other factors.</div>
-      <div style="border:1.2px solid #cbd5e1;border-radius:4px;padding:8px 10px;font-size:8.4pt;line-height:1.4;">
-        <strong style="color:#0f284e;">Generic AQA Paper 2A Level Descriptors:</strong>
-        <ul style="margin:4px 0 0 0;padding-left:16px;"><li>Level 1 (1–4m): Basic recall/assertion about one factor with minimal chronological depth.</li><li>Level 2 (5–8m): Simple explanation of stated factor and/or alternative factors in one or two cases.</li><li>Level 3 (9–12m): Developed evaluation comparing stated factor vs other factors across 2+ Parts of specification.</li><li>Level 4 (13–16m): Complex multi-factor synthesis weighing relationships across time to reach a sustained judgement.</li></ul>
-      </div>
-      <div style="border:1.4px solid #0f284e;border-left:4px solid #991b1b;border-radius:4px;padding:10px 12px;background:#fffafa;font-size:8.8pt;line-height:1.48;flex:1;">
-        <strong style="color:#991b1b;">Indicative Content &amp; Top-Band Synthesis:</strong><br><br>Weighs War (Loss of Normandy/Bouvines 1204–14 forcing Magna Carta; English Civil War &amp; New Model Army 1642–49; American War 1775–83; WWI munitions women &amp; soldiers’ 1918 Representation of the People Act; post-WWII Empire Windrush migration) against Economy (Scutage, 1381 Poll Tax, 1926/1984 coal), Ideas (Charter, Equality Acts), and Individuals (Montfort, Paine, Pankhursts, Stephenson).
+      <div class="wagoll-prose">
+        <p>War has repeatedly acted as a major turning point in Britain’s relationship between rulers and people since c1170 because military defeats and mass fighting forced governments to make concessions they had previously refused. In the Middle Ages, King John’s loss of Normandy and defeat at Bouvines in 1214 emptied the treasury and pushed angry barons to force Magna Carta on him in 1215. In the seventeenth century, the English Civil War created the politicised New Model Army, led to Charles I’s execution in 1649 and shifted power toward Parliament. Even losing the American War of Independence in 1783 encouraged British critics to question why MPs ruled without fair representation. Most clearly of all, the First World War transformed voting rights, as millions of working-class soldiers and women munitions workers proved their worth, helping pass the 1918 Representation of the People Act. After 1945, post-war labour shortages also drew Commonwealth migrants on ships like Empire Windrush, forcing later debates on civil rights and anti-discrimination laws.</p>
+        <p>However, many huge changes happened during peacetime because of economic pressure and everyday workplace conflict. Medieval peasants revolted in 1381 over the Poll Tax and feudal labour, while nineteenth-century industrial growth created huge factory towns that made Britain’s old voting system impossible to defend in 1832 and 1867. Likewise, the 1888 matchgirls’ strike, the 1926 General Strike, the 1968 Ford strike and the 1984 miners’ strike all reshaped power between workers, employers and governments without a foreign war.</p>
+        <p>Ideas and determined individuals were equally important, because war alone did not decide what rights people demanded. Simon de Montfort called the 1265 Parliament to include townsfolk, Thomas Paine argued forcefully for natural rights in the 1790s, and campaigners such as Emmeline Pankhurst and Millicent Fawcett built decades of suffrage pressure before 1914. Without those existing ideas and organised groups, wartime opportunities in 1649 or 1918 might never have produced lasting reform.</p>
+        <p>Overall, war was not the main factor driving change on its own, since it mostly acted in sharp bursts. Instead, economic shifts and radical ideas built steady pressure over centuries, while wars broke stubborn deadlocks and sped up concessions that campaigners had already demanded.</p>
       </div>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 4 / 5</span></div>
-  </div>
-  <div class="mock-page">
-    <div style="flex:1;display:flex;flex-direction:column;gap:10px;">
-      <div style="border-bottom:2px solid #0f284e;padding-bottom:4px;display:flex;justify-content:space-between;">
-        <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:900;color:#0f284e;margin:0;">Mock 3 Mark Scheme &bull; SPaG &amp; Grading Thresholds</h2>
-        <span style="font-size:8pt;font-weight:900;color:#0f284e;">+4 SPaG Marks</span>
-      </div>
-      <div style="border:1.3px solid #cbd5e1;border-radius:4px;padding:10px 12px;font-size:8.6pt;line-height:1.45;">
-        <strong>Spelling, Punctuation &amp; Grammar (SPaG — up to 4 Marks on Q4):</strong>
-        <ul>
-          <li><strong>0 Marks:</strong> Meaning severely hindered or nothing relevant written.</li>
-          <li><strong>1 Mark (Threshold):</strong> Reasonable accuracy; basic historical vocabulary used clearly.</li>
-          <li><strong>2–3 Marks (Intermediate):</strong> Considerable accuracy; well-structured sentences and varied terminology.</li>
-          <li><strong>4 Marks (High):</strong> Consistent accuracy; sophisticated specialist terms (e.g., <em>scutage, Divine Right, franchise, laissez-faire, statutory</em>) used with precision.</li>
-        </ul>
-      </div>
-      <div style="border:1.3px solid #0f284e;border-radius:4px;padding:10px 12px;background:#f8fafc;font-size:8.6pt;line-height:1.45;">
-        <strong>Indicative Paper 2A Practice Conversion Guide (Out of 44):</strong>
-        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:6px;">
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 9:</strong> 38–44</div>
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 7:</strong> 30–37</div>
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 5:</strong> 22–29</div>
-          <div style="border:1px solid #cbd5e1;padding:6px;background:#fff;"><strong>Grade 4:</strong> 17–21</div>
-        </div>
-      </div>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">Question 4 of 4</span>
     </div>
-    <div class="mock-footer"><span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span><span style="font-weight:900;color:#0f172a;">Page 5 / 5</span></div>
-  </div></body></html>
+  </section>
+
+  <section class="ms-section page-break">
+    <div class="ms-masthead">
+      <span><span class="school-brand-target">The History Department</span> &bull; HistoryStep &bull; The History Revision Hub</span>
+      <span>Mock 3 Mark Scheme &bull; SPaG &amp; Indicative Grade Guide</span>
+    </div>
+
+    <div class="q-header">
+      <h2>SPaG Marking Grid &amp; Indicative Grade Guide</h2>
+      <span class="marks-badge">+4 SPaG Marks on Question 4</span>
+    </div>
+
+    <table class="descriptor-table" aria-label="SPaG Mark Descriptors">
+      <thead>
+        <tr>
+          <th style="width:16%;">Band</th>
+          <th style="width:13%;">Marks</th>
+          <th>Spelling, Punctuation &amp; Grammar Descriptor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background:#f0fdf4;">
+          <td class="lvl-cell" style="color:#166534;">High</td>
+          <td class="marks-cell">4 marks</td>
+          <td>Learners spell and punctuate with consistent accuracy; grammar and effective control of meaning are used accurately throughout; a wide range of specialist terms such as <em>suffrage, militancy, constitutional, New Unionism, solidarity, statutory, franchise</em> is used with precision.</td>
+        </tr>
+        <tr style="background:#f0f9ff;">
+          <td class="lvl-cell" style="color:#075985;">Intermediate</td>
+          <td class="marks-cell">2–3 marks</td>
+          <td>Learners spell and punctuate with considerable accuracy; rules of grammar are used with general control of meaning; a good range of specialist terms is used appropriately. Note: 3/4 is the normal intermediate default.</td>
+        </tr>
+        <tr style="background:#fffbeb;">
+          <td class="lvl-cell" style="color:#92400e;">Threshold</td>
+          <td class="marks-cell">1 mark</td>
+          <td>Learners spell and punctuate with reasonable accuracy; rules of grammar are used with some control so meaning is generally clear; specialist terms are used appropriately where attempted.</td>
+        </tr>
+        <tr style="background:#f8fafc;">
+          <td class="lvl-cell" style="color:#334155;">No Marks</td>
+          <td class="marks-cell">0 marks</td>
+          <td>The learner writes nothing relevant, or errors in spelling, punctuation and grammar severely hinder meaning.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="grade-box">
+      <div class="box-label" style="color:#0f284e;margin-bottom:8px;">Indicative Practice Conversion Guide &mdash; Section A Out of 44 Marks</div>
+      <div class="grade-grid">
+        <div class="grade-card"><strong>Grade 9</strong><span>38–44</span></div>
+        <div class="grade-card"><strong>Grade 8</strong><span>34–37</span></div>
+        <div class="grade-card"><strong>Grade 7</strong><span>30–33</span></div>
+        <div class="grade-card"><strong>Grade 6</strong><span>26–29</span></div>
+        <div class="grade-card"><strong>Grade 5</strong><span>22–25</span></div>
+        <div class="grade-card"><strong>Grade 4</strong><span>17–21</span></div>
+      </div>
+      <p class="grade-note">These indicative thresholds are classroom practice guidance only and do not represent official AQA grade boundaries, which vary each examination series.</p>
+    </div>
+
+    <div class="disclaimer-box">
+      <strong>Independent Practice Resource &bull; Not endorsed by AQA.</strong><br>
+      AQA is a registered trademark of AQA Education. HistoryStep &bull; The History Revision Hub is an independent commercial educational resource and is not affiliated with, sponsored by, or endorsed by AQA Education.
+    </div>
+
+    <div class="ms-footer">
+      <span>Independent Practice Resource &bull; Not endorsed by AQA &bull; Mock 3 Mark Scheme</span>
+      <span class="page-label">SPaG &amp; Grade Guide</span>
+    </div>
+  </section>
+</body>
+</html>
