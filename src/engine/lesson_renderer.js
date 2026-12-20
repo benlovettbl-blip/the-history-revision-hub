@@ -5446,7 +5446,7 @@ export function renderLesson(lesson) {
             const sideTitle = side.title || '';
             const sideText = String(side.text || side.content || '').trim();
             const rawType = String(side.text_type || 'summary').trim().toLowerCase();
-            const isVerbatim = rawType === 'verbatim';
+            const isVerbatim = rawType === 'verbatim' || rawType === 'primary_extract';
             const typeLabel = isVerbatim ? 'Extract' : 'Summary of stated position';
             const sideProv = side.provenance || side.citation || '';
             const sRawImg = cleanSideImg(side);

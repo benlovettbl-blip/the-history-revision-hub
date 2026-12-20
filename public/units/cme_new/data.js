@@ -10424,7 +10424,8 @@ export default {
                   "text": "Foreign Minister Abba Eban met President Johnson on 26 May, who urged Israel not to fire first and promised to try to organise an international convoy through the Straits. After the pact, Israeli leaders believed they faced Egyptian, Jordanian, Syrian and Iraqi forces on three fronts while the convoy plan stalled. Civilians dug trenches, reserves stayed mobilised and many Israelis feared their country could be destroyed if it waited.",
                   "text_type": "summary",
                   "provenance": "Summary of Israeli government records and public reaction, late May 1967; photo LBJ Presidential Library, 26 May 1967.",
-                  "image": "/images/cme_lbj_eban_white_house_may_1967.jpg"
+                  "image": "/images/cme_lbj_eban_white_house_may_1967.jpg",
+                  "image_caption": "Israeli Foreign Minister Abba Eban (centre-left) meeting US President Lyndon B. Johnson at the White House, 26 May 1967."
                 }
               },
               "question": "Look closely at King Hussein walking in combat uniform alongside Nasser and Field Marshal Amer in Cairo, alongside the summary of Israeli reactions in late May 1967. Why would Arab leaders want this united image published, and what private pressures on both sides does the photograph alone leave out?",
@@ -10686,7 +10687,8 @@ export default {
               "text": "Foreign Minister Abba Eban met President Johnson on 26 May, who urged Israel not to fire first and promised to try to organise an international convoy through the Straits. After the pact, Israeli leaders believed they faced Egyptian, Jordanian, Syrian and Iraqi forces on three fronts while the convoy plan stalled. Civilians dug trenches, reserves stayed mobilised and many Israelis feared their country could be destroyed if it waited.",
               "text_type": "summary",
               "provenance": "Summary of Israeli government records and public reaction, late May 1967; photo LBJ Presidential Library, 26 May 1967.",
-              "image": "/images/cme_lbj_eban_white_house_may_1967.jpg"
+              "image": "/images/cme_lbj_eban_white_house_may_1967.jpg",
+              "image_caption": "Israeli Foreign Minister Abba Eban (centre-left) meeting US President Lyndon B. Johnson at the White House, 26 May 1967."
             }
           },
           "question": "Look closely at King Hussein walking in combat uniform alongside Nasser and Field Marshal Amer in Cairo, alongside the summary of Israeli reactions in late May 1967. Why would Arab leaders want this united image published, and what private pressures on both sides does the photograph alone leave out?",
@@ -23262,7 +23264,8 @@ export default {
                   "text": "So first of all let us call the agreement by its real name: an instrument of Palestinian surrender, a Palestinian Versailles. … There are now over two hundred of them [Israeli settlements], principally on hills, promontories and strategic points throughout the West Bank and Gaza. Many will probably shrivel and die, but the largest are designed for permanence. An independent system of roads connects them to Israel, and creates a disabling discontinuity between the main centres of Palestinian population.",
                   "text_type": "verbatim",
                   "provenance": "Edward Said, 'The Morning After', London Review of Books, Vol. 15 No. 20, 21 October 1993.",
-                  "image": "/images/cme_edward_said_2002.jpg"
+                  "image": "/images/cme_edward_said_2002.jpg",
+                  "image_caption": "Palestinian-American scholar and critic of the Oslo Accords Edward Said, photographed in 2002."
                 }
               },
               "question": "Rabin wanted an entity 'less than a state'; Said saw settlements breaking Palestinian land apart. How does the map support each view?",
@@ -24306,7 +24309,8 @@ export default {
               "text": "So first of all let us call the agreement by its real name: an instrument of Palestinian surrender, a Palestinian Versailles. … There are now over two hundred of them [Israeli settlements], principally on hills, promontories and strategic points throughout the West Bank and Gaza. Many will probably shrivel and die, but the largest are designed for permanence. An independent system of roads connects them to Israel, and creates a disabling discontinuity between the main centres of Palestinian population.",
               "text_type": "verbatim",
               "provenance": "Edward Said, 'The Morning After', London Review of Books, Vol. 15 No. 20, 21 October 1993.",
-              "image": "/images/cme_edward_said_2002.jpg"
+              "image": "/images/cme_edward_said_2002.jpg",
+              "image_caption": "Palestinian-American scholar and critic of the Oslo Accords Edward Said, photographed in 2002."
             }
           },
           "question": "Rabin wanted an entity 'less than a state'; Said saw settlements breaking Palestinian land apart. How does the map support each view?",
