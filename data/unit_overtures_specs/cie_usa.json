@@ -10,123 +10,303 @@
   "title": "The United States, 1919–41 — The Big Story",
   "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY D",
   "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
-  "credit": "Archival plates: Ford Highland Park, 1920s Wall Street, Ellis Island, New York Stock Exchange 1929, Migrant Mother 1936 & FDR Inauguration 1933 (Public Domain, verified in Master Rights Register).",
-  "coldOpenSec": 2.2,
-  "actSwellSec": 0.85,
+  "credit": "Archival plates & documents: Ford Highland Park Plant, The Jazz Singer (1927), Coal Miners (Lewis Hine), Wall Street Crash (1929), Chicago Soup Line (1931), Seattle Hooverville (1933), Hoover & FDR Inauguration (1933), US Supreme Court (1937), Detroit Tank Arsenal (1941) • Library of Congress / FSA / NARA (Prohibition 1921, Immigration Quota Cartoon 1921, KKK Washington March 1925, Dust Bowl 1935, Dorothea Lange 1936, CCC Workers) • Public Domain",
+  "coldOpenSec": 2.4,
+  "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
   "finalLingerSec": 3.5,
   "openingTitle": {
-    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1919–1941",
+    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY D • 1919–1941",
     "title": "The United States, 1919–41",
-    "subtitle": "From Roaring Twenties boom and intolerance through the Crash and Depression to FDR’s New Deal"
+    "subtitle": "From Ford’s Model T and Roaring Twenties intolerance to Black Tuesday, the Dust Bowl, and FDR’s New Deal"
   },
   "closingTitle": {
     "eyebrow": "DEPTH STUDY D • 1919–1941",
     "title": "Boom, bust, and the bold rebirth of American government",
-    "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+    "tagline": "Four Focus Points • 12 Lessons • You Decide"
   },
-  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for the United States between the wars (1919–1941). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc: Act 1 (0:00–0:20) warm buoyant upright bass, muted brass, and light piano evoking 1920s optimism and industrial motion; Act 2 (0:20–0:55) stark hollow cello and slow minor piano chords evoking the 1929 Wall Street Crash, empty banks, and Dust Bowl wind; Act 3 (0:55–1:15) resilient swelling strings resolving on a dignified hopeful major-tinted chord evoking New Deal rebuilding and 1941 renewal.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for the United States between the wars (1919–1941). Strictly NO vocals, NO singing, NO humming, NO choir, NO modern synth braaams. Three-act dynamic arc in E minor: Act 1 (0:00–0:28) opens bright and propulsive at 76 BPM with warm upright double bass, rhythmic felt piano chords, and subtle brushed snare pulse capturing 1920s factories and jazz-age optimism; Act 2 (0:28–1:14) darkens sharply through intolerance, Black Tuesday, and Dust Bowl hardship with sparse mournful solo cello and urgent low strings before rising with determined New Deal chamber swells; Act 3 (1:14–1:45) drops percussion cleanly to near-silence for a reflective solo cello, then resolves onto a dignified hopeful open-fifth chord evoking 1941 renewal. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
     "question": "Across 1919–1941, did the New Deal truly solve the Great Depression—or did wartime orders finish what peacetime reform began?",
     "tip": "Pick one turning point—Ford’s Model T, Prohibition, Black Tuesday 1929, the Bonus Army 1932, or Social Security 1935—and defend your instinct.",
     "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
     "keyTopics": [
-      { "index": 0, "num": "Focus 1–2", "title": "1920s Boom & Society (1919–1929)" },
-      { "index": 6, "num": "Focus 3", "title": "Crash & Depression (1929–1933)" },
-      { "index": 9, "num": "Focus 4", "title": "FDR’s New Deal (1933–1941)" }
+      {
+        "index": 0,
+        "num": "Focus 1–2",
+        "title": "1920s Boom & Society (1919–1929)"
+      },
+      {
+        "index": 6,
+        "num": "Focus 3",
+        "title": "Crash & Depression (1929–1933)"
+      },
+      {
+        "index": 9,
+        "num": "Focus 4",
+        "title": "FDR’s New Deal (1933–1941)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. The 1920s Boom (1919–1929)",
-      "eraBadge": "1919–1929",
+      "label": "1. Steel Hands & Credit",
+      "eraBadge": "1919–1941",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "warm, poised British documentary narrator conveying rising energy and historical precision, steady broadcast volume",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.5,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 40,
-      "text": "1919. While Europe counted its war debts, Henry Ford’s moving belts rolled out a black Model T every ten seconds. Easy credit and Republican tax cuts launched the loudest shopping boom the world had ever seen."
+      "objectPosition": "36% 42%",
+      "startScale": 2.04,
+      "scale": 1.72,
+      "originX": 36,
+      "originY": 42,
+      "pauseAfterSec": 0.08,
+      "text": "1919. While Europe counted its war debts, Henry Ford’s moving belts rolled out a Model T every ten seconds—turning luxury cars into everyday goods.",
+      "ttsText": "Nineteen nineteen. While Europe counted its war debts, Henry Ford’s moving belts rolled out a Model T every ten seconds—turning luxury cars into everyday goods."
     },
     {
       "id": "b2",
-      "label": "2. Jazz, Flappers & Intolerance (1920s)",
-      "eraBadge": "1920–1929",
-      "speaker": "Chronicle Lens",
+      "label": "2. The 1920s Boom",
+      "eraBadge": "THE BOOM • 1919–1929",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, reflective British documentary narrator balancing vitality with sober weight, steady broadcast volume",
-      "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.48,
-      "scale": 1.22,
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.04,
       "originX": 50,
-      "originY": 40,
-      "text": "Behind jazz clubs and Hollywood talkies ran a darker America. Prohibition bred Al Capone’s gang wars, strict quotas shut out newcomers, and four million joined a revived Ku Klux Klan."
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Step back to 1920s America. Republican tax cuts, protective tariffs, bold advertising, and easy credit launched the loudest consumer boom the world had ever seen.",
+      "ttsText": "Step back to nineteen-twenties America. Republican tax cuts, protective tariffs, bold advertising, and easy credit launched the loudest consumer boom the world had ever seen."
     },
     {
       "id": "b3",
-      "label": "3. Black Tuesday (October 1929)",
-      "eraBadge": "1929",
+      "label": "3. Jazz, Talkies & Flappers",
+      "eraBadge": "ROARING TWENTIES • 1920–1929",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "grave, taut British documentary narrator marking a sudden historic crash, steady broadcast volume",
-      "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.5,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 40,
-      "text": "October 1929. Built on borrowed margin bets and unsold goods, Wall Street snapped in one terrifying week. Sixteen million shares plunged on Black Tuesday, dragging five thousand banks down with them."
+      "style": "lively, poised British documentary narrator evoking cultural energy with crisp historical balance, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+          "label": "The Jazz Singer • 1927",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
+          "label": "Charleston Dancers • 1920s",
+          "objectPosition": "50% 35%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Radios crackled inside living rooms, Hollywood launched talking pictures, and jazz swept city dance halls. Women won the vote in 1920 and flappers challenged old rules—though rural traditions and lower pay endured.",
+      "ttsText": "Radios crackled inside living rooms, Hollywood launched talking pictures, and jazz swept city dance halls. Women won the vote in nineteen twenty and flappers challenged old rules—though rural traditions and lower pay endured."
     },
     {
       "id": "b4",
-      "label": "4. Depression & Dust Bowl (1930–1933)",
-      "eraBadge": "1930–1933",
-      "speaker": "Chronicle Lens",
+      "label": "4. Left Behind in the Boom",
+      "eraBadge": "HIDDEN POVERTY • 1919–1929",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "quiet, deeply compassionate British documentary narrator honouring human hardship, steady broadcast volume",
-      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
-      "objectPosition": "50% 25%",
-      "startScale": 1.48,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 35,
-      "text": "Twelve million stood idle in freezing breadlines and scrap-wood Hoovervilles. On the Great Plains, towering black dust storms drove ruined Okie families westward along Route 66 toward California."
+      "style": "measured, incisive British female archivist uncovering the hidden human cost behind prosperity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
+          "label": "Coal Miners • Old Industries",
+          "objectPosition": "50% 40%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+          "label": "Chicago Tenements • Great Migration",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Yet prosperity passed millions by. Falling crop prices ruined farmers, coal and textile wages shrank, and Black families fleeing Southern segregation met crowded tenements and unequal pay in northern cities."
     },
     {
       "id": "b5",
-      "label": "5. FDR’s New Deal (1933–1937)",
-      "eraBadge": "1933–1937",
+      "label": "5. Prohibition & Quotas",
+      "eraBadge": "DIVIDED AMERICA • 1919–1929",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "assured, energetic British documentary narrator reflecting bold reform, steady broadcast volume",
-      "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
-      "objectPosition": "50% 28%",
-      "startScale": 1.48,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 35,
-      "text": "March 1933. Franklin Roosevelt calmed panic with Sunday fireside chats and launched his Hundred Days. Dams, forests, union rights, and America’s first federal pensions gave millions back hope."
+      "style": "engaged, solemn British documentary narrator contrasting Roaring Twenties nightlife with lawlessness and exclusion, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+          "label": "Prohibition Enforcement • 1921",
+          "objectPosition": "52% 45%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
+          "label": "3% Quota Cartoon • 1921",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Beneath the glitter lay bitter division. Prohibition fuelled hidden speakeasies and Al Capone’s gang wars, while the Red Scare, Sacco and Vanzetti, and harsh quota laws slammed America’s gates against newcomers."
     },
     {
       "id": "b6",
-      "label": "6. Arsenal of Democracy (1939–1941)",
-      "eraBadge": "1939–1941",
-      "speaker": "Chronicle Lens",
+      "label": "6. Fear, Faith & the Klan",
+      "eraBadge": "INTOLERANCE • 1919–1927",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "measured, resonant British documentary narrator delivering the closing verdict, steady broadcast volume",
+      "style": "grave, steady British female archivist confronting racial violence and cultural conflict with clear authority, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+          "label": "KKK March, Washington • 1925",
+          "objectPosition": "50% 62%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+          "label": "Red Scare Cartoon • 1919",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.72,
+      "text": "Four million joined a revived Ku Klux Klan marching openly down Washington’s avenues. Jim Crow violence terrorised the South, while the 1925 Monkey Trial exposed a nation fiercely divided over race, faith, and modern life.",
+      "ttsText": "Four million joined a revived Ku Klux Klan marching openly down Washington’s avenues. Jim Crow violence terrorised the South, while the nineteen twenty-five Monkey Trial exposed a nation fiercely divided over race, faith, and modern life."
+    },
+    {
+      "id": "b7",
+      "label": "7. Black Tuesday & Crash",
+      "eraBadge": "GREAT DEPRESSION • 1929–1932",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "grave, authoritative British documentary narrator tracing sudden financial collapse to human hardship, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+          "label": "Wall Street Crash • Oct 1929",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+          "label": "Chicago Soup Line • 1931",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "October 1929. Built on borrowed margin bets and unsold goods, Wall Street snapped on Black Tuesday. Five thousand banks collapsed and twelve million stood jobless while President Hoover clung to rugged individualism.",
+      "ttsText": "October nineteen twenty-nine. Built on borrowed margin bets and unsold goods, Wall Street snapped on Black Tuesday. Five thousand banks collapsed and twelve million stood jobless while President Hoover clung to rugged individualism."
+    },
+    {
+      "id": "b8",
+      "label": "8. Hoovervilles & Dust Bowl",
+      "eraBadge": "CRISIS & MIGRATION • 1930–1936",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "compassionate, steady British female archivist pairing urban shanty towns with Dust Bowl upheaval, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+          "label": "Seattle Hooverville • 1933",
+          "objectPosition": "50% 54%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+          "label": "Black Blizzard, Texas • 1935",
+          "objectPosition": "50% 52%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Evicted families packed into scrap-wood Hoovervilles as the 1932 Bonus Army was driven from Washington. On the Great Plains, towering Dust Bowl storms drove ruined families westward toward California.",
+      "ttsText": "Evicted families packed into scrap-wood Hoovervilles as the nineteen thirty-two Bonus Army was driven from Washington. On the Great Plains, towering Dust Bowl storms drove ruined families westward toward California."
+    },
+    {
+      "id": "b9",
+      "label": "9. FDR’s New Deal",
+      "eraBadge": "RELIEF & REFORM • 1933–1937",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator conveying urgent federal action and renewed hope, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+          "label": "Hoover & FDR • March 1933",
+          "objectPosition": "52% 28%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
+          "label": "CCC Road Builders • 1930s",
+          "objectPosition": "50% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "March 1933. Franklin D. Roosevelt calmed panic with Sunday fireside chats and launched his Hundred Days—building the CCC, TVA, AAA, WPA jobs, and Social Security pensions.",
+      "ttsText": "March nineteen thirty-three. Franklin D. Roosevelt calmed panic with Sunday fireside chats and launched his Hundred Days—building the C C C, T V A, A A A, W P A jobs, and Social Security pensions."
+    },
+    {
+      "id": "b10",
+      "label": "10. Critics, Courts & Limits",
+      "eraBadge": "OPPOSITION & REALITY • 1935–1939",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+          "label": "US Supreme Court • 1937",
+          "objectPosition": "50% 58%"
+        },
+        {
+          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+          "label": "Migrant Mother • 1936",
+          "objectPosition": "50% 35%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Yet fierce critics struck back—from Republicans and Huey Long to a Supreme Court that overturned key laws. Even as Dorothea Lange photographed families still in need, millions of Black workers and sharecroppers waited outside full recovery."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1919–1941 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
       "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
-      "objectPosition": "50% 35%",
+      "objectPosition": "50% 50%",
       "startScale": 1.48,
-      "scale": 1.2,
+      "scale": 1,
       "originX": 50,
-      "originY": 40,
-      "text": "Yet nine million stayed idle in 1939. Only 1941 Lend-Lease orders and global war production silenced the Depression for good—leaving the United States transformed forever."
+      "originY": 50,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "Yet nine million stayed idle in 1939 until 1941 Lend-Lease and wartime orders finally ended the slump. Did FDR’s New Deal save America—or did war finish what reform began? You decide.",
+      "ttsText": "Yet nine million stayed idle in nineteen thirty-nine until nineteen forty-one Lend-Lease and wartime orders finally ended the slump. Did F D R’s New Deal save America—or did war finish what reform began? You decide."
     }
   ]
 }

@@ -10,22 +10,22 @@
   "title": "Superpower Relations, 1943–72 — The Big Story",
   "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6",
   "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
-  "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1943–1972).",
-  "coldOpenSec": 2.2,
-  "actSwellSec": 0.85,
+  "credit": "Archival plates & diplomatic records: US Signal Corps (Tehran 1943, Potsdam 1945, PD), USAAF (Hiroshima 1945, PD), Fulton Missouri (1946, PD), Clifford Berryman Cartoon (1947, PD), USAF (Berlin Airlift 1948, PD), US DoE (Castle Bravo 1954, PD), NASA (Sputnik 1 1957, PD), CIA / NPIC (Cuba U-2 1962, PD), US Navy (Cuba Quarantine 1962, PD), JFK Library (Test Ban Treaty 1963, PD), White House / NARA (SALT I Moscow 1972, PD) & Archival Press Collections (Budapest 1956, Checkpoint Charlie 1961, Prague 1968, PD)",
+  "coldOpenSec": 2.4,
+  "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
   "finalLingerSec": 3.5,
   "openingTitle": {
-    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6 • 1943–1972",
+    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • OPTION 6 • 1943–1972",
     "title": "Superpower Relations, 1943–72",
-    "subtitle": "From the wartime Grand Alliance to Berlin, Hungary, Cuba, Prague Spring, and SALT 1"
+    "subtitle": "From the wartime Grand Alliance at Tehran and Potsdam to Berlin, Hungary, Cuba, Prague, and SALT 1"
   },
   "closingTitle": {
-    "eyebrow": "4HI1/01 • Option 6 • 1943–1972",
+    "eyebrow": "4HI1/01 • OPTION 6 • 1943–1972",
     "title": "How wartime allies slid into nuclear rivalry—and stepped back toward Détente",
-    "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/01"
+    "tagline": "Five Key Topics • 12 Lessons • You Decide"
   },
-  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for the Cold War (1943–1972). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc in D minor: Act 1 (0:00–0:20) austere cello and distant piano echoing post-1945 ruin and uneasy truce; Act 2 (0:20–0:55) taut muted strings and pulsing double-bass capturing Berlin, Cuba, and Cold War brinkmanship; Act 3 (0:55–1:15) calm reflective strings resolving cautiously on a warm open chord for 1972 Détente.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige geopolitical documentary trailer score for the Cold War (1943–1972). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor resolving to austere D major: Act 1 (0:00–0:26) opens poised yet uneasy at 70 BPM with plucked upright double bass, brooding solo cello, and spare muted piano chords for Tehran, Potsdam, and Hiroshima; Act 2 (0:26–1:14) builds taut global tension across Berlin, Hungary, the arms race, Cuba, and Prague with crisp string ostinatos, restrained woodwinds, and dry snare-rim pulses rising to 92 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a reflective solo cello and warm sustained low strings settle onto a clear, resonant open-fifth final chord for May 1972 SALT 1. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
     "question": "Across 1943–1972, what drove Cold War crises more strongly: ideological mistrust between capitalism and communism, security fears over borders, or the nuclear arms race?",
@@ -52,93 +52,246 @@
   "beats": [
     {
       "id": "b1",
-      "label": "1. Ideology & the Tehran Conference",
-      "eraBadge": "1943–1972",
+      "label": "1. Uneasy Allies",
+      "eraBadge": "TEHRAN • NOV 1943",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
+      "objectPosition": "50% 42%",
+      "startScale": 1.98,
+      "scale": 1.66,
       "originX": 50,
-      "originY": 45,
-      "text": "By summer 1941, German armies drove east across Europe, forcing bitter rivals into an uneasy wartime pact. When Allied leaders met to plan post-war peace, old fears threatened to break their fragile bond."
+      "originY": 42,
+      "pauseAfterSec": 0.08,
+      "text": "Tehran, November 1943. Stalin, Roosevelt, and Churchill posed together on an embassy veranda, united against Nazi Germany—bound to build a lasting peace?",
+      "ttsText": "Tehran, November nineteen forty-three. Stalin, Roosevelt, and Churchill posed together on an embassy veranda, united against Nazi Germany—bound to build a lasting peace?"
     },
     {
       "id": "b2",
-      "label": "2. Soviet Satellite States, Iron Cu",
-      "eraBadge": "5 Mar 1946",
-      "speaker": "Chronicle Lens",
+      "label": "2. Potsdam Faultlines",
+      "eraBadge": "WAR’S END • 1945",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
-      "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+      "objectPosition": "50% 42%",
+      "scale": 1.04,
       "originX": 50,
-      "originY": 45,
-      "text": "By early 1946, Soviet troops still held the ruined towns of Eastern Europe months after peace returned. As Stalin tightened control over those states, Western leaders faced a stark choice over how to answer Moscow."
+      "originY": 42,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "By Potsdam in July 1945, the smiles had chilled. Ideological mistrust between capitalism and communism, disputes over Poland and Germany, and Truman’s secret atom bomb tore the Grand Alliance apart.",
+      "ttsText": "By Potsdam in July nineteen forty-five, the smiles had chilled. Ideological mistrust between capitalism and communism, disputes over Poland and Germany, and Truman’s secret atom bomb tore the Grand Alliance apart."
     },
     {
       "id": "b3",
-      "label": "3. The Berlin Blockade, Airlift & F",
-      "eraBadge": "Jan–Jun 1948",
+      "label": "3. The Atomic Shadow",
+      "eraBadge": "1945–1972",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
+      "style": "engaged, vivid British documentary narrator widening the canvas across three decades, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l01_b5_hiroshima_cloud_1945.jpg",
+      "objectPosition": "50% 34%",
+      "startScale": 1.04,
       "scale": 1.2,
       "originX": 50,
-      "originY": 45,
-      "text": "By spring 1948, West Berlin sat like a lonely island deep inside Soviet-held land. As Western leaders pushed ahead with money and trade reforms, Stalin weighed how hard he dared strike back."
+      "originY": 34,
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "From Hiroshima’s atomic cloud in August 1945 to Moscow’s SALT 1 signing in May 1972, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war.",
+      "ttsText": "From Hiroshima’s atomic cloud in August nineteen forty-five to Moscow’s SALT One signing in May nineteen seventy-two, Washington and Moscow waged nearly three decades of superpower rivalry—everything short of direct war."
     },
     {
       "id": "b4",
-      "label": "4. The Warsaw Pact & Hungarian Upri",
-      "eraBadge": "1943–1972",
-      "speaker": "Chronicle Lens",
+      "label": "4. Iron Curtain & Aid",
+      "eraBadge": "EUROPE DIVIDED • 1946–48",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
-      "image": "/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 45,
-      "text": "Seven years after Soviet rule gripped Eastern Europe, living standards fell and anger simmered across Hungary. When sudden hope from Moscow lit bold calls for freedom, the Kremlin had to choose between reform and force."
+      "style": "crisp, incisive British female archivist tracing European polarisation at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
+          "label": "Churchill & Truman • Mar 1946",
+          "objectPosition": "50% 42%"
+        },
+        {
+          "image": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
+          "label": "Truman Doctrine • 1947",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "As Stalin built Soviet satellite states across Eastern Europe, Churchill warned of an Iron Curtain. Truman answered with containment and Marshall Plan billions, while Stalin tightened control through Cominform."
     },
     {
       "id": "b5",
-      "label": "5. Castro, Bay of Pigs & Cuban Miss",
-      "eraBadge": "1943–1972",
+      "label": "5. Berlin Blockade & NATO",
+      "eraBadge": "BERLIN • 1948–49",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 45,
-      "text": "While Cold War foes stood locked in Europe, a 1959 island revolt brought Soviet power close to US shores. When White House anger drove the new state towards Moscow, one fierce clash pushed the world near atomic war."
+      "style": "crisp, energetic British documentary narrator capturing the high-stakes Berlin Airlift, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+          "label": "Tempelhof Airlift • 1948",
+          "objectPosition": "50% 55%"
+        },
+        {
+          "image": "/images/aqa_cold_war/l04_b2_c54_skymaster_unloading_1948.jpg",
+          "label": "Allied Cargo Supplies • 1948–49",
+          "objectPosition": "50% 52%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "In June 1948, Stalin sealed road and rail links into West Berlin. Eleven months of round-the-clock Allied airlift flights broke the blockade, split Germany in two, and led to NATO.",
+      "ttsText": "In June nineteen forty-eight, Stalin sealed road and rail links into West Berlin. Eleven months of round-the-clock Allied airlift flights broke the blockade, split Germany in two, and led to NATO."
     },
     {
       "id": "b6",
-      "label": "6. Détente — Nixon’s Visit to China",
-      "eraBadge": "1969–1971",
-      "speaker": "Chronicle Lens",
+      "label": "6. Arms Race & Hungary",
+      "eraBadge": "ESCALATION • 1949–56",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
-      "image": "/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
+      "style": "sharp, dramatic British female archivist contrasting nuclear build-up with the crushing of Hungary, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
+          "label": "Hydrogen Bomb Test • 1954",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_cold_war/l08_b2_stalin_boots_budapest_1956.jpg",
+          "label": "Budapest Uprising • 1956",
+          "objectPosition": "50% 46%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "The USSR answered with atomic weapons and the Warsaw Pact. Though Khrushchev spoke of Peaceful Coexistence, Soviet tanks crushed Hungary’s 1956 uprising the moment Budapest tried to leave.",
+      "ttsText": "The U S S R answered with atomic weapons and the Warsaw Pact. Though Khrushchev spoke of Peaceful Coexistence, Soviet tanks crushed Hungary’s nineteen fifty-six uprising the moment Budapest tried to leave."
+    },
+    {
+      "id": "b7",
+      "label": "7. Space & Berlin Wall",
+      "eraBadge": "CRISIS • 1957–61",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "urgent, commanding British documentary narrator connecting orbital rockets to concrete borders in Berlin, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l09_b4_checkpoint_charlie_1961.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
+          "label": "Sputnik 1 Orbit • 1957",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_cold_war/l09_b4_checkpoint_charlie_1961.jpg",
+          "label": "Checkpoint Charlie • Oct 1961",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Sputnik’s 1957 launch raised terror of Soviet missiles. Then in August 1961, East Germany sealed Berlin behind concrete—triggering a tense tank standoff with US forces at Checkpoint Charlie.",
+      "ttsText": "Sputnik’s nineteen fifty-seven launch raised terror of Soviet missiles. Then in August nineteen sixty-one, East Germany sealed Berlin behind concrete—triggering a tense tank standoff with U S forces at Checkpoint Charlie."
+    },
+    {
+      "id": "b8",
+      "label": "8. Thirteen Days in Cuba",
+      "eraBadge": "NUCLEAR BRINK • OCT 1962",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "focused, dramatic British female archivist exposing aerial intelligence and naval brinkmanship, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
+          "label": "U-2 Cuba Intel • Oct 1962",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+          "label": "Naval Quarantine • Nov 1962",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "After Castro’s revolution and the failed Bay of Pigs invasion, U-2 spy planes spotted Soviet nuclear missiles in Cuba. For thirteen terrifying days, Kennedy’s naval blockade held the world on the brink.",
+      "ttsText": "After Castro’s revolution and the failed Bay of Pigs invasion, U-Two spy planes spotted Soviet nuclear missiles in Cuba. For thirteen terrifying days, Kennedy’s naval blockade held the world on the brink."
+    },
+    {
+      "id": "b9",
+      "label": "9. Thaw & Prague Spring",
+      "eraBadge": "CONTRADICTION • 1963–68",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, vivid British documentary narrator contrasting arms-control diplomacy with armoured repression in Prague, steady energetic broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg",
+          "label": "Test Ban Treaty • 1963",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+          "label": "Prague Invasion • Aug 1968",
+          "objectPosition": "48% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.78,
+      "text": "Shocked by Cuba, both powers installed the Hotline and signed the 1963 Test Ban Treaty. Yet in August 1968, Brezhnev sent Warsaw Pact tanks into Prague to crush Dubček’s reforms.",
+      "ttsText": "Shocked by Cuba, both powers installed the Hotline and signed the nineteen sixty-three Test Ban Treaty. Yet in August nineteen sixty-eight, Brezhnev sent Warsaw Pact tanks into Prague to crush Dubček’s reforms."
+    },
+    {
+      "id": "b10",
+      "label": "10. Pressure for Détente",
+      "eraBadge": "SHIFT • 1968–72",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l12_b2_andrei_sakharov.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 38%",
+      "startScale": 0.96,
+      "scale": 1.04,
       "originX": 50,
-      "originY": 45,
-      "text": "After years of costly arms races and bitter crises, both Cold War rivals entered a new decade needing calm. Yet as leaders finally met to limit deadly weapons, deep mistrust tested how far peace could really go."
+      "originY": 38,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "By 1969, crushing arms bills, Vietnam strain, Soviet economic slowdown, and Nixon’s dramatic opening to China pushed both exhausted superpowers back toward the negotiating table.",
+      "ttsText": "By nineteen sixty-nine, crushing arms bills, Vietnam strain, Soviet economic slowdown, and Nixon’s dramatic opening to China pushed both exhausted superpowers back toward the negotiating table."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1943–1972 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l12_b5_salt1_signing_moscow_1972.jpg",
+      "objectPosition": "50% 62%",
+      "startScale": 1.54,
+      "scale": 1,
+      "originX": 50,
+      "originY": 62,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "In May 1972, Nixon and Brezhnev signed SALT 1 in Moscow. Across 1943 to 1972, what drove Cold War crises most strongly: ideology, border security, or the nuclear arms race? You decide.",
+      "ttsText": "In May nineteen seventy-two, Nixon and Brezhnev signed SALT One in Moscow. Across nineteen forty-three to nineteen seventy-two, what drove Cold War crises most strongly: ideology, border security, or the nuclear arms race? You decide."
     }
   ]
 }

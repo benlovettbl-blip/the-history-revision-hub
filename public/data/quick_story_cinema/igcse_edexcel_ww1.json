@@ -5,7 +5,7 @@
     {
       "lessonId": "lesson_1",
       "num": 1,
-      "shortTitle": "The Alliance System: Triple Alliance & Tri",
+      "shortTitle": "The Alliance System: Triple Alliance & Triple Entente",
       "takeaway": "Rival alliances divided Europe into the Triple Alliance and Triple Entente by 1907.",
       "cover": {
         "title": "The Alliance System: Triple Alliance & Triple Entente (1905–14)",
@@ -23,15 +23,15 @@
           "date": "1882–1894",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "By the 1890s, Europe’s",
-            "sub": "By the 1890s, Europe’s great powers were",
+            "title": "The Triple Alliance & Franco-Russian Pact",
+            "sub": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Triple Alliance &",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Ending Splendid Isolation & the Entente",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -41,15 +41,15 @@
           "date": "1894–1904",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Throughout the late",
-            "sub": "Throughout the late nineteenth century,",
+            "title": "Ending Splendid Isolation & the Entente",
+            "sub": "Why did Britain abandon Splendid Isolation and sign the Entente Cordiale in 1904?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Ending Splendid",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "The Anglo-Russian Agreement & Triple",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "gold"
           }
         },
@@ -59,15 +59,15 @@
           "date": "1904–1907",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "For decades, Britain",
-            "sub": "For decades, Britain and Russia had clashed",
+            "title": "The Anglo-Russian Agreement & Triple",
+            "sub": "How did the 1907 Anglo-Russian Agreement complete the Triple Entente?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Anglo-Russian",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Fear of Encirclement & Mutual Suspicion",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "red"
           }
         },
@@ -77,15 +77,15 @@
           "date": "1907–1914",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "While London and Paris",
-            "sub": "While London and Paris claimed their",
+            "title": "Fear of Encirclement & Mutual Suspicion",
+            "sub": "Why did German leaders fear encirclement by Britain, France, and Russia?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Fear of Encirclement &",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "How Alliances Turned Local Crises Global",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -95,15 +95,15 @@
           "date": "1905–1914",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Before 1914, many",
-            "sub": "Before 1914, many politicians claimed that",
+            "title": "How Alliances Turned Local Crises Global",
+            "sub": "How did rival alliances make a major war across Europe harder to contain?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "How Alliances Turned",
-            "sub": "This turning point reshaped the conflict",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This turning point reshaped the conflict.",
             "tone": "gold"
           }
         },
@@ -115,19 +115,19 @@
             {
               "kicker": "TRIGGER",
               "title": "The Triple Alliance",
-              "sub": "By the 1890s, Europe’s great powers",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Anglo-Russian",
-              "sub": "For decades, Britain and Russia had",
+              "title": "The Anglo-Russian Agreement",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "How Alliances",
-              "sub": "Rival alliances divided Europe into",
+              "title": "How Alliances Turned Local",
+              "sub": "Rival alliances divided Europe into the Triple Alliance and Triple Entente by 1907.",
               "tone": "gold"
             }
           ]
@@ -136,7 +136,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. The Alliance System: Triple ",
+          "label": "1. The Alliance System: Triple",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Triple Alliance & Fran",
+          "label": "2. The Triple Alliance",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
@@ -172,7 +172,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "By the 1890s, Europe’s great powers were bound together by the Alliance System . In 1882, Germany, Austria-Hungary, and Italy had signed the defensive Triple Alliance ."
+          "subtitle": "By the 1890s, Europe’s great powers were bound together by the Alliance System. In 1882, Germany, Austria-Hungary, and Italy had signed the defensive Triple Alliance."
         },
         {
           "id": "b2",
@@ -180,7 +180,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_b2_entente_cordiale_1904.jpg",
-          "caption": "Bernard Partridge’s 1904 Punch cartoon celebrating the Entente Cordiale between Britain and France while Germany watches resentfully (Public",
+          "caption": "Bernard Partridge’s 1904 Punch cartoon celebrating the Entente Cordiale between Britain and France while Germany watches resentfully (Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -196,7 +196,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Ending Splendid Isolation ",
+          "label": "4. Ending Splendid Isolation & the",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
@@ -212,15 +212,15 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Throughout the late nineteenth century, Britain had avoided European alliances under a policy called Splendid Isolation . Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental quarrels."
+          "subtitle": "Throughout the late nineteenth century, Britain had avoided European alliances under a policy called Splendid Isolation. Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental quarrels."
         },
         {
           "id": "b4",
-          "label": "5. The Anglo-Russian Agreemen",
+          "label": "5. The Anglo-Russian Agreement",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
-          "caption": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871), depicting Alsace in black mourning with a tiny French tricolour co",
+          "caption": "Oil painting by Alsatian-born French artist Jean-Jacques Henner, 1871 (Musée national Jean-Jacques Henner, Paris).",
           "sourceTag": "1904–1907",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
@@ -252,11 +252,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Encouraged by France, British and Russian diplomats met to settle old colonial quarrels. In August 1907 , they signed the Anglo-Russian Agreement , dividing influence in Persia and promising respect for Afghanistan and Tibet."
+          "subtitle": "Encouraged by France, British and Russian diplomats met to settle old colonial quarrels. In August 1907, they signed the Anglo-Russian Agreement, dividing influence in Persia and promising respect for Afghanistan and Tibet."
         },
         {
           "id": "b6",
-          "label": "7. Fear of Encirclement & Mut",
+          "label": "7. Fear of Encirclement & Mutual",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
@@ -272,7 +272,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called fear of encirclement ."
+          "subtitle": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap. From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany—what Germans called fear of encirclement."
         },
         {
           "id": "b7",
@@ -377,7 +377,7 @@
     {
       "lessonId": "lesson_2",
       "num": 2,
-      "shortTitle": "Imperial Rivalry & the Anglo-German Naval ",
+      "shortTitle": "Imperial Rivalry & the Anglo-German Naval Race",
       "takeaway": "Imperial rivalry and the Anglo-German Dreadnought naval race inflamed pre-1914 distrust.",
       "cover": {
         "title": "Imperial Rivalry & the Anglo-German Naval Race (1905–14)",
@@ -395,15 +395,15 @@
           "date": "1897–1905",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Until 1890, Chancellor",
-            "sub": "Until 1890, Chancellor Otto von Bismarck",
+            "title": "Kaiser Wilhelm II & Weltpolitik",
+            "sub": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Kaiser Wilhelm II &",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Colonial Tensions & Imperial Competition",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -413,15 +413,15 @@
           "date": "1905–1906",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Because Germany unified",
-            "sub": "Because Germany unified only in 1871, it",
+            "title": "Colonial Tensions & Imperial Competition",
+            "sub": "Why did colonial tensions grow between Germany, Britain, and France?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Colonial Tensions &",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Admiral Tirpitz & the German Naval Laws",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "gold"
           }
         },
@@ -431,15 +431,15 @@
           "date": "1906–1909",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Nothing alarmed Britain",
-            "sub": "Nothing alarmed Britain more than Germany’s",
+            "title": "Admiral Tirpitz & the German Naval Laws",
+            "sub": "Why did Admiral Tirpitz’s German Naval Laws alarm Britain so deeply?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Admiral Tirpitz & the",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "HMS Dreadnought & the Anglo-German Naval",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "red"
           }
         },
@@ -449,15 +449,15 @@
           "date": "1909–1912",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "In February 1906 ,",
-            "sub": "In February 1906 , Britain launched HMS",
+            "title": "HMS Dreadnought & the Anglo-German Naval",
+            "sub": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "HMS Dreadnought & the",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "European Rearmament on Land & Sea",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -467,15 +467,15 @@
           "date": "1912–1914",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Alongside warships,",
-            "sub": "Alongside warships, European rearmament",
+            "title": "European Rearmament on Land & Sea",
+            "sub": "How did European rearmament by 1914 increase the likelihood of war?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "European Rearmament on",
-            "sub": "This turning point reshaped the conflict",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This turning point reshaped the conflict.",
             "tone": "gold"
           }
         },
@@ -486,20 +486,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Kaiser Wilhelm II &",
-              "sub": "Until 1890, Chancellor Otto von",
+              "title": "Kaiser Wilhelm II & Weltpolitik",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Admiral Tirpitz &",
-              "sub": "Nothing alarmed Britain more than",
+              "title": "Admiral Tirpitz & the German",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "European Rearmament",
-              "sub": "Imperial rivalry and the Anglo-German",
+              "title": "European Rearmament on Land",
+              "sub": "Imperial rivalry and the Anglo-German Dreadnought naval race inflamed pre-1914 distrust.",
               "tone": "gold"
             }
           ]
@@ -508,7 +508,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Imperial Rivalry & the Anglo",
+          "label": "1. Imperial Rivalry & the Anglo-German",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
@@ -528,7 +528,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Kaiser Wilhelm II & Weltpo",
+          "label": "2. Kaiser Wilhelm II & Weltpolitik",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
@@ -552,7 +552,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l02_b1_spithead_fleet_1897.jpg",
-          "caption": "Royal Navy warships assembled at the 1897 Spithead Fleet Review, displaying the global maritime supremacy Berlin sought to rival (Public Dom",
+          "caption": "Royal Navy warships assembled at the 1897 Spithead Fleet Review, displaying the global maritime supremacy Berlin sought to rival (Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -564,11 +564,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted Weltpolitik —\"World Policy\"—declaring that Germany deserved \"a place in the sun\". Under Kaiser Wilhelm II’s foreign policy , Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain."
+          "subtitle": "Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted Weltpolitik —\"World Policy\"—declaring that Germany deserved \"a place in the sun\". Under Kaiser Wilhelm II’s foreign policy, Germany demanded colonial territory, overseas trade markets, and global respect equal to Britain."
         },
         {
           "id": "b3",
-          "label": "4. Colonial Tensions & Imperi",
+          "label": "4. Colonial Tensions & Imperial",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l02_b3_sms_nassau_fleet.jpg",
@@ -578,33 +578,33 @@
           "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 46.38,
-          "durSec": 16.52,
+          "durSec": 14.15,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable colonies in East Africa, South-West."
+          "subtitle": "Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires. Britain and France controlled vast empires across Africa and Asia. Germany was left smaller colonies in East Africa, South-West Africa, and the Pacific."
         },
         {
           "id": "b4",
-          "label": "5. Admiral Tirpitz & the Germ",
+          "label": "5. Admiral Tirpitz & the German Naval",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
-          "caption": "Launch of the British dreadnought HMS Neptune in 1909, built during the height of public cries of \"We want eight, and we won’t wait!\" (Publi",
+          "caption": "Launch of British Dreadnought HMS Neptune at Portsmouth, 1909—symbolising the Royal Navy fleet guarding Atlantic convoys and North Sea lanes (Public Domain).",
           "sourceTag": "1906–1909",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 62.9,
+          "startSec": 60.53,
           "durSec": 12.85,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, Admiral Tirpitz persuaded the German Reichstag to pass the German Naval Laws , ordering dozens of modern battleships."
+          "subtitle": "Nothing alarmed Britain more than Germany’s decision to challenge the seas. In 1898 and 1900, Admiral Tirpitz persuaded the German Reichstag to pass the German Naval Laws, ordering dozens of modern battleships."
         },
         {
           "id": "b5",
@@ -617,7 +617,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 75.75,
+          "startSec": 73.38,
           "durSec": 11.83,
           "isPullBack": false,
           "scale": 1.12,
@@ -628,7 +628,7 @@
         },
         {
           "id": "b6",
-          "label": "7. HMS Dreadnought & the Angl",
+          "label": "7. HMS Dreadnought & the Anglo-German",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
@@ -637,14 +637,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 87.58,
+          "startSec": 85.21,
           "durSec": 16.64,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In February 1906 , Britain launched HMS Dreadnought , a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight."
+          "subtitle": "In February 1906, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat. Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight."
         },
         {
           "id": "b7",
@@ -657,7 +657,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 104.22,
+          "startSec": 101.85,
           "durSec": 8.04,
           "isPullBack": false,
           "scale": 1.12,
@@ -668,7 +668,7 @@
         },
         {
           "id": "b8",
-          "label": "9. European Rearmament on Lan",
+          "label": "9. European Rearmament on Land & Sea",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
@@ -677,7 +677,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 112.25,
+          "startSec": 109.88,
           "durSec": 12.58,
           "isPullBack": false,
           "scale": 1.3,
@@ -697,7 +697,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 124.83,
+          "startSec": 122.46,
           "durSec": 9.98,
           "isPullBack": true,
           "scale": 1,
@@ -743,13 +743,13 @@
       "lessonNum": 2,
       "lessonCode": "KT 1.2",
       "ktBadge": "KT 1.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l02_cinema.mp3?v=0b93bbf5",
-      "durationSec": 134.8
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l02_cinema.mp3?v=1d0d386a",
+      "durationSec": 132.4
     },
     {
       "lessonId": "lesson_3",
       "num": 3,
-      "shortTitle": "Moroccan Crises, Bosnian Crisis & Balkan W",
+      "shortTitle": "Moroccan Crises, Bosnian Crisis & Balkan Wars",
       "takeaway": "Crises in Morocco (1905, 1911), Bosnia (1908), and the Balkans pushed Europe near war.",
       "cover": {
         "title": "Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13)",
@@ -767,15 +767,15 @@
           "date": "1905–1906",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "In 1905, Germany",
-            "sub": "In 1905, Germany launched the first of two",
+            "title": "First Moroccan Crisis: Tangier & Algeciras",
+            "sub": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "First Moroccan Crisis:",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Second Moroccan Crisis: The Agadir Gunboat",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -785,15 +785,15 @@
           "date": "1911",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Six years later, a",
-            "sub": "Six years later, a revolt against Morocco’s",
+            "title": "Second Moroccan Crisis: The Agadir Gunboat",
+            "sub": "How did the 1911 Agadir crisis unite Britain and France against Germany?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Second Moroccan Crisis:",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "The Bosnian Crisis: Austria Annexes Bosnia",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "gold"
           }
         },
@@ -803,15 +803,15 @@
           "date": "1908–1909",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "While Morocco poisoned",
-            "sub": "While Morocco poisoned western Europe,",
+            "title": "The Bosnian Crisis: Austria Annexes Bosnia",
+            "sub": "Why did the Bosnian Crisis (1908–09) leave Russia and Serbia bitterly resentful?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Bosnian Crisis:",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "First & Second Balkan Wars",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "red"
           }
         },
@@ -821,15 +821,15 @@
           "date": "1912–1913",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Chaos deepened during",
-            "sub": "Chaos deepened during the First and Second",
+            "title": "First & Second Balkan Wars",
+            "sub": "How did the Balkan Wars of 1912–13 alarm Austria-Hungary?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "First & Second Balkan",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Impact on International Relations by 1914",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -839,15 +839,15 @@
           "date": "1905–1913",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Looking back across",
-            "sub": "Looking back across 1905 to 1913, the",
+            "title": "Impact on International Relations by 1914",
+            "sub": "How did the Moroccan and Balkan crises change relations from 1905 to 1913?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Impact on International",
-            "sub": "This turning point reshaped the conflict",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This turning point reshaped the conflict.",
             "tone": "gold"
           }
         },
@@ -858,20 +858,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "First Moroccan",
-              "sub": "In 1905, Germany launched the first",
+              "title": "First Moroccan Crisis",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Bosnian Crisis:",
-              "sub": "While Morocco poisoned western",
+              "title": "The Bosnian Crisis",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Impact on",
-              "sub": "Crises in Morocco (1905, 1911),",
+              "title": "Impact on International",
+              "sub": "Crises in Morocco (1905, 1911), Bosnia (1908), and the Balkans pushed Europe near war.",
               "tone": "gold"
             }
           ]
@@ -880,7 +880,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Moroccan Crises, Bosnian Cri",
+          "label": "1. Moroccan Crises, Bosnian Crisis",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg",
@@ -900,7 +900,7 @@
         },
         {
           "id": "b1",
-          "label": "2. First Moroccan Crisis: Tan",
+          "label": "2. First Moroccan Crisis: Tangier",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l03_b1_wilhelm_tangier_1905.jpg",
@@ -916,7 +916,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France. Riding a white horse into the port of Tangier (1905) , Kaiser Wilhelm II declared Morocco an independent nation and demanded an international conference."
+          "subtitle": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France. Riding a white horse into the port of Tangier (1905), Kaiser Wilhelm II declared Morocco an independent nation and demanded an international conference."
         },
         {
           "id": "b2",
@@ -940,27 +940,27 @@
         },
         {
           "id": "b3",
-          "label": "4. Second Moroccan Crisis: Th",
+          "label": "4. Second Moroccan Crisis: The Agadir",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l03_b3_bosnian_crisis_1908.jpg",
-          "caption": "Cover of Le Petit Journal (October 1908) showing Austria-Hungary seizing Bosnia while the Ottoman Sultan and rival powers react (Public Doma",
+          "caption": "Cover of Le Petit Journal (October 1908) showing Austria-Hungary seizing Bosnia while the Ottoman Sultan and rival powers react (Public Domain).",
           "sourceTag": "1911",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 40.88,
-          "durSec": 12.48,
+          "durSec": 13.24,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez. Germany immediately sent the gunboat SMS Panther to the Moroccan Atlantic port of Agadir (1911) , demanding huge chunks of the French Congo."
+          "subtitle": "Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez. In 1911, Germany sent the gunboat SMS Panther to the Moroccan port of Agadir. It demanded huge chunks of the French Congo in compensation."
         },
         {
           "id": "b4",
-          "label": "5. The Bosnian Crisis: Austri",
+          "label": "5. The Bosnian Crisis: Austria Annexes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l03_b4_serbian_infantry_1912.jpg",
@@ -969,7 +969,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 53.36,
+          "startSec": 54.12,
           "durSec": 12.09,
           "isPullBack": false,
           "scale": 1.3,
@@ -984,19 +984,19 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
-          "caption": "Leonard Raven-Hill, \"The Boiling Point\" (Punch, 2 October 1912), depicting Britain, Germany, Russia, France, and Austria trying to hold down",
+          "caption": "Political cartoon by Leonard Raven-Hill in Punch, 2 October 1912, on the eve of the First Balkan War.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 65.45,
+          "startSec": 66.21,
           "durSec": 19.96,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Meanwhile, independent Serbia championed Slav nationalism , hoping to unite Serbs, Croats, and Bosnians—including millions living inside Austria-Hungary. In October 1908, Austria-Hungary sparked the Bosnian Crisis (1908–09) by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia."
+          "subtitle": "Meanwhile, independent Serbia championed Slav nationalism, hoping to unite Serbs, Croats, and Bosnians—including millions living inside Austria-Hungary. In October 1908, Austria-Hungary sparked the Bosnian Crisis (1908–09) by formally annexing Bosnia-Herzegovina, shattering Serbian dreams of a Greater Serbia."
         },
         {
           "id": "b6",
@@ -1009,14 +1009,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 85.41,
+          "startSec": 86.17,
           "durSec": 12.34,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Chaos deepened during the First and Second Balkan Wars (1912–13) . First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all of Europe in 1912."
+          "subtitle": "Chaos deepened during the First and Second Balkan Wars (1912–13). First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all of Europe in 1912."
         },
         {
           "id": "b7",
@@ -1029,7 +1029,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 97.75,
+          "startSec": 98.51,
           "durSec": 14.88,
           "isPullBack": false,
           "scale": 1.12,
@@ -1040,7 +1040,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Impact on International Re",
+          "label": "9. Impact on International Relations",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
@@ -1049,7 +1049,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 112.63,
+          "startSec": 113.39,
           "durSec": 14.16,
           "isPullBack": false,
           "scale": 1.3,
@@ -1069,7 +1069,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 126.79,
+          "startSec": 127.55,
           "durSec": 11.48,
           "isPullBack": true,
           "scale": 1,
@@ -1115,13 +1115,13 @@
       "lessonNum": 3,
       "lessonCode": "KT 2.1",
       "ktBadge": "KT 2.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l03_cinema.mp3?v=41bf807f",
-      "durationSec": 138.3
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l03_cinema.mp3?v=0fb350f9",
+      "durationSec": 139
     },
     {
       "lessonId": "lesson_4",
       "num": 4,
-      "shortTitle": "Sarajevo Assassination & the July Crisis (",
+      "shortTitle": "Sarajevo Assassination & the July Crisis",
       "takeaway": "Sarajevo’s assassination ignited the July Crisis and dragged rival empires into conflict.",
       "cover": {
         "title": "Sarajevo Assassination & the July Crisis (1914)",
@@ -1139,15 +1139,15 @@
           "date": "28 Jun 1914",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "By 1914, Slav",
-            "sub": "By 1914, Slav nationalism had poisoned",
+            "title": "Sarajevo: Assassination of Franz Ferdinand",
+            "sub": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Sarajevo: Assassination",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "The German Blank Cheque & Austrian",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -1157,15 +1157,15 @@
           "date": "5 Jul 1914",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Shocked monarchs across",
-            "sub": "Shocked monarchs across Europe expected",
+            "title": "The German Blank Cheque & Austrian",
+            "sub": "How did the German Blank Cheque push Austria-Hungary into war with Serbia?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The German Blank Cheque",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Mobilisation & Germany’s Two-Front Gamble",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "gold"
           }
         },
@@ -1175,33 +1175,33 @@
           "date": "23–28 Jul 1914",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Remembering its 1908",
-            "sub": "Remembering its 1908 Bosnian humiliation,",
+            "title": "Mobilisation & Germany’s Two-Front Gamble",
+            "sub": "Why did Russian mobilisation in July trigger German declarations of war?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Mobilisation &",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "The Schlieffen Plan & Neutral Belgium",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "red"
           }
         },
         {
           "type": "pair",
           "badge": "WW1",
-          "date": "29 Jul–3 Aug",
+          "date": "29 Jul–3 Aug 1914",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Under the Schlieffen",
-            "sub": "Under the Schlieffen Plan , Germany aimed",
+            "title": "The Schlieffen Plan & Neutral Belgium",
+            "sub": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Schlieffen Plan &",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Britain’s Entry & Responsibility for War",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -1211,15 +1211,15 @@
           "date": "4 Aug 1914",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Within weeks of",
-            "sub": "Within weeks of Sarajevo, five great powers",
+            "title": "Britain’s Entry & Responsibility for War",
+            "sub": "Why do historians still disagree over who was most to blame for war?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Britain’s Entry &",
-            "sub": "This turning point reshaped the conflict",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This turning point reshaped the conflict.",
             "tone": "gold"
           }
         },
@@ -1230,20 +1230,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Sarajevo:",
-              "sub": "By 1914, Slav nationalism had",
+              "title": "Sarajevo: Assassination",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Mobilisation &",
-              "sub": "Remembering its 1908 Bosnian",
+              "title": "Mobilisation & Germany’s",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Britain’s Entry &",
-              "sub": "Sarajevo’s assassination ignited the",
+              "title": "Britain’s Entry",
+              "sub": "Sarajevo’s assassination ignited the July Crisis and dragged rival empires into conflict.",
               "tone": "gold"
             }
           ]
@@ -1276,7 +1276,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
-          "caption": "Archduke Franz Ferdinand and his wife Sophie stepping into their open-top car in Sarajevo shortly before Gavrilo Princip fired the fatal sho",
+          "caption": "Archduke Franz Ferdinand and his wife Sophie stepping into their open-top car in Sarajevo shortly before Gavrilo Princip fired the fatal shots (Public Domain).",
           "sourceTag": "28 JUN 1914",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -1288,7 +1288,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the Black Hand , sworn to tear Bosnia from Vienna."
+          "subtitle": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary. In Belgrade, Serbian officers secretly funded the Black Hand, sworn to tear Bosnia from Vienna."
         },
         {
           "id": "b2",
@@ -1296,7 +1296,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l04_b3_blank_cheque_allies.jpg",
-          "caption": "Kaiser Wilhelm II and Austro-Hungarian Emperor Franz Joseph I; Germany’s 5 July 1914 \"Blank Cheque\" promised unconditional backing against S",
+          "caption": "Kaiser Wilhelm II and Austro-Hungarian Emperor Franz Joseph I; Germany’s 5 July 1914 \"Blank Cheque\" promised unconditional backing against Serbia (Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -1312,7 +1312,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The German Blank Cheque & ",
+          "label": "4. The German Blank Cheque & Austrian",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l04_b4_mobilisation_trains_1914.jpg",
@@ -1332,7 +1332,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Mobilisation & Germany’s T",
+          "label": "5. Mobilisation & Germany’s Two-Front",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
@@ -1372,7 +1372,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Schlieffen Plan & Neut",
+          "label": "7. The Schlieffen Plan & Neutral",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
@@ -1388,7 +1388,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Under the Schlieffen Plan , Germany aimed to defeat France in six weeks by bypassing heavy French border forts through neutral Belgium . On 2 August, Berlin demanded free passage for German troops."
+          "subtitle": "Under the Schlieffen Plan, Germany aimed to defeat France in six weeks by bypassing heavy French border forts through neutral Belgium. On 2 August, Berlin demanded free passage for German troops."
         },
         {
           "id": "b7",
@@ -1412,7 +1412,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Britain’s Entry & Responsi",
+          "label": "9. Britain’s Entry & Responsibility",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
@@ -1493,7 +1493,7 @@
     {
       "lessonId": "lesson_5",
       "num": 5,
-      "shortTitle": "Schlieffen Plan, Belgian Resistance, Marne",
+      "shortTitle": "Schlieffen Plan, Belgian Resistance, Marne & Stalemate",
       "takeaway": "Belgian resistance and the Battle of the Marne wrecked Germany’s Schlieffen Plan.",
       "cover": {
         "title": "Schlieffen Plan, Belgian Resistance, Marne & Stalemate (1914)",
@@ -1511,15 +1511,15 @@
           "date": "Aug 1914",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Germany feared fighting",
-            "sub": "Germany feared fighting a war on two fronts",
+            "title": "Schlieffen Plan Assumptions",
+            "sub": "What assumptions did Germany’s Schlieffen Plan rely upon?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Schlieffen Plan",
-            "sub": "On 4 August 1914, invasion immediately ran",
+            "kicker": "LEADS TO",
+            "title": "Belgian Resistance & the BEF",
+            "sub": "On 4 August 1914, invasion immediately ran into unexpected defiance.",
             "tone": "blue"
           }
         },
@@ -1529,15 +1529,15 @@
           "date": "Aug 1914",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "German troops expected",
-            "sub": "German troops expected a swift walk across",
+            "title": "Belgian Resistance & the BEF",
+            "sub": "How did Belgian resistance and the BEF slow the German advance?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Belgian Resistance &",
-            "sub": "Even worse news for Berlin arrived from the",
+            "kicker": "LEADS TO",
+            "title": "Russian Rapid Mobilisation",
+            "sub": "Even worse news for Berlin arrived from the east.",
             "tone": "gold"
           }
         },
@@ -1547,15 +1547,15 @@
           "date": "Sep 1914",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Planners had counted on",
-            "sub": "Planners had counted on Russia needing six",
+            "title": "Russian Rapid Mobilisation",
+            "sub": "Why did Russian rapid mobilisation disrupt the German plan?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Russian Rapid",
-            "sub": "Weakened and hungry, German forces reached",
+            "kicker": "LEADS TO",
+            "title": "Battle of the Marne & Retreat to the Aisne",
+            "sub": "Weakened and hungry, German forces reached the river Marne.",
             "tone": "red"
           }
         },
@@ -1565,15 +1565,15 @@
           "date": "Sep–Oct 1914",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Marching in blistering",
-            "sub": "Marching in blistering heat left German",
+            "title": "Battle of the Marne & Retreat to the Aisne",
+            "sub": "How did the Battle of the Marne lead to a retreat to the Aisne?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Battle of the Marne &",
-            "sub": "Both armies then tried turning north toward",
+            "kicker": "LEADS TO",
+            "title": "Race to the Sea & Stalemate",
+            "sub": "Both armies then tried turning north toward the open sea.",
             "tone": "blue"
           }
         },
@@ -1583,15 +1583,15 @@
           "date": "Nov 1914",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Through autumn 1914,",
-            "sub": "Through autumn 1914, each side marched",
+            "title": "Race to the Sea & Stalemate",
+            "sub": "How did the Race to the Sea create stalemate across the Western Front?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Race to the Sea &",
-            "sub": "Soon, digging temporary shelter hardened",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Soon, digging temporary shelter hardened into deep underground cities.",
             "tone": "gold"
           }
         },
@@ -1602,20 +1602,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Schlieffen Plan",
-              "sub": "Germany feared fighting a war on two",
+              "title": "Schlieffen Plan Assumptions",
+              "sub": "On 4 August 1914, invasion immediately ran into unexpected defiance.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Russian Rapid",
-              "sub": "Planners had counted on Russia",
+              "title": "Russian Rapid Mobilisation",
+              "sub": "Weakened and hungry, German forces reached the river Marne.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Race to the Sea &",
-              "sub": "Belgian resistance and the Battle of",
+              "title": "Race to the Sea & Stalemate",
+              "sub": "Belgian resistance and the Battle of the Marne wrecked Germany’s Schlieffen Plan.",
               "tone": "gold"
             }
           ]
@@ -1624,7 +1624,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Schlieffen Plan, Belgian Res",
+          "label": "1. Schlieffen Plan, Belgian",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
@@ -1634,17 +1634,17 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.6,
+          "durSec": 15.54,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "German commanders promised victory over France in six weeks before turning east against Russia. Belgian defiance, British troops, fast Russian railways, and exhaustion on the Marne shattered that timetable, locking both sides into trenches from."
+          "subtitle": "German commanders promised victory over France in six weeks before turning east against Russia. Belgian defiance, British troops, Russian railways, and exhaustion on the Marne broke that timetable. Both sides locked into trenches from Switzerland to the North Sea."
         },
         {
           "id": "b1",
-          "label": "2. Schlieffen Plan Assumption",
+          "label": "2. Schlieffen Plan Assumptions",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
@@ -1653,7 +1653,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.6,
+          "startSec": 15.54,
           "durSec": 13.28,
           "isPullBack": false,
           "scale": 1.35,
@@ -1673,7 +1673,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 27.89,
+          "startSec": 28.82,
           "durSec": 7.71,
           "isPullBack": false,
           "scale": 1.12,
@@ -1684,7 +1684,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Belgian Resistance & the B",
+          "label": "4. Belgian Resistance & the BEF",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
@@ -1693,7 +1693,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 35.6,
+          "startSec": 36.53,
           "durSec": 12.7,
           "isPullBack": false,
           "scale": 1.3,
@@ -1713,7 +1713,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 48.3,
+          "startSec": 49.23,
           "durSec": 14.74,
           "isPullBack": false,
           "scale": 1.3,
@@ -1733,7 +1733,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 63.04,
+          "startSec": 63.97,
           "durSec": 14.4,
           "isPullBack": false,
           "scale": 1.12,
@@ -1744,7 +1744,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Battle of the Marne & Retr",
+          "label": "7. Battle of the Marne & Retreat to",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l05_src_b_louvain_ruins_1914.jpg",
@@ -1753,14 +1753,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 77.44,
+          "startSec": 78.38,
           "durSec": 13.5,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris. In early September, French and British troops counter-attacked during the Battle of the Marne , rushing reserve soldiers forward in Paris taxis."
+          "subtitle": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris. In early September, French and British troops counter-attacked during the Battle of the Marne, rushing reserve soldiers forward in Paris taxis."
         },
         {
           "id": "b7",
@@ -1773,7 +1773,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 90.94,
+          "startSec": 91.88,
           "durSec": 13.33,
           "isPullBack": false,
           "scale": 1.12,
@@ -1784,7 +1784,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Race to the Sea & Stalemat",
+          "label": "9. Race to the Sea & Stalemate",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
@@ -1793,14 +1793,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 104.27,
+          "startSec": 105.21,
           "durSec": 15.27,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first. Known as the Race to the Sea , bloody clashes around Ypres halted both armies after terrible losses among early volunteers and colonial troops."
+          "subtitle": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first. Known as the Race to the Sea, bloody clashes around Ypres halted both armies after terrible losses among early volunteers and colonial troops."
         },
         {
           "id": "b9",
@@ -1813,7 +1813,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 119.54,
+          "startSec": 120.48,
           "durSec": 7.96,
           "isPullBack": true,
           "scale": 1,
@@ -1859,13 +1859,13 @@
       "lessonNum": 5,
       "lessonCode": "KT 3.1",
       "ktBadge": "KT 3.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l05_cinema.mp3?v=be8dbf2a",
-      "durationSec": 127.5
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l05_cinema.mp3?v=e29d6fe4",
+      "durationSec": 128.4
     },
     {
       "lessonId": "lesson_6",
       "num": 6,
-      "shortTitle": "Trench Life, Conditions & Industrial Weapo",
+      "shortTitle": "Trench Life, Conditions & Industrial Weapons",
       "takeaway": "Machine guns, artillery, barbed wire, and gas locked both sides inside trench stalemate.",
       "cover": {
         "title": "Trench Life, Conditions & Industrial Weapons (1914–17)",
@@ -1883,15 +1883,15 @@
           "date": "1914–1915",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Armies never dug",
-            "sub": "Armies never dug straight lines because one",
+            "title": "Trench System Design & No-Man’s-Land",
+            "sub": "How was a Western Front trench system built to protect soldiers?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Trench System Design &",
-            "sub": "Living inside those damp ditches tested",
+            "kicker": "LEADS TO",
+            "title": "Mud, Rats, Lice & Trench Foot",
+            "sub": "Living inside those damp ditches tested every soldier’s body and mind.",
             "tone": "blue"
           }
         },
@@ -1901,15 +1901,15 @@
           "date": "1914–1917",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Endless rain turned",
-            "sub": "Endless rain turned smashed clay into",
+            "title": "Mud, Rats, Lice & Trench Foot",
+            "sub": "What everyday hardships made trench life unbearable?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Mud, Rats, Lice &",
-            "sub": "Climbing out of those trenches meant facing",
+            "kicker": "LEADS TO",
+            "title": "Machine Guns, Wire & Heavy Artillery",
+            "sub": "Climbing out of those trenches meant facing lethal modern firepower.",
             "tone": "gold"
           }
         },
@@ -1919,15 +1919,15 @@
           "date": "1915",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Modern weapons tipped",
-            "sub": "Modern weapons tipped the balance firmly",
+            "title": "Machine Guns, Wire & Heavy Artillery",
+            "sub": "Why did defence beat attack in trench warfare?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Machine Guns, Wire &",
-            "sub": "Desperate commanders introduced terrifying",
+            "kicker": "LEADS TO",
+            "title": "Poison Gas & Flamethrowers",
+            "sub": "Desperate commanders introduced terrifying new inventions to break the deadlock.",
             "tone": "red"
           }
         },
@@ -1937,15 +1937,15 @@
           "date": "1916",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "In April 1915 at Ypres,",
-            "sub": "In April 1915 at Ypres, Germany unleashed",
+            "title": "Poison Gas & Flamethrowers",
+            "sub": "Why did poison gas and flamethrowers fail to win decisive breakthroughs?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Poison Gas &",
-            "sub": "Engineers also sent armoured machines and",
+            "kicker": "LEADS TO",
+            "title": "Tanks, Aircraft & Limited Breakthroughs",
+            "sub": "Engineers also sent armoured machines and canvas biplanes into battle.",
             "tone": "blue"
           }
         },
@@ -1955,15 +1955,15 @@
           "date": "1914–1917",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Britain unveiled",
-            "sub": "Britain unveiled armoured tanks on the",
+            "title": "Tanks, Aircraft & Limited Breakthroughs",
+            "sub": "Why did early tanks and aircraft deliver only limited breakthroughs?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Tanks, Aircraft &",
-            "sub": "With no miracle weapon available, generals",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "With no miracle weapon available, generals turned to brutal battles of attrition.",
             "tone": "gold"
           }
         },
@@ -1974,20 +1974,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Trench System",
-              "sub": "Armies never dug straight lines",
+              "title": "Trench System Design",
+              "sub": "Living inside those damp ditches tested every soldier’s body and mind.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Machine Guns, Wire",
-              "sub": "Modern weapons tipped the balance",
+              "title": "Machine Guns, Wire & Heavy",
+              "sub": "Desperate commanders introduced terrifying new inventions to break the deadlock.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Tanks, Aircraft &",
-              "sub": "Machine guns, artillery, barbed wire,",
+              "title": "Tanks, Aircraft & Limited",
+              "sub": "Machine guns, artillery, barbed wire, and gas locked both sides inside trench stalemate.",
               "tone": "gold"
             }
           ]
@@ -1996,7 +1996,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Trench Life, Conditions & In",
+          "label": "1. Trench Life, Conditions",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
@@ -2016,7 +2016,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Trench System Design & No-",
+          "label": "2. Trench System Design & No-Man’s-Land",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
@@ -2052,11 +2052,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Sandbags topped front walls while duckboards kept boots above pooling rainwater. Between opposing armies stretched no-man’s-land : shattered trees, flooded shell holes, and thick coils of rusted wire."
+          "subtitle": "Sandbags topped front walls while duckboards kept boots above pooling rainwater. Between opposing armies stretched no-man’s-land: shattered trees, flooded shell holes, and thick coils of rusted wire."
         },
         {
           "id": "b3",
-          "label": "4. Mud, Rats, Lice & Trench F",
+          "label": "4. Mud, Rats, Lice & Trench Foot",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
@@ -2092,7 +2092,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Modern weapons tipped the balance firmly toward defence beating attack . One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders or infantry could run."
+          "subtitle": "Modern weapons tipped the balance firmly toward defence beating attack. One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders or infantry could run."
         },
         {
           "id": "b5",
@@ -2132,7 +2132,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In April 1915 at Ypres, Germany unleashed chlorine poison gas , choking unprepared troops with blistering green clouds. Phosgene and mustard gas followed, burning eyes and lungs cruelly."
+          "subtitle": "In April 1915 at Ypres, Germany unleashed chlorine poison gas, choking unprepared troops with blistering green clouds. Phosgene and mustard gas followed, burning eyes and lungs cruelly."
         },
         {
           "id": "b7",
@@ -2156,7 +2156,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Tanks, Aircraft & Limited ",
+          "label": "9. Tanks, Aircraft & Limited",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
@@ -2237,7 +2237,7 @@
     {
       "lessonId": "lesson_7",
       "num": 7,
-      "shortTitle": "Attrition Battles: Verdun, the Somme & Pas",
+      "shortTitle": "Attrition Battles: Verdun, the Somme & Passchendaele",
       "takeaway": "Attrition battles at Verdun, the Somme, and Passchendaele cost staggering human losses.",
       "cover": {
         "title": "Attrition Battles: Verdun, the Somme & Passchendaele (1916–17)",
@@ -2255,15 +2255,15 @@
           "date": "Feb–Dec 1916",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "In February 1916,",
-            "sub": "In February 1916, German commander Erich",
+            "title": "Verdun: Bleeding France White",
+            "sub": "Why did Verdun become such a devastating battle of attrition?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Verdun: Bleeding France",
-            "sub": "To take pressure off bleeding France,",
+            "kicker": "LEADS TO",
+            "title": "The Battle of the Somme: Haig & First Day",
+            "sub": "To take pressure off bleeding France, Britain launched an enormous summer offensive.",
             "tone": "blue"
           }
         },
@@ -2273,15 +2273,15 @@
           "date": "1 Jul 1916",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "On 1 July 1916, British",
-            "sub": "On 1 July 1916, British commander Sir",
+            "title": "The Battle of the Somme: Haig & First Day",
+            "sub": "Why did the first day of the Somme produce mass casualties?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Battle of the",
-            "sub": "Through autumn, British forces learned hard",
+            "kicker": "LEADS TO",
+            "title": "Creeping Barrage, Tanks & Somme Verdict",
+            "sub": "Through autumn, British forces learned hard new battlefield methods.",
             "tone": "gold"
           }
         },
@@ -2291,15 +2291,15 @@
           "date": "Jul–Nov 1916",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Learning painfully from",
-            "sub": "Learning painfully from July, Allied",
+            "title": "Creeping Barrage, Tanks & Somme Verdict",
+            "sub": "How did the creeping barrage and tanks change the Somme campaign?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Creeping Barrage, Tanks",
-            "sub": "One year later, rain drowned another",
+            "kicker": "LEADS TO",
+            "title": "Passchendaele: Third Ypres in Flooded Mud",
+            "sub": "One year later, rain drowned another desperate Allied offensive in Flanders.",
             "tone": "red"
           }
         },
@@ -2309,15 +2309,15 @@
           "date": "Jul–Nov 1917",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "In July 1917, Haig",
-            "sub": "In July 1917, Haig launched the Third",
+            "title": "Passchendaele: Third Ypres in Flooded Mud",
+            "sub": "Why did Passchendaele become synonymous with mud and exhaustion?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Passchendaele: Third",
-            "sub": "Across the British Empire, colonies carried",
+            "kicker": "LEADS TO",
+            "title": "Price of Attrition & Remembering the Dead",
+            "sub": "Across the British Empire, colonies carried a heavy share of that grief too.",
             "tone": "blue"
           }
         },
@@ -2327,15 +2327,15 @@
           "date": "1916–1917",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Across 1916 and 1917,",
-            "sub": "Across 1916 and 1917, neither Verdun, the",
+            "title": "Price of Attrition & Remembering the Dead",
+            "sub": "What did 1916–1917 attrition achieve for either alliance?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Price of Attrition &",
-            "sub": "Meanwhile, far to the east, a totally",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
             "tone": "gold"
           }
         },
@@ -2346,20 +2346,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Verdun: Bleeding",
-              "sub": "In February 1916, German commander",
+              "title": "Verdun: Bleeding France White",
+              "sub": "To take pressure off bleeding France, Britain launched an enormous summer offensive.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Creeping Barrage,",
-              "sub": "Learning painfully from July, Allied",
+              "title": "Creeping Barrage",
+              "sub": "One year later, rain drowned another desperate Allied offensive in Flanders.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
               "title": "Price of Attrition",
-              "sub": "Attrition battles at Verdun, the",
+              "sub": "Attrition battles at Verdun, the Somme, and Passchendaele cost staggering human losses.",
               "tone": "gold"
             }
           ]
@@ -2368,7 +2368,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Attrition Battles: Verdun, t",
+          "label": "1. Attrition Battles: Verdun, the",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
@@ -2378,17 +2378,17 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.55,
+          "durSec": 15.39,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Unable to punch through quickly, generals waged grinding battles of attrition to exhaust enemy manpower. Verdun, the Somme, and Passchendaele swallowed over two million casualties for tiny scraps of shattered mud—testing the endurance of soldiers and."
+          "subtitle": "Unable to punch through quickly, generals waged grinding battles of attrition to exhaust enemy manpower. Verdun, the Somme, and Passchendaele swallowed over two million casualties for scraps of mud. They tested soldiers and commanders alike to the limit."
         },
         {
           "id": "b1",
-          "label": "2. Verdun: Bleeding France Wh",
+          "label": "2. Verdun: Bleeding France White",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
@@ -2397,14 +2397,14 @@
           "sourceMeta": "Archival Photo · Verified Rights · CC BY 2.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.55,
-          "durSec": 16.58,
+          "startSec": 15.39,
+          "durSec": 16.9,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun . He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French armies to pour troops into."
+          "subtitle": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun. Falkenhayn did not expect an easy breakthrough. His plan to bleed France white aimed to trap French armies in a deadly artillery killing zone."
         },
         {
           "id": "b2",
@@ -2417,7 +2417,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 32.13,
+          "startSec": 32.29,
           "durSec": 14.9,
           "isPullBack": false,
           "scale": 1.12,
@@ -2428,7 +2428,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Battle of the Somme: H",
+          "label": "4. The Battle of the Somme: Haig",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/ki_douglas_haig.jpg",
@@ -2437,7 +2437,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 47.03,
+          "startSec": 47.19,
           "durSec": 8.54,
           "isPullBack": false,
           "scale": 1.3,
@@ -2448,7 +2448,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Creeping Barrage, Tanks & ",
+          "label": "5. Creeping Barrage, Tanks & Somme",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
@@ -2457,14 +2457,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 55.57,
-          "durSec": 16.72,
+          "startSec": 55.73,
+          "durSec": 14.52,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Learning painfully from July, Allied gunners adopted the creeping barrage —moving a curtain of shellfire slowly ahead of advancing infantry so defenders stayed. In September, Britain also debuted armoured tanks , though mechanical faults kept gains small."
+          "subtitle": "Learning from July, Allied gunners adopted the creeping barrage. A curtain of shellfire crept ahead of infantry, keeping defenders pinned underground. In September, Britain also debuted armoured tanks, though mechanical faults kept gains small."
         },
         {
           "id": "b5",
@@ -2477,7 +2477,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 72.29,
+          "startSec": 70.25,
           "durSec": 15.48,
           "isPullBack": false,
           "scale": 1.12,
@@ -2497,14 +2497,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 87.77,
+          "startSec": 85.73,
           "durSec": 15.34,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports on the coast. Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded mud ."
+          "subtitle": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to capture Belgian U-boat ports on the coast. Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded mud."
         },
         {
           "id": "b7",
@@ -2517,7 +2517,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 103.11,
+          "startSec": 101.07,
           "durSec": 13.71,
           "isPullBack": false,
           "scale": 1.12,
@@ -2528,7 +2528,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Price of Attrition & Remem",
+          "label": "9. Price of Attrition & Remembering",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
@@ -2537,7 +2537,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 116.82,
+          "startSec": 114.78,
           "durSec": 19.56,
           "isPullBack": false,
           "scale": 1.3,
@@ -2557,7 +2557,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 136.38,
+          "startSec": 134.34,
           "durSec": 9.09,
           "isPullBack": true,
           "scale": 1,
@@ -2603,13 +2603,13 @@
       "lessonNum": 7,
       "lessonCode": "KT 4.2",
       "ktBadge": "KT 4.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l07_cinema.mp3?v=46206b99",
-      "durationSec": 145.5
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l07_cinema.mp3?v=a301eb17",
+      "durationSec": 143.4
     },
     {
       "lessonId": "lesson_8",
       "num": 8,
-      "shortTitle": "War at Sea: Jutland, U-Boats & the Convoy ",
+      "shortTitle": "War at Sea: Jutland, U-Boats & the Convoy System",
       "takeaway": "Jutland, U-boat warfare, Allied convoys, and the naval blockade decided control of the sea.",
       "cover": {
         "title": "War at Sea: Jutland, U-Boats & the Convoy System (1914–18)",
@@ -2627,15 +2627,15 @@
           "date": "1914–1915",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Controlling the North",
-            "sub": "Controlling the North Sea exits with its",
+            "title": "The British Naval Blockade",
+            "sub": "How did the British naval blockade slowly strangle Germany?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The British Naval",
-            "sub": "Trapped inside harbour, Germany’s giant",
+            "kicker": "LEADS TO",
+            "title": "Battle of Jutland: Tactical Draw",
+            "sub": "Trapped inside harbour, Germany’s giant fleet finally sailed out to test Britain.",
             "tone": "blue"
           }
         },
@@ -2645,15 +2645,15 @@
           "date": "May 1916",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "On 31 May 1916, rival",
-            "sub": "On 31 May 1916, rival Dreadnought fleets",
+            "title": "Battle of Jutland: Tactical Draw",
+            "sub": "Why did the Battle of Jutland leave Britain with strategic sea control?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Battle of Jutland:",
-            "sub": "Unable to beat battleships above water,",
+            "kicker": "LEADS TO",
+            "title": "German U-Boats & Sinking of the Lusitania",
+            "sub": "Unable to beat battleships above water, Germany bet everything beneath the waves.",
             "tone": "gold"
           }
         },
@@ -2663,15 +2663,15 @@
           "date": "Feb 1917",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Stealthy German U-boats",
-            "sub": "Stealthy German U-boats hunted Allied",
+            "title": "German U-Boats & Sinking of the Lusitania",
+            "sub": "How did German U-boats and the Lusitania outrage world opinion?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "German U-Boats &",
-            "sub": "By early 1917, starvation inside Germany",
+            "kicker": "LEADS TO",
+            "title": "Unrestricted Submarine Warfare",
+            "sub": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
             "tone": "red"
           }
         },
@@ -2681,15 +2681,15 @@
           "date": "May–Dec 1917",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Desperate to knock",
-            "sub": "Desperate to knock Britain out through",
+            "title": "Unrestricted Submarine Warfare",
+            "sub": "Why did Germany restart unrestricted submarine warfare in February 1917?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Unrestricted Submarine",
-            "sub": "Sailing merchant ships together under armed",
+            "kicker": "LEADS TO",
+            "title": "The Allied Convoy System",
+            "sub": "Sailing merchant ships together under armed escort transformed the battle overnight.",
             "tone": "blue"
           }
         },
@@ -2699,15 +2699,15 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Urged on by Prime",
-            "sub": "Urged on by Prime Minister David Lloyd",
+            "title": "The Allied Convoy System",
+            "sub": "How did the Allied convoy system defeat the U-boat threat?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Allied Convoy System",
-            "sub": "While ships ruled the oceans, ordinary",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "While ships ruled the oceans, ordinary citizens faced total war on the home fronts.",
             "tone": "gold"
           }
         },
@@ -2718,20 +2718,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The British Naval",
-              "sub": "Controlling the North Sea exits with",
+              "title": "The British Naval Blockade",
+              "sub": "Trapped inside harbour, Germany’s giant fleet finally sailed out to test Britain.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "German U-Boats &",
-              "sub": "Stealthy German U-boats hunted Allied",
+              "title": "German U-Boats & Sinking",
+              "sub": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Allied Convoy",
-              "sub": "Jutland, U-boat warfare, Allied",
+              "title": "The Allied Convoy System",
+              "sub": "Jutland, U-boat warfare, Allied convoys, and the naval blockade decided control of the sea.",
               "tone": "gold"
             }
           ]
@@ -2750,13 +2750,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 14.49,
+          "durSec": 13.87,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Far from Europe’s trenches, two giant fleets fought to control global sea lanes. Britain’s quiet naval blockade slowly starved Germany, the 1916 Battle of Jutland locked Germany’s battleships in port, and German U-boats nearly."
+          "subtitle": "Far from Europe’s trenches, two giant fleets fought to control global sea lanes. Britain’s naval blockade slowly starved Germany, and Jutland locked German battleships in port. U-boats nearly starved Britain before Allied convoys turned the tide."
         },
         {
           "id": "b1",
@@ -2769,14 +2769,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 14.49,
+          "startSec": 13.87,
           "durSec": 14.47,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade . Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates, and cotton."
+          "subtitle": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade. Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates, and cotton."
         },
         {
           "id": "b2",
@@ -2789,38 +2789,38 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 28.96,
+          "startSec": 28.34,
           "durSec": 14.73,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Deprived of vital imports, Germany suffered crippling shortages of food, fuel, and raw materials . Fertiliser vanished, grain harvests plunged, and civilians turned to grim turnip rations while army uniforms wore thin."
+          "subtitle": "Deprived of vital imports, Germany suffered crippling shortages of food, fuel, and raw materials. Fertiliser vanished, grain harvests plunged, and civilians turned to grim turnip rations while army uniforms wore thin."
         },
         {
           "id": "b3",
-          "label": "4. Battle of Jutland: Tactica",
+          "label": "4. Battle of Jutland: Tactical Draw vs",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l08_b5_lusitania_warning_1915.jpg",
-          "caption": "German Embassy newspaper warning advising Atlantic travellers of war-zone dangers—published beside Cunard’s Lusitania advert, 1915 (Public D",
+          "caption": "German Embassy newspaper warning advising Atlantic travellers of war-zone dangers—published beside Cunard’s Lusitania advert, 1915 (Public Domain).",
           "sourceTag": "MAY 1916",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 43.69,
+          "startSec": 43.07,
           "durSec": 19.6,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle of Jutland . Britain lost more ships and sailors (14 ships, 6,094 men versus Germany’s 11 ships, 2,551 men), letting Berlin boast of a scoreboard win."
+          "subtitle": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle of Jutland. Britain lost more ships and sailors (14 ships, 6,094 men versus Germany’s 11 ships, 2,551 men), letting Berlin boast of a scoreboard win."
         },
         {
           "id": "b4",
-          "label": "5. German U-Boats & Sinking o",
+          "label": "5. German U-Boats & Sinking of the",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
@@ -2829,7 +2829,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 63.29,
+          "startSec": 62.67,
           "durSec": 17.86,
           "isPullBack": false,
           "scale": 1.3,
@@ -2844,23 +2844,23 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
-          "caption": "Launch of British Dreadnought HMS Neptune at Portsmouth, 1909—symbolising the Royal Navy fleet guarding Atlantic convoys and North Sea lanes",
+          "caption": "Launch of British Dreadnought HMS Neptune at Portsmouth, 1909—symbolising the Royal Navy fleet guarding Atlantic convoys and North Sea lanes (Public Domain).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 81.15,
-          "durSec": 11.57,
+          "startSec": 80.53,
+          "durSec": 11.66,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Fury erupted straight across the neutral United States. Fearful of dragging America straight into war, Berlin temporarily scaled back U-boat attacks on passenger liners—buying Britain precious shipping breathing space for over."
+          "subtitle": "Fury erupted straight across the neutral United States. Fearful of dragging America into war, Berlin scaled back U-boat attacks on passenger liners. That bought Britain precious breathing space for over a year."
         },
         {
           "id": "b6",
-          "label": "7. Unrestricted Submarine War",
+          "label": "7. Unrestricted Submarine Warfare",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
@@ -2869,14 +2869,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 92.72,
-          "durSec": 20.3,
+          "startSec": 92.19,
+          "durSec": 19.95,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking every Allied or neutral. By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain barely six weeks of grain supplies left."
+          "subtitle": "In February 1917, Germany declared unrestricted submarine warfare to starve Britain first. U-boats sank every Allied or neutral ship without warning. By April, U-boats sank over 860,000 tons of shipping in one month. Britain had barely six weeks of grain left in store."
         },
         {
           "id": "b7",
@@ -2889,7 +2889,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 113.02,
+          "startSec": 112.14,
           "durSec": 11.08,
           "isPullBack": false,
           "scale": 1.12,
@@ -2909,7 +2909,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 124.1,
+          "startSec": 123.22,
           "durSec": 15.94,
           "isPullBack": false,
           "scale": 1.3,
@@ -2929,7 +2929,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 140.04,
+          "startSec": 139.16,
           "durSec": 8.76,
           "isPullBack": true,
           "scale": 1,
@@ -2975,13 +2975,13 @@
       "lessonNum": 8,
       "lessonCode": "KT 4.3",
       "ktBadge": "KT 4.3",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l08_cinema.mp3?v=a2c4811a",
-      "durationSec": 148.8
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l08_cinema.mp3?v=e57b9b59",
+      "durationSec": 147.9
     },
     {
       "lessonId": "lesson_9",
       "num": 9,
-      "shortTitle": "German Home Front, Blockade & Turnip Winte",
+      "shortTitle": "German Home Front, Blockade & Turnip Winter",
       "takeaway": "Allied blockade starved Germany’s home front during the grim Turnip Winter of 1916–17.",
       "cover": {
         "title": "German Home Front, Blockade & Turnip Winter (1916–18)",
@@ -2999,15 +2999,15 @@
           "date": "1914–1916",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Before 1914, Germany",
-            "sub": "Before 1914, Germany imported roughly",
+            "title": "Allied Naval Blockade & Severe Civilian",
+            "sub": "Why did the Allied naval blockade hit German civilians so brutally?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Allied Naval Blockade &",
-            "sub": "One freezing harvest failure made bad",
+            "kicker": "LEADS TO",
+            "title": "The Turnip Winter & Ersatz Food",
+            "sub": "One freezing harvest failure made bad shortages catastrophic.",
             "tone": "blue"
           }
         },
@@ -3017,15 +3017,15 @@
           "date": "1916–1917",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Wet blight wiped out",
-            "sub": "Wet blight wiped out Germany’s autumn 1916",
+            "title": "The Turnip Winter & Ersatz Food",
+            "sub": "What made the Turnip Winter of 1916–1917 so devastating?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Turnip Winter &",
-            "sub": "Empty plates came paired with freezing",
+            "kicker": "LEADS TO",
+            "title": "Coal Shortages & Rising Civilian Deaths",
+            "sub": "Empty plates came paired with freezing homes and failing coal deliveries.",
             "tone": "gold"
           }
         },
@@ -3035,15 +3035,15 @@
           "date": "Jan 1918",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Conscripting miners and",
-            "sub": "Conscripting miners and seizing trains for",
+            "title": "Coal Shortages & Rising Civilian Deaths",
+            "sub": "How did coal shortages compound rising civilian deaths?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Coal Shortages & Rising",
-            "sub": "Desperate workers finally stopped trusting",
+            "kicker": "LEADS TO",
+            "title": "Wartime Strikes & Spanish Flu",
+            "sub": "Desperate workers finally stopped trusting generals and walked out of factories.",
             "tone": "red"
           }
         },
@@ -3053,15 +3053,15 @@
           "date": "1917–1918",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Anger at hunger, black",
-            "sub": "Anger at hunger, black markets, and endless",
+            "title": "Wartime Strikes & Spanish Flu",
+            "sub": "How did wartime strikes and Spanish flu push Germany toward collapse?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Wartime Strikes &",
-            "sub": "Even former loyalists stopped believing the",
+            "kicker": "LEADS TO",
+            "title": "Crumbling Trust in Kaiser Wilhelm II",
+            "sub": "Even former loyalists stopped believing the Kaiser could win.",
             "tone": "blue"
           }
         },
@@ -3071,15 +3071,15 @@
           "date": "Oct 1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Censored newspapers",
-            "sub": "Censored newspapers kept boasting Germany",
+            "title": "Crumbling Trust in Kaiser Wilhelm II",
+            "sub": "Why did Germans lose trust in Kaiser Wilhelm II by autumn 1918?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Crumbling Trust in",
-            "sub": "Across every nation, governments relied",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Across every nation, governments relied heavily on propaganda and censorship to hide strain.",
             "tone": "gold"
           }
         },
@@ -3090,20 +3090,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Allied Naval",
-              "sub": "Before 1914, Germany imported roughly",
+              "title": "Allied Naval Blockade & Severe",
+              "sub": "One freezing harvest failure made bad shortages catastrophic.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Coal Shortages &",
-              "sub": "Conscripting miners and seizing",
+              "title": "Coal Shortages & Rising",
+              "sub": "Desperate workers finally stopped trusting generals and walked out of factories.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Crumbling Trust in",
-              "sub": "Allied blockade starved Germany’s",
+              "title": "Crumbling Trust in Kaiser",
+              "sub": "Allied blockade starved Germany’s home front during the grim Turnip Winter of 1916–17.",
               "tone": "gold"
             }
           ]
@@ -3112,27 +3112,27 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. German Home Front, Blockade ",
+          "label": "1. German Home Front, Blockade",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
-          "caption": "Crowds packing Berlin streets in late 1918 amid unrest after wartime shortages and collapse, banner reading “For the Ebert–Scheidemann gover",
+          "caption": "Crowds packing Berlin streets in late 1918 amid unrest after wartime shortages and collapse, banner reading “For the Ebert–Scheidemann government, against terror” (Public Domain).",
           "sourceTag": "KT 5.1",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 17.08,
+          "durSec": 16.81,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Britain’s naval blockade turned Germany’s home front into a silent battlefield of hunger and cold. During the brutal Turnip Winter of 1916–17, ersatz food, vanishing coal, wartime strikes, and Spanish flu shattered health and trust in."
+          "subtitle": "Britain’s naval blockade turned Germany’s home front into a silent battlefield of hunger and cold. In the 1916–17 Turnip Winter, ersatz food, coal shortages, and strikes spread misery. Spanish flu then shattered health and trust in Kaiser Wilhelm II."
         },
         {
           "id": "b1",
-          "label": "2. Allied Naval Blockade & Se",
+          "label": "2. Allied Naval Blockade & Severe",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
@@ -3141,7 +3141,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 17.08,
+          "startSec": 16.81,
           "durSec": 16.2,
           "isPullBack": false,
           "scale": 1.35,
@@ -3161,7 +3161,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 33.28,
+          "startSec": 33.01,
           "durSec": 14.79,
           "isPullBack": false,
           "scale": 1.12,
@@ -3181,18 +3181,18 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 48.07,
-          "durSec": 16,
+          "startSec": 47.8,
+          "durSec": 16.48,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. Through the infamous Turnip Winter (1916–1917) , families ate cattle turnips boiled for soup, mashed as potatoes, baked into soggy bread, and roasted."
+          "subtitle": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. Through the 1916–17 Turnip Winter, families ate cattle turnips for almost every meal. They were boiled, mashed, baked into bread, and roasted as “turnip coffee.”"
         },
         {
           "id": "b4",
-          "label": "5. Coal Shortages & Rising Ci",
+          "label": "5. Coal Shortages & Rising Civilian",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/ki_rosa_luxemburg.jpg",
@@ -3201,7 +3201,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 64.07,
+          "startSec": 64.28,
           "durSec": 14.76,
           "isPullBack": false,
           "scale": 1.3,
@@ -3221,18 +3221,18 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 78.83,
-          "durSec": 19.06,
+          "startSec": 79.04,
+          "durSec": 18.53,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Malnutrition weakened immune systems fatally against pneumonia, rickets, and tuberculosis. Historians estimate between 420,000 and 760,000 excess civilian deaths inside Germany resulted from blockade hunger and cold—turning elderly people and young children into."
+          "subtitle": "Malnutrition weakened immune systems fatally against pneumonia, rickets, and tuberculosis. Historians estimate 420,000 to 760,000 excess German civilian deaths from blockade hunger and cold. Elderly people and young children became silent war victims."
         },
         {
           "id": "b6",
-          "label": "7. Wartime Strikes & Spanish ",
+          "label": "7. Wartime Strikes & Spanish Flu",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
@@ -3241,14 +3241,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 97.89,
+          "startSec": 97.57,
           "durSec": 14.58,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes . In January 1918, roughly one million German metal and munitions workers walked out demanding peace without conquest, bread, and fair voting rights."
+          "subtitle": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes. In January 1918, roughly one million German metal and munitions workers walked out demanding peace without conquest, bread, and fair voting rights."
         },
         {
           "id": "b7",
@@ -3261,7 +3261,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 112.46,
+          "startSec": 112.14,
           "durSec": 14.28,
           "isPullBack": false,
           "scale": 1.12,
@@ -3272,7 +3272,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Crumbling Trust in Kaiser ",
+          "label": "9. Crumbling Trust in Kaiser Wilhelm II",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
@@ -3281,7 +3281,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 126.74,
+          "startSec": 126.42,
           "durSec": 17.18,
           "isPullBack": false,
           "scale": 1.3,
@@ -3296,12 +3296,12 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
-          "caption": "Crowds packing Berlin streets in late 1918 amid unrest after wartime shortages and collapse, banner reading “For the Ebert–Scheidemann gover",
+          "caption": "Crowds packing Berlin streets in late 1918 amid unrest after wartime shortages and collapse, banner reading “For the Ebert–Scheidemann government, against terror” (Public Domain).",
           "sourceTag": "TAKEAWAY",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 143.92,
+          "startSec": 143.6,
           "durSec": 9.69,
           "isPullBack": true,
           "scale": 1,
@@ -3347,8 +3347,8 @@
       "lessonNum": 9,
       "lessonCode": "KT 5.1",
       "ktBadge": "KT 5.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l09_cinema.mp3?v=ba570b2b",
-      "durationSec": 153.6
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l09_cinema.mp3?v=b7d29bc6",
+      "durationSec": 153.3
     },
     {
       "lessonId": "lesson_10",
@@ -3371,33 +3371,33 @@
           "date": "Mar 1917",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Three years of",
-            "sub": "Three years of staggering casualties,",
+            "title": "Consequences of the Bolshevik Revolution",
+            "sub": "What were the military consequences of the November 1917 Bolshevik Revolution?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Consequences of the",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "The Harsh Treaty of Brest-Litovsk",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
         {
           "type": "pair",
           "badge": "WW1",
-          "date": "Nov 1917–Mar",
+          "date": "Nov 1917–Mar 1918",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "When Russian delegates",
-            "sub": "When Russian delegates stalled talks,",
+            "title": "The Harsh Treaty of Brest-Litovsk",
+            "sub": "Why did the March 1918 Treaty of Brest-Litovsk alarm Britain and France?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Harsh Treaty of",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Why the USA Entered the War",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "gold"
           }
         },
@@ -3407,15 +3407,15 @@
           "date": "Feb–Mar 1917",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "For nearly three years,",
-            "sub": "For nearly three years, President Woodrow",
+            "title": "Why the USA Entered the War",
+            "sub": "Why did the United States enter the war in April 1917?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Why the USA Entered the",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "Impact of US Entry: Finance",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "red"
           }
         },
@@ -3425,15 +3425,15 @@
           "date": "Apr 1917",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "America’s impact was",
-            "sub": "America’s impact was felt in money and",
+            "title": "Impact of US Entry: Finance",
+            "sub": "How did American finance, supplies, and manpower boost the Allied war effort?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Impact of US Entry:",
-            "sub": "Tensions pushed events closer to the next",
+            "kicker": "LEADS TO",
+            "title": "The Strategic Race Between East and West",
+            "sub": "Tensions pushed events closer to the next turning point.",
             "tone": "blue"
           }
         },
@@ -3443,15 +3443,15 @@
           "date": "1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "By January 1918, the",
-            "sub": "By January 1918, the war hung on a dramatic",
+            "title": "The Strategic Race Between East and West",
+            "sub": "Why did Russia’s exit and US entry leave Germany facing a narrow 1918 deadline?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Strategic Race",
-            "sub": "This turning point reshaped the conflict",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This turning point reshaped the conflict.",
             "tone": "gold"
           }
         },
@@ -3462,20 +3462,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Consequences of the",
-              "sub": "Three years of staggering casualties,",
+              "title": "Consequences of the Bolshevik",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Why the USA Entered",
-              "sub": "For nearly three years, President",
+              "title": "Why the USA Entered the War",
+              "sub": "Tensions pushed events closer to the next turning point.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Strategic Race",
-              "sub": "Russian withdrawal freed German",
+              "title": "The Strategic Race Between East",
+              "sub": "Russian withdrawal freed German troops, yet US entry supplied decisive Allied manpower.",
               "tone": "gold"
             }
           ]
@@ -3484,7 +3484,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Russian Withdrawal & US Entr",
+          "label": "1. Russian Withdrawal & US Entry into",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
@@ -3504,7 +3504,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Consequences of the Bolshe",
+          "label": "2. Consequences of the Bolshevik",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
@@ -3528,52 +3528,52 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l09_b2_brest_litovsk_1918.jpg",
-          "caption": "Official 1918 boundary map annexed to the Treaty of Brest-Litovsk, marking the massive western territories Russia was forced to surrender (P",
+          "caption": "Official 1918 boundary map annexed to the Treaty of Brest-Litovsk, marking the massive western territories Russia was forced to surrender (Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 25.9,
-          "durSec": 13.82,
+          "durSec": 12.32,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In the Bolshevik Revolution (November 1917) , Vladimir Lenin and his Bolshevik Party seized power in Petrograd, promising desperate soldiers and peasants \"Peace. The immediate consequences hit the Allies hard."
+          "subtitle": "In November 1917, Lenin and the Bolsheviks seized power in Petrograd. They promised desperate soldiers and peasants “Peace, Land, and Bread.” The immediate consequences hit the Allies hard."
         },
         {
           "id": "b3",
-          "label": "4. The Harsh Treaty of Brest-",
+          "label": "4. The Harsh Treaty of Brest-Litovsk",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
-          "caption": "Original coded Western Union sheet of the Zimmermann Telegram (January 1917), decoded by British naval intelligence to reveal Germany’s Mexi",
+          "caption": "Original coded Western Union sheet of the Zimmermann Telegram (January 1917), decoded by British naval intelligence to reveal Germany’s Mexico plot (Public Domain).",
           "sourceTag": "NOV 1917–MAR 1918",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 39.72,
-          "durSec": 19.45,
+          "startSec": 38.22,
+          "durSec": 19.29,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty of Brest-Litovsk (March 1918) . Under its terms, Russia lost Ukraine, Poland, Finland, and the Baltic states—around a third of Russia’s population, half its farmland, and most of."
+          "subtitle": "When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty of Brest-Litovsk (March 1918). Russia lost Ukraine, Poland, Finland, and the Baltic states. That meant one-third of its people, half its farmland, and most coal and iron mines."
         },
         {
           "id": "b4",
-          "label": "5. Why the USA Entered the Wa",
+          "label": "5. Why the USA Entered the War",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l09_src_c_wilson_congress_war_1917.jpg",
-          "caption": "President Woodrow Wilson addressing Congress on 2 April 1917 to request a declaration of war on Germany (\"The world must be made safe for de",
+          "caption": "Contemporary archival print depicting President Woodrow Wilson addressing a Joint Session of Congress, 2 April 1917.",
           "sourceTag": "FEB–MAR 1917",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 59.17,
+          "startSec": 57.51,
           "durSec": 13.2,
           "isPullBack": false,
           "scale": 1.3,
@@ -3593,18 +3593,18 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 72.37,
+          "startSec": 70.71,
           "durSec": 14.14,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "First, in February 1917, Germany resumed unrestricted submarine warfare , torpedoing American merchant vessels sailing to Britain. Second, British Room 40 codebreakers decoded Germany’s secret Zimmermann Telegram ."
+          "subtitle": "First, in February 1917, Germany resumed unrestricted submarine warfare, torpedoing American merchant vessels sailing to Britain. Second, British Room 40 codebreakers decoded Germany’s secret Zimmermann Telegram."
         },
         {
           "id": "b6",
-          "label": "7. Impact of US Entry: Financ",
+          "label": "7. Impact of US Entry: Finance",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
@@ -3613,7 +3613,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 86.51,
+          "startSec": 84.85,
           "durSec": 11.89,
           "isPullBack": false,
           "scale": 1.3,
@@ -3633,7 +3633,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 98.4,
+          "startSec": 96.74,
           "durSec": 16.97,
           "isPullBack": false,
           "scale": 1.12,
@@ -3653,7 +3653,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 115.37,
+          "startSec": 113.71,
           "durSec": 14.25,
           "isPullBack": false,
           "scale": 1.3,
@@ -3673,7 +3673,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 129.62,
+          "startSec": 127.96,
           "durSec": 9.01,
           "isPullBack": true,
           "scale": 1,
@@ -3719,13 +3719,13 @@
       "lessonNum": 10,
       "lessonCode": "KT 5.2",
       "ktBadge": "KT 5.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l10_cinema.mp3?v=4becb7a0",
-      "durationSec": 138.6
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l10_cinema.mp3?v=d0d00198",
+      "durationSec": 137
     },
     {
       "lessonId": "lesson_11",
       "num": 11,
-      "shortTitle": "Spring Offensive & Allied Hundred Days (19",
+      "shortTitle": "Spring Offensive & Allied Hundred Days",
       "takeaway": "Ludendorff’s 1918 Spring Offensive stalled before the Allied Hundred Days broke the front.",
       "cover": {
         "title": "Spring Offensive & Allied Hundred Days (1918)",
@@ -3743,15 +3743,15 @@
           "date": "Mar 1918",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "After Russia left the",
-            "sub": "After Russia left the war, nearly one",
+            "title": "Germany’s Gamble Using Eastern Troops",
+            "sub": "Why did Ludendorff launch his huge gamble in March 1918?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Germany’s Gamble Using",
-            "sub": "For the first time since 1914, the trench",
+            "kicker": "LEADS TO",
+            "title": "Early Breakthroughs & Overstretched Bulges",
+            "sub": "For the first time since 1914, the trench line shattered wide open.",
             "tone": "blue"
           }
         },
@@ -3761,15 +3761,15 @@
           "date": "Apr–Jul 1918",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Allied armies reeled",
-            "sub": "Allied armies reeled backwards as",
+            "title": "Early Breakthroughs & Overstretched Bulges",
+            "sub": "How far did Germany’s early breakthroughs advance?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Early Breakthroughs &",
-            "sub": "Shortages and fresh US divisions quickly",
+            "kicker": "LEADS TO",
+            "title": "Exhausted Supplies & American",
+            "sub": "Shortages and fresh US divisions quickly slammed the door shut.",
             "tone": "gold"
           }
         },
@@ -3779,15 +3779,15 @@
           "date": "8 Aug 1918",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Hungry soldiers overran",
-            "sub": "Hungry soldiers overran captured Allied",
+            "title": "Exhausted Supplies & American",
+            "sub": "What halted Germany’s Spring Offensive by July 1918?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Exhausted Supplies &",
-            "sub": "Now, the Allies unleashed a relentless",
+            "kicker": "LEADS TO",
+            "title": "Allied Hundred Days: Tanks",
+            "sub": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
             "tone": "red"
           }
         },
@@ -3797,15 +3797,15 @@
           "date": "Aug–Oct 1918",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "On 8 August 1918—called",
-            "sub": "On 8 August 1918—called the “Black Day of",
+            "title": "Allied Hundred Days: Tanks",
+            "sub": "How did Allied combined-arms tactics win the Hundred Days?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Allied Hundred Days:",
-            "sub": "Behind the lines, one final colossal",
+            "kicker": "LEADS TO",
+            "title": "Breaching the Hindenburg Line",
+            "sub": "Behind the lines, one final colossal fortification fell fast too.",
             "tone": "blue"
           }
         },
@@ -3815,15 +3815,15 @@
           "date": "Oct 1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Germany poured",
-            "sub": "Germany poured remaining strength into the",
+            "title": "Breaching the Hindenburg Line",
+            "sub": "Why did breaking the Hindenburg Line break German resistance?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Breaching the",
-            "sub": "Germany’s allies and home front were",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Germany’s allies and home front were collapsing rapidly at the very same moment.",
             "tone": "gold"
           }
         },
@@ -3834,20 +3834,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Germany’s Gamble",
-              "sub": "After Russia left the war, nearly one",
+              "title": "Germany’s Gamble Using Eastern",
+              "sub": "For the first time since 1914, the trench line shattered wide open.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Exhausted Supplies",
-              "sub": "Hungry soldiers overran captured",
+              "title": "Exhausted Supplies & American",
+              "sub": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Breaching the",
-              "sub": "Ludendorff’s 1918 Spring Offensive",
+              "title": "Breaching the Hindenburg Line",
+              "sub": "Ludendorff’s 1918 Spring Offensive stalled before the Allied Hundred Days broke the front.",
               "tone": "gold"
             }
           ]
@@ -3856,7 +3856,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Spring Offensive & Allied Hu",
+          "label": "1. Spring Offensive & Allied Hundred",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
@@ -3876,7 +3876,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Germany’s Gamble Using Eas",
+          "label": "2. Germany’s Gamble Using Eastern",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
@@ -3886,13 +3886,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 15.9,
-          "durSec": 13.33,
+          "durSec": 13.77,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "After Russia left the war, nearly one million eastern German troops raced west by train. General Erich Ludendorff knew Germany faced a ticking clock: he had to crush Britain and France before millions of fresh Americans arrived in."
+          "subtitle": "After Russia left the war, nearly one million eastern German troops raced west by train. General Erich Ludendorff faced a ticking clock. He had to crush Britain and France before millions of fresh Americans arrived in full strength."
         },
         {
           "id": "b2",
@@ -3905,18 +3905,18 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 29.23,
+          "startSec": 29.67,
           "durSec": 15.47,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "On 21 March 1918, Operation Michael unleashed Germany’s Spring Offensive . Fast, lightly armed stormtroopers crept through dense morning fog behind brief shock barrages, bypassing tough strongpoints to race straight through Allied front lines."
+          "subtitle": "On 21 March 1918, Operation Michael unleashed Germany’s Spring Offensive. Fast, lightly armed stormtroopers crept through dense morning fog behind brief shock barrages, bypassing tough strongpoints to race straight through Allied front lines."
         },
         {
           "id": "b3",
-          "label": "4. Early Breakthroughs & Over",
+          "label": "4. Early Breakthroughs & Overstretched",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l10_b4_second_marne_1918.jpg",
@@ -3925,7 +3925,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 44.7,
+          "startSec": 45.14,
           "durSec": 10.39,
           "isPullBack": false,
           "scale": 1.3,
@@ -3936,7 +3936,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Exhausted Supplies & Ameri",
+          "label": "5. Exhausted Supplies & American",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
@@ -3945,7 +3945,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 55.09,
+          "startSec": 55.53,
           "durSec": 16.27,
           "isPullBack": false,
           "scale": 1.3,
@@ -3965,7 +3965,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 71.36,
+          "startSec": 71.8,
           "durSec": 13.67,
           "isPullBack": false,
           "scale": 1.12,
@@ -3985,14 +3985,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 85.03,
+          "startSec": 85.47,
           "durSec": 15.47,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens. Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery ."
+          "subtitle": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens. Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery."
         },
         {
           "id": "b7",
@@ -4005,7 +4005,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 100.49,
+          "startSec": 100.94,
           "durSec": 15.91,
           "isPullBack": false,
           "scale": 1.12,
@@ -4016,7 +4016,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Breaching the Hindenburg L",
+          "label": "9. Breaching the Hindenburg Line",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
@@ -4025,14 +4025,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 116.4,
+          "startSec": 116.85,
           "durSec": 15.89,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line . Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps , Allied troops blasted straight across it by late September 1918."
+          "subtitle": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line. Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps, Allied troops blasted straight across it by late September 1918."
         },
         {
           "id": "b9",
@@ -4045,7 +4045,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 132.29,
+          "startSec": 132.74,
           "durSec": 10.29,
           "isPullBack": true,
           "scale": 1,
@@ -4091,13 +4091,13 @@
       "lessonNum": 11,
       "lessonCode": "KT 5.3",
       "ktBadge": "KT 5.3",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l11_cinema.mp3?v=f06c541c",
-      "durationSec": 142.6
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l11_cinema.mp3?v=155aba22",
+      "durationSec": 143
     },
     {
       "lessonId": "lesson_12",
       "num": 12,
-      "shortTitle": "Kiel Mutiny, Abdication & Armistice (Novem",
+      "shortTitle": "Kiel Mutiny, Abdication & Armistice (November 1918)",
       "takeaway": "Kiel sailors’ mutiny, Kaiser abdication, and collapse forced Germany’s 11 November Armistice.",
       "cover": {
         "title": "Kiel Mutiny, Abdication & Armistice (November 1918)",
@@ -4115,15 +4115,15 @@
           "date": "Sep–Oct 1918",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Between September and",
-            "sub": "Between September and early November 1918,",
+            "title": "Collapse of Bulgaria",
+            "sub": "How did the collapse of Germany’s allies leave Berlin completely isolated?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Collapse of Bulgaria,",
-            "sub": "Inside Germany’s own naval ports, sailors",
+            "kicker": "LEADS TO",
+            "title": "The Kiel Mutiny & Nationwide Revolution",
+            "sub": "Inside Germany’s own naval ports, sailors refused one last suicidal order.",
             "tone": "blue"
           }
         },
@@ -4133,15 +4133,15 @@
           "date": "Late Oct 1918",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Knowing defeat was",
-            "sub": "Knowing defeat was near, German admirals",
+            "title": "The Kiel Mutiny & Nationwide Revolution",
+            "sub": "How did the Kiel Mutiny trigger nationwide revolution across Germany?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Kiel Mutiny &",
-            "sub": "On 9 November 1918, Germany’s empire",
+            "kicker": "LEADS TO",
+            "title": "Abdication of Kaiser Wilhelm II",
+            "sub": "On 9 November 1918, Germany’s empire vanished inside a single afternoon.",
             "tone": "gold"
           }
         },
@@ -4151,15 +4151,15 @@
           "date": "4–8 Nov 1918",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "With revolution",
-            "sub": "With revolution paralysing Berlin and army",
+            "title": "Abdication of Kaiser Wilhelm II",
+            "sub": "Why did Kaiser Wilhelm II abdicate on 9 November 1918?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Abdication of Kaiser",
-            "sub": "Two days later, German delegates climbed",
+            "kicker": "LEADS TO",
+            "title": "Armistice Signed at Compiègne",
+            "sub": "Two days later, German delegates climbed aboard a silent train carriage in France.",
             "tone": "red"
           }
         },
@@ -4169,15 +4169,15 @@
           "date": "9 Nov 1918",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Inside Marshal Foch’s",
-            "sub": "Inside Marshal Foch’s parked railway",
+            "title": "Armistice Signed at Compiègne",
+            "sub": "What ended inside the railway carriage at Compiègne on 11 November 1918?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Armistice Signed at",
-            "sub": "Silence brought relief across exhausted",
+            "kicker": "LEADS TO",
+            "title": "Silence, Grief & the End of the First",
+            "sub": "Silence brought relief across exhausted continents—yet left bitter wounds waiting.",
             "tone": "blue"
           }
         },
@@ -4187,15 +4187,15 @@
           "date": "11 Nov 1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Church bells rang",
-            "sub": "Church bells rang joyfully across London,",
+            "title": "Silence, Grief & the End of the First",
+            "sub": "What immediate legacy did the end of the First World War leave behind?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Silence, Grief & the",
-            "sub": "The First World War ended on 11 November",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "The First World War ended on 11 November 1918—shaping the entire twentieth century.",
             "tone": "gold"
           }
         },
@@ -4206,20 +4206,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Collapse of",
-              "sub": "Between September and early November",
+              "title": "Collapse of Bulgaria",
+              "sub": "Inside Germany’s own naval ports, sailors refused one last suicidal order.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Abdication of",
-              "sub": "With revolution paralysing Berlin and",
+              "title": "Abdication of Kaiser Wilhelm II",
+              "sub": "Two days later, German delegates climbed aboard a silent train carriage in France.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Silence, Grief &",
-              "sub": "Kiel sailors’ mutiny, Kaiser",
+              "title": "Silence, Grief & the End",
+              "sub": "Kiel sailors’ mutiny, Kaiser abdication, and collapse forced Germany’s 11 November Armistice.",
               "tone": "gold"
             }
           ]
@@ -4228,11 +4228,11 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Kiel Mutiny, Abdication & Ar",
+          "label": "1. Kiel Mutiny, Abdication & Armistice",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
-          "caption": "Mutinous German sailors posing on deck with a Soldiers’ Council (‘Soldatenrat’) placard calling for a socialist republic, November 1918 (Pub",
+          "caption": "Mutinous German sailors posing on deck with a Soldiers’ Council (‘Soldatenrat’) placard calling for a socialist republic, November 1918 (Public Domain).",
           "sourceTag": "KT 5.4",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -4248,7 +4248,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Collapse of Bulgaria, Otto",
+          "label": "2. Collapse of Bulgaria, Ottomans",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
@@ -4288,7 +4288,7 @@
         },
         {
           "id": "b3",
-          "label": "4. The Kiel Mutiny & Nationwi",
+          "label": "4. The Kiel Mutiny & Nationwide",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_b3_scheidemann_republic_1918.jpg",
@@ -4308,23 +4308,23 @@
         },
         {
           "id": "b4",
-          "label": "5. Abdication of Kaiser Wilhe",
+          "label": "5. Abdication of Kaiser Wilhelm II",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
-          "caption": "Marshal Foch and Allied officers standing outside the Compiègne railway carriage after the Armistice signing, 11 November 1918 (Public Domai",
+          "caption": "Marshal Foch and Allied officers standing outside the Compiègne railway carriage after the Armistice signing, 11 November 1918 (Public Domain).",
           "sourceTag": "4–8 NOV 1918",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 57.45,
-          "durSec": 12.6,
+          "durSec": 13.67,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser Wilhelm II was announced on. He fled quietly across the border into exile in the neutral Netherlands."
+          "subtitle": "Revolution paralysed Berlin and generals admitted troops would no longer obey him. Kaiser Wilhelm II’s abdication was announced on 9 November 1918. He fled quietly across the border into exile in the neutral Netherlands."
         },
         {
           "id": "b5",
@@ -4337,7 +4337,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 70.05,
+          "startSec": 71.12,
           "durSec": 12.56,
           "isPullBack": false,
           "scale": 1.12,
@@ -4348,7 +4348,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Armistice Signed at Compiè",
+          "label": "7. Armistice Signed at Compiègne",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
@@ -4357,14 +4357,14 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 82.61,
-          "durSec": 9.94,
+          "startSec": 83.68,
+          "durSec": 10.09,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne , German civilian delegates signed the 11 November 1918 Armistice shortly after. m."
+          "subtitle": "Inside Marshal Foch’s railway carriage in the Forest of Compiègne, German delegates signed the Armistice. It was signed shortly after 5:00 a.m. on 11 November 1918."
         },
         {
           "id": "b7",
@@ -4377,7 +4377,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 92.56,
+          "startSec": 93.77,
           "durSec": 16.23,
           "isPullBack": false,
           "scale": 1.12,
@@ -4388,7 +4388,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Silence, Grief & the End o",
+          "label": "9. Silence, Grief & the End of the",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
@@ -4397,7 +4397,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 108.79,
+          "startSec": 110.01,
           "durSec": 16.31,
           "isPullBack": false,
           "scale": 1.3,
@@ -4412,12 +4412,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
-          "caption": "Mutinous German sailors posing on deck with a Soldiers’ Council (‘Soldatenrat’) placard calling for a socialist republic, November 1918 (Pub",
+          "caption": "Mutinous German sailors posing on deck with a Soldiers’ Council (‘Soldatenrat’) placard calling for a socialist republic, November 1918 (Public Domain).",
           "sourceTag": "TAKEAWAY",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 125.1,
+          "startSec": 126.32,
           "durSec": 8.49,
           "isPullBack": true,
           "scale": 1,
@@ -4463,8 +4463,8 @@
       "lessonNum": 12,
       "lessonCode": "KT 5.4",
       "ktBadge": "KT 5.4",
-      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l12_cinema.mp3?v=9da40199",
-      "durationSec": 133.6
+      "audio": "/audio/visual_sheets/igcse_edexcel_ww1/l12_cinema.mp3?v=5110defc",
+      "durationSec": 134.8
     }
   ]
 }

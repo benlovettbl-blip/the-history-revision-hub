@@ -6,28 +6,28 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:03)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:56)",
       "matchSourceIds": [
         "igcse_edexcel_medicine_unit_cover"
       ],
       "title": "Changes in Medicine, c1848–c1948 — The Big Story",
       "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option B2",
-      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
       "audio": "/audio/source_tours/igcse_edexcel_medicine_unit_cover_voice.mp3",
-      "audioHash": "71e3300c2f30",
+      "audioHash": "b2f4871b1db7",
       "scoreAudio": "/audio/source_tours/igcse_edexcel_medicine_unit_cover_score.mp3",
-      "scoreHash": "c20851044aa8",
-      "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (c1848–c1948).",
-      "durationSec": 123.4,
+      "scoreHash": "88293a3739db",
+      "credit": "Archival plates & museum records: Wellcome Collection / Science Museum Group (Liston 1846, Nightingale at Scutari, Scutari Ward, Lister Carbolic Spray, Pasteur Lab, Ehrlich & Hata, St Marylebone Relief Office, St Bart’s Ward, CC BY 4.0 / PD), John Snow 1854 Map & Punch 1858 Father Thames (PD), Illustrated London News Bazalgette Sewer (PD), Alexander Turnbull Library (Bertrancourt 1918, PD) & Imperial War Museums (Queen’s Hospital Sidcup IWM 3767, Oxford Penicillin Lab 1944, PD)",
+      "durationSec": 176.5,
       "openingTitle": {
-        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option B2 • c1848–c1948",
+        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • OPTION B2 • c1848–c1948",
         "title": "Changes in Medicine, c1848–c1948",
-        "subtitle": "From cholera, Nightingale, and germ theory to penicillin, wartime surgery, and the 1948 NHS"
+        "subtitle": "From miasma, cholera, and Nightingale to germ theory, wartime surgery, penicillin, and the 1948 NHS"
       },
       "closingTitle": {
-        "eyebrow": "4HI1/02 • Option B2 • c1848–c1948",
+        "eyebrow": "4HI1/02 • OPTION B2 • c1848–c1948",
         "title": "A century that moved medicine from miasma and fear to antibiotics and the NHS",
-        "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/02"
+        "tagline": "Five Key Topics • 12 Lessons • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
@@ -38,134 +38,325 @@
           {
             "index": 0,
             "num": "KT1–2",
-            "title": "Public Health & Germs (1848–1900)"
+            "title": "Surgery, Nursing & Germs (1848–90)"
           },
           {
             "index": 5,
-            "num": "KT3",
-            "title": "WWI & Interwar Care (1900–39)"
+            "num": "KT3–4",
+            "title": "Public Health & WWI (1858–1918)"
           },
           {
-            "index": 9,
-            "num": "KT4–5",
-            "title": "Penicillin & the NHS (1939–48)"
+            "index": 10,
+            "num": "KT5",
+            "title": "Penicillin & the NHS (1928–48)"
           }
         ]
       },
       "beats": [
         {
           "id": "b1",
-          "label": "1. Barriers to Progress, Miasma & S",
-          "eraBadge": "1846–1848",
+          "label": "1. Pain & Infection",
+          "eraBadge": "c1848–c1948",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
+          "pauseAfterSec": 0.08,
+          "objectPosition": "58% 35%",
+          "startScale": 2.08,
           "startSec": 0,
-          "speechStartSec": 2.2,
-          "speechEndSec": 19.56,
-          "durSec": 19.56,
+          "speechStartSec": 2.4,
+          "speechEndSec": 16.47,
+          "durSec": 16.47,
           "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "As the 1800s began, busy mines and workshops sent growing numbers of injured workers onto British hospital wards. Inside those crowded rooms, fixing one deadly threat during an operation often made the next danger worse."
+          "scale": 1.76,
+          "originX": 58,
+          "originY": 35,
+          "subtitle": "Crowded Victorian operating theatres, unwashed frock coats, and patients pinned to timber tables—where surviving the surgeon’s knife often meant dying of ward infection days later."
         },
         {
           "id": "b2",
-          "label": "2. Cholera, the 1848 Act & John Sno",
-          "eraBadge": "1840s",
-          "speaker": "Chronicle Lens",
+          "label": "2. The Black Period",
+          "eraBadge": "SURGERY • 1847–1860",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/edexcel_medicine/kt3/med_kt3_l5_banner_metropolis_main_drainage.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 19.86,
-          "speechStartSec": 20.41,
-          "speechEndSec": 37.56,
-          "durSec": 17.7,
-          "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Before germs were proved in labs, booming coal and cotton cities turned everyday living into a grim health crisis. When deadly outbreaks struck cramped streets, leaders who hated high taxes clashed over whether the state should act."
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "52% 38%",
+          "startSec": 16.55,
+          "speechStartSec": 16.55,
+          "speechEndSec": 29.57,
+          "durSec": 13.02,
+          "isPullBack": true,
+          "scale": 1.04,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Step back to 1848. Ether and James Simpson’s chloroform finally conquered surgical pain—yet letting doctors cut deeper without germ control sent hospital death rates soaring."
         },
         {
           "id": "b3",
-          "label": "3. Joseph Lister, Carbolic Acid & t",
-          "eraBadge": "1840–1846",
+          "label": "3. Nightingale’s Wards",
+          "eraBadge": "NURSING • 1854–1860s",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 37.86,
-          "speechStartSec": 38.41,
-          "speechEndSec": 59.64,
-          "durSec": 21.78,
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
+          "compareImages": [
+            {
+              "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
+              "label": "Scutari Arrival • 1854",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/edexcel_medicine/kt3/med_kt3_l3_b1_scutari_ward_simpson.jpg",
+              "label": "Scutari Hospital Ward • 1856",
+              "objectPosition": "44% 44%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 29.57,
+          "speechStartSec": 29.71,
+          "speechEndSec": 42.55,
+          "durSec": 12.98,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Conquering pain with chloroform in the 1840s looked like a surgical miracle, letting doctors cut deeper and calmer than ever before. Instead, death rates inside clean-looking operating rooms soared—until one Glasgow surgeon targeted invisible germs on instruments and air."
+          "originY": 50,
+          "subtitle": "In the Crimea, Florence Nightingale scrubbed filthy wards at Scutari, tracked mortality with statistical diagrams, and transformed British nursing and pavilion hospital design."
         },
         {
           "id": "b4",
-          "label": "4. Great Stink, Clean Water & the 1",
-          "eraBadge": "1858",
-          "speaker": "Chronicle Lens",
+          "label": "4. Cholera & Broad Street",
+          "eraBadge": "PUBLIC HEALTH • 1848–1854",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 59.94,
-          "speechStartSec": 60.49,
-          "speechEndSec": 78.64,
-          "durSec": 18.7,
+          "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
+              "label": "John Snow’s Spot Map • 1854",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l12_b1_father_thames_1858.jpg",
+              "label": "Punch: Father Thames • 1858",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 42.63,
+          "speechStartSec": 42.69,
+          "speechEndSec": 57.22,
+          "durSec": 14.59,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "By the late 1850s, growing proof about dirty water had still not forced Westminster to clean up Britain’s streets. Only when foul waste hit the very doorstep of power did MPs face a bitter choice between inaction and lasting change."
+          "originY": 50,
+          "subtitle": "Inside overcrowded slums, doctors blamed foul air—miasma—for deadly cholera. Then in 1854, John Snow mapped Soho’s deaths to a single Broad Street water pump."
         },
         {
           "id": "b5",
-          "label": "5. WWI Blood Transfusions, Brain Su",
-          "eraBadge": "1914–1915",
+          "label": "5. Germs & Microbes",
+          "eraBadge": "GERM THEORY • 1861–1883",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 78.94,
-          "speechStartSec": 79.49,
-          "speechEndSec": 99.4,
-          "durSec": 20.46,
+          "image": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
+              "label": "Pasteur’s Laboratory • 1860s",
+              "objectPosition": "52% 45%"
+            },
+            {
+              "image": "/images/edexcel_medicine/kt3/med_kt3_l1_s3_koch_tb_solid_culture_plate.jpg",
+              "label": "Koch’s Culture Plate • 1882",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 57.3,
+          "speechStartSec": 57.36,
+          "speechEndSec": 71.02,
+          "durSec": 13.72,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Countless Allied infantry bled to death in 1914 long before reaching any operating table behind the trenches. Battlefield urgency soon drove bottled donor storage, delicate head operations, and pioneering facial repair that transformed post-war medicine."
+          "originY": 50,
+          "subtitle": "In 1861, Louis Pasteur’s Germ Theory finally shattered old beliefs. Soon Robert Koch stained and isolated the exact microbes causing anthrax, tuberculosis, and cholera."
         },
         {
           "id": "b6",
-          "label": "6. Immunisation Campaigns & Foundin",
-          "eraBadge": "1906–1909",
+          "label": "6. Antiseptic Surgery",
+          "eraBadge": "LISTER • 1865–1890s",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
+              "label": "Lister’s Carbolic Spray • 1882",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
+              "label": "Ehrlich & Hata • Magic Bullets",
+              "objectPosition": "50% 35%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.72,
+          "startSec": 71.1,
+          "speechStartSec": 71.16,
+          "speechEndSec": 85.89,
+          "durSec": 14.79,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Joseph Lister applied Pasteur’s work with carbolic acid, slashing post-operative death before sterile aseptic theatres arrived—while Paul Ehrlich hunted chemical Magic Bullets like Salvarsan 606."
+        },
+        {
+          "id": "b7",
+          "label": "7. Sewers & State Action",
+          "eraBadge": "REFORM • 1858–1914",
           "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
+              "label": "Bazalgette’s London Sewers",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
+              "label": "St Marylebone Relief Office",
+              "objectPosition": "50% 58%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 86.06,
+          "speechStartSec": 86.61,
+          "speechEndSec": 102.5,
+          "durSec": 16.44,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After London’s 1858 Great Stink, Joseph Bazalgette built vast interceptor sewers and the 1875 Public Health Act forced councils to act—followed by Liberal welfare reforms for the poor."
+        },
+        {
+          "id": "b8",
+          "label": "8. Western Front Surgery",
+          "eraBadge": "FIRST WORLD WAR • 1914–18",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
+          "compareImages": [
+            {
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l54_banner_ccs_ambulance_bertrancourt_1918.jpg",
+              "label": "Western Front Ambulance • 1918",
+              "objectPosition": "44% 52%"
+            },
+            {
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
+              "label": "Queen’s Hospital, Sidcup • WWI",
+              "objectPosition": "50% 52%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 102.58,
+          "speechStartSec": 102.64,
+          "speechEndSec": 119.04,
+          "durSec": 16.46,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Industrial war tested medicine to the limit. Mobile X-rays, Thomas splints, bottled blood transfusions, and Harold Gillies’ pioneering plastic surgery at Sidcup saved thousands of shattered lives."
+        },
+        {
+          "id": "b9",
+          "label": "9. The Penicillin Revolution",
+          "eraBadge": "ANTIBIOTICS • 1928–1945",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+          "compareImages": [
+            {
+              "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+              "label": "Oxford Penicillin Lab • 1944",
+              "objectPosition": "28% 45%"
+            },
+            {
+              "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+              "label": "Penicillin Phial • April 1946",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 119.12,
+          "speechStartSec": 119.18,
+          "speechEndSec": 133.65,
+          "durSec": 14.53,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Alexander Fleming spotted mould killing bacteria in 1928, before Howard Florey, Ernst Chain, and wartime American factories scaled penicillin into the world’s first life-saving antibiotic."
+        },
+        {
+          "id": "b10",
+          "label": "10. Founding the NHS",
+          "eraBadge": "THE NHS • 1948",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
           "image": "/images/upgraded/gcse-med-eee/med_banner_kt4_3_st_barts_ward_nurses.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 99.7,
-          "speechStartSec": 100.25,
-          "speechEndSec": 119.86,
-          "durSec": 20.16,
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 44%",
+          "startScale": 1.04,
+          "startSec": 134.13,
+          "speechStartSec": 134.45,
+          "speechEndSec": 152.37,
+          "durSec": 18.24,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 44,
+          "subtitle": "Yet miracle cures meant little if working families could not pay the doctor’s bill. In July 1948, Aneurin Bevan launched the National Health Service—free healthcare from cradle to grave."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "c1848–c1948 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 45%",
+          "startScale": 1.48,
+          "startSec": 152.67,
+          "speechStartSec": 153.22,
+          "speechEndSec": 172.96,
+          "durSec": 20.29,
+          "isPullBack": true,
+          "scale": 1,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Identifying the microbe behind a disease did not automatically hand doctors a safe pill to destroy it. Across two world wars, lab chemistry and a sweeping 1948 health service turned rare chemical cures into free treatment for every British family."
+          "subtitle": "From Victorian cholera pumps to penicillin and the 1948 NHS—what drove a century of medical progress most decisively: brilliant individuals, scientific breakthroughs, government action, or total war? You decide."
         }
       ]
     },

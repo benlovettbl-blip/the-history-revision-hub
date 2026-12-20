@@ -6,28 +6,28 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:40)",
+      "ctaLabel": "Unit Trailer · The Big Story (3:19)",
       "matchSourceIds": [
         "cie_20c_core_unit_cover"
       ],
       "title": "The Twentieth Century: International Relations since 1919 — The Big Story",
       "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • OPTION B CORE",
-      "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+      "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
       "audio": "/audio/source_tours/cie_20c_core_unit_cover_voice.mp3",
-      "audioHash": "1105e68a1169",
+      "audioHash": "3e32ed05fbec",
       "scoreAudio": "/audio/source_tours/cie_20c_core_unit_cover_score.mp3",
-      "scoreHash": "cfc49328c2bd",
-      "credit": "Archival plates: Versailles Hall of Mirrors 1919, League Assembly Geneva 1920, Mukden 1931, Munich Conference 1938, Nazi-Soviet Pact 1939, Berlin Airlift 1948, ExComm Cuba 1962, Budapest 1956 & Brandenburg Gate Wall 1989 (Public Domain / Wikimedia Commons, verified in Master Rights Register).",
-      "durationSec": 100.4,
+      "scoreHash": "7d167294a92e",
+      "credit": "Archival plates & diplomatic records: Versailles Hall of Mirrors & Sir William Orpen Painting (1919), Ruhr Occupation (1923), Palais Wilson Geneva (CC BY-SA 4.0), Punch 'Gap in the Bridge' (1919), Matsuoka League Walkout (1933), Haile Selassie at Geneva (1936), Chamberlain at Heston (1938, CC BY-SA 4.0), Prague March & Poland Invasion (1939, Bundesarchiv CC BY-SA 3.0 DE), Potsdam (1945), Berlin Airlift (1948), Korean War Inchon (1950), Budapest (1956), Cuba U-2 & Naval Quarantine (1962), Vietnam Tet Offensive Huế (1968), Prague Spring (1968) & Berlin Wall Fall (1989, CC BY-SA 3.0) • Public Domain / Verified Archive",
+      "durationSec": 199.4,
       "openingTitle": {
-        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1919–1989",
+        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • OPTION B CORE • 1919–1989",
         "title": "International Relations since 1919",
-        "subtitle": "From Versailles and the League of Nations to the Cold War and the fall of the Berlin Wall"
+        "subtitle": "From Versailles and the League of Nations to appeasement, Cold War containment, and the fall of the Berlin Wall"
       },
       "closingTitle": {
         "eyebrow": "OPTION B CORE • 1919–1989",
-        "title": "Seventy years of peace treaties, brinkmanship, and shifting power",
-        "tagline": "Six Key Questions • 12 Lessons • Cambridge 0470 / 0977"
+        "title": "Seventy years of peace treaties, brinkmanship, and shifting global power",
+        "tagline": "Six Key Questions • 12 Lessons • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
@@ -55,166 +55,316 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Versailles, June 1919",
-          "eraBadge": "1919–1989",
+          "label": "1. The Hall of Mirrors",
+          "eraBadge": "VERSAILLES • JUNE 1919",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
-          "pauseAfterSec": 0.12,
-          "objectPosition": "50% 48%",
-          "startScale": 1.85,
+          "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "52% 56%",
+          "startScale": 2.02,
           "startSec": 0,
-          "speechStartSec": 2.2,
-          "speechEndSec": 17.9,
-          "durSec": 17.9,
+          "speechStartSec": 2.4,
+          "speechEndSec": 19.37,
+          "durSec": 19.37,
           "isPullBack": false,
-          "scale": 1.55,
-          "originX": 50,
-          "originY": 48,
-          "subtitle": "Crowds crushed beneath the mirrors at Versailles in June 1919, watching victors sign a peace meant to end European war forever. Seven decades later, crowds stood atop a shattered wall in Berlin."
+          "scale": 1.72,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Mirrors towering above packed diplomacy benches in June 1919—victors signing a peace meant to end European war forever. Seven decades later, crowds stood atop a shattered wall in Berlin."
         },
         {
           "id": "b2",
           "label": "2. Seventy Turbulent Years",
-          "eraBadge": "INTERNATIONAL RELATIONS • 1919–1989",
+          "eraBadge": "1919–1989",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
-          "pauseAfterSec": 0.16,
+          "image": "/images/aqa_conflict_interwar/unit_cover_versailles_hall_of_mirrors_1919.jpg",
+          "pauseAfterSec": 0.14,
           "objectPosition": "50% 48%",
-          "startSec": 17.9,
-          "speechStartSec": 18.02,
-          "speechEndSec": 32.58,
-          "durSec": 14.68,
+          "startSec": 19.45,
+          "speechStartSec": 19.45,
+          "speechEndSec": 34.14,
+          "durSec": 14.69,
           "isPullBack": true,
-          "scale": 1.05,
+          "scale": 1.04,
           "originX": 50,
           "originY": 48,
-          "subtitle": "Pull back across seventy years of Cambridge Option B: peacemaking, a failing League, Hitler’s gamble for war, superpower rivalry from Korea to Vietnam, and the sudden collapse of Soviet control in 1989."
+          "subtitle": "Pull back across seventy years of international relations: bitter peacemaking, a failing League of Nations, Hitler’s gamble for war, global Cold War crises, and the sudden collapse of Soviet control in 1989."
         },
         {
           "id": "b3",
-          "label": "3. Fragile Peace & The League",
-          "eraBadge": "KEY TOPICS 1–2 • 1919–1936",
+          "label": "3. Versailles & Aftershock",
+          "eraBadge": "PEACEMAKING • 1919–23",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+          "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
           "compareImages": [
             {
-              "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
-              "label": "League Assembly, Geneva • 1920",
-              "objectPosition": "50% 48%"
+              "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+              "label": "Versailles Signing • 1919",
+              "objectPosition": "50% 54%",
+              "fit": "contain"
             },
             {
-              "image": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
-              "label": "Manchuria Crisis • 1931",
+              "image": "/images/aqa_conflict_interwar/l03_b2_ruhr_occupation_1923.jpg",
+              "label": "Ruhr Occupation • 1923",
               "objectPosition": "50% 48%"
             }
           ],
           "cutMode": "crossfade",
-          "pauseAfterSec": 0.65,
-          "startSec": 32.58,
-          "speechStartSec": 32.74,
-          "speechEndSec": 45.16,
-          "durSec": 12.58,
+          "pauseAfterSec": 0.14,
+          "startSec": 34.14,
+          "speechStartSec": 34.28,
+          "speechEndSec": 48.59,
+          "durSec": 14.45,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "First, were the 1919 peace treaties fair, and why did the League of Nations break when Japan seized Manchuria and Italy invaded Abyssinia after the Great Depression struck?"
+          "subtitle": "Clashing Big Three aims forged a Treaty of Versailles stripping Germany of land, arms, and reparations. Germans condemned it as a dictated peace—and French troops marched into the Ruhr in 1923."
         },
         {
           "id": "b4",
-          "label": "4. Appeasement & War",
-          "eraBadge": "KEY TOPIC 3 • 1933–1939",
+          "label": "4. The League’s Bridge",
+          "eraBadge": "LEAGUE • 1920–29",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+          "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
           "compareImages": [
             {
-              "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
-              "label": "Munich Agreement • Sept 1938",
-              "objectPosition": "50% 48%"
+              "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
+              "label": "League HQ, Geneva • 1920",
+              "objectPosition": "50% 45%"
             },
             {
-              "image": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
-              "label": "Nazi–Soviet Pact • Aug 1939",
-              "objectPosition": "50% 48%"
+              "image": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
+              "label": "Punch: Gap in the Bridge • 1919",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
             }
           ],
-          "cutMode": "crossfade",
-          "pauseAfterSec": 0.65,
-          "startSec": 45.26,
-          "speechStartSec": 45.81,
-          "speechEndSec": 60.36,
-          "durSec": 15.1,
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 48.67,
+          "speechStartSec": 48.73,
+          "speechEndSec": 65.47,
+          "durSec": 16.8,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Then Hitler tore up Versailles, Britain gambled on appeasement at Munich, and Stalin shocked the world with the Nazi–Soviet Pact—tipping Europe into war in September 1939."
+          "subtitle": "Geneva’s new League of Nations aided refugees and settled minor disputes in the 1920s—yet without the United States, Germany, or the USSR, cartoonists warned the bridge of collective security lacked its keystone."
         },
         {
           "id": "b5",
-          "label": "5. Cold War & Containment",
-          "eraBadge": "KEY TOPICS 4–5 • 1945–1975",
+          "label": "5. Manchuria & Abyssinia",
+          "eraBadge": "COLLAPSE • 1931–36",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_interwar/l08_b3_matsuoka_league_walkout_1933.jpg",
+              "label": "Japan Leaves the League • 1933",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+              "label": "Haile Selassie at Geneva • 1936",
+              "objectPosition": "46% 42%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 65.55,
+          "speechStartSec": 65.61,
+          "speechEndSec": 80.67,
+          "durSec": 15.12,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After the Great Depression struck, collective security broke apart. Japan seized Manchuria, Mussolini invaded Abyssinia, and Emperor Haile Selassie warned Geneva that appeasing aggression doomed world peace."
+        },
+        {
+          "id": "b6",
+          "label": "6. Appeasement & War",
+          "eraBadge": "ROAD TO WAR • 1938–39",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_interwar/l11_b2_chamberlain_heston_1938.jpg",
+              "label": "Chamberlain at Heston • Sept 1938",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_conflict_interwar/l12_b3_invasion_of_poland_1939.jpg",
+              "label": "Invasion of Poland • Sept 1939",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.72,
+          "startSec": 80.75,
+          "speechStartSec": 80.81,
+          "speechEndSec": 100.46,
+          "durSec": 19.71,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hitler tore up Versailles, rearmed, and took Austria. Britain gambled on appeasement at Munich—only to see German tanks enter Prague, Hitler sign the Nazi–Soviet Pact, and Europe plunge into war in September 1939."
+        },
+        {
+          "id": "b7",
+          "label": "7. Cold War & Airlift",
+          "eraBadge": "COLD WAR ORIGINS • 1945–49",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
           "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
           "compareImages": [
             {
+              "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+              "label": "Potsdam Conference • 1945",
+              "objectPosition": "50% 42%"
+            },
+            {
               "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
               "label": "Berlin Airlift • 1948–49",
-              "objectPosition": "50% 48%"
-            },
-            {
-              "image": "/images/aqa_cold_war/l10_banner_excomm_1962.jpg",
-              "label": "Cuban Missile Crisis • Oct 1962",
-              "objectPosition": "50% 48%"
+              "objectPosition": "50% 55%"
             }
           ],
           "cutMode": "crossfade",
-          "pauseAfterSec": 0.65,
-          "startSec": 60.46,
-          "speechStartSec": 61.01,
-          "speechEndSec": 75.89,
-          "durSec": 15.43,
+          "pauseAfterSec": 0.14,
+          "startSec": 100.63,
+          "speechStartSec": 101.18,
+          "speechEndSec": 114.82,
+          "durSec": 14.19,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "After 1945, wartime allies split Europe across Berlin. America tried to contain communism in Korea, stared down Soviet missiles over Cuba, and fought a brutal decade in Vietnam."
+          "subtitle": "After 1945, victorious allies split Europe across an Iron Curtain. Truman launched containment and Marshall Aid, while Allied cargo planes broke Stalin’s 1948 Berlin Blockade."
         },
         {
-          "id": "b6",
-          "label": "6. Eastern Europe Breaks Free",
-          "eraBadge": "KEY TOPIC 6 • 1956–1989",
+          "id": "b8",
+          "label": "8. Containment in Asia",
+          "eraBadge": "KOREA & VIETNAM • 1950–75",
           "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
+          "image": "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
           "compareImages": [
             {
-              "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
-              "label": "Budapest Uprising • 1956",
-              "objectPosition": "50% 48%"
+              "image": "/images/aqa_cold_war/l05_b3_korean_war_inchon_1950.jpg",
+              "label": "Korean War, Inchon • 1950",
+              "objectPosition": "50% 56%"
             },
             {
-              "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
-              "label": "Berlin Wall Falls • Nov 1989",
-              "objectPosition": "50% 48%"
+              "image": "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
+              "label": "Vietnam: Tet Offensive • 1968",
+              "objectPosition": "50% 50%"
             }
           ],
-          "cutMode": "crossfade",
-          "pauseAfterSec": 0.35,
-          "startSec": 75.99,
-          "speechStartSec": 76.54,
-          "speechEndSec": 96.89,
-          "durSec": 20.9,
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 114.9,
+          "speechStartSec": 114.96,
+          "speechEndSec": 131.64,
+          "durSec": 16.74,
           "isPullBack": false,
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Tanks crushed Hungary in 1956 and Czechoslovakia in 1968. Yet by 1989, Solidarity, Gorbachev’s reforms, and ordinary crowds brought the Berlin Wall down. How secure was Soviet power all along?"
+          "subtitle": "Determined to halt communism’s domino effect, America led UN forces in Korea and later poured half a million troops into Vietnam—learning the brutal limits of superpower firepower in jungle and city alike."
+        },
+        {
+          "id": "b9",
+          "label": "9. Thirteen Days in Cuba",
+          "eraBadge": "NUCLEAR BRINK • OCT 1962",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_cold_war/l10_b3_u2_san_cristobal_1962.jpg",
+              "label": "U-2 Cuba Intel • Oct 1962",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
+              "label": "Naval Quarantine • Nov 1962",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 131.72,
+          "speechStartSec": 131.78,
+          "speechEndSec": 148.48,
+          "durSec": 16.76,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Closest to nuclear annihilation came Cuba in October 1962. U-2 spy planes caught Soviet missiles ninety miles from Florida, forcing Kennedy and Khrushchev into a thirteen-day standoff at sea."
+        },
+        {
+          "id": "b10",
+          "label": "10. Holding the Bloc",
+          "eraBadge": "SOVIET CONTROL • 1956–89",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_cold_war/l08_b2_stalin_boots_budapest_1956.jpg",
+              "label": "Budapest Uprising • 1956",
+              "objectPosition": "50% 46%"
+            },
+            {
+              "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+              "label": "Prague Invasion • Aug 1968",
+              "objectPosition": "48% 50%"
+            }
+          ],
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "startSec": 148.96,
+          "speechStartSec": 149.28,
+          "speechEndSec": 171.8,
+          "durSec": 22.84,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Behind the Iron Curtain, Soviet control relied on force—crushing Hungary in 1956, walling off Berlin in 1961, and sending Warsaw Pact tanks into Prague in 1968—until Poland’s Solidarity and Gorbachev’s reforms broke the mould."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1919–1989 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "48% 50%",
+          "startScale": 1.54,
+          "startSec": 172.1,
+          "speechStartSec": 172.65,
+          "speechEndSec": 195.92,
+          "durSec": 23.82,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "In November 1989, ordinary crowds brought the Berlin Wall down. Across seventy turbulent years from Versailles to Berlin, what broke peace most repeatedly: harsh treaties, weak institutions, rival ideologies, or aggressive leaders? You decide."
         }
       ]
     },

@@ -10,123 +10,294 @@
   "title": "The First World War, 1914–18 — The Big Story",
   "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY A",
   "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
-  "credit": "Archival plates: Battle of the Marne 1914, Somme near Ginchy 1916, Anzac Cove 1915, Ministry of Munitions 1917, Amiens tank 1918 & Compiègne Armistice 1918 (Public Domain / IWM, verified in Master Rights Register).",
-  "coldOpenSec": 2.2,
-  "actSwellSec": 0.85,
+  "credit": "Archival plates & documents: Battle of the Somme, Passchendaele, Jutland, Grand Fleet Dreadnoughts, Amiens, Ministry of Munitions & Recruiting Poster (Imperial War Museum / Public Domain), Schlieffen Plan & Operation Michael Maps (USMA / PD), Western Front 1915, Eastern Front 1914, ANZAC Cove 1915 (AWM, PD), Petrograd 1917, Zimmermann Telegram (NARA, PD), Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (PD)",
+  "coldOpenSec": 2.4,
+  "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
   "finalLingerSec": 3.5,
   "openingTitle": {
-    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1914–1918",
+    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY A • 1914–1918",
     "title": "The First World War, 1914–18",
-    "subtitle": "From the failed Schlieffen Plan and global attrition to the 11 November 1918 Armistice"
+    "subtitle": "From the failed Schlieffen Plan and global fronts to home-front endurance and the 1918 Armistice"
   },
   "closingTitle": {
     "eyebrow": "DEPTH STUDY A • 1914–1918",
     "title": "Four years of mud, global endurance, and the silence at Compiègne",
-    "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+    "tagline": "Four Focus Points • 12 Lessons • You Decide"
   },
-  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for the First World War (1914–1918). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc: Act 1 (0:00–0:20) steady restrained timpani pulse and low muted brass evoking August 1914 mobilisation marching into autumn stalemate; Act 2 (0:20–0:55) solemn mournful solo cello and soft strings evoking mud, gas, global sacrifice, and home-front hunger; Act 3 (0:55–1:15) quiet rising orchestral swell resolving onto a deeply dignified, reflective major-tinted silence evoking 11 a.m. on 11 November 1918.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for the First World War (1914–1918). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh brass fanfares, NO modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:26) opens taut and solemn at 68 BPM with restrained timpani pulse, bowed cello, and low muted brass evoking August 1914 mobilisation marching into autumn stalemate; Act 2 (0:26–1:14) deepens across mud, global fronts, sea blockade, and home-front strain with mournful solo cello, driving low pizzicato strings, and dry snare-rim cadence rising to 88 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a quiet, dignified solo cello and sustained strings resolve onto a reflective open-fifth silence for 11 November 1918. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
     "question": "Across 1914–1918, did battlefield breakthroughs or home-front endurance matter more in forcing Germany’s surrender?",
     "tip": "Pick one turning point—the Marne 1914, the Somme 1916, convoys 1917, US entry 1917, or Amiens August 1918—and defend your instinct.",
     "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
     "keyTopics": [
-      { "index": 0, "num": "Focus 1", "title": "Western Front Stalemate (1914–1917)" },
-      { "index": 3, "num": "Focus 2–3", "title": "Global, Sea & Home Fronts (1914–1918)" },
-      { "index": 9, "num": "Focus 4", "title": "US Entry & 1918 Armistice (1917–1918)" }
+      {
+        "index": 0,
+        "num": "Focus 1",
+        "title": "Western Front Stalemate (1914–1917)"
+      },
+      {
+        "index": 3,
+        "num": "Focus 2–3",
+        "title": "Global, Sea & Home Fronts (1914–1918)"
+      },
+      {
+        "index": 9,
+        "num": "Focus 4",
+        "title": "US Entry & 1918 Armistice (1917–1918)"
+      }
     ]
   },
   "beats": [
     {
       "id": "b1",
-      "label": "1. 1914: The Broken Gamble",
-      "eraBadge": "1914",
-      "speaker": "Chronicle Lens",
-      "voiceKey": "female_historian",
-      "style": "poised, grave British documentary narrator setting an urgent historic scene, steady broadcast volume",
-      "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.5,
-      "scale": 1.24,
-      "originX": 50,
-      "originY": 40,
-      "text": "August 1914. Germany promised victory over France in six weeks before turning east. Belgian defiance, British riflemen, and fast Russian railways broke that gamble on the Marne—locking Europe into trenches from Switzerland to the North Sea."
-    },
-    {
-      "id": "b2",
-      "label": "2. Mud, Wire & Attrition (1916–17)",
-      "eraBadge": "1916–1917",
-      "speaker": "Chronicle Lens",
-      "voiceKey": "male_historian",
-      "style": "solemn, restrained British documentary narrator honouring mass sacrifice, steady broadcast volume",
-      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.48,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 40,
-      "text": "Machine guns, barbed wire, and heavy artillery crushed open attacks. Verdun, the Somme, and Passchendaele swallowed over two million casualties for tiny scraps of shattered mud."
-    },
-    {
-      "id": "b3",
-      "label": "3. A Truly Global War",
-      "eraBadge": "1915–1918",
-      "speaker": "Chronicle Lens",
-      "voiceKey": "female_historian",
-      "style": "warm, authoritative British documentary narrator widening the canvas globally, steady broadcast volume",
-      "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.5,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 40,
-      "text": "Fighting spread far beyond northern France. Across Gallipoli, Russia, the Middle East, East Africa, and grey Atlantic lanes, millions of Indian, African, Canadian, ANZAC, and Caribbean troops and workers carried the Allied cause."
-    },
-    {
-      "id": "b4",
-      "label": "4. Home Front Endurance",
+      "label": "1. Advancing Into Smoke",
       "eraBadge": "1914–1918",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "clear, empathetic British documentary narrator conveying quiet civilian strain, steady broadcast volume",
-      "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.48,
-      "scale": 1.22,
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "objectPosition": "48% 52%",
+      "startScale": 2.02,
+      "scale": 1.7,
+      "originX": 48,
+      "originY": 52,
+      "pauseAfterSec": 0.08,
+      "text": "Helmets pressed low against cratered chalk, riflemen stepping into drifting shell smoke—a war Europe expected to finish by Christmas."
+    },
+    {
+      "id": "b2",
+      "label": "2. The Broken Gamble",
+      "eraBadge": "STALEMATE • AUTUMN 1914",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "objectPosition": "50% 52%",
+      "scale": 1.04,
       "originX": 50,
-      "originY": 40,
-      "text": "Total war dragged every kitchen into the conflict. British women forged shells under DORA, while Britain’s naval blockade forced starving German families through the brutal Turnip Winter."
+      "originY": 52,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Step back to August 1914. Germany’s Schlieffen Plan aimed to knock out France in six weeks before turning east—yet Belgian defiance, British riflemen, and the Battle of the Marne broke that gamble.",
+      "ttsText": "Step back to August nineteen fourteen. Germany’s Schlieffen Plan aimed to knock out France in six weeks before turning east—yet Belgian defiance, British riflemen, and the Battle of the Marne broke that gamble."
+    },
+    {
+      "id": "b3",
+      "label": "3. Trenches & New Weapons",
+      "eraBadge": "WESTERN FRONT • 1914–16",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, measured British documentary narrator contrasting invasion plans with mud and barbed wire, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+          "label": "Schlieffen Plan Map • 1914",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+          "label": "Western Front Trenches • 1915",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Both sides dug zig-zag trenches from Switzerland to the North Sea. Machine guns, barbed wire, poison gas, and early tanks turned open assaults into deadly stalemate."
+    },
+    {
+      "id": "b4",
+      "label": "4. Battles of Attrition",
+      "eraBadge": "ATTRITION • 1916–17",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "grave, steady British female archivist honouring mass sacrifice in the mud, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_ww1/l06_b5_tank_western_front_1916.jpg",
+          "label": "Mark I Tank • Sept 1916",
+          "objectPosition": "48% 50%"
+        },
+        {
+          "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+          "label": "Flooded Ypres Trench • 1917",
+          "objectPosition": "44% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "At Verdun, the Somme, and Passchendaele’s flooded mud, industrial attrition swallowed over two million casualties—buying only scraps of shattered earth."
     },
     {
       "id": "b5",
-      "label": "5. 1918: Turning the Tide",
-      "eraBadge": "1917–1918",
+      "label": "5. A Truly Global War",
+      "eraBadge": "GLOBAL FRONTS • 1914–18",
       "speaker": "Chronicle Lens",
-      "voiceKey": "female_historian",
-      "style": "taut, crisp British documentary narrator marking decisive momentum, steady broadcast volume",
-      "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.5,
-      "scale": 1.22,
-      "originX": 50,
-      "originY": 40,
-      "text": "After U-boats and the Zimmermann Telegram drew America into war in 1917, Ludendorff gambled one last offensive. Then Marshal Foch combined tanks, planes, and pinpoint guns to smash the Hindenburg Line."
+      "voiceKey": "male_historian",
+      "style": "warm, authoritative British documentary narrator widening the canvas globally, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
+          "label": "Eastern Front Infantry • 1914",
+          "objectPosition": "50% 45%"
+        },
+        {
+          "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+          "label": "ANZAC Cove, Gallipoli • 1915",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Fighting stretched far beyond France. Across the Eastern Front, Gallipoli, the Middle East, and Africa, millions of Indian, African, Canadian, ANZAC, and Caribbean troops carried the war.",
+      "ttsText": "Fighting stretched far beyond France. Across the Eastern Front, Gallipoli, the Middle East, and Africa, millions of Indian, African, Canadian, A N Z A C, and Caribbean troops carried the war."
     },
     {
       "id": "b6",
-      "label": "6. Eleventh Hour Silence (Nov 1918)",
-      "eraBadge": "11 NOV 1918",
+      "label": "6. War at Sea & Blockade",
+      "eraBadge": "AT SEA • 1914–18",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "commanding, clear British female archivist charting blockade and submarine warfare, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+          "label": "Royal Navy Dreadnoughts",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+          "label": "Battle of Jutland • 1916",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.72,
+      "text": "At sea, Britain’s naval blockade slowly starved Germany through the Turnip Winter. After Jutland kept Germany’s battleships in port, unrestricted U-boats nearly starved Britain until Allied convoys broke the threat."
+    },
+    {
+      "id": "b7",
+      "label": "7. Home Front Endurance",
+      "eraBadge": "TOTAL WAR • 1914–18",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "hushed, deeply dignified British documentary narrator closing in reflective stillness, steady broadcast volume",
-      "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
-      "objectPosition": "50% 35%",
-      "startScale": 1.46,
-      "scale": 1.2,
+      "style": "clear, empathetic British documentary narrator conveying quiet civilian strain and mobilisation, steady broadcast volume, zero whispering",
+      "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+      "compareImages": [
+        {
+          "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+          "label": "National Shell Factory • 1917",
+          "objectPosition": "50% 50%"
+        },
+        {
+          "image": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg",
+          "label": "Recruiting Poster • 1915",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Total war drew every kitchen into the struggle. Under DORA, British women forged millions of shells while posters, censorship, and rationing mobilised civilians—and tested conscientious objectors.",
+      "ttsText": "Total war drew every kitchen into the struggle. Under D O R A, British women forged millions of shells while posters, censorship, and rationing mobilised civilians—and tested conscientious objectors."
+    },
+    {
+      "id": "b8",
+      "label": "8. Russia Out, USA In",
+      "eraBadge": "TURNING POINT • 1917",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "sharp, probing British female archivist contrasting revolution in Petrograd with coded diplomacy, steady normal broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+          "label": "Petrograd Revolution • 1917",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+          "label": "Zimmermann Telegram • Jan 1917",
+          "objectPosition": "50% 48%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "In 1917, revolution knocked exhausted Russia out of the war at Brest-Litovsk—just as U-boat sinkings and the Zimmermann Telegram brought fresh American manpower and industry onto the Allied side.",
+      "ttsText": "In nineteen seventeen, revolution knocked exhausted Russia out of the war at Brest-Litovsk—just as U-boat sinkings and the Zimmermann Telegram brought fresh American manpower and industry onto the Allied side."
+    },
+    {
+      "id": "b9",
+      "label": "9. Spring & Hundred Days",
+      "eraBadge": "1918 BREAKTHROUGH",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "taut, crisp British documentary narrator marking decisive battlefield momentum, steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
+          "label": "Operation Michael • Mar 1918",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+          "label": "Battle of Amiens • Aug 1918",
+          "objectPosition": "48% 46%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "Ludendorff gambled everything on his 1918 Spring Offensive—before Marshal Foch combined tanks, aircraft, and creeping barrages at Amiens and the Hundred Days to smash the Hindenburg Line.",
+      "ttsText": "Ludendorff gambled everything on his nineteen eighteen Spring Offensive—before Marshal Foch combined tanks, aircraft, and creeping barrages at Amiens and the Hundred Days to smash the Hindenburg Line."
+    },
+    {
+      "id": "b10",
+      "label": "10. Mutiny & Abdication",
+      "eraBadge": "COLLAPSE • NOV 1918",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 48%",
+      "startScale": 0.94,
+      "scale": 1.03,
       "originX": 50,
-      "originY": 40,
-      "text": "Germany’s allies surrendered, sailors mutinied at Kiel, and the Kaiser fled into exile. At eleven o’clock on 11 November 1918, inside a forest carriage at Compiègne, the guns finally fell silent."
+      "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "As Germany’s allies surrendered and hunger gripped its cities, sailors mutinied at Kiel and revolution swept the Reich—forcing Kaiser Wilhelm II’s abdication on 9 November 1918.",
+      "ttsText": "As Germany’s allies surrendered and hunger gripped its cities, sailors mutinied at Kiel and revolution swept the Reich—forcing Kaiser Wilhelm the Second’s abdication on the ninth of November nineteen eighteen."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1914–1918 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+      "objectPosition": "52% 46%",
+      "startScale": 1.56,
+      "scale": 1,
+      "originX": 52,
+      "originY": 46,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "At eleven o’clock on 11 November 1918, inside a forest carriage at Compiègne, the guns fell silent. What forced Germany’s surrender more decisively: battlefield breakthroughs, US entry, or home-front collapse? You decide.",
+      "ttsText": "At eleven o’clock on the eleventh of November nineteen eighteen, inside a forest carriage at Compiègne, the guns fell silent. What forced Germany’s surrender more decisively: battlefield breakthroughs, U S entry, or home-front collapse? You decide."
     }
   ]
 }

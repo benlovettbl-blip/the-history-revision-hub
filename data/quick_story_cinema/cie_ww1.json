@@ -4,7 +4,7 @@
     {
       "lessonId": "lesson_1",
       "num": "01",
-      "shortTitle": "Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+      "shortTitle": "Schlieffen Plan, Battle of the Marne & Race to the Sea",
       "takeaway": "Belgian resistance at Liège, the BEF at Mons, fast Russian mobilisation, and supply exhaustion halted Germany on the Marne and froze trenches from Switzerland.",
       "cover": {
         "title": "Why did the German Schlieffen Plan fail to win a quick victory in 1914?",
@@ -12,7 +12,7 @@
         "hookQuestion": "Why did the German Schlieffen Plan fail to win a quick victory in 1914?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 1.1.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Contemporary French tactical map showing Allied and German army positions on 6 September 1914 during the Battle of the Marne (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg"
       },
       "graphics": [
@@ -23,14 +23,14 @@
           "top": {
             "kicker": "STAGE 1",
             "title": "Schlieffen Plan Assumptions",
-            "sub": "The Schlieffen Plan gambled",
+            "sub": "1905–1914 · War Plan",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
             "title": "Russian Rapid Mobilisation",
-            "sub": "Russian rapid mobilisation struck",
+            "sub": "August 1914 · Eastern Shock",
             "tone": "gold"
           }
         },
@@ -40,12 +40,12 @@
           "date": "KT 1.1",
           "kicker": "STAGE 2",
           "num": "DELAY",
-          "sub": "Belgian Resistance & the",
+          "sub": "Belgian Resistance & the BEF",
           "tone": "blue",
           "bullets": [
-            "**Schlieffen Plan Assumptions** — The Schlieffen Plan",
-            "**Belgian Resistance &** — Belgian resistance at",
-            "**Russian Rapid Mobilisation** — Russian rapid mobilisation"
+            "**Schlieffen Plan Assumptions** — 1905–1914",
+            "**Belgian Resistance & the BEF** — August 1914",
+            "**Russian Rapid Mobilisation** — August 1914"
           ]
         },
         {
@@ -57,9 +57,9 @@
           "sub": "Russian Rapid Mobilisation",
           "tone": "gold",
           "bullets": [
-            "**Belgian Resistance &** — Belgian resistance at",
-            "**Russian Rapid Mobilisation** — Russian rapid mobilisation",
-            "**Battle of the** — Allied troops halted"
+            "**Belgian Resistance & the BEF** — August 1914",
+            "**Russian Rapid Mobilisation** — August 1914",
+            "**Battle of the Marne & Retreat** — September 1914"
           ]
         },
         {
@@ -68,12 +68,12 @@
           "date": "KT 1.1",
           "kicker": "CONSEQUENCE",
           "num": "TURNING POINT",
-          "sub": "Battle of the Marne",
+          "sub": "Battle of the Marne & Retreat to the Aisne",
           "tone": "red",
           "bullets": [
-            "**Russian Rapid Mobilisation** — Russian rapid mobilisation",
-            "**Battle of the** — Allied troops halted",
-            "**Race to the** — The Race to"
+            "**Russian Rapid Mobilisation** — August 1914",
+            "**Battle of the Marne & Retreat** — September 1914",
+            "**Race to the Sea & Stalemate** — Sept–Nov 1914"
           ]
         },
         {
@@ -84,19 +84,19 @@
             {
               "label": "STEP 1",
               "title": "Schlieffen Plan Assumptions",
-              "sub": "The Schlieffen Plan",
+              "sub": "1905–1914",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Belgian Resistance &",
-              "sub": "Belgian resistance at",
+              "title": "Russian Rapid Mobilisation",
+              "sub": "August 1914",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Russian Rapid Mobilisation",
-              "sub": "Russian rapid mobilisation",
+              "title": "Race to the Sea & Stalemate",
+              "sub": "Sept–Nov 1914",
               "tone": "red"
             }
           ]
@@ -109,19 +109,19 @@
             {
               "kicker": "August 1914",
               "title": "Russian Rapid Mobilisation",
-              "sub": "Russian rapid mobilisation",
+              "sub": "Weakened and hungry, German forces reached the river Marne.",
               "tone": "blue"
             },
             {
               "kicker": "September 1914",
-              "title": "Battle of the",
-              "sub": "Allied troops halted",
+              "title": "Battle of the Marne & Retreat",
+              "sub": "Both armies then tried turning north toward the open sea.",
               "tone": "gold"
             },
             {
               "kicker": "Sept–Nov 1914",
-              "title": "Race to the",
-              "sub": "The Race to",
+              "title": "Race to the Sea & Stalemate",
+              "sub": "Soon, digging temporary shelter hardened into deep underground cities.",
               "tone": "red"
             }
           ]
@@ -135,7 +135,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
-          "caption": "",
+          "caption": "Contemporary French tactical map showing Allied and German army positions on 6 September 1914 during the Battle of the Marne (Public Domain).",
           "sourceTag": "KT 1.1",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -165,8 +165,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Germany feared fighting a war on two fronts against France and Russia together. <short pause> The Schlieffen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in.",
-          "ttsText": "Germany feared fighting a war on two fronts against France and Russia together. <short pause> The Shlee-fen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in."
+          "text": "Germany feared fighting a war on two fronts against France and Russia together. <short pause> The Schlieffen Plan invaded neutral Belgium to swing behind Paris and knock France out in six weeks.",
+          "ttsText": "Germany feared fighting a war on two fronts against France and Russia together. <short pause> The Shlee-fen Plan invaded neutral Belgium to swing behind Paris and knock France out in six weeks."
         },
         {
           "id": "b2",
@@ -185,8 +185,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Liège delayed the. <short pause> Heavy siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons.",
-          "ttsText": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Lee-ehzh delayed the. <short pause> Heavy siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons."
+          "text": "Germany expected a swift march through Belgium, yet stubborn resistance at Liège delayed the timetable. <short pause> Siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons heading west.",
+          "ttsText": "Germany expected a swift march through Belgium, yet stubborn resistance at Lee-ehzh delayed the timetable. <short pause> Siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons heading west."
         },
         {
           "id": "b3",
@@ -205,8 +205,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Planners had counted on Russia needing six slow weeks to gather soldiers. <short pause> Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days, spreading.",
-          "ttsText": "Planners had counted on Russia needing six slow weeks to gather soldiers. <short pause> Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days, spreading."
+          "text": "Planners had counted on Russia needing six slow weeks to gather soldiers. <short pause> Russian mobilisation pushed two huge armies into East Prussia within ten days, spreading panic among landowners fleeing west.",
+          "ttsText": "Planners had counted on Russia needing six slow weeks to gather soldiers. <short pause> Russian mobilisation pushed two huge armies into East Prussia within ten days, spreading panic among landowners fleeing west."
         },
         {
           "id": "b4",
@@ -225,8 +225,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap. <short pause> In early September, French and British troops counter-attacked during the Battle of the Marne, rushing reserve.",
-          "ttsText": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap. <short pause> In early September, French and British troops counter-attacked during the Battle of the Marne, rushing reserve."
+          "text": "Blistering marches outran food and horse wagons, opening a wide gap between two German armies near Paris. <short pause> In September, French and British troops counter-attacked at the Marne, rushing reserves forward in Paris taxis.",
+          "ttsText": "Blistering marches outran food and horse wagons, opening a wide gap between two German armies near Paris. <short pause> In September, French and British troops counter-attacked at the Marne, rushing reserves forward in Paris taxis."
         },
         {
           "id": "b5",
@@ -245,8 +245,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports. <short pause> Known as the Race to the Sea, bloody clashes around Ypres halted both armies after terrible.",
-          "ttsText": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports. <short pause> Known as the Race to the Sea, bloody clashes around Ee-prah halted both armies after terrible."
+          "text": "Through autumn 1914, each side raced north to outflank the other and reach the Channel ports first. <short pause> In the Race to the Sea, bloody clashes around Ypres halted both armies after terrible losses.",
+          "ttsText": "Through autumn 1914, each side raced north to outflank the other and reach the Channel ports first. <short pause> In the Race to the Sea, bloody clashes around Ee-prah halted both armies after terrible losses."
         },
         {
           "id": "b6",
@@ -274,8 +274,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
-          "image": "/images/aqa_conflict_ww1/l05_b2_dicke_bertha_liege_1914.jpg",
-          "caption": "Three core forces shaping Schlieffen Plan, Battle of the Marne & Race to the Sea (1914).",
+          "image": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
+          "caption": "Photograph of newly enlisted British civilian volunteers lining up in flat caps, late summer 1914 (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 1.1",
           "graphicIdx": 4,
@@ -325,8 +325,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "The Race to the Sea ended all open flanks, locking Europe into stalemate from the Swiss. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "The Race to the Sea ended all open flanks, locking Europe into stalemate from the Swiss. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "The Race to the Sea locked Europe into stalemate from the Swiss border to the North Sea. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "The Race to the Sea locked Europe into stalemate from the Swiss border to the North Sea. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -385,7 +385,7 @@
     {
       "lessonId": "lesson_2",
       "num": "02",
-      "shortTitle": "Trench Warfare, Daily Life & New Weapons (1914–1917)",
+      "shortTitle": "Trench Warfare, Daily Life & New Weapons",
       "takeaway": "Machine guns, barbed wire, heavy artillery, and muddy zig-zag trenches favoured defence over attack—while gas, flamethrowers, tanks, and aircraft yielded limited breakthroughs before 1918.",
       "cover": {
         "title": "Why did defence beat attack so consistently in Western Front trenches?",
@@ -393,7 +393,7 @@
         "hookQuestion": "Why did defence beat attack so consistently in Western Front trenches?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 1.2.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Aerial reconnaissance photograph of opposing zig-zag trench networks near Loos, France, 1917 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg"
       },
       "graphics": [
@@ -403,15 +403,15 @@
           "date": "1914–1917",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Trench System Design &",
-            "sub": "Zig-zag trench systems with",
+            "title": "Trench System Design & No-Man’s-Land",
+            "sub": "1914–1917 · Trench Design",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Machine Guns, Wire &",
-            "sub": "Machine guns, barbed wire",
+            "title": "Machine Guns, Wire & Heavy Artillery",
+            "sub": "1914–1917 · Firepower",
             "tone": "gold"
           }
         },
@@ -421,12 +421,12 @@
           "date": "KT 1.2",
           "kicker": "STAGE 2",
           "num": "DAILY HARDSHIP",
-          "sub": "Mud, Rats, Lice &",
+          "sub": "Mud, Rats, Lice & Trench Foot",
           "tone": "blue",
           "bullets": [
-            "**Trench System Design** — Zig-zag trench systems",
-            "**Mud, Rats, Lice** — Deep mud, rats",
-            "**Machine Guns, Wire** — Machine guns, barbed"
+            "**Trench System Design & No-Man’s-Land** — 1914–1917",
+            "**Mud, Rats, Lice & Trench Foot** — 1914–1917",
+            "**Machine Guns, Wire & Heavy Artillery** — 1914–1917"
           ]
         },
         {
@@ -435,12 +435,12 @@
           "date": "KT 1.2",
           "kicker": "TURNING POINT",
           "num": "FIREPOWER",
-          "sub": "Machine Guns, Wire &",
+          "sub": "Machine Guns, Wire & Heavy Artillery",
           "tone": "gold",
           "bullets": [
-            "**Mud, Rats, Lice** — Deep mud, rats",
-            "**Machine Guns, Wire** — Machine guns, barbed",
-            "**Poison Gas &** — Poison gas and"
+            "**Mud, Rats, Lice & Trench Foot** — 1914–1917",
+            "**Machine Guns, Wire & Heavy Artillery** — 1914–1917",
+            "**Poison Gas & Flamethrowers** — 1915–1917"
           ]
         },
         {
@@ -452,9 +452,9 @@
           "sub": "Poison Gas & Flamethrowers",
           "tone": "red",
           "bullets": [
-            "**Machine Guns, Wire** — Machine guns, barbed",
-            "**Poison Gas &** — Poison gas and",
-            "**Tanks, Aircraft &** — Early tanks broke"
+            "**Machine Guns, Wire & Heavy Artillery** — 1914–1917",
+            "**Poison Gas & Flamethrowers** — 1915–1917",
+            "**Tanks, Aircraft & Limited** — 1916–1917"
           ]
         },
         {
@@ -465,19 +465,19 @@
             {
               "label": "STEP 1",
               "title": "Trench System Design",
-              "sub": "Zig-zag trench systems",
+              "sub": "1914–1917",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Mud, Rats, Lice",
-              "sub": "Deep mud, rats",
+              "title": "Machine Guns, Wire & Heavy",
+              "sub": "1914–1917",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Machine Guns, Wire",
-              "sub": "Machine guns, barbed",
+              "title": "Tanks, Aircraft & Limited",
+              "sub": "1916–1917",
               "tone": "red"
             }
           ]
@@ -489,20 +489,20 @@
           "cards": [
             {
               "kicker": "1914–1917",
-              "title": "Machine Guns, Wire",
-              "sub": "Machine guns, barbed",
+              "title": "Machine Guns, Wire & Heavy",
+              "sub": "Desperate commanders introduced terrifying new inventions to break the deadlock.",
               "tone": "blue"
             },
             {
               "kicker": "1915–1917",
-              "title": "Poison Gas &",
-              "sub": "Poison gas and",
+              "title": "Poison Gas & Flamethrowers",
+              "sub": "Engineers also sent armoured machines and canvas biplanes into battle.",
               "tone": "gold"
             },
             {
               "kicker": "1916–1917",
-              "title": "Tanks, Aircraft &",
-              "sub": "Early tanks broke",
+              "title": "Tanks, Aircraft & Limited",
+              "sub": "With no miracle weapon available, generals turned to brutal battles of attrition.",
               "tone": "red"
             }
           ]
@@ -516,7 +516,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
           "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
-          "caption": "",
+          "caption": "Aerial reconnaissance photograph of opposing zig-zag trench networks near Loos, France, 1917 (Public Domain).",
           "sourceTag": "KT 1.2",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -526,8 +526,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "Across hundreds of miles, zig-zag trenches became grim homes filled with mud, rats, lice, and rotting trench. <short pause> Let us follow the five key steps.",
-          "ttsText": "Across hundreds of miles, zig-zag trenches became grim homes filled with mud, rats, lice, and rotting trench. <short pause> Let us follow the five key steps."
+          "text": "Across hundreds of miles, zig-zag trenches became grim homes of mud, rats, lice, and trench foot. <short pause> Let us follow the five key steps.",
+          "ttsText": "Across hundreds of miles, zig-zag trenches became grim homes of mud, rats, lice, and trench foot. <short pause> Let us follow the five key steps."
         },
         {
           "id": "b1",
@@ -586,8 +586,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Modern weapons tipped the balance firmly toward defence beating attack. <short pause> One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders.",
-          "ttsText": "Modern weapons tipped the balance firmly toward defence beating attack. <short pause> One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders."
+          "text": "Modern weapons tipped the balance firmly toward defence beating attack. <short pause> One water-cooled machine gun fired 500 rounds a minute, scything down lines faster than riders or infantry could run.",
+          "ttsText": "Modern weapons tipped the balance firmly toward defence beating attack. <short pause> One water-cooled machine gun fired 500 rounds a minute, scything down lines faster than riders or infantry could run."
         },
         {
           "id": "b4",
@@ -606,8 +606,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In April 1915 at Ypres, Germany unleashed chlorine poison gas, choking unprepared troops with blistering green. <short pause> Phosgene and mustard gas followed, burning eyes and lungs cruelly.",
-          "ttsText": "In April 1915 at Ee-prah, Germany unleashed chlorine poison gas, choking unprepared troops with blistering green. <short pause> Phosgene and mustard gas followed, burning eyes and lungs cruelly."
+          "text": "In April 1915 at Ypres, Germany released chlorine gas, choking unprepared troops with blistering green clouds. <short pause> Phosgene and mustard gas followed, burning eyes and lungs cruelly.",
+          "ttsText": "In April 1915 at Ee-prah, Germany released chlorine gas, choking unprepared troops with blistering green clouds. <short pause> Phosgene and mustard gas followed, burning eyes and lungs cruelly."
         },
         {
           "id": "b5",
@@ -626,8 +626,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches. <short pause> Early models broke down constantly, sank in mud, crawled slower than walking speed, and choked crews.",
-          "ttsText": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches. <short pause> Early models broke down constantly, sank in mud, crawled slower than walking speed, and choked crews."
+          "text": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches. <short pause> Early tanks broke down, sank in mud, crawled below walking pace, and choked crews with engine fumes.",
+          "ttsText": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches. <short pause> Early tanks broke down, sank in mud, crawled below walking pace, and choked crews with engine fumes."
         },
         {
           "id": "b6",
@@ -635,10 +635,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/aqa_conflict_ww1/l06_b5_tank_western_front_1916.jpg",
-          "caption": "Early British Mark I armoured tank struggling across a trench line on the Western Front, 1916 (Public Domain).",
+          "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
+          "caption": "Contemporary French tactical map showing Allied and German army positions on 6 September 1914 during the Battle of the Marne (Public Domain).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 1.2",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -655,8 +655,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
-          "caption": "Three core forces shaping Trench Warfare, Daily Life & New Weapons (1914–1917).",
+          "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+          "caption": "Map of the Schlieffen Plan sweeping through Belgium and Luxembourg toward Paris alongside French Plan XVII (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 1.2",
           "graphicIdx": 4,
@@ -766,7 +766,7 @@
     {
       "lessonId": "lesson_3",
       "num": "03",
-      "shortTitle": "Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+      "shortTitle": "Battles of Attrition: Verdun, the Somme & Passchendaele",
       "takeaway": "Verdun, the Somme, and Passchendaele swallowed over two million casualties for tiny scraps of shattered mud, hollowing out veteran armies while Britain learned creeping.",
       "cover": {
         "title": "How costly were the great battles of attrition in 1916 and 1917?",
@@ -774,7 +774,7 @@
         "hookQuestion": "How costly were the great battles of attrition in 1916 and 1917?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 1.3.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "British infantry resting along a trench road near Ginchy during the Battle of the Somme, September 1916 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg"
       },
       "graphics": [
@@ -785,14 +785,14 @@
           "top": {
             "kicker": "STAGE 1",
             "title": "Verdun: Bleeding France White",
-            "sub": "Falkenhayn aimed to bleed",
+            "sub": "Feb–Dec 1916 · Verdun 1916",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Creeping Barrage, Tanks &",
-            "sub": "The creeping barrage and",
+            "title": "Creeping Barrage, Tanks & Somme",
+            "sub": "July–Nov 1916 · Adaptation",
             "tone": "gold"
           }
         },
@@ -802,12 +802,12 @@
           "date": "KT 1.3",
           "kicker": "STAGE 2",
           "num": "SOMME OPENING",
-          "sub": "The Battle of the",
+          "sub": "The Battle of the Somme: Haig & First Day",
           "tone": "blue",
           "bullets": [
-            "**Verdun: Bleeding France** — Falkenhayn aimed to",
-            "**The Battle of** — Haig’s preliminary barrage",
-            "**Creeping Barrage, Tanks** — The creeping barrage"
+            "**Verdun: Bleeding France White** — Feb–Dec 1916",
+            "**The Battle of the Somme** — July 1916",
+            "**Creeping Barrage** — July–Nov 1916"
           ]
         },
         {
@@ -816,12 +816,12 @@
           "date": "KT 1.3",
           "kicker": "TURNING POINT",
           "num": "ADAPTATION",
-          "sub": "Creeping Barrage, Tanks &",
+          "sub": "Creeping Barrage, Tanks & Somme Verdict",
           "tone": "gold",
           "bullets": [
-            "**The Battle of** — Haig’s preliminary barrage",
-            "**Creeping Barrage, Tanks** — The creeping barrage",
-            "**Passchendaele: Third Ypres** — Shattered drainage and"
+            "**The Battle of the Somme** — July 1916",
+            "**Creeping Barrage** — July–Nov 1916",
+            "**Passchendaele: Third Ypres** — July–Nov 1917"
           ]
         },
         {
@@ -830,12 +830,12 @@
           "date": "KT 1.3",
           "kicker": "CONSEQUENCE",
           "num": "THIRD YPRES",
-          "sub": "Passchendaele: Third Ypres in",
+          "sub": "Passchendaele: Third Ypres in Flooded Mud",
           "tone": "red",
           "bullets": [
-            "**Creeping Barrage, Tanks** — The creeping barrage",
-            "**Passchendaele: Third Ypres** — Shattered drainage and",
-            "**Price of Attrition** — Attrition broke neither"
+            "**Creeping Barrage** — July–Nov 1916",
+            "**Passchendaele: Third Ypres** — July–Nov 1917",
+            "**Price of Attrition & Remembering** — 1916–1917"
           ]
         },
         {
@@ -845,20 +845,20 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Verdun: Bleeding France",
-              "sub": "Falkenhayn aimed to",
+              "title": "Verdun: Bleeding France White",
+              "sub": "Feb–Dec 1916",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "The Battle of",
-              "sub": "Haig’s preliminary barrage",
+              "title": "Creeping Barrage",
+              "sub": "July–Nov 1916",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Creeping Barrage, Tanks",
-              "sub": "The creeping barrage",
+              "title": "Price of Attrition & Remembering",
+              "sub": "1916–1917",
               "tone": "red"
             }
           ]
@@ -870,20 +870,20 @@
           "cards": [
             {
               "kicker": "July–Nov 1916",
-              "title": "Creeping Barrage, Tanks",
-              "sub": "The creeping barrage",
+              "title": "Creeping Barrage",
+              "sub": "One year later, rain drowned another desperate Allied offensive in Flanders.",
               "tone": "blue"
             },
             {
               "kicker": "July–Nov 1917",
-              "title": "Passchendaele: Third Ypres",
-              "sub": "Shattered drainage and",
+              "title": "Passchendaele",
+              "sub": "Across the British Empire, colonies carried a heavy share of that grief too.",
               "tone": "gold"
             },
             {
               "kicker": "1916–1917",
               "title": "Price of Attrition",
-              "sub": "Attrition broke neither",
+              "sub": "Meanwhile, far to the east, a totally different kind of war tore empires apart.",
               "tone": "red"
             }
           ]
@@ -897,7 +897,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
           "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
-          "caption": "",
+          "caption": "British infantry resting along a trench road near Ginchy during the Battle of the Somme, September 1916 (Public Domain).",
           "sourceTag": "KT 1.3",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -927,8 +927,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun. <short pause> He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force.",
-          "ttsText": "In February 1916, German commander Erich von Fal-ken-hayn targeted the historic fortress city of Verdun. <short pause> He did not expect easy breakthrough; instead, Fal-ken-hayn’s plan to bleed France white aimed to force."
+          "text": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun. <short pause> Falkenhayn planned to bleed France white, forcing proud French armies into a deadly artillery trap.",
+          "ttsText": "In February 1916, German commander Erich von Fal-ken-hayn targeted the historic fortress city of Verdun. <short pause> Fal-ken-hayn planned to bleed France white, forcing proud French armies into a deadly artillery trap."
         },
         {
           "id": "b2",
@@ -947,8 +947,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to. <short pause> A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers.",
-          "ttsText": "On the first of July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to. <short pause> A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers."
+          "text": "On 1 July 1916, Sir Douglas Haig opened the Somme to relieve pressure on Verdun. <short pause> A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers.",
+          "ttsText": "On the first of July 1916, Sir Douglas Haig opened the Somme to relieve pressure on Verdun. <short pause> A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers."
         },
         {
           "id": "b3",
@@ -987,8 +987,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to. <short pause> Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded.",
-          "ttsText": "In July 1917, Haig launched the Third Battle of Ee-prah, remembered forever as Pas-chen-daele, aiming to. <short pause> Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded."
+          "text": "In July 1917, Haig launched Passchendaele, aiming to capture Belgian U-boat ports on the coast. <short pause> Heavy shelling broke drainage pipes before record rain turned lowlands into treacherous flooded mud.",
+          "ttsText": "In July 1917, Haig launched Pas-chen-daele, aiming to capture Belgian U-boat ports on the coast. <short pause> Heavy shelling broke drainage pipes before record rain turned lowlands into treacherous flooded mud."
         },
         {
           "id": "b5",
@@ -1007,8 +1007,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. <short pause> Yet grinding attrition hollowed out Germany’s experienced officer corps while forcing fresh imperial regiments—including African, Indian.",
-          "ttsText": "Across 1916 and 1917, neither Verdun, the Somme, nor Pas-chen-daele broke the trench deadlock openly. <short pause> Yet grinding attrition hollowed out Germany’s experienced officer corps while forcing fresh imperial regiments—including African, Indian."
+          "text": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly. <short pause> Attrition hollowed out Germany’s veteran officers while drawing African, Indian, ANZAC, Canadian, and West Indian troops to Europe.",
+          "ttsText": "Across 1916 and 1917, neither Verdun, the Somme, nor Pas-chen-daele broke the trench deadlock openly. <short pause> Attrition hollowed out Germany’s veteran officers while drawing African, Indian, An-zak, Canadian, and West Indian troops to Europe."
         },
         {
           "id": "b6",
@@ -1036,8 +1036,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/aqa_conflict_ww1/l07_b2_somme_hawthorn_ridge_1916.jpg",
-          "caption": "Three core forces shaping Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917).",
+          "image": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
+          "caption": "Modern colour photograph of the Thiepval Memorial overlooking former Somme battlefields (CC BY-SA).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 1.3",
           "graphicIdx": 4,
@@ -1087,8 +1087,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Attrition broke neither line cleanly yet hollowed Germany’s veteran army and drew global imperial soldiers into. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "Attrition broke neither line cleanly yet hollowed Germany’s veteran army and drew global imperial soldiers into. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "Attrition broke neither line cleanly, yet hollowed Germany’s army and drew global imperial soldiers into immense sacrifice. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "Attrition broke neither line cleanly, yet hollowed Germany’s army and drew global imperial soldiers into immense sacrifice. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -1147,7 +1147,7 @@
     {
       "lessonId": "lesson_4",
       "num": "04",
-      "shortTitle": "Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+      "shortTitle": "Eastern Front, Russian Collapse & Brest-Litovsk",
       "takeaway": "On the mobile Eastern Front, Tannenberg, supply collapse, declining Tsarist morale, and two 1917 revolutions led to March 1918’s crippling Treaty of Brest-Litovsk.",
       "cover": {
         "title": "Why did Russia collapse out of the First World War by March 1918?",
@@ -1155,7 +1155,7 @@
         "hookQuestion": "Why did Russia collapse out of the First World War by March 1918?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 2.1.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Imperial Russian infantry marching with fixed bayonets through a town street during early Eastern Front mobilisation, 1914 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg"
       },
       "graphics": [
@@ -1166,14 +1166,14 @@
           "top": {
             "kicker": "STAGE 1",
             "title": "War of Movement: Tannenberg",
-            "sub": "Poor railways and uncoded",
+            "sub": "1914–1915 · Eastern Disaster",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
             "title": "Declining Tsarist Morale",
-            "sub": "Heavy losses, soaring food",
+            "sub": "1916–1917 · Morale Crash",
             "tone": "gold"
           }
         },
@@ -1183,12 +1183,12 @@
           "date": "KT 2.1",
           "kicker": "STAGE 2",
           "num": "SUPPLY COLLAPSE",
-          "sub": "Supply Collapse & the",
+          "sub": "Supply Collapse & the Brusilov Offensive",
           "tone": "blue",
           "bullets": [
-            "**War of Movement** — Poor railways and",
-            "**Supply Collapse &** — Despite the bold",
-            "**Declining Tsarist Morale** — Heavy losses, soaring"
+            "**War of Movement: Tannenberg** — 1914–1915",
+            "**Supply Collapse & the Brusilov** — 1915–1916",
+            "**Declining Tsarist Morale** — 1916–1917"
           ]
         },
         {
@@ -1200,9 +1200,9 @@
           "sub": "Declining Tsarist Morale",
           "tone": "gold",
           "bullets": [
-            "**Supply Collapse &** — Despite the bold",
-            "**Declining Tsarist Morale** — Heavy losses, soaring",
-            "**The 1917 Russian** — Two 1917 Russian"
+            "**Supply Collapse & the Brusilov** — 1915–1916",
+            "**Declining Tsarist Morale** — 1916–1917",
+            "**The 1917 Russian Revolution** — March–Nov 1917"
           ]
         },
         {
@@ -1214,9 +1214,9 @@
           "sub": "The 1917 Russian Revolution",
           "tone": "red",
           "bullets": [
-            "**Declining Tsarist Morale** — Heavy losses, soaring",
-            "**The 1917 Russian** — Two 1917 Russian",
-            "**Treaty of Brest-Litovsk** — The March 1918"
+            "**Declining Tsarist Morale** — 1916–1917",
+            "**The 1917 Russian Revolution** — March–Nov 1917",
+            "**Treaty of Brest-Litovsk & Western** — March 1918"
           ]
         },
         {
@@ -1227,19 +1227,19 @@
             {
               "label": "STEP 1",
               "title": "War of Movement",
-              "sub": "Poor railways and",
+              "sub": "1914–1915",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Supply Collapse &",
-              "sub": "Despite the bold",
+              "title": "Declining Tsarist Morale",
+              "sub": "1916–1917",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Declining Tsarist Morale",
-              "sub": "Heavy losses, soaring",
+              "title": "Treaty of Brest-Litovsk & Western",
+              "sub": "March 1918",
               "tone": "red"
             }
           ]
@@ -1252,19 +1252,19 @@
             {
               "kicker": "1916–1917",
               "title": "Declining Tsarist Morale",
-              "sub": "Heavy losses, soaring",
+              "sub": "In March 1917, bread riots finally overturned three centuries of Romanov rule.",
               "tone": "blue"
             },
             {
               "kicker": "March–Nov 1917",
-              "title": "The 1917 Russian",
-              "sub": "Two 1917 Russian",
+              "title": "The 1917 Russian Revolution",
+              "sub": "Ending the war came at a punishing territorial price in March 1918.",
               "tone": "gold"
             },
             {
               "kicker": "March 1918",
               "title": "Treaty of Brest-Litovsk",
-              "sub": "The March 1918",
+              "sub": "Yet war was never confined to Europe’s eastern and western plains.",
               "tone": "red"
             }
           ]
@@ -1278,7 +1278,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
-          "caption": "",
+          "caption": "Imperial Russian infantry marching with fixed bayonets through a town street during early Eastern Front mobilisation, 1914 (Public Domain).",
           "sourceTag": "KT 2.1",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -1308,8 +1308,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Unlike the narrow Western Front, the Eastern Front stretched over a thousand miles, allowing rapid sweeps. <short pause> Russia possessed huge peasant armies yet terrible railways, uncoded radios, and rival generals who refused to.",
-          "ttsText": "Unlike the narrow Western Front, the Eastern Front stretched over a thousand miles, allowing rapid sweeps. <short pause> Russia possessed huge peasant armies yet terrible railways, uncoded radios, and rival generals who refused to."
+          "text": "Unlike the Western Front, the Eastern Front stretched over a thousand miles, allowing rapid sweeps in open warfare. <short pause> Russia had huge armies, yet terrible railways, uncoded radios, and rival generals who refused to cooperate.",
+          "ttsText": "Unlike the Western Front, the Eastern Front stretched over a thousand miles, allowing rapid sweeps in open warfare. <short pause> Russia had huge armies, yet terrible railways, uncoded radios, and rival generals who refused to cooperate."
         },
         {
           "id": "b2",
@@ -1328,8 +1328,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed replacements to pick. <short pause> By 1915, grim supply collapse stalled trains carrying bread and coal to freezing cities back home.",
-          "ttsText": "Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed replacements to pick. <short pause> By 1915, grim supply collapse stalled trains carrying bread and coal to freezing cities back home."
+          "text": "Millions lacked rifles, boots, and shells, forcing replacements to grab weapons from fallen comrades. <short pause> By 1915, grim supply collapse stalled trains carrying bread and coal to freezing cities back home.",
+          "ttsText": "Millions lacked rifles, boots, and shells, forcing replacements to grab weapons from fallen comrades. <short pause> By 1915, grim supply collapse stalled trains carrying bread and coal to freezing cities back home."
         },
         {
           "id": "b3",
@@ -1348,8 +1348,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. <short pause> Leaving Empress Alexandra and the unpopular mystic Rasputin guiding ministers in Petrograd deepened fury across nobles.",
-          "ttsText": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. <short pause> Leaving Empress Alexandra and the unpopular mystic Rasputin guiding ministers in Petrograd deepened fury across nobles."
+          "text": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. <short pause> Empress Alexandra and mystic Rasputin guided ministers in Petrograd, deepening fury among nobles, workers, and starving families.",
+          "ttsText": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat. <short pause> Empress Alexandra and mystic Rasputin guided ministers in Petrograd, deepening fury among nobles, workers, and starving families."
         },
         {
           "id": "b4",
@@ -1368,8 +1368,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In March 1917 (February old calendar), striking women textile workers and mutinying Petrograd soldiers toppled Tsar. <short pause> Yet the new Provisional Government unwisely kept fighting alongside Britain and France, losing public trust quickly.",
-          "ttsText": "In March 1917 (February old calendar), striking women textile workers and mutinying Petrograd soldiers toppled Tsar. <short pause> Yet the new Provisional Government unwisely kept fighting alongside Britain and France, losing public trust quickly."
+          "text": "In March 1917, striking women textile workers and mutinying Petrograd soldiers toppled Tsar Nicholas II. <short pause> Yet the new Provisional Government unwisely kept fighting alongside Britain and France, losing public trust quickly.",
+          "ttsText": "In March 1917, striking women textile workers and mutinying Petrograd soldiers toppled Tsar Nicholas II. <short pause> Yet the new Provisional Government unwisely kept fighting alongside Britain and France, losing public trust quickly."
         },
         {
           "id": "b5",
@@ -1388,8 +1388,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On 3 March 1918, Bolshevik Russia signed the crippling Treaty of Brest-Litovsk with Germany. <short pause> Lenin surrendered one-third of Russia’s population, rich Ukrainian farmland, major coal mines, and vast Baltic lands.",
-          "ttsText": "On the third of March 1918, Bolshevik Russia signed the crippling Treaty of Brest Li-tovsk with Germany. <short pause> Lenin surrendered one-third of Russia’s population, rich Ukrainian farmland, major coal mines, and vast Baltic lands."
+          "text": "On 3 March 1918, Bolshevik Russia signed the crippling Treaty of Brest-Litovsk with Germany. <short pause> Lenin gave up one-third of Russia’s people, Ukrainian farmland, coal mines, and Baltic lands just to stop fighting.",
+          "ttsText": "On the third of March 1918, Bolshevik Russia signed the crippling Treaty of Brest Li-tovsk with Germany. <short pause> Lenin gave up one-third of Russia’s people, Ukrainian farmland, coal mines, and Baltic lands just to stop fighting."
         },
         {
           "id": "b6",
@@ -1397,10 +1397,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
-          "image": "/images/aqa_conflict_ww1/l09_b2_brest_litovsk_1918.jpg",
-          "caption": "1918 Russian map marking western borders surrendered to Germany under the March 1918 Treaty of Brest-Litovsk (Public Domain).",
+          "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+          "caption": "Australian and New Zealand troops landing and digging into steep cliffs at Anzac Cove, Gallipoli, April 1915 (Public Domain).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 2.1",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -1417,8 +1417,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
-          "caption": "Three core forces shaping Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918).",
+          "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
+          "caption": "Next-of-Kin bronze Memorial Plaque issued to families of fallen British and Empire soldiers across the globe (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 2.1",
           "graphicIdx": 4,
@@ -1468,8 +1468,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "The March 1918 Treaty of Brest-Litovsk cost Russia huge lands while freeing a million German soldiers. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "The March 1918 Treaty of Brest Li-tovsk cost Russia huge lands while freeing a million German soldiers. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "The March 1918 Treaty of Brest-Litovsk cost Russia vast lands and freed a million German troops for the west. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "The March 1918 Treaty of Brest Li-tovsk cost Russia vast lands and freed a million German troops for the west. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -1528,7 +1528,7 @@
     {
       "lessonId": "lesson_5",
       "num": "05",
-      "shortTitle": "Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+      "shortTitle": "Gallipoli, Middle East, Colonies & Imperial Troops",
       "takeaway": "Gallipoli failed against Mustafa Kemal’s Ottoman defence, while the Arab Revolt, colonial campaigns, and millions of Indian, African, Canadian, ANZAC, and Caribbean troops widened.",
       "cover": {
         "title": "How did Gallipoli, the Middle East, and imperial troops widen the Great War?",
@@ -1536,7 +1536,7 @@
         "hookQuestion": "How did Gallipoli, the Middle East, and imperial troops widen the Great War?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 2.2.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Australian and New Zealand troops landing and digging into steep cliffs at Anzac Cove, Gallipoli, April 1915 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg"
       },
       "graphics": [
@@ -1546,15 +1546,15 @@
           "date": "Feb–April 1915",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Dardanelles Failure & Anzac",
-            "sub": "Minefields caused Dardanelles failure",
+            "title": "Dardanelles Failure & Anzac Cove",
+            "sub": "Feb–April 1915 · Gallipoli 1915",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Middle East, Arab Revolt",
-            "sub": "The Arab Revolt, T.",
+            "title": "Middle East, Arab Revolt & T. E.",
+            "sub": "1916–1918 · Middle East",
             "tone": "gold"
           }
         },
@@ -1567,9 +1567,9 @@
           "sub": "Ottoman Defence & Evacuation",
           "tone": "blue",
           "bullets": [
-            "**Dardanelles Failure &** — Minefields caused Dardanelles",
-            "**Ottoman Defence &** — Strong Ottoman defence",
-            "**Middle East, Arab** — The Arab Revolt"
+            "**Dardanelles Failure & Anzac Cove** — Feb–April 1915",
+            "**Ottoman Defence & Evacuation** — 1915–Jan 1916",
+            "**Middle East, Arab Revolt & T. E.** — 1916–1918"
           ]
         },
         {
@@ -1578,12 +1578,12 @@
           "date": "KT 2.2",
           "kicker": "TURNING POINT",
           "num": "MIDDLE EAST",
-          "sub": "Middle East, Arab Revolt",
+          "sub": "Middle East, Arab Revolt & T. E. Lawrence",
           "tone": "gold",
           "bullets": [
-            "**Ottoman Defence &** — Strong Ottoman defence",
-            "**Middle East, Arab** — The Arab Revolt",
-            "**Fighting Across German** — Campaigns seized German"
+            "**Ottoman Defence & Evacuation** — 1915–Jan 1916",
+            "**Middle East, Arab Revolt & T. E.** — 1916–1918",
+            "**Fighting Across German Colonies** — 1914–1918"
           ]
         },
         {
@@ -1595,9 +1595,9 @@
           "sub": "Fighting Across German Colonies",
           "tone": "red",
           "bullets": [
-            "**Middle East, Arab** — The Arab Revolt",
-            "**Fighting Across German** — Campaigns seized German",
-            "**Indian, African, Canadian** — Indian, African, Canadian"
+            "**Middle East, Arab Revolt & T. E.** — 1916–1918",
+            "**Fighting Across German Colonies** — 1914–1918",
+            "**Indian, African, Canadian** — 1914–1918"
           ]
         },
         {
@@ -1607,20 +1607,20 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Dardanelles Failure &",
-              "sub": "Minefields caused Dardanelles",
+              "title": "Dardanelles Failure & Anzac Cove",
+              "sub": "Feb–April 1915",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Ottoman Defence &",
-              "sub": "Strong Ottoman defence",
+              "title": "Middle East, Arab Revolt & T. E.",
+              "sub": "1916–1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Middle East, Arab",
-              "sub": "The Arab Revolt",
+              "title": "Indian, African, Canadian",
+              "sub": "1914–1918",
               "tone": "red"
             }
           ]
@@ -1632,20 +1632,20 @@
           "cards": [
             {
               "kicker": "1916–1918",
-              "title": "Middle East, Arab",
-              "sub": "The Arab Revolt",
+              "title": "Middle East, Arab Revolt & T.",
+              "sub": "Meanwhile, fierce campaigns raged across Germany’s distant African and Pacific colonies.",
               "tone": "blue"
             },
             {
               "kicker": "1914–1918",
               "title": "Fighting Across German",
-              "sub": "Campaigns seized German",
+              "sub": "Millions more imperial soldiers and labourers sustained the main European fronts too.",
               "tone": "gold"
             },
             {
               "kicker": "1914–1918",
               "title": "Indian, African, Canadian",
-              "sub": "Indian, African, Canadian",
+              "sub": "Far from dry land, a silent naval war slowly strangled Germany at sea.",
               "tone": "red"
             }
           ]
@@ -1659,7 +1659,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
           "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
-          "caption": "",
+          "caption": "Australian and New Zealand troops landing and digging into steep cliffs at Anzac Cove, Gallipoli, April 1915 (Public Domain).",
           "sourceTag": "KT 2.2",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -1689,8 +1689,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Seeking a way around Western Front deadlock in the Gallipoli campaign, Winston Churchill urged forcing the. <short pause> Yet hidden mines and cliffside forts sank three Allied battleships during March’s Dardanelles failure.",
-          "ttsText": "Seeking a way around Western Front deadlock in the Gal-lip-o-li campaign, Winston Churchill urged forcing the. <short pause> Yet hidden mines and cliffside forts sank three Allied battleships during March’s Dar-da-nells failure."
+          "text": "At Gallipoli, Churchill urged forcing the Dardanelles strait to defeat the Ottomans and reopen routes to Russia. <short pause> Yet hidden mines and cliffside forts sank three Allied battleships during March’s Dardanelles failure.",
+          "ttsText": "At Gal-lip-o-li, Churchill urged forcing the Dar-da-nells strait to defeat the Ottomans and reopen routes to Russia. <short pause> Yet hidden mines and cliffside forts sank three Allied battleships during March’s Dar-da-nells failure."
         },
         {
           "id": "b2",
@@ -1709,8 +1709,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "At Gallipoli, Mustafa Kemal rallied Ottoman defence, ordering soldiers not to retreat a step and sealing. <short pause> Blazing heat, swarming flies, dysentery, and freezing winter storms tormented cramped dugouts just yards from enemy.",
-          "ttsText": "At Gal-lip-o-li, Mustafa Kemal rallied Ottoman defence, ordering soldiers not to retreat a step and sealing. <short pause> Blazing heat, swarming flies, dysentery, and freezing winter storms tormented cramped dugouts just yards from enemy."
+          "text": "Mustafa Kemal rallied Ottoman defences, ordering no retreat and sealing Allied troops near the shoreline. <short pause> Blazing heat, flies, dysentery, and winter storms tormented cramped dugouts yards from enemy rifles.",
+          "ttsText": "Mustafa Kemal rallied Ottoman defences, ordering no retreat and sealing Allied troops near the shoreline. <short pause> Blazing heat, flies, dysentery, and winter storms tormented cramped dugouts yards from enemy rifles."
         },
         {
           "id": "b3",
@@ -1729,8 +1729,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia. <short pause> Britain also encouraged the 1916 Arab Revolt, promising Arab leaders independence if they rebelled against Ottoman.",
-          "ttsText": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia. <short pause> Britain also encouraged the 1916 Arab Revolt, promising Arab leaders independence if they rebelled against Ottoman."
+          "text": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia. <short pause> Britain also backed the 1916 Arab Revolt, promising independence for rebelling against Ottoman rule.",
+          "ttsText": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia. <short pause> Britain also backed the 1916 Arab Revolt, promising independence for rebelling against Ottoman rule."
         },
         {
           "id": "b4",
@@ -1749,8 +1749,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Within months of August 1914, fighting swept through German colonies in Togo, Cameroon, South-West Africa, East. <short pause> Allied armies seized German radio stations and deep harbours rapidly to deny enemy raiders safe refuelling.",
-          "ttsText": "Within months of August 1914, fighting swept through German colonies in Togo, Cameroon, South-West Africa, East. <short pause> Allied armies seized German radio stations and deep harbours rapidly to deny enemy raiders safe refuelling."
+          "text": "From August 1914, fighting swept German colonies across Togo, Cameroon, South-West Africa, East Africa, and the Pacific. <short pause> Allied forces seized radio stations and harbours fast to deny German raiders safe refuelling bases.",
+          "ttsText": "From August 1914, fighting swept German colonies across Togo, Cameroon, South-West Africa, East Africa, and the Pacific. <short pause> Allied forces seized radio stations and harbours fast to deny German raiders safe refuelling bases."
         },
         {
           "id": "b5",
@@ -1769,8 +1769,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Without empire support, Britain could never have held Europe’s trenches. <short pause> Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East—winning eleven Victoria.",
-          "ttsText": "Without empire support, Britain could never have held Europe’s trenches. <short pause> Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East—winning eleven Victoria."
+          "text": "Without empire support, Britain could never have held Europe’s trenches. <short pause> Over 1.3 million Indian soldiers served in France, East Africa, and the Middle East, winning eleven Victoria Crosses.",
+          "ttsText": "Without empire support, Britain could never have held Europe’s trenches. <short pause> Over 1.3 million Indian soldiers served in France, East Africa, and the Middle East, winning eleven Victoria Crosses."
         },
         {
           "id": "b6",
@@ -1778,10 +1778,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/aqa_conflict_ww1/l08_src_b_indian_mg_crew.jpg",
-          "caption": "Indian Army soldiers operating a light machine gun behind sandbags on the Western Front, 1914–1915 (Public Domain).",
+          "image": "/images/cie_ww1/atlas/cie_ww1_era_2_global_fronts_sea_1914_1917.svg",
+          "caption": "Reference Map: Global fronts stretching from the Eastern Front plains down to Gallipoli and the Middle East (HistoryStep GIS).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 2.2",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -1798,8 +1798,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/great_war_part2/gw2_l3_b4_memorial_plaque_dead_mans_penny.jpg",
-          "caption": "Three core forces shaping Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918).",
+          "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+          "caption": "Armed workers and Red Guards marching through Petrograd during the 1917 Russian Revolution (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 2.2",
           "graphicIdx": 4,
@@ -1909,7 +1909,7 @@
     {
       "lessonId": "lesson_6",
       "num": "06",
-      "shortTitle": "War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+      "shortTitle": "War at Sea: Jutland, Blockade & U-Boat Campaign",
       "takeaway": "Britain’s naval blockade slowly starved Germany while Jutland kept Germany’s fleet trapped in port—and May 1917 convoys defeated Germany’s unrestricted U-boat gamble.",
       "cover": {
         "title": "Why did British sea control matter more than winning the Battle of Jutland?",
@@ -1917,7 +1917,7 @@
         "hookQuestion": "Why did British sea control matter more than winning the Battle of Jutland?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 2.3.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Oil painting depicting the dramatic night destroyer action during the Battle of Jutland, 31 May–1 June 1916 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg"
       },
       "graphics": [
@@ -1928,14 +1928,14 @@
           "top": {
             "kicker": "STAGE 1",
             "title": "The British Naval Blockade",
-            "sub": "The British naval blockade",
+            "sub": "1914–1918 · Blockade",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
             "title": "German U-Boats & Sinking",
-            "sub": "Sinking the Lusitania in",
+            "sub": "1915 · Lusitania",
             "tone": "gold"
           }
         },
@@ -1945,12 +1945,12 @@
           "date": "KT 2.3",
           "kicker": "STAGE 2",
           "num": "JUTLAND 1916",
-          "sub": "Battle of Jutland: Tactical",
+          "sub": "Battle of Jutland: Tactical Draw",
           "tone": "blue",
           "bullets": [
-            "**The British Naval** — The British naval",
-            "**Battle of Jutland** — Despite losing more",
-            "**German U-Boats &** — Sinking the Lusitania"
+            "**The British Naval Blockade** — 1914–1918",
+            "**Battle of Jutland** — May–June 1916",
+            "**German U-Boats & Sinking** — 1915"
           ]
         },
         {
@@ -1959,12 +1959,12 @@
           "date": "KT 2.3",
           "kicker": "TURNING POINT",
           "num": "LUSITANIA",
-          "sub": "German U-Boats & Sinking",
+          "sub": "German U-Boats & Sinking of the Lusitania",
           "tone": "gold",
           "bullets": [
-            "**Battle of Jutland** — Despite losing more",
-            "**German U-Boats &** — Sinking the Lusitania",
-            "**Unrestricted Submarine Warfare** — Unrestricted U-boat warfare"
+            "**Battle of Jutland** — May–June 1916",
+            "**German U-Boats & Sinking** — 1915",
+            "**Unrestricted Submarine Warfare** — Feb–April 1917"
           ]
         },
         {
@@ -1976,9 +1976,9 @@
           "sub": "Unrestricted Submarine Warfare",
           "tone": "red",
           "bullets": [
-            "**German U-Boats &** — Sinking the Lusitania",
-            "**Unrestricted Submarine Warfare** — Unrestricted U-boat warfare",
-            "**The Allied Convoy** — Armed escorts under"
+            "**German U-Boats & Sinking** — 1915",
+            "**Unrestricted Submarine Warfare** — Feb–April 1917",
+            "**The Allied Convoy System** — 1917–1918"
           ]
         },
         {
@@ -1988,20 +1988,20 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "The British Naval",
-              "sub": "The British naval",
+              "title": "The British Naval Blockade",
+              "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Battle of Jutland",
-              "sub": "Despite losing more",
+              "title": "German U-Boats & Sinking",
+              "sub": "1915",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "German U-Boats &",
-              "sub": "Sinking the Lusitania",
+              "title": "The Allied Convoy System",
+              "sub": "1917–1918",
               "tone": "red"
             }
           ]
@@ -2013,20 +2013,20 @@
           "cards": [
             {
               "kicker": "1915",
-              "title": "German U-Boats &",
-              "sub": "Sinking the Lusitania",
+              "title": "German U-Boats & Sinking",
+              "sub": "By early 1917, starvation inside Germany pushed admirals into a final desperate gamble.",
               "tone": "blue"
             },
             {
               "kicker": "Feb–April 1917",
               "title": "Unrestricted Submarine Warfare",
-              "sub": "Unrestricted U-boat warfare",
+              "sub": "Sailing merchant ships together under armed escort transformed the battle overnight.",
               "tone": "gold"
             },
             {
               "kicker": "1917–1918",
-              "title": "The Allied Convoy",
-              "sub": "Armed escorts under",
+              "title": "The Allied Convoy System",
+              "sub": "While ships ruled the oceans, ordinary citizens faced total war on the home fronts.",
               "tone": "red"
             }
           ]
@@ -2040,7 +2040,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
-          "caption": "",
+          "caption": "Oil painting depicting the dramatic night destroyer action during the Battle of Jutland, 31 May–1 June 1916 (Public Domain).",
           "sourceTag": "KT 2.3",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -2070,8 +2070,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval. <short pause> Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber.",
-          "ttsText": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval. <short pause> Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber."
+          "text": "With the Grand Fleet sealing North Sea exits, Britain enforced a ruthless naval blockade. <short pause> Cruisers stopped even neutral ships bound for Germany, seizing wheat, meat, rubber, nitrates, and cotton.",
+          "ttsText": "With the Grand Fleet sealing North Sea exits, Britain enforced a ruthless naval blockade. <short pause> Cruisers stopped even neutral ships bound for Germany, seizing wheat, meat, rubber, nitrates, and cotton."
         },
         {
           "id": "b2",
@@ -2090,8 +2090,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the. <short pause> Britain lost more ships and sailors (14 ships, 6,094 men versus Germany’s 11 ships, 2,551 men).",
-          "ttsText": "On the thirty-first of May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the. <short pause> Britain lost more ships and sailors (14 ships, 6,094 men versus Germany’s 11 ships, 2,551 men)."
+          "text": "On 31 May 1916, rival Dreadnought fleets fought their only major battleship duel at Jutland. <short pause> Britain lost 14 ships and 6,094 men against Germany’s 11 ships and 2,551, letting Berlin claim victory.",
+          "ttsText": "On the thirty-first of May 1916, rival Dreadnought fleets fought their only major battleship duel at Jutland. <short pause> Britain lost 14 ships and 6,094 men against Germany’s 11 ships and 2,551, letting Berlin claim victory."
         },
         {
           "id": "b3",
@@ -2110,8 +2110,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America. <short pause> In May 1915, submarine U-20 torpedoed the British passenger liner Lusitania off Ireland without warning, killing.",
-          "ttsText": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America. <short pause> In May 1915, submarine U-20 torpedoed the British passenger liner Loo-si-tay-nee-a off Ireland without warning, killing."
+          "text": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America. <short pause> In May 1915, U-20 torpedoed the liner Lusitania off Ireland, killing 1,198 civilians, including 128 Americans.",
+          "ttsText": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America. <short pause> In May 1915, U-20 torpedoed the liner Loo-si-tay-nee-a off Ireland, killing 1,198 civilians, including 128 Americans."
         },
         {
           "id": "b4",
@@ -2130,8 +2130,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare. <short pause> By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain.",
-          "ttsText": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare. <short pause> By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain."
+          "text": "In February 1917, Germany began unrestricted U-boat warfare, sinking Allied and neutral ships without warning. <short pause> By April, U-boats sank 860,000 tons in one month, leaving Britain six weeks of grain.",
+          "ttsText": "In February 1917, Germany began unrestricted U-boat warfare, sinking Allied and neutral ships without warning. <short pause> By April, U-boats sank 860,000 tons in one month, leaving Britain six weeks of grain."
         },
         {
           "id": "b5",
@@ -2150,8 +2150,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May. <short pause> Instead of lone ships wandering helplessly, clusters of twenty or more merchant vessels sailed tightly guarded.",
-          "ttsText": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May. <short pause> Instead of lone ships wandering helplessly, clusters of twenty or more merchant vessels sailed tightly guarded."
+          "text": "Urged by David Lloyd George, admirals adopted the Allied convoy system in May 1917. <short pause> Clusters of twenty or more merchant ships sailed guarded by destroyers, depth charges, and scouting aircraft.",
+          "ttsText": "Urged by David Lloyd George, admirals adopted the Allied convoy system in May 1917. <short pause> Clusters of twenty or more merchant ships sailed guarded by destroyers, depth charges, and scouting aircraft."
         },
         {
           "id": "b6",
@@ -2159,10 +2159,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
-          "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
-          "caption": "Launch of British Dreadnought HMS Neptune at Portsmouth, 1909—symbolising the Royal Navy fleet guarding Atlantic convoys and North Sea lanes (Public Domain).",
+          "image": "/images/cie_ww1/atlas/cie_ww1_era_2_global_fronts_sea_1914_1917.svg",
+          "caption": "Reference Map: Global fronts stretching from the Eastern Front plains down to Gallipoli and the Middle East (HistoryStep GIS).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 2.3",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -2179,8 +2179,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/images/aqa_conflict_ww1/ki_alfred_von_tirpitz.jpg",
-          "caption": "Three core forces shaping War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918).",
+          "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+          "caption": "Armed workers and Red Guards marching through Petrograd during the 1917 Russian Revolution (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 2.3",
           "graphicIdx": 4,
@@ -2230,8 +2230,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Armed escorts under the Allied convoy system slashed shipping losses and carried vital food and American. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "Armed escorts under the Allied convoy system slashed shipping losses and carried vital food and American. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "Armed convoy escorts slashed shipping losses and carried vital food and American troops to Europe. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "Armed convoy escorts slashed shipping losses and carried vital food and American troops to Europe. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -2298,7 +2298,7 @@
         "hookQuestion": "How deeply did total war reshape daily life on the British Home Front?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 3.1.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Women workers inspecting and polishing rows of heavy artillery shells inside a British munitions factory, 1917 (Public Domain / IWM).",
         "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg"
       },
       "graphics": [
@@ -2308,15 +2308,15 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "DORA Controls, Censorship &",
-            "sub": "DORA controls gave ministers",
+            "title": "DORA Controls, Censorship & Zeppelin",
+            "sub": "1914–1918 · DORA Controls",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Recruitment, Pals Battalions &",
-            "sub": "Heavy casualties among voluntary",
+            "title": "Recruitment, Pals Battalions & 1916",
+            "sub": "1914–1916 · Conscription",
             "tone": "gold"
           }
         },
@@ -2326,12 +2326,12 @@
           "date": "KT 3.1",
           "kicker": "STAGE 2",
           "num": "RATIONING",
-          "sub": "Food Queues & Compulsory",
+          "sub": "Food Queues & Compulsory Rationing",
           "tone": "blue",
           "bullets": [
-            "**DORA Controls, Censorship** — DORA controls gave",
-            "**Food Queues &** — Soaring prices and",
-            "**Recruitment, Pals Battalions** — Heavy casualties among"
+            "**DORA Controls, Censorship** — 1914–1918",
+            "**Food Queues & Compulsory Rationing** — 1917–1918",
+            "**Recruitment, Pals Battalions & 1916** — 1914–1916"
           ]
         },
         {
@@ -2340,12 +2340,12 @@
           "date": "KT 3.1",
           "kicker": "TURNING POINT",
           "num": "CONSCRIPTION",
-          "sub": "Recruitment, Pals Battalions &",
+          "sub": "Recruitment, Pals Battalions & 1916",
           "tone": "gold",
           "bullets": [
-            "**Food Queues &** — Soaring prices and",
-            "**Recruitment, Pals Battalions** — Heavy casualties among",
-            "**The Shell Crisis** — Lloyd George solved"
+            "**Food Queues & Compulsory Rationing** — 1917–1918",
+            "**Recruitment, Pals Battalions & 1916** — 1914–1916",
+            "**The Shell Crisis & Munitions** — 1915–1917"
           ]
         },
         {
@@ -2354,12 +2354,12 @@
           "date": "KT 3.1",
           "kicker": "CONSEQUENCE",
           "num": "SHELL CRISIS",
-          "sub": "The Shell Crisis &",
+          "sub": "The Shell Crisis & Munitions Factories",
           "tone": "red",
           "bullets": [
-            "**Recruitment, Pals Battalions** — Heavy casualties among",
-            "**The Shell Crisis** — Lloyd George solved",
-            "**Women in Transport** — Essential work in"
+            "**Recruitment, Pals Battalions & 1916** — 1914–1916",
+            "**The Shell Crisis & Munitions** — 1915–1917",
+            "**Women in Transport, Farming** — 1915–1918"
           ]
         },
         {
@@ -2370,19 +2370,19 @@
             {
               "label": "STEP 1",
               "title": "DORA Controls, Censorship",
-              "sub": "DORA controls gave",
+              "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Food Queues &",
-              "sub": "Soaring prices and",
+              "title": "Recruitment, Pals Battalions",
+              "sub": "1914–1916",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Recruitment, Pals Battalions",
-              "sub": "Heavy casualties among",
+              "title": "Women in Transport, Farming",
+              "sub": "1915–1918",
               "tone": "red"
             }
           ]
@@ -2395,19 +2395,19 @@
             {
               "kicker": "1914–1916",
               "title": "Recruitment, Pals Battalions",
-              "sub": "Heavy casualties among",
+              "sub": "Millions of men marching away triggered a dangerous shortage of shells at home.",
               "tone": "blue"
             },
             {
               "kicker": "1915–1917",
-              "title": "The Shell Crisis",
-              "sub": "Lloyd George solved",
+              "title": "The Shell Crisis & Munitions",
+              "sub": "Women’s essential war service transformed jobs far beyond factory benches.",
               "tone": "gold"
             },
             {
               "kicker": "1915–1918",
-              "title": "Women in Transport",
-              "sub": "Essential work in",
+              "title": "Women in Transport, Farming",
+              "sub": "Across the North Sea, civilians faced far crueller hunger on the German Home Front.",
               "tone": "red"
             }
           ]
@@ -2421,7 +2421,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
-          "caption": "",
+          "caption": "Women workers inspecting and polishing rows of heavy artillery shells inside a British munitions factory, 1917 (Public Domain / IWM).",
           "sourceTag": "KT 3.1",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -2451,8 +2451,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Days after war began, Parliament passed the Defence of the Realm Act, or DORA. <short pause> Ministers gained sweeping DORA controls to seize factories, cut pub hours, enforce blackout curtains, and apply.",
-          "ttsText": "Days after war began, Parliament passed the Defence of the Realm Act, or Do-rah. <short pause> Ministers gained sweeping Do-rah controls to seize factories, cut pub hours, enforce blackout curtains, and apply."
+          "text": "Days after war began, Parliament passed the Defence of the Realm Act, or DORA. <short pause> Under DORA, ministers seized factories, cut pub hours, enforced blackouts, and censored defeats and casualty lists.",
+          "ttsText": "Days after war began, Parliament passed the Defence of the Realm Act, or Do-rah. <short pause> Under Do-rah, ministers seized factories, cut pub hours, enforced blackouts, and censored defeats and casualty lists."
         },
         {
           "id": "b2",
@@ -2471,8 +2471,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "When unrestricted U-boat attacks sank grain ships in 1917, prices soared while long food queues coiled. <short pause> Working families grew furious watching wealthy buyers hoard scarce butter and sugar.",
-          "ttsText": "When unrestricted U-boat attacks sank grain ships in 1917, prices soared while long food queues coiled. <short pause> Working families grew furious watching wealthy buyers hoard scarce butter and sugar."
+          "text": "As U-boats sank grain ships in 1917, prices soared and queues coiled outside shops before dawn. <short pause> Working families grew furious watching wealthy buyers hoard scarce butter and sugar.",
+          "ttsText": "As U-boats sank grain ships in 1917, prices soared and queues coiled outside shops before dawn. <short pause> Working families grew furious watching wealthy buyers hoard scarce butter and sugar."
         },
         {
           "id": "b3",
@@ -2491,8 +2491,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Early voluntary recruitment brought hundreds of thousands of eager men into local Pals battalions, letting friends. <short pause> Yet terrible Somme and Gallipoli losses devastated whole hometown streets at once.",
-          "ttsText": "Early voluntary recruitment brought hundreds of thousands of eager men into local Pals battalions, letting friends. <short pause> Yet terrible Somme and Gal-lip-o-li losses devastated whole hometown streets at once."
+          "text": "Voluntary recruitment filled local Pals battalions, letting friends, football teams, and workmates serve together. <short pause> Yet terrible Somme and Gallipoli losses devastated whole hometown streets at once.",
+          "ttsText": "Voluntary recruitment filled local Pals battalions, letting friends, football teams, and workmates serve together. <short pause> Yet terrible Somme and Gal-lip-o-li losses devastated whole hometown streets at once."
         },
         {
           "id": "b4",
@@ -2511,8 +2511,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In spring 1915, newspapers revealed a shocking shell crisis: front-line gunners ran dangerously short of high-explosive. <short pause> David Lloyd George became Minister of Munitions, building giant state workshops and standardising output.",
-          "ttsText": "In spring 1915, newspapers revealed a shocking shell crisis: front-line gunners ran dangerously short of high-explosive. <short pause> David Lloyd George became Minister of Munitions, building giant state workshops and standardising output."
+          "text": "In spring 1915, papers exposed a shell crisis, with gunners dangerously short of high-explosive shells. <short pause> David Lloyd George became Minister of Munitions, building giant state workshops and standardising output.",
+          "ttsText": "In spring 1915, papers exposed a shell crisis, with gunners dangerously short of high-explosive shells. <short pause> David Lloyd George became Minister of Munitions, building giant state workshops and standardising output."
         },
         {
           "id": "b5",
@@ -2531,8 +2531,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Across Britain, women drove buses and trams in transport, ploughed fields in the Women’s Land Army. <short pause> Though paid less than men and often urged home after peace, stereotypes crumbled fast.",
-          "ttsText": "Across Britain, women drove buses and trams in transport, ploughed fields in the Women’s Land Army. <short pause> Though paid less than men and often urged home after peace, stereotypes crumbled fast."
+          "text": "Women drove buses and trams, ploughed fields in the Land Army, and saved lives through front-line nursing. <short pause> Though paid less than men and often urged home after peace, stereotypes crumbled fast.",
+          "ttsText": "Women drove buses and trams, ploughed fields in the Land Army, and saved lives through front-line nursing. <short pause> Though paid less than men and often urged home after peace, stereotypes crumbled fast."
         },
         {
           "id": "b6",
@@ -2540,10 +2540,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
-          "image": "/images/great_war_part2/gw2_gr3_british_nurses_ward_france_nls.jpg",
-          "caption": "British nurses tending wounded soldiers inside a crowded hospital train ward behind the Western Front (Public Domain).",
+          "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+          "caption": "Oil painting of a Royal Navy Dreadnought squadron at sea—symbolising the overwhelming sea power enforcing Germany’s wartime blockade (Public Domain).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 3.1",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -2560,8 +2560,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
-          "image": "/images/great_war_part2/gw2_l4_b4_london_food_queue_1918_iwm.jpg",
-          "caption": "Three core forces shaping British Home Front: DORA, Conscription & Women’s Work.",
+          "image": "/images/aqa_germany/l02_b2_kiel_mutiny_1918.jpg",
+          "caption": "Rebellious German sailors carrying placards protesting war hardship and demanding a new republic, November 1918 (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 3.1",
           "graphicIdx": 4,
@@ -2611,8 +2611,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Essential work in transport, farming, munitions, and nursing helped win the partial 1918 vote for women. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "Essential work in transport, farming, munitions, and nursing helped win the partial 1918 vote for women. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "Work in transport, farming, munitions, and nursing helped win the partial 1918 vote for women over thirty. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "Work in transport, farming, munitions, and nursing helped win the partial 1918 vote for women over thirty. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -2679,7 +2679,7 @@
         "hookQuestion": "How severely did the Allied blockade break the German Home Front?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 3.2.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Oil painting of a Royal Navy Dreadnought squadron at sea—symbolising the overwhelming sea power enforcing Germany’s wartime blockade (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg"
       },
       "graphics": [
@@ -2689,15 +2689,15 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Allied Naval Blockade &",
-            "sub": "The Allied naval blockade",
+            "title": "Allied Naval Blockade & Severe",
+            "sub": "1914–1918 · Blockade Hunger",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Coal Shortages & Rising",
-            "sub": "Coal shortages left homes",
+            "title": "Coal Shortages & Rising Civilian",
+            "sub": "1916–1918 · Cold & Death",
             "tone": "gold"
           }
         },
@@ -2707,12 +2707,12 @@
           "date": "KT 3.2",
           "kicker": "STAGE 2",
           "num": "TURNIP WINTER",
-          "sub": "The Turnip Winter &",
+          "sub": "The Turnip Winter & Ersatz Food",
           "tone": "blue",
           "bullets": [
-            "**Allied Naval Blockade** — The Allied naval",
-            "**The Turnip Winter** — Failed potato harvests",
-            "**Coal Shortages &** — Coal shortages left"
+            "**Allied Naval Blockade & Severe** — 1914–1918",
+            "**The Turnip Winter & Ersatz Food** — 1916–1917",
+            "**Coal Shortages & Rising Civilian** — 1916–1918"
           ]
         },
         {
@@ -2720,13 +2720,13 @@
           "badge": "1916–1918",
           "date": "KT 3.2",
           "kicker": "TURNING POINT",
-          "num": "COLD &",
-          "sub": "Coal Shortages & Rising",
+          "num": "COLD & DEATH",
+          "sub": "Coal Shortages & Rising Civilian Deaths",
           "tone": "gold",
           "bullets": [
-            "**The Turnip Winter** — Failed potato harvests",
-            "**Coal Shortages &** — Coal shortages left",
-            "**Wartime Strikes &** — Massive January 1918"
+            "**The Turnip Winter & Ersatz Food** — 1916–1917",
+            "**Coal Shortages & Rising Civilian** — 1916–1918",
+            "**Wartime Strikes & Spanish Flu** — 1917–1918"
           ]
         },
         {
@@ -2734,13 +2734,13 @@
           "badge": "1917–1918",
           "date": "KT 3.2",
           "kicker": "CONSEQUENCE",
-          "num": "STRIKES &",
-          "sub": "Wartime Strikes & Spanish",
+          "num": "STRIKES & FLU",
+          "sub": "Wartime Strikes & Spanish Flu",
           "tone": "red",
           "bullets": [
-            "**Coal Shortages &** — Coal shortages left",
-            "**Wartime Strikes &** — Massive January 1918",
-            "**Crumbling Trust in** — Censored victory headlines"
+            "**Coal Shortages & Rising Civilian** — 1916–1918",
+            "**Wartime Strikes & Spanish Flu** — 1917–1918",
+            "**Crumbling Trust in Kaiser Wilhelm II** — 1917–1918"
           ]
         },
         {
@@ -2750,20 +2750,20 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Allied Naval Blockade",
-              "sub": "The Allied naval",
+              "title": "Allied Naval Blockade & Severe",
+              "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "The Turnip Winter",
-              "sub": "Failed potato harvests",
+              "title": "Coal Shortages & Rising Civilian",
+              "sub": "1916–1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Coal Shortages &",
-              "sub": "Coal shortages left",
+              "title": "Crumbling Trust in Kaiser Wilhelm",
+              "sub": "1917–1918",
               "tone": "red"
             }
           ]
@@ -2775,20 +2775,20 @@
           "cards": [
             {
               "kicker": "1916–1918",
-              "title": "Coal Shortages &",
-              "sub": "Coal shortages left",
+              "title": "Coal Shortages & Rising",
+              "sub": "Desperate workers finally stopped trusting generals and walked out of factories.",
               "tone": "blue"
             },
             {
               "kicker": "1917–1918",
-              "title": "Wartime Strikes &",
-              "sub": "Massive January 1918",
+              "title": "Wartime Strikes & Spanish Flu",
+              "sub": "Even former loyalists stopped believing the Kaiser could win.",
               "tone": "gold"
             },
             {
               "kicker": "1917–1918",
-              "title": "Crumbling Trust in",
-              "sub": "Censored victory headlines",
+              "title": "Crumbling Trust in Kaiser",
+              "sub": "Across every nation, governments relied heavily on propaganda and censorship to hide strain.",
               "tone": "red"
             }
           ]
@@ -2802,7 +2802,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
           "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
-          "caption": "",
+          "caption": "Oil painting of a Royal Navy Dreadnought squadron at sea—symbolising the overwhelming sea power enforcing Germany’s wartime blockade (Public Domain).",
           "sourceTag": "KT 3.2",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -2832,8 +2832,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. <short pause> Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and.",
-          "ttsText": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. <short pause> Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and."
+          "text": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. <short pause> Britain’s naval blockade sealed North Sea lanes, starving Germany of grain, fats, coffee, and raw materials.",
+          "ttsText": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. <short pause> Britain’s naval blockade sealed North Sea lanes, starving Germany of grain, fats, coffee, and raw materials."
         },
         {
           "id": "b2",
@@ -2852,8 +2852,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. <short pause> Through the infamous Turnip Winter (1916–1917), families ate cattle turnips boiled for soup, mashed as potatoes.",
-          "ttsText": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. <short pause> Through the infamous Turnip Winter (1916–1917), families ate cattle turnips boiled for soup, mashed as potatoes."
+          "text": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. <short pause> During the 1916–17 Turnip Winter, families boiled, mashed, baked, and even roasted cattle turnips as coffee.",
+          "ttsText": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit. <short pause> During the 1916–17 Turnip Winter, families boiled, mashed, baked, and even roasted cattle turnips as coffee."
         },
         {
           "id": "b3",
@@ -2872,8 +2872,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities. <short pause> Apartments went unheated, gas lights shut down early, and schools closed simply to save precious fuel.",
-          "ttsText": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities. <short pause> Apartments went unheated, gas lights shut down early, and schools closed simply to save precious fuel."
+          "text": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities. <short pause> Homes went unheated, gas lights shut early, and schools closed to save fuel for munitions steelworks.",
+          "ttsText": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities. <short pause> Homes went unheated, gas lights shut early, and schools closed to save fuel for munitions steelworks."
         },
         {
           "id": "b4",
@@ -2892,8 +2892,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes. <short pause> In January 1918, roughly one million German metal and munitions workers walked out demanding peace without.",
-          "ttsText": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes. <short pause> In January 1918, roughly one million German metal and munitions workers walked out demanding peace without."
+          "text": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes. <short pause> In January 1918, one million German metal and munitions workers struck for bread, voting rights, and peace.",
+          "ttsText": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes. <short pause> In January 1918, one million German metal and munitions workers struck for bread, voting rights, and peace."
         },
         {
           "id": "b5",
@@ -2912,8 +2912,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Censored newspapers kept boasting Germany stood on the edge of victory, even while soldiers wrote home. <short pause> By 1917, Generals Hindenburg and Ludendorff virtually ran the country, sidelining Parliament and silencing peace campaigners.",
-          "ttsText": "Censored newspapers kept boasting Germany stood on the edge of victory, even while soldiers wrote home. <short pause> By 1917, Generals Hindenburg and Loo-den-dorf virtually ran the country, sidelining Parliament and silencing peace campaigners."
+          "text": "Censored papers boasted victory was near, even while soldiers wrote home describing empty kitchens and crumbling trenches. <short pause> By 1917, Generals Hindenburg and Ludendorff virtually ran the country, sidelining Parliament and silencing peace campaigners.",
+          "ttsText": "Censored papers boasted victory was near, even while soldiers wrote home describing empty kitchens and crumbling trenches. <short pause> By 1917, Generals Hindenburg and Loo-den-dorf virtually ran the country, sidelining Parliament and silencing peace campaigners."
         },
         {
           "id": "b6",
@@ -2921,10 +2921,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/cie_ww1/atlas/cie_ww1_era_3_collapse_armistice_1917_1918.svg",
-          "caption": "Reference Map: Blockade hardship, home-front strikes, and military setbacks converged in Germany’s autumn 1918 collapse (HistoryStep GIS).",
+          "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+          "caption": "Women workers inspecting and polishing rows of heavy artillery shells inside a British munitions factory, 1917 (Public Domain / IWM).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 3.2",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -2941,8 +2941,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "calm, solemn, deeply respectful British documentary presenter speaking clearly and unhurriedly",
-          "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
-          "caption": "Three core forces shaping German Home Front: Blockade, Turnip Winter & Hardship.",
+          "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
+          "caption": "1915 wartime poster urging Londoners to identify approaching German airships during Zeppelin raids (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 3.2",
           "graphicIdx": 4,
@@ -2992,8 +2992,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Censored victory headlines, generals sidelining Parliament, and bitter inequality shattered trust in Kaiser Wilhelm II by. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "Censored victory headlines, generals sidelining Parliament, and bitter inequality shattered trust in Kaiser Wilhelm II by. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "Censored headlines, sidelined MPs, and bitter inequality shattered trust in Kaiser Wilhelm II by autumn 1918. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "Censored headlines, sidelined MPs, and bitter inequality shattered trust in Kaiser Wilhelm II by autumn 1918. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -3060,7 +3060,7 @@
         "hookQuestion": "How did governments control public opinion and punish war dissent?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 3.3.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Parliamentary Recruiting Committee poster “Women of Britain Say— ‘Go!’” (1915), using emotional pressure to boost enlistment (Public Domain).",
         "image": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg"
       },
       "graphics": [
@@ -3070,15 +3070,15 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Posters, Newspapers & Official",
-            "sub": "Posters, newspapers, and official",
+            "title": "Posters, Newspapers & Official War",
+            "sub": "1914–1918 · Propaganda",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "White Feathers & Anti-German",
-            "sub": "White feathers shamed men",
+            "title": "White Feathers & Anti-German Hostility",
+            "sub": "1914–1918 · Social Pressure",
             "tone": "gold"
           }
         },
@@ -3091,9 +3091,9 @@
           "sub": "Censoring Battlefield Casualties",
           "tone": "blue",
           "bullets": [
-            "**Posters, Newspapers &** — Posters, newspapers, and",
-            "**Censoring Battlefield Casualties** — Officials censored battlefield",
-            "**White Feathers &** — White feathers shamed"
+            "**Posters, Newspapers & Official War** — 1914–1918",
+            "**Censoring Battlefield Casualties** — 1914–1918",
+            "**White Feathers & Anti-German** — 1914–1918"
           ]
         },
         {
@@ -3102,12 +3102,12 @@
           "date": "KT 3.3",
           "kicker": "TURNING POINT",
           "num": "SOCIAL PRESSURE",
-          "sub": "White Feathers & Anti-German",
+          "sub": "White Feathers & Anti-German Hostility",
           "tone": "gold",
           "bullets": [
-            "**Censoring Battlefield Casualties** — Officials censored battlefield",
-            "**White Feathers &** — White feathers shamed",
-            "**Conscientious Objectors &** — Around 16,000 conscientious"
+            "**Censoring Battlefield Casualties** — 1914–1918",
+            "**White Feathers & Anti-German** — 1914–1918",
+            "**Conscientious Objectors & Tribunals** — 1916–1918"
           ]
         },
         {
@@ -3119,9 +3119,9 @@
           "sub": "Conscientious Objectors & Tribunals",
           "tone": "red",
           "bullets": [
-            "**White Feathers &** — White feathers shamed",
-            "**Conscientious Objectors &** — Around 16,000 conscientious",
-            "**Prison & Resistance** — Over 6,000 objectors"
+            "**White Feathers & Anti-German** — 1914–1918",
+            "**Conscientious Objectors & Tribunals** — 1916–1918",
+            "**Prison & Resistance to Military** — 1916–1918"
           ]
         },
         {
@@ -3131,20 +3131,20 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Posters, Newspapers &",
-              "sub": "Posters, newspapers, and",
+              "title": "Posters, Newspapers & Official",
+              "sub": "1914–1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Censoring Battlefield Casualties",
-              "sub": "Officials censored battlefield",
+              "title": "White Feathers & Anti-German",
+              "sub": "1914–1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "White Feathers &",
-              "sub": "White feathers shamed",
+              "title": "Prison & Resistance to Military",
+              "sub": "1916–1918",
               "tone": "red"
             }
           ]
@@ -3156,20 +3156,20 @@
           "cards": [
             {
               "kicker": "1914–1918",
-              "title": "White Feathers &",
-              "sub": "White feathers shamed",
+              "title": "White Feathers & Anti-German",
+              "sub": "When conscription began in 1916, refusing to fight brought even harsher punishment.",
               "tone": "blue"
             },
             {
               "kicker": "1916–1918",
-              "title": "Conscientious Objectors &",
-              "sub": "Around 16,000 conscientious",
+              "title": "Conscientious Objectors",
+              "sub": "Absolutists paid dearly inside stone cells and even military firing lines.",
               "tone": "gold"
             },
             {
               "kicker": "1916–1918",
               "title": "Prison & Resistance",
-              "sub": "Over 6,000 objectors",
+              "sub": "By 1917, two giant shifts on land and sea set up the final dramatic act of the war.",
               "tone": "red"
             }
           ]
@@ -3183,7 +3183,7 @@
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "image": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg",
-          "caption": "",
+          "caption": "Parliamentary Recruiting Committee poster “Women of Britain Say— ‘Go!’” (1915), using emotional pressure to boost enlistment (Public Domain).",
           "sourceTag": "KT 3.3",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -3213,8 +3213,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Before radio or television, colourful posters delivered powerful messages on every street corner, shaming men to. <short pause> Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities.",
-          "ttsText": "Before radio or television, colourful posters delivered powerful messages on every street corner, shaming men to. <short pause> Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities."
+          "text": "Before radio or TV, street posters shamed men to enlist and demonised Germany after Belgium’s invasion. <short pause> Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities.",
+          "ttsText": "Before radio or TV, street posters shamed men to enlist and demonised Germany after Belgium’s invasion. <short pause> Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities."
         },
         {
           "id": "b2",
@@ -3233,8 +3233,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Controlling truth mattered just as much as inspiring pride. <short pause> Under DORA, war offices practised strict censoring of battlefield casualties, delaying terrible loss lists, blurring photographs.",
-          "ttsText": "Controlling truth mattered just as much as inspiring pride. <short pause> Under Do-rah, war offices practised strict censoring of battlefield casualties, delaying terrible loss lists, blurring photographs."
+          "text": "Controlling truth mattered just as much as inspiring pride. <short pause> Under DORA, censors delayed loss lists, blurred corpse photographs, and checked every letter mailed home.",
+          "ttsText": "Controlling truth mattered just as much as inspiring pride. <short pause> Under Do-rah, censors delayed loss lists, blurred corpse photographs, and checked every letter mailed home."
         },
         {
           "id": "b3",
@@ -3253,8 +3253,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Neighbourhood scrutiny created intense patriotic pressure. <short pause> Some women handed out white feathers as symbols of cowardice to young men out of uniform.",
-          "ttsText": "Neighbourhood scrutiny created intense patriotic pressure. <short pause> Some women handed out white feathers as symbols of cowardice to young men out of uniform."
+          "text": "Neighbourhood scrutiny created intense patriotic pressure. <short pause> Some handed white feathers to men out of uniform, accidentally shaming wounded veterans or key munitions workers.",
+          "ttsText": "Neighbourhood scrutiny created intense patriotic pressure. <short pause> Some handed white feathers to men out of uniform, accidentally shaming wounded veterans or key munitions workers."
         },
         {
           "id": "b4",
@@ -3273,8 +3273,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Roughly 16,000 British men registered as conscientious objectors, refusing military service for religious beliefs (such as. <short pause> Local tribunals questioned them sternly, often mocking their faith or calling them cowards.",
-          "ttsText": "Roughly 16,000 British men registered as conscientious objectors, refusing military service for religious beliefs (such as. <short pause> Local tribunals questioned them sternly, often mocking their faith or calling them cowards."
+          "text": "About 16,000 British men registered as conscientious objectors on religious, moral, or political grounds. <short pause> Local tribunals questioned them sternly, often mocking their faith or calling them cowards.",
+          "ttsText": "About 16,000 British men registered as conscientious objectors on religious, moral, or political grounds. <short pause> Local tribunals questioned them sternly, often mocking their faith or calling them cowards."
         },
         {
           "id": "b5",
@@ -3293,8 +3293,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Over 6,000 conscientious objectors were jailed in brutal prison cells under hard labour and strict silence. <short pause> Thirty-five objectors, including the Richmond Sixteen, were shipped to France and sentenced to death.",
-          "ttsText": "Over 6,000 conscientious objectors were jailed in brutal prison cells under hard labour and strict silence. <short pause> Thirty-five objectors, including the Richmond Sixteen, were shipped to France and sentenced to death."
+          "text": "Over 6,000 objectors endured hard labour and silence rules, leaving dozens broken or dead from illness. <short pause> Thirty-five objectors, including the Richmond Sixteen, were shipped to France and sentenced to death.",
+          "ttsText": "Over 6,000 objectors endured hard labour and silence rules, leaving dozens broken or dead from illness. <short pause> Thirty-five objectors, including the Richmond Sixteen, were shipped to France and sentenced to death."
         },
         {
           "id": "b6",
@@ -3302,10 +3302,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_northern_gb",
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
-          "image": "/images/great_war_part2/gw2_l4_s4_richmond_castle_yorkshire.jpg",
-          "caption": "Richmond Castle, Yorkshire—where the Richmond Sixteen conscientious objectors were locked in stone cells in 1916 (CC BY-SA).",
+          "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+          "caption": "Women workers inspecting and polishing rows of heavy artillery shells inside a British munitions factory, 1917 (Public Domain / IWM).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 3.3",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -3322,8 +3322,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
-          "image": "/images/aqa_conflict_ww1/ki_siegfried_sassoon.jpg",
-          "caption": "Three core forces shaping Propaganda, Censorship & Conscientious Objectors.",
+          "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
+          "caption": "1915 wartime poster urging Londoners to identify approaching German airships during Zeppelin raids (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 3.3",
           "graphicIdx": 4,
@@ -3373,8 +3373,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Over 6,000 objectors endured brutal prison terms, with the Richmond Sixteen briefly facing death sentences in. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "Over 6,000 objectors endured brutal prison terms, with the Richmond Sixteen briefly facing death sentences in. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "Over 6,000 objectors endured brutal prisons, and the Richmond Sixteen briefly faced death sentences in France. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "Over 6,000 objectors endured brutal prisons, and the Richmond Sixteen briefly faced death sentences in France. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",
@@ -3433,7 +3433,7 @@
     {
       "lessonId": "lesson_10",
       "num": "10",
-      "shortTitle": "Entry of the United States (1917)",
+      "shortTitle": "Entry of the United States",
       "takeaway": "Unrestricted U-boat warfare, Lusitania anger, $2.3bn Allied trade ties, and the Zimmermann Telegram brought America into war in April 1917 with loans, ships, and.",
       "cover": {
         "title": "Why did the United States join the First World War in April 1917?",
@@ -3441,7 +3441,7 @@
         "hookQuestion": "Why did the United States join the First World War in April 1917?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 4.1.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "US Army officers and Major General E. M. Lewis in Montbrehain, France, October 1918, representing American forces arriving in Europe (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg"
       },
       "graphics": [
@@ -3451,15 +3451,15 @@
           "date": "1914–1917",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Neutrality, Lusitania Outrage &",
-            "sub": "Billions in Allied trade",
+            "title": "Neutrality, Lusitania Outrage & Trade",
+            "sub": "1914–1917 · US Neutrality",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
             "title": "The Zimmermann Telegram",
-            "sub": "The Zimmermann Telegram urged",
+            "sub": "Jan–March 1917 · Telegram",
             "tone": "gold"
           }
         },
@@ -3472,9 +3472,9 @@
           "sub": "Unrestricted U-Boat Warfare Returns",
           "tone": "blue",
           "bullets": [
-            "**Neutrality, Lusitania Outrage** — Billions in Allied",
-            "**Unrestricted U-Boat Warfare** — Restarting unrestricted U-boat",
-            "**The Zimmermann Telegram** — The Zimmermann Telegram"
+            "**Neutrality, Lusitania Outrage** — 1914–1917",
+            "**Unrestricted U-Boat Warfare Returns** — Feb–March 1917",
+            "**The Zimmermann Telegram** — Jan–March 1917"
           ]
         },
         {
@@ -3486,9 +3486,9 @@
           "sub": "The Zimmermann Telegram",
           "tone": "gold",
           "bullets": [
-            "**Unrestricted U-Boat Warfare** — Restarting unrestricted U-boat",
-            "**The Zimmermann Telegram** — The Zimmermann Telegram",
-            "**Declaration of War** — Declaring war on"
+            "**Unrestricted U-Boat Warfare Returns** — Feb–March 1917",
+            "**The Zimmermann Telegram** — Jan–March 1917",
+            "**Declaration of War, Loans & Ships** — April 1917–1918"
           ]
         },
         {
@@ -3497,12 +3497,12 @@
           "date": "KT 4.1",
           "kicker": "CONSEQUENCE",
           "num": "WAR DECLARED",
-          "sub": "Declaration of War, Loans",
+          "sub": "Declaration of War, Loans & Ships",
           "tone": "red",
           "bullets": [
-            "**The Zimmermann Telegram** — The Zimmermann Telegram",
-            "**Declaration of War** — Declaring war on",
-            "**Fresh American Troops** — Two million fresh"
+            "**The Zimmermann Telegram** — Jan–March 1917",
+            "**Declaration of War, Loans & Ships** — April 1917–1918",
+            "**Fresh American Troops & Allied** — 1917–1918"
           ]
         },
         {
@@ -3513,19 +3513,19 @@
             {
               "label": "STEP 1",
               "title": "Neutrality, Lusitania Outrage",
-              "sub": "Billions in Allied",
+              "sub": "1914–1917",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Unrestricted U-Boat Warfare",
-              "sub": "Restarting unrestricted U-boat",
+              "title": "The Zimmermann Telegram",
+              "sub": "Jan–March 1917",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "The Zimmermann Telegram",
-              "sub": "The Zimmermann Telegram",
+              "title": "Fresh American Troops & Allied",
+              "sub": "1917–1918",
               "tone": "red"
             }
           ]
@@ -3538,19 +3538,19 @@
             {
               "kicker": "Jan–March 1917",
               "title": "The Zimmermann Telegram",
-              "sub": "The Zimmermann Telegram",
+              "sub": "On 2 April 1917, President Wilson walked into Congress to ask for war.",
               "tone": "blue"
             },
             {
               "kicker": "April 1917–1918",
               "title": "Declaration of War",
-              "sub": "Declaring war on",
+              "sub": "By spring 1918, vast fresh armies began crossing the Atlantic too.",
               "tone": "gold"
             },
             {
               "kicker": "1917–1918",
               "title": "Fresh American Troops",
-              "sub": "Two million fresh",
+              "sub": "Realising time was running out fast, Ludendorff gambled everything in spring 1918.",
               "tone": "red"
             }
           ]
@@ -3564,7 +3564,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
-          "caption": "",
+          "caption": "US Army officers and Major General E. M. Lewis in Montbrehain, France, October 1918, representing American forces arriving in Europe (Public Domain).",
           "sourceTag": "KT 4.1",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -3594,8 +3594,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "President Woodrow Wilson vowed to keep America neutral when Europe tore itself apart in 1914. <short pause> Yet American trade ties pulled heavily toward the Allies, Britain and France: US banks lent billions.",
-          "ttsText": "President Woodrow Wilson vowed to keep America neutral when Europe tore itself apart in 1914. <short pause> Yet American trade ties pulled heavily toward the Allies, Britain and France: US banks lent billions."
+          "text": "President Woodrow Wilson vowed to keep America neutral when Europe tore itself apart in 1914. <short pause> Yet US trade favoured the Allies: banks lent billions while factories shipped steel, wheat, and shells across the Atlantic.",
+          "ttsText": "President Woodrow Wilson vowed to keep America neutral when Europe tore itself apart in 1914. <short pause> Yet US trade favoured the Allies: banks lent billions while factories shipped steel, wheat, and shells across the Atlantic."
         },
         {
           "id": "b2",
@@ -3614,8 +3614,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Germany broke its promise to protect passenger ships on 1 February 1917, restarting unrestricted U-boat warfare. <short pause> Berlin knew this risked US war entry yet gambled Britain would starve inside six months.",
-          "ttsText": "Germany broke its promise to protect passenger ships on the first of February 1917, restarting unrestricted U-boat warfare. <short pause> Berlin knew this risked US war entry yet gambled Britain would starve inside six months."
+          "text": "On 1 February 1917, Germany broke its pledge and restarted unrestricted U-boat warfare around Britain. <short pause> Berlin knew this risked US war entry yet gambled Britain would starve inside six months.",
+          "ttsText": "On the first of February 1917, Germany broke its pledge and restarted unrestricted U-boat warfare around Britain. <short pause> Berlin knew this risked US war entry yet gambled Britain would starve inside six months."
         },
         {
           "id": "b3",
@@ -3634,8 +3634,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico. <short pause> British intelligence decoded the secret Zimmermann Telegram and handed it straight to Wilson, who published it.",
-          "ttsText": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico. <short pause> British intelligence decoded the secret Zimmermann Telegram and handed it straight to Wilson, who published it."
+          "text": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico. <short pause> British intelligence decoded the secret Zimmermann Telegram. Wilson published it nationwide in March.",
+          "ttsText": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico. <short pause> British intelligence decoded the secret Zimmermann Telegram. Wilson published it nationwide in March."
         },
         {
           "id": "b4",
@@ -3654,8 +3654,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Congress declared war on Germany on 6 April 1917, vowing to make the world safe for. <short pause> Even before big armies reached Europe, US entry delivered massive emergency loans saving exhausted Britain and.",
-          "ttsText": "Congress declared war on Germany on the sixth of April 1917, vowing to make the world safe for. <short pause> Even before big armies reached Europe, US entry delivered massive emergency loans saving exhausted Britain and."
+          "text": "Congress declared war on 6 April 1917, vowing to make the world safe for democracy. <short pause> Even before armies arrived, US emergency loans saved exhausted Britain and France from bankruptcy.",
+          "ttsText": "Congress declared war on the sixth of April 1917, vowing to make the world safe for democracy. <short pause> Even before armies arrived, US emergency loans saved exhausted Britain and France from bankruptcy."
         },
         {
           "id": "b5",
@@ -3674,8 +3674,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Mobilising quickly, America shipped over two million fresh American troops (“Doughboys”) across the Atlantic by autumn. <short pause> Coming straight after Russia’s exit and French mutinies, US arrival delivered a decisive boost to Allied.",
-          "ttsText": "Mobilising quickly, America shipped over two million fresh American troops (“Doughboys”) across the Atlantic by autumn. <short pause> Coming straight after Russia’s exit and French mutinies, US arrival delivered a decisive boost to Allied."
+          "text": "America shipped over two million fresh Doughboys by autumn 1918—arriving at 250,000 soldiers a month. <short pause> After Russia’s exit and French mutinies, US arrival boosted Allied morale and crushed German hopes.",
+          "ttsText": "America shipped over two million fresh Doughboys by autumn 1918—arriving at 250,000 soldiers a month. <short pause> After Russia’s exit and French mutinies, US arrival boosted Allied morale and crushed German hopes."
         },
         {
           "id": "b6",
@@ -3683,10 +3683,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
-          "image": "/images/aqa_conflict_ww1/ki_david_lloyd_george.jpg",
-          "caption": "British Prime Minister David Lloyd George—who welcomed American troops, loans, and ships as decisive reinforcement (Public Domain).",
+          "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+          "caption": "A soldier releasing a carrier pigeon through the porthole of a riveted British tank during the Battle of Amiens, August 1918 (Public Domain).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 4.1",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -3703,8 +3703,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/images/aqa_conflict_ww1/l08_b5_lusitania_warning_1915.jpg",
-          "caption": "Three core forces shaping Entry of the United States (1917).",
+          "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+          "caption": "German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 4.1",
           "graphicIdx": 4,
@@ -3814,7 +3814,7 @@
     {
       "lessonId": "lesson_11",
       "num": "11",
-      "shortTitle": "Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+      "shortTitle": "Ludendorff Spring Offensive & Allied Hundred Days",
       "takeaway": "Ludendorff’s March 1918 Spring Offensive stalled through exhausted supplies and fresh US troops before Foch’s combined-arms Hundred Days smashed the Hindenburg Line.",
       "cover": {
         "title": "How did the war swing from near-German victory to Allied triumph in 1918?",
@@ -3822,7 +3822,7 @@
         "hookQuestion": "How did the war swing from near-German victory to Allied triumph in 1918?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 4.2.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "A soldier releasing a carrier pigeon through the porthole of a riveted British tank during the Battle of Amiens, August 1918 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg"
       },
       "graphics": [
@@ -3832,15 +3832,15 @@
           "date": "March 1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Germany’s Gamble Using Eastern",
-            "sub": "Using freed eastern troops",
+            "title": "Germany’s Gamble Using Eastern Troops",
+            "sub": "March 1918 · Spring Gamble",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
             "title": "Exhausted Supplies & American",
-            "sub": "Exhausted supplies, elite losses",
+            "sub": "June–July 1918 · Offensive Halted",
             "tone": "gold"
           }
         },
@@ -3850,12 +3850,12 @@
           "date": "KT 4.2",
           "kicker": "STAGE 2",
           "num": "BREAKTHROUGH",
-          "sub": "Early Breakthroughs & Overstretched",
+          "sub": "Early Breakthroughs & Overstretched Bulges",
           "tone": "blue",
           "bullets": [
-            "**Germany’s Gamble Using** — Using freed eastern",
-            "**Early Breakthroughs &** — Operation Michael gained",
-            "**Exhausted Supplies &** — Exhausted supplies, elite"
+            "**Germany’s Gamble Using Eastern** — March 1918",
+            "**Early Breakthroughs & Overstretched** — March–June 1918",
+            "**Exhausted Supplies & American** — June–July 1918"
           ]
         },
         {
@@ -3867,9 +3867,9 @@
           "sub": "Exhausted Supplies & American",
           "tone": "gold",
           "bullets": [
-            "**Early Breakthroughs &** — Operation Michael gained",
-            "**Exhausted Supplies &** — Exhausted supplies, elite",
-            "**Allied Hundred Days** — The Allied Hundred"
+            "**Early Breakthroughs & Overstretched** — March–June 1918",
+            "**Exhausted Supplies & American** — June–July 1918",
+            "**Allied Hundred Days: Tanks** — Aug–Sept 1918"
           ]
         },
         {
@@ -3881,9 +3881,9 @@
           "sub": "Allied Hundred Days: Tanks",
           "tone": "red",
           "bullets": [
-            "**Exhausted Supplies &** — Exhausted supplies, elite",
-            "**Allied Hundred Days** — The Allied Hundred",
-            "**Breaching the Hindenburg** — Breaching the Hindenburg"
+            "**Exhausted Supplies & American** — June–July 1918",
+            "**Allied Hundred Days: Tanks** — Aug–Sept 1918",
+            "**Breaching the Hindenburg Line** — Sept–Oct 1918"
           ]
         },
         {
@@ -3893,20 +3893,20 @@
           "rows": [
             {
               "label": "STEP 1",
-              "title": "Germany’s Gamble Using",
-              "sub": "Using freed eastern",
+              "title": "Germany’s Gamble Using Eastern",
+              "sub": "March 1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "Early Breakthroughs &",
-              "sub": "Operation Michael gained",
+              "title": "Exhausted Supplies & American",
+              "sub": "June–July 1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Exhausted Supplies &",
-              "sub": "Exhausted supplies, elite",
+              "title": "Breaching the Hindenburg Line",
+              "sub": "Sept–Oct 1918",
               "tone": "red"
             }
           ]
@@ -3918,20 +3918,20 @@
           "cards": [
             {
               "kicker": "June–July 1918",
-              "title": "Exhausted Supplies &",
-              "sub": "Exhausted supplies, elite",
+              "title": "Exhausted Supplies & American",
+              "sub": "Now, the Allies unleashed a relentless modern counter-offensive of their own.",
               "tone": "blue"
             },
             {
               "kicker": "Aug–Sept 1918",
-              "title": "Allied Hundred Days",
-              "sub": "The Allied Hundred",
+              "title": "Allied Hundred Days: Tanks",
+              "sub": "Behind the lines, one final colossal fortification fell fast too.",
               "tone": "gold"
             },
             {
               "kicker": "Sept–Oct 1918",
-              "title": "Breaching the Hindenburg",
-              "sub": "Breaching the Hindenburg",
+              "title": "Breaching the Hindenburg Line",
+              "sub": "Germany’s allies and home front were collapsing rapidly at the very same moment.",
               "tone": "red"
             }
           ]
@@ -3945,7 +3945,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
-          "caption": "",
+          "caption": "A soldier releasing a carrier pigeon through the porthole of a riveted British tank during the Battle of Amiens, August 1918 (Public Domain).",
           "sourceTag": "KT 4.2",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -3955,8 +3955,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "Using freed eastern troops in March 1918, Ludendorff smashed forty miles forward before exhausted supplies and fresh. <short pause> Let us follow the five key steps.",
-          "ttsText": "Using freed eastern troops in March 1918, Loo-den-dorf smashed forty miles forward before exhausted supplies and fresh. <short pause> Let us follow the five key steps."
+          "text": "In March 1918, Ludendorff smashed forty miles forward before exhausted supplies and fresh American soldiers stopped him. <short pause> Let us follow the five key steps.",
+          "ttsText": "In March 1918, Loo-den-dorf smashed forty miles forward before exhausted supplies and fresh American soldiers stopped him. <short pause> Let us follow the five key steps."
         },
         {
           "id": "b1",
@@ -3975,8 +3975,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "After Russia left the war, nearly one million eastern German troops raced west by train. <short pause> General Erich Ludendorff knew Germany faced a ticking clock: he had to crush Britain and France.",
-          "ttsText": "After Russia left the war, nearly one million eastern German troops raced west by train. <short pause> General Erich Loo-den-dorf knew Germany faced a ticking clock: he had to crush Britain and France."
+          "text": "After Russia left the war, nearly one million eastern German troops raced west by train. <short pause> Ludendorff raced a ticking clock to crush Britain and France before millions of fresh Americans arrived.",
+          "ttsText": "After Russia left the war, nearly one million eastern German troops raced west by train. <short pause> Loo-den-dorf raced a ticking clock to crush Britain and France before millions of fresh Americans arrived."
         },
         {
           "id": "b2",
@@ -4015,8 +4015,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot. <short pause> Total German exhausted supplies and elite losses fatally drained momentum during the Spring Offensive by July.",
-          "ttsText": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot. <short pause> Total German exhausted supplies and elite losses fatally drained momentum during the Spring Offensive by July."
+          "text": "Hungry troops overran Allied depots full of wine, chocolate, and boots, stopping to loot instead of pursuing. <short pause> Exhausted supplies and elite losses fatally drained the Spring Offensive’s momentum by July 1918.",
+          "ttsText": "Hungry troops overran Allied depots full of wine, chocolate, and boots, stopping to loot instead of pursuing. <short pause> Exhausted supplies and elite losses fatally drained the Spring Offensive’s momentum by July 1918."
         },
         {
           "id": "b4",
@@ -4035,8 +4035,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied. <short pause> Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery.",
-          "ttsText": "On the eighth of August 1918—called the “Black Day of the German Army” by Loo-den-dorf—Allies launched the Allied. <short pause> Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery."
+          "text": "On 8 August 1918—Germany’s “Black Day”—Allies launched the Hundred Days counter-offensive at Amiens. <short pause> Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery.",
+          "ttsText": "On the eighth of August 1918—Germany’s “Black Day”—Allies launched the Hundred Days counter-offensive at Amiens. <short pause> Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery."
         },
         {
           "id": "b5",
@@ -4055,8 +4055,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line. <short pause> Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps, Allied troops blasted straight across.",
-          "ttsText": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line. <short pause> Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps, Allied troops blasted straight across."
+          "text": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line. <short pause> Backed by the Chinese Labour Corps, Allied troops blasted across the Hindenburg Line by late September 1918.",
+          "ttsText": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line. <short pause> Backed by the Chinese Labour Corps, Allied troops blasted across the Hindenburg Line by late September 1918."
         },
         {
           "id": "b6",
@@ -4064,10 +4064,10 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
-          "image": "/images/aqa_conflict_ww1/l11_b2_hindenburg_line_1918.jpg",
-          "caption": "1918 painting of a shattered canal crossing along the Hindenburg Line, breached by Allied armies in autumn 1918 (Public Domain).",
+          "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
+          "caption": "US Army officers and Major General E. M. Lewis in Montbrehain, France, October 1918, representing American forces arriving in Europe (Public Domain).",
           "sourceTag": "EVIDENCE CHECK",
-          "sourceMeta": "KT 4.2",
+          "sourceMeta": "Archival Plate · Verified Rights",
           "graphicIdx": 3,
           "scale": 1.12,
           "originX": 50,
@@ -4084,8 +4084,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
-          "caption": "Three core forces shaping Ludendorff Spring Offensive & Allied Hundred Days (1918).",
+          "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+          "caption": "Original encrypted text of the Zimmermann Telegram, decoded by British naval intelligence in Room 40, early 1917 (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 4.2",
           "graphicIdx": 4,
@@ -4195,7 +4195,7 @@
     {
       "lessonId": "lesson_12",
       "num": "12",
-      "shortTitle": "German Collapse, Kiel Mutiny & November Armistice (1918)",
+      "shortTitle": "German Collapse, Kiel Mutiny & November Armistice",
       "takeaway": "Collapse of Bulgaria, the Ottomans, and Austria-Hungary, the Kiel Mutiny, revolution, and Kaiser Wilhelm’s abdication closed the First World War at Compiègne on 11.",
       "cover": {
         "title": "Why did Germany finally sign the Armistice on 11 November 1918?",
@@ -4203,7 +4203,7 @@
         "hookQuestion": "Why did Germany finally sign the Armistice on 11 November 1918?",
         "hookSub": "Press Play for a crisp 3-minute guided story covering KT 4.3.",
         "sourceLabel": "Key Evidence",
-        "provenance": "",
+        "provenance": "Armed sailors and revolutionaries marching during the Kiel Mutiny, northern Germany, early November 1918 (Public Domain).",
         "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg"
       },
       "graphics": [
@@ -4213,15 +4213,15 @@
           "date": "Sept–Nov 1918",
           "top": {
             "kicker": "STAGE 1",
-            "title": "Collapse of Bulgaria, Ottomans",
-            "sub": "Bulgaria, the Ottoman Empire",
+            "title": "Collapse of Bulgaria",
+            "sub": "Sept–Nov 1918 · Isolated",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
             "kicker": "KEY SHIFT",
-            "title": "Abdication of Kaiser Wilhelm",
-            "sub": "Losing army and public",
+            "title": "Abdication of Kaiser Wilhelm II",
+            "sub": "9 November 1918 · Abdication",
             "tone": "gold"
           }
         },
@@ -4231,12 +4231,12 @@
           "date": "KT 4.3",
           "kicker": "STAGE 2",
           "num": "KIEL MUTINY",
-          "sub": "The Kiel Mutiny &",
+          "sub": "The Kiel Mutiny & Nationwide Revolution",
           "tone": "blue",
           "bullets": [
-            "**Collapse of Bulgaria** — Bulgaria, the Ottoman",
-            "**The Kiel Mutiny** — Refusing a final",
-            "**Abdication of Kaiser** — Losing army and"
+            "**Collapse of Bulgaria** — Sept–Nov 1918",
+            "**The Kiel Mutiny & Nationwide** — Late Oct–Nov 1918",
+            "**Abdication of Kaiser Wilhelm II** — 9 November 1918"
           ]
         },
         {
@@ -4245,12 +4245,12 @@
           "date": "KT 4.3",
           "kicker": "TURNING POINT",
           "num": "ABDICATION",
-          "sub": "Abdication of Kaiser Wilhelm",
+          "sub": "Abdication of Kaiser Wilhelm II",
           "tone": "gold",
           "bullets": [
-            "**The Kiel Mutiny** — Refusing a final",
-            "**Abdication of Kaiser** — Losing army and",
-            "**Armistice Signed at** — Signed in Compiègne"
+            "**The Kiel Mutiny & Nationwide** — Late Oct–Nov 1918",
+            "**Abdication of Kaiser Wilhelm II** — 9 November 1918",
+            "**Armistice Signed at Compiègne** — 11 November 1918"
           ]
         },
         {
@@ -4262,9 +4262,9 @@
           "sub": "Armistice Signed at Compiègne",
           "tone": "red",
           "bullets": [
-            "**Abdication of Kaiser** — Losing army and",
-            "**Armistice Signed at** — Signed in Compiègne",
-            "**Silence, Grief &** — Ten million troops"
+            "**Abdication of Kaiser Wilhelm II** — 9 November 1918",
+            "**Armistice Signed at Compiègne** — 11 November 1918",
+            "**Silence, Grief & the End** — November 1918"
           ]
         },
         {
@@ -4275,19 +4275,19 @@
             {
               "label": "STEP 1",
               "title": "Collapse of Bulgaria",
-              "sub": "Bulgaria, the Ottoman",
+              "sub": "Sept–Nov 1918",
               "tone": "blue"
             },
             {
               "label": "STEP 2",
-              "title": "The Kiel Mutiny",
-              "sub": "Refusing a final",
+              "title": "Abdication of Kaiser Wilhelm II",
+              "sub": "9 November 1918",
               "tone": "gold"
             },
             {
               "label": "STEP 3",
-              "title": "Abdication of Kaiser",
-              "sub": "Losing army and",
+              "title": "Silence, Grief & the End",
+              "sub": "November 1918",
               "tone": "red"
             }
           ]
@@ -4299,20 +4299,20 @@
           "cards": [
             {
               "kicker": "9 November 1918",
-              "title": "Abdication of Kaiser",
-              "sub": "Losing army and",
+              "title": "Abdication of Kaiser Wilhelm",
+              "sub": "Two days later, German delegates climbed aboard a silent train carriage in France.",
               "tone": "blue"
             },
             {
               "kicker": "11 November 1918",
-              "title": "Armistice Signed at",
-              "sub": "Signed in Compiègne",
+              "title": "Armistice Signed at Compiègne",
+              "sub": "Silence brought relief across exhausted continents—yet left bitter wounds waiting.",
               "tone": "gold"
             },
             {
               "kicker": "November 1918",
-              "title": "Silence, Grief &",
-              "sub": "Ten million troops",
+              "title": "Silence, Grief & the End",
+              "sub": "The First World War ended on 11 November 1918—shaping the entire twentieth century.",
               "tone": "red"
             }
           ]
@@ -4326,7 +4326,7 @@
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
-          "caption": "",
+          "caption": "Armed sailors and revolutionaries marching during the Kiel Mutiny, northern Germany, early November 1918 (Public Domain).",
           "sourceTag": "KT 4.3",
           "sourceMeta": "Archival Plate · Public Domain",
           "graphicIdx": 0,
@@ -4336,8 +4336,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "By autumn 1918, Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered before the Kiel Mutiny ignited nationwide revolution. <short pause> Let us follow the five key steps.",
-          "ttsText": "By autumn 1918, Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered before the Kiel Mutiny ignited nationwide revolution. <short pause> Let us follow the five key steps."
+          "text": "Bulgaria, the Ottomans, and Austria-Hungary surrendered before the Kiel Mutiny sparked revolution across Germany. <short pause> Let us follow the five key steps.",
+          "ttsText": "Bulgaria, the Ottomans, and Austria-Hungary surrendered before the Kiel Mutiny sparked revolution across Germany. <short pause> Let us follow the five key steps."
         },
         {
           "id": "b1",
@@ -4376,8 +4376,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal. <short pause> Sailors at Wilhelmshaven and Kiel flatly refused to die for officers’ pride, sparking the famous Kiel.",
-          "ttsText": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal. <short pause> Sailors at Wilhelmshaven and Kiel flatly refused to die for officers’ pride, sparking the famous Kiel."
+          "text": "Knowing defeat was near, German admirals plotted a final hopeless battle against the Royal Navy. <short pause> Sailors at Wilhelmshaven and Kiel refused to die for officers’ pride, sparking the Kiel Mutiny in November 1918.",
+          "ttsText": "Knowing defeat was near, German admirals plotted a final hopeless battle against the Royal Navy. <short pause> Sailors at Wilhelmshaven and Kiel refused to die for officers’ pride, sparking the Kiel Mutiny in November 1918."
         },
         {
           "id": "b3",
@@ -4396,8 +4396,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication. <short pause> He fled quietly across the border into exile in the neutral Netherlands.",
-          "ttsText": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication. <short pause> He fled quietly across the border into exile in the neutral Netherlands."
+          "text": "As revolution paralysed Berlin and troops refused orders, Kaiser Wilhelm II’s abdication was announced on 9 November 1918. <short pause> He fled quietly across the border into exile in the neutral Netherlands.",
+          "ttsText": "As revolution paralysed Berlin and troops refused orders, Kaiser Wilhelm II’s abdication was announced on the ninth of November 1918. <short pause> He fled quietly across the border into exile in the neutral Netherlands."
         },
         {
           "id": "b4",
@@ -4416,8 +4416,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne, German civilian delegates signed the. <short pause> Taking effect at the eleventh hour of the eleventh day of the eleventh month, artillery guns.",
-          "ttsText": "Inside Marshal Fosh’s parked railway carriage in the Forest of Kom-pee-en, German civilian delegates signed the. <short pause> Taking effect at the eleventh hour of the eleventh day of the eleventh month, artillery guns."
+          "text": "In Marshal Foch’s railway carriage at Compiègne, German delegates signed the Armistice just after 5:00 a.m. on 11 November 1918. <short pause> At the eleventh hour of the eleventh day of the eleventh month, artillery guns finally fell quiet.",
+          "ttsText": "In Marshal Fosh’s railway carriage at Kom-pee-en, German delegates signed the Armistice just after 5:00 a.m. on the eleventh of November 1918. <short pause> At the eleventh hour of the eleventh day of the eleventh month, artillery guns finally fell quiet."
         },
         {
           "id": "b5",
@@ -4436,8 +4436,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out. <short pause> Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across.",
-          "ttsText": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out. <short pause> Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across."
+          "text": "Church bells rang in London, Paris, and New York as stunned soldiers climbed out of shattered trenches. <short pause> Yet joy sat beside grief: roughly ten million troops and millions of civilians died across the war since 1914.",
+          "ttsText": "Church bells rang in London, Paris, and New York as stunned soldiers climbed out of shattered trenches. <short pause> Yet joy sat beside grief: roughly ten million troops and millions of civilians died across the war since 1914."
         },
         {
           "id": "b6",
@@ -4465,8 +4465,8 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
-          "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
-          "caption": "Three core forces shaping German Collapse, Kiel Mutiny & November Armistice (1918).",
+          "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
+          "caption": "US Army officers and Major General E. M. Lewis in Montbrehain, France, October 1918, representing American forces arriving in Europe (Public Domain).",
           "sourceTag": "SYNTHESIS",
           "sourceMeta": "KT 4.3",
           "graphicIdx": 4,
@@ -4516,8 +4516,8 @@
           "isPullBack": true,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Ten million troops lay dead and four empires collapsed, ending the First World War amid relief. <short pause> Keep both sides balanced in any ten-mark judgement.",
-          "ttsText": "Ten million troops lay dead and four empires collapsed, ending the First World War amid relief. <short pause> Keep both sides balanced in any ten-mark judgement."
+          "text": "Ten million troops lay dead and four empires collapsed, ending the war amid relief, grief, and fragile peace. <short pause> Keep both sides balanced in any ten-mark judgement.",
+          "ttsText": "Ten million troops lay dead and four empires collapsed, ending the war amid relief, grief, and fragile peace. <short pause> Keep both sides balanced in any ten-mark judgement."
         },
         {
           "id": "b9",

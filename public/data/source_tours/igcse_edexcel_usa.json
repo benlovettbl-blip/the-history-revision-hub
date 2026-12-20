@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:07)",
+      "ctaLabel": "Unit Trailer · The Big Story (3:19)",
       "matchSourceIds": [
         "igcse_edexcel_usa_unit_cover"
       ],
@@ -14,25 +14,25 @@
       "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A4",
       "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
       "audio": "/audio/source_tours/igcse_edexcel_usa_unit_cover_voice.mp3",
-      "audioHash": "ad3b409264af",
+      "audioHash": "b69ad72fb5d3-v2",
       "scoreAudio": "/audio/source_tours/igcse_edexcel_usa_unit_cover_score.mp3",
-      "scoreHash": "61724fcb3064",
-      "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1918–1941).",
-      "durationSec": 127,
+      "scoreHash": "61c2b7645212-v2",
+      "credit": "Archival plates & documents: Ford Highland Park Plant, The Jazz Singer (1927), Coal Miners (Lewis Hine), Wall Street Crash (1929), Chicago Soup Line (1931), Seattle Hooverville (1933), Hoover & FDR Inauguration (1933), US Supreme Court (1937), Detroit Tank Arsenal (1941) • Library of Congress / FSA / NARA (Prohibition 1921, Immigration Quota Cartoon 1921, KKK Washington March 1925, Dust Bowl 1935, Dorothea Lange 1936, CCC Workers) • Public Domain",
+      "durationSec": 199,
       "openingTitle": {
-        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A4 • 1918–1941",
+        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • OPTION A4 • 1918–1941",
         "title": "The USA, 1918–41",
-        "subtitle": "From Roaring Twenties prosperity and Prohibition to the Wall Street Crash and New Deal"
+        "subtitle": "From Ford’s assembly lines and Roaring Twenties divisions to the Wall Street Crash, Dust Bowl, and New Deal"
       },
       "closingTitle": {
-        "eyebrow": "4HI1/02 • Option A4 • 1918–1941",
+        "eyebrow": "4HI1/02 • OPTION A4 • 1918–1941",
         "title": "How boom turned to bust—and reshaped American government forever",
-        "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/02"
+        "tagline": "Five Key Topics • 12 Lessons • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
         "question": "Across 1918–1941, what reshaped ordinary American lives more deeply: 1920s consumer prosperity and social divisions, the Great Depression, or Roosevelt’s New Deal?",
-        "tip": "Pick one turning point—Prohibition, the 1929 Crash, the Dust Bowl, or Social Security—and defend your instinct.",
+        "tip": "Pick one scene from the trailer—Ford’s assembly line, the 1929 Crash, Migrant Mother, or the CCC road builders—and share your 60-second judgement.",
         "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
         "keyTopics": [
           {
@@ -41,12 +41,12 @@
             "title": "Boom & Divisions (1918–29)"
           },
           {
-            "index": 5,
+            "index": 6,
             "num": "KT3",
             "title": "Crash & Depression (1929–33)"
           },
           {
-            "index": 8,
+            "index": 9,
             "num": "KT4–5",
             "title": "New Deal & Opposition (1933–41)"
           }
@@ -55,117 +55,319 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. The 1920s Economic Boom, Credit ",
-          "eraBadge": "1914–1922",
+          "label": "1. Steel Hands & Credit",
+          "eraBadge": "1918–1941",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
+          "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "36% 42%",
+          "startScale": 2.04,
           "startSec": 0,
-          "speechStartSec": 2.2,
-          "speechEndSec": 23.8,
-          "durSec": 23.8,
+          "speechStartSec": 2.4,
+          "speechEndSec": 14.41,
+          "durSec": 14.41,
           "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "After 1918, the United States emerged richer than battered Europe, stocked with coal, oil, and iron. Republican presidents cut taxes, raised tariffs, and stepped aside—while bold advertising, easy credit, and mail-order catalogues drove a wave of consumer spending."
+          "scale": 1.72,
+          "originX": 36,
+          "originY": 42,
+          "subtitle": "A moving belt of steel flywheels, shop-floor aprons, and hands racing the factory clock—turning luxury motor cars into everyday goods."
         },
         {
           "id": "b2",
-          "label": "2. Changing Role of Women, Flappers",
-          "eraBadge": "1920–1929",
-          "speaker": "Chronicle Lens",
+          "label": "2. The 1920s Boom",
+          "eraBadge": "THE BOOM • 1918–1929",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 24.1,
-          "speechStartSec": 24.65,
-          "speechEndSec": 47.96,
-          "durSec": 23.86,
-          "isPullBack": false,
-          "scale": 1.2,
+          "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 14.49,
+          "speechStartSec": 14.49,
+          "speechEndSec": 29.62,
+          "durSec": 15.13,
+          "isPullBack": true,
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Radios crackled inside living rooms, Hollywood invented “talkies”, and crowds cheered baseball star Babe Ruth while jazz swept dance halls. Women won the vote in 1920 and flappers defied old rules—yet rural traditions and lower pay kept real limits firmly in place."
+          "originY": 48,
+          "subtitle": "Step back to 1920s America. Emerging richer than battered Europe, Republican tax cuts, high tariffs, easy credit, and Henry Ford’s assembly lines drove the loudest consumer boom the world had ever seen."
         },
         {
           "id": "b3",
-          "label": "3. Red Scare, Ku Klux Klan & Immigr",
-          "eraBadge": "1919–1927",
+          "label": "3. Jazz, Talkies & Flappers",
+          "eraBadge": "ROARING TWENTIES • 1920–1929",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 48.26,
-          "speechStartSec": 48.81,
-          "speechEndSec": 69.09,
-          "durSec": 20.83,
+          "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+              "label": "The Jazz Singer • 1927",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
+              "label": "Charleston Dancers • 1920s",
+              "objectPosition": "50% 35%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 29.62,
+          "speechStartSec": 29.76,
+          "speechEndSec": 46.73,
+          "durSec": 17.11,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, strict immigration quotas, a revived Ku Klux Klan, Jim Crow lynchings, and the 1925 Monkey Trial exposed an America."
+          "originY": 50,
+          "subtitle": "Radios crackled inside living rooms, Hollywood launched talking pictures, and jazz swept city dance halls. Women won the vote in 1920 and flappers challenged old rules—though rural traditions and lower pay endured."
         },
         {
           "id": "b4",
-          "label": "4. Unemployment, Hoovervilles & the",
-          "eraBadge": "1929–1933",
-          "speaker": "Chronicle Lens",
+          "label": "4. Left Behind in the Boom",
+          "eraBadge": "HIDDEN POVERTY • 1920–1929",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 69.39,
-          "speechStartSec": 69.94,
-          "speechEndSec": 91.99,
-          "durSec": 22.6,
+          "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
+              "label": "Coal Miners • Old Industries",
+              "objectPosition": "50% 40%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+              "label": "Chicago Tenements • Great Migration",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 46.81,
+          "speechStartSec": 46.87,
+          "speechEndSec": 63.76,
+          "durSec": 16.95,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Between 1929 and 1933, bank collapses erased savings and left twelve million Americans without work. Shanty towns called Hoovervilles ringed cities, breadlines stretched round blocks, and brutal Dust Bowl storms drove ruined Okie families westward to California."
+          "originY": 50,
+          "subtitle": "Yet prosperity passed millions by. Falling crop prices ruined farmers, coal and textile wages shrank, and Black families fleeing Southern segregation met crowded tenements and unequal pay in northern cities."
         },
         {
           "id": "b5",
-          "label": "5. Hundred Days & First New Deal (A",
-          "eraBadge": "March 1933",
+          "label": "5. Prohibition & Quotas",
+          "eraBadge": "DIVIDED AMERICA • 1919–1929",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 92.29,
-          "speechStartSec": 92.84,
-          "speechEndSec": 100.92,
-          "durSec": 8.63,
+          "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+              "label": "Prohibition Enforcement • 1921",
+              "objectPosition": "52% 45%"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
+              "label": "3% Quota Cartoon • 1921",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 63.84,
+          "speechStartSec": 63.9,
+          "speechEndSec": 79.33,
+          "durSec": 15.49,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Taking office amid bank panic, Franklin D. Roosevelt launched a frantic Hundred Days of lawmaking."
+          "originY": 50,
+          "subtitle": "Beneath the glitter lay bitter division. Prohibition fuelled hidden speakeasies and Al Capone’s gang wars, while the Red Scare, Sacco and Vanzetti, and harsh quota laws slammed America’s gates against newcomers."
         },
         {
           "id": "b6",
-          "label": "6. Critics & Limits: Supreme Court,",
-          "eraBadge": "1935–1936",
+          "label": "6. Fear, Faith & the Klan",
+          "eraBadge": "INTOLERANCE • 1919–1927",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+              "label": "KKK March, Washington • 1925",
+              "objectPosition": "50% 62%"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+              "label": "Red Scare Cartoon • 1919",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.72,
+          "startSec": 79.41,
+          "speechStartSec": 79.47,
+          "speechEndSec": 98.92,
+          "durSec": 19.51,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Four million joined a revived Ku Klux Klan marching openly down Washington’s avenues. Jim Crow violence terrorised the South, while the 1925 Monkey Trial exposed a nation fiercely divided over race, faith, and modern life."
+        },
+        {
+          "id": "b7",
+          "label": "7. Crash & Breadlines",
+          "eraBadge": "GREAT DEPRESSION • 1929–1932",
           "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+              "label": "Wall Street Crash • Oct 1929",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+              "label": "Chicago Soup Line • 1931",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.12,
+          "startSec": 99.09,
+          "speechStartSec": 99.64,
+          "speechEndSec": 118.17,
+          "durSec": 19.08,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Then in October 1929, Wall Street shattered. Five thousand banks collapsed, twelve million lost their jobs, and soup lines stretched round city blocks while President Hoover clung to rugged individualism."
+        },
+        {
+          "id": "b8",
+          "label": "8. Hoovervilles & Dust Bowl",
+          "eraBadge": "CRISIS & MIGRATION • 1930–1936",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+              "label": "Seattle Hooverville • 1933",
+              "objectPosition": "50% 54%"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+              "label": "Black Blizzard, Texas • 1935",
+              "objectPosition": "50% 52%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 118.23,
+          "speechStartSec": 118.29,
+          "speechEndSec": 134.52,
+          "durSec": 16.29,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Evicted families sheltered in scrap-wood Hoovervilles as Bonus Marchers were driven from Washington. On the Great Plains, towering Dust Bowl storms buried farms and forced ruined families westward to California."
+        },
+        {
+          "id": "b9",
+          "label": "9. FDR & the New Deal",
+          "eraBadge": "RELIEF & REFORM • 1933–1936",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+              "label": "Hoover & FDR • March 1933",
+              "objectPosition": "52% 28%"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
+              "label": "CCC Road Builders • 1930s",
+              "objectPosition": "50% 42%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 134.6,
+          "speechStartSec": 134.66,
+          "speechEndSec": 150.28,
+          "durSec": 15.68,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Taking office amid bank panic in March 1933, Franklin D. Roosevelt calmed nerves with fireside chats and a frantic Hundred Days—launching the CCC, TVA, and AAA, followed by WPA jobs and Social Security."
+        },
+        {
+          "id": "b10",
+          "label": "10. Critics, Courts & Limits",
+          "eraBadge": "OPPOSITION & REALITY • 1935–1939",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
           "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 101.22,
-          "speechStartSec": 101.77,
-          "speechEndSec": 123.51,
-          "durSec": 22.29,
+          "compareImages": [
+            {
+              "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+              "label": "US Supreme Court • 1937",
+              "objectPosition": "50% 58%"
+            },
+            {
+              "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+              "label": "Migrant Mother • 1936",
+              "objectPosition": "50% 35%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "startSec": 150.76,
+          "speechStartSec": 151.08,
+          "speechEndSec": 170.83,
+          "durSec": 20.07,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet furious opposition erupted—from Republicans, big business, Huey Long, Father Coughlin, and a Supreme Court that forced FDR into his failed court-packing plan."
+          "originY": 50,
+          "subtitle": "Yet fierce critics struck back—from Republicans and Huey Long to a Supreme Court that overturned key laws. Even as Dorothea Lange photographed families still in need, millions of Black workers and sharecroppers waited outside full recovery."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1918–1941 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 50%",
+          "startScale": 1.48,
+          "startSec": 171.13,
+          "speechStartSec": 171.68,
+          "speechEndSec": 195.51,
+          "durSec": 24.38,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Only wartime factory orders after 1939 finally ended mass unemployment. Between 1918 and 1941, what reshaped ordinary American lives more deeply: Roaring Twenties prosperity, the Great Depression, or Roosevelt’s New Deal? You decide."
         }
       ]
     },

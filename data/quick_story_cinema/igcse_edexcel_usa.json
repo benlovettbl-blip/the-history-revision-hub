@@ -5,7 +5,7 @@
     {
       "lessonId": "lesson_1",
       "num": 1,
-      "shortTitle": "The 1920s Economic Boom, Credit & Republic",
+      "shortTitle": "The 1920s Economic Boom, Credit & Republican Policies",
       "takeaway": "Republican tariffs, low taxes, and consumer confidence powered America’s 1920s industrial boom.",
       "cover": {
         "title": "The 1920s Economic Boom, Credit & Republican Policies",
@@ -23,15 +23,15 @@
           "date": "1914–1922",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "America emerged from",
-            "sub": "America emerged from the First World War",
+            "title": "War Boost & Rich Raw Materials",
+            "sub": "How did the First World War and raw materials boost America?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "War Boost & Rich Raw",
-            "sub": "Three Republican presidents backed business",
+            "kicker": "LEADS TO",
+            "title": "Republican Laissez-Faire & Tariffs",
+            "sub": "Three Republican presidents backed business even more strongly.",
             "tone": "blue"
           }
         },
@@ -41,15 +41,15 @@
           "date": "1921–1929",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Throughout the 1920s,",
-            "sub": "Throughout the 1920s, Republican presidents",
+            "title": "Republican Laissez-Faire & Tariffs",
+            "sub": "How did Republican laissez-faire policies and tariffs encourage growth?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Republican",
-            "sub": "Ministers preached one core belief about",
+            "kicker": "LEADS TO",
+            "title": "Rugged Individualism & Big Business",
+            "sub": "Ministers preached one core belief about personal effort.",
             "tone": "gold"
           }
         },
@@ -59,15 +59,15 @@
           "date": "1921–1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Republicans championed",
-            "sub": "Republicans championed rugged individualism",
+            "title": "Rugged Individualism & Big Business",
+            "sub": "Why did rugged individualism boost big business confidence?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Rugged Individualism &",
-            "sub": "Selling millions of goods needed smart new",
+            "kicker": "LEADS TO",
+            "title": "Mass Advertising & Mail-Order Catalogues",
+            "sub": "Selling millions of goods needed smart new ways to tempt buyers.",
             "tone": "red"
           }
         },
@@ -77,15 +77,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Companies poured money",
-            "sub": "Companies poured money into mass",
+            "title": "Mass Advertising & Mail-Order Catalogues",
+            "sub": "How did mass advertising and mail-order catalogues lift sales?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Mass Advertising &",
-            "sub": "One final financial tool let families buy",
+            "kicker": "LEADS TO",
+            "title": "Hire Purchase Credit & Consumer Spending",
+            "sub": "One final financial tool let families buy before they saved.",
             "tone": "blue"
           }
         },
@@ -95,15 +95,15 @@
           "date": "1922–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Shoppers no longer",
-            "sub": "Shoppers no longer waited years to save",
+            "title": "Hire Purchase Credit & Consumer Spending",
+            "sub": "How did hire purchase credit fuel consumer spending?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Hire Purchase Credit &",
-            "sub": "No businessman drove this boom faster than",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "No businessman drove this boom faster than Henry Ford.",
             "tone": "gold"
           }
         },
@@ -114,20 +114,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "War Boost & Rich",
-              "sub": "America emerged from the First World",
+              "title": "War Boost & Rich Raw Materials",
+              "sub": "Three Republican presidents backed business even more strongly.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Rugged",
-              "sub": "Republicans championed rugged",
+              "title": "Rugged Individualism & Big",
+              "sub": "Selling millions of goods needed smart new ways to tempt buyers.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Hire Purchase",
-              "sub": "Republican tariffs, low taxes, and",
+              "title": "Hire Purchase Credit & Consumer",
+              "sub": "Republican tariffs, low taxes, and consumer confidence powered America’s 1920s industrial boom.",
               "tone": "gold"
             }
           ]
@@ -136,7 +136,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. The 1920s Economic Boom, Cre",
+          "label": "1. The 1920s Economic Boom, Credit",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -156,7 +156,7 @@
         },
         {
           "id": "b1",
-          "label": "2. War Boost & Rich Raw Mater",
+          "label": "2. War Boost & Rich Raw Materials",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -256,7 +256,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Mass Advertising & Mail-Or",
+          "label": "7. Mass Advertising & Mail-Order",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -296,7 +296,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Hire Purchase Credit & Con",
+          "label": "9. Hire Purchase Credit & Consumer",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -375,7 +375,7 @@
     {
       "lessonId": "lesson_2",
       "num": 2,
-      "shortTitle": "Henry Ford, Mass Production & the Car Indu",
+      "shortTitle": "Henry Ford, Mass Production & the Car Industry",
       "takeaway": "Henry Ford’s moving assembly line, cheap credit, and mass advertising fuelled car ownership nationwide.",
       "cover": {
         "title": "Henry Ford, Mass Production & the Car Industry",
@@ -393,15 +393,15 @@
           "date": "1908–1927",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Before Henry Ford ,",
-            "sub": "Before Henry Ford , cars were expensive",
+            "title": "Henry Ford & the Model T Car",
+            "sub": "How did Henry Ford make the Model T car affordable for ordinary families?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Henry Ford & the Model",
-            "sub": "One moving factory belt made that",
+            "kicker": "LEADS TO",
+            "title": "The Moving Assembly Line",
+            "sub": "One moving factory belt made that astonishing speed possible.",
             "tone": "blue"
           }
         },
@@ -411,15 +411,15 @@
           "date": "1913–1925",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Inside Highland Park,",
-            "sub": "Inside Highland Park, Michigan, Ford",
+            "title": "The Moving Assembly Line",
+            "sub": "How did the moving assembly line speed up mass production?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Moving Assembly Line",
-            "sub": "One booming car plant dragged half a dozen",
+            "kicker": "LEADS TO",
+            "title": "Spin-Off Boom in Steel, Rubber",
+            "sub": "One booming car plant dragged half a dozen giant industries upward.",
             "tone": "gold"
           }
         },
@@ -429,15 +429,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Mass car production",
-            "sub": "Mass car production sparked a massive",
+            "title": "Spin-Off Boom in Steel, Rubber",
+            "sub": "How did cars spark a spin-off boom in steel, rubber, glass, and oil?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Spin-Off Boom in Steel,",
-            "sub": "Cars also reshaped the physical map of",
+            "kicker": "LEADS TO",
+            "title": "Road Building & Growing Suburbs",
+            "sub": "Cars also reshaped the physical map of American towns.",
             "tone": "red"
           }
         },
@@ -447,15 +447,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Muddy country tracks",
-            "sub": "Muddy country tracks could not carry",
+            "title": "Road Building & Growing Suburbs",
+            "sub": "How did road building and cars create modern suburbs?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Road Building & Growing",
-            "sub": "Yet inside Ford’s own factory walls, high",
+            "kicker": "LEADS TO",
+            "title": "Five-Dollar Day vs Strict Anti-Union",
+            "sub": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
             "tone": "blue"
           }
         },
@@ -465,15 +465,15 @@
           "date": "1914–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Staring at the endless",
-            "sub": "Staring at the endless belt drove exhausted",
+            "title": "Five-Dollar Day vs Strict Anti-Union",
+            "sub": "Why was Ford’s five-dollar day balanced by harsh factory rules?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Five-Dollar Day vs",
-            "sub": "Even beyond Detroit, millions of Americans",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Even beyond Detroit, millions of Americans never saw a penny of the boom.",
             "tone": "gold"
           }
         },
@@ -484,20 +484,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Henry Ford & the",
-              "sub": "Before Henry Ford , cars were",
+              "title": "Henry Ford & the Model T Car",
+              "sub": "One moving factory belt made that astonishing speed possible.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Spin-Off Boom in",
-              "sub": "Mass car production sparked a massive",
+              "title": "Spin-Off Boom in Steel, Rubber",
+              "sub": "Cars also reshaped the physical map of American towns.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Five-Dollar Day vs",
-              "sub": "Henry Ford’s moving assembly line,",
+              "title": "Five-Dollar Day vs Strict",
+              "sub": "Henry Ford’s moving assembly line, cheap credit, and mass advertising fuelled car ownership nationwide.",
               "tone": "gold"
             }
           ]
@@ -506,7 +506,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Henry Ford, Mass Production ",
+          "label": "1. Henry Ford, Mass Production & the",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -521,12 +521,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "Henry Ford cut the price of his Model T car from $850 down to under $300 by inventing the moving assembly line. One affordable car sparked a spin-off boom in steel, rubber, glass, roads, and suburbs—yet came paired with exhausting, repetitive work and.",
-          "ttsText": "Henry Ford cut the price of his Model T car from $850 down to under $300 by inventing the moving assembly line. One affordable car sparked a spin-off boom in steel, rubber, glass, roads, and suburbs—yet came paired with exhausting, repetitive work and."
+          "text": "Henry Ford cut the price of his Model T car from $850 down to under $300 by inventing the moving assembly line. One affordable car sparked a boom in steel, rubber, glass, roads, and suburbs. Yet it brought exhausting work and anti-union control.",
+          "ttsText": "Henry Ford cut the price of his Model T car from $850 down to under $300 by inventing the moving assembly line. One affordable car sparked a boom in steel, rubber, glass, roads, and suburbs. Yet it brought exhausting work and anti-union control."
         },
         {
           "id": "b1",
-          "label": "2. Henry Ford & the Model T C",
+          "label": "2. Henry Ford & the Model T Car",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -541,7 +541,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Before Henry Ford , cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the Model T car .",
+          "text": "Before Henry Ford, cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the Model T car.",
           "ttsText": "Before Henry Ford , cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the Model T car ."
         },
         {
@@ -561,7 +561,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Every chassis used identical parts so repairs stayed quick and cheap. Famous for saying customers could choose any colour as long as it was black, Ford relied on ruthless standardisation .",
+          "text": "Every chassis used identical parts so repairs stayed quick and cheap. Famous for saying customers could choose any colour as long as it was black, Ford relied on ruthless standardisation.",
           "ttsText": "Every chassis used identical parts so repairs stayed quick and cheap. Famous for saying customers could choose any colour as long as it was black, Ford relied on ruthless standardisation ."
         },
         {
@@ -581,12 +581,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Inside Highland Park, Michigan, Ford invented the moving assembly line . Instead of craftsmen walking around one parked car, unfinished bodies glided past standing workers on electric belts.",
+          "text": "Inside Highland Park, Michigan, Ford invented the moving assembly line. Instead of craftsmen walking around one parked car, unfinished bodies glided past standing workers on electric belts.",
           "ttsText": "Inside Highland Park, Michigan, Ford invented the moving assembly line . Instead of craftsmen walking around one parked car, unfinished bodies glided past standing workers on electric belts."
         },
         {
           "id": "b4",
-          "label": "5. Spin-Off Boom in Steel, Ru",
+          "label": "5. Spin-Off Boom in Steel, Rubber",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -601,8 +601,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Mass car production sparked a massive spin-off boom across America. Building millions of vehicles soaked up huge shares of national steel , rubber tyres, plate glass , leather, and paint—creating millions of linked.",
-          "ttsText": "Mass car production sparked a massive spin-off boom across America. Building millions of vehicles soaked up huge shares of national steel , rubber tyres, plate glass , leather, and paint—creating millions of linked."
+          "text": "Mass car production sparked a massive spin-off boom across America. Building millions of vehicles soaked up steel, rubber tyres, plate glass, leather, and paint. That boom created millions of linked factory jobs.",
+          "ttsText": "Mass car production sparked a massive spin-off boom across America. Building millions of vehicles soaked up steel, rubber tyres, plate glass, leather, and paint. That boom created millions of linked factory jobs."
         },
         {
           "id": "b5",
@@ -626,7 +626,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Road Building & Growing Su",
+          "label": "7. Road Building & Growing Suburbs",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -666,7 +666,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Five-Dollar Day vs Strict ",
+          "label": "9. Five-Dollar Day vs Strict",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -745,7 +745,7 @@
     {
       "lessonId": "lesson_3",
       "num": 3,
-      "shortTitle": "Changing Role of Women, Flappers, Jazz & C",
+      "shortTitle": "Changing Role of Women, Flappers, Jazz & Cinema",
       "takeaway": "Jazz, cinema, and flappers reshaped urban culture while rural and traditional families stayed divided.",
       "cover": {
         "title": "Changing Role of Women, Flappers, Jazz & Cinema",
@@ -763,15 +763,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Black musicians",
-            "sub": "Black musicians migrating north brought",
+            "title": "The Jazz Age & Radio Revolution",
+            "sub": "How did the Jazz Age and radio unite American popular culture?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Jazz Age & Radio",
-            "sub": "On dark theatre screens, Hollywood drew",
+            "kicker": "LEADS TO",
+            "title": "Hollywood Cinema, Talkies & Sport Heroes",
+            "sub": "On dark theatre screens, Hollywood drew even bigger crowds.",
             "tone": "blue"
           }
         },
@@ -781,15 +781,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Over ninety million",
-            "sub": "Over ninety million tickets sold weekly at",
+            "title": "Hollywood Cinema, Talkies & Sport Heroes",
+            "sub": "Why did Hollywood cinema, talkies, and Babe Ruth captivate millions?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Hollywood Cinema,",
-            "sub": "Outside cinemas and stadiums, women claimed",
+            "kicker": "LEADS TO",
+            "title": "Women’s Vote, Jobs & Modern Appliances",
+            "sub": "Outside cinemas and stadiums, women claimed dramatic new public freedom.",
             "tone": "gold"
           }
         },
@@ -799,15 +799,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "In 1920, the Nineteenth",
-            "sub": "In 1920, the Nineteenth Amendment won",
+            "title": "Women’s Vote, Jobs & Modern Appliances",
+            "sub": "How did the 1920 vote, jobs, and appliances open new freedom for women?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Women’s Vote, Jobs &",
-            "sub": "Bold young women soon shocked parents with",
+            "kicker": "LEADS TO",
+            "title": "Flappers & Defying Old Rules",
+            "sub": "Bold young women soon shocked parents with a daring new style.",
             "tone": "red"
           }
         },
@@ -817,15 +817,15 @@
           "date": "1922–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Stylish young urban",
-            "sub": "Stylish young urban women called flappers",
+            "title": "Flappers & Defying Old Rules",
+            "sub": "Why did flappers symbolise bold new social freedom for young women?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Flappers & Defying Old",
-            "sub": "Outside bright cities, change moved far",
+            "kicker": "LEADS TO",
+            "title": "Limits of Change: Rural Views & Lower Pay",
+            "sub": "Outside bright cities, change moved far more slowly—or stopped altogether.",
             "tone": "blue"
           }
         },
@@ -835,15 +835,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Millions outside big",
-            "sub": "Millions outside big cities held firm",
+            "title": "Limits of Change: Rural Views & Lower Pay",
+            "sub": "Why did traditional rural views and lower wages limit women’s progress?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Limits of Change: Rural",
-            "sub": "Moral panic over jazz and wild nights fed",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Moral panic over jazz and wild nights fed one giant national ban.",
             "tone": "gold"
           }
         },
@@ -854,20 +854,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The Jazz Age &",
-              "sub": "Black musicians migrating north",
+              "title": "The Jazz Age & Radio Revolution",
+              "sub": "On dark theatre screens, Hollywood drew even bigger crowds.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Women’s Vote, Jobs",
-              "sub": "In 1920, the Nineteenth Amendment won",
+              "title": "Women’s Vote, Jobs & Modern",
+              "sub": "Bold young women soon shocked parents with a daring new style.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Limits of Change:",
-              "sub": "Jazz, cinema, and flappers reshaped",
+              "title": "Limits of Change",
+              "sub": "Jazz, cinema, and flappers reshaped urban culture while rural and traditional families stayed divided.",
               "tone": "gold"
             }
           ]
@@ -876,7 +876,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Changing Role of Women, Flap",
+          "label": "1. Changing Role of Women, Flappers",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -896,7 +896,7 @@
         },
         {
           "id": "b1",
-          "label": "2. The Jazz Age & Radio Revol",
+          "label": "2. The Jazz Age & Radio Revolution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -911,7 +911,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age . Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young audiences dancing the Charleston.",
+          "text": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age. Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young audiences dancing the Charleston.",
           "ttsText": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age . Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young audiences dancing the Charleston."
         },
         {
@@ -936,7 +936,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Hollywood Cinema, Talkies ",
+          "label": "4. Hollywood Cinema, Talkies & Sport",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -951,12 +951,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies , transforming film into a.",
-          "ttsText": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies , transforming film into a."
+          "text": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Stars like Charlie Chaplin and Clara Bow dazzled crowds. Then 1927’s The Jazz Singer launched talkies, turning film into a giant industry.",
+          "ttsText": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Stars like Charlie Chaplin and Clara Bow dazzled crowds. Then 1927’s The Jazz Singer launched talkies, turning film into a giant industry."
         },
         {
           "id": "b4",
-          "label": "5. Women’s Vote, Jobs & Moder",
+          "label": "5. Women’s Vote, Jobs & Modern",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -971,7 +971,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In 1920, the Nineteenth Amendment won women’s vote nationwide. Expanding offices, shops, and telephone exchanges opened millions of paid jobs , giving young single women their own wages and independence before marriage.",
+          "text": "In 1920, the Nineteenth Amendment won women’s vote nationwide. Expanding offices, shops, and telephone exchanges opened millions of paid jobs, giving young single women their own wages and independence before marriage.",
           "ttsText": "In 1920, the Nineteenth Amendment won women’s vote nationwide. Expanding offices, shops, and telephone exchanges opened millions of paid jobs , giving young single women their own wages and independence before marriage."
         },
         {
@@ -996,7 +996,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Flappers & Defying Old Rul",
+          "label": "7. Flappers & Defying Old Rules",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1036,7 +1036,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Limits of Change: Rural Vi",
+          "label": "9. Limits of Change: Rural Views",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1051,7 +1051,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores.",
+          "text": "Millions outside big cities held firm traditional rural views, condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores.",
           "ttsText": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores."
         },
         {
@@ -1115,7 +1115,7 @@
     {
       "lessonId": "lesson_4",
       "num": 4,
-      "shortTitle": "Farmers, Old Industries & Black Americans ",
+      "shortTitle": "Farmers, Old Industries & Black Americans Left Behind",
       "takeaway": "Farmers, textile workers, and Black Americans endured falling wages, sharecropping, and Jim Crow barriers.",
       "cover": {
         "title": "Farmers, Old Industries & Black Americans Left Behind",
@@ -1133,15 +1133,15 @@
           "date": "1919–1929",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "During the war,",
-            "sub": "During the war, American farmers bought new",
+            "title": "Overproduction & Falling Crop Prices",
+            "sub": "How did overproduction and European competition hurt US farmers?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Overproduction &",
-            "sub": "Unpaid loans soon cost hundreds of",
+            "kicker": "LEADS TO",
+            "title": "Farm Bankruptcies & Rural Exodus",
+            "sub": "Unpaid loans soon cost hundreds of thousands their homes.",
             "tone": "blue"
           }
         },
@@ -1151,15 +1151,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Unable to repay wartime",
-            "sub": "Unable to repay wartime loans, over 600,000",
+            "title": "Farm Bankruptcies & Rural Exodus",
+            "sub": "Why did farm bankruptcies rise sharply across rural America?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Farm Bankruptcies &",
-            "sub": "Older factory towns suffered a matching",
+            "kicker": "LEADS TO",
+            "title": "Decline of Coal, Textiles & Railways",
+            "sub": "Older factory towns suffered a matching quiet collapse.",
             "tone": "gold"
           }
         },
@@ -1169,15 +1169,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "New fuels—oil, gas, and",
-            "sub": "New fuels—oil, gas, and electricity—cut",
+            "title": "Decline of Coal, Textiles & Railways",
+            "sub": "Why did traditional coal, textiles, railways, and shipbuilding decline?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Decline of Coal,",
-            "sub": "Wealth itself was also shared deeply",
+            "kicker": "LEADS TO",
+            "title": "Unequal Wealth & Excluded Workers",
+            "sub": "Wealth itself was also shared deeply unevenly across society.",
             "tone": "red"
           }
         },
@@ -1187,15 +1187,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Beneath shiny adverts",
-            "sub": "Beneath shiny adverts lay stark unequal",
+            "title": "Unequal Wealth & Excluded Workers",
+            "sub": "How did unequal wealth keep Black Americans and immigrants poor?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Unequal Wealth &",
-            "sub": "One other group faced centuries of forced",
+            "kicker": "LEADS TO",
+            "title": "Native Americans & Forgotten Communities",
+            "sub": "One other group faced centuries of forced poverty on reservations.",
             "tone": "blue"
           }
         },
@@ -1205,15 +1205,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Most Native Americans",
-            "sub": "Most Native Americans lived on poor, dry",
+            "title": "Native Americans & Forgotten Communities",
+            "sub": "Why did Native Americans miss out on the 1920s boom?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Native Americans &",
-            "sub": "Yet inside booming cities, popular culture",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Yet inside booming cities, popular culture roared louder than ever.",
             "tone": "gold"
           }
         },
@@ -1224,20 +1224,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Overproduction &",
-              "sub": "During the war, American farmers",
+              "title": "Overproduction & Falling Crop",
+              "sub": "Unpaid loans soon cost hundreds of thousands their homes.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Decline of Coal,",
-              "sub": "New fuels—oil, gas, and",
+              "title": "Decline of Coal",
+              "sub": "Wealth itself was also shared deeply unevenly across society.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Native Americans &",
-              "sub": "Farmers, textile workers, and Black",
+              "title": "Native Americans & Forgotten",
+              "sub": "Farmers, textile workers.",
               "tone": "gold"
             }
           ]
@@ -1246,7 +1246,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Farmers, Old Industries & Bl",
+          "label": "1. Farmers, Old Industries & Black",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1261,12 +1261,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "Behind bright car ads and skyscraper skylines stood a harsher America. Overproduction crushed farmers into bankruptcy, traditional coal and textile towns declined, and Black Americans, new immigrants, and Native Americans remained locked.",
-          "ttsText": "Behind bright car ads and skyscraper skylines stood a harsher America. Overproduction crushed farmers into bankruptcy, traditional coal and textile towns declined, and Black Americans, new immigrants, and Native Americans remained locked."
+          "text": "Behind bright car ads and skyscraper skylines stood a harsher America. Overproduction crushed farmers, and old coal and textile towns declined. Black Americans, new immigrants, and Native Americans stayed locked on poverty wages.",
+          "ttsText": "Behind bright car ads and skyscraper skylines stood a harsher America. Overproduction crushed farmers, and old coal and textile towns declined. Black Americans, new immigrants, and Native Americans stayed locked on poverty wages."
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling C",
+          "label": "2. Overproduction & Falling Crop Prices",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1306,7 +1306,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Farm Bankruptcies & Rural ",
+          "label": "4. Farm Bankruptcies & Rural Exodus",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1326,7 +1326,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Decline of Coal, Textiles ",
+          "label": "5. Decline of Coal, Textiles & Railways",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1341,7 +1341,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "New fuels—oil, gas, and electricity—cut demand for traditional coal , throwing miners out of work and triggering bitter wage cuts and strikes. Older New England textiles suffered too as buyers switched to cheap rayon and southern non-union mills.",
+          "text": "New fuels—oil, gas, and electricity—cut demand for traditional coal, throwing miners out of work and triggering bitter wage cuts and strikes. Older New England textiles suffered too as buyers switched to cheap rayon and southern non-union mills.",
           "ttsText": "New fuels—oil, gas, and electricity—cut demand for traditional coal , throwing miners out of work and triggering bitter wage cuts and strikes. Older New England textiles suffered too as buyers switched to cheap rayon and southern non-union mills."
         },
         {
@@ -1361,12 +1361,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Cars and lorries stole freight from railways , while shrinking peacetime trade hit shipbuilding ports hard. Not every factory town rode Henry Ford’s wave of prosperity.",
+          "text": "Cars and lorries stole freight from railways, while shrinking peacetime trade hit shipbuilding ports hard. Not every factory town rode Henry Ford’s wave of prosperity.",
           "ttsText": "Cars and lorries stole freight from railways , while shrinking peacetime trade hit shipbuilding ports hard. Not every factory town rode Henry Ford’s wave of prosperity."
         },
         {
           "id": "b6",
-          "label": "7. Unequal Wealth & Excluded ",
+          "label": "7. Unequal Wealth & Excluded Workers",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1381,8 +1381,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of all national income, while two-fifths of families. Racism and language barriers locked Black Americans and recent immigrants into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers.",
-          "ttsText": "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of all national income, while two-fifths of families. Racism and language barriers locked Black Americans and recent immigrants into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers."
+          "text": "Beneath shiny adverts lay stark inequality. The richest five per cent took one-third of income, while two-fifths earned barely $2,000 a year. Racism and language barriers locked Black Americans and recent immigrants into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers.",
+          "ttsText": "Beneath shiny adverts lay stark inequality. The richest five per cent took one-third of income, while two-fifths earned barely $2,000 a year. Racism and language barriers locked Black Americans and recent immigrants into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers."
         },
         {
           "id": "b7",
@@ -1406,7 +1406,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Native Americans & Forgott",
+          "label": "9. Native Americans & Forgotten",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -1503,15 +1503,15 @@
           "date": "1917–1920",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Powerful religious",
-            "sub": "Powerful religious temperance groups like",
+            "title": "Eighteenth Amendment & Volstead Act",
+            "sub": "Why did temperance groups introduce the 1920 alcohol ban?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Eighteenth Amendment &",
-            "sub": "Turning millions of drinkers sober",
+            "kicker": "LEADS TO",
+            "title": "Bootleggers, Speakeasies & Moonshine",
+            "sub": "Turning millions of drinkers sober overnight proved impossible.",
             "tone": "blue"
           }
         },
@@ -1521,15 +1521,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Millions of ordinary",
-            "sub": "Millions of ordinary Americans refused to",
+            "title": "Bootleggers, Speakeasies & Moonshine",
+            "sub": "How did bootleggers, speakeasies, and moonshine defeat the dry law?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Bootleggers,",
-            "sub": "Trying to stop them exposed how weak",
+            "kicker": "LEADS TO",
+            "title": "Corrupt Police & Failure of Agents",
+            "sub": "Trying to stop them exposed how weak enforcement really was.",
             "tone": "gold"
           }
         },
@@ -1539,15 +1539,15 @@
           "date": "1920–1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "The government hired",
-            "sub": "The government hired barely 1,500–3,000",
+            "title": "Corrupt Police & Failure of Agents",
+            "sub": "Why did corrupt police and Prohibition agents fail to enforce the ban?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Corrupt Police &",
-            "sub": "Ruthless gang bosses stepped in to rule",
+            "kicker": "LEADS TO",
+            "title": "Al Capone & Gang Warfare",
+            "sub": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
             "tone": "red"
           }
         },
@@ -1557,15 +1557,15 @@
           "date": "1925–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "In Chicago, ruthless",
-            "sub": "In Chicago, ruthless gangster Al Capone",
+            "title": "Al Capone & Gang Warfare",
+            "sub": "How did Al Capone profit from violent gang warfare?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Al Capone & Gang Warfare",
-            "sub": "When Depression hit, Americans demanded",
+            "kicker": "LEADS TO",
+            "title": "Capone Jailed & 1933 Repeal",
+            "sub": "When Depression hit, Americans demanded their tax money back.",
             "tone": "blue"
           }
         },
@@ -1575,15 +1575,15 @@
           "date": "1931–1933",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Federal officers",
-            "sub": "Federal officers finally jailed Al Capone",
+            "title": "Capone Jailed & 1933 Repeal",
+            "sub": "Why was the alcohol ban repealed in 1933?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Capone Jailed & 1933",
-            "sub": "Alongside Prohibition burned even darker",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Alongside Prohibition burned even darker currents of racism and fear.",
             "tone": "gold"
           }
         },
@@ -1594,20 +1594,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Eighteenth",
-              "sub": "Powerful religious temperance groups",
+              "title": "Eighteenth Amendment & Volstead",
+              "sub": "Turning millions of drinkers sober overnight proved impossible.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Corrupt Police &",
-              "sub": "The government hired barely",
+              "title": "Corrupt Police & Failure",
+              "sub": "Ruthless gang bosses stepped in to rule this billion-dollar trade.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Capone Jailed &",
-              "sub": "Prohibition banned alcohol legally",
+              "title": "Capone Jailed & 1933 Repeal",
+              "sub": "Prohibition banned alcohol legally yet fuelled speakeasies, bootleggers.",
               "tone": "gold"
             }
           ]
@@ -1616,7 +1616,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Prohibition, Speakeasies & O",
+          "label": "1. Prohibition, Speakeasies",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1631,12 +1631,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "In 1920, America banned making, selling, and transporting alcohol in a bold “Noble Experiment”. Instead of ending drunkenness, Prohibition filled hidden speakeasies, enriched bootleggers like Al Capone, corrupted police, and sparked bloody gang warfare until.",
-          "ttsText": "In 1920, America banned making, selling, and transporting alcohol in a bold “Noble Experiment”. Instead of ending drunkenness, Prohibition filled hidden speakeasies, enriched bootleggers like Al Capone, corrupted police, and sparked bloody gang warfare until."
+          "text": "In 1920, America banned making, selling, and transporting alcohol in a bold “Noble Experiment”. Instead of ending drunkenness, Prohibition filled speakeasies and enriched bootleggers like Al Capone. Corrupted police and gang warfare lasted until repeal in 1933.",
+          "ttsText": "In 1920, America banned making, selling, and transporting alcohol in a bold “Noble Experiment”. Instead of ending drunkenness, Prohibition filled speakeasies and enriched bootleggers like Al Capone. Corrupted police and gang warfare lasted until repeal in 1933."
         },
         {
           "id": "b1",
-          "label": "2. Eighteenth Amendment & Vol",
+          "label": "2. Eighteenth Amendment & Volstead Act",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1696,7 +1696,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Corrupt Police & Failure o",
+          "label": "5. Corrupt Police & Failure of Agents",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1731,8 +1731,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Huge illegal profits bought massive bribery. Corrupt police , judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp failure of Prohibition agents.",
-          "ttsText": "Huge illegal profits bought massive bribery. Corrupt police , judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp failure of Prohibition agents."
+          "text": "Huge illegal profits bought massive bribery. Corrupt police, judges, and mayors took cash to ignore speakeasies and warn bosses before raids. Prohibition agents failed across major cities.",
+          "ttsText": "Huge illegal profits bought massive bribery. Corrupt police, judges, and mayors took cash to ignore speakeasies and warn bosses before raids. Prohibition agents failed across major cities."
         },
         {
           "id": "b6",
@@ -1771,12 +1771,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Horror peaked at the St Valentine’s Day Massacre in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members. Juries stayed terrified while public disgust soared.",
-          "ttsText": "Horror peaked at the St Valentine’s Day Massacre in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members. Juries stayed terrified while public disgust soared."
+          "text": "Horror peaked at the 1929 St Valentine’s Day Massacre. Gunmen disguised as police shot dead seven unarmed rivals against a garage wall. Juries stayed terrified while public disgust soared.",
+          "ttsText": "Horror peaked at the 1929 St Valentine’s Day Massacre. Gunmen disguised as police shot dead seven unarmed rivals against a garage wall. Juries stayed terrified while public disgust soared."
         },
         {
           "id": "b8",
-          "label": "9. Capone Jailed & 1933 Repea",
+          "label": "9. Capone Jailed & 1933 Repeal",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -1855,7 +1855,7 @@
     {
       "lessonId": "lesson_6",
       "num": 6,
-      "shortTitle": "Red Scare, Ku Klux Klan & Immigration Quot",
+      "shortTitle": "Red Scare, Ku Klux Klan & Immigration Quotas",
       "takeaway": "The Red Scare, Ku Klux Klan, Sacco–Vanzetti trial, and immigration quotas exposed fierce 1920s intolerance.",
       "cover": {
         "title": "Red Scare, Ku Klux Klan & Immigration Quotas",
@@ -1873,15 +1873,15 @@
           "date": "1919–1927",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "After Russia’s 1917",
-            "sub": "After Russia’s 1917 revolution, fear of",
+            "title": "Red Scare, Palmer Raids & Sacco",
+            "sub": "How did the Red Scare and Palmer Raids lead to injustice?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Red Scare, Palmer Raids",
-            "sub": "Congress soon slammed the gates against",
+            "kicker": "LEADS TO",
+            "title": "Closing the Doors: 1921–24 Immigration",
+            "sub": "Congress soon slammed the gates against newcomers.",
             "tone": "blue"
           }
         },
@@ -1891,15 +1891,15 @@
           "date": "1921–1924",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Ending centuries of",
-            "sub": "Ending centuries of open entry, Congress",
+            "title": "Closing the Doors: 1921–24 Immigration",
+            "sub": "How did the 1921–24 immigration quotas reshape who could enter America?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Closing the Doors:",
-            "sub": "Inside America’s own borders, terror",
+            "kicker": "LEADS TO",
+            "title": "Ku Klux Klan Revival",
+            "sub": "Inside America’s own borders, terror marched openly in white robes.",
             "tone": "gold"
           }
         },
@@ -1909,15 +1909,15 @@
           "date": "1920–1925",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Reborn in 1915, the Ku",
-            "sub": "Reborn in 1915, the Ku Klux Klan revival",
+            "title": "Ku Klux Klan Revival",
+            "sub": "Why did the Ku Klux Klan revive to five million members by 1925?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Ku Klux Klan Revival",
-            "sub": "Across the South, laws enforced brutal",
+            "kicker": "LEADS TO",
+            "title": "Jim Crow, Lynching & the Great Migration",
+            "sub": "Across the South, laws enforced brutal everyday inequality.",
             "tone": "red"
           }
         },
@@ -1927,15 +1927,15 @@
           "date": "1919–1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Southern states",
-            "sub": "Southern states enforced Jim Crow",
+            "title": "Jim Crow, Lynching & the Great Migration",
+            "sub": "Why did Jim Crow and lynching push the Great Migration north?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Jim Crow, Lynching &",
-            "sub": "Faith and modern science collided sharply",
+            "kicker": "LEADS TO",
+            "title": "The Monkey Trial (Scopes 1925)",
+            "sub": "Faith and modern science collided sharply in one small southern town.",
             "tone": "blue"
           }
         },
@@ -1945,15 +1945,15 @@
           "date": "Jul 1925",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Tennessee banned",
-            "sub": "Tennessee banned teaching Darwin’s",
+            "title": "The Monkey Trial (Scopes 1925)",
+            "sub": "Why did the 1925 Monkey Trial divide religion versus science?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Monkey Trial",
-            "sub": "In October 1929, roaring prosperity crashed",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "In October 1929, roaring prosperity crashed into sudden ruin.",
             "tone": "gold"
           }
         },
@@ -1964,20 +1964,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Red Scare, Palmer",
-              "sub": "After Russia’s 1917 revolution, fear",
+              "title": "Red Scare, Palmer Raids & Sacco",
+              "sub": "Congress soon slammed the gates against newcomers.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
               "title": "Ku Klux Klan Revival",
-              "sub": "Reborn in 1915, the Ku Klux Klan",
+              "sub": "Across the South, laws enforced brutal everyday inequality.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The Monkey Trial",
-              "sub": "The Red Scare, Ku Klux Klan,",
+              "title": "The Monkey Trial (Scopes 1925)",
+              "sub": "The Red Scare, Ku Klux Klan, Sacco–Vanzetti trial.",
               "tone": "gold"
             }
           ]
@@ -1986,7 +1986,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Red Scare, Ku Klux Klan & Im",
+          "label": "1. Red Scare, Ku Klux Klan",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2001,12 +2001,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, strict immigration quotas, a revived Ku Klux Klan, Jim Crow lynchings, and the 1925 Monkey.",
-          "ttsText": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, strict immigration quotas, a revived Ku Klux Klan, Jim Crow lynchings, and the 1925 Monkey."
+          "text": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, quotas, and a revived Klan shook society. With the 1925 Monkey Trial, they exposed a divided America.",
+          "ttsText": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, quotas, and a revived Klan shook society. With the 1925 Monkey Trial, they exposed a divided America."
         },
         {
           "id": "b1",
-          "label": "2. Red Scare, Palmer Raids & ",
+          "label": "2. Red Scare, Palmer Raids & Sacco and",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2021,7 +2021,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent Palmer Raids , arresting thousands of suspected radicals without warrants and deporting hundreds abroad.",
+          "text": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent Palmer Raids, arresting thousands of suspected radicals without warrants and deporting hundreds abroad.",
           "ttsText": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent Palmer Raids , arresting thousands of suspected radicals without warrants and deporting hundreds abroad."
         },
         {
@@ -2041,7 +2041,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Anti-immigrant fear peaked in the unfair Sacco and Vanzetti trial . Two Italian anarchist workers faced murder charges on weak evidence before a biased judge.",
+          "text": "Anti-immigrant fear peaked in the unfair Sacco and Vanzetti trial. Two Italian anarchist workers faced murder charges on weak evidence before a biased judge.",
           "ttsText": "Anti-immigrant fear peaked in the unfair Sacco and Vanzetti trial . Two Italian anarchist workers faced murder charges on weak evidence before a biased judge."
         },
         {
@@ -2061,7 +2061,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas . The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers.",
+          "text": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas. The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers.",
           "ttsText": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas . The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers."
         },
         {
@@ -2081,8 +2081,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington D.",
-          "ttsText": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington D."
+          "text": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington, D.C.",
+          "ttsText": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington, D.C."
         },
         {
           "id": "b5",
@@ -2101,12 +2101,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "C. They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules.",
-          "ttsText": "C. They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules."
+          "text": "They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules.",
+          "ttsText": "They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules."
         },
         {
           "id": "b6",
-          "label": "7. Jim Crow, Lynching & the G",
+          "label": "7. Jim Crow, Lynching & the Great",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2121,7 +2121,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Southern states enforced Jim Crow segregation , forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as lynching killed hundreds during the decade while white courts rarely punished killers.",
+          "text": "Southern states enforced Jim Crow segregation, forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as lynching killed hundreds during the decade while white courts rarely punished killers.",
           "ttsText": "Southern states enforced Jim Crow segregation , forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as lynching killed hundreds during the decade while white courts rarely punished killers."
         },
         {
@@ -2146,7 +2146,7 @@
         },
         {
           "id": "b8",
-          "label": "9. The Monkey Trial (Scopes 1",
+          "label": "9. The Monkey Trial",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2161,8 +2161,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous Monkey Trial ( Scopes 1925 ), teacher John Scopes broke the law to test freedom of teaching, sparking a heated.",
-          "ttsText": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous Monkey Trial ( Scopes 1925 ), teacher John Scopes broke the law to test freedom of teaching, sparking a heated."
+          "text": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the 1925 Monkey Trial, John Scopes tested freedom of teaching. His radio-broadcast case pitted traditional religion against modern science.",
+          "ttsText": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the 1925 Monkey Trial, John Scopes tested freedom of teaching. His radio-broadcast case pitted traditional religion against modern science."
         },
         {
           "id": "b9",
@@ -2225,7 +2225,7 @@
     {
       "lessonId": "lesson_7",
       "num": 7,
-      "shortTitle": "Wall Street Crash: Causes & Immediate Effe",
+      "shortTitle": "Wall Street Crash: Causes & Immediate Effects",
       "takeaway": "Speculative buying on the margin triggered the October 1929 Wall Street Crash and sweeping bank failures.",
       "cover": {
         "title": "Wall Street Crash: Causes & Immediate Effects (1929)",
@@ -2243,15 +2243,15 @@
           "date": "1925–1929",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Long before October",
-            "sub": "Long before October 1929, serious long-term",
+            "title": "Overproduction & Falling Farm Incomes",
+            "sub": "How did overproduction and falling farm incomes weaken the US economy?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Overproduction &",
-            "sub": "Yet stock prices kept climbing far above",
+            "kicker": "LEADS TO",
+            "title": "Speculation Fever & Buying on the Margin",
+            "sub": "Yet stock prices kept climbing far above real company profits.",
             "tone": "blue"
           }
         },
@@ -2261,15 +2261,15 @@
           "date": "1927–1929",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Millions of ordinary",
-            "sub": "Millions of ordinary savers caught",
+            "title": "Speculation Fever & Buying on the Margin",
+            "sub": "Why did speculation fever and buying on the margin inflate share prices?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Speculation Fever &",
-            "sub": "By autumn 1929, nervous insiders started",
+            "kicker": "LEADS TO",
+            "title": "Uneven Trade & Global Warning Signs",
+            "sub": "By autumn 1929, nervous insiders started quietly selling out.",
             "tone": "gold"
           }
         },
@@ -2279,15 +2279,15 @@
           "date": "Summer–Oct 1929",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Car sales dipped in",
-            "sub": "Car sales dipped in mid-1929 once most",
+            "title": "Uneven Trade & Global Warning Signs",
+            "sub": "Why did weak exports and European tariff walls worry investors in 1929?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Uneven Trade & Global",
-            "sub": "Then confidence snapped in a single",
+            "kicker": "LEADS TO",
+            "title": "Black Thursday & Black Tuesday",
+            "sub": "Then confidence snapped in a single terrifying week.",
             "tone": "red"
           }
         },
@@ -2297,15 +2297,15 @@
           "date": "24–29 Oct 1929",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "On Black Thursday , 24",
-            "sub": "On Black Thursday , 24 October 1929,",
+            "title": "Black Thursday & Black Tuesday",
+            "sub": "What happened on Black Thursday and Black Tuesday in October 1929?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Black Thursday & Black",
-            "sub": "In seconds, paper fortunes vanished into",
+            "kicker": "LEADS TO",
+            "title": "Instant Collapse of Fortunes",
+            "sub": "In seconds, paper fortunes vanished into crushing unpaid debts.",
             "tone": "blue"
           }
         },
@@ -2315,15 +2315,15 @@
           "date": "Nov–Dec 1929",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "The instant collapse of",
-            "sub": "The instant collapse of fortunes wiped out",
+            "title": "Instant Collapse of Fortunes",
+            "sub": "How did the instant collapse of fortunes destroy banks and confidence?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Instant Collapse of",
-            "sub": "Over the next three years, economic pain",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Over the next three years, economic pain reached every home.",
             "tone": "gold"
           }
         },
@@ -2334,20 +2334,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Overproduction &",
-              "sub": "Long before October 1929, serious",
+              "title": "Overproduction & Falling Farm",
+              "sub": "Yet stock prices kept climbing far above real company profits.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Uneven Trade &",
-              "sub": "Car sales dipped in mid-1929 once",
+              "title": "Uneven Trade & Global Warning",
+              "sub": "Then confidence snapped in a single terrifying week.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Instant Collapse of",
-              "sub": "Speculative buying on the margin",
+              "title": "Instant Collapse of Fortunes",
+              "sub": "Speculative buying on the margin triggered the October 1929 Wall Street Crash and sweeping bank failures.",
               "tone": "gold"
             }
           ]
@@ -2356,7 +2356,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Wall Street Crash: Causes & ",
+          "label": "1. Wall Street Crash: Causes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2376,7 +2376,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Overproduction & Falling F",
+          "label": "2. Overproduction & Falling Farm",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2421,7 +2421,7 @@
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
           "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
-          "caption": "Reference Map: Wall Street’s collapse triggered bank failures across industrial hubs and compounded drought on the Great Plains (HistoryStep",
+          "caption": "Reference Map: Wall Street’s collapse triggered bank failures across industrial hubs and compounded drought on the Great Plains (HistoryStep GIS).",
           "sourceTag": "1927–1929",
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 1,
@@ -2436,7 +2436,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Uneven Trade & Global Warn",
+          "label": "5. Uneven Trade & Global Warning Signs",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2476,7 +2476,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Black Thursday & Black Tue",
+          "label": "7. Black Thursday & Black Tuesday",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2491,7 +2491,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On Black Thursday , 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed.",
+          "text": "On Black Thursday, 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed.",
           "ttsText": "On Black Thursday , 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed."
         },
         {
@@ -2511,12 +2511,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On Black Tuesday , 29 October 1929, unstoppable panic selling swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality.",
+          "text": "On Black Tuesday, 29 October 1929, unstoppable panic selling swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality.",
           "ttsText": "On Black Tuesday , 29 October 1929, unstoppable panic selling swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality."
         },
         {
           "id": "b8",
-          "label": "9. Instant Collapse of Fortun",
+          "label": "9. Instant Collapse of Fortunes",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2613,15 +2613,15 @@
           "date": "1929–1933",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Between 1929 and 1933,",
-            "sub": "Between 1929 and 1933, over five thousand",
+            "title": "Bank Collapses & Wiped-Out Savings",
+            "sub": "How did bank collapses and factory closures leave 12 million unemployed?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Bank Collapses &",
-            "sub": "Without national unemployment benefits,",
+            "kicker": "LEADS TO",
+            "title": "Breadlines, Hoovervilles & Rising Poverty",
+            "sub": "Without national unemployment benefits, charity faced crushing crowds.",
             "tone": "blue"
           }
         },
@@ -2631,15 +2631,15 @@
           "date": "1930–1933",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "With federal welfare",
-            "sub": "With federal welfare almost absent,",
+            "title": "Breadlines, Hoovervilles & Rising Poverty",
+            "sub": "Why did breadlines, Hoovervilles, and hobos appear across American cities?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Breadlines,",
-            "sub": "Black and female workers often hit hardest",
+            "kicker": "LEADS TO",
+            "title": "Hardship for Black Workers & Women",
+            "sub": "Black and female workers often hit hardest of all.",
             "tone": "gold"
           }
         },
@@ -2649,15 +2649,15 @@
           "date": "1931–1935",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Discrimination",
-            "sub": "Discrimination sharpened every blow",
+            "title": "Hardship for Black Workers & Women",
+            "sub": "Why did rising family poverty hit Black workers and women especially hard?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Hardship for Black",
-            "sub": "Meanwhile, nature dealt a shattering blow",
+            "kicker": "LEADS TO",
+            "title": "Dust Bowl Drought on the Great Plains",
+            "sub": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
             "tone": "red"
           }
         },
@@ -2667,15 +2667,15 @@
           "date": "1931–1936",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Years of careless deep",
-            "sub": "Years of careless deep ploughing during the",
+            "title": "Dust Bowl Drought on the Great Plains",
+            "sub": "How did the Dust Bowl drought devastate the Great Plains?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Dust Bowl Drought on",
-            "sub": "With land lost, hundreds of thousands",
+            "kicker": "LEADS TO",
+            "title": "Okie Migration to California",
+            "sub": "With land lost, hundreds of thousands packed worn cars heading west.",
             "tone": "blue"
           }
         },
@@ -2685,15 +2685,15 @@
           "date": "1934–1939",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Nearly three million",
-            "sub": "Nearly three million desperate residents",
+            "title": "Okie Migration to California",
+            "sub": "Why did Okie migration to California bring disappointment for many?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Okie Migration to",
-            "sub": "Millions now looked to Washington for help",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Millions now looked to Washington for help that refused to arrive.",
             "tone": "gold"
           }
         },
@@ -2704,20 +2704,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Bank Collapses &",
-              "sub": "Between 1929 and 1933, over five",
+              "title": "Bank Collapses & Wiped-Out",
+              "sub": "Without national unemployment benefits, charity faced crushing crowds.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Hardship for Black",
-              "sub": "Discrimination sharpened every blow",
+              "title": "Hardship for Black Workers",
+              "sub": "Meanwhile, nature dealt a shattering blow across the Great Plains.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Okie Migration to",
-              "sub": "Twelve million unemployed,",
+              "title": "Okie Migration to California",
+              "sub": "Twelve million unemployed, Hoovervilles, breadlines, and the Dust Bowl devastated ordinary families.",
               "tone": "gold"
             }
           ]
@@ -2801,8 +2801,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles —mockingly named after President Hoover—where tin roofs and cardboard walls barely.",
-          "ttsText": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles —mockingly named after President Hoover—where tin roofs and cardboard walls barely."
+          "text": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost homes and packed into shanty towns called Hoovervilles, mocking the president. Tin roofs and cardboard walls barely held back rain.",
+          "ttsText": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost homes and packed into shanty towns called Hoovervilles, mocking the president. Tin roofs and cardboard walls barely held back rain."
         },
         {
           "id": "b4",
@@ -2846,7 +2846,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Dust Bowl Drought on the G",
+          "label": "7. Dust Bowl Drought on the Great",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -2861,8 +2861,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe Dust Bowl drought struck the Great Plains from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.",
-          "ttsText": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe Dust Bowl drought struck the Great Plains from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards."
+          "text": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe drought struck from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.”",
+          "ttsText": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe drought struck from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards.”"
         },
         {
           "id": "b7",
@@ -2881,12 +2881,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "” Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year.",
-          "ttsText": "” Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year."
+          "text": "Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year.",
+          "ttsText": "Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year."
         },
         {
           "id": "b8",
-          "label": "9. Okie Migration to Californ",
+          "label": "9. Okie Migration to California",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -2983,15 +2983,15 @@
           "date": "1929–1931",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "President Hoover’s",
-            "sub": "President Hoover’s rugged individualism",
+            "title": "Rugged Individualism & Voluntary Relief",
+            "sub": "Why did Hoover’s rugged individualism limit voluntary relief early on?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Rugged Individualism &",
-            "sub": "Desperate, Hoover quietly tried bigger",
+            "kicker": "LEADS TO",
+            "title": "Smoot-Hawley Tariff Backlash",
+            "sub": "Desperate, Hoover quietly tried bigger tools in 1930–32.",
             "tone": "blue"
           }
         },
@@ -3001,15 +3001,15 @@
           "date": "1930–1932",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "In 1930, Hoover signed",
-            "sub": "In 1930, Hoover signed the Smoot-Hawley",
+            "title": "Smoot-Hawley Tariff Backlash",
+            "sub": "How did the Smoot-Hawley tariff backlash worsen global trade?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Smoot-Hawley Tariff",
-            "sub": "By 1932, Hoover finally created federal",
+            "kicker": "LEADS TO",
+            "title": "RFC Loans & the Hoover Dam",
+            "sub": "By 1932, Hoover finally created federal loans and giant building schemes.",
             "tone": "gold"
           }
         },
@@ -3019,15 +3019,15 @@
           "date": "1931–1932",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Late in his term,",
-            "sub": "Late in his term, Hoover launched the",
+            "title": "RFC Loans & the Hoover Dam",
+            "sub": "What did the Reconstruction Finance Corporation and Hoover Dam attempt to achieve?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "RFC Loans & the Hoover",
-            "sub": "Then one brutal summer clash destroyed",
+            "kicker": "LEADS TO",
+            "title": "Bonus Army March & MacArthur Crackdown",
+            "sub": "Then one brutal summer clash destroyed Hoover’s final shred of support.",
             "tone": "red"
           }
         },
@@ -3037,15 +3037,15 @@
           "date": "Summer 1932",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "In summer 1932, twenty",
-            "sub": "In summer 1932, twenty thousand First World",
+            "title": "Bonus Army March & MacArthur Crackdown",
+            "sub": "Why did the Bonus Army march and MacArthur crackdown shock America?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Bonus Army March &",
-            "sub": "That November, voters delivered an",
+            "kicker": "LEADS TO",
+            "title": "FDR’s Landslide Election Victory",
+            "sub": "That November, voters delivered an unmistakable verdict.",
             "tone": "blue"
           }
         },
@@ -3055,15 +3055,15 @@
           "date": "November 1932",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Democrat Franklin D.",
-            "sub": "Democrat Franklin D. Roosevelt promised a",
+            "title": "FDR’s Landslide Election Victory",
+            "sub": "Why did Franklin Roosevelt win a landslide victory in 1932?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "FDR’s Landslide",
-            "sub": "On 4 March 1933, a hundred frantic days",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "On 4 March 1933, a hundred frantic days reshaped Washington forever.",
             "tone": "gold"
           }
         },
@@ -3074,20 +3074,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Rugged",
-              "sub": "President Hoover’s rugged",
+              "title": "Rugged Individualism",
+              "sub": "Desperate, Hoover quietly tried bigger tools in 1930–32.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "RFC Loans & the",
-              "sub": "Late in his term, Hoover launched the",
+              "title": "RFC Loans & the Hoover Dam",
+              "sub": "Then one brutal summer clash destroyed Hoover’s final shred of support.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "FDR’s Landslide",
-              "sub": "Hoover’s rugged individualism and the",
+              "title": "FDR’s Landslide Election Victory",
+              "sub": "Hoover’s rugged individualism and the Bonus March clash paved the way for FDR’s 1932 landslide.",
               "tone": "gold"
             }
           ]
@@ -3111,12 +3111,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "President Herbert Hoover trusted rugged individualism and voluntary relief, rejecting direct federal aid to starving families. Late schemes like the Hoover Dam could not beat the Smoot-Hawley backlash, and crushing the 1932 Bonus Army sealed Franklin Roosevelt’s.",
-          "ttsText": "President Herbert Hoover trusted rugged individualism and voluntary relief, rejecting direct federal aid to starving families. Late schemes like the Hoover Dam could not beat the Smoot-Hawley backlash, and crushing the 1932 Bonus Army sealed Franklin Roosevelt’s."
+          "text": "President Herbert Hoover trusted rugged individualism and voluntary relief, rejecting direct federal aid to starving families. Late schemes like the Hoover Dam could not beat the Smoot-Hawley backlash. Crushing the 1932 Bonus Army sealed Franklin Roosevelt’s landslide win.",
+          "ttsText": "President Herbert Hoover trusted rugged individualism and voluntary relief, rejecting direct federal aid to starving families. Late schemes like the Hoover Dam could not beat the Smoot-Hawley backlash. Crushing the 1932 Bonus Army sealed Franklin Roosevelt’s landslide win."
         },
         {
           "id": "b1",
-          "label": "2. Rugged Individualism & Vol",
+          "label": "2. Rugged Individualism & Voluntary",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3131,8 +3131,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character. Insisting prosperity sat “just around the corner,” he relied on voluntary relief —asking charities, cities, and wealthy owners to keep wages steady and.",
-          "ttsText": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character. Insisting prosperity sat “just around the corner,” he relied on voluntary relief —asking charities, cities, and wealthy owners to keep wages steady and."
+          "text": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character. Saying prosperity sat “just around the corner,” he relied on voluntary relief. He asked charities and owners to keep wages steady and feed neighbours.",
+          "ttsText": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character. Saying prosperity sat “just around the corner,” he relied on voluntary relief. He asked charities and owners to keep wages steady and feed neighbours."
         },
         {
           "id": "b2",
@@ -3151,12 +3151,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Those appeals failed as charities ran out of funds and companies slashed pay to survive. Critics attacked Hoover’s response as too-little-too-late actions , mocking empty slogans while families shivered inside Hoovervilles.",
+          "text": "Those appeals failed as charities ran out of funds and companies slashed pay to survive. Critics attacked Hoover’s response as too-little-too-late actions, mocking empty slogans while families shivered inside Hoovervilles.",
           "ttsText": "Those appeals failed as charities ran out of funds and companies slashed pay to survive. Critics attacked Hoover’s response as too-little-too-late actions , mocking empty slogans while families shivered inside Hoovervilles."
         },
         {
           "id": "b3",
-          "label": "4. Smoot-Hawley Tariff Backla",
+          "label": "4. Smoot-Hawley Tariff Backlash",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3171,7 +3171,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "In 1930, Hoover signed the Smoot-Hawley tariff , raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill.",
+          "text": "In 1930, Hoover signed the Smoot-Hawley tariff, raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill.",
           "ttsText": "In 1930, Hoover signed the Smoot-Hawley tariff , raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill."
         },
         {
@@ -3216,7 +3216,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Bonus Army March & MacArth",
+          "label": "7. Bonus Army March & MacArthur",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3256,7 +3256,7 @@
         },
         {
           "id": "b8",
-          "label": "9. FDR’s Landslide Election V",
+          "label": "9. FDR’s Landslide Election Victory",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3335,7 +3335,7 @@
     {
       "lessonId": "lesson_10",
       "num": 10,
-      "shortTitle": "Hundred Days & First New Deal (AAA, CCC, N",
+      "shortTitle": "Hundred Days & First New Deal (AAA, CCC, NRA, TVA)",
       "takeaway": "Roosevelt’s Hundred Days launched alphabet agencies—AAA, CCC, NRA, and TVA—to rescue a collapsed nation.",
       "cover": {
         "title": "Hundred Days & First New Deal (AAA, CCC, NRA, TVA)",
@@ -3353,15 +3353,15 @@
           "date": "March 1933",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Telling worried crowds",
-            "sub": "Telling worried crowds they had nothing to",
+            "title": "Fireside Chats & Emergency Banking Act",
+            "sub": "How did FDR’s fireside chats and Bank Holiday restore trust?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Fireside Chats &",
-            "sub": "Next, fifteen bold laws flew through",
+            "kicker": "LEADS TO",
+            "title": "CCC & AAA: Work & Farm Rescue",
+            "sub": "Next, fifteen bold laws flew through Congress in one hundred days.",
             "tone": "blue"
           }
         },
@@ -3371,15 +3371,15 @@
           "date": "Spring 1933",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "To combat mass despair,",
-            "sub": "To combat mass despair, FDR launched famous",
+            "title": "CCC & AAA: Work & Farm Rescue",
+            "sub": "How did the Alphabet Agencies CCC and AAA tackle youth and farm crisis?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "CCC & AAA: Work & Farm",
-            "sub": "Three more giant agencies transformed",
+            "kicker": "LEADS TO",
+            "title": "NRA Codes & PWA Public Building",
+            "sub": "Three more giant agencies transformed factories, cities, and valleys.",
             "tone": "gold"
           }
         },
@@ -3389,15 +3389,15 @@
           "date": "1933–1935",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "The National Recovery",
-            "sub": "The National Recovery Administration ( NRA",
+            "title": "NRA Codes & PWA Public Building",
+            "sub": "How did the NRA and PWA aim to revive industry and construction?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "NRA Codes & PWA Public",
-            "sub": "One bold regional scheme transformed",
+            "kicker": "LEADS TO",
+            "title": "The Tennessee Valley Authority (TVA)",
+            "sub": "One bold regional scheme transformed America’s poorest river valley.",
             "tone": "red"
           }
         },
@@ -3407,15 +3407,15 @@
           "date": "May 1933",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Covering seven",
-            "sub": "Covering seven poverty-stricken states",
+            "title": "The Tennessee Valley Authority (TVA)",
+            "sub": "Why was the Tennessee Valley Authority (TVA) praised across seven states?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Tennessee Valley",
-            "sub": "Every agency targeted three linked New Deal",
+            "kicker": "LEADS TO",
+            "title": "Relief, Recovery & Reform Aims",
+            "sub": "Every agency targeted three linked New Deal goals.",
             "tone": "blue"
           }
         },
@@ -3425,15 +3425,15 @@
           "date": "1933–1934",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Together, the Hundred",
-            "sub": "Together, the Hundred Days balanced three",
+            "title": "Relief, Recovery & Reform Aims",
+            "sub": "How did relief, recovery, and reform help millions find temporary work?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Relief, Recovery &",
-            "sub": "Yet fierce critics from both left and right",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "Yet fierce critics from both left and right soon challenged Roosevelt.",
             "tone": "gold"
           }
         },
@@ -3444,20 +3444,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Fireside Chats &",
-              "sub": "Telling worried crowds they had",
+              "title": "Fireside Chats & Emergency",
+              "sub": "Next, fifteen bold laws flew through Congress in one hundred days.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "NRA Codes & PWA",
-              "sub": "The National Recovery Administration",
+              "title": "NRA Codes & PWA Public Building",
+              "sub": "One bold regional scheme transformed America’s poorest river valley.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Relief, Recovery &",
-              "sub": "Roosevelt’s Hundred Days launched",
+              "title": "Relief, Recovery & Reform Aims",
+              "sub": "Roosevelt’s Hundred Days launched alphabet agencies—AAA, CCC, NRA, and TVA—to rescue a collapsed nation.",
               "tone": "gold"
             }
           ]
@@ -3466,7 +3466,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Hundred Days & First New Dea",
+          "label": "1. Hundred Days & First New Deal",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3501,7 +3501,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Telling worried crowds they had nothing to fear but fear itself, Franklin D. Roosevelt immediately closed all US banks for a four-day Bank Holiday .",
+          "text": "Telling worried crowds they had nothing to fear but fear itself, Franklin D. Roosevelt immediately closed all US banks for a four-day Bank Holiday.",
           "ttsText": "Telling worried crowds they had nothing to fear but fear itself, Franklin D. Roosevelt immediately closed all US banks for a four-day Bank Holiday ."
         },
         {
@@ -3526,7 +3526,7 @@
         },
         {
           "id": "b3",
-          "label": "4. CCC & AAA: Work & Farm Res",
+          "label": "4. CCC & AAA: Work & Farm Rescue",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3541,12 +3541,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "To combat mass despair, FDR launched famous Alphabet Agencies . The Civilian Conservation Corps ( CCC ) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks.",
+          "text": "To combat mass despair, FDR launched famous Alphabet Agencies. The Civilian Conservation Corps (CCC) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks.",
           "ttsText": "To combat mass despair, FDR launched famous Alphabet Agencies . The Civilian Conservation Corps ( CCC ) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks."
         },
         {
           "id": "b4",
-          "label": "5. NRA Codes & PWA Public Bui",
+          "label": "5. NRA Codes & PWA Public Building",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3561,8 +3561,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "The National Recovery Administration ( NRA ) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part.",
-          "ttsText": "The National Recovery Administration ( NRA ) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part."
+          "text": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes hung a bright Blue Eagle window badge under the slogan “We Do Our Part.”",
+          "ttsText": "The National Recovery Administration (NRA) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes hung a bright Blue Eagle window badge under the slogan “We Do Our Part.”"
         },
         {
           "id": "b5",
@@ -3581,12 +3581,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "” Over two million employers joined. Beside it, the Public Works Administration ( PWA ) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers.",
-          "ttsText": "” Over two million employers joined. Beside it, the Public Works Administration ( PWA ) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers."
+          "text": "Over two million employers joined. Beside it, the Public Works Administration (PWA) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers.",
+          "ttsText": "Over two million employers joined. Beside it, the Public Works Administration (PWA) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers."
         },
         {
           "id": "b6",
-          "label": "7. The Tennessee Valley Autho",
+          "label": "7. The Tennessee Valley Authority",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3626,7 +3626,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Relief, Recovery & Reform ",
+          "label": "9. Relief, Recovery & Reform Aims",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3641,7 +3641,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Together, the Hundred Days balanced three aims: relief, recovery, and reform . Urgent relief fed the hungry while helping millions find temporary work quickly.",
+          "text": "Together, the Hundred Days balanced three aims: relief, recovery, and reform. Urgent relief fed the hungry while helping millions find temporary work quickly.",
           "ttsText": "Together, the Hundred Days balanced three aims: relief, recovery, and reform . Urgent relief fed the hungry while helping millions find temporary work quickly."
         },
         {
@@ -3705,7 +3705,7 @@
     {
       "lessonId": "lesson_11",
       "num": 11,
-      "shortTitle": "Second New Deal, WPA, Social Security & Re",
+      "shortTitle": "Second New Deal, WPA, Social Security & Recovery",
       "takeaway": "The Second New Deal added WPA jobs and Social Security before wartime factory orders finally cut joblessness.",
       "cover": {
         "title": "Second New Deal, WPA, Social Security & Recovery (1935–41)",
@@ -3723,15 +3723,15 @@
           "date": "1933–1939",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Measuring job gains",
-            "sub": "Measuring job gains versus ongoing",
+            "title": "Job Gains vs 1937 Recession & Slow Farms",
+            "sub": "Why did the 1937 recession and slow farm recovery limit job gains?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Job Gains vs 1937",
-            "sub": "Social groups experienced equally mixed",
+            "kicker": "LEADS TO",
+            "title": "Women & African Americans: Mixed Impact",
+            "sub": "Social groups experienced equally mixed gains across the 1930s.",
             "tone": "blue"
           }
         },
@@ -3741,15 +3741,15 @@
           "date": "1933–1940",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "For women ,",
-            "sub": "For women , breakthroughs stood beside",
+            "title": "Women & African Americans: Mixed Impact",
+            "sub": "What mixed impact did the New Deal have on women and African Americans?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Women & African",
-            "sub": "Meanwhile, federal policy towards Native",
+            "kicker": "LEADS TO",
+            "title": "Native Americans & Industrial Unions",
+            "sub": "Meanwhile, federal policy towards Native Americans shifted sharply.",
             "tone": "gold"
           }
         },
@@ -3759,15 +3759,15 @@
           "date": "1934–1940",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Commissioner John",
-            "sub": "Commissioner John Collier’s 1934 Indian",
+            "title": "Native Americans & Industrial Unions",
+            "sub": "How did the New Deal affect Native Americans and industrial unions?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Native Americans &",
-            "sub": "Ultimately, foreign war—not peacetime",
+            "kicker": "LEADS TO",
+            "title": "Lend-Lease & Wartime Factory Orders",
+            "sub": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
             "tone": "red"
           }
         },
@@ -3777,15 +3777,15 @@
           "date": "1939–1941",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "When war erupted in",
-            "sub": "When war erupted in Europe in 1939, British",
+            "title": "Lend-Lease & Wartime Factory Orders",
+            "sub": "How did Lend-Lease and war production transform US factories by 1941?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Lend-Lease & Wartime",
-            "sub": "Attack at Pearl Harbor brought America",
+            "kicker": "LEADS TO",
+            "title": "Second World War Ends the Depression",
+            "sub": "Attack at Pearl Harbor brought America completely into global conflict.",
             "tone": "blue"
           }
         },
@@ -3795,15 +3795,15 @@
           "date": "December 1941",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "On 7 December 1941,",
-            "sub": "On 7 December 1941, Japan bombed Pearl",
+            "title": "Second World War Ends the Depression",
+            "sub": "Why did the Second World War finally end the Great Depression?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Second World War Ends",
-            "sub": "America stepped from Depression straight",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "America stepped from Depression straight into superpower leadership.",
             "tone": "gold"
           }
         },
@@ -3814,20 +3814,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Job Gains vs 1937",
-              "sub": "Measuring job gains versus ongoing",
+              "title": "Job Gains vs 1937 Recession",
+              "sub": "Social groups experienced equally mixed gains across the 1930s.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Native Americans &",
-              "sub": "Commissioner John Collier’s 1934",
+              "title": "Native Americans & Industrial",
+              "sub": "Ultimately, foreign war—not peacetime policy—finished the Great Depression.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Second World War",
-              "sub": "The Second New Deal added WPA jobs",
+              "title": "Second World War Ends",
+              "sub": "The Second New Deal added WPA jobs and Social Security before wartime factory orders finally cut joblessness.",
               "tone": "gold"
             }
           ]
@@ -3856,7 +3856,7 @@
         },
         {
           "id": "b1",
-          "label": "2. Job Gains vs 1937 Recessio",
+          "label": "2. Job Gains vs 1937 Recession & Slow",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3881,7 +3881,7 @@
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
           "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
-          "caption": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider o",
+          "caption": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider only as rearmament replaced 1930s limits (Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -3911,12 +3911,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "For women , breakthroughs stood beside stubborn barriers. Frances Perkins became the first female Cabinet minister, and Eleanor Roosevelt championed equal dignity nationwide.",
+          "text": "For women, breakthroughs stood beside stubborn barriers. Frances Perkins became the first female Cabinet minister, and Eleanor Roosevelt championed equal dignity nationwide.",
           "ttsText": "For women , breakthroughs stood beside stubborn barriers. Frances Perkins became the first female Cabinet minister, and Eleanor Roosevelt championed equal dignity nationwide."
         },
         {
           "id": "b4",
-          "label": "5. Native Americans & Industr",
+          "label": "5. Native Americans & Industrial Unions",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -3931,8 +3931,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged Native Americans to revive tribal councils, languages, and schools—the “Indian. ” Still, poverty stayed acute on reservations, and federal control never vanished fully.",
-          "ttsText": "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged Native Americans to revive tribal councils, languages, and schools—the “Indian. ” Still, poverty stayed acute on reservations, and federal control never vanished fully."
+          "text": "John Collier’s 1934 Indian Reorganization Act ended forced land allotment. It revived tribal councils, languages, and schools—the “Indian New Deal.” Still, poverty stayed acute on reservations, and federal control never vanished fully.",
+          "ttsText": "John Collier’s 1934 Indian Reorganization Act ended forced land allotment. It revived tribal councils, languages, and schools—the “Indian New Deal.” Still, poverty stayed acute on reservations, and federal control never vanished fully."
         },
         {
           "id": "b5",
@@ -3956,7 +3956,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Lend-Lease & Wartime Facto",
+          "label": "7. Lend-Lease & Wartime Factory Orders",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -3996,7 +3996,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Second World War Ends the ",
+          "label": "9. Second World War Ends the Depression",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4011,7 +4011,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War . Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state.",
+          "text": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War. Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state.",
           "ttsText": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War . Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state."
         },
         {
@@ -4075,7 +4075,7 @@
     {
       "lessonId": "lesson_12",
       "num": 12,
-      "shortTitle": "Critics & Limits: Supreme Court, Long, Cou",
+      "shortTitle": "Critics & Limits: Supreme Court, Long, Coughlin & Townsend",
       "takeaway": "The Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend fiercely challenged FDR.",
       "cover": {
         "title": "Critics & Limits: Supreme Court, Long, Coughlin & Townsend",
@@ -4093,15 +4093,15 @@
           "date": "1935–1936",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Pushing further left in",
-            "sub": "Pushing further left in 1935, the Works",
+            "title": "WPA Jobs, Wagner Act & Social Security",
+            "sub": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "WPA Jobs, Wagner Act &",
-            "sub": "Energised workers soon tested those",
+            "kicker": "LEADS TO",
+            "title": "Trade Unions & the Flint Sit-Down Strike",
+            "sub": "Energised workers soon tested those brand-new union powers inside factories.",
             "tone": "blue"
           }
         },
@@ -4111,15 +4111,15 @@
           "date": "1936–1937",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Backed by the Wagner",
-            "sub": "Backed by the Wagner Act, union membership",
+            "title": "Trade Unions & the Flint Sit-Down Strike",
+            "sub": "How did the Wagner Act encourage unions and spark resistance?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Trade Unions & the",
-            "sub": "Wealthy opponents were only one side",
+            "kicker": "LEADS TO",
+            "title": "Opposition from Republicans & Big Business",
+            "sub": "Wealthy opponents were only one side attacking the White House.",
             "tone": "gold"
           }
         },
@@ -4129,15 +4129,15 @@
           "date": "1934–1936",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Conservative",
-            "sub": "Conservative Republicans and the wealthy",
+            "title": "Opposition from Republicans & Big Business",
+            "sub": "Why did Republicans and big business attack Roosevelt’s spending and taxes?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Opposition from",
-            "sub": "Meanwhile, louder populist voices attacked",
+            "kicker": "LEADS TO",
+            "title": "Huey Long & Father Coughlin",
+            "sub": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
             "tone": "red"
           }
         },
@@ -4147,15 +4147,15 @@
           "date": "1934–1936",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "From the radical left,",
-            "sub": "From the radical left, Louisiana Senator",
+            "title": "Huey Long & Father Coughlin",
+            "sub": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Huey Long & Father",
-            "sub": "Yet Roosevelt’s toughest constitutional",
+            "kicker": "LEADS TO",
+            "title": "Supreme Court & Court-Packing Plan",
+            "sub": "Yet Roosevelt’s toughest constitutional battle came inside one marble building.",
             "tone": "blue"
           }
         },
@@ -4165,15 +4165,15 @@
           "date": "1935–1937",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "In May 1935’s Schechter",
-            "sub": "In May 1935’s Schechter case (the “Sick",
+            "title": "Supreme Court & Court-Packing Plan",
+            "sub": "Why did the Schechter case spark FDR’s failed court-packing plan?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Supreme Court &",
-            "sub": "By 1938, Americans began judging how far",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
             "tone": "gold"
           }
         },
@@ -4184,20 +4184,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "WPA Jobs, Wagner",
-              "sub": "Pushing further left in 1935, the",
+              "title": "WPA Jobs, Wagner Act & Social",
+              "sub": "Energised workers soon tested those brand-new union powers inside factories.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Opposition from",
-              "sub": "Conservative Republicans and the",
+              "title": "Opposition from Republicans",
+              "sub": "Meanwhile, louder populist voices attacked FDR for doing far too little.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Supreme Court &",
-              "sub": "The Supreme Court, Liberty League,",
+              "title": "Supreme Court & Court-Packing",
+              "sub": "The Supreme Court, Liberty League, Huey Long, Father Coughlin.",
               "tone": "gold"
             }
           ]
@@ -4206,7 +4206,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Critics & Limits: Supreme Co",
+          "label": "1. Critics & Limits: Supreme Court",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4221,12 +4221,12 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.12,
           "pauseAfterSec": 0.16,
-          "text": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet furious opposition erupted—from Republicans, big business, Huey Long, Father Coughlin, and a Supreme Court that forced FDR into his failed.",
-          "ttsText": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet furious opposition erupted—from Republicans, big business, Huey Long, Father Coughlin, and a Supreme Court that forced FDR into his failed."
+          "text": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet opposition erupted from Republicans, big business, Huey Long, and Father Coughlin. A hostile Supreme Court pushed FDR into his failed court-packing plan.",
+          "ttsText": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet opposition erupted from Republicans, big business, Huey Long, and Father Coughlin. A hostile Supreme Court pushed FDR into his failed court-packing plan."
         },
         {
           "id": "b1",
-          "label": "2. WPA Jobs, Wagner Act & Soc",
+          "label": "2. WPA Jobs, Wagner Act & Social",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4241,7 +4241,7 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "Pushing further left in 1935, the Works Progress Administration ( WPA ) hired eight million people building roads, schools, and airports. It also paid artists, writers, and actors for murals and oral histories.",
+          "text": "Pushing further left in 1935, the Works Progress Administration (WPA) hired eight million people building roads, schools, and airports. It also paid artists, writers, and actors for murals and oral histories.",
           "ttsText": "Pushing further left in 1935, the Works Progress Administration ( WPA ) hired eight million people building roads, schools, and airports. It also paid artists, writers, and actors for murals and oral histories."
         },
         {
@@ -4266,7 +4266,7 @@
         },
         {
           "id": "b3",
-          "label": "4. Trade Unions & the Flint S",
+          "label": "4. Trade Unions & the Flint Sit-Down",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4286,7 +4286,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Opposition from Republican",
+          "label": "5. Opposition from Republicans & Big",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",
@@ -4326,7 +4326,7 @@
         },
         {
           "id": "b6",
-          "label": "7. Huey Long & Father Coughli",
+          "label": "7. Huey Long & Father Coughlin",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
@@ -4341,8 +4341,8 @@
           "isPullBack": false,
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
-          "text": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000. Millions cheered until an assassin shot Long dead in September 1935.",
-          "ttsText": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000. Millions cheered until an assassin shot Long dead in September 1935."
+          "text": "Louisiana Senator Huey Long launched “Share Our Wealth” from the left. He demanded taxes on vast fortunes to fund $5,000 grants and $2,000 yearly incomes. Millions cheered until an assassin shot Long dead in September 1935.",
+          "ttsText": "Louisiana Senator Huey Long launched “Share Our Wealth” from the left. He demanded taxes on vast fortunes to fund $5,000 grants and $2,000 yearly incomes. Millions cheered until an assassin shot Long dead in September 1935."
         },
         {
           "id": "b7",
@@ -4366,7 +4366,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Supreme Court & Court-Pack",
+          "label": "9. Supreme Court & Court-Packing Plan",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "style": "clear, articulate, engaging early-30s modern British history podcaster speaking at a brisk conversational revision pace (150–160 WPM) with crisp phrasing",

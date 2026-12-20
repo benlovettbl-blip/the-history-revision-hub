@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:45)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:56)",
       "matchSourceIds": [
         "cie_germany_unit_cover"
       ],
@@ -14,20 +14,20 @@
       "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY B",
       "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
       "audio": "/audio/source_tours/cie_germany_unit_cover_voice.mp3",
-      "audioHash": "8d78693c8b47",
+      "audioHash": "76417109e8f2",
       "scoreAudio": "/audio/source_tours/cie_germany_unit_cover_score.mp3",
-      "scoreHash": "0a156cf0fe48",
-      "credit": "Archival plates: Berlin Revolution 1918, Ruhr Occupation 1923, Berlin Bank Run 1931, Reichstag Fire 1933, Aachen Synagogue 1938 & Reichstag Ruins 1945 (Public Domain / Bundesarchiv CC BY-SA 3.0 DE, verified in Master Rights Register).",
-      "durationSec": 104.5,
+      "scoreHash": "cc1bc5aef284",
+      "credit": "Archival plates & state records: Berlin Revolution 1918 (NARA, PD), Treaty of Versailles (IWM, PD), Billion-Mark Note, Labour Queue 1932 & Enabling Act 1933 (Bundesarchiv, PD), Stresemann in Geneva 1926 (BnF, PD), Bauhaus Dessau (PD), Nazi Poster 1932 (DHM, PD), Punch 1933 (British Cartoon Archive, PD), Autobahn 1939 & Hitler Youth 1937 (PD), Nuremberg 1937, Aachen Synagogue 1938, Göring Directive 1941 (NARA, PD), Blohm+Voss Shipyard 1936, White Rose Leaflet 1943, Dresden Ruins 1945 & Berlin Reichstag 1945 (IWM, PD)",
+      "durationSec": 176.5,
       "openingTitle": {
-        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1918–1945",
+        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY B • 1918–1945",
         "title": "Germany, 1918–45",
         "subtitle": "From the birth of the Weimar Republic to dictatorship, persecution, Total War, and ruin"
       },
       "closingTitle": {
         "eyebrow": "DEPTH STUDY B • 1918–1945",
         "title": "How a fragile democracy collapsed into tyranny—and ended in total defeat",
-        "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+        "tagline": "Four Focus Points • 12 Lessons • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
@@ -55,117 +55,319 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Revolution in Berlin (1918)",
+          "label": "1. Revolution in Berlin",
           "eraBadge": "1918–1945",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
           "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+          "pauseAfterSec": 0.08,
           "objectPosition": "50% 45%",
-          "startScale": 1.55,
+          "startScale": 2.02,
           "startSec": 0,
-          "speechStartSec": 2.2,
-          "speechEndSec": 17.23,
-          "durSec": 17.23,
+          "speechStartSec": 2.4,
+          "speechEndSec": 16.8,
+          "durSec": 16.8,
           "isPullBack": false,
-          "scale": 1.25,
+          "scale": 1.7,
           "originX": 50,
           "originY": 45,
-          "subtitle": "November 1918. With the Kaiser gone and the Great War lost, crowds fill Berlin to launch the Weimar Republic—one of the most democratic states in Europe, born inside national defeat."
+          "subtitle": "November 1918. With the Kaiser gone and the Great War lost, crowds pack Berlin’s streets—launching one of Europe’s boldest democracies inside national defeat."
         },
         {
           "id": "b2",
-          "label": "2. Versailles, Ruhr & Ruin (1923)",
-          "eraBadge": "1919–1929",
-          "speaker": "Chronicle Lens",
+          "label": "2. A Fragile Republic",
+          "eraBadge": "WEIMAR • 1918–1923",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.5,
-          "startSec": 17.53,
-          "speechStartSec": 18.08,
-          "speechEndSec": 32.43,
-          "durSec": 14.9,
-          "isPullBack": false,
-          "scale": 1.22,
+          "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+          "pauseAfterSec": 0.14,
+          "objectPosition": "50% 48%",
+          "startSec": 16.88,
+          "speechStartSec": 16.88,
+          "speechEndSec": 30.74,
+          "durSec": 13.86,
+          "isPullBack": true,
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Versailles anger, street uprisings, the French invasion of the Ruhr, and hyperinflation nearly tore the republic apart—before Gustav Stresemann bought five fragile Golden Twenties years."
+          "originY": 48,
+          "subtitle": "Step back across four turning points of German history. Proportional voting bred fragile coalitions, Article 48 allowed emergency rule, and bitter critics branded the republic’s founders ‘November Criminals’."
         },
         {
           "id": "b3",
-          "label": "3. Depression & Chancellery (1929–33)",
-          "eraBadge": "1929–1933",
+          "label": "3. Versailles & Collapse",
+          "eraBadge": "CRISIS • 1919–1923",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg",
-          "objectPosition": "50% 40%",
-          "startScale": 1.48,
-          "startSec": 32.73,
-          "speechStartSec": 33.28,
-          "speechEndSec": 48.95,
-          "durSec": 16.22,
+          "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
+              "label": "Treaty of Versailles • 1919",
+              "objectPosition": "50% 58%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_germany/l03_src_d_hyperinflation_billion_note_1923.jpg",
+              "label": "Billion-Mark Note • 1923",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 30.74,
+          "speechStartSec": 30.88,
+          "speechEndSec": 45.42,
+          "durSec": 14.68,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 40,
-          "subtitle": "When Wall Street crashed in 1929, six million lost their jobs and banks shut their doors. Fear and backstairs deals opened the Chancellery to Adolf Hitler in January 1933."
+          "originY": 50,
+          "subtitle": "The hated Treaty of Versailles, street uprisings, the 1923 French invasion of the Ruhr, and hyperinflation stamped a billion Marks onto one note—while Hitler launched his failed Munich Putsch."
         },
         {
           "id": "b4",
-          "label": "4. Terror & Persecution (1933–39)",
-          "eraBadge": "1933–1939",
-          "speaker": "Chronicle Lens",
+          "label": "4. Stresemann’s Recovery",
+          "eraBadge": "GOLDEN TWENTIES • 1924–29",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 49.25,
-          "speechStartSec": 49.8,
-          "speechEndSec": 65.81,
-          "durSec": 16.56,
+          "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l04_b3_stresemann_geneva_1926.jpg",
+              "label": "Stresemann in Geneva • 1926",
+              "objectPosition": "50% 42%"
+            },
+            {
+              "image": "/images/aqa_germany/l04_b4_bauhaus_dessau_gropius.jpg",
+              "label": "Bauhaus Dessau • 1925–26",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 45.5,
+          "speechStartSec": 45.56,
+          "speechEndSec": 59.53,
+          "durSec": 14.03,
           "isPullBack": false,
-          "scale": 1.18,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Within months, democracy died beneath the Enabling Act and SS terror. Propaganda captured radios and schools, while Jews and minorities suffered boycotts, racist laws, and burning synagogues."
+          "originY": 50,
+          "subtitle": "Gustav Stresemann steadied the currency, negotiated American Dawes loans, and brought Germany into the League of Nations—sparking bold Weimar art and architecture built on borrowed foreign credit."
         },
         {
           "id": "b5",
-          "label": "5. Conscience & Total War (1939–45)",
-          "eraBadge": "1939–1945",
+          "label": "5. Crash & Nazi Surge",
+          "eraBadge": "DEPRESSION • 1929–32",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg",
-          "objectPosition": "50% 35%",
-          "startScale": 1.45,
-          "startSec": 66.11,
-          "speechStartSec": 66.66,
-          "speechEndSec": 83.54,
-          "durSec": 17.43,
+          "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l05_b2_unemployment_queue_berlin_1930.jpg",
+              "label": "Berlin Labour Queue • 1932",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/aqa_germany/l06_src_a_nazi_poster_our_last_hope_1932.jpg",
+              "label": "Nazi Election Poster • 1932",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 59.61,
+          "speechStartSec": 59.67,
+          "speechEndSec": 74.45,
+          "durSec": 14.84,
           "isPullBack": false,
-          "scale": 1.22,
+          "scale": 1,
           "originX": 50,
-          "originY": 35,
-          "subtitle": "Inside a dictatorship built on fear, lone dissenters—from dockyard workers to the White Rose and July Plotters—took terrifying risks as Total War pulled millions into bombing, forced labour, and genocide."
+          "originY": 50,
+          "subtitle": "When Wall Street crashed in 1929, six million lost their jobs and banks shut their doors. Democratic coalitions paralysed while Goebbels’ propaganda and SA violence pitched Hitler as Germany’s last hope."
         },
         {
           "id": "b6",
-          "label": "6. May 1945: Total Collapse",
-          "eraBadge": "1945",
-          "speaker": "Chronicle Lens",
+          "label": "6. Seizing Dictatorship",
+          "eraBadge": "TAKEOVER • 1933–34",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.38,
-          "startSec": 83.84,
-          "speechStartSec": 84.39,
-          "speechEndSec": 101.02,
-          "durSec": 17.18,
+          "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l07_src_b_papen_hitler_punch_cartoon_1933.jpg",
+              "label": "Punch: Papen & Hindenburg • 1933",
+              "objectPosition": "50% 44%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_germany/l08_b2_kroll_opera_enabling_act_1933.jpg",
+              "label": "Enabling Act • Mar 1933",
+              "objectPosition": "50% 46%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.72,
+          "startSec": 74.53,
+          "speechStartSec": 74.59,
+          "speechEndSec": 89.16,
+          "durSec": 14.63,
           "isPullBack": false,
-          "scale": 1.12,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Twelve years after promising a thousand-year Reich, Hitler’s regime ended in May 1945 beneath the gutted Reichstag. How did ordinary Germans let it happen—and how did they live inside it?"
+          "originY": 50,
+          "subtitle": "In January 1933, backstairs deals handed Hitler the Chancellery. Within months, the Reichstag Fire, the Enabling Act, and the Night of the Long Knives destroyed democracy and made him Führer."
+        },
+        {
+          "id": "b7",
+          "label": "7. Work, Women & Youth",
+          "eraBadge": "DAILY LIFE • 1933–39",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+              "label": "Autobahn & Rearmament • 1930s",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
+              "label": "Hitler Youth March • 1937",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 89.33,
+          "speechStartSec": 89.88,
+          "speechEndSec": 103.31,
+          "durSec": 13.98,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Rearmament and public works slashed unemployment as trade unions vanished. Nazi schools, the Hitler Youth, and rewards for motherhood reshaped everyday family life to serve the regime."
+        },
+        {
+          "id": "b8",
+          "label": "8. Police State & Propaganda",
+          "eraBadge": "CONTROL • 1933–39",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l12_b2_speer_cathedral_of_light_1937.jpg",
+              "label": "Nuremberg Rally • 1937",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg",
+              "label": "Hamburg Shipyard • 1936",
+              "objectPosition": "50% 45%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 103.39,
+          "speechStartSec": 103.45,
+          "speechEndSec": 121.98,
+          "durSec": 18.59,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Towering Nuremberg rallies and censored radio built loyalty while Himmler’s SS and Gestapo enforced terror—yet lone dissenters, from dockyard workers to the Confessing Church, quietly refused to conform."
+        },
+        {
+          "id": "b9",
+          "label": "9. Persecution & Shoah",
+          "eraBadge": "TERROR • 1933–45",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+              "label": "Aachen Synagogue • Nov 1938",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/aqa_germany/l11_src_e_goering_heydrich_directive_1941.jpg",
+              "label": "Final Solution Directive • 1941",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 122.06,
+          "speechStartSec": 122.12,
+          "speechEndSec": 139.68,
+          "durSec": 17.62,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Boycotts, the 1935 Nuremberg Laws, and Kristallnacht’s burning synagogues stripped Jews and minorities of rights—before wartime occupation escalated into the Final Solution, murdering six million Jews."
+        },
+        {
+          "id": "b10",
+          "label": "10. Resistance & Total War",
+          "eraBadge": "WAR & DEFEAT • 1939–45",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_germany/l12_src_d_white_rose_leaflet_1943.jpg",
+              "label": "White Rose Leaflet • 1943",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg",
+              "label": "Ruined Dresden • 1945",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "startSec": 140.16,
+          "speechStartSec": 140.48,
+          "speechEndSec": 158.01,
+          "durSec": 17.85,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "As Total War brought rationing, Allied bombing, and forced labour, students of the White Rose and July 1944 army plotters risked execution to defy Hitler’s doomed dictatorship."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1918–1945 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 42%",
+          "startScale": 1.52,
+          "startSec": 158.31,
+          "speechStartSec": 158.86,
+          "speechEndSec": 172.95,
+          "durSec": 14.64,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "How did a fragile republic fall to Hitler—and how did ordinary Germans live, conform, or resist inside the Nazi state? You decide."
         }
       ]
     },

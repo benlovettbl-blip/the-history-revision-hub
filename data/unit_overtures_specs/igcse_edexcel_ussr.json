@@ -10,22 +10,22 @@
   "title": "The USSR, 1924–53 — The Big Story",
   "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 5",
   "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
-  "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1924–1953).",
-  "coldOpenSec": 2.2,
-  "actSwellSec": 0.85,
+  "credit": "Archival plates & state records: Kremlin Tribunes (1920s), Stalin, Molotov & Voroshilov (1930s), Kolkhoz Poster (1930s), Kharkiv Famine (Alexander Wienerberger, 1933), Dnieproges Dam (1932), Moscow Metro (1935), Kharkiv Bread Queue (1932), White Sea–Baltic Canal Gulag, NKVD Troika Order (Nov 1937), Stalin & Yezhov (1937), Soviet Youth Parade (1930s), Eastern Front Barbarossa (1941), Stalingrad Ruins (1942), Berlin Reichstag (IWM, 1945) & Bolshoi Speech (Feb 1946) • Public Domain",
+  "coldOpenSec": 2.4,
+  "actSwellSec": 0.9,
   "turnPauseSec": 0.22,
   "finalLingerSec": 3.5,
   "openingTitle": {
-    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 5 • 1924–1953",
+    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • OPTION 5 • 1924–1953",
     "title": "The USSR, 1924–53",
-    "subtitle": "From Lenin’s death and Stalin’s Five-Year Plans to the Great Terror, WWII, and post-war rule"
+    "subtitle": "From Lenin’s death and Stalin’s Five-Year Plans to the Great Terror, Stalingrad, and post-war rule"
   },
   "closingTitle": {
-    "eyebrow": "4HI1/01 • Option 5 • 1924–1953",
+    "eyebrow": "4HI1/01 • OPTION 5 • 1924–1953",
     "title": "How Stalin rebuilt a superpower through terror, sacrifice, and total war",
-    "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/01"
+    "tagline": "Five Key Topics • 12 Lessons • You Decide"
   },
-  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for Stalin’s Soviet Union (1924–1953). Strictly NO vocals, NO choir, NO singing. Three-act arc in C minor: Act 1 sombre low strings and stark piano; Act 2 measured industrial cello pulse for Five-Year Plans and wartime endurance; Act 3 hushed mournful elegy resolving into quiet stillness for 1953.",
+  "scorePrompt": "Create a 105-second strictly instrumental BBC prestige historical documentary trailer score for Stalin’s Soviet Union (1924–1953). Strictly NO vocals, NO singing, NO humming, NO choir, NO jarring brass fanfares, NO modern synth braaams. Three-act dynamic arc in C minor: Act 1 (0:00–0:26) opens sombre and stark at 68 BPM with bowed solo cello and austere felt piano chords; Act 2 (0:26–1:14) builds measured industrial tension across Five-Year Plans, terror, and total war with driving low pizzicato contrabass, muted snare pulse, and restless strings rising to 90 BPM; Act 3 (1:14–1:45) drops percussion cleanly to near-silence before a grave, mournful solo cello and quiet sustained low strings settle onto a solemn open-fifth final chord for 1953. Mixed gently with warm low-mid clarity for voiceover.",
   "endDilemma": {
     "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
     "question": "Across 1924–1953, did Stalin secure the USSR’s survival mainly through rapid industrialisation, ruthless terror and control, or Soviet wartime endurance?",
@@ -35,16 +35,16 @@
       {
         "index": 0,
         "num": "KT1–2",
-        "title": "Rise & Terror (1924–39)"
+        "title": "Rise & Economic Drive (1924–41)"
       },
       {
         "index": 4,
-        "num": "KT3",
-        "title": "Industry & Society (1928–41)"
+        "num": "KT3–4",
+        "title": "Terror, Cult & Society (1934–41)"
       },
       {
-        "index": 7,
-        "num": "KT4–5",
+        "index": 9,
+        "num": "KT5",
         "title": "WWII & Late Stalin (1941–53)"
       }
     ]
@@ -52,93 +52,244 @@
   "beats": [
     {
       "id": "b1",
-      "label": "1. Lenin’s Death, Testament & Rival",
-      "eraBadge": "1922–Jan 1924",
+      "label": "1. The Shadow of Lenin",
+      "eraBadge": "1924–1953",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
       "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
+      "objectPosition": "50% 35%",
+      "startScale": 1.96,
+      "scale": 1.64,
       "originX": 50,
-      "originY": 45,
-      "text": "When Vladimir Lenin died in January 1924, almost every observer expected brilliant Red Army hero Leon Trotsky to lead the USSR. Yet quiet party manager Joseph Stalin controlled appointments, suppressed Lenin’s Testament, hijacked Lenin’s funeral, and defeated his rivals one by one to rule alone by 1929."
+      "originY": 35,
+      "pauseAfterSec": 0.08,
+      "text": "A clenched pipe, an austere grey tunic, and loyal deputies watching his every glance—the man rivals dismissed as a dull party clerk until it was far too late."
     },
     {
       "id": "b2",
-      "label": "2. Collectivisation, Kulaks, Kolkho",
-      "eraBadge": "1927–1929",
-      "speaker": "Chronicle Lens",
+      "label": "2. Winning the Succession",
+      "eraBadge": "POWER STRUGGLE • 1924–29",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
-      "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+      "objectPosition": "50% 42%",
+      "scale": 1.04,
       "originX": 50,
-      "originY": 45,
-      "text": "To feed fast-growing industrial cities and buy foreign machinery, Stalin destroyed centuries of independent village farming in 1929. Forced collectivisation hunted down “kulaks”, drove desperate peasants to slaughter their own livestock, and unleashed devastating man-made famine across Ukraine (the Holodomor), Kazakhstan, and southern Russia."
+      "originY": 42,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Step back to 1924. After Vladimir Lenin died, most expected Red Army hero Leon Trotsky to lead. Instead, Joseph Stalin suppressed Lenin’s Testament, controlled party posts, and outmanoeuvred every rival by 1929.",
+      "ttsText": "Step back to nineteen twenty-four. After Vladimir Lenin died, most expected Red Army hero Leon Trotsky to lead. Instead, Joseph Stalin suppressed Lenin’s Testament, controlled party posts, and outmanoeuvred every rival by nineteen twenty-nine."
     },
     {
       "id": "b3",
-      "label": "3. Kirov Murder, Great Purges, Show",
-      "eraBadge": "Dec 1934–1936",
+      "label": "3. Erasing Rivals",
+      "eraBadge": "POLITBURO • 1924–38",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 45,
-      "text": "In December 1934, Sergei Kirov’s murder triggered a nightmare of terror across the USSR. Stalin’s Great Purges executed Old Bolsheviks in Show Trials, devastated Red Army officers, unleashed Yezhov’s NKVD quotas, and drove millions into Siberian Gulags."
+      "style": "sharp, probing British documentary narrator spotlighting altered archival evidence, steady warm broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+          "label": "Party Leadership • 1920s",
+          "objectPosition": "52% 65%"
+        },
+        {
+          "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "label": "Stalin & NKVD Chief Yezhov • 1937",
+          "objectPosition": "50% 35%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "First came political defeat; next came total erasure. From Zinoviev and Kamenev to Bukharin and even NKVD chief Nikolai Yezhov, fallen figures were driven from power and airbrushed out of Soviet memory.",
+      "ttsText": "First came political defeat; next came total erasure. From Zinoviev and Kamenev to Bukharin and even N K V D chief Nikolai Yezhov, fallen figures were driven from power and airbrushed out of Soviet memory."
     },
     {
       "id": "b4",
-      "label": "4. Living & Working Conditions: Tow",
-      "eraBadge": "1924–1953",
-      "speaker": "Chronicle Lens",
+      "label": "4. Collectivisation & Famine",
+      "eraBadge": "COUNTRYSIDE • 1928–33",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
-      "image": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 45,
-      "text": "As giant works rose across the Soviet land in the 1930s, working families paid the daily price of growth. Behind loud boasts of shared progress, life tested whether citizens gained real comfort or faced harsher want."
+      "style": "grave, steady British female archivist contrasting propaganda posters with hidden famine reality, steady normal broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+          "label": "Collective Farm Poster • 1930s",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+          "label": "Kharkiv Famine • 1933",
+          "objectPosition": "50% 55%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "To feed industrial cities, Stalin smashed independent farming in 1929. Forced collectivisation hunted down kulaks, drove peasants to slaughter livestock, and unleashed catastrophic famine across Ukraine and Kazakhstan.",
+      "ttsText": "To feed industrial cities, Stalin smashed independent farming in nineteen twenty-nine. Forced collectivisation hunted down kulaks, drove peasants to slaughter livestock, and unleashed catastrophic famine across Ukraine and Kazakhstan."
     },
     {
       "id": "b5",
-      "label": "5. German Invasion & the Great Patr",
-      "eraBadge": "1939–Jun 1941",
+      "label": "5. Five-Year Plans",
+      "eraBadge": "INDUSTRY • 1928–41",
       "speaker": "Chronicle Lens",
       "voiceKey": "male_historian",
-      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
-      "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
-      "originX": 50,
-      "originY": 45,
-      "text": "At dawn on 22 June 1941, Hitler shattered the Nazi–Soviet Pact and hurled three million troops across Soviet borders. Disaster hit immediately—yet astonishing factory evacuation and fierce patriotic grit kept Moscow standing."
+      "style": "crisp, energetic British documentary narrator capturing relentless Soviet industrialisation, steady normal broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "label": "Dnieproges Hydro Dam • 1932",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+          "label": "Moscow Metro • 1935",
+          "objectPosition": "50% 46%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "Meanwhile Gosplan’s Five-Year Plans poured sweat into steelworks, giant dams like Dnieproges, and marble Moscow Metro stations—transforming an agrarian empire into an industrial giant in a single decade."
     },
     {
       "id": "b6",
-      "label": "6. Post-War Reconstruction, Control",
-      "eraBadge": "1946–1950",
-      "speaker": "Chronicle Lens",
+      "label": "6. Purges & Gulags",
+      "eraBadge": "GREAT TERROR • 1934–39",
+      "speaker": "Archivist Lens",
       "voiceKey": "female_historian",
-      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
-      "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
-      "objectPosition": "50% 45%",
-      "startScale": 1.45,
-      "scale": 1.2,
+      "style": "solemn, uncompromising British female archivist detailing the machinery of the Great Terror, steady normal broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+      "compareImages": [
+        {
+          "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+          "label": "NKVD Execution Order • Nov 1937",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+          "label": "White Sea Canal Gulag • 1930s",
+          "objectPosition": "50% 50%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.72,
+      "text": "After Sergei Kirov’s 1934 murder, the Great Terror gripped the nation. Show Trials condemned Old Bolsheviks, purges gutted Red Army officers, and NKVD quotas sent millions to die or labour inside Siberian Gulags.",
+      "ttsText": "After Sergei Kirov’s nineteen thirty-four murder, the Great Terror gripped the nation. Show Trials condemned Old Bolsheviks, purges gutted Red Army officers, and N K V D quotas sent millions to die or labour inside Siberian Gulags."
+    },
+    {
+      "id": "b7",
+      "label": "7. Cult, Schools & Queues",
+      "eraBadge": "SOVIET SOCIETY • 1930s",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, vivid British documentary narrator contrasting showcase parades with everyday hardship, steady broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+      "compareImages": [
+        {
+          "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+          "label": "Soviet Youth Parade • 1930s",
+          "objectPosition": "50% 42%"
+        },
+        {
+          "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
+          "label": "Kharkiv Shop Queue • 1932",
+          "objectPosition": "50% 55%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.14,
+      "text": "Censorship, rewritten history, and the Cult of Stalin filled schools and parades—while women entered factories in millions even as cramped barracks, harsh discipline, and everyday queues defined urban life."
+    },
+    {
+      "id": "b8",
+      "label": "8. Operation Barbarossa",
+      "eraBadge": "INVASION • JUNE 1941",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "urgent, dramatic British female archivist capturing sudden invasion and desperate evacuation, steady normal broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.08,
+      "scale": 1.24,
       "originX": 50,
-      "originY": 45,
-      "text": "Exhausted survivors hoped victory in May 1945 would soften Stalin’s iron grip. Instead, the Fourth Five-Year Plan rebuilt steelworks and atomic arms fast—while fresh censorship, Gulag arrests, and fear lasted until Stalin died in March 1953."
+      "originY": 48,
+      "cutMode": "hard",
+      "pauseAfterSec": 0.14,
+      "text": "At dawn on 22 June 1941, Hitler shattered the Nazi–Soviet Pact and hurled three million troops across Soviet borders. Disaster hit at once—yet hauling whole factories east behind the Urals kept Moscow standing.",
+      "ttsText": "At dawn on the twenty-second of June nineteen forty-one, Hitler shattered the Nazi–Soviet Pact and hurled three million troops across Soviet borders. Disaster hit at once—yet hauling whole factories east behind the Urals kept Moscow standing."
+    },
+    {
+      "id": "b9",
+      "label": "9. Stalingrad to Berlin",
+      "eraBadge": "TOTAL WAR • 1942–45",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, sober British documentary narrator honouring enormous wartime endurance and sacrifice, steady broadcast volume, zero whispering",
+      "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+      "compareImages": [
+        {
+          "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
+          "label": "Stalingrad Ruins • 1942",
+          "objectPosition": "50% 45%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+          "label": "Berlin Reichstag • June 1945",
+          "objectPosition": "50% 42%"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.8,
+      "text": "House-to-house endurance at Stalingrad and colossal tank battles at Kursk turned the Second World War. By May 1945, the Red Army stood over Berlin’s gutted Reichstag—at the cost of twenty-seven million Soviet lives.",
+      "ttsText": "House-to-house endurance at Stalingrad and colossal tank battles at Kursk turned the Second World War. By May nineteen forty-five, the Red Army stood over Berlin’s gutted Reichstag—at the cost of twenty-seven million Soviet lives."
+    },
+    {
+      "id": "b10",
+      "label": "10. Iron Grip Returns",
+      "eraBadge": "LATE STALINISM • 1945–53",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely focused British female archivist slowing down over near-silence, clear steady broadcast volume, zero whispering",
+      "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
+      "fit": "contain",
+      "objectPosition": "50% 48%",
+      "startScale": 0.96,
+      "scale": 1.04,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.85,
+      "text": "Exhausted survivors hoped victory would bring freedom. Instead, the Fourth Five-Year Plan rebuilt steelworks and atomic arms fast—while fresh censorship, purges, and fear lasted until Stalin died in March 1953.",
+      "ttsText": "Exhausted survivors hoped victory would bring freedom. Instead, the Fourth Five-Year Plan rebuilt steelworks and atomic arms fast—while fresh censorship, purges, and fear lasted until Stalin died in March nineteen fifty-three."
+    },
+    {
+      "id": "b11",
+      "label": "11. The Big Question",
+      "eraBadge": "1924–1953 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "male_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.52,
+      "scale": 1,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From Lenin’s death to superpower status in 1953—did Stalin secure Soviet survival mainly through rapid industrialisation, ruthless terror and control, or the wartime endurance of ordinary people? You decide.",
+      "ttsText": "From Lenin’s death to superpower status in nineteen fifty-three—did Stalin secure Soviet survival mainly through rapid industrialisation, ruthless terror and control, or the wartime endurance of ordinary people? You decide."
     }
   ]
 }

@@ -6,7 +6,7 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (1:54)",
+      "ctaLabel": "Unit Trailer · The Big Story (3:09)",
       "matchSourceIds": [
         "cie_russia_unit_cover"
       ],
@@ -14,20 +14,20 @@
       "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY C",
       "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
       "audio": "/audio/source_tours/cie_russia_unit_cover_voice.mp3",
-      "audioHash": "8d54b86da811",
+      "audioHash": "39754ed17e30",
       "scoreAudio": "/audio/source_tours/cie_russia_unit_cover_score.mp3",
-      "scoreHash": "f42ca4366ca4",
-      "credit": "Archival plates: Petrograd 1917, Red Army 1920, Lenin’s Funeral 1924, Soviet Marshals 1935, Kharkiv 1933 & Dnieproges 1932 (Public Domain, verified in Master Rights Register).",
-      "durationSec": 114.2,
+      "scoreHash": "6f438a9b19b4",
+      "credit": "Archival plates & state records: Snow Protest Banners, State Duma Admission Pass (1906), Women’s Day Petrograd (Mar 1917), Petrograd Soviet (1917), Cruiser Aurora & Izvestia Decree on Land (Oct 1917), Brest-Litovsk Map (1918), Red Army Poster (1920), Volga Famine (1921), Literacy Class (1920s), Kremlin Leadership & Stalin-Yezhov (1920s–37), Kolkhoz Poster (1930s), Kharkiv Famine (Alexander Wienerberger, 1933), Dnieproges Dam (1932), Moscow Metro (1935), NKVD Troika Order (Nov 1937) & White Sea Canal Gulag • Public Domain",
+      "durationSec": 188.6,
       "openingTitle": {
-        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1905–1941",
+        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY C • 1905–1941",
         "title": "Russia, 1905–41",
-        "subtitle": "From Tsarist autocracy and 1917 revolution to Civil War, terror, and Stalin’s superpower"
+        "subtitle": "From Tsarist autocracy and 1905 protest to 1917 revolution, Civil War, terror, and Stalin’s superpower"
       },
       "closingTitle": {
         "eyebrow": "DEPTH STUDY C • 1905–1941",
         "title": "How Russia overturned a Tsar—only to build a harsher totalitarian state",
-        "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+        "tagline": "Four Focus Points • 12 Lessons • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
@@ -55,117 +55,331 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Autocracy & 1905 (1905–1914)",
-          "eraBadge": "1905–1917",
+          "label": "1. Banners in the Snow",
+          "eraBadge": "1905–1941",
           "speaker": "Chronicle Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
-          "objectPosition": "50% 35%",
-          "startScale": 1.52,
+          "voiceKey": "male_historian",
+          "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "42% 48%",
+          "startScale": 2,
           "startSec": 0,
-          "speechStartSec": 2.2,
-          "speechEndSec": 21.15,
-          "durSec": 21.15,
+          "speechStartSec": 2.4,
+          "speechEndSec": 15.86,
+          "durSec": 15.86,
           "isPullBack": false,
-          "scale": 1.24,
-          "originX": 50,
-          "originY": 40,
-          "subtitle": "1905. Across a vast empire of wooden ploughs, secret police, and frozen streets, Tsar Nicholas II refused to share power—until war defeats and Bloody Sunday cracked Romanov rule wide open."
+          "scale": 1.68,
+          "originX": 42,
+          "originY": 48,
+          "subtitle": "Banners lifted above snow-covered streets, hungry families marching against an empire of secret police and wooden ploughs—the first tremors of a thirty-six-year upheaval."
         },
         {
           "id": "b2",
-          "label": "2. Two Revolutions (1917)",
-          "eraBadge": "1917",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
-          "objectPosition": "50% 35%",
-          "startScale": 1.5,
-          "startSec": 21.45,
-          "speechStartSec": 22,
-          "speechEndSec": 37.98,
-          "durSec": 16.53,
+          "label": "2. Autocracy & 1905",
+          "eraBadge": "TSARIST RULE • 1905–14",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
+              "label": "Russian Demonstrators • Snow March",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+              "label": "State Duma Pass • 1906",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 15.86,
+          "speechStartSec": 15.94,
+          "speechEndSec": 30.24,
+          "durSec": 14.38,
           "isPullBack": false,
-          "scale": 1.22,
+          "scale": 1,
           "originX": 50,
-          "originY": 40,
-          "subtitle": "In March 1917, women textile workers and mutinous troops ended three centuries of Romanovs in a single week. By November, Vladimir Lenin’s Bolsheviks seized Petrograd promising Peace, Bread, and Land."
+          "originY": 50,
+          "subtitle": "In 1905, war defeat and Bloody Sunday shook Tsar Nicholas II’s autocracy. His October Manifesto promised an elected Duma—yet Fundamental Laws and Stolypin’s repression soon clawed real power back."
         },
         {
           "id": "b3",
-          "label": "3. Civil War & NEP (1918–1924)",
-          "eraBadge": "1918–1924",
+          "label": "3. March 1917 & Dual Power",
+          "eraBadge": "REVOLUTION • SPRING 1917",
           "speaker": "Chronicle Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
-          "objectPosition": "50% 35%",
-          "startScale": 1.48,
-          "startSec": 38.28,
-          "speechStartSec": 38.83,
-          "speechEndSec": 56.54,
-          "durSec": 18.26,
+          "voiceKey": "male_historian",
+          "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+              "label": "Women’s Day March • Mar 1917",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+              "label": "Petrograd Soviet • 1917",
+              "objectPosition": "50% 45%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 30.32,
+          "speechStartSec": 30.38,
+          "speechEndSec": 50.15,
+          "durSec": 19.83,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 40,
-          "subtitle": "Brutal civil war pitted united Reds against divided Whites, crushing peasants under War Communism and famine—until the 1921 Kronstadt mutiny forced Lenin’s tactical retreat to the New Economic Policy."
+          "originY": 50,
+          "subtitle": "First World War slaughter, Rasputin’s scandal, and empty bakeries broke Romanov rule in March 1917. Power split between the weak Provisional Government and the Petrograd Soviet—until Lenin returned demanding Peace, Bread, and Land."
         },
         {
           "id": "b4",
-          "label": "4. Stalin Takes Power (1924–1929)",
-          "eraBadge": "1924–1929",
-          "speaker": "Chronicle Lens",
-          "voiceKey": "male_historian",
-          "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
-          "objectPosition": "50% 30%",
-          "startScale": 1.48,
-          "startSec": 56.84,
-          "speechStartSec": 57.39,
-          "speechEndSec": 74.66,
-          "durSec": 17.82,
+          "label": "4. Bolshevik Takeover",
+          "eraBadge": "NOV 1917",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
+              "label": "Cruiser Aurora • Nov 1917",
+              "objectPosition": "50% 52%"
+            },
+            {
+              "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+              "label": "Decree on Land • 1917",
+              "objectPosition": "50% 40%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 50.23,
+          "speechStartSec": 50.29,
+          "speechEndSec": 63.65,
+          "durSec": 13.42,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 35,
-          "subtitle": "When Lenin died in 1924, rivals dismissed Joseph Stalin as a dull clerk. Controlling party appointments as General Secretary, he defeated Trotsky, Zinoviev, Kamenev, and Bukharin to rule alone."
+          "originY": 50,
+          "subtitle": "In November 1917, Lenin and Trotsky’s Red Guards stormed Petrograd’s key posts and toppled Kerensky’s ministers—issuing immediate decrees on land, peace, and workers’ control."
         },
         {
           "id": "b5",
-          "label": "5. Purges & Famine (1929–1939)",
-          "eraBadge": "1929–1939",
+          "label": "5. Treaty & Civil War",
+          "eraBadge": "CIVIL WAR • 1918–21",
           "speaker": "Chronicle Lens",
-          "voiceKey": "female_historian",
-          "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
-          "objectPosition": "50% 40%",
-          "startScale": 1.42,
-          "startSec": 74.96,
-          "speechStartSec": 75.51,
-          "speechEndSec": 92.25,
-          "durSec": 17.29,
+          "voiceKey": "male_historian",
+          "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
+              "label": "Brest-Litovsk Losses • 1918",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+              "label": "Red Army Recruitment • 1920",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 63.73,
+          "speechStartSec": 63.79,
+          "speechEndSec": 74.51,
+          "durSec": 10.78,
           "isPullBack": false,
-          "scale": 1.18,
+          "scale": 1,
           "originX": 50,
-          "originY": 42,
-          "subtitle": "Forced collectivisation destroyed livestock and unleashed devastating famine across Ukraine and Kazakhstan. Soon Show Trials, NKVD execution quotas, and Arctic Gulags silenced millions in fear."
+          "originY": 50,
+          "subtitle": "The Treaty of Brest-Litovsk surrendered vast western lands to Germany, igniting a ferocious Civil War. Trotsky’s disciplined Red Army defeated divided White armies across central railways."
         },
         {
           "id": "b6",
-          "label": "6. Steel Giant & Paradox (1928–1941)",
-          "eraBadge": "1928–1941",
+          "label": "6. Famine & the NEP",
+          "eraBadge": "RETREAT • 1921–24",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/russia_soviet_union/l07_b2_war_communism_requisition.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l07_b2_war_communism_requisition.jpg",
+              "label": "Volga Famine • 1921",
+              "objectPosition": "45% 55%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
+              "label": "1920s Literacy Campaign",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.72,
+          "startSec": 74.59,
+          "speechStartSec": 74.65,
+          "speechEndSec": 89.93,
+          "durSec": 15.34,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "War Communism’s grain seizures and the 1921 Volga famine provoked the Kronstadt mutiny—forcing Lenin into the tactical New Economic Policy while literacy and social reforms spread."
+        },
+        {
+          "id": "b7",
+          "label": "7. Stalin Defeats Rivals",
+          "eraBadge": "SUCCESSION • 1924–29",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
-          "objectPosition": "50% 35%",
-          "startScale": 1.44,
-          "startSec": 92.55,
-          "speechStartSec": 93.1,
-          "speechEndSec": 110.66,
-          "durSec": 18.11,
+          "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+              "label": "Party Leadership • 1920s",
+              "objectPosition": "52% 65%"
+            },
+            {
+              "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+              "label": "Stalin & NKVD Chief Yezhov • 1937",
+              "objectPosition": "50% 35%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 90.1,
+          "speechStartSec": 90.65,
+          "speechEndSec": 107.1,
+          "durSec": 17,
           "isPullBack": false,
-          "scale": 1.18,
+          "scale": 1,
           "originX": 50,
-          "originY": 40,
-          "subtitle": "By 1941, Five-Year Plans raised Magnitogorsk, Dnieproges, and soaring literacy—yet autocracy, secret police, and exile had returned far harsher than under Nicholas II."
+          "originY": 50,
+          "subtitle": "After Lenin died in 1924, rivals underestimated General Secretary Joseph Stalin. Controlling party appointments, he suppressed Lenin’s Testament and defeated Trotsky, Zinoviev, Kamenev, and Bukharin to rule alone."
+        },
+        {
+          "id": "b8",
+          "label": "8. Collectivisation & Famine",
+          "eraBadge": "COUNTRYSIDE • 1928–34",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+              "label": "Collective Farm Poster • 1930s",
+              "objectPosition": "50% 45%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+              "label": "Kharkiv Famine • 1933",
+              "objectPosition": "50% 55%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 107.18,
+          "speechStartSec": 107.24,
+          "speechEndSec": 123.55,
+          "durSec": 16.37,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "From 1929, Stalin smashed peasant farming through forced collectivisation. Kulaks were deported or shot, livestock was slaughtered, and devastating famine swept Ukraine and Kazakhstan."
+        },
+        {
+          "id": "b9",
+          "label": "9. Five-Year Plans & Life",
+          "eraBadge": "INDUSTRY • 1928–41",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+              "label": "Dnieproges Hydro Dam • 1932",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+              "label": "Moscow Metro • 1935",
+              "objectPosition": "50% 46%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 123.63,
+          "speechStartSec": 123.69,
+          "speechEndSec": 137.49,
+          "durSec": 13.86,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Gosplan’s Five-Year Plans raised Magnitogorsk steelworks, Dnieproges power, marble Moscow Metro halls, and soaring literacy—even as cramped housing, strict quotas, and bread queues shaped daily life."
+        },
+        {
+          "id": "b10",
+          "label": "10. The Great Terror",
+          "eraBadge": "PURGES • 1934–39",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+          "compareImages": [
+            {
+              "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+              "label": "NKVD Execution Order • Nov 1937",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+              "label": "White Sea Canal Gulag • 1930s",
+              "objectPosition": "50% 50%"
+            }
+          ],
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "startSec": 137.97,
+          "speechStartSec": 138.29,
+          "speechEndSec": 161.17,
+          "durSec": 23.2,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Behind the Cult of Stalin and the 1936 Constitution lay terror: Moscow Show Trials, purged Red Army generals, NKVD troika verdicts stamped ‘To Be Shot’, and millions trapped in Arctic Gulags."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1905–1941 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "50% 52%",
+          "startScale": 1.54,
+          "startSec": 161.47,
+          "speechStartSec": 162.02,
+          "speechEndSec": 185.07,
+          "durSec": 23.6,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "By 1941, Russia was a formidable industrial giant—yet autocracy, secret police, and exile had returned far harsher than under Nicholas II. Did revolution transform Russia for the better, or rebuild tyranny on a deadlier scale? You decide."
         }
       ]
     },

@@ -33,15 +33,20 @@ function stripHtml(s) {
 }
 
 function splitSentences(txt) {
-  return stripHtml(txt).split(/(?<=[.!?])\s+/).map((x) => x.trim()).filter(Boolean);
+  const safe = stripHtml(txt)
+    .replace(/(\d)\.(\d)/g, '$1\u0000$2')
+    .replace(/\b([ap])\.\s*(m)\./gi, '$1\u0000$2\u0000')
+    .replace(/\b([A-Z])\.\s+(?=[A-Z])/g, '$1\u0000 ');
+  return safe.split(/(?<=[.!?])\s+/).map((x) => x.replace(/\u0000/g, '.').trim()).filter(Boolean);
 }
 
 function shortSpoken(txt, maxWords = 20) {
   const sents = splitSentences(txt);
   const pick = sents[0] || '';
-  const words = pick.split(/\s+/);
-  if (words.length <= maxWords) return pick;
-  return words.slice(0, maxWords).join(' ').replace(/[,;:—–-]+$/, '') + '.';
+  if (!pick) return '';
+  if (pick.split(/\s+/).length <= maxWords) return pick;
+  // Never chop sentences mid-clause; keep the full sentence intact.
+  return pick;
 }
 
 function applyPhonetics(raw) {
@@ -86,15 +91,26 @@ const lessons = UNIT.lessons.map((l, idx) => {
   const visSrc = (l.sources || []).filter((s) => s.image);
   const b7Image = visSrc[0]?.image || blks[4]?.image || l.banner_image;
 
-  const shortWords = (s, n) => stripHtml(s).split(/\s+/).slice(0, n).join(' ').replace(/[,;:—–-]+$/, '');
+  const shortWords = (s, n) => {
+    let out = stripHtml(s).split(/\s+/).slice(0, n).join(' ').replace(/[,;:—–-]+$/, '').trim();
+    while (/\s+(?:&|and|or|but|the|a|an|of|in|on|at|to|for|with|by|from|into)$/i.test(out) && out.includes(' ')) {
+      out = out.replace(/\s+\S+$/, '').trim();
+    }
+    return out;
+  };
+  const dateTag = (b) => {
+    const d = stripHtml(b?.date || '').replace(/\.$/, '');
+    const t = stripHtml(b?.tag || '');
+    return d && t ? `${d} · ${t}` : (d || t || l.prefix);
+  };
 
   const graphics = [
-    gPair(l.prefix, blks[0]?.date || '1919–41', { kicker: 'STAGE 1', title: shortWords(blks[0]?.title, 4), sub: shortWords(blks[0]?.trigger || blks[0]?.title, 4), tone: 'blue' }, '→', { kicker: 'KEY SHIFT', title: shortWords(blks[2]?.title, 4), sub: shortWords(blks[2]?.trigger || blks[2]?.title, 4), tone: 'gold' }),
-    gHeroBullets(blks[1]?.date || '', l.prefix, 'STAGE 2', shortWords(blks[1]?.tag || 'FOCUS', 2), shortWords(blks[1]?.title, 4), 'blue', blks.slice(0, 3).map((b) => `**${shortWords(b.title, 3)}** — ${shortWords(b.trigger, 3)}`)),
-    gHeroBullets(blks[2]?.date || '', l.prefix, 'TURNING POINT', shortWords(blks[2]?.tag || 'SHIFT', 2), shortWords(blks[2]?.title, 4), 'gold', blks.slice(1, 4).map((b) => `**${shortWords(b.title, 3)}** — ${shortWords(b.trigger, 3)}`)),
-    gHeroBullets(blks[3]?.date || '', l.prefix, 'CONSEQUENCE', shortWords(blks[3]?.tag || 'IMPACT', 2), shortWords(blks[3]?.title, 4), 'red', blks.slice(2, 5).map((b) => `**${shortWords(b.title, 3)}** — ${shortWords(b.trigger, 3)}`)),
-    gStrip3('Core Chain', l.prefix, blks.slice(0, 3).map((b, bi) => ({ label: `STEP ${bi + 1}`, title: shortWords(b.title, 3), sub: shortWords(b.trigger, 3), tone: ['blue', 'gold', 'red'][bi] }))),
-    gVerdict3(`${l.prefix} Verdict`, l.prefix, blks.slice(2, 5).map((b, bi) => ({ kicker: b.date || `PT ${bi + 1}`, title: shortWords(b.title, 3), sub: shortWords(b.trigger, 3), tone: ['blue', 'gold', 'red'][bi] }))),
+    gPair(l.prefix, blks[0]?.date || '1919–41', { kicker: 'STAGE 1', title: shortWords(blks[0]?.title, 6), sub: dateTag(blks[0]), tone: 'blue' }, '→', { kicker: 'KEY SHIFT', title: shortWords(blks[2]?.title, 6), sub: dateTag(blks[2]), tone: 'gold' }),
+    gHeroBullets(blks[1]?.date || '', l.prefix, 'STAGE 2', shortWords(blks[1]?.tag || 'FOCUS', 2), shortWords(blks[1]?.title, 6), 'blue', blks.slice(0, 3).map((b) => `**${shortWords(b.title, 5)}** — ${stripHtml(b.date || b.tag || '').replace(/\.$/, '')}`)),
+    gHeroBullets(blks[2]?.date || '', l.prefix, 'TURNING POINT', shortWords(blks[2]?.tag || 'SHIFT', 2), shortWords(blks[2]?.title, 6), 'gold', blks.slice(1, 4).map((b) => `**${shortWords(b.title, 5)}** — ${stripHtml(b.date || b.tag || '').replace(/\.$/, '')}`)),
+    gHeroBullets(blks[3]?.date || '', l.prefix, 'CONSEQUENCE', shortWords(blks[3]?.tag || 'IMPACT', 2), shortWords(blks[3]?.title, 6), 'red', blks.slice(2, 5).map((b) => `**${shortWords(b.title, 5)}** — ${stripHtml(b.date || b.tag || '').replace(/\.$/, '')}`)),
+    gStrip3('Core Chain', l.prefix, blks.slice(0, 3).map((b, bi) => ({ label: `STEP ${bi + 1}`, title: shortWords(b.title, 5), sub: stripHtml(b.date || b.tag || '').replace(/\.$/, ''), tone: ['blue', 'gold', 'red'][bi] }))),
+    gVerdict3(`${l.prefix} Verdict`, l.prefix, blks.slice(2, 5).map((b, bi) => ({ kicker: b.date || `PT ${bi + 1}`, title: shortWords(b.title, 5), sub: stripHtml(b.connective || dateTag(b)), tone: ['blue', 'gold', 'red'][bi] }))),
   ];
 
   // Build 10 crisp beats: b0 opener, b1–b5 the 5 narrative blocks (distinct images!), b6 insight, b7 synthesis w/ compareImages, b8 verdict, b9 takeaway
@@ -212,7 +228,7 @@ const lessons = UNIT.lessons.map((l, idx) => {
   return {
     lessonId: l.id,
     num,
-    shortTitle: cleanTitle,
+    shortTitle: cleanTitle.replace(/\s*\((?:c\.?\s*)?\d{4}(?:[–-](?:c\.?\s*)?\d{2,4})?\)\s*$/i, '').trim(),
     takeaway: shortSpoken(l.visual_story_sheet?.takeaway || l.enquiry, 26),
     cover: {
       title: l.enquiry,

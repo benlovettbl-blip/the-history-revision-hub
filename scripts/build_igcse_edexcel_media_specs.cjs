@@ -132,7 +132,15 @@ const unit = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', `${UNIT_ID}.json
 const rightsDb = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts', 'master_rights_database.json'), 'utf8'));
 
 function stripHtml(s) {
-  return String(s || '').replace(/<[^>]+>/g, ' ').replace(/\[\d+\.\d+\]/g, ' ').replace(/\s+/g, ' ').trim();
+  return String(s || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\[\d+\.\d+\]/g, ' ')
+    .replace(/\s+([,.;:!?])/g, '$1')
+    .replace(/\(\s+/g, '(')
+    .replace(/\s+\)/g, ')')
+    .replace(/"\s+([^"]+?)\s+"/g, '"$1"')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 function cleanBoard(s) {
   return String(s || '')
@@ -145,15 +153,23 @@ function existsPublic(webPath) {
   return Boolean(webPath && fs.existsSync(path.join(ROOT, 'public', webPath.replace(/^\//, ''))));
 }
 function splitSentences(text, maxWords = 26) {
-  const sents = stripHtml(text).match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [stripHtml(text)];
+  const safe = stripHtml(text)
+    .replace(/(\d)\.(\d)/g, '$1\u0000$2')
+    .replace(/\b([ap])\.\s*(m)\./gi, '$1\u0000$2\u0000')
+    .replace(/\b([A-Z])\.\s+(?=[A-Z])/g, '$1\u0000 ');
+  const sents = safe.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [safe];
   const out = [];
   for (let s of sents) {
-    s = s.trim();
+    s = s.replace(/\u0000/g, '.').trim();
     if (!s) continue;
     const words = s.split(/\s+/);
-    if (words.length <= maxWords) out.push(s);
-    else {
-      out.push(words.slice(0, maxWords - 1).join(' ').replace(/[,;:\-–]+$/, '') + '.');
+    if (words.length <= maxWords) {
+      out.push(s);
+    } else {
+      // Never truncate mid-clause: split on a natural clause delimiter or keep the full sentence intact.
+      const clauses = s.split(/(?<=[;—–:])\s+|,\s+(?=(?:and|but|yet|while|so|which|where|before|after|leaving|forcing|turning|sparking|causing)\b)/i).map((c) => c.trim()).filter(Boolean);
+      if (clauses.length >= 2) out.push(...clauses);
+      else out.push(s);
     }
   }
   return out;
@@ -243,34 +259,41 @@ const cinemaLessons = unit.lessons.map((l, idx) => {
     return { b, first, second };
   });
 
-  // Structured dual-coding graphics (pair[0..4] + verdict3[5]) matching igcse_edexcel_germany schema
+  // Structured dual-coding graphics (pair[0..4] + verdict3[5]) with complete, unchopped phrases
   const TONES = ['red', 'blue', 'gold'];
-  const graphics = stagePairs.map(({ b, first, second }, si) => ({
-    type: 'pair',
-    badge: shortPhrase(b.tag || l.prefix, 18),
-    date: shortPhrase(b.date || M.period, 16),
-    top: {
-      kicker: `STAGE ${si + 1} · CAUSE`,
-      title: shortPhrase(b.trigger || b.title, 24),
-      sub: shortPhrase(b.desc || first, 44),
-      tone: TONES[si % 3],
-    },
-    connector: '→',
-    bottom: {
-      kicker: 'IMPACT',
-      title: shortPhrase(b.title, 24),
-      sub: shortPhrase(b.connective || second, 44),
-      tone: TONES[(si + 1) % 3],
-    },
-  }));
+  const fullClean = (s) => cleanBoard(stripHtml(s || '')).replace(/[.!?]+$/, '').trim();
+  const completeLine = (s) => cleanBoard(stripHtml(s || '')).trim();
+  const graphics = stagePairs.map(({ b }, si) => {
+    const nextB = stagePairs[si + 1]?.b;
+    const topTitle = shortPhrase(b.title, 42);
+    const bottomTitle = nextB ? shortPhrase(nextB.title, 42) : 'Long-Term Outcome';
+    return {
+      type: 'pair',
+      badge: shortPhrase(b.tag || l.prefix, 22).toUpperCase(),
+      date: cleanBoard(b.date || M.period).replace(/\.$/, ''),
+      top: {
+        kicker: `STAGE ${si + 1} · CAUSE`,
+        title: topTitle,
+        sub: completeLine(b.question || b.desc || b.title),
+        tone: TONES[si % 3],
+      },
+      connector: '→',
+      bottom: {
+        kicker: si === 4 ? 'OUTCOME' : 'LEADS TO',
+        title: bottomTitle.toLowerCase() === topTitle.toLowerCase() ? `${shortPhrase(b.tag || 'Key', 18)} Impact` : bottomTitle,
+        sub: completeLine(b.connective || (si === 4 ? l.visual_story_sheet?.takeaway : (nextB?.question || nextB?.desc || ''))),
+        tone: TONES[(si + 1) % 3],
+      },
+    };
+  });
   graphics.push({
     type: 'verdict3',
     badge: `${l.prefix} Summary`,
-    date: shortPhrase(stagePairs[4]?.b?.date || M.period, 16),
+    date: cleanBoard(stagePairs[4]?.b?.date || M.period).replace(/\.$/, ''),
     cards: [
-      { kicker: 'TRIGGER', title: shortPhrase(stagePairs[0]?.b?.title || 'Opening Crisis', 20), sub: shortPhrase(stagePairs[0]?.b?.desc || l.enquiry, 38), tone: 'blue' },
-      { kicker: 'TURNING POINT', title: shortPhrase(stagePairs[2]?.b?.title || 'Key Shift', 20), sub: shortPhrase(stagePairs[2]?.b?.desc || l.title, 38), tone: 'red' },
-      { kicker: 'KEY OUTCOME', title: shortPhrase(stagePairs[4]?.b?.title || 'Long-Term Impact', 20), sub: shortPhrase(l.visual_story_sheet?.takeaway || stagePairs[4]?.b?.desc || l.enquiry, 38), tone: 'gold' },
+      { kicker: 'TRIGGER', title: shortPhrase(stagePairs[0]?.b?.title || 'Opening Crisis', 32), sub: completeLine(stagePairs[0]?.b?.connective || stagePairs[0]?.b?.question || l.enquiry), tone: 'blue' },
+      { kicker: 'TURNING POINT', title: shortPhrase(stagePairs[2]?.b?.title || 'Key Shift', 32), sub: completeLine(stagePairs[2]?.b?.connective || stagePairs[2]?.b?.question || l.title), tone: 'red' },
+      { kicker: 'KEY OUTCOME', title: shortPhrase(stagePairs[4]?.b?.title || 'Long-Term Impact', 32), sub: completeLine(l.visual_story_sheet?.takeaway || stagePairs[4]?.b?.connective || l.enquiry), tone: 'gold' },
     ],
   });
 
@@ -296,7 +319,7 @@ const cinemaLessons = unit.lessons.map((l, idx) => {
     const im = imgObj?.image || fallbackCover;
     return {
       id, label, speaker: voice.speaker, voiceKey: voice.voiceKey, style: voice.style,
-      image: im, caption: imgObj?.caption || cleanBoard(stripHtml(l.banner?.caption || l.title)).slice(0, 140),
+      image: im, caption: imgObj?.caption || cleanBoard(stripHtml(l.banner?.caption || l.title)),
       sourceTag: cleanBoard(tag).slice(0, 22).toUpperCase(),
       sourceMeta: /atlas|svg/i.test(im) ? 'HistoryStep Cartography' : 'Archival Photo · Verified Rights',
       graphicIdx: gIdx, scale, originX: 50, originY: 45, isPullBack: id === 'b9',
@@ -306,16 +329,16 @@ const cinemaLessons = unit.lessons.map((l, idx) => {
   };
 
   const b0Text = `${splitSentences(l.prologue || l.enquiry, 22).slice(0, 2).join(' ')}`.replace(/\s+/g, ' ').trim();
-  const heroObj = { image: fallbackCover, caption: cleanBoard(stripHtml(l.banner?.caption || l.title)).slice(0, 140) };
-  beats.push(mkBeat('b0', `1. ${l.title.replace(/^KT\s*\d+\.\d+:\s*/, '').slice(0, 28)}`, mainVoice, heroObj, 0, 1, l.prefix, b0Text));
-  beats.push(mkBeat('b1', `2. ${stagePairs[0].b.title.slice(0, 26)}`, mainVoice, pickUniqueMid(stagePairs[0].b.image, 0), 0, 1.35, stagePairs[0].b.date || l.prefix, stagePairs[0].first));
+  const heroObj = { image: fallbackCover, caption: cleanBoard(stripHtml(l.banner?.caption || l.title)) };
+  beats.push(mkBeat('b0', `1. ${shortPhrase(l.title.replace(/^KT\s*\d+\.\d+:\s*/, ''), 32)}`, mainVoice, heroObj, 0, 1, l.prefix, b0Text));
+  beats.push(mkBeat('b1', `2. ${shortPhrase(stagePairs[0].b.title, 30)}`, mainVoice, pickUniqueMid(stagePairs[0].b.image, 0), 0, 1.35, stagePairs[0].b.date || l.prefix, stagePairs[0].first));
   beats.push(mkBeat('b2', '3. Key Pressure', altVoice, pickUniqueMid(null, 1), 0, 1.12, 'CONTEXT', stagePairs[0].second));
-  beats.push(mkBeat('b3', `4. ${stagePairs[1].b.title.slice(0, 26)}`, altVoice, pickUniqueMid(stagePairs[1].b.image, 2), 1, 1.3, stagePairs[1].b.date || l.prefix, stagePairs[1].first));
-  beats.push(mkBeat('b4', `5. ${stagePairs[2].b.title.slice(0, 26)}`, mainVoice, pickUniqueMid(stagePairs[2].b.image, 3), 2, 1.3, stagePairs[2].b.date || l.prefix, stagePairs[2].first));
+  beats.push(mkBeat('b3', `4. ${shortPhrase(stagePairs[1].b.title, 30)}`, altVoice, pickUniqueMid(stagePairs[1].b.image, 2), 1, 1.3, stagePairs[1].b.date || l.prefix, stagePairs[1].first));
+  beats.push(mkBeat('b4', `5. ${shortPhrase(stagePairs[2].b.title, 30)}`, mainVoice, pickUniqueMid(stagePairs[2].b.image, 3), 2, 1.3, stagePairs[2].b.date || l.prefix, stagePairs[2].first));
   beats.push(mkBeat('b5', '6. Turning Point', mainVoice, pickUniqueMid(null, 4), 2, 1.12, 'IMPACT', stagePairs[2].second));
-  beats.push(mkBeat('b6', `7. ${stagePairs[3].b.title.slice(0, 26)}`, altVoice, pickUniqueMid(stagePairs[3].b.image, 5), 3, 1.3, stagePairs[3].b.date || l.prefix, stagePairs[3].first));
+  beats.push(mkBeat('b6', `7. ${shortPhrase(stagePairs[3].b.title, 30)}`, altVoice, pickUniqueMid(stagePairs[3].b.image, 5), 3, 1.3, stagePairs[3].b.date || l.prefix, stagePairs[3].first));
   beats.push(mkBeat('b7', '8. Escalation', altVoice, pickUniqueMid(null, 6), 3, 1.12, 'CONSEQUENCE', stagePairs[3].second));
-  beats.push(mkBeat('b8', `9. ${stagePairs[4].b.title.slice(0, 26)}`, mainVoice, pickUniqueMid(stagePairs[4].b.image, 7), 4, 1.3, stagePairs[4].b.date || l.prefix, stagePairs[4].first));
+  beats.push(mkBeat('b8', `9. ${shortPhrase(stagePairs[4].b.title, 30)}`, mainVoice, pickUniqueMid(stagePairs[4].b.image, 7), 4, 1.3, stagePairs[4].b.date || l.prefix, stagePairs[4].first));
   const lastWords = `${cleanBoard(l.visual_story_sheet?.takeaway || stagePairs[4].second)} Keep that turning point sharp for your Pearson Edexcel exam answers.`;
   beats.push(mkBeat('b9', '10. Exam Takeaway', mainVoice, heroObj, 5, 1.0, 'TAKEAWAY', lastWords, 0.25));
 
@@ -329,7 +352,7 @@ const cinemaLessons = unit.lessons.map((l, idx) => {
   return {
     lessonId: l.id,
     num: lNum,
-    shortTitle: l.title.replace(/^KT\s*\d+\.\d+:\s*/, '').slice(0, 42),
+    shortTitle: shortPhrase(l.title.replace(/^KT\s*\d+\.\d+:\s*/, '').replace(/\s*\((?:c\.?\s*)?\d{4}(?:[–-](?:c\.?\s*)?\d{2,4})?\)\s*$/i, ''), 58),
     takeaway: cleanBoard(l.visual_story_sheet?.takeaway || l.enquiry),
     cover: {
       title: cleanBoard(l.title.replace(/^KT\s*\d+\.\d+:\s*/, '')),

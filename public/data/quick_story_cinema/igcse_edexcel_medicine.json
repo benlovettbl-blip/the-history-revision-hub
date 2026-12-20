@@ -5,7 +5,7 @@
     {
       "lessonId": "lesson_1",
       "num": 1,
-      "shortTitle": "Barriers to Progress, Miasma & Simpson’s C",
+      "shortTitle": "Barriers to Progress, Miasma & Simpson’s Chloroform",
       "takeaway": "In 1848, miasma beliefs, pain, and sepsis blocked progress until Simpson introduced chloroform.",
       "cover": {
         "title": "Barriers to Progress, Miasma & Simpson’s Chloroform (1847–1860)",
@@ -23,15 +23,15 @@
           "date": "1846–1848",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "In 1800, surgery",
-            "sub": "In 1800, surgery remained a grim race",
+            "title": "Three Surgical Barriers & Early",
+            "sub": "Why did early anaesthetics like nitrous oxide and ether have major flaws?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Three Surgical Barriers",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Simpson, Chloroform, Greener & Victoria",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -41,15 +41,15 @@
           "date": "1847–1853",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "In November 1847,",
-            "sub": "In November 1847, Edinburgh professor James",
+            "title": "Simpson, Chloroform, Greener & Victoria",
+            "sub": "How did Simpson, Snow, and Queen Victoria establish chloroform, and what followed?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Simpson, Chloroform,",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Joseph Lister & Carbolic Acid Antiseptics",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -59,15 +59,15 @@
           "date": "1865–1867",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "The breakthrough",
-            "sub": "The breakthrough against infection came",
+            "title": "Joseph Lister & Carbolic Acid Antiseptics",
+            "sub": "How did Joseph Lister apply Germ Theory to create antiseptic surgery in 1865?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Joseph Lister &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Opposition to Joseph Lister’s Methods",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -77,15 +77,15 @@
           "date": "1867–1875",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Despite publishing",
-            "sub": "Despite publishing dramatic survival",
+            "title": "Opposition to Joseph Lister’s Methods",
+            "sub": "Why did many British surgeons initially oppose Lister’s antiseptic methods?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Opposition to Joseph",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Aseptic Operating Theatres & Women Doctors",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -95,15 +95,15 @@
           "date": "1880s–1890s",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "By the 1880s, Lister’s",
-            "sub": "By the 1880s, Lister’s chemical sprays",
+            "title": "Aseptic Operating Theatres & Women Doctors",
+            "sub": "How did surgery evolve from Lister’s antiseptics to aseptic theatres by 1900?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Aseptic Operating",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -114,20 +114,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Three Surgical",
-              "sub": "In 1800, surgery remained a grim race",
+              "title": "Three Surgical Barriers & Early",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Joseph Lister &",
-              "sub": "The breakthrough against infection",
+              "title": "Joseph Lister & Carbolic Acid",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Aseptic Operating",
-              "sub": "In 1848, miasma beliefs, pain, and",
+              "title": "Aseptic Operating Theatres",
+              "sub": "In 1848, miasma beliefs, pain, and sepsis blocked progress until Simpson introduced chloroform.",
               "tone": "gold"
             }
           ]
@@ -156,11 +156,11 @@
         },
         {
           "id": "b1",
-          "label": "2. Three Surgical Barriers & ",
+          "label": "2. Three Surgical Barriers & Early",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
-          "caption": "Scottish surgeon Robert Liston (1794–1847), famous for ultra-fast amputations and Britain’s first public operation using ether in December 1",
+          "caption": "Scottish surgeon Robert Liston (1794–1847), famous for ultra-fast amputations and Britain’s first public operation using ether in December 1846 (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "1846–1848",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -180,7 +180,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l09_b2_simpson_chloroform_1847.jpg",
-          "caption": "James Simpson and his assistants discovering chloroform’s knockout effect around his Edinburgh dining table in November 1847 (Wellcome Colle",
+          "caption": "James Simpson and his assistants discovering chloroform’s knockout effect around his Edinburgh dining table in November 1847 (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -192,11 +192,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In 1799, chemist Humphry Davy noted that nitrous oxide (\"laughing gas\") dulled toothache, yet proved too weak for amputations. Help arrived from America in 1846 through ether ."
+          "subtitle": "In 1799, chemist Humphry Davy noted that nitrous oxide (\"laughing gas\") dulled toothache, yet proved too weak for amputations. Help arrived from America in 1846 through ether."
         },
         {
           "id": "b3",
-          "label": "4. Simpson, Chloroform, Green",
+          "label": "4. Simpson, Chloroform, Greener",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l09_b3_lister_carbolic_spray.jpg",
@@ -212,27 +212,27 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform . Smooth and non-flammable, chloroform spread quickly."
+          "subtitle": "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform. Smooth and non-flammable, chloroform spread quickly."
         },
         {
           "id": "b4",
-          "label": "5. Joseph Lister & Carbolic A",
+          "label": "5. Joseph Lister & Carbolic Acid",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
-          "caption": "Joseph Lister’s brass steam carbolic acid spray apparatus (\"the donkey engine\"), which soaked surgeons’ faces and hands in stinging chemical",
+          "caption": "Joseph Lister’s brass steam carbolic acid spray apparatus (\"the donkey engine\"), which soaked surgeons’ faces and hands in stinging chemical mist (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "1865–1867",
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 50.31,
-          "durSec": 14.04,
+          "durSec": 15.46,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "The breakthrough against infection came from Glasgow surgeon Joseph Lister . Appalled that nearly half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory and realised invisible microbes rotted."
+          "subtitle": "The breakthrough against infection came from Glasgow surgeon Joseph Lister. Nearly half his amputation patients died of gangrene. Reading Pasteur’s 1861 Germ Theory, Lister realised invisible microbes rotted wounds just like beer."
         },
         {
           "id": "b5",
@@ -240,39 +240,39 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b5_aseptic_theatre_1890s.jpg",
-          "caption": "Nurses in Aseptic Operating Theatre D at St Bartholomew’s Hospital, London (c. 1899)—note the white washable tiles, metal table, and giant s",
+          "caption": "Nurses in Aseptic Operating Theatre D at St Bartholomew’s Hospital, London (c. 1899)—note the white washable tiles, metal table, and giant steam steriliser at right (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 64.35,
+          "startSec": 65.77,
           "durSec": 13.29,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Knowing towns sprayed carbolic acid onto sewage, Lister tested it as a surgical antiseptic . In August 1865, eleven-year-old Jamie Greenlees arrived with a crushed leg bone poking through filthy skin."
+          "subtitle": "Knowing towns sprayed carbolic acid onto sewage, Lister tested it as a surgical antiseptic. In August 1865, eleven-year-old Jamie Greenlees arrived with a crushed leg bone poking through filthy skin."
         },
         {
           "id": "b6",
-          "label": "7. Opposition to Joseph Liste",
+          "label": "7. Opposition to Joseph Lister’s",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l09_s1_queen_victoria.jpg",
-          "caption": "Queen Victoria (reigned 1837–1901), whose public praise of \"blessed chloroform\" during the 1853 birth of Prince Leopold ended religious and ",
+          "caption": "Official Victorian royal portrait of Queen Victoria (c. 1859, after Winterhalter).",
           "sourceTag": "1867–1875",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 77.64,
+          "startSec": 79.06,
           "durSec": 14.65,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery."
+          "subtitle": "Despite publishing dramatic survival numbers in The Lancet, Lister met fierce opposition to Lister across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery."
         },
         {
           "id": "b7",
@@ -280,12 +280,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/ki_elizabeth_garrett_anderson.jpg",
-          "caption": "Dr Elizabeth Garrett Anderson (1836–1917), who qualified through the Society of Apothecaries in 1865 after male medical schools barred women",
+          "caption": "Victorian studio portrait photograph of Elizabeth Garrett Anderson, c. 1870s (Wikimedia Commons / Public Domain).",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 92.29,
+          "startSec": 93.71,
           "durSec": 8.49,
           "isPullBack": false,
           "scale": 1.12,
@@ -305,14 +305,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 100.78,
+          "startSec": 102.2,
           "durSec": 17.04,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery , keeping all germs out before cutting began. In 1886, German surgeon Ernst von Bergmann introduced steam sterilisers to boil every metal instrument and dressing completely germ-free."
+          "subtitle": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery, keeping all germs out before cutting began. In 1886, German surgeon Ernst von Bergmann introduced steam sterilisers to boil every metal instrument and dressing completely germ-free."
         },
         {
           "id": "b9",
@@ -325,7 +325,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 117.82,
+          "startSec": 119.24,
           "durSec": 10.94,
           "isPullBack": true,
           "scale": 1,
@@ -371,13 +371,13 @@
       "lessonNum": 1,
       "lessonCode": "KT 1.1",
       "ktBadge": "KT 1.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l01_cinema.mp3?v=785e3b16",
-      "durationSec": 128.8
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l01_cinema.mp3?v=a94604f7",
+      "durationSec": 130.2
     },
     {
       "lessonId": "lesson_2",
       "num": 2,
-      "shortTitle": "Florence Nightingale, Nursing & Chadwick’s",
+      "shortTitle": "Florence Nightingale, Nursing & Chadwick’s Early Reforms",
       "takeaway": "Florence Nightingale’s clean wards, trained nurses, and Chadwick’s reports sparked early reform.",
       "cover": {
         "title": "Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
@@ -395,15 +395,15 @@
           "date": "1848–1850",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "In early",
-            "sub": "In early nineteenth-century Britain,",
+            "title": "Pauper Hospital Squalor and Pre-Modern",
+            "sub": "Why were early Victorian hospital wards notorious death traps?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Pauper Hospital Squalor",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Florence Nightingale at Scutari",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -413,15 +413,15 @@
           "date": "1854–1856",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Pressure to reform",
-            "sub": "Pressure to reform hospital care grew after",
+            "title": "Florence Nightingale at Scutari",
+            "sub": "How did Nightingale use her 1854–56 experience to push hospital reform in Britain?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Florence Nightingale at",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Notes on Nursing and Statistical Reform",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -431,15 +431,15 @@
           "date": "1859",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Returning home a",
-            "sub": "Returning home a national hero, Nightingale",
+            "title": "Notes on Nursing and Statistical Reform",
+            "sub": "Why did Nightingale’s belief in miasma still produce effective hygiene?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Notes on Nursing and",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The Pavilion Plan: Revolutionising",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -449,15 +449,15 @@
           "date": "1860s",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "In 1859, Nightingale's",
-            "sub": "In 1859, Nightingale's second book, Notes",
+            "title": "The Pavilion Plan: Revolutionising",
+            "sub": "How did the pavilion plan prevent cross-infection between wards?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Pavilion Plan:",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Professional Nurse Training and Mary",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -467,15 +467,15 @@
           "date": "1860–1890s",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "In 1860 , Nightingale",
-            "sub": "In 1860 , Nightingale turned nursing into a",
+            "title": "Professional Nurse Training and Mary",
+            "sub": "How did the Nightingale School transform nursing and hospitals across Britain?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Professional Nurse",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -486,20 +486,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Pauper Hospital",
-              "sub": "In early nineteenth-century Britain,",
+              "title": "Pauper Hospital Squalor",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
               "title": "Notes on Nursing",
-              "sub": "Returning home a national hero,",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Professional Nurse",
-              "sub": "Florence Nightingale’s clean wards,",
+              "title": "Professional Nurse Training",
+              "sub": "Florence Nightingale’s clean wards, trained nurses, and Chadwick’s reports sparked early reform.",
               "tone": "gold"
             }
           ]
@@ -508,7 +508,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Florence Nightingale, Nursin",
+          "label": "1. Florence Nightingale, Nursing",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
@@ -528,11 +528,11 @@
         },
         {
           "id": "b1",
-          "label": "2. Pauper Hospital Squalor an",
+          "label": "2. Pauper Hospital Squalor and",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/pre_nightingale_ward.jpg",
-          "caption": "Early Nineteenth-Century Hospital Ward (Middlesex Hospital, London, Rowlandson & Pugin, 1808): Before Nightingale’s nursing and pavilion ref",
+          "caption": "Early Nineteenth-Century Hospital Ward (Middlesex Hospital, London, Rowlandson & Pugin, 1808): Before Nightingale’s nursing and pavilion reforms, urban voluntary hospitals lacked trained nursing standards, systematic cross-ventilation, and aseptic isolation.",
           "sourceTag": "1848–1850",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -552,7 +552,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l3_b1_scutari_ward_simpson.jpg",
-          "caption": "One of the Wards of the Hospital at Scutari (Tinted lithograph by William Simpson, 21 April 1856, Wellcome Collection M0007724): Following F",
+          "caption": "One of the Wards of the Hospital at Scutari (Tinted lithograph by William Simpson, 21 April 1856, Wellcome Collection M0007724): Following Florence Nightingale’s sanitary reforms and the Sanitary Commission’s flushing of the sewers, casualties lay in spaced iron bedsteads inside bright, scrubbed, cross-ventilated wards.",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -568,11 +568,11 @@
         },
         {
           "id": "b3",
-          "label": "4. Florence Nightingale at Sc",
+          "label": "4. Florence Nightingale at Scutari",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/nightingale_reforms_museum.jpg",
-          "caption": "First Edition Title Page of Notes on Nursing: What It Is, and What It Is Not (Harrison, London, December 1859): Selling tens of thousands of",
+          "caption": "First Edition Title Page of Notes on Nursing: What It Is, and What It Is Not (Harrison, London, December 1859): Selling tens of thousands of copies across Britain, Nightingale’s practical handbook championed pure air, pure water, efficient drainage, cleanliness, and natural daylight.",
           "sourceTag": "1854–1856",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
@@ -588,11 +588,11 @@
         },
         {
           "id": "b4",
-          "label": "5. Notes on Nursing and Stati",
+          "label": "5. Notes on Nursing and Statistical",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l3_b3_st_thomas_pavilion.jpg",
-          "caption": "The Pavilion Plan Realised — New St Thomas’s Hospital, Lambeth (Wood engraving by T. Sulman, Old and New London, 1878): Designed by architec",
+          "caption": "The Pavilion Plan Realised — New St Thomas’s Hospital, Lambeth (Wood engraving by T. Sulman, Old and New London, 1878): Designed by architect Henry Currey under Florence Nightingale’s direct guidance (opened 1871), seven separate riverfront pavilion wings maximised cross-ventilation and isolated infectious wards.",
           "sourceTag": "1859",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
@@ -604,7 +604,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Returning home a national hero, Nightingale shaped nursing and hospitals in Britain for decades. In 1859 , she wrote Notes on Nursing for everyday homes."
+          "subtitle": "Returning home a national hero, Nightingale shaped nursing and hospitals in Britain for decades. In 1859, she wrote Notes on Nursing for everyday homes."
         },
         {
           "id": "b5",
@@ -612,7 +612,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l3_s2_nightingale_coxcomb_1858.jpg",
-          "caption": "Diagram of the Causes of Mortality in the Army in the East (Florence Nightingale, 1858, Wellcome Collection L0041105): Vast blue wedges of d",
+          "caption": "National Army Museum, London, Accession NAM. 1975-03-61 / Wellcome Collection (Public Domain).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
@@ -628,7 +628,7 @@
         },
         {
           "id": "b6",
-          "label": "7. The Pavilion Plan: Revolut",
+          "label": "7. The Pavilion Plan: Revolutionising",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -638,13 +638,13 @@
           "graphicIdx": 3,
           "graphicPart": null,
           "startSec": 72.5,
-          "durSec": 19.1,
+          "durSec": 18.69,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In 1859, Nightingale's second book, Notes on Hospitals , reshaped hospital design around her pavilion plan , used at St Thomas' Hospital beside. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms."
+          "subtitle": "In 1859, Nightingale’s Notes on Hospitals reshaped design around her pavilion plan. It was famously used at St Thomas’ Hospital beside the Thames. Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart from surgery rooms."
         },
         {
           "id": "b7",
@@ -657,18 +657,18 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 91.6,
-          "durSec": 15.43,
+          "startSec": 91.19,
+          "durSec": 13.98,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Tall windows sat opposite each other to sweep fresh air across every bright ward. Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with carbolic wash , cutting deadly ward."
+          "subtitle": "Tall windows sat opposite each other to sweep fresh air across every bright ward. Wood floors and washable tiles replaced damp plaster. Nurses scrubbed rooms daily with carbolic wash, cutting deadly infections across British cities."
         },
         {
           "id": "b8",
-          "label": "9. Professional Nurse Trainin",
+          "label": "9. Professional Nurse Training and",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -677,14 +677,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 107.03,
+          "startSec": 105.17,
           "durSec": 17.15,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In 1860 , Nightingale turned nursing into a skilled career by opening the Nightingale Training School at St Thomas' Hospital in London. Paid for by the £44,000 public Nightingale Fund , trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons."
+          "subtitle": "In 1860, Nightingale turned nursing into a skilled career by opening the Nightingale Training School at St Thomas' Hospital in London. Paid for by the £44,000 public Nightingale Fund, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons."
         },
         {
           "id": "b9",
@@ -697,7 +697,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 124.18,
+          "startSec": 122.32,
           "durSec": 9.62,
           "isPullBack": true,
           "scale": 1,
@@ -743,13 +743,13 @@
       "lessonNum": 2,
       "lessonCode": "KT 1.2",
       "ktBadge": "KT 1.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l02_cinema.mp3?v=ec734ec7",
-      "durationSec": 133.8
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l02_cinema.mp3?v=1d2ab92f",
+      "durationSec": 131.9
     },
     {
       "lessonId": "lesson_3",
       "num": 3,
-      "shortTitle": "Cholera, the 1848 Act & John Snow’s Broad ",
+      "shortTitle": "Cholera, the 1848 Act & John Snow’s Broad Street Pump",
       "takeaway": "John Snow mapped Soho’s 1854 cholera pump, proving contaminated water spread disease.",
       "cover": {
         "title": "Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854)",
@@ -767,15 +767,15 @@
           "date": "1840s",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Between 1800 and 1850,",
-            "sub": "Between 1800 and 1850, Britain’s Industrial",
+            "title": "Overcrowding & Back-to-Back Housing",
+            "sub": "Why did public health worsen sharply in Britain’s 19th-century industrial towns?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Overcrowding &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Cholera Epidemics & Laissez-Faire",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -785,15 +785,15 @@
           "date": "1848–1854",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "In October 1831, a",
-            "sub": "In October 1831, a terrifying new killer",
+            "title": "Cholera Epidemics & Laissez-Faire",
+            "sub": "Why did laissez-faire attitudes block action against Britain’s cholera epidemics?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Cholera Epidemics &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Edwin Chadwick’s 1842 Sanitary Report",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -803,15 +803,15 @@
           "date": "1842",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "The first blow against",
-            "sub": "The first blow against laissez-faire came",
+            "title": "Edwin Chadwick’s 1842 Sanitary Report",
+            "sub": "What did Edwin Chadwick argue in his 1842 Report, and why was it persuasive?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Edwin Chadwick’s 1842",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The 1848 Public Health Act & Its Limits",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -821,15 +821,15 @@
           "date": "1848",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Parliament ignored",
-            "sub": "Parliament ignored Chadwick’s 1842 Report",
+            "title": "The 1848 Public Health Act & Its Limits",
+            "sub": "Why did the 1848 Public Health Act have only limited impact across Britain?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The 1848 Public Health",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "John Snow & the Broad Street Pump (1854)",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -839,15 +839,15 @@
           "date": "1854",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "In August 1854, cholera",
-            "sub": "In August 1854, cholera killed over 500",
+            "title": "John Snow & the Broad Street Pump (1854)",
+            "sub": "How did John Snow prove cholera was waterborne in 1854, and why was he ignored?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "John Snow & the Broad",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -858,20 +858,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Overcrowding &",
-              "sub": "Between 1800 and 1850, Britain’s",
+              "title": "Overcrowding & Back-to-Back",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Edwin Chadwick’s",
-              "sub": "The first blow against laissez-faire",
+              "title": "Edwin Chadwick’s 1842 Sanitary",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "John Snow & the",
-              "sub": "John Snow mapped Soho’s 1854 cholera",
+              "title": "John Snow & the Broad Street",
+              "sub": "John Snow mapped Soho’s 1854 cholera pump, proving contaminated water spread disease.",
               "tone": "gold"
             }
           ]
@@ -900,11 +900,11 @@
         },
         {
           "id": "b1",
-          "label": "2. Overcrowding & Back-to-Bac",
+          "label": "2. Overcrowding & Back-to-Back Housing",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l11_b1_dore_slum_1872.jpg",
-          "caption": "Gustave Doré, \"Over London—By Rail\" (1872), revealing tightly packed Victorian working-class terraces and smoky backyard courts (Public Doma",
+          "caption": "Gustave Doré, \"Over London—By Rail\" (1872), revealing tightly packed Victorian working-class terraces and smoky backyard courts (Public Domain).",
           "sourceTag": "1840S",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -924,7 +924,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l11_b2_king_cholera_punch_1852.jpg",
-          "caption": "John Leech, \"A Court for King Cholera\" (Punch, 25 September 1852), exposing filthy Victorian slum courts where cholera thrived (Public Domai",
+          "caption": "John Leech, \"A Court for King Cholera\" (Punch, 25 September 1852), exposing filthy Victorian slum courts where cholera thrived (Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -940,11 +940,11 @@
         },
         {
           "id": "b3",
-          "label": "4. Cholera Epidemics & Laisse",
+          "label": "4. Cholera Epidemics & Laissez-Faire",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l11_b3_chadwick_report_1842.jpg",
-          "caption": "Title page of Edwin Chadwick’s landmark 1842 Report on the Sanitary Condition of the Labouring Population—a national bestseller selling over",
+          "caption": "Title page of Edwin Chadwick’s landmark 1842 Report on the Sanitary Condition of the Labouring Population—a national bestseller selling over 10,000 copies (Wellcome Collection, Public Domain).",
           "sourceTag": "1848–1854",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
@@ -956,11 +956,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera . Violent diarrhoea and vomiting thickened patients’ blood and turned skin ghostly blue, often killing within twenty-four hours."
+          "subtitle": "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera. Violent diarrhoea and vomiting thickened patients’ blood and turned skin ghostly blue, often killing within twenty-four hours."
         },
         {
           "id": "b4",
-          "label": "5. Edwin Chadwick’s 1842 Sani",
+          "label": "5. Edwin Chadwick’s 1842 Sanitary",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -976,7 +976,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "The first blow against laissez-faire came from civil servant Edwin Chadwick . Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 Report to prove dirty slums caused disease and early deaths among breadwinners."
+          "subtitle": "The first blow against laissez-faire came from civil servant Edwin Chadwick. Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 Report to prove dirty slums caused disease and early deaths among breadwinners."
         },
         {
           "id": "b5",
@@ -984,7 +984,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
-          "caption": "Dr John Snow’s iconic 1854 Soho spot map plotting cholera deaths in black bars clustered tightly around the contaminated Broad Street water ",
+          "caption": "Dr John Snow’s iconic 1854 Soho spot map plotting cholera deaths in black bars clustered tightly around the contaminated Broad Street water pump (Wellcome Collection, Public Domain).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
@@ -1004,7 +1004,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
-          "caption": "Dr Arthur Hill Hassall’s 1854 microscopic plate of contaminated London drinking water, teeming with organic filth and tiny creatures (Wellco",
+          "caption": "Microscopic water analysis published in London during the 1854 cholera investigation (Wellcome Collection).",
           "sourceTag": "1848",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
@@ -1016,7 +1016,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848. Panicked MPs passed the 1848 Public Health Act , setting up a Central Board of Health led by Chadwick."
+          "subtitle": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848. Panicked MPs passed the 1848 Public Health Act, setting up a Central Board of Health led by Chadwick."
         },
         {
           "id": "b7",
@@ -1024,7 +1024,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l11_s1_cholera_handbill_1832.jpg",
-          "caption": "1831 European map tracing Asiatic cholera’s rapid advance along global trade routes from India towards Britain (Bibliothèque nationale de Fr",
+          "caption": "Contemporary map published in Paris by F. Gigault d’Olincourt in 1831 as cholera reached Britain.",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
@@ -1036,15 +1036,15 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Councils could now form Local Boards, borrow money, raise rates, and hire Medical Officers to build sewers and clean water pipes. Yet the 1848 Act had one glaring flaw: except in towns with death rates over 23 per 1,000, action stayed voluntary ."
+          "subtitle": "Councils could now form Local Boards, borrow money, raise rates, and hire Medical Officers to build sewers and clean water pipes. Yet the 1848 Act had one glaring flaw: except in towns with death rates over 23 per 1,000, action stayed voluntary."
         },
         {
           "id": "b8",
-          "label": "9. John Snow & the Broad Stre",
+          "label": "9. John Snow & the Broad Street Pump",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l11_s4_snow_grand_experiment.jpg",
-          "caption": "Dr John Snow’s 1855 statistical table proving Southwark & Vauxhall customers suffered 315 cholera deaths per 10,000 houses compared with jus",
+          "caption": "Statistical table from Dr John Snow, On the Mode of Communication of Cholera (2nd edition, 1855).",
           "sourceTag": "1854",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 4,
@@ -1056,7 +1056,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor John Snow doubted miasma and mapped every victim on a spot map around Soho’s Broad Street water pump ."
+          "subtitle": "In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor John Snow doubted miasma and mapped every victim on a spot map around Soho’s Broad Street water pump."
         },
         {
           "id": "b9",
@@ -1121,7 +1121,7 @@
     {
       "lessonId": "lesson_4",
       "num": 4,
-      "shortTitle": "Louis Pasteur’s Germ Theory & Robert Koch’",
+      "shortTitle": "Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology",
       "takeaway": "Louis Pasteur’s 1861 Germ Theory and Robert Koch’s bacteriology identified real microbes.",
       "cover": {
         "title": "Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology (1861–1883)",
@@ -1139,15 +1139,15 @@
           "date": "1848–1860",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Into the 1800s, doctors",
-            "sub": "Into the 1800s, doctors in Britain still",
+            "title": "Spontaneous Generation and Miasma",
+            "sub": "Why did doctors believe disease created germs, rather than vice versa?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Spontaneous Generation",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Louis Pasteur and the Germ Theory",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -1157,15 +1157,15 @@
           "date": "1861",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "That old idea collapsed",
-            "sub": "That old idea collapsed in 1861 thanks to",
+            "title": "Louis Pasteur and the Germ Theory",
+            "sub": "How did the swan-neck flask disprove spontaneous generation?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Louis Pasteur and the",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "British Medical Scepticism and John",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -1175,15 +1175,15 @@
           "date": "1867–1876",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Even so, Pasteur's Germ",
-            "sub": "Even so, Pasteur's Germ Theory met stubborn",
+            "title": "British Medical Scepticism and John",
+            "sub": "Why did British doctors refuse to believe germs caused human illness?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "British Medical",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Robert Koch: The Father of Modern",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -1193,15 +1193,15 @@
           "date": "1876–1882",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "While Pasteur proved",
-            "sub": "While Pasteur proved germs caused rot,",
+            "title": "Robert Koch: The Father of Modern",
+            "sub": "How did Koch’s staining and culture methods prove specificity?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Robert Koch: The Father",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Isolating Specific Pathogens",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -1211,15 +1211,15 @@
           "date": "1882–1883",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Armed with solid jelly",
-            "sub": "Armed with solid jelly plates and bright",
+            "title": "Isolating Specific Pathogens",
+            "sub": "How did Koch’s discovery of TB (1882) and cholera (1883) end miasma?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Isolating Specific",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -1230,20 +1230,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Spontaneous",
-              "sub": "Into the 1800s, doctors in Britain",
+              "title": "Spontaneous Generation",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "British Medical",
-              "sub": "Even so, Pasteur's Germ Theory met",
+              "title": "British Medical Scepticism",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Isolating Specific",
-              "sub": "Louis Pasteur’s 1861 Germ Theory and",
+              "title": "Isolating Specific Pathogens",
+              "sub": "Louis Pasteur’s 1861 Germ Theory and Robert Koch’s bacteriology identified real microbes.",
               "tone": "gold"
             }
           ]
@@ -1252,7 +1252,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Louis Pasteur’s Germ Theory ",
+          "label": "1. Louis Pasteur’s Germ Theory",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l1_banner_pasteur_lab.jpg",
@@ -1262,13 +1262,13 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 12.35,
+          "durSec": 12.72,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "By 1800, Britain led the world in steam engines and railways, yet doctors still had no proof of what truly caused. Solving that puzzle meant overturning old ideas about rotting matter and foul air."
+          "subtitle": "By 1800, Britain led the world in steam engines and railways. Yet doctors still lacked proof of what caused deadly fevers. Solving that puzzle meant overturning old ideas about rotting matter and foul air."
         },
         {
           "id": "b1",
@@ -1276,19 +1276,19 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/pasteur_actual_flask.jpg",
-          "caption": "Louis Pasteur’s Original Swan-Necked Flask (c.1861, Musée Pasteur, Paris): Boiled nutrient broth inside the bulb remained completely sterile",
+          "caption": "Louis Pasteur’s Original Swan-Necked Flask (c.1861, Musée Pasteur, Paris): Boiled nutrient broth inside the bulb remained completely sterile because airborne dust and microbes settled inside the downward glass bend, disproving Spontaneous Generation.",
           "sourceTag": "1848–1860",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 12.35,
+          "startSec": 12.72,
           "durSec": 8.49,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Into the 1800s, doctors in Britain still struggled to explain disease and illness . Before 1861 , most doctors backed spontaneous generation ."
+          "subtitle": "Into the 1800s, doctors in Britain still struggled to explain disease and illness. Before 1861, most doctors backed spontaneous generation."
         },
         {
           "id": "b2",
@@ -1296,19 +1296,19 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l1_tyndall_optical_box_1876.jpg",
-          "caption": "John Tyndall’s Dust-Free Optical Box (Royal Society illustration, 1876): By shining a light beam through sealed glass windows until floating",
+          "caption": "John Tyndall’s Dust-Free Optical Box (Royal Society illustration, 1876): By shining a light beam through sealed glass windows until floating dust settled, Tyndall proved that optically pure air left broth tubes sterile—refuting Bastian’s spontaneous generation claims and backing Pasteur’s Germ Theory.",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 20.84,
-          "durSec": 16.28,
+          "startSec": 21.21,
+          "durSec": 14.5,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Because tiny germs appeared inside rotting food or flesh, doctors thought the rot itself made the germs, treating germs as an effect of. At the same time, city leaders blamed cholera and typhus on foul miasma smells rising from cesspits."
+          "subtitle": "Because tiny germs appeared in rotting food, doctors blamed decay itself. They saw germs as an effect of rot, not its cause. At the same time, city leaders blamed cholera and typhus on foul miasma smells rising from cesspits."
         },
         {
           "id": "b3",
@@ -1321,14 +1321,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 37.12,
-          "durSec": 14.18,
+          "startSec": 35.71,
+          "durSec": 14.22,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "That old idea collapsed in 1861 thanks to French chemist Louis Pasteur . Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living yeast and spoilage germs growing."
+          "subtitle": "That old idea collapsed in 1861 thanks to French chemist Louis Pasteur. Asked by Lille brewers why beetroot drink soured, Pasteur turned to microscopes. He spotted living yeast and spoilage germs growing in the liquid."
         },
         {
           "id": "b4",
@@ -1336,12 +1336,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l1_b4_gummelt_cholera_bacilli.jpg",
-          "caption": "Pathological Chromolithograph of Robert Koch’s Cholera Bacillus (W. Gummelt, 1897, Wellcome Collection L0074373): Dissected cholera-damaged ",
+          "caption": "Pathological Chromolithograph of Robert Koch’s Cholera Bacillus (W. Gummelt, 1897, Wellcome Collection L0074373): Dissected cholera-damaged intestinal tissue above a stained microscopic view of comma-shaped Vibrio cholerae (\"Bacilli Kochii\"), isolated by Koch in 1883–1884—confirming John Snow’s 1854 waterborne discovery.",
           "sourceTag": "1867–1876",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 51.3,
+          "startSec": 49.93,
           "durSec": 12.33,
           "isPullBack": false,
           "scale": 1.3,
@@ -1356,12 +1356,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l1_s3_koch_tb_solid_culture_plate.jpg",
-          "caption": "Culturing & Staining the Tuberculosis Bacillus by Robert Koch’s Method (Wellcome Collection M0012591): Pure single-species Mycobacterium tub",
+          "caption": "Published in Robert Koch, \"Die Aetiologie der Tuberkulose\", Mittheilungen aus dem Kaiserlichen Gesundheitsamte, vol. 2, Berlin, 1884, Tafel XXVI.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 63.63,
+          "startSec": 62.26,
           "durSec": 10.04,
           "isPullBack": false,
           "scale": 1.12,
@@ -1376,19 +1376,19 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/koch_bacteria.jpg",
-          "caption": "High-magnification photomicrograph of Mycobacterium tuberculosis bacilli stained bright crimson using acid-fast aniline dye against a blue c",
+          "caption": "Robert Koch’s address \"Die Aetiologie der Tuberkulose\" delivered to the Physiological Society of Berlin, 24 March 1882, paired with stained Mycobacterium tuberculosis microscopy.",
           "sourceTag": "1876–1882",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 73.67,
+          "startSec": 72.3,
           "durSec": 11.59,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses. In 1876 , German country doctor Robert Koch tracked anthrax in sheep."
+          "subtitle": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses. In 1876, German country doctor Robert Koch tracked anthrax in sheep."
         },
         {
           "id": "b7",
@@ -1401,7 +1401,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 85.26,
+          "startSec": 83.89,
           "durSec": 16.81,
           "isPullBack": false,
           "scale": 1.12,
@@ -1412,7 +1412,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Isolating Specific Pathoge",
+          "label": "9. Isolating Specific Pathogens",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -1421,14 +1421,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 102.07,
+          "startSec": 100.7,
           "durSec": 13.92,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In 1882 , Koch found the germ causing tuberculosis , proving a lung disease that killed one in seven people was spread by."
+          "subtitle": "Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers. In 1882, Koch found the tuberculosis germ. That proved a killer of one in seven people spread by infection, not inherited weakness."
         },
         {
           "id": "b9",
@@ -1441,7 +1441,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 115.99,
+          "startSec": 114.62,
           "durSec": 10.51,
           "isPullBack": true,
           "scale": 1,
@@ -1487,13 +1487,13 @@
       "lessonNum": 4,
       "lessonCode": "KT 2.1",
       "ktBadge": "KT 2.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l04_cinema.mp3?v=5f0dec03",
-      "durationSec": 126.5
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l04_cinema.mp3?v=eb6ed9b6",
+      "durationSec": 125.1
     },
     {
       "lessonId": "lesson_5",
       "num": 5,
-      "shortTitle": "Joseph Lister, Carbolic Acid & the Surgica",
+      "shortTitle": "Joseph Lister, Carbolic Acid & the Surgical Revolution",
       "takeaway": "Joseph Lister’s carbolic acid spray slashed surgical infections and paved the way for asepsis.",
       "cover": {
         "title": "Joseph Lister, Carbolic Acid & the Surgical Revolution (1846–1890s)",
@@ -1511,15 +1511,15 @@
           "date": "1840–1846",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Before 1846 , surgery",
-            "sub": "Before 1846 , surgery was a terrifying",
+            "title": "Pre-Anaesthetic Surgery",
+            "sub": "Why was surgical speed essential before the discovery of anaesthetics?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Pre-Anaesthetic",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "James Simpson and the Discovery",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -1529,15 +1529,15 @@
           "date": "1847",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Smooth pain relief",
-            "sub": "Smooth pain relief arrived in November 1847",
+            "title": "James Simpson and the Discovery",
+            "sub": "How did Simpson (1847) and Queen Victoria (1853) popularise chloroform?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "James Simpson and the",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The Black Period of Surgery",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -1547,15 +1547,15 @@
           "date": "1847–1865",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Strangely, beating pain",
-            "sub": "Strangely, beating pain brought the Black",
+            "title": "The Black Period of Surgery",
+            "sub": "Why did conquering surgical pain lead to higher patient death rates?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Black Period of",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Joseph Lister and the Carbolic Acid Spray",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -1565,15 +1565,15 @@
           "date": "1865–1875",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Surgery turned a corner",
-            "sub": "Surgery turned a corner in 1865 under",
+            "title": "Joseph Lister and the Carbolic Acid Spray",
+            "sub": "How did Lister apply Germ Theory to solve hospital gangrene?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Joseph Lister and the",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "From Antiseptic to Aseptic Surgery",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -1583,15 +1583,15 @@
           "date": "1880s–1890s",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Many doctors still",
-            "sub": "Many doctors still hated Lister's harsh",
+            "title": "From Antiseptic to Aseptic Surgery",
+            "sub": "What is the crucial difference between antiseptic and aseptic surgery?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "From Antiseptic to",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -1602,20 +1602,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Pre-Anaesthetic",
-              "sub": "Before 1846 , surgery was a",
+              "title": "Pre-Anaesthetic Surgery",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Black Period of",
-              "sub": "Strangely, beating pain brought the",
+              "title": "The Black Period of Surgery",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "From Antiseptic to",
-              "sub": "Joseph Lister’s carbolic acid spray",
+              "title": "From Antiseptic to Aseptic",
+              "sub": "Joseph Lister’s carbolic acid spray slashed surgical infections and paved the way for asepsis.",
               "tone": "gold"
             }
           ]
@@ -1644,11 +1644,11 @@
         },
         {
           "id": "b1",
-          "label": "2. Pre-Anaesthetic Surgery: R",
+          "label": "2. Pre-Anaesthetic Surgery: Raw Speed",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_liston_ether_1846.jpg",
-          "caption": "Portrait of Scottish surgeon Robert Liston (1794–1847), famed for 30-second pre-anaesthetic amputations before performing Europe’s first eth",
+          "caption": "Portrait of Scottish surgeon Robert Liston (1794–1847), famed for 30-second pre-anaesthetic amputations before performing Europe’s first ether operation in December 1846.",
           "sourceTag": "1840–1846",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -1660,7 +1660,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Before 1846 , surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down. Surgeons raced the clock."
+          "subtitle": "Before 1846, surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down. Surgeons raced the clock."
         },
         {
           "id": "b2",
@@ -1668,7 +1668,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_snow_chloroform_inhaler_wellcome.jpg",
-          "caption": "Dr John Snow’s Regulated Chloroform Inhaler (Savigny & Co., London, Wellcome Collection L0018260): After James Simpson discovered chloroform",
+          "caption": "Dr John Snow’s Regulated Chloroform Inhaler (Savigny & Co., London, Wellcome Collection L0018260): After James Simpson discovered chloroform in 1847 and Hannah Greener’s 1848 overdose death sparked safety fears, John Snow’s metered inhaler controlled vapour concentration—and was used when Queen Victoria praised chloroform during childbirth in 1853.",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -1684,43 +1684,43 @@
         },
         {
           "id": "b3",
-          "label": "4. James Simpson and the Disc",
+          "label": "4. James Simpson and the Discovery of",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b2_amputation_saw_case.jpg",
-          "caption": "Mid-Victorian Velvet-Lined Amputation Case (Arnold & Sons, London, c. 1866, Wellcome Collection L0057275): Intricate chequered-ivory handles",
+          "caption": "Mid-Victorian Velvet-Lined Amputation Case (Arnold & Sons, London, c. 1866, Wellcome Collection L0057275): Intricate chequered-ivory handles and plush velvet linings trapped dried blood and pus between operations, fuelling fatal post-operative gangrene and sepsis during Surgery’s \"Black Period\" (1847–1865).",
           "sourceTag": "1847",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 1,
           "graphicPart": null,
           "startSec": 40.72,
-          "durSec": 16.83,
+          "durSec": 15.6,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Smooth pain relief arrived in November 1847 , when Edinburgh doctor James Young Simpson hunted a gentler gas for childbirth. Testing bottled liquids after dinner with two friends, Simpson breathed chloroform fumes and woke up under the dining table, thrilled by how fast."
+          "subtitle": "Smooth pain relief arrived in November 1847, when Edinburgh doctor James Young Simpson hunted a gentler gas for childbirth. Testing liquids after dinner with friends, Simpson breathed chloroform and woke under the table. He was thrilled by how fast and calmly it worked."
         },
         {
           "id": "b4",
-          "label": "5. The Black Period of Surger",
+          "label": "5. The Black Period of Surgery: Sepsis",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/lister_carbolic_spray_apparatus.jpg",
-          "caption": "Joseph Lister’s Steam Carbolic Spray (\"The Donkey Engine\", c.1873, Hunterian Museum): Boiling water over a spirit burner forced carbolic aci",
+          "caption": "Joseph Lister’s Steam Carbolic Spray (\"The Donkey Engine\", c.1873, Hunterian Museum): Boiling water over a spirit burner forced carbolic acid vapour out of the brass nozzle across the incision site to destroy airborne microbes identified by Pasteur’s Germ Theory.",
           "sourceTag": "1847–1865",
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 57.55,
-          "durSec": 17.75,
+          "startSec": 56.32,
+          "durSec": 16.4,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Strangely, beating pain brought the Black Period of Surgery between 1847 and 1865 . With unconscious patients lying still on the table, surgeons tried longer, deeper operations inside the body using unwashed tools, exposing delicate organs to."
+          "subtitle": "Strangely, beating pain brought the Black Period of Surgery between 1847 and 1865. With patients lying still, surgeons tried longer, deeper operations with unwashed tools. That exposed delicate organs to dirty ward air far longer."
         },
         {
           "id": "b5",
@@ -1728,12 +1728,12 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l09_b5_aseptic_theatre_1890s.jpg",
-          "caption": "Nurses inside Theatre D at St Bartholomew's Hospital, London (1890s) — washable glazed tiles, metal operating table, clean starched aprons, ",
+          "caption": "Nurses in Aseptic Operating Theatre D at St Bartholomew’s Hospital, London (c. 1899)—note the white washable tiles, metal table, and giant steam steriliser at right (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 75.3,
+          "startSec": 72.72,
           "durSec": 11.88,
           "isPullBack": false,
           "scale": 1.12,
@@ -1744,23 +1744,23 @@
         },
         {
           "id": "b6",
-          "label": "7. Joseph Lister and the Carb",
+          "label": "7. Joseph Lister and the Carbolic Acid",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_s1_simpson_chloroform_1847.jpg",
-          "caption": "Discovery of Chloroform Anaesthesia in Edinburgh (4 November 1847, Wellcome Collection M0003274): Professor James Young Simpson regains cons",
+          "caption": "Comparison of James Young Simpson’s Account of a New Anaesthetic Agent (Edinburgh, Nov 1847) and Principal Medical Officer Dr John Hall’s caution to British Army surgeons in the Crimea (1854).",
           "sourceTag": "1865–1875",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 87.18,
-          "durSec": 18.87,
+          "startSec": 84.6,
+          "durSec": 17.71,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and antiseptics. Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne germs rotted open wounds."
+          "subtitle": "Surgery turned a corner in 1865 under Joseph Lister in Glasgow. He showed the combined power of anaesthetics and antiseptics. Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne germs rotted open wounds."
         },
         {
           "id": "b7",
@@ -1768,19 +1768,19 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt3/med_kt3_l4_s3_lister_carbolic_spray_1882.jpg",
-          "caption": "Surgical engraving (\"FIG. 23\") from Antiseptic Surgery (1882, Wellcome Collection M0003436) by Joseph Lister’s chief assistant William Watso",
+          "caption": "Published surgical manual illustration in William Watson Cheyne, Antiseptic Surgery: Its Principles, Practice, History, and Results, London: Smith, Elder & Co., 1882, Fig. 23.",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 106.05,
+          "startSec": 102.31,
           "durSec": 14.95,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's open broken leg , healing it cleanly without gangrene. Next, he washed tools in carbolic and sprayed operating air with a carbolic acid mist ."
+          "subtitle": "In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's open broken leg, healing it cleanly without gangrene. Next, he washed tools in carbolic and sprayed operating air with a carbolic acid mist."
         },
         {
           "id": "b8",
@@ -1793,14 +1793,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 121,
+          "startSec": 117.26,
           "durSec": 12.34,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond antiseptics to aseptic surgery ."
+          "subtitle": "Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond antiseptics to aseptic surgery."
         },
         {
           "id": "b9",
@@ -1813,7 +1813,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 133.34,
+          "startSec": 129.6,
           "durSec": 9.85,
           "isPullBack": true,
           "scale": 1,
@@ -1859,13 +1859,13 @@
       "lessonNum": 5,
       "lessonCode": "KT 2.2",
       "ktBadge": "KT 2.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l05_cinema.mp3?v=80a216e3",
-      "durationSec": 143.2
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l05_cinema.mp3?v=d722cd16",
+      "durationSec": 139.5
     },
     {
       "lessonId": "lesson_6",
       "num": 6,
-      "shortTitle": "Vaccines, Paul Ehrlich & Magic Bullets (18",
+      "shortTitle": "Vaccines, Paul Ehrlich & Magic Bullets",
       "takeaway": "Paul Ehrlich’s Salvarsan 606 and new vaccines launched targeted chemical magic bullets.",
       "cover": {
         "title": "Vaccines, Paul Ehrlich & Magic Bullets (1875–1909)",
@@ -1883,15 +1883,15 @@
           "date": "1861–1875",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "In 1860, most British",
-            "sub": "In 1860, most British doctors still blamed",
+            "title": "Louis Pasteur’s Germ Theory (1861)",
+            "sub": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Louis Pasteur’s Germ",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Robert Koch’s Microbe Hunting (Anthrax",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -1901,15 +1901,15 @@
           "date": "1876–1883",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Pasteur proved germs",
-            "sub": "Pasteur proved germs caused decay, yet had",
+            "title": "Robert Koch’s Microbe Hunting (Anthrax",
+            "sub": "How did Robert Koch advance microbe hunting between 1876 and 1883?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Robert Koch’s Microbe",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "New Vaccines & Acceptance in Britain",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -1919,15 +1919,15 @@
           "date": "1880–1885",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Spurred by Koch,",
-            "sub": "Spurred by Koch, Pasteur raced to turn",
+            "title": "New Vaccines & Acceptance in Britain",
+            "sub": "How did Pasteur develop new vaccines, and how did Britain react?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "New Vaccines &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Paul Ehrlich & the First Magic Bullet",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -1937,15 +1937,15 @@
           "date": "1905–1909",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Vaccines stopped future",
-            "sub": "Vaccines stopped future illness, yet",
+            "title": "Paul Ehrlich & the First Magic Bullet",
+            "sub": "How did Paul Ehrlich and Sahachiro Hata create the first magic bullet (1909)?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Paul Ehrlich & the",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Why Germ Theory Was a Turning Point",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -1955,15 +1955,15 @@
           "date": "1875–1909",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Germ Theory was the",
-            "sub": "Germ Theory was the biggest scientific",
+            "title": "Why Germ Theory Was a Turning Point",
+            "sub": "Why was Germ Theory a major turning point, yet still limited in cures?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Why Germ Theory Was a",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -1974,20 +1974,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Louis Pasteur’s",
-              "sub": "In 1860, most British doctors still",
+              "title": "Louis Pasteur’s Germ Theory",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "New Vaccines &",
-              "sub": "Spurred by Koch, Pasteur raced to",
+              "title": "New Vaccines & Acceptance",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Why Germ Theory Was",
-              "sub": "Paul Ehrlich’s Salvarsan 606 and new",
+              "title": "Why Germ Theory Was a Turning",
+              "sub": "Paul Ehrlich’s Salvarsan 606 and new vaccines launched targeted chemical magic bullets.",
               "tone": "gold"
             }
           ]
@@ -1996,7 +1996,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Vaccines, Paul Ehrlich & Mag",
+          "label": "1. Vaccines, Paul Ehrlich & Magic",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
@@ -2016,23 +2016,23 @@
         },
         {
           "id": "b1",
-          "label": "2. Louis Pasteur’s Germ Theor",
+          "label": "2. Louis Pasteur’s Germ Theory",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
-          "caption": "One of Louis Pasteur’s original curved swan-neck glass flasks (1861), which trapped airborne dust and proved broth never decayed spontaneous",
+          "caption": "One of Louis Pasteur’s original curved swan-neck glass flasks (1861), which trapped airborne dust and proved broth never decayed spontaneously (Public Domain).",
           "sourceTag": "1861–1875",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 13.38,
-          "durSec": 15.12,
+          "durSec": 14.21,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or. Everything changed when French brewers asked chemist Louis Pasteur why wine and beer vats kept turning sour."
+          "subtitle": "In 1860, most doctors still blamed miasma or spontaneous generation. That was the false belief that rotting food magically created germs. Everything changed when French brewers asked chemist Louis Pasteur why wine and beer vats kept turning sour."
         },
         {
           "id": "b2",
@@ -2040,12 +2040,12 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_b2_koch_laboratory.jpg",
-          "caption": "Dr Robert Koch in his government-funded Berlin bacteriology laboratory, where his microbe-hunting methods identified anthrax, TB, and choler",
+          "caption": "Dr Robert Koch in his government-funded Berlin bacteriology laboratory, where his microbe-hunting methods identified anthrax, TB, and cholera bacteria (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 28.5,
+          "startSec": 27.59,
           "durSec": 15.19,
           "isPullBack": false,
           "scale": 1.12,
@@ -2056,36 +2056,36 @@
         },
         {
           "id": "b3",
-          "label": "4. Robert Koch’s Microbe Hunt",
+          "label": "4. Robert Koch’s Microbe Hunting",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_b5_john_tyndall.jpg",
-          "caption": "Professor John Tyndall FRS (1820–1893), whose public lectures in London championed Pasteur’s Germ Theory against conservative British critic",
+          "caption": "Professor John Tyndall FRS (1820–1893), whose public lectures in London championed Pasteur’s Germ Theory against conservative British critics (Public Domain).",
           "sourceTag": "1876–1883",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 43.69,
+          "startSec": 42.78,
           "durSec": 17.35,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses. That leap came from German doctor Robert Koch , spurred by patriotic rivalry with France after the 1870–71 Franco-Prussian War and state research grants."
+          "subtitle": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses. That leap came from German doctor Robert Koch, spurred by patriotic rivalry with France after the 1870–71 Franco-Prussian War and state research grants."
         },
         {
           "id": "b4",
-          "label": "5. New Vaccines & Acceptance ",
+          "label": "5. New Vaccines & Acceptance in Britain",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
-          "caption": "Paul Ehrlich (left) and Sahachiro Hata (right), whose teamwork produced Salvarsan 606 in 1909—the world’s first chemical magic bullet agains",
+          "caption": "Paul Ehrlich (left) and Sahachiro Hata (right), whose teamwork produced Salvarsan 606 in 1909—the world’s first chemical magic bullet against syphilis (Wellcome Collection, CC BY 4.0).",
           "sourceTag": "1880–1885",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 61.04,
+          "startSec": 60.13,
           "durSec": 11.95,
           "isPullBack": false,
           "scale": 1.3,
@@ -2100,12 +2100,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l10_s2_cholera_bacilli_plate.jpg",
-          "caption": "Stained microscopic plate illustrating the comma-shaped cholera bacteria (Bacilli Kochii) isolated by Robert Koch in 1883 (Wellcome Collecti",
+          "caption": "Nineteenth-century scientific bacteriological plate showing stained cholera bacilli discovered by Robert Koch in 1883.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 72.99,
+          "startSec": 72.08,
           "durSec": 17.92,
           "isPullBack": false,
           "scale": 1.12,
@@ -2116,23 +2116,23 @@
         },
         {
           "id": "b6",
-          "label": "7. Paul Ehrlich & the First M",
+          "label": "7. Paul Ehrlich & the First Magic",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
-          "caption": "Robert Koch’s solid-culture serum dish and magnified tuberculosis bacilli—proving the exact microbial cause of Europe’s biggest Victorian ki",
+          "caption": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884).",
           "sourceTag": "1905–1909",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 90.91,
+          "startSec": 90,
           "durSec": 15.5,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected. German scientist Paul Ehrlich , a former colleague of Robert Koch, saw industrial dyes latch onto specific microbes while leaving healthy cells untouched."
+          "subtitle": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected. German scientist Paul Ehrlich, a former colleague of Robert Koch, saw industrial dyes latch onto specific microbes while leaving healthy cells untouched."
         },
         {
           "id": "b7",
@@ -2140,23 +2140,23 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l10_s1_pasteur_rabies_lab.jpg",
-          "caption": "Albert Edelfelt’s 1885 painting of Louis Pasteur inspecting a glass jar used to develop his breakthrough human rabies vaccine (Public Domain",
+          "caption": "Oil painting by Finnish artist Albert Edelfelt painted from life in Louis Pasteur’s Paris laboratory, 1885.",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 106.41,
+          "startSec": 105.5,
           "durSec": 15.76,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "He imagined chemical \"magic bullets\" that would hunt a single killer germ inside the bloodstream without harming human tissue. Testing hundreds of arsenic compounds against the deadly sexual infection syphilis , Ehrlich’s team suffered 605 failures."
+          "subtitle": "He imagined chemical \"magic bullets\" that would hunt a single killer germ inside the bloodstream without harming human tissue. Testing hundreds of arsenic compounds against the deadly sexual infection syphilis, Ehrlich’s team suffered 605 failures."
         },
         {
           "id": "b8",
-          "label": "9. Why Germ Theory Was a Turn",
+          "label": "9. Why Germ Theory Was a Turning Point",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -2165,7 +2165,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 122.17,
+          "startSec": 121.26,
           "durSec": 12.38,
           "isPullBack": false,
           "scale": 1.3,
@@ -2185,7 +2185,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 134.55,
+          "startSec": 133.64,
           "durSec": 9.21,
           "isPullBack": true,
           "scale": 1,
@@ -2231,13 +2231,13 @@
       "lessonNum": 6,
       "lessonCode": "KT 3.1",
       "ktBadge": "KT 3.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l06_cinema.mp3?v=354b27dd",
-      "durationSec": 143.8
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l06_cinema.mp3?v=17489777",
+      "durationSec": 142.8
     },
     {
       "lessonId": "lesson_7",
       "num": 7,
-      "shortTitle": "Great Stink, Clean Water & the 1875 Public",
+      "shortTitle": "Great Stink, Clean Water & the 1875 Public Health Act",
       "takeaway": "Bazalgette’s London sewers and the 1875 Public Health Act forced councils to clean towns.",
       "cover": {
         "title": "Great Stink, Clean Water & the 1875 Public Health Act (1858–1905)",
@@ -2255,15 +2255,15 @@
           "date": "1858",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "What fifty thousand",
-            "sub": "What fifty thousand poor cholera deaths",
+            "title": "The Great Stink of London (1858)",
+            "sub": "Why did the Great Stink of 1858 force Parliament to act after years of delay?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Great Stink of",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Joseph Bazalgette’s London Sewer Network",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -2273,15 +2273,15 @@
           "date": "1859–1865",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Parliament handed the",
-            "sub": "Parliament handed the project to chief",
+            "title": "Joseph Bazalgette’s London Sewer Network",
+            "sub": "How did Joseph Bazalgette’s London sewer network transform the capital’s health?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Joseph Bazalgette’s",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Germ Theory & the 1867 Reform Act",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -2291,15 +2291,15 @@
           "date": "1861–1867",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Even as Bazalgette",
-            "sub": "Even as Bazalgette transformed London, most",
+            "title": "Germ Theory & the 1867 Reform Act",
+            "sub": "How did Germ Theory and the 1867 Reform Act transform public health politics?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Germ Theory & the 1867",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The Compulsory 1875 Public Health Act",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -2309,15 +2309,15 @@
           "date": "1875",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Winning the 1874",
-            "sub": "Winning the 1874 election on sanitary",
+            "title": "The Compulsory 1875 Public Health Act",
+            "sub": "What did the compulsory 1875 Public Health Act force British councils to provide?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Compulsory 1875",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The End of Laissez-Faire & Turning Point",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -2327,15 +2327,15 @@
           "date": "1875–1905",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Together, Disraeli’s",
-            "sub": "Together, Disraeli’s 1875 laws marked the",
+            "title": "The End of Laissez-Faire & Turning Point",
+            "sub": "Why did the 1875 Public Health Act mark the end of laissez-faire in Britain?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The End of",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -2346,20 +2346,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "The Great Stink of",
-              "sub": "What fifty thousand poor cholera",
+              "title": "The Great Stink of London (1858)",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Germ Theory & the",
-              "sub": "Even as Bazalgette transformed",
+              "title": "Germ Theory & the 1867 Reform",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The End of",
-              "sub": "Bazalgette’s London sewers and the",
+              "title": "The End of Laissez-Faire",
+              "sub": "Bazalgette’s London sewers and the 1875 Public Health Act forced councils to clean towns.",
               "tone": "gold"
             }
           ]
@@ -2368,7 +2368,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Great Stink, Clean Water & t",
+          "label": "1. Great Stink, Clean Water & the 1875",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
@@ -2388,11 +2388,11 @@
         },
         {
           "id": "b1",
-          "label": "2. The Great Stink of London ",
+          "label": "2. The Great Stink of London",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l12_b1_father_thames_1858.jpg",
-          "caption": "Punch cartoon, \"Father Thames Introducing His Offspring [Diphtheria, Scrofula, and Cholera] to the Fair City of London\" (3 July 1858; Public",
+          "caption": "Punch cartoon, \"Father Thames Introducing His Offspring [Diphtheria, Scrofula, and Cholera] to the Fair City of London\" (3 July 1858; Public Domain).",
           "sourceTag": "1858",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -2412,7 +2412,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l12_b2_bazalgette_sewers_1859.jpg",
-          "caption": "Construction of Sir Joseph Bazalgette’s massive oval brick interceptor sewers in East London (1859)—built twice the size required so they st",
+          "caption": "Construction of Sir Joseph Bazalgette’s massive oval brick interceptor sewers in East London (1859)—built twice the size required so they still serve London today (Wellcome Collection, Public Domain).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -2424,7 +2424,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In July’s blazing heatwave, falling river levels baked foul banks of sewage mud right outside Parliament, creating London’s Great Stink (1858) . Clerks soaked Westminster’s curtains in chloride of lime to hide the stench."
+          "subtitle": "In July’s blazing heatwave, falling river levels baked foul banks of sewage mud right outside Parliament, creating London’s Great Stink (1858). Clerks soaked Westminster’s curtains in chloride of lime to hide the stench."
         },
         {
           "id": "b3",
@@ -2432,7 +2432,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l12_b3_abbey_mills_pumping.jpg",
-          "caption": "Bazalgette’s cathedral-like Abbey Mills Pumping Station (1868), symbolising Victorian pride in municipal sanitary engineering (Public Domain",
+          "caption": "Bazalgette’s cathedral-like Abbey Mills Pumping Station (1868), symbolising Victorian pride in municipal sanitary engineering (Public Domain).",
           "sourceTag": "1859–1865",
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
           "graphicIdx": 1,
@@ -2448,7 +2448,7 @@
         },
         {
           "id": "b4",
-          "label": "5. Germ Theory & the 1867 Ref",
+          "label": "5. Germ Theory & the 1867 Reform Act",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -2472,7 +2472,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l12_s1_faraday_thames_1855.jpg",
-          "caption": "Punch cartoon (21 July 1855) depicting scientist Michael Faraday pinching his nose as he drops white cards into the opaque sewage of the Riv",
+          "caption": "Political cartoon published in Punch magazine, 21 July 1855, after physicist Michael Faraday wrote to The Times about his Thames water test.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
@@ -2504,7 +2504,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act . Unlike 1848’s voluntary rules, this Act was legally compulsory on every British council."
+          "subtitle": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act. Unlike 1848’s voluntary rules, this Act was legally compulsory on every British council."
         },
         {
           "id": "b7",
@@ -2609,7 +2609,7 @@
     {
       "lessonId": "lesson_8",
       "num": 8,
-      "shortTitle": "Liberal Social Reforms (1906–14) & the Ori",
+      "shortTitle": "Liberal Social Reforms (1906–14) & the Origins of Welfare",
       "takeaway": "Booth, Rowntree, and Liberal Reforms (1906–14) brought school meals, pensions, and insurance.",
       "cover": {
         "title": "Liberal Social Reforms (1906–14) & the Origins of Welfare (1900–1942)",
@@ -2627,15 +2627,15 @@
           "date": "1899–1902",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "By 1900, clean sewers",
-            "sub": "By 1900, clean sewers had ended cholera,",
+            "title": "Booth, Rowntree & the Boer War Crisis",
+            "sub": "Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Booth, Rowntree & the",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Liberal Reforms: School Meals & Pensions",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -2645,15 +2645,15 @@
           "date": "1906–1908",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Winning a 1906 election",
-            "sub": "Winning a 1906 election landslide amid",
+            "title": "Liberal Reforms: School Meals & Pensions",
+            "sub": "How did the 1906–1909 Liberal Reforms help poor children and older Britons?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Liberal Reforms: School",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The 1911 National Insurance Act & Its",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -2663,15 +2663,15 @@
           "date": "1911",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "In 1911, Lloyd George",
-            "sub": "In 1911, Lloyd George launched his boldest",
+            "title": "The 1911 National Insurance Act & Its",
+            "sub": "What did 1911 National Insurance achieve, and who did it still exclude?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The 1911 National",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Impact of the Second World War on Welfare",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -2681,15 +2681,15 @@
           "date": "1939–1942",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "The Second World War",
-            "sub": "The Second World War (1939–1945) weakened",
+            "title": "Impact of the Second World War on Welfare",
+            "sub": "How did the Second World War transform British attitudes towards state welfare?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Impact of the Second",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The 1942 Beveridge Report & the Five",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -2699,15 +2699,15 @@
           "date": "1942",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "In December 1942, civil",
-            "sub": "In December 1942, civil servant Sir William",
+            "title": "The 1942 Beveridge Report & the Five",
+            "sub": "What did the 1942 Beveridge Report propose, and why did voters welcome it?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The 1942 Beveridge",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -2718,20 +2718,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Booth, Rowntree &",
-              "sub": "By 1900, clean sewers had ended",
+              "title": "Booth, Rowntree & the Boer War",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The 1911 National",
-              "sub": "In 1911, Lloyd George launched his",
+              "title": "The 1911 National Insurance Act",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "The 1942 Beveridge",
-              "sub": "Booth, Rowntree, and Liberal Reforms",
+              "title": "The 1942 Beveridge Report",
+              "sub": "Booth, Rowntree, and Liberal Reforms (1906–14) brought school meals, pensions, and insurance.",
               "tone": "gold"
             }
           ]
@@ -2740,7 +2740,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Liberal Social Reforms (1906",
+          "label": "1. Liberal Social Reforms (1906–14)",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
@@ -2764,7 +2764,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l15_b1_charles_booth_poverty_map.jpg",
-          "caption": "Charles Booth’s 1889 Descriptive Map of London Poverty with its colour-coded street key—proving 30% of Londoners lived in stark deprivation ",
+          "caption": "Charles Booth’s 1889 Descriptive Map of London Poverty with its colour-coded street key—proving 30% of Londoners lived in stark deprivation (CC0).",
           "sourceTag": "1899–1902",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -2800,11 +2800,11 @@
         },
         {
           "id": "b3",
-          "label": "4. Liberal Reforms: School Me",
+          "label": "4. Liberal Reforms: School Meals",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l15_b3_national_insurance_1911.jpg",
-          "caption": "1913 Liberal poster \"The Right Ticket for You!\" advertising the 1911 National Insurance Act’s 4d+3d+2d scheme—note it explicitly says \"Male ",
+          "caption": "1913 Liberal poster \"The Right Ticket for You!\" advertising the 1911 National Insurance Act’s 4d+3d+2d scheme—note it explicitly says \"Male Worker\" (Public Domain).",
           "sourceTag": "1906–1908",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
@@ -2816,11 +2816,11 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed the Liberal Social Reforms (1906–11) . First they helped children."
+          "subtitle": "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed the Liberal Social Reforms (1906–11). First they helped children."
         },
         {
           "id": "b4",
-          "label": "5. The 1911 National Insuranc",
+          "label": "5. The 1911 National Insurance Act",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -2836,7 +2836,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In 1911, Lloyd George launched his boldest measure: the 1911 National Insurance Act . Promoted as \"ninepence for fourpence,\" it covered workers earning under £160 yearly."
+          "subtitle": "In 1911, Lloyd George launched his boldest measure: the 1911 National Insurance Act. Promoted as \"ninepence for fourpence,\" it covered workers earning under £160 yearly."
         },
         {
           "id": "b5",
@@ -2844,7 +2844,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
-          "caption": "Title page of the December 1942 Beveridge Report (Cmd. 6404), which sold over 600,000 copies as wartime Britons queued for a blueprint of po",
+          "caption": "Title page of the December 1942 Beveridge Report (Cmd. 6404), which sold over 600,000 copies as wartime Britons queued for a blueprint of post-war fairness (Public Domain).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
@@ -2864,19 +2864,19 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l15_s2_boer_war_recruits.jpg",
-          "caption": "British soldiers during the Second Boer War (1899–1902)—when 40% of working-class British recruits failed army medicals, shocking Parliament",
+          "caption": "Contemporary monochrome wash illustration by Lance Calkin depicting British soldiers in the Second Boer War, 1900.",
           "sourceTag": "1939–1942",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
           "startSec": 75.81,
-          "durSec": 10.89,
+          "durSec": 16.5,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "The Second World War (1939–1945) weakened old class divisions and reshaped changing expectations of state welfare . In September 1939, over 1."
+          "subtitle": "The Second World War (1939–1945) weakened old class divisions and reshaped changing expectations of state welfare. In September 1939, over 1.5 million city children were evacuated to rural villages."
         },
         {
           "id": "b7",
@@ -2884,39 +2884,39 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/aqa_health_people/l15_s3_jarrow_marchers_1936.jpg",
-          "caption": "Unemployed Tyneside shipbuilders on the 1936 Jarrow Crusade—highlighting the severe limits of pre-WWII welfare during the 1930s Depression (",
+          "caption": "Archival news photograph of the Jarrow March from County Durham to London, October 1936.",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 86.7,
-          "durSec": 14.98,
+          "startSec": 92.31,
+          "durSec": 11.86,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "5 million city children were evacuated to rural villages. Wealthier country hosts were horrified to see city youngsters arriving barefoot, underfed, infested with lice, and bow-legged from rickets, exposing hidden slum poverty nationwide."
+          "subtitle": "Wealthier country hosts were horrified to see city youngsters arriving barefoot, underfed, infested with lice, and bow-legged from rickets, exposing hidden slum poverty nationwide."
         },
         {
           "id": "b8",
-          "label": "9. The 1942 Beveridge Report ",
+          "label": "9. The 1942 Beveridge Report & the",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l15_s4_beveridge_study_1943.jpg",
-          "caption": "Sir William Beveridge at University College, Oxford (1943)—his December 1942 report sold 600,000 copies and defined Britain’s post-war Welfa",
+          "caption": "Official Ministry of Information photograph of Sir William Beveridge at Oxford, 1943 (Imperial War Museum, D 13008).",
           "sourceTag": "1942",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 101.68,
+          "startSec": 104.17,
           "durSec": 11.73,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report . Queuing Britons bought over 600,000 copies, and summaries were read to Allied soldiers overseas."
+          "subtitle": "In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report. Queuing Britons bought over 600,000 copies, and summaries were read to Allied soldiers overseas."
         },
         {
           "id": "b9",
@@ -2929,7 +2929,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 113.41,
+          "startSec": 115.9,
           "durSec": 9.97,
           "isPullBack": true,
           "scale": 1,
@@ -2975,13 +2975,13 @@
       "lessonNum": 8,
       "lessonCode": "KT 4.1",
       "ktBadge": "KT 4.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l08_cinema.mp3?v=969a77bd",
-      "durationSec": 123.4
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l08_cinema.mp3?v=160a1ba5",
+      "durationSec": 125.9
     },
     {
       "lessonId": "lesson_9",
       "num": 9,
-      "shortTitle": "WWI Surgery: Thomas Splint, Debridement & ",
+      "shortTitle": "WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays",
       "takeaway": "First World War demands drove mobile X-rays, blood transfusions, and the Thomas splint.",
       "cover": {
         "title": "WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays (1914–1918)",
@@ -2999,15 +2999,15 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "By the early twentieth",
-            "sub": "By the early twentieth century , city",
+            "title": "Wound Debridement & Surgical Excision",
+            "sub": "Why was surgical excision of dead tissue more effective than chemical antiseptics?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Wound Debridement &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The Carrel-Dakin Antiseptic Irrigation",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -3017,15 +3017,15 @@
           "date": "1915–1918",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Deep, ragged wounds",
-            "sub": "Deep, ragged wounds sitting right beside",
+            "title": "The Carrel-Dakin Antiseptic Irrigation",
+            "sub": "How did continuous chemical irrigation solve the problem of deep wound infection?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Carrel-Dakin",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "The Thomas Splint Revolution (Dec",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -3035,15 +3035,15 @@
           "date": "1915–1916",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Broken thigh bones were",
-            "sub": "Broken thigh bones were terribly deadly",
+            "title": "The Thomas Splint Revolution (Dec",
+            "sub": "How did the Thomas splint stop broken thigh bones causing fatal blood loss?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "The Thomas Splint",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Mobile X-Ray Units & Radiology (1914–1918)",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -3053,15 +3053,15 @@
           "date": "1914–1918",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Building on Wilhelm",
-            "sub": "Building on Wilhelm Röntgen's 1895",
+            "title": "Mobile X-Ray Units & Radiology (1914–1918)",
+            "sub": "Why was locating shrapnel on an X-ray vital before operating on gas gangrene?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Mobile X-Ray Units &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Tactical Limits of Battlefield X-Rays",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -3071,15 +3071,15 @@
           "date": "1916–1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Under heavy Somme and",
-            "sub": "Under heavy Somme and Passchendaele",
+            "title": "Tactical Limits of Battlefield X-Rays",
+            "sub": "Why did undetected cloth fragments remain the primary cause of post-op gangrene?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Tactical Limits of",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -3090,20 +3090,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Wound Debridement &",
-              "sub": "By the early twentieth century , city",
+              "title": "Wound Debridement & Surgical",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "The Thomas Splint",
-              "sub": "Broken thigh bones were terribly",
+              "title": "The Thomas Splint Revolution",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Tactical Limits of",
-              "sub": "First World War demands drove mobile",
+              "title": "Tactical Limits of Battlefield",
+              "sub": "First World War demands drove mobile X-rays, blood transfusions, and the Thomas splint.",
               "tone": "gold"
             }
           ]
@@ -3112,7 +3112,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. WWI Surgery: Thomas Splint, ",
+          "label": "1. WWI Surgery: Thomas Splint",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l55_banner_ccs_operating_theatre_l0030464.jpg",
@@ -3132,23 +3132,23 @@
         },
         {
           "id": "b1",
-          "label": "2. Wound Debridement & Surgic",
+          "label": "2. Wound Debridement & Surgical",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_ww1_operating_theatre.jpg",
-          "caption": "RAMC Surgical Team Performing Wound Excision in a Bombproof Vaulted Cellar Theatre (IWM Q 33431, Western Front): Wearing sterile gowns and c",
+          "caption": "RAMC Surgical Team Performing Wound Excision in a Bombproof Vaulted Cellar Theatre (IWM Q 33431, Western Front): Wearing sterile gowns and caps beneath electric lamps, surgeons excised devitalised tissue, cloth scraps, and shrapnel within hours of injury before anaerobic gas gangrene could spread.",
           "sourceTag": "1914–1918",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 17.4,
-          "durSec": 18.07,
+          "durSec": 19.43,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down. In 1914 , harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets."
+          "subtitle": "By 1900, city hospitals understood germs and practised aseptic surgery. Yet clean peacetime habits soon broke down in Flanders mud. In 1914, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless shrapnel pockets."
         },
         {
           "id": "b2",
@@ -3156,43 +3156,43 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/med_stage_carrel_dakin_tubes.jpg",
-          "caption": "The Carrel-Dakin Antiseptic Wound Irrigation Apparatus (Alexis Carrel & Georges Dehelly, The Treatment of Infected Wounds, 1917, p. 122, Fig",
+          "caption": "The Carrel-Dakin Antiseptic Wound Irrigation Apparatus (Alexis Carrel & Georges Dehelly, The Treatment of Infected Wounds, 1917, p. 122, Figs. 28–29): Suspended glass reservoir ampoule feeding buffered sodium hypochlorite (Dakin’s solution) through a four-branch distributor into perforated rubber instillation tubes laid inside a debrided wound.",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 35.47,
+          "startSec": 36.83,
           "durSec": 12.68,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Urgent experiments in surgery and medicine brought new techniques in the treatment of wounds and infection. Frontline surgeons adopted wound debridement , carefully cutting away dead flesh and dirty uniform cloth under anaesthetic."
+          "subtitle": "Urgent experiments in surgery and medicine brought new techniques in the treatment of wounds and infection. Frontline surgeons adopted wound debridement, carefully cutting away dead flesh and dirty uniform cloth under anaesthetic."
         },
         {
           "id": "b3",
-          "label": "4. The Carrel-Dakin Antisepti",
+          "label": "4. The Carrel-Dakin Antiseptic",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/thomas_splint_authentic.jpg",
-          "caption": "RAMC Surgical Training Manual Diagram of the Thomas Traction Splint (c.1916): Featuring a padded leather groin ring, twin iron side-bars, an",
+          "caption": "RAMC Surgical Training Manual Diagram of the Thomas Traction Splint (c.1916): Featuring a padded leather groin ring, twin iron side-bars, and mechanical traction strapping shown in this line drawing, the Thomas splint immobilised compound femur fractures—slashing mortality from roughly 80% in 1914–1915 to under 20% by 1916.",
           "sourceTag": "1915–1918",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 48.15,
-          "durSec": 17.44,
+          "startSec": 49.51,
+          "durSec": 17.57,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid. In 1915 , French surgeon Alexis Carrel and English chemist Henry Dakin solved this surgical dilemma with steady wound washing."
+          "subtitle": "Deep wounds beside major blood vessels risked fatal bleeding if cut widely. Surgeons needed a gentle antiseptic liquid wash instead. In 1915, French surgeon Alexis Carrel and English chemist Henry Dakin solved this surgical dilemma with steady wound washing."
         },
         {
           "id": "b4",
-          "label": "5. The Thomas Splint Revoluti",
+          "label": "5. The Thomas Splint Revolution",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -3201,14 +3201,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 65.59,
-          "durSec": 17.39,
+          "startSec": 67.08,
+          "durSec": 18.14,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Broken thigh bones were terribly deadly early in the war: eighty percent of British troops with shattered thigh bones died in 1914–1915 from. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main thigh artery ."
+          "subtitle": "Broken thigh bones were terribly deadly early on. Eighty percent of British troops with shattered thighs died in 1914–15 from blood loss and shock. On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing the main thigh artery."
         },
         {
           "id": "b5",
@@ -3216,39 +3216,39 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/upgraded/gcse-med-eee/med_l5_5_mobile_xray_tent_hires.jpg",
-          "caption": "Wartime Radiological Tent on the Western Front (Service de Santé, 10e Armée, c. 1915–17, Missouri History Museum): Medical officers position",
+          "caption": "Wartime Radiological Tent on the Western Front (Service de Santé, 10e Armée, c. 1915–17, Missouri History Museum): Medical officers position a wounded soldier beneath an X-ray screen inside a field tent powered by the mobile radiological lorry parked alongside.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 82.98,
+          "startSec": 85.22,
           "durSec": 12.99,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In December 1915 , Welsh surgeon Robert Jones rolled out the Thomas splint across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady."
+          "subtitle": "In December 1915, Welsh surgeon Robert Jones rolled out the Thomas splint across British units. Designed earlier by his uncle Hugh Owen Thomas, the rigid metal frame pulled the broken leg straight and held it steady."
         },
         {
           "id": "b6",
-          "label": "7. Mobile X-Ray Units & Radio",
+          "label": "7. Mobile X-Ray Units & Radiology",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/casualty_clearing_station_ww1.jpg",
-          "caption": "Official British photograph of the interior of the prefabricated wooden operating theatre hut at No. 23 Casualty Clearing Station at Lozingh",
+          "caption": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q 33441).",
           "sourceTag": "1914–1918",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 95.96,
+          "startSec": 98.2,
           "durSec": 12.57,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Building on Wilhelm Röntgen's 1895 development of x-rays , military doctors stopped poking blindly into wounds with metal probes. Blind probing risked tearing major blood vessels or pushing soil germs deeper into flesh."
+          "subtitle": "Building on Wilhelm Röntgen's 1895 development of x-rays, military doctors stopped poking blindly into wounds with metal probes. Blind probing risked tearing major blood vessels or pushing soil germs deeper into flesh."
         },
         {
           "id": "b7",
@@ -3256,12 +3256,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg",
-          "caption": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\", Agence Rol / Bibliothèque nationale de France, 1914–1915): Org",
+          "caption": "Curie Institute Archive / Wellcome Collection (Public Domain).",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 108.53,
+          "startSec": 110.77,
           "durSec": 14,
           "isPullBack": false,
           "scale": 1.12,
@@ -3272,7 +3272,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Tactical Limits of Battlef",
+          "label": "9. Tactical Limits of Battlefield",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -3281,7 +3281,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 122.53,
+          "startSec": 124.77,
           "durSec": 14.93,
           "isPullBack": false,
           "scale": 1.3,
@@ -3301,7 +3301,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 137.46,
+          "startSec": 139.7,
           "durSec": 9.06,
           "isPullBack": true,
           "scale": 1,
@@ -3347,13 +3347,13 @@
       "lessonNum": 9,
       "lessonCode": "KT 4.2",
       "ktBadge": "KT 4.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l09_cinema.mp3?v=904c36e6",
-      "durationSec": 146.5
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l09_cinema.mp3?v=3f601743",
+      "durationSec": 148.8
     },
     {
       "lessonId": "lesson_10",
       "num": 10,
-      "shortTitle": "WWI Blood Transfusions, Brain Surgery & Pl",
+      "shortTitle": "WWI Blood Transfusions, Brain Surgery & Plastic Surgery",
       "takeaway": "Blood banks, brain surgery, and Harold Gillies’s plastic reconstruction saved thousands.",
       "cover": {
         "title": "WWI Blood Transfusions, Brain Surgery & Plastic Surgery (1914–1918)",
@@ -3371,15 +3371,15 @@
           "date": "1914–1915",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Heavy bleeding killed",
-            "sub": "Heavy bleeding killed thousands of Western",
+            "title": "Haemorrhagic Shock & Sodium Citrate",
+            "sub": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Haemorrhagic Shock &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Glucose Refrigeration & Extended Blood",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -3389,15 +3389,15 @@
           "date": "1916–1917",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Also in 1915 , New York",
-            "sub": "Also in 1915 , New York doctor Richard Weil",
+            "title": "Glucose Refrigeration & Extended Blood",
+            "sub": "Why was glucose addition essential to prevent red blood cell breakdown?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Glucose Refrigeration &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Captain Oswald Robertson & The Cambrai",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -3407,15 +3407,15 @@
           "date": "Nov 1917",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "In autumn 1917 , RAMC",
-            "sub": "In autumn 1917 , RAMC officer Captain",
+            "title": "Captain Oswald Robertson & The Cambrai",
+            "sub": "Why did pre-stored blood transform surgical survival during surprise assaults?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Captain Oswald",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Harvey Cushing & Specialised Brain",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -3425,15 +3425,15 @@
           "date": "1917–1918",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Deep skull and brain",
-            "sub": "Deep skull and brain wounds killed over",
+            "title": "Harvey Cushing & Specialised Brain",
+            "sub": "Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Harvey Cushing &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Harold Gillies & Plastic Reconstruction",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -3443,15 +3443,15 @@
           "date": "1917–1918",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Bullets and shrapnel",
-            "sub": "Bullets and shrapnel also tore away jaws,",
+            "title": "Harold Gillies & Plastic Reconstruction",
+            "sub": "How did the tubed pedicle technique prevent skin grafts from rotting and dying?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Harold Gillies &",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -3462,20 +3462,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Haemorrhagic Shock",
-              "sub": "Heavy bleeding killed thousands of",
+              "title": "Haemorrhagic Shock & Sodium",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Captain Oswald",
-              "sub": "In autumn 1917 , RAMC officer Captain",
+              "title": "Captain Oswald Robertson",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Harold Gillies &",
-              "sub": "Blood banks, brain surgery, and",
+              "title": "Harold Gillies & Plastic",
+              "sub": "Blood banks, brain surgery, and Harold Gillies’s plastic reconstruction saved thousands.",
               "tone": "gold"
             }
           ]
@@ -3484,7 +3484,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. WWI Blood Transfusions, Brai",
+          "label": "1. WWI Blood Transfusions, Brain",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
@@ -3504,11 +3504,11 @@
         },
         {
           "id": "b1",
-          "label": "2. Haemorrhagic Shock & Sodiu",
+          "label": "2. Haemorrhagic Shock & Sodium Citrate",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_transfusion_bottle_l0058184.jpg",
-          "caption": "Portable Military Blood Transfusion Set Case (First World War, Wellcome Collection L0058184): Before sodium citrate solved clotting in 1915,",
+          "caption": "Portable Military Blood Transfusion Set Case (First World War, Wellcome Collection L0058184): Before sodium citrate solved clotting in 1915, emergency transfusions required cumbersome direct donor-to-patient equipment that could rarely keep pace with frontline blood loss.",
           "sourceTag": "1914–1915",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -3520,7 +3520,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In 1914 , early blood transfusions were rare because doctors used direct tubes linking a live donor beside the wounded man."
+          "subtitle": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In 1914, early blood transfusions were rare because doctors used direct tubes linking a live donor beside the wounded man."
         },
         {
           "id": "b2",
@@ -3528,7 +3528,7 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_peyton_rous_blood_storage.jpg",
-          "caption": "RAMC Western Front Blood-Citrate Transfusion Set (United Kingdom, 1917, Wellcome Collection): Building on Lewisohn's sodium citrate and Rous",
+          "caption": "RAMC Western Front Blood-Citrate Transfusion Set (United Kingdom, 1917, Wellcome Collection): Building on Lewisohn's sodium citrate and Rous and Turner's citrate-dextrose (glucose) refrigeration research, graduated 900 cc glass bottles ('500 c.c. Blood / 160 c.c. Citrate') enabled stored donor blood to be stockpiled ahead of battle.",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -3540,15 +3540,15 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time. Lifesaving advances in the storage of blood began in 1915 ."
+          "subtitle": "Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time. Lifesaving advances in the storage of blood began in 1915."
         },
         {
           "id": "b3",
-          "label": "4. Glucose Refrigeration & Ex",
+          "label": "4. Glucose Refrigeration & Extended",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b2_robertson_transfusion_kit_l0058180.jpg",
-          "caption": "Captain Oswald Robertson’s Portable Blood Transfusion Case (1917, Science Museum / Wellcome Collection L0058180): Fitted with War Office \"DI",
+          "caption": "Captain Oswald Robertson’s Portable Blood Transfusion Case (1917, Science Museum / Wellcome Collection L0058180): Fitted with War Office \"DIRECTIONS FOR USE\" inside the lid, a graduated 900 cc glass bottle for citrated universal Group O blood, rubber stoppers, and sterile needles used at the Battle of Cambrai.",
           "sourceTag": "1916–1917",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 1,
@@ -3560,7 +3560,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Also in 1915 , New York doctor Richard Weil proved citrated blood kept safely inside a fridge for two days before spoiling. That forty-eight-hour window helped nearby operating huts."
+          "subtitle": "Also in 1915, New York doctor Richard Weil proved citrated blood kept safely inside a fridge for two days before spoiling. That forty-eight-hour window helped nearby operating huts."
         },
         {
           "id": "b4",
@@ -3568,7 +3568,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/med_stage_cushing_neurosurgery.jpg",
-          "caption": "Neurosurgeon Dr Harvey Cushing in Aseptic Surgical Gown and Rubber Gloves: Operating at Mendinghem Casualty Clearing Station during Passchen",
+          "caption": "Neurosurgeon Dr Harvey Cushing in Aseptic Surgical Gown and Rubber Gloves: Operating at Mendinghem Casualty Clearing Station during Passchendaele (1917), Cushing used giant electromagnets to extract steel brain splinters and local anaesthesia rather than general ether, cutting cranial surgery mortality from 71% to roughly 35%.",
           "sourceTag": "NOV 1917",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
@@ -3580,7 +3580,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In autumn 1917 , RAMC officer Captain Oswald Robertson combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a blood bank for the Battle of Cambrai ."
+          "subtitle": "In autumn 1917, RAMC officer Captain Oswald Robertson combined Lewisohn's sodium citrate and Rous-Turner's sugar mix. He led the creation of a blood bank for the Battle of Cambrai."
         },
         {
           "id": "b5",
@@ -3588,7 +3588,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_gillies_tubed_pedicle_l0050370.jpg",
-          "caption": "Principles of the \"Tubed Pedicle\" Skin Graft (Major H. D. Gillies, Plastic Surgery of the Face, 1920, Wellcome Collection L0050370): By stit",
+          "caption": "Principles of the \"Tubed Pedicle\" Skin Graft (Major H. D. Gillies, Plastic Surgery of the Face, 1920, Wellcome Collection L0050370): By stitching a strip of healthy chest or neck skin into a sealed, blood-fed tube before swinging it onto a shattered cheek or jaw, Gillies prevented bacterial infection at Queen’s Hospital, Sidcup.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 2,
@@ -3604,11 +3604,11 @@
         },
         {
           "id": "b6",
-          "label": "7. Harvey Cushing & Specialis",
+          "label": "7. Harvey Cushing & Specialised Brain",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/gillies_plastic_surgery_titlepage.jpg",
-          "caption": "Title page of Sir Harold Gillies’s landmark treatise Plastic Surgery of the Face: Based on Selected Cases of War Injuries of the Face Includ",
+          "caption": "Sir Harold Gillies, Plastic Surgery of the Face (Oxford University Press / Hodder & Stoughton, 1920, Public Domain).",
           "sourceTag": "1917–1918",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
@@ -3620,7 +3620,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in 1917 , American brain surgeon Harvey Cushing transformed survival."
+          "subtitle": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless. Operating near Passchendaele in 1917, American brain surgeon Harvey Cushing transformed survival."
         },
         {
           "id": "b7",
@@ -3644,7 +3644,7 @@
         },
         {
           "id": "b8",
-          "label": "9. Harold Gillies & Plastic R",
+          "label": "9. Harold Gillies & Plastic",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -3660,7 +3660,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In 1917 , New Zealand surgeon Harold Gillies opened Queen's Hospital in Sidcup, Kent."
+          "subtitle": "Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops. In 1917, New Zealand surgeon Harold Gillies opened Queen's Hospital in Sidcup, Kent."
         },
         {
           "id": "b9",
@@ -3725,7 +3725,7 @@
     {
       "lessonId": "lesson_11",
       "num": 11,
-      "shortTitle": "Penicillin: Fleming, Florey, Chain & WWII ",
+      "shortTitle": "Penicillin: Fleming, Florey, Chain & WWII Mass Production",
       "takeaway": "Fleming, Florey, Chain, and WWII factories turned penicillin into life-saving mass medicine.",
       "cover": {
         "title": "Penicillin: Fleming, Florey, Chain & WWII Mass Production (1928–1945)",
@@ -3743,15 +3743,15 @@
           "date": "1928–1929",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Treating wounded",
-            "sub": "Treating wounded soldiers in the First",
+            "title": "Alexander Fleming’s Accidental Discovery",
+            "sub": "Why could Fleming not turn mould into a clinical medicine?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Alexander Fleming’s",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Florey, Chain & The Oxford Team",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -3761,15 +3761,15 @@
           "date": "1938–1940",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "In 1938, Australian",
-            "sub": "In 1938, Australian scientist Howard Florey",
+            "title": "Florey, Chain & The Oxford Team",
+            "sub": "How did Norman Heatley solve the purification challenge?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Florey, Chain & The",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Mice Trials & The Tragic Case of Albert",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -3779,15 +3779,15 @@
           "date": "1940–1941",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "In May 1940 , Florey",
-            "sub": "In May 1940 , Florey and Chain's Oxford",
+            "title": "Mice Trials & The Tragic Case of Albert",
+            "sub": "Why was Alexander’s trial both a success and a tragedy?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Mice Trials & The",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Peoria & US Industrial Mass Production",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -3797,15 +3797,15 @@
           "date": "1941–1944",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Because British",
-            "sub": "Because British factories were busy making",
+            "title": "Peoria & US Industrial Mass Production",
+            "sub": "How did US industrial fermentation enable mass production?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Peoria & US Industrial",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "D-Day Allied Victory & Post-War",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -3815,15 +3815,15 @@
           "date": "1944–1948",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "By June 1944, mass-made",
-            "sub": "By June 1944, mass-made penicillin reached",
+            "title": "D-Day Allied Victory & Post-War",
+            "sub": "How did penicillin help Allied soldiers and post-war NHS patients by 1948?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "D-Day Allied Victory &",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -3834,20 +3834,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Alexander Fleming’s",
-              "sub": "Treating wounded soldiers in the",
+              "title": "Alexander Fleming’s Accidental",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Mice Trials & The",
-              "sub": "In May 1940 , Florey and Chain's",
+              "title": "Mice Trials & The Tragic Case",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "D-Day Allied",
-              "sub": "Fleming, Florey, Chain, and WWII",
+              "title": "D-Day Allied Victory & Post-War",
+              "sub": "Fleming, Florey, Chain, and WWII factories turned penicillin into life-saving mass medicine.",
               "tone": "gold"
             }
           ]
@@ -3876,11 +3876,11 @@
         },
         {
           "id": "b1",
-          "label": "2. Alexander Fleming’s Accide",
+          "label": "2. Alexander Fleming’s Accidental",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/penicillin_mould.jpg",
-          "caption": "Professor Alexander Fleming in his Laboratory at St Mary’s Hospital, Paddington (Official Ministry of Information photograph, 1943, IWM TR 1",
+          "caption": "Professor Alexander Fleming in his Laboratory at St Mary’s Hospital, Paddington (Official Ministry of Information photograph, 1943, IWM TR 1468): Fleming examines a glass culture dish at the bench where, in September 1928, a stray Penicillium notatum mould spore lysed surrounding staphylococcal colonies.",
           "sourceTag": "1928–1929",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 0,
@@ -3900,7 +3900,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_4_b1_oxford_fermentation_vessel_wellcome.jpg",
-          "caption": "Improvised Surface-Culture Penicillin Vessel (England, c. 1940–1943): A shallow glass culture vessel plugged with sterile cotton wool holds ",
+          "caption": "Improvised Surface-Culture Penicillin Vessel (England, c. 1940–1943): A shallow glass culture vessel plugged with sterile cotton wool holds a wrinkled mat of Penicillium mould growing on nutrient broth—illustrating the labour-intensive Oxford surface-fermentation method pioneered by Howard Florey, Ernst Chain, and Norman Heatley before US deep-tank production (Science Museum / Wellcome Collection L0059171).",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
@@ -3912,7 +3912,7 @@
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Returning to St Mary's Hospital in London in September 1928 , Fleming tidied old germ dishes on his bench. A stray green mould spore had landed on one dish and cleared a ring of dead germs around it."
+          "subtitle": "Returning to St Mary's Hospital in London in September 1928, Fleming tidied old germ dishes on his bench. A stray green mould spore had landed on one dish and cleared a ring of dead germs around it."
         },
         {
           "id": "b3",
@@ -3920,7 +3920,7 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/med_stage_oxford_penicillin_apparatus.jpg",
-          "caption": "Norman Heatley's Ceramic Penicillin Culture Vessels at Oxford (Sir William Dunn School of Pathology, 1940–1941): Because wartime Britain lac",
+          "caption": "Norman Heatley's Ceramic Penicillin Culture Vessels at Oxford (Sir William Dunn School of Pathology, 1940–1941): Because wartime Britain lacked industrial fermentation vats, Florey's team grew Penicillium broth in hundreds of flat cotton-plugged ceramic vessels—explaining why supplies ran out while treating Constable Albert Alexander.",
           "sourceTag": "1938–1940",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 1,
@@ -3936,23 +3936,23 @@
         },
         {
           "id": "b4",
-          "label": "5. Mice Trials & The Tragic C",
+          "label": "5. Mice Trials & The Tragic Case of",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/florey_chain_apparatus.jpg",
-          "caption": "Wartime Penicillin Culture Racks (1940s Archival Photograph): Scaling up from fragile racks of individual glass surface-culture vessels to i",
+          "caption": "Wartime Penicillin Culture Racks (1940s Archival Photograph): Scaling up from fragile racks of individual glass surface-culture vessels to industrial deep-tank fermentation in Peoria, Illinois enabled 2.3 million Allied doses in time for D-Day (June 1944).",
           "sourceTag": "1940–1941",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
           "startSec": 51.32,
-          "durSec": 18.16,
+          "durSec": 16.99,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "In May 1940 , Florey and Chain's Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got. Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure penicillin cured deadly infections inside."
+          "subtitle": "In May 1940, Florey and Chain ran an Oxford mouse trial. Eight mice caught deadly blood germs, and four received penicillin. Within one day, all four treated mice recovered while the other four died. Pure penicillin could cure deadly infections inside the body."
         },
         {
           "id": "b5",
@@ -3960,39 +3960,39 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_mrsa_superbug_sem.jpg",
-          "caption": "Scanning Electron Micrograph of Methicillin-Resistant Staphylococcus aureus (resistant bacteria, 20,000x Magnification): Decades of agricult",
+          "caption": "Scanning Electron Micrograph of Methicillin-Resistant Staphylococcus aureus (resistant bacteria, 20,000x Magnification): Decades of agricultural and clinical antibiotic overuse selected for mutated 'resistant infections' impervious to penicillin-class drugs, forcing strict NHS hospital hygiene and antibiotic stewardship.",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 69.48,
+          "startSec": 68.31,
           "durSec": 14.81,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "First human tests began in February 1941 on Oxford policeman Albert Alexander , dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine."
+          "subtitle": "First human tests began in February 1941 on Oxford policeman Albert Alexander, dying after a rose-thorn scratch turned septic. Alexander rallied fast at first, even while doctors saved scarce penicillin from his urine."
         },
         {
           "id": "b6",
-          "label": "7. Peoria & US Industrial Mas",
+          "label": "7. Peoria & US Industrial Mass",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/fleming_petri_dish.jpg",
-          "caption": "Fleming’s famous staphylococcal culture dish showing the clear bacterial inhibition halo around a stray colony of Penicillium notatum, paire",
+          "caption": "Preserved culture plate (St Mary’s Hospital / Wellcome Collection) alongside Fleming’s paper \"On the Antibacterial Action of Cultures of a Penicillium\", June 1929.",
           "sourceTag": "1941–1944",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 84.29,
-          "durSec": 14.47,
+          "startSec": 83.12,
+          "durSec": 13.91,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times."
+          "subtitle": "British factories were busy making bombs under air raids. So in July 1941, Florey and Heatley flew to America with spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times."
         },
         {
           "id": "b7",
@@ -4000,12 +4000,12 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_4_s3_penicillin_saves_soldiers_poster.jpg",
-          "caption": "'Penicillin Saves Soldiers' Lives!' (1944) — Official US wartime industrial motivational poster urging pharmaceutical plant workers to maxim",
+          "caption": "National Library of Medicine, Bethesda, NLM ID 101454641 (Public Domain).",
           "sourceTag": "CONSEQUENCE",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 98.76,
+          "startSec": 97.03,
           "durSec": 12.36,
           "isPullBack": false,
           "scale": 1.12,
@@ -4016,7 +4016,7 @@
         },
         {
           "id": "b8",
-          "label": "9. D-Day Allied Victory & Pos",
+          "label": "9. D-Day Allied Victory & Post-War",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
@@ -4025,7 +4025,7 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 111.12,
+          "startSec": 109.39,
           "durSec": 17.42,
           "isPullBack": false,
           "scale": 1.3,
@@ -4045,7 +4045,7 @@
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 128.54,
+          "startSec": 126.81,
           "durSec": 10.2,
           "isPullBack": true,
           "scale": 1,
@@ -4091,13 +4091,13 @@
       "lessonNum": 11,
       "lessonCode": "KT 5.1",
       "ktBadge": "KT 5.1",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l11_cinema.mp3?v=6ed79d81",
-      "durationSec": 138.7
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l11_cinema.mp3?v=c001f23c",
+      "durationSec": 137
     },
     {
       "lessonId": "lesson_12",
       "num": 12,
-      "shortTitle": "Immunisation Campaigns & Founding of the N",
+      "shortTitle": "Immunisation Campaigns & Founding of the NHS",
       "takeaway": "Immunisation drives and Aneurin Bevan’s 1948 NHS delivered free healthcare for every citizen.",
       "cover": {
         "title": "Immunisation Campaigns & Founding of the NHS (1920–1948)",
@@ -4115,15 +4115,15 @@
           "date": "1906–1909",
           "top": {
             "kicker": "STAGE 1 · CAUSE",
-            "title": "Once Robert Koch showed",
-            "sub": "Once Robert Koch showed how to stain and",
+            "title": "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+            "sub": "Why was Salvarsan 606 termed the first \"magic bullet\"?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Paul Ehrlich &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Gerhard Domagk & Prontosil (1932–1935)",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -4133,15 +4133,15 @@
           "date": "1932–1935",
           "top": {
             "kicker": "STAGE 2 · CAUSE",
-            "title": "Because Salvarsan 606",
-            "sub": "Because Salvarsan 606 could not cure",
+            "title": "Gerhard Domagk & Prontosil (1932–1935)",
+            "sub": "How did Prontosil prove synthetic drugs could kill microbes?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Gerhard Domagk &",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Unequal Access & The Wartime Emergency",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "gold"
           }
         },
@@ -4151,15 +4151,15 @@
           "date": "1911–1945",
           "top": {
             "kicker": "STAGE 3 · CAUSE",
-            "title": "Despite stronger drugs,",
-            "sub": "Despite stronger drugs, access to care in",
+            "title": "Unequal Access & The Wartime Emergency",
+            "sub": "How did unequal care before 1948 and WWII boost demand for universal care?",
             "tone": "gold"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Unequal Access & The",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Aneurin Bevan & The Launch of the NHS",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "red"
           }
         },
@@ -4169,15 +4169,15 @@
           "date": "1945–1948",
           "top": {
             "kicker": "STAGE 4 · CAUSE",
-            "title": "Britain's biggest shift",
-            "sub": "Britain's biggest shift in care and",
+            "title": "Aneurin Bevan & The Launch of the NHS",
+            "sub": "How did Bevan compromise to persuade resistant doctors?",
             "tone": "red"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Aneurin Bevan & The",
-            "sub": "New evidence soon pushed reform further",
+            "kicker": "LEADS TO",
+            "title": "Immunisation Campaigns & Universal Care",
+            "sub": "New evidence soon pushed reform further.",
             "tone": "blue"
           }
         },
@@ -4187,15 +4187,15 @@
           "date": "1920–1948",
           "top": {
             "kicker": "STAGE 5 · CAUSE",
-            "title": "Alongside Bevan’s",
-            "sub": "Alongside Bevan’s hospitals, national",
+            "title": "Immunisation Campaigns & Universal Care",
+            "sub": "How did immunisation drives and the 1948 NHS transform British health?",
             "tone": "blue"
           },
           "connector": "→",
           "bottom": {
-            "kicker": "IMPACT",
-            "title": "Immunisation Campaigns",
-            "sub": "This advance shaped medicine by 1948",
+            "kicker": "OUTCOME",
+            "title": "Long-Term Outcome",
+            "sub": "This advance shaped medicine by 1948.",
             "tone": "gold"
           }
         },
@@ -4206,20 +4206,20 @@
           "cards": [
             {
               "kicker": "TRIGGER",
-              "title": "Paul Ehrlich &",
-              "sub": "Once Robert Koch showed how to stain",
+              "title": "Paul Ehrlich & Salvarsan 606",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "blue"
             },
             {
               "kicker": "TURNING POINT",
-              "title": "Unequal Access &",
-              "sub": "Despite stronger drugs, access to",
+              "title": "Unequal Access & The Wartime",
+              "sub": "New evidence soon pushed reform further.",
               "tone": "red"
             },
             {
               "kicker": "KEY OUTCOME",
-              "title": "Immunisation",
-              "sub": "Immunisation drives and Aneurin",
+              "title": "Immunisation Campaigns",
+              "sub": "Immunisation drives and Aneurin Bevan’s 1948 NHS delivered free healthcare for every citizen.",
               "tone": "gold"
             }
           ]
@@ -4228,7 +4228,7 @@
       "beats": [
         {
           "id": "b0",
-          "label": "1. Immunisation Campaigns & Fou",
+          "label": "1. Immunisation Campaigns & Founding",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/upgraded/gcse-med-eee/med_banner_kt4_3_st_barts_ward_nurses.jpg",
@@ -4238,33 +4238,33 @@
           "graphicIdx": 0,
           "graphicPart": null,
           "startSec": 0,
-          "durSec": 15.07,
+          "durSec": 14.68,
           "isPullBack": false,
           "scale": 1,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Identifying the microbe behind a disease did not automatically hand doctors a safe pill to destroy it. Across two world wars, lab chemistry and a sweeping 1948 health service turned rare chemical cures into free treatment for every."
+          "subtitle": "Identifying the microbe behind a disease did not automatically hand doctors a safe pill to destroy it. Two world wars, lab chemistry, and the 1948 NHS changed everything. Rare chemical cures became free treatment for every British family."
         },
         {
           "id": "b1",
-          "label": "2. Paul Ehrlich & Salvarsan 6",
+          "label": "2. Paul Ehrlich & Salvarsan 606",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
-          "caption": "Discoverers of the First \"Magic Bullet\" (Frankfurt, c. 1909–1910): German immunologist Paul Ehrlich (left) and Japanese bacteriologist Sahac",
+          "caption": "Discoverers of the First \"Magic Bullet\" (Frankfurt, c. 1909–1910): German immunologist Paul Ehrlich (left) and Japanese bacteriologist Sahachiro Hata (right), whose systematic re-testing of arsenic derivatives identified Compound 606 (Salvarsan) as the first targeted synthetic chemical cure for syphilis (Wellcome Collection M0013258).",
           "sourceTag": "1906–1909",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 15.07,
-          "durSec": 16.05,
+          "startSec": 14.68,
+          "durSec": 14.77,
           "isPullBack": false,
           "scale": 1.35,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic. Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill one disease inside the body."
+          "subtitle": "After Koch showed how to stain single germs, Paul Ehrlich pushed medicine forward. He began hunting targeted “magic bullets.” Just as dyes stuck to one germ, Ehrlich sought a man-made drug. It had to kill disease without harming healthy flesh."
         },
         {
           "id": "b2",
@@ -4272,19 +4272,19 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_prontosil_ampoules.jpg",
-          "caption": "Bayer 'Prontosil Solubile' 5 cc Glass Ampoules (I.G. Farbenindustrie, Germany, c.1936–1940): Gerhard Domagk's red azo-dye sulphonamide becam",
+          "caption": "Bayer 'Prontosil Solubile' 5 cc Glass Ampoules (I.G. Farbenindustrie, Germany, c.1936–1940): Gerhard Domagk's red azo-dye sulphonamide became the world's first broad-spectrum antibacterial 'magic bullet' capable of curing lethal streptococcal blood poisoning and puerperal fever.",
           "sourceTag": "CONTEXT",
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 0,
           "graphicPart": null,
-          "startSec": 31.12,
+          "startSec": 29.45,
           "durSec": 11.31,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "With Japanese scientist Sahachiro Hata , Ehrlich tested hundreds of arsenic mixtures without luck. In 1909 , Hata checked their 606th trial again and found it worked."
+          "subtitle": "With Japanese scientist Sahachiro Hata, Ehrlich tested hundreds of arsenic mixtures without luck. In 1909, Hata checked their 606th trial again and found it worked."
         },
         {
           "id": "b3",
@@ -4292,23 +4292,23 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/med_stage_beveridge_ems_1942.jpg",
-          "caption": "Social Insurance and Allied Services: Report by Sir William Beveridge (Cmd. 6404, HMSO, November 1942): Selling over 600,000 copies to warti",
+          "caption": "Social Insurance and Allied Services: Report by Sir William Beveridge (Cmd. 6404, HMSO, November 1942): Selling over 600,000 copies to wartime Britons, the Beveridge Report identified \"Disease\" as one of the Five Giant Evils and proposed a comprehensive national health service.",
           "sourceTag": "1932–1935",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 1,
           "graphicPart": null,
-          "startSec": 42.43,
+          "startSec": 40.76,
           "durSec": 17.19,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather dyes at Bayer labs. In 1932 , Domagk found red Prontosil killed deadly strep germs in mice while sparing healthy organs."
+          "subtitle": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather dyes at Bayer labs. In 1932, Domagk found red Prontosil killed deadly strep germs in mice while sparing healthy organs."
         },
         {
           "id": "b4",
-          "label": "5. Unequal Access & The Warti",
+          "label": "5. Unequal Access & The Wartime",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
@@ -4317,14 +4317,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 59.62,
+          "startSec": 57.95,
           "durSec": 15.48,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance Act . Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards."
+          "subtitle": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance Act. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards."
         },
         {
           "id": "b5",
@@ -4332,19 +4332,19 @@
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
-          "caption": "Ministry of Health household leaflet (July 1948) informing every British family—rich or poor, man, woman, or child—of universal tax-funded c",
+          "caption": "Official British Ministry of Health leaflet distributed to every household across Britain ahead of the NHS launch on 5 July 1948 (Crown Copyright / Public Information Leaflet).",
           "sourceTag": "IMPACT",
           "sourceMeta": "Archival Photo · Verified Rights",
           "graphicIdx": 2,
           "graphicPart": null,
-          "startSec": 75.1,
-          "durSec": 10.8,
+          "startSec": 73.43,
+          "durSec": 11.44,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Many town hospitals struggled under heavy debts. The Second World War broke that uneven system through the Emergency Medical Service , which linked charity and council hospitals to treat war."
+          "subtitle": "Many town hospitals struggled under heavy debts. World War Two broke that uneven system via the Emergency Medical Service. It linked charity and council hospitals to treat casualties free."
         },
         {
           "id": "b6",
@@ -4352,19 +4352,19 @@
           "speaker": "Presenter A",
           "voiceKey": "rev_female_modern_gb",
           "image": "/images/edexcel_medicine/kt4/med_kt4_3_s3_aneurin_bevan_speaking_1949.jpg",
-          "caption": "Health Minister Aneurin Bevan Defending the New NHS (February 1949): Photographed by Geoff Charles at Corwen Pavilion shortly after launchin",
+          "caption": "Comparison of Health Minister Aneurin Bevan’s NHS Bill speech (30 April 1946) & 1948 Ministry of Health Leaflet alongside the BMA Representative Plebiscite Statement (January 1948).",
           "sourceTag": "1945–1948",
           "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 85.9,
+          "startSec": 84.87,
           "durSec": 14.97,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS . Over ninety percent of doctors first opposed state rules through the British Medical Association , fearing lost freedom and lower pay."
+          "subtitle": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS. Over ninety percent of doctors first opposed state rules through the British Medical Association, fearing lost freedom and lower pay."
         },
         {
           "id": "b7",
@@ -4377,18 +4377,18 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 3,
           "graphicPart": null,
-          "startSec": 100.86,
+          "startSec": 99.84,
           "durSec": 13.92,
           "isPullBack": false,
           "scale": 1.12,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on 5 July 1948 , the NHS was free at the point of use."
+          "subtitle": "Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside hospitals. Launched on 5 July 1948, the NHS was free at the point of use."
         },
         {
           "id": "b8",
-          "label": "9. Immunisation Campaigns & U",
+          "label": "9. Immunisation Campaigns & Universal",
           "speaker": "Presenter B",
           "voiceKey": "rev_male_modern_gb",
           "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
@@ -4397,14 +4397,14 @@
           "sourceMeta": "HistoryStep Cartography",
           "graphicIdx": 4,
           "graphicPart": null,
-          "startSec": 114.79,
-          "durSec": 16.05,
+          "startSec": 113.76,
+          "durSec": 16.7,
           "isPullBack": false,
           "scale": 1.3,
           "driftScale": null,
           "originX": 50,
           "originY": 45,
-          "subtitle": "Alongside Bevan’s hospitals, national immunisation campaigns transformed childhood survival between the 1920s and 1948. During the Second World War, government posters urged parents to protect children against deadly diphtheria —slashing deaths from over three thousand yearly down."
+          "subtitle": "Alongside Bevan’s hospitals, national immunisation campaigns transformed childhood survival between the 1920s and 1948. Wartime posters urged parents to vaccinate children against diphtheria. Deaths plunged from over 3,000 a year to barely hundreds by 1948."
         },
         {
           "id": "b9",
@@ -4417,7 +4417,7 @@
           "sourceMeta": "Archival Photo · Verified Rights · Wellcome Collection · CC BY 4.0",
           "graphicIdx": 5,
           "graphicPart": null,
-          "startSec": 130.84,
+          "startSec": 130.46,
           "durSec": 9.94,
           "isPullBack": true,
           "scale": 1,
@@ -4463,8 +4463,8 @@
       "lessonNum": 12,
       "lessonCode": "KT 5.2",
       "ktBadge": "KT 5.2",
-      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l12_cinema.mp3?v=5b1d7d57",
-      "durationSec": 140.8
+      "audio": "/audio/visual_sheets/igcse_edexcel_medicine/l12_cinema.mp3?v=a6464633",
+      "durationSec": 140.4
     }
   ]
 }
