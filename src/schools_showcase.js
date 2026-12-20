@@ -5,7 +5,7 @@
  *   Band 2: URL-synced Role Switcher (?for=secondary|primary|teacher|international|home-ed)
  *   Band 3: 3-tab micro-demo videos (preload="none") + 6 live feature proofs + white-label cover preview
  *   Band 4: Forwardable SLT, Ofsted & Privacy Approval Pack (real live links only)
- *   Band 5: Collapsed 70-course directory (<details>) + role-matched open-pilot card
+ *   Band 5: Collapsed 75-course directory (<details>) + role-matched open-pilot card
  */
 
 import './schools_showcase.css';
@@ -14,9 +14,9 @@ import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samp
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
-  lessons: 742,
-  pdfs: 1514,
-  audioTracks: 36028,
+  lessons: 772,
+  pdfs: 1544,
+  audioTracks: 36547,
   sourceTours: 2410,
   museumCloseLooks: 192,
   libraryStories: 173,
@@ -571,8 +571,8 @@ export function renderSchoolsShowcase(options = {}) {
   const igcseEdexcelGermanyPdf = resolvePdfUrl('/pdfs/igcse_edexcel_germany_textbook.pdf');
 
   const tourChapters = [
-    { seek: 0, title: 'Zero-Login 70 Courses', detail: 'KS1 to GCSE & IGCSE' },
-    { seek: 17, title: 'Print & Covers', detail: '1,514 matched PDFs' },
+    { seek: 0, title: 'Zero-Login Library', detail: 'KS1 to GCSE & IGCSE' },
+    { seek: 17, title: 'Print & Covers', detail: `${VERIFIED_STATS.pdfs.toLocaleString()} matched PDFs` },
     { seek: 30, title: 'British Studio Audio', detail: 'Live SEND & EAL sample' },
     { seek: 50, title: 'Guides & Grade 9', detail: 'ECT primer & Weimar WAGOLL' },
     { seek: 64, title: 'Two-Voice Museum Proof', detail: 'Armada, Museum & Step Into' },
@@ -640,7 +640,7 @@ export function renderSchoolsShowcase(options = {}) {
       ],
       points: [
         { icon: 'fa-fire-flame-curved', title: '6 KS1 Units + 12 KS2 Units', body: 'Complete story-first Year 1–2 curriculum (Living Memory, Local Postboxes, Castles, Great Fire, Nurses & Flight) plus 12 KS2 units.' },
-        { icon: 'fa-book-open', title: 'Illustrated Books + Audio', body: '16-page illustrated reading books paired with warm British studio read-aloud narration.' },
+        { icon: 'fa-book-open', title: 'Illustrated Books + Audio', body: 'KS1 storybooks, carpet slides & floorbooks plus 16-page KS2 books paired with warm British studio narration.' },
         { icon: 'fa-lightbulb', title: 'Non-Specialist Support', body: 'Clear subject primers, ready-to-teach lesson steps, quick checks, and common mix-ups.' },
         { icon: 'fa-shield-halved', title: 'Primary Safeguarding Fence', body: `Strict separation from Secondary topics, paired with age-safe stories in The Library.` },
       ],
@@ -725,8 +725,8 @@ export function renderSchoolsShowcase(options = {}) {
       pain: 'No overwhelming worksheets, no adverts, no account sign-ups, and no AI guesswork. Mix printable illustrated booklets, studio read-aloud stories, and private-candidate GCSE or IGCSE courses at a pace that suits your child.',
       thumb: '/images/schools_showcase/sample_ks1_great_fire_storybook.webp',
       thumbContain: true,
-      thumbAlt: 'Illustrated double-page storybook spread from the KS1 Great Fire of London pilot',
-      thumbCaption: 'Sample: New KS1 Great Fire of London illustrated storybook — authentic archive art, ages 5–7.',
+      thumbAlt: 'Illustrated double-page storybook spread from the KS1 Great Fire of London unit',
+      thumbCaption: 'Sample: KS1 Great Fire of London illustrated storybook — one of 6 complete KS1 units (ages 5–7).',
       primaryPdf: { url: '/home-ed/', label: 'Open Full Home-Ed Guide', sameTab: true, icon: 'fa-house-user' },
       secondaryAction: {
         href: '/library/',
@@ -1246,7 +1246,7 @@ export function renderSchoolsShowcase(options = {}) {
               <span class="schools-proof-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
               <h3>Whole-School Course Catalogue</h3>
             </div>
-            <p>Printable 3-page summary across KS1–KS2, KS3, GCSE (Edexcel, AQA, OCR), and International GCSE (0470 &amp; 4HI1) — plus the KS1 Teacher Quick Card.</p>
+            <p>Printable 3-page summary across all 75 courses (6 KS1, 12 KS2, 16 KS3, 30 GCSE &amp; 11 IGCSE) — plus the KS1 Teacher Quick Card.</p>
             <div class="schools-proof-links">
               <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Course Catalogue (3p PDF)</a>
               <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page HoD Brief (PDF)</a>
@@ -1282,7 +1282,7 @@ export function renderSchoolsShowcase(options = {}) {
         </div>
       </section>
 
-      <!-- BAND 5: Collapsed 70-Course Directory + Open-Pilot Card -->
+      <!-- BAND 5: Collapsed 75-Course Directory + Open-Pilot Card -->
       <details id="schools-directory" class="schools-directory-details">
         <summary class="schools-directory-summary">
           <span class="schools-directory-summary-title">
@@ -1306,7 +1306,7 @@ export function renderSchoolsShowcase(options = {}) {
           <div class="schools-directory-section" aria-label="Complete course directory">
             <div>
               <h2 class="schools-directory-heading">
-                Primary History: KS1 Pilot (${ks1Routes.length}) &amp; KS2 (${ks2Routes.length})
+                Primary History: KS1 (${ks1Routes.length} Units) &amp; KS2 (${ks2Routes.length} Units)
               </h2>
               <div class="schools-courses-grid">
                 ${renderCoursePills(primaryRoutes)}

@@ -11,9 +11,9 @@ export const SCHOOLS_SEO_PAGE = {
   aliases: ['for-schools', 'departments', 'for-departments'],
   heading: 'For UK Primary (KS1–KS2), KS3, GCSE & IGCSE History Teachers',
   seoTitle:
-    'For UK Primary, KS3, GCSE & IGCSE History Teachers | 70 Courses | HistoryStep',
+    'For UK Primary, KS3, GCSE & IGCSE History Teachers | 75 Courses | HistoryStep',
   metaDescription:
-    'Built by a practising UK History teacher across 70 courses (742 lessons) for Key Stage 1, Key Stage 2, Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), Cambridge IGCSE (0470/0977) & Pearson Edexcel International GCSE (4HI1): studio audio, illustrated primary textbooks, photocopy-ready workbooks, and zero student logins.',
+    'Built by a practising UK History teacher across 75 courses (772 lessons) for Key Stage 1 (6 units), Key Stage 2 (12 units), Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), Cambridge IGCSE (0470/0977) & Pearson Edexcel International GCSE (4HI1): studio audio, illustrated primary books, photocopy-ready workbooks, and zero student logins.',
   priority: '0.9',
 };
 

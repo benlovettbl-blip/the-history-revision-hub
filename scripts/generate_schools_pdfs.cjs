@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Compile 3 commercially neutral, museum-grade HistoryStep institutional PDFs:
- *   1. public/pdfs/historystep_whole_school_course_catalogue.pdf (3-4 pages, all 70 live courses)
+ *   1. public/pdfs/historystep_whole_school_course_catalogue.pdf (3-4 pages, all live courses)
  *   2. public/pdfs/historystep_school_dpo_safeguarding_summary.pdf (strictly 1 page)
  *   3. public/pdfs/historystep_teacher_hod_brief.pdf (strictly 1 page)
  *
@@ -418,6 +418,14 @@ const BASE_PRINT_CSS = `
     white-space: nowrap;
     color: #0c2340;
   }
+  .a4-sheet.is-cat-p1 { padding: 9mm 12mm 9mm 12mm; }
+  .a4-sheet.is-cat-p1 .masthead { padding: 7px 12px; margin-bottom: 6px; }
+  .a4-sheet.is-cat-p1 .stat-strip { margin-bottom: 6px; }
+  .a4-sheet.is-cat-p1 .stat-box { padding: 4px 6px; }
+  .a4-sheet.is-cat-p1 .section-bar { margin-top: 5px; padding: 3px 8px; font-size: 7.4pt; }
+  .a4-sheet.is-cat-p1 table.cat-table { font-size: 6.65pt; line-height: 1.17; }
+  .a4-sheet.is-cat-p1 table.cat-table th { padding: 2.2px 6px; font-size: 6.2pt; }
+  .a4-sheet.is-cat-p1 table.cat-table td { padding: 2.15px 6px; }
   table.cat-table td.board {
     white-space: nowrap;
     font-size: 6.5pt;
@@ -598,7 +606,7 @@ function buildCatalogueHtml(inv, logoUri) {
 </head>
 <body>
   <!-- PAGE 1: OVERVIEW + PRIMARY (KS1–KS2) + KEY STAGE 3 -->
-  <section class="a4-sheet">
+  <section class="a4-sheet is-cat-p1">
     <header class="masthead">
       <div class="masthead-brand">
         ${logoUri ? `<img class="masthead-logo" src="${logoUri}" alt="HistoryStep" />` : ''}
@@ -635,8 +643,8 @@ function buildCatalogueHtml(inv, logoUri) {
     </div>
 
     ${renderTableBlock(
-      `Key Stage 1 (Ages 5–7) — Pilot Unit`,
-      `${ks1.length} course • ${sumLessons(ks1)} lessons`,
+      `Key Stage 1 (Ages 5–7) — Complete Year 1 & Year 2 Curriculum`,
+      `${ks1.length} courses • ${sumLessons(ks1)} lessons`,
       ks1,
       'is-primary',
     )}
@@ -781,7 +789,7 @@ function buildCatalogueHtml(inv, logoUri) {
         </tr>
       </thead>
       <tbody>
-        <tr><td><strong>Key Stage 1 (Years 1–2 Pilot)</strong></td><td style="text-align:center;"><strong>${ks1.length}</strong></td><td style="text-align:center;">${sumLessons(ks1)}</td><td>historystep.co.uk/schools/?for=primary</td></tr>
+        <tr><td><strong>Key Stage 1 (Years 1–2)</strong></td><td style="text-align:center;"><strong>${ks1.length}</strong></td><td style="text-align:center;">${sumLessons(ks1)}</td><td>historystep.co.uk/schools/?for=primary</td></tr>
         <tr><td><strong>Key Stage 2 Primary (Years 3–6)</strong></td><td style="text-align:center;"><strong>${ks2.length}</strong></td><td style="text-align:center;">${sumLessons(ks2)}</td><td>historystep.co.uk/schools/?for=primary</td></tr>
         <tr><td><strong>Key Stage 3 (Years 7–9)</strong></td><td style="text-align:center;"><strong>${ks3.length}</strong></td><td style="text-align:center;">${sumLessons(ks3)}</td><td>historystep.co.uk/schools/?for=secondary</td></tr>
         <tr><td><strong>UK GCSE (Edexcel 1HI0, AQA 8145, OCR J198)</strong></td><td style="text-align:center;"><strong>${gcseEdexcel.length + gcseAqa.length + gcseOcr.length}</strong></td><td style="text-align:center;">${sumLessons([...gcseEdexcel, ...gcseAqa, ...gcseOcr])}</td><td>historystep.co.uk/schools/?for=secondary</td></tr>
@@ -905,7 +913,7 @@ function buildDpoSummaryHtml(inv, logoUri) {
       <div class="card is-accent-indigo">
         <h3>Strict Primary / Secondary Safeguarding Fence</h3>
         <ul style="font-size: 7.4pt;">
-          <li><strong>Hard separation:</strong> KS1 (1 pilot) and KS2 (12 units) sessions filter out KS3/GCSE conflict, atrocity, and exam items (e.g. <em>Shoah</em>, <em>Weimar</em>, <em>Middle East</em>) across Global Search, Arcade, The Library, and <em>Step Into</em>.</li>
+          <li><strong>Hard separation:</strong> KS1 (${inv.rows.filter((r) => r.ksGroup === 'ks1').length} units) and KS2 (${inv.rows.filter((r) => r.ksGroup === 'ks2').length} units) sessions filter out KS3/GCSE conflict, atrocity, and exam items (e.g. <em>Shoah</em>, <em>Weimar</em>, <em>Middle East</em>) across Global Search, Arcade, The Library, and <em>Step Into</em>.</li>
           <li><strong>Age-calibrated tone &amp; UX:</strong> Dedicated Primary labels (<em>Easy Read</em>, <em>Page Tint</em>, <em>Story Timeline</em>), <em>Wartime London</em> only for Primary field trips, and U-rated curated educational video references.</li>
           <li><strong>BBFC guidance:</strong> KS2 (U / educational); KS3 (U/PG/12A); GCSE (strictly zero 18-rated material).</li>
         </ul>
@@ -1043,7 +1051,7 @@ function buildHodBriefHtml(inv, logoUri) {
         <ul style="font-size: 7.5pt;">
           <li><strong>Educator Role-Switcher Hub:</strong> historystep.co.uk/schools/</li>
           <li><strong>International (Cambridge &amp; Edexcel):</strong> historystep.co.uk/international/</li>
-          <li><strong>Full 70-Course Catalogue PDF:</strong> media.historystep.co.uk/pdfs/historystep_whole_school_course_catalogue.pdf</li>
+          <li><strong>Full ${inv.totalCourses}-Course Catalogue PDF:</strong> media.historystep.co.uk/pdfs/historystep_whole_school_course_catalogue.pdf</li>
           <li><strong>1-Page DPO &amp; Safeguarding PDF:</strong> media.historystep.co.uk/pdfs/historystep_school_dpo_safeguarding_summary.pdf</li>
         </ul>
       </div>
