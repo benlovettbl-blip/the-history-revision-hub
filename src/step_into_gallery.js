@@ -25,7 +25,7 @@ let lastTriggerEl = null;
 const placeDataCache = new Map();
 
 const STAGE_FILTER_DEFS = [
-  { id: 'all', label: 'All Locations' },
+  { id: 'all', label: 'All' },
   { id: 'ks1', label: 'KS1' },
   { id: 'ks2', label: 'KS2' },
   { id: 'ks3_gcse', label: 'KS3 & GCSE' },
@@ -206,7 +206,7 @@ function buildSpotlightHtml(place, { isSingleFenced = false, ks1Only = false, st
   const sliderId = `hh-si-split-range-${place.id}`;
   const clampedPct = Math.max(4, Math.min(96, Number(splitPct) || 52));
   const stopWord = ks1Only ? 'Stops' : 'Real Stops';
-  const launchText = ks1Only ? `Start ${place.placeName} Story` : `Launch ${place.title}`;
+  const launchText = ks1Only ? `Start ${place.placeName} Story` : `Launch ${place.placeName}`;
   const routePolyline = hasMap ? buildRoutePolylinePoints(mapPrev.pins) : '';
 
   const examLinks = Array.isArray(place.examTags) ? place.examTags : [];
@@ -333,6 +333,10 @@ function buildSpotlightHtml(place, { isSingleFenced = false, ks1Only = false, st
             hasMap
               ? `
                 <div class="hh-si-map-layer" data-si-map-layer ${resolvedMode !== 'map' ? 'inert' : ''}>
+                  <div class="hh-si-map-kicker" aria-hidden="true">
+                    <i class="fa-solid fa-compass" aria-hidden="true"></i>
+                    <span>Interactive Route Map &middot; Click any numbered stop to launch</span>
+                  </div>
                   <div class="hh-si-map-canvas">
                     <img
                       class="hh-si-map-img"

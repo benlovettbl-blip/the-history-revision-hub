@@ -192,12 +192,12 @@ export const STEP_INTO_CATALOG = [
       caption: 'Copernicus DEM Relief Map · The 33-metre Salient bowl & 6 battlefield stops',
       theme: 'dark',
       pins: [
-        { idx: 1, num: 1, label: 'Cloth Hall', x: 34.4, y: 70.6 },
-        { idx: 2, num: 2, label: 'Ramparts', x: 39.2, y: 76.2 },
+        { idx: 1, num: 1, label: 'Cloth Hall', x: 34.0, y: 69.8 },
+        { idx: 2, num: 2, label: 'Ramparts', x: 39.0, y: 79.2 },
         { idx: 3, num: 3, label: 'Essex Farm', x: 34.27, y: 54.01 },
         { idx: 4, num: 4, label: 'Passchendaele', x: 52.34, y: 61.7 },
         { idx: 5, num: 5, label: 'Tyne Cot', x: 63.83, y: 40.63 },
-        { idx: 6, num: 6, label: 'Menin Gate', x: 40.4, y: 67.2 },
+        { idx: 6, num: 6, label: 'Menin Gate', x: 41.6, y: 64.8 },
       ],
     },
     teacherTip:
