@@ -10,6 +10,7 @@ import './library_hub.css';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2ActiveContext, isKs2PortalSession } from './utils/ks2_mode.js';
+import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { openReadingShareModal } from './guided_reading.js';
 
 const PREFS_KEY = 'hh_library_prefs_v1';
@@ -86,6 +87,12 @@ export async function renderLibraryView(options = {}) {
   const container =
     (typeof document !== 'undefined' && document.getElementById('main-content')) || null;
   if (!container) return;
+
+  if (!isStaffModeActive() && (isKs1PortalSession() || hasOnlyKs1PinnedUnits())) {
+    const { renderKs1SafeguardGate } = await import('./engine/ks1_study_views.js');
+    renderKs1SafeguardGate(container, 'The Library');
+    return;
+  }
 
   const isKs2Locked = !isStaffModeActive() && (isKs2ActiveContext() || isKs2PortalSession());
   const saved = loadPrefs();

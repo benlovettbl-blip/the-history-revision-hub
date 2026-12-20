@@ -10,6 +10,8 @@
 import './museum_archive.css';
 import { getAssetUrl } from './assets.js';
 import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
+import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from '../utils/ks1_mode.js';
+import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 import { resolveMuseumInstitution } from '../data/museum_institutions.js';
 import {
   ALL_PILOT_UNIT_IDS,
@@ -1234,6 +1236,13 @@ export function renderMuseumArchiveView(unitId = 'ALL', options = {}) {
 
   const mainContent = document.getElementById('main-content');
   if (!mainContent) return;
+
+  if (!isStaffModeActive() && (isKs1PortalSession() || hasOnlyKs1PinnedUnits())) {
+    import('./ks1_study_views.js').then(({ renderKs1SafeguardGate }) => {
+      renderKs1SafeguardGate(mainContent, 'The Museum');
+    });
+    return;
+  }
 
   const externalIds = Array.isArray(options?.externalIds) ? options.externalIds : null;
   const { tabsHtml, bodyHtml } = buildMuseumArchiveMarkup(unitId, externalIds);

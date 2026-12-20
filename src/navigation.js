@@ -25,6 +25,7 @@ import { getStepIntoForUnit } from './data/step_into_catalog.js';
 import { getUnitCabinetProgress } from './engine/museum_archive.js';
 import { isPeopleStudioV2Unit, isSolemnPeopleUnit } from './people_v2_data.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
+import { isKs1UnitId, isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import {
   isUnitAllowedForSchool,
   isGamesHubEnabledForSchool,
@@ -1230,15 +1231,17 @@ export function updateBreadcrumbs(customTrail = null) {
     }
 
     let currentSectionLabel = '';
-    if (viewName === 'interactive') currentSectionLabel = 'Quiz & Flashcards';
+    if (viewName === 'interactive')
+      currentSectionLabel = isKs1UnitId(unitId) ? 'Picture Quiz & Star Words' : 'Quiz & Flashcards';
     else if (viewName === 'arcade')
       currentSectionLabel = String(unitId || '').startsWith('ks2_')
         ? 'History Challenges'
         : 'Games';
     else if (viewName === 'timeline')
-      currentSectionLabel = String(unitId || '').startsWith('ks2_')
-        ? 'Story Timeline'
-        : 'Timeline';
+      currentSectionLabel =
+        isKs1UnitId(unitId) || String(unitId || '').startsWith('ks2_')
+          ? 'Story Timeline'
+          : 'Timeline';
     else if (viewName === 'mindmap') currentSectionLabel = 'Mind Map';
     else if (viewName === 'booklet') currentSectionLabel = 'Printable Booklet';
     else if (viewName === 'mock-exams' || viewName === 'exam-trainer')
@@ -2494,12 +2497,18 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         window.syncStaffUiState();
       }
     }
+    if (isKs1UnitId(targetUnit)) {
+      await switchView('interactive', targetUnit);
+      return;
+    }
     const { renderArcadeView } = await import('./arcade_zone.js');
     renderArcadeView({ ...(options || {}), unitId: targetUnit, fromGlobal: isGlobalArcade });
   } else if (viewName === 'interactive' || viewName === 'quiz') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'edexcel_medicine';
     await loadUnit(targetUnit);
-    if (
+    if (isKs1UnitId(targetUnit, state.activeUnitData)) {
+      await renderInteractiveQuiz(options || {});
+    } else if (
       typeof document !== 'undefined' &&
       document.body &&
       document.body.classList.contains('hh-mobile-pupil-mode') &&
@@ -2508,7 +2517,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       const { renderMobileQuizArena } = await import('./mobile_quiz_arena.js');
       await renderMobileQuizArena(targetUnit, options || {});
     } else {
-      renderInteractiveQuiz();
+      renderInteractiveQuiz(options || {});
     }
   } else if (viewName === 'exam-trainer') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
@@ -2521,6 +2530,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     await renderTimeline();
   } else if (viewName === 'mindmap') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
+    if (isKs1UnitId(targetUnit)) {
+      await switchView('lessons', targetUnit);
+      return;
+    }
     await loadUnit(targetUnit);
     await renderMindMapView();
   } else if (viewName === 'individuals') {
@@ -2615,8 +2628,16 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         : param && typeof param === 'object' && typeof param.unitId === 'string'
           ? param.unitId.trim() || 'ALL'
           : 'ALL';
-    if (cleanMuseumUnit && cleanMuseumUnit !== 'ALL') {
-      await loadUnit(cleanMuseumUnit);
+    const isKs1MuseumContext = Boolean(
+      isKs1UnitId(cleanMuseumUnit) ||
+        (!isStaffModeActive() && (isKs1PortalSession() || hasOnlyKs1PinnedUnits())),
+    );
+    const safeMuseumUnit =
+      isKs1MuseumContext && cleanMuseumUnit !== 'ALL' && !isKs1UnitId(cleanMuseumUnit)
+        ? 'ALL'
+        : cleanMuseumUnit;
+    if (safeMuseumUnit && safeMuseumUnit !== 'ALL') {
+      await loadUnit(safeMuseumUnit);
       document
         .querySelectorAll('#sidebar-unit-workspace .nav-item')
         .forEach((el) => el.classList.remove('active'));
@@ -2630,7 +2651,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     if (!isClassicV1Fallback) {
       const { renderMuseumV2View, openMuseumV2Exhibit } = await import('./engine/museum_v2.js');
-      renderMuseumV2View(cleanMuseumUnit);
+      renderMuseumV2View(safeMuseumUnit);
       if (exhibitParam && typeof openMuseumV2Exhibit === 'function') {
         try {
           const cleanUrl = new URL(window.location.href);
@@ -2641,7 +2662,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     } else {
       const { renderMuseumArchiveView, openMuseumExhibitLightbox } = await import('./engine/museum_archive.js');
-      renderMuseumArchiveView(cleanMuseumUnit);
+      renderMuseumArchiveView(safeMuseumUnit);
       if (exhibitParam && typeof openMuseumExhibitLightbox === 'function') {
         try {
           const cleanUrl = new URL(window.location.href);
@@ -3226,6 +3247,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   }
 
   // Standard Curriculum Unit: Configure consolidated tabs
+  const isKs1UnitNav = isKs1UnitId(unitId, unitData);
   const topTree = document.getElementById('sidebar-lessons-tree');
   const chevron = document.getElementById('nav-lessons-chevron');
 
@@ -3235,7 +3257,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navLessons.dataset.view = 'lessons';
     navLessons.dataset.unit = unitId;
     if (navLessonsLabel)
-      navLessonsLabel.textContent = isTrip ? 'Tour Itinerary' : 'Lessons';
+      navLessonsLabel.textContent = isTrip ? 'Tour Itinerary' : isKs1UnitNav ? 'Story Lessons' : 'Lessons';
 
     // Populate Unit Workspace direct lesson tree
     const lessonsList = unitData.lessons || unitData.subtopics || [];
@@ -3343,7 +3365,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navTimeline.dataset.view = 'timeline';
     navTimeline.dataset.unit = unitId;
     navTimeline.innerHTML =
-      String(unitId || '').startsWith('ks2_')
+      isKs1UnitNav || String(unitId || '').startsWith('ks2_')
         ? '<i class="fa-solid fa-compass" style="color: #3b82f6;"></i><span>Story Timeline</span>'
         : '<i class="fa-solid fa-clock-rotate-left" style="color: #10b981;"></i><span>Timeline</span>';
     navTimeline.onclick = (e) => {
@@ -3358,8 +3380,8 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navTimeline.style.display = 'none';
   }
 
-  // Universal 5-Ring Mind Map Studio (visible across all 26 curriculum units: GCSE, KS3 & KS2)
-  if (navMindmap && Boolean(unitId)) {
+  // Universal 5-Ring Mind Map Studio (GCSE, KS3 & KS2 — hidden on KS1 infant units)
+  if (navMindmap && Boolean(unitId) && !isKs1UnitNav) {
     navMindmap.style.display = 'flex';
     delete navMindmap.dataset.action;
     navMindmap.dataset.view = 'mindmap';
@@ -3375,14 +3397,15 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navMindmap.style.display = 'none';
   }
 
-  // Universal Games Hub (visible across all curriculum units unless paused for school)
+  // Universal Games Hub (KS2, KS3 & GCSE — hidden on KS1 infant units & when paused for school)
   if (navArcade) {
-    if (isGamesHubEnabledForSchool()) {
+    if (!isKs1UnitNav && isGamesHubEnabledForSchool()) {
       navArcade.style.display = 'flex';
       delete navArcade.dataset.hhHiddenBySchool;
     } else {
       navArcade.style.display = 'none';
-      navArcade.dataset.hhHiddenBySchool = '1';
+      if (!isKs1UnitNav) navArcade.dataset.hhHiddenBySchool = '1';
+      else delete navArcade.dataset.hhHiddenBySchool;
     }
     delete navArcade.dataset.action;
     navArcade.dataset.view = 'arcade';
@@ -3399,7 +3422,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const navUnitResearchLabs =
     document.getElementById('nav-unit-research-labs') ||
     document.getElementById('nav-unit-escape-rooms');
-  const hideResearchLabsForKs2 = Boolean(isKs2Active && !isStaffModeActive());
+  const hideResearchLabsForKs2 = Boolean((isKs2Active && !isStaffModeActive()) || isKs1UnitNav);
   const showUnitResearchLabs = !isLocked && isEscapeRoomsEnabledForSchool() && !hideResearchLabsForKs2;
   if (navUnitResearchLabs) {
     if (hideResearchLabsForKs2) {
@@ -3415,6 +3438,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const isClassicMuseumV1 = urlParamsMuseum?.get('museum') === 'v1';
   const showUnitMuseum = Boolean(
     !isLocked &&
+      !isKs1UnitNav &&
       unitId &&
       ((!isClassicMuseumV1 && unitId === 'the_shoah') ||
         (!isMuseumExcludedUnit(unitId) && getUnitRelicCollection(unitId))),
@@ -3447,7 +3471,6 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     }
   }
   const navUnitStepInto = document.getElementById('nav-unit-step-into');
-  const isKs1UnitNav = String(unitId || '').toLowerCase().startsWith('ks1_');
   const rawStepIntoPlace = !isLocked && unitId ? getStepIntoForUnit(unitId) : null;
   const unitStepIntoPlace =
     rawStepIntoPlace &&
@@ -3478,7 +3501,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   }
   const learnGroupLbl = document.getElementById('sidebar-unit-group-learn');
   if (learnGroupLbl) {
-    learnGroupLbl.textContent = isKs2Active ? 'Learn' : 'Study Path';
+    learnGroupLbl.textContent = isKs1UnitNav ? 'Our Topic' : isKs2Active ? 'Learn' : 'Study Path';
   }
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
@@ -3489,14 +3512,15 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     reviseGroupLbl.style.display = 'none';
   }
 
-  // Interactive Quiz & Flashcards
+  // Interactive Quiz & Flashcards (KS1 uses calm audio-first Picture Quiz & Star Words)
   if (navInteractive) {
     navInteractive.style.display = 'flex';
     delete navInteractive.dataset.action;
     navInteractive.dataset.view = 'interactive';
     navInteractive.dataset.unit = unitId;
-    navInteractive.innerHTML =
-      '<i class="fa-solid fa-bolt" style="color: #a78bfa;"></i><span>Quiz &amp; Flashcards</span>';
+    navInteractive.innerHTML = isKs1UnitNav
+      ? '<i class="fa-solid fa-star" style="color: #fbbf24;"></i><span>Picture Quiz &amp; Star Words</span>'
+      : '<i class="fa-solid fa-bolt" style="color: #a78bfa;"></i><span>Quiz &amp; Flashcards</span>';
     navInteractive.onclick = (e) => {
       if (e) e.stopPropagation();
       saveUnitReturnOrigin();
@@ -3579,14 +3603,26 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navMockExams.style.display = 'none';
   }
 
-  // Literary Companion (Guided Reading Extracts & Audio Studio — strictly KS2–KS3 only)
+  // Literary Companion (KS2–KS3 Guided Reading) OR Read-Aloud Web Storybook (KS1)
   const hasGuidedReading = Boolean(
     !isGcseUnitNav &&
+      !isKs1UnitNav &&
       unitData.guided_reading &&
       Array.isArray(unitData.guided_reading) &&
       unitData.guided_reading.length > 0,
   );
-  if (navReading && hasGuidedReading) {
+  if (navReading && isKs1UnitNav) {
+    navReading.style.display = 'flex';
+    delete navReading.dataset.action;
+    navReading.dataset.view = 'reading';
+    navReading.dataset.unit = unitId;
+    navReading.innerHTML =
+      '<i class="fa-solid fa-book-open-reader" style="color: #fbbf24;"></i><span>Read-Aloud Storybook</span>';
+    navReading.onclick = (e) => {
+      if (e) e.stopPropagation();
+      window.open(`/units/${encodeURIComponent(unitId)}/textbook.html`, '_blank', 'noopener');
+    };
+  } else if (navReading && hasGuidedReading) {
     navReading.style.display = 'flex';
     delete navReading.dataset.action;
     navReading.dataset.view = 'reading';
@@ -3602,13 +3638,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navReading.style.display = 'none';
   }
 
-  // Key People v2 (KS2 stays under Learn as "People in the Story"; solemn units stay under Learn as "Witnesses & Figures";
+  // Key People v2 (KS1/KS2 stay as "People in the Story"; solemn units stay as "Witnesses & Figures";
   // all KS3, GCSE & iGCSE units sit cleanly in Revise & Recall / Exam Practice).
   const unitAgents = Array.isArray(unitData.key_individuals) ? unitData.key_individuals : [];
   const hasAgentsGallery = unitAgents.length > 0;
   const isPeopleV2 = isPeopleStudioV2Unit(unitId);
   const isSolemnUnit = isSolemnPeopleUnit(unitId);
-  const moveToRevise = isPeopleV2 && !isKs2Active && !isSolemnUnit;
+  const moveToRevise = isPeopleV2 && !isKs2Active && !isKs1UnitNav && !isSolemnUnit;
   if (navIndividuals && hasAgentsGallery) {
     const hasOrgDossiers = unitAgents.some((p) =>
       /^org/i.test(String(p?.entity_type || p?.entityType || p?.type || '').trim()),
@@ -3620,7 +3656,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navIndividuals.dataset.unit = unitId;
     navIndividuals.innerHTML = isSolemnUnit
       ? '<i class="fa-solid fa-user-shield" style="color: #94a3b8;"></i><span>Witnesses &amp; Figures</span>'
-      : isKs2Active
+      : isKs1UnitNav || isKs2Active
         ? '<i class="fa-solid fa-users" style="color: #0d9488;"></i><span>People in the Story</span>'
         : isPeopleV2
           ? hasOrgDossiers
@@ -3644,7 +3680,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   // Hide secondary / fragmented tabs to preserve clean hierarchy
   if (navUnitBooklet) navUnitBooklet.style.display = 'none';
-  if (navReading && !hasGuidedReading) navReading.style.display = 'none';
+  if (navReading && !hasGuidedReading && !isKs1UnitNav) navReading.style.display = 'none';
   if (navDecisions) navDecisions.style.display = 'none';
   if (navTaboo) navTaboo.style.display = 'none';
 
@@ -3660,7 +3696,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   if (typeof window.highlightActiveSidebarUnit === 'function') {
     window.highlightActiveSidebarUnit(unitId);
   }
-  syncSidebarExploreDrawer(activeUnitView, isKs2Active);
+  syncSidebarExploreDrawer(activeUnitView, isKs2Active, isKs1UnitNav);
   applySchoolBrandingAndNavGuards();
 }
 
@@ -3675,22 +3711,30 @@ const SECONDARY_EXPLORE_VIEWS = new Set([
   'escape-rooms',
 ]);
 
-export function syncSidebarExploreDrawer(viewOverride = null, isKs2Override = null) {
+export function syncSidebarExploreDrawer(viewOverride = null, isKs2Override = null, isKs1Override = null) {
   if (typeof document === 'undefined') return;
   const details = document.getElementById('sidebar-unit-explore-details');
   const content = document.getElementById('sidebar-unit-explore-content');
   const lbl = document.getElementById('sidebar-unit-explore-label');
   if (!details || !content) return;
 
+  const isKs1 =
+    typeof isKs1Override === 'boolean'
+      ? isKs1Override
+      : Boolean(
+          document.body?.classList.contains('ks1-mode-active') ||
+            isKs1UnitId(state.selectedUnitId || window.currentUnitId),
+        );
   const isKs2 =
-    typeof isKs2Override === 'boolean'
+    !isKs1 &&
+    (typeof isKs2Override === 'boolean'
       ? isKs2Override
       : Boolean(
           document.body?.classList.contains('ks2-mode-active') ||
             String(state.selectedUnitId || '').startsWith('ks2_'),
-        );
+        ));
   if (lbl) {
-    lbl.textContent = isKs2 ? 'Explore More' : 'More Ways to Revise';
+    lbl.textContent = isKs1 ? 'More to Explore' : isKs2 ? 'Explore More' : 'More Ways to Revise';
   }
 
   const visibleCount = Array.from(content.querySelectorAll('.nav-item')).filter((el) => {
@@ -3699,7 +3743,7 @@ export function syncSidebarExploreDrawer(viewOverride = null, isKs2Override = nu
   details.style.display = visibleCount > 0 ? 'block' : 'none';
 
   const curView = String(viewOverride || appStore.state.currentView || state.currentView || 'lessons');
-  const shouldOpen = isStaffModeActive() || isKs2 || SECONDARY_EXPLORE_VIEWS.has(curView);
+  const shouldOpen = isStaffModeActive() || isKs1 || isKs2 || SECONDARY_EXPLORE_VIEWS.has(curView);
   details.open = Boolean(shouldOpen);
 }
 if (typeof window !== 'undefined') {
@@ -3799,6 +3843,10 @@ if (typeof window !== 'undefined') {
   };
   window.openGlobalGamesHub = function () {
     if (!isGamesHubEnabledForSchool()) return;
+    if (!isStaffModeActive() && isKs1PortalSession()) {
+      switchView('dashboard');
+      return;
+    }
     const curView = window.currentView || appStore?.state?.currentView || state.currentView || 'dashboard';
     saveUnitReturnOrigin(
       curView === 'escape-rooms'

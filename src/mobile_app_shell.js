@@ -10,6 +10,7 @@ import { getWeakSpots, ensureUnitLoaded } from './storage.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
+import { isKs1ActiveContext } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
 import { getGalleryCuratorStamps } from './engine/museum_archive.js';
@@ -2972,13 +2973,20 @@ export function syncMobileBottomNavActiveState(explicitView = null) {
   const nav = document.getElementById('hh-mobile-bottom-nav');
   if (!nav) return;
 
+  const isKs1Now = isKs1ActiveContext();
   const arcadeBtn = nav.querySelector('#hh-bnav-arcade');
   if (arcadeBtn) {
-    arcadeBtn.style.display = isGamesHubEnabledForSchool() ? '' : 'none';
+    arcadeBtn.style.display = !isKs1Now && isGamesHubEnabledForSchool() ? '' : 'none';
   }
 
-  const showExam = shouldShowMobileExamTab();
-  nav.classList.toggle('hh-bnav-4col', !showExam);
+  const showExam = !isKs1Now && shouldShowMobileExamTab();
+  nav.classList.toggle('hh-bnav-3col', isKs1Now);
+  nav.classList.toggle('hh-bnav-4col', !isKs1Now && !showExam);
+
+  const lessonLbl = nav.querySelector('#hh-bnav-lesson .hh-bnav-label');
+  if (lessonLbl) lessonLbl.textContent = isKs1Now ? 'Stories' : 'Learn';
+  const quizLbl = nav.querySelector('#hh-bnav-quiz .hh-bnav-label');
+  if (quizLbl) quizLbl.textContent = isKs1Now ? 'Picture Quiz' : 'Quiz';
 
   const view =
     explicitView ||

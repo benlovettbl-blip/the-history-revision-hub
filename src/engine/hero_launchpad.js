@@ -336,10 +336,11 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
   if (!unitId || unitId === 'trip_ypres' || unitData?.type === 'trip') return '';
   const cfg = getUnitCatalogEntry(unitId) || {};
   const staffActive = isStaffModeActive();
-  const isKs2 = unitId === 'ks2_ww2' || String(unitId).startsWith('ks2');
+  const isKs1 = String(unitId || '').toLowerCase().startsWith('ks1_') || Boolean(unitData?.is_ks1);
+  const isKs2 = !isKs1 && (unitId === 'ks2_ww2' || String(unitId).startsWith('ks2'));
   const hasStartHereStrip =
+    !isKs1 &&
     !isKs2 &&
-    !String(unitId || '').startsWith('ks1_') &&
     unitData?.type !== 'trip' &&
     unitId !== 'trip_ypres';
 
@@ -737,7 +738,38 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       (unitData.lessons[mobileResumeIdx]?.id || unitData.lessons[0]?.id)) ||
     'lesson_1';
 
-  const mobilePupilStripHtml = `
+  const mobilePupilStripHtml = isKs1
+    ? `
+    <div id="hh-mobile-unit-strip" class="hh-mobile-unit-strip no-print">
+      <div class="hh-mus-scroll">
+        <button type="button" class="hh-mus-pill hh-mus-pill-primary" onclick="window.viewLessonDetail && window.viewLessonDetail(${mobileResumeIdx})">
+          <i class="fa-solid fa-play"></i>
+          <span>${mobileHasSavedResume ? `Resume L${mobileResumeIdx + 1}` : 'Start Lesson 1'}</span>
+        </button>
+        <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('interactive', '${unitId}')">
+          <i class="fa-solid fa-star" style="color:#fbbf24;"></i>
+          <span>Picture Quiz</span>
+        </button>
+        <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('timeline', '${unitId}')">
+          <i class="fa-solid fa-compass" style="color:#2dd4bf;"></i>
+          <span>Story Timeline</span>
+        </button>
+        ${
+          individualsCount > 0
+            ? `<button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('individuals', '${unitId}')">
+                <i class="fa-solid fa-users" style="color:#38bdf8;"></i>
+                <span>People</span>
+              </button>`
+            : ''
+        }
+        <a class="hh-mus-pill" href="/units/${encodeURIComponent(unitId)}/textbook.html" target="_blank" rel="noopener" style="text-decoration:none;">
+          <i class="fa-solid fa-book-open-reader" style="color:#fbbf24;"></i>
+          <span>Storybook</span>
+        </a>
+      </div>
+    </div>
+  `
+    : `
     <div id="hh-mobile-unit-strip" class="hh-mobile-unit-strip no-print">
       <div class="hh-mus-scroll">
         <button type="button" class="hh-mus-pill hh-mus-pill-primary" onclick="window.viewLessonDetail && window.viewLessonDetail(${mobileResumeIdx})">
@@ -876,11 +908,28 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 : ''
             }
             ${
+              isKs1
+                ? `
+              <button type="button" onclick="window.switchView && window.switchView('interactive', '${unitId}')" style="background: #1e293b; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-star" style="color: #fbbf24;"></i>
+                <span>Picture Quiz &amp; Star Words</span>
+              </button>
+              <button type="button" onclick="window.switchView && window.switchView('timeline', '${unitId}')" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
+                <i class="fa-solid fa-compass" style="color: #2dd4bf;"></i>
+                <span>Story Timeline</span>
+              </button>
+              <a href="/units/${encodeURIComponent(unitId)}/textbook.html" target="_blank" rel="noopener" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; text-decoration: none;">
+                <i class="fa-solid fa-book-open-reader" style="color: #fbbf24;"></i>
+                <span>Read-Aloud Storybook</span>
+              </a>`
+                : ''
+            }
+            ${
               bookletCards.length > 0
                 ? `
               <button type="button" id="unit-bar-btn-booklets" onclick="window.toggleUnitResourceDrawer('booklets')" style="background: #1e293b; color: #f8fafc; border: 1px solid #475569; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-file-pdf" style="color: #f87171;"></i>
-                <span>PDFs &amp; Booklets (${bookletCards.length})</span>
+                <span>${isKs1 ? 'Classroom Packs' : 'PDFs &amp; Booklets'} (${bookletCards.length})</span>
                 <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.75;"></i>
               </button>`
                 : ''
@@ -915,10 +964,14 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
               </button>`
                     : ''
             }
-            <button type="button" class="hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${unitId}', lessonIndex: null, initialTab: 'revision' })" style="background: #1e3a8a; color: #eff6ff; border: 1px solid #60a5fa; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Set Unit Revision Homework or Homework Diary for VLE">
+            ${
+              !isKs1
+                ? `<button type="button" class="hh-hw-trigger-btn" onclick="window.openLessonHomeworkDrawer && window.openLessonHomeworkDrawer({ unitId: '${unitId}', lessonIndex: null, initialTab: 'revision' })" style="background: #1e3a8a; color: #eff6ff; border: 1px solid #60a5fa; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Set Unit Revision Homework or Homework Diary for VLE">
               <i class="fa-solid fa-clipboard-list" style="color: #93c5fd;"></i>
               <span>Set HW</span>
-            </button>
+            </button>`
+                : ''
+            }
           </div>
         </div>
       </div>

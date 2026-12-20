@@ -11,6 +11,7 @@ import { getAssetUrl } from './engine/assets.js';
 import { isUnitAllowedForSchool, isEscapeRoomsEnabledForSchool } from './engine/school_config.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
+import { isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { ESCAPE_ROOMS_CATALOG } from './data/escape_rooms_catalog.js';
 import { copyEscapeRoomShareLink } from './escape_rooms_gallery.js';
 import { shareResearchLabCase } from './engine/share_utils.js';
@@ -362,6 +363,13 @@ async function fetchHistoriansCutDb() {
 export async function renderResearchLabsGallery(options = {}) {
   const container = document.getElementById('main-content');
   if (!container) return;
+
+  // KS1 Safeguarding Fence (when Staff Mode is OFF)
+  if (!isStaffModeActive() && (isKs1PortalSession() || hasOnlyKs1PinnedUnits())) {
+    const { renderKs1SafeguardGate } = await import('./engine/ks1_study_views.js');
+    renderKs1SafeguardGate(container, 'Research Labs');
+    return;
+  }
 
   // KS2 Safeguarding Fence (when Staff Mode is OFF)
   if (!isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits())) {

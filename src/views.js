@@ -27,6 +27,7 @@ import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
 import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
 import { UNITS_WITH_OVERTURES, SOLEMN_ATROCITY_UNITS } from './engine/source_tour_engine.js';
 import { isPeopleStudioV2Unit } from './people_v2_data.js';
+import { isKs1UnitId, isKs1PortalSession, hasOnlyKs1PinnedUnits } from './utils/ks1_mode.js';
 import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
 import {
@@ -1223,27 +1224,54 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       const el = document.getElementById(id);
       if (el) el.style.display = 'none';
     });
+    // In locked KS1 infant portal, also suppress upper-stage global hubs (Museum, Library, Gallery, Research Labs, Games, Schools)
+    [
+      'nav-global-museum',
+      'nav-global-library',
+      'nav-masterpiece',
+      'nav-global-research-labs',
+      'nav-global-games-hub',
+      'nav-schools',
+    ].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.style.display = isLockedKs1Portal ? 'none' : '';
+    });
+    document.querySelectorAll('#sidebar-global-nav .sidebar-nav-group-label').forEach((lbl) => {
+      lbl.style.display = isLockedKs1Portal ? 'none' : '';
+    });
     const navDashboardLabel = document.querySelector('#nav-dashboard span');
     if (navDashboardLabel) navDashboardLabel.textContent = isLockedKs1Portal ? 'KS1 Story Hub' : 'KS2 Junior Hub';
     const searchPlaceholder = document.querySelector('#header-search-bar .search-placeholder');
     if (searchPlaceholder) {
       searchPlaceholder.textContent = isLockedKs1Portal
-        ? 'Search Great Fire of London...'
+        ? 'Search KS1 stories, clues & words...'
         : window.currentUnitId === 'ks2_romans'
           ? 'Search Romans, Celts, Boudicca...'
           : 'Search KS2 topics, lessons...';
     }
   } else {
-    if (document.body) document.body.classList.remove('ks2-mode-active');
+    if (document.body) {
+      document.body.classList.remove('ks2-mode-active');
+      document.body.classList.remove('ks1-mode-active');
+    }
     [
       'nav-competitions',
       'nav-chess',
       'app-global-footer',
       'sidebar-units-header',
       'sidebar-unit-links',
+      'nav-global-museum',
+      'nav-global-library',
+      'nav-masterpiece',
+      'nav-global-research-labs',
+      'nav-global-games-hub',
+      'nav-schools',
     ].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.style.display = '';
+    });
+    document.querySelectorAll('#sidebar-global-nav .sidebar-nav-group-label').forEach((lbl) => {
+      lbl.style.display = '';
     });
     const navDashboardLabel = document.querySelector('#nav-dashboard span');
     if (navDashboardLabel) navDashboardLabel.textContent = 'Dashboard';
@@ -1276,6 +1304,12 @@ export async function renderMasterpieceView() {
   const container = document.getElementById('main-content');
   const contentArea = document.getElementById('content-area');
   if (contentArea) contentArea.style.paddingTop = '0';
+
+  if (!isStaffModeActive() && (isKs1PortalSession() || hasOnlyKs1PinnedUnits())) {
+    const { renderKs1SafeguardGate } = await import('./engine/ks1_study_views.js');
+    renderKs1SafeguardGate(container, 'The Gallery');
+    return;
+  }
 
   const { getMasterpieceStudioHtml, attachStudioEvents } = await import('./masterpiece_studio.js');
 
@@ -1486,7 +1520,7 @@ export function extractUnitSelfQuizCards(unitData, topicFilter = 'all') {
   return cards;
 }
 
-export function renderInteractiveQuiz() {
+export async function renderInteractiveQuiz(options = {}) {
   const container = document.getElementById('main-content');
   const unitId = state.selectedUnitId || window.currentUnitId;
   const data = state.activeUnitData;
@@ -1502,8 +1536,14 @@ export function renderInteractiveQuiz() {
     return;
   }
 
+  if (isKs1UnitId(unitId, data)) {
+    const { renderKs1PictureQuizView } = await import('./engine/ks1_study_views.js');
+    renderKs1PictureQuizView(container, data, unitId, options);
+    return;
+  }
+
   const lessons = data.lessons || data.subtopics || [];
-  const validWorkbooks = (data.workbooks || []).filter(
+  const validWorkbooks = (Array.isArray(data.workbooks) ? data.workbooks : []).filter(
     (wb) => wb && wb.id !== 'full' && wb.name !== 'full',
   );
 
@@ -2503,6 +2543,12 @@ export async function renderIndividualsView(options = {}) {
         <button type="button" class="btn-pedagogy-primary" onclick="if(window.returnToSavedOrigin){window.returnToSavedOrigin('${unitId || ''}');}else if(window.switchView){window.switchView('lessons', '${unitId || ''}');}">${returnBtnLabel}</button>
       </div>
     `;
+    return;
+  }
+
+  if (isKs1UnitId(unitId, data)) {
+    const { renderKs1PeopleView } = await import('./engine/ks1_study_views.js');
+    renderKs1PeopleView(container, data, unitId);
     return;
   }
 

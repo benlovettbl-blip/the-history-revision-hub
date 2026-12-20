@@ -100,14 +100,15 @@ function resolveHeroImageUrl(data) {
 
 function resolveUnitHeroEyebrow(unitId, data) {
   const idStr = String(unitId || data?.id || '');
-  const isKs2 = idStr.startsWith('ks2_') || Boolean(data?.is_ks2);
+  const isKs1 = idStr.startsWith('ks1_') || Boolean(data?.is_ks1);
+  const isKs2 = !isKs1 && (idStr.startsWith('ks2_') || Boolean(data?.is_ks2));
   const isGcse =
     Boolean(data?.exam_board) ||
     data?.level === 'GCSE' ||
     /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
       idStr,
     );
-  const stageLabel = isKs2 ? 'KS2 UNIT' : isGcse ? 'GCSE UNIT' : 'KS3 UNIT';
+  const stageLabel = isKs1 ? 'KS1 STORY UNIT' : isKs2 ? 'KS2 UNIT' : isGcse ? 'GCSE UNIT' : 'KS3 UNIT';
   let period = String(data?.period || '').trim();
   if (!period && data?.title) {
     const m = String(data.title).match(/\(([^)]*\d{3,4}[^)]*)\)/);
@@ -886,7 +887,7 @@ export function renderSidebar() {
   // Attach Pupil Workbooks dynamically as a single Zone
   if (
     appStore.state.activeUnitData.type !== 'trip' &&
-    appStore.state.activeUnitData.workbooks &&
+    Array.isArray(appStore.state.activeUnitData.workbooks) &&
     appStore.state.activeUnitData.workbooks.length > 0
   ) {
     const wbLink = document.createElement('a');
