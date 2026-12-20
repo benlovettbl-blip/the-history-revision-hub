@@ -552,9 +552,9 @@ export function renderSchoolsShowcase(options = {}) {
   const initialDemo = roleDemoDefaults[initialRole] || 'print';
 
   // Verified v2 real-motion British-voiced media & same-origin WebVTT captions
-  const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_v2.mp4');
+  const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_v2.mp4?v=75');
   const demoPrintUrl = resolveVideoUrl('/video/schools_showcase/demo_lesson_to_print_v2.mp4');
-  const demoAudioUrl = resolveVideoUrl('/video/schools_showcase/demo_send_eal_audio_v2.mp4');
+  const demoAudioUrl = resolveVideoUrl('/video/schools_showcase/demo_send_eal_audio_v2.mp4?v=75');
   const demoMuseumUrl = resolveVideoUrl('/video/schools_showcase/demo_museum_gallery_stepinto_v2.mp4');
 
   // Verified live PDFs on disk (including 3 new institutional forwardable PDFs)
@@ -572,9 +572,9 @@ export function renderSchoolsShowcase(options = {}) {
 
   const tourChapters = [
     { seek: 0, title: 'Zero-Login Library', detail: 'KS1 to GCSE & IGCSE' },
-    { seek: 17, title: 'Print & Covers', detail: `${VERIFIED_STATS.pdfs.toLocaleString()} matched PDFs` },
-    { seek: 30, title: 'British Studio Audio', detail: 'Live SEND & EAL sample' },
-    { seek: 50, title: 'Guides & Grade 9', detail: 'ECT primer & Weimar WAGOLL' },
+    { seek: 18, title: 'Print & Covers', detail: `${VERIFIED_STATS.pdfs.toLocaleString()} matched PDFs` },
+    { seek: 31, title: 'British Studio Audio', detail: 'Live SEND & EAL sample' },
+    { seek: 51, title: 'Guides & Grade 9', detail: 'ECT primer & Weimar WAGOLL' },
     { seek: 64, title: 'Two-Voice Museum Proof', detail: 'Armada, Museum & Step Into' },
   ];
 
@@ -768,7 +768,7 @@ export function renderSchoolsShowcase(options = {}) {
     {
       id: 'audio',
       label: 'Audio & Coach',
-      poster: '/images/schools_showcase/poster_send_eal_audio_v2.webp',
+      poster: '/images/schools_showcase/poster_send_eal_audio_v2.webp?v=75',
       src: demoAudioUrl,
       captions: '/captions/schools_showcase/demo_send_eal_audio_v2.vtt',
       ariaLabel: '24-second preview showing British studio audio, Calm Read, and accessible reading controls',
@@ -858,7 +858,7 @@ export function renderSchoolsShowcase(options = {}) {
             <div class="schools-hero-actions">
               <a href="#schools-tour" class="schools-btn schools-btn-primary">
                 <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
-                <span>Watch 1:39 Tour</span>
+                <span>Watch 1:40 Tour</span>
               </a>
               <a
                 href="/"
@@ -898,17 +898,17 @@ export function renderSchoolsShowcase(options = {}) {
                 playsinline
                 width="1280"
                 height="720"
-                poster="/images/schools_showcase/poster_schools_tour_v2.webp"
-                aria-label="1 minute 39 second HistoryStep walkthrough for educators and school leaders"
+                poster="/images/schools_showcase/poster_schools_tour_v2.webp?v=75"
+                aria-label="1 minute 40 second HistoryStep walkthrough for educators and school leaders"
               >
                 <source src="${escapeHtml(tourVideoUrl)}" type="video/mp4" />
-                <track kind="captions" src="/captions/schools_showcase/historystep_schools_tour_v2.vtt" srclang="en-GB" label="English (UK)" default />
+                <track kind="captions" src="/captions/schools_showcase/historystep_schools_tour_v2.vtt?v=75" srclang="en-GB" label="English (UK)" default />
               </video>
               <button
                 type="button"
                 id="schools-tour-play-overlay"
                 class="schools-video-play-overlay"
-                aria-label="Play 1 minute 39 second educator walkthrough video"
+                aria-label="Play 1 minute 40 second educator walkthrough video"
               >
                 <span class="schools-video-play-circle" aria-hidden="true">
                   <i class="fa-solid fa-play"></i>

@@ -84,7 +84,7 @@ const EQ_CHAIN =
 // Conversational staffroom English scripts (132-142 WPM, contractions, short breath bursts)
 const TOUR_VO = {
   vo1_library:
-    "Right — here's HistoryStep. Seventy complete history courses, from Year 1 right through to GCSE and International GCSE. <short pause> Zero student logins, zero AI art, and one link you can share straight to Google Classroom or Teams.",
+    "Right — here's HistoryStep. Seventy-five complete history courses, from Year 1 right through to GCSE and International GCSE. <short pause> Zero student logins, zero AI art, and one link you can share straight to Google Classroom or Teams.",
   vo2_print:
     "Every digital lesson pairs straight up with illustrated primary books and crisp, photocopy-ready secondary booklets. <short pause> Print them off tonight — or put your own department name right on the cover.",
   vo3_audio_intro:
@@ -969,7 +969,7 @@ async function main() {
     await rCh1.smoothScroll(page, 560, 0, ch1Dur * 0.30);
     const seg1Mp4 = path.join(TMP_DIR, 'seg1.mp4');
     await rCh1.encodeWithSafeBar(seg1Mp4, {
-      chapterLabel: '1 · Zero-Login 70-Course Library',
+      chapterLabel: '1 · Zero-Login 75-Course Library',
       subLabel: 'KS1, KS2, KS3, GCSE & IGCSE — 1 link straight to Google Classroom',
       startProgress: 0,
       endProgress: ch1Dur / tourTotal,
@@ -1003,7 +1003,7 @@ async function main() {
     const seg2Mp4 = path.join(TMP_DIR, 'seg2.mp4');
     await rCh2.encodeWithSafeBar(seg2Mp4, {
       chapterLabel: '2 · Screen Paired With Real Print Booklets',
-      subLabel: '1,514 compiled PDFs — primary books, pupil workbooks & white-label covers',
+      subLabel: '1,544 compiled PDFs — primary books, pupil workbooks & white-label covers',
       startProgress: chStarts.ch2 / tourTotal,
       endProgress: (chStarts.ch2 + ch2Dur) / tourTotal,
       durSec: ch2Dur,
@@ -1016,7 +1016,12 @@ async function main() {
     await waitForAppSettle(page);
     const ks2TargetFound = await page.evaluate(() => {
       const paras = Array.from(document.querySelectorAll('p'));
-      const target = paras.find((p) => /3500\s*BC/i.test(p.textContent || ''));
+      const target = paras.find(
+        (p) =>
+          p.offsetParent !== null &&
+          p.getBoundingClientRect().height > 10 &&
+          /four early civilisations/i.test(p.textContent || ''),
+      );
       if (target) {
         target.scrollIntoView({ block: 'center' });
         return (target.textContent || '').trim().slice(0, 110);
@@ -1028,12 +1033,17 @@ async function main() {
     console.log(`🔎 KS2 Sentence 1 target <p>: ${ks2TargetFound || 'NOT FOUND'}`);
     await new Promise((r) => setTimeout(r, 300));
     await injectCursor(page);
-    // Cleanly highlight the exact FIRST sentence being spoken aloud across any <p> structure
+    // Cleanly highlight the exact FIRST sentence being spoken aloud inside the visible Stage 1 block
     const setSentenceHighlight = async (on) => {
       const res = await page.evaluate((active) => {
         const paras = Array.from(document.querySelectorAll('p'));
-        const target = paras.find((p) => /3500\s*BC/i.test(p.textContent || ''));
-        if (!target) return { ok: false, reason: 'no_3500_bc_p' };
+        const target = paras.find(
+          (p) =>
+            p.offsetParent !== null &&
+            p.getBoundingClientRect().height > 10 &&
+            /four early civilisations/i.test(p.textContent || ''),
+        );
+        if (!target) return { ok: false, reason: 'no_visible_stage1_p' };
         target.scrollIntoView({ block: 'center' });
         if (active && !target.dataset.hhWrapped) {
           const orig = target.innerHTML;
@@ -1211,7 +1221,7 @@ async function main() {
     });
 
     const seg5cMp4 = path.join(TMP_DIR, 'seg5c.mp4');
-    await renderOutroSlateMp4(seg5cMp4, ch5Outro, '70 Complete History Courses');
+    await renderOutroSlateMp4(seg5cMp4, ch5Outro, '75 Complete History Courses');
 
     // Assemble Flagship Tour (720p web master + 1080p YouTube Channel Trailer!)
     const tourWebMp4 = path.join(VID_OUT_DIR, 'historystep_schools_tour_v2.mp4');
@@ -1232,7 +1242,7 @@ async function main() {
       guideShot,
       armadaShot,
       `${formatDurationMmSs(tourTotal)} EDUCATOR WALKTHROUGH`,
-      '70 Courses Ready',
+      '75 Courses Ready',
       'for Tomorrow',
       ['KS1, KS2, KS3, GCSE & IGCSE', 'Zero logins • Zero AI historical art', 'British audio • Teacher Copies & models'],
     );
@@ -1304,7 +1314,12 @@ async function main() {
       await rSend1.smoothScroll(page, 0, 320, sendPart1Dur * 0.40);
       await page.evaluate(() => {
         const paras = Array.from(document.querySelectorAll('p'));
-        const target = paras.find((p) => /3500\s*BC/i.test(p.textContent || ''));
+        const target = paras.find(
+          (p) =>
+            p.offsetParent !== null &&
+            p.getBoundingClientRect().height > 10 &&
+            /four early civilisations/i.test(p.textContent || ''),
+        );
         if (target) target.scrollIntoView({ block: 'center' });
       });
       await moveCursor(page, 1140, 120);
@@ -1403,8 +1418,8 @@ async function main() {
   // Save exact chapter manifest for src/schools_showcase.js
   const manifest = {
     chapters: [
-      { seek: 0, title: 'Zero-Login 70 Courses', detail: 'KS1 to GCSE & IGCSE' },
-      { seek: Math.round(chStarts.ch2), title: 'Print & Covers', detail: '1,514 matched PDFs' },
+      { seek: 0, title: 'Zero-Login Library', detail: 'KS1 to GCSE & IGCSE' },
+      { seek: Math.round(chStarts.ch2), title: 'Print & Covers', detail: '1,544 matched PDFs' },
       { seek: Math.round(chStarts.ch3), title: 'British Studio Audio', detail: 'Live SEND & EAL sample' },
       { seek: Math.round(chStarts.ch4), title: 'Guides & Grade 9', detail: 'ECT primer & Weimar WAGOLL' },
       { seek: Math.round(chStarts.ch5), title: 'Two-Voice Museum Proof', detail: 'Armada, Museum & Step Into' },
