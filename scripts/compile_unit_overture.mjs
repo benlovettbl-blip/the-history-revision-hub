@@ -19,6 +19,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
+import { assertCleanSpokenBeats } from './lib/pre_tts_text_hygiene_gate.mjs';
 import { resolveGeminiApiKey, ensureHouseVoiceId } from './studio_voice_registry.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -80,6 +81,7 @@ function validateOvertureSpec(unitId, spec) {
       }
     }
   });
+  assertCleanSpokenBeats(`${unitId}/overture`, spec.beats, { checkCaption: true });
 }
 
 function ensureRiffWavBuffer(rawBuf) {

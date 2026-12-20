@@ -39,6 +39,7 @@ import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
+import { assertCleanSpokenBeats } from './lib/pre_tts_text_hygiene_gate.mjs';
 import {
   resolveGeminiApiKey,
   ensureHouseVoiceId,
@@ -89,6 +90,7 @@ function validateTourSpec(unitId, t) {
       throw new Error(`[${unitId}] ${t.id}: Evergreen/Sanitization violation matching ${pat} in "${fullText}"`);
     }
   }
+  assertCleanSpokenBeats(`${unitId}/${t.id}`, t.beats, { checkCaption: false });
 }
 
 function encodeWavBufferToMp3(wavBuffer, outMp3Path) {

@@ -505,9 +505,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l02_s1_pusan_perimeter_nakdong_1950.jpg",
       "audio": "/audio/source_tours/aqaca_l02_src_a.mp3",
-      "audioHash": "5426346b1cd297cc",
+      "audioHash": "569ce4ed0930ac26",
       "credit": "Official US Army Signal Corps photograph during defence of the Pusan Perimeter, August 1950.",
-      "durationSec": 38.3,
+      "durationSec": 48.5,
       "beats": [
         {
           "id": "b1",
@@ -521,16 +521,16 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 16.7,
+          "startSec": 17.4,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
-          "subtitle": "News of the invasion reached President Harry S."
+          "subtitle": "News of the invasion reached President Harry S. Truman in June 1950. Remembering failed appeasement of Hitler, Truman vowed South Korea would not fall to communism."
         },
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 20.4,
+          "startSec": 29.9,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
@@ -631,7 +631,7 @@
     "aqaca_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:23)",
+      "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "aqa_conflict_asia_lesson_4_banner"
       ],
@@ -639,8 +639,9 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.4 (1951–1953)",
       "image": "/images/aqa_conflict_asia/l04_b1_korean_war_trench_1952.jpg",
       "audio": "/audio/source_tours/aqaca_l04_banner.mp3",
+      "audioHash": "c9b1159e8ebb040c",
       "credit": "US M4A3E8 Sherman Tank Firing Near Napalm Ridge During the Korean Stalemate (11 May 1952) • U.S. Army Signal Corps 111-SC-398704 / Wikimedia Commons (Public Domain)",
-      "durationSec": 24.31,
+      "durationSec": 37.7,
       "beats": [
         {
           "id": "b1",
@@ -654,23 +655,22 @@
         {
           "id": "b2",
           "label": "2. Eisenhower and the Death of Stalin",
-          "startSec": 11.46,
+          "startSec": 12.7,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
-          "subtitle": "In November 1952, the election of President Dwight D."
+          "subtitle": "In November 1952, the election of President Dwight D. Eisenhower gave war-weary US voters hope. He flew to Korea and pushed talks forward until the July 1953 armistice."
         },
         {
           "id": "b3",
           "label": "3. Key Enquiry: Human Cost and Cold War Impact",
-          "startSec": 17.11,
+          "startSec": 27.5,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did the Korean War drag on until 1953 and what impact did it leave on the world?"
         }
-      ],
-      "audioHash": "babe37ef6658"
+      ]
     },
     "aqaca_l04_src_a": {
       "mode": "source_tour",
@@ -721,7 +721,7 @@
     "aqaca_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:23)",
+      "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "aqa_conflict_asia_lesson_5_banner"
       ],
@@ -729,8 +729,9 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.1 (1954–1960)",
       "image": "/images/aqa_conflict_asia/l05_banner_geneva_conference_1954.jpg",
       "audio": "/audio/source_tours/aqaca_l05_banner.mp3",
+      "audioHash": "cde7a2c99c53d96c",
       "credit": "International delegations at the Palais des Nations during the final Indochina plenary session of the Geneva Conference (21 July 1954) • Wikimedia Commons / Palais des Nations Historical Archive",
-      "durationSec": 23.15,
+      "durationSec": 30.4,
       "beats": [
         {
           "id": "b1",
@@ -744,23 +745,22 @@
         {
           "id": "b2",
           "label": "2. Domino Theory and Cancelled Elections",
-          "startSec": 11.97,
+          "startSec": 13,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
-          "subtitle": "In April 1954, President Dwight D."
+          "subtitle": "In April 1954, President Dwight D. Eisenhower warned under his Domino Theory that losing Vietnam would topple neighbouring Asian states next."
         },
         {
           "id": "b3",
           "label": "3. Key Enquiry: Birth of the Vietcong in 1960",
-          "startSec": 16.37,
+          "startSec": 22.5,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "Why did the end of French rule in 1954 fail to bring lasting peace to Vietnam?"
         }
-      ],
-      "audioHash": "020da9a6d4f2"
+      ]
     },
     "aqaca_l05_src_a": {
       "mode": "source_tour",
@@ -811,7 +811,7 @@
     "aqaca_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:20)",
+      "ctaLabel": "Enter the Scene (0:30)",
       "matchSourceIds": [
         "aqa_conflict_asia_lesson_6_banner"
       ],
@@ -819,8 +819,9 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.2 (1961–1965)",
       "image": "/images/aqa_conflict_asia/l06_banner_uss_maddox_1964.jpg",
       "audio": "/audio/source_tours/aqaca_l06_banner.mp3",
+      "audioHash": "109d932e1a1d9c58",
       "credit": "Destroyer USS Maddox (DD-731) Underway in the Gulf of Tonkin • Naval History and Heritage Command / National Archives Still Picture Branch",
-      "durationSec": 25.3,
+      "durationSec": 29.7,
       "beats": [
         {
           "id": "b1",
@@ -834,23 +835,22 @@
         {
           "id": "b2",
           "label": "2. The August 1964 Gulf of Tonkin Incident",
-          "startSec": 12.45,
+          "startSec": 14.3,
           "scale": 1.85,
           "originX": 62,
           "originY": 56,
-          "subtitle": "Taking office after Kennedy’s death, President Lyndon B."
+          "subtitle": "Taking office after Kennedy’s death, President Lyndon B. Johnson vowed he would not lose Vietnam."
         },
         {
           "id": "b3",
           "label": "3. Key Enquiry: Rolling Thunder and Da Nang Marines",
-          "startSec": 17.55,
+          "startSec": 21.7,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
           "subtitle": "How did Kennedy’s advisers and Johnson’s Tonkin Resolution turn South Vietnam into a US war?"
         }
-      ],
-      "audioHash": "968ab5ee3979"
+      ]
     },
     "aqaca_l06_src_a": {
       "mode": "source_tour",
@@ -865,8 +865,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • STATE DEPARTMENT CABLE",
       "image": "/images/aqa_conflict_asia/l06_s1_cable_243_1963.jpg",
       "audio": "/audio/source_tours/aqaca_l06_src_a.mp3",
+      "audioHash": "1f589f52a2849c20",
       "credit": "Declassified Department of State telegram, Record Group 59, 24 August 1963.",
-      "durationSec": 46.3,
+      "durationSec": 60.7,
       "beats": [
         {
           "id": "b1",
@@ -880,23 +881,22 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 25.3,
+          "startSec": 27.7,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
-          "subtitle": "Young Cold War president John F."
+          "subtitle": "Young Cold War president John F. Kennedy feared looking weak after clashes over Berlin and Cuba, expanding US advisers in South Vietnam from 900 to 16,000."
         },
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 28.1,
+          "startSec": 40.9,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
           "subtitle": "Cable 243 proves Washington lost patience with Diem after Nhu’s temple raids, telling envoys the USA would accept Saigon generals removing him if he stayed stubborn. It confirms US diplomacy cleared the path for Diem’s November 1963 overthrow."
         }
-      ],
-      "audioHash": "e5368a4af0b3"
+      ]
     },
     "aqaca_l07_banner": {
       "mode": "banner_intro",
