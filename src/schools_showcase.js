@@ -485,7 +485,111 @@ function wireShowcaseInteractions(root, { roleDemoDefaults, pilotMetaByRole }) {
     });
   }
 
-  // 6. Native Teacher Guide Modal (<dialog closedby="any">)
+  // 6. One-Click Copy Email buttons beside mailto: CTAs (zero server/storage/GDPR footprint)
+  root.querySelectorAll('[data-copy-email]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const addr = btn.getAttribute('data-copy-email') || 'contact@historystep.co.uk';
+      const labelEl = btn.querySelector('span');
+      const iconEl = btn.querySelector('i');
+      const origLabel = btn.dataset.origLabel || labelEl?.textContent || 'Copy email';
+      btn.dataset.origLabel = origLabel;
+      let copied = false;
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          await navigator.clipboard.writeText(addr);
+          copied = true;
+        }
+      } catch {
+        copied = false;
+      }
+      if (!copied) {
+        try {
+          const ta = document.createElement('textarea');
+          ta.value = addr;
+          ta.setAttribute('readonly', '');
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          copied = document.execCommand('copy');
+          document.body.removeChild(ta);
+        } catch {
+          copied = false;
+        }
+      }
+      btn.classList.toggle('is-copied', copied);
+      if (labelEl) labelEl.textContent = copied ? `Copied: ${addr}` : addr;
+      if (iconEl) iconEl.className = copied ? 'fa-solid fa-check' : 'fa-regular fa-copy';
+      clearTimeout(btn._hhCopyTimer);
+      btn._hhCopyTimer = setTimeout(() => {
+        btn.classList.remove('is-copied');
+        if (labelEl) labelEl.textContent = origLabel;
+        if (iconEl) iconEl.className = 'fa-regular fa-copy';
+      }, 2200);
+    });
+  });
+
+  // 7. Interactive Sub-Preview Switcher (KS1 vs KS2 inside Primary Role Panel)
+  root.querySelectorAll('.schools-subpreview-toggle').forEach((group) => {
+    const panel = group.closest('.schools-role-panel');
+    if (!panel) return;
+    const btns = Array.from(group.querySelectorAll('[data-subpreview-btn]'));
+    const thumbLink = panel.querySelector('.schools-spread-thumb-link');
+    const thumbImg = panel.querySelector('.schools-spread-thumb');
+    const thumbCap = panel.querySelector('.schools-thumb-caption');
+    const primaryBtn = panel.querySelector('[data-role-primary-pdf]');
+    const secondaryBtn = panel.querySelector('[data-role-secondary-action]');
+    const guideBtn = panel.querySelector('[data-open-teacher-guide]');
+
+    btns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-subpreview-btn');
+        const cfg = group._subPreviewData?.[key];
+        if (!cfg) return;
+        btns.forEach((b) => {
+          const active = b === btn;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        if (thumbLink) {
+          thumbLink.href = cfg.primaryPdf.url;
+          thumbLink.setAttribute('aria-label', cfg.primaryPdf.label);
+        }
+        if (thumbImg) {
+          thumbImg.src = cfg.thumb;
+          thumbImg.alt = cfg.thumbAlt;
+          thumbImg.classList.toggle('is-spread-contain', Boolean(cfg.thumbContain));
+        }
+        if (thumbCap) thumbCap.textContent = cfg.thumbCaption;
+        if (primaryBtn) {
+          primaryBtn.href = cfg.primaryPdf.url;
+          const pSpan = primaryBtn.querySelector('span');
+          if (pSpan) pSpan.textContent = cfg.primaryPdf.label;
+        }
+        if (secondaryBtn) {
+          secondaryBtn.href = cfg.secondaryAction.href;
+          secondaryBtn.setAttribute('data-unit-id', cfg.secondaryAction.unitId || '');
+          if (cfg.secondaryAction.unitId) {
+            secondaryBtn.setAttribute(
+              'onclick',
+              `if(window.switchView){event.preventDefault();window.switchView('lessons','${cfg.secondaryAction.unitId}');}`,
+            );
+          } else {
+            secondaryBtn.removeAttribute('onclick');
+          }
+          const sSpan = secondaryBtn.querySelector('span');
+          if (sSpan) sSpan.textContent = cfg.secondaryAction.label;
+        }
+        if (guideBtn) {
+          guideBtn.setAttribute('data-open-teacher-guide', cfg.guideKey);
+          const gSpan = guideBtn.querySelector('span');
+          if (gSpan) gSpan.textContent = cfg.guideLabel;
+        }
+      });
+    });
+  });
+
+  // 8. Native Teacher Guide Modal (<dialog closedby="any">)
   const tgDialog = root.querySelector('#schools-teacher-guide-dialog');
   const tgContent = root.querySelector('#schools-tg-content');
   if (tgDialog && tgContent) {
@@ -552,9 +656,9 @@ export function renderSchoolsShowcase(options = {}) {
   const initialDemo = roleDemoDefaults[initialRole] || 'print';
 
   // Verified v2 real-motion British-voiced media & same-origin WebVTT captions
-  const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_v2.mp4?v=75');
-  const demoPrintUrl = resolveVideoUrl('/video/schools_showcase/demo_lesson_to_print_v2.mp4');
-  const demoAudioUrl = resolveVideoUrl('/video/schools_showcase/demo_send_eal_audio_v2.mp4?v=75');
+  const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_v2.mp4?v=75b');
+  const demoPrintUrl = resolveVideoUrl('/video/schools_showcase/demo_lesson_to_print_v2.mp4?v=75b');
+  const demoAudioUrl = resolveVideoUrl('/video/schools_showcase/demo_send_eal_audio_v2.mp4?v=75b');
   const demoMuseumUrl = resolveVideoUrl('/video/schools_showcase/demo_museum_gallery_stepinto_v2.mp4');
 
   // Verified live PDFs on disk (including 3 new institutional forwardable PDFs)
@@ -562,6 +666,8 @@ export function renderSchoolsShowcase(options = {}) {
   const dpoSummaryPdf = resolvePdfUrl('/pdfs/historystep_school_dpo_safeguarding_summary.pdf');
   const hodBriefPdf = resolvePdfUrl('/pdfs/historystep_teacher_hod_brief.pdf');
   const ks1StorybookPdf = resolvePdfUrl('/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_storybook.pdf');
+  const ks1CarpetSlidesPdf = resolvePdfUrl('/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_carpet_slides.pdf');
+  const ks1FloorbookPdf = resolvePdfUrl('/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_floorbook_topic_pack.pdf');
   const ks1QuickCardPdf = resolvePdfUrl('/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf');
   const ks2EgyptTextbookPdf = resolvePdfUrl('/pdfs/ks2_ancient_egypt_textbook.pdf');
   const interwarSheetPdf = resolvePdfUrl('/pdfs/interwar_ww2/interwar_ww2_lesson_01_workbook.pdf');
@@ -620,23 +726,59 @@ export function renderSchoolsShowcase(options = {}) {
       tag: `Primary Leads & Non-Specialists • ${primaryRoutes.length} Courses (${ks1Routes.length} KS1 + ${ks2Routes.length} KS2)`,
       title: 'Confident, age-safe Primary History — no specialist degree required',
       pain: 'Teach National Curriculum History once a week without Sunday-night researching or worrying whether a topic spills into older secondary content. Every primary unit stays strictly isolated for Years 1–6.',
-      thumb: '/images/schools_showcase/sample_ks2_ancient_egypt_spread.webp',
+      defaultSubPreview: 'ks1',
+      subPreviews: {
+        ks1: {
+          label: `KS1 · ${ks1Routes.length} Units (Ages 5–7)`,
+          thumb: '/images/schools_showcase/sample_ks1_great_fire_storybook.webp',
+          thumbContain: true,
+          thumbAlt: 'Illustrated double-page storybook spread from Key Stage 1 Great Fire of London',
+          thumbCaption: 'Sample: KS1 Great Fire of London illustrated storybook — paired with Carpet Slides, Floorbook Pack, Table Cards & Teacher Quick Card.',
+          primaryPdf: { url: ks1StorybookPdf, label: 'Open KS1 Storybook PDF' },
+          secondaryAction: {
+            href: '/ks1-great-fire-of-london/',
+            unitId: 'ks1_great_fire_of_london',
+            label: 'Open Live KS1 Lesson',
+            icon: 'fa-chalkboard',
+          },
+          guideKey: 'ks1',
+          guideLabel: 'Read KS1 Quick Guide',
+        },
+        ks2: {
+          label: `KS2 · ${ks2Routes.length} Units (Ages 7–11)`,
+          thumb: '/images/schools_showcase/sample_ks2_ancient_egypt_spread.webp',
+          thumbContain: true,
+          thumbAlt: 'Double-page spread from Key Stage 2 Ancient Egypt 16-page illustrated textbook showing Nile Valley photo and reference map',
+          thumbCaption: 'Sample: KS2 Ancient Egypt 16-page illustrated reading book (Nile Valley photo + custom map).',
+          primaryPdf: { url: ks2EgyptTextbookPdf, label: 'Open KS2 Textbook PDF' },
+          secondaryAction: {
+            href: '/ks2-ancient-egypt/',
+            unitId: 'ks2_ancient_egypt',
+            label: 'Open Live KS2 Lesson',
+            icon: 'fa-chalkboard',
+          },
+          guideKey: 'ks2',
+          guideLabel: 'Read KS2 Primary Guide',
+        },
+      },
+      thumb: '/images/schools_showcase/sample_ks1_great_fire_storybook.webp',
       thumbContain: true,
-      thumbAlt: 'Double-page spread from Key Stage 2 Ancient Egypt 16-page illustrated textbook showing Nile Valley photo and reference map',
-      thumbCaption: 'Sample: KS2 Ancient Egypt 16-page illustrated reading book (Nile Valley photo + custom map).',
-      primaryPdf: { url: ks2EgyptTextbookPdf, label: 'Open KS2 Textbook PDF' },
+      thumbAlt: 'Illustrated double-page storybook spread from Key Stage 1 Great Fire of London',
+      thumbCaption: 'Sample: KS1 Great Fire of London illustrated storybook — paired with Carpet Slides, Floorbook Pack, Table Cards & Teacher Quick Card.',
+      primaryPdf: { url: ks1StorybookPdf, label: 'Open KS1 Storybook PDF' },
       secondaryAction: {
-        href: '/ks2-ancient-egypt/',
-        unitId: 'ks2_ancient_egypt',
-        label: 'Open Live KS2 Lesson',
+        href: '/ks1-great-fire-of-london/',
+        unitId: 'ks1_great_fire_of_london',
+        label: 'Open Live KS1 Lesson',
         icon: 'fa-chalkboard',
       },
-      guideKey: 'ks2',
-      guideLabel: 'Read Primary Guide',
+      guideKey: 'ks1',
+      guideLabel: 'Read KS1 Quick Guide',
       extras: [
-        { label: 'KS1 Great Fire Storybook (PDF)', href: ks1StorybookPdf, external: true },
-        { label: 'KS1 Teacher Quick Card', href: ks1QuickCardPdf, external: true },
-        { label: 'Explore 6 KS1 Units', href: '/ks1-toys-homes-seaside/', unitId: 'ks1_toys_homes_seaside' },
+        { label: 'KS1 Carpet Slides (PDF)', href: ks1CarpetSlidesPdf, external: true },
+        { label: 'KS1 Floorbook Pack (PDF)', href: ks1FloorbookPdf, external: true },
+        { label: 'Toys & Living Memory (Y1)', href: '/ks1-toys-homes-seaside/', unitId: 'ks1_toys_homes_seaside' },
+        { label: 'Nurses: Nightingale & Seacole (Y2)', href: '/ks1-nurses-nightingale-seacole/', unitId: 'ks1_nurses_who_changed_history' },
       ],
       points: [
         { icon: 'fa-fire-flame-curved', title: '6 KS1 Units + 12 KS2 Units', body: 'Complete story-first Year 1–2 curriculum (Living Memory, Local Postboxes, Castles, Great Fire, Nurses & Flight) plus 12 KS2 units.' },
@@ -759,7 +901,7 @@ export function renderSchoolsShowcase(options = {}) {
     {
       id: 'print',
       label: 'Print & Copy',
-      poster: '/images/schools_showcase/poster_lesson_to_print_v2.webp',
+      poster: '/images/schools_showcase/poster_lesson_to_print_v2.webp?v=75b',
       src: demoPrintUrl,
       captions: '/captions/schools_showcase/demo_lesson_to_print_v2.vtt',
       ariaLabel: '22-second preview showing how a digital lesson pairs with a printable spread and Teacher Copy',
@@ -768,7 +910,7 @@ export function renderSchoolsShowcase(options = {}) {
     {
       id: 'audio',
       label: 'Audio & Coach',
-      poster: '/images/schools_showcase/poster_send_eal_audio_v2.webp?v=75',
+      poster: '/images/schools_showcase/poster_send_eal_audio_v2.webp?v=75b',
       src: demoAudioUrl,
       captions: '/captions/schools_showcase/demo_send_eal_audio_v2.vtt',
       ariaLabel: '24-second preview showing British studio audio, Calm Read, and accessible reading controls',
@@ -997,6 +1139,18 @@ export function renderSchoolsShowcase(options = {}) {
               <div class="schools-role-panel-inner">
                 <div class="schools-role-grid">
                   <div class="schools-role-preview">
+                    ${
+                      rc.subPreviews
+                        ? `<div class="schools-subpreview-toggle" data-subpreview-for="${escapeHtml(rc.id)}" role="group" aria-label="Switch Primary sample stage">
+                        ${Object.entries(rc.subPreviews)
+                          .map(([spKey, spCfg]) => {
+                            const spActive = spKey === (rc.defaultSubPreview || 'ks1');
+                            return `<button type="button" class="schools-subpreview-btn${spActive ? ' is-active' : ''}" data-subpreview-btn="${escapeHtml(spKey)}" aria-pressed="${spActive ? 'true' : 'false'}">${escapeHtml(spCfg.label)}</button>`;
+                          })
+                          .join('')}
+                      </div>`
+                        : ''
+                    }
                     <a
                       href="${escapeHtml(rc.primaryPdf.url)}"
                       ${rc.primaryPdf.sameTab ? '' : 'target="_blank" rel="noopener"'}
@@ -1018,6 +1172,7 @@ export function renderSchoolsShowcase(options = {}) {
                         href="${escapeHtml(rc.primaryPdf.url)}"
                         ${rc.primaryPdf.sameTab ? '' : 'target="_blank" rel="noopener"'}
                         class="schools-btn schools-btn-primary"
+                        data-role-primary-pdf="true"
                       >
                         <i class="fa-solid ${escapeHtml(rc.primaryPdf.icon || 'fa-file-pdf')}" aria-hidden="true"></i>
                         <span>${escapeHtml(rc.primaryPdf.label)}</span>
@@ -1025,6 +1180,8 @@ export function renderSchoolsShowcase(options = {}) {
                       <a
                         href="${escapeHtml(rc.secondaryAction.href)}"
                         class="schools-btn schools-btn-light"
+                        data-role-secondary-action="true"
+                        ${rc.secondaryAction.unitId ? `data-unit-id="${escapeHtml(rc.secondaryAction.unitId)}"` : ''}
                         ${secOnclick ? `onclick="${secOnclick}"` : ''}
                       >
                         <i class="fa-solid ${escapeHtml(rc.secondaryAction.icon || 'fa-chalkboard')}" aria-hidden="true"></i>
@@ -1084,6 +1241,10 @@ export function renderSchoolsShowcase(options = {}) {
                         <i class="fa-solid ${escapeHtml(rc.ctaIcon || 'fa-paper-plane')}" aria-hidden="true"></i>
                         <span>${escapeHtml(rc.ctaLabel)}</span>
                       </a>
+                      <button type="button" class="schools-btn schools-btn-light schools-copy-email-btn" data-copy-email="contact@historystep.co.uk" aria-label="Copy email address contact@historystep.co.uk">
+                        <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                        <span>Copy email</span>
+                      </button>
                       <a href="#schools-approval-pack" class="schools-inline-link">Leadership &amp; privacy docs &darr;</a>
                     </div>
                   </div>
@@ -1240,6 +1401,20 @@ export function renderSchoolsShowcase(options = {}) {
           </div>
         </div>
 
+        <div class="schools-practitioner-bar">
+          <div class="schools-practitioner-copy">
+            <strong>Built by a practising UK History teacher &mdash; inspect everything openly</strong>
+            <p>
+              No sales calls, no locked demos, and no made-up testimonials. Built for real UK classrooms across Years 1&ndash;11 &mdash; open any of our ${totalCourses} live courses, ${VERIFIED_STATS.pdfs.toLocaleString()} PDFs, or ${VERIFIED_STATS.registeredSources.toLocaleString()} museum archive credits right now before sharing HistoryStep with your department.
+            </p>
+          </div>
+          <div class="schools-practitioner-links">
+            <a href="/" class="schools-inline-link" onclick="if(window.switchView){event.preventDefault();window.switchView('dashboard');}">Inspect All ${totalCourses} Courses</a>
+            <a href="/master_rights_register.html" class="schools-inline-link">Audit Rights Register</a>
+            <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page HoD Brief (PDF)</a>
+          </div>
+        </div>
+
         <div class="schools-proof-row">
           <div class="schools-proof-card">
             <div class="schools-proof-card-head">
@@ -1370,6 +1545,15 @@ export function renderSchoolsShowcase(options = {}) {
             <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
             <span id="schools-pilot-mailto-label">${escapeHtml(activePilot.ctaLabel)}</span>
           </a>
+          <button
+            type="button"
+            class="schools-btn schools-btn-light schools-copy-email-btn"
+            data-copy-email="contact@historystep.co.uk"
+            aria-label="Copy email address contact@historystep.co.uk"
+          >
+            <i class="fa-regular fa-copy" aria-hidden="true"></i>
+            <span>Copy email</span>
+          </button>
         </div>
       </section>
 
@@ -1387,6 +1571,13 @@ export function renderSchoolsShowcase(options = {}) {
       </dialog>
     </article>
   `;
+
+  // Attach sub-preview configuration data cleanly onto toggle groups before wiring events
+  roleConfigs.forEach((rc) => {
+    if (!rc.subPreviews) return;
+    const grp = container.querySelector(`.schools-subpreview-toggle[data-subpreview-for="${rc.id}"]`);
+    if (grp) grp._subPreviewData = rc.subPreviews;
+  });
 
   wireShowcaseInteractions(container, { roleDemoDefaults, pilotMetaByRole });
 }

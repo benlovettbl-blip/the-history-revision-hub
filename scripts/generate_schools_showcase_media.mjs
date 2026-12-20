@@ -793,20 +793,20 @@ function archiveLegacyFiles() {
   }
 }
 
-async function buildSpreadShowcaseHtml(webpPathA, webpPathB, titleA, titleB, outHtml) {
-  const b64A = fs.readFileSync(webpPathA).toString('base64');
-  const b64B = fs.readFileSync(webpPathB).toString('base64');
+async function buildSpreadShowcaseHtml(items, outHtml) {
+  const cards = items.map((it, idx) => {
+    const b64 = fs.readFileSync(it.webp).toString('base64');
+    return `
+      <div id="c${idx + 1}" style="flex:1;min-width:0;background:#fff;border-radius:12px;padding:9px;box-shadow:0 12px 28px rgba(15,23,42,.18);transform:translateY(0);transition:transform .35s ease;">
+        <img src="data:image/webp;base64,${b64}" style="width:100%;aspect-ratio:16/10;object-fit:contain;background:#f8fafc;border-radius:6px;display:block;"/>
+        <div style="font-size:12px;font-weight:800;color:#0c2340;padding:8px 4px 2px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeXml(it.title)}</div>
+        <div style="font-size:10.5px;font-weight:600;color:#475569;padding:0 4px 3px;text-align:center;">${escapeXml(it.sub || '')}</div>
+      </div>`;
+  }).join('');
   fs.writeFileSync(
     outHtml,
-    `<!doctype html><html><body style="margin:0;background:#e2e8f0;font-family:Segoe UI,Arial,sans-serif;display:flex;align-items:center;justify-content:center;gap:22px;height:672px;padding:18px;box-sizing:border-box;">
-      <div id="c1" style="flex:1;max-width:600px;background:#fff;border-radius:12px;padding:10px;box-shadow:0 12px 30px rgba(15,23,42,.18);transform:translateY(0);transition:transform .4s ease;">
-        <img src="data:image/webp;base64,${b64A}" style="width:100%;border-radius:6px;display:block;"/>
-        <div style="font-size:13px;font-weight:700;color:#0c2340;padding:8px 4px 2px;text-align:center;">${escapeXml(titleA)}</div>
-      </div>
-      <div id="c2" style="flex:1;max-width:600px;background:#fff;border-radius:12px;padding:10px;box-shadow:0 12px 30px rgba(15,23,42,.18);transform:translateY(0);transition:transform .4s ease;">
-        <img src="data:image/webp;base64,${b64B}" style="width:100%;border-radius:6px;display:block;"/>
-        <div style="font-size:13px;font-weight:700;color:#0c2340;padding:8px 4px 2px;text-align:center;">${escapeXml(titleB)}</div>
-      </div>
+    `<!doctype html><html><body style="margin:0;background:linear-gradient(135deg,#e2e8f0 0%,#f1f5f9 100%);font-family:Segoe UI,Arial,sans-serif;display:flex;align-items:center;justify-content:center;gap:16px;height:672px;padding:20px;box-sizing:border-box;">
+      ${cards}
     </body></html>`,
     'utf8',
   );
@@ -983,21 +983,26 @@ async function main() {
     await injectCursor(page);
     await rCh2.hold(page, ch2Dur * 0.22);
     await rCh2.smoothScroll(page, 0, 320, ch2Dur * 0.22);
-    const spreadHtmlPath = path.join(TMP_DIR, 'dual_spreads.html');
+    const spreadHtmlPath = path.join(TMP_DIR, 'triple_spreads.html');
     await buildSpreadShowcaseHtml(
-      path.join(IMG_OUT_DIR, 'sample_ks2_ancient_egypt_spread.webp'),
-      path.join(IMG_OUT_DIR, 'sample_ks3_interwar_spread.webp'),
-      'KS2 Illustrated 16-Page Reading Books',
-      'Photocopiable Secondary Pupil Booklets',
+      [
+        { webp: path.join(IMG_OUT_DIR, 'sample_ks1_great_fire_storybook.webp'), title: 'KS1 Storybooks & Carpet Slides', sub: '6 complete Year 1–2 units' },
+        { webp: path.join(IMG_OUT_DIR, 'sample_ks2_ancient_egypt_spread.webp'), title: 'KS2 16-Page Reading Books', sub: '12 complete Year 3–6 units' },
+        { webp: path.join(IMG_OUT_DIR, 'sample_ks3_interwar_spread.webp'), title: 'Secondary Pupil Workbooks', sub: 'KS3, GCSE & IGCSE print packs' },
+      ],
       spreadHtmlPath,
     );
     await page.goto(`file:///${spreadHtmlPath.replace(/\\/g, '/')}`, { waitUntil: 'load' });
+    const spreadShot = path.join(TMP_DIR, 'poster_spreads_trio.png');
+    await page.screenshot({ path: spreadShot });
     await rCh2.animate(page, ch2Dur * 0.56, async (ease) => {
       await page.evaluate((e) => {
         const c1 = document.getElementById('c1');
         const c2 = document.getElementById('c2');
-        if (c1) c1.style.transform = `translateY(${Math.round((1 - e) * 18 - e * 6)}px) scale(${(0.97 + e * 0.04).toFixed(3)})`;
-        if (c2) c2.style.transform = `translateY(${Math.round(e * 10 - (1 - e) * 10)}px) scale(${(0.97 + (1 - e) * 0.03).toFixed(3)})`;
+        const c3 = document.getElementById('c3');
+        if (c1) c1.style.transform = `translateY(${Math.round((1 - e) * 16 - e * 6)}px) scale(${(0.97 + e * 0.04).toFixed(3)})`;
+        if (c2) c2.style.transform = `translateY(${Math.round(-e * 10 + (1 - e) * 8)}px) scale(${(0.98 + e * 0.04).toFixed(3)})`;
+        if (c3) c3.style.transform = `translateY(${Math.round(e * 8 - (1 - e) * 14)}px) scale(${(0.97 + (1 - e) * 0.03).toFixed(3)})`;
       }, ease);
     });
     const seg2Mp4 = path.join(TMP_DIR, 'seg2.mp4');
@@ -1015,35 +1020,21 @@ async function main() {
     await page.goto(`${origin}/ks2-ancient-egypt/${egyptLessonDir}/`, { waitUntil: 'networkidle2', timeout: 30000 });
     await waitForAppSettle(page);
     const ks2TargetFound = await page.evaluate(() => {
-      const paras = Array.from(document.querySelectorAll('p'));
-      const target = paras.find(
-        (p) =>
-          p.offsetParent !== null &&
-          p.getBoundingClientRect().height > 10 &&
-          /four early civilisations/i.test(p.textContent || ''),
-      );
-      if (target) {
-        target.scrollIntoView({ block: 'center' });
-        return (target.textContent || '').trim().slice(0, 110);
+      const box = document.querySelector('#para-1 .narrative-text');
+      if (box) {
+        box.scrollIntoView({ block: 'center' });
+        return (box.textContent || '').trim().slice(0, 120);
       }
-      const blk = document.querySelector('#narrative-block-0, .narrative-visual-row, .narrative-block');
-      if (blk) blk.scrollIntoView({ block: 'center' });
       return null;
     });
-    console.log(`🔎 KS2 Sentence 1 target <p>: ${ks2TargetFound || 'NOT FOUND'}`);
+    console.log(`🔎 KS2 Sentence 1 target (#para-1 .narrative-text): ${ks2TargetFound || 'NOT FOUND'}`);
     await new Promise((r) => setTimeout(r, 300));
     await injectCursor(page);
-    // Cleanly highlight the exact FIRST sentence being spoken aloud inside the visible Stage 1 block
+    // Cleanly highlight Sentence 1 inside #para-1 .narrative-text (KS2 uses <br><br> inside this div, not <p>)
     const setSentenceHighlight = async (on) => {
       const res = await page.evaluate((active) => {
-        const paras = Array.from(document.querySelectorAll('p'));
-        const target = paras.find(
-          (p) =>
-            p.offsetParent !== null &&
-            p.getBoundingClientRect().height > 10 &&
-            /four early civilisations/i.test(p.textContent || ''),
-        );
-        if (!target) return { ok: false, reason: 'no_visible_stage1_p' };
+        const target = document.querySelector('#para-1 .narrative-text');
+        if (!target) return { ok: false, reason: 'no_para1_narrative_text' };
         target.scrollIntoView({ block: 'center' });
         if (active && !target.dataset.hhWrapped) {
           const orig = target.innerHTML;
@@ -1051,17 +1042,15 @@ async function main() {
           if (re.test(orig)) {
             target.innerHTML = orig.replace(
               re,
-              '<mark id="hh-live-s1" style="background:rgba(250,204,21,0.52);color:#0f172a;padding:2px 5px;border-radius:6px;box-shadow:0 0 0 2px rgba(217,119,6,0.4);">$1</mark>',
+              '<mark id="hh-live-s1" style="background:rgba(250,204,21,0.58);color:#0f172a;padding:2px 5px;border-radius:6px;box-shadow:0 0 0 2px rgba(217,119,6,0.45);">$1</mark>',
             );
             target.dataset.hhWrapped = '1';
           } else {
-            // Fallback: wrap full paragraph when inline markup/entities alter regex match
-            target.innerHTML = `<mark id="hh-live-s1" style="background:rgba(250,204,21,0.52);color:#0f172a;padding:2px 5px;border-radius:6px;box-shadow:0 0 0 2px rgba(217,119,6,0.4);">${orig}</mark>`;
-            target.dataset.hhWrapped = 'fallback';
+            return { ok: false, reason: 'regex_miss', sample: orig.slice(0, 180) };
           }
         }
         const m = document.getElementById('hh-live-s1');
-        if (m) m.style.background = active ? 'rgba(250,204,21,0.52)' : 'transparent';
+        if (m) m.style.background = active ? 'rgba(250,204,21,0.58)' : 'transparent';
         return { ok: Boolean(m), mode: target.dataset.hhWrapped || 'none', textLen: (m?.textContent || '').length };
       }, on);
       console.log(`✨ KS2 highlight(${on}):`, JSON.stringify(res));
@@ -1256,12 +1245,15 @@ async function main() {
       { start: d(vo.p1) + 0.2, end: d(vo.p1) + 0.2 + d(vo.p2), text: cleanCue(DEMO_PRINT_VO.p2) },
     ]);
     const demoPrintMp4 = path.join(VID_OUT_DIR, 'demo_lesson_to_print_v2.mp4');
+    const weimarLessonShot = path.join(TMP_DIR, 'poster_weimar_lesson.png');
+    const wagollShot = path.join(TMP_DIR, 'poster_weimar_wagoll.png');
     concatMp4AndMux(
       [
         await (async () => {
           const r = new FrameSegmentRecorder(path.join(TMP_DIR, 'dm_print_1'));
           await page.goto(`${origin}/weimar-nazi-germany/`, { waitUntil: 'networkidle2', timeout: 30000 });
           await waitForAppSettle(page);
+          await page.screenshot({ path: weimarLessonShot });
           await r.smoothScroll(page, 0, 280, d(vo.p1));
           const p = path.join(TMP_DIR, 'dm_print_1.mp4');
           await r.encodeWithSafeBar(p, { chapterLabel: 'Live Lesson → Print → Teacher Copy', subLabel: 'Zero logins — 1 link to Classroom', startProgress: 0, endProgress: 0.45, durSec: d(vo.p1) });
@@ -1273,6 +1265,9 @@ async function main() {
           await r.hold(page, (dPrintTotal - d(vo.p1)) * 0.45);
           await page.goto(`${origin}/raw_units/weimar_nazi_germany/workbook_markscheme_KT1.html`, { waitUntil: 'networkidle2', timeout: 30000 });
           await waitForAppSettle(page);
+          await page.evaluate((y) => window.scrollTo(0, y), Math.max(0, wagollY - 60));
+          await new Promise((res) => setTimeout(res, 200));
+          await page.screenshot({ path: wagollShot });
           await r.smoothScroll(page, 0, Math.max(400, wagollY), (dPrintTotal - d(vo.p1)) * 0.55);
           const p = path.join(TMP_DIR, 'dm_print_2.mp4');
           await r.encodeWithSafeBar(p, { chapterLabel: 'Photocopiable Spreads + Worked Models', subLabel: 'Matched Teacher Copy & Grade 9 WAGOLL', startProgress: 0.45, endProgress: 1, durSec: dPrintTotal - d(vo.p1) });
@@ -1285,9 +1280,9 @@ async function main() {
     );
     await buildCleanPoster(
       path.join(IMG_OUT_DIR, 'poster_lesson_to_print_v2.webp'),
-      homeShot,
-      guideShot,
-      homeShot,
+      weimarLessonShot,
+      spreadShot,
+      wagollShot,
       `MICRO-DEMO • ${Math.round(dPrintTotal)} SECONDS`,
       'Lesson to Print',
       'in One Click',
@@ -1313,14 +1308,8 @@ async function main() {
       await rSend1.hold(page, sendPart1Dur * 0.35);
       await rSend1.smoothScroll(page, 0, 320, sendPart1Dur * 0.40);
       await page.evaluate(() => {
-        const paras = Array.from(document.querySelectorAll('p'));
-        const target = paras.find(
-          (p) =>
-            p.offsetParent !== null &&
-            p.getBoundingClientRect().height > 10 &&
-            /four early civilisations/i.test(p.textContent || ''),
-        );
-        if (target) target.scrollIntoView({ block: 'center' });
+        const box = document.querySelector('#para-1 .narrative-text');
+        if (box) box.scrollIntoView({ block: 'center' });
       });
       await moveCursor(page, 1140, 120);
       await pulseCursor(page);

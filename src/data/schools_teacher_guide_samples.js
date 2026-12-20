@@ -9,6 +9,52 @@
  */
 
 export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
+  ks1: {
+    stageBadge: 'Key Stage 1 • Year 2 (Ages 6–7) Sample',
+    unitTitle: 'The Great Fire of London (1666)',
+    lessonTitle: 'Lesson 1: Pudding Lane & Why the Fire Spread',
+    subjectPrimer:
+      'Built for busy Year 1–2 non-specialists around a 40-minute story-first structure (8–10 minutes max on the carpet, practical bucket-chain or brick-vs-wood handling, and a low-write glue-in). Includes a child-safe Reassurance Script explaining how modern brick homes, smoke alarms, and fire engines keep families safe today.',
+    lessonPlan: [
+      {
+        time: '00–08m',
+        title: 'Carpet Story Hook',
+        detail: 'Introduce Thomas Farriner’s wooden bakery on Pudding Lane early on Sunday 2 September 1666 using the illustrated storybook and Reassurance Script.',
+      },
+      {
+        time: '08–18m',
+        title: 'Practical Object Box',
+        detail: 'Pass around dry wood and a real clay brick for a quick feel test, then space out cardboard boxes to model how a firebreak stopped sparks jumping.',
+      },
+      {
+        time: '18–30m',
+        title: 'Laminated Sort & Drama',
+        detail: 'Groups sort the Old (1666) vs Today picture cards (leather bucket vs red fire engine) and hot-seat Samuel Pepys hiding his cheese and diary.',
+      },
+      {
+        time: '30–40m',
+        title: 'Low-Write Floorbook Check',
+        detail: 'Record oral answers and one key word on the Floorbook sheet, checking the Class Discussion question below before packing away.',
+      },
+    ],
+    misconceptions: [
+      {
+        myth: 'Most City of London roofs were straw thatch.',
+        reality: 'Straw thatch was banned in 1212; houses had overhanging timber frames, tarred roofs, and sheds packed with dry hay.',
+      },
+      {
+        myth: 'Samuel Pepys was like a TV news camera.',
+        reality: 'Pepys was one eyewitness writing in secret shorthand — historians also check John Evelyn, maps, and objects.',
+      },
+    ],
+    discussionPrompt: {
+      question: 'Why did King Charles II make new rules to rebuild London in brick and stone after the fire?',
+      modelAnswer:
+        'Brick and stone do not catch fire easily like dry wood, and wider streets stopped sparks jumping from house to house, keeping London safer.',
+    },
+    teacherCopyPath: '/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf',
+    teacherCopyLabel: 'Open KS1 Teacher Quick Card (PDF)',
+  },
   ks2: {
     stageBadge: 'Key Stage 2 • Years 3–6 Sample',
     unitTitle: 'Ancient Egypt: Earliest Civilisations',

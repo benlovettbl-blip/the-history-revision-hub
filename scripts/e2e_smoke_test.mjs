@@ -303,6 +303,27 @@ async function runSuite() {
         const primarySelected = document.getElementById('role-tab-primary')?.getAttribute('aria-selected') === 'true';
         const primaryPanelVisible = !document.getElementById('role-panel-primary')?.hasAttribute('hidden');
         const hasPlayOverlay = Boolean(document.getElementById('schools-tour-play-overlay'));
+        const hasCopyEmailBtn = Boolean(document.querySelector('[data-copy-email]'));
+        const hasPractitionerBar = Boolean(document.querySelector('.schools-practitioner-bar'));
+        const ks1ToggleBtn = document.querySelector('#role-panel-primary [data-subpreview-btn="ks1"]');
+        const ks2ToggleBtn = document.querySelector('#role-panel-primary [data-subpreview-btn="ks2"]');
+        const ks1DefaultActive = ks1ToggleBtn?.getAttribute('aria-pressed') === 'true';
+        const ks1GuideBtn = document.querySelector('#role-panel-primary [data-open-teacher-guide="ks1"]');
+        let ks2SwitchedOk = false;
+        let ks1ModalPdfOk = false;
+        if (ks1GuideBtn) {
+          ks1GuideBtn.click();
+          const modalLink = document.querySelector('#schools-tg-content a[href*="ks1_great_fire_of_london_teacher_quick_card.pdf"]');
+          ks1ModalPdfOk = Boolean(modalLink);
+          const dlg = document.getElementById('schools-teacher-guide-dialog');
+          if (dlg && typeof dlg.close === 'function') dlg.close();
+        }
+        if (ks2ToggleBtn) {
+          ks2ToggleBtn.click();
+          ks2SwitchedOk =
+            ks2ToggleBtn.getAttribute('aria-pressed') === 'true' &&
+            Boolean(document.querySelector('#role-panel-primary [data-open-teacher-guide="ks2"]'));
+        }
         const urlHasForPrimary = window.location.search.includes('for=primary');
         const tracks = Array.from(document.querySelectorAll('track[kind="captions"]')).map((t) => t.getAttribute('src') || '');
         const trackStatuses = await Promise.all(
@@ -322,6 +343,11 @@ async function runSuite() {
           primaryPanelVisible,
           urlHasForPrimary,
           hasPlayOverlay,
+          hasCopyEmailBtn,
+          hasPractitionerBar,
+          ks1DefaultActive,
+          ks2SwitchedOk,
+          ks1ModalPdfOk,
           hasStale58Note: /58-course milestone/i.test(text),
           coursePillCount: document.querySelectorAll('.schools-course-pill').length,
           trackStatuses,
@@ -394,6 +420,11 @@ async function runSuite() {
         !schoolsCheck.primaryPanelVisible ||
         !schoolsCheck.urlHasForPrimary ||
         !schoolsCheck.hasPlayOverlay ||
+        !schoolsCheck.hasCopyEmailBtn ||
+        !schoolsCheck.hasPractitionerBar ||
+        !schoolsCheck.ks1DefaultActive ||
+        !schoolsCheck.ks2SwitchedOk ||
+        !schoolsCheck.ks1ModalPdfOk ||
         schoolsCheck.hasStale58Note ||
         schoolsCheck.coursePillCount !== EXPECTED_COURSE_COUNT
       ) {
