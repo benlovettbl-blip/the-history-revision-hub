@@ -579,7 +579,7 @@ export function renderLesson(lesson) {
         <summary class="source-enquiry-single-row-summary" style="padding: 8px 12px; cursor: pointer; display: flex; justify-content: space-between; gap: 10px; list-style: none; user-select: none; background: ${modeCfg.softBg}; transition: background 0.15s ease; box-sizing: border-box; width: 100%;">
           <div class="source-enquiry-left-wrap" style="display: flex; align-items: center; gap: 9px; flex: 1 1 auto; min-width: 0; flex-wrap: wrap;">
             <span class="source-enquiry-mode-badge" style="font-size: 0.66rem; font-weight: 800; text-transform: uppercase; color: ${modeCfg.badgeText}; background: ${modeCfg.badgeBg}; border: 1px solid ${modeCfg.badgeBorder}; padding: 2px 7px; border-radius: 10px; letter-spacing: 0.45px; flex-shrink: 0; white-space: nowrap;">${dynamicBadge}</span>
-            <div class="source-enquiry-prompt" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.94rem; color: ${modeCfg.promptColor}; font-weight: 700; line-height: 1.38; flex: 1 1 220px; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word;">${fmt(promptText)}</div>
+            <div class="source-enquiry-prompt" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.94rem; color: ${modeCfg.promptColor}; font-weight: 700; line-height: 1.38; flex: 1 1 220px; min-width: 0; white-space: normal; word-break: normal; overflow-wrap: break-word;">${fmt(promptText)}</div>
           </div>
           <span id="ans-btn-${enqIdx}" class="reveal-answer-pill" role="button" aria-expanded="false" data-enquiry-idx="${enqIdx}" data-enquiry-mode="${modeCfg.mode}" data-closed-label="Reveal Answer" data-open-label="Hide Answer" style="flex-shrink: 0;">
             <i class="fa-solid ${modeCfg.iconClass}" style="color: ${modeCfg.accent};"></i>
@@ -1167,13 +1167,13 @@ export function renderLesson(lesson) {
 
   let enquirySubtitle = '';
   if (isKs2 && enquiryText) {
-    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: 'Lora', Georgia, serif; font-style: italic; color: #fef08a; font-size: 0.98rem; margin: 0.4rem 0 0 0; line-height: 1.38; text-shadow: 0 1px 4px rgba(0,0,0,0.75);">&ldquo;${enquiryText}&rdquo;</p>`;
+    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: var(--font-body, 'Inter', system-ui, sans-serif); font-style: normal; font-weight: 500; color: #fef08a; font-size: 0.96rem; margin: 0.4rem 0 0 0; line-height: 1.4; text-shadow: 0 1px 4px rgba(0,0,0,0.75);">&ldquo;${enquiryText}&rdquo;</p>`;
   } else if (isHeadingAQuestion && lesson.subtitle) {
-    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: 'Inter', sans-serif; color: #e2e8f0; font-size: 0.9rem; font-weight: 500; margin: 0.4rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 4px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
+    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: var(--font-body, 'Inter', system-ui, sans-serif); color: #e2e8f0; font-size: 0.9rem; font-weight: 500; margin: 0.4rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 4px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
   } else if (enquiryText && enquiryText !== cleanLessonHeading && !isHeadingAQuestion) {
-    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: 'Lora', Georgia, serif; font-style: italic; color: #fef08a; font-size: 0.98rem; margin: 0.4rem 0 0 0; line-height: 1.38; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">&ldquo;${enquiryText}&rdquo;</p>`;
+    enquirySubtitle = `<p class="lesson-hero-enquiry-sub" style="font-family: var(--font-body, 'Inter', system-ui, sans-serif); font-style: normal; font-weight: 500; color: #fef08a; font-size: 0.96rem; margin: 0.4rem 0 0 0; line-height: 1.4; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">&ldquo;${enquiryText}&rdquo;</p>`;
   } else if (lesson.subtitle) {
-    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: 'Inter', sans-serif; color: #e2e8f0; font-size: 0.88rem; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
+    enquirySubtitle = `<p class="lesson-hero-subtitle" style="font-family: var(--font-body, 'Inter', system-ui, sans-serif); color: #e2e8f0; font-size: 0.88rem; margin: 0.35rem 0 0 0; line-height: 1.35; text-shadow: 0 1px 3px rgba(0,0,0,0.7);">${lesson.subtitle}</p>`;
   }
 
   const unitBadgeTitle = activeUnit?.title
@@ -1369,7 +1369,7 @@ export function renderLesson(lesson) {
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
             <span style="color: #cbd5e1; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.75rem; text-shadow: 0 1px 3px rgba(0,0,0,0.6);">${heroEyebrow}</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.55);">${cleanLessonHeading}</h2>
+          <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.55);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
           ${splitHeroMasterpiecePillHtml}
           ${inlineHeroDeskLocatorHtml}
@@ -1388,7 +1388,7 @@ export function renderLesson(lesson) {
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 2px;">
             <span style="color: #e2e8f0; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; font-size: 0.76rem; text-shadow: 0 1px 3px rgba(0,0,0,0.8);">${heroEyebrow}</span>
           </div>
-          <h2 style="font-family: 'Playfair Display', serif; color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.75);">${cleanLessonHeading}</h2>
+          <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: white; font-size: 1.5rem; margin: 0.1rem 0 0 0; line-height: 1.2; text-shadow: 0 2px 8px rgba(0,0,0,0.75);">${cleanLessonHeading}</h2>
           ${enquirySubtitle}
           ${bannerTourPillHtml}
           ${inlineHeroDeskLocatorHtml}
@@ -1605,7 +1605,7 @@ export function renderLesson(lesson) {
             <summary style="padding: 4px 10px; min-height: 28px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: #f8fafc; color: #0f172a; list-style: none; user-select: none; transition: background 0.15s ease;">
               <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; flex: 1; margin-right: 8px;">
                 <span class="archival-meta-tag" style="background: #1e40af; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">${sLetter ? `SOURCE ${sLetter}` : 'ARCHIVAL EVIDENCE'}</span>
-                <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
+                <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
                 ${standaloneVoicePill}
                 ${drawerTourSummaryPill}
               </div>
@@ -1746,7 +1746,7 @@ export function renderLesson(lesson) {
           <div class="archival-source-box accent-amber" style="background: #fffdfa; border: 1px solid #cbd5e1; border-top: 3.5px solid ${isMap ? '#059669' : '#1e3a8a'}; border-radius: 8px; padding: 22px 26px; margin-bottom: 24px; text-align: left; box-shadow: 0 3px 10px rgba(0,0,0,0.04);">
             <div class="archival-source-header" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding-bottom: 12px; margin-bottom: 16px; border-bottom: 1px solid #e2e8f0;">
               <div>
-                <h4 class="archival-source-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.15rem; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.35;">
+                <h4 class="archival-source-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.15rem; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.35;">
                   ${source.title || displayTitle}
                 </h4>
               </div>
@@ -1829,7 +1829,7 @@ export function renderLesson(lesson) {
             ${source.question || source.hinge_question
             ? `
               <div style="background: #eff6ff; border: 1.5px solid #bfdbfe; border-left: 5px solid #1e40af; padding: 14px 18px; border-radius: 4px; text-align: left; margin-top: 14px; box-shadow: 0 2px 5px rgba(30,58,138,0.06);">
-                <p style="margin-bottom: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.02rem; color: #1e3a8a; line-height: 1.5; font-weight: 600;">
+                <p style="margin-bottom: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.02rem; color: #1e3a8a; line-height: 1.5; font-weight: 600;">
                   <strong>${source.qNum ? `Q${source.qNum}. ` : ''}${formatQuestion(cleanQuestionText(source.question || source.hinge_question), !source.qNum)}</strong>
                 </p>
               </div>
@@ -1912,7 +1912,7 @@ export function renderLesson(lesson) {
                 <span class="archival-meta-tag" style="display: block; margin-bottom: 4px; color: #1e3a8a; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;">
                   Primary Archival Evidence · ${prefix}
                 </span>
-                <h4 class="archival-source-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.2rem; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.35;">
+                <h4 class="archival-source-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.2rem; font-weight: 700; color: #0f172a; margin: 0; line-height: 1.35;">
                   ${displayTitle}
                 </h4>
               </div>
@@ -2096,7 +2096,7 @@ export function renderLesson(lesson) {
     htmlPrimary += `
             </div>
             <div style="padding: 15px 20px; background: #f8fafc; border-top: 1px solid #e2e8f0; text-align: center;">
-              <h3 style="margin: 0; color: #0f172a; font-size: 1.15rem; font-family: 'Playfair Display', serif;">
+              <h3 style="margin: 0; color: #0f172a; font-size: 1.15rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                 How useful are Sources A and B for an enquiry into ${lesson.utility_starters.enquiry}? (8 marks)
               </h3>
             </div>
@@ -2642,7 +2642,7 @@ export function renderLesson(lesson) {
               }
 
                   <!-- Milestone Title -->
-                  <h5 class="cme-spine-title" style="margin: 0 0 8px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 0.94rem; font-weight: 800; color: #0f172a; line-height: 1.30;">
+                  <h5 class="cme-spine-title" style="margin: 0 0 8px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.94rem; font-weight: 800; color: #0f172a; line-height: 1.30;">
                     ${item.title}
                   </h5>
 
@@ -2659,7 +2659,7 @@ export function renderLesson(lesson) {
                         <span class="stage-toggle-label">Reveal</span> <i class="fa-solid fa-chevron-down stage-chevron" style="font-size: 0.58rem; transition: transform 0.2s ease;"></i>
                       </span>
                     </div>
-                    <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.83rem; color: #0f284e; line-height: 1.40; font-style: italic;">
+                    <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.83rem; color: #0f284e; line-height: 1.40; font-style: italic;">
                       "${cleanQ}"
                     </div>
                   </button>`
@@ -3745,7 +3745,7 @@ export function renderLesson(lesson) {
             }
           </div>
         </div>
-        ${cwBlock.title ? `<div style="font-family:'Playfair Display',Georgia,serif;font-size:${isEnlarged ? '1.22rem' : '1.05rem'};font-weight:800;color:#0f172a;margin-bottom:${cwBlock.archive_source ? '6px' : '10px'};line-height:1.3;">${escHtmlSafe(cwBlock.title)}</div>` : ''}
+        ${cwBlock.title ? `<div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:${isEnlarged ? '1.22rem' : '1.05rem'};font-weight:800;color:#0f172a;margin-bottom:${cwBlock.archive_source ? '6px' : '10px'};line-height:1.3;">${escHtmlSafe(cwBlock.title)}</div>` : ''}
         ${cwBlock.archive_source ? `<div style="background:#fffbeb;border:1px solid #fde68a;border-radius:6px;padding:5px 10px;margin-bottom:10px;font-size:0.76rem;color:#92400e;font-weight:700;"><i class="fa-solid fa-building-columns" style="margin-right:5px;"></i>Archive: ${escHtmlSafe(cwBlock.archive_source)}</div>` : ''}
         <div data-sc-stack="1" style="display:grid;grid-template-columns:minmax(0,1fr);gap:10px;">
           ${steps
@@ -4091,7 +4091,7 @@ export function renderLesson(lesson) {
                 <span style="background: ${spot.color}; color: #ffffff; font-size: 0.66rem; font-weight: 800; padding: 2px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.5px;">Pin ${spot.num} &middot; ${spot.badge}</span>
                 ${spot.date ? `<span style="font-size: 0.76rem; font-weight: 800; color: #fbbf24;">${spot.date}</span>` : ''}
               </div>
-              <h4 style="margin: 4px 0 0 0; font-size: ${isStageHook ? '1.02rem' : '1.15rem'}; color: #ffffff; font-family: 'Playfair Display', Georgia, serif; line-height: 1.3;">${spot.title}</h4>
+              <h4 style="margin: 4px 0 0 0; font-size: ${isStageHook ? '1.02rem' : '1.15rem'}; color: #ffffff; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); line-height: 1.3;">${spot.title}</h4>
             </div>
           </div>
           <p style="margin: 0 ${cleanHinge ? '0 8px 0' : '0'}; font-size: ${isStageHook ? '0.88rem' : '0.95rem'}; line-height: ${isStageHook ? '1.52' : '1.6'}; color: #cbd5e1;">${spot.details}</p>
@@ -4154,7 +4154,7 @@ export function renderLesson(lesson) {
               <span style="display: inline-flex; align-items: center; gap: 5px; background: rgba(14, 165, 233, 0.2); border: 1px solid #0ea5e9; color: #38bdf8; padding: 2px 9px; border-radius: 4px; font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.5px;">
                 <i class="fa-solid fa-map-location-dot"></i> Interactive Primary Map
               </span>
-              <h3 style="margin: 5px 0 0 0; font-size: 1.35rem; font-family: 'Playfair Display', Georgia, serif; color: #ffffff; line-height: 1.28;">${mapBlock.title || 'Historical Map'}</h3>
+              <h3 style="margin: 5px 0 0 0; font-size: 1.35rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #ffffff; line-height: 1.28;">${mapBlock.title || 'Historical Map'}</h3>
               ${mapBlock.subtitle ? `<div style="font-size: 0.85rem; color: #94a3b8; margin-top: 3px; line-height: 1.35;">${mapBlock.subtitle}</div>` : ''}
             </div>
             <div style="display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: wrap;">
@@ -4320,7 +4320,7 @@ export function renderLesson(lesson) {
             <div style="display: flex; align-items: center; justify-content: center; gap: 8px; margin-bottom: 6px;">
               <span class="archival-meta-tag" style="background: #e0e7ff; color: #3730a3; padding: 3px 10px; border-radius: 4px; font-weight: 700; font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase;">${sliderBlock.tag || 'Cartographic Analysis'}</span>
             </div>
-            <h3 style="margin: 6px 0 10px 0; color: #0f172a; font-family: 'Playfair Display', Georgia, serif; font-size: 1.45rem;">
+            <h3 style="margin: 6px 0 10px 0; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.45rem;">
               <i class="fa-solid fa-map-location-dot" style="margin-right: 8px; color: #1e3a8a;"></i> ${sliderBlock.title || 'Then & Now: Map Slider'}
             </h3>
             ${sliderBlock.description ? `<p style="font-size: 0.92rem; color: #475569; margin: 0 auto 16px auto; max-width: 760px; line-height: 1.5;">${sliderBlock.description}</p>` : ''}
@@ -4457,7 +4457,7 @@ export function renderLesson(lesson) {
               <div style="display: inline-flex; align-items: center; gap: 8px; background: rgba(14, 165, 233, 0.2); border: 1px solid #0ea5e9; color: #38bdf8; padding: 4px 14px; border-radius: 20px; font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;">
                 <i class="fa-solid fa-code-fork"></i> Interactive Causal Convergence
               </div>
-              <h3 style="margin: 0; font-size: 1.5rem; font-family: 'Playfair Display', serif; color: #ffffff;">${block.title}</h3>
+              <h3 style="margin: 0; font-size: 1.5rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #ffffff;">${block.title}</h3>
               <p style="margin: 8px auto 0 auto; max-width: 650px; font-size: 0.95rem; color: #94a3b8; font-style: italic;">"${block.lead}"</p>
             </div>
             
@@ -4481,7 +4481,7 @@ export function renderLesson(lesson) {
 
             <div style="background: rgba(2, 132, 199, 0.15); border: 2px solid #0284c7; border-radius: 10px; padding: 18px 24px; text-align: center; max-width: 700px; margin: 0 auto; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.2);">
               <div style="font-size: 0.8rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px;">Point of Causal Convergence &bull; ${block.convergence.date}</div>
-              <div style="font-size: 1.25rem; font-weight: 800; color: #ffffff; margin-bottom: 6px; font-family: 'Playfair Display', serif;">${block.convergence.title}</div>
+              <div style="font-size: 1.25rem; font-weight: 800; color: #ffffff; margin-bottom: 6px; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${block.convergence.title}</div>
               <p style="margin: 0; font-size: 0.92rem; line-height: 1.5; color: #e2e8f0;">${block.convergence.desc}</p>
             </div>
           </div>
@@ -4492,7 +4492,7 @@ export function renderLesson(lesson) {
       if (block.type === 'interactive_map') {
         htmlNarrative += `
             <div class="interactive-map-container" style="margin: 30px 0; background: #f8fafc; border: 2px solid #cbd5e1; border-radius: 12px; padding: 20px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
-              <h3 style="margin-top: 0; color: #1e293b; font-family: 'Playfair Display', serif;"><i class="fa-solid fa-compass" style="color: #1e3a8a; margin-right: 8px;"></i> ${block.title || 'Interactive Historical Map & Eyewitness Record'}</h3>
+              <h3 style="margin-top: 0; color: #1e293b; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);"><i class="fa-solid fa-compass" style="color: #1e3a8a; margin-right: 8px;"></i> ${block.title || 'Interactive Historical Map & Eyewitness Record'}</h3>
               <div class="map-img-wrapper" style="position: relative; height: 500px; width: 100%; display: flex; justify-content: center; align-items: center; overflow: hidden; margin-bottom: 20px; background: #fff; border-radius: 8px; border: 1px solid #e2e8f0;">
           `;
 
@@ -4536,7 +4536,7 @@ export function renderLesson(lesson) {
 
         htmlNarrative += `
             <div class="flip-card-gallery-wrapper" style="margin: 40px 0; background: #1e293b; border: 2px solid #0f172a; border-radius: 12px; padding: 25px; box-shadow: inset 0 2px 10px rgba(0,0,0,0.5);">
-              <h3 style="margin-top: 0; color: #f8fafc; font-family: 'Playfair Display', serif; text-align: center; border-bottom: 1px solid #475569; padding-bottom: 15px; margin-bottom: 20px;">
+              <h3 style="margin-top: 0; color: #f8fafc; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); text-align: center; border-bottom: 1px solid #475569; padding-bottom: 15px; margin-bottom: 20px;">
                 <i class="fa-solid fa-users-viewfinder"></i> The Fallen
               </h3>
               ${block.cards && block.cards.length > 10
@@ -4570,7 +4570,7 @@ export function renderLesson(lesson) {
                     
                     <!-- Front of card -->
                     <div class="flip-card-front" style="position: absolute; width: 100%; height: 100%; backface-visibility: hidden; background-color: #334155; color: white; border-radius: 10px; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.4); border: 1px solid #475569;">
-                      <h4 style="margin: 0 0 15px 0; font-size: 1.4rem; font-family: 'Playfair Display', serif; color: #f8fafc; border-bottom: 2px solid #1e293b; padding-bottom: 10px; width: 100%;">${card.name}</h4>
+                      <h4 style="margin: 0 0 15px 0; font-size: 1.4rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #f8fafc; border-bottom: 2px solid #1e293b; padding-bottom: 10px; width: 100%;">${card.name}</h4>
                       <p style="font-size: 1.05rem; font-style: italic; color: #cbd5e1; margin: 0;">${card.background}</p>
                       <div style="margin-top: auto; color: #94a3b8; font-size: 0.85rem;"><i class="fa-solid fa-hand-pointer"></i> Tap to flip</div>
                     </div>
@@ -5100,7 +5100,7 @@ export function renderLesson(lesson) {
                            <summary style="padding: 5px 12px; min-height: 40px; padding: 7px 12px; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: space-between; background: #f1f5f9; color: #0f172a; list-style: none; user-select: none; transition: background 0.15s ease;">
                              <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
                                <span class="archival-meta-tag" style="background: #1e40af; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2;">PRIMARY VISUAL RECORD</span>
-                               <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.2;">${displayCaption}</span>
+                               <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.2;">${displayCaption}</span>
                              </div>
                              <span class="drawer-toggle-indicator" style="font-size: 0.68rem; color: #64748b; display: inline-flex; align-items: center; gap: 4px; font-weight: 600; flex-shrink: 0;">
                                Archival Evidence &bull; Expand <span class="drawer-caret">&#9660;</span>
@@ -5270,7 +5270,7 @@ export function renderLesson(lesson) {
         const sourceHeaderHtml = sourceTitle
           ? `
             <div class="archival-source-header" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; padding-bottom: 8px; margin-bottom: 12px; border-bottom: 1px solid #e2e8f0;">
-              <h4 class="archival-source-title" style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.12rem; font-weight: 700; color: #0f172a;">${sourceTitle}</h4>
+              <h4 class="archival-source-title" style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.12rem; font-weight: 700; color: #0f172a;">${sourceTitle}</h4>
               ${sourceAudioBtnHtml}
             </div>
           `
@@ -5695,7 +5695,7 @@ export function renderLesson(lesson) {
                 <div class="hh-source-summary-left" style="display: flex; align-items: flex-start; gap: 8px; flex: 1; min-width: 0; margin-right: 10px; flex-wrap: nowrap;">
                   <span class="archival-meta-tag${hasPerspectivePair ? ' is-competing-perspectives' : ''}" style="background: #1e40af; color: #ffffff; padding: 2px 7px; border-radius: 4px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0; margin-top: 2px;">${drawerPillLabel}</span>
                   <div class="hh-source-summary-body" style="display: flex; align-items: center; flex-wrap: wrap; gap: 3px 8px; flex: 1; min-width: 0;">
-                    <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
+                    <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.85rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">${displayTitle}</span>
                     ${rawSource.evidential_move ? `<span class="hh-evidential-move-pill">${escHtmlSafe(rawSource.evidential_move)}</span>` : ''}
                     ${rawDrawerTourPill}
                     ${rawDrawerFuntleyPill}
@@ -7638,7 +7638,7 @@ export function renderLesson(lesson) {
                   <i class="fa-solid fa-book-open"></i>
                 </div>
                 <div style="min-width: 0;">
-                  <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${isCoreV2Fluid ? v2HeaderTitle : lesson.workbook_recto ? 'Pupil Workbook &bull; Deep Thinking &amp; Extended Judgement' : stationTitle}</div>
+                  <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${isCoreV2Fluid ? v2HeaderTitle : lesson.workbook_recto ? 'Pupil Workbook &bull; Deep Thinking &amp; Extended Judgement' : stationTitle}</div>
                   <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">${isKs2 ? 'Select any Historian Challenge below to view word banks, starters, timers &amp; model answers' : isCoreV2Fluid ? v2HeaderSub : lesson.workbook_recto ? `Part 1 Thinking Lab &amp; Part 2 Extended Judgement${stationNotesHint}` : 'Select any workbook task strip below to view scaffolding, timers &amp; model answers'}</div>
                 </div>
               </div>
@@ -8713,7 +8713,7 @@ export function renderLesson(lesson) {
             <div style="display: flex; align-items: center; gap: 10px;">
               <span style="font-size: 1.25rem;">⚖️</span>
               <div>
-                <h3 style="margin: 0; font-size: 1.15rem; font-family: 'Playfair Display', serif; color: #ffffff;">${isKs3 ? (ep.heading || 'Milestone Essay Planning Matrix (Agree vs Counter-Arguments)') : '16-Mark Essay Planning Matrix (2&times;2)'}</h3>
+                <h3 style="margin: 0; font-size: 1.15rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #ffffff;">${isKs3 ? (ep.heading || 'Milestone Essay Planning Matrix (Agree vs Counter-Arguments)') : '16-Mark Essay Planning Matrix (2&times;2)'}</h3>
                 <span style="font-size: 0.75rem; color: #bfdbfe; text-transform: uppercase; font-weight: 700; letter-spacing: 0.5px;">${epSubtitle}</span>
               </div>
             </div>
@@ -8964,7 +8964,7 @@ export function renderLesson(lesson) {
             <i class="fa-solid fa-monument" style="font-size: 1.4rem; color: #fde68a;"></i>
             <div>
               <div style="font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #fde68a; font-weight: 700;">Commonwealth War Graves Commission</div>
-              <div style="font-size: 1.15rem; font-weight: 700; font-family: 'Playfair Display', serif;">Official Record of the Fallen · Ypres Salient</div>
+              <div style="font-size: 1.15rem; font-weight: 700; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">Official Record of the Fallen · Ypres Salient</div>
             </div>
           </div>
           <div style="background: rgba(254, 243, 199, 0.15); border: 1px solid rgba(253, 230, 138, 0.4); color: #fde68a; font-weight: 600; font-size: 0.82rem; padding: 6px 14px; border-radius: 20px; display: inline-flex; align-items: center; gap: 6px;">
@@ -9177,59 +9177,84 @@ export function renderLesson(lesson) {
 
   // Note: Exit Ticket is now unified directly into the Consolidate Station terminal above.
 
-  // Previous / Next Lesson Navigation Buttons
+  // Previous / Next Lesson Navigation — Upgraded Finish Card
   if (currentIndex !== -1) {
-    html += `<div style="display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 2px solid #e2e8f0; margin-bottom: 40px;">`;
-
-    if (currentIndex > 0) {
-      const prevLesson = allUnitLessons[currentIndex - 1];
-      let prevLabel = 'Previous Lesson';
-      if (isTrip && prevLesson) {
-        if (prevLesson.id === 'day_0') {
-          prevLabel = 'Pre-Trip Briefing';
-        } else if (prevLesson.id && prevLesson.id.startsWith('day_')) {
-          prevLabel = `Previous Day (${prevLesson.title.split(':')[0]})`;
-        } else if (prevLesson.id === 'hero_crummack') {
-          prevLabel = 'Pupil Family Hero: 2nd Lt Crummack';
-        } else if (prevLesson.id && prevLesson.id.startsWith('hero_lowry_')) {
-          prevLabel = `Previous Study: ${prevLesson.title.split('(')[0].trim()}`;
-        } else if (prevLesson.id && prevLesson.id.startsWith('hero_')) {
-          prevLabel = `Previous Hero: ${prevLesson.title.split('(')[0].trim()}`;
-        } else {
-          prevLabel = 'Previous';
-        }
+    const totalLessons = allUnitLessons.length;
+    let isCurrentDone = false;
+    try {
+      if (typeof window !== 'undefined' && localStorage.getItem(`history_quiz_${lesson.id}`)) {
+        isCurrentDone = true;
       }
-      html += `<button class="btn btn-secondary" data-action="render-lesson" data-index="${currentIndex - 1}"><i class="fa-solid fa-arrow-left"></i> ${prevLabel}</button>`;
-    } else {
-      html += `<div></div>`;
-    }
+    } catch (_) {}
+    const isLastLesson = currentIndex >= totalLessons - 1;
 
-    if (currentIndex < allUnitLessons.length - 1) {
-      const nextLesson = allUnitLessons[currentIndex + 1];
-      let nextLabel = 'Next Lesson';
-      if (isTrip && nextLesson) {
-        if (nextLesson.id === 'day_0') {
-          nextLabel = 'Pre-Trip Briefing';
-        } else if (nextLesson.id && nextLesson.id.startsWith('day_')) {
-          nextLabel = `Next Day (${nextLesson.title.split(':')[0]})`;
-        } else if (nextLesson.id === 'hero_crummack') {
-          nextLabel = 'Family Hero: 2nd Lt Crummack';
-        } else if (nextLesson.id && nextLesson.id.startsWith('hero_lowry_')) {
-          nextLabel = `Home Front: ${nextLesson.title.split('(')[0].trim()}`;
-        } else if (nextLesson.id && nextLesson.id.startsWith('hero_')) {
-          nextLabel = `Local Hero: ${nextLesson.title.split('(')[0].trim()}`;
-        } else {
-          nextLabel = 'Next';
-        }
+    if (isTrip) {
+      html += `<div style="display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 2px solid #e2e8f0; margin-bottom: 40px;">`;
+      if (currentIndex > 0) {
+        const prevLesson = allUnitLessons[currentIndex - 1];
+        let prevLabel = 'Previous';
+        if (prevLesson?.id === 'day_0') prevLabel = 'Pre-Trip Briefing';
+        else if (prevLesson?.id?.startsWith('day_')) prevLabel = `Previous Day (${prevLesson.title.split(':')[0]})`;
+        else if (prevLesson?.id === 'hero_crummack') prevLabel = 'Pupil Family Hero: 2nd Lt Crummack';
+        else if (prevLesson?.id?.startsWith('hero_lowry_')) prevLabel = `Previous Study: ${prevLesson.title.split('(')[0].trim()}`;
+        else if (prevLesson?.id?.startsWith('hero_')) prevLabel = `Previous Hero: ${prevLesson.title.split('(')[0].trim()}`;
+        html += `<button class="btn btn-secondary" data-action="render-lesson" data-index="${currentIndex - 1}"><i class="fa-solid fa-arrow-left"></i> ${prevLabel}</button>`;
+      } else {
+        html += `<div></div>`;
       }
-      html += `<button class="btn-pedagogy-primary" data-action="render-lesson" data-index="${currentIndex + 1}">${nextLabel} <i class="fa-solid fa-arrow-right"></i></button>`;
-    } else if (isKs2) {
-      html += `<button type="button" class="btn-pedagogy-primary btn-ks2-complete-unit" onclick="if(window.switchView){ window.switchView('quiz', '${unitId}'); }" style="background: linear-gradient(135deg, #059669 0%, #047857 100%); border-color: #10b981;"><i class="fa-solid fa-trophy" style="color: #fde047; margin-right: 6px;"></i> Complete Unit &amp; Open Quiz Challenge <i class="fa-solid fa-arrow-right" style="margin-left: 4px;"></i></button>`;
+      if (!isLastLesson) {
+        const nextLesson = allUnitLessons[currentIndex + 1];
+        let nextLabel = 'Next';
+        if (nextLesson?.id === 'day_0') nextLabel = 'Pre-Trip Briefing';
+        else if (nextLesson?.id?.startsWith('day_')) nextLabel = `Next Day (${nextLesson.title.split(':')[0]})`;
+        else if (nextLesson?.id === 'hero_crummack') nextLabel = 'Family Hero: 2nd Lt Crummack';
+        else if (nextLesson?.id?.startsWith('hero_lowry_')) nextLabel = `Home Front: ${nextLesson.title.split('(')[0].trim()}`;
+        else if (nextLesson?.id?.startsWith('hero_')) nextLabel = `Local Hero: ${nextLesson.title.split('(')[0].trim()}`;
+        html += `<button class="btn-pedagogy-primary" data-action="render-lesson" data-index="${currentIndex + 1}">${nextLabel} <i class="fa-solid fa-arrow-right"></i></button>`;
+      } else {
+        html += `<div></div>`;
+      }
+      html += `</div>`;
     } else {
-      html += `<div></div>`;
-    }
+      const nextLesson = !isLastLesson ? allUnitLessons[currentIndex + 1] : null;
+      const cleanNextTitle = nextLesson
+        ? String(nextLesson.title || '')
+            .replace(/^(?:KT\s*\d+\.\d+\s*(?:Enquiry)?:\s*|Enquiry\s*\d+:\s*|Lesson\s*\d+:\s*)/i, '')
+            .trim()
+        : '';
 
-    html += `</div>`;
+      const leftBtnHtml =
+        currentIndex > 0
+          ? `<button type="button" class="btn btn-secondary" data-action="render-lesson" data-index="${currentIndex - 1}"><i class="fa-solid fa-arrow-left"></i> Previous Lesson</button>`
+          : `<button type="button" class="btn btn-secondary" onclick="window.exitFullWidthToUnit && window.exitFullWidthToUnit()"><i class="fa-solid fa-arrow-left"></i> All Lessons</button>`;
+
+      const rightBtnHtml = !isLastLesson
+        ? `<button type="button" class="btn-pedagogy-primary hh-lfc-next-btn" data-action="render-lesson" data-index="${currentIndex + 1}"><span>Next Lesson${cleanNextTitle ? `: ${cleanNextTitle}` : ''}</span> <i class="fa-solid fa-arrow-right"></i></button>`
+        : isKs2
+          ? `<button type="button" class="btn-pedagogy-primary hh-lfc-next-btn is-complete btn-ks2-complete-unit" onclick="if(window.switchView){ window.switchView('quiz', '${unitId}'); }"><i class="fa-solid fa-trophy" style="color: #fde047;"></i> <span>Complete Unit &amp; Open Quiz Challenge</span> <i class="fa-solid fa-arrow-right"></i></button>`
+          : isGCSE
+            ? `<button type="button" class="btn-pedagogy-primary hh-lfc-next-btn is-complete" onclick="if(window.switchView){ window.switchView('mock-exams', '${unitId}'); }"><i class="fa-solid fa-circle-check"></i> <span>Course Complete &mdash; Start Exam Practice</span> <i class="fa-solid fa-arrow-right"></i></button>`
+            : `<button type="button" class="btn-pedagogy-primary hh-lfc-next-btn is-complete" onclick="if(window.switchView){ window.switchView('interactive', '${unitId}'); }"><i class="fa-solid fa-circle-check"></i> <span>Unit Complete &mdash; Take Unit Quiz</span> <i class="fa-solid fa-arrow-right"></i></button>`;
+
+      html += `
+        <section class="hh-lesson-finish-card no-print" aria-label="End of lesson">
+          <div class="hh-lfc-meta">
+            <span class="hh-lfc-step">Lesson ${currentIndex + 1} of ${totalLessons}</span>
+            <span class="hh-lfc-status${isCurrentDone ? ' is-done' : ''}">
+              ${
+                isCurrentDone
+                  ? '<i class="fa-solid fa-circle-check"></i> Quick Check Done'
+                  : 'Next: try the Quick Check above or move on'
+              }
+            </span>
+          </div>
+          <div class="hh-lfc-actions">
+            ${leftBtnHtml}
+            ${rightBtnHtml}
+          </div>
+        </section>
+      `;
+    }
   }
 
   const activeUnitEdition = (activeUnit && activeUnit.edition) || '2026.1';

@@ -93,7 +93,7 @@ dialog.hh-cai-dialog::backdrop {
 
 .hh-cai-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.1rem, 2vw, 1.42rem);
   font-weight: 700;
   line-height: 1.25;

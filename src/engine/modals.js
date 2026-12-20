@@ -87,7 +87,7 @@ export async function openTaskWhiteboard() {
     modal.innerHTML = `
       <div class="whiteboard-header">
         <div>
-          <h2 style="margin: 0; font-family: 'Playfair Display', serif; color: #0f172a; font-size: 1.8rem;">
+          <h2 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #0f172a; font-size: 1.8rem;">
             <i class="fa-solid fa-person-chalkboard" style="color: #0284c7; margin-right: 10px;"></i> Task Whiteboard · Live Marking
           </h2>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 0.95rem;">
@@ -511,7 +511,7 @@ export async function openVocabWhiteboardModal(customLesson) {
       <div style="font-size: 1.35rem; font-weight: 700; color: #ca8a04; margin-bottom: 8px;">
         <i class="fa-solid fa-star" style="color: #eab308;"></i> Model Golden Sentence
       </div>
-      <div style="font-size: 1.35rem; font-family: 'Playfair Display', Georgia, serif; line-height: 1.6; color: #0f172a; font-style: italic;">
+      <div style="font-size: 1.35rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); line-height: 1.6; color: #0f172a; font-style: italic;">
         "${goldenExemplar}"
       </div>
       <div style="font-size: 0.95rem; color: #78350f; margin-top: 8px;">
@@ -555,7 +555,7 @@ export async function openVocabWhiteboardModal(customLesson) {
       <div style="font-size: 1.35rem; color: #f8fafc; font-weight: 500; margin-bottom: 12px;">
         The statement below contains a <strong style="color: #f87171;">deliberate historical misconception</strong>:
       </div>
-      <div style="font-size: 1.45rem; line-height: 1.6; color: #fecaca; background: rgba(239, 68, 68, 0.15); border-left: 6px solid #ef4444; border-radius: 0 10px 10px 0; padding: 18px 24px; font-style: italic; font-family: 'Playfair Display', Georgia, serif;">
+      <div style="font-size: 1.45rem; line-height: 1.6; color: #fecaca; background: rgba(239, 68, 68, 0.15); border-left: 6px solid #ef4444; border-radius: 0 10px 10px 0; padding: 18px 24px; font-style: italic; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
         "${errStmt}"
       </div>
       <div style="font-size: 1.25rem; color: #cbd5e1; margin-top: 14px;">
@@ -600,7 +600,7 @@ export async function openVocabWhiteboardModal(customLesson) {
             }
           </div>
           <div style="display: flex; align-items: baseline; flex-wrap: wrap; gap: 16px; margin-top: 8px;">
-            <h1 style="font-family: 'Playfair Display', serif; font-size: 2.2rem; margin: 0; color: #ffffff; letter-spacing: 0.5px; display: inline-block;">
+            <h1 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 2.2rem; margin: 0; color: #ffffff; letter-spacing: 0.5px; display: inline-block;">
               ${activeLesson.title}
             </h1>
             ${
@@ -671,7 +671,7 @@ export async function openVocabWhiteboardModal(customLesson) {
       <!-- Big Rotating Challenge Box -->
       <div style="background: rgba(255, 255, 255, 0.05); border: 2.5px solid rgba(255, 255, 255, 0.18); border-radius: 14px; padding: 28px 32px; box-shadow: 0 10px 30px rgba(0,0,0,0.3); margin-bottom: 25px;">
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 15px;">
-          <h2 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin: 0; color: #facc15; display: flex; align-items: center; gap: 10px;">
+          <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.8rem; margin: 0; color: #facc15; display: flex; align-items: center; gap: 10px;">
             ${challengeTitle}
           </h2>
         </div>
@@ -1390,7 +1390,7 @@ window.openAnthologyModal = async function () {
   days.forEach((day, dIdx) => {
     bodyHtml += `
       <div style="margin-top: ${dIdx === 0 ? '0' : '40px'}; margin-bottom: 25px;">
-        <div style="background: #1e3a8a; color: white; padding: 12px 18px; border-radius: 6px; font-family: 'Playfair Display', serif; font-size: 1.25rem; font-weight: 700; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
+        <div style="background: #1e3a8a; color: white; padding: 12px 18px; border-radius: 6px; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; font-weight: 700; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center;">
           <span>${day.title}</span>
           <span style="font-size: 0.8rem; font-family: sans-serif; font-weight: normal; background: rgba(255,255,255,0.2); padding: 3px 10px; border-radius: 12px;">${day.stops.length} Stops</span>
         </div>
@@ -1402,7 +1402,7 @@ window.openAnthologyModal = async function () {
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; flex-wrap: wrap; gap: 8px;">
             <div>
               <span style="font-size: 0.72rem; font-weight: 700; color: #991b1b; text-transform: uppercase; letter-spacing: 0.05em;">Field Reading · Stop ${sIdx + 1}</span>
-              <h4 style="margin: 2px 0 0 0; color: #0f172a; font-size: 1.25rem; font-family: 'Playfair Display', serif;">${stop.site_name}</h4>
+              <h4 style="margin: 2px 0 0 0; color: #0f172a; font-size: 1.25rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${stop.site_name}</h4>
             </div>
             <span style="font-size: 0.78rem; font-weight: 700; background: #f1f5f9; color: #475569; padding: 4px 10px; border-radius: 14px; border: 1px solid #e2e8f0;">${stop.stop_time}</span>
           </div>
@@ -1420,7 +1420,7 @@ window.openAnthologyModal = async function () {
               <div style="flex: 1; min-width: 240px;">
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap;">
                   <div>
-                    <h5 style="margin: 0; color: #1e293b; font-size: 1.2rem; font-family: 'Playfair Display', serif;">${poem.poet.name}</h5>
+                    <h5 style="margin: 0; color: #1e293b; font-size: 1.2rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${poem.poet.name}</h5>
                     <div style="font-size: 0.85rem; color: #78350f; font-weight: 600; margin-top: 2px;">${poem.poet.role}</div>
                   </div>
                   <span style="font-size: 0.75rem; font-weight: 700; background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 10px;">${poem.year}</span>
@@ -1432,7 +1432,7 @@ window.openAnthologyModal = async function () {
             <!-- Poem Verse -->
             <div style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #991b1b; border-radius: 6px; padding: 18px 22px; margin-bottom: 14px;">
               <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; border-bottom: 1px dashed #e2e8f0; padding-bottom: 6px;">
-                <strong style="font-size: 1.15rem; color: #1e3a8a; font-family: 'Playfair Display', serif; font-style: italic;">"${poem.title}"</strong>
+                <strong style="font-size: 1.15rem; color: #1e3a8a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-style: italic;">"${poem.title}"</strong>
                 <span style="font-size: 0.78rem; color: #64748b;">${poem.year}</span>
               </div>
               <div style="font-family: 'Georgia', serif; font-size: 1rem; line-height: 1.8; color: #1e293b; white-space: pre-line; margin: 0;">${poem.poem_text}</div>
@@ -1478,7 +1478,7 @@ window.openAnthologyModal = async function () {
       <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px; border-bottom: 2px solid #7f1d1d; padding-bottom: 16px; flex-wrap: wrap; gap: 12px;">
         <div>
           <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: #fee2e2; color: #991b1b; padding: 3px 10px; border-radius: 12px;">Complete Expedition Anthology</span>
-          <h2 style="margin: 6px 0 0 0; color: #7f1d1d; font-size: 1.8rem; font-family: 'Playfair Display', serif;">
+          <h2 style="margin: 6px 0 0 0; color: #7f1d1d; font-size: 1.8rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
             Voices &amp; Poetry of the Salient
           </h2>
           <p style="margin: 4px 0 0 0; color: #64748b; font-size: 0.95rem;">
@@ -1511,7 +1511,7 @@ window.injectDebateModalIfNeeded = function () {
       <button onclick="window.closeDebateModal()" style="position: absolute; top: 15px; right: 15px; background: transparent; border: none; color: #555; font-size: 18pt; cursor: pointer;"><i class="fa-solid fa-xmark"></i></button>
       <div style="text-align: center; margin-bottom: 20px;">
         <i class="fa-solid fa-scale-balanced" style="font-size: 32pt; color: #dc2626;"></i>
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 1.8rem; margin: 10px 0 0 0; color: #1e3a8a; text-transform: uppercase;">Classroom Oracy &amp; Debate</h2>
+        <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.8rem; margin: 10px 0 0 0; color: #1e3a8a; text-transform: uppercase;">Classroom Oracy &amp; Debate</h2>
         <h3 style="font-family: 'Inter', sans-serif; font-size: 1.05rem; margin: 5px 0 0 0; color: #475569;" id="debateTopicSubtitle">Structured Debate Prompt</h3>
       </div>
       <div id="debateModalContent" style="font-size: 1.15rem; line-height: 1.6; text-align: center; background: #faf9f6; padding: 25px; border-radius: 8px; border: 1px solid #cbd5e1; margin-bottom: 20px; color: #1e293b;">
@@ -2698,7 +2698,7 @@ window.openModal = function (src, options = {}) {
     errBox.style.boxShadow = '0 10px 30px rgba(0,0,0,0.5)';
     errBox.innerHTML = `
       <i class="fa-solid fa-triangle-exclamation" style="font-size: 2.5rem; color: #ef4444; margin-bottom: 12px; display: block;"></i>
-      <h3 style="margin: 0 0 8px 0; color: #0f172a; font-family: 'Playfair Display', serif;">Photograph Unavailable</h3>
+      <h3 style="margin: 0 0 8px 0; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">Photograph Unavailable</h3>
       <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 20px; line-height: 1.4;">The high-resolution photograph could not be loaded (${src}).</p>
       <button style="background: #1e3a8a; color: white; border: none; padding: 8px 18px; border-radius: 6px; cursor: pointer; font-weight: 600;">Close</button>
     `;
@@ -2894,7 +2894,7 @@ window.openTeacherGuideModal = function () {
       <div class="modal-content" style="background: white; border-radius: 12px; padding: 40px; max-width: 800px; width: 90%; max-height: 90vh; overflow-y: auto; color: #1e293b; position: relative; font-family: 'Outfit', sans-serif;">
         <button data-action="close-modal" style="position: absolute; top: 20px; right: 20px; background: transparent; border: none; color: #64748b; font-size: 18pt; cursor: pointer;"><i class="fa-solid fa-xmark"></i></button>
         
-        <h2 style="font-family: 'Playfair Display', serif; color: #4f46e5; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 15px; font-size: 2rem;">
+        <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #4f46e5; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 15px; font-size: 2rem;">
           <i class="fa-solid fa-chalkboard-user"></i> Teacher & Tour Guide Instructions
         </h2>
         
@@ -2941,7 +2941,7 @@ window.openParentBriefingModal = function () {
             <div style="font-size: 0.85rem; font-weight: 700; color: #fbbf24; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 2px;">
               Parent &amp; Pupil Expedition Briefing · Thursday 10th September (16:15)
             </div>
-            <h2 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.6rem; color: #ffffff; letter-spacing: 0.02em;">
+            <h2 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.6rem; color: #ffffff; letter-spacing: 0.02em;">
               YPRES 1914–1918: REMEMBRANCE, SACRIFICE &amp; LOCAL HERITAGE
             </h2>
             <div style="font-size: 0.9rem; color: #cbd5e1; margin-top: 4px;">
@@ -2963,7 +2963,7 @@ window.openParentBriefingModal = function () {
           <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #1e3a8a; border-radius: 8px; padding: 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
               <span style="background: #eff6ff; color: #1e3a8a; width: 28px; height: 28px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: 800; font-size: 0.85rem;">1</span>
-              <h3 style="margin: 0; color: #1e3a8a; font-size: 1.1rem; font-family: 'Playfair Display', serif;">3-Day Itinerary &amp; Mission</h3>
+              <h3 style="margin: 0; color: #1e3a8a; font-size: 1.1rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">3-Day Itinerary &amp; Mission</h3>
             </div>
             
             <div style="margin-bottom: 12px; padding: 10px; background: #f8fafc; border-radius: 6px; border-left: 3px solid #1e3a8a;">
@@ -2991,7 +2991,7 @@ window.openParentBriefingModal = function () {
           <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #b45309; border-radius: 8px; padding: 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
               <span style="background: #fef3c7; color: #b45309; width: 28px; height: 28px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: 800; font-size: 0.85rem;">2</span>
-              <h3 style="margin: 0; color: #b45309; font-size: 1.1rem; font-family: 'Playfair Display', serif;">Food, Money &amp; Accommodation</h3>
+              <h3 style="margin: 0; color: #b45309; font-size: 1.1rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">Food, Money &amp; Accommodation</h3>
             </div>
 
             <div style="margin-bottom: 14px;">
@@ -3025,7 +3025,7 @@ window.openParentBriefingModal = function () {
           <div style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #15803d; border-radius: 8px; padding: 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
             <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 12px;">
               <span style="background: #dcfce7; color: #15803d; width: 28px; height: 28px; border-radius: 50%; display: flex; justify-content: center; align-items: center; font-weight: 800; font-size: 0.85rem;">3</span>
-              <h3 style="margin: 0; color: #15803d; font-size: 1.1rem; font-family: 'Playfair Display', serif;">Essential Kit &amp; Next Steps</h3>
+              <h3 style="margin: 0; color: #15803d; font-size: 1.1rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">Essential Kit &amp; Next Steps</h3>
             </div>
 
             <div style="margin-bottom: 14px;">

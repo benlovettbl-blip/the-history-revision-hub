@@ -8,7 +8,7 @@ export function renderThematicMatrix(contentArea, unitData) {
   header.style.background = 'linear-gradient(135deg, #1e3a8a 0%, #312e81 100%)';
   header.style.color = 'white';
   header.innerHTML = `
-    <h2 style="font-size: 2rem; margin-bottom: 10px; font-family: 'Playfair Display', serif;"><i class="fa-solid fa-timeline"></i> The Thematic Matrix</h2>
+    <h2 style="font-size: 2rem; margin-bottom: 10px; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);"><i class="fa-solid fa-timeline"></i> The Thematic Matrix</h2>
     <p style="font-size: 1.1rem; opacity: 0.9; max-width: 800px; margin: 0 auto;">
       Shatter the chronological silos! Use this matrix to track Change and Continuity across 800 years of medical history. Select a theme to compare it side-by-side across all time periods.
     </p>

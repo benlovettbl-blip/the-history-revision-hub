@@ -958,7 +958,7 @@ function ensureTourStyles() {
       margin-bottom: 8px;
     }
     .hrh-overture-dilemma-q {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: clamp(1.1rem, 2.0vw, 1.38rem);
       line-height: 1.28;
       color: #ffffff;
@@ -1103,7 +1103,7 @@ function ensureTourStyles() {
       opacity: 0.85;
     }
     .hrh-overture-title-main {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: clamp(1.85rem, 4.4vw, 3.35rem);
       font-weight: 700;
       line-height: 1.14;
@@ -1476,7 +1476,7 @@ function ensureTourStyles() {
       margin-bottom: 9px;
     }
     .hrh-tour-hold-q {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: clamp(1.1rem, 2vw, 1.42rem);
       line-height: 1.32;
       color: #ffffff;

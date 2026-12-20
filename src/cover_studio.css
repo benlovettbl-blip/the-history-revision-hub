@@ -38,7 +38,7 @@
 
 .hh-cover-heading {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.55rem;
   font-weight: 800;
   color: #0f172a;
@@ -833,7 +833,7 @@ dialog.hh-cover-dialog::backdrop {
 
 .hh-cover-dialog-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.2rem;
   font-weight: 800;
   color: #0f172a;

@@ -210,7 +210,7 @@ export function initializeApp(unitData) {
       box-shadow: 0 8px 32px rgba(0,0,0,0.08);
     }
     .phase-title {
-      font-family: 'Playfair Display', serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: 1.6rem;
       font-weight: 700;
       color: #0f172a;
@@ -2437,7 +2437,7 @@ function initGlossaryPopover() {
 
     let headerHtml = `
       <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px;">
-        <span style="font-size: 1.05rem; font-weight: 700; color: #ffffff; font-family: 'Playfair Display', Georgia, serif;">${term}</span>
+        <span style="font-size: 1.05rem; font-weight: 700; color: #ffffff; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${term}</span>
         <div style="display: flex; align-items: center; gap: 6px;">
           <button type="button" class="btn-vocab-speak" onclick="event.stopPropagation(); window.speakVocabWord && window.speakVocabWord('${safeWordForAudio}', this);" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); color: #38bdf8; border-radius: 4px; padding: 2px 7px; font-size: 0.78rem; cursor: pointer; display: inline-flex; align-items: center; gap: 4px;" title="Listen to pronunciation">
             <i class="fa-solid fa-volume-high"></i>
@@ -3172,7 +3172,7 @@ window.openModal = function (src, options = {}) {
     errBox.style.boxShadow = '0 10px 30px rgba(0,0,0,0.5)';
     errBox.innerHTML = `
       <i class="fa-solid fa-triangle-exclamation" style="font-size: 2.5rem; color: #ef4444; margin-bottom: 12px; display: block;"></i>
-      <h3 style="margin: 0 0 8px 0; color: #0f172a; font-family: 'Playfair Display', serif;">Photograph Unavailable</h3>
+      <h3 style="margin: 0 0 8px 0; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">Photograph Unavailable</h3>
       <p style="color: #64748b; font-size: 0.9rem; margin-bottom: 20px; line-height: 1.4;">The high-resolution photograph could not be loaded (${src}).</p>
       <button style="background: #1e3a8a; color: white; border: none; padding: 8px 18px; border-radius: 6px; cursor: pointer; font-weight: 600;">Close</button>
     `;
@@ -3393,7 +3393,7 @@ window.openTeacherGuideModal = function () {
       <div class="modal-content" style="background: white; border-radius: 12px; padding: 40px; max-width: 800px; width: 90%; max-height: 90vh; overflow-y: auto; color: #1e293b; position: relative; font-family: 'Outfit', sans-serif;">
         <button onclick="this.closest('.modal-overlay').remove()" style="position: absolute; top: 20px; right: 20px; background: transparent; border: none; color: #64748b; font-size: 18pt; cursor: pointer;"><i class="fa-solid fa-xmark"></i></button>
         
-        <h2 style="font-family: 'Playfair Display', serif; color: #4f46e5; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 15px; font-size: 2rem;">
+        <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); color: #4f46e5; margin-top: 0; border-bottom: 2px solid #e2e8f0; padding-bottom: 15px; font-size: 2rem;">
           <i class="fa-solid fa-chalkboard-user"></i> Teacher & Tour Guide Instructions
         </h2>
         
@@ -3448,7 +3448,7 @@ window.unlockMission = function (btnElement, siteId) {
   if (siteId === 'brooding_soldier') {
     missionHTML = `
         <div style="text-align: left; background: white; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
-          <h4 style="color: #059669; margin: 0 0 10px 0; font-family: 'Playfair Display', serif; font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: The Direction of the Gas</h4>
+          <h4 style="color: #059669; margin: 0 0 10px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: The Direction of the Gas</h4>
           <p style="font-size: 1.05rem; color: #334155;"><strong>Task:</strong> Open your phone's compass app. Stand at the base of the Canadian memorial and turn until you are facing the exact direction the German gas attack came from (North-East).</p>
           <div style="background: #ecfdf5; padding: 15px; border-left: 4px solid #10b981; margin: 15px 0; border-radius: 0 4px 4px 0;">
             <em style="color: #065f46;">"Gas! GAS! Quick, boys!—An ecstasy of fumbling..."</em><br><small style="color: #047857;">- Wilfred Owen</small>
@@ -3467,7 +3467,7 @@ window.unlockMission = function (btnElement, siteId) {
       const soldier = db[Math.floor(Math.random() * db.length)];
       missionHTML = `
            <div style="text-align: left; background: white; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
-             <h4 style="color: #059669; margin: 0 0 15px 0; font-family: 'Playfair Display', serif; font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: Tell Their Story</h4>
+             <h4 style="color: #059669; margin: 0 0 15px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: Tell Their Story</h4>
              <div style="background: #f8fafc; padding: 20px; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 15px; border-left: 4px solid #3b82f6;">
                <h3 style="margin: 0 0 5px 0; color: #1e293b; font-size: 1.3rem;"></h3>
                <p style="margin: 0 0 5px 0; color: #475569;"><strong>Regiment:</strong> </p>
@@ -3488,7 +3488,7 @@ window.unlockMission = function (btnElement, siteId) {
       const soldier = db[Math.floor(Math.random() * db.length)];
       missionHTML = `
            <div style="text-align: left; background: white; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
-             <h4 style="color: #059669; margin: 0 0 15px 0; font-family: 'Playfair Display', serif; font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: The Individuals</h4>
+             <h4 style="color: #059669; margin: 0 0 15px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: The Individuals</h4>
              <div style="background: #f8fafc; padding: 20px; border: 1px solid #cbd5e1; border-radius: 6px; margin-bottom: 15px; border-left: 4px solid #1e293b;">
                <h3 style="margin: 0 0 5px 0; color: #1e293b; font-size: 1.3rem;"></h3>
                <p style="margin: 0 0 5px 0; color: #475569;"><strong>Regiment:</strong> </p>
@@ -3506,7 +3506,7 @@ window.unlockMission = function (btnElement, siteId) {
   } else if (siteId === 'menin_gate') {
     missionHTML = `
           <div style="text-align: left; background: white; padding: 20px; border-radius: 8px; border: 1px solid #e2e8f0; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
-            <h4 style="color: #059669; margin: 0 0 15px 0; font-family: 'Playfair Display', serif; font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: Local Hero & The Empire</h4>
+            <h4 style="color: #059669; margin: 0 0 15px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.4rem;"><i class="fa-solid fa-unlock"></i> Mission Unlocked: Local Hero & The Empire</h4>
             
             <div style="margin-bottom: 20px; border-bottom: 1px solid #e2e8f0; padding-bottom: 15px;">
               <h4 style="margin: 0 0 10px 0; color: #1e293b;"><i class="fa-solid fa-magnifying-glass-location" style="color: #3b82f6;"></i> Task 1: Find the Local Hero</h4>

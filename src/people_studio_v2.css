@@ -32,7 +32,7 @@
 
 .ps2-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.65rem, 3.2vw, 2.2rem);
   font-weight: 700;
   color: #0f172a;
@@ -450,7 +450,7 @@
   justify-content: center;
   background: radial-gradient(circle at 50% 42%, #1e293b 0%, #0f172a 100%);
   color: #fef3c7;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 2.2rem;
   font-weight: 700;
 }
@@ -499,7 +499,7 @@
 
 .ps2-card-name {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.12rem;
   font-weight: 700;
   color: #0f172a;
@@ -711,7 +711,7 @@ dialog.ps2-dialog::backdrop {
 
 .ps2-dialog-title {
   margin: 6px 0 3px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.38rem;
   font-weight: 700;
   color: #0f172a;
@@ -1058,7 +1058,7 @@ dialog.ps2-dialog::backdrop {
 
 .ps2-quiz-clue {
   margin: 0 0 16px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.18rem;
   font-weight: 700;
   color: #0f172a;
@@ -1146,7 +1146,7 @@ dialog.ps2-dialog::backdrop {
 }
 
 .ps2-quiz-score-big {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 2.6rem;
   font-weight: 700;
   color: #0f172a;
@@ -1354,7 +1354,7 @@ dialog.ps2-dialog::backdrop {
 
 .ps2-compare-name {
   margin: 4px 0 2px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.22rem;
   font-weight: 700;
   color: #0f172a;

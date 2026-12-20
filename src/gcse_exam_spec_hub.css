@@ -273,9 +273,10 @@
 
 .ehub-slot-top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
-  gap: 6px;
+  flex-wrap: wrap;
+  gap: 4px 8px;
 }
 
 .ehub-slot-qnum {
@@ -291,6 +292,7 @@
   font-size: 0.71rem;
   font-weight: 800;
   color: #334155;
+  white-space: nowrap;
 }
 
 .ehub-slot-stem {

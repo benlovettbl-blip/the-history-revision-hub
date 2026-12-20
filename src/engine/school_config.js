@@ -883,7 +883,7 @@ export function ensureSchoolAccessGate() {
       <div style="width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:14px;">
         <i class="fa-solid fa-school"></i>
       </div>
-      <h2 style="margin:0 0 6px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">
+      <h2 style="margin:0 0 6px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.35rem;color:#0f172a;">
         ${String(cfg?.schoolName || 'School History Portal').replace(/</g, '&lt;')}
       </h2>
       <p style="margin:0 0 18px 0;font-size:0.86rem;color:#475569;line-height:1.45;">

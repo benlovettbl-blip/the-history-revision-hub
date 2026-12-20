@@ -97,7 +97,7 @@ function buildElevationSvg(profile) {
       <rect width="920" height="490" fill="#0b1220" rx="10"/>
       <rect x="0.5" y="0.5" width="919" height="489" fill="none" stroke="#1e293b" rx="10"/>
       <text x="36" y="34" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.4">WEST-TO-EAST ELEVATION SIGHTLINE &middot; 12.3 KM</text>
-      <text x="36" y="60" fill="#f8fafc" font-family="'Playfair Display', Georgia, serif" font-size="21" font-weight="700">Ypres Basin (21m) to Passchendaele Crest (54m)</text>
+      <text x="36" y="60" fill="#f8fafc" font-family="Outfit, Inter, sans-serif" font-size="21" font-weight="700">Ypres Basin (21m) to Passchendaele Crest (54m)</text>
       <text x="884" y="60" text-anchor="end" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">${esc(profile?.source || 'Copernicus DEM (ESA) · Vertical scale 45×')}</text>
       <line x1="36" y1="76" x2="884" y2="76" stroke="#1e293b" stroke-width="1"/>
       <g stroke="#1e293b" stroke-width="1" stroke-dasharray="3 4">

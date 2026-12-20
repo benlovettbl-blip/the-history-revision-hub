@@ -142,7 +142,7 @@ export async function renderCurriculumMap() {
       <!-- Top Header & PDF Action Bar -->
       <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; flex-wrap:wrap; gap:12px;">
         <div>
-          <h1 style="font-family:'Playfair Display',serif; font-size:1.85rem; margin:0; color:var(--text-primary);">
+          <h1 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.85rem; margin:0; color:var(--text-primary);">
             Curriculum &amp; Pedagogical Architecture
           </h1>
           <p style="margin:4px 0 0; color:var(--text-muted); font-size:0.9rem;">
@@ -263,11 +263,11 @@ function buildUnitCardElement(unit, colours, customBadgeText = null, isKs2Unit =
   const titleLink = !isRevision
     ? `<a href="#" onclick="event.preventDefault(); window.switchView('lessons','${unit.uid}');"
          style="color:${colours.bg}; text-decoration:none; font-weight:700; font-size:0.95rem;
-                font-family:'Playfair Display',serif; line-height:1.3; display:block;
+                font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); line-height:1.3; display:block;
                 transition:color 0.2s;"
          onmouseover="this.style.color='var(--primary)'"
          onmouseout="this.style.color='${colours.bg}'">${unit.shortTitle}</a>`
-    : `<span style="color:${colours.bg}; font-weight:700; font-size:0.95rem; font-family:'Playfair Display',serif; line-height:1.3;">${unit.shortTitle}</span>`;
+    : `<span style="color:${colours.bg}; font-weight:700; font-size:0.95rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); line-height:1.3;">${unit.shortTitle}</span>`;
 
   const ks2UnitSowLink =
     isKs2Unit && !isRevision
@@ -383,7 +383,7 @@ export async function renderSequenceView(targetBody = null) {
               <div style="display:inline-flex; align-items:center; gap:6px; background:rgba(56,189,248,0.18); border:1px solid rgba(56,189,248,0.45); color:#7dd3fc; font-size:0.7rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; padding:2px 10px; border-radius:999px; margin-bottom:6px;">
                 <i class="fa-solid fa-child-reaching"></i> Key Stage 2 Primary Curriculum &bull; Ages 7&ndash;11
               </div>
-              <h2 style="font-family:'Playfair Display',serif; font-size:1.32rem; margin:0 0 4px 0; color:#fff;">
+              <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.32rem; margin:0 0 4px 0; color:#fff;">
                 Key Stage 2 History (8 Statutory &amp; Contrasting Courses)
               </h2>
               <p style="margin:0; font-size:0.82rem; color:#cbd5e1; line-height:1.5;">
@@ -425,7 +425,7 @@ export async function renderSequenceView(targetBody = null) {
           band.innerHTML = `
             <div style="background:${grp.bg}; color:#fff; padding:10px 20px; border-left:5px solid ${grp.accent}; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
               <div>
-                <div style="font-weight:800; font-size:0.95rem; font-family:'Playfair Display',serif;">${grp.groupTitle}</div>
+                <div style="font-weight:800; font-size:0.95rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${grp.groupTitle}</div>
                 <div style="font-size:0.75rem; color:#bae6fd;">${grp.groupSub}</div>
               </div>
             </div>
@@ -473,7 +473,7 @@ export async function renderSequenceView(targetBody = null) {
     section.innerHTML = `
       <div style="background:${colours.bg}; color:#fff; padding:14px 20px; border-bottom:3px solid ${colours.accent}; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
         <div>
-          <h2 style="font-family:'Playfair Display',serif; font-size:1.2rem; margin:0; color:#fff;">${yearGroup.year}</h2>
+          <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.2rem; margin:0; color:#fff;">${yearGroup.year}</h2>
           <span style="font-size:0.72rem; text-transform:uppercase; letter-spacing:0.1em; color:${colours.accent}; font-weight:600;">${yearGroup.ks}</span>
         </div>
         <div style="display:flex; align-items:center; gap:10px;">
@@ -530,7 +530,7 @@ function renderGoldenThreadsView() {
         <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(56,189,248,0.16); border:1px solid #38bdf8; color:#7dd3fc; font-size:0.74rem; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; padding:4px 11px; border-radius:20px; margin-bottom:10px;">
           <i class="fa-solid fa-link"></i> All-Through Vertical Schema Architecture (Ages 7&ndash;16)
         </div>
-        <h2 style="font-family:'Playfair Display',serif; font-size:1.5rem; margin:0 0 8px 0; color:#fff;">
+        <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.5rem; margin:0 0 8px 0; color:#fff;">
           Substantive Golden Threads: Key Stage 2 &rarr; Key Stage 3 &rarr; GCSE
         </h2>
         <p style="margin:0; font-size:0.88rem; line-height:1.6; color:#cbd5e1; max-width:920px;">
@@ -622,7 +622,7 @@ function renderGoldenThreadsView() {
                     <span style="font-size:0.7rem; font-weight:800; color:${pm.badgeText}; text-transform:uppercase; letter-spacing:0.04em;">${stop.cohort}</span>
                     <i class="fa-solid fa-arrow-right" style="font-size:0.72rem; color:#94a3b8;"></i>
                   </div>
-                  <div style="font-family:'Playfair Display',serif; font-weight:700; font-size:0.95rem; color:#0f172a; line-height:1.3;">
+                  <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-weight:700; font-size:0.95rem; color:#0f172a; line-height:1.3;">
                     ${stop.displayTitle}
                   </div>
                   <div style="font-size:0.8rem; font-weight:700; color:${thread.color};">
@@ -647,7 +647,7 @@ function renderGoldenThreadsView() {
           <div style="width:36px; height:36px; border-radius:8px; background:${thread.color}; color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.05rem;">
             <i class="${thread.icon}"></i>
           </div>
-          <h3 style="font-family:'Playfair Display',serif; font-size:1.25rem; margin:0; color:#0f172a;">
+          <h3 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.25rem; margin:0; color:#0f172a;">
             ${thread.name}
           </h3>
         </div>
@@ -691,7 +691,7 @@ function renderMatrixView() {
             <div style="display:inline-flex; align-items:center; gap:8px; background:rgba(250,204,21,0.15); border:1px solid #facc15; color:#facc15; font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:4px 10px; border-radius:20px; margin-bottom:10px;">
               <i class="fa-solid fa-graduation-cap"></i> All-Through 7-Stage Disciplinary Progression (Ages 7&ndash;16)
             </div>
-            <h2 style="font-family:'Playfair Display',serif; font-size:1.5rem; margin:0 0 10px 0; color:#fff;">
+            <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.5rem; margin:0 0 10px 0; color:#fff;">
               Historical Thinking &amp; Examination Mastery Matrix
             </h2>
             <p style="margin:0; font-size:0.88rem; line-height:1.6; color:#cbd5e1;">
@@ -809,7 +809,7 @@ function renderFilteredMatrixCards() {
             <i class="${strand.icon}"></i>
           </div>
           <div>
-            <h3 style="font-family:'Playfair Display',serif; font-size:1.25rem; margin:0; color:#0f172a;">
+            <h3 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size:1.25rem; margin:0; color:#0f172a;">
               ${strand.title}
             </h3>
           </div>
@@ -850,7 +850,7 @@ function renderFilteredMatrixCards() {
       card.innerHTML = `
         <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
           <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <span style="font-family:'Playfair Display',serif; font-weight:700; font-size:1.06rem; color:${ygMeta?.color || '#1b365d'};">
+            <span style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-weight:700; font-size:1.06rem; color:${ygMeta?.color || '#1b365d'};">
               ${yName}
             </span>
             <span style="background:${ygMeta?.badge || '#dbeafe'}; color:${ygMeta?.badgeText || '#1e40af'}; font-size:0.71rem; font-weight:700; padding:2px 8px; border-radius:12px;">
@@ -921,7 +921,7 @@ function renderPedagogyView() {
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 12px;">
           <div>
             <span style="font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: #facc15; font-weight: 700;">Departmental Research Doctrine</span>
-            <h2 style="font-family: 'Playfair Display', serif; font-size: 1.6rem; margin: 4px 0 0 0; color: #ffffff;">
+            <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.6rem; margin: 4px 0 0 0; color: #ffffff;">
               Pedagogical Framework, Disciplinary Literacy &amp; KS2&ndash;GCSE Transition
             </h2>
           </div>
@@ -939,7 +939,7 @@ function renderPedagogyView() {
         <div style="display: inline-flex; align-items: center; gap: 8px; background: #e0f2fe; border: 1px solid #bae6fd; color: #0369a1; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; padding: 3px 10px; border-radius: 999px; margin-bottom: 8px;">
           <i class="fa-solid fa-bridge"></i> Primary-to-Secondary Transition Architecture
         </div>
-        <h3 style="font-family: 'Playfair Display', serif; font-size: 1.3rem; margin: 0 0 12px 0; color: #0f172a;">
+        <h3 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; margin: 0 0 12px 0; color: #0f172a;">
           How Key Stage 2 Prepares Pupils Seamlessly for Year 7 &amp; GCSE
         </h3>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px;">
@@ -967,7 +967,7 @@ function renderPedagogyView() {
       <!-- Published Research Dossier 01 -->
       <div>
         <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; flex-wrap: wrap; gap: 8px;">
-          <h3 style="font-family: 'Playfair Display', serif; font-size: 1.25rem; margin: 0; color: var(--text-primary, #0f172a); display: flex; align-items: center; gap: 8px;">
+          <h3 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; margin: 0; color: var(--text-primary, #0f172a); display: flex; align-items: center; gap: 8px;">
             <i class="fa-solid fa-file-shield" style="color: #14b8a6;"></i> Published Research Dossiers &amp; Department Guides
           </h3>
           <span style="font-size: 0.82rem; color: var(--text-muted, #64748b); font-weight: 600;">213 / 213 Lessons Live Across All 26 Courses</span>
@@ -981,7 +981,7 @@ function renderPedagogyView() {
                 <span style="background: #dcfce7; color: #166534; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 4px;">OFFICIAL DOCTRINE</span>
                 <span style="color: #64748b; font-size: 0.78rem;">All-Through KS2, KS3 &amp; GCSE</span>
               </div>
-              <h4 style="font-family: 'Playfair Display', serif; font-size: 1.3rem; margin: 0 0 6px 0; color: #0f172a;">
+              <h4 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; margin: 0 0 6px 0; color: #0f172a;">
                 High-Challenge Shared Reading &amp; The Decoded Classroom
               </h4>
               <div style="color: #475569; font-size: 0.88rem; font-weight: 600;">

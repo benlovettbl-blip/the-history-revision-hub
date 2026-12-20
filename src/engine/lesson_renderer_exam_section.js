@@ -671,7 +671,7 @@ export function renderLessonPostExamTasksSection(ctx) {
                 <i class="fa-solid fa-book-open"></i>
               </div>
               <div style="min-width: 0;">
-                <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${stationHeading}</div>
+                <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.2;">${stationHeading}</div>
                 <div style="font-size: 0.73rem; color: #64748b; font-weight: 600;">Select any workbook strip below to open interactive maps, writing space &amp; reference keys</div>
               </div>
             </div>

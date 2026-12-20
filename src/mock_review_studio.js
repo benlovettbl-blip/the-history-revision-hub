@@ -5,6 +5,7 @@
 
 import './mock_review_studio.css';
 import { buildMockReviewDocxBlob } from './utils/client_docx_builder.js';
+import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 
 const STORAGE_KEY = 'hh_gcse_mock_review_v1';
 const IDENTITY_SESSION_KEY = 'hh_gcse_mock_review_identity_v1';
@@ -3917,7 +3918,7 @@ function renderQuestionRowHTML(qDef, opt, specJson, unitMockIndex, resp = {}, se
               ${buildQuestionBadgeSlotHTML(qDef, hasScore, lostMarks, total, rowMax, showDiag)}
             </span>
           </div>
-          <div class="mrs-q-hint">${esc(qDef.hint)}</div>
+          <div class="mrs-q-hint">${esc(formatExamCopyForViewer(qDef.hint))}</div>
         </div>
 
         <div class="mrs-score-group">

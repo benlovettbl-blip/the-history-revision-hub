@@ -40,7 +40,7 @@
 
 .hh-si-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.75rem, 3vw, 2.35rem);
   font-weight: 700;
   color: #ffffff;
@@ -102,7 +102,7 @@
 
 .hh-si-card-heading {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.55rem;
   color: #ffffff;
 }

@@ -601,7 +601,7 @@ export async function renderArcadeView(options = {}) {
         <div style="width:52px;height:52px;border-radius:14px;background:#fef3c7;color:#d97706;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
           <i class="fa-solid fa-flask-vial"></i>
         </div>
-        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Research Labs Prototypes Paused for Your School</h2>
+        <h2 style="margin:0 0 8px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.35rem;color:#0f172a;">Research Labs Prototypes Paused for Your School</h2>
         <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
           Your school has turned off Research Labs prototypes for now. Head back to your History lessons.
         </p>
@@ -618,7 +618,7 @@ export async function renderArcadeView(options = {}) {
         <div style="width:52px;height:52px;border-radius:14px;background:#e0f2fe;color:#0284c7;display:inline-flex;align-items:center;justify-content:center;font-size:1.35rem;margin-bottom:12px;">
           <i class="fa-solid fa-gamepad"></i>
         </div>
-        <h2 style="margin:0 0 8px 0;font-family:'Playfair Display',serif;font-size:1.35rem;color:#0f172a;">Games Hub Paused for Your School</h2>
+        <h2 style="margin:0 0 8px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.35rem;color:#0f172a;">Games Hub Paused for Your School</h2>
         <p style="margin:0 0 18px 0;font-size:0.9rem;color:#475569;line-height:1.5;">
           The Games Hub is currently turned off for your school. Your lessons, audio, primary sources, and quizzes are ready on the Dashboard.
         </p>

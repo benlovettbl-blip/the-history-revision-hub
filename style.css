@@ -12,7 +12,9 @@
   --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
   --accent: #e07a5f;
-  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-source-serif: 'Lora', Georgia, serif;
   --border-radius-md: 16px;
   --border-radius-sm: 8px;
 }
@@ -30,7 +32,9 @@
   --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.2);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
   --accent: #ec4899;
-  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-source-serif: 'Lora', Georgia, serif;
   --border-radius-md: 16px;
   --border-radius-sm: 8px;
 }
@@ -48,7 +52,9 @@
   --shadow-sm: 0 4px 6px -1px rgba(244, 63, 94, 0.05);
   --shadow-lg: 0 10px 15px -3px rgba(244, 63, 94, 0.1);
   --accent: #06b6d4;
-  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-source-serif: 'Lora', Georgia, serif;
   --border-radius-md: 16px;
   --border-radius-sm: 8px;
 }
@@ -66,7 +72,9 @@
   --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
   --accent: #e2b13c;
-  --font-body: 'Outfit', sans-serif;
+  --font-display: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-source-serif: 'Lora', Georgia, serif;
   --border-radius-md: 16px;
   --border-radius-sm: 8px;
 }
@@ -150,6 +158,7 @@
 [data-theme='desert'] .app-sidebar #sidebar-unit-links > div > span,
 [data-theme='desert'] .app-sidebar .sidebar-accordion-toggle,
 [data-theme='desert'] .app-sidebar .sidebar-staff-summary,
+[data-theme='desert'] .app-sidebar .sidebar-explore-summary,
 [data-theme='desert'] .app-sidebar .sidebar-unit-group-label,
 [data-theme='desert'] .app-sidebar .theme-label {
   color: #5c4b37 !important;
@@ -157,7 +166,8 @@
 
 [data-theme='desert'] .app-sidebar .sidebar-accordion-toggle:hover,
 [data-theme='desert'] .app-sidebar .sidebar-units-toggle:hover,
-[data-theme='desert'] .app-sidebar .sidebar-staff-summary:hover {
+[data-theme='desert'] .app-sidebar .sidebar-staff-summary:hover,
+[data-theme='desert'] .app-sidebar .sidebar-explore-summary:hover {
   background: rgba(96, 108, 56, 0.1) !important;
   color: #283618 !important;
 }
@@ -166,6 +176,7 @@
 [data-theme='coral'] .app-sidebar #sidebar-unit-links > div > span,
 [data-theme='coral'] .app-sidebar .sidebar-accordion-toggle,
 [data-theme='coral'] .app-sidebar .sidebar-staff-summary,
+[data-theme='coral'] .app-sidebar .sidebar-explore-summary,
 [data-theme='coral'] .app-sidebar .sidebar-unit-group-label,
 [data-theme='coral'] .app-sidebar .theme-label {
   color: #881337 !important;
@@ -173,13 +184,16 @@
 
 [data-theme='coral'] .app-sidebar .sidebar-accordion-toggle:hover,
 [data-theme='coral'] .app-sidebar .sidebar-units-toggle:hover,
-[data-theme='coral'] .app-sidebar .sidebar-staff-summary:hover {
+[data-theme='coral'] .app-sidebar .sidebar-staff-summary:hover,
+[data-theme='coral'] .app-sidebar .sidebar-explore-summary:hover {
   background: rgba(190, 18, 60, 0.08) !important;
   color: #4c0519 !important;
 }
 
 [data-theme='desert'] .app-sidebar .sidebar-staff-details,
-[data-theme='coral'] .app-sidebar .sidebar-staff-details {
+[data-theme='coral'] .app-sidebar .sidebar-staff-details,
+[data-theme='desert'] .app-sidebar .sidebar-explore-details,
+[data-theme='coral'] .app-sidebar .sidebar-explore-details {
   border-top-color: rgba(15, 23, 42, 0.12);
 }
 
@@ -263,6 +277,7 @@
 
 body {
   font-family: var(--font-body);
+  line-height: 1.5;
   background-color: var(--bg-app);
   color: var(--text-main);
   transition:
@@ -452,7 +467,7 @@ body {
 }
 
 .sidebar-unit-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.93rem;
   font-weight: 700;
   color: #f8fafc;
@@ -514,13 +529,15 @@ body {
   display: flex;
   flex-direction: column;
   gap: 1px;
-  padding: 2px 0 6px 10px;
+  padding: 2px 0 18px 10px;
   margin-left: 12px;
   border-left: 2px solid rgba(255, 255, 255, 0.12);
-  max-height: 255px;
+  max-height: min(36vh, 285px);
   overflow-y: auto;
   overflow-x: hidden;
   scrollbar-width: thin;
+  -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
   scrollbar-color: rgba(255, 255, 255, 0.15) transparent;
 }
 
@@ -900,7 +917,10 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 
 .breadcrumb-unit-item {
   max-width: none;
-  flex-shrink: 0;
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
 
@@ -1054,7 +1074,7 @@ body.in-lesson-active .breadcrumb-item.active {
 }
 
 [data-theme='primary'] .hero-text h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   color: #ffffff;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
@@ -1176,7 +1196,7 @@ body.in-lesson-active .breadcrumb-item.active {
 
 /* --- Modules grid --- */
 .section-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 800;
   margin-bottom: 16px;
@@ -1813,7 +1833,7 @@ body.dark-mode .module-card .category-badge {
 }
 
 .booklet-main-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   font-size: 2.5rem;
   margin-bottom: 6px;
 }
@@ -1831,7 +1851,7 @@ body.dark-mode .module-card .category-badge {
 }
 
 .booklet-section h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   font-size: 1.6rem;
   border-bottom: 1px solid #ddd;
   padding-bottom: 6px;
@@ -3202,7 +3222,7 @@ img::after {
   font-size: 1.1rem;
   color: var(--primary);
   font-weight: 600;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   hyphens: none !important;
   /* explicitly prevent aggressive hyphenation on long words */
   word-wrap: normal !important;
@@ -3292,7 +3312,7 @@ img::after {
 .hero-title {
   position: relative;
   z-index: 2;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   color: #f8fafc;
   margin-bottom: 15px;
   line-height: 1.2;
@@ -3985,7 +4005,7 @@ img::after {
   margin: 0 0 12px 0;
   color: #1e293b;
   font-size: 1.15rem;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-source-serif);
   display: flex;
   align-items: center;
   gap: 8px;
@@ -4030,7 +4050,7 @@ img::after {
 }
 
 .phase-title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-display);
   font-size: 1.6rem;
   font-weight: 700;
   color: #0f172a;
@@ -4257,7 +4277,7 @@ img::after {
 
 .dossier-pop-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.04rem;
   font-weight: 700;
   color: #0f172a;
@@ -4491,7 +4511,7 @@ img::after {
 
 .cast-peek-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.06rem;
   font-weight: 700;
   color: #0f172a;
@@ -5049,7 +5069,7 @@ body.sen-mode .narrative-chunk.reading-highlight {
 }
 
 .stage-banner-question {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1rem;
   font-weight: 700;
   color: #f8fafc;
@@ -6308,7 +6328,7 @@ body.staff-mode-active .teacher-only-guidance-drawer {
   padding: 18px;
   overflow-y: auto;
   margin-bottom: 15px;
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-source-serif);
   font-size: 1.08rem;
   line-height: 1.6;
   color: #422006;
@@ -6793,7 +6813,7 @@ body.staff-mode-active .teacher-only-guidance-drawer {
 .archival-source-title {
   margin: 0;
   color: #0f172a;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.35;
@@ -6878,7 +6898,7 @@ body.staff-mode-active .teacher-only-guidance-drawer {
 }
 
 .archival-verse-line {
-  font-family: 'Playfair Display', 'Newsreader', Georgia, serif !important;
+  font-family: var(--font-source-serif) !important;
   font-size: 1.06rem !important;
   line-height: 1.82 !important;
   color: #1e293b !important;
@@ -9188,7 +9208,7 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 }
 
 .cme-spine-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.9rem;
   font-weight: 800;
   color: #0f172a;
@@ -9778,7 +9798,7 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
   line-height: 1.68;
   color: #334155;
   font-style: italic;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-source-serif);
 }
 
 /* ==========================================================================
@@ -14011,7 +14031,7 @@ details.source-enquiry-reveal .reveal-arrow {
 }
 
 .reading-extract-body {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-source-serif);
   font-size: 1.22rem;
   line-height: 1.95;
   color: #1e293b;
@@ -14204,9 +14224,12 @@ body.ks2-mode-active .lesson-hero {
 }
 
 .sidebar-lessons-tree {
-  max-height: min(32vh, 255px);
+  max-height: min(36vh, 285px);
   overflow-y: auto;
   scrollbar-width: thin;
+  padding-bottom: 18px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
 }
 
 body.ks2-mode-active #app-global-footer {
@@ -14315,7 +14338,7 @@ body.ks2-mode-active #app-global-footer {
 }
 
 .stage-hook-map-compact .stage-hook-compact-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.94rem;
   font-weight: 700;
   color: #0f172a;
@@ -14468,7 +14491,7 @@ body.ks2-mode-active #app-global-footer {
 }
 
 .standard-narrative-container.is-unified-stage-card .stage-banner-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.22rem;
   font-weight: 700;
   color: #0f172a;
@@ -14783,7 +14806,7 @@ body.sen-mode .standard-narrative-container.is-unified-stage-card .narrative-chu
 }
 
 .stage-question-prompt {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.98rem;
   font-weight: 700;
   color: #0f172a;
@@ -16010,7 +16033,7 @@ dialog.wb-map-dialog[open] {
 
 .wb-dialog-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1rem, 1.5vw, 1.28rem);
   font-weight: 700;
   color: #ffffff;
@@ -16285,7 +16308,7 @@ dialog.wb-map-dialog[open] {
 
 .wb-card-title {
   margin: 4px 0 10px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.24rem;
   color: #ffffff;
   line-height: 1.28;
@@ -16580,7 +16603,7 @@ dialog.era-atlas-dialog[open] {
 
 .era-atlas-dialog-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(0.98rem, 1.45vw, 1.24rem);
   font-weight: 700;
   color: #ffffff;
@@ -17049,7 +17072,7 @@ details.contested-terms-strip[open] .ct-caret {
 }
 
 .contested-term-label {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.95rem;
   font-weight: 700;
   color: #0f172a;
@@ -17284,7 +17307,7 @@ details.cme-source-drawer .archival-meta-tag.is-competing-perspectives {
 
 .perspective-card-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.96rem;
   font-weight: 700;
   color: #0f172a;
@@ -17444,7 +17467,7 @@ details.oral-hinge-strip > summary.oral-hinge-summary:hover {
 }
 
 .oral-hinge-prompt {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.92rem;
   font-weight: 700;
   color: #0f172a;
@@ -17564,7 +17587,7 @@ details.oral-hinge-strip.is-revealed .oral-hinge-phase-pill .phase-lbl-revealed 
 }
 
 .oral-hinge-expanded-prompt {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.04rem;
   font-weight: 700;
   color: #0f172a;
@@ -18084,7 +18107,7 @@ body.hh-mobile-dark .stage-hook-mode-btn.is-active {
 
 .slide-compare-title {
   margin: 2px 0 0 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.96rem;
   font-weight: 700;
   color: #f8fafc;
@@ -18301,7 +18324,7 @@ dialog.sc-map-dialog .sc-lightbox-header {
 
 .sc-lightbox-title {
   margin: 2px 0 0 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1rem, 1.5vw, 1.24rem);
   color: #ffffff;
   line-height: 1.24;
@@ -18441,7 +18464,7 @@ dialog.sc-map-dialog .sc-lightbox-header {
 
 .reading-shelf-heading {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.2rem;
   font-weight: 700;
   color: #0f172a;
@@ -18498,7 +18521,7 @@ dialog.sc-map-dialog .sc-lightbox-header {
 
 .reading-shelf-book-title {
   margin: 0 0 2px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.96rem;
   font-weight: 700;
   color: #0f172a;
@@ -18706,7 +18729,7 @@ body.lesson-full-width .btn-fullwidth-toggle,
 
 .concept-widget-title {
   margin: 2px 0 0 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.96rem;
   font-weight: 700;
   color: #f8fafc;
@@ -18926,7 +18949,7 @@ body.lesson-full-width .btn-fullwidth-toggle,
 
 .cw-deck-name {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.98rem;
   font-weight: 700;
   color: #ffffff;
@@ -20092,13 +20115,15 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
   color: #ffffff;
 }
 
-.sidebar-staff-details {
+.sidebar-staff-details,
+.sidebar-explore-details {
   margin-top: 10px;
   padding-top: 8px;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.sidebar-staff-summary {
+.sidebar-staff-summary,
+.sidebar-explore-summary {
   list-style: none;
   display: flex;
   align-items: center;
@@ -20108,33 +20133,47 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
   cursor: pointer;
   font-size: 0.7rem;
   text-transform: uppercase;
-  letter-spacing: 0.09em;
-  color: rgba(255, 255, 255, 0.52);
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.62);
   font-weight: 800;
   user-select: none;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.sidebar-staff-summary::-webkit-details-marker {
+.sidebar-staff-summary::-webkit-details-marker,
+.sidebar-explore-summary::-webkit-details-marker {
   display: none;
 }
 
-.sidebar-staff-summary:hover {
+.sidebar-staff-summary:hover,
+.sidebar-explore-summary:hover {
   background: rgba(255, 255, 255, 0.07);
-  color: rgba(255, 255, 255, 0.9);
+  color: rgba(255, 255, 255, 0.95);
 }
 
-.sidebar-staff-content {
+.sidebar-explore-chevron {
+  font-size: 0.66rem;
+  opacity: 0.7;
+  transition: transform 0.2s ease;
+}
+
+.sidebar-explore-details[open] .sidebar-explore-chevron {
+  transform: rotate(180deg);
+}
+
+.sidebar-staff-content,
+.sidebar-explore-content {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding-top: 2px;
+  padding-top: 3px;
 }
 
 .app-sidebar .nav-item:focus-visible,
 .sidebar-accordion-toggle:focus-visible,
 .sidebar-units-toggle:focus-visible,
 .sidebar-staff-summary:focus-visible,
+.sidebar-explore-summary:focus-visible,
 .sidebar-back-to-hub-btn:focus-visible,
 .sidebar-unit-card:focus-visible {
   outline: 2px solid #38bdf8;
@@ -20189,20 +20228,13 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-learn { order: 10; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-lessons { order: 11; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-lessons-tree { order: 12; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-unit-infographics { order: 13; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-individuals { order: 14; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-mindmap { order: 15; }
-#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-revise { order: 20; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-mock-exams { order: 21; }
-#sidebar-unit-workspace.is-gcse-workspace #sidebar-gcse-revise-cta { order: 22; }
-#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-play { order: 30; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-interactive { order: 31; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-timeline { order: 32; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-arcade { order: 33; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-unit-research-labs { order: 34; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-unit-museum { order: 35; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-unit-step-into { order: 36; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-gcse-revise-cta { order: 13; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-interactive { order: 14; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-mock-exams { order: 15; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-revise { display: none !important; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-play { display: none !important; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-explore { display: none !important; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-explore-details { order: 30; }
 #sidebar-unit-workspace.is-gcse-workspace .sidebar-section-divider { order: 40; }
 
 @supports (position-area: block-end) {
@@ -20898,7 +20930,7 @@ blockquote {
 }
 
 .unit-home-hero-title {
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1.28rem, 1.04rem + 0.95vw, 1.72rem);
   line-height: 1.22;
   color: #ffffff !important;
@@ -21266,7 +21298,7 @@ blockquote {
 
 .hh-ext-stretch-title {
   margin: 0 0 4px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.16rem;
   font-weight: 700;
   color: #0f172a;
@@ -21603,7 +21635,7 @@ dialog.hh-ext-dialog[open]::backdrop {
 
 .hh-ext-main-title {
   margin: 0 0 8px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1.45rem, 3.2vw, 2.05rem);
   font-weight: 700;
   line-height: 1.18;
@@ -21686,7 +21718,7 @@ dialog.hh-ext-dialog[open]::backdrop {
 
 .hh-ext-section-title {
   margin: 1px 0 0 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.28rem;
   font-weight: 700;
   color: #0f172a;
@@ -21740,7 +21772,7 @@ dialog.hh-ext-dialog[open]::backdrop {
 
 .hh-ext-debate-card-top h3 {
   margin: 0 0 10px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.08rem;
   font-weight: 700;
   color: #0f172a;
@@ -21811,7 +21843,7 @@ dialog.hh-ext-dialog[open]::backdrop {
 
 .hh-ext-clue-title {
   margin: 0 0 8px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.02rem;
   color: #0f172a;
   line-height: 1.32;
@@ -22295,7 +22327,7 @@ body.dark-mode .hh-ext-verdict-textarea {
 .hh-ext-exhibit-card h3,
 .hh-ext-ladder-step h3 {
   margin: 4px 0 8px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.04rem;
   line-height: 1.3;
   color: #0f172a;
@@ -22837,7 +22869,7 @@ body.dark-mode .hh-ext-inline-pill.is-ks2-detective {
   padding-bottom: 10px;
   margin-bottom: 10px;
   border-bottom: 2px solid #1e293b;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
 }
 
 .hh-w2-news-mast strong {
@@ -23078,7 +23110,7 @@ body.dark-mode .hh-ext-inline-pill.is-ks2-detective {
 
 .hh-w2-flip-face h3 {
   margin: 8px 0 7px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.01rem;
   line-height: 1.3;
   color: #0f172a;
@@ -23148,7 +23180,7 @@ body.dark-mode .hh-ext-inline-pill.is-ks2-detective {
 
 .hh-w2-artifact-card h3 {
   margin: 6px 0 6px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 0.98rem;
   line-height: 1.28;
   color: #0f172a;
@@ -23255,7 +23287,7 @@ body.dark-mode .hh-ext-inline-pill.is-ks2-detective {
 
 .hh-w2-jury-readout {
   margin-top: 8px;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.02rem;
   font-weight: 700;
   color: #0f172a;
@@ -23302,7 +23334,7 @@ body.dark-mode .hh-ext-inline-pill.is-ks2-detective {
 
 .hh-w2-switch-card h3 {
   margin: 0 0 7px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1.02rem;
   color: #0f172a;
 }
@@ -23436,7 +23468,7 @@ body.dark-mode .hh-ext-inline-pill.is-ks2-detective {
 
 .hh-w2-stamp-card h3 {
   margin: 7px 0 5px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: 1rem;
   color: #0f172a;
 }
@@ -25275,7 +25307,7 @@ dialog.hh-vo-presenter-dialog::backdrop {
 
 .hh-vo-presenter-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1.15rem, 1.85vw, 1.6rem);
   font-weight: 800;
   line-height: 1.2;
@@ -26133,7 +26165,7 @@ dialog.hh-vo-presenter-dialog::backdrop {
 
 .hh-vo-spotlight-prompt {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display);
   font-size: clamp(1.9rem, 3.8vw, 3.35rem);
   font-weight: 700;
   line-height: 1.24;
@@ -26262,4 +26294,386 @@ dialog.hh-vo-presenter-dialog::backdrop {
     filter: none !important;
     background: transparent !important;
   }
+}
+
+/* ==========================================================================
+   GCSE Guided Pupil UX: Modern Headings, Start-Here Strip, Finish Card,
+   Mobile More Popover & Quieter Secondary Hero Pills
+   ========================================================================== */
+
+h1, h2, h3, .section-title, .unit-home-hero-title, .lesson-hero h2 {
+  letter-spacing: -0.015em;
+}
+
+.hh-unit-start-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin: 0 0 18px 0;
+  padding: 13px 16px;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 1.5px solid #bfdbfe;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.06);
+}
+
+.hh-uss-left {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1 1 260px;
+}
+
+.hh-uss-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #1d4ed8;
+}
+
+.hh-uss-progress-pill {
+  background: #dbeafe;
+  color: #1e40af;
+  border: 1px solid #93c5fd;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.hh-uss-progress-pill.is-done {
+  background: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+.hh-uss-sub {
+  font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.3;
+}
+
+.hh-uss-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hh-uss-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-block-size: 40px;
+  padding: 8px 15px;
+  border-radius: 9px;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.hh-uss-btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  border: 1.5px solid #1d4ed8;
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.24);
+  white-space: normal;
+  text-align: left;
+}
+
+.hh-uss-btn-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+}
+
+.hh-uss-btn-secondary {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1.5px solid #cbd5e1;
+}
+
+.hh-uss-btn-secondary:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.hh-uss-link {
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: #334155;
+  font-family: var(--font-body, 'Inter', sans-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 8px 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 7px;
+}
+
+.hh-uss-link:hover {
+  color: #1d4ed8;
+  background: rgba(37, 99, 235, 0.08);
+}
+
+/* Lesson End Finish Card */
+.hh-lesson-finish-card {
+  margin: 34px 0 32px 0;
+  padding: 18px 20px;
+  background: linear-gradient(135deg, #f8fafc 0%, #eff6ff 100%);
+  border: 1.5px solid #cbd5e1;
+  border-top: 3.5px solid #2563eb;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hh-lfc-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.hh-lfc-step {
+  font-size: 0.78rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #334155;
+}
+
+.hh-lfc-status {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #475569;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 3px 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hh-lfc-status.is-done {
+  background: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+.hh-lfc-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hh-lfc-next-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-block-size: 42px;
+  padding: 10px 18px;
+  font-size: 0.88rem;
+  font-weight: 800;
+  border-radius: 9px;
+  white-space: normal;
+  text-align: left;
+}
+
+.hh-lfc-next-btn.is-complete {
+  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  border-color: #10b981;
+  color: #ffffff;
+}
+
+/* Mobile Unit Strip Popover ("More ▾") */
+.hh-mus-more-popover {
+  padding: 12px;
+  border-radius: 14px;
+  border: 1.5px solid #334155;
+  background: #0f172a;
+  color: #f8fafc;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45);
+  width: min(320px, calc(100vw - 24px));
+  margin: auto;
+}
+
+.hh-mus-more-popover::backdrop {
+  background: rgba(15, 23, 42, 0.55);
+}
+
+@supports not selector(:popover-open) {
+  .hh-mus-more-popover:not(.\:popover-open) {
+    display: none;
+  }
+}
+
+.hh-mus-more-popover:is(:popover-open, .\:popover-open) {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hh-mus-more-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #94a3b8;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #334155;
+}
+
+.hh-mus-more-close {
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: #cbd5e1;
+  font-size: 0.9rem;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.hh-mus-more-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.hh-mus-more-item {
+  appearance: none;
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #334155;
+  border-radius: 9px;
+  padding: 10px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.hh-mus-more-item:hover {
+  background: #334155;
+}
+
+/* Quieter Secondary Hero Pills (keep Listen to Lesson primary) */
+.lesson-hero-inline-pills .lesson-hero-inline-pill:not(.hh-hero-listen-pill),
+.hrh-lesson-masterpiece-pill {
+  opacity: 0.86;
+  font-weight: 600 !important;
+  font-size: 0.74rem !important;
+}
+
+.lesson-hero-inline-pills .lesson-hero-inline-pill:not(.hh-hero-listen-pill):hover,
+.hrh-lesson-masterpiece-pill:hover {
+  opacity: 1;
+}
+
+@media (max-width: 640px) {
+  .hh-unit-start-strip {
+    padding: 12px 13px;
+  }
+  .hh-uss-actions {
+    width: 100%;
+  }
+  .hh-uss-btn {
+    flex: 1 1 auto;
+  }
+  .hh-lfc-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+  .hh-lfc-next-btn,
+  .hh-lfc-actions .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Lesson Card Status Pills (Done / Start Here / Up Next) */
+.hh-card-status-pill {
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  white-space: nowrap;
+}
+
+.hh-card-status-pill.is-done {
+  background: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+}
+
+.hh-card-status-pill.is-next {
+  background: #dbeafe;
+  color: #1d4ed8;
+  border: 1px solid #93c5fd;
+}
+
+/* Dark theme adjustments for Start Strip & Finish Card */
+:root[data-theme='space'] .hh-unit-start-strip,
+:root[data-theme='space'] .hh-lesson-finish-card,
+body.dark-mode .hh-unit-start-strip,
+body.dark-mode .hh-lesson-finish-card {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  border-color: #334155;
+}
+
+:root[data-theme='space'] .hh-uss-sub,
+:root[data-theme='space'] .hh-lfc-step,
+body.dark-mode .hh-uss-sub,
+body.dark-mode .hh-lfc-step {
+  color: #f8fafc;
+}
+
+:root[data-theme='space'] .hh-uss-btn-secondary,
+:root[data-theme='space'] .hh-lfc-status,
+body.dark-mode .hh-uss-btn-secondary,
+body.dark-mode .hh-lfc-status {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+:root[data-theme='space'] .hh-uss-link,
+body.dark-mode .hh-uss-link {
+  color: #cbd5e1;
 }

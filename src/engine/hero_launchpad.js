@@ -740,53 +740,79 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           <span>${mobileHasSavedResume ? `Resume L${mobileResumeIdx + 1}` : 'Start Lesson 1'}</span>
         </button>
         ${
-          hasInfographics
-            ? `<button type="button" class="hh-mus-pill" onclick="if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
-                <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
-                <span>${isKs2 ? 'Storytime Cinema' : 'Course Cinema'}</span>
-              </button>`
-            : ''
-        }
-        ${
           hasExamHub
             ? `<button type="button" class="hh-mus-pill hh-mus-pill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${unitId}')">
-                <i class="fa-solid fa-bolt" style="color:#fde047;"></i>
-                <span>10m Revise</span>
+                <i class="fa-solid fa-stopwatch" style="color:#fde047;"></i>
+                <span>10-Min Revision</span>
               </button>`
-            : ''
+            : hasInfographics
+              ? `<button type="button" class="hh-mus-pill" onclick="if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
+                  <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
+                  <span>${isKs2 ? 'Storytime Cinema' : 'Quick Stories'}</span>
+                </button>`
+              : ''
         }
         <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('interactive', '${unitId}', false, { mode: 'mcq' })">
           <i class="fa-solid fa-bolt" style="color:#fbbf24;"></i>
-          <span>Topic Quiz</span>
+          <span>Quiz</span>
         </button>
-        ${
-          hasAnyCloze
-            ? `<button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('interactive', '${unitId}', false, { mode: 'cloze' })">
-                <i class="fa-solid fa-puzzle-piece" style="color:#38bdf8;"></i>
-                <span>Gap Fill</span>
-              </button>`
-            : ''
-        }
         ${
           hasExamHub
             ? `<button type="button" class="hh-mus-pill hh-mus-pill-exam" onclick="window.switchView && window.switchView('exam-trainer', '${unitId}')">
                 <i class="fa-solid fa-bullseye" style="color:#a5b4fc;"></i>
-                <span>Exam Qs</span>
+                <span>Exam Practice</span>
               </button>`
-            : ''
+            : `<button type="button" class="hh-mus-pill" onclick="if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}">
+                <i class="fa-solid fa-gamepad" style="color:#34d399;"></i>
+                <span>${isKs2 ? 'Challenges' : 'Games'}</span>
+              </button>`
         }
-        <button type="button" class="hh-mus-pill" onclick="if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}">
-          <i class="fa-solid fa-gamepad" style="color:#34d399;"></i>
-          <span>Arcade</span>
+        <button type="button" class="hh-mus-pill" popovertarget="hh-mus-more-popover-${unitId}" aria-haspopup="true" onclick="if(!Object.hasOwn(HTMLElement.prototype,'popover')){const p=document.getElementById('hh-mus-more-popover-${unitId}');if(p)p.classList.toggle(':popover-open');}">
+          <span>More</span>
+          <i class="fa-solid fa-chevron-down" style="font-size:0.65rem;opacity:0.8;"></i>
         </button>
-        <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('timeline', '${unitId}')">
-          <i class="fa-solid fa-clock-rotate-left" style="color:#2dd4bf;"></i>
-          <span>Timeline</span>
-        </button>
-        <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('mindmap', '${unitId}')">
-          <i class="fa-solid fa-diagram-project" style="color:#fbbf24;"></i>
-          <span>Mind Map</span>
-        </button>
+      </div>
+      <div id="hh-mus-more-popover-${unitId}" popover="auto" class="hh-mus-more-popover" role="region" aria-label="More study tools">
+        <div class="hh-mus-more-head">
+          <span>More Ways to Revise</span>
+          <button type="button" class="hh-mus-more-close" aria-label="Close" popovertarget="hh-mus-more-popover-${unitId}" popovertargetaction="hide" onclick="if(!Object.hasOwn(HTMLElement.prototype,'popover')){const p=document.getElementById('hh-mus-more-popover-${unitId}');if(p)p.classList.remove(':popover-open');}">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="hh-mus-more-grid">
+          ${
+            hasExamHub && hasInfographics
+              ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
+                  <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
+                  <span>Quick Stories</span>
+                </button>`
+              : ''
+          }
+          ${
+            hasAnyCloze
+              ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();window.switchView && window.switchView('interactive', '${unitId}', false, { mode: 'cloze' })">
+                  <i class="fa-solid fa-puzzle-piece" style="color:#38bdf8;"></i>
+                  <span>Gap Fill</span>
+                </button>`
+              : ''
+          }
+          ${
+            hasExamHub
+              ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}">
+                  <i class="fa-solid fa-gamepad" style="color:#34d399;"></i>
+                  <span>Games</span>
+                </button>`
+              : ''
+          }
+          <button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();window.switchView && window.switchView('timeline', '${unitId}')">
+            <i class="fa-solid fa-clock-rotate-left" style="color:#2dd4bf;"></i>
+            <span>${isKs2 ? 'Story Timeline' : 'Timeline'}</span>
+          </button>
+          <button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();window.switchView && window.switchView('mindmap', '${unitId}')">
+            <i class="fa-solid fa-diagram-project" style="color:#fbbf24;"></i>
+            <span>Mind Map</span>
+          </button>
+        </div>
       </div>
       ${
         ktPillsHtml
@@ -833,7 +859,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 ? `
               <button type="button" id="unit-bar-btn-infographics" onclick="window.toggleUnitResourceDrawer('infographics')" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(234, 88, 12, 0.18)); color: #fef3c7; border: 1px solid rgba(251, 191, 36, 0.65); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-film" style="color: #fbbf24;"></i>
-                <span>${isKs2 ? 'Storytime Cinema' : 'Course Cinema'} (${storyItems.length})</span>
+                <span>${isKs2 ? 'Storytime Cinema' : 'Quick Stories'} (${storyItems.length})</span>
                 <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.8;"></i>
               </button>`
                 : ''
@@ -906,7 +932,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         <div id="unit-drawer-panel-infographics" style="display: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span style="font-size: 0.78rem; font-weight: 800; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em;">
-              <i class="fa-solid fa-film" style="color: #d97706; margin-right: 6px;"></i>${playlistHtml ? (isKs2 ? 'Storytime Cinema Playlist' : 'HistoryStep Course Cinema Playlist') : 'Quick Stories &amp; Visual Overviews'}
+              <i class="fa-solid fa-film" style="color: #d97706; margin-right: 6px;"></i>${playlistHtml ? (isKs2 ? 'Storytime Cinema Playlist' : 'Quick Stories Playlist') : 'Quick Stories &amp; Visual Overviews'}
             </span>
             <button type="button" onclick="window.toggleUnitResourceDrawer('')" style="background: transparent; border: none; color: #64748b; font-size: 0.78rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-xmark"></i> Close</button>
           </div>
@@ -932,7 +958,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             <button type="button" onclick="if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 13px 15px; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left;">
               <div style="width: 38px; height: 38px; border-radius: 8px; background: #f0f9ff; color: #0284c7; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0;"><i class="fa-solid fa-gamepad"></i></div>
               <div>
-                <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Games Hub</div>
+                <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">Games</div>
                 <div style="font-size: 0.73rem; color: #64748b;">Retrieval games &amp; boss sprints</div>
               </div>
             </button>
@@ -940,8 +966,8 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             <button type="button" onclick="window.switchView && window.switchView('interactive', '${unitId}')" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; padding: 13px 15px; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left;">
               <div style="width: 38px; height: 38px; border-radius: 8px; background: #fffbeb; color: #d97706; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; flex-shrink: 0;"><i class="fa-solid fa-circle-question"></i></div>
               <div>
-                <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">${isKs2 ? 'Class Quiz &amp; Flashcards' : 'Quizzing &amp; Flashcards'}</div>
-                <div style="font-size: 0.73rem; color: #64748b;">Self-marking quiz &amp; Leitner recall</div>
+                <div style="font-size: 0.86rem; font-weight: 800; color: #0f172a;">${isKs2 ? 'Class Quiz &amp; Flashcards' : 'Quiz &amp; Flashcards'}</div>
+                <div style="font-size: 0.73rem; color: #64748b;">Self-marking quiz &amp; smart flashcards</div>
               </div>
             </button>
 

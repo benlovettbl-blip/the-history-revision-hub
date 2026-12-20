@@ -15,7 +15,7 @@
   --si-gold: #d4af37;
   --si-gold-bright: #f5c85c;
   --si-font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --si-font-display: 'Playfair Display', Georgia, serif;
+  --si-font-display: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   --si-font-prose: 'Lora', Georgia, serif;
 
   position: relative;

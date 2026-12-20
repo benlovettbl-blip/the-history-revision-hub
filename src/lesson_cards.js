@@ -232,6 +232,43 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
   if (!currentUnitId && unitData?.id) {
     currentUnitId = unitData.id;
   }
+  const __allLessonsRef = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
+  let __resumeLessonIdx = null;
+  let __qsUnitMap = {};
+  if (typeof window !== 'undefined' && currentUnitId) {
+    try {
+      const rawLast = localStorage.getItem(`hh_last_lesson_${currentUnitId}`);
+      if (rawLast !== null) {
+        const parsed = parseInt(rawLast, 10);
+        if (!isNaN(parsed) && parsed >= 0 && parsed < __allLessonsRef.length) {
+          __resumeLessonIdx = parsed;
+        }
+      }
+      const qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
+      __qsUnitMap = qsAll[currentUnitId] || {};
+    } catch (_) {}
+  }
+  const __isLessonDone = (l) => {
+    if (!l || !l.id) return false;
+    if (__qsUnitMap[l.id]?.watched) return true;
+    if (typeof window !== 'undefined') {
+      try {
+        return Boolean(localStorage.getItem(`history_quiz_${l.id}`));
+      } catch (_) {}
+    }
+    return false;
+  };
+  const __anyLessonDone = __allLessonsRef.some((l) => __isLessonDone(l));
+  const __targetStartIdx = __resumeLessonIdx !== null ? __resumeLessonIdx : 0;
+  const renderCardStatusBadge = (l, idx) => {
+    if (__isLessonDone(l)) {
+      return '<span class="hh-card-status-pill is-done"><i class="fa-solid fa-check" aria-hidden="true"></i> Done</span>';
+    }
+    if (idx === __targetStartIdx) {
+      return `<span class="hh-card-status-pill is-next">${__anyLessonDone || __resumeLessonIdx !== null ? 'Up Next' : 'Start Here'}</span>`;
+    }
+    return '';
+  };
   let lessonsHTML = `
       <style>
         .premium-banner {
@@ -265,7 +302,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
         }
         .premium-banner-title {
           margin: 0; color: #ffffff; font-size: 1.24rem; font-weight: 800; line-height: 1.22;
-          font-family: 'Playfair Display', serif; text-shadow: 0px 2px 8px rgba(0,0,0,0.75); letter-spacing: -0.2px;
+          font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); text-shadow: 0px 2px 8px rgba(0,0,0,0.75); letter-spacing: -0.2px;
         }
         .premium-banner-enquiry {
           margin: 3px 0 0 0; color: #e2e8f0; font-size: 0.86rem; font-style: italic; line-height: 1.35;
@@ -1963,6 +2000,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                     <span style="font-size: 0.68rem; font-weight: 700; color: ${p.border || '#2563eb'}; text-transform: uppercase; letter-spacing: 0.04em;">
                       ${shortCode}
                     </span>
+                    <span style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; justify-content: flex-end;">
+                    ${renderCardStatusBadge(lesson, index)}
                     ${(() => {
                       const cnt = typeof window !== 'undefined' && window.getLessonInfographicCount ? window.getLessonInfographicCount(currentUnitId, lesson.id || index) : 0;
                       if (!cnt || cnt === 0) return '';
@@ -1982,8 +2021,9 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                       }
                       return '';
                     })()}
+                    </span>
                   </div>
-                  <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.94rem; font-weight: 700; line-height: 1.3; font-family: 'Playfair Display', Georgia, serif;">
+                  <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.94rem; font-weight: 700; line-height: 1.3; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                     ${displayTitle}
                   </h3>
                   ${
@@ -2015,7 +2055,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       Boolean(currentUnitData && currentUnitData.id === 'ks2_ww2');
     const totalLessonsCount = Array.isArray(unitData.lessons) ? unitData.lessons.length : 0;
     lessonsHTML +=
-      `<h2 style="font-family: 'Playfair Display', serif; font-size: 1.3rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 22px; margin-bottom: 16px;">${isKs2UnitCards ? `Enquiry Lessons (1–${totalLessonsCount || 11})` : `Enquiry Lessons (${totalLessonsCount})`}</h2><div class="compact-lessons-grid">`;
+      `<h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; color: #0f172a; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; margin-top: 22px; margin-bottom: 16px;">${isKs2UnitCards ? `Enquiry Lessons (1–${totalLessonsCount || 11})` : `Enquiry Lessons (${totalLessonsCount})`}</h2><div class="compact-lessons-grid">`;
     if (unitData.lessons) {
       unitData.lessons.forEach((lesson, index) => {
         const cardBadge = `Lesson ${index + 1}`;
@@ -2037,6 +2077,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                   <span style="font-size: 0.68rem; font-weight: 700; color: #2563eb; text-transform: uppercase; letter-spacing: 0.04em;">
                     ${cardBadge}
                   </span>
+                  <span style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; justify-content: flex-end;">
+                  ${renderCardStatusBadge(lesson, index)}
                   ${(() => {
                     const cnt = typeof window !== 'undefined' && window.getLessonInfographicCount ? window.getLessonInfographicCount(currentUnitId, lesson.id || index) : 0;
                     if (!cnt || cnt === 0) return '';
@@ -2055,8 +2097,9 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                     }
                     return '';
                   })()}
+                  </span>
                 </div>
-                <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.94rem; font-weight: 700; line-height: 1.3; font-family: 'Playfair Display', Georgia, serif;">
+                <h3 style="margin: 0 0 5px 0; color: #0f172a; font-size: 0.94rem; font-weight: 700; line-height: 1.3; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                   ${displayTitle}
                 </h3>
                 ${

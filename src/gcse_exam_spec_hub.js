@@ -29,6 +29,7 @@ import {
 } from './spec_explorer_mindmap.js';
 import { computeSpecTreeProgress } from './spec_status_store.js';
 import { launchGuidedRevisionSession } from './gcse_guided_revision.js';
+import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 
 /**
  * Canonical Pearson Edexcel GCSE (9–1) Paper Blueprints across all 6 Hub GCSE courses.
@@ -1794,7 +1795,7 @@ function renderBlueprintStripHTML(unitId, specProgress) {
       <div class="ehub-bp-head">
         <div class="ehub-bp-title-row">
           <span class="ehub-bp-badge">${escapeHtml(bp.code)} &bull; ${escapeHtml(bp.duration)}</span>
-          <h2 class="ehub-bp-title">${escapeHtml(bp.paperTitle)} &mdash; ${escapeHtml(bp.marks)}</h2>
+          <h2 class="ehub-bp-title">${escapeHtml(bp.paperTitle)} &mdash; ${escapeHtml(formatExamCopyForViewer(bp.marks))}</h2>
         </div>
         <button type="button" class="ehub-bp-toggle" data-ehub-action="toggle-blueprint">
           Hide ▴
@@ -1803,7 +1804,7 @@ function renderBlueprintStripHTML(unitId, specProgress) {
 
       <div class="ehub-bp-alerts">
         <div class="ehub-bp-alert sitting">
-          <span><i class="fa-solid fa-clock" style="margin-right:5px;"></i>${escapeHtml(bp.sittingAlert)}</span>
+          <span><i class="fa-solid fa-clock" style="margin-right:5px;"></i>${escapeHtml(formatExamCopyForViewer(bp.sittingAlert))}</span>
           ${
             bp.pairedUnitId
               ? `<button type="button" class="ehub-flip-pill" data-ehub-action="select-course" data-unit-id="${escapeHtml(bp.pairedUnitId)}">${escapeHtml(bp.pairedLabel)}</button>`
@@ -1813,7 +1814,7 @@ function renderBlueprintStripHTML(unitId, specProgress) {
         ${
           bp.choiceAlert
             ? `<div class="ehub-bp-alert choice">
-                <span><i class="fa-solid fa-triangle-exclamation" style="margin-right:5px;"></i><strong>Exam-Room Rule:</strong> ${escapeHtml(bp.choiceAlert)}</span>
+                <span><i class="fa-solid fa-triangle-exclamation" style="margin-right:5px;"></i><strong>Exam-Room Rule:</strong> ${escapeHtml(formatExamCopyForViewer(bp.choiceAlert))}</span>
               </div>`
             : ''
         }
@@ -1833,10 +1834,10 @@ function renderBlueprintStripHTML(unitId, specProgress) {
                 <div>
                   <div class="ehub-slot-top">
                     <span class="ehub-slot-qnum">${escapeHtml(slot.qNum)}</span>
-                    <span class="ehub-slot-meta">${escapeHtml(slot.marksLabel)}</span>
+                    <span class="ehub-slot-meta">${escapeHtml(formatExamCopyForViewer(slot.marksLabel))}</span>
                   </div>
                   <div class="ehub-slot-stem" style="margin-top:5px;">${escapeHtml(slot.stem)}</div>
-                  <div class="ehub-slot-formula" style="margin-top:3px;">${escapeHtml(slot.formula)}</div>
+                  <div class="ehub-slot-formula" style="margin-top:3px;">${escapeHtml(formatExamCopyForViewer(slot.formula))}</div>
                 </div>
                 <div class="ehub-slot-cta">${sel ? '✓ Filtering Questions Below (Tap to Clear)' : 'Practise This Question Type →'}</div>
               </button>
@@ -1911,7 +1912,7 @@ async function mountActiveTabContent(options = {}) {
       mountId: 'ehub-trainer-mount',
       embeddedInHub: true,
       familyFilter: activeSlot ? activeSlot.families : null,
-      familySlotLabel: activeSlot ? `${activeSlot.qNum}: ${activeSlot.stem} (${activeSlot.marksLabel})` : '',
+      familySlotLabel: activeSlot ? `${activeSlot.qNum}: ${activeSlot.stem} (${formatExamCopyForViewer(activeSlot.marksLabel)})` : '',
       weakLessonSet: weakSet,
       weakFilterLabel: weakLabel,
     });

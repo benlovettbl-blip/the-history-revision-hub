@@ -288,13 +288,13 @@ export function renderConsolidateStationHTML(lesson) {
           </div>
           <div>
             <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-              <h3 style="margin: 0; color: #ffffff; font-size: 1.08rem; font-family: 'Outfit', 'Playfair Display', sans-serif; font-weight: 800;">
+              <h3 style="margin: 0; color: #ffffff; font-size: 1.08rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-weight: 800;">
                 <span class="lp-lbl-desktop">Check Your Understanding</span><span class="lp-lbl-mobile">Test Yourself</span>
               </h3>
               ${savedScoreBadge}
             </div>
             <p style="margin: 2px 0 0 0; color: #cbd5e1; font-size: 0.78rem;">
-              Lock in this lesson with a Quick ${quickCount} Check${hasCloze ? ' or Gap Fill' : ''}${gamesHubOn ? ', or practise in the Games Hub' : ''}.
+              Lock in this lesson with a Quick ${quickCount} Check${hasCloze ? ' or Gap Fill' : ''}${gamesHubOn ? ', or practise in Games' : ''}.
             </p>
           </div>
         </div>
@@ -326,7 +326,7 @@ export function renderConsolidateStationHTML(lesson) {
             gamesHubOn
               ? `
             <button type="button" onclick="window.launchUnitArcade && window.launchUnitArcade('${unitId}', '${cumulativeScope}', 'lobby')" style="padding: 7px 12px; border-radius: 8px; border: 1.5px solid #475569; background: #1e293b; color: #f8fafc; font-size: 0.8rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-              <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games Hub
+              <i class="fa-solid fa-gamepad" style="color:#38bdf8;"></i> Games
             </button>
           `
               : ''
@@ -678,7 +678,7 @@ function renderQuickQuizDrawer(lessonId) {
     bodyEl.innerHTML = `
       <div style="max-width: 620px; margin: 0 auto; text-align: center; padding: 8px 0;">
         <div style="font-size: 2.5rem; margin-bottom: 6px;">${pct >= 80 ? '🏆' : '⚡'}</div>
-        <h4 style="margin: 0 0 6px 0; font-size: 1.35rem; color: #0f172a; font-family: 'Playfair Display', Georgia, serif;">
+        <h4 style="margin: 0 0 6px 0; font-size: 1.35rem; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
           Quick Check Complete: ${state.score}/${total} (${pct}%)
         </h4>
         <p style="margin: 0 0 14px 0; color: #475569; font-size: 0.9rem;">
@@ -735,7 +735,7 @@ function renderQuickQuizDrawer(lessonId) {
         </div>
       </div>
 
-      <h4 style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.18rem; color: #0f172a; margin: 0 0 16px 0; line-height: 1.45;">
+      <h4 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.18rem; color: #0f172a; margin: 0 0 16px 0; line-height: 1.45;">
         ${q.q}
       </h4>
 
@@ -921,7 +921,7 @@ function renderProjectorTaboo(state, arenaData) {
 
     <div style="background:#1e293b;border:2.5px solid #334155;border-radius:18px;padding:34px 24px;text-align:center;">
       <span style="background:#065f46;color:#a7f3d0;padding:4px 14px;border-radius:999px;font-size:0.8rem;font-weight:800;text-transform:uppercase;">${card.origin}</span>
-      <h2 style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.2rem,5vw,3.6rem);color:#38bdf8;margin:14px 0 22px 0;">${card.term}</h2>
+      <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:clamp(2.2rem,5vw,3.6rem);color:#38bdf8;margin:14px 0 22px 0;">${card.term}</h2>
 
       <div style="background:#450a0a;border:2px dashed #ef4444;border-radius:14px;padding:18px;max-width:680px;margin:0 auto 24px auto;">
         <div style="font-size:0.8rem;font-weight:800;color:#fca5a5;margin-bottom:10px;"><i class="fa-solid fa-ban"></i> FORBIDDEN TABOO WORDS:</div>

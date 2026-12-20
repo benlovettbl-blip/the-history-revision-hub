@@ -1330,7 +1330,7 @@ function ensureModalElement() {
                   </div>
 
                   <!-- The Real Exam Question Prompt -->
-                  <p id="drawer-exam-prompt" style="margin: 0; font-size: 0.86rem; line-height: 1.45; font-weight: 600; color: #ffffff; font-family: 'Playfair Display', Georgia, serif;">
+                  <p id="drawer-exam-prompt" style="margin: 0; font-size: 0.86rem; line-height: 1.45; font-weight: 600; color: #ffffff; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                     Question prompt loading...
                   </p>
 
@@ -1373,7 +1373,7 @@ function ensureModalElement() {
                   <div style="font-size: 0.7rem; font-weight: 800; color: #f59e0b; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 5px;">
                     Disciplinary Thinking Check
                   </div>
-                  <p id="drawer-hinge-question" style="margin: 0; font-size: 0.82rem; line-height: 1.5; font-style: italic; color: #fef08a; font-family: 'Playfair Display', Georgia, serif;">
+                  <p id="drawer-hinge-question" style="margin: 0; font-size: 0.82rem; line-height: 1.5; font-style: italic; color: #fef08a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                     Why did the agreement heralded as the dawn of peace trigger intense political violence?
                   </p>
                 </div>

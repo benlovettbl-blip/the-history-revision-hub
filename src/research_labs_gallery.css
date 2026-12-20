@@ -149,7 +149,7 @@
 
 .hh-rlab-hero-title {
   margin: 0 0 8px;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.5rem, 2.6vw, 2.05rem);
   font-weight: 700;
   line-height: 1.2;
@@ -471,7 +471,7 @@
 
 .hh-rlab-overview-title {
   margin: 0 0 6px;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.15rem;
   font-weight: 700;
   color: #0f172a;
@@ -756,7 +756,7 @@
 
 .hh-rlab-proto-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.08rem;
   font-weight: 700;
   line-height: 1.25;
@@ -1154,7 +1154,7 @@
 
 .hh-rlab-card-title {
   margin: 0 0 8px;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.08rem;
   font-weight: 700;
   line-height: 1.32;
@@ -1556,7 +1556,7 @@
 
 .hh-rlab-ballot-title {
   margin: 6px 0 4px;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.32rem;
   font-weight: 700;
   color: #0f172a;

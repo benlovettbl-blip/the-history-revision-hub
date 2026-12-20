@@ -123,6 +123,18 @@
       .desktop-schools-entry {
         display: inline-flex;
       }
+      .sidebar-educators-label.desktop-schools-entry {
+        display: block;
+      }
+      #nav-schools {
+        border: 1px solid rgba(251, 191, 36, 0.34);
+        background: rgba(251, 191, 36, 0.08);
+        border-radius: 10px;
+      }
+      #nav-schools:hover {
+        background: rgba(251, 191, 36, 0.16);
+        border-color: rgba(251, 191, 36, 0.62);
+      }
       @media (max-width: 932.98px) {
         .desktop-schools-entry,
         #nav-schools,
@@ -407,8 +419,9 @@
               onclick="window.openGlobalGamesHub && window.openGlobalGamesHub()"
             >
               <i class="fa-solid fa-puzzle-piece" style="color: #94a3b8"></i>
-              <span>Practice Challenges</span>
+              <span>Games</span>
             </div>
+            <div class="sidebar-nav-group-label sidebar-educators-label desktop-schools-entry" aria-hidden="true">For Educators</div>
             <a
               class="nav-item desktop-schools-entry"
               id="nav-schools"
@@ -451,11 +464,11 @@
               <h3 class="sidebar-unit-title" id="sidebar-unit-title">Active Unit</h3>
             </div>
 
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-learn">Learn</div>
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-learn">Study Path</div>
 
             <div class="nav-item" id="nav-lessons" style="display: none" aria-expanded="false">
               <i class="fa-solid fa-book-open"></i>
-              <span id="nav-lessons-label">Enquiry Lessons</span>
+              <span id="nav-lessons-label">Lessons</span>
               <span class="unit-lesson-count-pill" id="nav-lessons-count-pill" aria-hidden="true">--</span>
               <i
                 class="fa-solid fa-chevron-down"
@@ -470,64 +483,70 @@
               ></i>
             </div>
             <div id="sidebar-lessons-tree" class="sidebar-lessons-tree" style="display: none"></div>
-            <div class="nav-item" id="nav-unit-infographics" style="display: none">
-              <i class="fa-solid fa-image" style="color: #34d399"></i>
-              <span>Quick Stories</span>
+            <div class="nav-item" id="sidebar-gcse-revise-cta" role="button" tabindex="0" style="display: none">
+              <i class="fa-solid fa-stopwatch" style="color: #60a5fa"></i>
+              <span>10-Min Revision</span>
             </div>
-            <div class="nav-item" id="nav-individuals" style="display: none">
-              <i class="fa-solid fa-user-tie" style="color: #0d9488"></i>
-              <span>Key Individuals</span>
-            </div>
-            <div class="nav-item" id="nav-reading" style="display: none">
-              <i class="fa-solid fa-book-open-reader" style="color: #be185d"></i>
-              <span>Literary Companion</span>
-            </div>
-            <div class="nav-item" id="nav-unit-museum" style="display: none">
-              <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
-              <span>Museum Archive <span class="hh-museum-live-count" id="nav-unit-museum-count" data-museum-format="parens"></span></span>
-            </div>
-            <div class="nav-item" id="nav-unit-step-into" style="display: none">
-              <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
-              <span id="nav-unit-step-into-label">Step Into</span>
-            </div>
-
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-revise">Revise &amp; Exam</div>
-
             <div class="nav-item" id="nav-interactive" style="display: none">
               <i class="fa-solid fa-bolt" style="color: #a78bfa"></i>
-              <span>Quizzing &amp; Flashcards</span>
+              <span>Quiz &amp; Flashcards</span>
             </div>
             <div class="nav-item" id="nav-mock-exams" style="display: none">
               <i class="fa-solid fa-file-signature" style="color: #6366f1"></i>
-              <span>Questions &amp; Mocks</span>
-            </div>
-            <div class="nav-item" id="sidebar-gcse-revise-cta" role="button" tabindex="0" style="display: none">
-              <i class="fa-solid fa-stopwatch" style="color: #60a5fa"></i>
-              <span>10-Min Quiz &amp; Exam Q</span>
-            </div>
-            <div class="nav-item" id="nav-timeline" style="display: none">
-              <i class="fa-solid fa-clock-rotate-left" style="color: #10b981"></i>
-              <span>Timeline</span>
-            </div>
-            <div class="nav-item" id="nav-mindmap" style="display: none">
-              <i class="fa-solid fa-diagram-project" style="color: #f59e0b"></i>
-              <span>Mind Map Studio</span>
+              <span>Exam Practice</span>
             </div>
 
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-explore">Go Deeper</div>
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-revise" style="display: none">Exam Practice</div>
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-explore" style="display: none">Explore More</div>
 
-            <div
-              class="nav-item"
-              id="nav-unit-research-labs"
-              onclick="window.switchView && window.switchView('research-labs')"
-            >
-              <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
-              <span>Research Labs</span>
-            </div>
-            <div class="nav-item" id="nav-arcade" style="display: none">
-              <i class="fa-solid fa-puzzle-piece" style="color: #94a3b8"></i>
-              <span>Practice Challenges</span>
-            </div>
+            <details id="sidebar-unit-explore-details" class="sidebar-explore-details">
+              <summary class="sidebar-explore-summary" id="sidebar-unit-explore-summary">
+                <span id="sidebar-unit-explore-label">More Ways to Revise</span>
+                <i class="fa-solid fa-chevron-down sidebar-explore-chevron" aria-hidden="true"></i>
+              </summary>
+              <div class="sidebar-explore-content" id="sidebar-unit-explore-content">
+                <div class="nav-item" id="nav-unit-infographics" style="display: none">
+                  <i class="fa-solid fa-film" style="color: #fbbf24"></i>
+                  <span>Quick Stories</span>
+                </div>
+                <div class="nav-item" id="nav-arcade" style="display: none">
+                  <i class="fa-solid fa-gamepad" style="color: #34d399"></i>
+                  <span>Games</span>
+                </div>
+                <div class="nav-item" id="nav-timeline" style="display: none">
+                  <i class="fa-solid fa-clock-rotate-left" style="color: #10b981"></i>
+                  <span>Timeline</span>
+                </div>
+                <div class="nav-item" id="nav-mindmap" style="display: none">
+                  <i class="fa-solid fa-diagram-project" style="color: #f59e0b"></i>
+                  <span>Mind Map</span>
+                </div>
+                <div class="nav-item" id="nav-individuals" style="display: none">
+                  <i class="fa-solid fa-user-tie" style="color: #0d9488"></i>
+                  <span>Key People</span>
+                </div>
+                <div class="nav-item" id="nav-reading" style="display: none">
+                  <i class="fa-solid fa-book-open-reader" style="color: #be185d"></i>
+                  <span>Literary Companion</span>
+                </div>
+                <div class="nav-item" id="nav-unit-museum" style="display: none">
+                  <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
+                  <span>Museum Archive <span class="hh-museum-live-count" id="nav-unit-museum-count" data-museum-format="parens"></span></span>
+                </div>
+                <div class="nav-item" id="nav-unit-step-into" style="display: none">
+                  <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
+                  <span id="nav-unit-step-into-label">Step Into</span>
+                </div>
+                <div
+                  class="nav-item"
+                  id="nav-unit-research-labs"
+                  onclick="window.switchView && window.switchView('research-labs')"
+                >
+                  <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
+                  <span>Research Labs</span>
+                </div>
+              </div>
+            </details>
             <!-- Secondary/Legacy anchors maintained for backwards compatibility -->
             <div id="nav-unit-booklet" style="display: none !important"></div>
             <div id="nav-decisions" style="display: none !important"></div>
@@ -923,9 +942,13 @@
           <div style="max-width: 850px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px;">
             <div style="font-weight: 600; color: var(--text-main, #334155); letter-spacing: 0.3px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 10px;">
               <span>HistoryStep &bull; Independent History Study Portal</span>
-              <span class="desktop-schools-entry" id="footer-schools-link-wrap" style="align-items: center; gap: 10px;">
+              <span class="desktop-schools-entry" id="footer-schools-link-wrap" style="align-items: center; gap: 10px; flex-wrap: wrap; justify-content: center;">
                 <span aria-hidden="true">&bull;</span>
                 <a href="/schools/" onclick="if(window.switchView){event.preventDefault();window.switchView('schools');}" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">For Schools &amp; HoDs</a>
+                <span aria-hidden="true">&bull;</span>
+                <a href="/international/" onclick="if(window.switchView){event.preventDefault();window.switchView('schools', null, false, { internationalRoute: true, role: 'international' });}" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">International (IGCSE)</a>
+                <span aria-hidden="true">&bull;</span>
+                <a href="/home-ed/" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">Home Education</a>
               </span>
               <span aria-hidden="true">&bull;</span>
               <a href="/about" style="color: inherit; text-decoration: underline; text-underline-offset: 2px;">About &amp; Standards</a>

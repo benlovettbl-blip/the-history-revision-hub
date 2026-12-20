@@ -272,6 +272,10 @@ export function syncStaffUiState() {
   const staffSection = document.getElementById('sidebar-staff-section');
   if (staffSection) staffSection.style.display = active && !inUnit ? 'flex' : 'none';
 
+  if (typeof window !== 'undefined' && typeof window.syncSidebarExploreDrawer === 'function') {
+    window.syncSidebarExploreDrawer();
+  }
+
   const headerBtn = document.getElementById('btn-cover-modal');
   if (headerBtn) headerBtn.style.display = active ? 'inline-flex' : 'none';
   const copyClassBtn = document.getElementById('btn-copy-class-link');

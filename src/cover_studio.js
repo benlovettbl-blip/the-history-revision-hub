@@ -791,7 +791,7 @@ function renderPasskeyGateHtml() {
         <div style="width:48px;height:48px;border-radius:12px;background:#fef3c7;color:#b45309;display:inline-flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:12px;">
           <i class="fa-solid fa-lock"></i>
         </div>
-        <h1 style="margin:0 0 6px 0;font-family:'Playfair Display',Georgia,serif;font-size:1.38rem;font-weight:800;color:#0f172a;">Cover Studio</h1>
+        <h1 style="margin:0 0 6px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.38rem;font-weight:800;color:#0f172a;">Cover Studio</h1>
         <p style="margin:0 0 18px 0;font-size:0.84rem;color:#475569;line-height:1.5;">
           Enter your Staff Passkey to unlock Cover Studio, your saved classes, and printable supply desk sheets.
         </p>

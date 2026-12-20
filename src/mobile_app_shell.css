@@ -625,11 +625,8 @@
   .hh-mus-scroll {
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 6px;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    -webkit-overflow-scrolling: touch;
   }
 
   .hh-mus-scroll::-webkit-scrollbar {
@@ -3135,7 +3132,7 @@ html[data-theme='space'] body.sen-mode #btn-header-pupil-pill .hh-hp-pts {
 
 .hh-starter-heading {
   margin: 0 0 3px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.18rem, 1rem + 0.8vw, 1.48rem);
   font-weight: 800;
   line-height: 1.18;

@@ -21,6 +21,8 @@ import {
   resolveGcseExamUnitId,
   buildUnitExamDirectory,
 } from './engine/mobile_exam_adapter.js';
+import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
+import { isStaffModeActive } from './data/unit_resources_catalog.js';
 
 const trainerState = {
   unitId: 'cme_new',
@@ -416,7 +418,7 @@ function renderWagollBodyHTML(q, ui, { showSelfChecks = true, titleLabel = '' } 
       </div>
 
       <div class="met-examiner-tip">
-        <strong>💡 Examiner Tip:</strong> ${escapeHtml(q.examinerTip)}
+        <strong>💡 ${isStaffModeActive() ? 'Examiner Tip:' : 'Exam Tip:'}</strong> ${escapeHtml(formatExamCopyForViewer(q.examinerTip))}
       </div>
 
       ${showSelfChecks ? renderSelfCheckStripHTML(q, ui) : ''}
@@ -641,7 +643,7 @@ function renderCapDrawerHTML(q, ui) {
     revealHtml = `
       <div class="met-feedback-banner ${picked?.isCorrect ? 'is-success' : 'is-warn'}">
         <strong>${picked?.isCorrect ? 'Exact Examiner Diagnosis!' : 'Mark Scheme Diagnosis:'}</strong>
-        ${escapeHtml(data.examinerVerdict)}
+        ${escapeHtml(formatExamCopyForViewer(data.examinerVerdict))}
       </div>
       <div class="met-upgrade-box">
         <strong>🌟 Grade 9 Upgrade:</strong>
@@ -772,7 +774,7 @@ function renderQuestionCardHTML(q, cardIdx, showFullLessonTag = false) {
       <div class="met-qcard-header">
         <div class="met-qcard-badges">
           <span class="met-tariff-badge t-${escapeHtml(q.tariffKey)}">
-            ${escapeHtml(q.badgeLabel)}${escapeHtml(spagSuffix)} &middot; ~${q.minsSuggested}m${q.paceHint ? ` &middot; ${escapeHtml(q.paceHint)}` : ''}
+            ${escapeHtml(formatExamCopyForViewer(q.badgeLabel))}${escapeHtml(spagSuffix)} &middot; ~${q.minsSuggested}m${q.paceHint ? ` &middot; ${escapeHtml(formatExamCopyForViewer(q.paceHint))}` : ''}
           </span>
           <span class="met-lesson-tag" title="${escapeHtml(q.lessonTitle)}">
             ${escapeHtml(showFullLessonTag ? q.lessonShortTag : q.lessonCode)}

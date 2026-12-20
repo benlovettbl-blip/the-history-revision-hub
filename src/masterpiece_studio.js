@@ -822,7 +822,7 @@ function ensureGalleryStyles() {
       margin-bottom: 6px;
     }
     .hrh-gal-wordmark {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: clamp(1.85rem, 3.1vw, 2.55rem);
       font-weight: 600;
       letter-spacing: -0.02em;
@@ -961,7 +961,7 @@ function ensureGalleryStyles() {
       background: rgba(251, 191, 36, 0.12);
     }
     .hrh-gal-hero-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: clamp(1.5rem, 2.3vw, 2.15rem);
       font-weight: 600;
       color: #f8fafc;
@@ -1062,7 +1062,7 @@ function ensureGalleryStyles() {
       border-top: 1px solid rgba(255, 255, 255, 0.08);
     }
     .hrh-gal-wing-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: 1.28rem;
       font-weight: 600;
       color: #f8fafc;
@@ -1214,7 +1214,7 @@ function ensureGalleryStyles() {
       border-color: rgba(255, 255, 255, 0.1);
     }
     .hrh-gal-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: 1.08rem;
       font-weight: 600;
       color: #f8fafc;
@@ -1791,7 +1791,7 @@ function ensureGalleryStyles() {
       margin-bottom: 3px;
     }
     .hrh-upnext-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: 1.04rem;
       font-weight: 600;
       color: #ffffff;
@@ -2162,7 +2162,7 @@ function ensureGalleryStyles() {
       border-bottom: 1px solid rgba(251, 191, 36, 0.24);
     }
     .hrh-gal-era-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: 1.32rem;
       font-weight: 600;
       color: #fef3c7;
@@ -2223,7 +2223,7 @@ function ensureGalleryStyles() {
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
     }
     .hrh-gal-tl-year {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: 1.18rem;
       font-weight: 700;
       color: #fde68a;
@@ -3034,7 +3034,7 @@ export async function openProjectorMode(targetItemOrId) {
           <span class="hrh-diptych-lens-pill" data-diptych-lens-pill>Both Lenses</span>
         </div>
         <div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;">
-          <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
+          <span data-cinema-heading style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.02rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
           <span data-cinema-subhead style="font-size:0.78rem;color:#94a3b8;margin-left:4px;">${escapeHtml(tour.eyebrow || `${item.artist} · ${item.date}`)}</span>
           ${museumTopPillHtml}
         </div>
@@ -3042,7 +3042,7 @@ export async function openProjectorMode(targetItemOrId) {
     `
     : `
       <div style="display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0;">
-        <span data-cinema-heading style="font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
+        <span data-cinema-heading style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.05rem;font-weight:600;color:#f8fafc;">${cleanShortTitle(item.title)}</span>
         <span data-cinema-subhead style="font-size:0.8rem;color:#94a3b8;">${escapeHtml(item.artist)}${item.date ? ` &middot; ${escapeHtml(item.date)}` : ''}</span>
         ${
           tour?.painterTrack
@@ -3066,7 +3066,7 @@ export async function openProjectorMode(targetItemOrId) {
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
           <div>
             <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fbbf24;">Follow-Up Challenge</div>
-            <h3 style="margin:2px 0 0;font-family:'Playfair Display',Georgia,serif;font-size:1.18rem;color:#f8fafc;">${cleanShortTitle(item.title)}</h3>
+            <h3 style="margin:2px 0 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.18rem;color:#f8fafc;">${cleanShortTitle(item.title)}</h3>
           </div>
           <button type="button" data-challenge-close aria-label="Close Class Challenge" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#f8fafc;width:30px;height:30px;border-radius:999px;cursor:pointer;font-size:1.05rem;">&times;</button>
         </div>
@@ -3093,7 +3093,7 @@ export async function openProjectorMode(targetItemOrId) {
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
           <div>
             <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fbbf24;">Conversing With History</div>
-            <h3 style="margin:2px 0 0;font-family:'Playfair Display',Georgia,serif;font-size:1.14rem;color:#f8fafc;">In Conversation With&hellip;</h3>
+            <h3 style="margin:2px 0 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.14rem;color:#f8fafc;">In Conversation With&hellip;</h3>
           </div>
           <button type="button" data-conv-close aria-label="Close Conversations" style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);color:#f8fafc;width:30px;height:30px;border-radius:999px;cursor:pointer;font-size:1.05rem;">&times;</button>
         </div>
@@ -3111,7 +3111,7 @@ export async function openProjectorMode(targetItemOrId) {
                     </div>
                     <div style="min-width:0;flex:1;">
                       <div class="hrh-conv-thread">${escapeHtml(conv.thread)}</div>
-                      <div style="font-family:'Playfair Display',Georgia,serif;font-size:0.96rem;font-weight:600;color:#f8fafc;line-height:1.25;margin-top:2px;">${escapeHtml(cleanShortTitle(comp.title))}</div>
+                      <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:0.96rem;font-weight:600;color:#f8fafc;line-height:1.25;margin-top:2px;">${escapeHtml(cleanShortTitle(comp.title))}</div>
                       <div style="font-size:0.74rem;color:#94a3b8;margin-top:2px;">${escapeHtml(cleanArtistName(comp.artist))} &middot; ${escapeHtml(conv.yearLabel)} <span style="color:#fde68a;font-weight:700;">(${escapeHtml(conv.gapLabel)})</span></div>
                     </div>
                   </div>
@@ -5153,7 +5153,7 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
               <button type="button" data-spot-nav="1" aria-label="Next painting" title="Next painting" style="width:24px;height:24px;border-radius:999px;border:1px solid rgba(255,255,255,0.18);background:rgba(255,255,255,0.06);color:#e2e8f0;font-size:0.85rem;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;">&rsaquo;</button>
             </div>
           </div>
-          <div class="hrh-spot-title" style="font-family:'Playfair Display',Georgia,serif;font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+          <div class="hrh-spot-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
             ${escapeHtml(cleanShortTitle(item.title))} <span style="font-family:'Inter',sans-serif;font-size:0.76rem;font-weight:500;color:#94a3b8;margin-left:4px;">${escapeHtml(cleanArtistName(item.artist))} &middot; ${escapeHtml(item.date)}</span>
           </div>
           <div class="hrh-spot-hook" style="font-size:0.79rem;color:#cbd5e1;line-height:1.35;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">

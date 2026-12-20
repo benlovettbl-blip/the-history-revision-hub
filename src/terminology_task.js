@@ -23,7 +23,7 @@ function injectTerminologyTaskStyles() {
     }
 
     .tt-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
       font-size: clamp(1.65rem, 4vw, 2.5rem);
       color: #4c1d95;
       margin: 0 0 8px 0;

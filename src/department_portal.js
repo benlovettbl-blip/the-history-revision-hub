@@ -1106,7 +1106,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <div style="display: inline-flex; align-items: center; gap: 8px; background: rgba(30, 58, 138, 0.08); border: 1px solid rgba(30, 58, 138, 0.25); color: #1e3a8a; padding: 4px 12px; border-radius: 20px; font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px;">
             <i class="fa-solid fa-landmark"></i> The History Department
           </div>
-          <h1 style="font-family: 'Playfair Display', Georgia, serif; font-size: 2.1rem; color: var(--text-primary, #0f172a); margin: 0 0 6px 0; font-weight: 800;">
+          <h1 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 2.1rem; color: var(--text-primary, #0f172a); margin: 0 0 6px 0; font-weight: 800;">
             Department Handbook &amp; Curriculum Portal
           </h1>
           <p style="margin: 0; color: var(--text-muted, #64748b); font-size: 0.95rem; line-height: 1.5;">
@@ -1248,7 +1248,7 @@ function renderTrackerTab(container) {
     <div style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.04);">
       <div style="padding: 18px 24px; background: #f8fafc; border-bottom: 1.5px solid #e2e8f0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
         <div>
-          <h3 style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a; font-family: 'Playfair Display', Georgia, serif;">
+          <h3 style="margin: 0; font-size: 1.25rem; font-weight: 800; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
             Print-Room Directory: Every Booklet, Mark Scheme &amp; Copy Spec
           </h3>
           <p style="margin: 4px 0 0 0; font-size: 0.86rem; color: #64748b;">
@@ -1429,7 +1429,7 @@ function renderGovernanceTab(container) {
           <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #60a5fa; background: rgba(96,165,250,0.15); padding: 3px 10px; border-radius: 4px; border: 1px solid rgba(96,165,250,0.3);">
             Staff Handbooks &amp; Operations
           </span>
-          <h3 style="margin: 6px 0 0 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.35rem; color: #ffffff; font-weight: 800;">
+          <h3 style="margin: 6px 0 0 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.35rem; color: #ffffff; font-weight: 800;">
             Department Policies, Operational Guides &amp; Handbooks
           </h3>
         </div>
@@ -1555,7 +1555,7 @@ function renderGovernanceTab(container) {
         <span style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; background: #0f172a; color: #ffffff; padding: 4px 10px; border-radius: 4px;">
           SOP Library
         </span>
-        <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.3rem; color: #0f172a; font-weight: 800;">
+        <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; color: #0f172a; font-weight: 800;">
           Revision Hub Field Manuals &amp; Operational SOPs
         </h3>
       </div>
@@ -1575,7 +1575,7 @@ function renderGovernanceTab(container) {
                 </span>
               </div>
 
-              <h4 style="margin: 0 0 6px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; font-weight: 700; color: #0f172a; line-height: 1.3;">
+              <h4 style="margin: 0 0 6px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; font-weight: 700; color: #0f172a; line-height: 1.3;">
                 ${m.title}
               </h4>
               <div style="font-size: 0.85rem; font-style: italic; color: #64748b; margin-bottom: 14px;">
@@ -1615,7 +1615,7 @@ function renderGovernanceTab(container) {
         <span style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; background: #166534; color: #ffffff; padding: 4px 10px; border-radius: 4px;">
           Statutory Policies
         </span>
-        <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.3rem; color: #0f172a; font-weight: 800;">
+        <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.3rem; color: #0f172a; font-weight: 800;">
           Department Pedagogical &amp; Operational Policies
         </h3>
       </div>
@@ -1635,7 +1635,7 @@ function renderGovernanceTab(container) {
                 </span>
               </div>
 
-              <h4 style="margin: 0 0 6px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; font-weight: 700; color: #0f172a; line-height: 1.3;">
+              <h4 style="margin: 0 0 6px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; font-weight: 700; color: #0f172a; line-height: 1.3;">
                 ${p.title}
               </h4>
               <div style="font-size: 0.85rem; font-style: italic; color: #64748b; margin-bottom: 14px;">
@@ -1718,7 +1718,7 @@ function renderPedagogyTab(container) {
           <div style="display: inline-block; background: rgba(255,255,255,0.15); color: #93c5fd; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; padding: 3px 10px; border-radius: 20px; margin-bottom: 10px;">
             Evidence-Informed Practice &bull; Teacher Research Hub
           </div>
-          <h2 style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.85rem; margin: 0 0 8px 0; font-weight: 800; line-height: 1.2;">
+          <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.85rem; margin: 0 0 8px 0; font-weight: 800; line-height: 1.2;">
             The Pedagogical Research &amp; Disciplinary Evidence Hub
           </h2>
           <p style="margin: 0; max-width: 820px; font-size: 0.95rem; line-height: 1.6; color: #e2e8f0;">
@@ -1803,7 +1803,7 @@ function renderPedagogyTab(container) {
                     &bull; ${b.affiliation}
                   </span>
                 </div>
-                <h3 style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 4px 0; line-height: 1.3;">
+                <h3 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.35rem; font-weight: 800; color: #0f172a; margin: 0 0 4px 0; line-height: 1.3;">
                   ${b.title}
                 </h3>
                 <div style="font-size: 0.88rem; font-style: italic; color: #64748b;">
@@ -1923,7 +1923,7 @@ function renderCurriculumTab(container) {
             <span style="font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #1e3a8a; background: #eff6ff; padding: 3px 10px; border-radius: 4px; border: 1px solid #bfdbfe;">
               Interactive Syllabus Explorer
             </span>
-            <h3 style="margin: 6px 0 2px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.4rem; color: #0f172a; font-weight: 800;">
+            <h3 style="margin: 6px 0 2px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.4rem; color: #0f172a; font-weight: 800;">
               Disciplinary Schemes of Work Explorer (KS2 &amp; KS3)
             </h3>
             <p style="margin: 0; font-size: 0.88rem; color: #64748b;">
@@ -1961,7 +1961,7 @@ function renderCurriculumTab(container) {
                 ${enquiries.length} Enquiries &bull; ${enquiries.length * 2} Hours Curriculum Time
               </span>
             </div>
-            <h4 style="margin: 0 0 6px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; color: #0f172a; font-weight: 800;">
+            <h4 style="margin: 0 0 6px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; color: #0f172a; font-weight: 800;">
               ${currentTitle}
             </h4>
             ${currentSubtitle ? `<div style="font-size: 0.88rem; color: #475569; font-style: italic; margin-bottom: 8px;">${currentSubtitle}</div>` : ''}

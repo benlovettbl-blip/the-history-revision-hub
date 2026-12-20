@@ -1,8 +1,13 @@
 import { formatMultiPartExamStemHtml } from './engine/exam_stem_formatter.js';
 import { getNormalizedExamQuestions } from './engine/exam_practice_adapter.js';
 import { resolvePdfUrl } from './engine/assets.js';
+import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 
 export function getStructureStrip(questionObj, marks, unitId = '') {
+  return formatExamCopyForViewer(_getStructureStripRaw(questionObj, marks, unitId));
+}
+
+function _getStructureStripRaw(questionObj, marks, unitId = '') {
   const qText =
     (questionObj && (questionObj.question || questionObj.question_text || questionObj.text)) || '';
   const qType = (questionObj && (questionObj.type || '')).toLowerCase();
@@ -682,14 +687,14 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
         }
       </style>
       <div class="epz-wrapper" style="max-width: 900px; margin: 0 auto; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.4); border-radius: 20px; padding: 40px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); animation: slideUpFade 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards; position: relative;">
-        <h2 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: #1e3a8a; margin-top: 0; margin-bottom: 30px;"><i class="fa-solid fa-pen-nib" style="color: #3b82f6;"></i> Unit Assessments</h2>
+        <h2 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 2.5rem; color: #1e3a8a; margin-top: 0; margin-bottom: 30px;"><i class="fa-solid fa-pen-nib" style="color: #3b82f6;"></i> Unit Assessments</h2>
         ${unitData.id === 'great_war' || window.currentUnitId === 'great_war'
         ? `
         <div style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); border-radius: 14px; padding: 24px; color: #ffffff; margin-bottom: 24px; border: 1.5px solid #3b82f6; box-shadow: 0 10px 25px -5px rgba(30, 58, 138, 0.3);">
           <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 15px;">
             <div>
               <span style="background: #3b82f6; color: white; padding: 3px 10px; border-radius: 12px; font-size: 0.75rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Featured Formal Assessment</span>
-              <h3 style="margin: 8px 0 6px 0; color: #ffffff; font-size: 1.45rem; font-family: 'Playfair Display', serif;">Summative Assessment: "Why did war break out in 1914?"</h3>
+              <h3 style="margin: 8px 0 6px 0; color: #ffffff; font-size: 1.45rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">Summative Assessment: "Why did war break out in 1914?"</h3>
               <p style="margin: 0 0 12px 0; color: #cbd5e1; font-size: 0.92rem; line-height: 1.45; max-width: 650px;">
                 <strong>Duration &amp; Tariff:</strong> 30 Minutes &bull; 12 Marks<br>
                 <strong>Format:</strong> 3 developed PEEL paragraphs choosing from the 4 key factors. You are permitted 1 single sheet of A4 revision notes (bullet points, mind maps, statistics, and dates only).
@@ -777,7 +782,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
         overflow: hidden;
       }
       .epz-title {
-        font-family: 'Playfair Display', serif;
+        font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
         font-size: 1.9rem;
         background: linear-gradient(135deg, #1e3a8a 0%, #4f46e5 100%);
         -webkit-background-clip: text;
@@ -983,7 +988,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
           </div>
         </div>
 
-        <h2 id="epz-q-text" style="font-family: 'Playfair Display', serif; font-size: 2.2rem; color: #0f172a; margin-top: 0; line-height: 1.3; font-weight: 700;"></h2>
+        <h2 id="epz-q-text" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 2.2rem; color: #0f172a; margin-top: 0; line-height: 1.3; font-weight: 700;"></h2>
         <div id="epz-q-stimulus" style="font-size: 1.2rem; color: #475569; margin-top: 20px; font-style: italic; background: rgba(255,255,255,0.7); padding: 15px; border-radius: 8px; border-left: 4px solid #cbd5e1;"></div>
         
         <div id="epz-q-images" style="display: none; margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px;"></div>

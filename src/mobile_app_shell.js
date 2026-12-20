@@ -1369,7 +1369,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
             isGcseCourseId(lastLesson.unitId)
               ? `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escapeHtml(lastLesson.unitId)}', { lessonIndex: ${Number(lastLesson.lessonIndex || 0)} })" title="Start a 10-minute guided revision on this topic">
                   <i class="fa-solid fa-bolt" style="color: #2563eb;"></i>
-                  <span>10m Revise</span>
+                  <span>10-Min Revision</span>
                 </button>`
               : `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('blitz')" title="Quick practice questions">
                   <i class="fa-solid fa-bolt" style="color: #d97706;"></i>
@@ -1626,7 +1626,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
           showExamQuickChip
             ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('revise')">
                 <i class="fa-solid fa-stopwatch" style="color:#2563eb;"></i>
-                <span>10-Min Quiz &amp; Exam Q</span>
+                <span>10-Min Revision</span>
               </button>`
             : ''
         }

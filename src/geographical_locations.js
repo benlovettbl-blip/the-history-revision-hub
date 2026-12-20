@@ -339,7 +339,7 @@ export function initGeographicalLocationsTask(container, locationsData) {
                 <div class="premium-banner-overlay-2" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.45; mix-blend-mode: multiply; z-index: 3; background: ${bannerData.gradient};"></div>
                 <div class="premium-banner-glow" style="position: absolute; bottom: -50px; right: -50px; width: 300px; height: 300px; filter: blur(40px); z-index: 3; opacity: 0.6; border-radius: 50%; background: radial-gradient(circle, ${bannerData.border} 0%, transparent 70%);"></div>
                 <div class="premium-banner-content" style="position: relative; z-index: 4; padding-left: 20px; border-left: 6px solid ${bannerData.border};">
-                  <h3 class="premium-banner-title" style="margin: 0; color: #ffffff; font-size: 2rem; font-weight: 700; font-family: 'Playfair Display', serif; text-shadow: 0px 4px 12px rgba(0,0,0,0.8);">${bannerData.title}</h3>
+                  <h3 class="premium-banner-title" style="margin: 0; color: #ffffff; font-size: 2rem; font-weight: 700; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); text-shadow: 0px 4px 12px rgba(0,0,0,0.8);">${bannerData.title}</h3>
                   <p class="premium-banner-enquiry" style="margin: 8px 0 0 0; color: #f8fafc; font-size: 1.05rem; font-style: italic; max-width: 800px; font-weight: 300; text-shadow: 0px 2px 8px rgba(0,0,0,0.8);">${bannerData.enquiry}</p>
                 </div>
               </div>

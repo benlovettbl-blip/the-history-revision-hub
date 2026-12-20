@@ -14,6 +14,8 @@
 import { getLessonMockQuestions } from './mock_exam_bank_data.js';
 import { getLessonTierCapCallout } from './examiner_cap_rules.js';
 import { formatMultiPartExamStemHtml } from './exam_stem_formatter.js';
+import { formatExamCopyForViewer } from '../utils/pupil_exam_copy.js';
+import { isStaffModeActive } from '../data/unit_resources_catalog.js';
 
 // Timer tracking state keyed by question id
 if (typeof window !== 'undefined') {
@@ -985,7 +987,7 @@ export function initLessonExamPractice(unitId, lesson) {
 
         <!-- Main Question Display -->
         <div style="max-width: ${hasSourceExtract ? '1380px' : '1060px'}; margin: 0 auto; width: 100%;">
-          <div style="font-family: 'Playfair Display', Georgia, serif; font-size: ${hasSourceExtract ? 'clamp(1.18rem, 1.9vw, 1.5rem)' : 'clamp(1.45rem, 2.8vw, 2.05rem)'}; font-weight: 700; color: #0f172a; line-height: 1.35; margin-bottom: ${hasSourceExtract ? '10px' : '18px'};">
+          <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: ${hasSourceExtract ? 'clamp(1.18rem, 1.9vw, 1.5rem)' : 'clamp(1.45rem, 2.8vw, 2.05rem)'}; font-weight: 700; color: #0f172a; line-height: 1.35; margin-bottom: ${hasSourceExtract ? '10px' : '18px'};">
             ${cleanProjectorStem}
           </div>
 
@@ -1203,7 +1205,7 @@ export function renderLevel2ExaminerCapCalloutHTML(opts = {}) {
   if (!capText) return '';
   return `
     <p class="examiner-cap-callout" style="margin: 10px 0 0 0; padding: 7px 11px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 0 5px 5px 0; font-size: 0.83rem; line-height: 1.45; color: #9f1239;">
-      <i class="fa-solid fa-triangle-exclamation" style="margin-right: 5px; color: #e11d48;"></i><strong>Examiner Cap:</strong> ${escapeCapHtml(capText)}
+      <i class="fa-solid fa-triangle-exclamation" style="margin-right: 5px; color: #e11d48;"></i><strong>${isStaffModeActive() ? 'Examiner Cap:' : 'Watch Out:'}</strong> ${escapeCapHtml(formatExamCopyForViewer(capText))}
     </p>
   `;
 }

@@ -1015,7 +1015,7 @@ export function initEventDelegation() {
                   <span class="video-shelf-pathway-pill" style="flex-shrink: 0; background: #dc2626; color: #ffffff; padding: 3px 9px; border-radius: 4px; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase;">
                     <i class="${icon}"></i> ${pathway}
                   </span>
-                  <span class="video-theater-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 700; color: #f8fafc; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${title}</span>
+                  <span class="video-theater-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.05rem; font-weight: 700; color: #f8fafc; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">${title}</span>
                   ${duration ? `<span class="video-shelf-duration-badge" style="flex-shrink: 0; font-size: 0.76rem; color: #94a3b8; background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 12px;"><i class="fa-solid fa-clock"></i> ${duration}</span>` : ''}
                 </div>
                 <div class="video-theater-controls" style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">

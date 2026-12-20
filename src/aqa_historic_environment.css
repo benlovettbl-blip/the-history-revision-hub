@@ -59,7 +59,7 @@
 
 .aqa-he-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.42rem;
   font-weight: 800;
   line-height: 1.2;
@@ -473,7 +473,7 @@
 
 .aqa-he-stop-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.2rem;
   font-weight: 800;
   color: var(--he-ink);
@@ -1496,7 +1496,7 @@
 
 .aqa-he-cinema-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.15rem, 2vw, 1.45rem);
   font-weight: 700;
   color: #ffffff;

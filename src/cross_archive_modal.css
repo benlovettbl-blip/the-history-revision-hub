@@ -93,7 +93,7 @@ dialog.hh-xarch-dialog::backdrop {
 
 .hh-xarch-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.08rem, 2vw, 1.38rem);
   font-weight: 700;
   line-height: 1.25;
@@ -529,7 +529,7 @@ dialog.hh-xarch-dialog::backdrop {
 
 .hh-xarch-source-heading {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.02rem;
   font-weight: 700;
   line-height: 1.3;
@@ -986,7 +986,7 @@ dialog.hh-xarch-dialog::backdrop {
 
 .hh-xarch-voices-card h2 {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.12rem;
   color: #0f172a;
 }

@@ -734,7 +734,7 @@ function renderWitnessStationHtml(src, sIdx, unitId, isDepth) {
         ${src.time_gap_label ? `<span style="background:#ffffff;border:1px solid #cbd5e1;color:#334155;font-size:0.76rem;font-weight:700;padding:3px 10px;border-radius:999px;"><i class="fa-solid fa-hourglass-half" style="color:#b45309;margin-right:4px;"></i>${esc(src.time_gap_label)}</span>` : ''}
       </div>
 
-      <h4 style="margin:0 0 6px 0;font-family:'Playfair Display',serif;font-size:1.12rem;color:#0f172a;">
+      <h4 style="margin:0 0 6px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.12rem;color:#0f172a;">
         ${esc(src.citation || src.title || `Source ${sIdx + 1}`)}
       </h4>
 
@@ -911,7 +911,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
           </div>
 
           <div style="font-size:0.86rem;font-weight:700;color:#fed7aa;margin-bottom:4px;text-shadow:0 1px 4px rgba(0,0,0,0.8);">${esc(lesson.title || '')}</div>
-          <h1 style="margin:0;font-family:'Playfair Display',serif;font-size:clamp(1.38rem,3.2vw,1.95rem);line-height:1.24;color:#ffffff;font-weight:800;text-shadow:0 2px 8px rgba(0,0,0,0.8);">
+          <h1 style="margin:0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:clamp(1.38rem,3.2vw,1.95rem);line-height:1.24;color:#ffffff;font-weight:800;text-shadow:0 2px 8px rgba(0,0,0,0.8);">
             ${esc(lesson.enquiry || lesson.enquiry_question || lesson.title || '')}
           </h1>
           ${
@@ -1071,7 +1071,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
                       ? `<span class="ocr-theme-pill" style="background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:6px;display:inline-flex;align-items:center;gap:4px;"><i class="fa-solid fa-layer-group" style="font-size:0.64rem;"></i> ${esc(beatTheme)}</span>`
                       : ''
                   }
-                  <h2 style="margin:0;font-family:'Playfair Display',serif;font-size:1.18rem;color:#0f172a;font-weight:800;">
+                  <h2 style="margin:0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.18rem;color:#0f172a;font-weight:800;">
                     ${esc(block.title || stg.title || `Stage ${beatNum}`)}
                   </h2>
                 </div>
@@ -1280,7 +1280,7 @@ if (typeof window !== 'undefined') {
             <div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#fed7aa;margin-bottom:3px;">
               ★ Prescribed Set Text • Full Scene-by-Scene Modern English
             </div>
-            <h3 style="margin:0;font-family:'Playfair Display',serif;font-size:1.24rem;color:#ffffff;">${esc(src.citation || src.title || 'Set Text')}</h3>
+            <h3 style="margin:0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.24rem;color:#ffffff;">${esc(src.citation || src.title || 'Set Text')}</h3>
           </div>
           <button type="button" id="ocr-focused-close" style="background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.35);color:#ffffff;padding:7px 14px;border-radius:8px;font-weight:800;font-size:0.84rem;cursor:pointer;">✕ Close</button>
         </div>
@@ -1338,7 +1338,7 @@ if (typeof window !== 'undefined') {
     modal.innerHTML = `
       <div style="background:#ffffff;border-radius:16px;max-width:960px;width:100%;padding:20px 22px;box-shadow:0 24px 60px rgba(0,0,0,0.45);">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
-          <h3 style="margin:0;font-family:'Playfair Display',serif;font-size:1.25rem;color:#0f172a;">${esc(title)}</h3>
+          <h3 style="margin:0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.25rem;color:#0f172a;">${esc(title)}</h3>
           <button type="button" onclick="document.getElementById('ocr-diagram-zoom-modal')?.remove()" style="background:#0f172a;color:#ffffff;border:none;border-radius:8px;padding:7px 14px;font-weight:800;font-size:0.84rem;cursor:pointer;">✕ Close</button>
         </div>
         <div style="width:100%;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;">${srcEl.innerHTML}</div>

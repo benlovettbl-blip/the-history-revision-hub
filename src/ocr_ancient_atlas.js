@@ -751,7 +751,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
       <div style="background:linear-gradient(135deg,#431407 0%,#7c2d12 55%,#9a3412 100%);color:#ffffff;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;flex-shrink:0;">
         <div>
           <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fed7aa;">Interactive Classical World Atlas • Physical Terrain (No Modern Borders)</div>
-          <h3 style="margin:2px 0 0 0;font-family:'Playfair Display',serif;font-size:1.28rem;color:#ffffff;">${escHtml(cfg.title)}</h3>
+          <h3 style="margin:2px 0 0 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.28rem;color:#ffffff;">${escHtml(cfg.title)}</h3>
         </div>
         <button type="button" id="ocr-atlas-close" style="background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.35);color:#ffffff;padding:7px 14px;border-radius:8px;font-weight:800;font-size:0.84rem;cursor:pointer;">✕ Close</button>
       </div>

@@ -44,6 +44,7 @@ import {
   resolveBoardStructureGuide,
 } from './stage5_board_configs.js';
 import { resolveStage5QuestionStimulus } from './stage5_stimulus_resolver.js';
+import { formatExamCopyForViewer } from '../utils/pupil_exam_copy.js';
 
 function escHtml(str) {
   return String(str ?? '')
@@ -138,9 +139,10 @@ export function ensureStage5WindowControllers() {
       document.getElementById('ocr-toggle-ao-colours-btn');
     if (btn) {
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      const staffAo = isStaffModeActive();
       btn.innerHTML = on
-        ? '<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> <span>Hide AO Breakdown</span>'
-        : '<i class="fa-solid fa-palette" aria-hidden="true"></i> <span>AO1/AO2/AO3 Key</span>';
+        ? `<i class="fa-solid fa-eye-slash" aria-hidden="true"></i> <span>${staffAo ? 'Hide AO Breakdown' : 'Hide Colour Key'}</span>`
+        : `<i class="fa-solid fa-palette" aria-hidden="true"></i> <span>${staffAo ? 'AO1/AO2/AO3 Key' : 'Colour-Code Parts'}</span>`;
     }
   };
 
@@ -294,13 +296,13 @@ function renderStage5PlanningDrawer(q, qUid, unitId, boardConfig) {
               .map(
                 (st) => `
                 <div class="hh-s5-step-row">
-                  <span class="hh-s5-step-tag">${escHtml(st.tag)}</span>
-                  <div class="hh-s5-step-body">${escHtml(st.text)}</div>
+                  <span class="hh-s5-step-tag">${escHtml(!isStaffModeActive() && /^AO[1-4]$/i.test(String(st.tag || '').trim()) ? (String(st.tag).toUpperCase() === 'AO1' ? 'Facts' : String(st.tag).toUpperCase() === 'AO2' ? 'Why' : String(st.tag).toUpperCase() === 'AO3' ? 'Source' : 'View') : st.tag)}</span>
+                  <div class="hh-s5-step-body">${escHtml(formatExamCopyForViewer(st.text))}</div>
                 </div>`,
               )
               .join('')}
           </div>
-          ${fallbackGuide.rule ? `<div class="hh-s5-rule-note"><i class="fa-solid fa-compass" aria-hidden="true"></i> <strong>Examiner Rule:</strong> ${escHtml(fallbackGuide.rule)}</div>` : ''}
+          ${fallbackGuide.rule ? `<div class="hh-s5-rule-note"><i class="fa-solid fa-compass" aria-hidden="true"></i> <strong>${isStaffModeActive() ? 'Examiner Rule:' : 'Key Tip:'}</strong> ${escHtml(formatExamCopyForViewer(fallbackGuide.rule))}</div>` : ''}
         </div>`
       : '';
 
@@ -860,12 +862,13 @@ export function renderStage5ExamSection(ctx = {}) {
   const totalCoreCount = coreQuestions.length + unifiedMapStripItems.length;
   const headingId = `hh-s5-heading-${String(lesson.id || currentIndex).replace(/[^a-zA-Z0-9_-]/g, '_')}`;
 
+  const staffAoActive = isStaffModeActive();
   const ocrHeaderExtrasHtml = boardConfig.features.greenQuoteHighlight
     ? `<span class="hh-s5-ocr-quote-key">Green = “Direct Source Quote / Artefact”</span>
        ${
          boardConfig.features.aoBreakdownToggle
            ? `<button type="button" id="ocr-toggle-ao-colours-btn" class="hh-s5-header-btn" aria-pressed="false" onclick="window.ocrToggleAoBreakdown && window.ocrToggleAoBreakdown(this)">
-               <i class="fa-solid fa-palette" aria-hidden="true"></i> <span>AO1/AO2/AO3 Key</span>
+               <i class="fa-solid fa-palette" aria-hidden="true"></i> <span>${staffAoActive ? 'AO1/AO2/AO3 Key' : 'Colour-Code Parts'}</span>
              </button>`
            : ''
        }`
@@ -880,10 +883,10 @@ export function renderStage5ExamSection(ctx = {}) {
 
   const ocrAoLegendHtml = boardConfig.features.aoBreakdownToggle
     ? `<div class="ocr-ao-legend hh-s5-ao-legend">
-        <strong>AO Colour Key:</strong>
-        <span style="background:#dcfce7;color:#065f46;border:1px solid #86efac;padding:2px 8px;border-radius:5px;font-weight:700;">Green = Source Quotes / Artefacts (AO3)</span>
-        <span style="background:#dbeafe;color:#1e3a8a;padding:2px 8px;border-radius:5px;font-weight:700;">Blue = Own Historical Knowledge (AO1)</span>
-        <span style="background:#fef3c7;color:#92400e;padding:2px 8px;border-radius:5px;font-weight:700;">Amber = Explanation &amp; Verdict (AO2)</span>
+        <strong>${staffAoActive ? 'AO Colour Key:' : 'Colour Key:'}</strong>
+        <span style="background:#dcfce7;color:#065f46;border:1px solid #86efac;padding:2px 8px;border-radius:5px;font-weight:700;">${staffAoActive ? 'Green = Source Quotes / Artefacts (AO3)' : 'Green = Sources &amp; Quotes'}</span>
+        <span style="background:#dbeafe;color:#1e3a8a;padding:2px 8px;border-radius:5px;font-weight:700;">${staffAoActive ? 'Blue = Own Historical Knowledge (AO1)' : 'Blue = Own Knowledge'}</span>
+        <span style="background:#fef3c7;color:#92400e;padding:2px 8px;border-radius:5px;font-weight:700;">${staffAoActive ? 'Amber = Explanation &amp; Verdict (AO2)' : 'Amber = Judgement &amp; Verdict'}</span>
       </div>`
     : '';
 

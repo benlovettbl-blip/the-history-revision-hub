@@ -65,7 +65,7 @@ export function renderCompetitionsView() {
         margin-bottom: 8px;
       }
       .prospectus-masthead-title {
-        font-family: "Playfair Display", Georgia, serif;
+        font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
         font-size: 2.2rem;
         font-weight: 700;
         margin: 0 0 12px 0;
@@ -136,7 +136,7 @@ export function renderCompetitionsView() {
         margin-bottom: 6px;
       }
       .prospectus-title {
-        font-family: "Playfair Display", Georgia, serif;
+        font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
         font-size: 1.7rem;
         font-weight: 700;
         color: #0f172a;

@@ -89,7 +89,7 @@ dialog.hh-hcut-dialog::backdrop {
 
 .hh-hcut-title {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.1rem, 2vw, 1.42rem);
   font-weight: 700;
   line-height: 1.25;
@@ -339,7 +339,7 @@ dialog.hh-hcut-dialog::backdrop {
 
 .hh-hcut-view-heading {
   margin: 0 0 6px;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1rem;
   font-weight: 700;
   color: #0f172a;

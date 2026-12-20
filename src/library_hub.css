@@ -46,7 +46,7 @@
 
 .hh-lib-masthead h1 {
   margin: 0 0 6px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: clamp(1.6rem, 1.3rem + 1vw, 2.08rem);
   font-weight: 900;
   letter-spacing: -0.01em;
@@ -258,7 +258,7 @@
 
 .hh-lib-era-head h2 {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.32rem;
   font-weight: 800;
   color: #0f172a;
@@ -366,7 +366,7 @@
 
 .hh-lib-shelf-body h3 {
   margin: 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.05rem;
   font-weight: 800;
   color: #0f172a;
@@ -599,7 +599,7 @@
 
 .hh-lib-tl-info h3 {
   margin: 0 0 4px 0;
-  font-family: 'Playfair Display', Georgia, serif;
+  font-family: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   font-size: 1.06rem;
   font-weight: 800;
   color: #0f172a;

@@ -27,6 +27,7 @@ import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
 import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
 import { UNITS_WITH_OVERTURES, SOLEMN_ATROCITY_UNITS } from './engine/source_tour_engine.js';
 import { isPeopleStudioV2Unit } from './people_v2_data.js';
+import { formatExamCopyForViewer } from './utils/pupil_exam_copy.js';
 import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -568,7 +569,7 @@ export function renderDashboard() {
         <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
           <div style="flex-grow: 1; min-width: 0;">
             <span class="hh-card-inline-stage-tag" data-badge="${badgeText.replace(/"/g, '&quot;')}" aria-hidden="true" style="background: ${cardBadgeBg};"></span>
-            <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: 'Playfair Display', serif; min-height: 2.5em;" title="${displayTitle}">${displayTitle}</h4>
+            <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); min-height: 2.5em;" title="${displayTitle}">${displayTitle}</h4>
             <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="${displayEnquiry}">"${displayEnquiry}"</p>
           </div>
           <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
@@ -600,7 +601,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <span style="background: #fef3c7; color: #92400e; border: 1px solid #fde68a; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Edexcel GCSE &bull; 1HI0</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               Edexcel GCSE History (Papers 1&ndash;3)
             </h3>
           </div>
@@ -627,7 +628,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <span style="background: #f3e8ff; color: #6b21a8; border: 1px solid #d8b4fe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">AQA GCSE &bull; 8145</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               AQA GCSE History (Papers 1 &amp; 2)
             </h3>
           </div>
@@ -654,7 +655,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <span style="background: #ffedd5; color: #9a3412; border: 1px solid #fdba74; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">OCR GCSE &bull; J198</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               OCR GCSE Ancient History (Components 1 &amp; 2)
             </h3>
           </div>
@@ -681,7 +682,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <span style="background: #ccfbf1; color: #0f766e; border: 1px solid #5eead4; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Cambridge IGCSE &bull; 0470 / 0977</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               Cambridge IGCSE History (2027–2029 Syllabus)
             </h3>
           </div>
@@ -708,7 +709,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
             <span style="background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Edexcel IGCSE &bull; 4HI1</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               Pearson Edexcel International GCSE History (4HI1 &bull; 2027–2029)
             </h3>
           </div>
@@ -739,7 +740,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px;">
             <span style="background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 3</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               Medieval, Early Modern &amp; Modern World
             </h3>
           </div>
@@ -773,7 +774,7 @@ export function renderDashboard() {
           <div class="module-card-body" style="position: relative; z-index: 2; padding: 0; flex-grow: 1; display: flex; flex-direction: column; min-width: 0;">
             <div style="flex-grow: 1; min-width: 0;">
               <span class="hh-card-inline-stage-tag" data-badge="KS3 • Statutory Local Study" aria-hidden="true" style="background: rgba(17, 94, 89, 0.95);"></span>
-              <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: 'Playfair Display', serif; min-height: 2.5em;" title="Local History Detective Toolkit &amp; Regional Packs">Local History Detective Toolkit &amp; Regional Packs</h4>
+              <h4 style="margin: 0 0 5px 0; font-size: 0.94rem; font-weight: 700; line-height: 1.25; color: var(--text-main, #0f172a); font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); min-height: 2.5em;" title="Local History Detective Toolkit &amp; Regional Packs">Local History Detective Toolkit &amp; Regional Packs</h4>
               <p style="margin: 0; font-size: 0.77rem; line-height: 1.38; color: var(--text-muted, #64748b); font-style: italic; min-height: 4.15em;" title="How can place-names, historic OS maps, census records, and war memorials unlock the history on our own doorstep?">&ldquo;How can place-names, historic OS maps, census records, and war memorials unlock the history on our own doorstep?&rdquo;</p>
             </div>
             <div class="module-card-footer" style="margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border-glass, #e2e8f0); display: flex; align-items: center; justify-content: space-between; font-size: 0.74rem; position: relative; z-index: 2;">
@@ -845,7 +846,7 @@ export function renderDashboard() {
         <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
           <div style="display: flex; align-items: center; gap: 10px;">
             <span style="background: #e0e7ff; color: #3730a3; border: 1px solid #c7d2fe; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 2</span>
-            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
               Primary History Enquiries
             </h3>
           </div>
@@ -1974,13 +1975,13 @@ export function renderInteractiveQuiz() {
         <div style="display: flex; align-items: center; gap: 12px;">
           <i class="fa-solid fa-puzzle-piece" style="color: #94a3b8; font-size: 1.3rem;"></i>
           <div>
-            <strong style="color: #ffffff; font-size: 0.92rem; display: block;">Practice Challenges</strong>
+            <strong style="color: #ffffff; font-size: 0.92rem; display: block;">Games</strong>
             <span style="color: #cbd5e1; font-size: 0.8rem;">Play Siege Defence, Examiner's Red Pen, Domino Chain, Timeline Blitz, Connections Wall, 60s Boss Sprint &amp; Archive Detective.</span>
           </div>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
           <button type="button" onclick="if(window.launchUnitArcade){window.launchUnitArcade('${unitId}', 'all', 'lobby');}else if(window.switchView){window.switchView('arcade', '${unitId}');}" style="background: #2563eb; color: #ffffff; font-weight: 800; border-radius: 7px; padding: 8px 15px; font-size: 0.82rem; border: 1px solid #60a5fa; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
-            <i class="fa-solid fa-puzzle-piece"></i> Open Practice Challenges
+            <i class="fa-solid fa-puzzle-piece"></i> Open Games
           </button>
         </div>
       </div>
@@ -3743,11 +3744,11 @@ function getHubTimingStrategyRows(unitId) {
       const isLast = idx === rows.length - 1;
       const borderStyle = isLast ? '' : 'border-bottom: 1px solid #1f2937;';
       return `<tr style="${borderStyle}">
-        <td style="padding: 8px 12px; font-weight: 800; color: #38bdf8;">${row.tariff}</td>
-        <td style="padding: 8px 12px; color: #e5e7eb;">${row.type}</td>
+        <td style="padding: 8px 12px; font-weight: 800; color: #38bdf8;">${formatExamCopyForViewer(row.tariff)}</td>
+        <td style="padding: 8px 12px; color: #e5e7eb;">${formatExamCopyForViewer(row.type)}</td>
         <td style="padding: 8px 12px; font-weight: 700; color: #facc15;">${row.totalTime}</td>
-        <td style="padding: 8px 12px; color: #9ca3af;">${row.planSplit}</td>
-        <td style="padding: 8px 12px; color: #d1d5db;">${row.writeSplit}</td>
+        <td style="padding: 8px 12px; color: #9ca3af;">${formatExamCopyForViewer(row.planSplit)}</td>
+        <td style="padding: 8px 12px; color: #d1d5db;">${formatExamCopyForViewer(row.writeSplit)}</td>
         <td style="padding: 8px 12px; text-align: right;">
           <button type="button" onclick="window.setHubExamClockMinutes(${row.actionMins}, '${row.actionLabel}')" style="background: #111827; color: #38bdf8; border: 1px solid #0284c7; padding: 4px 8px; border-radius: 3px; font-weight: 700; font-size: 0.72rem; cursor: pointer;">⏱ Time (${row.actionMins}m)</button>
         </td>
@@ -4940,7 +4941,7 @@ export async function renderReadingView(options = {}) {
       container.innerHTML = `
         <div style="max-width: 780px; margin: 40px auto; padding: 28px; background: #ffffff; border: 1.5px solid #cbd5e1; border-radius: 12px; text-align: center; font-family: 'Inter', sans-serif; box-shadow: 0 4px 16px rgba(15,23,42,0.06);">
           <div style="font-size: 0.78rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #0284c7; margin-bottom: 8px;">Key Stage 2 &amp; Key Stage 3 Feature</div>
-          <h2 style="margin: 0 0 10px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.45rem; color: #0f172a;">Guided Reading is Reserved for KS2 &amp; KS3 Units</h2>
+          <h2 style="margin: 0 0 10px 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.45rem; color: #0f172a;">Guided Reading is Reserved for KS2 &amp; KS3 Units</h2>
           <p style="margin: 0 0 18px 0; color: #475569; font-size: 0.94rem; line-height: 1.6;">GCSE courses already include full 28-page Master Classroom Textbooks, Visual Story Sheets, and Primary Source / Interpretation banks inside every lesson.</p>
           <button type="button" onclick="window.switchView && window.switchView('lessons', '${unitId}')" style="background: #2563eb; color: #ffffff; border: none; font-weight: 700; font-size: 0.88rem; padding: 10px 18px; border-radius: 8px; cursor: pointer;">Back to GCSE Lessons</button>
         </div>

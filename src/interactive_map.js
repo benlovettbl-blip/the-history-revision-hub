@@ -46,7 +46,7 @@ export function initInteractiveMap(container, task) {
 
   container.innerHTML = `
     <div class="interactive-map-wrapper" style="background: #f8fafc; padding: 25px; border-radius: 12px; border: 1px solid #cbd5e1; margin-top: 20px;">
-      <h3 style="margin-top: 0; color: #0f172a; font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 15px;"><i class="fa-solid fa-map" style="color: #3b82f6; margin-right: 10px;"></i> Interactive Map</h3>
+      <h3 style="margin-top: 0; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.4rem; margin-bottom: 15px;"><i class="fa-solid fa-map" style="color: #3b82f6; margin-right: 10px;"></i> Interactive Map</h3>
       ${instructionsHtml}
       ${tabsHtml}
       ${contentHtml}

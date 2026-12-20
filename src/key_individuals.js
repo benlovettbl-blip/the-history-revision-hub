@@ -453,7 +453,7 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
           <span class="archival-meta-tag" style="background: ${badgeBg}; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">
             <i class="fa-solid ${badgeIcon}" style="margin-right: 3px;"></i>${summaryTag}
           </span>
-          <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
+          <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
             ${person.name}${dateLabel ? ` (${dateLabel})` : ''}${anchorSubtext}
           </span>
           ${buildEntityPronounceBtnHTML(person, true)}
@@ -474,7 +474,7 @@ export function generateKeyIndividualEmbedHTML(person, anchorTitle = null) {
               ${dateLabel ? `<span style="font-size: 0.8rem; color: #64748b; font-weight: 600;">(${dateLabel})</span>` : ''}
             </div>
             <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">
-              <h3 style="margin: 0; color: #0f172a; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; font-weight: 700; line-height: 1.3;">
+              <h3 style="margin: 0; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; font-weight: 700; line-height: 1.3;">
                 ${person.name}
               </h3>
               ${buildEntityPronounceBtnHTML(person, false)}
@@ -574,7 +574,7 @@ export function generateKeyIndividualCardHTML(person) {
     const initials = deriveMonogramInitials(person.name);
     frontImgHtml = `<div class="kf-monogram" style="width: 100%; height: 276px; background: radial-gradient(circle at 50% 42%, #1e293b 0%, #0f172a 100%); display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--border-glass, #e2e8f0); border-radius: 11px 11px 0 0; overflow: hidden; flex-direction: column; gap: 14px; padding: 20px; box-sizing: border-box;">
       <div style="width: 108px; height: 108px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #991b1b 0%, #7f1d1d 65%, #450a0a 100%); border: 3px solid #d97706; box-shadow: 0 8px 24px rgba(0,0,0,0.45), inset 0 0 0 4px rgba(251, 191, 36, 0.28); display: flex; align-items: center; justify-content: center;">
-        <span style="font-family: 'Playfair Display', Georgia, serif; font-size: 2.15rem; font-weight: 800; color: #fef3c7; letter-spacing: 0.06em; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">${initials}</span>
+        <span style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 2.15rem; font-weight: 800; color: #fef3c7; letter-spacing: 0.06em; text-shadow: 0 2px 4px rgba(0,0,0,0.5);">${initials}</span>
       </div>
       <div style="text-align: center;">
         <div style="font-size: 0.68rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #fbbf24;">Archival Biographical Record</div>
@@ -976,7 +976,7 @@ export function initKeyIndividualsTask(
     }
     .premium-banner-title {
       margin: 0; color: #ffffff; font-size: 2rem; font-weight: 700; 
-      font-family: 'Playfair Display', serif; text-shadow: 0px 4px 12px rgba(0,0,0,0.8); letter-spacing: -0.5px;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); text-shadow: 0px 4px 12px rgba(0,0,0,0.8); letter-spacing: -0.5px;
     }
     .premium-banner-enquiry {
       margin: 8px 0 0 0; color: #f8fafc; font-size: 1.05rem; font-style: italic; 

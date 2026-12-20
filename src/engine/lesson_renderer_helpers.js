@@ -14,6 +14,7 @@ import {
   formatShortChannelBadge,
 } from './video_utils.js';
 import { isStaffModeActive, UNIT_RESOURCES_CATALOG } from '../data/unit_resources_catalog.js';
+import { formatExamCopyForViewer } from '../utils/pupil_exam_copy.js';
 import { renderConsolidateStationHTML, initConsolidateStation } from './lesson_consolidate_station.js';
 import {
   renderLessonExamPracticeHTML,
@@ -819,7 +820,7 @@ export function getWbThinStripStylesHTML() {
       }
       .hh-s5-station-title {
         margin: 0;
-        font-family: 'Playfair Display', Georgia, serif;
+        font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
         font-size: 1.08rem;
         font-weight: 800;
         color: #0f172a;
@@ -1949,7 +1950,7 @@ export function renderArchivalVerseHtml(text, source = {}, options = {}) {
           if (isLastLine && closeQuote) {
             displayLine = displayLine + closeQuote;
           }
-          return `<div class="archival-verse-line" style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; line-height: 1.82; color: #1e293b; font-style: italic; padding-left: 1.6em; text-indent: -1.6em; letter-spacing: 0.01em;">${displayLine}</div>`;
+          return `<div class="archival-verse-line" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.05rem; line-height: 1.82; color: #1e293b; font-style: italic; padding-left: 1.6em; text-indent: -1.6em; letter-spacing: 0.01em;">${displayLine}</div>`;
         })
         .join('\n');
 
@@ -1959,7 +1960,7 @@ export function renderArchivalVerseHtml(text, source = {}, options = {}) {
     .join('\n\n');
 
   return `
-    <div class="archival-source-body archival-source-verse" style="width: 100%; ${maxHeightStyle} font-family: 'Playfair Display', Georgia, serif; font-style: italic; font-size: 1.05rem; line-height: 1.75; color: #1e293b; background: linear-gradient(180deg, #fffdfa 0%, #fbf8f0 100%); border-left: 4px solid #b45309; border-top: 1px solid #f1e7d8; border-right: 1px solid #f1e7d8; border-bottom: 1px solid #f1e7d8; border-radius: 6px; padding: 16px 22px; margin-bottom: 12px; position: relative; box-shadow: 0 2px 8px rgba(180, 83, 9, 0.04);">
+    <div class="archival-source-body archival-source-verse" style="width: 100%; ${maxHeightStyle} font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-style: italic; font-size: 1.05rem; line-height: 1.75; color: #1e293b; background: linear-gradient(180deg, #fffdfa 0%, #fbf8f0 100%); border-left: 4px solid #b45309; border-top: 1px solid #f1e7d8; border-right: 1px solid #f1e7d8; border-bottom: 1px solid #f1e7d8; border-radius: 6px; padding: 16px 22px; margin-bottom: 12px; position: relative; box-shadow: 0 2px 8px rgba(180, 83, 9, 0.04);">
       <div class="archival-verse-header" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1px dashed rgba(180, 83, 9, 0.22); user-select: none;">
         <span class="archival-verse-badge" style="display: inline-flex; align-items: center; gap: 6px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; font-size: 0.70rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #92400e; background: #fef3c7; border: 1px solid #fde68a; padding: 3px 9px; border-radius: 999px;">
           <i class="fa-solid fa-feather-pointed" style="color: #b45309;"></i> ${pillLabel}
@@ -2210,7 +2211,7 @@ export function getArchivalSourceDiscussionComponents(
   const promptHtml = `
     <div class="archival-source-discussion-box" style="background: #eff6ff; border: 1.5px solid #bfdbfe; border-left: 5px solid #1e40af; padding: 12px 16px; border-radius: 6px; margin-top: ${marginTop}; box-shadow: 0 2px 5px rgba(30, 58, 138, 0.06); width: 100%; box-sizing: border-box;">
       <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;">
-        <div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.02rem; color: #1e3a8a; line-height: 1.5; font-weight: 600; display: flex; align-items: flex-start; gap: 9px; flex: 1;">
+        <div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.02rem; color: #1e3a8a; line-height: 1.5; font-weight: 600; display: flex; align-items: flex-start; gap: 9px; flex: 1;">
           <span style="font-size: 1.15rem; line-height: 1.25; flex-shrink: 0;" title="Discussion Prompt">💭</span>
           <span>${formattedQ}</span>
         </div>
@@ -2795,7 +2796,7 @@ export function renderCausalDominoSpine(spine, lesson = null) {
           <div style="font-family: 'Inter', sans-serif; font-size: 0.63rem; font-weight: 700; color: #64748b; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 5px; line-height: 1.35;" title="${escSpineAttr(s.tag)} &bull; ${escSpineAttr(s.actor)}">
             ${s.tag} &bull; <strong style="color: #334155;">${s.actor}</strong>
           </div>
-          <h4 style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.98rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; line-height: 1.25; min-height: 2.4em;">
+          <h4 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.98rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; line-height: 1.25; min-height: 2.4em;">
             ${s.title}
           </h4>
 
@@ -2903,7 +2904,7 @@ export function renderCausalDominoSpine(spine, lesson = null) {
             BOARD MODE &bull; PRE-EXAM CAUSAL CONSOLIDATION
           </span>
           <div>
-            <h3 style="margin: 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; font-weight: 800; color: #ffffff;">
+            <h3 style="margin: 0; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.25rem; font-weight: 800; color: #ffffff;">
               ${spine.title}
             </h3>
             <div style="font-family: 'Inter', sans-serif; font-size: 0.76rem; color: #cbd5e1; margin-top: 2px;">
@@ -3331,7 +3332,7 @@ export function renderLessonNoteScaffold(lesson, unitId) {
             <span style="font-family: 'Inter', sans-serif; font-size: 0.66rem; font-weight: 800; color: #0284c7; background: #e0f2fe; padding: 2px 7px; border-radius: 3px; text-transform: uppercase; letter-spacing: 0.4px;">${blockBadge}</span>
           </div>
 
-          <h4 style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.02rem; font-weight: 800; color: #0f172a; margin: 0 0 8px 0; line-height: 1.3; min-height: 2.6em;">
+          <h4 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.02rem; font-weight: 800; color: #0f172a; margin: 0 0 8px 0; line-height: 1.3; min-height: 2.6em;">
             ${blockTitle}
           </h4>
 
@@ -4030,7 +4031,7 @@ export function renderLaunchpadInfographicPanelHTML(lesson, unitId, infographics
                 <span style="font-size: 0.72rem; font-weight: 800; color: #f59e0b; background: rgba(245, 158, 11, 0.15); border: 1px solid rgba(245, 158, 11, 0.4); padding: 3px 9px; border-radius: 6px; text-transform: uppercase; letter-spacing: 0.5px; display: inline-flex; align-items: center; gap: 5px; flex-shrink: 0;">
                   <i class="fa-solid ${isStorySheet ? 'fa-diagram-project' : 'fa-wand-magic-sparkles'}"></i> ${badgeLabel}
                 </span>
-                <h4 style="margin: 0; font-size: 0.96rem; font-weight: 700; color: #f8fafc; font-family: 'Playfair Display', Georgia, serif; white-space: normal; overflow-wrap: break-word;">
+                <h4 style="margin: 0; font-size: 0.96rem; font-weight: 700; color: #f8fafc; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); white-space: normal; overflow-wrap: break-word;">
                   ${mat.title}
                 </h4>
               </div>
@@ -4111,7 +4112,7 @@ export function renderLaunchpadInfographicPanelHTML(lesson, unitId, infographics
                     ${mat.aspect === 'landscape' ? 'Landscape Mat' : 'Portrait Mat'}
                   </span>
                 </div>
-                <h4 style="margin: 0 0 10px 0; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.35; font-family: 'Playfair Display', Georgia, serif;">
+                <h4 style="margin: 0 0 10px 0; font-size: 1.05rem; font-weight: 800; color: #0f172a; line-height: 1.35; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
                   ${mat.title}
                 </h4>
                 ${keyPointsList}
@@ -4143,7 +4144,7 @@ export function renderLaunchpadInfographicPanelHTML(lesson, unitId, infographics
             <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; color: #0284c7;">
               Disciplinary Visual Synthesis
             </div>
-            <h3 style="margin: 0; font-size: 1.15rem; font-weight: 800; color: #0f172a; font-family: 'Playfair Display', Georgia, serif;">
+            <h3 style="margin: 0; font-size: 1.15rem; font-weight: 800; color: #0f172a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
               ${infographics.length > 1 ? 'Visual Revision Mats' : infographics[0].title}
             </h3>
           </div>
@@ -5520,7 +5521,7 @@ export function renderBecauseButSoTaskHTML(task, lessonIndex, tIdx, unitId) {
             <i class="fa-solid fa-pen-ruler"></i>
           </div>
           <div>
-            <h4 style="margin: 0; color: #312e81; font-size: 1.15rem; font-weight: 800; font-family: 'Playfair Display', Georgia, serif;">${title}</h4>
+            <h4 style="margin: 0; color: #312e81; font-size: 1.15rem; font-weight: 800; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${title}</h4>
             <div style="font-size: 0.8rem; color: #4338ca; font-weight: 600; margin-top: 1px;">${subtitle}</div>
           </div>
         </div>
@@ -5541,7 +5542,7 @@ export function renderBecauseButSoTaskHTML(task, lessonIndex, tIdx, unitId) {
         <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #4338ca; letter-spacing: 0.5px; margin-bottom: 4px; display: flex; align-items: center; gap: 6px;">
           <i class="fa-solid fa-anchor"></i> <span>Core Historical Stem:</span>
         </div>
-        <div style="font-size: 1.05rem; font-weight: 700; color: #1e1b4b; line-height: 1.5; font-family: 'Playfair Display', Georgia, serif;">&ldquo;${stem}&rdquo;</div>
+        <div style="font-size: 1.05rem; font-weight: 700; color: #1e1b4b; line-height: 1.5; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">&ldquo;${stem}&rdquo;</div>
       </div>
 
       <!-- 3 Conjunction Expansion Cards -->
@@ -5668,7 +5669,7 @@ export function renderTextbookSpotlightDrawers(lesson) {
             <span class="archival-meta-tag" style="background: #1d4ed8; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">
               <i class="fa-solid fa-user" style="margin-right: 3px;"></i>KEY FIGURE
             </span>
-            <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
+            <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
               ${kf.name} ${kf.lifespan ? `(${kf.lifespan})` : ''}${kf.epithet ? ` &bull; ${kf.epithet}` : ''}
             </span>
           </div>
@@ -5727,7 +5728,7 @@ export function renderTextbookSpotlightDrawers(lesson) {
             <span class="archival-meta-tag" style="background: #b45309; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">
               <i class="fa-solid fa-lightbulb" style="margin-right: 3px;"></i>CONCEPT SPOTLIGHT
             </span>
-            <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
+            <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
               ${cs.title}${cs.category ? ` &bull; ${cs.category}` : ''}
             </span>
           </div>
@@ -5771,7 +5772,7 @@ export function renderTextbookSpotlightDrawers(lesson) {
             <span class="archival-meta-tag" style="background: #475569; color: #ffffff; padding: 2px 6px; border-radius: 3px; font-size: 0.62rem; font-weight: 800; letter-spacing: 0.4px; line-height: 1.2; white-space: nowrap; flex-shrink: 0;">
               <i class="fa-solid fa-scroll" style="margin-right: 3px;"></i>ARCHIVAL DISPATCH
             </span>
-            <span class="archival-drawer-title" style="font-family: 'Playfair Display', Georgia, serif; font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
+            <span class="archival-drawer-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 0.84rem; color: #1e293b; font-weight: 700; line-height: 1.35; white-space: normal; overflow-wrap: break-word;">
               ${ad.title}${ad.origin_and_date ? ` &bull; ${ad.origin_and_date}` : ''}
             </span>
           </div>
@@ -6808,7 +6809,7 @@ export function initCrummackInteractiveFeatures() {
             <span style="font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; background: ${data.badgeBg}; color: ${data.badgeColor}; padding: 2px 8px; border-radius: 4px;">
               ${data.badge}
             </span>
-            <h4 style="margin: 4px 0 0 0; color: #ffffff; font-size: 1.15rem; font-family: 'Playfair Display', serif;">
+            <h4 style="margin: 4px 0 0 0; color: #ffffff; font-size: 1.15rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
               ${data.name}
             </h4>
           </div>
@@ -6896,7 +6897,7 @@ export function initCrummackInteractiveFeatures() {
             <span style="font-family: 'Inter', sans-serif; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; background: #fee2e2; color: #991b1b; padding: 2px 7px; border-radius: 4px;">
               ${data.line} · Holograph Revision [${id}/4]
             </span>
-            <h5 style="margin: 4px 0 0 0; color: #7f1d1d; font-size: 1.1rem; font-family: 'Playfair Display', serif;">
+            <h5 style="margin: 4px 0 0 0; color: #7f1d1d; font-size: 1.1rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
               ${data.title}
             </h5>
           </div>
@@ -7072,7 +7073,7 @@ export function renderPoetryDossiersHTML(poetryDossiers) {
           <span style="font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; background: #fee2e2; color: #991b1b; padding: 3px 10px; border-radius: 12px; display: inline-block; margin-bottom: 6px;">
             Field Poetry &amp; Eyewitness Voices
           </span>
-          <h3 style="margin: 0; color: #7f1d1d; font-size: 1.45rem; font-family: 'Playfair Display', serif;">
+          <h3 style="margin: 0; color: #7f1d1d; font-size: 1.45rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
             Voices of the Salient · On-Site Readings
           </h3>
         </div>
@@ -7093,7 +7094,7 @@ export function renderPoetryDossiersHTML(poetryDossiers) {
         <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; flex-wrap: wrap; gap: 8px;">
           <div>
             <span style="font-size: 0.72rem; font-weight: 700; color: #991b1b; text-transform: uppercase; letter-spacing: 0.05em; display: block;">Stop ${sIdx + 1} Field Reading</span>
-            <h4 style="margin: 2px 0 0 0; color: #0f172a; font-size: 1.2rem; font-family: 'Playfair Display', serif;">
+            <h4 style="margin: 2px 0 0 0; color: #0f172a; font-size: 1.2rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">
               ${stop.site_name}
             </h4>
           </div>
@@ -7133,7 +7134,7 @@ export function renderPoetryDossiersHTML(poetryDossiers) {
             <div class="poet-bio-col" style="flex: 1; min-width: 240px;">
               <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap;">
                 <div>
-                  <h4 style="margin: 0; color: #1e293b; font-size: 1.25rem; font-family: 'Playfair Display', serif;">${poem.poet.name}</h4>
+                  <h4 style="margin: 0; color: #1e293b; font-size: 1.25rem; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);">${poem.poet.name}</h4>
                   <div style="font-size: 0.85rem; color: #78350f; font-weight: 600; margin-top: 2px;">${poem.poet.role}</div>
                 </div>
                 <span style="font-size: 0.75rem; font-weight: 700; background: #fef3c7; color: #92400e; padding: 2px 8px; border-radius: 10px; border: 1px solid #fde68a;">${poem.year}</span>
@@ -7145,7 +7146,7 @@ export function renderPoetryDossiersHTML(poetryDossiers) {
           <!-- Unabridged Poem Box -->
           <div class="poem-blockquote-box" style="background: #ffffff; border: 1px solid #e2e8f0; border-left: 4px solid #991b1b; border-radius: 6px; padding: 22px 26px; margin-bottom: 16px; box-shadow: 0 2px 5px rgba(0,0,0,0.03);">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; border-bottom: 1px dashed #e2e8f0; padding-bottom: 8px;">
-              <h5 style="margin: 0; font-size: 1.2rem; color: #1e3a8a; font-family: 'Playfair Display', serif; font-style: italic;">
+              <h5 style="margin: 0; font-size: 1.2rem; color: #1e3a8a; font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-style: italic;">
                 "${poem.title}"
               </h5>
               <span style="font-size: 0.78rem; color: #64748b;"><i class="fa-regular fa-calendar" style="margin-right: 4px;"></i>${poem.year}</span>
@@ -7385,7 +7386,7 @@ if (typeof window !== 'undefined') {
 
         <!-- Body -->
         <div style="padding: 24px;">
-          ${lessonTitle ? `<div style="font-family: 'Playfair Display', Georgia, serif; font-size: 1.18rem; font-weight: 700; color: #0f172a; margin-bottom: 16px; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; line-height: 1.35;">${lessonTitle}</div>` : ''}
+          ${lessonTitle ? `<div style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 1.18rem; font-weight: 700; color: #0f172a; margin-bottom: 16px; border-bottom: 1px solid #f1f5f9; padding-bottom: 10px; line-height: 1.35;">${lessonTitle}</div>` : ''}
           <div style="background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 6px; padding: 16px 20px; margin-bottom: 22px; font-size: 1rem; color: #1e293b; line-height: 1.6; box-shadow: inset 0 1px 3px rgba(0,0,0,0.02);">
             <div style="font-size: 0.75rem; font-weight: 800; color: #1e3a8a; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; display: flex; align-items: center; gap: 6px;">
               <i class="fa-solid fa-scroll" style="color: #3b82f6;"></i> Specification Topic Focus
@@ -9159,14 +9160,14 @@ export function buildAqaPeelStampHTML(unitId, qType, q) {
     <div class="aqa-peel-stamp" style="margin: 10px 0 16px 0; border: 2px solid #5b21b6; border-radius: 8px; background: #faf5ff; padding: 12px 16px;">
       <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; border-bottom: 1.5px solid #ddd6fe; padding-bottom: 6px;">
         <span style="font-weight: 800; font-size: 0.9rem; color: #4c1d95; text-transform: uppercase; letter-spacing: 0.4px;"><i class="fa-solid fa-graduation-cap" style="margin-right: 6px;"></i> ${aqaSpec.title}</span>
-        <span style="background: #5b21b6; color: white; font-size: 0.76rem; font-weight: 700; padding: 2px 9px; border-radius: 12px;">[${aqaSpec.badge}]</span>
+        <span style="background: #5b21b6; color: white; font-size: 0.76rem; font-weight: 700; padding: 2px 9px; border-radius: 12px;">[${formatExamCopyForViewer(aqaSpec.badge)}]</span>
       </div>
       <div style="display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 0.88rem; line-height: 1.42; color: #0f172a;">
-        ${aqaSpec.rows.map(([code, body]) => `<span style="background: #5b21b6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">${code}</span><div>${body}</div>`).join('')}
+        ${aqaSpec.rows.map(([code, body]) => `<span style="background: #5b21b6; color: white; font-weight: 800; padding: 2px 8px; border-radius: 4px; font-family: monospace; text-align: center; height: fit-content;">${code}</span><div>${formatExamCopyForViewer(body)}</div>`).join('')}
         <div style="grid-column: 1 / -1; margin-top: 6px; padding: 7px 10px; background: #ede9fe; border-left: 3px solid #5b21b6; border-radius: 4px; font-size: 0.81rem; color: #4c1d95; font-weight: 600;">
-          <i class="fa-solid fa-lightbulb"></i> <strong>AQA Strategy Tip:</strong> ${aqaSpec.tip}
+          <i class="fa-solid fa-lightbulb"></i> <strong>AQA Strategy Tip:</strong> ${formatExamCopyForViewer(aqaSpec.tip)}
         </div>
-        ${q.examiner_tip ? `<div style="grid-column: 1 / -1; margin-top: 4px; padding: 6px 10px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 4px; font-size: 0.8rem; color: #9f1239; font-weight: 600;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Topic Trap Alert:</strong> ${q.examiner_tip}</div>` : ''}
+        ${q.examiner_tip ? `<div style="grid-column: 1 / -1; margin-top: 4px; padding: 6px 10px; background: #fff1f2; border-left: 3px solid #e11d48; border-radius: 4px; font-size: 0.8rem; color: #9f1239; font-weight: 600;"><i class="fa-solid fa-triangle-exclamation"></i> <strong>Topic Trap Alert:</strong> ${formatExamCopyForViewer(q.examiner_tip)}</div>` : ''}
       </div>
     </div>
   `;

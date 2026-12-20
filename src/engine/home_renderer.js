@@ -8,6 +8,7 @@ import {
   renderStickyUnitResourceBar,
 } from './hero_launchpad.js';
 import { renderUnitVideoLibraryHTML } from './video_utils.js';
+import { formatExamCopyForViewer } from '../utils/pupil_exam_copy.js';
 import {
   getSourceTourForAsset,
   isSolemnTour,
@@ -232,7 +233,7 @@ function renderAqaHistoricEnvironmentHubBanner(data, unitId) {
             <i class="fa-solid fa-monument" aria-hidden="true"></i>
             <span>AQA Paper 2B Question 4 &bull; 16 Marks (10% of GCSE)</span>
           </div>
-          <h3 style="margin:0 0 4px 0;font-family:'Playfair Display',Georgia,serif;font-size:1.22rem;font-weight:800;color:#ffffff;line-height:1.22;">
+          <h3 style="margin:0 0 4px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.22rem;font-weight:800;color:#ffffff;line-height:1.22;">
             Rotating Historic Environment Studio &amp; 8-Page Packs (2027&ndash;2029)
           </h3>
           <p style="margin:0;font-size:0.87rem;line-height:1.45;color:#e9d5ff;">
@@ -252,6 +253,114 @@ function renderAqaHistoricEnvironmentHubBanner(data, unitId) {
         ${pillsHtml}
       </div>
     </section>
+  `;
+}
+
+function renderUnitStartHereStrip(data, unitId) {
+  const idStr = String(unitId || data?.id || '');
+  const isTrip = data?.type === 'trip' || idStr === 'trip_ypres';
+  const isPrimary =
+    idStr.startsWith('ks1_') ||
+    idStr.startsWith('ks2_') ||
+    Boolean(data?.is_ks1 || data?.is_ks2);
+  if (isTrip || isPrimary) return '';
+  const lessons = Array.isArray(data?.lessons) ? data.lessons : [];
+  if (lessons.length === 0) return '';
+
+  const isGcse =
+    Boolean(data?.exam_board) ||
+    data?.level === 'GCSE' ||
+    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
+      idStr,
+    );
+
+  let savedResumeIdx = null;
+  let qsMap = {};
+  if (typeof window !== 'undefined') {
+    try {
+      const raw = localStorage.getItem(`hh_last_lesson_${idStr}`);
+      if (raw !== null) {
+        const parsed = parseInt(raw, 10);
+        if (!isNaN(parsed) && parsed >= 0 && parsed < lessons.length) {
+          savedResumeIdx = parsed;
+        }
+      }
+      const qsAll = JSON.parse(localStorage.getItem('hh_quick_story_progress_v1') || '{}');
+      qsMap = qsAll[idStr] || {};
+    } catch (_) {}
+  }
+
+  let doneCount = 0;
+  let firstUndoneIdx = 0;
+  let foundUndone = false;
+  lessons.forEach((l, idx) => {
+    let done = false;
+    if (typeof window !== 'undefined') {
+      try {
+        if (localStorage.getItem(`history_quiz_${l.id}`)) done = true;
+      } catch (_) {}
+    }
+    if (qsMap[l.id]?.watched) done = true;
+    if (done) {
+      doneCount++;
+    } else if (!foundUndone) {
+      firstUndoneIdx = idx;
+      foundUndone = true;
+    }
+  });
+
+  const nextIdx = savedResumeIdx !== null ? savedResumeIdx : firstUndoneIdx;
+  const nextLesson = lessons[nextIdx] || lessons[0];
+  const rawTitle = String(nextLesson?.title || `Lesson ${nextIdx + 1}`)
+    .replace(/^(?:KT\s*\d+\.\d+\s*(?:Enquiry)?:\s*|Enquiry\s*\d+:\s*|Lesson\s*\d+:\s*)/i, '')
+    .trim();
+  const hasStarted = doneCount > 0 || savedResumeIdx !== null;
+  const eyebrowLabel = hasStarted ? 'Continue Where You Left Off' : 'Start Here';
+  const primaryLabel = hasStarted
+    ? `Continue Lesson ${nextIdx + 1}: ${rawTitle}`
+    : `Start Lesson ${nextIdx + 1}: ${rawTitle}`;
+  const allDone = doneCount >= lessons.length && lessons.length > 0;
+  const escId = idStr.replace(/'/g, "\\'");
+
+  return `
+    <div class="hh-unit-start-strip no-print" role="region" aria-label="Course progress and quick start">
+      <div class="hh-uss-left">
+        <div class="hh-uss-eyebrow">
+          <span>${allDone ? 'Course Complete' : eyebrowLabel}</span>
+          <span class="hh-uss-progress-pill${allDone ? ' is-done' : ''}">${allDone ? '✓ ' : ''}${doneCount} / ${lessons.length} done</span>
+        </div>
+        <div class="hh-uss-sub">
+          ${
+            allDone
+              ? `You’ve worked through every lesson. Focus on ${isGcse ? 'exam practice or 10-Min Revision.' : 'quizzes and flashcards to lock it in.'}`
+              : isGcse
+                ? '1. Read or listen to a lesson → 2. Quick Check → 3. Practise exam questions.'
+                : '1. Read or listen to a lesson → 2. Try the Quick Check → 3. Move to the next.'
+          }
+        </div>
+      </div>
+      <div class="hh-uss-actions">
+        <button type="button" class="hh-uss-btn hh-uss-btn-primary" onclick="window.viewLessonDetail && window.viewLessonDetail(${nextIdx})">
+          <i class="fa-solid fa-play" aria-hidden="true"></i>
+          <span>${primaryLabel}</span>
+        </button>
+        ${
+          isGcse
+            ? `<button type="button" class="hh-uss-btn hh-uss-btn-secondary" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escId}', { lessonIndex: ${nextIdx} })">
+                <i class="fa-solid fa-stopwatch" style="color:#2563eb;" aria-hidden="true"></i>
+                <span>10-Min Revision</span>
+              </button>
+              <button type="button" class="hh-uss-link" onclick="window.switchView && window.switchView('mock-exams', '${escId}')">
+                <span>Exam Practice</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>`
+            : `<button type="button" class="hh-uss-btn hh-uss-btn-secondary" onclick="window.switchView && window.switchView('interactive', '${escId}')">
+                <i class="fa-solid fa-bolt" style="color:#7c3aed;" aria-hidden="true"></i>
+                <span>Quiz &amp; Flashcards</span>
+              </button>`
+        }
+      </div>
+    </div>
   `;
 }
 
@@ -277,7 +386,7 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
     headerHtml = `
       <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch;">
         <div style="flex: 1.2; min-width: 300px; padding: 36px;">
-          <h1 style="font-family: 'Playfair Display', serif; font-size: 2.5rem; color: #1a237e; margin: 0 0 10px 0; line-height: 1.15;">
+          <h1 style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: 2.5rem; color: #1a237e; margin: 0 0 10px 0; line-height: 1.15;">
             ${data.title || 'Featured Battlefield Tour'}
           </h1>
           <h2 style="font-size: 1.2rem; color: #64748b; font-weight: 400; margin: 0 0 24px 0;">
@@ -381,7 +490,7 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
     } else {
       headerHtml = `
         <div style="text-align: center; padding: 28px 24px 18px 24px; background: white; max-width: 900px; margin: 0 auto;">
-          <h1 class="enquiry-title" style="font-family: 'Playfair Display', serif; font-size: clamp(1.45rem, 3.8vw, 2.25rem); line-height: 1.22; color: #1a237e; margin: 0 0 8px 0; hyphens: none; -webkit-hyphens: none; word-break: normal; overflow-wrap: normal; text-wrap: balance;">
+          <h1 class="enquiry-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif); font-size: clamp(1.45rem, 3.8vw, 2.25rem); line-height: 1.22; color: #1a237e; margin: 0 0 8px 0; hyphens: none; -webkit-hyphens: none; word-break: normal; overflow-wrap: normal; text-wrap: balance;">
             ${data.enquiry_question || data.enquiry || 'Unit Enquiry'}
           </h1>
           <h2 style="font-size: clamp(0.95rem, 2.3vw, 1.12rem); color: #475569; font-weight: 500; margin: 0 0 10px 0;">
@@ -406,6 +515,7 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
       ${headerHtml}
       ${stickyResourceBarHTML}
       <div class="lessons-view-body" style="padding: 22px 26px 34px 26px; border-top: 1px solid #e2e8f0; max-width: 100%; box-sizing: border-box;">
+        ${renderUnitStartHereStrip(data, activeUnitId)}
         ${renderUnitSynopsis(data, activeUnitId)}
         ${renderAqaHistoricEnvironmentHubBanner(data, activeUnitId)}
         ${videoLibraryHTML}
@@ -824,8 +934,8 @@ export async function renderExamGuide() {
           </div>
         </div>
         <div style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-top: 30px;">
-          ${typeof sectionAGuide !== 'undefined' ? sectionAGuide : ''}
-          ${typeof sectionBGuide !== 'undefined' ? sectionBGuide : ''}
+          ${typeof sectionAGuide !== 'undefined' ? formatExamCopyForViewer(sectionAGuide) : ''}
+          ${typeof sectionBGuide !== 'undefined' ? formatExamCopyForViewer(sectionBGuide) : ''}
         </div>
       `;
   } else if (
@@ -840,7 +950,7 @@ export async function renderExamGuide() {
           </div>
         </div>
         <div style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-top: 30px;">
-          ${typeof middleEastGuide !== 'undefined' ? middleEastGuide : ''}
+          ${typeof middleEastGuide !== 'undefined' ? formatExamCopyForViewer(middleEastGuide) : ''}
         </div>
       `;
   } else if (
@@ -856,7 +966,7 @@ export async function renderExamGuide() {
           </div>
         </div>
         <div style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-top: 30px;">
-          ${typeof weimarGuide !== 'undefined' ? weimarGuide : ''}
+          ${typeof weimarGuide !== 'undefined' ? formatExamCopyForViewer(weimarGuide) : ''}
         </div>
       `;
   } else if (
@@ -872,7 +982,7 @@ export async function renderExamGuide() {
           </div>
         </div>
         <div style="background: #fff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-top: 30px;">
-          ${typeof elizabethGuide !== 'undefined' ? elizabethGuide : ''}
+          ${typeof elizabethGuide !== 'undefined' ? formatExamCopyForViewer(elizabethGuide) : ''}
         </div>
       `;
   } else {

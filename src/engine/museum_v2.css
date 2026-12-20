@@ -15,7 +15,7 @@
   --mv2-gold-bright: #f5c85c;
   --mv2-cyan: #38bdf8;
   --mv2-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --mv2-serif: 'Playfair Display', Georgia, serif;
+  --mv2-serif: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   --mv2-prose: 'Lora', Georgia, serif;
   --mv2-mono: 'JetBrains Mono', monospace;
 
@@ -540,7 +540,7 @@ dialog.mv2-dialog {
   --mv2-gold-bright: #f5c85c;
   --mv2-cyan: #38bdf8;
   --mv2-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --mv2-serif: 'Playfair Display', Georgia, serif;
+  --mv2-serif: var(--font-display, 'Outfit', 'Inter', system-ui, sans-serif);
   --mv2-prose: 'Lora', Georgia, serif;
   --mv2-mono: 'JetBrains Mono', monospace;
 

@@ -138,7 +138,7 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
               </div>
               ${(s.time_gap_label || s.prescribed_ref) ? `<span style="background:#f8fafc;border:1px solid #cbd5e1;color:#334155;font-size:0.76rem;font-weight:700;padding:3px 10px;border-radius:999px;"><i class="fa-regular fa-clock" style="color:#9a3412;margin-right:4px;"></i>${escHtml(s.time_gap_label || s.prescribed_ref)}</span>` : ''}
             </div>
-            <h4 style="margin:0 0 6px 0;font-family:'Playfair Display',serif;font-size:1.18rem;color:#0f172a;">${escHtml(s.citation || s.title || 'Ancient Source')}</h4>
+            <h4 style="margin:0 0 6px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.18rem;color:#0f172a;">${escHtml(s.citation || s.title || 'Ancient Source')}</h4>
             ${s.provenance ? `<div style="font-size:0.86rem;color:#64748b;font-style:italic;margin-bottom:10px;">${escHtml(s.provenance)}</div>` : ''}
             ${
               obvImg && s.reverse_image
@@ -217,7 +217,7 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
               <span style="background:#fff7ed;color:#9a3412;border:1px solid #fdba74;font-size:0.68rem;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase;">${escHtml(a.genre || 'Ancient Writer')}</span>
               <span style="font-size:0.74rem;font-weight:700;color:#475569;">${escHtml(a.dates || '')}</span>
             </div>
-            <h4 style="margin:0 0 6px 0;font-family:'Playfair Display',serif;font-size:1.1rem;color:#0f172a;">${escHtml(a.name)}</h4>
+            <h4 style="margin:0 0 6px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.1rem;color:#0f172a;">${escHtml(a.name)}</h4>
             <div style="background:#f1f5f9;border-radius:6px;padding:6px 10px;font-size:0.76rem;font-weight:700;color:#334155;margin-bottom:10px;">
               <i class="fa-solid fa-timeline" style="color:#9a3412;margin-right:5px;"></i> ${escHtml(a.time_gap || a.timeGapBar || '')}
             </div>
@@ -246,7 +246,7 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
             <span style="background:#ecfdf5;color:#065f46;border:1px solid #6ee7b7;font-size:0.7rem;font-weight:800;padding:3px 9px;border-radius:999px;text-transform:uppercase;">20-Mark Essay Trio (10 AO3 Marks)</span>
             <span style="font-size:0.76rem;font-weight:700;color:#9a3412;">Literary + Contrasting Witness + Physical Artefact</span>
           </div>
-          <h4 style="margin:0 0 12px 0;font-family:'Playfair Display',serif;font-size:1.12rem;color:#0f172a;">Theme: ${escHtml(t.theme)}</h4>
+          <h4 style="margin:0 0 12px 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.12rem;color:#0f172a;">Theme: ${escHtml(t.theme)}</h4>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;">
             ${(t.sources || [])
               .map(
@@ -292,7 +292,7 @@ export function openPrescribedSourcesVaultModal(unitId, unitData, initialTab = '
           <div style="font-size:0.72rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fed7aa;margin-bottom:3px;">
             OCR GCSE (9–1) Ancient History • ${escHtml(unitData?.title || unitId)}
           </div>
-          <h3 style="margin:0;font-family:'Playfair Display',serif;font-size:1.34rem;font-weight:800;color:#ffffff;">${modalTitle}</h3>
+          <h3 style="margin:0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.34rem;font-weight:800;color:#ffffff;">${modalTitle}</h3>
         </div>
         <button type="button" id="ocr-vault-close-btn" style="background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.35);color:#ffffff;padding:7px 14px;border-radius:8px;font-weight:800;font-size:0.84rem;cursor:pointer;">
           ✕ Close
