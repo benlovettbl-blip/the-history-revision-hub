@@ -1,134 +1,211 @@
 [
   {
-    "file": "/images/step_into/ypres/cloth_hall_1919_ruin.jpg",
-    "wikimediaTitle": "File:Cloth Hall tower, Ypres (I0004760).jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cloth_Hall_tower,_Ypres_(I0004760).jpg",
-    "license": "Public domain",
-    "artist": "Canadian Official First World War Photograph (Library and Archives Canada C-000449)",
-    "date": "1919",
-    "width": 1920,
-    "height": 751,
-    "bytes": 541678
+    "file": "/images/step_into/ypres/ypres_europe_modern.png",
+    "source": "OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Baked offline static 2x map of Southern England, the English Channel, Belgium, and Northern France with 1914–18 Western Front and evacuation rail overlay (zero runtime pings)"
   },
   {
-    "file": "/images/step_into/ypres/cloth_hall_1914_aligned.jpg",
+    "file": "/images/step_into/ypres/ypres_modern_base.png",
+    "source": "OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Baked offline static 2x modern map of Ypres, Yser Canal, Zonnebeke & Flanders countryside (pixel-locked to ypres_topo_locator.png)"
+  },
+  {
+    "file": "/images/step_into/ypres/ypres_topo_locator.png",
+    "source": "Copernicus DEM (ESA GLO-90) · OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT / Copernicus Open License",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Pixel-locked offline static 2x wartime relief map of the Ypres Salient compositing Copernicus DEM GLO-90 hillshade and contours over exact MapLibre OpenStreetMap geometry"
+  },
+  {
+    "file": "/images/step_into/ypres/cloth_hall_1914_v2_aligned.jpg",
     "wikimediaTitle": "File:Cloth Hall, Ypres, before bombardment (19893168595).jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cloth_Hall,_Ypres,_before_bombardment_(19893168595).jpg",
     "license": "No restrictions",
+    "commercial_use_permitted": true,
     "artist": "University of Victoria Libraries from Victoria, Canada",
-    "date": "circa 1917date QS:P,+1917-00-00T00:00:00Z/9,P1480,Q5727902",
-    "width": 1920,
-    "height": 1523,
-    "bytes": 552875
+    "date": "ca. 1914 (album ca. 1917)",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Zero-pad landmark-registered crop (1500×1000) aligned to cloth_hall_today_v2_aligned.jpg"
   },
   {
-    "file": "/images/step_into/ypres/cloth_hall_today.jpg",
+    "file": "/images/step_into/ypres/cloth_hall_1919_v2.jpg",
+    "wikimediaTitle": "File:Cloth Hall, Ypres, after bombardment (19893177755).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cloth_Hall,_Ypres,_after_bombardment_(19893177755).jpg",
+    "license": "No restrictions",
+    "commercial_use_permitted": true,
+    "artist": "University of Victoria Libraries from Victoria, Canada",
+    "date": "ca. 1918–1919",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Album margins trimmed cleanly to 1500×1000 borderless frame from William Okell Holden Dodds fonds"
+  },
+  {
+    "file": "/images/step_into/ypres/cloth_hall_today_v2_aligned.jpg",
     "wikimediaTitle": "File:Ieper Grote Markt R01.jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ieper_Grote_Markt_R01.jpg",
     "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
     "artist": "Marc Ryckaert",
-    "date": "2016-09-25 20:26:04",
-    "width": 1920,
-    "height": 1332,
-    "bytes": 519927
+    "date": "2016-09-25",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Zero-pad landmark-registered crop (scale 1.24×, 1500×1000) aligned to cloth_hall_1914_v2_aligned.jpg"
+  },
+  {
+    "file": "/images/step_into/ypres/lille_gate_ramparts_1917_aligned.jpg",
+    "wikimediaTitle": "File:Lille Gate in Ypres (AWM).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Lille_Gate_in_Ypres_(AWM).jpg",
+    "license": "Public domain",
+    "commercial_use_permitted": true,
+    "artist": "Australian Official Photograph (AWM)",
+    "date": "1917-09",
+    "width": 1400,
+    "height": 920,
+    "notes": "Zero-pad landmark-registered crop (1400×920) pixel-locked to lille_gate_ramparts_today_aligned.jpg across twin bastion towers, arch & moat"
+  },
+  {
+    "file": "/images/step_into/ypres/lille_gate_ramparts_today_aligned.jpg",
+    "wikimediaTitle": "File:Ypres, Rijselpoort 1.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ypres,_Rijselpoort_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
+    "artist": "LBM1948",
+    "date": "2014-06-21",
+    "width": 1400,
+    "height": 920,
+    "notes": "Zero-pad landmark-registered crop (scale 0.79×, 1400×920) pixel-locked to lille_gate_ramparts_1917_aligned.jpg"
+  },
+  {
+    "file": "/images/step_into/ypres/ypres_ridges_sightline_view.jpg",
+    "wikimediaTitle": "File:Au sommet du mont Kemmel (Kemmelberg).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Au_sommet_du_mont_Kemmel_(Kemmelberg).jpg",
+    "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
+    "artist": "Pierre André Leclercq",
+    "date": "2015-08-27",
+    "width": 1600,
+    "height": 860,
+    "notes": "Real elevated landscape photograph from Kemmelberg ridge looking down across the flat Flanders plain toward Ypres (replaces synthetic SVG elevation chart)"
   },
   {
     "file": "/images/step_into/ypres/essex_farm_bunkers_today.jpg",
     "wikimediaTitle": "File:World War I bunkers, Essex Farm cemetery (3026034440).jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:World_War_I_bunkers,_Essex_Farm_cemetery_(3026034440).jpg",
     "license": "CC BY 2.0",
+    "commercial_use_permitted": true,
     "artist": "R/DV/RS from Belgium/UK",
-    "date": "2008-10-12 13:47",
+    "date": "2008-10-12",
     "width": 1920,
-    "height": 1440,
-    "bytes": 943573
-  },
-  {
-    "file": "/images/step_into/ypres/passchendaele_farmland_today.jpg",
-    "wikimediaTitle": "File:Landscape Passendale Tyne Cot 2.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Landscape_Passendale_Tyne_Cot_2.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "ViennaUK",
-    "date": "2015-05-10 10:08:56",
-    "width": 1556,
-    "height": 1167,
-    "bytes": 370575
-  },
-  {
-    "file": "/images/step_into/ypres/ypres_ramparts_today.jpg",
-    "wikimediaTitle": "File:Ieper - Vestingen 1.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ieper_-_Vestingen_1.jpg",
-    "license": "CC BY 2.5",
-    "artist": "User:LimoWreck",
-    "date": "2007-06-10",
-    "width": 2304,
-    "height": 1728,
-    "bytes": 915980
+    "height": 1440
   },
   {
     "file": "/images/step_into/ypres/essex_farm_canal_view.jpg",
     "wikimediaTitle": "File:Essex Farm Cemetery, Ypres (DSCF9509).jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Essex_Farm_Cemetery,_Ypres_(DSCF9509).jpg",
     "license": "CC BY 4.0",
+    "commercial_use_permitted": true,
     "artist": "Trougnouf (Benoit Brummer)",
-    "date": "2018-09-11 09:56:16",
+    "date": "2018-09-11",
     "width": 4893,
-    "height": 2714,
-    "bytes": 805153
+    "height": 2714
+  },
+  {
+    "file": "/images/step_into/ypres/passchendaele_farmland_today.jpg",
+    "wikimediaTitle": "File:Landscape Passendale Tyne Cot 2.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Landscape_Passendale_Tyne_Cot_2.jpg",
+    "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
+    "artist": "ViennaUK",
+    "date": "2015-05-10",
+    "width": 1556,
+    "height": 1167
   },
   {
     "file": "/images/step_into/ypres/tyne_cot_ridge_today.jpg",
     "wikimediaTitle": "File:Tyne Cot Cemetery.06.jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tyne_Cot_Cemetery.06.jpg",
     "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
     "artist": "Nenea hartia",
-    "date": "2022-04-30 14:49:18",
+    "date": "2022-04-30",
     "width": 5472,
-    "height": 3648,
-    "bytes": 904590
+    "height": 3648
   },
   {
     "file": "/images/step_into/ypres/tyne_cot_cross_pillbox_wide.jpg",
     "wikimediaTitle": "File:Cross of Sacrifice, Tyne Cot Cemetery, Passendale.jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cross_of_Sacrifice,_Tyne_Cot_Cemetery,_Passendale.jpg",
     "license": "CC BY-SA 3.0",
+    "commercial_use_permitted": true,
     "artist": "Davidh820",
-    "date": "2013-09-15 17:56:48",
+    "date": "2013-09-15",
     "width": 4054,
-    "height": 3041,
-    "bytes": 415973
+    "height": 3041
   },
   {
-    "file": "/images/step_into/ypres/menin_gate_arch_today.jpg",
+    "file": "/images/step_into/ypres/menin_gate_1919_gap_aligned.jpg",
+    "wikimediaTitle": "File:A004618-v8.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:A004618-v8.jpg",
+    "license": "Public domain",
+    "commercial_use_permitted": true,
+    "artist": "Canadian Official First World War Photograph (Library and Archives Canada)",
+    "date": "1919-04",
+    "width": 1500,
+    "height": 960,
+    "notes": "Zero-pad landmark-registered crop (scale 2.08×, 1500×960) aligned along the Menin Road axis & Cloth Hall belfry to menin_gate_arch_today_aligned.jpg"
+  },
+  {
+    "file": "/images/step_into/ypres/menin_gate_arch_today_aligned.jpg",
     "wikimediaTitle": "File:Ieper Menenpoort R05.jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ieper_Menenpoort_R05.jpg",
     "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
     "artist": "Marc Ryckaert",
-    "date": "2018-08-31 11:13:17",
-    "width": 3624,
-    "height": 2320,
-    "bytes": 555568
+    "date": "2018-08-31",
+    "width": 1500,
+    "height": 960,
+    "notes": "Zero-pad resize (1500×960) matched to menin_gate_1919_gap_aligned.jpg"
   },
   {
     "file": "/images/step_into/ypres/menin_gate_names_inside.jpg",
     "wikimediaTitle": "File:Rows of Names, Menin Gate.jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rows_of_Names,_Menin_Gate.jpg",
     "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
     "artist": "Partonez",
-    "date": "2015-07-13 09:25:25",
+    "date": "2015-07-13",
     "width": 4230,
-    "height": 3246,
-    "bytes": 688665
+    "height": 3246
   },
   {
     "file": "/images/step_into/ypres/menin_gate_last_post.jpg",
     "wikimediaTitle": "File:Last Post ceremony at the Menin Gate in Ypres (DSCF9452).jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Last_Post_ceremony_at_the_Menin_Gate_in_Ypres_(DSCF9452).jpg",
     "license": "CC BY 4.0",
+    "commercial_use_permitted": true,
     "artist": "Trougnouf (Benoit Brummer)",
-    "date": "2018-09-10 19:55:32",
+    "date": "2018-09-10",
     "width": 4652,
-    "height": 3233,
-    "bytes": 571142
+    "height": 3233
+  },
+  {
+    "file": "/images/step_into/ypres/ypres_flanders_poppies_peace.jpg",
+    "wikimediaTitle": "File:Poppy field at sunset (19120080541).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Poppy_field_at_sunset_(19120080541).jpg",
+    "license": "CC BY-SA 2.0",
+    "commercial_use_permitted": true,
+    "artist": "Susanne Nilsson",
+    "date": "2015-06-16",
+    "width": 1600,
+    "height": 960,
+    "notes": "Watermark-free closing epilogue photograph for Step Into: Ypres (From Salient to City of Peace)"
   }
 ]
