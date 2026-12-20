@@ -1019,6 +1019,9 @@ export function renderDashboard() {
     onKs2ModeChange: (ks2OnlyFlag) => {
       pendingGalleryKs2Flag = Boolean(ks2OnlyFlag);
       syncGallerySidebarVisibility(pendingGalleryKs2Flag);
+      if (typeof window !== 'undefined' && typeof window.hhSyncMuseumSpotlightScope === 'function') {
+        window.hhSyncMuseumSpotlightScope(pendingGalleryKs2Flag);
+      }
       if (galleryHydrated || pendingGalleryKs2Flag) {
         hydrateGallerySpotlight(pendingGalleryKs2Flag);
       }

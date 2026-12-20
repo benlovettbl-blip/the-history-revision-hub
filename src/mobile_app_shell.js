@@ -13,7 +13,12 @@ import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
 import { getGalleryCuratorStamps } from './engine/museum_archive.js';
-import { ALL_PILOT_UNIT_IDS, getAllExhibitIds } from './data/unit_relics.js';
+import {
+  ALL_PILOT_UNIT_IDS,
+  getAllExhibitIds,
+  getUnitRelicCollection,
+  isMuseumExcludedUnit,
+} from './data/unit_relics.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -1147,6 +1152,161 @@ function syncMobileDarkToggleIcon() {
   btn.title = isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode';
 }
 
+// Solemn memorial exhibits stay accessible inside their dedicated unit museum rooms,
+// never in casual daily homepage rotation.
+const SOLEMN_MUSEUM_SPOTLIGHT_IDS = new Set([
+  'shoah_01',
+  'shoah_02',
+  'shoah_03',
+  'shoah_04',
+  'shoah_05',
+  'shoah_06',
+  'iww2_06',
+  'wng_06',
+  'ks2lhd_05',
+]);
+
+const museumSpotlightIdxByScope = { std: null, ks2: null };
+
+function getMuseumSpotlightPool(ks2Only = false) {
+  const unitCols = [];
+  for (const uid of ALL_PILOT_UNIT_IDS) {
+    if (isMuseumExcludedUnit(uid)) continue;
+    if (ks2Only && !String(uid).startsWith('ks2_')) continue;
+    if (!isUnitAllowedForSchool(uid)) continue;
+    const col = getUnitRelicCollection(uid);
+    if (!col || !Array.isArray(col.exhibits) || col.exhibits.length === 0) continue;
+    const eligible = col.exhibits.filter(
+      (ex) => ex && ex.id && ex.image && !SOLEMN_MUSEUM_SPOTLIGHT_IDS.has(ex.id),
+    );
+    if (eligible.length > 0) {
+      unitCols.push({ unitId: uid, unitTitle: col.title || uid, exhibits: eligible });
+    }
+  }
+  // Round-robin interleave across units so consecutive clicks span eras and themes
+  const maxSlots = unitCols.reduce((acc, c) => Math.max(acc, c.exhibits.length), 0);
+  const pool = [];
+  for (let slot = 0; slot < maxSlots; slot++) {
+    for (const col of unitCols) {
+      const ex = col.exhibits[slot];
+      if (!ex) continue;
+      pool.push({
+        id: ex.id,
+        unitId: col.unitId,
+        unitTitle: col.unitTitle,
+        name: ex.name || 'Historical Object',
+        date: ex.date || '',
+        image: ex.image,
+        hook: String(ex.whyItMatters || ex.mysteryPrompt || '').trim(),
+      });
+    }
+  }
+  return { pool, unitCount: unitCols.length };
+}
+
+export function renderHomepageMuseumSpotlightHtml({ ks2Only = false } = {}) {
+  const scopeKey = ks2Only ? 'ks2' : 'std';
+  const { pool, unitCount } = getMuseumSpotlightPool(ks2Only);
+  if (!pool.length) {
+    const museumTotalObjects = getAllExhibitIds().length;
+    const museumTotalUnits = ALL_PILOT_UNIT_IDS.length;
+    return `
+      <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress" data-ks2-only="${ks2Only ? '1' : '0'}">
+        <div class="hh-rail-card-head">
+          <span class="hh-rail-eyebrow">
+            <i class="fa-solid fa-landmark" style="color:#b45309;"></i>
+            <span>The Museum</span>
+          </span>
+          <span class="hh-rail-badge" id="hh-rail-museum-count">${museumTotalObjects} objects</span>
+        </div>
+        <div class="hh-rail-progress-metric">
+          <strong>The Material Archive</strong>
+          <span>Inspect real historical objects, tailored stories &amp; Audio Close-Looks across ${museumTotalUnits} units.</span>
+        </div>
+        <div class="hh-rail-mini-actions">
+          <button type="button" class="hh-rail-link-btn hh-rail-link-primary" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
+            <i class="fa-solid fa-landmark"></i> Open Museum
+          </button>
+        </div>
+      </div>
+    `;
+  }
+
+  if (museumSpotlightIdxByScope[scopeKey] === null) {
+    museumSpotlightIdxByScope[scopeKey] = Math.floor(Date.now() / 86400000) % pool.length;
+  }
+  const safeIdx = ((museumSpotlightIdxByScope[scopeKey] % pool.length) + pool.length) % pool.length;
+  const item = pool[safeIdx];
+  const rawImg = String(item.image || '').trim();
+  const imgUrl = getAssetUrl(rawImg.startsWith('/') ? rawImg : `/${rawImg}`);
+  const safeId = escapeHtml(item.id);
+  const safeUnitId = escapeHtml(item.unitId);
+  const safeName = escapeHtml(item.name);
+  const safeDate = escapeHtml(item.date);
+  const safeHook = escapeHtml(item.hook);
+  const safeUnitTitle = escapeHtml(item.unitTitle);
+
+  return `
+    <div class="hh-rail-card hh-rail-progress hh-rail-museum-spot" id="hh-rail-progress" data-ks2-only="${ks2Only ? '1' : '0'}" data-exhibit-id="${safeId}">
+      <div class="hh-mus-spot-head">
+        <span class="hh-mus-spot-eyebrow">
+          <i class="fa-solid fa-landmark" aria-hidden="true"></i>
+          <span>Today&rsquo;s Object</span>
+        </span>
+        <div class="hh-mus-spot-nav">
+          <span class="hh-mus-spot-counter">${safeIdx + 1} / ${pool.length}</span>
+          <button type="button" class="hh-mus-spot-nav-btn" onclick="window.hhCycleMuseumSpotlight && window.hhCycleMuseumSpotlight(-1)" aria-label="Previous object" title="Previous object">&lsaquo;</button>
+          <button type="button" class="hh-mus-spot-nav-btn" onclick="window.hhCycleMuseumSpotlight && window.hhCycleMuseumSpotlight(1)" aria-label="Next object" title="Next object">&rsaquo;</button>
+        </div>
+      </div>
+      <div class="hh-mus-spot-main">
+        <button type="button" class="hh-mus-spot-thumb" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${safeUnitId}' })" title="Inspect ${safeName} (${safeUnitTitle})">
+          <img src="${escapeHtml(imgUrl)}" alt="${safeName}" width="240" height="88" loading="eager" decoding="async" />
+        </button>
+        <div class="hh-mus-spot-body">
+          <div class="hh-mus-spot-title" title="${safeName}${safeDate ? ` (${safeDate})` : ''}">
+            ${safeName}${safeDate ? ` <span class="hh-mus-spot-date">&middot; ${safeDate}</span>` : ''}
+          </div>
+          ${safeHook ? `<div class="hh-mus-spot-hook">${safeHook}</div>` : ''}
+        </div>
+      </div>
+      <div class="hh-mus-spot-actions">
+        <button type="button" class="hh-mus-spot-btn-inspect" onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${safeUnitId}' })">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <span>Inspect</span>
+        </button>
+        <button type="button" class="hh-mus-spot-btn-all" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })" title="Open The Material Archive (${pool.length} objects across ${unitCount} units)">
+          <span>The Museum</span>
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  `;
+}
+
+export function cycleHomepageMuseumSpotlight(delta = 1) {
+  const el = typeof document !== 'undefined' ? document.getElementById('hh-rail-progress') : null;
+  if (!el) return;
+  const ks2Only = el.dataset.ks2Only === '1';
+  const scopeKey = ks2Only ? 'ks2' : 'std';
+  const { pool } = getMuseumSpotlightPool(ks2Only);
+  if (!pool.length) return;
+  const cur =
+    museumSpotlightIdxByScope[scopeKey] !== null
+      ? museumSpotlightIdxByScope[scopeKey]
+      : Math.floor(Date.now() / 86400000) % pool.length;
+  museumSpotlightIdxByScope[scopeKey] = (((cur + Number(delta || 1)) % pool.length) + pool.length) % pool.length;
+  el.outerHTML = renderHomepageMuseumSpotlightHtml({ ks2Only });
+}
+
+export function syncHomepageMuseumSpotlightScope(ks2Only = false) {
+  const el = typeof document !== 'undefined' ? document.getElementById('hh-rail-progress') : null;
+  if (!el) return;
+  const targetFlag = ks2Only ? '1' : '0';
+  if (el.dataset.ks2Only === targetFlag && el.classList.contains('hh-rail-museum-spot')) return;
+  el.outerHTML = renderHomepageMuseumSpotlightHtml({ ks2Only: Boolean(ks2Only) });
+}
+
 /**
  * Wave 4: Composable Dual-State Home Dashboard Chrome Builder (Cold vs Returning + Right Rail + KS2 Safeguards)
  */
@@ -1575,41 +1735,15 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
   }
   const pinnedShelfHtml = !isLockedKs2 ? `<div id="hh-pinned-shelf-slot">${pinnedShelfInnerHtml}</div>` : '';
 
-  // Right Rail Card 1: The Museum (Material Archive showcase with live dynamic counts)
-  const museumTotalObjects = getAllExhibitIds().length;
-  const museumTotalUnits = ALL_PILOT_UNIT_IDS.length;
-  const progressRailCardHtml = `
-      <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
-        <div class="hh-rail-card-head">
-          <span class="hh-rail-eyebrow">
-            <span class="hh-util-streak-std"><i class="fa-solid fa-landmark" style="color:#d97706;"></i> The Museum</span>
-            <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
-          </span>
-          <span class="hh-rail-badge" id="hh-rail-museum-count">
-            <span class="hh-util-streak-std">${museumTotalObjects} objects</span>
-            <span class="hh-util-streak-ks2">${exploredCount} explored</span>
-          </span>
-        </div>
-        <div class="hh-rail-progress-metric">
-          <div class="hh-util-streak-std">
-            <strong>The Material Archive</strong>
-            <span>Inspect real historical objects, tailored stories &amp; Audio Close-Looks across ${museumTotalUnits} units.</span>
-          </div>
-          <div class="hh-util-streak-ks2">
-            <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>
-            <span>Keep exploring stories, clues &amp; timelines at your own pace.</span>
-          </div>
-        </div>
-        <div class="hh-rail-mini-actions">
-          <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-std" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
-            <i class="fa-solid fa-landmark"></i> Open Museum
-          </button>
-          <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
-            <i class="fa-solid fa-landmark"></i> Open Museum
-          </button>
-        </div>
-      </div>
-    `;
+  // Right Rail Card 1: Today's Object (The Material Archive daily spotlight)
+  const initialMuseumKs2Only = Boolean(
+    isLockedKs2 ||
+      effectiveFilter === 'ks2' ||
+      effectiveFilter === 'primary' ||
+      effectiveFilter === 'ks1' ||
+      (effectiveFilter === 'all' && isKs2OnlyPinned),
+  );
+  const progressRailCardHtml = renderHomepageMuseumSpotlightHtml({ ks2Only: initialMuseumKs2Only });
 
   // Right Rail / Screenful 2 Card: Quick Practice (never silently launches an unrelated course!)
   const hasMistakes = weakSummary.dueCount > 0;
@@ -3047,6 +3181,8 @@ export function initMobileAppShell() {
   window.hhTriggerAppInstall = triggerAppInstall;
   window.hhSyncMobileBottomNav = syncMobileBottomNavActiveState;
   window.hhToggleMobileDarkMode = toggleMobileDarkMode;
+  window.hhCycleMuseumSpotlight = cycleHomepageMuseumSpotlight;
+  window.hhSyncMuseumSpotlightScope = syncHomepageMuseumSpotlightScope;
 
   const didPinFromUrl = applyUrlDeepLinkPins();
 
@@ -3126,6 +3262,8 @@ if (typeof window !== 'undefined') {
   window.hhDismissInstallBanner = dismissInstallBanner;
   window.hhTriggerAppInstall = triggerAppInstall;
   window.hhToggleMobileDarkMode = toggleMobileDarkMode;
+  window.hhCycleMuseumSpotlight = cycleHomepageMuseumSpotlight;
+  window.hhSyncMuseumSpotlightScope = syncHomepageMuseumSpotlightScope;
   window.hhOpenProgressBackupModal = async () => {
     if (typeof window.openDevicePortabilityDialog === 'function') {
       return window.openDevicePortabilityDialog();
