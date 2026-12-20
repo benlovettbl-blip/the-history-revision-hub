@@ -6,7 +6,7 @@
   "main": "index.html",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node scripts/build_ks2_workbook_tasks_data.cjs && node scripts/audit_ks2_workbook_tasks.cjs && node scripts/build_library_index.cjs",
+    "prebuild": "node scripts/build_ks2_workbook_tasks_data.cjs && node scripts/audit_ks2_workbook_tasks.cjs && node scripts/build_library_index.cjs && node scripts/build_museum_spotlight_meta.mjs",
     "build": "vite build",
     "engine": "node scripts/curriculum_engine.cjs",
     "engine:audit": "node scripts/curriculum_engine.cjs --audit",

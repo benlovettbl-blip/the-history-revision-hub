@@ -267,7 +267,7 @@ export const WEIMAR_NAZI_GERMANY_CURATED = {
     hideLabelPrompt:
       'Trace the cheerful orange-and-brown jester strumming a lute beside the stitched motto “Willst Du rechte Freud’ so mildere Anderer Leid!” and the date “W.H.W. 1935/36”. Why did a dictatorship boasting of economic recovery watch coats closely for pins like this?',
     wallLabel:
-      'Stitched inside a ribbed silver frame on cream fabric, a smiling orange-and-brown jester strums a lute above “W.H.W. 1935/36” and the rhyme “If you wish true joy, soothe another’s suffering”. Sold on winter streets by Winterhilfswerk collectors, this cheerful pin masked “Guns before Butter” welfare squeezes—turning charity into a visible test of Volksgemeinschaft loyalty.',
+      'Stitched inside a ribbed silver frame on cream fabric, a smiling orange-and-brown jester strums a lute above “W.H.W. 1935/36” and the rhyme “If you wish true joy, soothe another’s suffering”. Sold on winter streets across Nazi Germany by Winterhilfswerk collectors, this cheerful pin masked “Guns before Butter” welfare squeezes—turning charity into a visible test of Nazi Volksgemeinschaft loyalty.',
     chapters: [
       {
         heading: 'Guns Before Butter on Ordinary Coat Lapels',

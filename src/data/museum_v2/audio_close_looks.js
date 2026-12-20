@@ -562,8 +562,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "edmed_04": {
-    "audio": "/audio/museum_tours/edmed_04.mp3?v=e5a8d0cd",
-    "durationSec": 68.96,
+    "audio": "/audio/museum_tours/edmed_04.mp3?v=1d293b25",
+    "durationSec": 71.29,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -573,7 +573,7 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b1",
         "label": "The Punched Tie-Hole",
         "startSec": 0,
-        "endSec": 17.34,
+        "endSec": 19.67,
         "scale": 2.3,
         "originX": 25,
         "originY": 61,
@@ -585,13 +585,13 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
           "delaySec": 1.1,
           "holdSec": 3.8
         },
-        "text": "Start with that small round hole punched near the left margin. In a cramped Regimental Aid Post, an orderly didn’t file this sheet away — they ripped it free, threaded string through the eyelet, and looped it onto a bleeding soldier’s brass button."
+        "text": "Start with that small round hole punched near the left margin. In a cramped First World War Regimental Aid Post, a British orderly didn’t file this sheet away — they ripped it free, threaded string through the eyelet, and looped it onto a bleeding soldier’s brass button."
       },
       {
         "id": "b2",
         "label": "Red Border vs Plain Card",
-        "startSec": 18.09,
-        "endSec": 36.16,
+        "startSec": 20.42,
+        "endSec": 38.49,
         "scale": 2.2,
         "originX": 43,
         "originY": 62,
@@ -601,8 +601,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Four Lines That Prevented Overdose",
-        "startSec": 36.91,
-        "endSec": 55.22,
+        "startSec": 39.24,
+        "endSec": 57.55,
         "scale": 2.2,
         "originX": 60,
         "originY": 66,
@@ -612,8 +612,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Paper Plan vs Flanders Mud",
-        "startSec": 55.97,
-        "endSec": 68.36,
+        "startSec": 58.3,
+        "endSec": 70.69,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -738,8 +738,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "cw_03": {
-    "audio": "/audio/museum_tours/cw_03.mp3?v=5190b54d",
-    "durationSec": 57.07,
+    "audio": "/audio/museum_tours/cw_03.mp3?v=f7e704b9",
+    "durationSec": 59.03,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -760,18 +760,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "No Glue, No Nails",
         "startSec": 15.27,
-        "endSec": 30.66,
+        "endSec": 32.62,
         "scale": 2.25,
         "originX": 62,
         "originY": 40,
         "spotlight": null,
-        "text": "Follow the wide rubber loops tucked straight through slits in the base. Without glue or stitching to rot in monsoon rain, a soldier marching south could yank a loose strap tight or carve a fresh strip beside a campfire."
+        "text": "Follow the wide rubber loops tucked straight through slits in the base. Without glue or stitching to rot in monsoon rain, a nineteen-sixties Vietnam War fighter marching south could yank a loose strap tight or carve a fresh strip beside a campfire."
       },
       {
         "id": "b3",
         "label": "Three Languages on the Label",
-        "startSec": 31.41,
-        "endSec": 45.15,
+        "startSec": 33.37,
+        "endSec": 47.11,
         "scale": 2.35,
         "originX": 52,
         "originY": 88,
@@ -781,8 +781,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "What Footwear Cannot Show",
-        "startSec": 45.9,
-        "endSec": 56.57,
+        "startSec": 47.86,
+        "endSec": 58.53,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -1968,8 +1968,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2vic_04": {
-    "audio": "/audio/museum_tours/ks2vic_04.mp3?v=eb9dd09c",
-    "durationSec": 36.17,
+    "audio": "/audio/museum_tours/ks2vic_04.mp3?v=61908336",
+    "durationSec": 38.5,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -1997,18 +1997,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Beside the Little Deer",
         "startSec": 12.51,
-        "endSec": 25.58,
+        "endSec": 27.91,
         "scale": 2.15,
         "originX": 52,
         "originY": 79,
         "spotlight": null,
-        "text": "Down near the small stitched deer sits her proud signature: Eliza Ann Griffiths, aged ten, eighteen-thirty-eight, showing off neat rows of alphabets and flowers."
+        "text": "Down near the small stitched deer sits her proud signature: Eliza Ann Griffiths, aged ten, eighteen-thirty-eight — the very start of Victorian Britain — showing off neat rows of alphabets and flowers."
       },
       {
         "id": "b3",
         "label": "Who Missed Out on School",
-        "startSec": 26.33,
-        "endSec": 35.67,
+        "startSec": 28.66,
+        "endSec": 38,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -2492,8 +2492,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "wng_05": {
-    "audio": "/audio/museum_tours/wng_05.mp3?v=975f6ebd",
-    "durationSec": 57.33,
+    "audio": "/audio/museum_tours/wng_05.mp3?v=1d4577f8",
+    "durationSec": 59.15,
     "voiceLabel": "Scottish Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -2503,18 +2503,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b1",
         "label": "A Smiling Jester on Cold Coats",
         "startSec": 0,
-        "endSec": 13.95,
+        "endSec": 15.77,
         "scale": 2.25,
         "originX": 48,
         "originY": 34,
         "spotlight": null,
-        "text": "At thumbnail size on a damp wool lapel, this stitched orange harlequin strumming a lute looks harmless, even jolly. Yet neighbours checked each other’s winter coats for tiny metal badges every single month."
+        "text": "At thumbnail size on a damp German wool lapel, this stitched orange harlequin strumming a lute looks harmless, even jolly. Yet in Nazi Germany, neighbours checked each other’s winter coats for tiny charity badges every single month."
       },
       {
         "id": "b2",
         "label": "Charity Turned Loyalty Test",
-        "startSec": 14.7,
-        "endSec": 30.31,
+        "startSec": 16.52,
+        "endSec": 32.13,
         "scale": 2.2,
         "originX": 35,
         "originY": 62,
@@ -2524,8 +2524,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Refusal Looked Like Dissent",
-        "startSec": 31.06,
-        "endSec": 45.65,
+        "startSec": 32.88,
+        "endSec": 47.47,
         "scale": 2.35,
         "originX": 35,
         "originY": 80,
@@ -2542,8 +2542,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "The Limits of Lapel Propaganda",
-        "startSec": 46.4,
-        "endSec": 56.73,
+        "startSec": 48.22,
+        "endSec": 58.55,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -4456,8 +4456,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "med_eng_03": {
-    "audio": "/audio/museum_tours/med_eng_03.mp3?v=2700ae67",
-    "durationSec": 51,
+    "audio": "/audio/museum_tours/med_eng_03.mp3?v=0776caad",
+    "durationSec": 52.55,
     "voiceLabel": "Northern English Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -4467,7 +4467,7 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b1",
         "label": "Soil Clinging to Torn Lead",
         "startSec": 0,
-        "endSec": 12.63,
+        "endSec": 14.18,
         "scale": 2.4,
         "originX": 29,
         "originY": 16,
@@ -4479,13 +4479,13 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
           "delaySec": 1,
           "holdSec": 3.6
         },
-        "text": "Ragged grey rims flare open at the top, still packed with brown earth from centuries underground. Soft enough to dent with a fingernail, this weighty little pouch once swung against a traveller’s woollen tunic."
+        "text": "Ragged grey rims flare open at the top, still packed with brown earth from centuries underground. Soft enough to dent with a fingernail, this weighty little pouch once swung against a medieval English pilgrim’s woollen tunic."
       },
       {
         "id": "b2",
         "label": "Cast Mould & Hidden Cord Loops",
-        "startSec": 13.38,
-        "endSec": 26.86,
+        "startSec": 14.93,
+        "endSec": 28.41,
         "scale": 2.2,
         "originX": 75,
         "originY": 66,
@@ -4495,8 +4495,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "No Saint’s Name Left Behind",
-        "startSec": 27.61,
-        "endSec": 42.58,
+        "startSec": 29.16,
+        "endSec": 44.13,
         "scale": 2.15,
         "originX": 29,
         "originY": 72,
@@ -4506,8 +4506,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Faith Beyond Royal Quarrels",
-        "startSec": 43.33,
-        "endSec": 50.5,
+        "startSec": 44.88,
+        "endSec": 52.05,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -8107,8 +8107,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2_s2i_03": {
-    "audio": "/audio/museum_tours/ks2_s2i_03.mp3?v=395577ee",
-    "durationSec": 39.22,
+    "audio": "/audio/museum_tours/ks2_s2i_03.mp3?v=e4eed248",
+    "durationSec": 42.57,
     "voiceLabel": "Northern English Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -8147,18 +8147,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b3",
         "label": "A Secret Length Cord",
         "startSec": 21.28,
-        "endSec": 30.98,
+        "endSec": 34.33,
         "scale": 2.15,
         "originX": 22,
         "originY": 22,
         "spotlight": null,
-        "text": "Scientists recently wrapped string around each rim and gasped: their widths divide neatly into the building step used far south in Wiltshire."
+        "text": "Scientists recently wrapped string around each four-thousand-year-old Stone Age drum from Yorkshire and gasped: their widths divide neatly into the exact building step used at Stonehenge in Wiltshire."
       },
       {
         "id": "b4",
         "label": "Found in 1889",
-        "startSec": 31.73,
-        "endSec": 38.72,
+        "startSec": 35.08,
+        "endSec": 42.07,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -8290,8 +8290,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2egypt_01": {
-    "audio": "/audio/museum_tours/ks2egypt_01.mp3?v=5f7b2c77",
-    "durationSec": 39.06,
+    "audio": "/audio/museum_tours/ks2egypt_01.mp3?v=1aee8528",
+    "durationSec": 41.18,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -8301,7 +8301,7 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b1",
         "label": "Dozens of Dipping Oars",
         "startSec": 0,
-        "endSec": 11.44,
+        "endSec": 13.56,
         "scale": 2.25,
         "originX": 48,
         "originY": 50,
@@ -8313,13 +8313,13 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
           "delaySec": 1,
           "holdSec": 3.4
         },
-        "text": "Picture sunlight warming marl pottery as a village artist dipped a reed brush in iron slip over five thousand years ago. Can you count those dipping oars?"
+        "text": "Picture Egyptian sunlight warming pale river pottery as a village artist along the Nile dipped a reed brush in iron slip over five thousand years ago. Can you count those dipping oars?"
       },
       {
         "id": "b2",
         "label": "Shady Frond & Deck Banner",
-        "startSec": 12.19,
-        "endSec": 20.78,
+        "startSec": 14.31,
+        "endSec": 22.9,
         "scale": 2.35,
         "originX": 42,
         "originY": 43,
@@ -8329,8 +8329,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Ibexes & Valley Hills",
-        "startSec": 21.53,
-        "endSec": 29.72,
+        "startSec": 23.65,
+        "endSec": 31.84,
         "scale": 2.2,
         "originX": 32,
         "originY": 64,
@@ -8340,8 +8340,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Stories Before Writing",
-        "startSec": 30.47,
-        "endSec": 38.56,
+        "startSec": 32.59,
+        "endSec": 40.68,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -8351,8 +8351,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2egypt_02": {
-    "audio": "/audio/museum_tours/ks2egypt_02.mp3?v=69209545",
-    "durationSec": 40.2,
+    "audio": "/audio/museum_tours/ks2egypt_02.mp3?v=4054c741",
+    "durationSec": 42,
     "voiceLabel": "Northern English Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -8380,18 +8380,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Quarry Craft Without Iron",
         "startSec": 10.71,
-        "endSec": 20.55,
+        "endSec": 22.35,
         "scale": 2.2,
         "originX": 49,
         "originY": 50,
         "spotlight": null,
-        "text": "Four and a half millennia ago, quarry gangs owned zero steel saws or cranes. Workers whacked soft metal blades purely by arm strength."
+        "text": "Four and a half millennia ago in ancient Egypt, pyramid quarry gangs owned zero steel saws or cranes. Workers whacked soft copper blades purely by arm strength."
       },
       {
         "id": "b3",
         "label": "Swelling Timber & Damp Sand",
-        "startSec": 21.3,
-        "endSec": 31.7,
+        "startSec": 23.1,
+        "endSec": 33.5,
         "scale": 2.25,
         "originX": 50,
         "originY": 73,
@@ -8401,8 +8401,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Aching Arms Remembered",
-        "startSec": 32.45,
-        "endSec": 39.7,
+        "startSec": 34.25,
+        "endSec": 41.5,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -8412,8 +8412,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2egypt_04": {
-    "audio": "/audio/museum_tours/ks2egypt_04.mp3?v=2f6086e0",
-    "durationSec": 40.94,
+    "audio": "/audio/museum_tours/ks2egypt_04.mp3?v=dfe0a3b5",
+    "durationSec": 41.09,
     "voiceLabel": "Modern British Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -8452,18 +8452,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b3",
         "label": "Seventy Days of Care",
         "startSec": 20.76,
-        "endSec": 31.85,
+        "endSec": 32,
         "scale": 2.15,
         "originX": 48,
         "originY": 46,
         "spotlight": null,
-        "text": "In ancient myth, a falcon deity lost and regrew his sight. Over seventy days of embalming, priests slipped pieces like this between soft cloth layers."
+        "text": "In ancient Egyptian myth, the falcon god Horus lost and regrew his sight. Over seventy days of embalming, priests slipped charms like this between soft linen mummy wrappings."
       },
       {
         "id": "b4",
         "label": "Bright Magic, Missing Name",
-        "startSec": 32.6,
-        "endSec": 40.44,
+        "startSec": 32.75,
+        "endSec": 40.59,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -8656,8 +8656,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ag_02": {
-    "audio": "/audio/museum_tours/ks2ag_02.mp3?v=b1522fa3",
-    "durationSec": 40.03,
+    "audio": "/audio/museum_tours/ks2ag_02.mp3?v=d32a93c6",
+    "durationSec": 44.99,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -8685,18 +8685,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Corded Limbs & Zigzag Dress",
         "startSec": 12.39,
-        "endSec": 20.68,
+        "endSec": 25.64,
         "scale": 2.3,
         "originX": 50,
         "originY": 52,
         "spotlight": null,
-        "text": "Potters fired limbs separately so string made them swing beneath her zigzag tunic and flared hat."
+        "text": "Two and a half thousand years ago in ancient Greece, Corinthian potters fired her limbs separately so string made them swing beneath her zigzag tunic and flared hat."
       },
       {
         "id": "b3",
         "label": "Playtime Beyond Speeches",
-        "startSec": 21.43,
-        "endSec": 29.49,
+        "startSec": 26.39,
+        "endSec": 34.45,
         "scale": 2.2,
         "originX": 48,
         "originY": 18,
@@ -8706,8 +8706,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "An Unnamed Young Owner",
-        "startSec": 30.24,
-        "endSec": 39.53,
+        "startSec": 35.2,
+        "endSec": 44.49,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9205,8 +9205,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2asv_01": {
-    "audio": "/audio/museum_tours/ks2asv_01.mp3?v=8b2b01d6",
-    "durationSec": 42.19,
+    "audio": "/audio/museum_tours/ks2asv_01.mp3?v=5309f7b3",
+    "durationSec": 47.25,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -9245,18 +9245,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b3",
         "label": "Worn Bright Along the Rim",
         "startSec": 24.23,
-        "endSec": 33.08,
+        "endSec": 38.14,
         "scale": 2.35,
         "originX": 46,
         "originY": 18,
         "spotlight": null,
-        "text": "Along the top rim, pale metal peeks where thin gold rubbed against clothing fifteen centuries ago, proving daily wear."
+        "text": "Along the top rim, pale silver peeks where thin gold rubbed against an Anglo-Saxon woman’s woollen cloak on the Isle of Wight fifteen centuries ago, proving daily wear."
       },
       {
         "id": "b4",
         "label": "What Rich Burials Leave Out",
-        "startSec": 33.83,
-        "endSec": 41.69,
+        "startSec": 38.89,
+        "endSec": 46.75,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9510,8 +9510,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2baghdad_01": {
-    "audio": "/audio/museum_tours/ks2baghdad_01.mp3?v=dc045844",
-    "durationSec": 43.75,
+    "audio": "/audio/museum_tours/ks2baghdad_01.mp3?v=5775d475",
+    "durationSec": 45.48,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -9539,18 +9539,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Slicing Before the Coat Dried",
         "startSec": 12.77,
-        "endSec": 24.09,
+        "endSec": 25.82,
         "scale": 2.35,
         "originX": 45,
         "originY": 32,
         "spotlight": null,
-        "text": "Instead of chiselling granite, ninth-century plasterers spread damp powder over humble mud walls and sliced bold curls before the coat hardened dry."
+        "text": "Instead of chiselling granite, ninth-century plasterers in early Islamic Iraq spread damp gypsum over humble mud walls near Baghdad and sliced bold curls before the coat hardened dry."
       },
       {
         "id": "b3",
         "label": "Zigzags Along the Lower Strip",
-        "startSec": 24.84,
-        "endSec": 33.56,
+        "startSec": 26.57,
+        "endSec": 35.29,
         "scale": 2.3,
         "originX": 50,
         "originY": 90,
@@ -9560,8 +9560,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Royal Halls vs Mud Cottages",
-        "startSec": 34.31,
-        "endSec": 43.25,
+        "startSec": 36.04,
+        "endSec": 44.98,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9693,8 +9693,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2baghdad_04": {
-    "audio": "/audio/museum_tours/ks2baghdad_04.mp3?v=6412635a",
-    "durationSec": 41.02,
+    "audio": "/audio/museum_tours/ks2baghdad_04.mp3?v=10121457",
+    "durationSec": 45.27,
     "voiceLabel": "Scottish Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -9722,18 +9722,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Slung Onto Leather Cords",
         "startSec": 11.73,
-        "endSec": 21.23,
+        "endSec": 25.48,
         "scale": 2.35,
         "originX": 33,
         "originY": 34,
         "spotlight": null,
-        "text": "Threaded onto leather cords by those curved top grips, this drum-shaped bottle bounced across burning trade routes where warm drink turned stale fast."
+        "text": "Eight hundred years ago along the Islamic Silk Road, travellers threaded this drum-shaped clay bottle onto leather cords as it bounced across burning desert routes where warm drink turned stale fast."
       },
       {
         "id": "b3",
         "label": "Sweating Cool in Dry Heat",
-        "startSec": 21.98,
-        "endSec": 32.79,
+        "startSec": 26.23,
+        "endSec": 37.04,
         "scale": 2.25,
         "originX": 50,
         "originY": 64,
@@ -9743,8 +9743,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Unlabelled Traveller",
-        "startSec": 33.54,
-        "endSec": 40.52,
+        "startSec": 37.79,
+        "endSec": 44.77,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9815,8 +9815,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2maya_01": {
-    "audio": "/audio/museum_tours/ks2maya_01.mp3?v=3e76c556",
-    "durationSec": 42.4,
+    "audio": "/audio/museum_tours/ks2maya_01.mp3?v=cd240ff0",
+    "durationSec": 44.98,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -9844,18 +9844,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Abrasive Sand & Obsidian Flakes",
         "startSec": 12,
-        "endSec": 23.31,
+        "endSec": 25.89,
         "scale": 2.3,
         "originX": 54,
         "originY": 38,
         "spotlight": null,
-        "text": "Working two thousand years ago with zero steel blades, craftspeople rubbed wet grit and volcanic glass chips against hard rock for weeks."
+        "text": "Working two thousand years ago in ancient Maya Central America with zero steel blades, craftspeople rubbed wet grit and volcanic glass chips against hard rock for weeks."
       },
       {
         "id": "b3",
         "label": "Stacked Faces & Curled Relief",
-        "startSec": 24.06,
-        "endSec": 33.45,
+        "startSec": 26.64,
+        "endSec": 36.03,
         "scale": 2.3,
         "originX": 58,
         "originY": 62,
@@ -9865,8 +9865,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Unrecorded Rainforest Origin",
-        "startSec": 34.2,
-        "endSec": 41.9,
+        "startSec": 36.78,
+        "endSec": 44.48,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9876,8 +9876,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2maya_02": {
-    "audio": "/audio/museum_tours/ks2maya_02.mp3?v=24dae859",
-    "durationSec": 41.83,
+    "audio": "/audio/museum_tours/ks2maya_02.mp3?v=ebe7e01e",
+    "durationSec": 43.74,
     "voiceLabel": "Modern British Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -9905,18 +9905,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Sheltered From Jungle Rain",
         "startSec": 11.9,
-        "endSec": 23.45,
+        "endSec": 25.36,
         "scale": 2.35,
         "originX": 50,
         "originY": 23,
         "spotlight": null,
-        "text": "Humid tropical downpours rotted almost every palace beam and throne, yet dry rock shelter kept this mineral-coated hardwood intact for fifteen centuries."
+        "text": "Humid rainforest downpours rotted almost every ancient Maya palace beam and throne, yet a dry cave shelter in Central America kept this mineral-coated hardwood intact for fifteen centuries."
       },
       {
         "id": "b3",
         "label": "Court Jewellery & Missing Disc",
-        "startSec": 24.2,
-        "endSec": 33.36,
+        "startSec": 26.11,
+        "endSec": 35.27,
         "scale": 2.3,
         "originX": 50,
         "originY": 67,
@@ -9926,8 +9926,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "A Silent Nameless Courtier",
-        "startSec": 34.11,
-        "endSec": 41.33,
+        "startSec": 36.02,
+        "endSec": 43.24,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -9998,8 +9998,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2maya_04": {
-    "audio": "/audio/museum_tours/ks2maya_04.mp3?v=b1f70965",
-    "durationSec": 40.08,
+    "audio": "/audio/museum_tours/ks2maya_04.mp3?v=eba17266",
+    "durationSec": 42.78,
     "voiceLabel": "Northern English Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -10027,18 +10027,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Heavy Stone vs Fast Play",
         "startSec": 11.58,
-        "endSec": 21.46,
+        "endSec": 24.16,
         "scale": 2.3,
         "originX": 65,
         "originY": 78,
         "spotlight": null,
-        "text": "Athletes chasing a dense rubber ball bounced shots off hips and elbows, never hands. Solid granite versions proved too heavy for rapid sprints."
+        "text": "Over a thousand years ago in ancient Maya cities, athletes chasing a dense rubber ball bounced shots off hips and elbows, never hands. Solid granite versions proved too heavy for rapid sprints."
       },
       {
         "id": "b3",
         "label": "Tied & Mounted Beside the Court",
-        "startSec": 22.21,
-        "endSec": 31.4,
+        "startSec": 24.91,
+        "endSec": 34.1,
         "scale": 2.35,
         "originX": 23,
         "originY": 30,
@@ -10048,8 +10048,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Echoes of Cheering Crowds",
-        "startSec": 32.15,
-        "endSec": 39.58,
+        "startSec": 34.85,
+        "endSec": 42.28,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10181,8 +10181,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2benin_03": {
-    "audio": "/audio/museum_tours/ks2benin_03.mp3?v=e0846b66",
-    "durationSec": 40.09,
+    "audio": "/audio/museum_tours/ks2benin_03.mp3?v=dcdc7f6f",
+    "durationSec": 42.8,
     "voiceLabel": "Scottish Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -10210,18 +10210,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Zero Leaks Under Extreme Heat",
         "startSec": 11.25,
-        "endSec": 20.11,
+        "endSec": 22.82,
         "scale": 2.3,
         "originX": 54,
         "originY": 44,
         "spotlight": null,
-        "text": "Casting a solid statue is hard enough, yet royal founders wrapped clay in punched wax so molten metal cooled totally watertight."
+        "text": "Casting a solid statue is hard enough, yet royal brass-founders in the West African Kingdom of Benin wrapped clay in punched wax so molten metal cooled totally watertight."
       },
       {
         "id": "b3",
         "label": "Tipping Forward at Court",
-        "startSec": 20.86,
-        "endSec": 30.21,
+        "startSec": 23.57,
+        "endSec": 32.92,
         "scale": 2.35,
         "originX": 20,
         "originY": 28,
@@ -10231,8 +10231,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Roaring Bellows Beyond the Glass",
-        "startSec": 30.96,
-        "endSec": 39.59,
+        "startSec": 33.67,
+        "endSec": 42.3,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10425,8 +10425,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2cp_01": {
-    "audio": "/audio/museum_tours/ks2cp_01.mp3?v=1e59d764",
-    "durationSec": 43.17,
+    "audio": "/audio/museum_tours/ks2cp_01.mp3?v=d3d1d3e1",
+    "durationSec": 44.59,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -10454,18 +10454,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "No Zips, No Uniformed Police",
         "startSec": 11.05,
-        "endSec": 22.67,
+        "endSec": 24.09,
         "scale": 2.3,
         "originX": 48,
         "originY": 24,
         "spotlight": null,
-        "text": "Loose tunics had zero sewn compartments, and bustling provincial streets lacked patrolling constables, so slipping security onto your hand beat carrying loose pouches."
+        "text": "In Roman Britain, loose tunics had zero sewn pockets and bustling town streets lacked patrolling police, so slipping a tiny strongbox key onto your finger beat carrying loose pouches."
       },
       {
         "id": "b3",
         "label": "Opening a Home Treasure Box",
-        "startSec": 23.42,
-        "endSec": 33.03,
+        "startSec": 24.84,
+        "endSec": 34.45,
         "scale": 2.25,
         "originX": 48,
         "originY": 62,
@@ -10475,8 +10475,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Only Metal Survived the Soil",
-        "startSec": 33.78,
-        "endSec": 42.67,
+        "startSec": 35.2,
+        "endSec": 44.09,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10608,8 +10608,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2cp_05": {
-    "audio": "/audio/museum_tours/ks2cp_05.mp3?v=cf653b03",
-    "durationSec": 42.9,
+    "audio": "/audio/museum_tours/ks2cp_05.mp3?v=8d041524",
+    "durationSec": 44.85,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -10637,18 +10637,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Unpaid Watchmen Before 1829",
         "startSec": 12.35,
-        "endSec": 23.91,
+        "endSec": 25.86,
         "scale": 2.3,
         "originX": 74,
         "originY": 44,
         "spotlight": null,
-        "text": "Long before blue helmets patrolled town lanes, local watchmen wore ordinary wool jackets, flashing miniature emblems to warn highwaymen they challenged royal law."
+        "text": "In Georgian Britain, long before uniformed police patrolled town lanes, local constables wore ordinary wool jackets, flashing miniature crowned batons to warn highwaymen they challenged royal law."
       },
       {
         "id": "b3",
         "label": "A Hollow Metal Scroll Case",
-        "startSec": 24.66,
-        "endSec": 32.91,
+        "startSec": 26.61,
+        "endSec": 34.86,
         "scale": 2.4,
         "originX": 65,
         "originY": 36,
@@ -10658,8 +10658,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Brave Badges on Lonely Lanes",
-        "startSec": 33.66,
-        "endSec": 42.4,
+        "startSec": 35.61,
+        "endSec": 44.35,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10974,8 +10974,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2vic_06": {
-    "audio": "/audio/museum_tours/ks2vic_06.mp3?v=99c1f185",
-    "durationSec": 45.91,
+    "audio": "/audio/museum_tours/ks2vic_06.mp3?v=7671d69f",
+    "durationSec": 50.24,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -11003,18 +11003,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "A Red-Hot Brick Inside",
         "startSec": 13.48,
-        "endSec": 24.26,
+        "endSec": 28.59,
         "scale": 2.4,
         "originX": 49,
         "originY": 74,
         "spotlight": null,
-        "text": "Lift that little swivelled bolt at the back and tongs slid a glowing hearth-heated lump inside, keeping ash off crisp white collars."
+        "text": "In Victorian Britain before electricity, lifting that little swivelled bolt at the back let tongs slide a glowing hearth-heated metal lump inside, keeping ash off crisp white collars."
       },
       {
         "id": "b3",
         "label": "Heavy Work in Every Home",
-        "startSec": 25.01,
-        "endSec": 35.39,
+        "startSec": 29.34,
+        "endSec": 39.72,
         "scale": 2.2,
         "originX": 50,
         "originY": 62,
@@ -11024,8 +11024,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Silent Stitched Craft",
-        "startSec": 36.14,
-        "endSec": 45.41,
+        "startSec": 40.47,
+        "endSec": 49.74,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -11272,8 +11272,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2lhd_06": {
-    "audio": "/audio/museum_tours/ks2lhd_06.mp3?v=92707b70",
-    "durationSec": 42.27,
+    "audio": "/audio/museum_tours/ks2lhd_06.mp3?v=2ca1cefb",
+    "durationSec": 45.76,
     "voiceLabel": "KS2 Storyteller",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -11301,18 +11301,18 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "id": "b2",
         "label": "Click the Lever, Wind the Roll",
         "startSec": 10.84,
-        "endSec": 21.09,
+        "endSec": 24.58,
         "scale": 2.35,
         "originX": 24,
         "originY": 77,
         "spotlight": null,
-        "text": "Hold it at waist height, glance straight into the tiny top glass, click once, then twist that shiny side key to roll film forward."
+        "text": "In nineteen-twenties and thirties Britain, you held a Kodak Box Brownie at waist height, glanced straight into the tiny top glass, clicked once, and twisted that shiny side key to roll film forward."
       },
       {
         "id": "b3",
         "label": "Saving Everyday Street Life",
-        "startSec": 21.84,
-        "endSec": 33.03,
+        "startSec": 25.33,
+        "endSec": 36.52,
         "scale": 2.25,
         "originX": 50,
         "originY": 57,
@@ -11322,8 +11322,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Pictures Need Spoken Memories",
-        "startSec": 33.78,
-        "endSec": 41.77,
+        "startSec": 37.27,
+        "endSec": 45.26,
         "scale": 1,
         "originX": 50,
         "originY": 50,

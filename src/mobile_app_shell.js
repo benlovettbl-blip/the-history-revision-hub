@@ -11,7 +11,8 @@ import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { isKs1ActiveContext } from './utils/ks1_mode.js';
-import { getCanonicalUnitTitle } from './data/unit_titles.js';
+import { getCanonicalUnitTitle, getShortUnitTitle } from './data/unit_titles.js';
+import { MUSEUM_SPOTLIGHT_META } from './data/museum_v2/spotlight_meta.js';
 import { getAssetUrl } from './engine/assets.js';
 import { getGalleryCuratorStamps } from './engine/museum_archive.js';
 import {
@@ -1194,11 +1195,11 @@ function getMuseumSpotlightPool(ks2Only = false) {
       pool.push({
         id: ex.id,
         unitId: col.unitId,
-        unitTitle: col.unitTitle,
+        unitTitle: getShortUnitTitle(col.unitId, col.title || col.unitId),
         name: ex.name || 'Historical Object',
         date: ex.date || '',
         image: ex.image,
-        hook: String(ex.whyItMatters || ex.mysteryPrompt || '').trim(),
+        hook: String(MUSEUM_SPOTLIGHT_META[ex.id]?.hook || ex.whyItMatters || ex.mysteryPrompt || '').trim(),
       });
     }
   }
@@ -1265,8 +1266,11 @@ export function renderHomepageMuseumSpotlightHtml({ ks2Only = false } = {}) {
           <img src="${escapeHtml(imgUrl)}" alt="${safeName}" width="240" height="88" loading="eager" decoding="async" />
         </button>
         <div class="hh-mus-spot-body">
+          <div class="hh-mus-spot-context">
+            <span class="hh-mus-spot-unit">${safeUnitTitle}</span>${safeDate ? ` <span class="hh-mus-spot-sep" aria-hidden="true">&middot;</span> <span class="hh-mus-spot-date">${safeDate}</span>` : ''}
+          </div>
           <div class="hh-mus-spot-title" title="${safeName}${safeDate ? ` (${safeDate})` : ''}">
-            ${safeName}${safeDate ? ` <span class="hh-mus-spot-date">&middot; ${safeDate}</span>` : ''}
+            ${safeName}
           </div>
           ${safeHook ? `<div class="hh-mus-spot-hook">${safeHook}</div>` : ''}
         </div>

@@ -717,13 +717,13 @@
     ]
   },
   "edmed_04": {
-    "hash": "e5a8d0cd7afbc071",
+    "hash": "1d293b2543ad5b88",
     "engine": "gemini_studio",
-    "durationSec": 68.96,
+    "durationSec": 71.29,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "ef5212b4c2a7",
+        "hash": "82b1a6ca7b14",
         "engine": "gemini_studio"
       },
       "b2": {
@@ -744,7 +744,7 @@
         "id": "b1",
         "label": "The Punched Tie-Hole",
         "startSec": 0,
-        "endSec": 17.34,
+        "endSec": 19.67,
         "scale": 2.3,
         "originX": 25,
         "originY": 61,
@@ -756,13 +756,13 @@
           "delaySec": 1.1,
           "holdSec": 3.8
         },
-        "text": "Start with that small round hole punched near the left margin. In a cramped Regimental Aid Post, an orderly didn’t file this sheet away — they ripped it free, threaded string through the eyelet, and looped it onto a bleeding soldier’s brass button."
+        "text": "Start with that small round hole punched near the left margin. In a cramped First World War Regimental Aid Post, a British orderly didn’t file this sheet away — they ripped it free, threaded string through the eyelet, and looped it onto a bleeding soldier’s brass button."
       },
       {
         "id": "b2",
         "label": "Red Border vs Plain Card",
-        "startSec": 18.09,
-        "endSec": 36.16,
+        "startSec": 20.42,
+        "endSec": 38.49,
         "scale": 2.2,
         "originX": 43,
         "originY": 62,
@@ -772,8 +772,8 @@
       {
         "id": "b3",
         "label": "Four Lines That Prevented Overdose",
-        "startSec": 36.91,
-        "endSec": 55.22,
+        "startSec": 39.24,
+        "endSec": 57.55,
         "scale": 2.2,
         "originX": 60,
         "originY": 66,
@@ -783,8 +783,8 @@
       {
         "id": "b4",
         "label": "Paper Plan vs Flanders Mud",
-        "startSec": 55.97,
-        "endSec": 68.36,
+        "startSec": 58.3,
+        "endSec": 70.69,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -941,9 +941,9 @@
     ]
   },
   "cw_03": {
-    "hash": "5190b54d6051ddb9",
+    "hash": "f7e704b9295fa6b6",
     "engine": "gemini_studio",
-    "durationSec": 57.07,
+    "durationSec": 59.03,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -951,7 +951,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "b743e81188be",
+        "hash": "24fba9ffa950",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -979,18 +979,18 @@
         "id": "b2",
         "label": "No Glue, No Nails",
         "startSec": 15.27,
-        "endSec": 30.66,
+        "endSec": 32.62,
         "scale": 2.25,
         "originX": 62,
         "originY": 40,
         "spotlight": null,
-        "text": "Follow the wide rubber loops tucked straight through slits in the base. Without glue or stitching to rot in monsoon rain, a soldier marching south could yank a loose strap tight or carve a fresh strip beside a campfire."
+        "text": "Follow the wide rubber loops tucked straight through slits in the base. Without glue or stitching to rot in monsoon rain, a nineteen-sixties Vietnam War fighter marching south could yank a loose strap tight or carve a fresh strip beside a campfire."
       },
       {
         "id": "b3",
         "label": "Three Languages on the Label",
-        "startSec": 31.41,
-        "endSec": 45.15,
+        "startSec": 33.37,
+        "endSec": 47.11,
         "scale": 2.35,
         "originX": 52,
         "originY": 88,
@@ -1000,8 +1000,8 @@
       {
         "id": "b4",
         "label": "What Footwear Cannot Show",
-        "startSec": 45.9,
-        "endSec": 56.57,
+        "startSec": 47.86,
+        "endSec": 58.53,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -2503,9 +2503,9 @@
     ]
   },
   "ks2vic_04": {
-    "hash": "eb9dd09c45320d5b",
+    "hash": "61908336f6f22c63",
     "engine": "gemini_studio",
-    "durationSec": 36.17,
+    "durationSec": 38.5,
     "backdropStyle": "parchment_paper",
     "beatHashes": {
       "b1": {
@@ -2513,7 +2513,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "6ce4dd2c8aae",
+        "hash": "4a876d3ea5a0",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -2544,18 +2544,18 @@
         "id": "b2",
         "label": "Beside the Little Deer",
         "startSec": 12.51,
-        "endSec": 25.58,
+        "endSec": 27.91,
         "scale": 2.15,
         "originX": 52,
         "originY": 79,
         "spotlight": null,
-        "text": "Down near the small stitched deer sits her proud signature: Eliza Ann Griffiths, aged ten, eighteen-thirty-eight, showing off neat rows of alphabets and flowers."
+        "text": "Down near the small stitched deer sits her proud signature: Eliza Ann Griffiths, aged ten, eighteen-thirty-eight — the very start of Victorian Britain — showing off neat rows of alphabets and flowers."
       },
       {
         "id": "b3",
         "label": "Who Missed Out on School",
-        "startSec": 26.33,
-        "endSec": 35.67,
+        "startSec": 28.66,
+        "endSec": 38,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -3167,13 +3167,13 @@
     ]
   },
   "wng_05": {
-    "hash": "975f6ebd898428a8",
+    "hash": "1d4577f8b0c02e53",
     "engine": "gemini_studio",
-    "durationSec": 57.33,
+    "durationSec": 59.15,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "61014054768e",
+        "hash": "4dd7441e9d2b",
         "engine": "gemini_studio"
       },
       "b2": {
@@ -3194,18 +3194,18 @@
         "id": "b1",
         "label": "A Smiling Jester on Cold Coats",
         "startSec": 0,
-        "endSec": 13.95,
+        "endSec": 15.77,
         "scale": 2.25,
         "originX": 48,
         "originY": 34,
         "spotlight": null,
-        "text": "At thumbnail size on a damp wool lapel, this stitched orange harlequin strumming a lute looks harmless, even jolly. Yet neighbours checked each other’s winter coats for tiny metal badges every single month."
+        "text": "At thumbnail size on a damp German wool lapel, this stitched orange harlequin strumming a lute looks harmless, even jolly. Yet in Nazi Germany, neighbours checked each other’s winter coats for tiny charity badges every single month."
       },
       {
         "id": "b2",
         "label": "Charity Turned Loyalty Test",
-        "startSec": 14.7,
-        "endSec": 30.31,
+        "startSec": 16.52,
+        "endSec": 32.13,
         "scale": 2.2,
         "originX": 35,
         "originY": 62,
@@ -3215,8 +3215,8 @@
       {
         "id": "b3",
         "label": "Refusal Looked Like Dissent",
-        "startSec": 31.06,
-        "endSec": 45.65,
+        "startSec": 32.88,
+        "endSec": 47.47,
         "scale": 2.35,
         "originX": 35,
         "originY": 80,
@@ -3233,8 +3233,8 @@
       {
         "id": "b4",
         "label": "The Limits of Lapel Propaganda",
-        "startSec": 46.4,
-        "endSec": 56.73,
+        "startSec": 48.22,
+        "endSec": 58.55,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -5659,13 +5659,13 @@
     ]
   },
   "med_eng_03": {
-    "hash": "2700ae675eeb80cc",
+    "hash": "0776caade6dfb466",
     "engine": "gemini_studio",
-    "durationSec": 51,
+    "durationSec": 52.55,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
-        "hash": "81001906bd7e",
+        "hash": "6c6244cb45fd",
         "engine": "gemini_studio"
       },
       "b2": {
@@ -5686,7 +5686,7 @@
         "id": "b1",
         "label": "Soil Clinging to Torn Lead",
         "startSec": 0,
-        "endSec": 12.63,
+        "endSec": 14.18,
         "scale": 2.4,
         "originX": 29,
         "originY": 16,
@@ -5698,13 +5698,13 @@
           "delaySec": 1,
           "holdSec": 3.6
         },
-        "text": "Ragged grey rims flare open at the top, still packed with brown earth from centuries underground. Soft enough to dent with a fingernail, this weighty little pouch once swung against a traveller’s woollen tunic."
+        "text": "Ragged grey rims flare open at the top, still packed with brown earth from centuries underground. Soft enough to dent with a fingernail, this weighty little pouch once swung against a medieval English pilgrim’s woollen tunic."
       },
       {
         "id": "b2",
         "label": "Cast Mould & Hidden Cord Loops",
-        "startSec": 13.38,
-        "endSec": 26.86,
+        "startSec": 14.93,
+        "endSec": 28.41,
         "scale": 2.2,
         "originX": 75,
         "originY": 66,
@@ -5714,8 +5714,8 @@
       {
         "id": "b3",
         "label": "No Saint’s Name Left Behind",
-        "startSec": 27.61,
-        "endSec": 42.58,
+        "startSec": 29.16,
+        "endSec": 44.13,
         "scale": 2.15,
         "originX": 29,
         "originY": 72,
@@ -5725,8 +5725,8 @@
       {
         "id": "b4",
         "label": "Faith Beyond Royal Quarrels",
-        "startSec": 43.33,
-        "endSec": 50.5,
+        "startSec": 44.88,
+        "endSec": 52.05,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10286,9 +10286,9 @@
     ]
   },
   "ks2_s2i_03": {
-    "hash": "395577eeb4763179",
+    "hash": "e4eed2484efd8929",
     "engine": "gemini_studio",
-    "durationSec": 39.22,
+    "durationSec": 42.57,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -10300,7 +10300,7 @@
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "2a3c362cb335",
+        "hash": "0e4353d1866e",
         "engine": "gemini_studio"
       },
       "b4": {
@@ -10342,18 +10342,18 @@
         "id": "b3",
         "label": "A Secret Length Cord",
         "startSec": 21.28,
-        "endSec": 30.98,
+        "endSec": 34.33,
         "scale": 2.15,
         "originX": 22,
         "originY": 22,
         "spotlight": null,
-        "text": "Scientists recently wrapped string around each rim and gasped: their widths divide neatly into the building step used far south in Wiltshire."
+        "text": "Scientists recently wrapped string around each four-thousand-year-old Stone Age drum from Yorkshire and gasped: their widths divide neatly into the exact building step used at Stonehenge in Wiltshire."
       },
       {
         "id": "b4",
         "label": "Found in 1889",
-        "startSec": 31.73,
-        "endSec": 38.72,
+        "startSec": 35.08,
+        "endSec": 42.07,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10517,13 +10517,13 @@
     ]
   },
   "ks2egypt_01": {
-    "hash": "5f7b2c773bb16efe",
+    "hash": "1aee8528defec6a4",
     "engine": "gemini_studio",
-    "durationSec": 39.06,
+    "durationSec": 41.18,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "5e0d998253ce",
+        "hash": "af52edead2a7",
         "engine": "gemini_studio"
       },
       "b2": {
@@ -10544,7 +10544,7 @@
         "id": "b1",
         "label": "Dozens of Dipping Oars",
         "startSec": 0,
-        "endSec": 11.44,
+        "endSec": 13.56,
         "scale": 2.25,
         "originX": 48,
         "originY": 50,
@@ -10556,13 +10556,13 @@
           "delaySec": 1,
           "holdSec": 3.4
         },
-        "text": "Picture sunlight warming marl pottery as a village artist dipped a reed brush in iron slip over five thousand years ago. Can you count those dipping oars?"
+        "text": "Picture Egyptian sunlight warming pale river pottery as a village artist along the Nile dipped a reed brush in iron slip over five thousand years ago. Can you count those dipping oars?"
       },
       {
         "id": "b2",
         "label": "Shady Frond & Deck Banner",
-        "startSec": 12.19,
-        "endSec": 20.78,
+        "startSec": 14.31,
+        "endSec": 22.9,
         "scale": 2.35,
         "originX": 42,
         "originY": 43,
@@ -10572,8 +10572,8 @@
       {
         "id": "b3",
         "label": "Ibexes & Valley Hills",
-        "startSec": 21.53,
-        "endSec": 29.72,
+        "startSec": 23.65,
+        "endSec": 31.84,
         "scale": 2.2,
         "originX": 32,
         "originY": 64,
@@ -10583,8 +10583,8 @@
       {
         "id": "b4",
         "label": "Stories Before Writing",
-        "startSec": 30.47,
-        "endSec": 38.56,
+        "startSec": 32.59,
+        "endSec": 40.68,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10594,9 +10594,9 @@
     ]
   },
   "ks2egypt_02": {
-    "hash": "69209545514d24f5",
+    "hash": "4054c741679672e9",
     "engine": "gemini_studio",
-    "durationSec": 40.2,
+    "durationSec": 42,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -10604,7 +10604,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "e33890d28582",
+        "hash": "29189db8f254",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -10639,18 +10639,18 @@
         "id": "b2",
         "label": "Quarry Craft Without Iron",
         "startSec": 10.71,
-        "endSec": 20.55,
+        "endSec": 22.35,
         "scale": 2.2,
         "originX": 49,
         "originY": 50,
         "spotlight": null,
-        "text": "Four and a half millennia ago, quarry gangs owned zero steel saws or cranes. Workers whacked soft metal blades purely by arm strength."
+        "text": "Four and a half millennia ago in ancient Egypt, pyramid quarry gangs owned zero steel saws or cranes. Workers whacked soft copper blades purely by arm strength."
       },
       {
         "id": "b3",
         "label": "Swelling Timber & Damp Sand",
-        "startSec": 21.3,
-        "endSec": 31.7,
+        "startSec": 23.1,
+        "endSec": 33.5,
         "scale": 2.25,
         "originX": 50,
         "originY": 73,
@@ -10660,8 +10660,8 @@
       {
         "id": "b4",
         "label": "Aching Arms Remembered",
-        "startSec": 32.45,
-        "endSec": 39.7,
+        "startSec": 34.25,
+        "endSec": 41.5,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10671,9 +10671,9 @@
     ]
   },
   "ks2egypt_04": {
-    "hash": "2f6086e0965e6fd8",
+    "hash": "dfe0a3b54f311943",
     "engine": "gemini_studio",
-    "durationSec": 40.94,
+    "durationSec": 41.09,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -10685,7 +10685,7 @@
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "ccdef82fd4c6",
+        "hash": "9d21e69f2217",
         "engine": "gemini_studio"
       },
       "b4": {
@@ -10727,18 +10727,18 @@
         "id": "b3",
         "label": "Seventy Days of Care",
         "startSec": 20.76,
-        "endSec": 31.85,
+        "endSec": 32,
         "scale": 2.15,
         "originX": 48,
         "originY": 46,
         "spotlight": null,
-        "text": "In ancient myth, a falcon deity lost and regrew his sight. Over seventy days of embalming, priests slipped pieces like this between soft cloth layers."
+        "text": "In ancient Egyptian myth, the falcon god Horus lost and regrew his sight. Over seventy days of embalming, priests slipped charms like this between soft linen mummy wrappings."
       },
       {
         "id": "b4",
         "label": "Bright Magic, Missing Name",
-        "startSec": 32.6,
-        "endSec": 40.44,
+        "startSec": 32.75,
+        "endSec": 40.59,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -10979,9 +10979,9 @@
     ]
   },
   "ks2ag_02": {
-    "hash": "b1522fa39bc7c65e",
+    "hash": "d32a93c68ab11d77",
     "engine": "gemini_studio",
-    "durationSec": 40.03,
+    "durationSec": 44.99,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -10989,7 +10989,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "c9e6295b1167",
+        "hash": "e69783c1d4d9",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -11024,18 +11024,18 @@
         "id": "b2",
         "label": "Corded Limbs & Zigzag Dress",
         "startSec": 12.39,
-        "endSec": 20.68,
+        "endSec": 25.64,
         "scale": 2.3,
         "originX": 50,
         "originY": 52,
         "spotlight": null,
-        "text": "Potters fired limbs separately so string made them swing beneath her zigzag tunic and flared hat."
+        "text": "Two and a half thousand years ago in ancient Greece, Corinthian potters fired her limbs separately so string made them swing beneath her zigzag tunic and flared hat."
       },
       {
         "id": "b3",
         "label": "Playtime Beyond Speeches",
-        "startSec": 21.43,
-        "endSec": 29.49,
+        "startSec": 26.39,
+        "endSec": 34.45,
         "scale": 2.2,
         "originX": 48,
         "originY": 18,
@@ -11045,8 +11045,8 @@
       {
         "id": "b4",
         "label": "An Unnamed Young Owner",
-        "startSec": 30.24,
-        "endSec": 39.53,
+        "startSec": 35.2,
+        "endSec": 44.49,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -11672,9 +11672,9 @@
     ]
   },
   "ks2asv_01": {
-    "hash": "8b2b01d638cebe24",
+    "hash": "5309f7b39991d1e0",
     "engine": "gemini_studio",
-    "durationSec": 42.19,
+    "durationSec": 47.25,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -11686,7 +11686,7 @@
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "2fa34def7d35",
+        "hash": "7c703457a991",
         "engine": "gemini_studio"
       },
       "b4": {
@@ -11728,18 +11728,18 @@
         "id": "b3",
         "label": "Worn Bright Along the Rim",
         "startSec": 24.23,
-        "endSec": 33.08,
+        "endSec": 38.14,
         "scale": 2.35,
         "originX": 46,
         "originY": 18,
         "spotlight": null,
-        "text": "Along the top rim, pale metal peeks where thin gold rubbed against clothing fifteen centuries ago, proving daily wear."
+        "text": "Along the top rim, pale silver peeks where thin gold rubbed against an Anglo-Saxon woman’s woollen cloak on the Isle of Wight fifteen centuries ago, proving daily wear."
       },
       {
         "id": "b4",
         "label": "What Rich Burials Leave Out",
-        "startSec": 33.83,
-        "endSec": 41.69,
+        "startSec": 38.89,
+        "endSec": 46.75,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -12057,9 +12057,9 @@
     ]
   },
   "ks2baghdad_01": {
-    "hash": "dc045844507e7cd5",
+    "hash": "5775d475f55f85c4",
     "engine": "gemini_studio",
-    "durationSec": 43.75,
+    "durationSec": 45.48,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -12067,7 +12067,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "ec1fe4208b44",
+        "hash": "3fba923c7e8c",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -12102,18 +12102,18 @@
         "id": "b2",
         "label": "Slicing Before the Coat Dried",
         "startSec": 12.77,
-        "endSec": 24.09,
+        "endSec": 25.82,
         "scale": 2.35,
         "originX": 45,
         "originY": 32,
         "spotlight": null,
-        "text": "Instead of chiselling granite, ninth-century plasterers spread damp powder over humble mud walls and sliced bold curls before the coat hardened dry."
+        "text": "Instead of chiselling granite, ninth-century plasterers in early Islamic Iraq spread damp gypsum over humble mud walls near Baghdad and sliced bold curls before the coat hardened dry."
       },
       {
         "id": "b3",
         "label": "Zigzags Along the Lower Strip",
-        "startSec": 24.84,
-        "endSec": 33.56,
+        "startSec": 26.57,
+        "endSec": 35.29,
         "scale": 2.3,
         "originX": 50,
         "originY": 90,
@@ -12123,8 +12123,8 @@
       {
         "id": "b4",
         "label": "Royal Halls vs Mud Cottages",
-        "startSec": 34.31,
-        "endSec": 43.25,
+        "startSec": 36.04,
+        "endSec": 44.98,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -12288,9 +12288,9 @@
     ]
   },
   "ks2baghdad_04": {
-    "hash": "6412635a9d93984c",
+    "hash": "1012145726844700",
     "engine": "gemini_studio",
-    "durationSec": 41.02,
+    "durationSec": 45.27,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -12298,7 +12298,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "3727b12de40d",
+        "hash": "55ab1005c3c2",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -12333,18 +12333,18 @@
         "id": "b2",
         "label": "Slung Onto Leather Cords",
         "startSec": 11.73,
-        "endSec": 21.23,
+        "endSec": 25.48,
         "scale": 2.35,
         "originX": 33,
         "originY": 34,
         "spotlight": null,
-        "text": "Threaded onto leather cords by those curved top grips, this drum-shaped bottle bounced across burning trade routes where warm drink turned stale fast."
+        "text": "Eight hundred years ago along the Islamic Silk Road, travellers threaded this drum-shaped clay bottle onto leather cords as it bounced across burning desert routes where warm drink turned stale fast."
       },
       {
         "id": "b3",
         "label": "Sweating Cool in Dry Heat",
-        "startSec": 21.98,
-        "endSec": 32.79,
+        "startSec": 26.23,
+        "endSec": 37.04,
         "scale": 2.25,
         "originX": 50,
         "originY": 64,
@@ -12354,8 +12354,8 @@
       {
         "id": "b4",
         "label": "Unlabelled Traveller",
-        "startSec": 33.54,
-        "endSec": 40.52,
+        "startSec": 37.79,
+        "endSec": 44.77,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -12442,9 +12442,9 @@
     ]
   },
   "ks2maya_01": {
-    "hash": "3e76c556f556ff66",
+    "hash": "cd240ff0ebf487d4",
     "engine": "gemini_studio",
-    "durationSec": 42.4,
+    "durationSec": 44.98,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -12452,7 +12452,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "d41df508ee91",
+        "hash": "a0b4931e4045",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -12487,18 +12487,18 @@
         "id": "b2",
         "label": "Abrasive Sand & Obsidian Flakes",
         "startSec": 12,
-        "endSec": 23.31,
+        "endSec": 25.89,
         "scale": 2.3,
         "originX": 54,
         "originY": 38,
         "spotlight": null,
-        "text": "Working two thousand years ago with zero steel blades, craftspeople rubbed wet grit and volcanic glass chips against hard rock for weeks."
+        "text": "Working two thousand years ago in ancient Maya Central America with zero steel blades, craftspeople rubbed wet grit and volcanic glass chips against hard rock for weeks."
       },
       {
         "id": "b3",
         "label": "Stacked Faces & Curled Relief",
-        "startSec": 24.06,
-        "endSec": 33.45,
+        "startSec": 26.64,
+        "endSec": 36.03,
         "scale": 2.3,
         "originX": 58,
         "originY": 62,
@@ -12508,8 +12508,8 @@
       {
         "id": "b4",
         "label": "Unrecorded Rainforest Origin",
-        "startSec": 34.2,
-        "endSec": 41.9,
+        "startSec": 36.78,
+        "endSec": 44.48,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -12519,9 +12519,9 @@
     ]
   },
   "ks2maya_02": {
-    "hash": "24dae8591e728063",
+    "hash": "ebe7e01e0b333ce1",
     "engine": "gemini_studio",
-    "durationSec": 41.83,
+    "durationSec": 43.74,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -12529,7 +12529,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "09145c6c1896",
+        "hash": "067bb9baa4b9",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -12564,18 +12564,18 @@
         "id": "b2",
         "label": "Sheltered From Jungle Rain",
         "startSec": 11.9,
-        "endSec": 23.45,
+        "endSec": 25.36,
         "scale": 2.35,
         "originX": 50,
         "originY": 23,
         "spotlight": null,
-        "text": "Humid tropical downpours rotted almost every palace beam and throne, yet dry rock shelter kept this mineral-coated hardwood intact for fifteen centuries."
+        "text": "Humid rainforest downpours rotted almost every ancient Maya palace beam and throne, yet a dry cave shelter in Central America kept this mineral-coated hardwood intact for fifteen centuries."
       },
       {
         "id": "b3",
         "label": "Court Jewellery & Missing Disc",
-        "startSec": 24.2,
-        "endSec": 33.36,
+        "startSec": 26.11,
+        "endSec": 35.27,
         "scale": 2.3,
         "originX": 50,
         "originY": 67,
@@ -12585,8 +12585,8 @@
       {
         "id": "b4",
         "label": "A Silent Nameless Courtier",
-        "startSec": 34.11,
-        "endSec": 41.33,
+        "startSec": 36.02,
+        "endSec": 43.24,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -12673,9 +12673,9 @@
     ]
   },
   "ks2maya_04": {
-    "hash": "b1f7096584e76d96",
+    "hash": "eba1726616dd952d",
     "engine": "gemini_studio",
-    "durationSec": 40.08,
+    "durationSec": 42.78,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -12683,7 +12683,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "73714357419a",
+        "hash": "f9436d24f3a8",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -12718,18 +12718,18 @@
         "id": "b2",
         "label": "Heavy Stone vs Fast Play",
         "startSec": 11.58,
-        "endSec": 21.46,
+        "endSec": 24.16,
         "scale": 2.3,
         "originX": 65,
         "originY": 78,
         "spotlight": null,
-        "text": "Athletes chasing a dense rubber ball bounced shots off hips and elbows, never hands. Solid granite versions proved too heavy for rapid sprints."
+        "text": "Over a thousand years ago in ancient Maya cities, athletes chasing a dense rubber ball bounced shots off hips and elbows, never hands. Solid granite versions proved too heavy for rapid sprints."
       },
       {
         "id": "b3",
         "label": "Tied & Mounted Beside the Court",
-        "startSec": 22.21,
-        "endSec": 31.4,
+        "startSec": 24.91,
+        "endSec": 34.1,
         "scale": 2.35,
         "originX": 23,
         "originY": 30,
@@ -12739,8 +12739,8 @@
       {
         "id": "b4",
         "label": "Echoes of Cheering Crowds",
-        "startSec": 32.15,
-        "endSec": 39.58,
+        "startSec": 34.85,
+        "endSec": 42.28,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -12904,9 +12904,9 @@
     ]
   },
   "ks2benin_03": {
-    "hash": "e0846b66f1574d05",
+    "hash": "dcdc7f6fcdfea124",
     "engine": "gemini_studio",
-    "durationSec": 40.09,
+    "durationSec": 42.8,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -12914,7 +12914,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "098cdab109f9",
+        "hash": "ceac2d780d48",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -12949,18 +12949,18 @@
         "id": "b2",
         "label": "Zero Leaks Under Extreme Heat",
         "startSec": 11.25,
-        "endSec": 20.11,
+        "endSec": 22.82,
         "scale": 2.3,
         "originX": 54,
         "originY": 44,
         "spotlight": null,
-        "text": "Casting a solid statue is hard enough, yet royal founders wrapped clay in punched wax so molten metal cooled totally watertight."
+        "text": "Casting a solid statue is hard enough, yet royal brass-founders in the West African Kingdom of Benin wrapped clay in punched wax so molten metal cooled totally watertight."
       },
       {
         "id": "b3",
         "label": "Tipping Forward at Court",
-        "startSec": 20.86,
-        "endSec": 30.21,
+        "startSec": 23.57,
+        "endSec": 32.92,
         "scale": 2.35,
         "originX": 20,
         "originY": 28,
@@ -12970,8 +12970,8 @@
       {
         "id": "b4",
         "label": "Roaring Bellows Beyond the Glass",
-        "startSec": 30.96,
-        "endSec": 39.59,
+        "startSec": 33.67,
+        "endSec": 42.3,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -13212,9 +13212,9 @@
     ]
   },
   "ks2cp_01": {
-    "hash": "1e59d76481e4eaec",
+    "hash": "d3d1d3e184edba76",
     "engine": "gemini_studio",
-    "durationSec": 43.17,
+    "durationSec": 44.59,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
@@ -13222,7 +13222,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "ca20a1f3f2fe",
+        "hash": "d2431891060b",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -13257,18 +13257,18 @@
         "id": "b2",
         "label": "No Zips, No Uniformed Police",
         "startSec": 11.05,
-        "endSec": 22.67,
+        "endSec": 24.09,
         "scale": 2.3,
         "originX": 48,
         "originY": 24,
         "spotlight": null,
-        "text": "Loose tunics had zero sewn compartments, and bustling provincial streets lacked patrolling constables, so slipping security onto your hand beat carrying loose pouches."
+        "text": "In Roman Britain, loose tunics had zero sewn pockets and bustling town streets lacked patrolling police, so slipping a tiny strongbox key onto your finger beat carrying loose pouches."
       },
       {
         "id": "b3",
         "label": "Opening a Home Treasure Box",
-        "startSec": 23.42,
-        "endSec": 33.03,
+        "startSec": 24.84,
+        "endSec": 34.45,
         "scale": 2.25,
         "originX": 48,
         "originY": 62,
@@ -13278,8 +13278,8 @@
       {
         "id": "b4",
         "label": "Only Metal Survived the Soil",
-        "startSec": 33.78,
-        "endSec": 42.67,
+        "startSec": 35.2,
+        "endSec": 44.09,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -13443,9 +13443,9 @@
     ]
   },
   "ks2cp_05": {
-    "hash": "cf653b030fb89ea8",
+    "hash": "8d04152438bf9a17",
     "engine": "gemini_studio",
-    "durationSec": 42.9,
+    "durationSec": 44.85,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -13453,7 +13453,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "e6d47bf0abbf",
+        "hash": "557e1ca8ea30",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -13488,18 +13488,18 @@
         "id": "b2",
         "label": "Unpaid Watchmen Before 1829",
         "startSec": 12.35,
-        "endSec": 23.91,
+        "endSec": 25.86,
         "scale": 2.3,
         "originX": 74,
         "originY": 44,
         "spotlight": null,
-        "text": "Long before blue helmets patrolled town lanes, local watchmen wore ordinary wool jackets, flashing miniature emblems to warn highwaymen they challenged royal law."
+        "text": "In Georgian Britain, long before uniformed police patrolled town lanes, local constables wore ordinary wool jackets, flashing miniature crowned batons to warn highwaymen they challenged royal law."
       },
       {
         "id": "b3",
         "label": "A Hollow Metal Scroll Case",
-        "startSec": 24.66,
-        "endSec": 32.91,
+        "startSec": 26.61,
+        "endSec": 34.86,
         "scale": 2.4,
         "originX": 65,
         "originY": 36,
@@ -13509,8 +13509,8 @@
       {
         "id": "b4",
         "label": "Brave Badges on Lonely Lanes",
-        "startSec": 33.66,
-        "endSec": 42.4,
+        "startSec": 35.61,
+        "endSec": 44.35,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -13905,9 +13905,9 @@
     ]
   },
   "ks2vic_06": {
-    "hash": "99c1f18572e03874",
+    "hash": "7671d69ffd0c9862",
     "engine": "gemini_studio",
-    "durationSec": 45.91,
+    "durationSec": 50.24,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -13915,7 +13915,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "767be27979fa",
+        "hash": "01686c86151d",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -13950,18 +13950,18 @@
         "id": "b2",
         "label": "A Red-Hot Brick Inside",
         "startSec": 13.48,
-        "endSec": 24.26,
+        "endSec": 28.59,
         "scale": 2.4,
         "originX": 49,
         "originY": 74,
         "spotlight": null,
-        "text": "Lift that little swivelled bolt at the back and tongs slid a glowing hearth-heated lump inside, keeping ash off crisp white collars."
+        "text": "In Victorian Britain before electricity, lifting that little swivelled bolt at the back let tongs slide a glowing hearth-heated metal lump inside, keeping ash off crisp white collars."
       },
       {
         "id": "b3",
         "label": "Heavy Work in Every Home",
-        "startSec": 25.01,
-        "endSec": 35.39,
+        "startSec": 29.34,
+        "endSec": 39.72,
         "scale": 2.2,
         "originX": 50,
         "originY": 62,
@@ -13971,8 +13971,8 @@
       {
         "id": "b4",
         "label": "Silent Stitched Craft",
-        "startSec": 36.14,
-        "endSec": 45.41,
+        "startSec": 40.47,
+        "endSec": 49.74,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -14283,9 +14283,9 @@
     ]
   },
   "ks2lhd_06": {
-    "hash": "92707b706ebe112c",
+    "hash": "2ca1cefbf2fa24ec",
     "engine": "gemini_studio",
-    "durationSec": 42.27,
+    "durationSec": 45.76,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -14293,7 +14293,7 @@
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "c139fbc91c17",
+        "hash": "4acaab4cad77",
         "engine": "gemini_studio"
       },
       "b3": {
@@ -14328,18 +14328,18 @@
         "id": "b2",
         "label": "Click the Lever, Wind the Roll",
         "startSec": 10.84,
-        "endSec": 21.09,
+        "endSec": 24.58,
         "scale": 2.35,
         "originX": 24,
         "originY": 77,
         "spotlight": null,
-        "text": "Hold it at waist height, glance straight into the tiny top glass, click once, then twist that shiny side key to roll film forward."
+        "text": "In nineteen-twenties and thirties Britain, you held a Kodak Box Brownie at waist height, glanced straight into the tiny top glass, clicked once, and twisted that shiny side key to roll film forward."
       },
       {
         "id": "b3",
         "label": "Saving Everyday Street Life",
-        "startSec": 21.84,
-        "endSec": 33.03,
+        "startSec": 25.33,
+        "endSec": 36.52,
         "scale": 2.25,
         "originX": 50,
         "originY": 57,
@@ -14349,8 +14349,8 @@
       {
         "id": "b4",
         "label": "Pictures Need Spoken Memories",
-        "startSec": 33.78,
-        "endSec": 41.77,
+        "startSec": 37.27,
+        "endSec": 45.26,
         "scale": 1,
         "originX": 50,
         "originY": 50,

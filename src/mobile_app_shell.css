@@ -2736,6 +2736,39 @@ body.ks2-mode-active #footer-schools-link-wrap {
   min-width: 0;
 }
 
+.hh-mus-spot-context {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.69rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 2px;
+  color: #92400e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hh-mus-spot-unit {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hh-mus-spot-sep {
+  flex-shrink: 0;
+  color: #a8a29e;
+}
+
+.hh-mus-spot-date {
+  flex-shrink: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.69rem;
+  font-weight: 600;
+  color: #78716c;
+}
+
 .hh-mus-spot-title {
   font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
   font-size: 0.9rem;
@@ -2746,13 +2779,6 @@ body.ks2-mode-active #footer-schools-link-wrap {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
-}
-
-.hh-mus-spot-date {
-  font-family: 'Inter', system-ui, sans-serif;
-  font-size: 0.72rem;
-  font-weight: 600;
-  color: #78716c;
 }
 
 .hh-mus-spot-hook {
@@ -3442,6 +3468,18 @@ body.dark-mode .hh-mus-spot-nav-btn {
   color: #f8fafc;
 }
 
+[data-theme='space'] .hh-mus-spot-context,
+body.dark-mode .hh-mus-spot-context,
+[data-theme='space'] .hh-mus-spot-unit,
+body.dark-mode .hh-mus-spot-unit {
+  color: #fcd34d;
+}
+
+[data-theme='space'] .hh-mus-spot-sep,
+body.dark-mode .hh-mus-spot-sep {
+  color: #78716c;
+}
+
 [data-theme='space'] .hh-mus-spot-title,
 body.dark-mode .hh-mus-spot-title {
   color: #f8fafc;
@@ -3449,7 +3487,7 @@ body.dark-mode .hh-mus-spot-title {
 
 [data-theme='space'] .hh-mus-spot-date,
 body.dark-mode .hh-mus-spot-date {
-  color: #a8a29e;
+  color: #d6d3d1;
 }
 
 [data-theme='space'] .hh-mus-spot-hook,

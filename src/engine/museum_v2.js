@@ -11,6 +11,7 @@ import './museum_v2.css';
 import { getAssetUrl, resolveAudioUrl } from './assets.js';
 import { hasOnlyKs1PinnedUnits, isKs1ActiveContext, isKs1PortalSession, isKs1UnitId } from '../utils/ks1_mode.js';
 import { isKs2ActiveContext, isKs2PortalSession, isKs2UnitId } from '../utils/ks2_mode.js';
+import { getShortUnitTitle } from '../data/unit_titles.js';
 import { openKs1MuseumObject, renderKs1MuseumView } from './ks1_museum_view.js';
 import {
   MUSEUM_V2_ERAS,
@@ -301,7 +302,39 @@ function updateTourPlayUi(ex) {
   }
 }
 
-async function renderLeftStage(ex) {
+function formatExhibitShortUnit(ex) {
+  if (ex?.unitId === 'the_shoah') return 'The Shoah';
+  return ex?.unitId ? getShortUnitTitle(ex.unitId, ex.unitTitle) : ex?.unitTitle || '';
+}
+
+function formatTourSettingLine(ex) {
+  const shortUnit = formatExhibitShortUnit(ex);
+  const rawPlace = String(ex?.location?.place || '')
+    .replace(/\s*\([^)]*\)\s*/g, '')
+    .trim();
+  const isHoldingVenue = /\b(museum|higgins|library|gallery|archive|collection)\b/i.test(rawPlace);
+  const isNonUsMet =
+    /new york,\s*usa/i.test(rawPlace) && !['us_civil_rights', 'usa', 'cold_war'].includes(ex?.unitId);
+  const isRedundantPlace =
+    Boolean(rawPlace) &&
+    Boolean(shortUnit) &&
+    shortUnit.toLowerCase().includes(rawPlace.toLowerCase());
+  const cleanPlace =
+    rawPlace && !isHoldingVenue && !isNonUsMet && !isRedundantPlace ? rawPlace : '';
+
+  const seen = new Set();
+  const parts = [];
+  for (const val of [shortUnit, cleanPlace, String(ex?.date || '').trim()]) {
+    if (!val) continue;
+    const key = val.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    parts.push(val);
+  }
+  return { parts };
+}
+
+function renderLeftStage(ex) {
   const leftContent = document.getElementById('mv2-dlg-left-content');
   if (!leftContent) return;
 
@@ -323,6 +356,16 @@ async function renderLeftStage(ex) {
     else if (backdropStyle === 'parchment_paper') targetClasses.push('is-paper-shadow');
     else if (ex.lightBackdrop) targetClasses.push('mv2-archival-mat');
 
+    const settingParts = formatTourSettingLine(ex).parts;
+    const contextStripHtml = settingParts.length
+      ? `<p class="mv2-tour-context-strip">${settingParts
+          .map(
+            (p, idx) =>
+              `<span class="${idx === 0 ? 'mv2-tour-ctx-unit' : 'mv2-tour-ctx-meta'}">${escapeHtml(p)}</span>`,
+          )
+          .join('<span class="mv2-tour-ctx-sep" aria-hidden="true">&middot;</span>')}</p>`
+      : '';
+
     leftContent.innerHTML = `
       <div class="mv2-tour-shell ${isSolemn ? 'is-solemn' : ''}">
         <div class="mv2-tour-viewport ${isParchment ? 'is-parchment-mat' : ''}">
@@ -334,6 +377,8 @@ async function renderLeftStage(ex) {
             <span id="mv2-tour-beat-label">${isStarted ? `${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}` : ''}</span>
           </div>
         </div>
+
+        ${contextStripHtml}
 
         <div class="mv2-tour-controls">
           <button type="button" class="mv2-btn-gold" id="mv2-tour-play">&#9654; Close-Look</button>
@@ -474,7 +519,7 @@ function renderLightboxContent(ex) {
     metaEl.innerHTML = `
       <span class="mv2-meta-date">${escapeHtml(state.hideLabelMode ? 'Label Hidden' : ex.date)}</span>
       <span class="mv2-meta-sep" aria-hidden="true">&middot;</span>
-      <span class="mv2-meta-unit">${escapeHtml(ex.keyStage)} &middot; ${escapeHtml(ex.unitTitle)}</span>`;
+      <span class="mv2-meta-unit">${escapeHtml(ex.keyStage)} &middot; ${escapeHtml(formatExhibitShortUnit(ex))}</span>`;
   }
 
   const counterEl = document.getElementById('mv2-nav-counter');
@@ -534,7 +579,7 @@ function renderLightboxContent(ex) {
 
   const provenanceHeader = `
     <div>
-      <div class="mv2-dlg-eyebrow">${escapeHtml(ex.wing)} &bull; ${escapeHtml(ex.eraLabel)}</div>
+      <div class="mv2-dlg-eyebrow">${escapeHtml(formatExhibitShortUnit(ex))} &bull; ${escapeHtml(ex.wing)} &bull; ${escapeHtml(ex.eraLabel)}</div>
       <h1 id="mv2-dlg-title" class="mv2-dlg-title">${escapeHtml(ex.title)}</h1>
       <div class="mv2-meta-block">
         ${detailParts.length ? `<div class="mv2-meta-line">${detailParts.join(' <span class="mv2-meta-sep" aria-hidden="true">&middot;</span> ')}</div>` : ''}
