@@ -24,6 +24,9 @@
 /schools*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/international*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /research-labs*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

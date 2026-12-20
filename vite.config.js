@@ -4,6 +4,7 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  INTERNATIONAL_SEO_PAGE,
   LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
   ESCAPE_ROOMS_CATALOG,
@@ -743,6 +744,11 @@ function seoCoursePagesPlugin() {
       ).length;
       const ks3RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 3')).length;
       const ks2RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 2')).length;
+      const ks1RoutesCount = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 1')).length;
+      const igcseRoutesList = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('IGCSE'));
+      const igcseRoutesCount = igcseRoutesList.length;
+      const igcseCieCount = igcseRoutesList.filter((r) => r.examBoard.includes('Cambridge')).length;
+      const igcseEdexcelCount = igcseRoutesList.filter((r) => r.examBoard.includes('Edexcel')).length;
       const totalRoutesCount = SEO_UNIT_ROUTES.length;
       let totalSchoolsLessons = 0;
       let totalSchoolsBlocks = 0;
@@ -793,16 +799,18 @@ function seoCoursePagesPlugin() {
             <h2 style="font-size: 1.2rem; margin-bottom: 8px;">No Student Logins &bull; Print-Ready Booklets &bull; Studio Audio</h2>
             <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
               <li><strong>100% Verified Museum Archives &bull; Zero AI Art:</strong> Every historical source and portrait is drawn from curated museum and archive collections, published openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
-              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, and ${gcseRoutesCount} GCSE (9–1) units (${edexcelCount} Pearson Edexcel 1HI0, ${aqaCount} AQA 8145, and ${ocrCount} OCR Ancient History J198).</li>
-              <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Read-Aloud Literary Companions:</strong> British studio narration with sentence highlighting, Guided Source Audio Tours, coloured reading overlays, and Easy Read typography.</li>
-              <li><strong>KS2 Primary Safeguarding, Core KS3 Edition v2 &amp; GCSE Word-Lock:</strong> 16-page illustrated KS2 textbooks, photocopy-ready monochrome KS3/GCSE workbooks with 8.5mm handwriting lines, and exact GCSE specification alignment.</li>
-              <li><strong>Four Separate Print Booklets Per Course:</strong> Classroom Textbooks, Pupil Workbooks with Teacher Copies, Retrieval Packs (with Web Answer Keys &amp; printable Answer PDFs), and Timed GCSE Mock Papers with Mark Schemes.</li>
+              <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks1RoutesCount} Key Stage 1 pilot unit, ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, ${gcseRoutesCount} UK GCSE (9–1) units (${edexcelCount} Edexcel 1HI0, ${aqaCount} AQA 8145, ${ocrCount} OCR Ancient History J198), and ${igcseRoutesCount} International GCSE units (${igcseCieCount} Cambridge 0470/0977 &amp; ${igcseEdexcelCount} Edexcel 4HI1).</li>
+              <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Read-Aloud Literary Companions:</strong> British studio narration with sentence highlighting, Calm Read, Easy Read, coloured reading overlays, and local-only Laptop Coach Lens drafts.</li>
+              <li><strong>Beyond Worksheets:</strong> <strong>The Library</strong> (read-aloud stories), <strong>The Museum</strong> (curated artefact audio close-looks), <strong>The Gallery</strong> (two-voice artwork tours), <strong>Step Into</strong> narrated field trips, and <em>Catch the AI</em> claim audits.</li>
+              <li><strong>Four Separate Print Booklets Per Course:</strong> Narrative Reading Textbooks, photocopy-ready Pupil Workbooks with Teacher Copies, Retrieval Quiz Packs, and Timed GCSE/IGCSE Mock Papers with Grade 9 exemplars.</li>
             </ul>
-            <p style="margin-bottom: 20px;"><strong>Spring &amp; Summer Department Pilots:</strong> Want to trial a unit with your department and share feedback? Email <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a>. Home educating in the UK? <a href="/home-ed/"><strong>View our Home Education guide</strong></a>.</p>
+            <p style="margin-bottom: 20px;"><strong>Open Department Pilots:</strong> Want to trial a unit with your department and share feedback? Email <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a>. International school? <a href="/international/"><strong>Explore Cambridge 0470 &amp; Edexcel 4HI1</strong></a>. Home educating in the UK? <a href="/home-ed/"><strong>View our Home Education guide</strong></a>.</p>
             <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
-              <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
-              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
+              <a href="/international/" style="font-weight: 700; margin-right: 14px;">International Schools (IGCSE)</a>
+              <a href="/home-ed/" style="font-weight: 700; margin-right: 14px;">Home Education</a>
+              <a href="/library/" style="margin-right: 14px;">The Library</a>
+              <a href="/research-labs/" style="margin-right: 14px;">History Research Labs</a>
               <a href="/privacy" style="margin-right: 14px;">Privacy &amp; Cookies</a>
               ${SEO_UNIT_ROUTES.map((r) => `<a href="/${escapeHtml(r.slug)}/" style="margin-right: 12px;">${escapeHtml(r.heading)}</a>`).join('\n              ')}
             </nav>
@@ -840,6 +848,88 @@ function seoCoursePagesPlugin() {
       const schoolsOutDir = path.join(distDir, SCHOOLS_SEO_PAGE.slug);
       fs.mkdirSync(schoolsOutDir, { recursive: true });
       fs.writeFileSync(path.join(schoolsOutDir, 'index.html'), schoolsHtml, 'utf8');
+
+      // 3a. Generate dedicated static SEO page for /international/ (Cambridge IGCSE 0470/0977 & Edexcel 4HI1)
+      const internationalCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
+      const internationalSchema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
+              { '@type': 'ListItem', position: 2, name: INTERNATIONAL_SEO_PAGE.heading, item: internationalCanonical },
+            ],
+          },
+          {
+            '@type': 'WebPage',
+            name: INTERNATIONAL_SEO_PAGE.seoTitle,
+            description: INTERNATIONAL_SEO_PAGE.metaDescription,
+            url: internationalCanonical,
+            inLanguage: 'en-GB',
+            about: {
+              '@type': 'EducationalOrganization',
+              name: 'HistoryStep',
+              url: `${SITE_ORIGIN}/`,
+              email: 'contact@historystep.co.uk',
+            },
+          },
+        ],
+      };
+      const internationalBodyHtml = `
+          <article class="seo-international-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(INTERNATIONAL_SEO_PAGE.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}</p>
+            <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
+              <li><strong>${igcseRoutesCount} Complete IGCSE Courses:</strong> ${igcseCieCount} Cambridge IGCSE (0470/0977) units &amp; ${igcseEdexcelCount} Pearson Edexcel International GCSE (4HI1) units with full textbooks, workbooks, Teacher Copies, and retrieval packs.</li>
+              <li><strong>Built for EAL Cohorts:</strong> British studio read-aloud audio with live sentence highlighting, click-to-open glossaries, Calm Read, and local-only Laptop Coach Lens writing checks.</li>
+              <li><strong>Zero Overseas Textbook Shipping:</strong> Print PDF booklets locally or teach 100% digitally on school Chromebooks, iPads, and laptops &mdash; zero student logins.</li>
+              <li><strong>Verified Museum Archives (0% AI Art):</strong> Logged openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
+            </ul>
+            <h2 style="font-size: 1.2rem; margin-bottom: 8px;">All ${igcseRoutesCount} IGCSE Courses</h2>
+            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 20px;">
+              ${igcseRoutesList.map((r) => `<li><a href="/${escapeHtml(r.slug)}/"><strong>${escapeHtml(r.heading)}</strong></a> &mdash; ${escapeHtml(r.examBoard)}</li>`).join('\n              ')}
+            </ul>
+            <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
+              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
+              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">For Schools &amp; HoDs</a>
+              <a href="/home-ed/" style="margin-right: 14px;">Home Education</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
+            </nav>
+          </article>`;
+      const internationalHtml = baseHtml
+        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(INTERNATIONAL_SEO_PAGE.seoTitle)}</title>`)
+        .replace(
+          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+          `<meta name="description" content="${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}" />`,
+        )
+        .replace(
+          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+          `<link rel="canonical" href="${escapeHtml(internationalCanonical)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:title" content="${escapeHtml(INTERNATIONAL_SEO_PAGE.seoTitle)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:description" content="${escapeHtml(INTERNATIONAL_SEO_PAGE.metaDescription)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:url" content="${escapeHtml(internationalCanonical)}" />`,
+        )
+        .replace(
+          '</head>',
+          `    <meta name="twitter:card" content="summary" />\n    <script type="application/ld+json">${JSON.stringify(internationalSchema)}</script>\n  </head>`,
+        )
+        .replace(
+          /<div class="content-container" id="main-content"[^>]*>[\s\S]*?<\/div>/,
+          `<div class="content-container" id="main-content" tabindex="-1">${internationalBodyHtml}\n        </div>`,
+        );
+      const intlOutDir = path.join(distDir, INTERNATIONAL_SEO_PAGE.slug);
+      fs.mkdirSync(intlOutDir, { recursive: true });
+      fs.writeFileSync(path.join(intlOutDir, 'index.html'), internationalHtml, 'utf8');
 
       // 3b. Generate dedicated static SEO gallery page for /escape-rooms/ + 10 individual topic-searchable mission pages
       const escapeGalleryCanonical = `${SITE_ORIGIN}/${ESCAPE_ROOMS_GALLERY_SEO.slug}/`;
@@ -1299,6 +1389,7 @@ function seoCoursePagesPlugin() {
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
         `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(SCHOOLS_SEO_PAGE.priority)}</priority>\n  </url>`,
+        `  <url>\n    <loc>${internationalCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(INTERNATIONAL_SEO_PAGE.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${libraryHubCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${escapeHtml(LIBRARY_HUB_SEO.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/about</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.65</priority>\n  </url>`,

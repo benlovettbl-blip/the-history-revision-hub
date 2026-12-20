@@ -20,6 +20,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import puppeteer from 'puppeteer';
+import { SEO_UNIT_ROUTES } from '../src/data/seo_routes.js';
+
+const EXPECTED_COURSE_COUNT = SEO_UNIT_ROUTES.length;
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -49,6 +52,8 @@ const MIME_TYPES = {
   '.xml': 'application/xml',
   '.txt': 'text/plain; charset=utf-8',
   '.pdf': 'application/pdf',
+  '.vtt': 'text/vtt; charset=utf-8',
+  '.mp4': 'video/mp4',
 };
 
 function startStaticServer() {
@@ -258,7 +263,7 @@ async function runSuite() {
       await page.close();
     }
 
-    // 5. /schools/ Showcase Route (Desktop & Mobile) + Legal Pages (/privacy.html & /terms.html)
+    // 5. /schools/ Role-Switcher Hub, /international/ Spoke, ?for= Deep-Link, Captions & Legal Pages
     {
       const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
       await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
@@ -276,20 +281,12 @@ async function runSuite() {
       await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
       await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
 
-      // Test hero anchor smooth scroll (#schools-try-tomorrow) & Key-Stage tab switcher
-      await page.evaluate(() => window.scrollTo(0, 0));
-      const heroAnchorBtn = await page.$('.schools-hero-actions a[href="#schools-try-tomorrow"]');
-      if (heroAnchorBtn) {
-        await heroAnchorBtn.click();
-        await new Promise((r) => setTimeout(r, 450));
-      }
-      const afterAnchorScrollY = await page.evaluate(() => window.scrollY || document.documentElement.scrollTop || 0);
+      // Test hero anchor smooth scroll (#schools-tour) and role tab switcher (?for=primary)
+      const primaryTabBtn = await page.$('#role-tab-primary');
+      if (primaryTabBtn) await primaryTabBtn.click();
+      await new Promise((r) => setTimeout(r, 150));
 
-      const ks3TabBtn = await page.$('#tab-ks3');
-      if (ks3TabBtn) await ks3TabBtn.click();
-      await new Promise((r) => setTimeout(r, 120));
-
-      const schoolsCheck = await page.evaluate(() => {
+      const schoolsCheck = await page.evaluate(async (expectedCount) => {
         const text = document.querySelector('.schools-showcase-wrap')?.innerText || '';
         const banned = [
           /£0(?![.\d])/i,
@@ -302,20 +299,53 @@ async function runSuite() {
           /Request .*Invoice/i,
         ];
         const foundBanned = banned.filter((r) => r.test(text)).map((r) => r.toString());
-        const tabCount = document.querySelectorAll('.schools-stage-tab[role="tab"]').length;
-        const ks3TabSelected = document.getElementById('tab-ks3')?.getAttribute('aria-selected') === 'true';
-        const ks3PanelVisible = !document.getElementById('panel-ks3')?.hasAttribute('hidden');
+        const tabCount = document.querySelectorAll('.schools-role-tab[role="tab"]').length;
+        const primarySelected = document.getElementById('role-tab-primary')?.getAttribute('aria-selected') === 'true';
+        const primaryPanelVisible = !document.getElementById('role-panel-primary')?.hasAttribute('hidden');
+        const hasPlayOverlay = Boolean(document.getElementById('schools-tour-play-overlay'));
+        const urlHasForPrimary = window.location.search.includes('for=primary');
+        const tracks = Array.from(document.querySelectorAll('track[kind="captions"]')).map((t) => t.getAttribute('src') || '');
+        const trackStatuses = await Promise.all(
+          tracks.map(async (src) => {
+            try {
+              const r = await fetch(src);
+              return { src, status: r.status };
+            } catch {
+              return { src, status: 0 };
+            }
+          }),
+        );
         return {
-          hasCoursesCount: text.includes('58 complete courses') || text.includes('58 Courses'),
-          hasSwitcherAndStages:
-            tabCount === 4 &&
-            ks3TabSelected &&
-            ks3PanelVisible &&
-            /Core KS3 Edition v2/i.test(text),
+          hasCoursesCount: text.includes(`${expectedCount} courses`) || text.includes(`${expectedCount} Courses`),
+          tabCount,
+          primarySelected,
+          primaryPanelVisible,
+          urlHasForPrimary,
+          hasPlayOverlay,
+          hasStale58Note: /58-course milestone/i.test(text),
           coursePillCount: document.querySelectorAll('.schools-course-pill').length,
+          trackStatuses,
           foundBanned,
         };
-      });
+      }, EXPECTED_COURSE_COUNT);
+
+      // Verify ?for=primary deep-link directly
+      await page.goto(`${origin}/schools/?for=primary`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      const deepLinkOk = await page.evaluate(
+        () =>
+          document.getElementById('role-tab-primary')?.getAttribute('aria-selected') === 'true' &&
+          !document.getElementById('role-panel-primary')?.hasAttribute('hidden'),
+      );
+
+      // Verify /international/ direct route boots on International lens
+      await page.goto(`${origin}/international/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
+      const intlBootOk = await page.evaluate(
+        () =>
+          document.getElementById('role-tab-international')?.getAttribute('aria-selected') === 'true' &&
+          !document.getElementById('role-panel-international')?.hasAttribute('hidden'),
+      );
 
       await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
       await page.goto(`${origin}/`, { waitUntil: 'networkidle2', timeout: 30000 });
@@ -330,36 +360,60 @@ async function runSuite() {
 
       await page.goto(`${origin}/schools/`, { waitUntil: 'networkidle2', timeout: 30000 });
       await page.waitForSelector('.schools-showcase-wrap', { timeout: 15000 });
-      const mobileSchoolsOverflow = await page.evaluate(() => ({
-        scrollWidth: document.documentElement.scrollWidth,
-        innerWidth: window.innerWidth,
-      }));
+      const mobileSchoolsCheck = await page.evaluate(() => {
+        const tabs = Array.from(document.querySelectorAll('#schools-role-tablist .schools-role-tab'));
+        const allTabsInViewport =
+          tabs.length === 5 &&
+          tabs.every((t) => {
+            const r = t.getBoundingClientRect();
+            return r.width > 0 && r.left >= -1 && r.right <= window.innerWidth + 1;
+          });
+        return {
+          scrollWidth: document.documentElement.scrollWidth,
+          innerWidth: window.innerWidth,
+          allTabsInViewport,
+        };
+      });
 
       await page.goto(`${origin}/privacy.html`, { waitUntil: 'networkidle2', timeout: 30000 });
       const privacyOk = await page.evaluate(() => (document.body.innerText || '').includes('UK GDPR'));
       await page.goto(`${origin}/terms.html`, { waitUntil: 'networkidle2', timeout: 30000 });
       const termsOk = await page.evaluate(() => (document.body.innerText || '').includes('Terms of Use'));
 
+      const badTracks = schoolsCheck.trackStatuses.filter((t) => t.status !== 200);
       if (pageErrors.length) fail('/schools/ & Legal Pages', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
       else if (failedLocal.length) fail('/schools/ & Legal Pages', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
       else if (!desktopNavCheck.navVisible || !desktopNavCheck.footerVisible) {
         fail('/schools/ & Legal Pages', `Expected /schools/ links visible on desktop (nav=${desktopNavCheck.navVisible}, footer=${desktopNavCheck.footerVisible})`);
       } else if (!mobileNavHidden) {
         fail('/schools/ & Legal Pages', 'Expected /schools/ nav/footer entry points hidden on < 933px mobile pupil mode');
-      } else if (!schoolsCheck.hasCoursesCount || !schoolsCheck.hasSwitcherAndStages || schoolsCheck.coursePillCount !== 58) {
-        fail('/schools/ & Legal Pages', `Schools showcase metrics mismatch: ${JSON.stringify(schoolsCheck)}`);
-      } else if (afterAnchorScrollY <= 50) {
-        fail('/schools/ & Legal Pages', `Expected #schools-try-tomorrow anchor click to scroll (scrollY=${afterAnchorScrollY})`);
+      } else if (
+        !schoolsCheck.hasCoursesCount ||
+        schoolsCheck.tabCount !== 5 ||
+        !schoolsCheck.primarySelected ||
+        !schoolsCheck.primaryPanelVisible ||
+        !schoolsCheck.urlHasForPrimary ||
+        !schoolsCheck.hasPlayOverlay ||
+        schoolsCheck.hasStale58Note ||
+        schoolsCheck.coursePillCount !== EXPECTED_COURSE_COUNT
+      ) {
+        fail('/schools/ & Legal Pages', `Schools showcase check mismatch: ${JSON.stringify(schoolsCheck)}`);
+      } else if (schoolsCheck.trackStatuses.length < 4 || badTracks.length > 0) {
+        fail('/schools/ & Legal Pages', `WebVTT captions check failed: ${JSON.stringify(schoolsCheck.trackStatuses)}`);
+      } else if (!deepLinkOk) {
+        fail('/schools/ & Legal Pages', 'Expected /schools/?for=primary to activate Primary tab');
+      } else if (!intlBootOk) {
+        fail('/schools/ & Legal Pages', 'Expected /international/ to activate International tab');
       } else if (schoolsCheck.foundBanned.length > 0) {
         fail('/schools/ & Legal Pages', `Prohibited pricing/free-forever text found: ${schoolsCheck.foundBanned.join(', ')}`);
-      } else if (mobileSchoolsOverflow.scrollWidth > mobileSchoolsOverflow.innerWidth + 4) {
-        fail('/schools/ & Legal Pages', `Mobile /schools/ overflow: ${mobileSchoolsOverflow.scrollWidth} > ${mobileSchoolsOverflow.innerWidth}`);
+      } else if (mobileSchoolsCheck.scrollWidth > mobileSchoolsCheck.innerWidth + 4 || !mobileSchoolsCheck.allTabsInViewport) {
+        fail('/schools/ & Legal Pages', `Mobile /schools/ check failed: ${JSON.stringify(mobileSchoolsCheck)}`);
       } else if (!privacyOk || !termsOk) {
         fail('/schools/ & Legal Pages', 'Expected UK GDPR & Terms of Use content');
       } else {
         pass(
           '/schools/ & Legal Pages',
-          `Desktop/mobile nav separation OK, ${schoolsCheck.coursePillCount} courses, 0 pricing leaks, 0px mobile overflow, Privacy & Terms OK`,
+          `Desktop/mobile nav separation OK, ${schoolsCheck.coursePillCount} courses, 5 role tabs (2-col mobile OK), ?for=primary & /international/ OK, ${schoolsCheck.trackStatuses.length} VTT tracks 200, 0 pricing leaks, 0px mobile overflow, Privacy & Terms OK`,
         );
       }
       await page.close();

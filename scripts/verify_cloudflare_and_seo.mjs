@@ -3,6 +3,7 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  INTERNATIONAL_SEO_PAGE,
   ESCAPE_ROOMS_GALLERY_SEO,
   ESCAPE_ROOMS_CATALOG,
   RESEARCH_LABS_HUB_SEO,
@@ -104,6 +105,47 @@ if (!headersTxt.includes(`/${SCHOOLS_SEO_PAGE.slug}*`)) {
   const schoolsHeaderMatch = headersTxt.match(/\/schools\*[\s\S]*?(?=\n\/|$)/);
   if (schoolsHeaderMatch && /noindex/i.test(schoolsHeaderMatch[0])) {
     seoErrors.push('Remove X-Robots-Tag: noindex from /schools* block in dist/_headers');
+  }
+}
+
+// Verify /international/ SEO spoke
+const intlPath = path.join(distDir, INTERNATIONAL_SEO_PAGE.slug, 'index.html');
+const intlCanonical = `${SITE_ORIGIN}/${INTERNATIONAL_SEO_PAGE.slug}/`;
+if (!fs.existsSync(intlPath)) {
+  seoErrors.push(`Missing static SEO page: dist/${INTERNATIONAL_SEO_PAGE.slug}/index.html`);
+} else {
+  const iHtml = fs.readFileSync(intlPath, 'utf8');
+  if (iHtml.includes('noindex')) {
+    seoErrors.push('Expected dist/international/index.html to be indexable (noindex tag found)');
+  }
+  if (!iHtml.includes(`rel="canonical" href="${intlCanonical}"`)) {
+    seoErrors.push(`Canonical mismatch on dist/international/index.html (expected ${intlCanonical})`);
+  }
+  const bannedIntlClaims = [
+    /£0(?![.\d])/i,
+    /£49\b/i,
+    /£99\b/i,
+    /£199\b/i,
+    /History Hub Plus/i,
+    /Request (?:Department |Primary )?Invoice/i,
+    /\bfree forever\b/i,
+    /\bZero GDPR\b/i,
+  ];
+  for (const pat of bannedIntlClaims) {
+    if (pat.test(iHtml)) {
+      seoErrors.push(`Prohibited commercial/pricing or GDPR claim (${pat}) found in dist/international/index.html`);
+    }
+  }
+}
+if (!sitemap.includes(`<loc>${intlCanonical}</loc>`)) {
+  seoErrors.push(`Missing from dist/sitemap.xml: ${intlCanonical}`);
+}
+if (!headersTxt.includes(`/${INTERNATIONAL_SEO_PAGE.slug}*`)) {
+  seoErrors.push(`Missing edge cache rule in _headers for /${INTERNATIONAL_SEO_PAGE.slug}*`);
+} else {
+  const intlHeaderMatch = headersTxt.match(/\/international\*[\s\S]*?(?=\n\/|$)/);
+  if (intlHeaderMatch && /noindex/i.test(intlHeaderMatch[0])) {
+    seoErrors.push('Remove X-Robots-Tag: noindex from /international* block in dist/_headers');
   }
 }
 
@@ -240,5 +282,5 @@ if (overAsset.length || overJs.length || seoErrors.length) {
 }
 
 console.log(
-  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
+  `✅ Cloudflare Edge (${totalFiles.toLocaleString()} / 20,000 files, <25 MiB assets, <500 kB JS) & ${SEO_UNIT_ROUTES.length} courses + ${verifiedLessonRoutes} lesson SEO pages + /schools/ + /international/ + privacy/terms + ${RESEARCH_LABS_SEO_PAGES.length + 1} research-labs + ${ESCAPE_ROOMS_CATALOG.length + 1} escape-rooms + sitemap.xml verified!`,
 );

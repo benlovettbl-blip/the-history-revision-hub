@@ -17,12 +17,33 @@ export const SCHOOLS_SEO_PAGE = {
   priority: '0.9',
 };
 
+export const INTERNATIONAL_SEO_PAGE = {
+  slug: 'international',
+  aliases: ['international-schools', 'igcse-schools'],
+  heading: 'For International Schools: Cambridge IGCSE (0470/0977) & Edexcel International GCSE (4HI1) History',
+  seoTitle:
+    'International Schools History | Cambridge IGCSE 0470 & Edexcel 4HI1 | HistoryStep',
+  metaDescription:
+    '11 complete International GCSE History courses (5 Cambridge 0470/0977 & 6 Edexcel 4HI1) with British studio audio for EAL learners, print-anywhere booklets, zero overseas shipping, and zero student logins.',
+  priority: '0.88',
+};
+
 const SCHOOLS_SLUGS = new Set([SCHOOLS_SEO_PAGE.slug, ...SCHOOLS_SEO_PAGE.aliases]);
+const INTERNATIONAL_SLUGS = new Set([
+  INTERNATIONAL_SEO_PAGE.slug,
+  ...INTERNATIONAL_SEO_PAGE.aliases,
+]);
+
+export function isInternationalPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return false;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  return INTERNATIONAL_SLUGS.has(cleaned);
+}
 
 export function isSchoolsPathname(pathname) {
   if (!pathname || typeof pathname !== 'string') return false;
   const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
-  return SCHOOLS_SLUGS.has(cleaned);
+  return SCHOOLS_SLUGS.has(cleaned) || INTERNATIONAL_SLUGS.has(cleaned);
 }
 
 export const SEO_UNIT_ROUTES = [

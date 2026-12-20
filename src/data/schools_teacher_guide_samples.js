@@ -144,8 +144,8 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
       modelAnswer:
         'Ebert wanted an elected national assembly—not a rushed street announcement—to decide Germany’s constitution, though Scheidemann acted to block communist leaders from declaring a Soviet republic first.',
     },
-    teacherCopyPath: '/units/edexcel_medicine/mock_a_2026_predict_mark_scheme.html',
-    teacherCopyLabel: 'Open GCSE Mock Mark Scheme & Grade 9 Model',
+    teacherCopyPath: '/pdfs/weimar_nazi_germany_workbook_markscheme_KT1.pdf',
+    teacherCopyLabel: 'Open Weimar KT1 Teacher Copy (PDF)',
   },
   'aqa-ocr': {
     stageBadge: 'GCSE AQA 8145 • Paper 2B Sample',
