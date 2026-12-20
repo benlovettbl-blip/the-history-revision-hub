@@ -15,11 +15,26 @@
 
 export const UNIT_TITLE_REGISTRY = {
   // =========================================================================
-  // KEY STAGE 1 (INFANT PRIMARY — PILOT)
+  // KEY STAGE 1 (INFANT PRIMARY)
   // =========================================================================
+  ks1_toys_homes_seaside: {
+    title: 'Toys, Homes & Seaside Holidays',
+    shortTitle: 'Toys, Homes & Seaside',
+    stage: 'ks1',
+  },
   ks1_great_fire_of_london: {
     title: 'The Great Fire of London (1666)',
     shortTitle: 'Great Fire of London',
+    stage: 'ks1',
+  },
+  ks1_nurses_who_changed_history: {
+    title: 'Nurses & Healers: Florence Nightingale & Mary Seacole (1854–1860)',
+    shortTitle: 'Nightingale & Seacole',
+    stage: 'ks1',
+  },
+  ks1_pioneers_flight_exploration: {
+    title: 'Up, Up & Away! Pioneers of Flight & Exploration (1903–1969)',
+    shortTitle: 'Pioneers of Flight',
     stage: 'ks1',
   },
 

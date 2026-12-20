@@ -803,16 +803,55 @@ export const SEO_UNIT_ROUTES = [
 
   // Key Stage 1: Infant Primary History (Ages 5–7)
   {
+    unitId: 'ks1_toys_homes_seaside',
+    slug: 'ks1-toys-homes-seaside',
+    aliases: ['toys-past-and-present-ks1', 'changes-within-living-memory-ks1'],
+    keyStage: 'Key Stage 1',
+    examBoard: 'UK National Curriculum Key Stage 1 Primary History',
+    heading: 'Toys, Homes & Seaside Holidays — Year 1 History',
+    seoTitle:
+      'KS1 Toys, Homes & Seaside Holidays | Living Memory, Audio & Print Packs | HistoryStep',
+    metaDescription:
+      'Year 1 (ages 5–6) UK National Curriculum Primary History unit on changes within living memory: toys, wood vs plastic, inside old homes, seaside holidays, British audio Carpet Story Mode, and print packs.',
+    priority: '0.85',
+  },
+  {
     unitId: 'ks1_great_fire_of_london',
     slug: 'ks1-great-fire-of-london',
     aliases: ['great-fire-of-london-ks1', 'year-2-great-fire-of-london'],
     keyStage: 'Key Stage 1',
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
-    heading: 'The Great Fire of London (1666) — Year 2 Pilot Unit',
+    heading: 'The Great Fire of London (1666) — Year 2 History',
     seoTitle:
       'KS1 Great Fire of London (1666) | Carpet Story Mode, Audio & Print Packs | HistoryStep',
     metaDescription:
       'Year 2 (ages 6–7) UK National Curriculum Primary History unit on the Great Fire of London (1666): British audio Carpet Story Mode, editable PowerPoint/PDF slides, Floorbook & glue-in sheets, Knowledge Organiser, and verified museum archives.',
+    priority: '0.85',
+  },
+  {
+    unitId: 'ks1_nurses_who_changed_history',
+    slug: 'ks1-nurses-nightingale-seacole',
+    aliases: ['florence-nightingale-mary-seacole-ks1', 'ks1-nurses-who-changed-history'],
+    keyStage: 'Key Stage 1',
+    examBoard: 'UK National Curriculum Key Stage 1 Primary History',
+    heading: 'Nurses & Healers: Florence Nightingale & Mary Seacole (1854–1860) — Year 2',
+    seoTitle:
+      'KS1 Florence Nightingale & Mary Seacole | Audio & Print Packs | HistoryStep',
+    metaDescription:
+      'Year 2 (ages 6–7) UK National Curriculum Primary History comparing Florence Nightingale and Mary Seacole with British audio Carpet Story Mode, verified museum archives, Floorbook packs, and editable slides.',
+    priority: '0.85',
+  },
+  {
+    unitId: 'ks1_pioneers_flight_exploration',
+    slug: 'ks1-pioneers-of-flight',
+    aliases: ['wright-brothers-moon-landing-ks1', 'ks1-pioneers-flight-exploration'],
+    keyStage: 'Key Stage 1',
+    examBoard: 'UK National Curriculum Key Stage 1 Primary History',
+    heading: 'Up, Up & Away! Pioneers of Flight & Exploration (1903–1969) — Year 2',
+    seoTitle:
+      'KS1 Pioneers of Flight & Moon Landing | Audio & Print Packs | HistoryStep',
+    metaDescription:
+      'Year 2 (ages 6–7) UK National Curriculum Primary History exploring the Montgolfier balloon, Wright Brothers, Bessie Coleman, Amelia Earhart, Katherine Johnson, and Apollo 11.',
     priority: '0.85',
   },
 

@@ -32,8 +32,22 @@ em, i { font-style: normal; }
 img { display: block; }
 `;
 
+function getPrintWhiteLabel() {
+  const s = String(process.env.SCHOOL_NAME || 'Our School').trim().slice(0, 60);
+  const t = String(process.env.TOWN_NAME || 'Our Town').trim().slice(0, 60);
+  return {
+    school: s || 'Our School',
+    town: t || 'Our Town',
+  };
+}
+
 function esc(s) {
+  const { school, town } = getPrintWhiteLabel();
   return String(s ?? '')
+    .replace(/\{\{SCHOOL\}\}/g, school)
+    .replace(/\{\{TOWN\}\}/g, town)
+    .replace(/\bOur School\b/g, school)
+    .replace(/\bOur Town\b/g, town)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')

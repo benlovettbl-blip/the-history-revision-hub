@@ -1,0 +1,62 @@
+{
+  "unit_id": "ks1_pioneers_flight_exploration",
+  "title": "Pioneers of Flight & Exploration Story Timeline",
+  "milestones": [
+    {
+      "date": "1783",
+      "label": "Hot-Air Balloon",
+      "detail": "Montgolfier balloon lifts off in France.",
+      "lesson": 1,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/montgolfier_balloon_2.jpg"
+    },
+    {
+      "date": "1902",
+      "label": "Wright Glider Tests",
+      "detail": "Orville and Wilbur test wooden gliders in the wind.",
+      "lesson": 2,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg"
+    },
+    {
+      "date": "1903",
+      "label": "First Plane Flight!",
+      "detail": "12 seconds and 120 feet at Kitty Hawk.",
+      "lesson": 3,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg"
+    },
+    {
+      "date": "1921",
+      "label": "Bessie Coleman",
+      "detail": "First Black & Native American woman pilot.",
+      "lesson": 4,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_pilot.jpg"
+    },
+    {
+      "date": "1932",
+      "label": "Amelia Earhart",
+      "detail": "First woman to fly solo across the Atlantic.",
+      "lesson": 5,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/amelia_earhart_portrait.jpg"
+    },
+    {
+      "date": "1966–69",
+      "label": "Katherine Johnson",
+      "detail": "NASA maths charts the path to the Moon.",
+      "lesson": 6,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/katherine_johnson_nasa.jpg"
+    },
+    {
+      "date": "July 1969",
+      "label": "Apollo 11 Moon Landing",
+      "detail": "Buzz Aldrin and Neil Armstrong walk on the Moon.",
+      "lesson": 6,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg"
+    },
+    {
+      "date": "Today",
+      "label": "Airliners Worldwide",
+      "detail": "Millions fly safely high above the clouds!",
+      "lesson": 6,
+      "image": "/units/ks1_pioneers_flight_exploration/assets/modern_airliner.jpg"
+    }
+  ]
+}

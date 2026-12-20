@@ -1,0 +1,17 @@
+{
+  "unit_id": "ks1_nurses_who_changed_history",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:43:36.024878+00:00",
+  "hashes": {
+    "person_florence_nightingale.mp3": "4c24ed6e3ee3fb0f",
+    "person_mary_seacole.mp3": "f2409da381abcf70",
+    "person_sidney_herbert.mp3": "becc8a5227fa4768",
+    "person_queen_victoria.mp3": "759e9aaeda0c3041",
+    "person_scutaris_nurses.mp3": "34bae3d7fb7dffba",
+    "person_st_thomas_nurses.mp3": "1e99769bc945eb00"
+  }
+}

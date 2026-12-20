@@ -102,7 +102,10 @@ export const CANONICAL_COURSES = [
   { id: 'ks2_maya_civilisation', title: 'The Ancient Maya (c. 2000 BC–AD 1500)', group: 'ks2', badge: 'KS2 World AD 900' },
 
   // Key Stage 1 (Infant Primary — Ages 5–7)
-  { id: 'ks1_great_fire_of_london', title: 'The Great Fire of London (1666)', group: 'ks1', badge: 'KS1 · Year 2 Pilot' },
+  { id: 'ks1_toys_homes_seaside', title: 'Toys, Homes & Seaside Holidays', group: 'ks1', badge: 'KS1 · Year 1' },
+  { id: 'ks1_great_fire_of_london', title: 'The Great Fire of London (1666)', group: 'ks1', badge: 'KS1 · Year 2' },
+  { id: 'ks1_nurses_who_changed_history', title: 'Nurses & Healers: Nightingale & Seacole', group: 'ks1', badge: 'KS1 · Year 2' },
+  { id: 'ks1_pioneers_flight_exploration', title: 'Pioneers of Flight & Exploration (1903–1969)', group: 'ks1', badge: 'KS1 · Year 2' },
 ];
 
 const COURSE_MAP = new Map(CANONICAL_COURSES.map((c) => [c.id, c]));
@@ -440,7 +443,10 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
     us_civil_rights: 'center 45%',
     ks2_crime_and_punishment: '24% 38%',
     ks2_romans: 'center 50%',
+    ks1_toys_homes_seaside: 'center 35%',
     ks1_great_fire_of_london: 'center 42%',
+    ks1_nurses_who_changed_history: 'center 28%',
+    ks1_pioneers_flight_exploration: 'center 35%',
     american_west: 'center 52%',
     aqa_america_opportunity: 'center 52%',
     aqa_conflict_asia: 'center 85%',

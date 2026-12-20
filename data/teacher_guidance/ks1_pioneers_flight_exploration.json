@@ -1,0 +1,46 @@
+{
+  "unit_id": "ks1_pioneers_flight_exploration",
+  "unit_title": "Up, Up & Away! Pioneers of Flight & Exploration (1903–1969)",
+  "year_group": "Year 2 (Ages 6–7) — Summer Term",
+  "nc_strand": "Events beyond living memory + Diverse significant individuals compared across time",
+  "big_question": "How did brave inventors and pilots take humans from fields to the Moon in 66 years?",
+  "curriculum_links": "Follows Year 2 Great Fire & Nurses; prepares for KS2 Ancient Travel, WWII aircraft & Space themes.",
+  "lesson_count": 6,
+  "lesson_length": "40 minutes (8–10m carpet max + practical/drama + low-write glue-in)",
+  "core_3_facts": [
+    "In 1783 the Montgolfier brothers lifted hot-air balloons; in 1903 the Wright brothers flew the first powered aeroplane.",
+    "Brave pilots Bessie Coleman (1921) and Amelia Earhart (1932) broke barriers in the sky.",
+    "Just 66 years after Kitty Hawk, Katherine Johnson’s maths and Apollo 11 astronauts reached the Moon in 1969!"
+  ],
+  "myths_busted": [
+    "Myth: \"The Wright brothers succeeded on their very first try.\" → Reality: They failed many times and tested kites and gliders for years first!",
+    "Myth: \"Only men flew early aeroplanes.\" → Reality: Bessie Coleman and Amelia Earhart broke records and inspired millions.",
+    "Myth: \"Astronauts reached the Moon all alone.\" → Reality: Huge teams of engineers and mathematicians like Katherine Johnson guided them safely.",
+    "Myth: \"The first aeroplane flight lasted hours.\" → Reality: Orville’s first flight lasted just 12 seconds!"
+  ],
+  "reassurance_title": "Curiosity & Safety Note (Say Gently in L5 & L6):",
+  "reassurance_script": "Flying today is super safe because engineers spent over 100 years testing wings, engines, and safety checks. Every brave mistake taught inventors how to build safer planes!",
+  "object_box_checklist": [
+    "1 piece of A4 paper per child (paper glider test!)",
+    "1 toy helicopter or wooden pinwheel",
+    "1 globe or Atlantic Ocean map strip",
+    "1 cardboard tube rocket prop",
+    "1 stopwatch (count 12 seconds aloud!)"
+  ],
+  "continuous_provision": [
+    "Flight Zone: test 2 paper glider shapes and measure which glides furthest.",
+    "Inventor Workshop: junk-modelling wings, propellers, and bicycle gears.",
+    "Space Station Corner: white gloves, clipboard checklist (\"3, 2, 1, lift-off!\"), and Moon rock tray.",
+    "Atlas Table: trace Bessie Coleman’s trip to France and Amelia’s Atlantic flight."
+  ],
+  "pairs_well_with": [
+    "Rosie Revere, Engineer by Andrea Beaty",
+    "Little People, Big Dreams: Amelia Earhart / Katherine Johnson",
+    "KS1 Science & D&T: Simple paper gliders and pushes/pulls"
+  ],
+  "observation_checks": {
+    "WT": "Names one flying machine (balloon, plane, rocket) and orders 2–3 pictures from oldest to newest.",
+    "EXS": "Places 1783, 1903, 1921/1932, and 1969 in order and names one pioneer’s achievement.",
+    "GDS": "Explains how inventors learned from earlier designs (glider → plane → rocket) in just 66 years!"
+  }
+}

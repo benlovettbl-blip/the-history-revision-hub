@@ -141,6 +141,15 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  ks1_toys_homes_seaside: {
+    th_l01: { cardImage: '/units/ks1_toys_homes_seaside/assets/baby_photo.jpg', cardPosition: 'center 25%' },
+    th_l02: { cardImage: '/units/ks1_toys_homes_seaside/assets/wooden_rocking_horse.jpg' },
+    th_l03: { cardImage: '/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg' },
+    th_l04: { cardImage: '/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg' },
+    th_l05: { cardImage: '/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg' },
+    th_l06: { cardImage: '/units/ks1_toys_homes_seaside/assets/beach_huts_uk.jpg' },
+  },
+
   ks1_great_fire_of_london: {
     gf_l01: { cardImage: '/units/ks1_great_fire_of_london/assets/old_london_bridge_1600s.jpg' },
     gf_l02: { cardImage: '/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg' },
@@ -148,6 +157,24 @@ export const ICONIC_LESSON_VISUALS = {
     gf_l04: { cardImage: '/units/ks1_great_fire_of_london/assets/leather_fire_bucket_historic.jpg' },
     gf_l05: { cardImage: '/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg' },
     gf_l06: { cardImage: '/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg', cardPosition: 'center 35%' },
+  },
+
+  ks1_nurses_who_changed_history: {
+    nh_l01: { cardImage: '/units/ks1_nurses_who_changed_history/assets/bevan_nhs_1948.jpg', cardPosition: 'center 25%' },
+    nh_l02: { cardImage: '/units/ks1_nurses_who_changed_history/assets/florence_portrait.jpg', cardPosition: 'center 20%' },
+    nh_l03: { cardImage: '/units/ks1_nurses_who_changed_history/assets/florence_litho_wellcome.jpg', cardPosition: 'center 20%' },
+    nh_l04: { cardImage: '/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg', cardPosition: 'center 20%' },
+    nh_l05: { cardImage: '/units/ks1_nurses_who_changed_history/assets/seacole_1857_cover.jpg' },
+    nh_l06: { cardImage: '/units/ks1_nurses_who_changed_history/assets/mary_seacole_statue.jpg', cardPosition: 'center 25%' },
+  },
+
+  ks1_pioneers_flight_exploration: {
+    pf_l01: { cardImage: '/units/ks1_pioneers_flight_exploration/assets/montgolfier_balloon_2.jpg' },
+    pf_l02: { cardImage: '/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg' },
+    pf_l03: { cardImage: '/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg' },
+    pf_l04: { cardImage: '/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_pilot.jpg', cardPosition: 'center 22%' },
+    pf_l05: { cardImage: '/units/ks1_pioneers_flight_exploration/assets/amelia_earhart_portrait.jpg', cardPosition: 'center 22%' },
+    pf_l06: { cardImage: '/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg', cardPosition: 'center 30%' },
   },
 
   ks2_stone_to_iron_age: {

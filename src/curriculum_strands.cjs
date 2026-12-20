@@ -56,8 +56,11 @@ const MASTER_DISCIPLINARY_STRANDS = [
 ];
 
 const CANONICAL_ALL_THROUGH_UNITS = [
-  // Key Stage 1 (Infant Primary — Pilot)
+  // Key Stage 1 (Infant Primary)
+  { unitId: 'ks1_toys_homes_seaside', phase: 'KS1', cohort: 'Year 1 (Ages 5–6)', displayTitle: 'Toys, Homes & Seaside Holidays' },
   { unitId: 'ks1_great_fire_of_london', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'The Great Fire of London (1666)' },
+  { unitId: 'ks1_nurses_who_changed_history', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'Nurses & Healers: Nightingale & Seacole (1854–1860)' },
+  { unitId: 'ks1_pioneers_flight_exploration', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'Pioneers of Flight & Exploration (1903–1969)' },
 
   // Key Stage 2 (12 Courses)
   { unitId: 'ks2_stone_to_iron_age', phase: 'KS2', cohort: 'Lower KS2 (Y3–4)', displayTitle: 'Stone Age to Iron Age Britain (c. 800,000 BC–AD 43)' },

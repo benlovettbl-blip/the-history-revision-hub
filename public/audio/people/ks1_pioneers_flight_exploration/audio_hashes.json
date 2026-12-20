@@ -1,0 +1,17 @@
+{
+  "unit_id": "ks1_pioneers_flight_exploration",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:43:41.411075+00:00",
+  "hashes": {
+    "person_montgolfier_brothers.mp3": "b53224763911041a",
+    "person_wright_brothers.mp3": "7a053ef30a9479f8",
+    "person_bessie_coleman.mp3": "5ad83022ffcacb88",
+    "person_amelia_earhart.mp3": "4fa664cfe2b76e9c",
+    "person_katherine_johnson.mp3": "9835ab1e73ee7988",
+    "person_apollo11_crew.mp3": "7d5a68ed5fe18539"
+  }
+}

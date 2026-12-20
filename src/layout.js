@@ -169,7 +169,10 @@ export function refreshSidebarUnits() {
       'igcse_edexcel_ww1',
     ]);
     const ks1Units = getOrderedUnits([
+      'ks1_toys_homes_seaside',
       'ks1_great_fire_of_london',
+      'ks1_nurses_who_changed_history',
+      'ks1_pioneers_flight_exploration',
     ]);
     const ks2Units = getOrderedUnits([
       'ks2_stone_to_iron_age',

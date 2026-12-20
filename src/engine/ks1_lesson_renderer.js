@@ -64,8 +64,30 @@ function playKs1Clip(audioPath, btn) {
   audio.play().catch(done);
 }
 
+function getWhiteLabelTokens() {
+  let school = 'Our School';
+  let town = 'Our Town';
+  try {
+    const params = new URLSearchParams(window.location.search || '');
+    const s = (params.get('school') || '').trim().slice(0, 60);
+    const t = (params.get('town') || '').trim().slice(0, 60);
+    if (s) school = s;
+    if (t) town = t;
+  } catch (_) {}
+  return { school, town };
+}
+
+function applyKs1WhiteLabel(text) {
+  const { school, town } = getWhiteLabelTokens();
+  return String(text ?? '')
+    .replace(/\{\{SCHOOL\}\}/g, school)
+    .replace(/\{\{TOWN\}\}/g, town)
+    .replace(/\bOur School\b/g, school)
+    .replace(/\bOur Town\b/g, town);
+}
+
 function esc(s) {
-  return String(s ?? '')
+  return applyKs1WhiteLabel(s)
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')

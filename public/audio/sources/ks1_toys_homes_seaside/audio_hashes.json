@@ -1,0 +1,23 @@
+{
+  "unit_id": "ks1_toys_homes_seaside",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:32:26.706369+00:00",
+  "hashes": {
+    "th_l01_sA.mp3": "a1e38446adcde645",
+    "th_l01_sB.mp3": "92d808797d665cd4",
+    "th_l02_sA.mp3": "dc4d3336836b4cc8",
+    "th_l02_sB.mp3": "6ba2b41f6fccadde",
+    "th_l03_sA.mp3": "275aa9f67cf48ad7",
+    "th_l03_sB.mp3": "23ea121ab96fe2fe",
+    "th_l04_sA.mp3": "894bd129bfc390ed",
+    "th_l04_sB.mp3": "ce9d55240736bf6c",
+    "th_l05_sA.mp3": "4f8b21d0ea9a3891",
+    "th_l05_sB.mp3": "fd89ace89b3c0121",
+    "th_l06_sA.mp3": "a8d330b60f9fec3b",
+    "th_l06_sB.mp3": "fcd51bec0fd392b2"
+  }
+}

@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860) — KS1 Storybook</title><style>
+      
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/lexend-normal-latin-doq2_v-6QU.woff2') format('woff2');
+}
+      
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: 'Lexend', Arial, sans-serif; color: #1e293b; background: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+em, i { font-style: normal; }
+img { display: block; }
+
+      @page { size: A4 portrait; margin: 0; }
+      
+        body { background: #e7e5e4; padding: 0 0 28px 0; }
+        .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+        .sb-topbar { position: sticky; top: 0; z-index: 50; background: #115e59; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+        .sb-topbar-btn { background: #fef3c7; color: #115e59; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+        .sb-audio-btn { background: #9a3412; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+        .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+        @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+      
+      .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+      .page:last-of-type { page-break-after: avoid !important; }
+      .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3.5mm; }
+      .ch-pill { background: #0f766e; color: #fff; font-size: 10pt; font-weight: 700; padding: 2.5px 11px; border-radius: 999px; }
+      .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
+      .ch-q { margin: 0 0 3.5mm 0; font-size: 17pt; color: #115e59; line-height: 1.22; }
+      .beats-stack { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 3.5mm; padding: 0.5mm 0; }
+      .beat { background: rgba(255,255,255,0.55); border: 1.5px solid #ede2cf; border-radius: 14px; padding: 3mm 4mm; }
+      .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.4mm 0; }
+      .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
+      .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 1.8mm; margin-bottom: 2.2mm; text-align: center; }
+      .beat-img img { max-width: 100%; max-height: 53mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
+      .beat-img.small img { max-height: 46mm; }
+      .cap { font-size: 8.6pt; color: #475569; margin-top: 1.4mm; line-height: 1.26; }
+      p.story { margin: 0; font-size: 13.4pt; line-height: 1.54; color: #1e293b; text-align: left; }
+      .spot-box { margin-top: 3.5mm; background: #fef3c7; border: 2px solid #d97706; border-radius: 10px; padding: 2.8mm 4mm; display: flex; align-items: center; gap: 3.5mm; font-size: 10.8pt; color: #78350f; line-height: 1.35; }
+      .spot-box img { width: 24mm; height: 19mm; object-fit: contain; background: #fff; border-radius: 5px; border: 1px solid #d97706; flex-shrink: 0; }
+      .foot { margin-top: 3mm; border-top: 1px solid #e2d6c3; padding-top: 1.8mm; display: flex; justify-content: space-between; font-size: 9pt; color: #64748b; }
+      .cover-wrap { text-align: center; justify-content: space-between; }
+      .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; margin-top: 4mm; margin-bottom: 4mm; }
+      .tl-item { background: #fff; border: 2px solid #e2d6c3; border-radius: 12px; padding: 3mm; display: flex; gap: 3.5mm; align-items: center; }
+      .tl-item img { width: 26mm; height: 24mm; object-fit: contain; background: #fdf8ee; border-radius: 6px; flex-shrink: 0; }
+      .wb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm; margin-top: 4mm; }
+      .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
+      .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
+      .wb-card.contain img { object-fit: contain; padding: 1.5mm; }
+      </style></head><body>
+      <div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>
+
+      <div class="page cover-wrap">
+        <div>
+          <div style="display:inline-block;background:#0f766e;color:#fff;font-size:11pt;font-weight:700;padding:4px 16px;border-radius:999px;margin-bottom:5mm;">Shared Class Reading-Corner Storybook • Year 2</div>
+          <h1 style="margin:0 0 3mm 0;font-size:29pt;line-height:1.15;color:#115e59;">Nightingale &amp; Seacole</h1>
+          <div style="font-size:17.5pt;font-weight:700;color:#0f766e;margin-bottom:5mm;">1854–1860</div>
+        </div>
+        <div style="background:#fff;border:3px solid #e2d6c3;border-radius:16px;padding:5mm;">
+          <img src="/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg" alt="Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)" style="max-width:100%;max-height:105mm;margin:0 auto;object-fit:contain;border-radius:10px;" />
+          <div class="cap" style="margin-top:3mm;">Two brave healers who helped sick soldiers in different ways in the 1850s.</div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:12px;padding:4.5mm 6mm;font-size:13.2pt;color:#78350f;font-weight:600;">How did Florence Nightingale and Mary Seacole help sick soldiers in different ways?</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-top:2px solid #e2d6c3;padding-top:3mm;font-size:10.5pt;color:#475569;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;color:#115e59;">HistoryStep</span>
+          <span>Zero AI Art • Verified Museum Archives • historystep.co.uk</span>
+        </div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill">Our Timeline</span><span class="run-title">When Did It Happen?</span></div>
+        <h2 class="ch-q">1854 — Over 170 Years Ago!</h2>
+        <p class="story" style="margin-bottom:2mm;">Follow the journeys of Florence Nightingale and Mary Seacole across 8 key moments:</p>
+        <div class="tl-grid">
+          <div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/jamaica_old.jpg" alt="Mary Is Born" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1805</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Mary Is Born</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Mary Seacole is born in Kingston, Jamaica.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/florence_portrait.jpg" alt="Florence Is Born" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1820</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Florence Is Born</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Florence Nightingale is born to a rich English family.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/mortar_pestle.jpg" alt="Learning to Care" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1840s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Learning to Care</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Mary learns herbal care; Florence trains to be a nurse.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg" alt="Scutari Hospital" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1854</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Scutari Hospital</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Florence leads nurses to clean dark, crowded wards.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/seacole_1857_cover.jpg" alt="The British Hotel" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1855</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">The British Hotel</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Mary opens her British Hotel near Balaklava.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg" alt="Mary’s Book" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1857</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Mary’s Book</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Mary writes her life story and becomes famous in London.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/nightingale_rose_diagram.jpg" alt="Charts &amp; School" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1858–60</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Charts &amp; School</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Florence draws her rose chart and opens St Thomas’ school.</div></div></div><div class="tl-item"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_statue.jpg" alt="Clean Hospitals &amp; Statues" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">Today</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Clean Hospitals &amp; Statues</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Both brave women are remembered by London statues!</div></div></div>
+        </div>
+        <div class="spot-box" style="margin-top:auto;"><div><strong>Six Chapters:</strong> 1. Old Hospitals (p.3) • 2. Meet Florence (p.5) • 3. Scutari Lamp (p.7) • 4. Meet Mary (p.9) • 5. British Hotel (p.11) • 6. Statues Today (p.13)</div></div>
+        <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 2</span></div>
+      </div>
+
+      
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 1</span><span class="run-title">Old &amp; New Hospitals</span></div>
+          <h2 class="ch-q">How were old hospitals different from today?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/scutari_barracks_ext.jpg" alt="Exterior stone tower of Selimiye Barracks at Scutari in Turkey" /><div class="cap">This giant stone barracks at Scutari became a crowded hospital in 1854.</div></div>
+              <div class="beat-hdr"><h3>Dark, Crowded Old Wards</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l01_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Over 170 years ago, old <strong>hospitals</strong> were dark and full. Floors were dusty. Windows stayed shut. Few beds had soap or clean sheets. Sick men often felt even worse.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/balaclava_harbour_1855.jpg" alt="Roger Fenton 1855 photograph of supply ships in Balaklava Harbour" /><div class="cap">Ships carried food and supplies across the sea to Balaklava in 1855.</div></div>
+              <div class="beat-hdr"><h3>No Modern Rules Yet</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l01_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In 1854, doctors did not know how tiny germs spread. Wards lacked good drains and clean taps. Bright lamps were rare. Nurses got very little training.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 3</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/stethoscope_closeup.jpg" alt="Close-up photograph of a classic black-and-silver stethoscope" /><div class="cap">A classic stethoscope let doctors and nurses listen carefully to hearts.</div></div>
+              <div class="beat-hdr"><h3>Tools Doctors Use</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l01_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Caring helpers used simple tools to check sick people. A <strong>stethoscope</strong> helped doctors listen to heartbeats and breathing. Warm blankets, clean water, and kindness mattered every single day.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/bevan_nhs_1948.jpg" alt="First day of the NHS in July 1948 showing bright hospital windows, nurses, and a smiling patient" /><div class="cap">On the first day of the NHS in 1948, bright wards and smiling nurses welcomed patients.</div></div>
+              <div class="beat-hdr"><h3>Bright Modern Hospitals</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l01_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Today, NHS <strong>hospitals</strong> are bright and <strong>clean</strong>. Beds have fresh sheets and trained nurses. Soap and warm rooms help sick people feel safe.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg" alt="Scutari Hospital Painting (1857)" />
+            <div><strong>Talk Together:</strong> Tell your partner one way modern hospitals keep us safe.</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 4</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 2</span><span class="run-title">Meet Florence Nightingale</span></div>
+          <h2 class="ch-q">Who was Florence Nightingale and why did she travel?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/florence_portrait.jpg" alt="1858 photograph of Florence Nightingale by Henry Hering" /><div class="cap">Florence Nightingale worked hard to learn how to care for sick people.</div></div>
+              <div class="beat-hdr"><h3>A Brave Choice</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l02_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Florence Nightingale was born in <strong>1820</strong> to a wealthy family. Her parents wanted her to marry and host fine parties. Florence said no! She wanted to train as a nurse and become a <strong>healer</strong>.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/sidney_herbert_portrait.jpg" alt="Portrait of Sidney Herbert, 1st Baron Herbert of Lea" /><div class="cap">Sidney Herbert asked Florence to lead British nurses to Turkey.</div></div>
+              <div class="beat-hdr"><h3>A Letter Asking for Help</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l02_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In <strong>1854</strong>, a war started far away in the Crimea. News reached London that sick soldiers needed help fast. Minister <strong>Sidney Herbert</strong> asked Florence to lead a team of nurses across the sea.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 5</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Look &amp; Talk</span><span class="run-title">Special People</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/scutari_barracks_ext.jpg" alt="Stone corner tower of former Scutari hospital barracks" /><div class="cap">Florence and her nurses arrived at this huge barracks in November 1854.</div></div>
+              <div class="beat-hdr"><h3>Sailing With 38 Nurses</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l02_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Florence picked <strong>38 nurses</strong> to travel with her by ship. They packed clean clothes, soap, and helpful tools. After a long sea voyage, they reached the big stone hospital at Scutari.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/queen_victoria_1843.jpg" alt="1843 oval oil portrait of young Queen Victoria" /><div class="cap">Queen Victoria ruled Britain when Florence sailed to Scutari.</div></div>
+              <div class="beat-hdr"><h3>The Queen Says Thank You</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l02_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Back in Britain, <strong>Queen Victoria</strong> read reports about Florence’s brave care. The Queen sent a kind letter and thanked Florence and her nurses. People called Florence <strong>the soldier’s friend</strong>!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_nurses_who_changed_history/assets/florence_crimea_carriage.jpg" alt="Florence’s Tribute Print (1910)" />
+            <div><strong>Talk Together:</strong> Tell your partner one brave choice Florence made.</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 6</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 3</span><span class="run-title">The Lamp at Scutari</span></div>
+          <h2 class="ch-q">How did Florence make Scutari hospital better?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/bar_of_soap_linen.jpg" alt="Bubbly handmade bar of clean soap" /><div class="cap">Soap, fresh air, and clean sheets helped sick soldiers recover.</div></div>
+              <div class="beat-hdr"><h3>Scrubbing Floors &amp; Sheets</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l03_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">First, Florence made the hospital <strong>clean</strong>. Her nurses scrubbed dirty floors and unblocked drains. They washed blankets in hot water and opened windows for fresh air. Good hot meals helped weak soldiers grow stronger.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/florence_litho_wellcome.jpg" alt="Victorian coloured lithograph of Florence Nightingale carrying a glowing lamp" /><div class="cap">Soldiers called her &quot;The Lady with the Lamp&quot; as she checked wards at night.</div></div>
+              <div class="beat-hdr"><h3>The Lady With the Lamp</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l03_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">There were no electric switches in 1854. Every night, Florence walked softly down the long beds carrying a small <strong>lamp</strong>. She checked on sleepy soldiers and wrote letters home for them.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 7</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Look &amp; Talk</span><span class="run-title">Why It Happened</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/nightingale_rose_diagram.jpg" alt="Florence Nightingale 1858 polar-area rose diagram chart" /><div class="cap">Florence’s real 1858 chart showed deaths dropped when wards got clean.</div></div>
+              <div class="beat-hdr"><h3>Counting Every Clue</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l03_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Florence loved maths! She wrote down careful numbers every day. Then she drew a famous <strong>rose chart</strong>. The shrinking blue shapes proved that <strong>clean</strong> air and soap saved hundreds of lives.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/st_thomas_hospital.jpg" alt="Modern St Thomas Hospital in London beside the River Thames" /><div class="cap">Florence founded her famous nursing school at St Thomas’ Hospital.</div></div>
+              <div class="beat-hdr"><h3>Teaching New Nurses</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l03_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Back in London, Florence opened a training school at <strong>St Thomas’ Hospital</strong>. New nurses learned how to keep wards spotless. Many clean hospital rules today started with her ideas!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_nurses_who_changed_history/assets/florence_lamp_museum.jpg" alt="Florence Nightingale Portrait" />
+            <div><strong>Talk Together:</strong> Tell your partner: What did Florence’s rose chart prove?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 8</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 4</span><span class="run-title">Meet Mary Seacole</span></div>
+          <h2 class="ch-q">Who was Mary Seacole and where did she travel?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/jamaica_old.jpg" alt="1861 engraving of busy King Street in Kingston, Jamaica" /><div class="cap">Kingston, Jamaica — Mary grew up surrounded by busy streets and warm sea air.</div></div>
+              <div class="beat-hdr"><h3>Growing Up in Jamaica</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l04_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Mary was born in <strong>1805</strong> in Kingston, <strong>Jamaica</strong>. Her mother was a kind <strong>doctress</strong>. Her dad was a Scottish soldier. As a girl, Mary nursed her dolls!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/mortar_pestle.jpg" alt="Traditional round stone mortar and pestle for grinding herbs" /><div class="cap">Healers ground dried herbs and spices using a stone mortar and pestle.</div></div>
+              <div class="beat-hdr"><h3>Learning Herbal Medicine</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l04_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Mary’s mother ran a boarding house for sick travellers and soldiers. She taught Mary how to mix gentle <strong>herbs</strong>, plants, and warm soups. Mary became a trusted <strong>healer</strong> all across Jamaica and Panama.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 9</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Look &amp; Talk</span><span class="run-title">Special People</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg" alt="1869 oil portrait of Mary Seacole by Albert Charles Challen" /><div class="cap">Mary Seacole wore three medals on her coat in this 1869 portrait.</div></div>
+              <div class="beat-hdr"><h3>Sailing to London</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l04_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">News came from the Crimea. Sick men needed help fast! Mary sailed to <strong>London</strong> to join Florence. Sad to say, leaders told her no.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/balaclava_harbour_1855.jpg" alt="1855 Roger Fenton photograph of Balaklava Harbour supply ships" /><div class="cap">Mary sailed past supply ships like these into Balaklava Harbour.</div></div>
+              <div class="beat-hdr"><h3>Never Giving Up!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l04_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Did Mary sail home? No! She used her own money to buy a ticket on a ship to the Crimea. She was determined to help soldiers using her own brave plan!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_nurses_who_changed_history/assets/medicine_bottles_old.jpg" alt="Victorian Medicine Case" />
+            <div><strong>Talk Together:</strong> Tell your partner: What did Mary do when officials said no?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 10</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 5</span><span class="run-title">The British Hotel</span></div>
+          <h2 class="ch-q">How did Mary Seacole help soldiers in her own way?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/seacole_1857_cover.jpg" alt="Contemporary sketch by Lady Alicia Blackwood showing Mrs Seacole hut" /><div class="cap">Lady Alicia Blackwood sketched Mrs Seacole’s hut (top left) in the Crimea.</div></div>
+              <div class="beat-hdr"><h3>Building the British Hotel</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l05_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Mary did NOT work inside Florence’s hospital at Scutari. Instead, she built her own wooden home near Balaklava. She named it the <strong>British Hotel</strong>. It opened its doors in <strong>1855</strong>.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/mortar_pestle.jpg" alt="Stone mortar and pestle for grinding herbs" /><div class="cap">Mary used her knowledge of herbs and spices to soothe sick soldiers.</div></div>
+              <div class="beat-hdr"><h3>Hot Soup &amp; Herbal Care</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l05_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">At the British Hotel, Mary sold food and supplies to stay open. She cooked hot soup, baked bread, and mixed soothing <strong>herbs</strong> for sick men. Poor soldiers got her care gently too.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 11</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Look &amp; Talk</span><span class="run-title">Same &amp; Different</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg" alt="Portrait of Mary Seacole smiling warmly in red scarf" /><div class="cap">Soldiers trusted and thanked &quot;Mother Seacole&quot; for her fearless kindness.</div></div>
+              <div class="beat-hdr"><h3>Mother Seacole’s Kindness</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l05_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Mary even walked out with food and soft cloth. She helped hurt men resting near her hut. Soldiers loved her smile. They called her <strong>Mother Seacole</strong>!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/florence_portrait.jpg" alt="1858 photograph of Florence Nightingale" /><div class="cap">Florence and Mary worked in different places toward one kind goal.</div></div>
+              <div class="beat-hdr"><h3>Two Different Paths</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l05_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Florence worked inside a huge stone hospital scrubbing wards and drawing charts. Mary built her own cosy hotel using herbs and hot food. Both women worked hard to save lives!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_nurses_who_changed_history/assets/medicine_bottles_old.jpg" alt="Victorian Medicine Case" />
+            <div><strong>Talk Together:</strong> Tell your partner one way Florence and Mary were different, and one way they were the same!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 12</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 6</span><span class="run-title">Two Ways to Remember</span></div>
+          <h2 class="ch-q">How do we remember Florence and Mary today?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/florence_statue.jpg" alt="Bronze statue of Florence Nightingale in Waterloo Place, London" /><div class="cap">Florence Nightingale’s statue in London holds her famous lamp.</div></div>
+              <div class="beat-hdr"><h3>Florence’s Statue &amp; School</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l06_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">A tall bronze <strong>statue</strong> of Florence stands in London. She holds her lamp high. Her school trained skilled nurses. People <strong>remember</strong> her kind work every year!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_statue.jpg" alt="Bronze statue of Mary Seacole outside St Thomas Hospital, London" /><div class="cap">Mary Seacole’s bronze statue stands proudly outside St Thomas’ Hospital.</div></div>
+              <div class="beat-hdr"><h3>Mary’s Book &amp; Statue</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l06_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In <strong>1857</strong>, Mary wrote a book about her life. People loved her story! Later, people built her <strong>statue</strong> right outside St Thomas’ Hospital in London.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 13</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Look &amp; Talk</span><span class="run-title">Why It Matters</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/bevan_nhs_1948.jpg" alt="First day of the NHS in July 1948 showing bright hospital windows and smiling nurses" /><div class="cap">Clean wards and trained nurses keep patients safe today.</div></div>
+              <div class="beat-hdr"><h3>Clean Hospitals Forever</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l06_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Brave <strong>healers</strong> like Florence and Mary showed what matters. Clean rooms, good food, soap, and kind care help people heal. NHS wards still use those rules <strong>today</strong>.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_nurses_who_changed_history/assets/st_thomas_hospital.jpg" alt="St Thomas Hospital London exterior" /><div class="cap">St Thomas’ Hospital honours the legacy of both Florence and Mary.</div></div>
+              <div class="beat-hdr"><h3>Two Brave Heroes!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_nurses_who_changed_history/nh_l06_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Florence and Mary lived long ago. They worked in two different places. Both women were brave and kind. We <strong>remember</strong> both of them together!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_nurses_who_changed_history/assets/crimea_map_1854.jpg" alt="Crimean War Blue Plaque" />
+            <div><strong>Talk Together:</strong> Tell your partner one thing Florence did AND one thing Mary did!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 14</span></div>
+        </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#115e59;">Word Bank</span><span class="run-title">7 Star Words to Spot</span></div>
+        <h2 class="ch-q">Picture Word Bank</h2>
+        <div class="wb-grid">
+          <div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/bevan_nhs_1948.jpg" alt="hospital" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">hospital</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_hospital.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">hos · pi · tal</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A safe place where doctors and nurses help sick people get better.</div></div></div><div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/nightingale_rose_diagram.jpg" alt="clean" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">clean</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_clean.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">clean</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Free from dirt, dust, and mess so people stay healthy.</div></div></div><div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/florence_litho_wellcome.jpg" alt="lamp" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">lamp</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_lamp.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">lamp</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A small light carried by hand at night.</div></div></div><div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg" alt="doctress" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">doctress</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_doctress.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">doc · tress</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A caring healer in Jamaica who used herbs and nursing skills.</div></div></div><div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/mortar_pestle.jpg" alt="healer" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">healer</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_healer.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">heal · er</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Someone who cares for sick or hurt people.</div></div></div><div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/mary_seacole_statue.jpg" alt="statue" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">statue</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_statue.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">stat · ue</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A stone or metal model built to remember a special person.</div></div></div><div class="wb-card"><img src="/units/ks1_nurses_who_changed_history/assets/florence_statue.jpg" alt="remember" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#115e59;">remember</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_nurses_who_changed_history/vocab_remember.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">re · mem · ber</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">To keep someone important in our minds and stories.</div></div></div>
+          <div class="wb-card" style="background:#f0fdfa;border-color:#9a3412;"><div style="font-size:11.8pt;color:#7c2d12;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
+        </div>
+        <div class="foot" style="margin-top:auto;"><span>Nurses &amp; Healers: Florence Nightingale &amp; Mary Seacole (1854–1860)</span><span>Page 15</span></div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#9a3412;">Back Cover</span><span class="run-title">How Did We Find Out?</span></div>
+        <h2 class="ch-q">Three Ways We Know Their Stories</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:5mm 0;">
+          <div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#0f766e;margin-bottom:2mm;">1. Mary’s Book</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Mary Seacole wrote her own life story in 1857.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#9a3412;margin-bottom:2mm;">2. Charts &amp; Letters</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Florence drew rose charts and wrote many letters.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#115e59;margin-bottom:2mm;">3. Paintings &amp; Statues</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Artists painted them and London built their statues.</p></div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:14px;padding:5mm 6mm;margin-bottom:6mm;">
+          <h3 style="margin:0 0 3mm 0;font-size:15pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
+          <ol style="margin:0;padding-left:6mm;font-size:12.8pt;line-height:1.62;color:#1e293b;">
+            <li>How did Florence Nightingale make Scutari hospital cleaner?</li><li>Where did Mary Seacole help sick soldiers?</li><li>Why do we remember both women today?</li>
+          </ol>
+        </div>
+        <div style="background:#ecfdf5;border:2px solid #059669;border-radius:14px;padding:5mm 6mm;font-size:11.8pt;color:#064e3b;line-height:1.48;">
+          <strong>Gentle Hospital Note:</strong> Long ago, hospitals were dark and dirty because people did not know today’s safety rules. Today our nurses, doctors, and clean NHS hospitals look after us with soap, medicines, and warm bright rooms.
+        </div>
+        <div class="foot" style="margin-top:auto;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;">HistoryStep • historystep.co.uk</span>
+          <span>Page 16 • Zero AI Art</span>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var currentAudio = null, currentBtn = null;
+          var isLocal = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) { if (!btn) return; btn.setAttribute('data-playing', 'false'); btn.textContent = '▶ ' + (btn.getAttribute('aria-label') || 'Listen'); }
+          window.sbPlayClip = function (btn) {
+            var p = btn.getAttribute('data-audio'); if (!p) return;
+            if (currentBtn === btn && currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(btn); currentAudio = null; currentBtn = null; return; }
+            if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(currentBtn); }
+            var audio = new Audio(cdn + p); currentAudio = audio; currentBtn = btn;
+            btn.setAttribute('data-playing', 'true'); btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fb = new Audio(p); currentAudio = fb;
+                fb.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.play().catch(function () { resetBtn(btn); }); return;
+              }
+              resetBtn(btn); currentAudio = null; currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>
+      </body></html>

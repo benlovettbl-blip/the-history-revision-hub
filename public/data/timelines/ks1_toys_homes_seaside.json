@@ -1,0 +1,62 @@
+{
+  "unit_id": "ks1_toys_homes_seaside",
+  "title": "Toys, Homes & Holidays (Living Memory) Story Timeline",
+  "milestones": [
+    {
+      "date": "1903",
+      "label": "Early Teddy Bears",
+      "detail": "Soft jointed teddy bears like Steiff become loved toys.",
+      "lesson": 2,
+      "image": "/units/ks1_toys_homes_seaside/assets/teddy_bear_1903.jpg"
+    },
+    {
+      "date": "1920s",
+      "label": "Early Home Radio",
+      "detail": "Families listen to stories on big horn radios.",
+      "lesson": 4,
+      "image": "/units/ks1_toys_homes_seaside/assets/vintage_radio.jpg"
+    },
+    {
+      "date": "1930s",
+      "label": "Painted Wood & Tin",
+      "detail": "Rocking horses and wind-up tin cars fill toy boxes.",
+      "lesson": 2,
+      "image": "/units/ks1_toys_homes_seaside/assets/wooden_rocking_horse.jpg"
+    },
+    {
+      "date": "1950s",
+      "label": "Small Black & White TV",
+      "detail": "Families gather around boxy televisions at home.",
+      "lesson": 4,
+      "image": "/units/ks1_toys_homes_seaside/assets/tv_1950s.jpg"
+    },
+    {
+      "date": "1950s–60s",
+      "label": "Steam Seaside Trips",
+      "detail": "Trains carry families to piers and sandy beaches.",
+      "lesson": 5,
+      "image": "/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg"
+    },
+    {
+      "date": "1960s",
+      "label": "Dial Phones & Cars",
+      "detail": "Homes use rotary phones and classic family cars.",
+      "lesson": 4,
+      "image": "/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg"
+    },
+    {
+      "date": "1980s–2000s",
+      "label": "Bright Plastic Toys",
+      "detail": "Light, colourful plastic blocks grow very popular.",
+      "lesson": 3,
+      "image": "/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg"
+    },
+    {
+      "date": "Today",
+      "label": "Our World Now",
+      "detail": "Touchscreens, sleek kitchens, and fun beach trips!",
+      "lesson": 6,
+      "image": "/units/ks1_toys_homes_seaside/assets/modern_kitchen.jpg"
+    }
+  ]
+}

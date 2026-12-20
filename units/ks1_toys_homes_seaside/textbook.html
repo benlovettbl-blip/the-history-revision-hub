@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>Toys, Homes &amp; Holidays in Living Memory (1950s–Today) — KS1 Storybook</title><style>
+      
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/lexend-normal-latin-doq2_v-6QU.woff2') format('woff2');
+}
+      
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: 'Lexend', Arial, sans-serif; color: #1e293b; background: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+em, i { font-style: normal; }
+img { display: block; }
+
+      @page { size: A4 portrait; margin: 0; }
+      
+        body { background: #e7e5e4; padding: 0 0 28px 0; }
+        .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+        .sb-topbar { position: sticky; top: 0; z-index: 50; background: #134e4a; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+        .sb-topbar-btn { background: #fef3c7; color: #134e4a; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+        .sb-audio-btn { background: #c2410c; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+        .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+        @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+      
+      .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+      .page:last-of-type { page-break-after: avoid !important; }
+      .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3.5mm; }
+      .ch-pill { background: #0f766e; color: #fff; font-size: 10pt; font-weight: 700; padding: 2.5px 11px; border-radius: 999px; }
+      .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
+      .ch-q { margin: 0 0 3.5mm 0; font-size: 17pt; color: #134e4a; line-height: 1.22; }
+      .beats-stack { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 3.5mm; padding: 0.5mm 0; }
+      .beat { background: rgba(255,255,255,0.55); border: 1.5px solid #ede2cf; border-radius: 14px; padding: 3mm 4mm; }
+      .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.4mm 0; }
+      .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
+      .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 1.8mm; margin-bottom: 2.2mm; text-align: center; }
+      .beat-img img { max-width: 100%; max-height: 53mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
+      .beat-img.small img { max-height: 46mm; }
+      .cap { font-size: 8.6pt; color: #475569; margin-top: 1.4mm; line-height: 1.26; }
+      p.story { margin: 0; font-size: 14.2pt; line-height: 1.54; color: #1e293b; text-align: left; }
+      .spot-box { margin-top: 3.5mm; background: #fef3c7; border: 2px solid #d97706; border-radius: 10px; padding: 2.8mm 4mm; display: flex; align-items: center; gap: 3.5mm; font-size: 10.8pt; color: #78350f; line-height: 1.35; }
+      .spot-box img { width: 24mm; height: 19mm; object-fit: contain; background: #fff; border-radius: 5px; border: 1px solid #d97706; flex-shrink: 0; }
+      .foot { margin-top: 3mm; border-top: 1px solid #e2d6c3; padding-top: 1.8mm; display: flex; justify-content: space-between; font-size: 9pt; color: #64748b; }
+      .cover-wrap { text-align: center; justify-content: space-between; }
+      .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; margin-top: 4mm; margin-bottom: 4mm; }
+      .tl-item { background: #fff; border: 2px solid #e2d6c3; border-radius: 12px; padding: 3mm; display: flex; gap: 3.5mm; align-items: center; }
+      .tl-item img { width: 26mm; height: 24mm; object-fit: contain; background: #fdf8ee; border-radius: 6px; flex-shrink: 0; }
+      .wb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm; margin-top: 4mm; }
+      .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
+      .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
+      .wb-card.contain img { object-fit: contain; padding: 1.5mm; }
+      </style></head><body>
+      <div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>
+
+      <div class="page cover-wrap">
+        <div>
+          <div style="display:inline-block;background:#0f766e;color:#fff;font-size:11pt;font-weight:700;padding:4px 16px;border-radius:999px;margin-bottom:5mm;">Shared Class Reading-Corner Storybook • Year 1</div>
+          <h1 style="margin:0 0 3mm 0;font-size:29pt;line-height:1.15;color:#134e4a;">Toys, Homes &amp; Holidays</h1>
+          <div style="font-size:17.5pt;font-weight:700;color:#0f766e;margin-bottom:5mm;">1950s–Today</div>
+        </div>
+        <div style="background:#fff;border:3px solid #e2d6c3;border-radius:16px;padding:5mm;">
+          <img src="/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg" alt="Toys, Homes &amp; Holidays in Living Memory (1950s–Today)" style="max-width:100%;max-height:105mm;margin:0 auto;object-fit:contain;border-radius:10px;" />
+          <div class="cap" style="margin-top:3mm;">Families have loved piers, sandcastles, and seaside trips for over 100 years.</div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:12px;padding:4.5mm 6mm;font-size:13.2pt;color:#78350f;font-weight:600;">How has growing up changed from when older grown-ups were six to today?</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-top:2px solid #e2d6c3;padding-top:3mm;font-size:10.5pt;color:#475569;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;color:#134e4a;">HistoryStep</span>
+          <span>Zero AI Art • Verified Museum Archives • historystep.co.uk</span>
+        </div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill">Our Timeline</span><span class="run-title">When Did It Happen?</span></div>
+        <h2 class="ch-q">From Older Grown-Ups to Now!</h2>
+        <p class="story" style="margin-bottom:2mm;">Some times are inside living memory. Older grown-ups still remember them! Follow our 8 steps:</p>
+        <div class="tl-grid">
+          <div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/teddy_bear_1903.jpg" alt="Early Teddy Bears" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1903</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Early Teddy Bears</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Soft jointed teddy bears like Steiff become loved toys.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/vintage_radio.jpg" alt="Early Home Radio" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1920s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Early Home Radio</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Families listen to stories on big horn radios.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/wooden_rocking_horse.jpg" alt="Painted Wood &amp; Tin" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1930s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Painted Wood &amp; Tin</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Rocking horses and wind-up tin cars fill toy boxes.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/tv_1950s.jpg" alt="Small Black &amp; White TV" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1950s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Small Black &amp; White TV</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Families gather around boxy televisions at home.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg" alt="Steam Seaside Trips" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1950s–60s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Steam Seaside Trips</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Trains carry families to piers and sandy beaches.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg" alt="Dial Phones &amp; Cars" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1960s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Dial Phones &amp; Cars</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Homes use rotary phones and classic family cars.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg" alt="Bright Plastic Toys" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">1980s–2000s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Bright Plastic Toys</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Light, colourful plastic blocks grow very popular.</div></div></div><div class="tl-item"><img src="/units/ks1_toys_homes_seaside/assets/modern_kitchen.jpg" alt="Our World Now" /><div><div style="font-size:10.2pt;font-weight:700;color:#0f766e;">Today</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Our World Now</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Touchscreens, sleek kitchens, and fun beach trips!</div></div></div>
+        </div>
+        <div class="spot-box" style="margin-top:auto;"><div><strong>Six Chapters:</strong> 1. How I Changed (p.3) • 2. Old Toys (p.5) • 3. Wood &amp; Plastic (p.7) • 4. Old Homes (p.9) • 5. Seaside Trips (p.11) • 6. History Detective (p.13)</div></div>
+        <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 2</span></div>
+      </div>
+
+      
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 1</span><span class="run-title">How Have I Changed?</span></div>
+          <h2 class="ch-q">How have I changed since I was a baby?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/baby_photo.jpg" alt="Close-up black-and-white photo of a smiling baby" /><div class="cap">All of us began life as tiny babies who needed lots of care.</div></div>
+              <div class="beat-hdr"><h3>When We Were Babies</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l01_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Everyone starts life as a tiny baby. Babies sleep a lot and drink milk. They cannot walk or ride a bike yet. That time is in your <strong>past</strong>.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/wooden_blocks.jpg" alt="Child playing with bright plastic construction blocks at a table" /><div class="cap">Children in Year 1 can build, talk, and play together.</div></div>
+              <div class="beat-hdr"><h3>Growing Into Year One</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l01_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Now you are five or six years old. You can run, jump, and play with friends. You learn new words at school every day. That is your life <strong>now</strong>.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 3</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/person_margarete_steiff.jpg" alt="Historic portrait of Margarete Steiff seated in her wheelchair" /><div class="cap">Grown-ups from earlier times worked, played, and helped children.</div></div>
+              <div class="beat-hdr"><h3>Older Grown-Ups Remember</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l01_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Older grown-ups were once six years old too! They remember their old toys, songs, and schools. Because they still remember it, we call that <strong>living memory</strong>.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg" alt="Historic black-and-white seaside postcard of Blackpool" /><div class="cap">Old photographs help us see what life looked like years ago.</div></div>
+              <div class="beat-hdr"><h3>Our Class Timeline</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l01_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">A timeline puts events in order from old to new. First comes long ago. Next comes when older grown-ups were young. Right at the end is <strong>now</strong>.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_toys_homes_seaside/assets/baby_stereograph.jpg" alt="Old Baby Picture Card" />
+            <div><strong>Talk Together:</strong> Tell your partner one thing you can do now that a baby cannot do.</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 4</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 2</span><span class="run-title">Toys From Long Ago</span></div>
+          <h2 class="ch-q">What toys did children play with in the past?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/wooden_rocking_horse.jpg" alt="Museum watercolour drawing of a painted red wooden rocking horse" /><div class="cap">A museum painting of a carved wooden rocking horse.</div></div>
+              <div class="beat-hdr"><h3>Wooden Rocking Horses</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l02_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Many old toys were <strong>wooden</strong> and built by hand. Carpenters carved rocking horses from strong wood. Children rocked back and forth for hours inside the house.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/wooden_spinning_top.jpg" alt="Classic turned wooden spinning top on wood floor" /><div class="cap">A wooden spinning top moves with a flick of your hand.</div></div>
+              <div class="beat-hdr"><h3>Spinning Tops &amp; Blocks</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l02_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Children loved spinning tops and letter blocks. You twisted the top with your fingers to make it whirl. You did not need any batteries at all.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 5</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/tin_toy_car.jpg" alt="Blue and cream clockwork wind-up tin toy car in museum" /><div class="cap">A vintage wind-up tin toy car from a toy museum.</div></div>
+              <div class="beat-hdr"><h3>Wind-Up Tin Cars</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l02_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Toy makers bent thin metal into shiny tin cars. You turned a small key on the side. Inside, a spring wound up tight and zoomed the car away!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/teddy_bear_1903.jpg" alt="Traditional brown mohair replica of a 1903 Steiff teddy bear" /><div class="cap">Soft teddy bears have been comforting children since 1903.</div></div>
+              <div class="beat-hdr"><h3>Early Teddy Bears</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l02_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Over one hundred years ago, <strong>Margarete Steiff</strong> helped make soft teddy bears. Children loved cuddling them at night. Kids still love teddy bears today!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_toys_homes_seaside/assets/tin_toy_bugatti.jpg" alt="Wind-Up Red Toy Racer" />
+            <div><strong>Talk Together:</strong> Tell your partner: How did children make old toys move without batteries?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 6</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 3</span><span class="run-title">Wood, Tin &amp; Plastic</span></div>
+          <h2 class="ch-q">How are new toys made differently from old toys?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/alphabet_blocks.jpg" alt="Stacked wooden alphabet blocks with red and blue letters" /><div class="cap">Painted wooden letter blocks are strong and last a long time.</div></div>
+              <div class="beat-hdr"><h3>Strong Wooden Blocks</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l03_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago, toy blocks were mostly <strong>wooden</strong>. Wood feels warm, solid, and heavy in your hands. A good wooden train set can last for many years.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/toy_train_wood.jpg" alt="Overhead view of interlocking wooden toy train track and engines" /><div class="cap">Wooden toy trains are still popular in classrooms and homes.</div></div>
+              <div class="beat-hdr"><h3>Tracks Made of Wood</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l03_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Some old toys stay fun! Kids still build wood train tracks now. Smooth bits click shut by hand. No wires or screens are needed.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 7</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Look &amp; Talk</span><span class="run-title">Same &amp; Different</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg" alt="Bright spiral tower of red, yellow, green, and blue plastic domino pieces" /><div class="cap">Plastic lets makers mould bright, light, colourful shapes.</div></div>
+              <div class="beat-hdr"><h3>Smooth, Bright Plastic</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l03_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">After 1950, <strong>plastic</strong> toys filled shops. Plastic is light and smooth. It is easy to wash. Shops sold bright red, blue, and green toys.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/modern_tablet.jpg" alt="Modern flat black touchscreen tablet on a light surface" /><div class="cap">Touchscreen tablets were not in homes when grandparents were young.</div></div>
+              <div class="beat-hdr"><h3>Toys With Screens</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l03_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Many toys today use batteries or electric plugs. Children can play games on a flat <strong>tablet</strong> screen. Older grown-ups never had tablets when they were six!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_toys_homes_seaside/assets/wooden_blocks.jpg" alt="Playing With Plastic Bricks" />
+            <div><strong>Talk Together:</strong> Tell your partner one way a wooden toy and plastic toy are different.</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 8</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 4</span><span class="run-title">Inside Old Homes</span></div>
+          <h2 class="ch-q">How were homes in the past different from now?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/rotary_telephone.jpg" alt="Vintage wooden rotary dial telephone with brass receiver cradle" /><div class="cap">You spun the round dial to call a friend.</div></div>
+              <div class="beat-hdr"><h3>Phones With Spinning Dials</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l04_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Old phones sat on a table. You spun a round dial to call. <strong>Alexander Bell</strong> helped make the first phone.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/tv_1950s.jpg" alt="Boxy early 1950s black-and-white television on wooden stand" /><div class="cap">An early 1950s TV sat on a stand with small dials underneath.</div></div>
+              <div class="beat-hdr"><h3>Small Black &amp; White TVs</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l04_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In the 1950s, TVs were small. They were black and white. <strong>John Logie Baird</strong> helped make early TV. Families sat close to watch!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 9</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/vintage_kettle.jpg" alt="Copper and brass vintage kettles beside an oil lamp near a brick hearth" /><div class="cap">Families heated heavy copper kettles right beside the fire.</div></div>
+              <div class="beat-hdr"><h3>Kettles &amp; Washboards</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l04_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago, chores took hard work. Families scrubbed wet clothes on a <strong>washboard</strong>. Heavy pots sat on hot fires to boil water.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/modern_kitchen.jpg" alt="Modern sleek kitchen interior with electric hob and smooth counters" /><div class="cap">Modern electric machines help make cooking and cleaning faster.</div></div>
+              <div class="beat-hdr"><h3>Sleek Kitchens Today</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l04_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">New kitchens have bright lights. A fridge keeps food cold. Machines wash clothes fast. That saves grown-ups lots of time <strong>now</strong>!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_toys_homes_seaside/assets/vintage_radio.jpg" alt="Early Wireless Radio" />
+            <div><strong>Talk Together:</strong> Tell your partner: How did kitchens save time today?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 10</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 5</span><span class="run-title">Seaside Holidays!</span></div>
+          <h2 class="ch-q">What were seaside holidays like in the past?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/steam_train_heritage.jpg" alt="Green heritage steam train locomotive numbered 2150 on railway track" /><div class="cap">Steam trains carried happy holiday crowds to the British seaside.</div></div>
+              <div class="beat-hdr"><h3>Steam Trains to the Sea</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l05_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago, few homes had a car. Crowds rode <strong>steam trains</strong> to the sea. Kids pressed their nose to the glass!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg" alt="Brighton Palace Pier stretching into the sea with white pavilions" /><div class="cap">Brighton Pier has welcomed seaside visitors for over 100 years.</div></div>
+              <div class="beat-hdr"><h3>Piers &amp; Beach Huts</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l05_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">British <strong>seaside</strong> towns built long piers out over the waves. Families painted bright wooden beach huts by the sand. People sat in deckchairs eating ice cream.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 11</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Look &amp; Talk</span><span class="run-title">Same &amp; Different</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/donkey_rides_beach.jpg" alt="Families lined up for donkey rides on Southport sandy beach" /><div class="cap">Beach donkey rides have thrilled British children for generations.</div></div>
+              <div class="beat-hdr"><h3>Donkeys, Buckets &amp; Spades</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l05_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Some beach fun never ends! Kids rode kind donkeys on the sand. They dug sandcastles with buckets and spades. Kids still do that <strong>now</strong>!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/morris_minor_car.jpg" alt="Interior dashboard and round speedometer of a classic red British car" /><div class="cap">Small British cars like the Morris Minor took families on road trips.</div></div>
+              <div class="beat-hdr"><h3>Classic Cars &amp; Postcards</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l05_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">By the 1960s, more families drove to the beach in small cars. They mailed paper postcards home to friends. Today many families also fly to sunny beaches abroad!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_toys_homes_seaside/assets/old_blackpool_waves.jpg" alt="Old Blackpool Postcard" />
+            <div><strong>Talk Together:</strong> Tell your partner: What is one thing you love doing at the beach?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 12</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 6</span><span class="run-title">Living-Memory Detective!</span></div>
+          <h2 class="ch-q">How do we find out about life in the past?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/teddy_bear_1903.jpg" alt="Traditional soft brown teddy bear" /><div class="cap">Stories about favourite old toys help history come alive.</div></div>
+              <div class="beat-hdr"><h3>Asking Kind Questions</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l06_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">We can ask older grown-ups about the past. They tell true tales of old games. It is fun to listen and learn!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_toys_homes_seaside/assets/old_blackpool_waves.jpg" alt="Vintage postcard of waves at Blackpool with handwritten message" /><div class="cap">Old postcards carry pictures and real handwriting clues.</div></div>
+              <div class="beat-hdr"><h3>Old Photos &amp; Postcards</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l06_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Old photos and postcards act like tiny time windows. Many old pictures are black and white. We spot old clothes, steam trains, and boxy TVs.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 13</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Look &amp; Talk</span><span class="run-title">Using Clues</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/tin_toy_car.jpg" alt="Blue wind-up tin toy car on museum shelf" /><div class="cap">Toy museums protect old wind-up cars for children to see.</div></div>
+              <div class="beat-hdr"><h3>Real Objects in Museums</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l06_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Museums keep old toys, radios, and tin cars safe. When we look closely, we spot what they are made from. Wood and metal tell stories from the <strong>past</strong>!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_toys_homes_seaside/assets/beach_huts_uk.jpg" alt="Bright yellow and white wooden beach hut at Southwold" /><div class="cap">Bright seaside memories connect older grown-ups and children today.</div></div>
+              <div class="beat-hdr"><h3>Same &amp; Different Together</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_toys_homes_seaside/th_l06_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Toys and TVs changed a lot. Yet kids still hug soft bears and play on the sand. The past and <strong>now</strong> link us all!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg" alt="Blackpool Old Seafront" />
+            <div><strong>Talk Together:</strong> Tell your partner your favourite fact from our whole unit!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 14</span></div>
+        </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#134e4a;">Word Bank</span><span class="run-title">7 Star Words to Spot</span></div>
+        <h2 class="ch-q">Picture Word Bank</h2>
+        <div class="wb-grid">
+          <div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/seaside_old_uk.jpg" alt="past" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">past</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_past.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">past</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Things that happened before today.</div></div></div><div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/modern_kitchen.jpg" alt="now" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">now</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_now.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">now</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Things that happen right here today.</div></div></div><div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/tv_1950s.jpg" alt="living memory" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">living memory</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_living_memory.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">liv · ing  mem · o · ry</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Times that older grown-ups still remember.</div></div></div><div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/alphabet_blocks.jpg" alt="material" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">material</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_material.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">ma · te · ri · al</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">What a toy or thing is made from.</div></div></div><div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/wooden_spinning_top.jpg" alt="wooden" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">wooden</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_wooden.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">wood · en</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Made from wood that comes from trees.</div></div></div><div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/colour_bricks.jpg" alt="plastic" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">plastic</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_plastic.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">plas · tic</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A light, smooth material used for many new toys.</div></div></div><div class="wb-card"><img src="/units/ks1_toys_homes_seaside/assets/seaside_pier_uk.jpg" alt="seaside" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#134e4a;">seaside</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_toys_homes_seaside/vocab_seaside.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#0f766e;font-weight:700;">sea · side</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">The town and sandy beach beside the sea.</div></div></div>
+          <div class="wb-card" style="background:#f0fdfa;border-color:#c2410c;"><div style="font-size:11.8pt;color:#7c2d12;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
+        </div>
+        <div class="foot" style="margin-top:auto;"><span>Toys, Homes &amp; Holidays in Living Memory (1950s–Today)</span><span>Page 15</span></div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#c2410c;">Back Cover</span><span class="run-title">How Did We Find Out?</span></div>
+        <h2 class="ch-q">Three Ways We Learn About Living Memory</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:5mm 0;">
+          <div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#0f766e;margin-bottom:2mm;">1. Kind Talk</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Ask older grown-ups about their favourite games.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#c2410c;margin-bottom:2mm;">2. Old Photos</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Spot black-and-white pictures and postcards.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#134e4a;margin-bottom:2mm;">3. Museums</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Look closely at real wood, tin, and cloth toys.</p></div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:14px;padding:5mm 6mm;margin-bottom:6mm;">
+          <h3 style="margin:0 0 3mm 0;font-size:15pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
+          <ol style="margin:0;padding-left:6mm;font-size:12.8pt;line-height:1.62;color:#1e293b;">
+            <li>Name one toy made of wood and one toy made of plastic.</li><li>How did old rotary phones work?</li><li>What seaside fun stayed the same from the past to today?</li>
+          </ol>
+        </div>
+        <div style="background:#ecfdf5;border:2px solid #059669;border-radius:14px;padding:5mm 6mm;font-size:11.8pt;color:#064e3b;line-height:1.48;">
+          <strong>Inclusive Family Note:</strong> Every family is special and different. We never need a baby photo from home to be a great history detective — our class picture cards help everyone join in!
+        </div>
+        <div class="foot" style="margin-top:auto;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;">HistoryStep • historystep.co.uk</span>
+          <span>Page 16 • Zero AI Art</span>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var currentAudio = null, currentBtn = null;
+          var isLocal = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) { if (!btn) return; btn.setAttribute('data-playing', 'false'); btn.textContent = '▶ ' + (btn.getAttribute('aria-label') || 'Listen'); }
+          window.sbPlayClip = function (btn) {
+            var p = btn.getAttribute('data-audio'); if (!p) return;
+            if (currentBtn === btn && currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(btn); currentAudio = null; currentBtn = null; return; }
+            if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(currentBtn); }
+            var audio = new Audio(cdn + p); currentAudio = audio; currentBtn = btn;
+            btn.setAttribute('data-playing', 'true'); btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fb = new Audio(p); currentAudio = fb;
+                fb.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.play().catch(function () { resetBtn(btn); }); return;
+              }
+              resetBtn(btn); currentAudio = null; currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>
+      </body></html>

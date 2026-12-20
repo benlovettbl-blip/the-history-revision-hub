@@ -1,0 +1,16 @@
+{
+  "unit_id": "ks1_pioneers_flight_exploration",
+  "engine": "edge-tts",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-10%",
+  "updated_at": "2026-12-20T02:43:41.411075+00:00",
+  "hashes": {
+    "vocab_flight.mp3": "bdfe5604d7c6c4ed",
+    "vocab_inventor.mp3": "dabfd3f5b6361667",
+    "vocab_pilot.mp3": "27d6cdcc43001c0d",
+    "vocab_glider.mp3": "d4440d97a3bd5d73",
+    "vocab_aeroplane.mp3": "e6af23d47ceba704",
+    "vocab_astronaut.mp3": "f6583716e4a06a1b",
+    "vocab_explore.mp3": "330b4eccf84d8ff4"
+  }
+}

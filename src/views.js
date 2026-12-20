@@ -122,7 +122,12 @@ export function renderDashboard() {
       : '';
 
   // Key Stage 1 Grouping (Infant Primary — Ages 5–7)
-  const ks1Order = ['ks1_great_fire_of_london'];
+  const ks1Order = [
+    'ks1_toys_homes_seaside',
+    'ks1_great_fire_of_london',
+    'ks1_nurses_who_changed_history',
+    'ks1_pioneers_flight_exploration',
+  ];
   const ks1Units = units
     .filter((u) => ks1Order.includes(u.id) || String(u.id || '').startsWith('ks1_'))
     .sort((a, b) => {
@@ -793,10 +798,13 @@ export function renderDashboard() {
     html += `</div></div>`;
   }
 
-  // Key Stage 1 Section (Infant Primary — Ages 5–7 • Year 2 Pilot)
+  // Key Stage 1 Section (Infant Primary — Ages 5–7)
   if (ks1Units.length > 0 && !isLockedKs2Dash) {
     const ks1Meta = {
-      ks1_great_fire_of_london: { stage: 'ks1', eraBadge: 'KS1 • Year 2 Pilot', badgeBg: 'rgba(194, 65, 12, 0.95)' },
+      ks1_toys_homes_seaside: { stage: 'ks1', eraBadge: 'KS1 • Year 1', badgeBg: 'rgba(124, 58, 237, 0.95)' },
+      ks1_great_fire_of_london: { stage: 'ks1', eraBadge: 'KS1 • Year 2', badgeBg: 'rgba(194, 65, 12, 0.95)' },
+      ks1_nurses_who_changed_history: { stage: 'ks1', eraBadge: 'KS1 • Year 2', badgeBg: 'rgba(15, 118, 110, 0.95)' },
+      ks1_pioneers_flight_exploration: { stage: 'ks1', eraBadge: 'KS1 • Year 2', badgeBg: 'rgba(29, 78, 216, 0.95)' },
     };
     html += `
       <div class="dashboard-curriculum-block stage-block-ks1" id="block-ks1" style="margin-bottom: 24px;">

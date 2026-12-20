@@ -1900,6 +1900,25 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "ks1_toys_homes_seaside": {
+    "unitId": "ks1_toys_homes_seaside",
+    "yearGroup": "Year 1 (Ages 5–6)",
+    "keyStage": "KS1",
+    "title": "Toys, Homes & Seaside Holidays",
+    "subtitle": "Me & Growing Up, Toys Long Ago, Wood/Tin/Plastic, Inside Old Homes, Seaside Holidays, and Living-Memory Detectives",
+    "overarchingEnquiry": "How have toys, homes, and seaside holidays changed since Grandma and Grandad were young?",
+    "textbookPdf": "/pdfs/ks1_toys_homes_seaside/ks1_toys_homes_seaside_storybook.pdf",
+    "sowPdf": "/pdfs/ks1_toys_homes_seaside/ks1_toys_homes_seaside_teacher_quick_card.pdf",
+    "workbookPdf": "/pdfs/ks1_toys_homes_seaside/ks1_toys_homes_seaside_floorbook_topic_pack.pdf",
+    "enquiries": [
+      { "num": 1, "title": "How Have I Changed?", "enquiryQuestion": "How have I changed since I was a baby?", "disciplinaryFocus": "Then & Now", "vocabulary": ["past", "present"] },
+      { "num": 2, "title": "Toys From Long Ago", "enquiryQuestion": "What toys did children play with long ago?", "disciplinaryFocus": "Old Picture", "vocabulary": ["toy", "old"] },
+      { "num": 3, "title": "Wood, Tin & Plastic", "enquiryQuestion": "How can we tell an old toy from a new toy?", "disciplinaryFocus": "Spot the Clue", "vocabulary": ["material", "plastic"] },
+      { "num": 4, "title": "Inside Old Homes", "enquiryQuestion": "How were homes different long ago?", "disciplinaryFocus": "What Changed?", "vocabulary": ["kettle", "phone"] },
+      { "num": 5, "title": "Seaside Holidays!", "enquiryQuestion": "How were seaside trips different long ago?", "disciplinaryFocus": "Then & Now", "vocabulary": ["seaside", "holiday"] },
+      { "num": 6, "title": "Living-Memory Detective!", "enquiryQuestion": "How do we know about toys and homes long ago?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["memory", "past"] }
+    ]
+  },
   "ks1_great_fire_of_london": {
     "unitId": "ks1_great_fire_of_london",
     "yearGroup": "Year 2 (Ages 6–7)",
@@ -1917,6 +1936,44 @@ export const SCHEMES_OF_WORK_DATA = {
       { "num": 4, "title": "Buckets, Hooks & Firebreaks!", "enquiryQuestion": "How did people try to stop the Great Fire?", "disciplinaryFocus": "Then & Now", "vocabulary": ["firebreak", "spread"] },
       { "num": 5, "title": "Rebuilding a Brick City", "enquiryQuestion": "How did London change after the fire?", "disciplinaryFocus": "What Changed?", "vocabulary": ["brick", "timber"] },
       { "num": 6, "title": "Remembering 1666", "enquiryQuestion": "How do we remember the Great Fire today?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["monument", "brick"] }
+    ]
+  },
+  "ks1_nurses_who_changed_history": {
+    "unitId": "ks1_nurses_who_changed_history",
+    "yearGroup": "Year 2 (Ages 6–7)",
+    "keyStage": "KS1",
+    "title": "Nurses & Healers: Florence Nightingale & Mary Seacole (1854–1860)",
+    "subtitle": "Old & New Hospitals, Florence Nightingale, Scutari Lamp & Rose Chart, Mary Seacole, The British Hotel, and Two Ways to Remember",
+    "overarchingEnquiry": "How did Florence Nightingale and Mary Seacole help sick soldiers in different ways?",
+    "textbookPdf": "/pdfs/ks1_nurses_who_changed_history/ks1_nurses_who_changed_history_storybook.pdf",
+    "sowPdf": "/pdfs/ks1_nurses_who_changed_history/ks1_nurses_who_changed_history_teacher_quick_card.pdf",
+    "workbookPdf": "/pdfs/ks1_nurses_who_changed_history/ks1_nurses_who_changed_history_floorbook_topic_pack.pdf",
+    "enquiries": [
+      { "num": 1, "title": "Old & New Hospitals", "enquiryQuestion": "How were old hospitals different from today?", "disciplinaryFocus": "Then & Now", "vocabulary": ["hospital", "clean"] },
+      { "num": 2, "title": "Meet Florence Nightingale", "enquiryQuestion": "Who was Florence Nightingale and why did she travel?", "disciplinaryFocus": "Special People", "vocabulary": ["healer", "hospital"] },
+      { "num": 3, "title": "The Lamp at Scutari", "enquiryQuestion": "How did Florence make Scutari hospital better?", "disciplinaryFocus": "Why It Happened", "vocabulary": ["lamp", "clean"] },
+      { "num": 4, "title": "Meet Mary Seacole", "enquiryQuestion": "Who was Mary Seacole and where did she travel?", "disciplinaryFocus": "Special People", "vocabulary": ["doctress", "healer"] },
+      { "num": 5, "title": "The British Hotel", "enquiryQuestion": "How did Mary Seacole help soldiers in her own way?", "disciplinaryFocus": "Same & Different", "vocabulary": ["healer", "doctress"] },
+      { "num": 6, "title": "Two Ways to Remember", "enquiryQuestion": "How do we remember Florence and Mary today?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["statue", "remember"] }
+    ]
+  },
+  "ks1_pioneers_flight_exploration": {
+    "unitId": "ks1_pioneers_flight_exploration",
+    "yearGroup": "Year 2 (Ages 6–7)",
+    "keyStage": "KS1",
+    "title": "Up, Up & Away! Pioneers of Flight & Exploration (1903–1969)",
+    "subtitle": "1783 Balloon, Wright Brothers, Kitty Hawk 1903, Bessie Coleman 1921, Amelia Earhart 1932, and Apollo 11 Moon Landing 1969",
+    "overarchingEnquiry": "How did brave inventors and pilots take humans from fields to the Moon in 66 years?",
+    "textbookPdf": "/pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_storybook.pdf",
+    "sowPdf": "/pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_teacher_quick_card.pdf",
+    "workbookPdf": "/pdfs/ks1_pioneers_flight_exploration/ks1_pioneers_flight_exploration_floorbook_topic_pack.pdf",
+    "enquiries": [
+      { "num": 1, "title": "Dreaming of Wings (1783)", "enquiryQuestion": "How did humans first float into the sky?", "disciplinaryFocus": "Then & Now", "vocabulary": ["flight", "inventor"] },
+      { "num": 2, "title": "The Wright Brothers", "enquiryQuestion": "How did the Wright brothers learn to build wings?", "disciplinaryFocus": "Why It Happened", "vocabulary": ["glider", "inventor"] },
+      { "num": 3, "title": "Twelve Seconds in 1903!", "enquiryQuestion": "What happened at Kitty Hawk in December 1903?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["aeroplane", "pilot"] },
+      { "num": 4, "title": "Bessie Coleman (1921)", "enquiryQuestion": "How did Bessie Coleman break rules in the sky?", "disciplinaryFocus": "Special People", "vocabulary": ["pilot", "explore"] },
+      { "num": 5, "title": "Amelia Earhart (1932)", "enquiryQuestion": "How did Amelia Earhart fly across the ocean?", "disciplinaryFocus": "Same & Different", "vocabulary": ["explore", "aeroplane"] },
+      { "num": 6, "title": "Footprints on the Moon!", "enquiryQuestion": "How did humans reach the Moon in 1969?", "disciplinaryFocus": "Then & Now", "vocabulary": ["astronaut", "explore"] }
     ]
   },
   "ks2_stone_to_iron_age": {

@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969) — KS1 Storybook</title><style>
+      
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/lexend-normal-latin-doq2_v-6QU.woff2') format('woff2');
+}
+      
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: 'Lexend', Arial, sans-serif; color: #1e293b; background: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+em, i { font-style: normal; }
+img { display: block; }
+
+      @page { size: A4 portrait; margin: 0; }
+      
+        body { background: #e7e5e4; padding: 0 0 28px 0; }
+        .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+        .sb-topbar { position: sticky; top: 0; z-index: 50; background: #1e3a8a; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+        .sb-topbar-btn { background: #fef3c7; color: #1e3a8a; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+        .sb-audio-btn { background: #0f766e; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+        .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+        @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+      
+      .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+      .page:last-of-type { page-break-after: avoid !important; }
+      .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3.5mm; }
+      .ch-pill { background: #1d4ed8; color: #fff; font-size: 10pt; font-weight: 700; padding: 2.5px 11px; border-radius: 999px; }
+      .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
+      .ch-q { margin: 0 0 3.5mm 0; font-size: 17pt; color: #1e3a8a; line-height: 1.22; }
+      .beats-stack { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 3.5mm; padding: 0.5mm 0; }
+      .beat { background: rgba(255,255,255,0.55); border: 1.5px solid #ede2cf; border-radius: 14px; padding: 3mm 4mm; }
+      .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.4mm 0; }
+      .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
+      .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 1.8mm; margin-bottom: 2.2mm; text-align: center; }
+      .beat-img img { max-width: 100%; max-height: 53mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
+      .beat-img.small img { max-height: 46mm; }
+      .cap { font-size: 8.6pt; color: #475569; margin-top: 1.4mm; line-height: 1.26; }
+      p.story { margin: 0; font-size: 13.4pt; line-height: 1.54; color: #1e293b; text-align: left; }
+      .spot-box { margin-top: 3.5mm; background: #fef3c7; border: 2px solid #d97706; border-radius: 10px; padding: 2.8mm 4mm; display: flex; align-items: center; gap: 3.5mm; font-size: 10.8pt; color: #78350f; line-height: 1.35; }
+      .spot-box img { width: 24mm; height: 19mm; object-fit: contain; background: #fff; border-radius: 5px; border: 1px solid #d97706; flex-shrink: 0; }
+      .foot { margin-top: 3mm; border-top: 1px solid #e2d6c3; padding-top: 1.8mm; display: flex; justify-content: space-between; font-size: 9pt; color: #64748b; }
+      .cover-wrap { text-align: center; justify-content: space-between; }
+      .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; margin-top: 4mm; margin-bottom: 4mm; }
+      .tl-item { background: #fff; border: 2px solid #e2d6c3; border-radius: 12px; padding: 3mm; display: flex; gap: 3.5mm; align-items: center; }
+      .tl-item img { width: 26mm; height: 24mm; object-fit: contain; background: #fdf8ee; border-radius: 6px; flex-shrink: 0; }
+      .wb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm; margin-top: 4mm; }
+      .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
+      .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
+      .wb-card.contain img { object-fit: contain; padding: 1.5mm; }
+      </style></head><body>
+      <div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>
+
+      <div class="page cover-wrap">
+        <div>
+          <div style="display:inline-block;background:#1d4ed8;color:#fff;font-size:11pt;font-weight:700;padding:4px 16px;border-radius:999px;margin-bottom:5mm;">Shared Class Reading-Corner Storybook • Year 2</div>
+          <h1 style="margin:0 0 3mm 0;font-size:29pt;line-height:1.15;color:#1e3a8a;">Up, Up &amp; Away!</h1>
+          <div style="font-size:17.5pt;font-weight:700;color:#1d4ed8;margin-bottom:5mm;">1903–1969</div>
+        </div>
+        <div style="background:#fff;border:3px solid #e2d6c3;border-radius:16px;padding:5mm;">
+          <img src="/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg" alt="Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)" style="max-width:100%;max-height:105mm;margin:0 auto;object-fit:contain;border-radius:10px;" />
+          <div class="cap" style="margin-top:3mm;">How brave inventors and pilots took humans from fields to the Moon.</div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:12px;padding:4.5mm 6mm;font-size:13.2pt;color:#78350f;font-weight:600;">How did brave inventors and pilots take humans from fields to the Moon in 66 years?</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-top:2px solid #e2d6c3;padding-top:3mm;font-size:10.5pt;color:#475569;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;color:#1e3a8a;">HistoryStep</span>
+          <span>Zero AI Art • Verified Museum Archives • historystep.co.uk</span>
+        </div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill">Our Timeline</span><span class="run-title">When Did It Happen?</span></div>
+        <h2 class="ch-q">From 1783 Balloons to the 1969 Moon!</h2>
+        <p class="story" style="margin-bottom:2mm;">Just 66 years passed between the first powered aeroplane and footprints on the Moon:</p>
+        <div class="tl-grid">
+          <div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/montgolfier_balloon_2.jpg" alt="Hot-Air Balloon" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">1783</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Hot-Air Balloon</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Montgolfier balloon lifts off in France.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg" alt="Wright Glider Tests" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">1902</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Wright Glider Tests</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Orville and Wilbur test wooden gliders in the wind.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg" alt="First Plane Flight!" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">1903</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">First Plane Flight!</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">12 seconds and 120 feet at Kitty Hawk.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_pilot.jpg" alt="Bessie Coleman" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">1921</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Bessie Coleman</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">First Black &amp; Native American woman pilot.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/amelia_earhart_portrait.jpg" alt="Amelia Earhart" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">1932</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Amelia Earhart</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">First woman to fly solo across the Atlantic.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/katherine_johnson_nasa.jpg" alt="Katherine Johnson" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">1966–69</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Katherine Johnson</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">NASA maths charts the path to the Moon.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg" alt="Apollo 11 Moon Landing" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">July 1969</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Apollo 11 Moon Landing</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Buzz Aldrin and Neil Armstrong walk on the Moon.</div></div></div><div class="tl-item"><img src="/units/ks1_pioneers_flight_exploration/assets/modern_airliner.jpg" alt="Airliners Worldwide" /><div><div style="font-size:10.2pt;font-weight:700;color:#1d4ed8;">Today</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Airliners Worldwide</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Millions fly safely high above the clouds!</div></div></div>
+        </div>
+        <div class="spot-box" style="margin-top:auto;"><div><strong>Six Chapters:</strong> 1. 1783 Balloons (p.3) • 2. Wright Gliders (p.5) • 3. 12s in 1903 (p.7) • 4. Bessie Coleman (p.9) • 5. Amelia Earhart (p.11) • 6. Moon Landing (p.13)</div></div>
+        <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 2</span></div>
+      </div>
+
+      
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 1</span><span class="run-title">Dreaming of Wings (1783)</span></div>
+          <h2 class="ch-q">How did humans first float into the sky?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/montgolfier_balloon_2.jpg" alt="Blue and gold painted Montgolfier hot-air balloon model" /><div class="cap">The Montgolfier balloon glowed with bright blue paint and gold suns.</div></div>
+              <div class="beat-hdr"><h3>Watching Smoke Rise</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l01_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Two French <strong>inventors</strong> watched smoke rise up a fire. Hot air rises! So the <strong>Montgolfier</strong> brothers sewed a huge cloth bag. They filled it with hot smoke.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/montgolfier_balloon_1783.jpg" alt="1783 engraving showing the decorated Montgolfier balloon with text" /><div class="cap">This 1783 French print celebrates the first giant hot-air balloon.</div></div>
+              <div class="beat-hdr"><h3>A Sheep, a Duck &amp; a Rooster</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l01_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">First, they tested the balloon with <strong>animals</strong>! A sheep, a duck, and a rooster rode high for eight minutes. Crowds cheered when all three landed safe!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 3</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/pilot_wings_map.jpg" alt="Antique map of the Atlantic Ocean showing winds and coastlines" /><div class="cap">Crossing wide oceans needed machines that could steer through strong winds.</div></div>
+              <div class="beat-hdr"><h3>Floating, Not Steering</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l01_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Balloons gave humans their first taste of <strong>flight</strong>. Yet balloons had no engine or wings. They drifted wherever the wind blew! Inventors dreamed of a machine they could steer.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/modern_airliner.jpg" alt="Modern passenger jet flying high above white clouds in blue sky" /><div class="cap">Modern passenger jets fly high above the clouds across whole oceans.</div></div>
+              <div class="beat-hdr"><h3>Sky Dreams Grow Bigger</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l01_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Today, giant <strong>aeroplanes</strong> zoom high above the clouds with strong engines and wings. Yet every safe plane we fly started with brave dreamers watching smoke rise in <strong>1783</strong>!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_pioneers_flight_exploration/assets/lilienthal_glider.jpg" alt="Early Bird-Wing Glider (1894)" />
+            <div><strong>Talk Together:</strong> Tell your partner: What problem did balloons have?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 4</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 2</span><span class="run-title">The Wright Brothers</span></div>
+          <h2 class="ch-q">How did the Wright brothers learn to build wings?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_bicycle_shop.jpg" alt="Historic photo of the brick Wright Cycle Co. storefront" /><div class="cap">Inside this brick shop, the brothers built bicycles and plane parts.</div></div>
+              <div class="beat-hdr"><h3>A Toy &amp; A Bicycle Shop</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l02_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">As boys, <strong>Orville</strong> and <strong>Wilbur Wright</strong> loved a tiny spinning flying toy from their dad. When they grew up, they opened a <strong>bicycle shop</strong>. Fixing spokes and chains taught them how light machines balance!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg" alt="1902 photograph of the Wright brothers wooden glider flying over sand" /><div class="cap">The brothers tested this 1902 glider over soft sand dunes at Kitty Hawk.</div></div>
+              <div class="beat-hdr"><h3>Testing Wings Like Birds</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l02_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Orville and Wilbur watched birds twist their wing tips to turn smoothly. They built <strong>gliders</strong> out of light wood and cloth. They did not use an engine yet — just strong ocean wind!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 5</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Why It Happened</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_glider_turns.jpg" alt="1902 Wright glider turning cleanly above sand hills" /><div class="cap">By 1902, the brothers could steer smooth turns high above the dunes.</div></div>
+              <div class="beat-hdr"><h3>Practice, Crashes &amp; Fixes</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l02_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Their first gliders dipped, wobbled, and crashed into soft sand! Did they quit? No! They measured every mistake in notebooks, bent wings better, and tried again hundreds of times.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/orville_wright.jpg" alt="1905 studio portrait of Orville Wright" /><div class="cap">Orville Wright (1871–1948) worked side by side with his brother Wilbur.</div></div>
+              <div class="beat-hdr"><h3>Ready for an Engine!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l02_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Once their <strong>glider</strong> steered smoothly, they were ready for step two. They built a light engine and spinning wooden propellers. Now they were ready to try a real powered <strong>flight</strong>!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_pioneers_flight_exploration/assets/lilienthal_glider.jpg" alt="Early Bird-Wing Glider (1894)" />
+            <div><strong>Talk Together:</strong> Tell your partner: What did fixing bicycles teach the brothers?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 6</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 3</span><span class="run-title">Twelve Seconds in 1903!</span></div>
+          <h2 class="ch-q">What happened at Kitty Hawk in December 1903?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_bicycle_shop.jpg" alt="Wright brothers brick bicycle workshop" /><div class="cap">Parts built inside their bicycle shop were shipped right to Kitty Hawk.</div></div>
+              <div class="beat-hdr"><h3>Cold Morning at Kitty Hawk</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l03_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">On <strong>17 December 1903</strong>, a cold wind blew at <strong>Kitty Hawk</strong>. Orville and Wilbur set their wood <strong>aeroplane</strong> on a launch track. Only five people watched!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg" alt="Famous 17 December 1903 photograph of Wright Flyer lifting off Kitty Hawk" /><div class="cap">This exact photo caught the moment the Wright Flyer lifted off the sand!</div></div>
+              <div class="beat-hdr"><h3>Twelve Seconds in the Sky!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l03_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Orville lay flat as <strong>pilot</strong> inside the wing. The engine roared! The <strong>Wright Flyer</strong> rose into the air and flew for <strong>12 seconds</strong> — about 120 feet! Later that day, Wilbur flew nearly a minute.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 7</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Why It Matters</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg" alt="Wright glider above Kitty Hawk dunes" /><div class="cap">Years of gliding made that 12-second powered hop possible.</div></div>
+              <div class="beat-hdr"><h3>Short Hop, Huge Change</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l03_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Twelve seconds sounds tiny today! Yet no human had ever steered a powered <strong>aeroplane</strong> before. Just like a baby’s first steps, it proved humans could truly fly wherever they chose.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/modern_airliner.jpg" alt="Modern passenger jet soaring above white clouds" /><div class="cap">Modern jets carry hundreds of passengers right across the world.</div></div>
+              <div class="beat-hdr"><h3>From Wood to Jets</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l03_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Once people saw the <strong>1903</strong> photo, inventors built faster, stronger planes every year. Soon cloth wings turned to metal wings. Just 66 years later, rockets flew all the way to the Moon!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_pioneers_flight_exploration/assets/wright_flyer_engine.jpg" alt="Wright Flyer Engine (1903)" />
+            <div><strong>Talk Together:</strong> Tell your partner: What did you feel counting those 12 seconds?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 8</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 4</span><span class="run-title">Bessie Coleman (1921)</span></div>
+          <h2 class="ch-q">How did Bessie Coleman break rules in the sky?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_1920s.jpg" alt="Smiling 1920s portrait of Bessie Coleman" /><div class="cap">Bessie Coleman saved money carefully to chase her flying dream.</div></div>
+              <div class="beat-hdr"><h3>A Big Dream in Texas</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l04_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story"><strong>Bessie Coleman</strong> grew up working hard in Texas. She loved reading books and hearing stories of early <strong>pilots</strong>. Bessie wanted to soar above the clouds herself and <strong>explore</strong> the open sky!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg" alt="Early wooden biplane glider above dunes" /><div class="cap">Early flying schools often closed their doors to women and Black learners.</div></div>
+              <div class="beat-hdr"><h3>Unfair Rules at Home</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l04_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In 1920, unfair rules blocked Black learners and women. Every US school told Bessie no! She felt sad. Yet her big dream stayed strong.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 9</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Special People</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_pilot.jpg" alt="Bessie Coleman wearing her leather flying helmet and goggles" /><div class="cap">Bessie Coleman earned her international pilot’s licence in June 1921.</div></div>
+              <div class="beat-hdr"><h3>Learning French &amp; Flying!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l04_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Bessie did not quit! She learned <strong>French</strong> and sailed to France. In <strong>1921</strong>, she passed her test! She was the first Black woman <strong>pilot</strong> with a world licence.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/modern_airliner.jpg" alt="Modern passenger plane flying across open blue sky" /><div class="cap">Bessie’s courage opened the sky for pilots from every background.</div></div>
+              <div class="beat-hdr"><h3>Brave Bessie’s Sky Shows</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l04_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Crowds cheered <strong>Brave Bessie</strong> as she looped in the sky! She wanted all fans to watch together. She showed kids the sky is for everyone.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_pioneers_flight_exploration/assets/wilbur_wright_portrait.jpg" alt="Wilbur Wright Portrait (1905)" />
+            <div><strong>Talk Together:</strong> Tell your partner one brave thing Bessie Coleman did!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 10</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 5</span><span class="run-title">Amelia Earhart (1932)</span></div>
+          <h2 class="ch-q">How did Amelia Earhart fly across the ocean?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/amelia_earhart_portrait.jpg" alt="1935 portrait of Amelia Earhart in flying jacket" /><div class="cap">Amelia Earhart became one of the most famous pilots in the world.</div></div>
+              <div class="beat-hdr"><h3>Love for Adventure</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l05_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story"><strong>Amelia Earhart</strong> loved adventure and wanted to <strong>explore</strong> the skies. After her very first plane ride in 1920, she said she knew she must fly! She worked hard and bought her own bright yellow biplane.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/pilot_wings_map.jpg" alt="Historic map of the North Atlantic Ocean" /><div class="cap">Amelia flew east across the huge, stormy North Atlantic Ocean.</div></div>
+              <div class="beat-hdr"><h3>A Stormy Ocean Night</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l05_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In <strong>May 1932</strong>, Amelia took off alone in her red <strong>aeroplane</strong>. Dark clouds and icy wind shook her wings. She had no screen map. She used a compass!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 11</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Same &amp; Different</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/amelia_vega_plane.jpg" alt="Amelia Earhart walking past cheering crowds in front of her plane" /><div class="cap">Crowds rushed to welcome Amelia after her brave record flight.</div></div>
+              <div class="beat-hdr"><h3>Landing in a Green Field!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l05_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">After nearly <strong>15 hours</strong> alone, Amelia spotted land! She touched down safely in a green cow field in <strong>Northern Ireland</strong>. A surprised farmer ran over and asked where she had flown from!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_1920s.jpg" alt="Portrait of pioneer pilot Bessie Coleman" /><div class="cap">Bessie and Amelia both inspired millions of young flyers.</div></div>
+              <div class="beat-hdr"><h3>Breaking Records Together</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l05_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Both <strong>Bessie Coleman</strong> and <strong>Amelia Earhart</strong> showed women could be fearless pilots. Just 29 years after the Wright brothers’ 12-second hop, planes could cross entire oceans!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_pioneers_flight_exploration/assets/vintage_biplane_1920s.jpg" alt="1920s Biplane Propeller" />
+            <div><strong>Talk Together:</strong> Tell your partner: What did the surprised farmer ask Amelia?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 12</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 6</span><span class="run-title">Footprints on the Moon!</span></div>
+          <h2 class="ch-q">How did humans reach the Moon in 1969?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/katherine_johnson_nasa.jpg" alt="1966 NASA photograph of mathematician Katherine Johnson at her desk" /><div class="cap">Katherine Johnson worked out exact flight paths for NASA rockets.</div></div>
+              <div class="beat-hdr"><h3>Maths Behind the Rocket</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l06_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Sending a rocket took a huge team! NASA maths star <strong>Katherine Johnson</strong> checked exact sums by hand. Crews trusted her sums to fly safe and home.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_pioneers_flight_exploration/assets/saturn_v_apollo11.jpg" alt="NASA photograph of Apollo 11 Saturn V rocket lifting off" /><div class="cap">Saturn V blasted off on 16 July 1969 heading for the Moon.</div></div>
+              <div class="beat-hdr"><h3>Blast Off! Saturn V</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l06_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">In <strong>July 1969</strong>, a huge <strong>Saturn V</strong> rocket roared off the pad. Bright flames lifted three brave <strong>astronauts</strong> up to space! Neil Armstrong, Buzz Aldrin, and Michael Collins flew to the Moon.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 13</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/apollo11_eagle.jpg" alt="NASA photograph of gold-foil Lunar Module Eagle on the Moon" /><div class="cap">The gold-foil lander Eagle carried Armstrong and Aldrin to the Moon.</div></div>
+              <div class="beat-hdr"><h3>Eagle Lands on the Moon!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l06_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">On <strong>20 July 1969</strong>, the gold lander <strong>Eagle</strong> touched down softly on grey Moon dust. <strong>Neil Armstrong</strong> stepped out first, then <strong>Buzz Aldrin</strong>. Millions watched on TV as they bounced gently on the Moon!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_pioneers_flight_exploration/assets/apollo11_bootprint.jpg" alt="NASA close-up photo of an astronaut bootprint pressed in Moon dust" /><div class="cap">With no wind to blow it away, Moon bootprints last for millions of years!</div></div>
+              <div class="beat-hdr"><h3>One Amazing 66-Year Journey!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_pioneers_flight_exploration/pf_l06_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">No wind blows on the Moon. So their <strong>bootprint</strong> stays there today! It took just <strong>66 years</strong> to go from wood wings to the Moon!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg" alt="Buzz Aldrin on the Moon (1969)" />
+            <div><strong>Talk Together:</strong> Tell your partner: Which pioneer inspired you most?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 14</span></div>
+        </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#1e3a8a;">Word Bank</span><span class="run-title">7 Star Words to Spot</span></div>
+        <h2 class="ch-q">Picture Word Bank</h2>
+        <div class="wb-grid">
+          <div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_first_flight_1903.jpg" alt="flight" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">flight</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_flight.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">flight</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Moving through the air above the ground.</div></div></div><div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_bicycle_shop.jpg" alt="inventor" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">inventor</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_inventor.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">in · ven · tor</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A person who dreams up and builds something brand new.</div></div></div><div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/bessie_coleman_pilot.jpg" alt="pilot" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">pilot</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_pilot.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">pi · lot</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A trained person who flies an aeroplane or balloon.</div></div></div><div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/wright_glider_1902.jpg" alt="glider" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">glider</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_glider.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">glid · er</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A light aircraft with wings that rides on the wind.</div></div></div><div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/modern_airliner.jpg" alt="aeroplane" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">aeroplane</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_aeroplane.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">aer · o · plane</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A flying machine with wings and an engine.</div></div></div><div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/apollo11_aldrin_moon.jpg" alt="astronaut" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">astronaut</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_astronaut.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">as · tro · naut</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A brave explorer trained to travel into space.</div></div></div><div class="wb-card"><img src="/units/ks1_pioneers_flight_exploration/assets/apollo8_earthrise.jpg" alt="explore" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#1e3a8a;">explore</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_pioneers_flight_exploration/vocab_explore.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#1d4ed8;font-weight:700;">ex · plore</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">To travel to find out about a brand-new place.</div></div></div>
+          <div class="wb-card" style="background:#f0fdfa;border-color:#0f766e;"><div style="font-size:11.8pt;color:#134e4a;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
+        </div>
+        <div class="foot" style="margin-top:auto;"><span>Up, Up &amp; Away! Pioneers of Flight &amp; Exploration (1903–1969)</span><span>Page 15</span></div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Back Cover</span><span class="run-title">How Did We Find Out?</span></div>
+        <h2 class="ch-q">Three Ways We Know Flight History</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:5mm 0;">
+          <div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#1d4ed8;margin-bottom:2mm;">1. Real Photos</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Cameras snapped Kitty Hawk in 1903 and Apollo 11 in 1969.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#0f766e;margin-bottom:2mm;">2. Notebooks</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">The Wright brothers and NASA wrote careful maths notes.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#1e3a8a;margin-bottom:2mm;">3. Prints &amp; Maps</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">French engravings and ocean maps trace every trip.</p></div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:14px;padding:5mm 6mm;margin-bottom:6mm;">
+          <h3 style="margin:0 0 3mm 0;font-size:15pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
+          <ol style="margin:0;padding-left:6mm;font-size:12.8pt;line-height:1.62;color:#1e293b;">
+            <li>How long did the very first Wright Flyer flight last?</li><li>Why did Bessie Coleman sail to France?</li><li>Who worked out the rocket maths for Apollo 11?</li>
+          </ol>
+        </div>
+        <div style="background:#ecfdf5;border:2px solid #059669;border-radius:14px;padding:5mm 6mm;font-size:11.8pt;color:#064e3b;line-height:1.48;">
+          <strong>Curiosity &amp; Safety Note:</strong> Flying today is super safe because engineers spent over 100 years testing wings, engines, and safety checks. Every brave mistake taught inventors how to build safer planes!
+        </div>
+        <div class="foot" style="margin-top:auto;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;">HistoryStep • historystep.co.uk</span>
+          <span>Page 16 • Zero AI Art</span>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var currentAudio = null, currentBtn = null;
+          var isLocal = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) { if (!btn) return; btn.setAttribute('data-playing', 'false'); btn.textContent = '▶ ' + (btn.getAttribute('aria-label') || 'Listen'); }
+          window.sbPlayClip = function (btn) {
+            var p = btn.getAttribute('data-audio'); if (!p) return;
+            if (currentBtn === btn && currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(btn); currentAudio = null; currentBtn = null; return; }
+            if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(currentBtn); }
+            var audio = new Audio(cdn + p); currentAudio = audio; currentBtn = btn;
+            btn.setAttribute('data-playing', 'true'); btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fb = new Audio(p); currentAudio = fb;
+                fb.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.play().catch(function () { resetBtn(btn); }); return;
+              }
+              resetBtn(btn); currentAudio = null; currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>
+      </body></html>

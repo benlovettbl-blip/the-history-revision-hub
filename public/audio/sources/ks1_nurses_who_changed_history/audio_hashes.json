@@ -1,0 +1,23 @@
+{
+  "unit_id": "ks1_nurses_who_changed_history",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:43:36.024878+00:00",
+  "hashes": {
+    "nh_l01_sA.mp3": "056ef7241552e739",
+    "nh_l01_sB.mp3": "0337b7e2a1f06341",
+    "nh_l02_sA.mp3": "3833cf92d47a98eb",
+    "nh_l02_sB.mp3": "d0d6afdad3d17b7f",
+    "nh_l03_sA.mp3": "8375490f8639a049",
+    "nh_l03_sB.mp3": "2627f0a511b7749c",
+    "nh_l04_sA.mp3": "d8597c678522af63",
+    "nh_l04_sB.mp3": "57a13ec314795825",
+    "nh_l05_sA.mp3": "9634a279588cfd06",
+    "nh_l05_sB.mp3": "b7fecc12338a2404",
+    "nh_l06_sA.mp3": "b1c6667830d2f639",
+    "nh_l06_sB.mp3": "ad2b0455d972c337"
+  }
+}

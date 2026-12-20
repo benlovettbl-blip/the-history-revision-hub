@@ -1,0 +1,62 @@
+{
+  "unit_id": "ks1_nurses_who_changed_history",
+  "title": "Florence Nightingale & Mary Seacole Story Timeline",
+  "milestones": [
+    {
+      "date": "1805",
+      "label": "Mary Is Born",
+      "detail": "Mary Seacole is born in Kingston, Jamaica.",
+      "lesson": 4,
+      "image": "/units/ks1_nurses_who_changed_history/assets/jamaica_old.jpg"
+    },
+    {
+      "date": "1820",
+      "label": "Florence Is Born",
+      "detail": "Florence Nightingale is born to a rich English family.",
+      "lesson": 2,
+      "image": "/units/ks1_nurses_who_changed_history/assets/florence_portrait.jpg"
+    },
+    {
+      "date": "1840s",
+      "label": "Learning to Care",
+      "detail": "Mary learns herbal care; Florence trains to be a nurse.",
+      "lesson": 2,
+      "image": "/units/ks1_nurses_who_changed_history/assets/mortar_pestle.jpg"
+    },
+    {
+      "date": "1854",
+      "label": "Scutari Hospital",
+      "detail": "Florence leads nurses to clean dark, crowded wards.",
+      "lesson": 3,
+      "image": "/units/ks1_nurses_who_changed_history/assets/scutari_ward_barrett.jpg"
+    },
+    {
+      "date": "1855",
+      "label": "The British Hotel",
+      "detail": "Mary opens her British Hotel near Balaklava.",
+      "lesson": 5,
+      "image": "/units/ks1_nurses_who_changed_history/assets/seacole_1857_cover.jpg"
+    },
+    {
+      "date": "1857",
+      "label": "Mary’s Book",
+      "detail": "Mary writes her life story and becomes famous in London.",
+      "lesson": 6,
+      "image": "/units/ks1_nurses_who_changed_history/assets/mary_seacole_portrait.jpg"
+    },
+    {
+      "date": "1858–60",
+      "label": "Charts & School",
+      "detail": "Florence draws her rose chart and opens St Thomas’ school.",
+      "lesson": 6,
+      "image": "/units/ks1_nurses_who_changed_history/assets/nightingale_rose_diagram.jpg"
+    },
+    {
+      "date": "Today",
+      "label": "Clean Hospitals & Statues",
+      "detail": "Both brave women are remembered by London statues!",
+      "lesson": 6,
+      "image": "/units/ks1_nurses_who_changed_history/assets/mary_seacole_statue.jpg"
+    }
+  ]
+}

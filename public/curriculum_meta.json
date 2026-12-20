@@ -5,12 +5,30 @@
       "ks": "Key Stage 1 Infant Primary (Ages 5–7)",
       "units": [
         {
+          "uid": "ks1_toys_homes_seaside",
+          "terms": [
+            "Autumn 1"
+          ],
+          "shortTitle": "Toys, Homes & Seaside Holidays — Year 1",
+          "summary": "A 6-lesson Year 1 living-memory unit exploring growing up, toys long ago, wood vs tin vs plastic, inside old homes, British seaside holidays, and family memories.",
+          "vocab": "past, present, toy, material, plastic, seaside, memory",
+          "skills": [
+            "Within Living Memory",
+            "Old vs New Sorting",
+            "Material Clues",
+            "Family Interviews & Artefacts"
+          ],
+          "assessment": "Oral Picture Checks, Floorbook pupil voice, tactile loose glue-in Topic-Book tasks, and 1-page WT / EXS / GDS Teacher Observation Tick-Sheet.",
+          "smsc": "<strong>Social & Personal:</strong> Respecting every family structure and valuing grandparents’ and carers’ stories.",
+          "careers": "Toy Maker, Museum Curator, Photographer, Historian"
+        },
+        {
           "uid": "ks1_great_fire_of_london",
           "terms": [
             "Autumn 1"
           ],
-          "shortTitle": "The Great Fire of London (1666) — Year 2 Pilot",
-          "summary": "A 6-lesson Year 2 pilot unit exploring London in 1666, Thomas Farriner’s bakery on Pudding Lane, Samuel Pepys’s secret shorthand diary, leather buckets and firebreaks, rebuilding in brick under Charles II and Christopher Wren, and The Monument today.",
+          "shortTitle": "The Great Fire of London (1666) — Year 2",
+          "summary": "A 6-lesson Year 2 unit exploring London in 1666, Thomas Farriner’s bakery on Pudding Lane, Samuel Pepys’s secret shorthand diary, leather buckets and firebreaks, rebuilding in brick under Charles II and Christopher Wren, and The Monument today.",
           "vocab": "bakery, timber, spread, diary, firebreak, brick, monument",
           "skills": [
             "Within vs Beyond Living Memory",
@@ -21,6 +39,42 @@
           "assessment": "Oral Picture Checks (True or Trick?), Floorbook pupil voice, loose glue-in Topic-Book tasks, and 1-page WT / EXS / GDS Teacher Observation Tick-Sheet.",
           "smsc": "<strong>Social & Safety:</strong> Fire safety today (smoke alarms, 999 firefighters, brick homes). <strong>Cultural:</strong> Remembering 1666 through St Paul’s Cathedral, The Monument, and Pudding Lane.",
           "careers": "Firefighter, Architect, Museum Guide, Historian, Baker"
+        },
+        {
+          "uid": "ks1_nurses_who_changed_history",
+          "terms": [
+            "Spring 1"
+          ],
+          "shortTitle": "Nurses & Healers: Nightingale & Seacole (1854–1860) — Year 2",
+          "summary": "A 6-lesson Year 2 comparative unit contrasting Florence Nightingale at Scutari Hospital with Jamaican-Scottish doctress Mary Seacole and her British Hotel.",
+          "vocab": "hospital, clean, lamp, doctress, healer, statue, remember",
+          "skills": [
+            "Comparing Significant Individuals",
+            "Then & Now Hospitals",
+            "Charts, Portraits & Sketches",
+            "Public Remembrance & Statues"
+          ],
+          "assessment": "Oral Picture Checks, Floorbook pupil voice, loose glue-in Topic-Book tasks, and 1-page WT / EXS / GDS Teacher Observation Tick-Sheet.",
+          "smsc": "<strong>Health & Diversity:</strong> Celebrating clean modern NHS care alongside diverse courage and compassion.",
+          "careers": "Nurse, Doctor, Scientist, Historian, Herbalist"
+        },
+        {
+          "uid": "ks1_pioneers_flight_exploration",
+          "terms": [
+            "Summer 1"
+          ],
+          "shortTitle": "Pioneers of Flight & Exploration (1903–1969) — Year 2",
+          "summary": "A 6-lesson Year 2 unit tracing flight from the 1783 Montgolfier balloon and 1903 Wright Flyer to Bessie Coleman, Amelia Earhart, Katherine Johnson, and Apollo 11.",
+          "vocab": "flight, inventor, pilot, glider, aeroplane, astronaut, explore",
+          "skills": [
+            "Chronology (1783–1969)",
+            "Cause & Innovation",
+            "Diverse Pioneers Across Time",
+            "Real Photo & Map Clues"
+          ],
+          "assessment": "Oral Picture Checks, Floorbook pupil voice, loose glue-in Topic-Book tasks, and 1-page WT / EXS / GDS Teacher Observation Tick-Sheet.",
+          "smsc": "<strong>Aspiration & Teamwork:</strong> Perseverance after mistakes, fair opportunity, and scientific teamwork.",
+          "careers": "Pilot, Engineer, Astronaut, Mathematician, Inventor"
         }
       ]
     },

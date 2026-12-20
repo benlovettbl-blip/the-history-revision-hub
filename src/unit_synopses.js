@@ -914,6 +914,18 @@ export const unitSynopses = {
       'Portuguese Manillas, 1897 & Restitution Today',
     ],
   },
+  ks1_toys_homes_seaside: {
+    period: 'Within Living Memory',
+    synopsis:
+      'Step inside living memory with Grandma and Grandad! Sort wood, tin, and plastic toys, peek at rotary phones and old kettles, explore British seaside piers and wooden beach huts, and become a real Year 1 history detective.',
+    tags: [
+      'Me, Babies & Growing Up',
+      'Toys From Long Ago',
+      'Wood, Tin & Plastic',
+      'Inside Old Homes',
+      'British Seaside Holidays',
+    ],
+  },
   ks1_great_fire_of_london: {
     period: 'September 1666',
     synopsis:
@@ -924,6 +936,30 @@ export const unitSynopses = {
       'Samuel Pepys’s Secret Shorthand Diary',
       'Leather Buckets, Squirts & Firebreaks',
       'Brick City, St Paul’s & The Monument',
+    ],
+  },
+  ks1_nurses_who_changed_history: {
+    period: '1854 – 1860',
+    synopsis:
+      'Compare two brave healers from the 1850s! Follow Florence Nightingale with her lamp, soap, and famous rose chart at Scutari Hospital, and travel from Kingston, Jamaica with Mary Seacole to her welcoming British Hotel.',
+    tags: [
+      'Old & Clean Modern Hospitals',
+      'Florence Nightingale & 38 Nurses',
+      'The Lamp & Rose Chart at Scutari',
+      'Mary Seacole & the British Hotel',
+      'Two Statues We Remember Today',
+    ],
+  },
+  ks1_pioneers_flight_exploration: {
+    period: '1903 – 1969',
+    synopsis:
+      'Blast off on a 66-year sky adventure! Watch the 1783 Montgolfier balloon float skyward, count 12 seconds with Orville and Wilbur Wright at Kitty Hawk, soar with Brave Bessie Coleman and Amelia Earhart, and walk on the Moon with Katherine Johnson’s maths and Apollo 11.',
+    tags: [
+      '1783 Montgolfier Hot-Air Balloon',
+      'Wright Brothers & 12 Seconds (1903)',
+      'Brave Bessie Coleman (1921)',
+      'Amelia Earhart Solo Flight (1932)',
+      'Katherine Johnson & Apollo 11 (1969)',
     ],
   },
   ks2_victorian_britain: {

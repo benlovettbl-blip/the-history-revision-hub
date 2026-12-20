@@ -1,0 +1,17 @@
+{
+  "unit_id": "ks1_toys_homes_seaside",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:32:26.706369+00:00",
+  "hashes": {
+    "person_margarete_steiff.mp3": "5c9579f1206d9f4e",
+    "person_alexander_bell.mp3": "fdbf526c07194228",
+    "person_john_logie_baird.mp3": "28fdf1fef92f2640",
+    "person_deventer_toymaker.mp3": "af7c4df436e01863",
+    "person_seaside_donkey_keeper.mp3": "a017a81aa93d107a",
+    "person_railway_crews.mp3": "28ea83d05bca7e0d"
+  }
+}
