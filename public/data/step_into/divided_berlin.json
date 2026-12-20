@@ -1,0 +1,1471 @@
+{
+  "schemaVersion": "2.3",
+  "placeId": "divided_berlin",
+  "slug": "divided_berlin",
+  "route": "/step-into/divided_berlin/",
+  "placeName": "Divided Berlin",
+  "eraPill": "1945–1989 · Today",
+  "themeSentence": "Follow six real places along the Cold War front line — from Tempelhof Airport and Bernauer Straße to Checkpoint Charlie, Potsdamer Platz, Bornholmer Straße, and the Brandenburg Gate.",
+  "completionSummary": "You have walked the full story of Divided Berlin (1945–1989) — from the three Allied air corridors landing at Tempelhof, through bricked-up apartment windows, the Death Strip, tank standoffs, ghost stations, and Bornholmer Straße, back to the reunited Brandenburg Gate where a double line of cobblestones still marks where the Wall once stood.",
+  "stageProfile": "ks3_gcse",
+  "ageBand": "11-16",
+  "ks2Safe": false,
+  "chapterGroup": "berlin",
+  "chapterNote": "Chapter 2 of Berlin (base map shared with future Weimar & Nazi Berlin, 1919–1945)",
+  "voiceCast": {
+    "guide": {
+      "key": "rev_male_northern_gb",
+      "label": "Documentary Narrator"
+    },
+    "coGuide": {
+      "key": "rev_female_modern_gb",
+      "label": "Historian"
+    }
+  },
+  "mapConfig": {
+    "locatorImage": "/images/step_into/divided_berlin/berlin_wall_1961.png",
+    "locatorAlt": "Map of Central Berlin showing the 1961–1989 Berlin Wall cutting north to south between East Berlin and West Berlin across Bornholmer Straße, Bernauer Straße, Brandenburg Gate, Potsdamer Platz, Checkpoint Charlie, and the East Side Gallery",
+    "modernLocatorImage": "/images/step_into/divided_berlin/berlin_modern_base.png",
+    "modernLocatorAlt": "Modern map of reunited Central Berlin showing the River Spree, Tiergarten, and Tempelhofer Feld",
+    "locatorAspect": 2.25,
+    "regionImage": "/images/step_into/divided_berlin/berlin_germany_1945_49.png",
+    "regionAlt": "Regional map of Divided Germany (1945–1949) showing the British, American, French, and Soviet occupation zones, the Inner German Border, West Berlin 160 km inside the Soviet Zone, and the three 32 km Allied air corridors",
+    "regionAspect": 2.25,
+    "regionAnchorX": 58.73,
+    "regionAnchorY": 35.03,
+    "mapLayers": [
+      {
+        "id": "sectors_1945",
+        "src": "/images/step_into/divided_berlin/berlin_sectors_1945.png",
+        "alt": "Four-Sector Berlin (1945–1961) showing the French, British, American, and Soviet occupation sectors meeting across Central Berlin",
+        "hidePins": true
+      },
+      {
+        "id": "wall_1961",
+        "src": "/images/step_into/divided_berlin/berlin_wall_1961.png",
+        "alt": "Central Berlin with the 1961–1989 Berlin Wall dividing East Berlin from West Berlin",
+        "hidePins": false
+      }
+    ],
+    "routePaths": {
+      "1-2": [
+        [
+          52.06,
+          83.75
+        ],
+        [
+          49.31,
+          65.39
+        ],
+        [
+          47.92,
+          45.73
+        ],
+        [
+          48.82,
+          30.67
+        ]
+      ],
+      "2-3": [
+        [
+          48.82,
+          30.67
+        ],
+        [
+          48.15,
+          43.16
+        ],
+        [
+          48.94,
+          54.79
+        ]
+      ],
+      "3-4": [
+        [
+          48.94,
+          54.79
+        ],
+        [
+          47.23,
+          54.45
+        ],
+        [
+          45.61,
+          52.91
+        ]
+      ],
+      "4-5": [
+        [
+          45.61,
+          52.91
+        ],
+        [
+          46.3,
+          33.75
+        ],
+        [
+          49.07,
+          23.49
+        ],
+        [
+          50.86,
+          14.42
+        ]
+      ],
+      "5-6": [
+        [
+          50.86,
+          14.42
+        ],
+        [
+          47.69,
+          29.48
+        ],
+        [
+          46,
+          47.18
+        ]
+      ]
+    },
+    "extraCallouts": {
+      "east_side": {
+        "label": "East Side Gallery (1.3 km Mural)",
+        "x": 60.45,
+        "y": 56.9
+      }
+    }
+  },
+  "stands": [
+    {
+      "id": "stand_00_berlin_overview",
+      "order": 0,
+      "isIntro": true,
+      "shortTitle": "Overview",
+      "title": "Before We Begin: An Island Inside the Soviet Zone",
+      "breadcrumbSub": "Overview · Before We Begin",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 48,
+        "locatorY": 48,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": 0,
+        "labelOffsetY": 0,
+        "walkBridgeFromPrev": null
+      },
+      "photos": [
+        {
+          "id": "full_ring",
+          "label": "Full 155 km Ring",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/berlin_full_ring_1961.png",
+          "alt": "Map of Greater Berlin showing the complete 155 km Berlin Wall ring surrounding West Berlin inside East Germany",
+          "credit": "HistoryStep Cartography · © OpenMapTiles © OpenStreetMap contributors"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Divided Germany (1945–49)",
+            "text": "Welcome to Step Into Divided Berlin. In 1945, the victorious Allies split Germany into four occupation zones — British, American, French, and Soviet. Berlin sat one hundred and sixty kilometres deep inside the Soviet Zone, linked to the West only by agreed roads, railways, and three narrow air corridors.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s00_b1.mp3?v=a7586367",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "region",
+                "fromScale": 1,
+                "zoomTo": 1.85,
+                "durSec": 10
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. Four Sectors Snap Shut",
+            "text": "Down inside the capital, Berlin was split the same way: French, British, American, and Soviet sectors. For sixteen years, residents crossed freely — until August 1961, when the Berlin Wall snapped shut, dividing the six real places we are about to explore.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s00_b2.mp3?v=4bd07cfb",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "sectors_1945",
+                "hidePins": true,
+                "mapFocus": {
+                  "x": 50,
+                  "y": 50,
+                  "zoom": 1
+                },
+                "travelLabel": "Four-Sector Berlin (1945–1961) · Open City Crossing"
+              },
+              {
+                "atPct": 44,
+                "view": "map",
+                "mapStyle": "wall_1961",
+                "hidePins": false,
+                "mapFocus": {
+                  "x": 49,
+                  "y": 50,
+                  "zoom": 1.03
+                },
+                "travelLabel": "13 Aug 1961 · The Berlin Wall Cuts Central Berlin in Two"
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "3. The Complete 155 km Ring",
+            "text": "Pull wider to see the full trap: a complete one-hundred-and-fifty-five-kilometre ring wrapping entirely around West Berlin — forty-three kilometres through city streets, and one hundred and twelve kilometres sealing off the countryside.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s00_b3.mp3?v=709c0caf",
+            "hideRadar": true,
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "full_ring",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1.03
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_01_tempelhof",
+      "order": 1,
+      "shortTitle": "Tempelhof",
+      "title": "Tempelhof Airport (1948–49 Airlift)",
+      "discussionPrompt": "Stalin cut off every road, railway, and canal into West Berlin in June 1948. Why did flying food and coal down three narrow air corridors beat risking a direct land fight?",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 52.06,
+        "locatorY": 83.75,
+        "compassBearingDeg": 18,
+        "compassLabel": "NNE · Toward Central Berlin",
+        "labelOffsetX": 62,
+        "labelOffsetY": -4,
+        "walkBridgeFromPrev": null
+      },
+      "photos": [
+        {
+          "id": "1948_aerial",
+          "label": "1948–49 Aerial",
+          "eraLabel": "1948–49",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
+          "src": "/images/step_into/divided_berlin/tempelhof_1948_aerial_aligned.jpg",
+          "alt": "Aerial photograph of Tempelhof Air Force Base in 1948–1949 showing parked Douglas C-54 Skymasters along the curving concrete apron and twin runways",
+          "credit": "U.S. Air Force / USACE · Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Runways Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
+          "src": "/images/step_into/divided_berlin/tempelhof_today_aligned.jpg",
+          "alt": "Matched aerial view of Tempelhofer Feld today showing the exact same curving terminal building and preserved twin runways turned into a public park",
+          "credit": "Avda · Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "airlift_map",
+          "label": "Air Corridors Map",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/berlin_air_corridors_map.png",
+          "alt": "Map of the three 32 km Allied air corridors crossing the Soviet Zone from Hamburg, Hanover, and Frankfurt to Tegel, Gatow, and Tempelhof in West Berlin",
+          "credit": "HistoryStep Cartography · © OpenMapTiles © OpenStreetMap contributors"
+        },
+        {
+          "id": "c54_children",
+          "label": "C-54 Over Children",
+          "eraLabel": "1948 C-54",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/tempelhof_c54_1948.jpg",
+          "alt": "Four-engine Douglas C-54 Skymaster descending over a rubble mound as West Berlin children watch and wave on the approach to Tempelhof Airport in 1948",
+          "credit": "USAF / NARA ARC 542289 · Public Domain"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Three Lifelines in the Sky",
+            "text": "Our first stop is Tempelhof Airport in the American Sector. In June 1948, Stalin cut every road, railway, and canal into West Berlin after the West launched the Deutschmark. Rather than risk a ground war, Britain and America flew supplies down three thirty-two-kilometre air corridors across the Soviet Zone.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s01_b1.mp3?v=823388e1",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "wall_1961",
+                "mapFocus": {
+                  "x": 52,
+                  "y": 78,
+                  "zoom": 1.65
+                },
+                "travelLabel": "Site 1 · Tempelhof Airport — American Sector"
+              },
+              {
+                "atPct": 34,
+                "view": "photo",
+                "photoId": "airlift_map",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "coGuide",
+            "label": "2. Every Ninety Seconds",
+            "text": "Over eleven months, two hundred and seventy-seven thousand flights carried two point three million tonnes of coal, food, and medicine into Tempelhof, Gatow, and Tegel. At its peak, a four-engine C-54 Skymaster descended past watching children every ninety seconds — some pilots dropping chocolate on tiny handkerchief parachutes.",
+            "voiceKey": "rev_female_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s01_b2.mp3?v=7dce527c",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "c54_children",
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    44,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "3. From Airbridge to Open Park",
+            "text": "Watch this exact curving apron transform from 1948 to today. Stalin lifted the blockade in May 1949 without forcing the West out. Tempelhof's twin runways still survive — now one of Europe's largest public parks, where cyclists glide where Skymasters once queued.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s01_b3.mp3?v=48ab19af",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1948_aerial",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "atPct": 34,
+                "view": "photo",
+                "photoId": "today",
+                "fadeDurSec": 3.4,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_02_bernauer_strasse",
+      "order": 2,
+      "shortTitle": "Bernauer Str.",
+      "title": "Bernauer Straße (August 1961 & Death Strip)",
+      "discussionPrompt": "East German propaganda called the Wall an 'Anti-Fascist Protective Barrier.' Which physical feature along Bernauer Straße — bricked windows, Tunnel 57, or the watchtowers — best exposes what it was really built to stop?",
+      "tone": "solemn",
+      "orientation": {
+        "locatorX": 48.82,
+        "locatorY": 30.67,
+        "compassBearingDeg": 195,
+        "compassLabel": "S · Along the Former Death Strip",
+        "labelOffsetX": -66,
+        "labelOffsetY": -4,
+        "walkBridgeFromPrev": "7 km north across the city to the sliced apartment street at Bernauer Straße."
+      },
+      "photos": [
+        {
+          "id": "open_1955",
+          "label": "Nov 1955 Border",
+          "eraLabel": "1955 Open",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/bernauer_1955_open_border.jpg",
+          "alt": "Pre-Wall Bernauer Straße in November 1955 showing the French Sector border sign right outside East Berlin apartment front doors",
+          "credit": "Hans-Günter Quaschinsky · Bundesarchiv Bild 183-33809-0001 (CC BY-SA 3.0 de)"
+        },
+        {
+          "id": "tunnel57",
+          "label": "Tunnel 57 Marker",
+          "eraLabel": "Tunnel 57",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/bernauer_tunnel57_marker.jpg",
+          "alt": "Ground steel marker tracing the line of Escape Tunnel 57 (1964) beneath the former Death Strip at Bernauer Straße",
+          "credit": "N-Lange.de · Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "death_strip_1977",
+          "label": "1977 Death Strip",
+          "eraLabel": "Death Strip",
+          "inEraSwitch": false,
+          "provenanceTier": "comparison",
+          "locationNote": "Berlin Wall Border Strip · Aug 1977 (Full Death Strip Anatomy)",
+          "src": "/images/step_into/divided_berlin/bernauer_death_strip_1977.jpg",
+          "alt": "August 1977 photograph showing the concrete outer Wall, guard patrol track, watchtower, signal fence, and white anti-vehicle hedgehogs inside the Death Strip",
+          "credit": "George Garrigues · Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "aerial_church",
+          "label": "ca. 1970 Aerial",
+          "eraLabel": "1970 Aerial",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/bernauer_aerial_death_strip.jpg",
+          "alt": "Aerial view of Bernauer Straße around 1970 showing the Church of Reconciliation trapped inside the cleared Death Strip between the inner and outer walls",
+          "credit": "Bundesrepublik Deutschland · Public Domain"
+        },
+        {
+          "id": "memorial_today",
+          "label": "Memorial Today",
+          "eraLabel": "Today",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/bernauer_memorial_today.jpg",
+          "alt": "Preserved Berlin Wall Memorial lawn at Bernauer Straße today looking west across Corten steel posts marking the exact Wall line",
+          "credit": "N-Lange.de · Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "cobbles",
+          "label": "Cobblestone Line",
+          "eraLabel": "Wall Line",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/bernauer_cobbles_plaque.jpg",
+          "alt": "Double row of granite cobblestones and bronze plaque reading BERLINER MAUER 1961–1989 set into the road at Bernauer Straße and Strelitzer Straße",
+          "credit": "Orderinchaos · Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. One Street, Two Worlds",
+            "text": "By 1961, nearly three million East Germans had fled west through Berlin's open border. Seven kilometres north lies Bernauer Straße. Here, front doors stood in East Berlin while the pavement right outside belonged to the French Sector. On 13 August 1961, residents dropped from upper windows straight onto the western street.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s02_b1.mp3?v=d6f72ff3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 49,
+                  "y": 46,
+                  "zoom": 1.38
+                },
+                "travelLabel": "Heading North · Tempelhof → Bernauer Straße (7 km)"
+              },
+              {
+                "atPct": 34,
+                "view": "photo",
+                "photoId": "open_1955",
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "eyewitness",
+            "speakerBadge": "Eyewitness · Aug 1961",
+            "label": "2. Windows Bricked Up",
+            "text": "The most dramatic moments were what happened in the Bernauer Strasse — workmen in there knocking out all the windows and bricking them up. Suddenly the apartment houses became part of the wall.",
+            "voiceKey": "male_historian",
+            "audioSrc": "/audio/step_into/divided_berlin/s02_b2.mp3?v=a2b6a059",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "open_1955",
+                "camera": {
+                  "from": [
+                    58,
+                    38,
+                    1.15
+                  ],
+                  "to": [
+                    70,
+                    32,
+                    1.24
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "coGuide",
+            "label": "3. Escape Tunnel 57 & The Death Strip",
+            "text": "So rescuers went underground. In October 1964, diggers completed Tunnel 57 — one hundred and forty-five metres long — guiding fifty-seven East Berliners to freedom. Above ground, engineers cleared the street into a lethal Death Strip: inner wall, signal fence, patrol track, watchtowers, and anti-vehicle obstacles — trapping even the Church of Reconciliation between the walls.",
+            "voiceKey": "rev_female_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s02_b3.mp3?v=7c47de41",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "tunnel57",
+                "camera": {
+                  "from": [
+                    50,
+                    58,
+                    1.02
+                  ],
+                  "to": [
+                    50,
+                    44,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "atPct": 38,
+                "view": "photo",
+                "photoId": "aerial_church",
+                "fadeDurSec": 2,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    46,
+                    46,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "atPct": 68,
+                "view": "photo",
+                "photoId": "death_strip_1977",
+                "fadeDurSec": 2,
+                "camera": {
+                  "from": [
+                    36,
+                    52,
+                    1.06
+                  ],
+                  "to": [
+                    66,
+                    50,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "4. Look Down: The Double Cobblestone Line",
+            "text": "Today, trams cross the former Death Strip beside steel poles marking the Wall. Look down at the road: Berlin inlaid a double cobblestone line and bronze plaque reading Berliner Mauer 1961 to 1989. Watch for that same clue ahead.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s02_b4.mp3?v=e6832c8d",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "memorial_today",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.06
+                  ]
+                }
+              },
+              {
+                "atPct": 52,
+                "view": "photo",
+                "photoId": "cobbles",
+                "fadeDurSec": 1.8,
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    48,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_03_checkpoint_charlie",
+      "order": 3,
+      "shortTitle": "Checkpoint Charlie",
+      "title": "Checkpoint Charlie (October 1961 Standoff)",
+      "discussionPrompt": "For sixteen hours on 27 October 1961, US and Soviet tanks sat 100 metres apart with engines running. Why did both superpowers blink and pull back one tank at a time?",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 48.94,
+        "locatorY": 54.79,
+        "compassBearingDeg": 0,
+        "compassLabel": "N · Looking Up Friedrichstraße",
+        "labelOffsetX": 48,
+        "labelOffsetY": 34,
+        "walkBridgeFromPrev": "3 km south to the sole Allied border crossing at Friedrichstraße."
+      },
+      "photos": [
+        {
+          "id": "1961_tanks",
+          "label": "27 Oct 1961",
+          "eraLabel": "Oct 1961",
+          "inEraSwitch": true,
+          "src": "/images/step_into/divided_berlin/charlie_1961_tanks.jpg",
+          "alt": "US Army M48 Patton tanks facing Soviet T-55 tanks across Friedrichstraße at Checkpoint Charlie on 27 October 1961 beside the US Army Checkpoint booth and four-language sector sign",
+          "credit": "U.S. Army Signal Corps / NARA · Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/divided_berlin/charlie_today.jpg",
+          "alt": "Modern Friedrichstraße at Checkpoint Charlie showing the replica white US Army guardhouse, corner building, and memorial portrait installation",
+          "credit": "Wikimedia Commons · CC BY-SA 2.0"
+        },
+        {
+          "id": "1989_night",
+          "label": "10 Nov 1989",
+          "eraLabel": "1989",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/charlie_1989_night.jpg",
+          "alt": "Berliners strolling freely past the Checkpoint Charlie American Sector sign on 10 November 1989",
+          "credit": "Klaus Oberst · Bundesarchiv Bild 183-1989-1110-018 (CC BY-SA 3.0 de)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. One Hundred Metres From War",
+            "text": "Move three kilometres south along the Wall to Friedrichstraße — Allied Checkpoint Charlie, the best-known crossing point for diplomats and foreign visitors. In October 1961, East German police demanded to inspect an American diplomat's papers, challenging Western occupation rights.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s03_b1.mp3?v=22b651a5",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 49,
+                  "y": 46,
+                  "zoom": 1.65
+                },
+                "travelLabel": "Heading South · Bernauer Straße → Checkpoint Charlie (3 km)"
+              },
+              {
+                "atPct": 38,
+                "view": "photo",
+                "photoId": "1961_tanks",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    44,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "coGuide",
+            "label": "2. Sixteen Hours Engine to Engine",
+            "text": "On 27 October 1961, US M48 tanks rolled up to the white line facing Soviet T-55 tanks barely one hundred metres away. Engines ran for sixteen tense hours before secret talks between Kennedy and Khrushchev pulled both sides back, one tank at a time.",
+            "voiceKey": "rev_female_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s03_b2.mp3?v=dc0f3b42",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1961_tanks",
+                "camera": {
+                  "from": [
+                    44,
+                    42,
+                    1.1
+                  ],
+                  "to": [
+                    60,
+                    50,
+                    1.04
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "3. Tanks to Tourists",
+            "text": "Dissolve forward to Friedrichstraße today. The steel tanks and guard barriers are gone, replaced by cafés, cyclists, and a replica wooden booth marking where four languages once warned: You Are Leaving the American Sector. On the night after the Wall opened in November 1989, ordinary Berliners simply walked right past that same sign.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s03_b3.mp3?v=de0a069d",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1961_tanks",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "atPct": 16,
+                "view": "photo",
+                "photoId": "today",
+                "fadeDurSec": 2.6,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    48,
+                    1.05
+                  ]
+                }
+              },
+              {
+                "atPct": 68,
+                "view": "photo",
+                "photoId": "1989_night",
+                "fadeDurSec": 2,
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.06
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_04_potsdamer_platz",
+      "order": 4,
+      "shortTitle": "Potsdamer Platz",
+      "title": "Potsdamer Platz & Ghost Stations",
+      "discussionPrompt": "Why did the East German government leave one of Europe's busiest squares completely empty — and brick up the stations underneath it — for twenty-eight years?",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 45.61,
+        "locatorY": 52.91,
+        "compassBearingDeg": 80,
+        "compassLabel": "E · Across the Former Tri-Sector Border",
+        "labelOffsetX": -92,
+        "labelOffsetY": 18,
+        "walkBridgeFromPrev": "1 km west to where the British, American, and Soviet sectors met."
+      },
+      "photos": [
+        {
+          "id": "1932",
+          "label": "1933 Crossroads",
+          "eraLabel": "1933",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/potsdamer_1932.jpg",
+          "alt": "Bustling Potsdamer Platz in 1933 filled with trams, vintage motor traffic, pedestrians, and the modernist Columbushaus",
+          "credit": "Waldemar Franz Hermann Titzenthaler · Public Domain"
+        },
+        {
+          "id": "1965_waste",
+          "label": "1965 Wasteland",
+          "eraLabel": "1965 Wall",
+          "inEraSwitch": true,
+          "src": "/images/step_into/divided_berlin/potsdamer_1965_wasteland.jpg",
+          "alt": "Potsdamer Platz seen from West Berlin in July 1965, wiped completely bare behind the Berlin Wall, barbed wire, and anti-tank obstacles",
+          "credit": "FkMohr · Wikimedia Commons (CC BY-SA 3.0 de)"
+        },
+        {
+          "id": "today",
+          "label": "Skyline Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/divided_berlin/potsdamer_today_skyline.jpg",
+          "alt": "Modern Potsdamer Platz skyline with the Kollhoff Tower and glass high-rises standing where the Wall wasteland once stretched",
+          "credit": "Wikimedia Commons · CC0"
+        },
+        {
+          "id": "ghost_station",
+          "label": "Ghost Station",
+          "eraLabel": "Ghost Station",
+          "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "U-Bahnhof Stadtmitte · 18 Nov 1989 (Nearby Sealed Geisterbahnhof)",
+          "src": "/images/step_into/divided_berlin/ghost_station_stadtmitte_1989.jpg",
+          "alt": "Steel-plated and barred entrance of U-Bahnhof Stadtmitte in East Berlin, one of the sealed ghost stations where West Berlin trains rolled past without stopping, 18 November 1989",
+          "credit": "Frits Wiarda · Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "cobbles",
+          "label": "Cobblestone Line",
+          "eraLabel": "Wall Line",
+          "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "Boyenstraße / Chausseestraße, Mitte · Double Cobblestone Wall Marker",
+          "src": "/images/step_into/divided_berlin/wall_cobbles_chausseestrasse.jpg",
+          "alt": "Double row of granite cobblestones set flush across a modern Berlin pavement marking the vanished path of the Berlin Wall",
+          "credit": "Sarah Stierch · Wikimedia Commons (CC BY 4.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Europe's Crossroads Erased",
+            "text": "Walk just one kilometre west to Potsdamer Platz, where the British, American, and Soviet sectors met at a single point. In the 1930s, this was one of Europe's busiest crossroads — alive with trams, cafés, and Berlin's first traffic light. After war bombs and the 1961 Wall, the entire square was wiped into a silent desert of weeds, barbed wire, and anti-tank traps.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s04_b1.mp3?v=b87e5ffe",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 47,
+                  "y": 53,
+                  "zoom": 1.9
+                },
+                "travelLabel": "Walking West · Checkpoint Charlie → Potsdamer Platz (1 km)"
+              },
+              {
+                "atPct": 34,
+                "view": "photo",
+                "photoId": "1932",
+                "camera": {
+                  "from": [
+                    44,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    48,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "atPct": 70,
+                "view": "photo",
+                "photoId": "1965_waste",
+                "fadeDurSec": 2.2,
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    46,
+                    1.06
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "coGuide",
+            "label": "2. Bricked-Up Ghost Stations Underneath",
+            "text": "Even deeper division ran beneath your boots. Several West Berlin U-Bahn and S-Bahn lines still tunnelled straight beneath East Berlin without stopping. Stations like Potsdamer Platz, Nordbahnhof, and nearby Stadtmitte became Geisterbahnhöfe — ghost stations with entrances welded shut behind iron bars, dim platforms patrolled by armed guards as western trains rattled slowly through the dark.",
+            "voiceKey": "rev_female_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s04_b2.mp3?v=a6808e5d",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "ghost_station",
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    42,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "3. Wasteland to Glass Skyline",
+            "text": "Now jump forward across the same ground. After reunification, Potsdamer Platz became Europe's largest building site — towers of brick and glass springing up out of empty border sand. Yet right across Berlin's pavements, that quiet double cobblestone line still catches your eye beneath commuters' feet, tracing the exact frontier that split the city above and below ground.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s04_b3.mp3?v=6015cf2c",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "today",
+                "fadeDurSec": 2.4,
+                "camera": {
+                  "from": [
+                    50,
+                    54,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    42,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "atPct": 62,
+                "view": "photo",
+                "photoId": "cobbles",
+                "fadeDurSec": 1.8,
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.06
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_05_bornholmer_east_side",
+      "order": 5,
+      "shortTitle": "Bornholmer Str.",
+      "title": "Bornholmer Straße & East Side Gallery (1989)",
+      "discussionPrompt": "Gorbachev refused to send Soviet tanks to prop up East Germany's leader in 1989. How did one local officer at Bornholmer Straße turn a live-TV mistake into the end of the Berlin Wall?",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 50.86,
+        "locatorY": 14.42,
+        "compassBearingDeg": 250,
+        "compassLabel": "WSW · Crossing Bösebrücke West",
+        "labelOffsetX": 68,
+        "labelOffsetY": 2,
+        "walkBridgeFromPrev": "5 km north to Bösebrücke — the very first border gate opened on 9 November 1989."
+      },
+      "photos": [
+        {
+          "id": "1984_sealed",
+          "label": "1984 Crossing",
+          "eraLabel": "1984 Sealed",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/bornholmer_1984_sealed.jpg",
+          "alt": "Heavily fortified Bornholmer Straße border crossing in 1984 showing concrete lanes, inspection booths, and high perimeter fencing",
+          "credit": "Gerd Danigel (ddr-fotograf.de) · CC BY-SA 4.0"
+        },
+        {
+          "id": "1989_crowds",
+          "label": "10 Nov 1989",
+          "eraLabel": "Nov 1989",
+          "inEraSwitch": true,
+          "src": "/images/step_into/divided_berlin/bornholmer_1989_crowds.jpg",
+          "alt": "Crowds of East Berliners sitting atop Bösebrücke girders and driving Trabants across the opened Bornholmer Straße crossing on 10 November 1989",
+          "credit": "Gerd Danigel · Wikimedia Commons (CC BY 3.0)"
+        },
+        {
+          "id": "east_side",
+          "label": "East Side Gallery",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "provenanceTier": "nearby",
+          "locationNote": "East Side Gallery, Mühlenstraße · 6 km SE (Preserved 1.3 km Inner Wall)",
+          "src": "/images/step_into/divided_berlin/east_side_gallery_today.jpg",
+          "alt": "Wide view of the preserved 1.3 km East Side Gallery open-air mural stretching along Mühlenstraße beside the River Spree in Friedrichshain",
+          "credit": "Michielverbeek · Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. The Night the Gate Broke Open",
+            "text": "By autumn 1989, peaceful protests grew as Gorbachev ruled out Soviet tanks. Five kilometres north stands Bornholmer Straße — heavily fortified in 1984. On 9 November 1989, after spokesperson Günter Schabowski stumbled on live television and said new travel rules took effect immediately, crowds surged to this gate. With superiors unreachable at half past eleven, commander Harald Jäger later recalled his fateful decision:",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s05_b1.mp3?v=829e4508",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 49,
+                  "y": 32,
+                  "zoom": 1.38
+                },
+                "travelLabel": "Heading North · Potsdamer Platz → Bornholmer Straße (5 km)"
+              },
+              {
+                "atPct": 34,
+                "view": "photo",
+                "photoId": "1984_sealed",
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.08
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "eyewitness",
+            "speakerBadge": "Border Officer · 9 Nov 1989",
+            "label": "2. Open the Barrier!",
+            "text": "That's why I gave my people the order: Open the barrier!",
+            "voiceKey": "rev_male_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s05_b2.mp3?v=e05051cf",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1989_crowds",
+                "fadeDurSec": 2,
+                "camera": {
+                  "from": [
+                    38,
+                    52,
+                    1.08
+                  ],
+                  "to": [
+                    62,
+                    48,
+                    1.04
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "coGuide",
+            "label": "3. Concrete Turned Canvas",
+            "text": "Within hours, Trabants and cheering East Berliners poured over the bridge — photographed right here the very next morning, 10 November 1989. Follow the Wall line six kilometres south-east beside the River Spree and one of its longest stretches still stands: the East Side Gallery, one point three kilometres of former inner concrete painted in 1990 by one hundred and eighteen artists from twenty-one countries.",
+            "voiceKey": "rev_female_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s05_b3.mp3?v=c22359b4",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapFocus": {
+                  "x": 58,
+                  "y": 55,
+                  "zoom": 1.48
+                },
+                "highlightCalloutId": "east_side",
+                "travelLabel": "6 km SE Along the Spree · East Side Gallery (1.3 km Mural)"
+              },
+              {
+                "atPct": 40,
+                "view": "photo",
+                "photoId": "east_side",
+                "fadeDurSec": 2.2,
+                "camera": {
+                  "from": [
+                    34,
+                    52,
+                    1.08
+                  ],
+                  "to": [
+                    68,
+                    48,
+                    1.06
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_06_brandenburg_gate",
+      "order": 6,
+      "shortTitle": "Brandenburg Gate",
+      "title": "The Brandenburg Gate — Full Circle",
+      "discussionPrompt": "From 1945 ruins to the 1961 Wall to today's double cobblestone line, how did one 1791 archway become the symbol of both a divided Europe and a reunited one?",
+      "tone": "solemn",
+      "orientation": {
+        "locatorX": 46,
+        "locatorY": 47.18,
+        "compassBearingDeg": 90,
+        "compassLabel": "E · Looking Through to Pariser Platz",
+        "labelOffsetX": 64,
+        "labelOffsetY": -20,
+        "walkBridgeFromPrev": "4.5 km south-west back to the heart of Berlin at Pariser Platz."
+      },
+      "photos": [
+        {
+          "id": "1978_aligned",
+          "label": "Feb 1978 Sealed",
+          "eraLabel": "1978 Sealed",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.6,
+          "src": "/images/step_into/divided_berlin/gate_1978_aligned.jpg",
+          "alt": "Symmetric winter view of the Brandenburg Gate sealed behind the Berlin Wall in February 1978 with the warning sign ACHTUNG Sie verlassen jetzt West-Berlin",
+          "credit": "Rüdiger Stehn · Wikimedia Commons (CC BY-SA 2.0)"
+        },
+        {
+          "id": "1989_aligned",
+          "label": "Dec 1989 Opening",
+          "eraLabel": "1989 Open",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.6,
+          "src": "/images/step_into/divided_berlin/gate_1989_aligned.jpg",
+          "alt": "Matched-axis night photograph of crowds gathered in front of the Brandenburg Gate as a crane opens the crossing in November–December 1989",
+          "credit": "Raphaël Thiémard · Wikimedia Commons (CC BY-SA 2.0)"
+        },
+        {
+          "id": "today_aligned",
+          "label": "Reunited Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.6,
+          "src": "/images/step_into/divided_berlin/gate_today_aligned.jpg",
+          "alt": "Illuminated reunited Brandenburg Gate and Pariser Platz at dusk, aligned column-for-column with the 1978 and 1989 views",
+          "credit": "Thomas Wolf (www.foto-tw.de) · Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "1945_ruin",
+          "label": "June 1945 Ruin",
+          "eraLabel": "1945 Ruin",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/gate_1945_ruin.jpg",
+          "alt": "Shell-damaged Brandenburg Gate standing above rubble and a destroyed truck in Pariser Platz, June 1945",
+          "credit": "Carl Weinrother · Bundesarchiv B 145 Bild-P054320 (CC BY-SA 3.0 de)"
+        },
+        {
+          "id": "1961_cia",
+          "label": "Aug 1961 Sealed",
+          "eraLabel": "1961",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/gate_1961_cia.jpg",
+          "alt": "West Berlin pedestrians and cyclists gathered on Straße des 17. Juni watching the newly sealed Brandenburg Gate on 13 August 1961",
+          "credit": "Central Intelligence Agency · Public Domain"
+        },
+        {
+          "id": "cobbles_final",
+          "label": "Cobblestone Clue",
+          "eraLabel": "Wall Line",
+          "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "Brunnenstraße, Mitte · Double Cobblestone Wall Marker",
+          "src": "/images/step_into/divided_berlin/wall_cobbles_brunnenstrasse.jpg",
+          "alt": "Double cobblestone row and bronze plaque reading BERLINER MAUER 1961–1989 set into the street pavement",
+          "credit": "Andrzej Otrębski · Wikimedia Commons (CC BY-SA 4.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. From 1945 Ruin to Sealed Frontier",
+            "text": "Return four and a half kilometres south-west to the heart of Berlin: the Brandenburg Gate. In June 1945, it stood scarred and shell-holed above burned-out trucks and rubble. By August 1961, the new concrete barrier sealed it just inside East Berlin's forbidden zone — close enough for crowds to see, unreachable for twenty-eight years.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s06_b1.mp3?v=d325b76c",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 48,
+                  "y": 36,
+                  "zoom": 1.38
+                },
+                "travelLabel": "Full Circle SW · Bornholmer Straße → Brandenburg Gate (4.5 km)"
+              },
+              {
+                "atPct": 34,
+                "view": "photo",
+                "photoId": "1945_ruin",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    46,
+                    1.06
+                  ]
+                }
+              },
+              {
+                "atPct": 68,
+                "view": "photo",
+                "photoId": "1961_cia",
+                "fadeDurSec": 2,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    46,
+                    1.05
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "coGuide",
+            "label": "2. Watch Three Eras Lock Into One",
+            "text": "Now watch the exact same six columns stay locked across three decades. In winter 1978, a stark sign warned West Berliners: You are now leaving West Berlin. In late 1989, cranes hoisted concrete slabs clear while cheering crowds waited beneath floodlights. And when Germany reunited in 1990, this sealed dead-end became Europe's most famous open walkway once again.",
+            "voiceKey": "rev_female_modern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s06_b2.mp3?v=2433abf9",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1978_aligned",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "atPct": 36,
+                "view": "photo",
+                "photoId": "1989_aligned",
+                "fadeDurSec": 2.8,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "atPct": 70,
+                "view": "photo",
+                "photoId": "today_aligned",
+                "fadeDurSec": 3,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "3. Remembered Beneath Your Feet",
+            "text": "Today, Pariser Platz glows calmly at dusk — visitors strolling straight through every arch with no border guard and no watchtower in sight. Only that quiet double line of granite cobblestones across Berlin's streets reminds walkers where concrete once sliced families, underground trains, and a whole continent apart.",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s06_b3.mp3?v=5894ee92",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "cobbles_final",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    48,
+                    1.06
+                  ]
+                }
+              },
+              {
+                "atPct": 48,
+                "view": "photo",
+                "photoId": "today_aligned",
+                "fadeDurSec": 2.2,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "4. Epilogue: From 155 km Ring to One City",
+            "breadcrumbSub": "Epilogue · Divided Europe to Reunited Berlin",
+            "hideRadar": true,
+            "text": "Pull back once more across the vanished one-hundred-and-fifty-five-kilometre ring and Germany itself. Six real places — Tempelhof, Bernauer Straße, Checkpoint Charlie, Potsdamer Platz, Bornholmer Straße, and the Gate — leave one lasting question: why did a wall built to last forever fall peacefully in one night, yet still leave marks across the city today?",
+            "voiceKey": "rev_male_northern_gb",
+            "audioSrc": "/audio/step_into/divided_berlin/s06_b4.mp3?v=3a438b8b",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "region",
+                "fromScale": 1.85,
+                "zoomTo": 1.02,
+                "durSec": 6.4
+              },
+              {
+                "atPct": 54,
+                "view": "photo",
+                "photoId": "today_aligned",
+                "fadeDurSec": 2.4,
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    48,
+                    1.06
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

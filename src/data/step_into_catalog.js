@@ -235,6 +235,96 @@ export const STEP_INTO_CATALOG = [
       },
     },
   },
+  {
+    id: 'divided_berlin',
+    placeName: 'Divided Berlin',
+    title: 'Step Into: Divided Berlin (1945–1989)',
+    subtitle: 'Tempelhof to Brandenburg Gate — Cold War Front Line',
+    eraPill: '1945–1989 · Today',
+    stageGroup: 'ks3_gcse',
+    stageBadge: 'KS3 & GCSE',
+    locationTag: 'Berlin, Germany · Former 4-Sector Border',
+    voiceLabel: 'Documentary, Historian & Eyewitness',
+    route: '/step-into/divided_berlin/',
+    ks1Safe: false,
+    ks2Safe: false,
+    stageProfile: 'ks3_gcse',
+    standCount: 6,
+    audioClipCount: 23,
+    heroImage: '/images/step_into/divided_berlin/gate_today_aligned.jpg',
+    heroAlt: 'The illuminated reunited Brandenburg Gate at dusk across Pariser Platz in Berlin',
+    shortHook:
+      'Trace six real places along the Berlin Wall — from the 1948–49 Tempelhof Airlift and Bernauer Straße to Checkpoint Charlie, ghost stations, Bornholmer Straße, and the Brandenburg Gate.',
+    summary:
+      'Start above Divided Germany (1945–49) and watch Four-Sector Berlin snap shut into the 155 km Wall. Walk six real Cold War landmarks with pixel-locked Tempelhof & Brandenburg Gate wipes, woven eyewitness voices, and Berlin\'s double cobblestone line.',
+    comparePair: {
+      title: 'Brandenburg Gate (Feb 1978 Sealed ↔ Today Reunited)',
+      thenSrc: '/images/step_into/divided_berlin/gate_1978_aligned.jpg',
+      thenLabel: 'Feb 1978 · Sealed',
+      thenAlt: 'Symmetric winter silhouette of the Brandenburg Gate sealed behind the Berlin Wall with the ACHTUNG West-Berlin warning sign',
+      nowSrc: '/images/step_into/divided_berlin/gate_today_aligned.jpg',
+      nowLabel: 'Today · Reunited',
+      nowAlt: 'The illuminated reunited Brandenburg Gate at dusk across Pariser Platz in Berlin today',
+      aspect: '1500 / 992',
+    },
+    mapPreview: {
+      src: '/images/step_into/divided_berlin/berlin_wall_1961.png',
+      alt: 'Map of Central Berlin showing the 1961–1989 Berlin Wall cutting north to south between East Berlin and West Berlin across six stops',
+      caption: '1961–1989 Wall Map · 6 Cold War landmarks & double cobblestone line',
+      theme: 'dark',
+      pins: [
+        { idx: 1, num: 1, label: 'Tempelhof', x: 52.06, y: 83.75 },
+        { idx: 2, num: 2, label: 'Bernauer Str.', x: 48.82, y: 30.67 },
+        { idx: 3, num: 3, label: 'Checkpoint Charlie', x: 48.94, y: 54.79 },
+        { idx: 4, num: 4, label: 'Potsdamer Platz', x: 45.61, y: 52.91 },
+        { idx: 5, num: 5, label: 'Bornholmer Str.', x: 50.86, y: 14.42 },
+        { idx: 6, num: 6, label: 'Brandenburg Gate', x: 46.0, y: 47.18 },
+      ],
+    },
+    teacherTip:
+      'Built for KS3, GCSE (Edexcel & AQA) and Cambridge IGCSE Cold War teaching: includes Pause at Stops Class Discussion prompts, woven primary eyewitness voices, pixel-locked ⇄ Slide wipes, and deep links to all 5 Cold War units.',
+    primaryUnitLink: {
+      unitId: 'gcse_cold_war',
+      label: 'Edexcel GCSE Cold War (1941–91)',
+    },
+    dataUrl: '/data/step_into/divided_berlin.json',
+    featureBadges: ['6 Berlin Sites', '4-Sector → Wall Map', '3-Era Gate Wipe', 'Eyewitness Voices'],
+    examTags: ['Edexcel Cold War', 'AQA Cold War', 'Edexcel IGCSE', 'CIE 20c Core', 'KS3 Cold War'],
+    linkedUnits: ['gcse_cold_war', 'aqa_cold_war', 'igcse_edexcel_cold_war', 'cie_20c_core', 'cold_war'],
+    unitLabel: 'Step Into: Divided Berlin',
+    standShortcuts: [
+      { idx: 1, label: '1 · Tempelhof' },
+      { idx: 2, label: '2 · Bernauer Str.' },
+      { idx: 3, label: '3 · Checkpoint Charlie' },
+      { idx: 4, label: '4 · Potsdamer Platz' },
+      { idx: 5, label: '5 · Bornholmer Str.' },
+      { idx: 6, label: '6 · Brandenburg Gate' },
+    ],
+    lessonDeepLinks: {
+      gcse_cold_war: {
+        lesson_3: { standIdx: 1, label: 'Step Into: Tempelhof Airlift (1948–49)' },
+        lesson_5: { standIdx: 2, label: 'Step Into: Berlin Wall & Bernauer Str.' },
+        lesson_12: { standIdx: 5, label: 'Step Into: Bornholmer Str. (Nov 1989)' },
+      },
+      aqa_cold_war: {
+        lesson_4: { standIdx: 1, label: 'Step Into: Tempelhof Airlift (1948–49)' },
+        lesson_9: { standIdx: 2, label: 'Step Into: Berlin Wall & Checkpoint Charlie' },
+      },
+      igcse_edexcel_cold_war: {
+        lesson_5: { standIdx: 1, label: 'Step Into: Tempelhof Airlift (1948–49)' },
+        lesson_8: { standIdx: 2, label: 'Step Into: Berlin Wall & Bernauer Str.' },
+      },
+      cie_20c_core: {
+        lesson_8: { standIdx: 1, label: 'Step Into: Tempelhof Airlift (1948–49)' },
+        lesson_11: { standIdx: 2, label: 'Step Into: Berlin Wall & Bernauer Str.' },
+        lesson_12: { standIdx: 5, label: 'Step Into: Fall of the Berlin Wall (1989)' },
+      },
+      cold_war: {
+        lesson_3: { standIdx: 1, label: 'Step Into: Tempelhof Airlift (1948–49)' },
+        lesson_6: { standIdx: 5, label: 'Step Into: Fall of the Berlin Wall (1989)' },
+      },
+    },
+  },
 ];
 
 export function getStepIntoCatalog({ ks1Only = false, ks2Only = false } = {}) {

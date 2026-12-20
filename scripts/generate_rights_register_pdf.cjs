@@ -1928,6 +1928,12 @@ async function renderRegister() {
     'cie_russia',
     'cie_usa',
     'cie_ww1',
+    'igcse_edexcel_germany',
+    'igcse_edexcel_cold_war',
+    'igcse_edexcel_ussr',
+    'igcse_edexcel_usa',
+    'igcse_edexcel_medicine',
+    'igcse_edexcel_ww1',
     'aqa_america_opportunity',
     'aqa_norman_england',
     'warfare_british_society',
@@ -1939,6 +1945,7 @@ async function renderRegister() {
     'age_of_revolutions',
     'us_civil_rights',
     'step_into_ypres',
+    'step_into_divided_berlin',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

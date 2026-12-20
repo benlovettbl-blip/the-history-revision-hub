@@ -251,7 +251,12 @@ async function main() {
 
     (stand.audio?.beats || []).forEach((beat, bIdx) => {
       const clipId = `s${sNum}_b${bIdx + 1}`;
-      const voiceKey = beat.speaker === 'coGuide' ? coGuideVoice : guideVoice;
+      const voiceKey =
+        beat.voiceKey && ALL_STUDIO_VOICES[beat.voiceKey]
+          ? beat.voiceKey
+          : beat.speaker === 'coGuide'
+            ? coGuideVoice
+            : guideVoice;
       const persona = ALL_STUDIO_VOICES[voiceKey];
       const styleHint = isSolemn
         ? `${persona.style}, speaking in a measured, quiet, respectful tone`
