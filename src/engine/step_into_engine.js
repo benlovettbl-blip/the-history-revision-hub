@@ -207,9 +207,16 @@ export class StepIntoEngine {
       completeVisible: false,
       carpetTalkVisible: false,
       teacherDrawerOpen: false,
+      pauseAtStops: false,
+      wipeActive: false,
+      wipePct: 50,
+      wipePair: null,
       activeCalloutId: null,
       currentTravelLabel: '',
     };
+
+    this._hasDiscussionPrompts = !this._isKs1 && this.stands.some((s) => !s.isIntro && Boolean(s.discussionPrompt));
+    this._wipeDragging = false;
 
     this._audio = null;
     this._audioEl = null;
@@ -385,6 +392,14 @@ export class StepIntoEngine {
     const elevProfile = elevStand?.elevationProfile || elevStand?.lens?.elevationProfile || null;
 
     const modernLocatorImg = mapCfg.modernLocatorImage || '';
+    const mapLayers = Array.isArray(mapCfg.mapLayers) ? mapCfg.mapLayers : [];
+    const extraMapLayersHtml = mapLayers
+      .filter((layer) => layer && layer.id && layer.src)
+      .map(
+        (layer) =>
+          `<img class="si-map-img si-map-img-overlay" data-map-layer="${esc(layer.id)}" data-hide-pins="${layer.hidePins ? 'true' : 'false'}" src="${esc(layer.src)}" alt="${esc(layer.alt || '')}" aria-hidden="true" draggable="false" />`,
+      )
+      .join('');
     const siteCount = this.stands.filter((s) => !s.isIntro).length || this.stands.length;
     const scrubCols = Math.max(1, this.stands.length);
     const scrubHtml = this.stands
@@ -467,6 +482,7 @@ export class StepIntoEngine {
               <div class="si-map-canvas" data-el="mapCanvas">
                 <img class="si-map-img" src="${esc(locatorImg)}" alt="${esc(mapCfg.locatorAlt || `${this.data.placeName} base map`)}" draggable="false" />
                 ${modernLocatorImg ? `<img class="si-map-img si-map-img-modern" data-el="modernMapImg" src="${esc(modernLocatorImg)}" alt="" aria-hidden="true" draggable="false" />` : ''}
+                ${extraMapLayersHtml}
                 <svg class="si-map-svg" viewBox="0 0 ${vw} 100" preserveAspectRatio="none" aria-hidden="true">
                   ${fullRoutePathsHtml.join('')}
                   <path class="si-route-active" data-el="activeRoute" d="" />
@@ -491,6 +507,20 @@ export class StepIntoEngine {
               <img class="si-photo-backdrop" alt="" aria-hidden="true" draggable="false" />
               <div class="si-photo-frame">
                 <img class="si-photo-img" alt="" draggable="false" />
+              </div>
+            </div>
+            <div class="si-wipe-stage" data-el="wipeStage" aria-hidden="true">
+              <img class="si-photo-backdrop" data-el="wipeBackdrop" alt="" aria-hidden="true" draggable="false" />
+              <div class="si-wipe-box" data-el="wipeBox">
+                <img class="si-wipe-img si-wipe-after" data-el="wipeAfterImg" alt="" draggable="false" />
+                <img class="si-wipe-img si-wipe-before" data-el="wipeBeforeImg" alt="" draggable="false" />
+                <span class="si-wipe-tag si-wipe-tag-left" data-el="wipeLabelLeft"></span>
+                <span class="si-wipe-tag si-wipe-tag-right" data-el="wipeLabelRight"></span>
+                <div class="si-wipe-divider" data-el="wipeDivider">
+                  <div class="si-wipe-knob" role="slider" tabindex="0" data-el="wipeHandle"
+                       aria-label="Slide to compare historical and modern views"
+                       aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">&#8596;</div>
+                </div>
               </div>
             </div>
             <div class="si-photo-scrim" aria-hidden="true"></div>
@@ -527,6 +557,7 @@ export class StepIntoEngine {
           </div>
           <div class="si-topbar-right">
             ${teacherGuide ? `<button type="button" class="si-ctrl-btn si-teacher-btn" data-si-action="toggle-teacher" data-el="teacherBtn" aria-expanded="false">Teachers</button>` : ''}
+            ${this._hasDiscussionPrompts ? `<button type="button" class="si-ctrl-btn si-pause-stops-btn" data-si-action="toggle-pause-stops" data-el="pauseStopsBtn" aria-pressed="false" title="Pause after each stop for Class Discussion">Pause at Stops</button>` : ''}
             <button type="button" class="si-ctrl-btn" data-si-action="toggle-map" data-el="mapBtn" aria-pressed="false">Map</button>
             <button type="button" class="si-ctrl-btn is-active" data-si-action="toggle-cc" data-el="ccBtn" aria-pressed="true">CC</button>
           </div>
@@ -536,13 +567,13 @@ export class StepIntoEngine {
         <!-- Bottom Floating Dock (Captioned subtitles + transport + conditional Era toggle + journey scrubber) -->
         <footer class="si-dock">
           ${
-            this._isKs1
-              ? `<div class="si-carpet-talk-card" data-el="carpetTalk" role="region" aria-label="Look and Talk prompt">
+            this._isKs1 || this._hasDiscussionPrompts
+              ? `<div class="si-carpet-talk-card${this._isKs1 ? '' : ' si-discussion-card'}" data-el="carpetTalk" role="region" aria-label="${this._isKs1 ? 'Look and Talk prompt' : 'Class Discussion prompt'}">
                   <div class="si-carpet-talk-text">
-                    <span class="si-carpet-talk-kicker">Look &amp; Talk</span>
+                    <span class="si-carpet-talk-kicker">${this._isKs1 ? 'Look &amp; Talk' : 'Class Discussion'}</span>
                     <p class="si-carpet-talk-prompt" data-el="carpetTalkPrompt"></p>
                   </div>
-                  <button type="button" class="si-carpet-next-btn" data-si-action="carpet-next" data-el="carpetTalkBtn">Next Stop &rsaquo;</button>
+                  <button type="button" class="si-carpet-next-btn" data-si-action="carpet-next" data-el="carpetTalkBtn">${this._isKs1 ? 'Next Stop &rsaquo;' : 'Next Site &rsaquo;'}</button>
                 </div>`
               : ''
           }
@@ -614,6 +645,16 @@ export class StepIntoEngine {
       carpetTalkBtn: this.root.querySelector('[data-el="carpetTalkBtn"]'),
       teacherBtn: this.root.querySelector('[data-el="teacherBtn"]'),
       teacherDrawer: this.root.querySelector('[data-el="teacherDrawer"]'),
+      pauseStopsBtn: this.root.querySelector('[data-el="pauseStopsBtn"]'),
+      wipeStage: this.root.querySelector('[data-el="wipeStage"]'),
+      wipeBackdrop: this.root.querySelector('[data-el="wipeBackdrop"]'),
+      wipeBox: this.root.querySelector('[data-el="wipeBox"]'),
+      wipeAfterImg: this.root.querySelector('[data-el="wipeAfterImg"]'),
+      wipeBeforeImg: this.root.querySelector('[data-el="wipeBeforeImg"]'),
+      wipeLabelLeft: this.root.querySelector('[data-el="wipeLabelLeft"]'),
+      wipeLabelRight: this.root.querySelector('[data-el="wipeLabelRight"]'),
+      wipeDivider: this.root.querySelector('[data-el="wipeDivider"]'),
+      wipeHandle: this.root.querySelector('[data-el="wipeHandle"]'),
     };
   }
 
@@ -640,6 +681,7 @@ export class StepIntoEngine {
 
     fitOne(this.root.querySelector('[data-si-fit="region"]'), this._regionAspect, isMobile ? 20 : 48, isMobile ? 185 : 168);
     fitOne(this.root.querySelector('[data-si-fit="map"]'), this._mapAspect, isMobile ? 20 : 48, isMobile ? 196 : 176);
+    if (this.state.wipeActive) this.fitWipeBox();
   }
 
   preloadStandPhotos(standIdx) {
@@ -666,6 +708,19 @@ export class StepIntoEngine {
         }
       } else if (act === 'toggle-teacher') {
         this.toggleTeacherDrawer();
+      } else if (act === 'toggle-pause-stops') {
+        this.state.pauseAtStops = !this.state.pauseAtStops;
+        if (this._els.pauseStopsBtn) {
+          this._els.pauseStopsBtn.classList.toggle('is-active', this.state.pauseAtStops);
+          this._els.pauseStopsBtn.setAttribute('aria-pressed', String(this.state.pauseAtStops));
+        }
+      } else if (act === 'toggle-wipe') {
+        if (this.state.wipeActive) {
+          this.exitWipeMode();
+          this.updateEraButtons();
+        } else {
+          this.enterWipeMode();
+        }
       } else if (act === 'carpet-next') {
         this.hideCarpetTalk();
         if (this.state.standIdx < this.stands.length - 1) {
@@ -697,6 +752,7 @@ export class StepIntoEngine {
       } else if (act === 'set-era') {
         const photoId = btn.dataset.photoId;
         if (photoId) {
+          this.exitWipeMode();
           this.state.userBrowsingMap = false;
           const stand = this.stands[this.state.standIdx];
           const targetPhoto = this.getStandPhotos(stand).find((p) => p.id === photoId);
@@ -724,6 +780,61 @@ export class StepIntoEngine {
         this.updateCaptionsAndControls();
       }
     });
+
+    // Interactive Slide wipe pointer + keyboard events
+    const wipeBox = this._els.wipeBox;
+    if (wipeBox) {
+      const updateFromClientX = (clientX) => {
+        const rect = wipeBox.getBoundingClientRect();
+        if (rect.width <= 0) return;
+        this.setWipePct(((clientX - rect.left) / rect.width) * 100);
+      };
+      wipeBox.addEventListener('pointerdown', (e) => {
+        if (!this.state.wipeActive) return;
+        this._wipeDragging = true;
+        try {
+          wipeBox.setPointerCapture(e.pointerId);
+        } catch (_) {}
+        updateFromClientX(e.clientX);
+      });
+      wipeBox.addEventListener('pointermove', (e) => {
+        if (!this._wipeDragging || !this.state.wipeActive) return;
+        updateFromClientX(e.clientX);
+      });
+      const endDrag = (e) => {
+        if (!this._wipeDragging) return;
+        this._wipeDragging = false;
+        try {
+          wipeBox.releasePointerCapture(e.pointerId);
+        } catch (_) {}
+      };
+      wipeBox.addEventListener('pointerup', endDrag);
+      wipeBox.addEventListener('pointercancel', endDrag);
+    }
+
+    const wipeHandle = this._els.wipeHandle;
+    if (wipeHandle) {
+      wipeHandle.addEventListener('keydown', (e) => {
+        if (!this.state.wipeActive) return;
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          e.stopPropagation();
+          this.setWipePct((this.state.wipePct ?? 50) - 5);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          e.stopPropagation();
+          this.setWipePct((this.state.wipePct ?? 50) + 5);
+        } else if (e.key === 'Home') {
+          e.preventDefault();
+          e.stopPropagation();
+          this.setWipePct(0);
+        } else if (e.key === 'End') {
+          e.preventDefault();
+          e.stopPropagation();
+          this.setWipePct(100);
+        }
+      });
+    }
 
     this.root.addEventListener('keydown', (e) => {
       const seg = e.target.closest('[data-si-action="scrub-jump"]');
@@ -754,7 +865,10 @@ export class StepIntoEngine {
         this.updateCaptionsAndControls();
       } else if (e.key === 'Escape') {
         e.preventDefault();
-        if (this.state.teacherDrawerOpen) {
+        if (this.state.wipeActive) {
+          this.exitWipeMode();
+          this.updateEraButtons();
+        } else if (this.state.teacherDrawerOpen) {
           this.toggleTeacherDrawer(false);
         } else if (this.state.completeVisible) {
           this.hideComplete();
@@ -780,6 +894,7 @@ export class StepIntoEngine {
     this._clearTimers();
     this.stopAudio();
     this.hideCarpetTalk();
+    this.exitWipeMode();
     this._audioEl = null;
     if (this._resizeObserver) {
       this._resizeObserver.disconnect();
@@ -804,14 +919,21 @@ export class StepIntoEngine {
   }
 
   showCarpetTalk(stand) {
-    if (!this._isKs1 || !this._els.carpetTalk || !stand?.carpetPrompt) return;
+    const promptText = this._isKs1 ? stand?.carpetPrompt : stand?.discussionPrompt;
+    if (!this._els.carpetTalk || !promptText) return;
     this.state.carpetTalkVisible = true;
     if (this._els.carpetTalkPrompt) {
-      this._els.carpetTalkPrompt.textContent = stand.carpetPrompt;
+      this._els.carpetTalkPrompt.textContent = promptText;
     }
     const isLast = this.state.standIdx >= this.stands.length - 1;
     if (this._els.carpetTalkBtn) {
-      this._els.carpetTalkBtn.innerHTML = isLast ? 'Finish Trip &#9733;' : 'Next Stop &rsaquo;';
+      this._els.carpetTalkBtn.innerHTML = isLast
+        ? this._isKs1
+          ? 'Finish Trip &#9733;'
+          : 'Finish Journey &rsaquo;'
+        : this._isKs1
+          ? 'Next Stop &rsaquo;'
+          : 'Next Site &rsaquo;';
     }
     this._els.carpetTalk.classList.add('is-visible');
   }
@@ -819,6 +941,129 @@ export class StepIntoEngine {
   hideCarpetTalk() {
     this.state.carpetTalkVisible = false;
     this._els.carpetTalk?.classList.remove('is-visible');
+  }
+
+  getAlignedWipePair(stand) {
+    if (!stand || stand.isIntro) return null;
+    const aligned = this.getStandPhotos(stand).filter((p) => {
+      if (!p.inEraSwitch || !(Number(p.alignedFadeSec) > 0)) return false;
+      if (this._isKs1) return true;
+      return p.provenanceTier !== 'comparison' && p.provenanceTier !== 'nearby';
+    });
+    if (aligned.length < 2) return null;
+    return [aligned[0], aligned[aligned.length - 1]];
+  }
+
+  fitWipeBox() {
+    const box = this._els.wipeBox;
+    const stage = this.root.querySelector('.si-stage');
+    const afterImg = this._els.wipeAfterImg;
+    if (!box || !stage) return;
+    const sw = stage.clientWidth || window.innerWidth;
+    const sh = stage.clientHeight || window.innerHeight;
+    const isMobile = sw <= 768;
+    const padX = isMobile ? 16 : 36;
+    const padY = isMobile ? 148 : 156;
+    const nw = afterImg?.naturalWidth || 0;
+    const nh = afterImg?.naturalHeight || 0;
+    const aspect = nw > 0 && nh > 0 ? nw / nh : 16 / 10;
+    const aw = Math.max(180, sw - padX);
+    const ah = Math.max(120, sh - padY);
+    let w = aw;
+    let h = w / aspect;
+    if (h > ah) {
+      h = ah;
+      w = h * aspect;
+    }
+    box.style.width = `${Math.floor(w)}px`;
+    box.style.height = `${Math.floor(h)}px`;
+  }
+
+  setWipePct(pct) {
+    const clamped = Math.max(0, Math.min(100, Number(pct) || 0));
+    this.state.wipePct = clamped;
+    if (this._els.wipeBeforeImg) {
+      this._els.wipeBeforeImg.style.clipPath = `inset(0 ${(100 - clamped).toFixed(2)}% 0 0)`;
+    }
+    if (this._els.wipeDivider) {
+      this._els.wipeDivider.style.left = `${clamped.toFixed(2)}%`;
+    }
+    if (this._els.wipeHandle) {
+      this._els.wipeHandle.setAttribute('aria-valuenow', String(Math.round(clamped)));
+    }
+  }
+
+  enterWipeMode() {
+    const stand = this.stands[this.state.standIdx];
+    const pair = this.getAlignedWipePair(stand);
+    if (!pair || !this._els.wipeStage) return;
+    const [before, after] = pair;
+
+    if (this.state.playing || this.state.paused) {
+      this.stopAudio();
+      this.state.playing = false;
+      this.state.paused = false;
+    }
+    this.hideCarpetTalk();
+    this.state.userBrowsingMap = false;
+    this.state.wipeActive = true;
+    this.state.wipePair = pair;
+    this.root.classList.add('is-wiping');
+
+    if (this._els.wipeBackdrop) this._els.wipeBackdrop.src = after.src;
+    if (this._els.wipeAfterImg) {
+      this._els.wipeAfterImg.alt = after.alt || after.label || '';
+      this._els.wipeAfterImg.src = after.src;
+    }
+    if (this._els.wipeBeforeImg) {
+      this._els.wipeBeforeImg.alt = before.alt || before.label || '';
+      this._els.wipeBeforeImg.src = before.src;
+    }
+    if (this._els.wipeLabelLeft) {
+      this._els.wipeLabelLeft.textContent = before.eraLabel || before.label || 'Then';
+    }
+    if (this._els.wipeLabelRight) {
+      this._els.wipeLabelRight.textContent = after.eraLabel || after.label || 'Today';
+    }
+
+    const credits = [before.credit, after.credit].filter(Boolean);
+    const uniqueCredits = [...new Set(credits)];
+    if (this._els.credit) {
+      this._els.credit.textContent = uniqueCredits.join(' / ');
+    }
+    this.updatePhotoLocationPill(null);
+
+    this.setActiveLayer('photo');
+    this._els.wipeStage.classList.add('is-active');
+    this._els.wipeStage.setAttribute('aria-hidden', 'false');
+    this._els.radarStamp?.classList.remove('is-visible');
+    this._els.credit?.classList.toggle('is-visible', Boolean(uniqueCredits.length));
+
+    this.setWipePct(50);
+    this.fitWipeBox();
+    const onLoad = () => {
+      if (this.state.wipeActive) this.fitWipeBox();
+    };
+    if (this._els.wipeAfterImg && !this._els.wipeAfterImg.complete) {
+      this._els.wipeAfterImg.addEventListener('load', onLoad, { once: true });
+    }
+    this.updateCaptionsAndControls();
+  }
+
+  exitWipeMode() {
+    if (!this.state.wipeActive && !this._els.wipeStage?.classList.contains('is-active')) return;
+    this.state.wipeActive = false;
+    this.state.wipePair = null;
+    this._wipeDragging = false;
+    this.root.classList.remove('is-wiping');
+    this._els.wipeStage?.classList.remove('is-active');
+    this._els.wipeStage?.setAttribute('aria-hidden', 'true');
+    const stand = this.stands[this.state.standIdx];
+    const activePhoto = this.getStandPhotos(stand).find((p) => p.id === this.state.activePhotoId);
+    if (activePhoto) {
+      if (this._els.credit) this._els.credit.textContent = activePhoto.credit || '';
+      this.updatePhotoLocationPill(activePhoto);
+    }
   }
 
   setActiveLayer(viewName) {
@@ -830,7 +1075,11 @@ export class StepIntoEngine {
     this._els.elevLayer?.classList.toggle('is-active', viewName === 'elevation');
 
     const curBeat = this.stands[this.state.standIdx]?.audio?.beats?.[this.state.beatIdx];
-    const showRadar = !this._isKs1 && (viewName === 'photo' || viewName === 'elevation') && !curBeat?.hideRadar;
+    const showRadar =
+      !this._isKs1 &&
+      !this.state.wipeActive &&
+      (viewName === 'photo' || viewName === 'elevation') &&
+      !curBeat?.hideRadar;
     this._els.radarStamp?.classList.toggle('is-visible', showRadar);
     this._els.credit?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.credit.textContent));
     this._els.photoLocationPill?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.photoLocationPill.innerHTML));
@@ -925,8 +1174,18 @@ export class StepIntoEngine {
 
     if (this._els.mapCanvas) {
       this._els.mapCanvas.classList.toggle('is-modern-mode', isModern);
-      this._els.mapCanvas.classList.toggle('is-pins-hidden', Boolean(hidePins));
+      let activeOverlayHidePins = false;
+      this._els.mapCanvas.querySelectorAll('[data-map-layer]').forEach((layerEl) => {
+        const isMatch = layerEl.dataset.mapLayer === mapStyle;
+        layerEl.classList.toggle('is-active', isMatch);
+        if (isMatch && layerEl.dataset.hidePins === 'true') activeOverlayHidePins = true;
+      });
+      const effectiveHidePins = Boolean(hidePins || activeOverlayHidePins);
+      this._els.mapCanvas.classList.toggle('is-pins-hidden', effectiveHidePins);
+      this._effectiveHidePins = effectiveHidePins;
     }
+
+    const effectiveHidePins = Boolean(this._effectiveHidePins ?? hidePins);
 
     // Update marker states
     this.root.querySelectorAll('.si-map-pin').forEach((pin) => {
@@ -936,7 +1195,7 @@ export class StepIntoEngine {
     });
 
     if (this._els.mapPulse) {
-      const hidePulse = Boolean(isIntroStand || hidePins || isModern);
+      const hidePulse = Boolean(isIntroStand || effectiveHidePins || isModern);
       this._els.mapPulse.classList.toggle('is-hidden', hidePulse);
       this._els.mapPulse.style.left = `${ax}%`;
       this._els.mapPulse.style.top = `${ay}%`;
@@ -944,7 +1203,7 @@ export class StepIntoEngine {
 
     // Compass cone at active stop (suppressed in KS1 calm map mode)
     const bearing = isIntroStand || this._isKs1 ? null : stand?.orientation?.compassBearingDeg;
-    const hasBearing = !isModern && !hidePins && bearing !== null && bearing !== undefined && Number.isFinite(Number(bearing));
+    const hasBearing = !isModern && !effectiveHidePins && bearing !== null && bearing !== undefined && Number.isFinite(Number(bearing));
     if (this._els.sightlineCone) {
       if (hasBearing) {
         this._els.sightlineCone.setAttribute('points', conePointsSvg(ax, ay, bearing, this._mapAspect, 16, 0.34));
@@ -1219,19 +1478,29 @@ export class StepIntoEngine {
       return;
     }
     wrap.classList.remove('is-hidden');
-    const key = `${stand.id}:${eraPhotos.map((p) => p.id).join(',')}`;
+    const wipePair = this.getAlignedWipePair(stand);
+    const key = `${stand.id}:${eraPhotos.map((p) => p.id).join(',')}:${wipePair ? 'wipe' : 'no'}`;
     if (this._lastEraKey !== key) {
       this._lastEraKey = key;
-      wrap.innerHTML = eraPhotos
+      const eraHtml = eraPhotos
         .map(
           (p) =>
             `<button type="button" class="si-era-seg" data-si-action="set-era" data-photo-id="${esc(p.id)}">${esc(p.eraLabel || p.label)}</button>`,
         )
         .join('');
+      const wipeHtml = wipePair
+        ? `<span class="si-era-divider" aria-hidden="true"></span><button type="button" class="si-era-seg si-wipe-btn" data-si-action="toggle-wipe" aria-pressed="false">&#8644; Slide</button>`
+        : '';
+      wrap.innerHTML = eraHtml + wipeHtml;
     }
-    wrap.querySelectorAll('.si-era-seg').forEach((btn) => {
-      btn.classList.toggle('is-active', btn.dataset.photoId === this.state.activePhotoId);
+    wrap.querySelectorAll('.si-era-seg:not(.si-wipe-btn)').forEach((btn) => {
+      btn.classList.toggle('is-active', !this.state.wipeActive && btn.dataset.photoId === this.state.activePhotoId);
     });
+    const wipeBtn = wrap.querySelector('.si-wipe-btn');
+    if (wipeBtn) {
+      wipeBtn.classList.toggle('is-active', Boolean(this.state.wipeActive));
+      wipeBtn.setAttribute('aria-pressed', String(Boolean(this.state.wipeActive)));
+    }
   }
 
   updateCaptionsAndControls() {
@@ -1250,16 +1519,22 @@ export class StepIntoEngine {
 
     this._els.radarStamp?.classList.toggle(
       'is-visible',
-      !this._isKs1 && (this.state.activeView === 'photo' || this.state.activeView === 'elevation') && !beat?.hideRadar,
+      !this._isKs1 &&
+        !this.state.wipeActive &&
+        (this.state.activeView === 'photo' || this.state.activeView === 'elevation') &&
+        !beat?.hideRadar,
     );
 
     if (this._els.captions) {
       const text = beat?.caption || beat?.text || '';
+      const speakerBadge = beat?.speakerBadge
+        ? `<span class="si-speaker-badge">${esc(beat.speakerBadge)}</span>`
+        : '';
       if (this._isKs1) {
-        this._els.captions.innerHTML = esc(text).replace(
-          /\*\*([^*]+)\*\*/g,
-          '<strong class="si-ks1-star">$1</strong>',
-        );
+        const formatted = esc(text).replace(/\*\*([^*]+)\*\*/g, '<strong class="si-ks1-star">$1</strong>');
+        this._els.captions.innerHTML = speakerBadge + formatted;
+      } else if (speakerBadge) {
+        this._els.captions.innerHTML = speakerBadge + esc(text);
       } else {
         this._els.captions.textContent = text;
       }
@@ -1279,8 +1554,14 @@ export class StepIntoEngine {
           : '&#9654; Play';
     }
 
-    const isFirstGlobal = this.state.standIdx === 0 && this.state.beatIdx <= 0;
-    const isLastGlobal = this.state.standIdx === this.stands.length - 1 && this.state.beatIdx >= Math.max(0, beats.length - 1);
+    const curCues = this.getBeatCues(stand, beat);
+    const canPrevCue = !this.state.playing && curCues.length > 1 && (this.state.cueIdx || 0) > 0;
+    const canNextCue = !this.state.playing && curCues.length > 1 && (this.state.cueIdx || 0) < curCues.length - 1;
+    const isFirstGlobal = this.state.standIdx === 0 && this.state.beatIdx <= 0 && !canPrevCue;
+    const isLastGlobal =
+      this.state.standIdx === this.stands.length - 1 &&
+      this.state.beatIdx >= Math.max(0, beats.length - 1) &&
+      !canNextCue;
     if (this._els.prevBtn) this._els.prevBtn.disabled = isFirstGlobal;
     if (this._els.nextBtn) this._els.nextBtn.disabled = isLastGlobal;
 
@@ -1340,6 +1621,7 @@ export class StepIntoEngine {
     this._clearTimers();
     this.stopAudio();
     this.hideCarpetTalk();
+    this.exitWipeMode();
 
     if (safeIdx !== this.state.standIdx) {
       this.state.prevStandIdx = this.state.standIdx;
@@ -1409,6 +1691,7 @@ export class StepIntoEngine {
     this._clearTimers();
     this.stopAudio();
     this.hideCarpetTalk();
+    this.exitWipeMode();
     this.state.beatIdx = safeBeat;
     this.state.cueIdx = 0;
     this.state.beatProgressPct = 0;
@@ -1430,6 +1713,7 @@ export class StepIntoEngine {
   }
 
   toggleMapExplore() {
+    this.exitWipeMode();
     const stand = this.stands[this.state.standIdx];
     if (this.state.activeView === 'map') {
       this.state.userBrowsingMap = false;
@@ -1486,6 +1770,7 @@ export class StepIntoEngine {
   togglePlay() {
     this.hideComplete();
     this.hideCarpetTalk();
+    this.exitWipeMode();
     if (this.state.playing) {
       this.state.playing = false;
       this.state.paused = Boolean(this._audio);
@@ -1613,6 +1898,14 @@ export class StepIntoEngine {
       this.showCarpetTalk(stand);
       return;
     }
+    if (!this._isKs1 && this.state.pauseAtStops && !stand?.isIntro && stand?.discussionPrompt) {
+      this.state.playing = false;
+      this.state.paused = false;
+      this.state.beatProgressPct = 100;
+      this.updateCaptionsAndControls();
+      this.showCarpetTalk(stand);
+      return;
+    }
     if (this.state.standIdx < this.stands.length - 1) {
       this.enterStand(this.state.standIdx + 1, { beatIdx: 0, fromUserJump: false, autoPlay: true });
       return;
@@ -1637,6 +1930,7 @@ export class StepIntoEngine {
   stepBeat(delta) {
     this.hideComplete();
     this.hideCarpetTalk();
+    this.exitWipeMode();
     const wasPlaying = this.state.playing;
     const stand = this.stands[this.state.standIdx];
     const beats = stand?.audio?.beats || [];

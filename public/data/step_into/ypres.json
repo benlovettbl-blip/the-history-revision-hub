@@ -167,6 +167,7 @@
       "order": 1,
       "shortTitle": "Cloth Hall",
       "title": "The Cloth Hall (Grote Markt)",
+      "discussionPrompt": "Winston Churchill wanted Ypres left as a ruin. Why did Belgian families spend forty years rebuilding the Cloth Hall stone for stone?",
       "tone": "standard",
       "orientation": {
         "locatorX": 37.27,
@@ -302,6 +303,7 @@
       "order": 2,
       "shortTitle": "Ramparts",
       "title": "The Ramparts, Lille Gate & Salient Ridges",
+      "discussionPrompt": "The ridges around Ypres are barely 33 metres higher than the town. Why did such a small height difference matter so much in 1914–1918?",
       "tone": "standard",
       "orientation": {
         "locatorX": 39.1,
@@ -430,6 +432,7 @@
       "order": 3,
       "shortTitle": "Essex Farm",
       "title": "Essex Farm Dressing Station (Yser Canal)",
+      "discussionPrompt": "Why did British medics bury Essex Farm's dressing station inside a canal bank — and what could go wrong along the evacuation chain west?",
       "tone": "standard",
       "orientation": {
         "locatorX": 34.27,
@@ -546,6 +549,7 @@
       "order": 4,
       "shortTitle": "Passchendaele",
       "title": "Passchendaele Floor (1917 & Today)",
+      "discussionPrompt": "How did shellfire and Flanders's clay soil work together to slow down both soldiers and stretcher-bearers in 1917?",
       "tone": "standard",
       "orientation": {
         "locatorX": 52.34,
@@ -674,6 +678,7 @@
       "order": 5,
       "shortTitle": "Tyne Cot",
       "title": "Tyne Cot Cemetery (Passchendaele Ridge)",
+      "discussionPrompt": "Compare Tyne Cot's individual white headstones with Langemark's dark collective grave. What different stories about grief do they tell?",
       "tone": "solemn",
       "orientation": {
         "locatorX": 63.83,
@@ -818,6 +823,7 @@
       "order": 6,
       "shortTitle": "Menin Gate",
       "title": "The Menin Gate — Full Circle Back in Ypres",
+      "discussionPrompt": "Looking back across all six stops, how did a twelve-kilometre battlefield become an international City of Peace?",
       "tone": "solemn",
       "orientation": {
         "locatorX": 38.53,

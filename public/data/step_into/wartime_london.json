@@ -218,6 +218,7 @@
       "order": 1,
       "shortTitle": "Liverpool St",
       "title": "Liverpool Street Station (1938–1939 & Today)",
+      "discussionPrompt": "Two different groups of children stood on Liverpool Street's platforms in 1938–39. What did British evacuees and Kindertransport arrivals have in common?",
       "tone": "standard",
       "orientation": {
         "locatorX": 56.56,
@@ -355,6 +356,7 @@
       "order": 2,
       "shortTitle": "Tower Bridge",
       "title": "Tower Bridge & The East End Docks",
+      "discussionPrompt": "Slide between 1940 and Today. Why did the curving River Thames make the East End docks so hard to hide during the blackout?",
       "tone": "standard",
       "orientation": {
         "locatorX": 59.11,
@@ -503,6 +505,7 @@
       "order": 3,
       "shortTitle": "Swiss Cottage",
       "title": "Swiss Cottage Underground Station",
+      "discussionPrompt": "Why did over 170,000 Londoners sleep on deep Tube platforms — and what would have been hardest about spending the night there?",
       "tone": "standard",
       "orientation": {
         "locatorX": 22.58,
@@ -656,6 +659,7 @@
       "order": 4,
       "shortTitle": "St Paul's",
       "title": "St Paul's Cathedral (Dec 1940 & Today)",
+      "discussionPrompt": "Why did volunteers risk their lives on St Paul's roof with sand buckets when nearby streets were already burning?",
       "tone": "standard",
       "orientation": {
         "locatorX": 50.59,
@@ -802,6 +806,7 @@
       "order": 5,
       "shortTitle": "Kensington",
       "title": "Kensington Gardens Victory Allotments",
+      "discussionPrompt": "Slide between 1942 and Today. Why did the government dig up royal park lawns to grow cabbages instead of keeping flowerbeds?",
       "tone": "standard",
       "orientation": {
         "locatorX": 21.21,
@@ -951,6 +956,7 @@
       "order": 6,
       "shortTitle": "Whitehall",
       "title": "Whitehall & The Cenotaph (VE Day, 1945)",
+      "discussionPrompt": "Looking back across all six London stops, which place best shows how ordinary families, volunteers, and children held on?",
       "tone": "solemn",
       "orientation": {
         "locatorX": 40.26,

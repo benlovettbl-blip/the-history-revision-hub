@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "clips": {
+    "s00_b1": {
+      "hash": "b2dcc72f85c7e6e0",
+      "bytes": 41804,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:35.952Z"
+    },
+    "s00_b2": {
+      "hash": "9a76ea18b962dd02",
+      "bytes": 64748,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:36.172Z"
+    },
+    "s01_b1": {
+      "hash": "3ebcfa3b28c25d8b",
+      "bytes": 74636,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:36.436Z"
+    },
+    "s01_b2": {
+      "hash": "efe55e43a87e6c94",
+      "bytes": 65420,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:36.714Z"
+    },
+    "s02_b1": {
+      "hash": "5f8b557c7e647ea9",
+      "bytes": 93644,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:36.931Z"
+    },
+    "s02_b2": {
+      "hash": "2e5a055e68d33c7e",
+      "bytes": 46796,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:37.105Z"
+    },
+    "s03_b1": {
+      "hash": "8699b5ddc0b74945",
+      "bytes": 83084,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:37.350Z"
+    },
+    "s03_b2": {
+      "hash": "8fb19e0693792bba",
+      "bytes": 56108,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:37.531Z"
+    },
+    "s04_b1": {
+      "hash": "6aa88ec0c45dc064",
+      "bytes": 68492,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:37.744Z"
+    },
+    "s04_b2": {
+      "hash": "8546e28c799db2eb",
+      "bytes": 51116,
+      "voiceKey": "ks1_london_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-20T11:28:37.910Z"
+    }
+  }
+}
