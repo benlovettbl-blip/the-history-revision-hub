@@ -1996,8 +1996,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
               ${topMediaHTML}
               <div style="padding: 11px 13px 13px 13px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 6px;">
                 <div>
-                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; gap: 6px;">
-                    <span style="font-size: 0.68rem; font-weight: 700; color: ${p.border || '#2563eb'}; text-transform: uppercase; letter-spacing: 0.04em;">
+                  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 5px; gap: 4px 6px;">
+                    <span style="font-size: 0.68rem; font-weight: 700; color: ${p.border || '#2563eb'}; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; flex-shrink: 0;">
                       ${shortCode}
                     </span>
                     <span style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; justify-content: flex-end;">
@@ -2073,8 +2073,8 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
             ${topMediaHTML}
             <div style="padding: 11px 13px 13px 13px; display: flex; flex-direction: column; flex: 1; justify-content: space-between; gap: 6px;">
               <div>
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; gap: 6px;">
-                  <span style="font-size: 0.68rem; font-weight: 700; color: #2563eb; text-transform: uppercase; letter-spacing: 0.04em;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; margin-bottom: 5px; gap: 4px 6px;">
+                  <span style="font-size: 0.68rem; font-weight: 700; color: #2563eb; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; flex-shrink: 0;">
                     ${cardBadge}
                   </span>
                   <span style="display: inline-flex; align-items: center; gap: 5px; flex-wrap: wrap; justify-content: flex-end;">
