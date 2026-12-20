@@ -1798,6 +1798,9 @@ window.formatBold = function (text) {
     .replace(/<br><h/g, '<h')
     .replace(/<\/h4><br>/g, '</h4>')
     .replace(/<\/h3><br>/g, '</h3>');
+  parsed = parsed
+    .replace(/<\/p>(?:\s*<br\s*\/?>)+/gi, '</p>')
+    .replace(/(?:<br\s*\/?>\s*)+(<p(?:\s|>))/gi, '$1');
 
   return parsed;
 };

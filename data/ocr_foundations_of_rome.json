@@ -3290,9 +3290,9 @@
         },
         {
           "act": 4,
-          "title": "Ancus Marcius: Oak-Board Laws, Fetial Rites and the Aventine Plebs",
+          "title": "Ancus Marcius, Fetial Rites & Aventine Latins",
           "heading": "Ancus Marcius: Oak-Board Laws, Fetial Rites and the Aventine Plebs",
-          "theme_heading": "Ancus Marcius: Oak-Board Laws, Fetial Rites and the Aventine Plebs",
+          "theme_heading": "Ancus Marcius, Fetial Rites & Aventine Latins",
           "act_title": "Beat 4: Ancus Marcius: Oak-Board Laws, Fetial Rites and the Aventine Plebs — How did Rome's fourth king blend Numa's piety with Tullus' warfare?",
           "concept_widget": {
             "discussion_prompt": "Why was it useful for Ancus Marcius to bind Roman conquest to strict fetial religious rules?",
@@ -3388,7 +3388,7 @@
         },
         {
           "stage": 4,
-          "title": "Ancus' Fetial Rites and Aventine Latins",
+          "title": "Ancus Marcius, Fetial Rites & Aventine Latins",
           "date": "Trad. 642–616 BC",
           "question": "How did Ancus Marcius combine sacred law with Latin conquest?",
           "questionHeading": "How did Ancus Marcius combine sacred law with Latin conquest?",
@@ -3441,7 +3441,7 @@
           },
           {
             "stage": 4,
-            "title": "Ancus' Fetial Rites and Aventine Latins",
+            "title": "Ancus Marcius, Fetial Rites & Aventine Latins",
             "date": "Trad. 642–616 BC",
             "question": "How did Ancus Marcius combine sacred law with Latin conquest?",
             "answer": "He published Numa's rites on oak boards, instituted 33-day fetial 'just war' ceremonies, stormed Politorium, and resettled conquered Latins on the Aventine Hill.",
@@ -7483,9 +7483,9 @@
         },
         {
           "act": 5,
-          "title": "Testing the Etruscan Era: Greek Tyrant Tropes Versus Stones and Gold",
+          "title": "Greek Tyrant Tropes vs Stones & Inscriptions",
           "heading": "Testing the Etruscan Era: Greek Tyrant Tropes Versus Stones and Gold",
-          "theme_heading": "Testing the Etruscan Era: Greek Tyrant Tropes Versus Stones and Gold",
+          "theme_heading": "Greek Tyrant Tropes vs Stones & Inscriptions",
           "act_title": "Beat 5: Testing the Etruscan Era: Greek Tyrant Tropes Versus Stones and Gold — How do literary distortions compare with sixth-century archaeology and inscriptions?",
           "image": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg",
           "image_alt": "Massive sixth-century BC squared tufa podium wall of the Temple of Jupiter Optimus Maximus in the Capitoline Museums",
@@ -7548,7 +7548,7 @@
         },
         {
           "stage": 5,
-          "title": "Greek Tropes vs Stones and Inscriptions",
+          "title": "Greek Tyrant Tropes vs Stones & Inscriptions",
           "date": "c. 570–500 BC",
           "question": "How do archaeological and epigraphic finds test literary accounts of KT2?",
           "questionHeading": "How do archaeological and epigraphic finds test literary accounts of KT2?",
@@ -7599,7 +7599,7 @@
           },
           {
             "stage": 5,
-            "title": "Greek Tropes vs Stones and Inscriptions",
+            "title": "Greek Tyrant Tropes vs Stones & Inscriptions",
             "date": "c. 570–500 BC",
             "question": "How do archaeological and epigraphic finds test literary accounts of KT2?",
             "answer": "Literary narratives borrow Greek tyrant folklore, yet the 62m × 53m Capitoline podium, Sant'Omobono, Lapis Niger (RECEI), Gabii shield, and Pyrgi Gold Tablets prove monumental royal Rome.",
@@ -11567,9 +11567,9 @@
         },
         {
           "act": 4,
-          "title": "Literary Evidence Problems: Late Annalists and Gracchan Echoes",
+          "title": "Late Annalists, Family Bias & Gracchi",
           "heading": "Literary Evidence Problems: Late Annalists and Gracchan Echoes",
-          "theme_heading": "Literary Evidence Problems: Late Annalists and Gracchan Echoes",
+          "theme_heading": "Late Annalists, Family Bias & Gracchi",
           "act_title": "Facet 4: Literary Sources — Why do historians treat Livy and Dionysius with critical caution?",
           "concept_widget": {
             "discussion_prompt": "Which distortion weakens Livy most: burned early records, family funeral speeches, or Gracchan-era echoes?",
@@ -11614,9 +11614,9 @@
         },
         {
           "act": 5,
-          "title": "Hard Anchors: Fasti, Forum Temples, and the Lapis Satricanus",
+          "title": "Fasti, Forum Temples & Lapis Satricanus",
           "heading": "Hard Anchors: Fasti, Forum Temples, and the Lapis Satricanus",
-          "theme_heading": "Hard Anchors: Fasti, Forum Temples, and the Lapis Satricanus",
+          "theme_heading": "Fasti, Forum Temples & Lapis Satricanus",
           "act_title": "Facet 5: Archaeological & Epigraphic Proof — What contemporary evidence anchors 509–494 BC in reality?",
           "image": "/images/ocr_ancient/rome_temple_saturn.jpg",
           "image_alt": "Standing granite columns and masonry podium of the Temple of Saturn in the Roman Forum",
@@ -11666,7 +11666,7 @@
         },
         {
           "stage": 4,
-          "title": "Late Annalists, Family Bias, and Gracchi",
+          "title": "Late Annalists, Family Bias & Gracchi",
           "date": "c. 200–25 BC",
           "question": "Why must historians treat Livy and Dionysius’ accounts of 509–494 BC cautiously?",
           "questionHeading": "Why must historians treat Livy and Dionysius’ accounts of 509–494 BC cautiously?",
@@ -11677,7 +11677,7 @@
         },
         {
           "stage": 5,
-          "title": "Fasti, Forum Temples, and Lapis Satricanus",
+          "title": "Fasti, Forum Temples & Lapis Satricanus",
           "date": "c. 500–484 BC",
           "question": "What contemporary stone evidence anchors the early Republic in real history?",
           "questionHeading": "What contemporary stone evidence anchors the early Republic in real history?",
@@ -11719,7 +11719,7 @@
           },
           {
             "stage": 4,
-            "title": "Late Annalists, Family Bias, and Gracchi",
+            "title": "Late Annalists, Family Bias & Gracchi",
             "date": "c. 200–25 BC",
             "question": "Why must historians treat Livy and Dionysius’ accounts of 509–494 BC cautiously?",
             "answer": "Late annalists wrote centuries after 509 BC, colouring lost records with Valerian/Claudian family pride and Gracchan politics.",
@@ -11728,7 +11728,7 @@
           },
           {
             "stage": 5,
-            "title": "Fasti, Forum Temples, and Lapis Satricanus",
+            "title": "Fasti, Forum Temples & Lapis Satricanus",
             "date": "c. 500–484 BC",
             "question": "What contemporary stone evidence anchors the early Republic in real history?",
             "answer": "Early Fasti names, Saturn/Ceres temple foundations, pottery decline, and the Lapis Satricanus naming Poplios Valesios prove real change.",
@@ -14298,9 +14298,9 @@
         },
         {
           "act": 4,
-          "title": "The Appius Claudius Family: Generational Hardliners vs Moderates",
+          "title": "Appius Claudius vs Moderates",
           "heading": "The Appius Claudius Family: Generational Hardliners vs Moderates",
-          "theme_heading": "The Appius Claudius Family: Generational Hardliners vs Moderates",
+          "theme_heading": "Appius Claudius vs Moderates",
           "act_title": "Beat 4: Claudian Arrogance — How did the Appius Claudius family polarise Roman politics?",
           "concept_widget": {
             "discussion_prompt": "Did Claudian stubbornness damage patrician power more than moderate compromise like Quinctius’?",
@@ -14392,7 +14392,7 @@
         },
         {
           "stage": 4,
-          "title": "Appius Claudius vs Laetorius and Quinctius",
+          "title": "Appius Claudius vs Moderates",
           "date": "471 BC",
           "question": "How did Consul Appius Claudius clash with Laetorius, and who prevented bloodshed?",
           "questionHeading": "How did Consul Appius Claudius clash with Laetorius, and who prevented bloodshed?",
@@ -14445,7 +14445,7 @@
           },
           {
             "stage": 4,
-            "title": "Appius Claudius vs Laetorius and Quinctius",
+            "title": "Appius Claudius vs Moderates",
             "date": "471 BC",
             "question": "How did Consul Appius Claudius clash with Laetorius, and who prevented bloodshed?",
             "answer": "Appius tried to arrest Tribune Laetorius until moderate co-consul Titus Quinctius calmed the Senate and passed the law.",
@@ -15683,9 +15683,9 @@
         },
         {
           "act": 5,
-          "title": "Separating Myth From Reality: Twelve Tables vs Literary Mirrors",
+          "title": "Twelve Tables Fragments vs Literary Mirrors",
           "heading": "Separating Myth From Reality: Twelve Tables vs Literary Mirrors",
-          "theme_heading": "Separating Myth From Reality: Twelve Tables vs Literary Mirrors",
+          "theme_heading": "Twelve Tables Fragments vs Literary Mirrors",
           "act_title": "Beat 5: Evaluating the Evidence — What is authentic fifth-century law and what is Augustan drama?",
           "concept_widget": {
             "discussion_prompt": "Why can historians still trust the Twelve Tables’ core even when Livy’s 449 BC stories mirror 509 BC?",

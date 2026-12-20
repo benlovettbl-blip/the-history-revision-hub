@@ -433,9 +433,9 @@
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Pella 356 BC: Philip II’s Macedon and Molossian Princess Olympias",
+          "title": "Polygamous Court Politics at Pella",
           "heading": "Pella 356 BC: Philip II’s Macedon and Molossian Princess Olympias",
-          "theme_heading": "Pella 356 BC: Philip II’s Macedon and Molossian Princess Olympias",
+          "theme_heading": "Polygamous Court Politics at Pella",
           "act_title": "Beat 1: Pella 356 BC — Why did Philip II marry Olympias, and what made Macedonian court politics volatile?",
           "image": "/images/ocr_ancient/alexander_philip_ii_vergina.jpg",
           "image_alt": "Roman marble portrait head of King Philip II of Macedon in the Ny Carlsberg Glyptotek",
@@ -542,9 +542,9 @@
         },
         {
           "act": 5,
-          "title": "Aegae 336 BC: Philip II’s Assassination and Alexander’s Accession",
+          "title": "Assassination at Aegae & Accession",
           "heading": "Aegae 336 BC: Philip II’s Assassination and Alexander’s Accession",
-          "theme_heading": "Aegae 336 BC: Philip II’s Assassination and Alexander’s Accession",
+          "theme_heading": "Assassination at Aegae & Accession",
           "act_title": "Beat 5: Aegae 336 BC — How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
           "concept_widget": {
             "discussion_prompt": "Did Antipater’s swift support or eliminating Attalus matter more in securing Alexander’s crown?",
@@ -634,7 +634,7 @@
         },
         {
           "stage": 5,
-          "title": "Assassination at Aegae and Accession",
+          "title": "Assassination at Aegae & Accession",
           "date": "336 BC",
           "dates": "336 BC",
           "question": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
@@ -686,7 +686,7 @@
           },
           {
             "stage": 5,
-            "title": "Assassination at Aegae and Accession",
+            "title": "Assassination at Aegae & Accession",
             "date": "336 BC",
             "question": "How did Philip II’s murder at Aegae bring Alexander to the throne in 336 BC?",
             "answer": "After Pausanias assassinated Philip II at Aegae in October 336 BC, Antipater rallied the Macedonian army to proclaim twenty-year-old Alexander king before eliminating rivals such as Attalus.",
@@ -3281,9 +3281,9 @@
         {
           "act": 4,
           "beat_badge": "Theme 4",
-          "title": "The Use of the Cavalry: Companion Wedge and Thessalian Shield",
+          "title": "Companion Wedge & Thessalian Cavalry",
           "heading": "The Use of the Cavalry: Companion Wedge and Thessalian Shield",
-          "theme_heading": "The Use of the Cavalry: Companion Wedge and Thessalian Shield",
+          "theme_heading": "Companion Wedge & Thessalian Cavalry",
           "act_title": "Theme 4: The Cavalry — How did Companion and Thessalian horsemen deliver the decisive hammer blow?",
           "image": "/images/ocr_ancient/alex_boeotian_helmet.jpg",
           "image_alt": "Fourth-century BC bronze Macedonian Boeotian cavalry helmet with wide flared brim and open face",
@@ -3388,7 +3388,7 @@
         },
         {
           "stage": 4,
-          "title": "Companion Wedge and Thessalian Cavalry",
+          "title": "Companion Wedge & Thessalian Cavalry",
           "date": "Cavalry Hammer",
           "dates": "Cavalry Hammer",
           "theme": "Cavalry Hammer",
@@ -3448,7 +3448,7 @@
           },
           {
             "stage": 4,
-            "title": "Companion Wedge and Thessalian Cavalry",
+            "title": "Companion Wedge & Thessalian Cavalry",
             "date": "Cavalry Hammer",
             "theme": "Cavalry Hammer",
             "question": "How did the Companion and Thessalian cavalry combine in pitched battle?",
@@ -7385,9 +7385,9 @@
         },
         {
           "act": 5,
-          "title": "The Burning of Persepolis: Cold Policy or Thais’ Drunken Torch?",
+          "title": "Policy vs Thais in Burning Persepolis",
           "heading": "The Burning of Persepolis: Cold Policy or Thais’ Drunken Torch?",
-          "theme_heading": "The Burning of Persepolis: Cold Policy or Thais’ Drunken Torch?",
+          "theme_heading": "Policy vs Thais in Burning Persepolis",
           "act_title": "Beat 5: Torches in Xerxes’ Hall — Was the burning of Persepolis sober pan-Hellenic policy or drunken revelry?",
           "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
           "image_alt": "Carved limestone relief of tribute-bearers leading a camel on the Apadana staircase at Persepolis",
@@ -10071,9 +10071,9 @@
         {
           "act": 3,
           "beat_badge": "Theme 3",
-          "title": "Proskynesis: Respectful Persian Bow or Blasphemous Worship?",
+          "title": "Cultural Clash Over Proskynesis",
           "heading": "Proskynesis: Respectful Persian Bow or Blasphemous Worship?",
-          "theme_heading": "Proskynesis: Respectful Persian Bow or Blasphemous Worship?",
+          "theme_heading": "Cultural Clash Over Proskynesis",
           "act_title": "Theme 3: The Meaning Clash — Why did one court gesture mean polite respect to Persians yet hubris to Greeks?",
           "image": "/images/ocr_ancient/persia_darius_cylinder_seal_bm.jpg",
           "image_alt": "Impression of the royal Achaemenid cylinder seal of Darius in the British Museum showing the king beneath the winged disc",
@@ -11447,9 +11447,9 @@
         },
         {
           "act": 3,
-          "title": "Final Campaign in the Indus Valley: Porus and the Elephant Coin (May 326 BC)",
+          "title": "Porus’ Elephants & Ptolemy’s Coin",
           "heading": "Final Campaign in the Indus Valley: Porus and the Elephant Coin (May 326 BC)",
-          "theme_heading": "Final Campaign in the Indus Valley: Porus and the Elephant Coin (May 326 BC)",
+          "theme_heading": "Porus’ Elephants & Ptolemy’s Coin",
           "act_title": "Beat 3: Hydaspes & Elephants — How did Alexander defeat King Porus’ war elephants, and how did Ptolemy commemorate it?",
           "image": "/images/ocr_ancient/alex_porus_medallion.jpg",
           "image_alt": "Contemporary fourth-century BC silver decadrachm medallion showing horseman Alexander charging King Porus mounted on an Indian war elephant",
@@ -11579,7 +11579,7 @@
         },
         {
           "stage": 3,
-          "title": "Porus’ Elephants and Ptolemy’s Coin",
+          "title": "Porus’ Elephants & Ptolemy’s Coin",
           "date": "May 326 BC",
           "question": "How did Alexander defeat King Porus, and how did Ptolemy’s coin show it?",
           "questionHeading": "How did Alexander defeat King Porus, and how did Ptolemy’s coin show it?",
@@ -11634,7 +11634,7 @@
           },
           {
             "stage": 3,
-            "title": "Porus’ Elephants and Ptolemy’s Coin",
+            "title": "Porus’ Elephants & Ptolemy’s Coin",
             "date": "May 326 BC",
             "question": "How did Alexander defeat King Porus, and how did Ptolemy’s coin show it?",
             "answer": "Outflanking Porus across the stormy Hydaspes defeated 200 war elephants and won Porus as an ally—celebrated on Ptolemy I’s elephant-scalp tetradrachm.",
@@ -15527,9 +15527,9 @@
         },
         {
           "act": 4,
-          "title": "\"To the Strongest\": Differing Explanations Surrounding Alexander’s Death",
+          "title": "Fever vs the Mule-Hoof Poison Rumour",
           "heading": "\"To the Strongest\": Differing Explanations Surrounding Alexander’s Death",
-          "theme_heading": "\"To the Strongest\": Differing Explanations Surrounding Alexander’s Death",
+          "theme_heading": "Fever vs the Mule-Hoof Poison Rumour",
           "act_title": "Beat 4: Fever vs Poison — What differing explanations surrounded Alexander’s death in June 323 BC?",
           "concept_widget": {
             "cards": [

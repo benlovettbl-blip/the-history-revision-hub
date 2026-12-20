@@ -686,6 +686,7 @@ export function createLessonNarrativeAnnotator({
 
     // Step 4: Render bold markdown, tighten double-<br> paragraph gaps, & restore Dossier Pill HTML tokens
     contentStr = formatBoldFn(contentStr);
+    contentStr = contentStr.replace(/<\/p>(?:\s*<br\s*\/?>)+\s*(?=<p(?:\s|>))/gi, '</p>\n');
     contentStr = contentStr.replace(
       /(?:<br\s*\/?>\s*){2,}/gi,
       '<span class="narrative-para-break"></span>',

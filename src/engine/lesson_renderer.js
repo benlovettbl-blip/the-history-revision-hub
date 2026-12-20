@@ -5032,6 +5032,16 @@ export function renderLesson(lesson) {
             stageDateVal = trailingDateMatch[1].trim();
             cleanHeadingTitle = cleanHeadingTitle.replace(/\s*\([^)]*\d{2,4}[^)]*\)\s*$/, '').trim();
           }
+          const leadingDateMatch = cleanHeadingTitle.match(
+            /^((?:c\.\s*)?(?:\d{1,2}\s+(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?(?:AD\s+|BC\s+)?\d[\d,]*s?(?:st|nd|rd|th)?(?:\s*(?:BC|BCE|AD|CE))?(?:\s*[–-]\s*(?:Present|Today|(?:c\.\s*)?(?:\d{1,2}\s+)?(?:January|February|March|April|May|June|July|August|September|October|November|December)(?:\s+\d{2,4})?|(?:c\.\s*)?(?:AD\s+|BC\s+)?\d[\d,]*s?(?:st|nd|rd|th)?)(?:\s*(?:BC|BCE|AD|CE))?)?(?:\s+Century(?:\s+(?:BC|BCE|AD|CE))?)?)\s*:\s+(.+)$/i,
+          );
+          if (leadingDateMatch) {
+            const candidateDate = leadingDateMatch[1].trim();
+            if (!stageDateVal) {
+              stageDateVal = candidateDate;
+            }
+            cleanHeadingTitle = leadingDateMatch[2].trim();
+          }
         }
 
         headingAnchorId = cleanHeadingTitle

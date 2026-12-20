@@ -24021,7 +24021,18 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
   body:not(.sen-mode):not(.hh-calm-reading-mode)
     .standard-narrative-container.is-prose-only-stage
     .narrative-text.is-two-col-editorial
-    > p:nth-child(2) {
+    > .narrative-para-break,
+  body:not(.sen-mode):not(.hh-calm-reading-mode)
+    .standard-narrative-container.is-prose-only-stage
+    .narrative-text.is-two-col-editorial
+    > br {
+    display: none !important;
+  }
+
+  body:not(.sen-mode):not(.hh-calm-reading-mode)
+    .standard-narrative-container.is-prose-only-stage
+    .narrative-text.is-two-col-editorial
+    > p:nth-of-type(2) {
     border-left: 1px solid #e2e8f0;
     padding-left: 28px;
   }
@@ -24030,15 +24041,15 @@ body.dark-mode .hh-w1-sort-feedback.is-correct {
     body:not(.sen-mode):not(.hh-calm-reading-mode)
     .standard-narrative-container.is-prose-only-stage
     .narrative-text.is-two-col-editorial
-    > p:nth-child(2),
+    > p:nth-of-type(2),
   body.dark-mode:not(.sen-mode):not(.hh-calm-reading-mode)
     .standard-narrative-container.is-prose-only-stage
     .narrative-text.is-two-col-editorial
-    > p:nth-child(2),
+    > p:nth-of-type(2),
   body.hh-mobile-dark:not(.sen-mode):not(.hh-calm-reading-mode)
     .standard-narrative-container.is-prose-only-stage
     .narrative-text.is-two-col-editorial
-    > p:nth-child(2) {
+    > p:nth-of-type(2) {
     border-left-color: #334155;
   }
 

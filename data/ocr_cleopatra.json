@@ -2064,9 +2064,9 @@
         {
           "act": 1,
           "stage": 1,
-          "title": "Spring 51 BC: Death of Ptolemy XII and First Years as Queen",
+          "title": "Ptolemy XII’s Will & First Years as Queen",
           "heading": "Spring 51 BC: Death of Ptolemy XII and First Years as Queen",
-          "theme_heading": "Spring 51 BC: Death of Ptolemy XII and First Years as Queen",
+          "theme_heading": "Ptolemy XII’s Will & First Years as Queen",
           "act_title": "Beat 1: Spring 51 BC — How did Cleopatra assert sole authority right after the death of Ptolemy XII?",
           "isReversed": false,
           "paragraphs": [
@@ -2227,7 +2227,7 @@
         {
           "stage": 1,
           "step": 1,
-          "title": "Auletes’ Will and First Years as Queen",
+          "title": "Ptolemy XII’s Will & First Years as Queen",
           "date": "Spring 51 BC",
           "dates": "Spring 51 BC",
           "question": "How did Cleopatra sideline young Ptolemy XIII right after 51 BC?",
@@ -2362,7 +2362,7 @@
           {
             "stage": 1,
             "step": 1,
-            "title": "Auletes’ Will and First Years as Queen",
+            "title": "Ptolemy XII’s Will & First Years as Queen",
             "date": "Spring 51 BC",
             "trigger": "Ptolemy XII died leaving eighteen-year-old Cleopatra and ten-year-old Ptolemy XIII under Roman guardianship.",
             "connective": "Cleopatra ruled solo as Thea Philopator and courted Upper Egyptian priests at Thebes.",
@@ -3604,9 +3604,9 @@
         {
           "act": 4,
           "stage": 4,
-          "title": "Spring 47 BC: Co-Rule, Nile Barge and Impact on Both States",
+          "title": "Co-Rule, Three Legions & Nile Barge",
           "heading": "Spring 47 BC: Co-Rule, Nile Barge and Impact on Both States",
-          "theme_heading": "Spring 47 BC: Co-Rule, Nile Barge and Impact on Both States",
+          "theme_heading": "Co-Rule, Three Legions & Nile Barge",
           "act_title": "Beat 4: Personal & Political Partnership — How did their alliance reshape both Egypt and Caesar’s standing?",
           "isReversed": true,
           "paragraphs": [
@@ -3749,7 +3749,7 @@
         {
           "stage": 4,
           "step": 4,
-          "title": "Co-Rule, Three Legions and Nile Barge",
+          "title": "Co-Rule, Three Legions & Nile Barge",
           "date": "Spring 47 BC",
           "dates": "Spring 47 BC",
           "question": "How did Cleopatra and Caesar’s partnership affect Egypt and Rome?",
@@ -3839,7 +3839,7 @@
           {
             "stage": 4,
             "step": 4,
-            "title": "Co-Rule, Three Legions and Nile Barge",
+            "title": "Co-Rule, Three Legions & Nile Barge",
             "date": "Spring 47 BC",
             "trigger": "Caesar married Cleopatra to boy Ptolemy XIV, left three legions, and cruised up the Nile.",
             "connective": "Cleopatra secured Egypt and Cyprus while Romans criticised Caesar for lingering in the East.",

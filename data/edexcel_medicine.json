@@ -2576,7 +2576,7 @@
           "image": "/images/edexcel_medicine/kt12/med_l1_2_four_humours_thurneisser_1574.jpg",
           "image_alt": "1574 German woodcut by Leonhard Thurneisser depicting the human body divided into the Four Humours: Phlegmatic, Sanguine, Melancholic, and Choleric alongside Zodiac symbols and alchemical flasks.",
           "caption": "The Four Humours (Leonhard Thurneisser, Quinta Essentia, 1574): Traditional woodcut illustrating how medieval and early modern doctors linked bodily fluids (Flegmat, Sangvin, Melanc, Coleric) to planets and seasons.",
-          "theme_heading": "Hippocrates and the Secular Shift in Medicine",
+          "theme_heading": "Galenic Rationality and University Learning (1250–1500)",
           "sources": [
             {
               "id": "med_l2_source_bartholomew",
@@ -2610,7 +2610,7 @@
             "<p><span class=\"para-ref\">[1.2]</span> Above all, medical training at Oxford, Cambridge, and Paris followed the enduring influence of **Claudius Galen**, a Roman doctor from the second century AD. Monks copied Galen's books by hand, and teachers treated every line as fixed truth without testing them on bodies.</p>"
           ],
           "act": 1,
-          "theme": "Hippocrates and the Secular Shift in Medicine",
+          "theme": "Galenic Rationality and University Learning (1250–1500)",
           "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1250 and 1500, learned doctors in England also looked for **rational explanations** of the cause of **disease** and illness. Borrowed from ancient Greece, classical books taught that sickness had **natural causes** inside the body rather than coming purely from angry spirits. Doctors checked a patient's pulse, fever, and skin carefully at the bedside.</p><p><span class=\"para-ref\">[1.2]</span> Above all, medical training at Oxford, Cambridge, and Paris followed the enduring influence of **Claudius Galen**, a Roman doctor from the second century AD. Monks copied Galen's books by hand, and teachers treated every line as fixed truth without testing them on bodies.</p>"
         },
         {
@@ -8250,9 +8250,9 @@
         {
           "id": "block_3",
           "decimal": "[1.5.3]",
-          "title": "Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds",
+          "title": "Desperate Cures & Bloodletting",
           "text": "<p><span class=\"para-ref\">[3.1]</span> Medieval **responses** and **approaches to treatment** during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while **cutting open buboes** with dirty knives caused fatal blood poisoning.</p><p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop *Yersinia pestis*.</p>",
-          "theme_heading": "Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds",
+          "theme_heading": "Desperate Cures & Bloodletting",
           "sources": [
             {
               "id": "med_l5_source_b",
@@ -8313,7 +8313,7 @@
             "<p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop *Yersinia pestis*.</p>"
           ],
           "act": 3,
-          "theme": "Desperate Cures: Live Hens, Bloodletting and Crushed Emeralds",
+          "theme": "Desperate Cures & Bloodletting",
           "content": "<p><span class=\"para-ref\">[3.1]</span> Medieval **responses** and **approaches to treatment** during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while **cutting open buboes** with dirty knives caused fatal blood poisoning.</p><p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop *Yersinia pestis*.</p>",
           "image": "/images/med_stage_cupping_bloodletting.jpg",
           "caption": "Medieval Physician Performing Phlebotomy (Aldobrandino of Siena, Li Livres dou Santé, late 13th Century): Illuminated inside a gold-leaf initial 'D', a medieval practitioner lances a patient's median cubital vein over a catch-basin—a desperate humoral remedy that weakened Black Death sufferers.",
@@ -8367,12 +8367,12 @@
         {
           "id": "block_5",
           "decimal": "[1.5.5]",
-          "title": "Demographic Collapse: Mass Graves and Feudal Transformation",
+          "title": "Mass Burial Pits & Demographic Collapse",
           "text": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>",
           "image": "/images/edexcel_medicine/kt12/med_l1_5_b4_tournai_plague_coffin_burial_1349.jpg",
           "image_alt": "Fourteenth-century illuminated miniature by Pierart dou Tielt (1349) showing two hooded gravediggers lowering a wooden coffin on carrying poles into an open burial trench beside a shovel and grave slab",
           "caption": "Burying the Black Death Victims of Tournai (Illuminated miniature by Pierart dou Tielt in Gilles Li Muisis’s Chronicles, 1349, Royal Library of Belgium MS 13076–77, f. 24v): Overwhelmed churchyards gave way to mass plague trenches, triggering severe rural labour shortages across England.",
-          "theme_heading": "Demographic Collapse: Mass Graves and Feudal Transformation",
+          "theme_heading": "Mass Burial Pits & Demographic Collapse",
           "sources": [
             {
               "id": "med_l5_source_knighton_collapse",
@@ -8406,7 +8406,7 @@
             "<p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>"
           ],
           "act": 5,
-          "theme": "Demographic Collapse: Mass Graves and Feudal Transformation",
+          "theme": "Mass Burial Pits & Demographic Collapse",
           "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>"
         }
       ],
@@ -8846,7 +8846,7 @@
             }
           ],
           "model_sentence": "Because people attributed the plague to <strong>Divine wrath & miasma</strong>, desperate treatments ranged from <strong>Lancing buboes & live hens</strong> to desperate <strong>Bleeding & crushed emeralds</strong>.",
-          "title": "Desperate Treatments & Strapped Chickens",
+          "title": "Desperate Cures & Bloodletting",
           "dates": "Winter 1348",
           "question": "Why were medical treatments completely useless against the plague?",
           "questionHeading": "Why were medical treatments completely useless against the plague?",
@@ -8951,7 +8951,7 @@
             "step": 3,
             "date": "Winter 1348",
             "para_ref": "[3.1–3.2]",
-            "title": "Desperate Treatments & Strapped Chickens",
+            "title": "Desperate Cures & Bloodletting",
             "actor": "Helpless Apothecaries & Barber-Surgeons",
             "tag": "🔪 FUTILE REMEDIES",
             "trigger": "Helpless physicians and barber-surgeons lanced blackened buboes with hot knives, strapped live plucked hens to sores, and prescribed expensive emerald potions.",
@@ -21419,8 +21419,8 @@
         },
         {
           "act": 4,
-          "title": "Government Intervention: Grants and the 1840 Vaccination Act",
-          "theme_heading": "Government Intervention: Grants and the 1840 Vaccination Act",
+          "title": "Parliamentary Grants & 1840 Vaccination Act",
+          "theme_heading": "Parliamentary Grants & 1840 Vaccination Act",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox proved far safer and cheaper than inoculation, pushing MPs to act. Impressed as smallpox deaths fell, Parliament gave Jenner **£30,000** across 1802 and 1807 to open free clinics. Abroad, French ruler Napoleon vaccinated his whole army and praised Jenner across Europe.</p><p><span class=\"para-ref\">[4.2]</span> Public health took a huge step forward with the **1840 Vaccination Act**, which gave free smallpox vaccination to every baby out of local taxes. At the same time, Parliament banned old live **inoculation** as a crime, stopping private doctors from spreading smallpox through crowded towns.</p>",
           "isReversed": true,
           "sources": [
@@ -21449,7 +21449,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox proved far safer and cheaper than inoculation, pushing MPs to act. Impressed as smallpox deaths fell, Parliament gave Jenner **£30,000** across 1802 and 1807 to open free clinics. Abroad, French ruler Napoleon vaccinated his whole army and praised Jenner across Europe.</p><p><span class=\"para-ref\">[4.2]</span> Public health took a huge step forward with the **1840 Vaccination Act**, which gave free smallpox vaccination to every baby out of local taxes. At the same time, Parliament banned old live **inoculation** as a crime, stopping private doctors from spreading smallpox through crowded towns.</p>",
-          "theme": "Government Intervention: Grants and the 1840 Vaccination Act",
+          "theme": "Parliamentary Grants & 1840 Vaccination Act",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Yet cowpox proved far safer and cheaper than inoculation, pushing MPs to act. Impressed as smallpox deaths fell, Parliament gave Jenner **£30,000** across 1802 and 1807 to open free clinics. Abroad, French ruler Napoleon vaccinated his whole army and praised Jenner across Europe.</p>",
             "<p><span class=\"para-ref\">[4.2]</span> Public health took a huge step forward with the **1840 Vaccination Act**, which gave free smallpox vaccination to every baby out of local taxes. At the same time, Parliament banned old live **inoculation** as a crime, stopping private doctors from spreading smallpox through crowded towns.</p>"
@@ -22049,7 +22049,7 @@
             }
           ],
           "model_sentence": "Convinced by Jenner's evidence, Parliament awarded <strong>Parliamentary grants (£30,000)</strong>, passed the <strong>1840 Vaccination Act</strong>, and ensured dangerous variolation <strong>Inoculation banned legally</strong>.",
-          "title": "Parliamentary Grants & The 1840 Vaccination Act",
+          "title": "Parliamentary Grants & 1840 Vaccination Act",
           "dates": "1802–1840",
           "question": "Why did the British government abandon laissez-faire for vaccination?",
           "questionHeading": "Why did the British government abandon laissez-faire for vaccination?",
@@ -22135,7 +22135,7 @@
             "step": 4,
             "date": "1802–1840",
             "para_ref": "[4.1–4.2]",
-            "title": "Parliamentary Funding & Adoption",
+            "title": "Parliamentary Grants & 1840 Vaccination Act",
             "actor": "British Parliament & Poor Law Guardians",
             "tag": "🏛️ STATE VACCINATION FUNDING",
             "trigger": "Impressed by rapid overseas adoption and falling mortality, the British Parliament voted Jenner £10,000 in 1802 and £20,000 in 1807 to support free national vaccination.",
@@ -23319,8 +23319,8 @@
         },
         {
           "act": 5,
-          "title": "Professional Nurse Training and Mary Seacole (1860–1890s)",
-          "theme_heading": "Professional Nurse Training and Mary Seacole (1860–1890s)",
+          "title": "St Thomas’ School & British Nursing Reform",
+          "theme_heading": "St Thomas’ School & British Nursing Reform",
           "text": "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned **nursing** into a skilled career by opening the **Nightingale Training School** at St Thomas' Hospital in London. Paid for by the £44,000 public **Nightingale Fund**, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons.</p><p><span class=\"para-ref\">[5.2]</span> Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain. By 1900, middle-class women saw nursing as a proud calling rather than drunken labour. Together with clean surgery, **Nightingale's** wards and nurses made British hospitals places of healing.</p>",
           "sources": [
             {
@@ -23351,7 +23351,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned **nursing** into a skilled career by opening the **Nightingale Training School** at St Thomas' Hospital in London. Paid for by the £44,000 public **Nightingale Fund**, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons.</p><p><span class=\"para-ref\">[5.2]</span> Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain. By 1900, middle-class women saw nursing as a proud calling rather than drunken labour. Together with clean surgery, **Nightingale's** wards and nurses made British hospitals places of healing.</p>",
-          "theme": "Professional Nurse Training and Mary Seacole (1860–1890s)",
+          "theme": "St Thomas’ School & British Nursing Reform",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> In **1860**, Nightingale turned **nursing** into a skilled career by opening the **Nightingale Training School** at St Thomas' Hospital in London. Paid for by the £44,000 public **Nightingale Fund**, trainee nurses learned strict ward hygiene, feeding, and patient care under trained matrons.</p>",
             "<p><span class=\"para-ref\">[5.2]</span> Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain. By 1900, middle-class women saw nursing as a proud calling rather than drunken labour. Together with clean surgery, **Nightingale's** wards and nurses made British hospitals places of healing.</p>"
@@ -23986,7 +23986,7 @@
             "step": 5,
             "date": "1860–1890s",
             "para_ref": "[5.1–5.2]",
-            "title": "Nightingale Nursing Across Britain",
+            "title": "St Thomas’ School & British Nursing Reform",
             "actor": "The Nightingale School & Mary Seacole",
             "tag": "👩‍⚕️ PROFESSIONAL NURSE TRAINING",
             "trigger": "Using the £44,000 Nightingale Fund in 1860, Florence Nightingale opened the Nightingale Training School at St Thomas’ Hospital in London.",
@@ -32531,11 +32531,11 @@
         {
           "act": 3,
           "title": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
-          "theme_heading": "The Beveridge Report & Wartime Reconstruction (1942)",
+          "theme_heading": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
           "text": "<p><span class=\"para-ref\">[3.1]</span> Despite stronger drugs, **access to care** in Britain before 1948 stayed deeply unfair under the **1911 National Insurance Act**. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards. Many town hospitals struggled under heavy debts.</p><p><span class=\"para-ref\">[3.2]</span> The Second World War broke that uneven system through the **Emergency Medical Service**, which linked charity and council hospitals to treat war casualties free. Wartime child evacuation exposed deep poverty, while the **1942 Beveridge Report** fuelled strong public demand for universal healthcare funded by taxes.</p>",
           "sources": [],
           "content": "<p><span class=\"para-ref\">[3.1]</span> Despite stronger drugs, **access to care** in Britain before 1948 stayed deeply unfair under the **1911 National Insurance Act**. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards. Many town hospitals struggled under heavy debts.</p><p><span class=\"para-ref\">[3.2]</span> The Second World War broke that uneven system through the **Emergency Medical Service**, which linked charity and council hospitals to treat war casualties free. Wartime child evacuation exposed deep poverty, while the **1942 Beveridge Report** fuelled strong public demand for universal healthcare funded by taxes.</p>",
-          "theme": "The Beveridge Report & Wartime Reconstruction (1942)",
+          "theme": "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Despite stronger drugs, **access to care** in Britain before 1948 stayed deeply unfair under the **1911 National Insurance Act**. Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills or charity wards. Many town hospitals struggled under heavy debts.</p>",
             "<p><span class=\"para-ref\">[3.2]</span> The Second World War broke that uneven system through the **Emergency Medical Service**, which linked charity and council hospitals to treat war casualties free. Wartime child evacuation exposed deep poverty, while the **1942 Beveridge Report** fuelled strong public demand for universal healthcare funded by taxes.</p>"
@@ -34297,8 +34297,8 @@
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Alexander Fleming’s Accidental Discovery (1928–1929)",
-          "theme_heading": "Alexander Fleming’s Accidental Discovery (1928–1929)",
+          "title": "Alexander Fleming’s Accidental Discovery",
+          "theme_heading": "Alexander Fleming’s Accidental Discovery",
           "text": "<p><span class=\"para-ref\">[1.1]</span> Treating wounded soldiers in the First World War showed Scottish doctor **Alexander Fleming** how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep germs. Returning to **St Mary's Hospital** in London in **September 1928**, Fleming tidied old germ dishes on his bench.</p><p><span class=\"para-ref\">[1.2]</span> A stray green mould spore had landed on one dish and cleared a ring of dead germs around it. Spotting its gentle power, Fleming named the juice **penicillin**. Yet crude mould juice stayed weak, and after 1929 **Fleming** could not purify enough to treat people.</p>",
           "sources": [
             {
@@ -34336,7 +34336,7 @@
           "image_alt": "Staged wartime photograph (c.1943) of Sir Alexander Fleming holding an inoculating needle and glass petri dish at his laboratory bench at St Mary’s Hospital, Paddington",
           "caption": "Professor Alexander Fleming in his Laboratory at St Mary’s Hospital, Paddington (Official Ministry of Information photograph, 1943, IWM TR 1468): Fleming examines a glass culture dish at the bench where, in September 1928, a stray Penicillium notatum mould spore lysed surrounding staphylococcal colonies.",
           "isReversed": false,
-          "theme": "Alexander Fleming’s Accidental Discovery (1928–1929)",
+          "theme": "Alexander Fleming’s Accidental Discovery",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Treating wounded soldiers in the First World War showed Scottish doctor **Alexander Fleming** how badly harsh washes failed inside deep cuts. Strong carbolic acid killed helpful white blood cells without reaching deep germs. Returning to **St Mary's Hospital** in London in **September 1928**, Fleming tidied old germ dishes on his bench.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> A stray green mould spore had landed on one dish and cleared a ring of dead germs around it. Spotting its gentle power, Fleming named the juice **penicillin**. Yet crude mould juice stayed weak, and after 1929 **Fleming** could not purify enough to treat people.</p>"
@@ -34448,8 +34448,8 @@
         },
         {
           "act": 4,
-          "title": "Peoria & US Industrial Mass Production (1941–1944)",
-          "theme_heading": "Peoria & US Industrial Mass Production (1941–1944)",
+          "title": "US Government & Mass Production",
+          "theme_heading": "US Government & Mass Production",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July **1941** with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge **US government money** funded giant drug plants.</p><p><span class=\"para-ref\">[4.2]</span> American firms built vast **deep fermentation tanks** pumped with clean air to brew pure **penicillin** day and night. By D-Day in **June 1944**, US factories supplied **2.3 million doses** for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>",
           "sources": [
             {
@@ -34479,7 +34479,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July **1941** with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge **US government money** funded giant drug plants.</p><p><span class=\"para-ref\">[4.2]</span> American firms built vast **deep fermentation tanks** pumped with clean air to brew pure **penicillin** day and night. By D-Day in **June 1944**, US factories supplied **2.3 million doses** for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>",
-          "theme": "Peoria & US Industrial Mass Production (1941–1944)",
+          "theme": "US Government & Mass Production",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July **1941** with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge **US government money** funded giant drug plants.</p>",
             "<p><span class=\"para-ref\">[4.2]</span> American firms built vast **deep fermentation tanks** pumped with clean air to brew pure **penicillin** day and night. By D-Day in **June 1944**, US factories supplied **2.3 million doses** for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>"
@@ -35093,7 +35093,7 @@
             }
           ],
           "model_sentence": "In 1928, Scottish bacteriologist <strong>Alexander Fleming (1928)</strong> returned from holiday to discover stray <strong>green Penicillium mould mould</strong> creating a bacteria-free <strong>Staphylococcus halo</strong> on a Petri dish.",
-          "title": "Fleming & The Staph Halo (1928)",
+          "title": "Alexander Fleming’s Accidental Discovery",
           "dates": "1928–1929",
           "question": "Why could Fleming not turn mould into a clinical medicine?",
           "questionHeading": "Why could Fleming not turn mould into a clinical medicine?",
@@ -35236,7 +35236,7 @@
             "step": 1,
             "date": "1928–1929",
             "para_ref": "[1.1–1.2]",
-            "title": "Fleming’s Discovery",
+            "title": "Alexander Fleming’s Accidental Discovery",
             "actor": "Alexander Fleming (St Mary's Hospital, London)",
             "tag": "🧫 ACCIDENTAL PETRI DISH DISCOVERY",
             "trigger": "Returning from holiday in September 1928, Scottish bacteriologist Alexander Fleming noticed a contaminated petri dish of staphylococcus bacteria where green Penicillium mould mould spores had grown.",
@@ -35275,7 +35275,7 @@
             "step": 4,
             "date": "1941–1944",
             "para_ref": "[4.1–4.2]",
-            "title": "Peoria & US Mass Production",
+            "title": "US Government & Mass Production",
             "actor": "US Department of Agriculture & Chemical Firms",
             "tag": "🏭 PEORIA DEEP-TANK FERMENTATION",
             "trigger": "With British factories committed to munitions during the Blitz, Florey and Heatley travelled to the USA in July 1941, collaborating with the USDA research laboratory in Peoria, Illinois.",
@@ -36187,8 +36187,8 @@
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection",
-          "theme_heading": "The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection",
+          "title": "The Diagnostic Challenge",
+          "theme_heading": "The Diagnostic Challenge",
           "text": "<p><span class=\"para-ref\">[1.1]</span> Driven by mass **cigarette smoking**, **lung cancer** became Britain's deadliest cancer and a central focus in the fight against **lung cancer** today. Spotting tumours early was very hard because spongy lung tissue holds few **pain nerves**. Growing tumours caused no early chest pain for months.</p><p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>",
           "sources": [
             {
@@ -36216,7 +36216,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[1.1]</span> Driven by mass **cigarette smoking**, **lung cancer** became Britain's deadliest cancer and a central focus in the fight against **lung cancer** today. Spotting tumours early was very hard because spongy lung tissue holds few **pain nerves**. Growing tumours caused no early chest pain for months.</p><p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>",
-          "theme": "The Diagnostic Challenge: Why Early Lung Cancer Eludes Detection",
+          "theme": "The Diagnostic Challenge",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Driven by mass **cigarette smoking**, **lung cancer** became Britain's deadliest cancer and a central focus in the fight against **lung cancer** today. Spotting tumours early was very hard because spongy lung tissue holds few **pain nerves**. Growing tumours caused no early chest pain for months.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>"
@@ -36271,8 +36271,8 @@
         },
         {
           "act": 3,
-          "title": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
-          "theme_heading": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
+          "title": "Keyhole Surgery & CyberKnife",
+          "theme_heading": "Keyhole Surgery & CyberKnife",
           "text": "<p><span class=\"para-ref\">[3.1]</span> Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use **keyhole lung surgery** with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p><p><span class=\"para-ref\">[3.2]</span> For older or frail patients who cannot risk general surgery, hospitals use robotic **CyberKnife** beams. Tracking lung motion on every breath, the machine fires focused **high-dose radiation** from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p>",
           "sources": [
             {
@@ -36303,7 +36303,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[3.1]</span> Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use **keyhole lung surgery** with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p><p><span class=\"para-ref\">[3.2]</span> For older or frail patients who cannot risk general surgery, hospitals use robotic **CyberKnife** beams. Tracking lung motion on every breath, the machine fires focused **high-dose radiation** from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p>",
-          "theme": "Precision Interventions: Keyhole Surgery & CyberKnife Radiotherapy",
+          "theme": "Keyhole Surgery & CyberKnife",
           "paragraphs": [
             "<p><span class=\"para-ref\">[3.1]</span> Old open-chest lung surgery cut through heavy chest muscles and pulled ribs wide apart, causing awful pain and slow healing. Modern surgeons instead use **keyhole lung surgery** with tiny cameras and slim tools slipped between ribs. Avoiding wide rib-spreading cuts hospital stays down to just a few days.</p>",
             "<p><span class=\"para-ref\">[3.2]</span> For older or frail patients who cannot risk general surgery, hospitals use robotic **CyberKnife** beams. Tracking lung motion on every breath, the machine fires focused **high-dose radiation** from hundreds of angles straight at the tumour while sparing healthy lung tissue nearby.</p>"
@@ -36358,8 +36358,8 @@
         },
         {
           "act": 5,
-          "title": "Government Statutory Action: Legislation & Prevention Campaigns",
-          "theme_heading": "Government Statutory Action: Legislation & Prevention Campaigns",
+          "title": "Government Statutory Action",
+          "theme_heading": "Government Statutory Action",
           "text": "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p><span class=\"para-ref\">[5.2]</span> In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>",
           "sources": [
             {
@@ -36395,7 +36395,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p><p><span class=\"para-ref\">[5.2]</span> In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>",
-          "theme": "Government Statutory Action: Legislation & Prevention Campaigns",
+          "theme": "Government Statutory Action",
           "paragraphs": [
             "<p><span class=\"para-ref\">[5.1]</span> Poor survival once lung cancer spread led Whitehall to pair hospital care with firm **government action**, since stopping smoking saved far more lives than late cures. Following earlier TV ad bans, England's **2007 smoking ban** outlawed smoking in all enclosed workplaces, pubs, and public transport.</p>",
             "<p><span class=\"para-ref\">[5.2]</span> In **2016**, Parliament enforced drab **plain tobacco packs** covered in grim health warnings to remove youth appeal, alongside banning smoking in cars with children. Backed by plans for a **smoke-free generation** law, stopping young people lighting their first cigarette stays Britain's strongest shield.</p>"
@@ -37069,7 +37069,7 @@
             "step": 1,
             "date": "The Smoking Epidemic",
             "para_ref": "[1.1–1.2]",
-            "title": "Silent Symptoms & The Diagnostic Challenge",
+            "title": "The Diagnostic Challenge",
             "actor": "Richard Doll, Bradford Hill & NHS Clinicians",
             "tag": "🫁 LATE-STAGE DETECTION",
             "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
@@ -37097,7 +37097,7 @@
             "step": 3,
             "date": "High-Tech Surgery",
             "para_ref": "[3.1–3.2]",
-            "title": "Keyhole lung tumour removal & CyberKnife Radiotherapy",
+            "title": "Keyhole Surgery & CyberKnife",
             "actor": "Thoracic Surgeons & Oncologists",
             "tag": "🎯 PRECISION INTERVENTION",
             "question": "How have keyhole lung surgery and CyberKnife helped frail lung patients?",
@@ -37125,7 +37125,7 @@
             "step": 5,
             "date": "Government Bans & Law",
             "para_ref": "[5.1–5.2]",
-            "title": "Government Anti-Smoking Laws & Campaigns",
+            "title": "Government Statutory Action",
             "actor": "UK Parliament & Public Health",
             "tag": "🚭 STATUTORY PREVENTION",
             "question": "Why did Britain pass the 2007 smoking ban and 2016 plain-pack laws?",
@@ -38131,7 +38131,7 @@
         {
           "act": 2,
           "title": "Organisation of the Trench System (1914–1918)",
-          "theme_heading": "Trench Architecture & Defensive Features (1914–1918)",
+          "theme_heading": "Organisation of the Trench System (1914–1918)",
           "text": "<p><span class=\"para-ref\">[2.1]</span> Across the **theatre of war** in Flanders and northern France, careful **organisation** shaped the British **trench system** in depth. Three parallel trench lines stretched behind No Man's Land: frontline, support, and reserve trenches. Battalions held the front line closest to enemy fire, while relief troops waited in deeper support and reserve dugouts.</p><p><span class=\"para-ref\">[2.2]</span> Narrow **communication trenches** ran back between these parallel lines so fresh soldiers, rations, and stretchers could move under earth cover. Because ditches were tight, muddy, and built with sharp corners to block shell blasts, carrying six-foot stretchers around bends slowed evacuation badly.</p>",
           "isReversed": false,
           "sources": [
@@ -38163,7 +38163,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[2.1]</span> Across the **theatre of war** in Flanders and northern France, careful **organisation** shaped the British **trench system** in depth. Three parallel trench lines stretched behind No Man's Land: frontline, support, and reserve trenches. Battalions held the front line closest to enemy fire, while relief troops waited in deeper support and reserve dugouts.</p><p><span class=\"para-ref\">[2.2]</span> Narrow **communication trenches** ran back between these parallel lines so fresh soldiers, rations, and stretchers could move under earth cover. Because ditches were tight, muddy, and built with sharp corners to block shell blasts, carrying six-foot stretchers around bends slowed evacuation badly.</p>",
-          "theme": "Trench Architecture & Defensive Features (1914–1918)",
+          "theme": "Organisation of the Trench System (1914–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> Across the **theatre of war** in Flanders and northern France, careful **organisation** shaped the British **trench system** in depth. Three parallel trench lines stretched behind No Man's Land: frontline, support, and reserve trenches. Battalions held the front line closest to enemy fire, while relief troops waited in deeper support and reserve dugouts.</p>",
             "<p><span class=\"para-ref\">[2.2]</span> Narrow **communication trenches** ran back between these parallel lines so fresh soldiers, rations, and stretchers could move under earth cover. Because ditches were tight, muddy, and built with sharp corners to block shell blasts, carrying six-foot stretchers around bends slowed evacuation badly.</p>"
@@ -38272,7 +38272,7 @@
         {
           "act": 4,
           "title": "Arras Underground Hospital: Thompson’s Cave (1916–1917)",
-          "theme_heading": "Arras Underground Hospital & Caves (1916–1917)",
+          "theme_heading": "Arras Underground Hospital: Thompson’s Cave (1916–1917)",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p><p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras**. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>",
           "isReversed": true,
           "sources": [
@@ -38301,7 +38301,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p><p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras**. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>",
-          "theme": "Arras Underground Hospital & Caves (1916–1917)",
+          "theme": "Arras Underground Hospital: Thompson’s Cave (1916–1917)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p>",
             "<p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras**. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>"
@@ -48228,8 +48228,8 @@
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
-          "theme_heading": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
+          "title": "Blood-Loss Shock & Sodium Citrate",
+          "theme_heading": "Blood-Loss Shock & Sodium Citrate",
           "text": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In **1914**, early **blood transfusions** were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
           "sources": [
             {
@@ -48263,7 +48263,7 @@
             }
           ],
           "content": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In **1914**, early **blood transfusions** were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
-          "theme": "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
+          "theme": "Blood-Loss Shock & Sodium Citrate",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In **1914**, early **blood transfusions** were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>"
@@ -48859,7 +48859,7 @@
       "workbook_stages": [
         {
           "step": 1,
-          "title": "blood-loss shock & Sodium Citrate Preservation",
+          "title": "Blood-Loss Shock & Sodium Citrate",
           "heading": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
           "bullets": [
             "blood-loss shock blood loss",
@@ -49026,7 +49026,7 @@
             "step": 1,
             "date": "1914–1915",
             "para_ref": "[1.1–1.2]",
-            "title": "Sodium Citrate & Clotting",
+            "title": "Blood-Loss Shock & Sodium Citrate",
             "actor": "Albert Hustin & Richard Lewisohn",
             "tag": "🩸 SODIUM CITRATE ANTICOAGULANT",
             "trigger": "Before 1914, blood transfusions required connecting donor and patient arm-to-arm with rubber tubes because blood coagulated into solid clots within minutes of leaving the human body.",

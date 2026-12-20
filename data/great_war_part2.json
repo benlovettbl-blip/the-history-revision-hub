@@ -3163,7 +3163,7 @@
           {
             "step": 4,
             "date": "1916–1918",
-            "title": "Chinese Labour Corps & African Pioneers",
+            "title": "Chinese Labour Corps & African Carriers",
             "actor": "Non-White Labour Battalions",
             "tag": "⚒️ LOGISTICAL BACKBONE",
             "trigger": "Over 140,000 Chinese labourers and hundreds of thousands of African carriers cleared unexploded ordnance, dug trenches, and hauled heavy shells under strict curfew.",
@@ -3310,7 +3310,7 @@
             }
           ],
           "model_sentence": "Carrying heavy logistics, over <strong>140,000 Chinese Workers</strong> and the brave <strong>Carrier Corps in East Africa</strong> endured dangerous conditions and <strong>Brutal Racial Segregation</strong>.",
-          "title": "Chinese Labour Corps & African Pioneers",
+          "title": "Chinese Labour Corps & African Carriers",
           "dates": "1916–1918",
           "question": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
           "questionHeading": "How were 140,000 Chinese Labour Corps workers treated behind the lines?",
@@ -3904,7 +3904,7 @@
         {
           "ref": "3.4",
           "date": "1916–1918",
-          "title": "Sustaining the Frontlines: The Chinese Labour Corps & African Carriers",
+          "title": "Chinese Labour Corps & African Carriers",
           "paras": [
             "Beneath overcast skies at Boulogne docks, Chinese Labour Corps crews hoisted heavy 9.2-inch artillery shells from swaying cargo nets. Behind Allied lines, roughly 140,000 Chinese labourers worked alongside African pioneers to dig communication trenches, repair vital railways, and clear lethal unexploded battlefields.",
             "These indispensable workers unloaded heavy shells and toxic chemical munitions under constant bombardment across northern France. Despite their vital sacrifice, British authorities confined Chinese labourers inside guarded curfew camps. Harsh corporal punishment and strict racial segregation barred all contact with local French civilians."
