@@ -453,6 +453,7 @@ export class StepIntoEngine {
               </div>
             </div>
             <div class="si-photo-scrim" aria-hidden="true"></div>
+            <div class="si-photo-location-pill" data-el="photoLocationPill" role="status" aria-live="polite"></div>
           </div>
 
           <!-- Layer 4: Elevation Sightline SVG (only if defined) -->
@@ -540,6 +541,7 @@ export class StepIntoEngine {
       slotB: this.root.querySelector('.si-photo-buf[data-slot="b"]'),
       elevLayer: this.root.querySelector('[data-layer="elevation"]'),
       credit: this.root.querySelector('[data-el="credit"]'),
+      photoLocationPill: this.root.querySelector('[data-el="photoLocationPill"]'),
       radarStamp: this.root.querySelector('[data-el="radarStamp"]'),
       radarCone: this.root.querySelector('[data-el="radarCone"]'),
       radarPulse: this.root.querySelector('[data-el="radarPulse"]'),
@@ -727,6 +729,7 @@ export class StepIntoEngine {
     const showRadar = (viewName === 'photo' || viewName === 'elevation') && !curBeat?.hideRadar;
     this._els.radarStamp?.classList.toggle('is-visible', showRadar);
     this._els.credit?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.credit.textContent));
+    this._els.photoLocationPill?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.photoLocationPill.innerHTML));
 
     if (this._els.mapBtn) {
       const onMap = viewName === 'map';
@@ -931,6 +934,7 @@ export class StepIntoEngine {
       if (this._els.credit) {
         this._els.credit.textContent = photo.credit || '';
       }
+      this.updatePhotoLocationPill(photo);
       this.setActiveLayer('photo');
       this.updateEraButtons();
       return;
@@ -1038,9 +1042,27 @@ export class StepIntoEngine {
       if (this._els.credit) {
         this._els.credit.textContent = photo.credit || '';
       }
+      this.updatePhotoLocationPill(photo);
       this.setActiveLayer('photo');
       this.updateEraButtons();
     });
+  }
+
+  updatePhotoLocationPill(photo) {
+    const el = this._els.photoLocationPill;
+    if (!el) return;
+    if (photo && photo.locationNote) {
+      const isComparison = photo.provenanceTier === 'comparison';
+      const tagLabel = isComparison ? 'Archival Comparison' : 'Location';
+      const tagCls = isComparison ? 'is-comparison' : 'is-nearby';
+      el.innerHTML = `<span class="si-photo-loc-tag ${tagCls}">${esc(tagLabel)}</span><span class="si-photo-loc-text">${esc(photo.locationNote)}</span>`;
+      el.classList.toggle('is-comparison', isComparison);
+      el.classList.toggle('is-nearby', !isComparison);
+      el.classList.toggle('is-visible', this.state.activeView === 'photo');
+    } else {
+      el.innerHTML = '';
+      el.classList.remove('is-visible', 'is-comparison', 'is-nearby');
+    }
   }
 
   updateRadarStamp() {
@@ -1073,7 +1095,7 @@ export class StepIntoEngine {
   updateEraButtons() {
     const stand = this.stands[this.state.standIdx];
     const curBeat = stand?.audio?.beats?.[this.state.beatIdx];
-    const eraPhotos = this.getStandPhotos(stand).filter((p) => p.inEraSwitch);
+    const eraPhotos = this.getStandPhotos(stand).filter((p) => p.inEraSwitch && p.provenanceTier !== 'comparison' && p.provenanceTier !== 'nearby');
     const wrap = this._els.eraSwitch;
     if (!wrap) return;
     if (

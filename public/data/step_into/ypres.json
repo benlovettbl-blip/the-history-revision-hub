@@ -337,9 +337,11 @@
           "id": "ridges_view",
           "label": "View From the Ridges",
           "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "Kemmelberg Ridge · 8 km SW of Ypres (Looking Across the Salient)",
           "src": "/images/step_into/ypres/ypres_ridges_sightline_view.jpg",
           "alt": "Real elevated view looking from the crest of Kemmelberg down across the completely flat Flanders plain toward Ypres",
-          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+          "credit": "Pierre André Leclercq · Wikimedia Commons (CC BY-SA 4.0)"
         }
       ],
       "audio": {
@@ -443,7 +445,7 @@
           "id": "bunkers",
           "label": "Canal Bunkers Today",
           "eraLabel": "Today",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
           "src": "/images/step_into/ypres/essex_farm_bunkers_today.jpg",
           "alt": "Concrete First World War dressing station bunkers dug into the grass-topped Yser canal bank at Essex Farm",
           "credit": "R/DV/RS · Wikimedia Commons (CC BY 2.0)"
@@ -452,7 +454,9 @@
           "id": "ads_1917",
           "label": "1917 Dressing Station",
           "eraLabel": "1917 ADS",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
+          "provenanceTier": "comparison",
+          "locationNote": "Somme Farm ADS, Ypres Salient · Oct 1917 (Not Essex Farm)",
           "src": "/images/step_into/ypres/ypres_ads_dressing_station_1917.jpg",
           "alt": "Contemporary late-1917 photograph of a busy Advanced Dressing Station at Somme Farm in the Ypres Salient, showing medics tending a stretcher case beside a Red Cross motor ambulance and dugout",
           "credit": "Henry Armytage Sanders · Alexander Turnbull Library (H282) / No restrictions"
@@ -500,7 +504,7 @@
           {
             "speaker": "coGuide",
             "label": "2. Inside a Ypres Dressing Station",
-            "text": "This late-1917 photograph from nearby Somme Farm captures a Ypres Salient Advanced Dressing Station in real operation — medics bandaging a stretcher case beside a waiting motor ambulance and Red Cross dugout. Right beside Essex Farm's canal bank in May 1915, Canadian doctor John McCrae tended wounded men just like this and wrote In Flanders Fields.",
+            "text": "No wartime photograph survives from inside Essex Farm's dark concrete bunkers. Instead, this October 1917 photograph from nearby Somme Farm shows an Advanced Dressing Station in the Ypres Salient in real operation — medics bandaging a stretcher case beside a waiting ambulance. Inside dugouts just like these along the canal in May 1915, Canadian doctor John McCrae tended wounded men and wrote In Flanders Fields.",
             "voiceKey": "rev_female_modern_gb",
             "audioSrc": "/audio/step_into/ypres/s03_b2.mp3",
             "visualCues": [
@@ -557,25 +561,29 @@
           "id": "today",
           "label": "Farmland Today",
           "eraLabel": "Today",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
           "src": "/images/step_into/ypres/passchendaele_farmland_today.jpg",
           "alt": "Ploughed modern Flanders farmland looking gently uphill toward Passchendaele church spire",
           "credit": "ViennaUK · Wikimedia Commons (CC BY-SA 4.0)"
         },
         {
           "id": "mud_wagons",
-          "label": "Oct 1917 Mud",
+          "label": "Aug 1917 Mud (St Eloi)",
           "eraLabel": "1917 Mud",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
+          "provenanceTier": "comparison",
+          "locationNote": "St Eloi, Ypres Salient · 11 Aug 1917 (Third Battle of Ypres)",
           "src": "/images/edexcel_medicine/kt5/med_kt5_l52_banner_passchendaele_mud_q5943.jpg",
-          "alt": "Horse-drawn transport wagon and mule sunk axle-deep in liquid Flanders clay at Passchendaele, October 1917",
+          "alt": "Horse-drawn water cart and horse sunk axle-deep in Flanders mud at St Eloi in the Ypres Salient, 11 August 1917",
           "credit": "Imperial War Museum (Q 5943) / Public Domain"
         },
         {
           "id": "duckboards",
-          "label": "Duckboards",
+          "label": "Duckboards (Chateau Wood)",
           "eraLabel": "Duckboards",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
+          "provenanceTier": "comparison",
+          "locationNote": "Chateau Wood, Hooge (Ypres Salient) · 29 Oct 1917",
           "src": "/images/med_banner_kt5_1_ypres_salient.jpg",
           "alt": "Soldiers walking single-file along wooden duckboards over flooded craters at Chateau Wood, Ypres, October 1917",
           "credit": "Australian War Memorial / Public Domain"
@@ -615,7 +623,7 @@
           {
             "speaker": "coGuide",
             "label": "2. Rain Meets Flanders Clay",
-            "text": "Beneath these peaceful fields lay centuries of fragile drainage ditches and clay pipes. Four million shells smashed that network just as relentless August 1917 rains arrived — turning flat clay into waist-deep mud that swallowed wagons and horses alike.",
+            "text": "Beneath these peaceful fields lay centuries of fragile drainage ditches and clay pipes. Four million shells smashed that network just as relentless August 1917 rains arrived — turning the salient's flat clay into waist-deep mud that swallowed wagons and horses, as photographed here at nearby St Eloi.",
             "voiceKey": "rev_female_modern_gb",
             "audioSrc": "/audio/step_into/ypres/s04_b2.mp3",
             "visualCues": [
@@ -643,7 +651,7 @@
           {
             "speaker": "guide",
             "label": "3. Across Narrow Duckboards",
-            "text": "With every track drowned beneath liquid clay, soldiers and stretcher-bearers could only cross this shattered landscape single-file along narrow wooden duckboards — where one slip off the planks meant sinking into flooded craters.",
+            "text": "With every track drowned beneath liquid clay — seen here on the duckboard trail through Chateau Wood in October 1917 — soldiers and stretcher-bearers could only cross this shattered landscape single-file along narrow wooden planks, where one slip meant sinking into flooded craters.",
             "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s04_b3.mp3",
             "visualCues": [
@@ -701,6 +709,9 @@
         {
           "id": "langemark",
           "label": "Langemark",
+          "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "Langemark German Cemetery · 5 km WNW of Tyne Cot",
           "src": "/images/step_into/ypres/langemark_german_cemetery.jpg",
           "alt": "Dark Belgian granite slabs marking the collective mass grave at Langemark German cemetery, 5 km west",
           "credit": "Nancy W. Beach · Wikimedia Commons (CC BY-SA 4.0)"
@@ -858,9 +869,11 @@
           "id": "peace_poppies",
           "label": "Flanders Peace",
           "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "Flanders Fields, Belgium · Today",
           "src": "/images/step_into/ypres/ypres_flanders_poppies_peace.jpg",
-          "alt": "Golden sunset glowing across a peaceful country road lined with blooming red poppies",
-          "credit": "Wikimedia Commons (CC BY-SA 2.0)"
+          "alt": "Bright red Flanders poppies (Papaver rhoeas) blooming beneath a peaceful blue sky in Flanders, Belgium",
+          "credit": "Ad Meskens · Wikimedia Commons (CC BY-SA 4.0)"
         }
       ],
       "audio": {

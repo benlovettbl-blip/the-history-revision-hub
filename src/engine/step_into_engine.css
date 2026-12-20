@@ -512,6 +512,69 @@
   opacity: 1;
 }
 
+.si-photo-location-pill {
+  position: absolute;
+  top: 66px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 12;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: min(720px, calc(100% - 32px));
+  padding: 6px 14px 6px 8px;
+  border-radius: 999px;
+  background: rgba(9, 14, 26, 0.9);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.56);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.si-photo-location-pill.is-visible {
+  opacity: 1;
+}
+
+.si-photo-location-pill.is-comparison {
+  border: 1px solid rgba(245, 180, 65, 0.68);
+}
+
+.si-photo-location-pill.is-nearby {
+  border: 1px solid rgba(56, 189, 248, 0.52);
+}
+
+.si-photo-loc-tag {
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+}
+
+.si-photo-loc-tag.is-comparison {
+  background: rgba(245, 158, 11, 0.22);
+  color: #fde68a;
+  border: 1px solid rgba(245, 180, 65, 0.45);
+}
+
+.si-photo-loc-tag.is-nearby {
+  background: rgba(56, 189, 248, 0.18);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.38);
+}
+
+.si-photo-loc-text {
+  color: #f8fafc;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 /* Layer 4: Full-Bleed Copernicus DEM Elevation Profile */
 .si-layer-elevation {
   padding: 64px 28px 128px;
@@ -1051,6 +1114,20 @@
     right: 12px;
     max-width: 65vw;
     font-size: 0.56rem;
+  }
+
+  .si-photo-location-pill {
+    top: 56px;
+    max-width: calc(100vw - 24px);
+    border-radius: 14px;
+    padding: 5px 10px 5px 7px;
+  }
+
+  .si-photo-loc-text {
+    white-space: normal;
+    text-align: left;
+    font-size: 0.72rem;
+    line-height: 1.25;
   }
 
   .si-dock {

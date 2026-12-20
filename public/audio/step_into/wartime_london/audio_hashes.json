@@ -37,11 +37,11 @@
       "updatedAt": "2026-12-18T13:05:50.314Z"
     },
     "s01_b2": {
-      "hash": "b43e2d98e9579df4",
-      "bytes": 73580,
+      "hash": "007ffe501d3a3df3",
+      "bytes": 77420,
       "voiceKey": "ks2_storyteller_male",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T22:05:18.290Z"
+      "updatedAt": "2026-12-20T10:51:40.964Z"
     },
     "s01_v2": {
       "hash": "9dcef9d6bffd8b86",

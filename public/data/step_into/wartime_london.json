@@ -238,18 +238,20 @@
         },
         {
           "id": "1939",
-          "label": "Sept 1939",
-          "eraLabel": "1939",
-          "inEraSwitch": true,
+          "label": "London Evacuees (1940)",
+          "eraLabel": "1940",
+          "inEraSwitch": false,
+          "provenanceTier": "comparison",
+          "locationNote": "London Railway Station · May 1940 (IWM LN 6194 — Comparable Evacuation Scene)",
           "src": "/images/step_into/wartime_london/liverpool_st_evacuees_1939.jpg",
-          "alt": "Uniformed railway officer checking a young evacuee's coat luggage label beside children carrying suitcases at Liverpool Street Station",
-          "credit": "Imperial War Museum / Public Domain"
+          "alt": "Police officer checking a young evacuee's coat luggage label beside children and an escorting nun at a London railway station in May 1940",
+          "credit": "Imperial War Museum (LN 6194) / Public Domain"
         },
         {
           "id": "today",
           "label": "Memorial Today",
           "eraLabel": "Today",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
           "src": "/images/step_into/wartime_london/liverpool_st_kindertransport_clean.jpg",
           "alt": "Frank Meisler's bronze Kindertransport sculpture outside Liverpool Street Station showing five children with suitcases beside carved city plaques",
           "credit": "Wikimedia Commons (CC BY-SA 4.0)"
@@ -296,7 +298,7 @@
           {
             "speaker": "coGuide",
             "label": "2. Luggage Labels on the Platform",
-            "text": "Here on the platform at Liverpool Street on the first of September 1939, children stood beside the steam carriages gripping small suitcases and bundles. Uniformed helpers bent down to check the paper luggage labels pinned to every coat.",
+            "text": "On London station platforms like this one — photographed by the Imperial War Museum in May 1940 — children stood beside the steam carriages gripping small suitcases and bundles. Uniformed helpers bent down to check the paper luggage labels pinned to every coat.",
             "voiceKey": "ks2_storyteller_male",
             "audioSrc": "/audio/step_into/wartime_london/s01_b2.mp3",
             "visualCues": [
@@ -516,8 +518,8 @@
           "id": "escalator",
           "label": "Deep Escalators",
           "src": "/images/step_into/wartime_london/tube_escalator_deep.jpg",
-          "alt": "Long steep escalator shaft descending deep beneath London streets into the Underground",
-          "credit": "Wikimedia Commons / Public Domain"
+          "alt": "Long curved deep-level escalator shaft at Swiss Cottage Underground Station with its original Art Deco bronze uplighter lamps",
+          "credit": "Bryn Holmes · Geograph / Wikimedia Commons (CC BY-SA 2.0)"
         },
         {
           "id": "tube_1940",
@@ -982,6 +984,8 @@
           "id": "windermere",
           "label": "Lake Windermere",
           "inEraSwitch": false,
+          "provenanceTier": "nearby",
+          "locationNote": "Lake Windermere, Cumbria · Where 300 Child Survivors Arrived (Aug 1945)",
           "src": "/images/step_into/wartime_london/lake_windermere_cumbria.jpg",
           "alt": "Peaceful view looking south across Lake Windermere and green Cumbria fells from a dry-stone wall and wooden stile",
           "credit": "Jorge Franganillo · Wikimedia Commons (CC BY 2.0)"

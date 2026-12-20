@@ -1,10 +1,11 @@
 [
   {
     "file": "/images/step_into/wartime_london/liverpool_st_evacuees_1939.jpg",
-    "source": "Imperial War Museum (Public Domain / Crown Copyright expired)",
+    "source": "Imperial War Museum (LN 6194 — London railway station, May 1940, Public Domain)",
     "license": "Public domain",
-    "date": "1939-09",
-    "notes": "Verified copy of public/units/ks2_ww2/assets/evacuees_railway_1939.jpg"
+    "commercial_use_permitted": true,
+    "date": "1940-05",
+    "notes": "Verified Tier-2 archival comparison: IWM LN 6194 depicts a police officer checking a young evacuee's coat luggage label beside children and an escorting nun at a London railway station in May 1940 (not Liverpool Street in Sept 1939)"
   },
   {
     "file": "/images/step_into/wartime_london/thames_docks_blitz_1940.jpg",
@@ -117,14 +118,15 @@
   },
   {
     "file": "/images/step_into/wartime_london/tube_escalator_deep.jpg",
-    "wikimediaTitle": "File:London Underground Escalator.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:London_Underground_Escalator.jpg",
-    "license": "Public domain",
-    "artist": "No machine-readable author provided. Martin Leng~commonswiki assumed (based on copyright claims).",
-    "date": "18 July 2005 (according to Exif data)",
-    "width": 1280,
-    "height": 960,
-    "bytes": 483356
+    "wikimediaTitle": "File:Escalators, Swiss Cottage tube station - geograph.org.uk - 7605750.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Escalators,_Swiss_Cottage_tube_station_-_geograph.org.uk_-_7605750.jpg",
+    "license": "CC BY-SA 2.0",
+    "commercial_use_permitted": true,
+    "artist": "Bryn Holmes",
+    "date": "2023-09-23",
+    "width": 1600,
+    "height": 900,
+    "notes": "Verified exact-location photograph of Swiss Cottage Underground Station's deep curved escalator shaft (replaces generic 2005 Tube escalator)"
   },
   {
     "file": "/images/step_into/wartime_london/swiss_cottage_platform_today.jpg",

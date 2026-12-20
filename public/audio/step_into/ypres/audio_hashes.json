@@ -16,11 +16,11 @@
       "updatedAt": "2026-12-20T02:40:46.999Z"
     },
     "s03_b2": {
-      "hash": "5fec3ab974f6e527",
-      "bytes": 91724,
+      "hash": "19268860c8314b37",
+      "bytes": 106604,
       "voiceKey": "rev_female_modern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-20T10:21:55.058Z"
+      "updatedAt": "2026-12-20T10:50:18.791Z"
     },
     "s01_v2": {
       "hash": "00138775ac6bd12a",
@@ -149,18 +149,18 @@
       "updatedAt": "2026-12-20T02:40:52.101Z"
     },
     "s04_b2": {
-      "hash": "abe7db2af4ac0338",
-      "bytes": 70604,
+      "hash": "064f696e4010f956",
+      "bytes": 80012,
       "voiceKey": "rev_female_modern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-20T02:40:47.657Z"
+      "updatedAt": "2026-12-20T10:50:19.085Z"
     },
     "s04_b3": {
-      "hash": "3b24e79912b8086c",
-      "bytes": 55244,
+      "hash": "7797c141f3729adf",
+      "bytes": 65612,
       "voiceKey": "rev_male_northern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T22:05:41.271Z"
+      "updatedAt": "2026-12-20T10:50:21.197Z"
     },
     "s05_b1": {
       "hash": "2c905cc488631a43",
