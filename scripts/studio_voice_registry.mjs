@@ -230,6 +230,62 @@ export const YOUTUBE_REVISION_VOICES = {
   },
 };
 
+export const KS1_STORYTELLER_VOICES = {
+  ks1_yorkshire_female: {
+    key: 'ks1_yorkshire_female',
+    display_name: 'HistoryStep KS1 — Clara (Warm Yorkshire Female)',
+    label: 'Clara — Warm Yorkshire Storyteller',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'A warm, smiling British primary-school storyteller in her late 20s with a natural, gentle Yorkshire Northern English accent—never broad caricature—speaking like a favourite CBeebies storybook presenter: bright eyes in her voice, warm musical inflection, crisp phonics-clear consonants, unhurried 105 words per minute pace for 5-to-7-year-olds, and zero patronising baby-talk.',
+    style:
+      'warm, smiling, expressive late-20s Yorkshire British storybook presenter reading gently at 105 WPM with crisp consonants and natural wonder for 6-year-olds',
+  },
+  ks1_london_male: {
+    key: 'ks1_london_male',
+    display_name: 'HistoryStep KS1 — Sam (Lively London Male)',
+    label: 'Sam — Lively London Explorer',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A friendly, curious young British man in his mid-20s with a natural, modern warm London English accent—never posh or stiff—speaking like an enthusiastic children’s museum guide and older brother: upbeat, warm, clear enunciation for early readers aged 5 to 7, unhurried 105 words per minute pace, with lively wonder and zero lecturing tone.',
+    style:
+      'friendly, upbeat, curious mid-20s modern London British children’s museum guide reading clearly at 105 WPM with warm enthusiasm for 6-year-olds',
+  },
+  ks1_scottish_female: {
+    key: 'ks1_scottish_female',
+    display_name: 'HistoryStep KS1 — Isla (Musical Scottish Female)',
+    label: 'Isla — Musical Scottish Storyteller',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'A gentle, joyful Scottish woman in her early 30s with a clear, soft Edinburgh Scottish accent—warm, lilting musical cadence, crystal-clear consonants for 5-to-7-year-old early readers, never heavy caricature—speaking like a beloved children’s storybook narrator at an unhurried, cosy 105 words per minute with expressive warmth.',
+    style:
+      'warm, gentle, musical early-30s Scottish children’s storybook narrator reading at an unhurried 105 WPM with crisp phonics clarity and wonder for 6-year-olds',
+  },
+  ks1_story_grandad: {
+    key: 'ks1_story_grandad',
+    display_name: 'HistoryStep KS1 — Arthur (Twinkly Welsh-Lilt Grandad)',
+    label: 'Arthur — Cosy Storytelling Grandad',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A cosy, twinkly-eyed grandfatherly storyteller in his 60s with a soft, warm Welsh-border British lilt—never stern, posh, or formal documentary—speaking softly and playfully as if sharing a fascinating true tale by the fireside with 6-year-olds, crisp clear words, unhurried 100 words per minute pace, full of kindness and gentle wonder.',
+    style:
+      'cosy, kind, twinkly-eyed 60s grandfatherly storyteller with a soft Welsh lilt reading a true tale gently at 100 WPM for 6-year-olds',
+  },
+};
+
+export const KS1_GUEST_VOICE_ASSIGNMENTS = {
+  ks1_great_fire_of_london: 'ks1_story_grandad',
+  ks1_toys_homes_seaside: 'ks1_yorkshire_female',
+  ks1_castles_and_monarchs: 'ks1_london_male',
+  ks1_nurses_who_changed_history: 'ks1_scottish_female',
+  ks1_pioneers_flight_exploration: 'ks1_scottish_female',
+  ks1_local_history_doorstep: 'ks1_story_grandad',
+};
+
 export const KS2_STORYTELLER_VOICES = {
   ks2_storyteller_female: {
     key: 'ks2_storyteller_female',
@@ -309,6 +365,7 @@ export const ALL_STUDIO_VOICES = {
   ...TUDOR_CHARACTER_VOICES,
   ...AMERICAN_WEST_CHARACTER_VOICES,
   ...YOUTUBE_REVISION_VOICES,
+  ...KS1_STORYTELLER_VOICES,
   ...KS2_STORYTELLER_VOICES,
   ...HISTORYSTEP_REVISION_VOICES,
 };
@@ -355,6 +412,12 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   cie_russia: 'female_historian',
   cie_usa: 'male_historian',
   cie_ww1: 'female_historian',
+  igcse_edexcel_germany: 'male_historian',
+  igcse_edexcel_cold_war: 'female_historian',
+  igcse_edexcel_ussr: 'male_historian',
+  igcse_edexcel_usa: 'female_historian',
+  igcse_edexcel_medicine: 'male_historian',
+  igcse_edexcel_ww1: 'female_historian',
 
   // KS3 & KS2 Units
   medieval_england: 'female_historian',
@@ -384,11 +447,19 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   ks2_crime_and_punishment: 'female_historian',
   ks2_local_history_detective: 'male_historian',
   ks2_ww2: 'female_historian',
+
+  // KS1 Units (4-Voice UK Storyteller Rotation)
+  ks1_great_fire_of_london: 'ks1_london_male',
+  ks1_toys_homes_seaside: 'ks1_story_grandad',
+  ks1_castles_and_monarchs: 'ks1_scottish_female',
+  ks1_nurses_who_changed_history: 'ks1_yorkshire_female',
+  ks1_pioneers_flight_exploration: 'ks1_london_male',
+  ks1_local_history_doorstep: 'ks1_yorkshire_female',
 };
 
 export function getUnitVoicePersona(unitId) {
   const voiceKey = UNIT_VOICE_ASSIGNMENTS[unitId] || 'male_historian';
-  return HOUSE_VOICES[voiceKey] || HOUSE_VOICES.male_historian;
+  return ALL_STUDIO_VOICES[voiceKey] || HOUSE_VOICES.male_historian;
 }
 
 export function resolveGeminiApiKey() {

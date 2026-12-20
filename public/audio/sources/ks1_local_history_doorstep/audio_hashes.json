@@ -1,23 +1,25 @@
 {
   "unit_id": "ks1_local_history_doorstep",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_story_grandad,ks1_yorkshire_female",
+  "voice_id": "voice_r0yx7k55sf5r,voice_cbkqrpw952e1",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_story_grandad",
+    "ks1_yorkshire_female"
   ],
-  "updated_at": "2026-12-20T02:54:36.077796+00:00",
+  "updated_at": "2026-12-20T11:46:16.063Z",
   "hashes": {
-    "lh_l01_sA.mp3": "0dfd1e3467539ea0",
-    "lh_l01_sB.mp3": "48a525ccc4351240",
-    "lh_l02_sA.mp3": "a9acc3a15899d807",
-    "lh_l02_sB.mp3": "ce9bd5e3f6a1612f",
-    "lh_l03_sA.mp3": "1a3d3c7ffeb51181",
-    "lh_l03_sB.mp3": "e8a19db71bc3b7cd",
-    "lh_l04_sA.mp3": "1e33b7e1b24fb6d8",
-    "lh_l04_sB.mp3": "aadffd36a4c42d58",
-    "lh_l05_sA.mp3": "0f527e92a49e9bbb",
-    "lh_l05_sB.mp3": "6dd4c6c0c6f4010e",
-    "lh_l06_sA.mp3": "ea8c8e110f5a4845",
-    "lh_l06_sB.mp3": "d2aa30a962ff3548"
+    "lh_l01_sA.mp3": "f0e94796eafa1fa4",
+    "lh_l01_sB.mp3": "13cbfe2e31d6bed3",
+    "lh_l02_sA.mp3": "85bdf0bff43a301e",
+    "lh_l02_sB.mp3": "01162ab1ee4d2c3c",
+    "lh_l03_sA.mp3": "3565398eebe054f6",
+    "lh_l03_sB.mp3": "5fc2b63be1111056",
+    "lh_l04_sA.mp3": "245b166bd10ebdda",
+    "lh_l04_sB.mp3": "c39da45e9e58b103",
+    "lh_l05_sA.mp3": "db5825bd0b7948a9",
+    "lh_l05_sB.mp3": "42f4144b7a3ea3f8",
+    "lh_l06_sA.mp3": "7ab6f421223ed90a",
+    "lh_l06_sB.mp3": "15ba8243bb0c7d99"
   }
 }

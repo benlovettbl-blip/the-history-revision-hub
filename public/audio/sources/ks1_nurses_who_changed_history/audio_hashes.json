@@ -1,23 +1,25 @@
 {
   "unit_id": "ks1_nurses_who_changed_history",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_scottish_female,ks1_yorkshire_female",
+  "voice_id": "voice_gc3ylpgwhhlw,voice_cbkqrpw952e1",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_scottish_female",
+    "ks1_yorkshire_female"
   ],
-  "updated_at": "2026-12-20T02:43:36.024878+00:00",
+  "updated_at": "2026-12-20T11:34:19.881Z",
   "hashes": {
-    "nh_l01_sA.mp3": "056ef7241552e739",
-    "nh_l01_sB.mp3": "0337b7e2a1f06341",
-    "nh_l02_sA.mp3": "3833cf92d47a98eb",
-    "nh_l02_sB.mp3": "d0d6afdad3d17b7f",
-    "nh_l03_sA.mp3": "8375490f8639a049",
-    "nh_l03_sB.mp3": "2627f0a511b7749c",
-    "nh_l04_sA.mp3": "d8597c678522af63",
-    "nh_l04_sB.mp3": "57a13ec314795825",
-    "nh_l05_sA.mp3": "9634a279588cfd06",
-    "nh_l05_sB.mp3": "b7fecc12338a2404",
-    "nh_l06_sA.mp3": "b1c6667830d2f639",
-    "nh_l06_sB.mp3": "ad2b0455d972c337"
+    "nh_l01_sA.mp3": "096abdad3dad6455",
+    "nh_l01_sB.mp3": "054ef3ef6a622d80",
+    "nh_l02_sA.mp3": "4f2d80f9ddd8dba1",
+    "nh_l02_sB.mp3": "c196888b2f4b8634",
+    "nh_l03_sA.mp3": "72636b832863f689",
+    "nh_l03_sB.mp3": "ee547150382e42cd",
+    "nh_l04_sA.mp3": "3abb3c62be5191d4",
+    "nh_l04_sB.mp3": "fd0c724a0740c52b",
+    "nh_l05_sA.mp3": "ff6b811b7892c479",
+    "nh_l05_sB.mp3": "b9a5d64843c0d148",
+    "nh_l06_sA.mp3": "fea67c8aca9c789e",
+    "nh_l06_sB.mp3": "7a825014cce62486"
   }
 }

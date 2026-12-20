@@ -1,17 +1,19 @@
 {
   "unit_id": "ks1_nurses_who_changed_history",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_yorkshire_female,ks1_scottish_female",
+  "voice_id": "voice_cbkqrpw952e1,voice_gc3ylpgwhhlw",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_yorkshire_female",
+    "ks1_scottish_female"
   ],
-  "updated_at": "2026-12-20T02:43:36.024878+00:00",
+  "updated_at": "2026-12-20T11:34:19.881Z",
   "hashes": {
-    "person_florence_nightingale.mp3": "4c24ed6e3ee3fb0f",
-    "person_mary_seacole.mp3": "f2409da381abcf70",
-    "person_sidney_herbert.mp3": "becc8a5227fa4768",
-    "person_queen_victoria.mp3": "759e9aaeda0c3041",
-    "person_scutaris_nurses.mp3": "34bae3d7fb7dffba",
-    "person_st_thomas_nurses.mp3": "1e99769bc945eb00"
+    "person_florence_nightingale.mp3": "eb787342e99aafb2",
+    "person_mary_seacole.mp3": "7a7505d49c383e98",
+    "person_sidney_herbert.mp3": "7184b26135058148",
+    "person_queen_victoria.mp3": "e6bd174a8eb55545",
+    "person_scutaris_nurses.mp3": "69be09a2bae60167",
+    "person_st_thomas_nurses.mp3": "2c37b7b2f483f46e"
   }
 }

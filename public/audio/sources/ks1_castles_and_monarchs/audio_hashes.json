@@ -1,23 +1,25 @@
 {
   "unit_id": "ks1_castles_and_monarchs",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_london_male,ks1_scottish_female",
+  "voice_id": "voice_a582ku07300u,voice_gc3ylpgwhhlw",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_london_male",
+    "ks1_scottish_female"
   ],
-  "updated_at": "2026-12-20T02:54:46.773928+00:00",
+  "updated_at": "2026-12-20T11:28:35.748Z",
   "hashes": {
-    "cm_l01_sA.mp3": "4b0ca044afd95e22",
-    "cm_l01_sB.mp3": "0031102708010502",
-    "cm_l02_sA.mp3": "72f109dc1b785596",
-    "cm_l02_sB.mp3": "1a5e9bba98b3e95a",
-    "cm_l03_sA.mp3": "4c5cd6177cb9a095",
-    "cm_l03_sB.mp3": "77c29ebcbd30c33e",
-    "cm_l04_sA.mp3": "9da8995184f1ae71",
-    "cm_l04_sB.mp3": "e76c269514b3c71c",
-    "cm_l05_sA.mp3": "216eff5ea7de3575",
-    "cm_l05_sB.mp3": "a1f17d535ad11438",
-    "cm_l06_sA.mp3": "4e8793d1fb8d3152",
-    "cm_l06_sB.mp3": "00a2af456057443f"
+    "cm_l01_sA.mp3": "97392e5369a8db1a",
+    "cm_l01_sB.mp3": "d3f193fab9daf1a3",
+    "cm_l02_sA.mp3": "2c8f2ce7484e4803",
+    "cm_l02_sB.mp3": "f7ff120d10a76af6",
+    "cm_l03_sA.mp3": "f7fc55b4793ef368",
+    "cm_l03_sB.mp3": "fd47cbd5130a7bab",
+    "cm_l04_sA.mp3": "054b27f2b258ca88",
+    "cm_l04_sB.mp3": "db5a3e8c18750788",
+    "cm_l05_sA.mp3": "135186a366bd0d7a",
+    "cm_l05_sB.mp3": "d5a670f544065760",
+    "cm_l06_sA.mp3": "a9f4d32d15c738cc",
+    "cm_l06_sB.mp3": "fa42f1c0fdf05d5f"
   }
 }

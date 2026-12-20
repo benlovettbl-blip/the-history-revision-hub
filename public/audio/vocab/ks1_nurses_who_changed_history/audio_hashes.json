@@ -1,16 +1,17 @@
 {
   "unit_id": "ks1_nurses_who_changed_history",
-  "engine": "edge-tts",
-  "voice": "en-GB-SoniaNeural",
-  "rate": "-10%",
-  "updated_at": "2026-12-20T02:43:36.024878+00:00",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_yorkshire_female",
+  "voice_id": "voice_cbkqrpw952e1",
+  "label": "Clara — Warm Yorkshire Storyteller",
+  "updated_at": "2026-12-20T11:34:19.881Z",
   "hashes": {
-    "vocab_hospital.mp3": "5db956eef0f2a55e",
-    "vocab_clean.mp3": "5f9a29c64d9cdac8",
-    "vocab_lamp.mp3": "4496ab56ab73d495",
-    "vocab_doctress.mp3": "d93fdf4c07aae9ea",
-    "vocab_healer.mp3": "51639b6c87bf423f",
-    "vocab_statue.mp3": "7f0e289ccba5b7fd",
-    "vocab_remember.mp3": "4d5ac95138979d14"
+    "vocab_hospital.mp3": "8aca18025ff81096",
+    "vocab_clean.mp3": "628b0c029fa04aa5",
+    "vocab_lamp.mp3": "e424b4a9f5eb1be4",
+    "vocab_doctress.mp3": "7f8e98da90f3ad60",
+    "vocab_healer.mp3": "8cdad85de6ebe82d",
+    "vocab_statue.mp3": "e1407b43ad611feb",
+    "vocab_remember.mp3": "8a449209259f4748"
   }
 }

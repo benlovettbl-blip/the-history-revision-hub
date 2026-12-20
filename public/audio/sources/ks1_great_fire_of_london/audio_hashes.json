@@ -1,23 +1,25 @@
 {
   "unit_id": "ks1_great_fire_of_london",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_story_grandad,ks1_london_male",
+  "voice_id": "voice_r0yx7k55sf5r,voice_a582ku07300u",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_story_grandad",
+    "ks1_london_male"
   ],
-  "updated_at": "2026-12-19T09:46:05.852224+00:00",
+  "updated_at": "2026-12-20T10:59:36.070Z",
   "hashes": {
-    "gf_l01_sA.mp3": "204d1015e813b891",
-    "gf_l01_sB.mp3": "aadf284cae2d617a",
-    "gf_l02_sA.mp3": "3f00f59145086774",
-    "gf_l02_sB.mp3": "f3f8652f760587aa",
-    "gf_l03_sA.mp3": "65057d83fe8d7d84",
-    "gf_l03_sB.mp3": "bc9c89d39ea9f415",
-    "gf_l04_sA.mp3": "9e755ff4d9809ba8",
-    "gf_l04_sB.mp3": "9e99d790f7481d9e",
-    "gf_l05_sA.mp3": "95096295bcef8ff6",
-    "gf_l05_sB.mp3": "9b3c329206735694",
-    "gf_l06_sA.mp3": "e4777aa22c4c6048",
-    "gf_l06_sB.mp3": "42a09265ab4fe7c1"
+    "gf_l01_sA.mp3": "858d5390f6b67971",
+    "gf_l01_sB.mp3": "04817746e65f8e70",
+    "gf_l02_sA.mp3": "927123c805fff4d8",
+    "gf_l02_sB.mp3": "2a2fc431784e46b2",
+    "gf_l03_sA.mp3": "c454cbdffbe1ba18",
+    "gf_l03_sB.mp3": "1c946a823573e93d",
+    "gf_l04_sA.mp3": "c8fab290f36394dd",
+    "gf_l04_sB.mp3": "d6a6c1e9c98d926e",
+    "gf_l05_sA.mp3": "6b60304c8b49d59f",
+    "gf_l05_sB.mp3": "5e4e5560e8e895e6",
+    "gf_l06_sA.mp3": "034d3367ef9149e8",
+    "gf_l06_sB.mp3": "cf541b0d5db46fd9"
   }
 }

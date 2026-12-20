@@ -1,16 +1,17 @@
 {
   "unit_id": "ks1_great_fire_of_london",
-  "engine": "edge-tts",
-  "voice": "en-GB-SoniaNeural",
-  "rate": "-10%",
-  "updated_at": "2026-12-19T09:46:05.852224+00:00",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_london_male",
+  "voice_id": "voice_a582ku07300u",
+  "label": "Sam — Lively London Explorer",
+  "updated_at": "2026-12-20T10:59:36.070Z",
   "hashes": {
-    "vocab_bakery.mp3": "c2d5b6146652c70e",
-    "vocab_timber.mp3": "e82a331ffacfe7e6",
-    "vocab_spread.mp3": "c03fe8c435a3a1fe",
-    "vocab_diary.mp3": "de132588e980fe8b",
-    "vocab_firebreak.mp3": "164091ad72307280",
-    "vocab_brick.mp3": "4f16933c25a2b72b",
-    "vocab_monument.mp3": "2f1007474af9daf6"
+    "vocab_bakery.mp3": "323c9ee7a9f13c74",
+    "vocab_timber.mp3": "4a04dafbde70aa89",
+    "vocab_spread.mp3": "220d2c9e072a526a",
+    "vocab_diary.mp3": "0a7ade514a9a23e1",
+    "vocab_firebreak.mp3": "8100df52dc7b8a72",
+    "vocab_brick.mp3": "ebb3d0ae7012b338",
+    "vocab_monument.mp3": "1986813be927d0a6"
   }
 }

@@ -1,16 +1,17 @@
 {
   "unit_id": "ks1_pioneers_flight_exploration",
-  "engine": "edge-tts",
-  "voice": "en-GB-SoniaNeural",
-  "rate": "-10%",
-  "updated_at": "2026-12-20T02:43:41.411075+00:00",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_london_male",
+  "voice_id": "voice_a582ku07300u",
+  "label": "Sam — Lively London Explorer",
+  "updated_at": "2026-12-20T11:39:51.000Z",
   "hashes": {
-    "vocab_flight.mp3": "bdfe5604d7c6c4ed",
-    "vocab_inventor.mp3": "dabfd3f5b6361667",
-    "vocab_pilot.mp3": "27d6cdcc43001c0d",
-    "vocab_glider.mp3": "d4440d97a3bd5d73",
-    "vocab_aeroplane.mp3": "e6af23d47ceba704",
-    "vocab_astronaut.mp3": "f6583716e4a06a1b",
-    "vocab_explore.mp3": "330b4eccf84d8ff4"
+    "vocab_flight.mp3": "54cd4483f3e86cb1",
+    "vocab_inventor.mp3": "17a9332727dc2a0e",
+    "vocab_pilot.mp3": "0c86766291eaf073",
+    "vocab_glider.mp3": "912e01dacb6e456e",
+    "vocab_aeroplane.mp3": "ab126c96c6e6c59b",
+    "vocab_astronaut.mp3": "20362ba6de7ed207",
+    "vocab_explore.mp3": "db3d56275d4eefe9"
   }
 }

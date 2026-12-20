@@ -1,17 +1,19 @@
 {
   "unit_id": "ks1_castles_and_monarchs",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_scottish_female,ks1_london_male",
+  "voice_id": "voice_gc3ylpgwhhlw,voice_a582ku07300u",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_scottish_female",
+    "ks1_london_male"
   ],
-  "updated_at": "2026-12-20T02:54:46.773928+00:00",
+  "updated_at": "2026-12-20T11:28:35.748Z",
   "hashes": {
-    "person_william_conqueror.mp3": "fb97602c1d58545c",
-    "person_edward_i.mp3": "693777e571abbf91",
-    "person_elizabeth_i.mp3": "116632cbe93756a2",
-    "person_queen_victoria.mp3": "d79b00dce856574e",
-    "person_elizabeth_ii.mp3": "e24b471789b6489c",
-    "person_king_charles_iii.mp3": "fb909c4c021537bd"
+    "person_william_conqueror.mp3": "25214b435d4837a5",
+    "person_edward_i.mp3": "c455f4db258f2a59",
+    "person_elizabeth_i.mp3": "5ba91967db9ad903",
+    "person_queen_victoria.mp3": "d7ec4064aca751c8",
+    "person_elizabeth_ii.mp3": "80c44dc573addbd2",
+    "person_king_charles_iii.mp3": "6868a8eec4955c2f"
   }
 }

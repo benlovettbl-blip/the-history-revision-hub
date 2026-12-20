@@ -1,16 +1,17 @@
 {
   "unit_id": "ks1_castles_and_monarchs",
-  "engine": "edge-tts",
-  "voice": "en-GB-SoniaNeural",
-  "rate": "-10%",
-  "updated_at": "2026-12-20T02:54:46.773928+00:00",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_scottish_female",
+  "voice_id": "voice_gc3ylpgwhhlw",
+  "label": "Isla — Musical Scottish Storyteller",
+  "updated_at": "2026-12-20T11:28:35.748Z",
   "hashes": {
-    "vocab_castle.mp3": "b0de0d39623bba88",
-    "vocab_moat.mp3": "42dfec5eedbcd369",
-    "vocab_motte.mp3": "4b0174e96cf86027",
-    "vocab_monarch.mp3": "590f2ef605ccc863",
-    "vocab_crown.mp3": "450155051a15bea8",
-    "vocab_feast.mp3": "e8231a9c2e90e1eb",
-    "vocab_palace.mp3": "d1e5e51c4bbf019f"
+    "vocab_castle.mp3": "af35ba6664bd9fb0",
+    "vocab_moat.mp3": "2f3c8d290e38fc70",
+    "vocab_motte.mp3": "6840a43033fc818f",
+    "vocab_monarch.mp3": "30c0e6b39d95abe6",
+    "vocab_crown.mp3": "6b939db3a575ad9d",
+    "vocab_feast.mp3": "0c2a00110a09dc2a",
+    "vocab_palace.mp3": "efce2d95ac4963be"
   }
 }

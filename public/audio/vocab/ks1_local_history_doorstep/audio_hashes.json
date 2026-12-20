@@ -1,16 +1,17 @@
 {
   "unit_id": "ks1_local_history_doorstep",
-  "engine": "edge-tts",
-  "voice": "en-GB-SoniaNeural",
-  "rate": "-10%",
-  "updated_at": "2026-12-20T02:54:36.077796+00:00",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_yorkshire_female",
+  "voice_id": "voice_cbkqrpw952e1",
+  "label": "Clara — Warm Yorkshire Storyteller",
+  "updated_at": "2026-12-20T11:46:16.063Z",
   "hashes": {
-    "vocab_local.mp3": "369073fc2c704eb0",
-    "vocab_cypher.mp3": "c6230d07aee696f9",
-    "vocab_map.mp3": "53dd3af9d9804b2f",
-    "vocab_slate.mp3": "30bdf12a73095e8a",
-    "vocab_plaque.mp3": "cb6f6f64491cdbdd",
-    "vocab_canal.mp3": "f5467bae16b31711",
-    "vocab_change.mp3": "03a31e7481e650b4"
+    "vocab_local.mp3": "19c8a56a54d5e2e2",
+    "vocab_cypher.mp3": "2522504b85feeaaa",
+    "vocab_map.mp3": "835d65fe76cc8256",
+    "vocab_slate.mp3": "b2543979f194189b",
+    "vocab_plaque.mp3": "ebea94bbc48697d7",
+    "vocab_canal.mp3": "8c4d3b73ab2c7dcc",
+    "vocab_change.mp3": "1531846c19759c91"
   }
 }

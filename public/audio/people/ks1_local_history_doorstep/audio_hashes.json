@@ -1,17 +1,19 @@
 {
   "unit_id": "ks1_local_history_doorstep",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_yorkshire_female,ks1_story_grandad",
+  "voice_id": "voice_cbkqrpw952e1,voice_r0yx7k55sf5r",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_yorkshire_female",
+    "ks1_story_grandad"
   ],
-  "updated_at": "2026-12-20T02:54:36.077796+00:00",
+  "updated_at": "2026-12-20T11:46:16.063Z",
   "hashes": {
-    "person_anthony_trollope.mp3": "8ec476848fe1040f",
-    "person_victoria_cypher.mp3": "d78c3b356c9a3758",
-    "person_george_stephenson.mp3": "f3278bb29027b38a",
-    "person_king_george_cypher.mp3": "c2c3314cb42f2542",
-    "person_old_school_pupils.mp3": "031566cfcde4a98b",
-    "person_king_charles_cypher.mp3": "50a95610e7511940"
+    "person_anthony_trollope.mp3": "be4305de970c7058",
+    "person_victoria_cypher.mp3": "8a02157b6200a02a",
+    "person_george_stephenson.mp3": "4880fd0eea5bb641",
+    "person_king_george_cypher.mp3": "e9b751fff5a661e3",
+    "person_old_school_pupils.mp3": "16196132591d3fa0",
+    "person_king_charles_cypher.mp3": "0f7d71ffd26c35a3"
   }
 }

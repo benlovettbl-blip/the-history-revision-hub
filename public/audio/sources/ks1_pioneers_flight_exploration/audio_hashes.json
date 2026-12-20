@@ -1,23 +1,25 @@
 {
   "unit_id": "ks1_pioneers_flight_exploration",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_scottish_female,ks1_london_male",
+  "voice_id": "voice_gc3ylpgwhhlw,voice_a582ku07300u",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_scottish_female",
+    "ks1_london_male"
   ],
-  "updated_at": "2026-12-20T02:43:41.411075+00:00",
+  "updated_at": "2026-12-20T11:39:51.000Z",
   "hashes": {
-    "pf_l01_sA.mp3": "f3090a00f3e610c2",
-    "pf_l01_sB.mp3": "d8fca9db74a6b14a",
-    "pf_l02_sA.mp3": "268da9b5db8ffdc3",
-    "pf_l02_sB.mp3": "31ad64669b66ff67",
-    "pf_l03_sA.mp3": "fa2aea3b7a407f35",
-    "pf_l03_sB.mp3": "3729f06966d3832d",
-    "pf_l04_sA.mp3": "04b6bea16624e3d8",
-    "pf_l04_sB.mp3": "c97f491a0c6dfb16",
-    "pf_l05_sA.mp3": "7bd27d56b4dcbf23",
-    "pf_l05_sB.mp3": "9a8801ca6c07afd0",
-    "pf_l06_sA.mp3": "c179dc7cd76eb0f3",
-    "pf_l06_sB.mp3": "81615888294469d5"
+    "pf_l01_sA.mp3": "698942d210c518e5",
+    "pf_l01_sB.mp3": "14eb5166aa9da316",
+    "pf_l02_sA.mp3": "ac15a648704947f6",
+    "pf_l02_sB.mp3": "3858821acdfed25d",
+    "pf_l03_sA.mp3": "a6fdaeba72e5ef3a",
+    "pf_l03_sB.mp3": "9f0fb9380656357c",
+    "pf_l04_sA.mp3": "691e1c459814eac5",
+    "pf_l04_sB.mp3": "555a37257807c2dc",
+    "pf_l05_sA.mp3": "f6359953f63cb22d",
+    "pf_l05_sB.mp3": "c688faee35c36e44",
+    "pf_l06_sA.mp3": "f6a1e939ef18d442",
+    "pf_l06_sB.mp3": "be932b7760f63bae"
   }
 }

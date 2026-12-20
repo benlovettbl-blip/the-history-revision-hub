@@ -1,23 +1,25 @@
 {
   "unit_id": "ks1_toys_homes_seaside",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_yorkshire_female,ks1_story_grandad",
+  "voice_id": "voice_cbkqrpw952e1,voice_r0yx7k55sf5r",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_yorkshire_female",
+    "ks1_story_grandad"
   ],
-  "updated_at": "2026-12-20T02:32:26.706369+00:00",
+  "updated_at": "2026-12-20T11:20:39.224Z",
   "hashes": {
-    "th_l01_sA.mp3": "a1e38446adcde645",
-    "th_l01_sB.mp3": "92d808797d665cd4",
-    "th_l02_sA.mp3": "dc4d3336836b4cc8",
-    "th_l02_sB.mp3": "6ba2b41f6fccadde",
-    "th_l03_sA.mp3": "275aa9f67cf48ad7",
-    "th_l03_sB.mp3": "23ea121ab96fe2fe",
-    "th_l04_sA.mp3": "894bd129bfc390ed",
-    "th_l04_sB.mp3": "ce9d55240736bf6c",
-    "th_l05_sA.mp3": "4f8b21d0ea9a3891",
-    "th_l05_sB.mp3": "fd89ace89b3c0121",
-    "th_l06_sA.mp3": "a8d330b60f9fec3b",
-    "th_l06_sB.mp3": "fcd51bec0fd392b2"
+    "th_l01_sA.mp3": "061226a8c9dd5d63",
+    "th_l01_sB.mp3": "cd98ba5036ade287",
+    "th_l02_sA.mp3": "a91b6581a1624a3f",
+    "th_l02_sB.mp3": "9f877b9384f6e396",
+    "th_l03_sA.mp3": "1c17a4d74571ff8f",
+    "th_l03_sB.mp3": "31d64d050c98dfee",
+    "th_l04_sA.mp3": "dd307bc97447f46f",
+    "th_l04_sB.mp3": "5df9964904adc649",
+    "th_l05_sA.mp3": "eaf31abe6ef0b9fc",
+    "th_l05_sB.mp3": "33d148866292a675",
+    "th_l06_sA.mp3": "da42a486aead5145",
+    "th_l06_sB.mp3": "3ab3fd1257183174"
   }
 }

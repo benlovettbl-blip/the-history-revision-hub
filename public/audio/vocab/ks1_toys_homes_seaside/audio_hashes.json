@@ -1,16 +1,17 @@
 {
   "unit_id": "ks1_toys_homes_seaside",
-  "engine": "edge-tts",
-  "voice": "en-GB-SoniaNeural",
-  "rate": "-10%",
-  "updated_at": "2026-12-20T02:32:26.706369+00:00",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_story_grandad",
+  "voice_id": "voice_r0yx7k55sf5r",
+  "label": "Arthur — Cosy Storytelling Grandad",
+  "updated_at": "2026-12-20T11:20:39.224Z",
   "hashes": {
-    "vocab_past.mp3": "c139f69e91159d32",
-    "vocab_now.mp3": "27c785a21547a29b",
-    "vocab_living_memory.mp3": "480fa34c5578b601",
-    "vocab_material.mp3": "8d450b2f8e710866",
-    "vocab_wooden.mp3": "a9783185cce5670c",
-    "vocab_plastic.mp3": "bf7b7a492c969f5a",
-    "vocab_seaside.mp3": "465fcd632cfde014"
+    "vocab_past.mp3": "26b6650ea073e725",
+    "vocab_now.mp3": "bba67bda96985001",
+    "vocab_living_memory.mp3": "e83d7dfd6c376edd",
+    "vocab_material.mp3": "e21b7cb18519e5dd",
+    "vocab_wooden.mp3": "ed60ffd593a1bec5",
+    "vocab_plastic.mp3": "e88b418038b90521",
+    "vocab_seaside.mp3": "e353ae4bc486c68a"
   }
 }

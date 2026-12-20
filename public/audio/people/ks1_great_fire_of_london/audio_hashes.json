@@ -1,17 +1,19 @@
 {
   "unit_id": "ks1_great_fire_of_london",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_london_male,ks1_story_grandad",
+  "voice_id": "voice_a582ku07300u,voice_r0yx7k55sf5r",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_london_male",
+    "ks1_story_grandad"
   ],
-  "updated_at": "2026-12-19T09:46:05.852224+00:00",
+  "updated_at": "2026-12-20T10:59:36.070Z",
   "hashes": {
-    "person_thomas_farriner.mp3": "5f28381f96567e63",
-    "person_thomas_bludworth.mp3": "e8a3d1c809905749",
-    "person_samuel_pepys.mp3": "c52f2e2af88813c5",
-    "person_john_evelyn.mp3": "5d99befc92f260e9",
-    "person_king_charles_ii.mp3": "d1cae2896e018eda",
-    "person_christopher_wren.mp3": "7ecba2e28ba0b6dc"
+    "person_thomas_farriner.mp3": "f6e5a014c3079b3c",
+    "person_thomas_bludworth.mp3": "540433458c0a1215",
+    "person_samuel_pepys.mp3": "cd34c83c89e0d47b",
+    "person_john_evelyn.mp3": "1cc726421a1c792c",
+    "person_king_charles_ii.mp3": "40918dd1ce55e697",
+    "person_christopher_wren.mp3": "c34b1599291ad075"
   }
 }

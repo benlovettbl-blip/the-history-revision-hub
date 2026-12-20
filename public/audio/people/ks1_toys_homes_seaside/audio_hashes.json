@@ -1,17 +1,19 @@
 {
   "unit_id": "ks1_toys_homes_seaside",
-  "engine": "edge-tts",
+  "engine": "gemini-3.8-flash-tts",
+  "voice_key": "ks1_story_grandad,ks1_yorkshire_female",
+  "voice_id": "voice_r0yx7k55sf5r,voice_cbkqrpw952e1",
   "voices": [
-    "en-GB-RyanNeural",
-    "en-GB-SoniaNeural"
+    "ks1_story_grandad",
+    "ks1_yorkshire_female"
   ],
-  "updated_at": "2026-12-20T02:32:26.706369+00:00",
+  "updated_at": "2026-12-20T11:20:39.224Z",
   "hashes": {
-    "person_margarete_steiff.mp3": "5c9579f1206d9f4e",
-    "person_alexander_bell.mp3": "fdbf526c07194228",
-    "person_john_logie_baird.mp3": "28fdf1fef92f2640",
-    "person_deventer_toymaker.mp3": "af7c4df436e01863",
-    "person_seaside_donkey_keeper.mp3": "a017a81aa93d107a",
-    "person_railway_crews.mp3": "28ea83d05bca7e0d"
+    "person_margarete_steiff.mp3": "4cac937555aae7c1",
+    "person_alexander_bell.mp3": "c8b22c791b863027",
+    "person_john_logie_baird.mp3": "7853691740d9387e",
+    "person_deventer_toymaker.mp3": "9346e629e36b451e",
+    "person_seaside_donkey_keeper.mp3": "dacc4703bd59f123",
+    "person_railway_crews.mp3": "46c2e1327ea03064"
   }
 }
