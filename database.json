@@ -353886,7 +353886,7 @@
                     "hinge_question": "Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?"
                   },
                   "perspective_pair": {
-                    "framing_note": "Both texts come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
+                    "framing_note": "Both perspectives come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
                     "side_a": {
                       "actor_badge": "Palestine Liberation Organisation (PLO)",
                       "title": "Palestinian National Charter, Articles 1 and 17",
@@ -353894,13 +353894,14 @@
                       "text": "Article 1: \"Palestine is an Arab homeland bound by strong Arab national ties to the rest of the Arab countries and which together form the great Arab homeland.\" Article 17: \"The partitioning of Palestine, which took place in 1947, and the establishment of Israel are illegal and null and void, regardless of the loss of time, because they were contrary to the will of the Palestinian people and its natural right to its homeland …\"",
                       "text_type": "verbatim",
                       "provenance": "Palestinian National Charter (1964), English translation; adopted by the first Palestine National Council, East Jerusalem.",
-                      "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg"
+                      "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
+                      "image_caption": "PLO founding chairman Ahmad Shukeiri speaking at a rally, c. 1965."
                     },
                     "side_b": {
                       "actor_badge": "Government of Israel",
                       "title": "Prime Minister Levi Eshkol on the Jordan waters",
                       "date": "1964",
-                      "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the amounts proposed by the American Johnston Plan of 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
+                      "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the water-sharing limits proposed by the United States in 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
                       "text_type": "summary",
                       "provenance": "Summary of Israeli government statements to the Knesset and foreign governments, 1964.",
                       "image": "/units/cme_new/assets/card_eshkol.png"
@@ -354022,8 +354023,8 @@
                   },
                   {
                     "id": "spot-2",
-                    "x": 53.9,
-                    "y": 21.9,
+                    "x": 51.8,
+                    "y": 18.8,
                     "color": "#d97706",
                     "label": "Headwater Diversion",
                     "badge": "Border Skirmishes",
@@ -354034,8 +354035,8 @@
                   },
                   {
                     "id": "spot-3",
-                    "x": 54.9,
-                    "y": 28.5,
+                    "x": 56.2,
+                    "y": 31.2,
                     "align": "left",
                     "color": "#be123c",
                     "label": "Golan & Fatah Raids",
@@ -354241,7 +354242,7 @@
                 "hinge_question": "Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?"
               },
               "perspective_pair": {
-                "framing_note": "Both texts come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
+                "framing_note": "Both perspectives come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
                 "side_a": {
                   "actor_badge": "Palestine Liberation Organisation (PLO)",
                   "title": "Palestinian National Charter, Articles 1 and 17",
@@ -354249,13 +354250,14 @@
                   "text": "Article 1: \"Palestine is an Arab homeland bound by strong Arab national ties to the rest of the Arab countries and which together form the great Arab homeland.\" Article 17: \"The partitioning of Palestine, which took place in 1947, and the establishment of Israel are illegal and null and void, regardless of the loss of time, because they were contrary to the will of the Palestinian people and its natural right to its homeland …\"",
                   "text_type": "verbatim",
                   "provenance": "Palestinian National Charter (1964), English translation; adopted by the first Palestine National Council, East Jerusalem.",
-                  "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg"
+                  "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
+                  "image_caption": "PLO founding chairman Ahmad Shukeiri speaking at a rally, c. 1965."
                 },
                 "side_b": {
                   "actor_badge": "Government of Israel",
                   "title": "Prime Minister Levi Eshkol on the Jordan waters",
                   "date": "1964",
-                  "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the amounts proposed by the American Johnston Plan of 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
+                  "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the water-sharing limits proposed by the United States in 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
                   "text_type": "summary",
                   "provenance": "Summary of Israeli government statements to the Knesset and foreign governments, 1964.",
                   "image": "/units/cme_new/assets/card_eshkol.png"
@@ -407113,9 +407115,9 @@
             {
               "id": "cp_lesson_4_2_source_e",
               "letter": "E",
-              "title": "Source E: Sir Alec Jeffreys Recalls the 1986–88 Colin Pitchfork DNA Investigation",
-              "provenance": "Adapted from Professor Sir Alec Jeffreys’s public lectures recalling the world’s first forensic DNA murder investigation in Narborough, Leicestershire (1986–88).",
-              "citation": "University of Leicester Public Archive / Royal Society Biographical Interviews.",
+              "title": "Source E: Case Study — DNA Profiling in the 1986–88 Colin Pitchfork Investigation",
+              "provenance": "Summary of the world’s first forensic DNA murder investigation in Narborough, Leicestershire (1986–88), based on University of Leicester historical records.",
+              "citation": "Summary based on University of Leicester Forensic Genetics Archive / public historical records (1986–88).",
               "question_badge": "Reliability & Impact",
               "question_type": "Reliability & Impact",
               "question": "How does Source E show that DNA profiling needed traditional police detective work alongside laboratory science?",
@@ -407123,17 +407125,15 @@
               "context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988.",
               "source_context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988.",
               "teacher_notes": {
-                "source_context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988. Hinge Question: Why do civil-liberties groups sometimes debate whose DNA profiles should be kept permanently on the National DNA Database?",
+                "source_context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988. **Class Discussion:** Why do civil-liberties groups sometimes debate whose DNA profiles should be kept permanently on the National DNA Database?",
                 "hinge_question": "Why do civil-liberties groups sometimes debate whose DNA profiles should be kept permanently on the National DNA Database?"
               },
               "type": "written",
-              "text": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
-              "content": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
-              "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sE.mp3",
-              "studio_voice_label": "Sir Alec Jeffreys Recalls the 19…",
+              "text": "Police had arrested a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. Professor Sir Alec Jeffreys’s DNA X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent. Without DNA profiling, he would have faced life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
+              "content": "Police had arrested a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. Professor Sir Alec Jeffreys’s DNA X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent. Without DNA profiling, he would have faced life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
               "target_stage": 4,
               "evidential_move": "Pairs Lab DNA Proof With Mass Policing",
-              "story_bridge": "Read Jeffreys's account of the 1986–88 Pitchfork inquiry to see how DNA science cleared an innocent youth yet still required huge police legwork."
+              "story_bridge": "Read this case study of the 1986–88 Pitchfork inquiry to see how DNA science cleared an innocent youth yet still required huge police legwork."
             }
           ],
           "vocab": [
@@ -535981,24 +535981,24 @@
                 {
                   "letter": "A",
                   "type": "written",
-                  "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+                  "title": "Source A (Historical Interpretation): Summary of the Fischer Thesis on 1914 (1961)",
                   "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-                  "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-                  "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+                  "caption": "Summary of German historian Fritz Fischer’s groundbreaking and controversial 1961 thesis, which argued that imperial Germany bore primary responsibility for unleashing the war.",
+                  "citation": "Summary of Fritz Fischer’s thesis in Griff nach der Weltmacht / Germany’s Aims in the First World War (1961).",
                   "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
                   "question_badge": "Cross-Referencing",
                   "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
                   "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
                   "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
                   "teacher_notes": {
-                    "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+                    "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Class Discussion:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
                     "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
                   },
                   "id": "gw_l6_src_a",
                   "src": "",
                   "image": "",
                   "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-                  "studio_voice_label": "Fischer Thesis · Fritz Fischer",
+                  "studio_voice_label": "Fischer Thesis · Summary",
                   "target_stage": 1,
                   "evidential_move": "Argues Deliberate German Bid for Hegemony",
                   "story_bridge": "Framing the causation debate introduced in Stage 1, German historian Fritz Fischer argues in 1961 that Berlin intentionally used the July Crisis to launch continental expansion."
@@ -536746,24 +536746,24 @@
             {
               "letter": "A",
               "type": "written",
-              "title": "Source A (Historical Interpretation): Fritz Fischer, Germany's Aims in the First World War (1961)",
+              "title": "Source A (Historical Interpretation): Summary of the Fischer Thesis on 1914 (1961)",
               "text": "There can be no doubt that the German leadership deliberately engineered the outbreak of the war in 1914 in order to break out of what it perceived as diplomatic encirclement and achieve continental hegemony... Germany deliberately used the Sarajevo assassination to push Austria into war with Serbia, in the full knowledge and acceptance that Russia would intervene, bringing on a general European war. The German ruling elite saw war as the only way to crush the domestic rise of the socialist movement and secure vast territorial annexations across Europe and Africa.",
-              "caption": "Extract from German historian Fritz Fischer's groundbreaking and controversial 1961 study, which asserted that Germany bore primary responsibility for unleashing the war.",
-              "citation": "Fritz Fischer, Griff nach der Weltmacht: Die Kriegszielpolitik des kaiserlichen Deutschland 1914/18 (Droste Verlag, 1961 / Chatto & Windus, 1967, p. 88).",
+              "caption": "Summary of German historian Fritz Fischer’s groundbreaking and controversial 1961 thesis, which argued that imperial Germany bore primary responsibility for unleashing the war.",
+              "citation": "Summary of Fritz Fischer’s thesis in Griff nach der Weltmacht / Germany’s Aims in the First World War (1961).",
               "context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
               "question_badge": "Cross-Referencing",
               "question": "How does Fritz Fischer's interpretation in Source A directly contradict Christopher Clark's argument in Source B?",
               "model_answer": "While Clark argues that all nations sleepwalked into war through mutual miscalculation, Fischer asserts that Germany deliberately engineered the war as an act of premeditated aggression to achieve European dominance and annex foreign territory.",
               "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914.",
               "teacher_notes": {
-                "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Hinge Question:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
+                "source_context": "In 1961, German historian Fritz Fischer caused an international sensation by publishing evidence from previously secret German archives showing that imperial Germany had planned aggressive territorial annexations (Septemberprogramm) and intentionally risked world war in July 1914. **Class Discussion:** Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?",
                 "hinge_question": "Why did Fritz Fischer's research cause such an immense scandal in post-war West Germany?"
               },
               "id": "gw_l6_src_a",
               "src": "",
               "image": "",
               "studio_audio": "/audio/sources/great_war/lesson_6_sA.mp3",
-              "studio_voice_label": "Fischer Thesis · Fritz Fischer",
+              "studio_voice_label": "Fischer Thesis · Summary",
               "target_stage": 1,
               "evidential_move": "Argues Deliberate German Bid for Hegemony",
               "story_bridge": "Framing the causation debate introduced in Stage 1, German historian Fritz Fischer argues in 1961 that Berlin intentionally used the July Crisis to launch continental expansion."
@@ -1053801,25 +1053801,26 @@
                   "id": "usa_lesson_4_4_d",
                   "letter": "E",
                   "type": "historian_analysis",
-                  "title": "Source E: From an Analysis by Military Historian George C. Herring in 'America's Longest War' (1979)",
-                  "date": "1979",
-                  "attribution": "George C. Herring, America's Longest War: The United States and Vietnam, 1950–1975 (1979)",
+                  "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
+                  "date": "Modern Assessment",
+                  "attribution": "From a modern political and military history of the Vietnam War.",
                   "question_badge": "Reliability & Provenance",
-                  "question": "How does Professor Herring’s academic evaluation in Source E synthesise the military and political causes of American defeat?",
-                  "model_answer": "Herring provides a balanced, scholarly synthesis that avoids simple scapegoating. He argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
+                  "question": "How does this modern historical assessment in Source E combine the military and political causes of American defeat?",
+                  "model_answer": "Source E provides a balanced synthesis that avoids simple scapegoating. It argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
                   "teacher_notes": {
-                    "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention.. **Hinge Question:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
-                    "hinge_question": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
+                    "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism. **Class Discussion:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
+                    "class_discussion": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
                   },
-                  "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention..",
+                  "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism.",
                   "source": "/units/usa/assets/sources/portraits/westmoreland.jpg",
                   "caption": "US soldiers wading through swamp under thick canopy in the Mekong Delta (US Army Combat Art Programme).",
                   "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
                   "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
-                  "studio_voice_label": "From an Analysis by Military His…",
+                  "studio_voice_label": "Modern Historical View · Vietnam Defeat",
                   "target_stage": 5,
                   "evidential_move": "Synthesises Political Misperception and Firepower Limits",
-                  "story_bridge": "Read historian George Herring's assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington."
+                  "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
+                  "provenance": "From a modern political and military history of the Vietnam War."
                 }
               ],
               "isReversed": false,
@@ -1055280,25 +1055281,26 @@
               "id": "usa_lesson_4_4_d",
               "letter": "E",
               "type": "historian_analysis",
-              "title": "Source E: From an Analysis by Military Historian George C. Herring in 'America's Longest War' (1979)",
-              "date": "1979",
-              "attribution": "George C. Herring, America's Longest War: The United States and Vietnam, 1950–1975 (1979)",
+              "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
+              "date": "Modern Assessment",
+              "attribution": "From a modern political and military history of the Vietnam War.",
               "question_badge": "Reliability & Provenance",
-              "question": "How does Professor Herring’s academic evaluation in Source E synthesise the military and political causes of American defeat?",
-              "model_answer": "Herring provides a balanced, scholarly synthesis that avoids simple scapegoating. He argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
+              "question": "How does this modern historical assessment in Source E combine the military and political causes of American defeat?",
+              "model_answer": "Source E provides a balanced synthesis that avoids simple scapegoating. It argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
               "teacher_notes": {
-                "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention.. **Hinge Question:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
-                "hinge_question": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
+                "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism. **Class Discussion:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
+                "class_discussion": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
               },
-              "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention..",
+              "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism.",
               "source": "/units/usa/assets/sources/portraits/westmoreland.jpg",
               "caption": "US soldiers wading through swamp under thick canopy in the Mekong Delta (US Army Combat Art Programme).",
               "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
               "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
-              "studio_voice_label": "From an Analysis by Military His…",
+              "studio_voice_label": "Modern Historical View · Vietnam Defeat",
               "target_stage": 5,
               "evidential_move": "Synthesises Political Misperception and Firepower Limits",
-              "story_bridge": "Read historian George Herring's assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington."
+              "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
+              "provenance": "From a modern political and military history of the Vietnam War."
             }
           ],
           "video": [

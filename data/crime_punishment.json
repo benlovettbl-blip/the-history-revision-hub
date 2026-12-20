@@ -19471,9 +19471,9 @@
         {
           "id": "cp_lesson_4_2_source_e",
           "letter": "E",
-          "title": "Source E: Sir Alec Jeffreys Recalls the 1986–88 Colin Pitchfork DNA Investigation",
-          "provenance": "Adapted from Professor Sir Alec Jeffreys’s public lectures recalling the world’s first forensic DNA murder investigation in Narborough, Leicestershire (1986–88).",
-          "citation": "University of Leicester Public Archive / Royal Society Biographical Interviews.",
+          "title": "Source E: Case Study — DNA Profiling in the 1986–88 Colin Pitchfork Investigation",
+          "provenance": "Summary of the world’s first forensic DNA murder investigation in Narborough, Leicestershire (1986–88), based on University of Leicester historical records.",
+          "citation": "Summary based on University of Leicester Forensic Genetics Archive / public historical records (1986–88).",
           "question_badge": "Reliability & Impact",
           "question_type": "Reliability & Impact",
           "question": "How does Source E show that DNA profiling needed traditional police detective work alongside laboratory science?",
@@ -19481,17 +19481,15 @@
           "context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988.",
           "source_context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988.",
           "teacher_notes": {
-            "source_context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988. Hinge Question: Why do civil-liberties groups sometimes debate whose DNA profiles should be kept permanently on the National DNA Database?",
+            "source_context": "Pitchfork was arrested in September 1987, matched via DNA, and sentenced to life imprisonment in January 1988. **Class Discussion:** Why do civil-liberties groups sometimes debate whose DNA profiles should be kept permanently on the National DNA Database?",
             "hinge_question": "Why do civil-liberties groups sometimes debate whose DNA profiles should be kept permanently on the National DNA Database?"
           },
           "type": "written",
-          "text": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
-          "content": "The police had a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. My X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent! Had it not been for DNA, he would have spent his life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
-          "studio_audio": "/audio/sources/crime_punishment/lesson_4_2_sE.mp3",
-          "studio_voice_label": "Sir Alec Jeffreys Recalls the 19…",
+          "text": "Police had arrested a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. Professor Sir Alec Jeffreys’s DNA X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent. Without DNA profiling, he would have faced life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
+          "content": "Police had arrested a seventeen-year-old youth, Richard Buckland, who had confessed to one of the Leicestershire murders. Professor Sir Alec Jeffreys’s DNA X-ray film proved both victims were killed by the same man—and that Richard Buckland was completely innocent. Without DNA profiling, he would have faced life in prison. Only after five thousand local men gave blood samples did a colleague report that baker Colin Pitchfork had paid a friend to take his test.",
           "target_stage": 4,
           "evidential_move": "Pairs Lab DNA Proof With Mass Policing",
-          "story_bridge": "Read Jeffreys's account of the 1986–88 Pitchfork inquiry to see how DNA science cleared an innocent youth yet still required huge police legwork."
+          "story_bridge": "Read this case study of the 1986–88 Pitchfork inquiry to see how DNA science cleared an innocent youth yet still required huge police legwork."
         }
       ],
       "vocab": [

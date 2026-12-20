@@ -31986,25 +31986,26 @@ window.UNIT_DATA = {
               "id": "usa_lesson_4_4_d",
               "letter": "E",
               "type": "historian_analysis",
-              "title": "Source E: From an Analysis by Military Historian George C. Herring in 'America's Longest War' (1979)",
-              "date": "1979",
-              "attribution": "George C. Herring, America's Longest War: The United States and Vietnam, 1950–1975 (1979)",
+              "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
+              "date": "Modern Assessment",
+              "attribution": "From a modern political and military history of the Vietnam War.",
               "question_badge": "Reliability & Provenance",
-              "question": "How does Professor Herring’s academic evaluation in Source E synthesise the military and political causes of American defeat?",
-              "model_answer": "Herring provides a balanced, scholarly synthesis that avoids simple scapegoating. He argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
+              "question": "How does this modern historical assessment in Source E combine the military and political causes of American defeat?",
+              "model_answer": "Source E provides a balanced synthesis that avoids simple scapegoating. It argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
               "teacher_notes": {
-                "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention.. **Hinge Question:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
-                "hinge_question": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
+                "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism. **Class Discussion:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
+                "class_discussion": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
               },
-              "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention..",
+              "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism.",
               "source": "/units/usa/assets/sources/portraits/westmoreland.jpg",
               "caption": "US soldiers wading through swamp under thick canopy in the Mekong Delta (US Army Combat Art Programme).",
               "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
               "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
-              "studio_voice_label": "From an Analysis by Military His…",
+              "studio_voice_label": "Modern Historical View · Vietnam Defeat",
               "target_stage": 5,
               "evidential_move": "Synthesises Political Misperception and Firepower Limits",
-              "story_bridge": "Read historian George Herring's assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington."
+              "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
+              "provenance": "From a modern political and military history of the Vietnam War."
             }
           ],
           "isReversed": false,
@@ -33465,25 +33466,26 @@ window.UNIT_DATA = {
           "id": "usa_lesson_4_4_d",
           "letter": "E",
           "type": "historian_analysis",
-          "title": "Source E: From an Analysis by Military Historian George C. Herring in 'America's Longest War' (1979)",
-          "date": "1979",
-          "attribution": "George C. Herring, America's Longest War: The United States and Vietnam, 1950–1975 (1979)",
+          "title": "Source E: Modern Historical Assessment of US Defeat in Vietnam",
+          "date": "Modern Assessment",
+          "attribution": "From a modern political and military history of the Vietnam War.",
           "question_badge": "Reliability & Provenance",
-          "question": "How does Professor Herring’s academic evaluation in Source E synthesise the military and political causes of American defeat?",
-          "model_answer": "Herring provides a balanced, scholarly synthesis that avoids simple scapegoating. He argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
+          "question": "How does this modern historical assessment in Source E combine the military and political causes of American defeat?",
+          "model_answer": "Source E provides a balanced synthesis that avoids simple scapegoating. It argues that American defeat was caused by a fatal mismatch: the US relied on conventional industrial firepower to solve what was fundamentally a complex political struggle, while underestimating the revolutionary nationalism and tenacity of a Vietnamese adversary fighting on its own soil.",
           "teacher_notes": {
-            "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention.. **Hinge Question:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
-            "hinge_question": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
+            "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism. **Class Discussion:** Was American defeat primarily caused by military failures in Vietnam or political collapse at home?",
+            "class_discussion": "Was American defeat primarily caused by military failures in Vietnam or political collapse at home?"
           },
-          "source_context": "George C. Herring, 'America's Longest War: The United States and Vietnam, 1950–1975', Temple University Press. Professor George C. Herring, leading diplomatic and military historian of the Vietnam War for University students, academic historians, and military strategists with the objective: To provide a rigorous, objective historical autopsy of the comprehensive failure of US intervention..",
+          "source_context": "A modern historiographical assessment weighing US military firepower against the political legitimacy of the Saigon government and Vietnamese nationalism.",
           "source": "/units/usa/assets/sources/portraits/westmoreland.jpg",
           "caption": "US soldiers wading through swamp under thick canopy in the Mekong Delta (US Army Combat Art Programme).",
           "text": "The United States intervened in Vietnam to contain communist expansion, but it fundamentally misperceived the nature of the conflict. Washington viewed the struggle through the rigid ideological lens of the global Cold War, failing to recognize that Vietnamese communism was deeply rooted in a century-long, ferocious struggle for national independence against foreign colonial domination. By intervening to prop up an artificial, corrupt, and illegitimate client regime in Saigon, the United States embarked upon an unwinnable war in which no amount of modern industrial technology or high-explosive firepower could compensate for the lack of political legitimacy.",
           "studio_audio": "/audio/sources/usa/lesson_4_4_sE.mp3",
-          "studio_voice_label": "From an Analysis by Military His…",
+          "studio_voice_label": "Modern Historical View · Vietnam Defeat",
           "target_stage": 5,
           "evidential_move": "Synthesises Political Misperception and Firepower Limits",
-          "story_bridge": "Read historian George Herring's assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington."
+          "story_bridge": "Read this modern historical assessment alongside the Pentagon balance sheet to weigh how political failure in Saigon and war-weariness at home combined to defeat Washington.",
+          "provenance": "From a modern political and military history of the Vietnam War."
         }
       ],
       "video": [

@@ -3,21 +3,23 @@
  * Permanent Regression Guard: Synthetic Historian Attribution Audit (`audit_historian_attribution.cjs`)
  *
  * Enforces UK CDPA 1988 s.84 (moral right against false attribution of authorship) and
- * Edexcel/AQA AO4 exam hygiene across all curriculum datasets, enrichment sidecars, and
- * interpretation audio generator scripts:
+ * Edexcel/AQA AO4 exam hygiene across all curriculum datasets, mock exam banks,
+ * enrichment sidecars, and interpretation audio generator scripts:
  *   1. Bans living/modern historians' names inside `studio_voice_label` pills on synthetic
- *      interpretations (`Historian 1 · <Name>` / `Historian 2 · <Name>`).
- *   2. Bans synthetic `"Adapted from historian <Name>"` or raw-author attribution on
+ *      interpretations (`Historian 1 · <Name>` / `Historian 2 · <Name>`), using BOTH a
+ *      modern-scholar watchlist AND a structural rule requiring `Historian 1/2 · ... View`.
+ *   2. Bans synthetic `"Adapted from historian/Professor <Name>"` (post-1950),
+ *      `"From an Analysis by ... Historian <Name>"`, or raw-author attribution on
  *      non-verbatim `interpretations[]` extracts (third-person summaries must be explicitly
  *      labelled `"Summary of ..."`).
  *   3. Bans living historian names in `CANONICAL_CLASH_CAST` badges inside
- *      `scripts/sync_paper3_interpretation_audio.mjs` (preventing silent overwrites).
+ *      `scripts/sync_paper3_interpretation_audio.mjs` and in `src/engine/mock_exam_bank*.js`.
  *   4. Bans named-historian references tied to anonymous `Interpretation 1/2` in
  *      `data/gcse_enrichment/*.json`.
  *
- * Note: Legitimate third-person historiography in narrative prose / quizzes and verified
- * short verbatim quotes (e.g. Christopher Clark's *The Sleepwalkers* in `great_war.json`)
- * are permitted.
+ * Note: Legitimate third-person historiography in narrative prose / quizzes, pre-1950
+ * primary historical sources, and verified short verbatim quotes (e.g. Christopher Clark's
+ * *The Sleepwalkers* in `great_war.json`) are permitted.
  */
 
 'use strict';
@@ -54,6 +56,7 @@ const MODERN_HISTORIAN_RE = new RegExp(
     'Guenter\\s+Lewy',
     'Chester\\s+Pach',
     'Melvin\\s+Small',
+    'George\\s+C?\\.?\\s*Herring',
     'Margaret\\s+MacMillan',
     'Christopher\\s+Browning',
     'Daniel\\s+Goldhagen',
@@ -75,6 +78,15 @@ const MODERN_HISTORIAN_RE = new RegExp(
   'i'
 );
 
+// Structural detector: Historian 1/2 voice pill MUST end in thematic "View" (or "Summary")
+const STRUCTURAL_INTERP_PILL_RE = /^Historian\s+[12]\s*·\s*(.+)$/i;
+const ALLOWED_INTERP_PILL_SUFFIX_RE = /\b(View|Summary)$/i;
+
+// Structural detector: synthetic "From an Analysis by ... Historian" or post-1950 "Adapted from Professor/Sir/historian <Name>"
+const SYNTHETIC_ANALYSIS_RE = /\bFrom an Analysis by\b.*\bHistorian\b/i;
+const SYNTHETIC_ADAPTED_MODERN_RE = /\bAdapted from\s+(?:historian|Professor|Sir)\s+[A-Z][a-z]+/i;
+const PRE_1950_PRIMARY_RE = /\b(1[0-8]\d\d|19[0-4]\d)\b/;
+
 const violations = [];
 
 function addViolation(file, loc, detail) {
@@ -87,13 +99,36 @@ if (fs.existsSync(syncScriptPath)) {
   const src = fs.readFileSync(syncScriptPath, 'utf8');
   const badgeMatches = src.matchAll(/badge:\s*['"`]([^'"`]+)['"`]/g);
   for (const m of badgeMatches) {
-    if (MODERN_HISTORIAN_RE.test(m[1])) {
-      addViolation(syncScriptPath, 'CANONICAL_CLASH_CAST', `Named historian hardcoded in badge: "${m[1]}"`);
+    const val = m[1];
+    if (MODERN_HISTORIAN_RE.test(val)) {
+      addViolation(syncScriptPath, 'CANONICAL_CLASH_CAST', `Named historian hardcoded in badge: "${val}"`);
+    } else if (STRUCTURAL_INTERP_PILL_RE.test(val) && !ALLOWED_INTERP_PILL_SUFFIX_RE.test(val)) {
+      addViolation(syncScriptPath, 'CANONICAL_CLASH_CAST', `Non-thematic Historian 1/2 badge (must end in "View"): "${val}"`);
     }
   }
 }
 
-// 2. Audit all data/*.json interpretation blocks and synthetic adapted sources
+// 2. Audit src/engine/mock_exam_bank*.js
+const engDir = path.join(ROOT, 'src', 'engine');
+if (fs.existsSync(engDir)) {
+  for (const fname of fs.readdirSync(engDir).filter((f) => f.startsWith('mock_exam_bank') && f.endsWith('.js'))) {
+    const fullPath = path.join(engDir, fname);
+    const lines = fs.readFileSync(fullPath, 'utf8').split('\n');
+    lines.forEach((line, idx) => {
+      if (/(?:studio_voice_label|provenance|author)["']?\s*:/i.test(line)) {
+        if (MODERN_HISTORIAN_RE.test(line)) {
+          addViolation(fullPath, `line ${idx + 1}`, `Named modern historian in mock exam bank: ${line.trim().slice(0, 120)}`);
+        }
+        const m = line.match(/studio_voice_label["']?\s*:\s*['"`]([^'"`]+)['"`]/i);
+        if (m && STRUCTURAL_INTERP_PILL_RE.test(m[1]) && !ALLOWED_INTERP_PILL_SUFFIX_RE.test(m[1])) {
+          addViolation(fullPath, `line ${idx + 1}`, `Non-thematic Historian 1/2 badge in mock bank: "${m[1]}"`);
+        }
+      }
+    });
+  }
+}
+
+// 3. Audit all data/*.json interpretation blocks and synthetic adapted sources
 const dataDir = path.join(ROOT, 'data');
 for (const fname of fs.readdirSync(dataDir).filter((f) => f.endsWith('.json'))) {
   const fullPath = path.join(dataDir, fname);
@@ -111,18 +146,25 @@ for (const fname of fs.readdirSync(dataDir).filter((f) => f.endsWith('.json'))) 
       return;
     }
 
-    // (a) Any `studio_voice_label` starting with "Historian 1/2" or naming a modern historian on a synthetic source
+    // (a) Any `studio_voice_label` naming a modern historian OR non-thematic "Historian 1/2 · <Name>"
     if (typeof obj.studio_voice_label === 'string') {
       const lbl = obj.studio_voice_label;
       if (MODERN_HISTORIAN_RE.test(lbl) && !/Christopher\s+Clark/i.test(lbl)) {
         addViolation(fullPath, `${trail}.studio_voice_label`, `Named historian in voice pill: "${lbl}"`);
+      } else if (STRUCTURAL_INTERP_PILL_RE.test(lbl) && !ALLOWED_INTERP_PILL_SUFFIX_RE.test(lbl)) {
+        addViolation(fullPath, `${trail}.studio_voice_label`, `Non-thematic Historian 1/2 voice pill (must end in "View"): "${lbl}"`);
       }
     }
 
-    // (b) Synthetic "Adapted from historian <Name>" in provenance/citation
-    for (const field of ['provenance', 'citation']) {
-      if (typeof obj[field] === 'string' && /Adapted from historian/i.test(obj[field]) && MODERN_HISTORIAN_RE.test(obj[field])) {
-        addViolation(fullPath, `${trail}.${field}`, `Synthetic adapted provenance names historian: "${obj[field]}"`);
+    // (b) Synthetic "From an Analysis by ... Historian" or post-1950 "Adapted from historian/Professor/Sir <Name>"
+    for (const field of ['title', 'provenance', 'citation', 'attribution']) {
+      if (typeof obj[field] !== 'string') continue;
+      const val = obj[field];
+      if (SYNTHETIC_ANALYSIS_RE.test(val)) {
+        addViolation(fullPath, `${trail}.${field}`, `Synthetic historian analysis attribution: "${val}"`);
+      }
+      if (SYNTHETIC_ADAPTED_MODERN_RE.test(val) && !PRE_1950_PRIMARY_RE.test(val)) {
+        addViolation(fullPath, `${trail}.${field}`, `Post-1950 synthetic adapted attribution to named scholar/figure: "${val}"`);
       }
     }
 
@@ -148,7 +190,7 @@ for (const fname of fs.readdirSync(dataDir).filter((f) => f.endsWith('.json'))) 
   scanObj(doc, '');
 }
 
-// 3. Audit data/gcse_enrichment/*.json for named historians tied to Interpretation 1 / 2
+// 4. Audit data/gcse_enrichment/*.json for named historians tied to Interpretation 1 / 2
 const enrichDir = path.join(ROOT, 'data', 'gcse_enrichment');
 if (fs.existsSync(enrichDir)) {
   for (const fname of fs.readdirSync(enrichDir).filter((f) => f.endsWith('.json'))) {
@@ -189,4 +231,4 @@ if (violations.length > 0) {
   process.exit(1);
 }
 
-console.log('✅ [audit_historian_attribution] PASSED — 0 synthetic historian attribution violations across datasets, enrichment sidecars, and audio sync scripts.');
+console.log('✅ [audit_historian_attribution] PASSED — 0 synthetic historian attribution violations across datasets, mock banks, enrichment sidecars, and audio sync scripts.');
