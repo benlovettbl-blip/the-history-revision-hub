@@ -1466,6 +1466,28 @@
   }
 }
 
+@media (min-width: 641px) and (max-width: 1380px) {
+  #schools-role-tablist {
+    flex-wrap: wrap;
+    gap: 2px 4px;
+    overflow-x: visible;
+    mask: none;
+    -webkit-mask: none;
+    animation: none;
+  }
+
+  #schools-role-tablist .schools-role-tab {
+    padding: 8px 8px 10px;
+    gap: 5px;
+    font-size: 0.8rem;
+  }
+
+  #schools-role-tablist .schools-tab-sub {
+    font-size: 0.67rem;
+    padding: 1px 5px;
+  }
+}
+
 @media (max-width: 640px) {
   .schools-showcase-wrap {
     padding: 12px 12px 92px;
