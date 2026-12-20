@@ -1919,6 +1919,44 @@ export const SCHEMES_OF_WORK_DATA = {
       { "num": 6, "title": "Living-Memory Detective!", "enquiryQuestion": "How do we know about toys and homes long ago?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["memory", "past"] }
     ]
   },
+  "ks1_local_history_doorstep": {
+    "unitId": "ks1_local_history_doorstep",
+    "yearGroup": "Year 1 (Ages 5–6)",
+    "keyStage": "KS1",
+    "title": "History on Our Doorstep (Local Clues & Royal Postboxes)",
+    "subtitle": "Our Street Long Ago, Royal Red Postboxes (VR–CIIIR), 1894 Schools & Slates, Maps & Stone Dates, Town Travel, and Our Town’s Story",
+    "overarchingEnquiry": "What clues on our local streets show how our town changed over time?",
+    "textbookPdf": "/pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_storybook.pdf",
+    "sowPdf": "/pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_teacher_quick_card.pdf",
+    "workbookPdf": "/pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_floorbook_topic_pack.pdf",
+    "enquiries": [
+      { "num": 1, "title": "Our Street Long Ago", "enquiryQuestion": "What clues show our street changed over time?", "disciplinaryFocus": "Then & Now", "vocabulary": ["local", "change"] },
+      { "num": 2, "title": "Royal Red Postboxes", "enquiryQuestion": "How do red postboxes tell us their age?", "disciplinaryFocus": "Spot the Clue", "vocabulary": ["cypher", "local"] },
+      { "num": 3, "title": "Schools Long Ago", "enquiryQuestion": "How was school different over 120 years ago?", "disciplinaryFocus": "What Changed?", "vocabulary": ["slate", "change"] },
+      { "num": 4, "title": "Maps & Stone Dates", "enquiryQuestion": "How do old maps and stone dates tell stories?", "disciplinaryFocus": "Spot the Clue", "vocabulary": ["map", "plaque"] },
+      { "num": 5, "title": "Buses, Boats & Trains", "enquiryQuestion": "How did travel around towns change over time?", "disciplinaryFocus": "Then & Now", "vocabulary": ["canal", "change"] },
+      { "num": 6, "title": "Our Town’s Story!", "enquiryQuestion": "How can we share our town’s history story?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["plaque", "local"] }
+    ]
+  },
+  "ks1_castles_and_monarchs": {
+    "unitId": "ks1_castles_and_monarchs",
+    "yearGroup": "Year 1 (Ages 5–6)",
+    "keyStage": "KS1",
+    "title": "Castles, Kings & Queens (1066–Today)",
+    "subtitle": "Mottes & White Tower, Moats & Towers, Inside a Castle Home, Queens Long Ago, Modern Monarchs & Celebrations, and Castles vs Palaces",
+    "overarchingEnquiry": "How did castles and royal homes change from stone towers to bright palaces?",
+    "textbookPdf": "/pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_storybook.pdf",
+    "sowPdf": "/pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_teacher_quick_card.pdf",
+    "workbookPdf": "/pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_floorbook_topic_pack.pdf",
+    "enquiries": [
+      { "num": 1, "title": "Why Build a Castle?", "enquiryQuestion": "Why did kings build castles long ago?", "disciplinaryFocus": "Why It Happened", "vocabulary": ["castle", "motte"] },
+      { "num": 2, "title": "Moats & Tall Towers", "enquiryQuestion": "What parts made a stone castle strong?", "disciplinaryFocus": "Spot the Clue", "vocabulary": ["moat", "castle"] },
+      { "num": 3, "title": "Inside a Castle Home", "enquiryQuestion": "What was life like inside a busy castle?", "disciplinaryFocus": "Then & Now", "vocabulary": ["feast", "castle"] },
+      { "num": 4, "title": "Queens Long Ago", "enquiryQuestion": "Who were two famous Queens from long ago?", "disciplinaryFocus": "Special People", "vocabulary": ["monarch", "crown"] },
+      { "num": 5, "title": "Monarchs Today!", "enquiryQuestion": "Who are our modern monarchs and how do we celebrate?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["crown", "monarch"] },
+      { "num": 6, "title": "Castles & Palaces", "enquiryQuestion": "How do castles and palaces compare today?", "disciplinaryFocus": "Then & Now", "vocabulary": ["palace", "castle"] }
+    ]
+  },
   "ks1_great_fire_of_london": {
     "unitId": "ks1_great_fire_of_london",
     "yearGroup": "Year 2 (Ages 6–7)",

@@ -1,0 +1,17 @@
+{
+  "unit_id": "ks1_castles_and_monarchs",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:54:46.773928+00:00",
+  "hashes": {
+    "person_william_conqueror.mp3": "fb97602c1d58545c",
+    "person_edward_i.mp3": "693777e571abbf91",
+    "person_elizabeth_i.mp3": "116632cbe93756a2",
+    "person_queen_victoria.mp3": "d79b00dce856574e",
+    "person_elizabeth_ii.mp3": "e24b471789b6489c",
+    "person_king_charles_iii.mp3": "fb909c4c021537bd"
+  }
+}

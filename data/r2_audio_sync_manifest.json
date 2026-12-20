@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-20T02:49:50.479Z",
+  "updatedAt": "2026-12-20T02:56:57.739Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -265617,6 +265617,1462 @@
       "bytes": 28656,
       "mtimeMs": 1797733935216,
       "uploadedAt": "2026-12-20T02:41:14.031Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_b2.mp3": {
+      "sha256": "d1d70395ff94be0322457e2e393f151a6ee68da565326aef270f21193158513b",
+      "md5": "ea4c5ccd34168bbb3570899e83f54e48",
+      "bytes": 73440,
+      "mtimeMs": 1797735124707,
+      "uploadedAt": "2026-12-20T02:56:45.332Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_prologue.mp3": {
+      "sha256": "be44698dd3b8435930381dbe9a4ac04fc84fd8be5a59228951bcb4a417bbef55",
+      "md5": "58eb357cec0e13ac849feebadbbfe2f2",
+      "bytes": 72000,
+      "mtimeMs": 1797735123330,
+      "uploadedAt": "2026-12-20T02:56:45.334Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_b1.mp3": {
+      "sha256": "1868e7c8433a02e7c9dd1306949fb4ef22498d26aa9bdce95ad5328d178f261d",
+      "md5": "f7c4f02ecf552ae0044312ef1005422f",
+      "bytes": 71136,
+      "mtimeMs": 1797735124530,
+      "uploadedAt": "2026-12-20T02:56:45.337Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_b3.mp3": {
+      "sha256": "060ac876d668934cefc634196187464941c4bd80b3f0387b3f89000997646898",
+      "md5": "eda7776e70e3b1b2a3e724988bae69fe",
+      "bytes": 61200,
+      "mtimeMs": 1797735125248,
+      "uploadedAt": "2026-12-20T02:56:45.339Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_task.mp3": {
+      "sha256": "a76d9a544a67e42a34ed8e69565390a7e676ddd6038895ddfac43ec0e404ff42",
+      "md5": "3d6c73b9a7f26453c49058c5cad08844",
+      "bytes": 117648,
+      "mtimeMs": 1797735148624,
+      "uploadedAt": "2026-12-20T02:56:45.346Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_b4.mp3": {
+      "sha256": "35a8a11ccd37234835c92ebb70e083f097be713aaac1338ee47bedfec88c02d3",
+      "md5": "b25cd0db9e9abcc0135332697be046ed",
+      "bytes": 71568,
+      "mtimeMs": 1797735127432,
+      "uploadedAt": "2026-12-20T02:56:45.349Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_b2.mp3": {
+      "sha256": "179c13332d1a4313e826907c912eaeaaadd71719f1aa5013b7de468915886a5a",
+      "md5": "fe7474a99e4d2305166a940fbf4feeb6",
+      "bytes": 73440,
+      "mtimeMs": 1797735140444,
+      "uploadedAt": "2026-12-20T02:56:45.354Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_b3.mp3": {
+      "sha256": "f9bf55dd2bd84824dae83647c6bc3cc0ec633d697801f27e9a99567e497b38ad",
+      "md5": "f8c2a5e60d25a1cab2dde18ad928b288",
+      "bytes": 70992,
+      "mtimeMs": 1797735143427,
+      "uploadedAt": "2026-12-20T02:56:45.357Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_b1.mp3": {
+      "sha256": "b71e21bc55bbed90f8b275b1a9dc26cada3023c68585517947568e70e2dc7e89",
+      "md5": "9666c085d482011767bb00292a28916e",
+      "bytes": 69408,
+      "mtimeMs": 1797735157684,
+      "uploadedAt": "2026-12-20T02:56:45.367Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_task.mp3": {
+      "sha256": "d8573e667d5e2605ca4755b270391b43e720408c1872263cb58aea9d8c475fa3",
+      "md5": "abe5fbe6e93d90307ebd3bf74ae9d1b3",
+      "bytes": 106992,
+      "mtimeMs": 1797735132684,
+      "uploadedAt": "2026-12-20T02:56:45.369Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_b4.mp3": {
+      "sha256": "345e4a991d3d8d3a8155de28b31ea380075a7eac5e58c49f9af568500b94bc59",
+      "md5": "43bb72cb92082b107e2544ae3cfa9d56",
+      "bytes": 62928,
+      "mtimeMs": 1797735144194,
+      "uploadedAt": "2026-12-20T02:56:45.377Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_b2.mp3": {
+      "sha256": "1a42b9032ee61826c1f91c34d1cd901dce2dd6b7e705da1d587e3274938103ff",
+      "md5": "b18ba57190047de53214859331a4432e",
+      "bytes": 70848,
+      "mtimeMs": 1797735160112,
+      "uploadedAt": "2026-12-20T02:56:45.379Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_b1.mp3": {
+      "sha256": "af7ec4746514408ec5694bdc9be7c7a341e055e8c9bc747456b480cfde50b67b",
+      "md5": "c7c449deb24f73bffe7632627543cd1e",
+      "bytes": 72864,
+      "mtimeMs": 1797735143095,
+      "uploadedAt": "2026-12-20T02:56:45.390Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_prologue.mp3": {
+      "sha256": "641b2fd29c0e5c9b4b76ef8bd0b396810e8e482a2cd0f75ed70b96ffc1844f33",
+      "md5": "e8dd18d113f7fa448000c3da20aa65a6",
+      "bytes": 57312,
+      "mtimeMs": 1797735138622,
+      "uploadedAt": "2026-12-20T02:56:45.395Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l01_plenary.mp3": {
+      "sha256": "bef10e73e776448dad8736baf71bb884c1783574b29729695b9ee4c1b5babc66",
+      "md5": "d67d01846e02b3e7fd4c6b746c063ea8",
+      "bytes": 172656,
+      "mtimeMs": 1797735131368,
+      "uploadedAt": "2026-12-20T02:56:45.416Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l02_plenary.mp3": {
+      "sha256": "9ae292db635095495254d5b5c9a9df007835f00ce626d3e748bb26c80ea951b1",
+      "md5": "ac9403b8a0fbb71960f1bce232999983",
+      "bytes": 186192,
+      "mtimeMs": 1797735149901,
+      "uploadedAt": "2026-12-20T02:56:45.461Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_b4.mp3": {
+      "sha256": "d7b246575fe44c02cdfb404ff39176cc8718fec541e2954d38f3bec587005ee1",
+      "md5": "c421c9a121bfab25df0aa613bae32782",
+      "bytes": 76320,
+      "mtimeMs": 1797735161883,
+      "uploadedAt": "2026-12-20T02:56:45.475Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_b1.mp3": {
+      "sha256": "a881b60b59da2c6ca4ce9fd61b68bc391b9eca013b9a77c9348466894c381d63",
+      "md5": "4fafe260449064641636de55bc44bf2f",
+      "bytes": 76176,
+      "mtimeMs": 1797735174002,
+      "uploadedAt": "2026-12-20T02:56:45.481Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_prologue.mp3": {
+      "sha256": "832d591a516928f99b4e96625a88482007729b73d53c514726bedfc575cd1189",
+      "md5": "5895fbd6cbeef3425202b430763eff8c",
+      "bytes": 71712,
+      "mtimeMs": 1797735172913,
+      "uploadedAt": "2026-12-20T02:56:45.489Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_task.mp3": {
+      "sha256": "f113d2d6d13fe190a31147e995b9976976b959438db82fb70d8ca4d5e5869af5",
+      "md5": "03e61aab4c8fefe04041adc78763a81a",
+      "bytes": 104256,
+      "mtimeMs": 1797735164713,
+      "uploadedAt": "2026-12-20T02:56:45.496Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_b2.mp3": {
+      "sha256": "c278cbe1ba0348455c4dfc6d0777a3abee9b8b04c1542a0febe9fe21986ac7f3",
+      "md5": "9b50801c39e082b8982d3d4afcdbf3e8",
+      "bytes": 61056,
+      "mtimeMs": 1797735175960,
+      "uploadedAt": "2026-12-20T02:56:45.498Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_b4.mp3": {
+      "sha256": "271a1dc900cf330bd0a765e172be34d32c6b1722dc0a61e935c2286b0236da18",
+      "md5": "28d6aa17232e962bbcc23132abb9c654",
+      "bytes": 61632,
+      "mtimeMs": 1797735177709,
+      "uploadedAt": "2026-12-20T02:56:45.508Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_b1.mp3": {
+      "sha256": "cff9cfa1e99f626bdde468cdeeab8fe7e6fdfed65a5c41118d108ebe51e24ae6",
+      "md5": "f81a9d8eba6cde28140eaf74bc3a2481",
+      "bytes": 73152,
+      "mtimeMs": 1797735188578,
+      "uploadedAt": "2026-12-20T02:56:45.515Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_prologue.mp3": {
+      "sha256": "66b94952611584074e69556a15810b2ee605f687d35caa3eca3b2bdb9f949c1e",
+      "md5": "5ab38a3d5ba6f5a177b237b155ab8491",
+      "bytes": 57888,
+      "mtimeMs": 1797735157027,
+      "uploadedAt": "2026-12-20T02:56:45.528Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_b3.mp3": {
+      "sha256": "9cdd4866f54cda6ce53ff715dad1fe595a02b59851bfab878990b47988c54f00",
+      "md5": "d2955948f75e13365379c00e37d6d743",
+      "bytes": 61344,
+      "mtimeMs": 1797735176040,
+      "uploadedAt": "2026-12-20T02:56:45.532Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_plenary.mp3": {
+      "sha256": "70ccee15477196d162870d4bc9307ad4e31d6e3167e4a3a25c138ff50e2438ea",
+      "md5": "9ab511ce368fa96bd1e8a1f02bc0f5d3",
+      "bytes": 164160,
+      "mtimeMs": 1797735181662,
+      "uploadedAt": "2026-12-20T02:56:45.533Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_plenary.mp3": {
+      "sha256": "2582e16e8b4087887af0cfeaa9b9ce61b7040cd950246d76de250fb95287b7c5",
+      "md5": "8be57d40622f4be8da98fde1b012a675",
+      "bytes": 185616,
+      "mtimeMs": 1797735167924,
+      "uploadedAt": "2026-12-20T02:56:45.544Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_b2.mp3": {
+      "sha256": "86def227499ffcdad7cb428c8512a08ba73e02897e8825426465fb0c960bb4d9",
+      "md5": "291d6a38913332db5ffb427c98e83c11",
+      "bytes": 62064,
+      "mtimeMs": 1797735190143,
+      "uploadedAt": "2026-12-20T02:56:45.548Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l04_task.mp3": {
+      "sha256": "9d7ba5bc89360ea2a1c80e5b02585fbf71552f135edefdb0f54ca4c2c090c065",
+      "md5": "ae1ae945ec2264f9e9d8643494d43c79",
+      "bytes": 98208,
+      "mtimeMs": 1797735182260,
+      "uploadedAt": "2026-12-20T02:56:45.555Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l03_b3.mp3": {
+      "sha256": "0eb01fd361dfe0f2a3b4cdbc45724de87c198368c7a1f6b711fc85be42e988e0",
+      "md5": "6da226b146719db50280e129e8636f5f",
+      "bytes": 73008,
+      "mtimeMs": 1797735158952,
+      "uploadedAt": "2026-12-20T02:56:45.593Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_b3.mp3": {
+      "sha256": "da151b1613d4ffbb9d9cda6fb8e19cbd3c4a1766802b1b2ed97a40e00e357bed",
+      "md5": "6e3585f92d7b93ff809fdcc50c5f7015",
+      "bytes": 76032,
+      "mtimeMs": 1797735190388,
+      "uploadedAt": "2026-12-20T02:56:45.611Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_task.mp3": {
+      "sha256": "db56191ab4b5883ee394b29756bcd85a576beb40baa50f54267a58da6e099513",
+      "md5": "381e411dd9af4f2231cda6e9fead2545",
+      "bytes": 97488,
+      "mtimeMs": 1797735196169,
+      "uploadedAt": "2026-12-20T02:56:45.622Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_b3.mp3": {
+      "sha256": "7bfda675974649c67342d0b8fce5f03f7c873e06360f4e1369c82cadebc2e0cb",
+      "md5": "239d49a32f8d2103f43f71f290c9414c",
+      "bytes": 70704,
+      "mtimeMs": 1797735204705,
+      "uploadedAt": "2026-12-20T02:56:45.624Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_b4.mp3": {
+      "sha256": "856040b751c6d86b6c63dc000935b77173808e50778f7af5809d51466072b026",
+      "md5": "41b99d914c038e1871a5e2ea42d32289",
+      "bytes": 62496,
+      "mtimeMs": 1797735192187,
+      "uploadedAt": "2026-12-20T02:56:45.625Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_prologue.mp3": {
+      "sha256": "8bc51cb736a21b15fc520d11fb62f08ed0e1943baf0ffce970db3115bd6745c3",
+      "md5": "1641cbd298f03131c89cfdd87c338592",
+      "bytes": 64944,
+      "mtimeMs": 1797735202493,
+      "uploadedAt": "2026-12-20T02:56:45.636Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_b2.mp3": {
+      "sha256": "0ae5edd2dd79084b6b509a9ffcb8d7e73a826a1288f1f6ce93375b02e2f166ff",
+      "md5": "09cc203b54cb9c9c9a55c59c295d823f",
+      "bytes": 66960,
+      "mtimeMs": 1797735202765,
+      "uploadedAt": "2026-12-20T02:56:45.636Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_b1.mp3": {
+      "sha256": "cddb08da85d7da612059ec0b9610768a130f05776c590e8c9bbedac518218544",
+      "md5": "9da584497ac272ae99af74781767b707",
+      "bytes": 72864,
+      "mtimeMs": 1797735202586,
+      "uploadedAt": "2026-12-20T02:56:45.645Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_plenary.mp3": {
+      "sha256": "045eb8a0dce68ec52131b7e3eab0a67e0daabea024407aa5dfebfac1e2b44fcf",
+      "md5": "a27d4afd0e061dd7231e39c50ac56c1f",
+      "bytes": 167184,
+      "mtimeMs": 1797735195986,
+      "uploadedAt": "2026-12-20T02:56:45.652Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l05_prologue.mp3": {
+      "sha256": "5505f697a23482ba18d868d0838f1fa5862362b9f6c868b139044d0cd15e797b",
+      "md5": "161c954390ea518610f347ff5ad939c3",
+      "bytes": 75024,
+      "mtimeMs": 1797735188934,
+      "uploadedAt": "2026-12-20T02:56:45.654Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_task.mp3": {
+      "sha256": "4af903b0bc6a35812501acc9cb1264c8d251c8d72c71e363970cfb794da6d4cc",
+      "md5": "87db0bbdacf3028cfeb1d8609e04a3d1",
+      "bytes": 97920,
+      "mtimeMs": 1797735207758,
+      "uploadedAt": "2026-12-20T02:56:45.661Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_b4.mp3": {
+      "sha256": "19a7c36236ecdd0609527ee2c41059e08c71c407d2a3a3edc6382c148c1b86e3",
+      "md5": "bdbb6e1c176eca2af56b9efbfcc004ae",
+      "bytes": 54144,
+      "mtimeMs": 1797735205685,
+      "uploadedAt": "2026-12-20T02:56:45.662Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/lh_l06_plenary.mp3": {
+      "sha256": "88ebe8b45278cedb1492b4ade9f2a58d4465eb5ea034333b90a234c5e76b8fd1",
+      "md5": "7a3f3803d0a4b4934f27f5afb159bd10",
+      "bytes": 169200,
+      "mtimeMs": 1797735207944,
+      "uploadedAt": "2026-12-20T02:56:45.688Z"
+    },
+    "audio/lessons/ks1_local_history_doorstep/timings.json": {
+      "sha256": "dda263ae3100968c35af8e3cdd5040bb51c0de4b7137968be27cd95b3fb4d4d5",
+      "md5": "6212d12fb3ff2242eea52ff1ba521c6e",
+      "bytes": 11709,
+      "mtimeMs": 1797735276078,
+      "uploadedAt": "2026-12-20T02:56:45.693Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l06_sA.mp3": {
+      "sha256": "ba4c3701c84ecf720092a5e134495f9d6adb0b857c86e4bd6fc528fd898072c5",
+      "md5": "70afa4f75809d48bfb3b7d4b0f16267d",
+      "bytes": 36000,
+      "mtimeMs": 1797735208582,
+      "uploadedAt": "2026-12-20T02:56:46.688Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l04_sA.mp3": {
+      "sha256": "5b69f01bbfaf6a3a2a3e381300fa49bd973b229c488cf2fb7cb18b9f3b1c6fc6",
+      "md5": "b93e94232659f37588d1c12ce6265827",
+      "bytes": 54000,
+      "mtimeMs": 1797735275990,
+      "uploadedAt": "2026-12-20T02:56:46.691Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l05_sA.mp3": {
+      "sha256": "ecdc5a6a3f911c70adf2d1b1494c1f82910a1beceda2e870228e1570687f745b",
+      "md5": "a81d65eda32dbb40bbc9d0442201dd6e",
+      "bytes": 52128,
+      "mtimeMs": 1797735194528,
+      "uploadedAt": "2026-12-20T02:56:46.705Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l01_sA.mp3": {
+      "sha256": "6b554adf1a2ae4048f4b02110f89a26ad236430829d6289fcd2150d14ec78f16",
+      "md5": "e1b27756e709e87b35fa34220abd58c1",
+      "bytes": 50544,
+      "mtimeMs": 1797735129843,
+      "uploadedAt": "2026-12-20T02:56:46.712Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l03_sA.mp3": {
+      "sha256": "24d99f1f0ad6148fa1ce85682697967411237bcd92c383d3b9b00a1cfe52f3d0",
+      "md5": "c63bd1cd0c8425a5afeeec43affcaff4",
+      "bytes": 54864,
+      "mtimeMs": 1797735164338,
+      "uploadedAt": "2026-12-20T02:56:46.718Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l03_sB.mp3": {
+      "sha256": "383cb13e5f70cd9fa844b8ac5623d1cae0ec5e2d9b848656244559af9371b370",
+      "md5": "5cd413c71d954fab02d82bdc02d848df",
+      "bytes": 68832,
+      "mtimeMs": 1797735168118,
+      "uploadedAt": "2026-12-20T02:56:46.719Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l05_sB.mp3": {
+      "sha256": "86f190280649dbbdbbd39750e9de261183d4bb33f0d1964361e20c734c976a3a",
+      "md5": "65140722366445d72fea10bd74865598",
+      "bytes": 49968,
+      "mtimeMs": 1797735197925,
+      "uploadedAt": "2026-12-20T02:56:46.726Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l02_sA.mp3": {
+      "sha256": "a4993dda10029a6ae9b1a1c71e6c465e73491c9cba84886d32cdfbb323a8edc9",
+      "md5": "8dbd833c287586f77c786504a92fe33a",
+      "bytes": 48816,
+      "mtimeMs": 1797735147455,
+      "uploadedAt": "2026-12-20T02:56:46.726Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l04_sB.mp3": {
+      "sha256": "a8f6f0674dcc7cafd5a6e728ab9c2650cf1a380980334bda4ece5c903ff8e932",
+      "md5": "929bc2023470f478f064f2bb1b1f6c71",
+      "bytes": 45216,
+      "mtimeMs": 1797735182086,
+      "uploadedAt": "2026-12-20T02:56:46.742Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l01_sB.mp3": {
+      "sha256": "93c64eda1e2d1430acc567a9abae2efbca4ca1d13797e23fbd1a5d5acce4ee71",
+      "md5": "dd6a929aab69cb440004d2fb6fd251ae",
+      "bytes": 41472,
+      "mtimeMs": 1797735132860,
+      "uploadedAt": "2026-12-20T02:56:46.749Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l06_sB.mp3": {
+      "sha256": "00d4e2f6b3eb0b08a50d750e1d48ed170c65053c39965f9fca60a8a9003a5ccb",
+      "md5": "043f8dc8b10a35af7f7a598c290982d9",
+      "bytes": 51408,
+      "mtimeMs": 1797735209617,
+      "uploadedAt": "2026-12-20T02:56:46.771Z"
+    },
+    "audio/sources/ks1_local_history_doorstep/lh_l02_sB.mp3": {
+      "sha256": "5a6daaba330d70cc1b1edea68a76aadb0798afd0aac339a0c0287ef5021c41d6",
+      "md5": "0724de287876c1ece065fd385f4a4d6e",
+      "bytes": 38736,
+      "mtimeMs": 1797735150264,
+      "uploadedAt": "2026-12-20T02:56:46.787Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_plaque.mp3": {
+      "sha256": "2688c22d8c620140e32007015b3f492fb341d27f0fb1990731aeb2eeeb4db958",
+      "md5": "8e2bb542de08b35a1b1a9ca46e12f8f5",
+      "bytes": 31824,
+      "mtimeMs": 1797735216343,
+      "uploadedAt": "2026-12-20T02:56:47.752Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_canal.mp3": {
+      "sha256": "e848012d7e551fd699532a82d8570987f9cd4290c016c064b999a72f6a1b0f1d",
+      "md5": "1693772cb1e1bbfd6a293fa03291910d",
+      "bytes": 32544,
+      "mtimeMs": 1797735216517,
+      "uploadedAt": "2026-12-20T02:56:47.763Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_local.mp3": {
+      "sha256": "7b8aed99a79307f2f19ed2311d662f0dae7c4cd29521b050f3c11212a8dbdc0d",
+      "md5": "75b2cb76ad1ff71e3a0316ea792150ac",
+      "bytes": 33408,
+      "mtimeMs": 1797735213598,
+      "uploadedAt": "2026-12-20T02:56:47.769Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_change.mp3": {
+      "sha256": "4ca4620da1606b87692720a4c9a948a3739a148fe68702e40e8aa54fec7e1b15",
+      "md5": "d5fae2cb7aea9ffd865289ebf4e34839",
+      "bytes": 38736,
+      "mtimeMs": 1797735217072,
+      "uploadedAt": "2026-12-20T02:56:47.771Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_cypher.mp3": {
+      "sha256": "30fbe8f8b6a82135a82ec691b9f3c6bd4fbfe2949f6919ceb68c5236bb5977f4",
+      "md5": "7163a16b8a268e5138106a1af8002edd",
+      "bytes": 34704,
+      "mtimeMs": 1797735214498,
+      "uploadedAt": "2026-12-20T02:56:47.778Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_map.mp3": {
+      "sha256": "4048ea8569c985958234a9af3f5f68b7399d9dc3bd716ea1f31998cab5e01f54",
+      "md5": "bc6ba886f56a21d9f84b1cbff44cd687",
+      "bytes": 38160,
+      "mtimeMs": 1797735214740,
+      "uploadedAt": "2026-12-20T02:56:47.786Z"
+    },
+    "audio/vocab/ks1_local_history_doorstep/vocab_slate.mp3": {
+      "sha256": "42735a14ed9777ad43453294fef8fd421240cd62639c656c1282efc1f17f7be9",
+      "md5": "42776fbe6637fbe6f388b10fbc7c9d7b",
+      "bytes": 36720,
+      "mtimeMs": 1797735215073,
+      "uploadedAt": "2026-12-20T02:56:47.812Z"
+    },
+    "audio/people/ks1_local_history_doorstep/person_king_george_cypher.mp3": {
+      "sha256": "a4fd0de311a418272eb5fccc4482e059fce0272e7277c526b1d8b2af925b4fd8",
+      "md5": "afd728aff435d2b751a7203629958483",
+      "bytes": 107280,
+      "mtimeMs": 1797735223414,
+      "uploadedAt": "2026-12-20T02:56:48.764Z"
+    },
+    "audio/people/ks1_local_history_doorstep/person_anthony_trollope.mp3": {
+      "sha256": "3170e214e22611c3c7083262c2630b3fc8c3d9532213c7e4f495bc3afacd9e34",
+      "md5": "c7b0a04938ed3a3fd6b68217881c9107",
+      "bytes": 96192,
+      "mtimeMs": 1797735219112,
+      "uploadedAt": "2026-12-20T02:56:48.768Z"
+    },
+    "audio/people/ks1_local_history_doorstep/person_old_school_pupils.mp3": {
+      "sha256": "f43def05e02b1959ce0369a184c203445b0b8a54f3c1f5a73d9cad4629cffcf2",
+      "md5": "f2a66e93e4372477e8b62853a8d27d2a",
+      "bytes": 97776,
+      "mtimeMs": 1797735222465,
+      "uploadedAt": "2026-12-20T02:56:48.775Z"
+    },
+    "audio/people/ks1_local_history_doorstep/person_king_charles_cypher.mp3": {
+      "sha256": "777f6058fd550f6fdcdf60c3b417824e015d11a5284dca9b9be1e909772f6db6",
+      "md5": "0bed7e7be3aac44cc7c64d36bf642fc4",
+      "bytes": 109872,
+      "mtimeMs": 1797735225209,
+      "uploadedAt": "2026-12-20T02:56:48.786Z"
+    },
+    "audio/people/ks1_local_history_doorstep/person_victoria_cypher.mp3": {
+      "sha256": "f8986ca9716cf2c0d13f819aa459a4162aacd8bca08f768511ceb429e83af909",
+      "md5": "f1349c5f818ab55b08c3b3d6ce19d62e",
+      "bytes": 111024,
+      "mtimeMs": 1797735219482,
+      "uploadedAt": "2026-12-20T02:56:48.804Z"
+    },
+    "audio/people/ks1_local_history_doorstep/person_george_stephenson.mp3": {
+      "sha256": "d18b5364cf4e0668854a5dca36f44584658b10f68c14103e4669838a6b40f982",
+      "md5": "5c35fa97408bef2f03f6dd3dad16e1d4",
+      "bytes": 87120,
+      "mtimeMs": 1797735219743,
+      "uploadedAt": "2026-12-20T02:56:48.814Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l01_q6.mp3": {
+      "sha256": "ad6015a07abde807513970f3361874738e26bf69d67b97b1a0649112dab70497",
+      "md5": "e5d1adf9d2cda440e4ea704a545c4fd3",
+      "bytes": 38304,
+      "mtimeMs": 1797735137895,
+      "uploadedAt": "2026-12-20T02:56:49.768Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l03_q3.mp3": {
+      "sha256": "0e9a2fec1befbcad17b174cabb7a7254f5161619ca708f4051e3db227f052ea3",
+      "md5": "8fc940b82793ca841491e6cbeb30d390",
+      "bytes": 37440,
+      "mtimeMs": 1797735170520,
+      "uploadedAt": "2026-12-20T02:56:49.771Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l02_q5.mp3": {
+      "sha256": "9d411a55c9d18bbafec5861731f57160f512ccd516ea9a2f89af64b1414115f5",
+      "md5": "7c79c621c6bb789b222484cafdc5d20d",
+      "bytes": 38592,
+      "mtimeMs": 1797735155554,
+      "uploadedAt": "2026-12-20T02:56:49.772Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l03_q4.mp3": {
+      "sha256": "3da1824bdbdbc8b50fe00fff515ba88ca8cb173e127738269c9eca4366259791",
+      "md5": "44bac4a4aa8049172e9f302a6021d671",
+      "bytes": 40032,
+      "mtimeMs": 1797735171072,
+      "uploadedAt": "2026-12-20T02:56:49.775Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l01_q2.mp3": {
+      "sha256": "5e18093f7239d7e184488207799ff0689fad3a500e395082f00bfc4014f9682c",
+      "md5": "d912da83d1f02b33dc638540b4fcab51",
+      "bytes": 34704,
+      "mtimeMs": 1797735135260,
+      "uploadedAt": "2026-12-20T02:56:49.777Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l01_q4.mp3": {
+      "sha256": "d62bd0961ea121753686ea1e29c5bbfd5c2c9681e4b311c08d5015aed3b7ca6d",
+      "md5": "64b3e8a984691567485ac6449eb0fe32",
+      "bytes": 33408,
+      "mtimeMs": 1797735136575,
+      "uploadedAt": "2026-12-20T02:56:49.780Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l01_q3.mp3": {
+      "sha256": "5f2593d05d1b224388c72e28fda8be2ab80c8ef6804146e44e48c0c87cca65c9",
+      "md5": "570140822fba2c513453975ad95a3d52",
+      "bytes": 37584,
+      "mtimeMs": 1797735134849,
+      "uploadedAt": "2026-12-20T02:56:49.795Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l01_q1.mp3": {
+      "sha256": "04002cae874a4f2e0bec8226a76326aeeb2fc2477d9a30a7d45250290347cf3c",
+      "md5": "3f7237bbc4f9b794d56ca28977150524",
+      "bytes": 33840,
+      "mtimeMs": 1797735133406,
+      "uploadedAt": "2026-12-20T02:56:49.798Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l03_q2.mp3": {
+      "sha256": "ea48d37288df46db28c1411c8b44ac2ea2a1f63687e0a3a064159f41cd5928db",
+      "md5": "904da4fb12b53cc4cfc8b2e2040f0c0c",
+      "bytes": 35280,
+      "mtimeMs": 1797735169011,
+      "uploadedAt": "2026-12-20T02:56:49.800Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l02_q4.mp3": {
+      "sha256": "99c144a9a0656d1258f914b976c7a52a7d8b90f9a12262f842e7dd3f2baaa6dc",
+      "md5": "1693e104a27327b42eb2f53b4a70a412",
+      "bytes": 37008,
+      "mtimeMs": 1797735153740,
+      "uploadedAt": "2026-12-20T02:56:49.802Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l02_q6.mp3": {
+      "sha256": "afbad13d10f991669eb42bb29b3948e1cbd24ca92b853c8171632dab2a60479b",
+      "md5": "7e5053d50ace1c92795ed7c9487eb71f",
+      "bytes": 36288,
+      "mtimeMs": 1797735154750,
+      "uploadedAt": "2026-12-20T02:56:49.811Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l02_q1.mp3": {
+      "sha256": "97acc1ad0bafa78d883096846ff6bc96752ef76524624218fa381a05660c8286",
+      "md5": "c5a97cea87e1605bc95b009d730ee9ab",
+      "bytes": 41904,
+      "mtimeMs": 1797735150877,
+      "uploadedAt": "2026-12-20T02:56:49.817Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l02_q3.mp3": {
+      "sha256": "3137b9e5d1be4893eb6b38e6d51eca696d3cac566129779e5843d3a0a212e9a6",
+      "md5": "86d03f1cfeff4f27a0e37d41412eb54b",
+      "bytes": 34272,
+      "mtimeMs": 1797735152518,
+      "uploadedAt": "2026-12-20T02:56:49.820Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l02_q2.mp3": {
+      "sha256": "b6bc09715c179f536207302a42382d7af47d6b5f637688d5c8eeb3e312fdac08",
+      "md5": "1581e0638309672e61813f732e840c75",
+      "bytes": 34560,
+      "mtimeMs": 1797735151975,
+      "uploadedAt": "2026-12-20T02:56:49.824Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l03_q1.mp3": {
+      "sha256": "7c734493e683a1d89fba3833f99829872ff50ecc4270843cf44fe72d7f375301",
+      "md5": "3d24c59dfa9cfbabb5b292b8576a9b51",
+      "bytes": 33840,
+      "mtimeMs": 1797735167356,
+      "uploadedAt": "2026-12-20T02:56:49.827Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l01_q5.mp3": {
+      "sha256": "160b940af5acae942063c31ac0199cbfa4d2ef04826bfaaa1dff8e52ecce404e",
+      "md5": "1f24f88245eadf96d4eadd9a935f3380",
+      "bytes": 37728,
+      "mtimeMs": 1797735138073,
+      "uploadedAt": "2026-12-20T02:56:49.834Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l04_q3.mp3": {
+      "sha256": "15c810d573ef5342b22c3b1831c4307f2ff95b6627ffca3aef0aa5c96805131c",
+      "md5": "4bc42e5e4679569ec186e84b492fc216",
+      "bytes": 42480,
+      "mtimeMs": 1797735184776,
+      "uploadedAt": "2026-12-20T02:56:49.902Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l04_q2.mp3": {
+      "sha256": "167da4a7ecb7e9130b76a49e3839935fe59dd429391b2c33b8fb85992cf4fd03",
+      "md5": "184b2b92ba0ab446a420ce33302e7aa7",
+      "bytes": 34704,
+      "mtimeMs": 1797735184693,
+      "uploadedAt": "2026-12-20T02:56:49.923Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l03_q6.mp3": {
+      "sha256": "1345fbb55d7eb13342463ce79facb8c245ef720ad983ff4b769cf35c9ec6a57b",
+      "md5": "b1282e7ff2baf4eb2b30cf121573f751",
+      "bytes": 37872,
+      "mtimeMs": 1797735173143,
+      "uploadedAt": "2026-12-20T02:56:49.925Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l04_q4.mp3": {
+      "sha256": "b007f95906d1ce8bbbf254bd7c292a0bf5136da69586a8a8590f5ed1a8ff5df0",
+      "md5": "aaf3d29c4c21d500f002379649167ae9",
+      "bytes": 35568,
+      "mtimeMs": 1797735185224,
+      "uploadedAt": "2026-12-20T02:56:49.927Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l04_q5.mp3": {
+      "sha256": "639014cd4ea3d0ca2a9542c8483a6419964ee7b96178a0d3b49530c3c48b3ae1",
+      "md5": "1e28a8a2501521a01790fe3efbfc303a",
+      "bytes": 40176,
+      "mtimeMs": 1797735187631,
+      "uploadedAt": "2026-12-20T02:56:49.929Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l05_q5.mp3": {
+      "sha256": "81239e8bb868abba0554ae22fd805d7350a11084d0ec9155641dc521fc86d9ef",
+      "md5": "ce07b5f9f2605d6edd5e85c0fac07fdc",
+      "bytes": 37728,
+      "mtimeMs": 1797735199338,
+      "uploadedAt": "2026-12-20T02:56:49.934Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l05_q1.mp3": {
+      "sha256": "34b3b4e41dc5afce24dbd3556f8af9185c539af527a5655679915fa278525709",
+      "md5": "cc450d4693c7efce6d5037d98f3730c8",
+      "bytes": 35568,
+      "mtimeMs": 1797735197159,
+      "uploadedAt": "2026-12-20T02:56:49.934Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l04_q1.mp3": {
+      "sha256": "96d3e784fe8fecce668ee4a3447754b613903328d3c87ecfe1c509b65bdfefd1",
+      "md5": "3708e5df9d7b4970f4d57b1ea3109a7b",
+      "bytes": 35712,
+      "mtimeMs": 1797735183292,
+      "uploadedAt": "2026-12-20T02:56:49.937Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l03_q5.mp3": {
+      "sha256": "77b947af70b1bc2cfa152c53fb3fbd87fcc78b26e508483f287b318b145a744a",
+      "md5": "0f0047a7d6a2371711e039fa45e04693",
+      "bytes": 34560,
+      "mtimeMs": 1797735170687,
+      "uploadedAt": "2026-12-20T02:56:49.942Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l06_q1.mp3": {
+      "sha256": "8f333dcdeb248f2cc7e0531f2aab1017520c9e4453b21b58ef855cafcb9f4406",
+      "md5": "652d5df91013e73273faa1b719f432c5",
+      "bytes": 36576,
+      "mtimeMs": 1797735209871,
+      "uploadedAt": "2026-12-20T02:56:49.950Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l05_q4.mp3": {
+      "sha256": "247324c4cdf54faad65ac58ff1f9e102e16118c3d1a495b3b52f69fa878b83fc",
+      "md5": "db805c46976ce7ee08e4470b369e0f85",
+      "bytes": 38448,
+      "mtimeMs": 1797735199235,
+      "uploadedAt": "2026-12-20T02:56:49.960Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l04_q6.mp3": {
+      "sha256": "936c8e15476f35691e5afd78fa021987af8fd8aa328a8854a5ebfe55f989c7f4",
+      "md5": "017e546bd12e7aa5ed11297487746a18",
+      "bytes": 36000,
+      "mtimeMs": 1797735186764,
+      "uploadedAt": "2026-12-20T02:56:49.960Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l06_q2.mp3": {
+      "sha256": "ef2d2f66f112e7f7000d78c8fa0ba0dea37b36cdb0eeaf2139ad1ea9d330e2db",
+      "md5": "6b91f7ef9c021524ace477733112569b",
+      "bytes": 30816,
+      "mtimeMs": 1797735209784,
+      "uploadedAt": "2026-12-20T02:56:49.969Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l05_q2.mp3": {
+      "sha256": "81af3527e5de2bd2940118cad4efb1c561d732420db877bf5b651ffbab64e1e5",
+      "md5": "b0278109360a40d5ba1c14aab56db195",
+      "bytes": 35856,
+      "mtimeMs": 1797735198106,
+      "uploadedAt": "2026-12-20T02:56:49.983Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l05_q6.mp3": {
+      "sha256": "c5099d22e6deabc89a1ba7cae2577e6ead8ad7814dd8eb99a5684a85c446068f",
+      "md5": "d42317dcbc90a2ba8f37cb42b84dbb17",
+      "bytes": 33552,
+      "mtimeMs": 1797735200690,
+      "uploadedAt": "2026-12-20T02:56:50.011Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l05_q3.mp3": {
+      "sha256": "c7b894b64112599d191ee9ce59d5b9924d86cc2a98d0977a92f90b1d818033d2",
+      "md5": "319b277b14feded8beed014ee3b84a0f",
+      "bytes": 43344,
+      "mtimeMs": 1797735200261,
+      "uploadedAt": "2026-12-20T02:56:50.024Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l06_q6.mp3": {
+      "sha256": "0ecfc3b047cce7eaf59b5c65d630906c42d0e8f02ebbf4a3080baa3d10645bcc",
+      "md5": "82244f1fec1aed456731a6e139cb6073",
+      "bytes": 33408,
+      "mtimeMs": 1797735212938,
+      "uploadedAt": "2026-12-20T02:56:50.053Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l06_q3.mp3": {
+      "sha256": "cc683f6c207629b829e4c19f799fa2bb6e6fb68d531462c78f9d78d88a13e440",
+      "md5": "40146200c25e540bf2103f9a3d04d412",
+      "bytes": 34704,
+      "mtimeMs": 1797735210810,
+      "uploadedAt": "2026-12-20T02:56:50.060Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l06_q4.mp3": {
+      "sha256": "c4f7dcb075f371ee32a3a4d105dcac2523842a5d3f257e00c74fc799933b961c",
+      "md5": "3feb753dda077500dfcc40ce70719316",
+      "bytes": 36432,
+      "mtimeMs": 1797735212760,
+      "uploadedAt": "2026-12-20T02:56:50.061Z"
+    },
+    "audio/quiz/ks1_local_history_doorstep/lh_l06_q5.mp3": {
+      "sha256": "15d98aedc7b7d518f7d765a23281d9827f446c4e7e18b7435bfd5a234f6a38a4",
+      "md5": "844085ab27ea80d066c151242037f4e4",
+      "bytes": 33696,
+      "mtimeMs": 1797735211609,
+      "uploadedAt": "2026-12-20T02:56:50.074Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_b1.mp3": {
+      "sha256": "765af3bb7cb4fe56109ad8e39bf0b361e9b10c58a452a823923b4587e6f53d47",
+      "md5": "e68ca85f32e91b19e7cecdae719d838f",
+      "bytes": 67248,
+      "mtimeMs": 1797735133892,
+      "uploadedAt": "2026-12-20T02:56:52.980Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_b3.mp3": {
+      "sha256": "466133f1586f67eeb905c9ff201cd3d930df774a7cb65139994d4e656c310e02",
+      "md5": "7088da8c5ed10f8d7a4eb31bedbf84cb",
+      "bytes": 74448,
+      "mtimeMs": 1797735137741,
+      "uploadedAt": "2026-12-20T02:56:52.984Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_plenary.mp3": {
+      "sha256": "08805a0beee40e05350edca10803c949a809cc2c9c47a1f472e9c6a99b75cf6c",
+      "md5": "b706b2b0414d8a58cd2c21f8cdec0113",
+      "bytes": 160992,
+      "mtimeMs": 1797735143821,
+      "uploadedAt": "2026-12-20T02:56:52.988Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_b1.mp3": {
+      "sha256": "4700496593b4c571d3c105138352d2877b831c3e1cdcbae249943480214795af",
+      "md5": "2ad06f09a1712cea33068a1c2a88630d",
+      "bytes": 58752,
+      "mtimeMs": 1797735148037,
+      "uploadedAt": "2026-12-20T02:56:52.993Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_task.mp3": {
+      "sha256": "1f1e554b7ed42bc54dc22af51d9809a6d127c05568117eb380d89c39a712ad2a",
+      "md5": "727eb912b49eb2383dea6af247550e1f",
+      "bytes": 95760,
+      "mtimeMs": 1797735155185,
+      "uploadedAt": "2026-12-20T02:56:52.996Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_b3.mp3": {
+      "sha256": "f666bc83d2721a439e004ef777cfb99b2a0e100ad7c546f298d4d780016565b9",
+      "md5": "83f71b74fee07eed9fb087bf93f6633c",
+      "bytes": 60480,
+      "mtimeMs": 1797735149720,
+      "uploadedAt": "2026-12-20T02:56:53.002Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_b2.mp3": {
+      "sha256": "22c8158dfd3efd53cde9e6b3dcdeb743f3b90f632ef8b5455f54daff8f7ba99a",
+      "md5": "32f061387a62606150c2fb964e4ca471",
+      "bytes": 60912,
+      "mtimeMs": 1797735133180,
+      "uploadedAt": "2026-12-20T02:56:53.007Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_prologue.mp3": {
+      "sha256": "1b8e3cf426f66a21ace9e01dff1966a5c888ba925a994910d77862d0c6754032",
+      "md5": "498339312f5a75c74f81bd415de8c834",
+      "bytes": 72576,
+      "mtimeMs": 1797735133427,
+      "uploadedAt": "2026-12-20T02:56:53.015Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_b2.mp3": {
+      "sha256": "ec3fcb45e097169ccd8085444746b9a1949ffca9acb3772884828c6ddce2b489",
+      "md5": "6ebe3b79b52ea566b233b33f53981ca0",
+      "bytes": 59616,
+      "mtimeMs": 1797735164468,
+      "uploadedAt": "2026-12-20T02:56:53.028Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_plenary.mp3": {
+      "sha256": "f8e23878bce113ec9f5307ad0669f326a5124d4aed87bcfb6ce960bcad7ea152",
+      "md5": "7307078e417ceab230807943a689fd97",
+      "bytes": 168768,
+      "mtimeMs": 1797735157738,
+      "uploadedAt": "2026-12-20T02:56:53.048Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_task.mp3": {
+      "sha256": "de6e937721942d7a005d87c2fc1c5d32e053199560c6adb3384ca91933eac892",
+      "md5": "b0dcc253213ce0aca03cfa42bdddb8fe",
+      "bytes": 98784,
+      "mtimeMs": 1797735138145,
+      "uploadedAt": "2026-12-20T02:56:53.053Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_b1.mp3": {
+      "sha256": "e074b77a97939907f347dd13915abd512045a777963798ea1ca7329c91c661a0",
+      "md5": "34c28945e081e548853f97a72c24cf23",
+      "bytes": 59328,
+      "mtimeMs": 1797735165377,
+      "uploadedAt": "2026-12-20T02:56:53.055Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_b4.mp3": {
+      "sha256": "aaaea1697a45135d92aa6eba684117162763a4236a033c0d9ee6cca48a1b126f",
+      "md5": "a9c4941a3723ed0bc6aeb71006d6e7d6",
+      "bytes": 56448,
+      "mtimeMs": 1797735151462,
+      "uploadedAt": "2026-12-20T02:56:53.058Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l01_b4.mp3": {
+      "sha256": "b168fdc4f7777f9dca30639afad9780ef345d0faa5aa05d4e31d2debc2d3d655",
+      "md5": "98150baa2b459f508e7cab150eb1a8e2",
+      "bytes": 62352,
+      "mtimeMs": 1797735136438,
+      "uploadedAt": "2026-12-20T02:56:53.062Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_prologue.mp3": {
+      "sha256": "28a2cd1d794b7e106c9eb9c5519931e66ea7d77eb60b14b1fa4dc20c384ad050",
+      "md5": "cfe75ffa1fc7a00cad3d4bed7907e728",
+      "bytes": 58608,
+      "mtimeMs": 1797735145600,
+      "uploadedAt": "2026-12-20T02:56:53.072Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l02_b2.mp3": {
+      "sha256": "3963c5f67fd7508fff7573bf308d86ecd74c7d1ca4722cd4a784495440cd1243",
+      "md5": "eb1c52da1ee191fe9b74d1982cd81d84",
+      "bytes": 60624,
+      "mtimeMs": 1797735148729,
+      "uploadedAt": "2026-12-20T02:56:53.079Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_plenary.mp3": {
+      "sha256": "847d923b5c20960f6a5efac2ee29760cda585734c842df8f9a21b93c96e8da66",
+      "md5": "dae4aaccb524c3aa1a9e509429b354a5",
+      "bytes": 174096,
+      "mtimeMs": 1797735286651,
+      "uploadedAt": "2026-12-20T02:56:53.121Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_task.mp3": {
+      "sha256": "a329ba95c9578d19aa45814781a499040b137993df1ad91a6cb7a1d76ab6fb3e",
+      "md5": "0367d9d128d672a708dd969ed4396076",
+      "bytes": 98784,
+      "mtimeMs": 1797735172131,
+      "uploadedAt": "2026-12-20T02:56:53.126Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_b4.mp3": {
+      "sha256": "d2f2d8c780f17d07f5a52bfdbb8aa89f6194604654d6113d046da3149bd1edce",
+      "md5": "5a97dadbe06c76ad628c4cbaa537e7bb",
+      "bytes": 65088,
+      "mtimeMs": 1797735168013,
+      "uploadedAt": "2026-12-20T02:56:53.130Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_b1.mp3": {
+      "sha256": "e8208f136a87560c07a7aa6bef684c86ccdb1db65aed0adf1903a4a06a7b77c8",
+      "md5": "3a550ab827cf6d9452820f0451c9e9ee",
+      "bytes": 64368,
+      "mtimeMs": 1797735183056,
+      "uploadedAt": "2026-12-20T02:56:53.132Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_b2.mp3": {
+      "sha256": "651f783cad610f04568868846cd753753c872a9dbae74e3a248a66e6fbf3a58a",
+      "md5": "1f447c10186df298603c351e40943407",
+      "bytes": 58896,
+      "mtimeMs": 1797735183469,
+      "uploadedAt": "2026-12-20T02:56:53.134Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_b3.mp3": {
+      "sha256": "e6cd2adcd645a915f10388b903056af52f6cb96251c80c7a99a12c88347f93c7",
+      "md5": "8c3589aac59514009c5dc0518e39c4fd",
+      "bytes": 69696,
+      "mtimeMs": 1797735184830,
+      "uploadedAt": "2026-12-20T02:56:53.153Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_b3.mp3": {
+      "sha256": "9791a819b463bacb0ac8b63e751be9b4060755eadf6ab81581f3c8bc53d7442b",
+      "md5": "1c266538adc1c7bc848d66c3e2695140",
+      "bytes": 70416,
+      "mtimeMs": 1797735169686,
+      "uploadedAt": "2026-12-20T02:56:53.160Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l03_prologue.mp3": {
+      "sha256": "e1f3cad954f53b91884bd33c2c77b004957a705f8df4e492b7990bf7d92dd605",
+      "md5": "eaffe9af1275beab66c3254631634d02",
+      "bytes": 67680,
+      "mtimeMs": 1797735166455,
+      "uploadedAt": "2026-12-20T02:56:53.170Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_plenary.mp3": {
+      "sha256": "78b662e07000d5a8d89a1666240d1b899eba2b13619616f4ca6ee8bdaff32cd8",
+      "md5": "74d8e94df6df669feca001da53c0b3bb",
+      "bytes": 167328,
+      "mtimeMs": 1797735190570,
+      "uploadedAt": "2026-12-20T02:56:53.199Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_b4.mp3": {
+      "sha256": "7d0659f21735ac196cc133419b412fbf393f02eb5950a6564cf069a5026d622d",
+      "md5": "026284a43caef669d243176c48607d6d",
+      "bytes": 60624,
+      "mtimeMs": 1797735185741,
+      "uploadedAt": "2026-12-20T02:56:53.203Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_b2.mp3": {
+      "sha256": "21e29c7385c0c78df3147b0225af88a78d61b380bd4fe6afe7712ec4c4b870c8",
+      "md5": "4cf5df184f2cf68c2c50f707c48e6a3e",
+      "bytes": 59616,
+      "mtimeMs": 1797735195727,
+      "uploadedAt": "2026-12-20T02:56:53.210Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_b3.mp3": {
+      "sha256": "50f8ead3b5ff9cb6a9813dd3b9033af7aeaa274db9d4dbf40a5a78440d84fdf4",
+      "md5": "91bb0216c53ad8eacd2e2013ab0cf7f6",
+      "bytes": 54000,
+      "mtimeMs": 1797735197218,
+      "uploadedAt": "2026-12-20T02:56:53.216Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_b1.mp3": {
+      "sha256": "74814216f7cdbea13d0e0d247c0fd7dcfd00e1bce5bdf5456651224594af06cb",
+      "md5": "02b768bc20f348ffb10d2c96a11524c5",
+      "bytes": 65808,
+      "mtimeMs": 1797735197408,
+      "uploadedAt": "2026-12-20T02:56:53.232Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_plenary.mp3": {
+      "sha256": "3079da00b31931e6f66e98ba141d986bf5d585aecc6c940599dcb534d4a24c44",
+      "md5": "8e36aced579fc8598ac00ac57134cf07",
+      "bytes": 166752,
+      "mtimeMs": 1797735200948,
+      "uploadedAt": "2026-12-20T02:56:53.257Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_b2.mp3": {
+      "sha256": "2a29ced51b8f967ba273d68a95ad0acf318243344d7e7bd547331a96ce5966c3",
+      "md5": "e6d443a38e1ccbc0c6024e23efbe6474",
+      "bytes": 59760,
+      "mtimeMs": 1797735208816,
+      "uploadedAt": "2026-12-20T02:56:53.275Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_b4.mp3": {
+      "sha256": "b78ad6c767916c6d16034dc588737a047cff0eadcf9b0005b6816994e9054671",
+      "md5": "359ac82f9387f7f0777ad83776c97b63",
+      "bytes": 58608,
+      "mtimeMs": 1797735199313,
+      "uploadedAt": "2026-12-20T02:56:53.276Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_prologue.mp3": {
+      "sha256": "4eef33550fc17b1f91573883eba3f46883cea7e9e8d888714a947dcd65b45607",
+      "md5": "d8fa04c604734120faf3d52736ed4afe",
+      "bytes": 70704,
+      "mtimeMs": 1797735180612,
+      "uploadedAt": "2026-12-20T02:56:53.276Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l04_task.mp3": {
+      "sha256": "cfb2472f568863919d64aad8fd925e7e7fe9a3b78a657eb98b37840e9bbd7356",
+      "md5": "8b1a6c2d025a52907e443b9011b596f1",
+      "bytes": 95472,
+      "mtimeMs": 1797735187725,
+      "uploadedAt": "2026-12-20T02:56:53.277Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_prologue.mp3": {
+      "sha256": "513f4c2446ac918bf08e32d1ec396c078b3b3a2232e0c4c19a3d18747581a685",
+      "md5": "04bc6aff51271ec77565aaaa47db0290",
+      "bytes": 68976,
+      "mtimeMs": 1797735197047,
+      "uploadedAt": "2026-12-20T02:56:53.309Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_b3.mp3": {
+      "sha256": "4d535dc4edfd1e6b7994fcdcd6eca9349bcac26ad16e28c0f52b0b85ab01b22a",
+      "md5": "942a47fd8f1edefba2ef365b0e9e0475",
+      "bytes": 63936,
+      "mtimeMs": 1797735210365,
+      "uploadedAt": "2026-12-20T02:56:53.309Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_prologue.mp3": {
+      "sha256": "55eafb726478312e2db39a54a276f334866aa5a0210ed8f230af3cef2a7dcc4a",
+      "md5": "637d8eb56b2340cfb7cf2b0ffd8a7d74",
+      "bytes": 69840,
+      "mtimeMs": 1797735208636,
+      "uploadedAt": "2026-12-20T02:56:53.312Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_b1.mp3": {
+      "sha256": "e60127aa51d5b5dd1a8118dc01ae0c8a2b3be02bd060aa7937c13e17e069166d",
+      "md5": "609727b8cd21a89d007a87ba7d0a8b1d",
+      "bytes": 58464,
+      "mtimeMs": 1797735207130,
+      "uploadedAt": "2026-12-20T02:56:53.318Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_b4.mp3": {
+      "sha256": "6f0e2363615d2d418a70a01abc5caf78c245326aa029cdc48c97351139fdad36",
+      "md5": "d8704d5af20306ef3bf15b445bc1d23d",
+      "bytes": 65808,
+      "mtimeMs": 1797735210999,
+      "uploadedAt": "2026-12-20T02:56:53.321Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_task.mp3": {
+      "sha256": "19088a33fc2373eb3cb3912b294a602a00540e628f2cfaaf0602c72a28a74cee",
+      "md5": "8b063a8e7892ba0969d1e6b47e92b822",
+      "bytes": 95328,
+      "mtimeMs": 1797735214090,
+      "uploadedAt": "2026-12-20T02:56:53.335Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l06_plenary.mp3": {
+      "sha256": "8e5907f77bb365058528b81c66cdc44f5e8cab8fbaa8f4dc5bab5958a6078215",
+      "md5": "8caaef7edb88c0f72e31e26a1fbb6b2b",
+      "bytes": 174960,
+      "mtimeMs": 1797735214173,
+      "uploadedAt": "2026-12-20T02:56:53.337Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/timings.json": {
+      "sha256": "6855c7534db0c0d224fb53892a5650388c2f4c74bfc6080b7a95faf1be2f19c4",
+      "md5": "d816ef555bbaf2443e960d3c69b55bcb",
+      "bytes": 11730,
+      "mtimeMs": 1797735286775,
+      "uploadedAt": "2026-12-20T02:56:53.351Z"
+    },
+    "audio/lessons/ks1_castles_and_monarchs/cm_l05_task.mp3": {
+      "sha256": "952302e0b9726f26e8b50d4c198c0fe2df4cca0a63e2ba6471072eea11e8f933",
+      "md5": "38fd6baa79cb9bd8c1c49a6b645dbc37",
+      "bytes": 97632,
+      "mtimeMs": 1797735201629,
+      "uploadedAt": "2026-12-20T02:56:53.354Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l02_sA.mp3": {
+      "sha256": "f6618a839a6582ce74e04e671703724e874fd7ca949aa183f70c5036c531550a",
+      "md5": "552e3d5e45f3593576233dba53fc20a8",
+      "bytes": 54576,
+      "mtimeMs": 1797735156171,
+      "uploadedAt": "2026-12-20T02:56:54.300Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l01_sB.mp3": {
+      "sha256": "f3741025f330006a00d45f8b660f7552e19c7bfc5a6cacecc402cd46dbc248ed",
+      "md5": "8d334d31d7f627a81f15c5f0debe62ca",
+      "bytes": 42192,
+      "mtimeMs": 1797735140059,
+      "uploadedAt": "2026-12-20T02:56:54.308Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l05_sB.mp3": {
+      "sha256": "d72c788bb4676d3ba85773d71d0f97e1c179c6dfe3c7b74d88337b05b0a94577",
+      "md5": "d5eb005011cd24bff5348ad6cf4637e4",
+      "bytes": 42048,
+      "mtimeMs": 1797735202938,
+      "uploadedAt": "2026-12-20T02:56:54.312Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l01_sA.mp3": {
+      "sha256": "1697608e644c8b29ecd9ad123692a829bdb19641b00107edd1b254c6077b19db",
+      "md5": "6b975666a5fd4894f84b1ccd7370ddf6",
+      "bytes": 53856,
+      "mtimeMs": 1797735140293,
+      "uploadedAt": "2026-12-20T02:56:54.321Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l04_sA.mp3": {
+      "sha256": "3a393f67200b5335ad1c454601d2a29b5e1d9d2504da46d98f31d781ce114da3",
+      "md5": "9cab7b897a28c669a714a73016861543",
+      "bytes": 48384,
+      "mtimeMs": 1797735187909,
+      "uploadedAt": "2026-12-20T02:56:54.325Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l06_sA.mp3": {
+      "sha256": "32e576ee18ce887c973d0e9000e1a1fec36047c0426d110a935429de7c5aa34c",
+      "md5": "a2a0014ee26ea86d1460a1844cc31ccc",
+      "bytes": 48672,
+      "mtimeMs": 1797735213907,
+      "uploadedAt": "2026-12-20T02:56:54.328Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l04_sB.mp3": {
+      "sha256": "95bd834c032306b9b93847e1d75096af68a013299b2d6cf15eec346a268a2eb5",
+      "md5": "cb455bda0f94b28c75d2a1f226b75f44",
+      "bytes": 48528,
+      "mtimeMs": 1797735191052,
+      "uploadedAt": "2026-12-20T02:56:54.353Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l02_sB.mp3": {
+      "sha256": "b03a6950b3d4e8bb71ce9d8a97b84daa9fc7018a468d3bc605012c5fd9d3a144",
+      "md5": "726c76f8be3e5d19219ddcbb0f00dd65",
+      "bytes": 43632,
+      "mtimeMs": 1797735157652,
+      "uploadedAt": "2026-12-20T02:56:54.364Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l06_sB.mp3": {
+      "sha256": "aa727ca2de63b444589e13e87dd82098cd28fb01b01feda1f68d0ab8585fe4ad",
+      "md5": "9c9efa0606d3892fe62e61f86baefd6a",
+      "bytes": 58176,
+      "mtimeMs": 1797735217458,
+      "uploadedAt": "2026-12-20T02:56:54.364Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l05_sA.mp3": {
+      "sha256": "c12bc376c21cbd75e53f40081368282def3ac4028814ef4cc6290c72004b54a2",
+      "md5": "81115b8752befe659e64207e417777eb",
+      "bytes": 45504,
+      "mtimeMs": 1797735202509,
+      "uploadedAt": "2026-12-20T02:56:54.365Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l03_sA.mp3": {
+      "sha256": "ae095ce795402dce4eb5246ecf6a7b219a0ea754db3e4b6ca2bba42c5f0b23d8",
+      "md5": "2517465694aab362a48afc1dd2cf77ea",
+      "bytes": 56304,
+      "mtimeMs": 1797735172589,
+      "uploadedAt": "2026-12-20T02:56:54.373Z"
+    },
+    "audio/sources/ks1_castles_and_monarchs/cm_l03_sB.mp3": {
+      "sha256": "e7995e4f40b2d7f3336b18a072eec4d7bfe3bcafc3176374b992dbd5248aeff0",
+      "md5": "f6784d69db57b23fc079839b6ba98bac",
+      "bytes": 58032,
+      "mtimeMs": 1797735174387,
+      "uploadedAt": "2026-12-20T02:56:54.459Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_feast.mp3": {
+      "sha256": "a105f19e277ffea63ef7aef488cfaf8dcde2966192ba03741dac0b895b9ac1d3",
+      "md5": "e8d1992aa2b7bd60594f158d1cdc7338",
+      "bytes": 39312,
+      "mtimeMs": 1797735223322,
+      "uploadedAt": "2026-12-20T02:56:55.393Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_motte.mp3": {
+      "sha256": "adfca7537be47d52c2cee0724579edaa2317cc6ed67e33a63974d6b9127398bb",
+      "md5": "7fbda411015f63fd83e698051f8add05",
+      "bytes": 33696,
+      "mtimeMs": 1797735221488,
+      "uploadedAt": "2026-12-20T02:56:55.393Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_moat.mp3": {
+      "sha256": "10a5e330470265fe7b5a500644faa7e91cb183c3f649f9b52e04c81575d1fe04",
+      "md5": "f3d7de414253ce54f44826d83134e5ad",
+      "bytes": 33120,
+      "mtimeMs": 1797735220599,
+      "uploadedAt": "2026-12-20T02:56:55.394Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_monarch.mp3": {
+      "sha256": "085ca1eb8240a5174fa8e2c0e23d8bdc622dabd042a2d4aec1c72e68e7685748",
+      "md5": "c74c05209747c49c1a51d416313fd206",
+      "bytes": 29232,
+      "mtimeMs": 1797735221956,
+      "uploadedAt": "2026-12-20T02:56:55.397Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_palace.mp3": {
+      "sha256": "fe4edfca0cefc79366dff93cb5df159887ab794683edd1d4048f83e30f0758ba",
+      "md5": "1e2a782c91722530b213cfa3316232f5",
+      "bytes": 36144,
+      "mtimeMs": 1797735223714,
+      "uploadedAt": "2026-12-20T02:56:55.401Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_crown.mp3": {
+      "sha256": "1a3ffade56b09cee073b6f61f8ba386bb8926623ea5d71382051de8ae9567863",
+      "md5": "b95b50c030eee2051ebb61eb3922793d",
+      "bytes": 40176,
+      "mtimeMs": 1797735223149,
+      "uploadedAt": "2026-12-20T02:56:55.421Z"
+    },
+    "audio/vocab/ks1_castles_and_monarchs/vocab_castle.mp3": {
+      "sha256": "3a6e25cd8533eb8ace622ee4cdb5074d9f81863626f2ed76ba23fe3dba6f79e0",
+      "md5": "9236eea6d65189f5120af171213fae0e",
+      "bytes": 40320,
+      "mtimeMs": 1797735221657,
+      "uploadedAt": "2026-12-20T02:56:55.431Z"
+    },
+    "audio/people/ks1_castles_and_monarchs/person_elizabeth_i.mp3": {
+      "sha256": "5ab80f2f919b321e592e3bc881a7914285a6422f22e89431b635d513b44721d2",
+      "md5": "0c3594aabb4ec40437af9683d2d0b03d",
+      "bytes": 95040,
+      "mtimeMs": 1797735227338,
+      "uploadedAt": "2026-12-20T02:56:56.394Z"
+    },
+    "audio/people/ks1_castles_and_monarchs/person_edward_i.mp3": {
+      "sha256": "f0b0a35742211366d0911f26e710fbdc76a141e7eaed93913c4889062c46d2a4",
+      "md5": "18d49d419f87ed3fb7ce4ad0eb55e610",
+      "bytes": 96768,
+      "mtimeMs": 1797735226016,
+      "uploadedAt": "2026-12-20T02:56:56.397Z"
+    },
+    "audio/people/ks1_castles_and_monarchs/person_william_conqueror.mp3": {
+      "sha256": "1c41be8fb205ebe357379c3464156e7f624bf078506126aad77ec1ad20898cdf",
+      "md5": "e1522587caceb5bd264c82bbb841cc91",
+      "bytes": 92592,
+      "mtimeMs": 1797735226738,
+      "uploadedAt": "2026-12-20T02:56:56.399Z"
+    },
+    "audio/people/ks1_castles_and_monarchs/person_queen_victoria.mp3": {
+      "sha256": "e6cb4fdfd65a8fea4bc93eae7594877661cc77e8e2d6b1e99316dcaff6a737b8",
+      "md5": "39d45be059ea4701b1a469cf90d07c22",
+      "bytes": 90720,
+      "mtimeMs": 1797735228104,
+      "uploadedAt": "2026-12-20T02:56:56.409Z"
+    },
+    "audio/people/ks1_castles_and_monarchs/person_king_charles_iii.mp3": {
+      "sha256": "effc8e3de4dfeb8b7fc51a262f3056edae5d7cf174d7fb67649b1f7e9bd3de25",
+      "md5": "119fd762eab4c2d0bb98640e8b7eefa7",
+      "bytes": 99648,
+      "mtimeMs": 1797735231573,
+      "uploadedAt": "2026-12-20T02:56:56.412Z"
+    },
+    "audio/people/ks1_castles_and_monarchs/person_elizabeth_ii.mp3": {
+      "sha256": "b561f91303c4ec5413ffd510be561af3e6f548e3c7e88b14d9472c5ba14444e6",
+      "md5": "2dd241dffbc6ad0c02ec7750e5a0805e",
+      "bytes": 87120,
+      "mtimeMs": 1797735229340,
+      "uploadedAt": "2026-12-20T02:56:56.426Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l02_q2.mp3": {
+      "sha256": "543fbe1266012d5a119b4daf85d5f3cd35f8c4b9ded62417befa4242c393d124",
+      "md5": "1b577ece30fe974e064a66540f272140",
+      "bytes": 34560,
+      "mtimeMs": 1797735160333,
+      "uploadedAt": "2026-12-20T02:56:57.398Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l02_q3.mp3": {
+      "sha256": "77c9f89dd29ea1156ac1fd2b6a4f58994e1b4b7a8f8b6b6a66cef7b34623ec3f",
+      "md5": "d4ed2763cef1346e3b5a865510a7aeaa",
+      "bytes": 35136,
+      "mtimeMs": 1797735160149,
+      "uploadedAt": "2026-12-20T02:56:57.404Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l01_q5.mp3": {
+      "sha256": "cdf45b32cbeec26df3a63089c28a426fcf82d4c75acba4ca5cb8776123bf57a7",
+      "md5": "1a263ddf48967533295c0fe528c57730",
+      "bytes": 40320,
+      "mtimeMs": 1797735146018,
+      "uploadedAt": "2026-12-20T02:56:57.408Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l02_q4.mp3": {
+      "sha256": "6af47c8796fc7b97282b7f685026de2aa079fa0e0d3a74df79b8a20e7aab099f",
+      "md5": "83131be4c2353c54b53bda39f127ef2a",
+      "bytes": 34704,
+      "mtimeMs": 1797735161574,
+      "uploadedAt": "2026-12-20T02:56:57.410Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l02_q6.mp3": {
+      "sha256": "d765a6443585c2b144a5c9473df423baac5fef287b7cf3a82c992f0b2a726c3d",
+      "md5": "d3e10eaeb6702f4a55a72113cfa46e08",
+      "bytes": 35280,
+      "mtimeMs": 1797735161655,
+      "uploadedAt": "2026-12-20T02:56:57.414Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l01_q4.mp3": {
+      "sha256": "05294455c9a9e592cda59ecab3bb3323116dfa3ee5ef25094e7585d4157be9bf",
+      "md5": "48b2e9a5e10d327d4530a77e62721385",
+      "bytes": 36288,
+      "mtimeMs": 1797735143733,
+      "uploadedAt": "2026-12-20T02:56:57.416Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l03_q1.mp3": {
+      "sha256": "eaa91e26d5609093240ba8aafdd3a18ffd42575d55eee7b0a185d4a5d5013348",
+      "md5": "683279d69bcdc32b98174c9580817b4e",
+      "bytes": 33264,
+      "mtimeMs": 1797735174471,
+      "uploadedAt": "2026-12-20T02:56:57.418Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l03_q2.mp3": {
+      "sha256": "181c9f04e042335bc070e52be31ae4154e2979f8fc879a4c10e5a80920d6df2f",
+      "md5": "d0062444ecdaf503ce87e992776dd439",
+      "bytes": 32832,
+      "mtimeMs": 1797735174300,
+      "uploadedAt": "2026-12-20T02:56:57.425Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l01_q1.mp3": {
+      "sha256": "8b28bb4c6cdab36480edb658c417135591ddd7ce7a2aab5a8c5e2955ecb46518",
+      "md5": "077d95666e5fd7db1c198769f563c54d",
+      "bytes": 37584,
+      "mtimeMs": 1797735142240,
+      "uploadedAt": "2026-12-20T02:56:57.427Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l01_q2.mp3": {
+      "sha256": "c35f8007c764785dabcc3443d618a0482a762ab553dc90ff1ccea1b19c773863",
+      "md5": "c7b95fbe65d24d2792385fa0886bc940",
+      "bytes": 32688,
+      "mtimeMs": 1797735141606,
+      "uploadedAt": "2026-12-20T02:56:57.430Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l01_q3.mp3": {
+      "sha256": "2572d8a6f216f5b0f06ec7b9cceda96759d2d975e27959e94ce4a924707d8526",
+      "md5": "696a585c4920f18fbc1645ddd872ffd2",
+      "bytes": 34848,
+      "mtimeMs": 1797735143647,
+      "uploadedAt": "2026-12-20T02:56:57.432Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l01_q6.mp3": {
+      "sha256": "8c3d86aefd300e19461e0c37af7ac80d84cd5a6459ef7ec98e6ed0003a72fa77",
+      "md5": "f2edad9045f862b8bf9ba464205ca3b3",
+      "bytes": 38736,
+      "mtimeMs": 1797735146187,
+      "uploadedAt": "2026-12-20T02:56:57.434Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l02_q5.mp3": {
+      "sha256": "0aed599bab4f9442b65659dd7a6e909962877ddf7ffe4ce8b176dd10246e2ad1",
+      "md5": "6975d71f893c76c8c13ecbb1752b6e10",
+      "bytes": 32112,
+      "mtimeMs": 1797735161235,
+      "uploadedAt": "2026-12-20T02:56:57.440Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l03_q3.mp3": {
+      "sha256": "bcd8e84152562f92c221985fa3c70836b85bd05ee890d03ae6fbbe40c7ab93c0",
+      "md5": "8b6a1ca69f510a149971b2a8449a13e0",
+      "bytes": 35712,
+      "mtimeMs": 1797735176449,
+      "uploadedAt": "2026-12-20T02:56:57.443Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l03_q4.mp3": {
+      "sha256": "c9d15690394d51f16ec025fd4cb61c1cf4b88dd6cf9bc8860421d432520f46fa",
+      "md5": "4c15e73be36e343d910be8477cfe8306",
+      "bytes": 35136,
+      "mtimeMs": 1797735177027,
+      "uploadedAt": "2026-12-20T02:56:57.457Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l02_q1.mp3": {
+      "sha256": "bcd363aae872e6502de78da2c83e6ec506fe1cafb4fd38de31b4fd4c12ac84be",
+      "md5": "12c3d0560d4260d31e475f754ad14bc7",
+      "bytes": 37152,
+      "mtimeMs": 1797735159043,
+      "uploadedAt": "2026-12-20T02:56:57.497Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l04_q5.mp3": {
+      "sha256": "640a2529d6374aa947e5540af10a48092fdee5f88e66db356c0fe24039fe8626",
+      "md5": "531256685da63c17d9b20925de84d7d1",
+      "bytes": 41616,
+      "mtimeMs": 1797735193573,
+      "uploadedAt": "2026-12-20T02:56:57.522Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l04_q3.mp3": {
+      "sha256": "7da9a0b0c630d5327cbaa688547189d4401c677193853d4c0738ae35c4679651",
+      "md5": "d77bda16a7ae1b7b3c620a7df47af519",
+      "bytes": 41760,
+      "mtimeMs": 1797735191935,
+      "uploadedAt": "2026-12-20T02:56:57.537Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l05_q4.mp3": {
+      "sha256": "8ce1118c637a4cf26e89661128f70d51a8638b0db6dcaffa76552007d00ba135",
+      "md5": "ca5814e74aea167ada4d9bee2f8b161d",
+      "bytes": 33120,
+      "mtimeMs": 1797735204783,
+      "uploadedAt": "2026-12-20T02:56:57.557Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l04_q1.mp3": {
+      "sha256": "b61ead0a8ef6aa9c862508705ce88174df1ccd16f1e454233d63c058651ebbb1",
+      "md5": "8968c404f2c59ff595ad3ff990094e15",
+      "bytes": 35856,
+      "mtimeMs": 1797735189143,
+      "uploadedAt": "2026-12-20T02:56:57.559Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l05_q3.mp3": {
+      "sha256": "5f1aa69611ab363ef68b51f860360b169948170102e5b2d0f55bdb52d8e95054",
+      "md5": "8cd11cfea17b0572d05724ddebcaea57",
+      "bytes": 34848,
+      "mtimeMs": 1797735204955,
+      "uploadedAt": "2026-12-20T02:56:57.567Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l03_q5.mp3": {
+      "sha256": "2d7a0cc26fa1677d9c15eed9c0e088912ef02b4ea3ab213cffaabdfd12b51f12",
+      "md5": "a81d6b2f7339af57517a456fa6b27e03",
+      "bytes": 33552,
+      "mtimeMs": 1797735176363,
+      "uploadedAt": "2026-12-20T02:56:57.569Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l05_q1.mp3": {
+      "sha256": "17faf197a0fd6701d18589fcb1b8af601a24011b4090df57b4affd824b8d836c",
+      "md5": "ab579fe3b0874eedcb35196f2538699a",
+      "bytes": 40464,
+      "mtimeMs": 1797735203482,
+      "uploadedAt": "2026-12-20T02:56:57.569Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l04_q6.mp3": {
+      "sha256": "e297a44c2d874f74e702aa88b6147869bf46361255b8d4eff82ebd1ffba7c5cc",
+      "md5": "87449aede5af1fbad7333da3936200f5",
+      "bytes": 33984,
+      "mtimeMs": 1797735193496,
+      "uploadedAt": "2026-12-20T02:56:57.571Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l05_q5.mp3": {
+      "sha256": "1fd527d325fe3ff6c448619af7bbb939328548c42a225aeb2786e2ca9ca3638f",
+      "md5": "cc27b98eff26c317ccdf3cc5eabf1718",
+      "bytes": 34416,
+      "mtimeMs": 1797735205657,
+      "uploadedAt": "2026-12-20T02:56:57.572Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l04_q2.mp3": {
+      "sha256": "3db032fb9f39702e741a0e0b9dea69e0cf9ab4ca32d02d8eaaadd7d48fe2aee5",
+      "md5": "42266333d520089b7d4d54126f42d95d",
+      "bytes": 40320,
+      "mtimeMs": 1797735191668,
+      "uploadedAt": "2026-12-20T02:56:57.572Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l04_q4.mp3": {
+      "sha256": "f90751b7d381c4f8a66db09fc9863d620b6c927a06e275479560c2b1eae973ad",
+      "md5": "0e8eb4144a43fa8090efd7de78531c24",
+      "bytes": 37296,
+      "mtimeMs": 1797735192580,
+      "uploadedAt": "2026-12-20T02:56:57.572Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l06_q1.mp3": {
+      "sha256": "e6cf3aaaf776ec0cfe4d26aa029d89cb7b8e3b4f0eb8ccbe6fe2c88321f36475",
+      "md5": "50f820b318b2fe5a77dbc4706083ffd8",
+      "bytes": 35568,
+      "mtimeMs": 1797735216045,
+      "uploadedAt": "2026-12-20T02:56:57.579Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l03_q6.mp3": {
+      "sha256": "1bbc9d6f72d0c48aa273cbb0dc18d8538c28c34e34f90090ad1e6d54da9c35dd",
+      "md5": "667359c1e2f32c34128be450fbd3c035",
+      "bytes": 35280,
+      "mtimeMs": 1797735179277,
+      "uploadedAt": "2026-12-20T02:56:57.608Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l05_q6.mp3": {
+      "sha256": "b9ea29521231643a6c8dff11be2f1b814cc55f18620b5ae3974b49f97d561b4d",
+      "md5": "f3b985c81ab9cdd8a20ce3f04f5f6c85",
+      "bytes": 38304,
+      "mtimeMs": 1797735205969,
+      "uploadedAt": "2026-12-20T02:56:57.611Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l06_q2.mp3": {
+      "sha256": "093063824e5803a17b898d34801389593e90e5b21074a1741ec29af15f3e664d",
+      "md5": "515da2c391539a273637b384b1e1ef44",
+      "bytes": 35280,
+      "mtimeMs": 1797735215943,
+      "uploadedAt": "2026-12-20T02:56:57.637Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l06_q3.mp3": {
+      "sha256": "569e9e5d2fe988f4796c5f140a0f72706d8d8afc3f7a6d8cb55f873946a255af",
+      "md5": "e78bd8463e2b1b42255a2ef769baf719",
+      "bytes": 35136,
+      "mtimeMs": 1797735219033,
+      "uploadedAt": "2026-12-20T02:56:57.663Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l06_q5.mp3": {
+      "sha256": "7ed9e48879b18c5b729fa0fe01559c38c60c59bbfb597b8c05296e24436d0367",
+      "md5": "1ad6593ab5344b259f5723d2c2535b32",
+      "bytes": 37728,
+      "mtimeMs": 1797735219116,
+      "uploadedAt": "2026-12-20T02:56:57.678Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l06_q4.mp3": {
+      "sha256": "c41ebb9cd86a3290d64e1604740f3fb3e5fde2d9df3dd6d40a95bd7ca395e561",
+      "md5": "c39a0a1b28022295e264f8e2153d967a",
+      "bytes": 40176,
+      "mtimeMs": 1797735218088,
+      "uploadedAt": "2026-12-20T02:56:57.696Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l06_q6.mp3": {
+      "sha256": "6176b2fea951e0fbaf1e9cd724662d7a41384413f61a3a5bb9fdefa49029f948",
+      "md5": "ca06cd0327be47dc48bdd76a0c11d5b6",
+      "bytes": 40752,
+      "mtimeMs": 1797735219981,
+      "uploadedAt": "2026-12-20T02:56:57.725Z"
+    },
+    "audio/quiz/ks1_castles_and_monarchs/cm_l05_q2.mp3": {
+      "sha256": "7ccbffb7b96daf8b0793925b052b375f90461c6e0f1b81192ccaa9a18a7e255d",
+      "md5": "ab2eaa8211dd40f478b2dc6929066757",
+      "bytes": 29088,
+      "mtimeMs": 1797735203811,
+      "uploadedAt": "2026-12-20T02:56:57.739Z"
     }
   }
 }

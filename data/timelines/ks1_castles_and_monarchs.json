@@ -1,0 +1,62 @@
+{
+  "unit_id": "ks1_castles_and_monarchs",
+  "title": "Castles, Kings & Queens Story Timeline",
+  "milestones": [
+    {
+      "date": "1066",
+      "label": "Bayeux & White Tower",
+      "detail": "King William builds strong castles in London.",
+      "lesson": 1,
+      "image": "/units/ks1_castles_and_monarchs/assets/white_tower_london.jpg"
+    },
+    {
+      "date": "1280s",
+      "label": "Conwy & Stone",
+      "detail": "Tall stone towers and moats keep homes safe.",
+      "lesson": 2,
+      "image": "/units/ks1_castles_and_monarchs/assets/conwy_castle.jpg"
+    },
+    {
+      "date": "1385",
+      "label": "Bodiam Castle",
+      "detail": "Round towers, gatehouse, and wide water moat.",
+      "lesson": 2,
+      "image": "/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg"
+    },
+    {
+      "date": "1588",
+      "label": "Elizabeth I",
+      "detail": "Tudor Queen wears bright pearls and ruffs.",
+      "lesson": 4,
+      "image": "/units/ks1_castles_and_monarchs/assets/elizabeth_i_armada.jpg"
+    },
+    {
+      "date": "1843",
+      "label": "Queen Victoria",
+      "detail": "Lives at Windsor and Buckingham Palace.",
+      "lesson": 4,
+      "image": "/units/ks1_castles_and_monarchs/assets/queen_victoria_1843.jpg"
+    },
+    {
+      "date": "1952–2022",
+      "label": "Elizabeth II",
+      "detail": "Celebrated 70 years with happy street parties!",
+      "lesson": 5,
+      "image": "/units/ks1_castles_and_monarchs/assets/elizabeth_ii_portrait.jpg"
+    },
+    {
+      "date": "2023",
+      "label": "King Charles III",
+      "detail": "Crowned with the sparkling Imperial State Crown.",
+      "lesson": 5,
+      "image": "/units/ks1_castles_and_monarchs/assets/king_charles_iii_portrait.jpg"
+    },
+    {
+      "date": "Today",
+      "label": "Palaces Open",
+      "detail": "Families visit Windsor Castle and London today!",
+      "lesson": 6,
+      "image": "/units/ks1_castles_and_monarchs/assets/buckingham_palace.jpg"
+    }
+  ]
+}

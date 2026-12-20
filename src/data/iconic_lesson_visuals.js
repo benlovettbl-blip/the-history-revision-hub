@@ -150,6 +150,24 @@ export const ICONIC_LESSON_VISUALS = {
     th_l06: { cardImage: '/units/ks1_toys_homes_seaside/assets/beach_huts_uk.jpg' },
   },
 
+  ks1_local_history_doorstep: {
+    lh_l01: { cardImage: '/units/ks1_local_history_doorstep/assets/uk_high_street.jpg' },
+    lh_l02: { cardImage: '/units/ks1_local_history_doorstep/assets/postbox_vr.jpg', cardPosition: 'center 35%' },
+    lh_l03: { cardImage: '/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg', cardPosition: 'center 25%' },
+    lh_l04: { cardImage: '/units/ks1_local_history_doorstep/assets/datestone_uk.jpg' },
+    lh_l05: { cardImage: '/units/ks1_local_history_doorstep/assets/stephenson_rocket.jpg' },
+    lh_l06: { cardImage: '/units/ks1_local_history_doorstep/assets/blue_plaque_uk.jpg' },
+  },
+
+  ks1_castles_and_monarchs: {
+    cm_l01: { cardImage: '/units/ks1_castles_and_monarchs/assets/white_tower_london.jpg' },
+    cm_l02: { cardImage: '/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg' },
+    cm_l03: { cardImage: '/units/ks1_castles_and_monarchs/assets/castle_great_hall.jpg' },
+    cm_l04: { cardImage: '/units/ks1_castles_and_monarchs/assets/elizabeth_i_armada.jpg', cardPosition: 'center 20%' },
+    cm_l05: { cardImage: '/units/ks1_castles_and_monarchs/assets/elizabeth_ii_portrait.jpg', cardPosition: 'center 20%' },
+    cm_l06: { cardImage: '/units/ks1_castles_and_monarchs/assets/windsor_castle.jpg' },
+  },
+
   ks1_great_fire_of_london: {
     gf_l01: { cardImage: '/units/ks1_great_fire_of_london/assets/old_london_bridge_1600s.jpg' },
     gf_l02: { cardImage: '/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg' },

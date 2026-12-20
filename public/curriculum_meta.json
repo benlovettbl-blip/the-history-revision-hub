@@ -23,6 +23,42 @@
           "careers": "Toy Maker, Museum Curator, Photographer, Historian"
         },
         {
+          "uid": "ks1_local_history_doorstep",
+          "terms": [
+            "Spring 1"
+          ],
+          "shortTitle": "History on Our Doorstep (Local Clues & Royal Postboxes) — Year 1",
+          "summary": "A 6-lesson Year 1 white-label local history unit exploring VR/GR/EIIR/CIIIR royal postboxes, 1894 schools and stone slates, 1909 datestones, old OS maps, town travel, and blue plaques.",
+          "vocab": "local, cypher, map, slate, plaque, canal, change",
+          "skills": [
+            "Local History Fieldwork",
+            "Royal Cypher Chronology (VR–CIIIR)",
+            "Simple Maps & Datestones",
+            "Old vs New Transport"
+          ],
+          "assessment": "Oral Picture Checks, Floorbook pupil voice, tactile loose glue-in sheets with local photo frame, and 1-page WT / EXS / GDS tick-sheet.",
+          "smsc": "<strong>Community & Heritage:</strong> Pride in local streets, neighbours, and caring for historic buildings.",
+          "careers": "Town Planner, Postal Worker, Map Maker, Archivist, Teacher"
+        },
+        {
+          "uid": "ks1_castles_and_monarchs",
+          "terms": [
+            "Summer 1"
+          ],
+          "shortTitle": "Castles, Kings & Queens (1066–Today) — Year 1",
+          "summary": "A 6-lesson Year 1 zero-gore unit tracing everyday castle life (mottes, moats, Great Halls, hearth kitchens) alongside Elizabeth I, Victoria, Elizabeth II, and King Charles III.",
+          "vocab": "castle, moat, motte, monarch, crown, feast, palace",
+          "skills": [
+            "Chronology (1066–Today)",
+            "Everyday Medieval Life",
+            "Comparing Monarchs Across Time",
+            "Castles vs Modern Palaces"
+          ],
+          "assessment": "Oral Picture Checks, Floorbook pupil voice, tactile loose glue-in sheets, and 1-page WT / EXS / GDS tick-sheet.",
+          "smsc": "<strong>Cultural & Civic:</strong> Shared British heritage, community celebrations, and respecting historic sites.",
+          "careers": "Stone Mason, Museum Guide, Historian, Chef, Architect"
+        },
+        {
           "uid": "ks1_great_fire_of_london",
           "terms": [
             "Autumn 1"

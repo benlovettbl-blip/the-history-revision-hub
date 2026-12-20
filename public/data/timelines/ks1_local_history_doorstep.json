@@ -1,0 +1,62 @@
+{
+  "unit_id": "ks1_local_history_doorstep",
+  "title": "History on Our Doorstep Story Timeline",
+  "milestones": [
+    {
+      "date": "1829",
+      "label": "Steam Train",
+      "detail": "Stephenson’s Rocket pulls fast trains on rails.",
+      "lesson": 5,
+      "image": "/units/ks1_local_history_doorstep/assets/stephenson_rocket.jpg"
+    },
+    {
+      "date": "1852",
+      "label": "First Pillar Box",
+      "detail": "Anthony Trollope helps bring postboxes to Britain.",
+      "lesson": 2,
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_vr.jpg"
+    },
+    {
+      "date": "1870s",
+      "label": "Board Schools",
+      "detail": "Big brick schools open for children across Britain.",
+      "lesson": 3,
+      "image": "/units/ks1_local_history_doorstep/assets/london_board_school_1870s.jpg"
+    },
+    {
+      "date": "1894",
+      "label": "Slate Class",
+      "detail": "Children write on dark stone slates with chalk.",
+      "lesson": 3,
+      "image": "/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg"
+    },
+    {
+      "date": "1909",
+      "label": "Stone Dates",
+      "detail": "Builders carve the year right onto brick walls.",
+      "lesson": 4,
+      "image": "/units/ks1_local_history_doorstep/assets/datestone_uk.jpg"
+    },
+    {
+      "date": "1950s",
+      "label": "EIIR Postboxes",
+      "detail": "Red postboxes show Queen Elizabeth II’s mark.",
+      "lesson": 2,
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_eiir.jpg"
+    },
+    {
+      "date": "2022",
+      "label": "CIIIR Postboxes",
+      "detail": "Brand-new postboxes show King Charles III.",
+      "lesson": 2,
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_ciiir.jpg"
+    },
+    {
+      "date": "Today",
+      "label": "Our Town Clues",
+      "detail": "We spot history right outside our school gate!",
+      "lesson": 6,
+      "image": "/units/ks1_local_history_doorstep/assets/uk_high_street.jpg"
+    }
+  ]
+}

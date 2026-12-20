@@ -816,6 +816,32 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
   {
+    unitId: 'ks1_local_history_doorstep',
+    slug: 'ks1-local-history-doorstep',
+    aliases: ['local-history-ks1', 'royal-postboxes-ks1'],
+    keyStage: 'Key Stage 1',
+    examBoard: 'UK National Curriculum Key Stage 1 Primary History',
+    heading: 'History on Our Doorstep (Local Clues & Royal Postboxes) — Year 1',
+    seoTitle:
+      'KS1 Local History & Royal Postboxes | Audio, White-Label & Print Packs | HistoryStep',
+    metaDescription:
+      'Year 1 (ages 5–6) UK National Curriculum local history unit exploring VR/GR/EIIR/CIIIR postboxes, 1894 schools, slates, 1909 datestones, old maps, steam trains, and white-label school/town customisation.',
+    priority: '0.85',
+  },
+  {
+    unitId: 'ks1_castles_and_monarchs',
+    slug: 'ks1-castles-and-monarchs',
+    aliases: ['castles-kings-and-queens-ks1', 'monarchs-ks1'],
+    keyStage: 'Key Stage 1',
+    examBoard: 'UK National Curriculum Key Stage 1 Primary History',
+    heading: 'Castles, Kings & Queens (1066–Today) — Year 1 History',
+    seoTitle:
+      'KS1 Castles, Kings & Queens (1066–Today) | Audio & Print Packs | HistoryStep',
+    metaDescription:
+      'Year 1 (ages 5–6) UK National Curriculum Primary History unit exploring everyday castle life, moats, Great Halls, Elizabeth I, Victoria, Elizabeth II, King Charles III, and modern palaces.',
+    priority: '0.85',
+  },
+  {
     unitId: 'ks1_great_fire_of_london',
     slug: 'ks1-great-fire-of-london',
     aliases: ['great-fire-of-london-ks1', 'year-2-great-fire-of-london'],

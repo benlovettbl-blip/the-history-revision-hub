@@ -1,0 +1,23 @@
+{
+  "unit_id": "ks1_castles_and_monarchs",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-20T02:54:46.773928+00:00",
+  "hashes": {
+    "cm_l01_sA.mp3": "4b0ca044afd95e22",
+    "cm_l01_sB.mp3": "0031102708010502",
+    "cm_l02_sA.mp3": "72f109dc1b785596",
+    "cm_l02_sB.mp3": "1a5e9bba98b3e95a",
+    "cm_l03_sA.mp3": "4c5cd6177cb9a095",
+    "cm_l03_sB.mp3": "77c29ebcbd30c33e",
+    "cm_l04_sA.mp3": "9da8995184f1ae71",
+    "cm_l04_sB.mp3": "e76c269514b3c71c",
+    "cm_l05_sA.mp3": "216eff5ea7de3575",
+    "cm_l05_sB.mp3": "a1f17d535ad11438",
+    "cm_l06_sA.mp3": "4e8793d1fb8d3152",
+    "cm_l06_sB.mp3": "00a2af456057443f"
+  }
+}

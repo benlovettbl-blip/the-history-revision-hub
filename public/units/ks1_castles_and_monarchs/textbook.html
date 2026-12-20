@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>Castles, Kings &amp; Queens (1066–Today) — KS1 Storybook</title><style>
+      
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/lexend-normal-latin-doq2_v-6QU.woff2') format('woff2');
+}
+      
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: 'Lexend', Arial, sans-serif; color: #1e293b; background: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+em, i { font-style: normal; }
+img { display: block; }
+
+      @page { size: A4 portrait; margin: 0; }
+      
+        body { background: #e7e5e4; padding: 0 0 28px 0; }
+        .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+        .sb-topbar { position: sticky; top: 0; z-index: 50; background: #581c87; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+        .sb-topbar-btn { background: #fef3c7; color: #581c87; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+        .sb-audio-btn { background: #b45309; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+        .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+        @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+      
+      .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+      .page:last-of-type { page-break-after: avoid !important; }
+      .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3.5mm; }
+      .ch-pill { background: #7e22ce; color: #fff; font-size: 10pt; font-weight: 700; padding: 2.5px 11px; border-radius: 999px; }
+      .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
+      .ch-q { margin: 0 0 3.5mm 0; font-size: 17pt; color: #581c87; line-height: 1.22; }
+      .beats-stack { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 3.5mm; padding: 0.5mm 0; }
+      .beat { background: rgba(255,255,255,0.55); border: 1.5px solid #ede2cf; border-radius: 14px; padding: 3mm 4mm; }
+      .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.4mm 0; }
+      .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
+      .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 1.8mm; margin-bottom: 2.2mm; text-align: center; }
+      .beat-img img { max-width: 100%; max-height: 53mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
+      .beat-img.small img { max-height: 46mm; }
+      .cap { font-size: 8.6pt; color: #475569; margin-top: 1.4mm; line-height: 1.26; }
+      p.story { margin: 0; font-size: 14.2pt; line-height: 1.54; color: #1e293b; text-align: left; }
+      .spot-box { margin-top: 3.5mm; background: #fef3c7; border: 2px solid #d97706; border-radius: 10px; padding: 2.8mm 4mm; display: flex; align-items: center; gap: 3.5mm; font-size: 10.8pt; color: #78350f; line-height: 1.35; }
+      .spot-box img { width: 24mm; height: 19mm; object-fit: contain; background: #fff; border-radius: 5px; border: 1px solid #d97706; flex-shrink: 0; }
+      .foot { margin-top: 3mm; border-top: 1px solid #e2d6c3; padding-top: 1.8mm; display: flex; justify-content: space-between; font-size: 9pt; color: #64748b; }
+      .cover-wrap { text-align: center; justify-content: space-between; }
+      .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; margin-top: 4mm; margin-bottom: 4mm; }
+      .tl-item { background: #fff; border: 2px solid #e2d6c3; border-radius: 12px; padding: 3mm; display: flex; gap: 3.5mm; align-items: center; }
+      .tl-item img { width: 26mm; height: 24mm; object-fit: contain; background: #fdf8ee; border-radius: 6px; flex-shrink: 0; }
+      .wb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm; margin-top: 4mm; }
+      .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
+      .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
+      .wb-card.contain img { object-fit: contain; padding: 1.5mm; }
+      </style></head><body>
+      <div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>
+
+      <div class="page cover-wrap">
+        <div>
+          <div style="display:inline-block;background:#7e22ce;color:#fff;font-size:11pt;font-weight:700;padding:4px 16px;border-radius:999px;margin-bottom:5mm;">Shared Class Reading-Corner Storybook • Year 1</div>
+          <h1 style="margin:0 0 3mm 0;font-size:29pt;line-height:1.15;color:#581c87;">Castles, Kings &amp; Queens</h1>
+          <div style="font-size:17.5pt;font-weight:700;color:#7e22ce;margin-bottom:5mm;">1066–Today</div>
+        </div>
+        <div style="background:#fff;border:3px solid #e2d6c3;border-radius:16px;padding:5mm;">
+          <img src="/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg" alt="Castles, Kings &amp; Queens (1066–Today)" style="max-width:100%;max-height:105mm;margin:0 auto;object-fit:contain;border-radius:10px;" />
+          <div class="cap" style="margin-top:3mm;">Explore nearly 1,000 years of stone towers, cosy feasts, sparkling crowns, and bright palaces!</div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:12px;padding:4.5mm 6mm;font-size:13.2pt;color:#78350f;font-weight:600;">How did castles and royal homes change from stone towers to bright palaces?</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-top:2px solid #e2d6c3;padding-top:3mm;font-size:10.5pt;color:#475569;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;color:#581c87;">HistoryStep</span>
+          <span>Zero AI Art • Verified Museum Archives • historystep.co.uk</span>
+        </div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill">Our Timeline</span><span class="run-title">When Did It Happen?</span></div>
+        <h2 class="ch-q">From 1066 Castles to Palaces!</h2>
+        <p class="story" style="margin-bottom:2mm;">Follow 8 joyful moments from King William’s White Tower to King Charles III today:</p>
+        <div class="tl-grid">
+          <div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/white_tower_london.jpg" alt="Bayeux &amp; White Tower" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">1066</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Bayeux &amp; White Tower</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">King William builds strong castles in London.</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/conwy_castle.jpg" alt="Conwy &amp; Stone" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">1280s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Conwy &amp; Stone</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Tall stone towers and moats keep homes safe.</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg" alt="Bodiam Castle" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">1385</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Bodiam Castle</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Round towers, gatehouse, and wide water moat.</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/elizabeth_i_armada.jpg" alt="Elizabeth I" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">1588</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Elizabeth I</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Tudor Queen wears bright pearls and ruffs.</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/queen_victoria_1843.jpg" alt="Queen Victoria" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">1843</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Queen Victoria</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Lives at Windsor and Buckingham Palace.</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/elizabeth_ii_portrait.jpg" alt="Elizabeth II" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">1952–2022</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Elizabeth II</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Celebrated 70 years with happy street parties!</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/king_charles_iii_portrait.jpg" alt="King Charles III" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">2023</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">King Charles III</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Crowned with the sparkling Imperial State Crown.</div></div></div><div class="tl-item"><img src="/units/ks1_castles_and_monarchs/assets/buckingham_palace.jpg" alt="Palaces Open" /><div><div style="font-size:10.2pt;font-weight:700;color:#7e22ce;">Today</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Palaces Open</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Families visit Windsor Castle and London today!</div></div></div>
+        </div>
+        <div class="spot-box" style="margin-top:auto;"><div><strong>Six Chapters:</strong> 1. Why Castles? (p.3) • 2. Moats &amp; Towers (p.5) • 3. Castle Homes (p.7) • 4. Queens Long Ago (p.9) • 5. Modern Royals (p.11) • 6. Palaces Today (p.13)</div></div>
+        <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 2</span></div>
+      </div>
+
+      
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 1</span><span class="run-title">Why Build a Castle?</span></div>
+          <h2 class="ch-q">Why did kings build castles long ago?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/bayeux_tapestry_real.jpg" alt="11th-century Bayeux Tapestry showing a king seated with crown and orb" /><div class="cap">The real Bayeux Tapestry is nearly 1,000 years old!</div></div>
+              <div class="beat-hdr"><h3>A New King in 1066</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l01_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago in <strong>1066</strong>, <strong>King William</strong> came to England. People sewed his tale in wool cloth. He built strong new homes!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/motte_bailey_castle.jpg" alt="Clifford Tower stone keep standing atop a steep green motte hill in York" /><div class="cap">Clifford’s Tower sits right on top of a steep grassy motte.</div></div>
+              <div class="beat-hdr"><h3>High Grassy Hills</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l01_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">First, men piled dirt into a hill. It was called a <strong>motte</strong>. A tall tower sat on top so guards saw far!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 3</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Look &amp; Talk</span><span class="run-title">Why It Happened</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/white_tower_london.jpg" alt="Historic square stone White Tower at the Tower of London" /><div class="cap">The White Tower has stood beside the River Thames since the 1070s.</div></div>
+              <div class="beat-hdr"><h3>From Wood to Stone</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l01_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Wood could rot or burn. So William built a giant stone <strong>castle</strong> in London: the <strong>White Tower</strong>! Its walls stayed strong for over 900 years!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/castle_courtyard.jpg" alt="Bodiam Castle stone walls rising beside calm green lawn" /><div class="cap">Stone castles sheltered whole households inside sturdy walls.</div></div>
+              <div class="beat-hdr"><h3>Homes for Many People</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l01_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">A <strong>castle</strong> was a big home too! Cooks, bakers, and kids lived inside. They worked side by side each day.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_castles_and_monarchs/assets/tower_of_london_yeoman.jpg" alt="Tower of London Guards" />
+            <div><strong>Talk Together:</strong> Tell your partner why stone beat wood for castles!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 4</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 2</span><span class="run-title">Moats &amp; Tall Towers</span></div>
+          <h2 class="ch-q">What parts made a stone castle strong?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg" alt="Bodiam Castle reflected in its wide still water moat" /><div class="cap">Bodiam Castle in East Sussex still sits inside its calm water moat.</div></div>
+              <div class="beat-hdr"><h3>A Watery Moat</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l02_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Some stone castles had a wide <strong>moat</strong>. It was a ring of cool water. Swans swam outside the strong walls!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/castle_gatehouse.jpg" alt="Stone castle archway showing dark wooden grid portcullis gate above bridge" /><div class="cap">Look up inside this stone archway to spot the heavy portcullis gate!</div></div>
+              <div class="beat-hdr"><h3>Gatehouse &amp; Portcullis</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l02_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">To get in, folks crossed a small bridge. A big iron gate slid down tight. That kept the home safe at night!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 5</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Look &amp; Talk</span><span class="run-title">Spot the Clue</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/castle_spiral_stairs.jpg" alt="Curved stone spiral staircase winding up inside a castle tower" /><div class="cap">Round stone steps wound right up to the sunny top of the tower.</div></div>
+              <div class="beat-hdr"><h3>Winding Spiral Stairs</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l02_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Tall towers had <strong>spiral stairs</strong> that spun up. Round steps saved space! Thin slits let cool air and light in.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/castle_battlements.jpg" alt="Sunny green fields seen over stone castle battlements" /><div class="cap">High stone battlements gave wide views across the countryside.</div></div>
+              <div class="beat-hdr"><h3>High Up on Battlements</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l02_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Bumpy stone walls sat on top. They were called <strong>battlements</strong>. Guards stood up high to watch the green hills!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_castles_and_monarchs/assets/edward_i_king.jpg" alt="King Edward I Drawing" />
+            <div><strong>Talk Together:</strong> Tell your partner why castles had moats!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 6</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 3</span><span class="run-title">Inside a Castle Home</span></div>
+          <h2 class="ch-q">What was life like inside a busy castle?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/castle_great_hall.jpg" alt="Winchester Castle Great Hall interior with high timber roof and round table" /><div class="cap">Winchester Castle’s Great Hall still has its tall roof and huge Round Table.</div></div>
+              <div class="beat-hdr"><h3>The Grand Great Hall</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l03_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">The biggest room was the <strong>Great Hall</strong>. Long wood desks sat in rows. Folks ate warm food by glow of wax.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/castle_kitchen_hearth.jpg" alt="Historic brick castle kitchen fireplace with cauldron, logs, and basket of vegetables" /><div class="cap">Iron pots swung over real crackling fires inside castle kitchens.</div></div>
+              <div class="beat-hdr"><h3>Warm Kitchen Hearth</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l03_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">No cookers sat there! Cooks worked by big hot fires. They made round bread and thick hot soup in iron pots!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 7</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/medieval_feast.jpg" alt="Colourful 15th-century manuscript painting of guests enjoying a medieval feast with a jester" /><div class="cap">A real 500-year-old painting shows joyful music and food at a feast!</div></div>
+              <div class="beat-hdr"><h3>Music &amp; Happy Feasts</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l03_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">On big days, guests came to a <strong>feast</strong>! They ate pies, fruit, and bread. Musicians played tunes and jesters told jokes.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/medieval_armour.jpg" alt="Museum photograph of medieval mail and plate armour standing cleanly" /><div class="cap">Museum armour shows how skilled medieval metalworkers were.</div></div>
+              <div class="beat-hdr"><h3>Shiny Metal Armour</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l03_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Guards wore strong suits of <strong>metal armour</strong>. Smiths made each shiny plate. It felt stiff and cold, not soft like socks!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_castles_and_monarchs/assets/castle_courtyard.jpg" alt="Bodiam Castle Courtyard" />
+            <div><strong>Talk Together:</strong> Tell your partner one way a castle kitchen stayed warm!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 8</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 4</span><span class="run-title">Queens Long Ago</span></div>
+          <h2 class="ch-q">Who were two famous Queens from long ago?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/elizabeth_i_armada.jpg" alt="Famous Armada Portrait of Queen Elizabeth I wearing pearls and wide lacy ruff" /><div class="cap">Elizabeth I’s Armada Portrait shows her sparkling crown and pearl ribbons.</div></div>
+              <div class="beat-hdr"><h3>Queen Elizabeth I (1558)</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l04_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago, <strong>Queen Elizabeth I</strong> ruled as <strong>monarch</strong>. She loved bright gowns and pearls. She liked plays and music too!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/elizabeth_i_darnley.jpg" alt="Darnley portrait of Queen Elizabeth I holding a small fan" /><div class="cap">Royal portraits hung in grand halls long before cameras existed.</div></div>
+              <div class="beat-hdr"><h3>Paintings Before Cameras</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l04_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">No cameras were made yet! Painters drew her face in oil paint. Folks saw their <strong>Queen</strong> and her gold <strong>crown</strong>!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 9</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Look &amp; Talk</span><span class="run-title">Special People</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/queen_victoria_1843.jpg" alt="1843 oil portrait of young Queen Victoria by Winterhalter" /><div class="cap">Queen Victoria ruled Britain from 1837 to 1901 — over 63 years!</div></div>
+              <div class="beat-hdr"><h3>Queen Victoria (1837)</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l04_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Later, young <strong>Queen Victoria</strong> took the throne! In her time, Britain got <strong>steam trains</strong>. It got <strong>VR postboxes</strong> and brick schools!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/windsor_castle.jpg" alt="Grand stone towers of Windsor Castle against a clear sky" /><div class="cap">Both Queens loved visiting grand Windsor Castle outside London.</div></div>
+              <div class="beat-hdr"><h3>Two Strong Queens</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l04_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Both <strong>monarchs</strong> lived long ago. Both wore shiny jewels and fine hats. Both led Britain in big times of change!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_castles_and_monarchs/assets/imperial_crown_heraldry.jpg" alt="Royal Crown Illustration" />
+            <div><strong>Talk Together:</strong> Tell your partner one difference between Elizabeth I and Victoria!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 10</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 5</span><span class="run-title">Monarchs Today!</span></div>
+          <h2 class="ch-q">Who are our modern monarchs and how do we celebrate?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/elizabeth_ii_portrait.jpg" alt="Smiling 2015 portrait of Queen Elizabeth II wearing a bright pink coat and hat" /><div class="cap">Queen Elizabeth II served Britain from 1952 until 2022.</div></div>
+              <div class="beat-hdr"><h3>Queen Elizabeth II (1952–2022)</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l05_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story"><strong>Queen Elizabeth II</strong> ruled for <strong>70 years</strong>! She wore bright pink and blue coats. Crowds could spot her smile fast!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/king_charles_iii_portrait.jpg" alt="Official 2024 photograph of King Charles III wearing the Imperial State Crown and robes" /><div class="cap">King Charles III wearing the Imperial State Crown in Parliament (2024).</div></div>
+              <div class="beat-hdr"><h3>King Charles III Today</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l05_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Now <strong>King Charles III</strong> is our <strong>monarch</strong>! He wears a gold <strong>crown</strong> on big days. He loves green trees and parks!</p>
+            </div>
+          </div>
+          <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 11</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Look &amp; Talk</span><span class="run-title">Why It Matters</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/imperial_crown_heraldry.jpg" alt="Illustration of the jewelled Imperial State Crown" /><div class="cap">This famous crown is kept safe inside the Tower of London.</div></div>
+              <div class="beat-hdr"><h3>The Sparkling Crown</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l05_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">The <strong>crown</strong> shines with bright gems. Kings do NOT wear it to bed or eat. They wear it on big days!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/uk_jubilee_bunting.jpg" alt="Two smiling British children wearing homemade paper crowns outdoors with bunting" /><div class="cap">Street parties and paper crowns bring neighbours together!</div></div>
+              <div class="beat-hdr"><h3>Street Parties &amp; Crowns!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l05_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Towns hang bright flags and eat cake! Kids make <strong>paper crowns</strong>. Fun days like this make whole streets smile.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_castles_and_monarchs/assets/buckingham_palace.jpg" alt="Buckingham Palace Flags" />
+            <div><strong>Talk Together:</strong> Tell your partner one fun fact about Queen Elizabeth II or King Charles III!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 12</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 6</span><span class="run-title">Castles &amp; Palaces</span></div>
+          <h2 class="ch-q">How do castles and palaces compare today?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/windsor_castle.jpg" alt="Windsor Castle towers and long stone walls" /><div class="cap">Windsor Castle is the oldest lived-in castle in the whole world!</div></div>
+              <div class="beat-hdr"><h3>Both Castle &amp; Home: Windsor</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l06_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story"><strong>Windsor Castle</strong> is old and grand! It mixes thick stone walls with warm rooms. People still live there now!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_castles_and_monarchs/assets/buckingham_palace.jpg" alt="Buckingham Palace bright stone facade with tall windows and gates" /><div class="cap">Buckingham Palace welcomes visitors, guests, and parades every year.</div></div>
+              <div class="beat-hdr"><h3>Bright Modern Palaces</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l06_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story"><strong>Buckingham Palace</strong> has no moat or bridge! It has big glass lights and warm rooms. Many folk wave at the gate.</p>
+            </div>
+          </div>
+          <div class="foot"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 13</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg" alt="Bodiam Castle stone walls surrounded by wide water moat" /><div class="cap">Bodiam Castle shows how old castles kept people safe long ago.</div></div>
+              <div class="beat-hdr"><h3>Compare Old vs New!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l06_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Old <strong>castles</strong> had tiny slits and warm fires. New <strong>palaces</strong> have big glass panes. Warm pipes keep each hall snug!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_castles_and_monarchs/assets/castle_great_hall.jpg" alt="Winchester Castle Great Hall open for visiting families" /><div class="cap">Open Great Halls let families step right inside the past today!</div></div>
+              <div class="beat-hdr"><h3>Ready to Explore!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_castles_and_monarchs/cm_l06_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Now families walk past calm <strong>moats</strong> and climb stone steps. Guides share old tales. Old halls keep our past close to <strong>you</strong>!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_castles_and_monarchs/assets/castle_kitchen_hearth.jpg" alt="Old Kitchen Hearth" />
+            <div><strong>Talk Together:</strong> Tell your partner one thing that changed from castles to palaces!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 14</span></div>
+        </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#581c87;">Word Bank</span><span class="run-title">7 Star Words to Spot</span></div>
+        <h2 class="ch-q">Picture Word Bank</h2>
+        <div class="wb-grid">
+          <div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/bodiam_castle.jpg" alt="castle" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">castle</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_castle.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">cas · tle</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A strong stone home built high up or beside water long ago.</div></div></div><div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/conwy_castle.jpg" alt="moat" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">moat</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_moat.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">moat</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A wide ring of water around a castle wall.</div></div></div><div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/motte_bailey_castle.jpg" alt="motte" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">motte</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_motte.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">motte</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A big grassy hill made for an early wooden tower.</div></div></div><div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/king_charles_iii_portrait.jpg" alt="monarch" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">monarch</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_monarch.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">mon · arch</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A king or queen who rules a country.</div></div></div><div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/imperial_crown_heraldry.jpg" alt="crown" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">crown</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_crown.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">crown</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A shiny golden hat worn by a king or queen on special days.</div></div></div><div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/medieval_feast.jpg" alt="feast" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">feast</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_feast.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">feast</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A big joyful meal with music, bread, and pies.</div></div></div><div class="wb-card"><img src="/units/ks1_castles_and_monarchs/assets/buckingham_palace.jpg" alt="palace" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#581c87;">palace</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_castles_and_monarchs/vocab_palace.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#7e22ce;font-weight:700;">pal · ace</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A grand bright home where modern monarchs work and live.</div></div></div>
+          <div class="wb-card" style="background:#f0fdfa;border-color:#b45309;"><div style="font-size:11.8pt;color:#92400e;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
+        </div>
+        <div class="foot" style="margin-top:auto;"><span>Castles, Kings &amp; Queens (1066–Today)</span><span>Page 15</span></div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#b45309;">Back Cover</span><span class="run-title">How Did We Find Out?</span></div>
+        <h2 class="ch-q">Three Ways We Know Castle Stories</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:5mm 0;">
+          <div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#7e22ce;margin-bottom:2mm;">1. Real Stone</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Walk across moats and climb spiral stairs today.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#b45309;margin-bottom:2mm;">2. Old Art</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Read stitched tapestries and royal paintings.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#581c87;margin-bottom:2mm;">3. Guides</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Listen to Beefeaters and museum helpers.</p></div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:14px;padding:5mm 6mm;margin-bottom:6mm;">
+          <h3 style="margin:0 0 3mm 0;font-size:15pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
+          <ol style="margin:0;padding-left:6mm;font-size:12.8pt;line-height:1.62;color:#1e293b;">
+            <li>Name two parts of a stone castle.</li><li>How did castle cooks bake bread without electricity?</li><li>How is Buckingham Palace different from Bodiam Castle?</li>
+          </ol>
+        </div>
+        <div style="background:#ecfdf5;border:2px solid #059669;border-radius:14px;padding:5mm 6mm;font-size:11.8pt;color:#064e3b;line-height:1.48;">
+          <strong>Warm Castle Note:</strong> In Year 1 we focus warmly on how real families, cooks, bakers, and children lived inside castles — cozy fireplaces, feasts, music, and shiny crowns!
+        </div>
+        <div class="foot" style="margin-top:auto;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;">HistoryStep • historystep.co.uk</span>
+          <span>Page 16 • Zero AI Art</span>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var currentAudio = null, currentBtn = null;
+          var isLocal = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) { if (!btn) return; btn.setAttribute('data-playing', 'false'); btn.textContent = '▶ ' + (btn.getAttribute('aria-label') || 'Listen'); }
+          window.sbPlayClip = function (btn) {
+            var p = btn.getAttribute('data-audio'); if (!p) return;
+            if (currentBtn === btn && currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(btn); currentAudio = null; currentBtn = null; return; }
+            if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(currentBtn); }
+            var audio = new Audio(cdn + p); currentAudio = audio; currentBtn = btn;
+            btn.setAttribute('data-playing', 'true'); btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fb = new Audio(p); currentAudio = fb;
+                fb.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.play().catch(function () { resetBtn(btn); }); return;
+              }
+              resetBtn(btn); currentAudio = null; currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>
+      </body></html>

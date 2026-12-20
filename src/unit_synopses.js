@@ -926,6 +926,30 @@ export const unitSynopses = {
       'British Seaside Holidays',
     ],
   },
+  ks1_local_history_doorstep: {
+    period: '1829 – Today',
+    synopsis:
+      'Put on your detective eyes right outside the school gate! Crack the secret royal letters on red postboxes (VR, GR, EIIR, CIIIR), peek inside an 1894 classroom with stone slates, spot 1909 datestones and old OS maps, and compare horse carts with steam trains and red buses.',
+    tags: [
+      'Our Street Long Ago & Today',
+      'Royal Red Postboxes (VR to CIIIR)',
+      '1894 Schools & Stone Slates',
+      'Old Maps, Trig Pillars & Datestones',
+      'Horse Carts, Canals & Red Buses',
+    ],
+  },
+  ks1_castles_and_monarchs: {
+    period: '1066 – Today',
+    synopsis:
+      'Explore nearly 1,000 years from steep grassy mottes and stone castles to sparkling royal crowns and bright modern palaces! Warm up beside a castle kitchen hearth, join a medieval feast inside the Great Hall, meet Elizabeth I, Victoria, Elizabeth II, and King Charles III — with zero siege gore.',
+    tags: [
+      'Mottes, White Tower & Bayeux Cloth',
+      'Moats, Gatehouses & Spiral Stairs',
+      'Great Hall Feasts & Hearth Kitchens',
+      'Queens Elizabeth I & Victoria',
+      'Elizabeth II, Charles III & Palaces',
+    ],
+  },
   ks1_great_fire_of_london: {
     period: 'September 1666',
     synopsis:

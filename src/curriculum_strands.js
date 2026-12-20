@@ -58,8 +58,10 @@ export const MASTER_DISCIPLINARY_STRANDS = [
 ];
 
 export const CANONICAL_ALL_THROUGH_UNITS = [
-  // Key Stage 1 (Infant Primary)
+  // Key Stage 1 (Infant Primary — 6 Complete Units)
   { unitId: 'ks1_toys_homes_seaside', phase: 'KS1', cohort: 'Year 1 (Ages 5–6)', displayTitle: 'Toys, Homes & Seaside Holidays' },
+  { unitId: 'ks1_local_history_doorstep', phase: 'KS1', cohort: 'Year 1 (Ages 5–6)', displayTitle: 'History on Our Doorstep (Local Clues & Royal Postboxes)' },
+  { unitId: 'ks1_castles_and_monarchs', phase: 'KS1', cohort: 'Year 1 (Ages 5–6)', displayTitle: 'Castles, Kings & Queens (1066–Today)' },
   { unitId: 'ks1_great_fire_of_london', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'The Great Fire of London (1666)' },
   { unitId: 'ks1_nurses_who_changed_history', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'Nurses & Healers: Nightingale & Seacole (1854–1860)' },
   { unitId: 'ks1_pioneers_flight_exploration', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'Pioneers of Flight & Exploration (1903–1969)' },

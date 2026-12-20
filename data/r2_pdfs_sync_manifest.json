@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-20T02:50:05.141Z",
+  "updatedAt": "2026-12-20T02:56:51.913Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "24c2412c51c79d446695807a34b5d652b67be8d059f95cd786cb1c302244e1f4",
@@ -16795,6 +16795,104 @@
       "bytes": 7597817,
       "mtimeMs": 1797733952495,
       "uploadedAt": "2026-12-20T02:42:32.191Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_teacher_quick_card.pdf": {
+      "sha256": "1259ce4048180b53fe62085ead5a453e19f80c3933344787bcb7c379ef7de403",
+      "md5": "a2a33428d0fa388c5fdbab66663f282b",
+      "bytes": 343776,
+      "mtimeMs": 1797735286395,
+      "uploadedAt": "2026-12-20T02:56:43.825Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_ko_and_working_wall.pdf": {
+      "sha256": "f4d4704d6ccf457897aa480aa7a57ffc9ddff44ddc339384e5e5e47ce61b03dd",
+      "md5": "eec3449012d93d43c33e5ba9503c3a3b",
+      "bytes": 949357,
+      "mtimeMs": 1797735285126,
+      "uploadedAt": "2026-12-20T02:56:43.826Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_storybook.pdf": {
+      "sha256": "86581a7a9c21c4593ce84b6c647629d86a0727498a54cdb6f5f348427067adfa",
+      "md5": "b1ccdfe1555b8c89e906063130c3aa80",
+      "bytes": 3687160,
+      "mtimeMs": 1797735288187,
+      "uploadedAt": "2026-12-20T02:56:43.874Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_carpet_slides.pdf": {
+      "sha256": "48745ca206bcbd22bd37d3a7eac959a2513bccd74967dde00faea2ab5250a527",
+      "md5": "f97e2d0df6175d5ff73c3da45851e116",
+      "bytes": 3570337,
+      "mtimeMs": 1797735278782,
+      "uploadedAt": "2026-12-20T02:56:43.935Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_floorbook_topic_pack.pdf": {
+      "sha256": "311e6e255c3bfc2c78070748c21bc07708dccda8dbff6290b57c36037b930e9c",
+      "md5": "f78e51bf0045a002d56b68f1f5cb4f9d",
+      "bytes": 1318799,
+      "mtimeMs": 1797735283403,
+      "uploadedAt": "2026-12-20T02:56:43.940Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_table_cards.pdf": {
+      "sha256": "96cd5a03fb5f12c65fb9d3bda83ec2125b2599942074bbbf2c1bc0c6a73ec4df",
+      "md5": "fd18c87b5fedf41e50919adc3d93a8c3",
+      "bytes": 1345942,
+      "mtimeMs": 1797735281733,
+      "uploadedAt": "2026-12-20T02:56:44.027Z"
+    },
+    "pdfs/ks1_local_history_doorstep/ks1_local_history_doorstep_carpet_slides.pptx": {
+      "sha256": "f0c6ab00d05f0c692ad6c075994c2adedbc2a9118d54d78a625fc28217e93d5c",
+      "md5": "1e6812a1b5dea41797046bd41aca6c63",
+      "bytes": 7989354,
+      "mtimeMs": 1797735281031,
+      "uploadedAt": "2026-12-20T02:56:44.129Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_floorbook_topic_pack.pdf": {
+      "sha256": "32f5f777bcf2c1079095724b666689a952692fa719551b4dd4e3b9e077c8c236",
+      "md5": "ce7f44355388e938a08d86932c7388f3",
+      "bytes": 1642030,
+      "mtimeMs": 1797735294750,
+      "uploadedAt": "2026-12-20T02:56:51.158Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_carpet_slides.pptx": {
+      "sha256": "f3617061cb33b1987c16fc1ae606a7fa17ad9b4b7dcc570d0ae11f5de0564612",
+      "md5": "ed6856089f6c6d2f155705cd98f4c940",
+      "bytes": 10501145,
+      "mtimeMs": 1797735292440,
+      "uploadedAt": "2026-12-20T02:56:51.305Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_table_cards.pdf": {
+      "sha256": "caed2ca8d4e175ebff58ed2e71e3087307ccff938d146c0609a46cccc4bc7d01",
+      "md5": "298b5cb7c2cc084cd8eb8cbd90568959",
+      "bytes": 1386229,
+      "mtimeMs": 1797735293085,
+      "uploadedAt": "2026-12-20T02:56:51.317Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_storybook.pdf": {
+      "sha256": "95636e3071c4e84082d50e4f87e030efac0bdcaf83ba5cc26a538e54b0dada10",
+      "md5": "462573a4945bd9fa2c4ced8a5d5ca3d6",
+      "bytes": 3925379,
+      "mtimeMs": 1797735299593,
+      "uploadedAt": "2026-12-20T02:56:51.460Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_teacher_quick_card.pdf": {
+      "sha256": "d63e46344b43919c15a8d9b4d4035d1a2c57f6c43d0b57cd803d6057a0b2e79b",
+      "md5": "556fe5af0109fe368dbc18edcabd7b8c",
+      "bytes": 347843,
+      "mtimeMs": 1797735297955,
+      "uploadedAt": "2026-12-20T02:56:51.474Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_ko_and_working_wall.pdf": {
+      "sha256": "97a30d3df9f831dc8e0ef266acc1e8c47bad2d1d66d9f17c25a6a3126d8144b6",
+      "md5": "1ed870c80ad117e095af5af114f05adc",
+      "bytes": 902319,
+      "mtimeMs": 1797735296539,
+      "uploadedAt": "2026-12-20T02:56:51.521Z"
+    },
+    "pdfs/ks1_castles_and_monarchs/ks1_castles_and_monarchs_carpet_slides.pdf": {
+      "sha256": "d7a69e7d3074effa1e4f4611c82148fd0c291e747fc5013c4b5c5f9a3a0a13dd",
+      "md5": "0663da0d65606220fb7e183028a3f0b2",
+      "bytes": 3795682,
+      "mtimeMs": 1797735289852,
+      "uploadedAt": "2026-12-20T02:56:51.913Z"
     }
   }
 }

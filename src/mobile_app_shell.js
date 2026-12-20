@@ -103,6 +103,8 @@ export const CANONICAL_COURSES = [
 
   // Key Stage 1 (Infant Primary — Ages 5–7)
   { id: 'ks1_toys_homes_seaside', title: 'Toys, Homes & Seaside Holidays', group: 'ks1', badge: 'KS1 · Year 1' },
+  { id: 'ks1_local_history_doorstep', title: 'History on Our Doorstep (Local Clues)', group: 'ks1', badge: 'KS1 · Year 1' },
+  { id: 'ks1_castles_and_monarchs', title: 'Castles, Kings & Queens (1066–Today)', group: 'ks1', badge: 'KS1 · Year 1' },
   { id: 'ks1_great_fire_of_london', title: 'The Great Fire of London (1666)', group: 'ks1', badge: 'KS1 · Year 2' },
   { id: 'ks1_nurses_who_changed_history', title: 'Nurses & Healers: Nightingale & Seacole', group: 'ks1', badge: 'KS1 · Year 2' },
   { id: 'ks1_pioneers_flight_exploration', title: 'Pioneers of Flight & Exploration (1903–1969)', group: 'ks1', badge: 'KS1 · Year 2' },
@@ -444,6 +446,8 @@ function getCourseThumbMeta(uId, liveUnit = {}) {
     ks2_crime_and_punishment: '24% 38%',
     ks2_romans: 'center 50%',
     ks1_toys_homes_seaside: 'center 35%',
+    ks1_local_history_doorstep: 'center 35%',
+    ks1_castles_and_monarchs: 'center 45%',
     ks1_great_fire_of_london: 'center 42%',
     ks1_nurses_who_changed_history: 'center 28%',
     ks1_pioneers_flight_exploration: 'center 35%',

@@ -1,0 +1,16 @@
+{
+  "unit_id": "ks1_local_history_doorstep",
+  "engine": "edge-tts",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-10%",
+  "updated_at": "2026-12-20T02:54:36.077796+00:00",
+  "hashes": {
+    "vocab_local.mp3": "369073fc2c704eb0",
+    "vocab_cypher.mp3": "c6230d07aee696f9",
+    "vocab_map.mp3": "53dd3af9d9804b2f",
+    "vocab_slate.mp3": "30bdf12a73095e8a",
+    "vocab_plaque.mp3": "cb6f6f64491cdbdd",
+    "vocab_canal.mp3": "f5467bae16b31711",
+    "vocab_change.mp3": "03a31e7481e650b4"
+  }
+}

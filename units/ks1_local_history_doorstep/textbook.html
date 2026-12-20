@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><title>History on Our Doorstep (Local Clues &amp; Royal Postboxes) — KS1 Storybook</title><style>
+      
+@font-face {
+  font-family: 'Lexend';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('/fonts/lexend-normal-latin-doq2_v-6QU.woff2') format('woff2');
+}
+      
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; font-family: 'Lexend', Arial, sans-serif; color: #1e293b; background: #ffffff; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+em, i { font-style: normal; }
+img { display: block; }
+
+      @page { size: A4 portrait; margin: 0; }
+      
+        body { background: #e7e5e4; padding: 0 0 28px 0; }
+        .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+        .sb-topbar { position: sticky; top: 0; z-index: 50; background: #166534; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+        .sb-topbar-btn { background: #fef3c7; color: #166534; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+        .sb-audio-btn { background: #0f766e; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+        .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+        @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+      
+      .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
+      .page:last-of-type { page-break-after: avoid !important; }
+      .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3.5mm; }
+      .ch-pill { background: #15803d; color: #fff; font-size: 10pt; font-weight: 700; padding: 2.5px 11px; border-radius: 999px; }
+      .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
+      .ch-q { margin: 0 0 3.5mm 0; font-size: 17pt; color: #166534; line-height: 1.22; }
+      .beats-stack { flex: 1; display: flex; flex-direction: column; justify-content: space-evenly; gap: 3.5mm; padding: 0.5mm 0; }
+      .beat { background: rgba(255,255,255,0.55); border: 1.5px solid #ede2cf; border-radius: 14px; padding: 3mm 4mm; }
+      .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.4mm 0; }
+      .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
+      .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 1.8mm; margin-bottom: 2.2mm; text-align: center; }
+      .beat-img img { max-width: 100%; max-height: 53mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
+      .beat-img.small img { max-height: 46mm; }
+      .cap { font-size: 8.6pt; color: #475569; margin-top: 1.4mm; line-height: 1.26; }
+      p.story { margin: 0; font-size: 14.2pt; line-height: 1.54; color: #1e293b; text-align: left; }
+      .spot-box { margin-top: 3.5mm; background: #fef3c7; border: 2px solid #d97706; border-radius: 10px; padding: 2.8mm 4mm; display: flex; align-items: center; gap: 3.5mm; font-size: 10.8pt; color: #78350f; line-height: 1.35; }
+      .spot-box img { width: 24mm; height: 19mm; object-fit: contain; background: #fff; border-radius: 5px; border: 1px solid #d97706; flex-shrink: 0; }
+      .foot { margin-top: 3mm; border-top: 1px solid #e2d6c3; padding-top: 1.8mm; display: flex; justify-content: space-between; font-size: 9pt; color: #64748b; }
+      .cover-wrap { text-align: center; justify-content: space-between; }
+      .tl-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4.5mm; margin-top: 4mm; margin-bottom: 4mm; }
+      .tl-item { background: #fff; border: 2px solid #e2d6c3; border-radius: 12px; padding: 3mm; display: flex; gap: 3.5mm; align-items: center; }
+      .tl-item img { width: 26mm; height: 24mm; object-fit: contain; background: #fdf8ee; border-radius: 6px; flex-shrink: 0; }
+      .wb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5.5mm; margin-top: 4mm; }
+      .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
+      .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
+      .wb-card.contain img { object-fit: contain; padding: 1.5mm; }
+      </style></head><body>
+      <div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>
+
+      <div class="page cover-wrap">
+        <div>
+          <div style="display:inline-block;background:#15803d;color:#fff;font-size:11pt;font-weight:700;padding:4px 16px;border-radius:999px;margin-bottom:5mm;">Shared Class Reading-Corner Storybook • Year 1</div>
+          <h1 style="margin:0 0 3mm 0;font-size:29pt;line-height:1.15;color:#166534;">History on Our Doorstep</h1>
+          <div style="font-size:17.5pt;font-weight:700;color:#15803d;margin-bottom:5mm;">1829–Today</div>
+        </div>
+        <div style="background:#fff;border:3px solid #e2d6c3;border-radius:16px;padding:5mm;">
+          <img src="/units/ks1_local_history_doorstep/assets/postbox_vr.jpg" alt="History on Our Doorstep (Local Clues &amp; Royal Postboxes)" style="max-width:100%;max-height:105mm;margin:0 auto;object-fit:contain;border-radius:10px;" />
+          <div class="cap" style="margin-top:3mm;">Royal postboxes, old maps, datestones, and bridges tell stories right outside our school!</div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:12px;padding:4.5mm 6mm;font-size:13.2pt;color:#78350f;font-weight:600;">What clues on our local streets show how our town changed over time?</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;border-top:2px solid #e2d6c3;padding-top:3mm;font-size:10.5pt;color:#475569;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;color:#166534;">HistoryStep</span>
+          <span>Zero AI Art • Verified Museum Archives • historystep.co.uk</span>
+        </div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill">Our Timeline</span><span class="run-title">When Did It Happen?</span></div>
+        <h2 class="ch-q">170 Years of Street Clues!</h2>
+        <p class="story" style="margin-bottom:2mm;">Every town hides real history clues outside the school gate. Follow our 8 steps:</p>
+        <div class="tl-grid">
+          <div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/stephenson_rocket.jpg" alt="Steam Train" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">1829</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Steam Train</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Stephenson’s Rocket pulls fast trains on rails.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/postbox_vr.jpg" alt="First Pillar Box" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">1852</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">First Pillar Box</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Anthony Trollope helps bring postboxes to Britain.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/london_board_school_1870s.jpg" alt="Board Schools" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">1870s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Board Schools</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Big brick schools open for children across Britain.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg" alt="Slate Class" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">1894</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Slate Class</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Children write on dark stone slates with chalk.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/datestone_uk.jpg" alt="Stone Dates" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">1909</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Stone Dates</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Builders carve the year right onto brick walls.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/postbox_eiir.jpg" alt="EIIR Postboxes" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">1950s</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">EIIR Postboxes</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Red postboxes show Queen Elizabeth II’s mark.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/postbox_ciiir.jpg" alt="CIIIR Postboxes" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">2022</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">CIIIR Postboxes</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">Brand-new postboxes show King Charles III.</div></div></div><div class="tl-item"><img src="/units/ks1_local_history_doorstep/assets/uk_high_street.jpg" alt="Our Town Clues" /><div><div style="font-size:10.2pt;font-weight:700;color:#15803d;">Today</div><div style="font-size:11.6pt;font-weight:700;color:#1e293b;">Our Town Clues</div><div style="font-size:9.8pt;color:#475569;line-height:1.28;">We spot history right outside our school gate!</div></div></div>
+        </div>
+        <div class="spot-box" style="margin-top:auto;"><div><strong>Six Chapters:</strong> 1. Our Street (p.3) • 2. Red Postboxes (p.5) • 3. Old Schools (p.7) • 4. Maps &amp; Dates (p.9) • 5. Town Travel (p.11) • 6. Our Story (p.13)</div></div>
+        <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 2</span></div>
+      </div>
+
+      
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 1</span><span class="run-title">Our Street Long Ago</span></div>
+          <h2 class="ch-q">What clues show our street changed over time?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/uk_high_street.jpg" alt="Traditional British high street with brick shops" /><div class="cap">British high streets mix old walls with bright modern signs.</div></div>
+              <div class="beat-hdr"><h3>Right Outside Our Door</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l01_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">You do not need a plane to find history! <strong>Local</strong> history sits right outside our school. Old walls, shops, and bridges wait for sharp eyes.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/old_shop_uk.jpg" alt="Historic wooden British shopfront with tall windows" /><div class="cap">Old wooden shopfronts show how small town shops once looked.</div></div>
+              <div class="beat-hdr"><h3>Old Brick Houses</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l01_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Many old streets have tall <strong>brick</strong> houses. They often have chimneys for old coal fires. Families lived on these streets over 100 years ago!</p>
+            </div>
+          </div>
+          <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 3</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/town_hall_clock_uk.jpg" alt="Historic stone British market hall archway with coat of arms" /><div class="cap">Old stone market halls still stand at the heart of British towns.</div></div>
+              <div class="beat-hdr"><h3>Signs &amp; Market Halls</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l01_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Many towns have an old <strong>market hall</strong> or clock tower. Long ago, people walked there to buy bread, apples, and warm wool clothes.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/historic_bridge_uk.jpg" alt="Old stone arch bridge across a British river" /><div class="cap">Strong stone bridges carry people today just like long ago.</div></div>
+              <div class="beat-hdr"><h3>Keeping Old Beside New</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l01_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Streets <strong>change</strong> slowly over time. New signs and cars appear. Yet strong old stone bridges and brick walls still stand beside them today!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_local_history_doorstep/assets/victorian_terrace_uk.jpg" alt="Old Brick Terrace Homes" />
+            <div><strong>Talk Together:</strong> Tell your partner one clue that tells you a house is old.</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 4</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 2</span><span class="run-title">Royal Red Postboxes</span></div>
+          <h2 class="ch-q">How do red postboxes tell us their age?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/anthony_trollope.jpg" alt="Historic portrait photograph of Anthony Trollope" /><div class="cap">Anthony Trollope helped introduce roadside postboxes in 1852.</div></div>
+              <div class="beat-hdr"><h3>Who Invented Pillar Boxes?</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l02_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago, <strong>Anthony Trollope</strong> worked for the Post Office. In <strong>1852</strong>, he put tall boxes on corners. People posted mail right there!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/postbox_vr.jpg" alt="Hexagonal red Victorian VR pillar box" /><div class="cap">Look for the curved VR letters on this Victorian postbox!</div></div>
+              <div class="beat-hdr"><h3>Oldest Box: VR!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l02_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Every postbox has a royal <strong>cypher</strong>. If you spot <strong>VR</strong>, it was made for <strong>Queen Victoria</strong>! Those boxes are over 125 years old!</p>
+            </div>
+          </div>
+          <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 5</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Spot the Clue</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/postbox_gr.jpg" alt="Red GR wall postbox set into a stone wall" /><div class="cap">This red wall postbox shows GR for King George.</div></div>
+              <div class="beat-hdr"><h3>GR &amp; EIIR Boxes</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l02_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Boxes marked <strong>GR</strong> came from <strong>King George</strong>. Later boxes marked <strong>EIIR</strong> came from <strong>Queen Elizabeth II</strong>. You can spot them all across Britain!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/postbox_ciiir.jpg" alt="Red King Charles III CIIIR postbox in Brighton" /><div class="cap">New CIIIR postboxes mark King Charles III today.</div></div>
+              <div class="beat-hdr"><h3>Newest Box: CIIIR!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l02_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Brand-new postboxes show <strong>CIIIR</strong> for <strong>King Charles III</strong>! Next time you walk to school, look closely at your <strong>local</strong> postbox!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_local_history_doorstep/assets/postbox_eiir.jpg" alt="Double EIIR Pillar Box" />
+            <div><strong>Talk Together:</strong> Tell your partner which letters mark the oldest postbox!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 6</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 3</span><span class="run-title">Schools Long Ago</span></div>
+          <h2 class="ch-q">How was school different over 120 years ago?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/london_board_school_1870s.jpg" alt="Black-and-white 1890s photo of Hugh Myddelton London Board School" /><div class="cap">Big brick Board Schools opened across Britain from the 1870s.</div></div>
+              <div class="beat-hdr"><h3>Tall Brick Schools</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l03_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Over 120 years ago, builders made tall <strong>brick</strong> schools. Windows sat high up on the wall. Pupils could not peek out!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/victorian_classroom.jpg" alt="Real 1894 class photograph of Orange Street School children with teacher" /><div class="cap">Orange Street School, London — photographed in 1894.</div></div>
+              <div class="beat-hdr"><h3>School Children in 1894</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l03_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">This real <strong>1894</strong> photo shows a young class. Girls wore white aprons called pinafores. Boys wore wool coats and sturdy lace boots!</p>
+            </div>
+          </div>
+          <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 7</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">What Changed?</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/slate_writing_old.jpg" alt="Wooden-framed dark grey writing slate with small counting beads" /><div class="cap">A real wooden-framed writing slate with counting beads at the bottom.</div></div>
+              <div class="beat-hdr"><h3>Writing on Stone Slates</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l03_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Paper cost too much! Pupils wrote with chalk on a stone <strong>slate</strong>. Counting beads sat right along the bottom edge. Then they wiped it clean!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/modern_uk_school.jpg" alt="Exterior view of a welcoming British primary school today" /><div class="cap">Modern British primary schools welcome every child warmly.</div></div>
+              <div class="beat-hdr"><h3>Happy Schools Today!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l03_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Schools saw huge <strong>change</strong>! Today we have cosy carpet spots, colourful books, playgrounds, and kindness rules. Learning is fun and bright!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_local_history_doorstep/assets/victorian_school_building.jpg" alt="Village Victorian School" />
+            <div><strong>Talk Together:</strong> Tell your partner one way our classroom is happier than 1894!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 8</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 4</span><span class="run-title">Maps &amp; Stone Dates</span></div>
+          <h2 class="ch-q">How do old maps and stone dates tell stories?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/datestone_uk.jpg" alt="Carved stone datestone reading 1909 on a British building" /><div class="cap">Look up! Carved datestones like 1909 tell a building’s birthday.</div></div>
+              <div class="beat-hdr"><h3>Eyes Up for Stone Dates!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l04_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Builders carved <strong>datestones</strong> right into stone walls! This stone says <strong>1909</strong>. That tells us the building is over <strong>115 years old</strong>!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/old_os_map.jpg" alt="Historic hand-drawn Ordnance Survey map in sepia ink" /><div class="cap">An authentic early Ordnance Survey map drawn carefully by hand.</div></div>
+              <div class="beat-hdr"><h3>Old Hand-Drawn Maps</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l04_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Long ago, map makers drew every <strong>map</strong> by hand with ink! Old maps show green fields where houses and playgrounds sit today.</p>
+            </div>
+          </div>
+          <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 9</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Spot the Clue</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/trig_pillar_os.jpg" alt="Concrete Ordnance Survey triangulation pillar on a grassy hilltop" /><div class="cap">Over 6,000 concrete trig pillars helped map all of Britain!</div></div>
+              <div class="beat-hdr"><h3>Hilltop Trig Pillars</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l04_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Spot a short stone post on a hill? That is a <strong>trig pillar</strong>! Map makers stood on hills with tools to measure Britain carefully.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/blue_plaque_uk.jpg" alt="Round historic British blue plaque on a brick wall" /><div class="cap">Clues on walls and maps tell one joined-up local story.</div></div>
+              <div class="beat-hdr"><h3>Reading Town Clues</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l04_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Spot a <strong>map</strong>? Spot a <strong>plaque</strong> or date? You are a real clue hunter! Each one shows how our town grew.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_local_history_doorstep/assets/victorian_school_building.jpg" alt="Village Stone School" />
+            <div><strong>Talk Together:</strong> Tell your partner: What does a map show from above?</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 10</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 5</span><span class="run-title">Buses, Boats &amp; Trains</span></div>
+          <h2 class="ch-q">How did travel around towns change over time?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/horse_cart_uk.jpg" alt="Old photograph of a horse pulling a wooden cart on a British lane" /><div class="cap">Horses and carts delivered food along local streets long ago.</div></div>
+              <div class="beat-hdr"><h3>Horse &amp; Wooden Cart</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l05_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Over 150 years ago, there were no cars or vans! Strong <strong>horses</strong> pulled wooden carts down bumpy lanes carrying milk, bread, and wood.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/canal_narrowboat_uk.jpg" alt="Narrowboat gliding beneath a brick arch canal bridge in England" /><div class="cap">Narrowboats moved heavy loads smoothly along British canals.</div></div>
+              <div class="beat-hdr"><h3>Slow Boats on Canals</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l05_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Horses also pulled long boats down a flat <strong>canal</strong>! Narrowboats carried heavy coal and bricks safely past old arched brick bridges.</p>
+            </div>
+          </div>
+          <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 11</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/stephenson_rocket.jpg" alt="Original 1829 Stephenson Rocket steam locomotive in a museum" /><div class="cap">Stephenson’s Rocket (1829) helped start Britain’s railway age.</div></div>
+              <div class="beat-hdr"><h3>Chug-Chug! Steam Trains</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l05_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Then came <strong>steam trains</strong>! In <strong>1829</strong>, Stephenson’s <strong>Rocket</strong> zoomed along iron tracks. Suddenly families could reach seaside towns in hours!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/red_bus_uk.jpg" alt="Modern bright red British double-decker bus" /><div class="cap">Red double-decker buses carry people across towns every day.</div></div>
+              <div class="beat-hdr"><h3>Bright Red Buses Today</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l05_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Big <strong>change</strong> brought smooth roads and <strong>red buses</strong>! Today buses and bikes are fast. They take kids to school safe and dry.</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_local_history_doorstep/assets/steam_train_uk.jpg" alt="Heritage Steam Train" />
+            <div><strong>Talk Together:</strong> Tell your partner one way travel changed since 1829!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 12</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill">Chapter 6</span><span class="run-title">Our Town’s Story!</span></div>
+          <h2 class="ch-q">How can we share our town’s history story?</h2>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/postbox_eiir.jpg" alt="Red double EIIR pillar box on a British town street" /><div class="cap">Spotting royal postboxes turns every walk into a clue hunt.</div></div>
+              <div class="beat-hdr"><h3>We Are Local Detectives!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l06_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Now your eyes spot <strong>local</strong> clues everywhere! Look at postboxes and roofs. Check old stone dates too. Each clue tells a story.</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img"><img src="/units/ks1_local_history_doorstep/assets/blue_plaque_uk.jpg" alt="Round blue historic plaque on a British wall" /><div class="cap">Blue plaques remind us ordinary neighbours did amazing things.</div></div>
+              <div class="beat-hdr"><h3>Celebrating Helpers on Walls</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l06_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">A blue <strong>plaque</strong> sits on an old wall. It names kind folk who lived here. Nurses, writers, and teachers all helped our town.</p>
+            </div>
+          </div>
+          <div class="foot"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 13</span></div>
+        </div>
+        <div class="page">
+          <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Why It Matters</span></div>
+          <div class="beats-stack">
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/town_hall_clock_uk.jpg" alt="Historic stone market hall archway with carved crest" /><div class="cap">Looking after old buildings keeps local stories alive.</div></div>
+              <div class="beat-hdr"><h3>Old &amp; New Side by Side</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l06_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">Towns keep old halls, schools, and bridges safe. That way kids next can see them too. Old stones keep past days alive!</p>
+            </div>
+            <div class="beat">
+              <div class="beat-img small"><img src="/units/ks1_local_history_doorstep/assets/modern_uk_school.jpg" alt="Welcoming British primary school building" /><div class="cap">Every school and town adds its own chapter to Britain’s story.</div></div>
+              <div class="beat-hdr"><h3>Your Own Doorstep Clue!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_local_history_doorstep/lh_l06_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
+              <p class="story">History is right here! It starts at <strong>Our School</strong> and <strong>Our Town</strong>. Tell a grown-up tonight what you spotted!</p>
+            </div>
+          </div>
+          <div class="spot-box">
+            <img src="/units/ks1_local_history_doorstep/assets/uk_high_street.jpg" alt="Old High Street Clues" />
+            <div><strong>Talk Together:</strong> Tell your partner one local clue you will spot on the way home!</div>
+          </div>
+          <div class="foot"><span>HistoryStep • Reading-Corner Storybook</span><span>Page 14</span></div>
+        </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#166534;">Word Bank</span><span class="run-title">7 Star Words to Spot</span></div>
+        <h2 class="ch-q">Picture Word Bank</h2>
+        <div class="wb-grid">
+          <div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/uk_high_street.jpg" alt="local" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">local</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_local.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">lo · cal</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">Nearby, right around our school and town.</div></div></div><div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/postbox_vr.jpg" alt="cypher" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">cypher</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_cypher.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">cy · pher</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">The royal letters stamped onto a red postbox.</div></div></div><div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/old_os_map.jpg" alt="map" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">map</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_map.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">map</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A drawing of streets, parks, and paths from above.</div></div></div><div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/slate_writing_old.jpg" alt="slate" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">slate</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_slate.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">slate</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A smooth flat stone used to write on in old schools.</div></div></div><div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/blue_plaque_uk.jpg" alt="plaque" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">plaque</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_plaque.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">plaque</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A blue sign on a wall telling who lived there.</div></div></div><div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/canal_narrowboat_uk.jpg" alt="canal" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">canal</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_canal.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">ca · nal</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">A long flat waterway built for narrowboats.</div></div></div><div class="wb-card"><img src="/units/ks1_local_history_doorstep/assets/red_bus_uk.jpg" alt="change" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:14.2pt;font-weight:700;color:#166534;">change</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_local_history_doorstep/vocab_change.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:9.8pt;color:#15803d;font-weight:700;">change</div><div style="font-size:10.6pt;color:#334155;line-height:1.32;margin-top:1mm;">When a street, shop, or bus looks different over time.</div></div></div>
+          <div class="wb-card" style="background:#f0fdfa;border-color:#0f766e;"><div style="font-size:11.8pt;color:#115e59;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
+        </div>
+        <div class="foot" style="margin-top:auto;"><span>History on Our Doorstep (Local Clues &amp; Royal Postboxes)</span><span>Page 15</span></div>
+      </div>
+
+      <div class="page">
+        <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Back Cover</span><span class="run-title">How Did We Find Out?</span></div>
+        <h2 class="ch-q">Three Ways We Explore Local History</h2>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:5mm;margin:5mm 0;">
+          <div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#15803d;margin-bottom:2mm;">1. Walk &amp; Look</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Spot chimneys, postboxes, and stone dates.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#0f766e;margin-bottom:2mm;">2. Old Maps</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Compare hand-drawn maps with our roads.</p></div><div style="background:#fff;border:2px solid #cbd5e1;border-radius:14px;padding:5mm;text-align:center;"><div style="font-size:15.5pt;font-weight:700;color:#166534;margin-bottom:2mm;">3. Blue Plaques</div><p style="font-size:11.6pt;margin:0;line-height:1.42;">Read stories of local helpers right on walls.</p></div>
+        </div>
+        <div style="background:#fef3c7;border:2px solid #d97706;border-radius:14px;padding:5mm 6mm;margin-bottom:6mm;">
+          <h3 style="margin:0 0 3mm 0;font-size:15pt;color:#78350f;">3 Partner Checks (Talk Only!)</h3>
+          <ol style="margin:0;padding-left:6mm;font-size:12.8pt;line-height:1.62;color:#1e293b;">
+            <li>Put VR, GR, EIIR, and CIIIR in order from oldest to newest.</li><li>What did Victorian school pupils write on?</li><li>Name two ways people travelled before red buses.</li>
+          </ol>
+        </div>
+        <div style="background:#ecfdf5;border:2px solid #059669;border-radius:14px;padding:5mm 6mm;font-size:11.8pt;color:#064e3b;line-height:1.48;">
+          <strong>Street-Walk Safety Note:</strong> We look closely with our detective eyes and hold hands nicely near roads. Every town has proud stories waiting on its walls, bridges, and postboxes!
+        </div>
+        <div class="foot" style="margin-top:auto;">
+          <span class="school-brand-target" data-department-name="HistoryStep" style="font-weight:700;">HistoryStep • historystep.co.uk</span>
+          <span>Page 16 • Zero AI Art</span>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var currentAudio = null, currentBtn = null;
+          var isLocal = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) { if (!btn) return; btn.setAttribute('data-playing', 'false'); btn.textContent = '▶ ' + (btn.getAttribute('aria-label') || 'Listen'); }
+          window.sbPlayClip = function (btn) {
+            var p = btn.getAttribute('data-audio'); if (!p) return;
+            if (currentBtn === btn && currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(btn); currentAudio = null; currentBtn = null; return; }
+            if (currentAudio) { try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {} resetBtn(currentBtn); }
+            var audio = new Audio(cdn + p); currentAudio = audio; currentBtn = btn;
+            btn.setAttribute('data-playing', 'true'); btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fb = new Audio(p); currentAudio = fb;
+                fb.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fb.play().catch(function () { resetBtn(btn); }); return;
+              }
+              resetBtn(btn); currentAudio = null; currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>
+      </body></html>

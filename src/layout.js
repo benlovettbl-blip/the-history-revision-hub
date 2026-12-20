@@ -170,6 +170,8 @@ export function refreshSidebarUnits() {
     ]);
     const ks1Units = getOrderedUnits([
       'ks1_toys_homes_seaside',
+      'ks1_local_history_doorstep',
+      'ks1_castles_and_monarchs',
       'ks1_great_fire_of_london',
       'ks1_nurses_who_changed_history',
       'ks1_pioneers_flight_exploration',

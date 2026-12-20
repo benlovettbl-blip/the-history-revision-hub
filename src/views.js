@@ -124,6 +124,8 @@ export function renderDashboard() {
   // Key Stage 1 Grouping (Infant Primary — Ages 5–7)
   const ks1Order = [
     'ks1_toys_homes_seaside',
+    'ks1_local_history_doorstep',
+    'ks1_castles_and_monarchs',
     'ks1_great_fire_of_london',
     'ks1_nurses_who_changed_history',
     'ks1_pioneers_flight_exploration',
@@ -802,6 +804,8 @@ export function renderDashboard() {
   if (ks1Units.length > 0 && !isLockedKs2Dash) {
     const ks1Meta = {
       ks1_toys_homes_seaside: { stage: 'ks1', eraBadge: 'KS1 • Year 1', badgeBg: 'rgba(124, 58, 237, 0.95)' },
+      ks1_local_history_doorstep: { stage: 'ks1', eraBadge: 'KS1 • Year 1', badgeBg: 'rgba(21, 128, 61, 0.95)' },
+      ks1_castles_and_monarchs: { stage: 'ks1', eraBadge: 'KS1 • Year 1', badgeBg: 'rgba(126, 34, 206, 0.95)' },
       ks1_great_fire_of_london: { stage: 'ks1', eraBadge: 'KS1 • Year 2', badgeBg: 'rgba(194, 65, 12, 0.95)' },
       ks1_nurses_who_changed_history: { stage: 'ks1', eraBadge: 'KS1 • Year 2', badgeBg: 'rgba(15, 118, 110, 0.95)' },
       ks1_pioneers_flight_exploration: { stage: 'ks1', eraBadge: 'KS1 • Year 2', badgeBg: 'rgba(29, 78, 216, 0.95)' },

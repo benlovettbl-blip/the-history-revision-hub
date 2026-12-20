@@ -22,6 +22,16 @@ export const UNIT_TITLE_REGISTRY = {
     shortTitle: 'Toys, Homes & Seaside',
     stage: 'ks1',
   },
+  ks1_local_history_doorstep: {
+    title: 'History on Our Doorstep (Local Clues & Royal Postboxes)',
+    shortTitle: 'Local History Doorstep',
+    stage: 'ks1',
+  },
+  ks1_castles_and_monarchs: {
+    title: 'Castles, Kings & Queens (1066–Today)',
+    shortTitle: 'Castles & Monarchs',
+    stage: 'ks1',
+  },
   ks1_great_fire_of_london: {
     title: 'The Great Fire of London (1666)',
     shortTitle: 'Great Fire of London',
