@@ -104881,10 +104881,10 @@
           "asset_path": "/images/step_into/wartime_london/tower_bridge_today_aligned.jpg"
         },
         {
-          "lesson_num": 2,
-          "lesson_title": "Site 2: Tower Bridge & The East End Docks",
-          "source_id": "Looking East Today",
-          "artifact_title": "Modern view looking east along the River Thames past Tower Bridge toward Canary Wharf and former East End Docklands",
+          "lesson_num": 7,
+          "lesson_title": "Epilogue: Looking Back Across Wartime London",
+          "source_id": "London Today",
+          "artifact_title": "Sunlit modern view looking east across the River Thames and Tower Bridge toward boats, riverside paths, and the rebuilt London skyline",
           "date": "2015-09-19 13:51:01",
           "creator": "Colin",
           "repository": "Wikimedia Commons",
@@ -105033,20 +105033,6 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Foreign_Office_and_Cenotaph,_Whitehall.jpg",
           "asset_path": "/images/step_into/wartime_london/whitehall_cenotaph_today_south.jpg"
-        },
-        {
-          "lesson_num": 7,
-          "lesson_title": "Epilogue: The Windermere Children (August 1945)",
-          "source_id": "Lake Windermere",
-          "artifact_title": "Peaceful view looking south across Lake Windermere and green Cumbria fells from a dry-stone wall and wooden stile",
-          "date": "2014-01-17",
-          "creator": "Jorge Franganillo",
-          "repository": "Wikimedia Commons",
-          "accession_id": "File:Windermere (11993840005).jpg",
-          "rights_status": "CC BY 2.0 — Commercial Educational Use Permitted",
-          "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:Windermere_(11993840005).jpg",
-          "asset_path": "/images/step_into/wartime_london/lake_windermere_cumbria.jpg"
         }
       ]
     },

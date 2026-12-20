@@ -110,11 +110,13 @@
     "wikimediaTitle": "File:Tower Bridge from London City Hall 2015.jpg",
     "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_London_City_Hall_2015.jpg",
     "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
     "artist": "Colin",
     "date": "2015-09-19 13:51:01",
     "width": 14258,
     "height": 8021,
-    "bytes": 571092
+    "bytes": 571092,
+    "notes": "Verified sunlit modern River Thames & Tower Bridge panorama used for Step Into: Wartime London Epilogue (Looking Back Across Wartime London)"
   },
   {
     "file": "/images/step_into/wartime_london/tube_escalator_deep.jpg",
@@ -160,17 +162,6 @@
     "width": 3648,
     "height": 2736,
     "bytes": 646032
-  },
-  {
-    "file": "/images/step_into/wartime_london/lake_windermere_cumbria.jpg",
-    "wikimediaTitle": "File:Windermere (11993840005).jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Windermere_(11993840005).jpg",
-    "license": "CC BY 2.0",
-    "artist": "Jorge Franganillo",
-    "date": "2014-01-17",
-    "width": 1600,
-    "height": 900,
-    "notes": "Optimized 1600×900 crop for Step Into: Wartime London Epilogue (The Windermere Children, August 1945)"
   },
   {
     "file": "/images/step_into/wartime_london/kensington_allotment_1942_clean.jpg",

@@ -6,7 +6,7 @@
   "placeName": "Wartime London",
   "eraPill": "1938 · 1940–45 · Today",
   "themeSentence": "Follow six real London places along the River Thames — from evacuation platforms and burning docks to deep Tube tunnels, St Paul's, Kensington Gardens, and VE Day.",
-  "completionSummary": "You have travelled across Wartime London from Liverpool Street evacuation trains and burning East End docks to deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall — ending with the Windermere Children welcoming new beginnings in August 1945.",
+  "completionSummary": "You have travelled across Wartime London from Liverpool Street evacuation and rescue trains and burning East End docks to deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall — seeing how ordinary families, volunteers, and children held their city together.",
   "stageProfile": "ks2",
   "ageBand": "7-11",
   "ks2Safe": true,
@@ -981,14 +981,14 @@
           "credit": "Wikimedia Commons (CC BY-SA 2.0)"
         },
         {
-          "id": "windermere",
-          "label": "Lake Windermere",
+          "id": "london_today",
+          "label": "London Today",
           "inEraSwitch": false,
           "provenanceTier": "nearby",
-          "locationNote": "Lake Windermere, Cumbria · Where 300 Child Survivors Arrived (Aug 1945)",
-          "src": "/images/step_into/wartime_london/lake_windermere_cumbria.jpg",
-          "alt": "Peaceful view looking south across Lake Windermere and green Cumbria fells from a dry-stone wall and wooden stile",
-          "credit": "Jorge Franganillo · Wikimedia Commons (CC BY 2.0)"
+          "locationNote": "River Thames & Tower Bridge · Peaceful London Today",
+          "src": "/images/step_into/wartime_london/tower_bridge_today_east.jpg",
+          "alt": "Sunlit modern view looking east across the River Thames and Tower Bridge toward boats, riverside paths, and the rebuilt London skyline",
+          "credit": "Colin · Wikimedia Commons (CC BY-SA 4.0)"
         }
       ],
       "audio": {
@@ -1058,8 +1058,8 @@
           },
           {
             "speaker": "guide",
-            "label": "3. Passing the Torch to Peace",
-            "text": "Standing along quiet Whitehall today, bright red poppy wreaths rest at the foot of the white stone monument. Together, all six stops remind us how ordinary children, wardens, firefighters, and families held their city together.",
+            "label": "3. Quiet Remembrance Today",
+            "text": "Walk down peaceful Whitehall today and the cheering crowds have long since gone. Yet The Cenotaph still stands at the centre of the street, where families and leaders gather every November to remember everyone who served and suffered.",
             "voiceKey": "ks2_storyteller_female",
             "audioSrc": "/audio/step_into/wartime_london/s06_b3.mp3",
             "visualCues": [
@@ -1068,62 +1068,41 @@
                 "view": "photo",
                 "photoId": "today",
                 "camera": {
-                  "from": [
-                    32,
-                    54,
-                    1
-                  ],
-                  "to": [
-                    24,
-                    48,
-                    1.12
-                  ]
+                  "from": [32, 54, 1],
+                  "to": [24, 48, 1.12]
                 }
               }
             ]
           },
           {
             "speaker": "guide",
-            "label": "4. Epilogue: The Windermere Children",
-            "breadcrumbSub": "Epilogue · The Windermere Children (Aug 1945)",
+            "label": "4. Epilogue: Looking Back Across Wartime London",
+            "breadcrumbSub": "Epilogue · Looking Back Across Wartime London",
             "hideRadar": true,
-            "text": "Yet the story of children in the Second World War did not end in London. Three months after VE Day, in August 1945, Britain welcomed three hundred young Jewish survivors of the Holocaust — known as the Windermere Children — flying them north to the peaceful shores of Lake Windermere to heal, play, and begin new lives.",
+            "text": "Now pull back across the River Thames to see all six places together. From evacuation and rescue trains at Liverpool Street to burning docks, deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall, every stop tells part of one story. Six hard years were endured not by leaders alone, but by ordinary families, volunteers, and children. Looking at peaceful London today, which of these six places best shows how people held on?",
             "voiceKey": "ks2_storyteller_female",
             "audioSrc": "/audio/step_into/wartime_london/s06_b4.mp3",
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "region",
-                "fromScale": 2.0,
-                "zoomTo": 1.35,
-                "anchorX": 46.07,
-                "anchorY": 39.61,
-                "durSec": 5.5,
-                "targetPin": {
-                  "x": 46.07,
-                  "y": 39.61,
-                  "label": "Lake Windermere · Aug 1945"
+                "view": "map",
+                "mapStyle": "wartime",
+                "hidePins": false,
+                "mapFocus": {
+                  "x": 46,
+                  "y": 54,
+                  "zoom": 1
                 },
-                "routeFrom": [
-                  53.57,
-                  67.88
-                ]
+                "travelLabel": "All 6 Stops · Wartime London (1938–1945)"
               },
               {
-                "atPct": 54,
+                "atPct": 52,
                 "view": "photo",
-                "photoId": "windermere",
+                "photoId": "london_today",
+                "fadeDurSec": 2.2,
                 "camera": {
-                  "from": [
-                    52,
-                    52,
-                    1
-                  ],
-                  "to": [
-                    46,
-                    46,
-                    1.08
-                  ]
+                  "from": [46, 48, 1.06],
+                  "to": [54, 52, 1]
                 }
               }
             ]

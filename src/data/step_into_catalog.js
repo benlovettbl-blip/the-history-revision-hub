@@ -14,7 +14,7 @@ export const STEP_INTO_CATALOG = [
     ks2Safe: true,
     stageProfile: 'ks2',
     standCount: 6,
-    audioClipCount: 30,
+    audioClipCount: 22,
     heroImage: '/images/step_into/wartime_london/thames_docks_blitz_1940.jpg',
     heroAlt: 'View looking east past Tower Bridge across the River Thames during the September 1940 London Docks Blitz',
     summary:
@@ -40,7 +40,6 @@ export const STEP_INTO_CATALOG = [
         lesson_6: { standIdx: 3, label: 'Step Into: Swiss Cottage Tube Shelter' },
         lesson_7: { standIdx: 5, label: 'Step Into: Dig for Victory Allotments' },
         lesson_10: { standIdx: 6, label: 'Step Into: VE Day in Whitehall (1945)' },
-        lesson_11: { standIdx: 6, beatIdx: 3, label: 'Step Into: Windermere Children Epilogue (1945)' },
       },
     },
   },
