@@ -49,7 +49,7 @@ export function renderEscapeBrandBarHTML({
         <span class="hh-er-crest" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
         <div class="hh-er-wordmark-wrap">
           <span class="hh-er-hub-name">HistoryStep</span>
-          <span class="hh-er-series-sub">Official History Escape Rooms</span>
+          <span class="hh-er-series-sub">Research Labs &bull; In Testing</span>
         </div>
         <span class="hh-er-brand-divider" aria-hidden="true"></span>
         <span class="hh-er-era-pill"><i class="fa-solid fa-key" aria-hidden="true"></i> ${eraTag}</span>
@@ -67,7 +67,7 @@ export function renderEscapeBrandBarHTML({
   `;
 }
 
-export function renderEscapeCoverSealHTML(seriesLabel = 'HISTORYSTEP • OFFICIAL ESCAPE ROOM') {
+export function renderEscapeCoverSealHTML(seriesLabel = 'HISTORYSTEP RESEARCH LABS • IN TESTING') {
   return `
     <div class="hh-er-cover-seal">
       <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>

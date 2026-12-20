@@ -378,11 +378,36 @@ function seoCoursePagesPlugin() {
 
         // 2b. Pre-render static SEO + OpenGraph page for every individual lesson in this course
         const shortCourseTitle = route.heading.split(/[:—–]/)[0].trim();
+        const compactStageLabel =
+          route.examBoard.includes('Edexcel') && route.keyStage.startsWith('IGCSE')
+            ? 'Edexcel IGCSE'
+            : route.examBoard.includes('Cambridge')
+              ? 'Cambridge IGCSE'
+              : route.examBoard.includes('Edexcel')
+                ? 'Edexcel GCSE'
+                : route.examBoard.includes('AQA')
+                  ? 'AQA GCSE'
+                  : route.examBoard.includes('OCR')
+                    ? 'OCR GCSE'
+                    : route.keyStage.startsWith('Key Stage 3')
+                      ? 'KS3 History'
+                      : route.keyStage.startsWith('Key Stage 2')
+                        ? 'KS2 History'
+                        : route.keyStage.startsWith('Key Stage 1')
+                          ? 'KS1 History'
+                          : route.keyStage;
+
         lessons.forEach((lesson, lIdx) => {
           const lessonSlug = lessonSlugs[lIdx];
           const lessonCanonical = `${SITE_ORIGIN}/${route.slug}/${lessonSlug}/`;
           const rawLessonTitle = stripPlainText(lesson.title || `Lesson ${lIdx + 1}`);
-          const cleanLessonTitle = rawLessonTitle.replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '').trim();
+          let cleanLessonTitle = rawLessonTitle;
+          const prefixRe =
+            /^(?:KT\s*\d+(?:\.\d+)?|Key\s+Topic\s*\d+(?:\.\d+)?|Enquiry\s*\d+|Lesson\s*\d+)\s*[:.\-–—•]+\s*/i;
+          while (prefixRe.test(cleanLessonTitle)) {
+            cleanLessonTitle = cleanLessonTitle.replace(prefixRe, '').trim();
+          }
+          if (!cleanLessonTitle) cleanLessonTitle = rawLessonTitle;
           const enquiryQ = stripPlainText(
             lesson.enquiryQuestion || lesson.enquiry_question || lesson.enquiry || lesson.subtitle || '',
           );
@@ -427,17 +452,37 @@ function seoCoursePagesPlugin() {
             ? rawLessonHero
             : `${SITE_ORIGIN}${rawLessonHero.startsWith('/') ? '' : '/'}${rawLessonHero}`;
 
-          const lessonSeoTitle = `${cleanLessonTitle} | ${shortCourseTitle} (${route.keyStage}) | HistoryStep`;
-          const stageSummarySnippet = stageHeadings
-            .slice(0, 3)
-            .map((s) => s.stTitle)
-            .filter(Boolean)
-            .join(', ');
+          const titleCandidate1 = `${cleanLessonTitle} | Free ${compactStageLabel} Notes & Quiz | HistoryStep`;
+          const titleCandidate2 = `${cleanLessonTitle} | ${compactStageLabel} Revision | HistoryStep`;
+          let lessonSeoTitle = titleCandidate1;
+          if (titleCandidate1.length > 68) {
+            if (titleCandidate2.length <= 68) {
+              lessonSeoTitle = titleCandidate2;
+            } else {
+              const suffix = ` | ${compactStageLabel} | HistoryStep`;
+              const maxTopicLen = Math.max(20, 66 - suffix.length);
+              const slice = cleanLessonTitle.slice(0, maxTopicLen);
+              const lastSpace = slice.lastIndexOf(' ');
+              let trimmedTopic = lastSpace > 15 ? slice.slice(0, lastSpace) : slice;
+              let prevTopic = '';
+              while (trimmedTopic !== prevTopic) {
+                prevTopic = trimmedTopic;
+                trimmedTopic = trimmedTopic
+                  .replace(/[,:;\-–—&\s]+$/, '')
+                  .replace(/\s+(?:the|a|an|of|and|or|in|on|to|for|with|by|at|&)+$/i, '')
+                  .replace(/[,:;\-–—&\s]+$/, '');
+              }
+              lessonSeoTitle = `${trimmedTopic}${suffix}`;
+            }
+          }
+
           const rawMetaDesc = enquiryQ
-            ? `${enquiryQ} ${route.keyStage} History revision notes, primary sources, model answers & quiz${stageSummarySnippet ? `: ${stageSummarySnippet}` : ''}.`
-            : `${rawLessonTitle} — ${route.examBoard} revision notes, primary sources, stepped model answers & retrieval quiz.`;
+            ? `Free ${compactStageLabel} revision: ${enquiryQ} Studio audio, primary sources, model answers & quiz — ${shortCourseTitle}.`
+            : `Free ${compactStageLabel} revision for ${cleanLessonTitle}: notes, studio audio, primary sources, model answers & retrieval quiz.`;
           const lessonMetaDesc =
-            rawMetaDesc.length > 160 ? `${rawMetaDesc.slice(0, 157).trim()}...` : rawMetaDesc;
+            rawMetaDesc.length > 158
+              ? `${rawMetaDesc.slice(0, 155).replace(/\s+\S*$/, '').replace(/[,:;\-–—\s]+$/, '')}...`
+              : rawMetaDesc;
 
           const lessonSchemaGraph = [
             {
@@ -1504,27 +1549,109 @@ function cloudflarePagesAssetGuardPlugin() {
         console.log('[cloudflare-pages-guard] Removed legacy dist/database.json monolith (Cloudflare 25 MiB asset limit).');
       }
 
-      // 2. Patch standalone visual story sheets inside dist/ so direct opens route /audio/* to Cloudflare R2 in production
+      // 2. Patch standalone visual story sheets & print/unit HTML inside dist/units/
+      //    - visual_sheets/*.html: route /audio/* to Cloudflare R2 + noindex, follow + canonical to the main lesson page
+      //    - all other dist/units/**/*.html: inject noindex, follow so raw print templates don't cannibalise or duplicate
       const distUnitsDir = path.join(distDir, 'units');
+      const rootDbPath = path.resolve(process.cwd(), 'database.json');
+      const unitRouteIndex = new Map();
+      if (fs.existsSync(rootDbPath)) {
+        try {
+          const dbForUnits = JSON.parse(fs.readFileSync(rootDbPath, 'utf8'));
+          for (const route of SEO_UNIT_ROUTES) {
+            const unitRecord = dbForUnits[route.unitId];
+            const unitData = (unitRecord && (unitRecord.data || unitRecord)) || {};
+            const lessons = unitData.lessons || unitData.subtopics || [];
+            unitRouteIndex.set(route.unitId, {
+              slug: route.slug,
+              lessonSlugs: getLessonSeoSlugList(lessons),
+            });
+          }
+        } catch (err) {
+          console.warn('[cloudflare-pages-guard] Could not parse database.json for visual sheet canonicals:', err?.message || err);
+        }
+      }
+
       let patchedVisualSheets = 0;
-      if (fs.existsSync(distUnitsDir)) {
-        for (const unitEntry of fs.readdirSync(distUnitsDir, { withFileTypes: true })) {
-          if (!unitEntry.isDirectory()) continue;
-          const vsDir = path.join(distUnitsDir, unitEntry.name, 'visual_sheets');
-          if (!fs.existsSync(vsDir)) continue;
-          for (const f of fs.readdirSync(vsDir)) {
-            if (!f.endsWith('.html')) continue;
-            const htmlPath = path.join(vsDir, f);
-            const html = fs.readFileSync(htmlPath, 'utf8');
+      let taggedVisualSheets = 0;
+      let taggedUnitHtml = 0;
+
+      const injectRobotsAndCanonical = (html, canonicalTarget) => {
+        if (!/<\/head>/i.test(html)) return { html, changed: false };
+        const tags = [];
+        if (!/<meta[^>]+name=["']robots["']/i.test(html)) {
+          tags.push('<meta name="robots" content="noindex, follow" />');
+        }
+        if (canonicalTarget && !/<link[^>]+rel=["']canonical["']/i.test(html)) {
+          tags.push(`<link rel="canonical" href="${canonicalTarget}" />`);
+        }
+        if (tags.length === 0) return { html, changed: false };
+        return {
+          html: html.replace(/<\/head>/i, `  ${tags.join('\n  ')}\n</head>`),
+          changed: true,
+        };
+      };
+
+      const walkUnitHtml = (dir, unitId, relFromUnit = '') => {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+          const full = path.join(dir, entry.name);
+          const childRel = relFromUnit ? `${relFromUnit}/${entry.name}` : entry.name;
+          if (entry.isDirectory()) {
+            walkUnitHtml(full, unitId, childRel);
+            continue;
+          }
+          if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
+          let html = fs.readFileSync(full, 'utf8');
+          let dirty = false;
+          const isVisualSheet = childRel.startsWith('visual_sheets/');
+          if (isVisualSheet) {
             if (html.includes('player.src = step.src;') && !html.includes(audioCdnOrigin)) {
-              const patched = html.replace(
+              html = html.replace(
                 'player.src = step.src;',
                 `const _isLocal = typeof location !== 'undefined' && (location.hostname === 'localhost' || location.hostname === '127.0.0.1'); player.src = !_isLocal && String(step.src || '').startsWith('/audio/') ? '${audioCdnOrigin}' + step.src : step.src;`,
               );
-              fs.writeFileSync(htmlPath, patched, 'utf8');
               patchedVisualSheets++;
+              dirty = true;
+            }
+            const routeInfo = unitRouteIndex.get(unitId) || null;
+            const m = entry.name.match(/^lesson_(\d+)_visual_story\.html$/i);
+            let canonicalTarget = null;
+            if (routeInfo) {
+              if (m) {
+                const lessonIdx = parseInt(m[1], 10) - 1;
+                if (lessonIdx >= 0 && routeInfo.lessonSlugs[lessonIdx]) {
+                  canonicalTarget = `${SITE_ORIGIN}/${routeInfo.slug}/${routeInfo.lessonSlugs[lessonIdx]}/`;
+                } else {
+                  canonicalTarget = `${SITE_ORIGIN}/${routeInfo.slug}/`;
+                }
+              } else {
+                canonicalTarget = `${SITE_ORIGIN}/${routeInfo.slug}/`;
+              }
+            }
+            const res = injectRobotsAndCanonical(html, canonicalTarget);
+            if (res.changed) {
+              html = res.html;
+              taggedVisualSheets++;
+              dirty = true;
+            }
+          } else {
+            const res = injectRobotsAndCanonical(html, null);
+            if (res.changed) {
+              html = res.html;
+              taggedUnitHtml++;
+              dirty = true;
             }
           }
+          if (dirty) {
+            fs.writeFileSync(full, html, 'utf8');
+          }
+        }
+      };
+
+      if (fs.existsSync(distUnitsDir)) {
+        for (const unitEntry of fs.readdirSync(distUnitsDir, { withFileTypes: true })) {
+          if (!unitEntry.isDirectory()) continue;
+          walkUnitHtml(path.join(distUnitsDir, unitEntry.name), unitEntry.name, '');
         }
       }
       if (patchedVisualSheets > 0) {
@@ -1532,6 +1659,9 @@ function cloudflarePagesAssetGuardPlugin() {
           `[cloudflare-pages-guard] Routed ${patchedVisualSheets} standalone dist/ visual story sheet(s) to ${audioCdnOrigin}/audio/...`,
         );
       }
+      console.log(
+        `[cloudflare-pages-guard] Tagged ${taggedVisualSheets.toLocaleString()} visual story sheet(s) (noindex, follow + canonical) and ${taggedUnitHtml.toLocaleString()} print/unit HTML file(s) (noindex, follow).`,
+      );
 
       // 3. Exclude dist/audio/ and dist/pdfs/ from Cloudflare Pages output (served from Cloudflare R2 at media.historystep.co.uk)
       const distAudioDir = path.join(distDir, 'audio');
@@ -1633,6 +1763,11 @@ function selectivePublicCopyPlugin() {
           if (childRel === 'database.json') continue;
           if (childRel === 'pdfs/master_provenance_copyright_register.pdf') continue;
           if (childRel === 'chess_tournament.html') continue;
+          if (childRel === 'audit_gallery.html') continue;
+          if (childRel === 'kt5_visual_audit_gallery.html') continue;
+          if (childRel === 'visual_audit_gallery.html') continue;
+          if (childRel === 'visual_qa_gallery.html') continue;
+          if (childRel === 'open_evening_display.html') continue;
           if (childRel === 'master_visual_audit_gallery.html') continue;
           if (childRel === 'source_visual_verification_gallery.html') continue;
           if (childRel === 'units/usa/falling_blocks.html') continue;

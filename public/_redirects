@@ -68,7 +68,7 @@
 /pdfs/cme_revision_guide.pdf                                                        https://media.historystep.co.uk/pdfs/cme_new_revision_guide.pdf 301
 /pdfs/cme_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/cme_new_mastery_pack_FULL.pdf 301
 /pdfs/med_mastery_pack_FULL.pdf                                                     https://media.historystep.co.uk/pdfs/edexcel_medicine_mastery_pack_FULL.pdf 301
-/pdfs/*                                                                               https://media.historystep.co.uk/pdfs/:splat 302
+/pdfs/*                                                                               https://media.historystep.co.uk/pdfs/:splat 301
 
 # Unlisted Club & Co-Curricular Vanity Routes (Direct Bookmark / QR Access)
 /chess                          /?view=chess                   200

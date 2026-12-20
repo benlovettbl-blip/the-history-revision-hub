@@ -59,9 +59,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 1 • Option 10 • 1HI0/10)',
     heading: 'Crime and Punishment in Britain, c1000–present & Whitechapel, c1870–c1900',
-    seoTitle: 'Edexcel GCSE Crime and Punishment (c1000–Present) & Whitechapel Revision | 1HI0/10',
+    seoTitle: 'Edexcel GCSE Crime & Punishment (c1000–Present) | Notes & PDFs',
     metaDescription:
-      'Revise Pearson Edexcel GCSE History Paper 1 Option 10 (1HI0/10): Crime and punishment in Britain, c1000–present and Whitechapel, c1870–c1900 with 20 lessons, interactive Britain & Whitechapel Atlas, flashcards, quizzes, workbooks, and Grade 9 exam practice.',
+      'Free Edexcel GCSE 1HI0/10 revision notes, studio audio, quizzes & printable PDFs for Crime and Punishment c1000–present & Whitechapel c1870–1900.',
   },
   {
     unitId: 'edexcel_medicine',
@@ -70,10 +70,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 1)',
     heading: 'Medicine in Britain, c1250–present & The British Sector of the Western Front, 1914–18',
-    seoTitle:
-      'Medicine Through Time & Western Front | Edexcel GCSE History Revision | HistoryStep',
+    seoTitle: 'Edexcel GCSE Medicine Through Time | Notes, Audio & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 1 revision and classroom lessons for Medicine in Britain (c1250–present) and the Western Front (1914–18), featuring primary sources, studio audio read-alouds, and retrieval quizzes.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Medicine in Britain c1250–present & the Western Front 1914–18.',
     priority: '0.9',
   },
   {
@@ -83,10 +82,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 2)',
     heading: 'Early Elizabethan England, 1558–88',
-    seoTitle:
-      'Early Elizabethan England (1558–88) | Edexcel GCSE History Revision & Lessons | HistoryStep',
+    seoTitle: 'Edexcel GCSE Early Elizabethan England (1558–88) | Notes & PDFs',
     metaDescription:
-      'Interactive Pearson Edexcel GCSE (9–1) History Paper 2 revision and classroom lessons for Early Elizabethan England, 1558–88: Queen, government and religion, plots and Revolts, the Spanish Armada, and Elizabethan society.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Early Elizabethan England 1558–88: religion, plots, Armada & society.',
     priority: '0.9',
   },
   {
@@ -96,10 +94,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 1 Sec A • 8145/1A/B)',
     heading: 'Germany, 1890–1945: Democracy and Dictatorship',
-    seoTitle:
-      'AQA GCSE Germany (1890–1945): Democracy & Dictatorship | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Germany (1890–1945) | Free Revision, Audio & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 1 Section A (8145/1A/B) revision and classroom lessons for Germany, 1890–1945: Kaiser Wilhelm II, Navy Laws, Weimar Republic, Depression, Hitler’s dictatorship, Nazi economy, youth, persecution, WWII impact, and resistance.',
+      'Free AQA GCSE 8145/1A/B revision notes, studio audio, quizzes & printable PDFs for Germany 1890–1945: Kaiser, Weimar Republic, Hitler & Nazi rule.',
     priority: '0.9',
   },
   {
@@ -109,10 +106,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 1 Sec A • 8145/1A/D)',
     heading: 'America, 1920–1973: Opportunity and inequality',
-    seoTitle:
-      'AQA GCSE America (1920–1973): Opportunity & Inequality | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE America (1920–1973) | Free Revision, Audio & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 1 Section A (8145/1A/D) revision and classroom lessons for America, 1920–1973: 1920s Boom, flappers, Prohibition, Red Scare, Wall Street Crash, New Deal, WWII impact, McCarthyism, Civil Rights, Black Power, Great Society, and Feminism.',
+      'Free AQA GCSE 8145/1A/D revision notes, studio audio, quizzes & printable PDFs for America 1920–1973: 1920s boom, New Deal, Civil Rights & feminism.',
     priority: '0.9',
   },
   {
@@ -122,10 +118,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/A)',
     heading: 'Conflict and Tension: The First World War, 1894–1918',
-    seoTitle:
-      'AQA GCSE Conflict & Tension (1894–1918): The First World War | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Conflict & Tension (1894–1918) | Notes, Audio & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 1 Section B (8145/1B/A) revision and classroom lessons for Conflict and Tension: The First World War, 1894–1918: Alliance System, Weltpolitik & Dreadnoughts, Moroccan & Balkan Crises, Sarajevo & July Crisis, Schlieffen Plan, Trench Warfare, Verdun, Somme, Passchendaele, Gallipoli, War at Sea, Bolshevik Exit, US Entry, Spring Offensive, Hundred Days & the Armistice.',
+      'Free AQA GCSE 8145/1B/A revision notes, studio audio, quizzes & printable PDFs for First World War 1894–1918: alliances, crises, trenches & Armistice.',
     priority: '0.9',
   },
   {
@@ -135,10 +130,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/B)',
     heading: 'Conflict and Tension: The Inter-War Years, 1918–1939',
-    seoTitle:
-      'AQA GCSE Conflict & Tension (1918–1939): Inter-War Years | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Inter-War Years (1918–1939) | Free Revision & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 1 Section B (8145/1B/B) revision and classroom lessons for Conflict and Tension, 1918–1939: Big Three peacemaking, Treaty of Versailles, League of Nations, Manchuria, Abyssinia, Hitler’s foreign policy, Appeasement, Munich Agreement, and the Nazi-Soviet Pact.',
+      'Free AQA GCSE 8145/1B/B revision notes, studio audio, quizzes & printable PDFs for 1918–1939: Versailles, League of Nations, Appeasement & WWII.',
     priority: '0.9',
   },
   {
@@ -291,10 +285,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/C)',
     heading: 'Conflict and Tension between East and West, 1945–1972',
-    seoTitle:
-      'AQA GCSE Cold War (1945–1972): East & West | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Cold War (1945–1972) | Free Revision, Audio & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 1 Section B Option BC (8145/1B/C) revision and classroom lessons for Conflict and Tension between East and West, 1945–1972: Yalta, Potsdam, Hiroshima, Tito’s Yugoslavia, Truman Doctrine, Marshall Plan, Berlin Airlift, China 1949, Korea, Vietnam, Arms & Space Race, Hungary 1956, U-2 Crisis, Berlin Wall, Cuban Missile Crisis, Prague Spring, Soviet human rights dissidents, and SALT I Détente.',
+      'Free AQA GCSE 8145/1B/C revision notes, studio audio, quizzes & printable PDFs for East & West 1945–1972: Berlin, Korea, Cuba, Prague & SALT I.',
     priority: '0.9',
   },
   {
@@ -304,10 +297,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 1 Sec B • 8145/1B/D)',
     heading: 'Conflict and Tension in Asia, 1950–1975',
-    seoTitle:
-      'AQA GCSE Conflict & Tension in Asia (1950–1975) | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Conflict in Asia (1950–1975) | Notes, Audio & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 1 Section B Option BD (8145/1B/D) revision and classroom lessons for Conflict and Tension in Asia, 1950–1975: Korean War 38th parallel, UN Resolution 83, Inchon, Chinese intervention, MacArthur dismissal, Dien Bien Phu, Geneva Accords, Ngô Đình Diệm, Gulf of Tonkin, Vietcong guerrilla war, Rolling Thunder, Tet Offensive, My Lai, Vietnamisation, Kent State, Paris Peace Accords, and Fall of Saigon.',
+      'Free AQA GCSE 8145/1B/D revision notes, studio audio, quizzes & printable PDFs for Korea & Vietnam 1950–1975: Inchon, Tet Offensive & Saigon.',
     priority: '0.9',
   },
   {
@@ -317,10 +309,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 2 Sec A • 8145/2A/A)',
     heading: 'Britain: Health and the People, c1000 to the Present Day',
-    seoTitle:
-      'AQA GCSE Britain: Health & the People (c1000–Present) | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Health & the People (c1000–Present) | Notes & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 2 Section A Option AA (8145/2A/A) revision and classroom lessons for Britain: Health and the People, c1000–Present: Hippocrates, Galen, Islamic medicine, Black Death, Vesalius, Paré, Harvey, John Hunter, Edward Jenner, Simpson, Lister, Pasteur, Koch, John Snow, Bazalgette, 1875 Act, Penicillin, Liberal Reforms, Beveridge, and the 1948 NHS.',
+      'Free AQA GCSE 8145/2A/A revision notes, studio audio, quizzes & printable PDFs for Health & the People: Black Death, Pasteur, Lister, Snow & NHS.',
     priority: '0.9',
   },
   {
@@ -330,10 +321,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 2 Sec A • 8145/2A/B)',
     heading: 'Britain: Power and the people: c1170 to the present day',
-    seoTitle:
-      'AQA GCSE Britain: Power & the People (c1170–Present) | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Power & the People (c1170–Present) | Notes & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 2 Section A Option AB (8145/2A/B) revision and classroom lessons for Britain: Power and the people, c1170–Present: Becket, Magna Carta, Simon de Montfort, Peasants’ Revolt, Pilgrimage of Grace, English Civil War, Putney Debates, American Revolution, Peterloo, 1832 Reform Act, Chartism, Anti-Slavery, Tolpuddle Martyrs, Suffragettes, Dagenham, 1926 General Strike, and Brixton/Scarman.',
+      'Free AQA GCSE 8145/2A/B revision notes, studio audio, quizzes & printable PDFs for Power & the People: Magna Carta, Civil War, Chartism & rights.',
     priority: '0.9',
   },
   {
@@ -343,10 +333,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 2 Sec A • 8145/2A/C)',
     heading: 'Britain: Migration, empires and the people: c790 to the present day',
-    seoTitle:
-      'AQA GCSE Britain: Migration, Empires & the People (c790–Present) | Revision & Lessons | HistoryStep',
+    seoTitle: 'AQA GCSE Migration, Empires & People | Notes, Audio & PDFs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 2 Section A Option AC (8145/2A/C) revision and classroom lessons for Britain: Migration, empires and the people, c790–Present: Vikings & Danelaw, Cnut & Emma, 1066, Angevin Empire & Ireland, Hundred Years’ War, Slavery & Queen Nanny, North America, US Independence, Huguenots & Clearances, East India Company, 1857 Rebellion, Scramble for Africa, Victorian Migrants, Decolonisation, Empire Windrush, Grunwick, Falklands, and EU Migration.',
+      'Free AQA GCSE 8145/2A/C revision notes, studio audio, quizzes & printable PDFs for Migration, Empires & the People c790–present: Empire & Windrush.',
     priority: '0.9',
   },
   {
@@ -356,10 +345,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 2 Sec B • 8145/2B/C)',
     heading: 'Elizabethan England, c1568–1603',
-    seoTitle:
-      'AQA GCSE Elizabethan England (c1568–1603) | Revision, Lessons & Historic Environment | HistoryStep',
+    seoTitle: 'AQA GCSE Elizabethan England | Free Revision & Site Packs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 2 Section B Option BC (8145/2B/C) revision, lessons, and Historic Environment site packs for Elizabethan England, c1568–1603: Court & Privy Council, Parliament & Monopolies, Essex’s Rebellion, Hardwick Hall & Theatre, 1601 Poor Law, Drake & Hawkins, Catholic Plots, Mary Queen of Scots, 1588 Spanish Armada, Kenilworth Castle (2028), and Burghley’s Almshouses (2029).',
+      'Free AQA GCSE 8145/2B/C revision notes, studio audio, quizzes & Historic Environment PDFs: Spanish Armada (2027), Kenilworth & Burghley.',
     priority: '0.9',
   },
   {
@@ -369,10 +357,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'AQA GCSE History (Paper 2 Sec B • 8145/2B/A)',
     heading: 'Norman England, c1066–c1100',
-    seoTitle:
-      'AQA GCSE Norman England (c1066–c1100) | Revision, Lessons & Historic Environment | HistoryStep',
+    seoTitle: 'AQA GCSE Norman England (1066–1100) | Notes & Site Packs',
     metaDescription:
-      'Complete AQA GCSE (9–1) History Paper 2 Section B Option BA (8145/2B/A) revision, lessons, and Historic Environment site packs for Norman England, c1066–c1100: 1066 Claimants, Stamford Bridge & Hastings, Castles & Harrying of the North, William II Rufus, Feudalism, Law, Forest Laws & Domesday Book, Rural Villages & Towns, Lanfranc, Anselm & Cluniac Abbeys, Battle of Hastings (2027), White Tower (2028), and Castle Acre Priory (2029).',
+      'Free AQA GCSE 8145/2B/A revision notes, studio audio, quizzes & Historic Environment PDFs: Hastings (2027), White Tower & Castle Acre.',
     priority: '0.9',
   },
   {
@@ -434,10 +421,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option B1)',
     heading: 'Anglo-Saxon and Norman England, c1060–88',
-    seoTitle:
-      'Anglo-Saxon & Norman England (c1060–88) | Edexcel GCSE History Paper 2 | HistoryStep',
+    seoTitle: 'Edexcel GCSE Anglo-Saxon & Norman England | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option B1 revision and classroom lessons for Anglo-Saxon and Norman England, c1060–88: Anglo-Saxon society, 1066 succession crisis, Hastings, rebellions, Harrying of the North, castles, feudal system, Lanfranc, Domesday Book, and the 1088 succession.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Anglo-Saxon & Norman England c1060–88: Hastings, feudalism & Domesday.',
     priority: '0.9',
   },
   {
@@ -447,10 +433,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option P3)',
     heading: 'The American West, c. 1835–1895',
-    seoTitle:
-      'The American West (c. 1835–1895) | Edexcel GCSE History Paper 2 | HistoryStep',
+    seoTitle: 'Edexcel GCSE American West (1835–1895) | Notes, Audio & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option P3 revision and classroom lessons for The American West, c. 1835–1895: Indigenous peoples of the Plains, Oregon Trail, Mormons, Homestead Act, cattle ranching, Little Bighorn, Johnson County War, Dawes Act, and Wounded Knee.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for The American West c1835–95: Plains peoples, trails, ranching & Dawes Act.',
     priority: '0.9',
   },
   {
@@ -460,10 +445,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option P4)',
     heading: 'Superpower Relations and the Cold War, 1941–91',
-    seoTitle:
-      'Superpower Relations & the Cold War (1941–91) | Edexcel GCSE History Paper 2 | HistoryStep',
+    seoTitle: 'Edexcel GCSE Cold War (1941–1991) | Free Revision & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Option P4 revision and classroom lessons for Superpower Relations and the Cold War, 1941–91: Grand Alliance, Berlin Crisis, Cuban Missile Crisis, Prague Spring, Détente, Afghanistan, Gorbachev, and the collapse of the Soviet Union.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Cold War 1941–91: Berlin, Cuba, Prague Spring, Détente & USSR collapse.',
     priority: '0.9',
   },
   {
@@ -473,10 +457,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 2)',
     heading: 'Conflict in the Middle East, 1945–95',
-    seoTitle:
-      'Conflict in the Middle East (1945–95) | Edexcel GCSE History Revision & Lessons | HistoryStep',
+    seoTitle: 'Edexcel GCSE Conflict in the Middle East | Notes & PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 2 Period Study revision and classroom lessons for Conflict in the Middle East, 1945–95: birth of Israel, Suez Crisis, Six-Day War, Yom Kippur, Camp David, and the Oslo Peace Accords.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Middle East 1945–95: Israel, Suez, Six-Day War, Camp David & Oslo.',
     priority: '0.9',
   },
   {
@@ -486,10 +469,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 3)',
     heading: 'Russia and the Soviet Union, 1917–41',
-    seoTitle:
-      'Russia & Soviet Union (1917–41) | Edexcel GCSE History Revision & Lessons | HistoryStep',
+    seoTitle: 'Edexcel GCSE Russia & Soviet Union (1917–41) | Notes & PDFs',
     metaDescription:
-      'Interactive Pearson Edexcel GCSE (9–1) History Paper 3 Modern Depth Study revision and lessons for Russia and the Soviet Union, 1917–41: 1917 revolutions, Civil War, NEP, Stalin’s purges, collectivisation, and Five-Year Plans.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Russia 1917–41: revolutions, Civil War, NEP, purges & Five-Year Plans.',
     priority: '0.9',
   },
   {
@@ -499,10 +481,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 3)',
     heading: 'Mao’s China, 1945–76',
-    seoTitle:
-      'Mao’s China (1945–76) | Edexcel GCSE History Revision & Lessons | HistoryStep',
+    seoTitle: 'Edexcel GCSE Mao’s China (1945–76) | Notes, Audio & PDFs',
     metaDescription:
-      'Interactive Pearson Edexcel GCSE (9–1) History Paper 3 Option 32 revision and lessons for Mao’s China, 1945–76: Civil War, 1949 PRC consolidation, land reform, Five-Year Plans, Great Leap Forward famine, Cultural Revolution, and social change.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Mao’s China 1945–76: Civil War, Great Leap Forward & Cultural Revolution.',
     priority: '0.9',
   },
   {
@@ -512,10 +493,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 3)',
     heading: 'Weimar and Nazi Germany, 1918–39',
-    seoTitle:
-      'Weimar and Nazi Germany (1918–39) | Edexcel GCSE History Revision & Lessons | HistoryStep',
+    seoTitle: 'Edexcel GCSE Weimar & Nazi Germany (1918–39) | Notes & PDFs',
     metaDescription:
-      'Interactive Pearson Edexcel GCSE (9–1) History Paper 3 Modern Depth Study revision and lessons for Weimar and Nazi Germany, 1918–39: Weimar Republic, Hitler’s rise to power, Nazi dictatorship, primary sources, and interpretations.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for Weimar & Nazi Germany 1918–39: Hitler’s rise, dictatorship & sources.',
     priority: '0.9',
   },
   {
@@ -525,10 +505,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'GCSE (9–1)',
     examBoard: 'Pearson Edexcel GCSE History (Paper 3)',
     heading: 'Conflict at Home and Abroad: The USA, 1954–75',
-    seoTitle:
-      'The USA, 1954–75: Civil Rights & Vietnam | Edexcel GCSE History Revision | HistoryStep',
+    seoTitle: 'Edexcel GCSE USA (1954–75): Civil Rights & Vietnam | PDFs',
     metaDescription:
-      'Complete Pearson Edexcel GCSE (9–1) History Paper 3 Modern Depth Study revision and classroom lessons for Conflict at Home and Abroad: The USA, 1954–75—US Civil Rights Movement, Martin Luther King Jr., Black Power, and the Vietnam War.',
+      'Free Edexcel GCSE revision notes, studio audio, quizzes & printable PDFs for USA 1954–75: Civil Rights, MLK, Black Power & the Vietnam War.',
     priority: '0.9',
   },
 
@@ -594,10 +573,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Medieval England: Power, Plague & Rebellion (1066–1485)',
-    seoTitle:
-      'Medieval England (1066–1485) | KS3 History Lessons, Sources & Revision | HistoryStep',
+    seoTitle: 'KS3 Medieval England (1066–1485) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, archival primary sources, studio audio read-alouds, and retrieval quizzes for Medieval England (1066–1485): Norman Conquest, Thomas Becket, Magna Carta, the Black Death, and the Peasants’ Revolt.',
+      'Free KS3 History revision notes, studio audio, quizzes & printable PDFs for Medieval England 1066–1485: Hastings, Becket, Magna Carta & Black Death.',
     priority: '0.85',
   },
   {
@@ -607,10 +585,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Crown, Church, or Parliament? Tudors & Stuarts (1517–1689)',
-    seoTitle:
-      'Crown, Church, or Parliament? Tudors & Stuarts (1517–1689) | KS3 History Revision | HistoryStep',
+    seoTitle: 'KS3 Tudors & Stuarts (1517–1689) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, authentic primary sources, audio read-alouds, and retrieval quizzes for Tudors and Stuarts (1517–1689): Henry VIII’s Break with Rome, Elizabeth I, the English Civil War, and the Glorious Revolution.',
+      'Free KS3 History revision notes, studio audio, quizzes & printable PDFs for Tudors & Stuarts: Henry VIII, Elizabeth I, Civil War & 1688.',
     priority: '0.85',
   },
   {
@@ -677,10 +654,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 World History',
     heading: 'The History of Australia: First Nations, Colonisation & Resistance (1770–1901)',
-    seoTitle:
-      'The History of Australia (1770–1901) | KS3 History Lessons & Revision | HistoryStep',
+    seoTitle: 'KS3 History of Australia (1770–1901) | Notes, Audio & PDFs',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, primary sources, and retrieval quizzes on Australia (1770–1901): 65,000 years of First Nations custodianship, Captain Cook, the First Fleet, Frontier Wars, Gold Rush, and Federation.',
+      'Free KS3 History revision notes, studio audio, quizzes & printable PDFs for Australia 1770–1901: First Nations, Frontier Wars, Gold Rush & Federation.',
     priority: '0.85',
   },
   {
@@ -690,10 +666,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'Causes of the First World War (1871–1914)',
-    seoTitle:
-      'Causes of World War One (1871–1914) | KS3 History Lessons & Revision | HistoryStep',
+    seoTitle: 'KS3 Causes of World War One (1871–1914) | Notes & PDFs',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, diplomatic primary sources, audio read-alouds, and retrieval quizzes on the Causes of the First World War: alliances, militarism, imperial rivalry, Sarajevo, and the July Crisis of 1914.',
+      'Free KS3 History revision notes, studio audio, quizzes & printable PDFs for Causes of WW1: alliances, naval race, Sarajevo & the July Crisis 1914.',
     priority: '0.85',
   },
   {
@@ -703,10 +678,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'The First World War: Trenches, Empire & Aftermath (1914–1919)',
-    seoTitle:
-      'The First World War (1914–1919) | KS3 History Lessons, Sources & Revision | HistoryStep',
+    seoTitle: 'KS3 First World War (1914–1919) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, archival sources, literary read-alouds, and retrieval quizzes on the First World War (1914–1919): trench warfare on the Western Front, troops of the British Empire, the Home Front, and Versailles.',
+      'Free KS3 History revision notes, studio audio, quizzes & printable PDFs for WW1 1914–19: trenches, Western Front, Empire troops & Versailles.',
     priority: '0.85',
   },
   {
@@ -768,10 +742,9 @@ export const SEO_UNIT_ROUTES = [
     keyStage: 'Key Stage 3',
     examBoard: 'UK National Curriculum Key Stage 3 History',
     heading: 'The Cold War: Ideologies, Flashpoints & Collapse (1945–1991)',
-    seoTitle:
-      'The Cold War (1945–1991) | KS3 History Lessons, Sources & Revision | HistoryStep',
+    seoTitle: 'KS3 Cold War (1945–1991) | Free Notes, Audio & PDFs',
     metaDescription:
-      'Interactive UK Key Stage 3 History lessons, archival primary sources, studio audio read-alouds, and retrieval quizzes on the Cold War (1945–1991): Iron Curtain, Berlin Blockade and Wall, Cuban Missile Crisis, Vietnam, Détente, and the collapse of the USSR.',
+      'Free KS3 History revision notes, studio audio, quizzes & printable PDFs for Cold War 1945–91: Berlin Wall, Cuba, Vietnam, Détente & USSR collapse.',
     priority: '0.85',
   },
   {

@@ -246,6 +246,21 @@
 /ks1-great-fire-of-london*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/ks1-toys-homes-seaside*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/ks1-local-history-doorstep*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/ks1-castles-and-monarchs*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/ks1-nurses-nightingale-seacole*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/ks1-pioneers-of-flight*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /chess*
   Cache-Control: no-cache, must-revalidate, max-age=0
   X-Robots-Tag: noindex, nofollow

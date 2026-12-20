@@ -187,9 +187,9 @@ export const RESEARCH_LABS_REGISTRY = [
     title: 'History Escape Rooms',
     tabLabel: 'Escape Rooms',
     seoTitle:
-      'History Escape Rooms & Archival Missions | GCSE, KS3 & KS2 | HistoryStep',
+      'History Escape Rooms (Beta) | Free GCSE, KS3 & KS2 Prototypes | HistoryStep',
     metaDescription:
-      'Play free, zero-login UK History Escape Rooms grounded in real museum documents, maps, and ciphers.',
+      'Try experimental History Escape Room prototypes in HistoryStep Research Labs — free, zero-login archival puzzle rooms for GCSE, KS3 & KS2 in testing.',
     keywords: [
       'history escape rooms',
       'gcse history escape room',
@@ -203,9 +203,9 @@ export const RESEARCH_LABS_REGISTRY = [
     isSensitive: false,
     reviewNote: '',
     overviewSummary:
-      'Solve archival ciphers, tax vaults, and primary-source locks. Help us test pacing, puzzle clarity, and classroom fit.',
+      'Experimental archival puzzle rooms currently in testing. They are still being refined — try a room and help us fix pacing and puzzle clarity.',
     heroSubtitle:
-      'Archival puzzle rooms grounded in real museum documents, maps, and ciphers. Try a mission in class or solo and use <strong>Rate Prototype</strong> in the top bar to tell us where instructions or difficulty need adjusting.',
+      'Experimental archival puzzle rooms housed in <strong>Research Labs for open testing</strong>. They are not finished curriculum units yet — try a prototype in class or solo, and tap <strong>Rate Prototype</strong> in the top bar to flag anything that feels unclear or clunky.',
     testingQuestion:
       'Do the archival puzzles fit a 15–20 minute window with the 3-tier hint ladder, and does the automated self-debrief lock in historical knowledge?',
     researchLog: {

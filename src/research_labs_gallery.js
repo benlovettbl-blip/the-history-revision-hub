@@ -1229,7 +1229,18 @@ export async function renderResearchLabsGallery(options = {}) {
         </div>
         ${testingCalloutHtml}
       `
-          : testingCalloutHtml;
+        : isEscapeTab
+          ? `
+        <div class="hh-rlab-escape-beta-notice" role="note">
+          <i class="fa-solid fa-flask-vial" aria-hidden="true"></i>
+          <div>
+            <strong>In Testing · Research Labs Prototype:</strong>
+            Our History Escape Rooms are currently experimental and still being refined — they aren&rsquo;t quite ready for the main curriculum yet. Try any room below and tap <strong>Rate Prototype</strong> inside the room to tell us what needs improving.
+          </div>
+        </div>
+        ${testingCalloutHtml}
+      `
+        : testingCalloutHtml;
 
     const xarchPoolBadge = filterState.xarchData ? xarchSources.length.toLocaleString() : '2,056';
     const activeLabSlug = isOverviewTab ? 'research-labs-hub' : activeLabMeta?.labSlug || 'evidence-audit';

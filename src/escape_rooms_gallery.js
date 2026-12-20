@@ -274,7 +274,7 @@ export function renderEscapeRoomsGallery(options = {}) {
         <div class="er-hero-copy">
           <div class="er-brand-seal">
             <i class="fa-solid fa-graduation-cap"></i>
-            <span>HistoryStep &bull; Official Collection</span>
+            <span>HistoryStep Research Labs &bull; In Testing</span>
           </div>
           <h1>${isKs2Fenced ? 'Primary History Escape Rooms &amp; Archaeology Labs' : 'History Escape Rooms &amp; Archival Missions'}</h1>
           <p>
@@ -285,7 +285,7 @@ export function renderEscapeRoomsGallery(options = {}) {
             }
           </p>
           <div class="er-hero-pills">
-            <span><i class="fa-solid fa-key"></i> ${visibleCatalog.length} Flagship Missions</span>
+            <span><i class="fa-solid fa-key"></i> ${visibleCatalog.length} Prototypes in Testing</span>
             <span><i class="fa-solid fa-user-shield"></i> Zero Student Logins</span>
             <span><i class="fa-solid fa-link"></i> 1-Click Share Links</span>
           </div>
