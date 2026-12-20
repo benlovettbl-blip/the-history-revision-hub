@@ -1687,8 +1687,9 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.3 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
       "audio": "/audio/source_tours/cier_l10_b3.mp3",
+      "audioHash": "986c7755f16e60d5",
       "credit": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s) • http://s226.photobucket.com/user/CorporateLie/media/1692029E.jpeg.html (Public domain (Commercial Use Permitted))",
-      "durationSec": 39.4,
+      "durationSec": 39.6,
       "beats": [
         {
           "id": "b1",
@@ -1702,16 +1703,16 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.9,
+          "startSec": 15.6,
           "scale": 1.95,
           "originX": 62,
           "originY": 56,
-          "subtitle": "Compare Source B’s urban worker palace against Source C’s exile barracks—both existed simultaneously inside Stalin’s 1930s USSR."
+          "subtitle": "Compare the ornate urban worker palaces of the 1930s against these snowy exile barracks—both existed simultaneously inside Stalin’s USSR."
         },
         {
           "id": "b3",
           "label": "3. Source Utility Check",
-          "startSec": 25.6,
+          "startSec": 26.1,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,

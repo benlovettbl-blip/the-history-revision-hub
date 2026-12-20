@@ -280,14 +280,19 @@ async function synthesizeQueue(apiKey, voiceId, jobs, labelPrefix) {
   }
 }
 
-async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
+async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = null) {
   const specPath = path.join(ROOT, 'data', 'source_tours_specs', `${unitId}.json`);
   if (!fs.existsSync(specPath)) {
     throw new Error(`Spec file not found: ${specPath}`);
   }
   const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
-  const toursList = spec.tours || [];
-  if (toursList.length === 0) throw new Error(`No tours in ${specPath}`);
+  const allToursList = spec.tours || [];
+  if (allToursList.length === 0) throw new Error(`No tours in ${specPath}`);
+  const toursList = onlySet ? allToursList.filter((t) => onlySet.has(t.id)) : allToursList;
+  if (onlySet && toursList.length === 0) {
+    console.log(`⏭️ [${unitId}] No tours matched --only filter; skipping.`);
+    return;
+  }
 
   toursList.forEach((t) => validateTourSpec(unitId, t));
 
@@ -423,9 +428,14 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
 }
 
 async function main() {
-  const unitIds = process.argv.slice(2);
+  const rawArgs = process.argv.slice(2);
+  const onlyArg = rawArgs.find((a) => a.startsWith('--only='));
+  const onlySet = onlyArg
+    ? new Set(onlyArg.slice('--only='.length).split(',').map((s) => s.trim()).filter(Boolean))
+    : null;
+  const unitIds = rawArgs.filter((a) => !a.startsWith('--'));
   if (unitIds.length === 0) {
-    console.error('Usage: node scripts/compile_unit_source_tours.mjs <unit_id> [unit_id_2 ...]');
+    console.error('Usage: node scripts/compile_unit_source_tours.mjs <unit_id> [unit_id_2 ...] [--only=id1,id2]');
     process.exit(1);
   }
   const apiKey = resolveGeminiApiKey();
@@ -434,7 +444,7 @@ async function main() {
   const femaleId = await ensureHouseVoiceId(apiKey, 'female_historian');
 
   for (const unitId of unitIds) {
-    await compileSingleUnit(unitId, apiKey, maleId, femaleId);
+    await compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet);
   }
 }
 

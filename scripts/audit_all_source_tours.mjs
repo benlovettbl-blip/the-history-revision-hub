@@ -76,7 +76,7 @@ function matchesTour(tours, imgUrl = '', srcId = '') {
 
 async function main() {
   const rawArgs = process.argv.slice(2);
-  const strictEvergreen = rawArgs.includes('--strict-evergreen');
+  const strictEvergreen = !rawArgs.includes('--allow-legacy-evergreen');
   const cliUnits = rawArgs.filter((a) => !a.startsWith('--'));
   const allUnits = fs
     .readdirSync(path.join(ROOT, 'public', 'units'), { withFileTypes: true })
@@ -161,7 +161,10 @@ async function main() {
           totalErrors++;
         }
       }
-      const matchedMut = MUTABLE_EVERGREEN_PATTERNS.filter((p) => p.rx.test(allText));
+      const matchedMut = MUTABLE_EVERGREEN_PATTERNS.filter((p) => {
+        if (p.key === 'slotRef' && t.mode === 'unit_cover_intro') return false;
+        return p.rx.test(allText);
+      });
       if (matchedMut.length > 0) {
         evergreenToursFlagged++;
         matchedMut.forEach((p) => {

@@ -774,8 +774,9 @@
       "eyebrow": "EYEWITNESS EVIDENCE • ASCALON LETTER, 1100",
       "image": "/images/medieval_world_connected/l03_src_d_jerusalem_walls.jpg",
       "audio": "/audio/source_tours/mwc_l3_src.mp3",
+      "audioHash": "890e07464861917a",
       "credit": "Limestone fortifications of Jerusalem’s Old City walls (CC BY-SA 4.0); paired with the summer 1100 Cairo Genizah letter of the Karaite Elders of Ascalon.",
-      "durationSec": 39.5,
+      "durationSec": 39.9,
       "beats": [
         {
           "id": "b1",
@@ -789,7 +790,7 @@
         {
           "id": "b2",
           "label": "2. The Narrow Arrow Slit",
-          "startSec": 11,
+          "startSec": 11.6,
           "scale": 2.25,
           "originX": 35,
           "originY": 42,
@@ -798,14 +799,13 @@
         {
           "id": "b3",
           "label": "3. Why the Ascalon Letter Matters",
-          "startSec": 23.8,
+          "startSec": 25.2,
           "scale": 1.85,
           "originX": 54,
           "originY": 46,
-          "subtitle": "Yet Source D — an urgent ransom letter written just months later by Jewish elders sheltering survivors — proves the slaughter was real and brutal, while many captives also survived to be ransomed."
+          "subtitle": "Yet an urgent ransom letter written just months later by Jewish elders sheltering survivors proves the slaughter was real and brutal, while many captives also survived to be ransomed."
         }
-      ],
-      "audioHash": "862c3859ee29"
+      ]
     },
     "mwc_l4_banner": {
       "mode": "banner_intro",

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-20T23:01:40.688Z",
+  "updatedAt": "2026-12-20T23:19:16.593Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -52756,25 +52756,25 @@
       "uploadedAt": "2026-12-12T21:28:05.471Z"
     },
     "audio/source_tours/wng_kt2_wb_src_b_note.mp3": {
-      "sha256": "e2c8cb1942e2d400b376400b7e810119b4a1e424d09d2ea60b4a1a7d5984e2fe",
-      "md5": "07ef88a5c4b41d1d1ade780d8585be65",
+      "sha256": "2b38cbecea0e447ba484a8cfeeb7aa078006fc529ba7eb8763aa8c5d5f50e575",
+      "md5": "fa662c382c757039428c01a74021f440",
       "bytes": 173612,
-      "mtimeMs": 1797110411783,
-      "uploadedAt": "2026-12-12T21:28:05.719Z"
+      "mtimeMs": 1797808304846,
+      "uploadedAt": "2026-12-20T23:14:14.069Z"
     },
     "audio/source_tours/wng_kt4_wb_src_b.mp3": {
-      "sha256": "31e5d9e9c4f4e3dd1c63b644a831e2318f1e30129e7ab1602878e2b66ee0be3b",
-      "md5": "da3cd5e61988f203d1d911be62b47d93",
-      "bytes": 261884,
-      "mtimeMs": 1797110417640,
-      "uploadedAt": "2026-12-12T21:28:05.783Z"
+      "sha256": "acce7f4282b91f6298829f482aa4a09237efef36f38546e1ec36eebe43c14112",
+      "md5": "c88cc7901b2ce18d237a273c6858b929",
+      "bytes": 292268,
+      "mtimeMs": 1797808308184,
+      "uploadedAt": "2026-12-20T23:14:14.164Z"
     },
     "audio/source_tours/wng_kt1_wb_src_c.mp3": {
-      "sha256": "33d0a495593f48b3d6eeb5d2e05422e97b97e4a57493399e04962df928282c50",
-      "md5": "6454fa447bb87f915d30b8222b6594cb",
-      "bytes": 250940,
-      "mtimeMs": 1797110415180,
-      "uploadedAt": "2026-12-12T21:28:05.672Z"
+      "sha256": "19e99aac2a07e75d90eb27e42543885984e0ae50f0689ab832a2302bf9c01af6",
+      "md5": "4651afd2b455c21a4c54be63e9698cd3",
+      "bytes": 248780,
+      "mtimeMs": 1797808306511,
+      "uploadedAt": "2026-12-20T23:14:14.079Z"
     },
     "audio/source_tours/wng_kt4_wb_src_c_note.mp3": {
       "sha256": "dd912a4c464fd66a507e715f1baab18707b7d6cca4efff2f69a96c20c48593c2",
@@ -52784,11 +52784,11 @@
       "uploadedAt": "2026-12-12T21:28:05.861Z"
     },
     "audio/source_tours/wng_kt2_wb_src_c.mp3": {
-      "sha256": "13ce2daea8d71e24c92883eb665819b90facf85237f93562fb49263a5e5f66c6",
-      "md5": "98e92a0e2134d137347fa94eab3b2a80",
-      "bytes": 265340,
-      "mtimeMs": 1797110416021,
-      "uploadedAt": "2026-12-12T21:28:05.726Z"
+      "sha256": "282e98cabeab480d66001cbcf9e3b67dbcfc1e237ad6f9547b583ea305241efb",
+      "md5": "e2ddbf208a10cd0649cb4d257008d536",
+      "bytes": 259004,
+      "mtimeMs": 1797808307039,
+      "uploadedAt": "2026-12-20T23:14:14.122Z"
     },
     "audio/source_tours/wng_kt3_wb_src_c_note.mp3": {
       "sha256": "ec40fa2271d70f3840545b0c9c6ac5f1cd0e3aee8771221903d663d4628dec4e",
@@ -52798,11 +52798,11 @@
       "uploadedAt": "2026-12-12T21:28:05.753Z"
     },
     "audio/source_tours/wng_kt3_wb_src_b.mp3": {
-      "sha256": "be7ecd6531fcf25adc93a58bbba6de4b07737ecbf6a37dc3b5847f55dd2d8ccf",
-      "md5": "11f6b64540a665296694ffada989dca1",
-      "bytes": 283052,
-      "mtimeMs": 1797110416620,
-      "uploadedAt": "2026-12-12T21:28:05.723Z"
+      "sha256": "3efb3965eefe96d27700a7441d5e468e79f84cd6ed0dec5189f4ef3f0074e64b",
+      "md5": "86abdc589e7d1250525f4d9b74d1acfc",
+      "bytes": 276428,
+      "mtimeMs": 1797808308942,
+      "uploadedAt": "2026-12-20T23:14:14.102Z"
     },
     "audio/source_tours/wng_kt1_wb_src_b.mp3": {
       "sha256": "9fec095b19c07b9bf98e5bfc6cacd69a80dddad11d3d3b1ff0e23ca9d7f00135",
@@ -68856,11 +68856,11 @@
       "uploadedAt": "2026-12-05T18:44:21.171Z"
     },
     "audio/source_tours/rsu_l15_src_c.mp3": {
-      "sha256": "1218222d02a7a34e3d3537ed2b3f19ee1f839648a3c2a2d2fdd0e89ad8bda16b",
-      "md5": "7207ba32db0f3ff4af59ee38e764d1f0",
-      "bytes": 251516,
-      "mtimeMs": 1796495352669,
-      "uploadedAt": "2026-12-05T18:44:21.175Z"
+      "sha256": "74a8da0ee55959f3a0d16b0f14d84914d665c4e8f27f32b8c5b2db29d632d7c6",
+      "md5": "cea8de10b823abd9e89d7f7cb7ba13d5",
+      "bytes": 263612,
+      "mtimeMs": 1797808300271,
+      "uploadedAt": "2026-12-20T23:14:14.058Z"
     },
     "audio/source_tours/russia_soviet_union_unit_cover_score.mp3": {
       "sha256": "ce9c8fb784e37c557e8ee01d02b27f0940ca4d818face21e474f53cd628f7170",
@@ -184279,11 +184279,11 @@
       "uploadedAt": "2026-12-12T21:46:42.769Z"
     },
     "audio/source_tours/aqaca_l04_src_a.mp3": {
-      "sha256": "bd846173059b532deb0878f98d87c322bd3c3956c3259e1e3b2e0731d98b3054",
-      "md5": "e8d10a8036a942fe528d3ad3a7ebb23f",
-      "bytes": 276860,
-      "mtimeMs": 1797111728228,
-      "uploadedAt": "2026-12-12T21:46:42.778Z"
+      "sha256": "2ce76d1c93ac3e688f774b2408d5f1161d3fd92fc73a5c2bd018d5c8ab6909eb",
+      "md5": "56eb5d598b32b73aa73f78701da4667f",
+      "bytes": 276140,
+      "mtimeMs": 1797808251122,
+      "uploadedAt": "2026-12-20T23:14:13.053Z"
     },
     "audio/source_tours/aqaca_l04_banner.mp3": {
       "sha256": "babe37ef66588e86bb6a17cd5dcb9a6ab12d66a5d67448b8e0c9647dbf7fd651",
@@ -184293,11 +184293,11 @@
       "uploadedAt": "2026-12-17T19:25:51.209Z"
     },
     "audio/source_tours/aqaca_l05_src_a.mp3": {
-      "sha256": "c44fcc7ccc4be2246445a99c9ca7c16b2e5dfda6affb253944143801a39813a9",
-      "md5": "45d7ed53b6a4cbe76cedb0687fcbf80e",
-      "bytes": 257276,
-      "mtimeMs": 1797111732825,
-      "uploadedAt": "2026-12-12T21:46:42.806Z"
+      "sha256": "8ea227dc5e02703f073c1209a3276790f316c6fbda88deaaf85dff5d14daae81",
+      "md5": "03a804445153f3f6dcf538a1ab0a082d",
+      "bytes": 261740,
+      "mtimeMs": 1797808250141,
+      "uploadedAt": "2026-12-20T23:14:12.886Z"
     },
     "audio/source_tours/aqaca_l06_banner.mp3": {
       "sha256": "968ab5ee39792b1083fb88d512b5f90a0f18f345329f77a4df214086c9fbb7c2",
@@ -184335,11 +184335,11 @@
       "uploadedAt": "2026-12-17T19:25:51.091Z"
     },
     "audio/source_tours/aqaca_l10_src_a.mp3": {
-      "sha256": "5c1753e0332f061f9f71d4bcb6955128a8b238fd67e43d2a2b9879b7e4b4e81c",
-      "md5": "73fef58f56f0ebb1b98b3eb6f467b769",
-      "bytes": 263324,
-      "mtimeMs": 1797111742317,
-      "uploadedAt": "2026-12-12T21:46:42.889Z"
+      "sha256": "3213da4fb2bbf21c439666e86f1eeed6c3065636f2a45dd8403546d470a8b2ba",
+      "md5": "7e4352902fa1a48151f405b22251cffc",
+      "bytes": 281324,
+      "mtimeMs": 1797808255962,
+      "uploadedAt": "2026-12-20T23:14:12.920Z"
     },
     "audio/source_tours/aqaca_l10_banner.mp3": {
       "sha256": "8fea1f4f3171f8a22ba41aa085634fbf8ec8e35fc06d59b5b459e9dc63a05c26",
@@ -184349,32 +184349,32 @@
       "uploadedAt": "2026-12-17T19:25:51.118Z"
     },
     "audio/source_tours/aqaca_l07_src_a.mp3": {
-      "sha256": "ccafee549363aff5d9247ecefc7b6dd8232272df0c72d2ce6e5e749e2e368743",
-      "md5": "192039c49bc09be8c44fd623e1f23074",
-      "bytes": 258284,
-      "mtimeMs": 1797111734543,
-      "uploadedAt": "2026-12-12T21:46:42.908Z"
+      "sha256": "d45fb383edb14bf38900f38fb47208ae1718cb58145af894552ee3b7136c03cd",
+      "md5": "aa4769d0f6cf699f5bafd8a05cd0e41b",
+      "bytes": 254972,
+      "mtimeMs": 1797808250635,
+      "uploadedAt": "2026-12-20T23:14:12.949Z"
     },
     "audio/source_tours/aqaca_l02_src_a.mp3": {
-      "sha256": "a6b2954aa7cb1974f1ea43d66ed2d8a5f2c1a1d6445f285b3c44d87dbc3353f9",
-      "md5": "76cec8f99c8688f6b4a5d37adcadcef9",
-      "bytes": 220412,
-      "mtimeMs": 1797111723387,
-      "uploadedAt": "2026-12-12T21:46:42.913Z"
+      "sha256": "1a4e6f588b1754a68250e94676a8050c65b5a9e54001d62980109819c3405aa2",
+      "md5": "807b9ff813839840b004c1e38817242d",
+      "bytes": 230492,
+      "mtimeMs": 1797808248747,
+      "uploadedAt": "2026-12-20T23:14:12.905Z"
     },
     "audio/source_tours/aqaca_l11_src_a.mp3": {
-      "sha256": "d55c56ccc4b7188a53022fa48caa7e97a704fbe80a683ad24a2b652b863a5d0f",
-      "md5": "8bc805e4d2f127bbeface5f4e3dac1ee",
-      "bytes": 313292,
-      "mtimeMs": 1797111744485,
-      "uploadedAt": "2026-12-12T21:46:42.934Z"
+      "sha256": "3ff0a86dec49ac447da74bf8431d2eb8b659a924e8d688fcffd164c5facc1495",
+      "md5": "e4c6010f7018eb48b95261d6856e8786",
+      "bytes": 303788,
+      "mtimeMs": 1797808256838,
+      "uploadedAt": "2026-12-20T23:14:12.983Z"
     },
     "audio/source_tours/aqaca_l08_src_c.mp3": {
-      "sha256": "bd4b89160497af9fa567dc661ebd71baf7903c8c9f8242025dd8fa8ab3a231a5",
-      "md5": "a38b4ec6c963494497bd38d28ab372a4",
-      "bytes": 289820,
-      "mtimeMs": 1797111737329,
-      "uploadedAt": "2026-12-12T21:46:43.037Z"
+      "sha256": "3b7b86f9dc5a4c92cf254e3fc089a35b894b831612f809d0bd25110847212cfe",
+      "md5": "0ac45dbb253b1976a3b2a7683c472ecb",
+      "bytes": 293132,
+      "mtimeMs": 1797808251606,
+      "uploadedAt": "2026-12-20T23:14:12.992Z"
     },
     "audio/source_tours/aqame_l01_banner.mp3": {
       "sha256": "4cafc543609aac6fd646e60daadce3cf042bbf68b9ac98f4bdb7cf88dea5cb88",
@@ -184391,11 +184391,11 @@
       "uploadedAt": "2026-12-17T19:25:51.089Z"
     },
     "audio/source_tours/aqaca_l12_src_a.mp3": {
-      "sha256": "f55ac9f2b6e6785fea39d5fe54b3f43d3dc2917d195be8216c28e38e31569bc7",
-      "md5": "d405baf1214fee87cda5397bc5a7d289",
-      "bytes": 327116,
-      "mtimeMs": 1797111745847,
-      "uploadedAt": "2026-12-12T21:46:43.068Z"
+      "sha256": "98967981d689cc7aca630404f2ccbacbc701eb0b93ed5c48cf15abe64333dabd",
+      "md5": "b8f1c90baff7343046d597ae104596af",
+      "bytes": 286508,
+      "mtimeMs": 1797808258068,
+      "uploadedAt": "2026-12-20T23:14:12.988Z"
     },
     "audio/source_tours/aqaca_l11_banner.mp3": {
       "sha256": "3df01cbabccfe99bea0991effab461f8a7b6f87b22b5223df031463ebf03656b",
@@ -184426,11 +184426,11 @@
       "uploadedAt": "2026-12-12T21:46:43.142Z"
     },
     "audio/source_tours/aqaca_l09_src_b.mp3": {
-      "sha256": "c5658a8f6e2cff1b98433425e16bbfacf4b135d47b7fc12afad7cdbe32e96538",
-      "md5": "bae1fecd5063056014f484157b7f817e",
-      "bytes": 250796,
-      "mtimeMs": 1797111740451,
-      "uploadedAt": "2026-12-12T21:46:43.157Z"
+      "sha256": "888b0d0ff63f59f1042e3506408dc2ee91c21137f05b49abb52339cbc837b97d",
+      "md5": "64a5a3c2f30dce04cbbbf2e32fb23863",
+      "bytes": 264332,
+      "mtimeMs": 1797808249313,
+      "uploadedAt": "2026-12-20T23:14:12.930Z"
     },
     "audio/source_tours/aqame_l03_src_a.mp3": {
       "sha256": "7eca19af7bacc48ccc40129e7e1edffe36a7cbee332c6a9b022a5a114fab7d43",
@@ -184468,11 +184468,11 @@
       "uploadedAt": "2026-12-12T21:46:43.197Z"
     },
     "audio/source_tours/aqame_l04_src_a.mp3": {
-      "sha256": "61e6c62ea979b9c423fa705287ef340d76e337ff9864e6af5204a0bede46dd90",
-      "md5": "a1b8be0b8f88e4b2a9fbd3fc4b479f84",
-      "bytes": 286796,
-      "mtimeMs": 1797111881212,
-      "uploadedAt": "2026-12-12T21:46:43.211Z"
+      "sha256": "85fe688430257a7a6b26507929e0911f27fde6f08b3a72c0bd4fcfcf99933b7a",
+      "md5": "71dc22a54be6f263a279c85e0eedd75b",
+      "bytes": 293276,
+      "mtimeMs": 1797808266039,
+      "uploadedAt": "2026-12-20T23:14:12.954Z"
     },
     "audio/source_tours/aqame_l06_src_a.mp3": {
       "sha256": "feb68be3fad88371d19f336cd9baa4ff79c9e99b80d7de4e72e0c69e2a70e985",
@@ -184531,11 +184531,11 @@
       "uploadedAt": "2026-12-12T21:46:43.287Z"
     },
     "audio/source_tours/aqame_l11_src_a.mp3": {
-      "sha256": "13f8e7a9a0f589db22434ce6c6aa9bb6d21e55a0a17dbbe491421b974a36742f",
-      "md5": "bb129fab9a3c000f4d6ff47e06e07d16",
-      "bytes": 344108,
-      "mtimeMs": 1797111894727,
-      "uploadedAt": "2026-12-12T21:46:43.344Z"
+      "sha256": "e88a3de2e934314b89940c67a78e4479740031ac562b2f266af0c5252bfe4a5e",
+      "md5": "c81bd02bcebbce9f3f9886044c9b92a8",
+      "bytes": 339356,
+      "mtimeMs": 1797808267355,
+      "uploadedAt": "2026-12-20T23:14:12.925Z"
     },
     "audio/source_tours/aqame_l12_src_a.mp3": {
       "sha256": "2de44200e4d203dddeb75da50dc7d9c6edc93023efdce83bedf4322e1b28021f",
@@ -194107,11 +194107,11 @@
       "uploadedAt": "2026-12-13T19:50:05.335Z"
     },
     "audio/source_tours/mwc_l3_src.mp3": {
-      "sha256": "862c3859ee295cc8032f34b7929f36acc6e0ce26077c6907d714d461c5d03f35",
-      "md5": "fc812c5f4b9b7c291c4a9d158b84e025",
-      "bytes": 237836,
-      "mtimeMs": 1797191232047,
-      "uploadedAt": "2026-12-13T19:50:05.366Z"
+      "sha256": "4777c9fd7dd8b73c298d481382223e11d25b16872172ffd687d49c0580f8f6fb",
+      "md5": "2da2614c0517c963f1ad3ca6d9c7e1d1",
+      "bytes": 240140,
+      "mtimeMs": 1797808293990,
+      "uploadedAt": "2026-12-20T23:14:14.086Z"
     },
     "audio/source_tours/masterpiece_catalan_atlas_mansa_musa_1375_v7.mp3": {
       "sha256": "c839b8cdfc1c924aff070a5806b4e58a7fd3fc841cae0968ac70f311f9c2c75d",
@@ -247195,11 +247195,11 @@
       "uploadedAt": "2026-12-19T13:02:14.501Z"
     },
     "audio/source_tours/cier_l10_b3.mp3": {
-      "sha256": "cc004f4fdbfe43d58dac053d79090fd1ab667fe287548e2f000ac33ebcb7f8a5",
-      "md5": "ef77e490806ac62e120f81fc5fcc76d3",
-      "bytes": 236972,
-      "mtimeMs": 1797684279539,
-      "uploadedAt": "2026-12-19T13:02:14.510Z"
+      "sha256": "bc6188c7489939fcdf621b62fab708cb1818762c48147758c19aac9edd21077d",
+      "md5": "3ed458f0cfbc08f3fdc360b5503015fb",
+      "bytes": 238124,
+      "mtimeMs": 1797808273594,
+      "uploadedAt": "2026-12-20T23:14:12.913Z"
     },
     "audio/source_tours/cier_l11_b4.mp3": {
       "sha256": "a83c02557461ce6704d11621feaeaa125bd9832d6ccb6f231aadb2c1aa95d9a4",
@@ -248840,11 +248840,11 @@
       "uploadedAt": "2026-12-20T20:59:53.601Z"
     },
     "audio/source_tours/cieu_l01_banner.mp3": {
-      "sha256": "0aabe33040136d86af769ee5e71927765c24ce4ae088eca82c6b1488ff1cb81a",
-      "md5": "56387cb13e2006acedae8d091b99c9e0",
-      "bytes": 165116,
-      "mtimeMs": 1797685782523,
-      "uploadedAt": "2026-12-19T13:28:22.190Z"
+      "sha256": "a576af631ee92d1e89a6b7424352bc37e0e379cbd42e5ae7eaf926b198f58b44",
+      "md5": "20bc1ea6f1e6ca66794aa416e307e2fb",
+      "bytes": 217532,
+      "mtimeMs": 1797808342391,
+      "uploadedAt": "2026-12-20T23:14:13.019Z"
     },
     "audio/lessons/cie_usa/lesson_5_b2.mp3": {
       "sha256": "cc1267470d614c5ce0a357aa2cbe75bd5788392e789040405ada1b644c0a5e03",
@@ -248861,32 +248861,32 @@
       "uploadedAt": "2026-12-19T13:28:22.210Z"
     },
     "audio/source_tours/cieu_l02_src_e.mp3": {
-      "sha256": "a78207ae703a925863500ac3139bd5264765ef421e83e15837e45f5b497c2ab5",
-      "md5": "8d0a92d5618aec04890da63a7065a119",
-      "bytes": 226892,
-      "mtimeMs": 1797685784242,
-      "uploadedAt": "2026-12-19T13:28:22.222Z"
+      "sha256": "2cf7f0d394fd3eb631478dc090490e244f833f8ff7b58cab5347b3124022742f",
+      "md5": "5d89a33967f1618803e914c5177226ae",
+      "bytes": 205724,
+      "mtimeMs": 1797808341596,
+      "uploadedAt": "2026-12-20T23:14:13.065Z"
     },
     "audio/source_tours/cieu_l02_b1.mp3": {
-      "sha256": "08c8315c8d58d6818cc6d56e1b4d634031d6f3a032913fff3f4cd4a515177b15",
-      "md5": "0c3f20cde799a66a623272794ab08949",
-      "bytes": 188732,
-      "mtimeMs": 1797685782983,
-      "uploadedAt": "2026-12-19T13:28:22.228Z"
+      "sha256": "107918a45ba9e25ccfe22e6cd0a4f72edd4ca74d591dbf4f20a5accc7c341293",
+      "md5": "24656c3b298f571362b999dcb4d7f79c",
+      "bytes": 216236,
+      "mtimeMs": 1797808342767,
+      "uploadedAt": "2026-12-20T23:14:12.945Z"
     },
     "audio/source_tours/cieu_l01_b2.mp3": {
-      "sha256": "4052c5fb025dc65a63054bd79fdd68e8fa8308c8b7a4ba219ab498e03b0b9b52",
-      "md5": "6732040a26e8080072fbff71e7432df0",
-      "bytes": 212060,
-      "mtimeMs": 1797685783822,
-      "uploadedAt": "2026-12-19T13:28:22.233Z"
+      "sha256": "cb52806ac211e0317dae8f069a395cb444dd62f0c8d2ac004e471cf9c20ce08d",
+      "md5": "e0d86311dfabb18aa6a3032fe4fccfb9",
+      "bytes": 207884,
+      "mtimeMs": 1797808341255,
+      "uploadedAt": "2026-12-20T23:14:12.934Z"
     },
     "audio/source_tours/cieu_l01_plate_1.mp3": {
-      "sha256": "1d3a09bcc65fc11ca7f8eafc37aa90fed72458d2f92579184c5621f6f7f48333",
-      "md5": "ea235559c6abebef0026370a1a87567a",
-      "bytes": 227612,
-      "mtimeMs": 1797685783488,
-      "uploadedAt": "2026-12-19T13:28:22.238Z"
+      "sha256": "5ec56c662da1ec637613a380f486b583e935e375f0a0a09f72ed7c595bde3869",
+      "md5": "e4e9a2ce1a1b0459c30cab247dd30dc3",
+      "bytes": 190172,
+      "mtimeMs": 1797808340510,
+      "uploadedAt": "2026-12-20T23:14:13.038Z"
     },
     "audio/source_tours/cieu_l03_b1.mp3": {
       "sha256": "ca536c2f2b4d1ee173ece8446485f7574105639e8feaf4eab8f5a4ba29a68954",
@@ -248896,53 +248896,53 @@
       "uploadedAt": "2026-12-19T13:28:22.242Z"
     },
     "audio/source_tours/cieu_l04_banner.mp3": {
-      "sha256": "57d89d59b789907bafb58a3df58e8c2df4c78d0f4e539c193b3bcbaa76c6b435",
-      "md5": "b2b000861737ba17a7dcaf9f18e66060",
-      "bytes": 182684,
-      "mtimeMs": 1797685788114,
-      "uploadedAt": "2026-12-19T13:28:22.258Z"
+      "sha256": "4b22067e1953d944d9b4aeae89ce62893bccd1195c7edee0cc8d3192ebf0a75e",
+      "md5": "9e1d0a5c0449ad1ddfa91f09caae35fb",
+      "bytes": 215084,
+      "mtimeMs": 1797808346309,
+      "uploadedAt": "2026-12-20T23:14:13.057Z"
     },
     "audio/source_tours/cieu_l04_b1.mp3": {
-      "sha256": "3a209aa050387da076eabbe5ecd6e97ec60df9d62d55b08f58d43e9c341925c2",
-      "md5": "0caa7436718517e152d3c2e089c7565e",
-      "bytes": 227180,
-      "mtimeMs": 1797685790427,
-      "uploadedAt": "2026-12-19T13:28:22.269Z"
+      "sha256": "e4581290c45bc1c7191ec8ac6ea60a7bdab64755a9e493c77e6da5831e3dc25e",
+      "md5": "cff613aac459d9304f7fe4cd90114757",
+      "bytes": 208748,
+      "mtimeMs": 1797808345760,
+      "uploadedAt": "2026-12-20T23:14:13.078Z"
     },
     "audio/source_tours/cieu_l03_banner.mp3": {
-      "sha256": "d51824ddcfcb40cc775f9d554245800c782e7c1e2c7ce255700d8d2cb0ac2e37",
-      "md5": "1440e43064d3379b1a1bb6cb86bcf83f",
-      "bytes": 165692,
-      "mtimeMs": 1797685786943,
-      "uploadedAt": "2026-12-19T13:28:22.279Z"
+      "sha256": "29d44214bb394eea37bf3c9198e1ce35b126f65d45559f51c249f44a7afaa5f7",
+      "md5": "a634edc4a15701ae56507a228b90c977",
+      "bytes": 210908,
+      "mtimeMs": 1797808347393,
+      "uploadedAt": "2026-12-20T23:14:13.083Z"
     },
     "audio/source_tours/cieu_l03_src_c.mp3": {
-      "sha256": "2582ceabb1a4b42e49fa56fb382d8c68e211285d16fbcf69644b70f71d474287",
-      "md5": "edcabef6fdcb580e5433724daaeedd27",
-      "bytes": 242876,
-      "mtimeMs": 1797685788789,
-      "uploadedAt": "2026-12-19T13:28:22.283Z"
+      "sha256": "6a0cc1db9286ba8442f68a5b40b3caa9a0e22393663169d117834b59c5307e98",
+      "md5": "c233766fc59d39b4d44dfa0ce1a24033",
+      "bytes": 199820,
+      "mtimeMs": 1797808340859,
+      "uploadedAt": "2026-12-20T23:14:13.098Z"
     },
     "audio/source_tours/cieu_l05_b1.mp3": {
-      "sha256": "30e03a5f9e16e3d2951ab23eb67e1a927e68151ddf8414d7ff84012631daeb1b",
-      "md5": "5e00b7b4afdd4d7884a5ad882d178bc7",
-      "bytes": 220556,
-      "mtimeMs": 1797685794855,
-      "uploadedAt": "2026-12-19T13:28:22.286Z"
+      "sha256": "23bae1a8354db073244a8bee08ff7da7abf81d943cdc8068be1e5dacc82d8def",
+      "md5": "e102bb4ca2ddb858b26ced65091f1790",
+      "bytes": 176492,
+      "mtimeMs": 1797808347047,
+      "uploadedAt": "2026-12-20T23:14:13.094Z"
     },
     "audio/source_tours/cieu_l04_src_a.mp3": {
-      "sha256": "ac34de19608d0934a6accfaf15d4656204ffbaaf3ec00fb864e318b89624f674",
-      "md5": "ef2bf719ce15f6f1ebc5e0b4c283699c",
-      "bytes": 217244,
-      "mtimeMs": 1797685789983,
-      "uploadedAt": "2026-12-19T13:28:22.291Z"
+      "sha256": "164ff14ac195c1d5ffc03a73547d7574c2d532931863c62013df671fc9af6fa3",
+      "md5": "5d5299895b2f8fe675fc033fc036b6ed",
+      "bytes": 175196,
+      "mtimeMs": 1797808346654,
+      "uploadedAt": "2026-12-20T23:14:13.086Z"
     },
     "audio/source_tours/cieu_l05_src_a.mp3": {
-      "sha256": "605bad4cf8498b0fd558400525ea61fe8cfb6f883245c961718c35383d2bdcd6",
-      "md5": "c1a7a72e22433a596b01889d56d67493",
-      "bytes": 234524,
-      "mtimeMs": 1797685793452,
-      "uploadedAt": "2026-12-19T13:28:22.334Z"
+      "sha256": "ca02ff13c0c14933344d612f065d1127cb3ac97f30a66bcbf5af235f50edc02e",
+      "md5": "4ba2d08a4e144f36581caa7d7de97a66",
+      "bytes": 203420,
+      "mtimeMs": 1797808347923,
+      "uploadedAt": "2026-12-20T23:14:13.134Z"
     },
     "audio/source_tours/cie_usa_unit_cover_score.mp3": {
       "sha256": "7dd257933fc34acaf4ad28bbe029fea363b89902ca0e18ca6a1e7dff55ffad6a",
@@ -248952,11 +248952,11 @@
       "uploadedAt": "2026-12-20T20:59:54.022Z"
     },
     "audio/source_tours/cieu_l07_b1.mp3": {
-      "sha256": "95ca35cc35fd41e38dd9fb4ad2f66612f907aacc64366fb7cacde975e51ea3f2",
-      "md5": "0df6e6709da285a35efc0e4e7127b6dd",
-      "bytes": 249644,
-      "mtimeMs": 1797685800792,
-      "uploadedAt": "2026-12-19T13:28:22.373Z"
+      "sha256": "f6185888128ad4e462581937e064e69d54ba6a45aefd9f46fd910cecfb1fcf05",
+      "md5": "ca61fd1851690a0a1bebcf2d34f19eda",
+      "bytes": 189164,
+      "mtimeMs": 1797808352050,
+      "uploadedAt": "2026-12-20T23:14:13.127Z"
     },
     "audio/source_tours/cieu_l06_banner.mp3": {
       "sha256": "8212f988961c94df469b294dad0445acbdafbb87aa3a76a7010fe7177c42e864",
@@ -248980,11 +248980,11 @@
       "uploadedAt": "2026-12-19T13:28:22.403Z"
     },
     "audio/source_tours/cieu_l06_b1.mp3": {
-      "sha256": "0fd0964d59ed859efc135f91c60a68152f19ddf6fb359b7dc5a70bef7c405458",
-      "md5": "c694fc8391bf76204a1301af51d3a18d",
-      "bytes": 237116,
-      "mtimeMs": 1797685796246,
-      "uploadedAt": "2026-12-19T13:28:22.411Z"
+      "sha256": "41988f9e42060d1c62380d8f557baa56fe314d3e04080242884f4aa52a5deae5",
+      "md5": "7f7c4531db030a10429f816f4d3a0546",
+      "bytes": 205724,
+      "mtimeMs": 1797808350713,
+      "uploadedAt": "2026-12-20T23:14:13.150Z"
     },
     "audio/source_tours/cieu_l08_banner.mp3": {
       "sha256": "1aea3f85f6da7e854cf792e689b652a48a93f8d53b06143a9b824d6d5389bb84",
@@ -248994,32 +248994,32 @@
       "uploadedAt": "2026-12-19T13:28:22.426Z"
     },
     "audio/source_tours/cieu_l06_src_a.mp3": {
-      "sha256": "7c7458bac7351845298aa5edb35dd82f62c52eac11ad9ac98a19ab62f35ad2db",
-      "md5": "a4eaabf815829e8c9cd1c5cbe22f4007",
-      "bytes": 243596,
-      "mtimeMs": 1797685795800,
-      "uploadedAt": "2026-12-19T13:28:22.449Z"
+      "sha256": "2a31457d560af81e6cad88d4ebb251a56e6f48014b8ec007c510a1f2412b167e",
+      "md5": "21526e8605b91d70adcf7ae6e08dc152",
+      "bytes": 205004,
+      "mtimeMs": 1797808351630,
+      "uploadedAt": "2026-12-20T23:14:13.122Z"
     },
     "audio/source_tours/cieu_l07_src_e.mp3": {
-      "sha256": "b3e18eeecd7638a4cc0ab89cff00b2cc1433392b0ff8060ef05661a467cf8fcf",
-      "md5": "b515e843176ad36ec65f4f57f35e6730",
-      "bytes": 245036,
-      "mtimeMs": 1797685799374,
-      "uploadedAt": "2026-12-19T13:28:22.456Z"
+      "sha256": "c6c4b3fa44d2a96a77df628e427f07138342e60182071338eb38ffa923180f7d",
+      "md5": "a40334baf16fb6a9ef0a5f9b1dd3772d",
+      "bytes": 191324,
+      "mtimeMs": 1797808351140,
+      "uploadedAt": "2026-12-20T23:14:13.164Z"
     },
     "audio/source_tours/cieu_l09_banner.mp3": {
-      "sha256": "989c8a2f00890f86c66115e19b1c77e0a44539da11507bd88e0b67f4896f9584",
-      "md5": "1870aea276611c513bfa05d6ea3324ac",
-      "bytes": 178796,
-      "mtimeMs": 1797685802811,
-      "uploadedAt": "2026-12-19T13:28:22.461Z"
+      "sha256": "ef7fc67b93f5b236562bdd055fcd18439adb33d9c1bd2a0b800e51b70478f2bf",
+      "md5": "e35fa1b97f3755482326bf6097eb55ca",
+      "bytes": 184268,
+      "mtimeMs": 1797808356833,
+      "uploadedAt": "2026-12-20T23:14:13.268Z"
     },
     "audio/source_tours/cieu_l09_src_e.mp3": {
-      "sha256": "eb0f28ac1413c64c53e538c09a3dc0f000c998106635b17e4f7439f3640ffbc9",
-      "md5": "f02c6f6a9f2fe8a1dc3a87de8f3e93d7",
-      "bytes": 226460,
-      "mtimeMs": 1797685804878,
-      "uploadedAt": "2026-12-19T13:28:22.467Z"
+      "sha256": "20f961e26ccb25144208abf036a1759506cf7b0191928baeed318f7c95f959b6",
+      "md5": "588468c94cc23dcf865ecfaf94d2611a",
+      "bytes": 201548,
+      "mtimeMs": 1797808352965,
+      "uploadedAt": "2026-12-20T23:14:13.228Z"
     },
     "audio/source_tours/cieu_l08_b1.mp3": {
       "sha256": "77f71d2b1bacc9816fc113dce030ab8e807855fc83f3553b089e37092a529da3",
@@ -249029,11 +249029,11 @@
       "uploadedAt": "2026-12-19T13:28:22.471Z"
     },
     "audio/source_tours/cieu_l08_src_d.mp3": {
-      "sha256": "ac74cf23d9998ed1ab92b26a9d4a959eaf71e75f0324cd553b5dac932980e7ca",
-      "md5": "9e4feabf4a4ae3adb1c299658058b1ea",
-      "bytes": 223004,
-      "mtimeMs": 1797685801366,
-      "uploadedAt": "2026-12-19T13:28:22.475Z"
+      "sha256": "477bf131a76e7c893b9fadfe5c3d5ae0d704f7fee6d2c8f880f4cb5a6019cef0",
+      "md5": "3dc286d100bfb7cf8fccc109780e75e8",
+      "bytes": 210764,
+      "mtimeMs": 1797808352454,
+      "uploadedAt": "2026-12-20T23:14:13.244Z"
     },
     "audio/source_tours/cieu_l10_banner.mp3": {
       "sha256": "e6f52d3568d5ec72f35ba2769a47431420640ba638fcc5c9e2e711546c138f15",
@@ -249043,25 +249043,25 @@
       "uploadedAt": "2026-12-19T13:28:22.504Z"
     },
     "audio/source_tours/cieu_l10_b1.mp3": {
-      "sha256": "4c0943c926fd261c95ac92246b1bed3b25f90555695df8c7259b80d5a1279da6",
-      "md5": "e779434958fd790f131532ddb4c0f991",
-      "bytes": 194492,
-      "mtimeMs": 1797685807240,
-      "uploadedAt": "2026-12-19T13:28:22.528Z"
+      "sha256": "966c7e31fe2a91445b1bf597e7c84b48bba12a6a38b9a784007b16fa4c92cda7",
+      "md5": "ace5ee5a950daf94be7a1f314f0563ac",
+      "bytes": 219404,
+      "mtimeMs": 1797808357189,
+      "uploadedAt": "2026-12-20T23:14:13.314Z"
     },
     "audio/source_tours/cieu_l12_b2.mp3": {
-      "sha256": "0496b3ba1bd265bd8d8c2b2ede65bf2f6e36143ef91ddf52f7b95e81a88f377a",
-      "md5": "845af707c9eb60d73985f3496b00f692",
-      "bytes": 281468,
-      "mtimeMs": 1797685814651,
-      "uploadedAt": "2026-12-19T13:28:22.531Z"
+      "sha256": "db3ddfd55d4eb020040088a2b6d906e659d6a2fc5ec90e2adfa7b202b02f640a",
+      "md5": "008a13191af8ac14f085f6b6c2b3fd86",
+      "bytes": 207308,
+      "mtimeMs": 1797808358534,
+      "uploadedAt": "2026-12-20T23:14:13.233Z"
     },
     "audio/source_tours/cieu_l09_b1.mp3": {
-      "sha256": "aa0976ccba06a017ad576991eeb700c9e2e6676c77d35b8629d7b2ec15fd051a",
-      "md5": "0a3c7b0d717ce30af7e27a319b47c6d1",
-      "bytes": 230348,
-      "mtimeMs": 1797685806223,
-      "uploadedAt": "2026-12-19T13:28:22.540Z"
+      "sha256": "219a6c0d40410607adeceff408797d33be2c3ec61705990b86836670f9c3b0cf",
+      "md5": "2e6f6f9805e54003b721fe6efabf694f",
+      "bytes": 201404,
+      "mtimeMs": 1797808358040,
+      "uploadedAt": "2026-12-20T23:14:13.215Z"
     },
     "audio/source_tours/cieu_l11_banner.mp3": {
       "sha256": "8898603f57ee24d6aede4bd2a0c472329a2813eadfddf16681eb69f102be2c1d",
@@ -249071,11 +249071,11 @@
       "uploadedAt": "2026-12-19T13:28:22.542Z"
     },
     "audio/source_tours/cieu_l11_plate_1.mp3": {
-      "sha256": "923dc3243e4aaa85f9b5167373b85ef35d78ba12988ecf63643235ec3ad08cb5",
-      "md5": "90c4b0c43d6820b8cf051462d96b2c1f",
-      "bytes": 263612,
-      "mtimeMs": 1797685810901,
-      "uploadedAt": "2026-12-19T13:28:22.547Z"
+      "sha256": "2dd4e0d0becfb1c807c8e961ebd14aaefcfc9db8ec8fdf8e9509dab5435c701e",
+      "md5": "09a8cf2626d45120914419746d4c09e2",
+      "bytes": 205724,
+      "mtimeMs": 1797808356211,
+      "uploadedAt": "2026-12-20T23:14:13.272Z"
     },
     "audio/sources/cie_usa/lesson_1_sA.mp3": {
       "sha256": "f1e7db172fad3db11af75ba55d8f4f640b4ebc1ef262cb7ff799f7e09e0c88af",
@@ -249085,11 +249085,11 @@
       "uploadedAt": "2026-12-20T22:31:01.728Z"
     },
     "audio/source_tours/cieu_l11_b2.mp3": {
-      "sha256": "50968de1440c02157b0bab3af462c6f75a483eb5fbfe02340a59229edce77bf8",
-      "md5": "e429dc2cf7b0c46dea3e7e484a11a3fb",
-      "bytes": 256556,
-      "mtimeMs": 1797685812270,
-      "uploadedAt": "2026-12-19T13:28:22.579Z"
+      "sha256": "15ef710bc5e0e20ec1ad8fa09d46d54c921b4305f06e1ce1df436ec03d6b9bfb",
+      "md5": "8c837216215bf80aaaafeb24109d166d",
+      "bytes": 195644,
+      "mtimeMs": 1797808361718,
+      "uploadedAt": "2026-12-20T23:14:13.241Z"
     },
     "audio/source_tours/cieu_l12_plate_1.mp3": {
       "sha256": "9b0bbd43b76638414850b2e0fa9771256d1ae745cde8b89249da2f7a50fa61a8",
@@ -249099,11 +249099,11 @@
       "uploadedAt": "2026-12-19T13:28:22.581Z"
     },
     "audio/source_tours/cieu_l10_src_c.mp3": {
-      "sha256": "ecd282849652d3e00458f0e7185b0eedc9584bb5590d059de550a683b5898ab3",
-      "md5": "67349e4f988e17449f83a482688a7694",
-      "bytes": 235676,
-      "mtimeMs": 1797685806822,
-      "uploadedAt": "2026-12-19T13:28:22.594Z"
+      "sha256": "22cf276932bc94636599a4e1b80385f1a58d3a01d071435e3dba5763113a167e",
+      "md5": "d4636cad6288c3489832988347e513df",
+      "bytes": 181388,
+      "mtimeMs": 1797808357594,
+      "uploadedAt": "2026-12-20T23:14:13.199Z"
     },
     "audio/sources/cie_usa/lesson_10_sA.mp3": {
       "sha256": "a52ad780e5a5c16818fce3d9889bfb622e0d34dbab1de1f044409b310a96fe29",
@@ -250716,11 +250716,11 @@
       "uploadedAt": "2026-12-19T13:58:38.501Z"
     },
     "audio/source_tours/ciew_l02_banner.mp3": {
-      "sha256": "fd4fe9dafbacdc59203939473663fa324168a938393f700d64b03fab81cd8ff9",
-      "md5": "f6a0e8cc0abae6776970f690c4a56249",
-      "bytes": 209900,
-      "mtimeMs": 1797687715787,
-      "uploadedAt": "2026-12-19T13:58:38.514Z"
+      "sha256": "fc141f95f24f3f39614dcc8cf3668cc0ed812a8f6ad65faddbbc8e0591aaa883",
+      "md5": "52958335d212a2558817a7df61c25c35",
+      "bytes": 208028,
+      "mtimeMs": 1797808394537,
+      "uploadedAt": "2026-12-20T23:14:13.294Z"
     },
     "audio/lessons/cie_ww1/lesson_9_b3.mp3": {
       "sha256": "55c31bd2c7b03811b9e7cdcaa2c7aa9c90e0e0710f6141542dce95cb74006658",
@@ -250730,11 +250730,11 @@
       "uploadedAt": "2026-12-19T13:58:38.520Z"
     },
     "audio/source_tours/ciew_l01_banner.mp3": {
-      "sha256": "8646dfdbb8262b50d119ebc9b2fd09d738dc84fea86d7d16fff29b259cdb6bb7",
-      "md5": "5afa562c0d33bdd07446f417c2511983",
-      "bytes": 199676,
-      "mtimeMs": 1797687714595,
-      "uploadedAt": "2026-12-19T13:58:38.525Z"
+      "sha256": "3e07a34939aa968368c26f05ca0855b77d408bdf1a2212315f92d0da94bb60c4",
+      "md5": "4b98cf717f9c64a9d81aedb1809d3f33",
+      "bytes": 201548,
+      "mtimeMs": 1797808395281,
+      "uploadedAt": "2026-12-20T23:14:13.253Z"
     },
     "audio/source_tours/cie_ww1_unit_cover_score.mp3": {
       "sha256": "d1fd7be496dc82ed88825712c331c4538301ecc801ad8ee2dc5613fe4abc4201",
@@ -250744,81 +250744,81 @@
       "uploadedAt": "2026-12-20T20:59:53.680Z"
     },
     "audio/source_tours/ciew_l02_plate_1.mp3": {
-      "sha256": "dd6c4859b5a84796639e6638e6f8a892b74876bb4c2fd65a6950d5a52e688b2f",
-      "md5": "2259b93f6444a5ee7c2b200492eacbca",
-      "bytes": 239564,
-      "mtimeMs": 1797687726849,
-      "uploadedAt": "2026-12-19T13:58:38.536Z"
+      "sha256": "affa04435b435c5d849ec4c9fe56f6840acf7dcb8eb12fffef694477ac98acf7",
+      "md5": "c16226a5ce58448d1069bea77332b3a2",
+      "bytes": 183116,
+      "mtimeMs": 1797808393053,
+      "uploadedAt": "2026-12-20T23:14:13.344Z"
     },
     "audio/source_tours/ciew_l03_banner.mp3": {
-      "sha256": "afb6c7c1e8adef7e5f91c987793d607c6ceef536dd141db045df942f3c078043",
-      "md5": "f21d362a5ca03be099c3804315d70a5b",
-      "bytes": 239276,
-      "mtimeMs": 1797687738913,
-      "uploadedAt": "2026-12-19T13:58:38.540Z"
+      "sha256": "64926f880ffc3641ad55e6829537327b19764a541e55bdbe6367349568799cc3",
+      "md5": "6575cbb3b64b7e518dca313a970b6412",
+      "bytes": 188444,
+      "mtimeMs": 1797808397954,
+      "uploadedAt": "2026-12-20T23:14:13.366Z"
     },
     "audio/source_tours/ciew_l01_src_a.mp3": {
-      "sha256": "50a91342fe0df2abb32e8614bb9322d331cbf7a1838c5f309b49842484573894",
-      "md5": "327c612adffdd248826df078b82bac7c",
-      "bytes": 272396,
-      "mtimeMs": 1797687730860,
-      "uploadedAt": "2026-12-19T13:58:38.544Z"
+      "sha256": "9a5870ff2dfa16e1fdc92ef4cf7d09546003afbf82f18a383546942cf129f955",
+      "md5": "a214894f3667850031f3ce370fb634fb",
+      "bytes": 198956,
+      "mtimeMs": 1797808393566,
+      "uploadedAt": "2026-12-20T23:14:13.298Z"
     },
     "audio/source_tours/ciew_l01_plate_1.mp3": {
-      "sha256": "6af5653ee47a737764f9eae18fa6f66ce2ec6c9c940dc5ee16862d6c404d9977",
-      "md5": "f964302ad068f6329688bcd9e500fb91",
-      "bytes": 221276,
-      "mtimeMs": 1797687719875,
-      "uploadedAt": "2026-12-19T13:58:38.547Z"
+      "sha256": "442dafa30d473930fad9e14daf5fa53369752e3491916d102d99e838528ebe5a",
+      "md5": "b4a4f63cdee64e80ed802e083dd325be",
+      "bytes": 193340,
+      "mtimeMs": 1797808394920,
+      "uploadedAt": "2026-12-20T23:14:13.290Z"
     },
     "audio/source_tours/ciew_l02_src_a.mp3": {
-      "sha256": "2d357c93266c50f3572a3079f986f9468af6edc712b5906b2f709085178a6481",
-      "md5": "f8177ffa25505a96847a751564964324",
-      "bytes": 250364,
-      "mtimeMs": 1797687734462,
-      "uploadedAt": "2026-12-19T13:58:38.551Z"
+      "sha256": "3f6ab9179721e87d61766f4a1eb8c5939c29ad2c9ea37f3eb044597206306c82",
+      "md5": "20963db42258d943132028fc4c60c27a",
+      "bytes": 208604,
+      "mtimeMs": 1797808394148,
+      "uploadedAt": "2026-12-20T23:14:13.300Z"
     },
     "audio/source_tours/ciew_l03_plate_1.mp3": {
-      "sha256": "219224864f009a3dd60681aad446ad98a485081025d74ac2368fcef469923ee3",
-      "md5": "01b6f8e0a0fb9d5436c05c8b763a8d94",
-      "bytes": 267932,
-      "mtimeMs": 1797687741483,
-      "uploadedAt": "2026-12-19T13:58:38.571Z"
+      "sha256": "7f852fd5fa5a86336a37318138861e1c0958d475225b09c7f5102388a97f9bcb",
+      "md5": "4115ca04984ac79c112569fad1712f5a",
+      "bytes": 206156,
+      "mtimeMs": 1797808399198,
+      "uploadedAt": "2026-12-20T23:14:13.471Z"
     },
     "audio/source_tours/ciew_l04_src_a.mp3": {
-      "sha256": "9524566d62cbd985128763441c7cf6fca14cb712d46aa789572a210c0c319839",
-      "md5": "eb690eb9fa7c6060a40b7aa4adda0476",
-      "bytes": 270524,
-      "mtimeMs": 1797687750678,
-      "uploadedAt": "2026-12-19T13:58:38.631Z"
+      "sha256": "ec775c288045fa27221c60359b5ce13ea266a53fcfb55a3cc0151d8afa818f16",
+      "md5": "cf19cf2789986389ef43610107ee30ee",
+      "bytes": 178076,
+      "mtimeMs": 1797808399585,
+      "uploadedAt": "2026-12-20T23:14:13.401Z"
     },
     "audio/source_tours/ciew_l05_plate_1.mp3": {
-      "sha256": "944822c079268dfac0fafa67e07252716b55531c1b91abcdf49349a7ef6bb390",
-      "md5": "24f15862228cd8b2942558fa6c378b01",
-      "bytes": 259004,
-      "mtimeMs": 1797687753084,
-      "uploadedAt": "2026-12-19T13:58:38.655Z"
+      "sha256": "e337255b7641126599364b42c950b7416f0aff98200b873b5b13c3d7e955d125",
+      "md5": "2be1ac2334e8e737e6e6d1afccf56eaf",
+      "bytes": 192044,
+      "mtimeMs": 1797808404153,
+      "uploadedAt": "2026-12-20T23:14:13.463Z"
     },
     "audio/source_tours/ciew_l04_plate_1.mp3": {
-      "sha256": "3b273eee76f6448e801e80acbca5f6d5abd1cff0c4e7f77c6af9e481f2329baf",
-      "md5": "6c8c5599f8c7b136b9eec982143ae6ea",
-      "bytes": 234092,
-      "mtimeMs": 1797687743696,
-      "uploadedAt": "2026-12-19T13:58:38.660Z"
+      "sha256": "38c852fca00ee43704aebb3a0a7aba66f54f29762b97c98f0609551e094182b1",
+      "md5": "5e0c00dacac2aca1b734c43de550a029",
+      "bytes": 207596,
+      "mtimeMs": 1797808398772,
+      "uploadedAt": "2026-12-20T23:14:13.395Z"
     },
     "audio/source_tours/ciew_l04_banner.mp3": {
-      "sha256": "d3b9f0a4b340672164379009e64bf483a801001f89eced858441079ff1041622",
-      "md5": "f4602caf311b7f4e59015a8d88d8499d",
-      "bytes": 223580,
-      "mtimeMs": 1797687740648,
-      "uploadedAt": "2026-12-19T13:58:38.666Z"
+      "sha256": "d73daf34a39a24a503f1e1e70e076c3819ceb4833b05d2a18e905fce921b500c",
+      "md5": "61a7bac0bfb5472c72b69373b852d163",
+      "bytes": 207452,
+      "mtimeMs": 1797808400416,
+      "uploadedAt": "2026-12-20T23:14:13.379Z"
     },
     "audio/source_tours/ciew_l06_src_a.mp3": {
-      "sha256": "bdc59eba4e364ad50d91da070efc8ac6ee3d460b6614085d8381c19baa6f0776",
-      "md5": "85e54674d8bb074489726d64d7824809",
-      "bytes": 249500,
-      "mtimeMs": 1797687756903,
-      "uploadedAt": "2026-12-19T13:58:38.680Z"
+      "sha256": "9f0236bac7c4b602bf7c8ec692b42813e9d0e9b0a20f811f4bc90e81606c63e3",
+      "md5": "aeabdcb4d2ed89af4ef20596666415ca",
+      "bytes": 188876,
+      "mtimeMs": 1797808405330,
+      "uploadedAt": "2026-12-20T23:14:13.575Z"
     },
     "audio/source_tours/ciew_l07_src_a.mp3": {
       "sha256": "85af844e933a679a3939c387c82a670642b8fbe258cdbc7dab0d01016e365ec5",
@@ -250828,11 +250828,11 @@
       "uploadedAt": "2026-12-20T22:56:39.607Z"
     },
     "audio/source_tours/ciew_l05_banner.mp3": {
-      "sha256": "3c0fb298b0ae40397ff66876e0c29924526d9a0f80a53ffd49de7cbf8e087c9e",
-      "md5": "df72a9b95cfa6c4de155975cbf458ca0",
-      "bytes": 213644,
-      "mtimeMs": 1797687752142,
-      "uploadedAt": "2026-12-19T13:58:38.693Z"
+      "sha256": "7b6938452d73b3312325eb7a19a6a65dab21007a0644d1f818d6c880a4941f16",
+      "md5": "935c82f23ac2b7550f318fd1433e2dfe",
+      "bytes": 184268,
+      "mtimeMs": 1797808400016,
+      "uploadedAt": "2026-12-20T23:14:13.375Z"
     },
     "audio/source_tours/ciew_l03_src_b.mp3": {
       "sha256": "3fdc631537b9aacc8a53d641830c1026f3d1890d514fedffc43796733f41fce5",
@@ -250842,46 +250842,46 @@
       "uploadedAt": "2026-12-20T22:56:39.544Z"
     },
     "audio/source_tours/ciew_l06_banner.mp3": {
-      "sha256": "f2d9cab4981a8f0d399dca74015b11a18bf40a85e658a31ca918629ea16d8103",
-      "md5": "31a2526d1745fdb5d13a1a6e917d8ff8",
-      "bytes": 224732,
-      "mtimeMs": 1797687751536,
-      "uploadedAt": "2026-12-19T13:58:38.703Z"
+      "sha256": "15193b19275ea855a0835985b8d5f9e1f5bf9f251be2bdd1ed865ab3068987fc",
+      "md5": "b9df10b74f7cec342aae53da474bdd38",
+      "bytes": 195644,
+      "mtimeMs": 1797808404546,
+      "uploadedAt": "2026-12-20T23:14:13.434Z"
     },
     "audio/source_tours/ciew_l05_src_a.mp3": {
-      "sha256": "06f47ce07c3b311ea4a4c04e89687c363fc3361366b9994c2b92cf7a71b3ec39",
-      "md5": "e740642933871600ce12cf8eb0ada84a",
-      "bytes": 246188,
-      "mtimeMs": 1797687754092,
-      "uploadedAt": "2026-12-19T13:58:38.708Z"
+      "sha256": "4ee524d1bd1952ca45e731070a3f08683b8b4bec35bd48006fc63b70764b0d99",
+      "md5": "5f252004df961fc5aec9e11fc3679ebb",
+      "bytes": 204716,
+      "mtimeMs": 1797808402633,
+      "uploadedAt": "2026-12-20T23:14:13.441Z"
     },
     "audio/source_tours/ciew_l08_plate_1.mp3": {
-      "sha256": "03e29141f8c94edf260aa0b5b2e57df34f80f0069aa2270d62b43e37669b7bbd",
-      "md5": "9d88dac578ff4a3ed30298db7ddb4f69",
-      "bytes": 239708,
-      "mtimeMs": 1797687765228,
-      "uploadedAt": "2026-12-19T13:58:38.711Z"
+      "sha256": "ad232a67b95bf904dc7c0c135e62752ea6dad678d7bff2cabcaf0b8dd52256f7",
+      "md5": "7d28f10f3a496cdb8b784bf407dc72c5",
+      "bytes": 193484,
+      "mtimeMs": 1797808407669,
+      "uploadedAt": "2026-12-20T23:14:13.491Z"
     },
     "audio/source_tours/ciew_l07_banner.mp3": {
-      "sha256": "8bcb4a990545515478db7295982863e3d42dcd25fb53a778be017561971f2e14",
-      "md5": "34f5d31ffd3d0832c64910d4d23f5980",
-      "bytes": 189884,
-      "mtimeMs": 1797687757639,
-      "uploadedAt": "2026-12-19T13:58:38.715Z"
+      "sha256": "ccb16f51776416519a630dbba2bcd1c7cf210ca38472d8c0e631c2b42507b795",
+      "md5": "35bfaf63fc5896e4e693001f28b715c3",
+      "bytes": 205004,
+      "mtimeMs": 1797808404942,
+      "uploadedAt": "2026-12-20T23:14:13.445Z"
     },
     "audio/source_tours/ciew_l07_plate_1.mp3": {
-      "sha256": "ee774f5f73e1154808ae80401ea249aedbdda19fea3b599140b8a7cff6c680ee",
-      "md5": "fc57f7dce9c886b6da15de2877f9a233",
-      "bytes": 251804,
-      "mtimeMs": 1797687759693,
-      "uploadedAt": "2026-12-19T13:58:38.721Z"
+      "sha256": "898386ad6e8e8e781d1e68bac30eb27ae1d2e313906b7d307b2b72d484015b15",
+      "md5": "8888565680d22baeb1c26a4403ea54a6",
+      "bytes": 194924,
+      "mtimeMs": 1797808409060,
+      "uploadedAt": "2026-12-20T23:14:13.512Z"
     },
     "audio/source_tours/ciew_l08_banner.mp3": {
-      "sha256": "ab25f6309af0f2e82dea8894a222b52cd63db4d20ce61deee049dca7fbfb98f0",
-      "md5": "045c62e608fd51204585e6e52d1ec1a5",
-      "bytes": 204428,
-      "mtimeMs": 1797687760523,
-      "uploadedAt": "2026-12-19T13:58:38.754Z"
+      "sha256": "2ae4c114e98925efaf8c4198cf6d054d33a4fc95a8c21bfbfa73a11028d2f20f",
+      "md5": "9717fba84d18a8db16bfc2138996ee78",
+      "bytes": 215228,
+      "mtimeMs": 1797808410192,
+      "uploadedAt": "2026-12-20T23:14:13.583Z"
     },
     "audio/source_tours/ciew_l08_src_a.mp3": {
       "sha256": "8935f60772fdcdff84a8a978e5fd0bd53dc12724f46bb373a64a12ee65cb0918",
@@ -250891,25 +250891,25 @@
       "uploadedAt": "2026-12-20T22:56:39.589Z"
     },
     "audio/source_tours/ciew_l09_banner.mp3": {
-      "sha256": "29b62da1733d20536df43d00eb5c74d4bc513bd01d8f19692371a9753c19fed0",
-      "md5": "3f733e6a71df98f4cd74857746342941",
-      "bytes": 196796,
-      "mtimeMs": 1797687766047,
-      "uploadedAt": "2026-12-19T13:58:38.770Z"
+      "sha256": "6321737726be16dcd7550a24cf2e159a7056772db457559fc0ae1cefde61e40e",
+      "md5": "6184114c4b2ca52b5923b7a1e1864a45",
+      "bytes": 214508,
+      "mtimeMs": 1797808408360,
+      "uploadedAt": "2026-12-20T23:14:13.526Z"
     },
     "audio/source_tours/ciew_l06_plate_1.mp3": {
-      "sha256": "555265d8c63510924f8b1f18d7e6300ccae920eaf46e014c06a95ef606fa1739",
-      "md5": "a8d9d6626aa6cdf77f106c6171e5d1db",
-      "bytes": 247772,
-      "mtimeMs": 1797687755528,
-      "uploadedAt": "2026-12-19T13:58:38.829Z"
+      "sha256": "9cd843328ed7de7237b31e050c151b0a2322c5f49dd096a14a574d4184f518ff",
+      "md5": "bcafca612bd18cbfaf826da960cb1705",
+      "bytes": 179228,
+      "mtimeMs": 1797808403098,
+      "uploadedAt": "2026-12-20T23:14:13.499Z"
     },
     "audio/source_tours/ciew_l11_plate_1.mp3": {
-      "sha256": "8328738c4e67df94dd20776595eec87e5fe0cab578745bcfb1b1d08e5bfacb3c",
-      "md5": "0984c7dbdd7e07a431ea339e4f98c964",
-      "bytes": 237116,
-      "mtimeMs": 1797687775811,
-      "uploadedAt": "2026-12-19T13:58:38.832Z"
+      "sha256": "222d3bc37e98c37dcf0765f934d08705045be61613ba08140b177bbbe68b34aa",
+      "md5": "ee3f6d3277256eff49d31bcaef3ed437",
+      "bytes": 204140,
+      "mtimeMs": 1797808415255,
+      "uploadedAt": "2026-12-20T23:14:13.564Z"
     },
     "audio/sources/cie_ww1/lesson_1_sA.mp3": {
       "sha256": "595a3cbae063eff13c1080c5fa125bee22698c5df7643cc986b12e570ce41eb8",
@@ -250919,11 +250919,11 @@
       "uploadedAt": "2026-12-19T13:58:38.839Z"
     },
     "audio/source_tours/ciew_l10_plate_1.mp3": {
-      "sha256": "828bfaf9debd0d3ec3aaa35da4146bdcd1b8d47ffdd3b88014afa2b255d79e44",
-      "md5": "76fc0fe4222d9dcce8fee43697ea760c",
-      "bytes": 266204,
-      "mtimeMs": 1797687773392,
-      "uploadedAt": "2026-12-19T13:58:38.841Z"
+      "sha256": "fb0aa4774f07f40784e511bae0ec969e94662b0f735f16f2cc79a97a38336d2e",
+      "md5": "01b7a289195753f5dad71efe05e3d3ee",
+      "bytes": 203852,
+      "mtimeMs": 1797808409730,
+      "uploadedAt": "2026-12-20T23:14:13.579Z"
     },
     "audio/source_tours/ciew_l10_src_a.mp3": {
       "sha256": "da3f4009cf90d2415eaeff1b1c7c074943d81ec0993a63cd25688e82be0c353a",
@@ -250933,18 +250933,18 @@
       "uploadedAt": "2026-12-20T22:56:39.545Z"
     },
     "audio/source_tours/ciew_l12_plate_1.mp3": {
-      "sha256": "b1872f2e9728bb9703495192ebaf042847887a4ac33d7e70bbc0531c9ed757d4",
-      "md5": "2d36d54bd1df84bb43c47f3c9db0e986",
-      "bytes": 230204,
-      "mtimeMs": 1797687779554,
-      "uploadedAt": "2026-12-19T13:58:38.848Z"
+      "sha256": "345b6856faba5a1a45ef03e436e06243e9884ecb9cd76deb77298b72c94bcaef",
+      "md5": "9cda51ab825cf5aedc76ca1779481ef9",
+      "bytes": 203996,
+      "mtimeMs": 1797808413148,
+      "uploadedAt": "2026-12-20T23:14:13.602Z"
     },
     "audio/source_tours/ciew_l10_banner.mp3": {
-      "sha256": "c222302d499de384fcf91f57ace540cdee1a1b3b0238cca594301dc25a3833d3",
-      "md5": "08ee750809db4933e9c05a2c834e2dda",
-      "bytes": 203852,
-      "mtimeMs": 1797687767886,
-      "uploadedAt": "2026-12-19T13:58:38.851Z"
+      "sha256": "6dd505620117e91058069e3598c44707f10a054335d597fb162956caab8cdedc",
+      "md5": "b6ec17f10e17955e6cdaeb5110f64585",
+      "bytes": 193340,
+      "mtimeMs": 1797808413949,
+      "uploadedAt": "2026-12-20T23:14:13.594Z"
     },
     "audio/source_tours/ciew_l09_src_a.mp3": {
       "sha256": "bf7dae71b80a03a8bbbd98bc51bb9a942946db67c6dbb75e38069b691a381b9d",
@@ -250954,11 +250954,11 @@
       "uploadedAt": "2026-12-20T22:56:39.654Z"
     },
     "audio/source_tours/ciew_l11_banner.mp3": {
-      "sha256": "fe37c69e035b6d576be7ded704a704eaf684b116e7edf4a73d81ae268a483aff",
-      "md5": "bdd82432fbbb12c21c1491fd7d5eae92",
-      "bytes": 203852,
-      "mtimeMs": 1797687772506,
-      "uploadedAt": "2026-12-19T13:58:38.855Z"
+      "sha256": "d204e41a1d1ce3bf0618563fe9ccddf8a3308bf418ee1a4b6fdde421f7784530",
+      "md5": "36692a1c284a5d42433caa6d6a4e9a22",
+      "bytes": 195788,
+      "mtimeMs": 1797808412595,
+      "uploadedAt": "2026-12-20T23:14:13.591Z"
     },
     "audio/source_tours/ciew_l11_src_a.mp3": {
       "sha256": "ccc9fbc32673cd84219d7410f72d56ece40a67e193d33105c41a93f73903d657",
@@ -250975,11 +250975,11 @@
       "uploadedAt": "2026-12-20T22:56:39.554Z"
     },
     "audio/source_tours/ciew_l09_plate_1.mp3": {
-      "sha256": "a92a13c4d20de5edcb373b1653e174a6b85715e108db06b58891e243d318a2cf",
-      "md5": "12605f5b0e74ca80c9a1ea843762c733",
-      "bytes": 235388,
-      "mtimeMs": 1797687768641,
-      "uploadedAt": "2026-12-19T13:58:38.894Z"
+      "sha256": "6872e44f65d40f9a3dc34ab47dc6e3a7337a7f0940ff67fe5bdfa58b27f2ae5f",
+      "md5": "b6c68f8ba65ace4d6c03ed327831edd5",
+      "bytes": 185420,
+      "mtimeMs": 1797808410642,
+      "uploadedAt": "2026-12-20T23:14:13.517Z"
     },
     "audio/sources/cie_ww1/lesson_1_sD.mp3": {
       "sha256": "5df2c47d239ed65344b68dcfa3679ff87af91bcc21996f84a03c6ab9cd73d36b",
@@ -251045,11 +251045,11 @@
       "uploadedAt": "2026-12-20T22:31:03.380Z"
     },
     "audio/source_tours/ciew_l12_banner.mp3": {
-      "sha256": "2776cf4047050e5c5607056663147e679e4daf3ed2662390eccc020c41cb2c65",
-      "md5": "bee5df46b02fe56ddd15d84caf351bf9",
-      "bytes": 219260,
-      "mtimeMs": 1797687777075,
-      "uploadedAt": "2026-12-19T13:58:38.994Z"
+      "sha256": "af57cad58053501f74414d1092e90551deb0a9790268a7a318586b0c3781f0d0",
+      "md5": "82d739ef662add7b8716ff4e8df666d9",
+      "bytes": 214508,
+      "mtimeMs": 1797808416079,
+      "uploadedAt": "2026-12-20T23:14:13.652Z"
     },
     "audio/sources/cie_ww1/lesson_11_sD.mp3": {
       "sha256": "d320c76ab0ee4bcb212898716b6452d83a5ec7b0d2227d9f81c41c36d69977cb",
@@ -255595,11 +255595,11 @@
       "uploadedAt": "2026-12-19T17:18:11.892Z"
     },
     "audio/source_tours/ed4cw_l11_src_c.mp3": {
-      "sha256": "d20dfd2622b983240dc9d41359b43236e259fb328fdf8df012f66ad66002f395",
-      "md5": "aee15ebd5532f1e2b109a23963da4b7c",
-      "bytes": 202700,
-      "mtimeMs": 1797700085786,
-      "uploadedAt": "2026-12-19T17:18:11.901Z"
+      "sha256": "c5a013f7b9707d0681689065893d551276afa73c7599b52911dadf8f47836ae4",
+      "md5": "2737f1f6a6b16d05d02e2de685813861",
+      "bytes": 208460,
+      "mtimeMs": 1797808279318,
+      "uploadedAt": "2026-12-20T23:14:13.612Z"
     },
     "audio/source_tours/ed4cw_l10_banner.mp3": {
       "sha256": "4b31b4de3e9ec4894684d6f33a0734efa3f6af5a76aaa7ec06ae7366f883864c",
@@ -259802,60 +259802,60 @@
       "uploadedAt": "2026-12-19T18:11:37.411Z"
     },
     "audio/source_tours/ed4us_l04_banner.mp3": {
-      "sha256": "ba12151b768b29cb60f3981e6b8882a2110593ccf00ba79579bfc029c472153d",
-      "md5": "b03632a9fe846450b86e5bc5082628f9",
-      "bytes": 187004,
-      "mtimeMs": 1797703066679,
-      "uploadedAt": "2026-12-19T18:11:37.446Z"
+      "sha256": "aacb545a8b203829a88e78f8d7d235030dfbe464c633652c4c09cac2a2399b9f",
+      "md5": "b811e54b792fb156ad39bebfbb6ca14c",
+      "bytes": 217100,
+      "mtimeMs": 1797808372414,
+      "uploadedAt": "2026-12-20T23:14:13.742Z"
     },
     "audio/source_tours/ed4us_l02_src_e.mp3": {
-      "sha256": "bf3bceab2a4af55f1ed911295f0ef3a129ead7f2b8f35b68fe16b2f9db74e5c4",
-      "md5": "b5007a8879f563ae164ee2955e1564bb",
-      "bytes": 241004,
-      "mtimeMs": 1797703067123,
-      "uploadedAt": "2026-12-19T18:11:37.454Z"
+      "sha256": "55c21c2b840aff48341261f180b94679534466df7ba84841a3508354e500a07d",
+      "md5": "813c2cdb55819b25c44b6ad69e3a5e6e",
+      "bytes": 209468,
+      "mtimeMs": 1797808372021,
+      "uploadedAt": "2026-12-20T23:14:13.683Z"
     },
     "audio/source_tours/ed4us_l03_banner.mp3": {
-      "sha256": "6ac6425eefb2a81dafa08dc713ff735271d0a1ce3d51332788e7f9a1b11a0943",
-      "md5": "71d4ae68c96a18cd8eedf241cd516ec8",
-      "bytes": 174908,
-      "mtimeMs": 1797703066295,
-      "uploadedAt": "2026-12-19T18:11:37.457Z"
+      "sha256": "518cbfda7e817a294f19e0c2bd405516f7d44300441505abf349672f1e70bc5f",
+      "md5": "c9c85fbb8df1dfd30a992d5b2c73c3ad",
+      "bytes": 213356,
+      "mtimeMs": 1797808371205,
+      "uploadedAt": "2026-12-20T23:14:13.772Z"
     },
     "audio/source_tours/ed4us_l01_banner.mp3": {
-      "sha256": "17f3683f211322f94f169c013fe74fa187a44cf6ea8fa8121d7a98fd88ffa4fe",
-      "md5": "b449d2f8b0c9ef33849a9583cd219af6",
-      "bytes": 162524,
-      "mtimeMs": 1797703065583,
-      "uploadedAt": "2026-12-19T18:11:37.466Z"
+      "sha256": "265f0cdde4082c6e693c92ff1984ea7cd25a248608e9894064143975b40745ea",
+      "md5": "4e2bfb62d6d7be40ffade18bd1b72d45",
+      "bytes": 220700,
+      "mtimeMs": 1797808371595,
+      "uploadedAt": "2026-12-20T23:14:13.779Z"
     },
     "audio/source_tours/ed4us_l03_src_d.mp3": {
-      "sha256": "92b6886b76afa74115a89f71c749853e4dd3e3f046114c72a47e5700a5c429fb",
-      "md5": "11f50b3a104d85dbf9325f6743bd4f63",
-      "bytes": 165980,
-      "mtimeMs": 1797703065982,
-      "uploadedAt": "2026-12-19T18:11:37.470Z"
+      "sha256": "aee183a00ec68a1d9f2e54295380a432efff649a3e25a300b3b986be49877b1c",
+      "md5": "a7ed2ad90615af802c23250f52e18277",
+      "bytes": 195212,
+      "mtimeMs": 1797808370013,
+      "uploadedAt": "2026-12-20T23:14:13.811Z"
     },
     "audio/source_tours/ed4us_l04_src_c.mp3": {
-      "sha256": "6f9e91ed39ff3155211adb3863a8af2a4b89c52a66d61031c9fde52eb32c9d29",
-      "md5": "bec0805e0fce9655229d65fe47dd7bd4",
-      "bytes": 244172,
-      "mtimeMs": 1797703071570,
-      "uploadedAt": "2026-12-19T18:11:37.483Z"
+      "sha256": "ef1afbae4f520d4831f9f5f52fd4e584f12def7cce7313fab572c67941ded7d1",
+      "md5": "43a241975e12eb198e65080cb1fc59c7",
+      "bytes": 210044,
+      "mtimeMs": 1797808370695,
+      "uploadedAt": "2026-12-20T23:14:13.757Z"
     },
     "audio/source_tours/ed4us_l01_plate_1.mp3": {
-      "sha256": "d8bbcad9d760ad7ddb073e228d80da815b0a0c85ce6b433c154fcade421ad16b",
-      "md5": "7b39d2e90d63206d4241eb949e8b0cf6",
-      "bytes": 105644,
-      "mtimeMs": 1797703082566,
-      "uploadedAt": "2026-12-19T18:11:37.488Z"
+      "sha256": "e2bc7b0b917a3a83511898ff7ba57549fa2f8be38fdae07b99921a1a01e0c206",
+      "md5": "a06a717ccb1f97dc37e462cdb1343266",
+      "bytes": 118748,
+      "mtimeMs": 1797808374103,
+      "uploadedAt": "2026-12-20T23:14:13.687Z"
     },
     "audio/source_tours/ed4us_l05_src_c.mp3": {
-      "sha256": "edaeeb65c2ab4d81e0d5368b08f70982da7e85a36851d5d91b8747815f3868f4",
-      "md5": "1f54f79f86c6c4065cb989ceaad3dd72",
-      "bytes": 160220,
-      "mtimeMs": 1797703071927,
-      "uploadedAt": "2026-12-19T18:11:37.494Z"
+      "sha256": "6f8bc1cd34b69e316c72806c078afbe4278c8aa86168b126891cd2d33655376d",
+      "md5": "3e9caadc4cd9b0dd319bc3e1502cfdbc",
+      "bytes": 181676,
+      "mtimeMs": 1797808376181,
+      "uploadedAt": "2026-12-20T23:14:13.761Z"
     },
     "audio/source_tours/ed4us_l06_banner.mp3": {
       "sha256": "515bdf515c0c6ee6d5fa28cf071c032d672de4d545ffa92918e09eaed95c8ac8",
@@ -259872,25 +259872,25 @@
       "uploadedAt": "2026-12-19T18:11:37.538Z"
     },
     "audio/source_tours/ed4us_l05_src_a.mp3": {
-      "sha256": "09db64ffd6dd8b2d3d4f5d002282644a5ef6da0e1a86d360e2bf7d29248921a2",
-      "md5": "2176151b562b73186abebc2c3c0c2951",
-      "bytes": 232508,
-      "mtimeMs": 1797703072415,
-      "uploadedAt": "2026-12-19T18:11:37.540Z"
+      "sha256": "2c67f92f9eddeb2f8df3cb51621bb0872aec98caa4c7ac4af426584d22fb2310",
+      "md5": "dc2b943c8b91da1917df00aa1871007c",
+      "bytes": 212492,
+      "mtimeMs": 1797808375182,
+      "uploadedAt": "2026-12-20T23:14:13.730Z"
     },
     "audio/source_tours/ed4us_l06_src_a.mp3": {
-      "sha256": "3b57945d5891d76cdefe4308dc39d57a3ef8e0193340f9f0852084480f8bf419",
-      "md5": "0b9c321d4a3073297f6c9c7a907cae2a",
-      "bytes": 242444,
-      "mtimeMs": 1797703076495,
-      "uploadedAt": "2026-12-19T18:11:37.546Z"
+      "sha256": "62cc3a96a262782958044c29400036734aed088a5236a6a529cc410e6ae50e21",
+      "md5": "b2757ea828ee1a4648fe80f0ea70d15a",
+      "bytes": 207164,
+      "mtimeMs": 1797808377083,
+      "uploadedAt": "2026-12-20T23:14:13.776Z"
     },
     "audio/source_tours/ed4us_l07_src_e.mp3": {
-      "sha256": "a4a48525001abbe2adc18f925a59a63bbc80351bcf67aa5009e67626cc1a67c7",
-      "md5": "2b28136882f9383b59eeedcc467363dc",
-      "bytes": 215804,
-      "mtimeMs": 1797703077893,
-      "uploadedAt": "2026-12-19T18:11:37.552Z"
+      "sha256": "d0226d05411a0e301f4e8c04b7b1ae627ce2b395233d79e02aef3868bb9a2b45",
+      "md5": "babf19a57981eddd6dfa2b820a47ced4",
+      "bytes": 185996,
+      "mtimeMs": 1797808380430,
+      "uploadedAt": "2026-12-20T23:14:13.871Z"
     },
     "audio/source_tours/ed4us_l07_banner.mp3": {
       "sha256": "74b5f31c95bc26da332e9fe11706d3a68ddd7445d6d5e39339ce1e953b1f9a3c",
@@ -259907,25 +259907,25 @@
       "uploadedAt": "2026-12-19T18:11:37.576Z"
     },
     "audio/source_tours/ed4us_l09_banner.mp3": {
-      "sha256": "c604f30862c073546afff4b4c482effa21cff760d650ce344edce485e930e0f3",
-      "md5": "edca841f977ecf9c72da11c672b66d21",
-      "bytes": 171884,
-      "mtimeMs": 1797703082871,
-      "uploadedAt": "2026-12-19T18:11:37.603Z"
+      "sha256": "92463a3095212fbb7a54127ca464807604a967de7701c5fa786c256825cb8781",
+      "md5": "341c24ad8b788502fc2f369ddc33fbf5",
+      "bytes": 188588,
+      "mtimeMs": 1797808381837,
+      "uploadedAt": "2026-12-20T23:14:13.845Z"
     },
     "audio/source_tours/ed4us_l08_src_d.mp3": {
-      "sha256": "8fde0f32f165c41954d2b76cc53c28d4ed605499a0714d3d19b4e652494c0dab",
-      "md5": "454498d561f4d9047fce159cadd2046d",
-      "bytes": 242588,
-      "mtimeMs": 1797703082273,
-      "uploadedAt": "2026-12-19T18:11:37.629Z"
+      "sha256": "8490a40a3291a3b15443d116ea826406965f03dbe2930fc26e60dc21c0bc0e73",
+      "md5": "a8300055254d4ecc09262a9dca3ab5b2",
+      "bytes": 193052,
+      "mtimeMs": 1797808381126,
+      "uploadedAt": "2026-12-20T23:14:13.827Z"
     },
     "audio/source_tours/ed4us_l10_src_c.mp3": {
-      "sha256": "2baab291c8bae33c1ae4df8c9e3467955e9352c58bbf6a3cf6e98c176a457058",
-      "md5": "b93a9420ec6d951ba32f9ef3ef944f91",
-      "bytes": 216380,
-      "mtimeMs": 1797703087586,
-      "uploadedAt": "2026-12-19T18:11:37.635Z"
+      "sha256": "175f37b802c6569092414a0f8cc15f37d9bef767f68ec8de91329c3f0642f6f8",
+      "md5": "9cc525fd5554ac26e7b1dc61677a9375",
+      "bytes": 182396,
+      "mtimeMs": 1797808386019,
+      "uploadedAt": "2026-12-20T23:14:13.881Z"
     },
     "audio/source_tours/ed4us_l10_banner.mp3": {
       "sha256": "581b005baa4235b749d66dfdbf46573a0a19e61c96b368feaaffc8aa910c950e",
@@ -259935,11 +259935,11 @@
       "uploadedAt": "2026-12-19T18:11:37.639Z"
     },
     "audio/source_tours/ed4us_l09_src_e.mp3": {
-      "sha256": "8e2e4b463b2adf51d72468f122faaa3a18e86b0bdccf4f83748adfc898ffa52f",
-      "md5": "dd7349e995029ade25586cbefee2c08b",
-      "bytes": 224012,
-      "mtimeMs": 1797703083864,
-      "uploadedAt": "2026-12-19T18:11:37.666Z"
+      "sha256": "a1e93c08ece60308b877cdd9524d174fe9cf4869e53e883fd6a17e1befe137bd",
+      "md5": "dce7d3772f4e2972b1141ca560a7c0a9",
+      "bytes": 197948,
+      "mtimeMs": 1797808385387,
+      "uploadedAt": "2026-12-20T23:14:13.886Z"
     },
     "audio/source_tours/ed4us_l12_banner.mp3": {
       "sha256": "2e625b408bd23d0ec5739b983e2de60a53cd560d1420506543f7d1160688920f",
@@ -260558,11 +260558,11 @@
       "uploadedAt": "2026-12-19T18:11:38.806Z"
     },
     "audio/source_tours/ed4us_l03_src_a.mp3": {
-      "sha256": "d9b4a292d169b00eeb3e8421e0100b6148a26e4353a2120409a1c0db7dcea459",
-      "md5": "ea77ce4f2af3f29f4c6a0d55ca5a70d0",
-      "bytes": 204860,
-      "mtimeMs": 1797703070813,
-      "uploadedAt": "2026-12-19T18:11:38.852Z"
+      "sha256": "089a511e2d77d38b0690193d87e470667d1fc84e0e6e7d3adb2a4703195ba1d7",
+      "md5": "0de0485fe274b6cde0d702fea4d7b097",
+      "bytes": 171164,
+      "mtimeMs": 1797808375737,
+      "uploadedAt": "2026-12-20T23:14:13.764Z"
     },
     "audio/lessons/igcse_edexcel_medicine/lesson_4_prologue.mp3": {
       "sha256": "ed36d616ad4e4b9c93525113601215d54b7ee82d37b45111fc5d54bf09c703d5",
@@ -261454,11 +261454,11 @@
       "uploadedAt": "2026-12-19T18:26:47.196Z"
     },
     "audio/source_tours/ed4md_l03_src_b.mp3": {
-      "sha256": "2a34be2e7df148ccd676e8dc87ad9c60e4334063c69755b00b3b03d6c57c3c0f",
-      "md5": "da9d01a33a9e2ec84cc3cb97ba9a9cf2",
-      "bytes": 221708,
-      "mtimeMs": 1797704394686,
-      "uploadedAt": "2026-12-19T18:26:47.231Z"
+      "sha256": "6ddf36d3bae1c3f1b5a74b7994f4c7bbcf9c0a8b40aacc3a1ef21bece8204680",
+      "md5": "0e0d3db8fbf4e610e8853bc1036ea0fd",
+      "bytes": 217388,
+      "mtimeMs": 1797808284856,
+      "uploadedAt": "2026-12-20T23:14:13.636Z"
     },
     "audio/source_tours/ed4md_l04_src_d.mp3": {
       "sha256": "733b6d8d3a68a93b3ec8cb73b61044c4037f1111ceeb5131210308073c765988",
@@ -261517,11 +261517,11 @@
       "uploadedAt": "2026-12-19T18:26:47.295Z"
     },
     "audio/source_tours/ed4md_l06_src_a.mp3": {
-      "sha256": "00292251f6e2489f0b51b9a0a49c9b76c9c757d2a9c6fa464d1a2d6c5c89b0b7",
-      "md5": "90df479b32b50caf2d280b3d64002d8b",
-      "bytes": 242444,
-      "mtimeMs": 1797704406693,
-      "uploadedAt": "2026-12-19T18:26:47.308Z"
+      "sha256": "608bfddc07487fc0649606c88b0748b1ca868863eb5bcd425e858d5de82c62f7",
+      "md5": "b1658a66b549a264b5c90c93ca63a237",
+      "bytes": 250940,
+      "mtimeMs": 1797808285555,
+      "uploadedAt": "2026-12-20T23:14:13.691Z"
     },
     "audio/source_tours/ed4md_l06_src_b.mp3": {
       "sha256": "c9614e0136029315b6b1f7b45b2c5e493ffe574986d8f464666265e0ca0f6a2b",
@@ -261636,11 +261636,11 @@
       "uploadedAt": "2026-12-19T18:26:47.494Z"
     },
     "audio/source_tours/ed4md_l12_src_c.mp3": {
-      "sha256": "fc529e41ec4f1a6c4505a03f299706273ba0a2085e051dabbf357f298146d76c",
-      "md5": "dd046099ab5ef0e1f319f04043c4dd9e",
-      "bytes": 297596,
-      "mtimeMs": 1797704427497,
-      "uploadedAt": "2026-12-19T18:26:47.540Z"
+      "sha256": "0c1332bae112021bc3a3025f35ec54fa31093005063bc848e6d46bd2e0c09dd3",
+      "md5": "c1429a227d39678c2ee8ff724942a097",
+      "bytes": 294140,
+      "mtimeMs": 1797808286291,
+      "uploadedAt": "2026-12-20T23:14:13.768Z"
     },
     "audio/source_tours/igcse_edexcel_medicine_unit_cover_score.mp3": {
       "sha256": "88293a3739db779caef2f90002a0863e5ad2326ca15ef915fd2d4065a1c0b367",
@@ -261678,11 +261678,11 @@
       "uploadedAt": "2026-12-19T18:26:47.588Z"
     },
     "audio/source_tours/ed4md_l11_src_d.mp3": {
-      "sha256": "9ef29aafb6df28dbe2dca714d5e44776f2f2c93b06c8d98403947186fb9f6a7e",
-      "md5": "2075cfbfd767195b0b943dfdb724fba7",
-      "bytes": 397820,
-      "mtimeMs": 1797704424555,
-      "uploadedAt": "2026-12-19T18:26:47.593Z"
+      "sha256": "f917d4be4f5c5db83381bc531e9b13725dca80356e46857538bd926c4f3b3637",
+      "md5": "aaccc2c25accac8a76ac257ff5e2579f",
+      "bytes": 391340,
+      "mtimeMs": 1797808287770,
+      "uploadedAt": "2026-12-20T23:14:13.723Z"
     },
     "audio/source_tours/igcse_edexcel_medicine_unit_cover_voice.mp3": {
       "sha256": "b2f4871b1db7af1cfd7927dfcaa488621aae9612dbe69d762f7959cfd42c6d1e",
@@ -262504,11 +262504,11 @@
       "uploadedAt": "2026-12-19T18:32:25.912Z"
     },
     "audio/source_tours/ed4ww_l01_plate_1.mp3": {
-      "sha256": "2ac0e63990d99dd9074e6a1ef8a135ba657de4fa2dc3432ed95f7f63d0807423",
-      "md5": "0070a7ec9d16d8e2f235329326f45568",
-      "bytes": 112844,
-      "mtimeMs": 1797704993083,
-      "uploadedAt": "2026-12-19T18:32:25.916Z"
+      "sha256": "2a4a9322be2a87b86f66172f5b9735a0d7470cf45d840432af6b8a0e967cf01f",
+      "md5": "66668c4fa428eae579e82adc32b99e04",
+      "bytes": 137036,
+      "mtimeMs": 1797808428831,
+      "uploadedAt": "2026-12-20T23:14:13.942Z"
     },
     "audio/source_tours/ed4ww_l01_src_a.mp3": {
       "sha256": "da24661356eb0729493f48af3512c57853565285cb134834fd5861a329a4dcf6",
@@ -262567,18 +262567,18 @@
       "uploadedAt": "2026-12-19T18:32:26.042Z"
     },
     "audio/source_tours/ed4ww_l05_banner.mp3": {
-      "sha256": "cd32c451ea761c797b2a5938ab27523580a97c8e5384e62d7cacab66704ff2bc",
-      "md5": "30cf5f199d10757595038f574294374a",
-      "bytes": 208748,
-      "mtimeMs": 1797704982898,
-      "uploadedAt": "2026-12-19T18:32:26.049Z"
+      "sha256": "b091b45be4a14016cdd8830efafeb3e6e20af1917dedb70faf5b87b4b7478bac",
+      "md5": "808d2cea3b03743556d542fa9eeeb156",
+      "bytes": 199964,
+      "mtimeMs": 1797808424294,
+      "uploadedAt": "2026-12-20T23:14:14.051Z"
     },
     "audio/source_tours/ed4ww_l06_banner.mp3": {
-      "sha256": "352baa162192c839fe02d73eedc14cc08a0a7dedd39edd61ce975fdaf6b4a446",
-      "md5": "8e8bbf74ff832cb508bb21764e2cca10",
-      "bytes": 194492,
-      "mtimeMs": 1797704983348,
-      "uploadedAt": "2026-12-19T18:32:26.072Z"
+      "sha256": "02809b40df074b61abb6860ca38c2a33cc8f2ee1e3351f1f4711b38e0ddc2f64",
+      "md5": "a7a6a1798be42d98ae45498c2266a301",
+      "bytes": 206732,
+      "mtimeMs": 1797808424621,
+      "uploadedAt": "2026-12-20T23:14:13.955Z"
     },
     "audio/source_tours/ed4ww_l07_src_b.mp3": {
       "sha256": "39701b81ff4664b660ae03b5ee28c4357466969a27256efc87c01f7710721ade",
@@ -262595,11 +262595,11 @@
       "uploadedAt": "2026-12-19T18:32:26.089Z"
     },
     "audio/source_tours/ed4ww_l05_src_a.mp3": {
-      "sha256": "de36fa69255a726c7bd852e1ab9b1dbf5a134a19cc8df3ad4b4c810ba8196346",
-      "md5": "886ddd71883a6f714fcd69c3de49197d",
-      "bytes": 270092,
-      "mtimeMs": 1797704988909,
-      "uploadedAt": "2026-12-19T18:32:26.091Z"
+      "sha256": "59673cb8e5606f4ac61b939016f630dfb96b1248b5bcce1431e26692b3582ce6",
+      "md5": "b08d62db00eac95d120b4f02c5a668c9",
+      "bytes": 180668,
+      "mtimeMs": 1797808423544,
+      "uploadedAt": "2026-12-20T23:14:13.989Z"
     },
     "audio/source_tours/ed4ww_l07_src_d.mp3": {
       "sha256": "529e9734877e80344927d42cdc047cf521529f4ae5fd3388a8c143a0e9444fd1",
@@ -262609,39 +262609,39 @@
       "uploadedAt": "2026-12-19T18:32:26.095Z"
     },
     "audio/source_tours/ed4ww_l02_banner.mp3": {
-      "sha256": "a18fc3ec9dcb3151e57afba080d4ed29094f4a22fa0b7d8d737c639402b37310",
-      "md5": "6cc9af64b530a9b0e7b613424f4680dd",
-      "bytes": 193772,
-      "mtimeMs": 1797704976120,
-      "uploadedAt": "2026-12-19T18:32:26.100Z"
+      "sha256": "c97670e28a3c26bca84426e48ff0c72096658a18229d4c64dac5dccfc423e54d",
+      "md5": "8694082da949a9dbaed5843c46217bbc",
+      "bytes": 221564,
+      "mtimeMs": 1797808424942,
+      "uploadedAt": "2026-12-20T23:14:13.933Z"
     },
     "audio/source_tours/ed4ww_l07_banner.mp3": {
-      "sha256": "282b5dd31ebf48a05b8de8c95e1b0c7f3944579eaa799c7e93842894b7b62197",
-      "md5": "34e8c7ce62d46faa7b0039d8eccbd87b",
-      "bytes": 219116,
-      "mtimeMs": 1797704988454,
-      "uploadedAt": "2026-12-19T18:32:26.108Z"
+      "sha256": "99a70c67d05bc031ec1bfe003cbe913def953b1c89a2d5788b393536f2a33e21",
+      "md5": "bf43744b07898058578d02c1d51db8fc",
+      "bytes": 196940,
+      "mtimeMs": 1797808423186,
+      "uploadedAt": "2026-12-20T23:14:13.948Z"
     },
     "audio/source_tours/ed4ww_l08_banner.mp3": {
-      "sha256": "69b13a4a80badcdc54a8bf28be07d34467542008748fedbee48aa4ced94ab23e",
-      "md5": "13a7bc43bacc1b3c74626b66a4554182",
-      "bytes": 224588,
-      "mtimeMs": 1797704989461,
-      "uploadedAt": "2026-12-19T18:32:26.136Z"
+      "sha256": "75d060e7938f92385ee4cc2bd614e28465510b808e69f2caa74b046bc0f02837",
+      "md5": "d66711387deaeb9e9db9502f196bc4ec",
+      "bytes": 190460,
+      "mtimeMs": 1797808423865,
+      "uploadedAt": "2026-12-20T23:14:13.955Z"
     },
     "audio/source_tours/ed4ww_l09_banner.mp3": {
-      "sha256": "fa882ce535d1e490e27684039891b591b9bb3570754438047516e1d3ec8441ec",
-      "md5": "29ed3c6dc9cc08a563194d0ff4d785dc",
-      "bytes": 246044,
-      "mtimeMs": 1797704993840,
-      "uploadedAt": "2026-12-19T18:32:26.147Z"
+      "sha256": "c5ecc037c1e36540718fb6111d2c6c183034879bfdb4feb1e1f18c10978f3be4",
+      "md5": "8c4c5d05707477a5b6d0fbfe0761209a",
+      "bytes": 186860,
+      "mtimeMs": 1797808428136,
+      "uploadedAt": "2026-12-20T23:14:13.936Z"
     },
     "audio/source_tours/ed4ww_l10_banner.mp3": {
-      "sha256": "25aa41ff48e95a185cfce3d525e493115bb78538e470933df5be62003a46a622",
-      "md5": "a16756d856ae7562c7979d1428b56f0a",
-      "bytes": 221996,
-      "mtimeMs": 1797704989879,
-      "uploadedAt": "2026-12-19T18:32:26.159Z"
+      "sha256": "024822dce67f055b814342b83a816b18cf65eebb85a09f00e1fd46d6dc16f4cb",
+      "md5": "d3ccd14b8ecb11847e972f5bdc494e40",
+      "bytes": 198812,
+      "mtimeMs": 1797808429166,
+      "uploadedAt": "2026-12-20T23:14:13.991Z"
     },
     "audio/source_tours/ed4ww_l02_src_b.mp3": {
       "sha256": "8622ce82b7ec41ca0ddf95f96c7a060732c497d303c730c7540f78af3dbfa252",
@@ -262658,18 +262658,18 @@
       "uploadedAt": "2026-12-19T18:32:26.172Z"
     },
     "audio/source_tours/ed4ww_l11_banner.mp3": {
-      "sha256": "bcc5a1ec9e7c8a8bd614e407a106ba3e83a5911abe689a98d2ebb3680ec171c8",
-      "md5": "c369b1ebaa3b8d1f5968506ba747a270",
-      "bytes": 209036,
-      "mtimeMs": 1797704994252,
-      "uploadedAt": "2026-12-19T18:32:26.177Z"
+      "sha256": "08c7079faf0b3a55517dae455a959346548329abad3894e76e49895700b6a757",
+      "md5": "10e45708c9960340c736f6c9eb6f7754",
+      "bytes": 199100,
+      "mtimeMs": 1797808428518,
+      "uploadedAt": "2026-12-20T23:14:14.006Z"
     },
     "audio/source_tours/ed4ww_l12_banner.mp3": {
-      "sha256": "d62a929cd40443708c7a973873bafde2608802abf2775d6f74dd039a03e1f254",
-      "md5": "f56fb94a21b8fc0de6ae2e511135c4c1",
-      "bytes": 212204,
-      "mtimeMs": 1797704994749,
-      "uploadedAt": "2026-12-19T18:32:26.214Z"
+      "sha256": "3e43a67836fa87439bfb640381de2a8de4f2375a060eb4eb14482106510753f2",
+      "md5": "fc08aab08181e004551e7e1399eb2fb9",
+      "bytes": 203708,
+      "mtimeMs": 1797808429947,
+      "uploadedAt": "2026-12-20T23:14:14.060Z"
     },
     "audio/source_tours/ed4ww_l12_src_a.mp3": {
       "sha256": "96442df50e2be20a7fa00107551e2a27324ee1052b11aa02941115cad272c151",
@@ -267507,6 +267507,27 @@
       "bytes": 79628,
       "mtimeMs": 1797806135803,
       "uploadedAt": "2026-12-20T22:38:23.537Z"
+    },
+    "audio/source_tours/ed4us_l12_plate_1.mp3": {
+      "sha256": "d879a2c8528ffe863723b9fc6ad9ce64b7e2a688263381c5ab5dc4460c736861",
+      "md5": "85d72d957332b88b0d586dfd26e478c8",
+      "bytes": 206876,
+      "mtimeMs": 1797808377548,
+      "uploadedAt": "2026-12-20T23:14:13.901Z"
+    },
+    "audio/source_tours/ed4ww_l09_plate_1.mp3": {
+      "sha256": "d9ac117f77b983da39d810dcbb30d4f7faaf5e1eea179bfe18c865b7551a427c",
+      "md5": "03be5bb90b0d084cf54f36a9a2202711",
+      "bytes": 186572,
+      "mtimeMs": 1797808429483,
+      "uploadedAt": "2026-12-20T23:14:13.955Z"
+    },
+    "audio/source_tours/ed4ww_l11_plate_1.mp3": {
+      "sha256": "2b6ab0a2f6276e8ee76cee401088c3d638580b9da21262cbc79d2e4cbb52a03a",
+      "md5": "5ace9a1e237efc229d65d62c6909bcd6",
+      "bytes": 209324,
+      "mtimeMs": 1797808433926,
+      "uploadedAt": "2026-12-20T23:14:14.027Z"
     }
   }
 }

@@ -668,7 +668,7 @@
     "ed4md_l03_src_b": {
       "mode": "source_zoom",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:37)",
+      "ctaLabel": "Guided Source Tour (0:36)",
       "watchQuestion": "How reliably does Source B capture medical change during John Snow and the 1848 Public Health Act?",
       "matchSourceIds": [
         "igcse_edexcel_medicine_l3_src_b"
@@ -677,8 +677,9 @@
       "eyebrow": "SOURCE B • KT 1.3",
       "image": "/images/aqa_health_people/l11_s1_cholera_handbill_1832.jpg",
       "audio": "/audio/source_tours/ed4md_l03_src_b.mp3",
+      "audioHash": "4af987ba063f5946",
       "credit": "1831 Contemporary Epidemiological Map Tracing the Advance of Asiatic Cholera Across Europe (1831date QS:P571,+1831-00-00T00:00:00Z/9) • Wikimedia Commons / Wellcome Collection",
-      "durationSec": 36.9,
+      "durationSec": 36.1,
       "beats": [
         {
           "id": "b1",
@@ -692,7 +693,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 8.5,
+          "startSec": 8.3,
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
@@ -701,11 +702,11 @@
         {
           "id": "b3",
           "label": "3. What Historians Infer",
-          "startSec": 16.9,
+          "startSec": 16.6,
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source B shows European observers watching helplessly in 1831 as cholera marched relentlessly along shipping and trade routes from India across Russia towards Britain, explaining the nationwide panic when an unknown fast-killing disease arrived."
+          "subtitle": "This 1831 Paris map shows European observers watching helplessly as cholera marched relentlessly along shipping and trade routes from India across Russia towards Britain, explaining the nationwide panic when an unknown fast-killing disease arrived."
         }
       ]
     },
@@ -1017,7 +1018,7 @@
     "ed4md_l06_src_a": {
       "mode": "source_zoom",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:40)",
+      "ctaLabel": "Guided Source Tour (0:42)",
       "watchQuestion": "How reliably does Source A capture medical change during vaccines, Paul Ehrlich, and magic bullets?",
       "matchSourceIds": [
         "igcse_edexcel_medicine_l6_src_a"
@@ -1026,8 +1027,9 @@
       "eyebrow": "SOURCE A • KT 3.1",
       "image": "/images/aqa_health_people/l10_s2_cholera_bacilli_plate.jpg",
       "audio": "/audio/source_tours/ed4md_l06_src_a.mp3",
+      "audioHash": "dca2daac429165f1",
       "credit": "Ileum cum Contentis — Bacilli Kochii cum Epitheliis ex Contentis (Cholera Asiatica) (1897) • Wellcome Collection / Wikimedia Commons",
-      "durationSec": 40.3,
+      "durationSec": 41.7,
       "beats": [
         {
           "id": "b1",
@@ -1041,7 +1043,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 8.3,
+          "startSec": 8.4,
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
@@ -1050,11 +1052,11 @@
         {
           "id": "b3",
           "label": "3. What Historians Infer",
-          "startSec": 22.5,
+          "startSec": 22.9,
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A depended on vastly improved high-magnification Victorian microscopes and Robert Koch’s chemical dye-staining technique, which made tiny transparent comma-shaped cholera bacteria clearly visible and reproducible in printed textbooks."
+          "subtitle": "This scientific plate depended on vastly improved high-magnification Victorian microscopes and Robert Koch’s chemical dye-staining technique, which made tiny transparent comma-shaped cholera bacteria clearly visible and reproducible in printed textbooks."
         }
       ]
     },
@@ -1672,7 +1674,7 @@
     "ed4md_l11_src_d": {
       "mode": "source_zoom",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (1:06)",
+      "ctaLabel": "Guided Source Tour (1:05)",
       "watchQuestion": "How reliably does Source D capture medical change during penicillin and WWII mass production?",
       "matchSourceIds": [
         "igcse_edexcel_medicine_l11_src_d"
@@ -1681,8 +1683,9 @@
       "eyebrow": "SOURCE D • KT 5.1",
       "image": "/images/edexcel_medicine/kt4/med_kt4_4_s3_penicillin_saves_soldiers_poster.jpg",
       "audio": "/audio/source_tours/ed4md_l11_src_d.mp3",
+      "audioHash": "e61a847e100d716d",
       "credit": "World War II Industrial Production Poster: \"Penicillin — The New Life-Saving Drug Saves Soldiers’ Lives!\" (c. 1943–1944) • Science History Institute / National Library of Medicine (NLM ID 101454641) / Wikimedia Commons",
-      "durationSec": 66.2,
+      "durationSec": 65.1,
       "beats": [
         {
           "id": "b1",
@@ -1691,12 +1694,12 @@
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "subtitle": "National Library of Medicine, Bethesda, NLM ID 101454641 (Public Domain)."
+          "subtitle": "Study this bold 1944 American wartime factory poster urging workers to speed up production because penicillin saves soldiers’ lives."
         },
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 5.9,
+          "startSec": 10.2,
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
@@ -1705,7 +1708,7 @@
         {
           "id": "b3",
           "label": "3. What Historians Infer",
-          "startSec": 36,
+          "startSec": 37.6,
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
@@ -1768,8 +1771,9 @@
       "eyebrow": "SOURCE C • KT 5.2",
       "image": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
       "audio": "/audio/source_tours/ed4md_l12_src_c.mp3",
+      "audioHash": "f5a60d3c1eaaf6d0",
       "credit": "Official Ministry of Health Household Leaflet ('The New National Health Service') (Spring 1948) • The National Archives, Kew, London",
-      "durationSec": 49.5,
+      "durationSec": 48.9,
       "beats": [
         {
           "id": "b1",
@@ -1783,7 +1787,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 13.7,
+          "startSec": 13.3,
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
@@ -1792,11 +1796,11 @@
         {
           "id": "b3",
           "label": "3. What Historians Infer",
-          "startSec": 26.9,
+          "startSec": 26.1,
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source C explicitly promises \"everyone—rich or poor, man, woman or child\" free medical, dental, and nursing care funded through general taxation rather than \"charity\" or insurance stamps, directly ending the 1911 National Insurance system that had excluded uninsured wives, children, and the elderly."
+          "subtitle": "This 1948 government leaflet explicitly promises \"everyone—rich or poor, man, woman or child\" free medical, dental, and nursing care funded through general taxation rather than \"charity\" or insurance stamps, directly ending the 1911 National Insurance system that had excluded uninsured wives, children, and the elderly."
         }
       ]
     },

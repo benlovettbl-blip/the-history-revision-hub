@@ -17,27 +17,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Open-Air Curb",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 1.1. ."
+          "text": "Listen to the noise rising from this crowded 1920 Wall Street scene, where curb brokers traded shares in the open street beneath Manhattan’s rising stone towers."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Roaring Confidence",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the American economy boom so rapidly during the 1920s?"
+          "text": "America emerged from the First World War rich in raw materials, flush with Allied loan repayments, and free from bombed cities or ruined factories."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Beneath the Boom",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "While Republican presidents slashed taxes and stepped back from regulating business, ordinary shoppers discovered easy credit. What powered this extraordinary decade of rapid economic growth?"
         }
       ]
     },
@@ -97,27 +97,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Mass Advertising",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 1.2. Illustrated magazine advertisement promoting mass-market consumer technology, 1920 (Public Domain)."
+          "text": "Study this bold 1920 magazine advertisement designed to place cutting-edge technology straight inside ordinary American homes and driveways."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Selling the Future",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. How did Henry Ford’s moving assembly line transform American industry and society?"
+          "text": "Henry Ford’s moving assembly line slashed Model T prices and cut build times to ninety-three minutes, turning luxury goods into everyday essentials."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Changing Daily Life",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Advertising and hire-purchase credit convinced millions to buy today and pay tomorrow—reshaping shopping, travel, and family debt across America."
         }
       ],
       "watchQuestion": "How did repeating one tiny job affect workers’ pride compared with traditional craftwork?"
@@ -138,27 +138,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. The First Talkie",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 2.1. ."
+          "text": "Step beneath the blazing colours of this 1927 lobby card for The Jazz Singer—the sensation that finally brought synchronised speech and music into American cinemas."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Mass Entertainment",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. How far did popular culture and women’s lives change in the 1920s?"
+          "text": "Cheap cars, national radio networks, jazz clubs, and Hollywood films knitted young Americans into one shared, fast-moving popular culture."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Shifting Norms",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Shorter skirts, new office jobs, and bold flapper fashions challenged older small-town values. How far did the roaring twenties genuinely liberate women?"
         }
       ]
     },
@@ -178,27 +178,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Dancing at the Capitol",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 2.1. Archival photograph of two young women performing the Charleston dance near the US Capitol, 1920s (Public Domain)."
+          "text": "Catch the cheeky energy of two young women kicking through the Charleston right outside the classical dome of the United States Capitol."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Youth & Rebellion",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. How far did popular culture and women’s lives change in the 1920s?"
+          "text": "Shorter hemlines, bobbed hair, and lively urban dances stunned traditionalists who feared modern nightlife was eroding family morality."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Limits of Change",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Yet dramatic city fashions never reached every household. Ask how deeply changing attitudes stretched beyond young, white, urban women."
         }
       ],
       "watchQuestion": "Why did traditional rural parents view dances like the Charleston with suspicion?"
@@ -219,27 +219,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
+          "label": "1. Grand Marquee",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Archival exterior photograph of the Earle Theatre marquee, Washington D.C. (Public Domain)."
+          "text": "Look along the blazing bulbs of the Earle Theatre marquee in Washington—a cathedral of leisure built to pull crowds off busy city streets every evening."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
+          "label": "2. Silent to Sound",
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
-          "text": "By 1929, sound talkies quickly replaced silent films inside major theatres."
+          "text": "Over ninety million cinema tickets sold every week during the twenties, and by 1929 talkies swiftly swept silent films from major theatres."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
+          "label": "3. Cinema’s Power",
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "text": "Cheap tickets let working families escape daily worries inside grand palaces twice a week, spreading shared fashions, slang, and consumer dreams from coast to coast."
+          "text": "Hollywood turned stars like Clara Bow and Charlie Chaplin into global icons, shaping dress, slang, and consumer dreams across America."
         }
       ],
       "watchQuestion": "How did Hollywood movies help fuel mass advertising and consumer spending?"
@@ -260,27 +260,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Outside the Mill",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 1.3. ."
+          "text": "Look into the faces gathered outside this brick cotton mill—young and old workers whose long hours never delivered the glossy wealth promised on city billboards."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Forgotten Sectors",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Who missed out on the 1920s American boom—and why did poverty deepen?"
+          "text": "Even during the roaring twenties, overproduction crashed farm prices while coal miners, textile hands, and Black sharecroppers faced shrinking wages and deepening debt."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Uneven Prosperity",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Electric radios transformed wealthy suburbs, yet half of rural families still lacked running water. Who was really left behind by the American boom?"
         }
       ]
     },
@@ -300,27 +300,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Laundry by Hand",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 1.3. Archival photograph of an African American woman washing laundry by hand in a zinc tub by oil lamp (Public Domain, FSA/OWI)."
+          "text": "Notice the dim oil lamp glowing beside this zinc washtub as an African American woman scrubs laundry entirely by hand inside a cramped kitchen."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. No Electric Boom",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Who missed out on the 1920s American boom—and why did poverty deepen?"
+          "text": "While glossy advertisements sold electric washing machines to suburban households, millions of poor and rural families lacked even basic indoor wiring."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Unequal America",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Set this quiet domestic chore beside jazz-age city photographs to judge how unevenly prosperity reached different Americans."
         }
       ],
       "watchQuestion": "Compare Source C with Ford’s moving assembly line: why did prosperity spread so unevenly?"
@@ -381,27 +381,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Copper Boiler",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 2.2. Archival photograph of an illegal moonshine still confiscated by Internal Revenue officers, 1921 (Public Domain)."
+          "text": "Inspect the tangled copper coils of this confiscated moonshine still, seized by federal revenue agents in 1921 just after Prohibition began."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Underground Trade",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did Prohibition fail so badly—and how did it fuel organised crime?"
+          "text": "Banning alcohol never erased demand; instead it drove drinking into secret speakeasies and handed fortunes to bootleggers willing to bribe police."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Why the Ban Failed",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Too few poorly paid agents tried to police vast borders and millions of drinkers. Notice how quickly ordinary citizens grew comfortable breaking the law."
         }
       ],
       "watchQuestion": "Why did banning alcohol turn millions of law-abiding Americans into everyday lawbreakers?"
@@ -422,27 +422,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
+          "label": "1. Detective Bureau",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Chicago Detective Bureau photograph of gangster Al Capone, 1930 (Public Domain)."
+          "text": "Look straight into the sharp-eyed mugshot of Al Capone, photographed at the Chicago Detective Bureau in 1930 at the height of his notoriety."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
+          "label": "2. Syndicate Empire",
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
-          "text": "Capone was sent to prison in 1931 owing huge unpaid income taxes."
+          "text": "Bootlegging, illegal gambling, and ruthless protection rackets earned Capone’s outfit vast profits while intimidated witnesses kept murder cases out of court."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
+          "label": "3. Caught by Tax Law",
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "text": "Enormous bootlegging profits let Capone bribe police, mayors, and judges while intimidating witnesses, forcing federal agents to convict him for tax evasion instead of murder."
+          "text": "In the end, federal agents couldn’t jail him for gangland violence—they locked him away in 1931 for unpaid income tax."
         }
       ],
       "watchQuestion": "Why did ordinary newspaper readers sometimes treat Capone like a celebrity?"
@@ -503,27 +503,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Handcuffed Pair",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 2.3. Archival photograph of Italian immigrant workers Bartolomeo Vanzetti and Nicola Sacco handcuffed in Dedham, Massachusetts, 1923 (Public Domain)."
+          "text": "Pause on Bartolomeo Vanzetti and Nicola Sacco, two Italian immigrant workers chained together outside Dedham courthouse in Massachusetts in 1923."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Red Scare Panic",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did racism, fear, and intolerance surge across 1920s America?"
+          "text": "Convicted of robbery and murder amid fierce post-war antiradical panic, both men faced a judge who openly mocked their anarchist beliefs."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Divided Justice",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Despite worldwide protests and doubtful ballistics, both were executed in 1927—exposing how deeply fear of immigrants poisoned American justice."
         }
       ],
       "watchQuestion": "What does executing two men on weak proof tell us about civil rights during a panic?"
@@ -584,27 +584,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. March 1929",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 1.1. Herbert Hoover, Commerce Secretary through the 1920s and later President, championed business-led growth (Public Domain)."
+          "text": "Look closely at President Herbert Hoover, photographed after entering the White House in March 1929 on a promise to banish poverty forever."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Prosperity Promise",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the American economy boom so rapidly during the 1920s?"
+          "text": "Only seven months later, the Wall Street Crash wiped out billions in paper wealth and punctured a decade of unchecked share speculation."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Sudden Reversal",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Ask whether Hoover was unlucky to inherit deep structural flaws—or dangerously slow to act once banks and factories began falling."
         }
       ],
       "watchQuestion": "Was it fair for angry voters to blame Hoover personally for a crash caused across the whole 1920s?"
@@ -665,27 +665,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Packed Belongings",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 3.2. FSA archival photograph showing Oklahoma Dust Bowl refugees camping beside packed belongings in California, 1935 (Public Domain)."
+          "text": "Scan the worn tents and lashed-down luggage of this 1935 refugee camp in San Fernando, California, after families fled ruined Great Plains farms."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Black Blizzards",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. How severely did the Great Depression and Dust Bowl devastate ordinary Americans?"
+          "text": "Years of over-ploughing stripped protective prairie grass just as drought struck, sending choking black dust storms across Oklahoma and Texas."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Westward Exile",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Nearly two million homeless migrants took to Route 66 chasing low-paid fruit-picking work—only to meet hostility in overcrowded Californian camps."
         }
       ],
       "watchQuestion": "Why did photographs like Source D shift public support towards stronger government action?"
@@ -706,27 +706,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Campaign Trail",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 3.3. ."
+          "text": "Picture the roar greeting Franklin Roosevelt from the rear platform of his 1932 campaign train as crowds pressed around the Raleigh depot."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Anger at Hoover",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did President Hoover’s response fail to stop the Depression or save him in 1932?"
+          "text": "Millions blamed President Hoover after voluntary charity collapsed and troops drove protesting Bonus Army veterans out of Washington with tear gas."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Promise of Change",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Roosevelt promised bold action and a New Deal for the forgotten man—sweeping forty-two states in a decisive landslide."
         }
       ]
     },
@@ -746,27 +746,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Locked Doors",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 3.3. Archival photograph of crowds outside the American Union Bank during the bank-failure crisis (Public Domain)."
+          "text": "Watch the anxious crowd spilling across the pavement outside New York’s closed American Union Bank during the crushing bank-failure wave of 1930."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Panic in the Street",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did President Hoover’s response fail to stop the Depression or save him in 1932?"
+          "text": "With no federal deposit insurance guarding ordinary accounts, a single rumour triggered panicked queues that drained healthy and weak banks alike."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Erased Savings",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Over five thousand banks collapsed by 1933—wiping out family life savings overnight and terrifying customers into hoarding cash."
         }
       ],
       "watchQuestion": "Was Hoover’s RFC completely worthless, or simply mis-timed and poorly explained?"
@@ -827,27 +827,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Blue Eagle Badge",
           "scale": 1.45,
           "originX": 46,
           "originY": 42,
-          "text": "Look closely at this archival record from KT 4.1. Stamped National Recovery Administration emblem reading “NRA MEMBER / U."
+          "text": "Spot the stamped Blue Eagle emblem printed straight onto everyday cotton flour sacks with the stirring slogan: We Do Our Part."
         },
         {
           "id": "b2",
-          "label": "2. Notice the Detail",
+          "label": "2. Doing Our Part",
           "scale": 1.65,
           "originX": 56,
           "originY": 50,
-          "text": "Pause on what this moment tells us about the United States between 1919 and 1941. How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?"
+          "text": "Roosevelt’s National Recovery Administration urged firms to set fair minimum wages, shorten working hours, and curb cut-throat price wars."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
+          "label": "3. Limits of Persuasion",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+          "text": "Consumers boycotted shops without the eagle badge—yet big business pushed back hard before the Supreme Court struck the NRA down in 1935."
         }
       ],
       "watchQuestion": "Why did many firms drop Blue Eagle badges once enforcement weakened?"
@@ -938,7 +938,8 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Explore the Plate",
       "matchSourceIds": [
-        "igcse_edexcel_usa_l1_b1"
+        "igcse_edexcel_usa_l1_b1",
+        "igcse_edexcel_usa_lesson_1_plate_1"
       ],
       "title": "War Boost & Rich Raw Materials",
       "eyebrow": "KT 1.1 • 1914–1922",
@@ -948,19 +949,62 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Inside the Moment",
+          "label": "1. Financial Hub",
           "scale": 1.15,
           "originX": 50,
           "originY": 45,
-          "text": "Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain)."
+          "text": "Look up the shadowed canyon of Wall Street in 1921, anchored by the classical stone facade of the Bank of New York."
         },
         {
           "id": "b2",
-          "label": "2. Why It Mattered",
+          "label": "2. War Boost",
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "text": "America emerged from the First World War without bombed towns or wrecked factories."
+          "text": "Wartime Allied loans and booming exports transformed New York into the financial capital of the world, flooding banks with investment capital."
+        }
+      ]
+    },
+    {
+      "id": "ed4us_l12_plate_1",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Explore This Source",
+      "matchSourceIds": [
+        "igcse_edexcel_usa_lesson_12_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_e_social_security_poster.jpg"
+      ],
+      "title": "WPA Jobs, Wagner Act & Social Security",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.2",
+      "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+      "credit": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
+      "styleSuffix": "speaking with calm BBC documentary authority and vivid historical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Signing into Law",
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "text": "Look at the crowded White House table as President Roosevelt signs the 1935 Social Security Act beside Labour Secretary Frances Perkins—the first woman in a US Cabinet."
+        },
+        {
+          "id": "b2",
+          "label": "2. Federal Safety Net",
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "text": "For the first time in American history, the federal government created old-age pensions and unemployment insurance funded by payroll contributions."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fierce Opposition",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Business critics blasted the Second New Deal as reckless socialism, while many Black domestic and farm workers were initially shut out of coverage."
         }
       ]
     }

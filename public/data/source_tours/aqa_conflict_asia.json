@@ -505,8 +505,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l02_s1_pusan_perimeter_nakdong_1950.jpg",
       "audio": "/audio/source_tours/aqaca_l02_src_a.mp3",
+      "audioHash": "5426346b1cd297cc",
       "credit": "Official US Army Signal Corps photograph during defence of the Pusan Perimeter, August 1950.",
-      "durationSec": 36.6,
+      "durationSec": 38.3,
       "beats": [
         {
           "id": "b1",
@@ -520,7 +521,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 16,
+          "startSec": 16.7,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -529,14 +530,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 19.5,
+          "startSec": 20.4,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A shows UN troops stretched thin and crossing the wide Naktong River in small canvas boats without heavy bridges. With northern troops pressing from three sides, units had to rush constantly across sectors to hold Pusan."
+          "subtitle": "This photograph shows UN troops stretched thin and crossing the wide Naktong River in small canvas boats without heavy bridges. With northern troops pressing from three sides, units had to rush constantly across sectors to hold Pusan."
         }
-      ],
-      "audioHash": "a6b2954aa7cb"
+      ]
     },
     "aqaca_l03_banner": {
       "mode": "banner_intro",
@@ -685,8 +685,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • TREATY SIGNATURE PAGE",
       "image": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
       "audio": "/audio/source_tours/aqaca_l04_src_a.mp3",
+      "audioHash": "73dff2589c6da66d",
       "credit": "Authenticated Panmunjom truce text signed by Kim Il Sung, Peng Dehuai and Mark W. Clark, 27 July 1953.",
-      "durationSec": 46,
+      "durationSec": 45.9,
       "beats": [
         {
           "id": "b1",
@@ -700,7 +701,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 18.5,
+          "startSec": 18.2,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -709,14 +710,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 24.3,
+          "startSec": 23.9,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A shows the ceasefire was sealed directly by North Korea’s Kim Il Sung, China’s Peng Dehuai and UN chief Mark Clark, proving China’s key role. Noticeably missing is South Korea’s Syngman Rhee, who boycotted signing because Korea stayed split."
+          "subtitle": "The signature page shows the ceasefire was sealed directly by North Korea’s Kim Il Sung, China’s Peng Dehuai and UN chief Mark Clark, proving China’s key role. Noticeably missing is South Korea’s Syngman Rhee, who boycotted signing because Korea stayed split."
         }
-      ],
-      "audioHash": "bd846173059b"
+      ]
     },
     "aqaca_l05_banner": {
       "mode": "banner_intro",
@@ -775,8 +775,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l05_s1_ho_chi_minh_dien_bien_phu_1954.jpg",
       "audio": "/audio/source_tours/aqaca_l05_src_a.mp3",
+      "audioHash": "cabb1a9b43a14fd6",
       "credit": "Archival Vietnamese photograph captured on 7 May 1954 at Dien Bien Phu.",
-      "durationSec": 42.8,
+      "durationSec": 43.5,
       "beats": [
         {
           "id": "b1",
@@ -790,7 +791,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 17.3,
+          "startSec": 17.6,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -799,14 +800,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 24.8,
+          "startSec": 25.2,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A shows lightly armed Viet Minh fighters taking France’s main fort, proving a colonised Asian movement could defeat a Western power. That triumph boosted Ho Chi Minh across Vietnam and alarmed Washington into backing the South."
+          "subtitle": "This photograph shows lightly armed Viet Minh fighters taking France’s main fort, proving a colonised Asian movement could defeat a Western power. That triumph boosted Ho Chi Minh across Vietnam and alarmed Washington into backing the South."
         }
-      ],
-      "audioHash": "c44fcc7ccc4b"
+      ]
     },
     "aqaca_l06_banner": {
       "mode": "banner_intro",
@@ -955,8 +955,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l07_s1_b52_rolling_thunder.jpg",
       "audio": "/audio/source_tours/aqaca_l07_src_a.mp3",
+      "audioHash": "a6f6b68f79752949",
       "credit": "Official US Air Force photograph of B-52 bombing operations over Indochina.",
-      "durationSec": 42.9,
+      "durationSec": 42.4,
       "beats": [
         {
           "id": "b1",
@@ -970,7 +971,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.3,
+          "startSec": 15.1,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -979,14 +980,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 22.2,
+          "startSec": 21.9,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A shows giant high-altitude B-52 bombers built for industrial targets dropping dense rows of bombs blindly through clouds. Against dispersed guerrillas, Cu Chi tunnels and jungle bikes, heavy bombing ruined land at huge cost without halting supplies."
+          "subtitle": "This image shows giant high-altitude B-52 bombers built for industrial targets dropping dense rows of bombs blindly through clouds. Against dispersed guerrillas, Cu Chi tunnels and jungle bikes, heavy bombing ruined land at huge cost without halting supplies."
         }
-      ],
-      "audioHash": "ccafee549363"
+      ]
     },
     "aqaca_l08_banner": {
       "mode": "banner_intro",
@@ -1045,8 +1045,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • OFFICIAL ARMY PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l08_s3_my_lai_burning_1968.jpg",
       "audio": "/audio/source_tours/aqaca_l08_src_c.mp3",
+      "audioHash": "3cee649c722224d5",
       "credit": "Taken by US Army photographer Sgt Ronald Haeberle on 16 March 1968; entered as evidence in 1969.",
-      "durationSec": 48.2,
+      "durationSec": 48.8,
       "beats": [
         {
           "id": "b1",
@@ -1060,7 +1061,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 20.4,
+          "startSec": 20.7,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -1069,14 +1070,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 25.2,
+          "startSec": 25.5,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source C is rock-solid visual proof captured on the spot by an official US Army photographer with Charlie Company, showing soldiers torching homes rather than fighting crossfire. Its concealment until Haeberle gave his own colour shots to reporters in 1969 highlights both the atrocity and its cover-up."
+          "subtitle": "Haeberle’s photograph is rock-solid visual proof captured on the spot by an official US Army photographer with Charlie Company, showing soldiers torching homes rather than fighting crossfire. Its concealment until he gave his own colour shots to reporters in 1969 highlights both the atrocity and its cover-up."
         }
-      ],
-      "audioHash": "bd4b89160497"
+      ]
     },
     "aqaca_l09_banner": {
       "mode": "banner_intro",
@@ -1135,8 +1135,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l09_s2_nixon_beijing_1972.jpg",
       "audio": "/audio/source_tours/aqaca_l09_src_b.mp3",
+      "audioHash": "c7c0cfef0572efbc",
       "credit": "Official White House photo during Nixon’s visit to China, February 1972.",
-      "durationSec": 41.7,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
@@ -1150,7 +1151,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 16.8,
+          "startSec": 17.5,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -1159,14 +1160,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 23.7,
+          "startSec": 24.7,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source B shows Nixon using the China–USSR split by opening friendly ties directly with Hanoi’s vital supplier. Seeing Mao greet the US president alarmed Hanoi and pressed Beijing to urge North Vietnam towards truce talks."
+          "subtitle": "This historic handshake shows Nixon using the China–USSR split by opening friendly ties directly with Hanoi’s vital supplier. Seeing Mao greet the US president alarmed Hanoi and pressed Beijing to urge North Vietnam towards truce talks."
         }
-      ],
-      "audioHash": "c5658a8f6e2c"
+      ]
     },
     "aqaca_l10_banner": {
       "mode": "banner_intro",
@@ -1225,8 +1225,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l10_s1_draft_lottery_1969.jpg",
       "audio": "/audio/source_tours/aqaca_l10_src_a.mp3",
+      "audioHash": "3d47bfa11d68b614",
       "credit": "Library of Congress photo of officials drawing draft lottery capsules in Washington, 1 December 1969.",
-      "durationSec": 43.8,
+      "durationSec": 46.8,
       "beats": [
         {
           "id": "b1",
@@ -1240,7 +1241,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.6,
+          "startSec": 16.7,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -1249,14 +1250,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 25.2,
+          "startSec": 27,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A shows US officials turning army call-up into a public TV lottery based strictly on birthdates to prove fairness after anger over college exemptions. Still, working-class and Black critics kept attacking draft flaws until conscription ended in 1973."
+          "subtitle": "This broadcast shows US officials turning army call-up into a public TV lottery based strictly on birthdates to prove fairness after anger over college exemptions. Still, working-class and Black critics kept attacking draft flaws until conscription ended in 1973."
         }
-      ],
-      "audioHash": "5c1753e0332f"
+      ]
     },
     "aqaca_l11_banner": {
       "mode": "banner_intro",
@@ -1315,8 +1315,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • OFFICIAL CEREMONY PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l11_s1_paris_peace_accords_signing_1973.jpg",
       "audio": "/audio/source_tours/aqaca_l11_src_a.mp3",
+      "audioHash": "b65f72e32988083b",
       "credit": "NARA photo of US Secretary of State William Rogers signing the Paris Accords, 27 January 1973.",
-      "durationSec": 52.1,
+      "durationSec": 50.5,
       "beats": [
         {
           "id": "b1",
@@ -1330,7 +1331,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.6,
+          "startSec": 15.4,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -1339,14 +1340,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 29.7,
+          "startSec": 29.4,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A displays a formal Paris signing meant to project “Peace with Honour” and wrap up US combat. Yet Kissinger and Le Duc Tho settled core terms in secret leaving NVA divisions inside South Vietnam—meaning only a pause, not lasting safety for Saigon."
+          "subtitle": "This formal Paris signing was meant to project “Peace with Honour” and wrap up US combat. Yet Kissinger and Le Duc Tho settled core terms in secret leaving NVA divisions inside South Vietnam—meaning only a pause, not lasting safety for Saigon."
         }
-      ],
-      "audioHash": "d55c56ccc4b7"
+      ]
     },
     "aqaca_l12_banner": {
       "mode": "banner_intro",
@@ -1405,8 +1405,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • OPERATIONAL PHOTOGRAPH",
       "image": "/images/aqa_conflict_asia/l06_b3_f105_rolling_thunder_1965.jpg",
       "audio": "/audio/source_tours/aqaca_l12_src_a.mp3",
+      "audioHash": "94a0af332a11c932",
       "credit": "Official USAF photo of Operation Rolling Thunder strikes over North Vietnam, c. 1966.",
-      "durationSec": 54.4,
+      "durationSec": 47.7,
       "beats": [
         {
           "id": "b1",
@@ -1420,7 +1421,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.6,
+          "startSec": 13.6,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -1429,14 +1430,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 31.7,
+          "startSec": 27.7,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions."
+          "subtitle": "This photograph shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions."
         }
-      ],
-      "audioHash": "f55ac9f2b6e6"
+      ]
     },
     "aqaca_l01_cameo": {
       "mode": "portrait_audio",

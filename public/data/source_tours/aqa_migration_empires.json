@@ -673,8 +673,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • ILLUMINATED BATTLE CHRONICLE",
       "image": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
       "audio": "/audio/source_tours/aqame_l04_src_a.mp3",
+      "audioHash": "1ffe9867307394f7",
       "credit": "Chronicle of Enguerrand de Monstrelet / St Alban’s Chronicle tradition (Public Domain).",
-      "durationSec": 47.7,
+      "durationSec": 48.8,
       "beats": [
         {
           "id": "b1",
@@ -688,7 +689,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 15.2,
+          "startSec": 15.5,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -697,14 +698,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 27.4,
+          "startSec": 28,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A puts humble yeoman archers at the front of battle rather than noble knights alone, mirroring how longbowmen won Crécy and Agincourt. Because ordinary soldiers gained pride and pay, war helped unite commoners and lords behind one English cause."
+          "subtitle": "This miniature puts humble yeoman archers at the front of battle rather than noble knights alone, mirroring how longbowmen won Crécy and Agincourt. Because ordinary soldiers gained pride and pay, war helped unite commoners and lords behind one English cause."
         }
-      ],
-      "audioHash": "61e6c62ea979"
+      ]
     },
     "aqame_l05_banner": {
       "mode": "banner_intro",
@@ -1303,8 +1303,9 @@
       "eyebrow": "GUIDED SOURCE TOUR • COMMERCIAL PRINT ADVERTISEMENT",
       "image": "/images/aqa_migration_empires/l11_s1_pears_soap_advert_1899.jpg",
       "audio": "/audio/source_tours/aqame_l11_src_a.mp3",
+      "audioHash": "3ee8f3a63854b9ec",
       "credit": "McClure’s Magazine / Graphic Advert, 1899 (Public Domain).",
-      "durationSec": 57.3,
+      "durationSec": 56.5,
       "beats": [
         {
           "id": "b1",
@@ -1318,7 +1319,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 24.6,
+          "startSec": 24.2,
           "scale": 1.7,
           "originX": 64,
           "originY": 55,
@@ -1327,14 +1328,13 @@
         {
           "id": "b3",
           "label": "3. Provenance Verdict",
-          "startSec": 34.4,
+          "startSec": 33.9,
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source A is extraordinarily useful because it links household soap sales directly to racist Social Darwinist slogans about \"dark corners of the earth\". Printed in popular 1899 magazines, it shows companies eagerly sold empire as a noble mission, though it omits critics like Emily Hobhouse."
+          "subtitle": "This soap advertisement is extraordinarily useful because it links household sales directly to racist Social Darwinist slogans about \"dark corners of the earth\". Printed in popular 1899 magazines, it shows companies eagerly sold empire as a noble mission, though it omits critics like Emily Hobhouse."
         }
-      ],
-      "audioHash": "13f8e7a9a0f5"
+      ]
     },
     "aqame_l12_banner": {
       "mode": "banner_intro",

@@ -163,7 +163,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A shows UN troops stretched thin and crossing the wide Naktong River in small canvas boats without heavy bridges. With northern troops pressing from three sides, units had to rush constantly across sectors to hold Pusan."
+          "text": "This photograph shows UN troops stretched thin and crossing the wide Naktong River in small canvas boats without heavy bridges. With northern troops pressing from three sides, units had to rush constantly across sectors to hold Pusan."
         }
       ]
     },
@@ -327,7 +327,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A shows the ceasefire was sealed directly by North Korea’s Kim Il Sung, China’s Peng Dehuai and UN chief Mark Clark, proving China’s key role. Noticeably missing is South Korea’s Syngman Rhee, who boycotted signing because Korea stayed split."
+          "text": "The signature page shows the ceasefire was sealed directly by North Korea’s Kim Il Sung, China’s Peng Dehuai and UN chief Mark Clark, proving China’s key role. Noticeably missing is South Korea’s Syngman Rhee, who boycotted signing because Korea stayed split."
         }
       ]
     },
@@ -409,7 +409,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A shows lightly armed Viet Minh fighters taking France’s main fort, proving a colonised Asian movement could defeat a Western power. That triumph boosted Ho Chi Minh across Vietnam and alarmed Washington into backing the South."
+          "text": "This photograph shows lightly armed Viet Minh fighters taking France’s main fort, proving a colonised Asian movement could defeat a Western power. That triumph boosted Ho Chi Minh across Vietnam and alarmed Washington into backing the South."
         }
       ]
     },
@@ -573,7 +573,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A shows giant high-altitude B-52 bombers built for industrial targets dropping dense rows of bombs blindly through clouds. Against dispersed guerrillas, Cu Chi tunnels and jungle bikes, heavy bombing ruined land at huge cost without halting supplies."
+          "text": "This image shows giant high-altitude B-52 bombers built for industrial targets dropping dense rows of bombs blindly through clouds. Against dispersed guerrillas, Cu Chi tunnels and jungle bikes, heavy bombing ruined land at huge cost without halting supplies."
         }
       ]
     },
@@ -655,7 +655,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source C is rock-solid visual proof captured on the spot by an official US Army photographer with Charlie Company, showing soldiers torching homes rather than fighting crossfire. Its concealment until Haeberle gave his own colour shots to reporters in 1969 highlights both the atrocity and its cover-up."
+          "text": "Haeberle’s photograph is rock-solid visual proof captured on the spot by an official US Army photographer with Charlie Company, showing soldiers torching homes rather than fighting crossfire. Its concealment until he gave his own colour shots to reporters in 1969 highlights both the atrocity and its cover-up."
         }
       ]
     },
@@ -737,7 +737,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source B shows Nixon using the China–USSR split by opening friendly ties directly with Hanoi’s vital supplier. Seeing Mao greet the US president alarmed Hanoi and pressed Beijing to urge North Vietnam towards truce talks."
+          "text": "This historic handshake shows Nixon using the China–USSR split by opening friendly ties directly with Hanoi’s vital supplier. Seeing Mao greet the US president alarmed Hanoi and pressed Beijing to urge North Vietnam towards truce talks."
         }
       ]
     },
@@ -819,7 +819,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A shows US officials turning army call-up into a public TV lottery based strictly on birthdates to prove fairness after anger over college exemptions. Still, working-class and Black critics kept attacking draft flaws until conscription ended in 1973."
+          "text": "This broadcast shows US officials turning army call-up into a public TV lottery based strictly on birthdates to prove fairness after anger over college exemptions. Still, working-class and Black critics kept attacking draft flaws until conscription ended in 1973."
         }
       ]
     },
@@ -901,7 +901,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A displays a formal Paris signing meant to project “Peace with Honour” and wrap up US combat. Yet Kissinger and Le Duc Tho settled core terms in secret leaving NVA divisions inside South Vietnam—meaning only a pause, not lasting safety for Saigon."
+          "text": "This formal Paris signing was meant to project “Peace with Honour” and wrap up US combat. Yet Kissinger and Le Duc Tho settled core terms in secret leaving NVA divisions inside South Vietnam—meaning only a pause, not lasting safety for Saigon."
         }
       ]
     },
@@ -983,7 +983,7 @@
           "scale": 1.08,
           "originX": 50,
           "originY": 50,
-          "text": "Source A shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions."
+          "text": "This photograph shows supersonic US jets dropping rows of bombs over forested hills, displaying huge technical power. Yet against dispersed rural guerrillas, Soviet air defence missiles and hidden jungle trails, colossal bomb loads failed to break Hanoi’s resolve and drained billions."
         }
       ]
     },
@@ -1008,7 +1008,7 @@
         {
           "id": "b1",
           "label": "1. Steel-Rimmed Containment",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 35,
           "text": "Look past those rimless spectacles and pressed dark suit at a man who never expected to hold the presidency, yet locked America into Cold War containment."
@@ -1052,7 +1052,7 @@
         {
           "id": "b1",
           "label": "1. Gold Braid & Aviator Shades",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 36,
           "originY": 24,
           "text": "Notice the gold-braided peak cap, mirrored aviator sunglasses, and clamped corncob pipe—every prop staged to project fearless command."
@@ -1184,7 +1184,7 @@
         {
           "id": "b1",
           "label": "1. Quiet Eyes Behind the Myth",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 40,
           "text": "Look directly into those calm, weathered eyes. Born Nguyen Sinh Cung, he worked on steamers in London and studied in Paris before leading Vietnam’s struggle."
@@ -1280,7 +1280,7 @@
         {
           "id": "b2",
           "label": "2. Maps of Surrounded Fortresses",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 30,
           "text": "Look up behind him at the giant tactical wall map while a staff officer on the right traces supply routes across the briefing sheet."
@@ -1316,7 +1316,7 @@
         {
           "id": "b1",
           "label": "1. Olive Fatigues & Aviator Wings",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 75,
           "text": "Look closely at the dark embroidered pilot wings stitched above U.S. Army on his olive jungle shirt—and the quiet resolve in those eyes."
@@ -1360,7 +1360,7 @@
         {
           "id": "b1",
           "label": "1. Guarded Eyes Behind the Smile",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 37,
           "text": "Look into Richard Nixon’s tight, guarded expression in this 1969 White House portrait—promising Americans ‘Peace with Honour’ while concealing brutal wider war."
@@ -1404,7 +1404,7 @@
         {
           "id": "b1",
           "label": "1. Chin Up, Unflinching Gaze",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 44,
           "text": "Meet the world heavyweight champion gazing upward without flinching—soon stripped of both his boxing licence and crown at his athletic peak."
@@ -1500,7 +1500,7 @@
         {
           "id": "b2",
           "label": "2. The Microphone Cord & Young Faces",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 44,
           "originY": 56,
           "text": "Drop down to the young conscripts pressed around the olive bumper stamped 2G34. Westmoreland measured success by daily enemy body counts."

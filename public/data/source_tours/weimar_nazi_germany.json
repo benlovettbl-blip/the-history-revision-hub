@@ -2614,7 +2614,7 @@
     "wng_kt1_wb_src_c": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:42)",
+      "ctaLabel": "Guided Source Tour (0:41)",
       "watchQuestion": {
         "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
         "question": "Why is this famous 1923 banknote-pyramid photograph vivid proof of hyperinflation—yet only part of the economic story for Germans?",
@@ -2631,8 +2631,9 @@
       "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • BERLIN PRESS PHOTOGRAPH (1923)",
       "image": "/images/weimar_hyperinflation_children_cash_1923.jpg",
       "audio": "/audio/source_tours/wng_kt1_wb_src_c.mp3",
+      "audioHash": "9653b0817d990bf4",
       "credit": "Contemporary Berlin Courtyard Photograph (Autumn 1923) • Bundesarchiv (Public Domain)",
-      "durationSec": 41.7,
+      "durationSec": 41.4,
       "beats": [
         {
           "id": "b1",
@@ -2646,7 +2647,7 @@
         {
           "id": "b2",
           "label": "2. Posed for the Press",
-          "startSec": 11.9,
+          "startSec": 11.5,
           "scale": 1.95,
           "originX": 60,
           "originY": 28,
@@ -2655,14 +2656,13 @@
         {
           "id": "b3",
           "label": "3. Weighing Its Limits",
-          "startSec": 27,
+          "startSec": 26.1,
           "scale": 1.9,
           "originX": 25,
           "originY": 74,
-          "subtitle": "A playful courtyard scene hides both the Ruhr trigger and who actually won or lost—from ruined savers to debt-free industrialists. How useful is it alongside Source B?"
+          "subtitle": "A playful courtyard scene hides both the Ruhr trigger and who actually won or lost—from ruined savers to debt-free industrialists. How useful is it alongside a written eyewitness account?"
         }
-      ],
-      "audioHash": "33d0a495593f"
+      ]
     },
     "wng_kt2_wb_src_b_note": {
       "mode": "written_utility_note",
@@ -2680,6 +2680,7 @@
       "title": "Examiner's Provenance Note: Chancellor Brüning’s Article 48 Emergency Decree (Dec 1931)",
       "eyebrow": "PAPER 3 Q3(a) PROVENANCE NOTE • WRITTEN SOURCE B",
       "audio": "/audio/source_tours/wng_kt2_wb_src_b_note.mp3",
+      "audioHash": "78173ad84a3914a6",
       "credit": "Reichsgesetzblatt, Fourth Presidential Emergency Decree, Berlin (8 December 1931, Public Domain)",
       "durationSec": 28.8,
       "beats": [
@@ -2690,15 +2691,14 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Check Source B’s legal authority: an official Fourth Emergency Decree signed under Article 48 and printed in December 1931. Cutting civil salaries and unemployment relief proves democratic breakdown and why voters loathed the \"Hunger Chancellor.\" Yet a dry law only explains anger at Weimar. What own knowledge explains why desperate voters turned to the Nazis?"
+          "subtitle": "Check this decree’s legal authority: an official Fourth Emergency Decree signed under Article 48 and printed in December 1931. Cutting civil salaries and unemployment relief proves democratic breakdown and why voters loathed the \"Hunger Chancellor.\" Yet a dry law only explains anger at Weimar. What own knowledge explains why desperate voters turned to the Nazis?"
         }
-      ],
-      "audioHash": "e2c8cb1942e2"
+      ]
     },
     "wng_kt2_wb_src_c": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:44)",
+      "ctaLabel": "Guided Source Tour (0:43)",
       "watchQuestion": {
         "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
         "question": "What does this 1932 Berlin SA parade show about how the Nazis projected strength—and what limits one city photograph in explaining their national vote?",
@@ -2715,8 +2715,9 @@
       "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • BERLIN PRESS PHOTOGRAPH (1932)",
       "image": "/images/weimar_sa_parade_berlin_1932.jpg",
       "audio": "/audio/source_tours/wng_kt2_wb_src_c.mp3",
+      "audioHash": "5ee2c5ca2f9d612a",
       "credit": "German Election Campaign Photograph, Berlin-Spandau (1932) • Bundesarchiv (Public Domain)",
-      "durationSec": 44.1,
+      "durationSec": 43.1,
       "beats": [
         {
           "id": "b1",
@@ -2730,7 +2731,7 @@
         {
           "id": "b2",
           "label": "2. Police Escort Beside the Tram",
-          "startSec": 12.7,
+          "startSec": 12.1,
           "scale": 2,
           "originX": 80,
           "originY": 56,
@@ -2739,19 +2740,18 @@
         {
           "id": "b3",
           "label": "3. Weighing Its Limits",
-          "startSec": 28.1,
+          "startSec": 26.7,
           "scale": 1.9,
           "originX": 16,
           "originY": 52,
-          "subtitle": "Ordinary families watch from the pavement, yet faces alone never prove whether bystanders felt reassured or intimidated—nor why rural farmers backed Hitler. How useful is this alongside Source B?"
+          "subtitle": "Ordinary families watch from the pavement, yet faces alone never prove whether bystanders felt reassured or intimidated—nor why rural farmers backed Hitler. How useful is this alongside a written political decree?"
         }
-      ],
-      "audioHash": "13ce2daea8d7"
+      ]
     },
     "wng_kt3_wb_src_b": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:47)",
+      "ctaLabel": "Guided Source Tour (0:46)",
       "watchQuestion": {
         "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
         "question": "How does the physical design of the 1933 People’s Receiver prove Goebbels’ grip on information—and what can a radio set never prove about German minds?",
@@ -2768,8 +2768,9 @@
       "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • VOLKSEMPFÄNGER VE301 (1933)",
       "image": "/images/volksempfaenger_radio_1933.jpg",
       "audio": "/audio/source_tours/wng_kt3_wb_src_b.mp3",
+      "audioHash": "3ed9afe2537fa3bc",
       "credit": "Volksempfänger VE301 Archival Photograph (1933) • Deutsches Historisches Museum, Berlin",
-      "durationSec": 47.1,
+      "durationSec": 46,
       "beats": [
         {
           "id": "b1",
@@ -2783,7 +2784,7 @@
         {
           "id": "b2",
           "label": "2. Restricted Tuning Dial",
-          "startSec": 16.6,
+          "startSec": 16.1,
           "scale": 2.25,
           "originX": 54,
           "originY": 66,
@@ -2792,14 +2793,13 @@
         {
           "id": "b3",
           "label": "3. Weighing Its Limits",
-          "startSec": 30.2,
+          "startSec": 29.2,
           "scale": 2.15,
           "originX": 54,
           "originY": 76,
-          "subtitle": "Stamped VE 301 for 30 January 1933 beneath the Reich eagle, this state artefact proves propaganda reach—yet owning a radio never proves listeners believed every speech. How does it balance Source C?"
+          "subtitle": "Stamped VE 301 for 30 January 1933 beneath the Reich eagle, this state artefact proves propaganda reach—yet owning a radio never proves listeners believed every speech. How does it balance an eyewitness account?"
         }
-      ],
-      "audioHash": "be7ecd6531fc"
+      ]
     },
     "wng_kt3_wb_src_c_note": {
       "mode": "written_utility_note",
@@ -2835,7 +2835,7 @@
     "wng_kt4_wb_src_b": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:44)",
+      "ctaLabel": "Guided Source Tour (0:49)",
       "watchQuestion": {
         "eyebrow": "EXAM SOURCE CHECK • PAPER 3 Q3(a)",
         "question": "Why is this official Strength Through Joy emblem useful for seeing what the Nazi state promised workers—yet unreliable on real wages and living standards?",
@@ -2852,8 +2852,9 @@
       "eyebrow": "PAPER 3 Q3(a) SOURCE TOUR • KDF EMBLEM & REPORT (1937–38)",
       "image": "/images/kdf_emblem_symbol_1938.png",
       "audio": "/audio/source_tours/wng_kt4_wb_src_b.mp3",
+      "audioHash": "650595c5621ac293",
       "credit": "Official Emblem of Kraft durch Freude (KdF, c1937–38) • German Labour Front Propaganda Archive",
-      "durationSec": 43.6,
+      "durationSec": 48.6,
       "beats": [
         {
           "id": "b1",
@@ -2867,7 +2868,7 @@
         {
           "id": "b2",
           "label": "2. Red Sunburst Propaganda",
-          "startSec": 13.6,
+          "startSec": 15,
           "scale": 1.75,
           "originX": 25,
           "originY": 28,
@@ -2876,14 +2877,13 @@
         {
           "id": "b3",
           "label": "3. Weighing Its Limits",
-          "startSec": 28.7,
+          "startSec": 31.8,
           "scale": 2.35,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Bold slogans and emblems reveal Nazi promises clearly, while hiding frozen hourly wages, longer shifts, and unbuilt People’s Cars. How far can you trust it beside Source C?"
+          "subtitle": "Bold slogans and emblems reveal Nazi promises clearly, while hiding frozen hourly wages, longer shifts, and unbuilt People’s Cars. How far can you trust it beside a worker’s testimony?"
         }
-      ],
-      "audioHash": "31e5d9e9c4f4"
+      ]
     },
     "wng_kt4_wb_src_c_note": {
       "mode": "written_utility_note",

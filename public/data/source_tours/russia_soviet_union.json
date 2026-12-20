@@ -3084,6 +3084,10 @@
     "rsu_l15_src_c": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "watchQuestion": {
+        "watchCue": "Look closely at the bundled children standing on frozen snow beneath the rough log gable.",
+        "question": "Why must historians read official exile photographs cautiously when judging living conditions inside special settlements?"
+      },
       "matchSourceIds": [
         "russia_lesson_4_3_source_c"
       ],
@@ -3094,8 +3098,9 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.3 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
       "audio": "/audio/source_tours/rsu_l15_src_c.mp3",
+      "audioHash": "e045a5f9b538ecd6",
       "credit": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s) • http://s226.photobucket.com/user/CorporateLie/media/1692029E.jpeg.html (Public domain (Commercial Use Permitted))",
-      "durationSec": 41.8,
+      "durationSec": 43.8,
       "beats": [
         {
           "id": "b1",
@@ -3109,27 +3114,22 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 16.9,
+          "startSec": 17.3,
           "scale": 1.95,
           "originX": 62,
           "originY": 56,
-          "subtitle": "Compare Source B’s urban worker palace against Source C’s exile barracks—both existed simultaneously inside Stalin’s 1930s USSR."
+          "subtitle": "Compare the ornate urban worker palaces of the 1930s against these snowy exile barracks—both existed simultaneously inside Stalin’s USSR."
         },
         {
           "id": "b3",
           "label": "3. Source Utility Check",
-          "startSec": 27.2,
+          "startSec": 29,
           "scale": 1.12,
           "originX": 50,
           "originY": 50,
           "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
         }
-      ],
-      "watchQuestion": {
-        "watchCue": "Look closely at the bundled children standing on frozen snow beneath the rough log gable.",
-        "question": "Why must historians read official exile photographs cautiously when judging living conditions inside special settlements?"
-      },
-      "audioHash": "1218222d02a7"
+      ]
     },
     "rsu_l16_banner": {
       "mode": "banner_intro",

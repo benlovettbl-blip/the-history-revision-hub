@@ -1704,7 +1704,7 @@
     "ed4cw_l11_src_c": {
       "mode": "source_zoom",
       "voice": "British Female Historian",
-      "ctaLabel": "Guided Source Tour (0:34)",
+      "ctaLabel": "Guided Source Tour (0:35)",
       "watchQuestion": "How reliably does Source C reflect motives on both sides?",
       "matchSourceIds": [
         "igcse_edexcel_cold_war_l11_src_c"
@@ -1713,8 +1713,9 @@
       "eyebrow": "SOURCE C • KT 5.1",
       "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
       "audio": "/audio/source_tours/ed4cw_l11_src_c.mp3",
+      "audioHash": "387dcd6dd31b8627",
       "credit": "President Richard Nixon Conferring with National Security Adviser Henry Kissinger at Camp David (1972) (1972) • U.S. National Archives (NARA) / Public Domain",
-      "durationSec": 33.7,
+      "durationSec": 34.6,
       "beats": [
         {
           "id": "b1",
@@ -1728,7 +1729,7 @@
         {
           "id": "b2",
           "label": "2. Historical Context",
-          "startSec": 8.4,
+          "startSec": 8.3,
           "scale": 1.25,
           "originX": 50,
           "originY": 42,
@@ -1741,7 +1742,7 @@
           "scale": 1.05,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Source C reflects Nixon and Kissinger’s secret, centralised \"realist\" style—bypassing moral speeches to strike hard-headed balance-of-power bargains with both Mao in Beijing and Brezhnev in Moscow."
+          "subtitle": "This White House photograph reflects Nixon and Kissinger’s secret, centralised \"realist\" style—bypassing moral speeches to strike hard-headed balance-of-power bargains with both Mao in Beijing and Brezhnev in Moscow."
         }
       ]
     },
