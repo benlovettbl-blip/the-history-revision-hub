@@ -5469,8 +5469,9 @@ export function renderLesson(lesson) {
                     ? (() => {
                         const pSideTour = getSourceTourForAsset(sImgUrl, side.id || rawSource?.id);
                         return `
-                  <div class="perspective-card-thumb-wrap" style="position: relative;">
+                  <div class="perspective-card-thumb-wrap" style="position: relative; display: flex; flex-direction: column; align-items: center;">
                     <img src="${sImgUrl}" alt="${escAttrSafe(sAlt)}" loading="lazy" fetchpriority="low" decoding="async" class="archival-image perspective-card-thumb" data-action="${pSideTour ? 'open-source-tour' : 'open-modal'}" ${pSideTour ? `data-tour-id="${pSideTour.id}"` : ''} data-src="${sImgUrl}" />
+                    ${side.image_caption ? `<div class="perspective-card-thumb-cap" style="margin-top: 6px; font-size: 0.74rem; line-height: 1.35; color: #475569; text-align: center; font-style: italic;">${escHtmlSafe(side.image_caption)}</div>` : ''}
                     ${pSideTour ? `<div style="margin-top: 6px; text-align: center;"><button type="button" data-action="open-source-tour" data-tour-id="${pSideTour.id}" style="background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fef3c7; border: 1px solid #f59e0b; border-radius: 999px; padding: 5px 12px; font-size: 0.76rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;"><i class="fas fa-headphones"></i> Guided Audio Tour</button></div>` : ''}
                   </div>
                 `;

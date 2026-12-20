@@ -8304,7 +8304,7 @@
                 "hinge_question": "Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?"
               },
               "perspective_pair": {
-                "framing_note": "Both texts come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
+                "framing_note": "Both perspectives come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
                 "side_a": {
                   "actor_badge": "Palestine Liberation Organisation (PLO)",
                   "title": "Palestinian National Charter, Articles 1 and 17",
@@ -8312,13 +8312,14 @@
                   "text": "Article 1: \"Palestine is an Arab homeland bound by strong Arab national ties to the rest of the Arab countries and which together form the great Arab homeland.\" Article 17: \"The partitioning of Palestine, which took place in 1947, and the establishment of Israel are illegal and null and void, regardless of the loss of time, because they were contrary to the will of the Palestinian people and its natural right to its homeland …\"",
                   "text_type": "verbatim",
                   "provenance": "Palestinian National Charter (1964), English translation; adopted by the first Palestine National Council, East Jerusalem.",
-                  "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg"
+                  "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
+                  "image_caption": "PLO founding chairman Ahmad Shukeiri speaking at a rally, c. 1965."
                 },
                 "side_b": {
                   "actor_badge": "Government of Israel",
                   "title": "Prime Minister Levi Eshkol on the Jordan waters",
                   "date": "1964",
-                  "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the amounts proposed by the American Johnston Plan of 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
+                  "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the water-sharing limits proposed by the United States in 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
                   "text_type": "summary",
                   "provenance": "Summary of Israeli government statements to the Knesset and foreign governments, 1964.",
                   "image": "/units/cme_new/assets/card_eshkol.png"
@@ -8659,7 +8660,7 @@
             "hinge_question": "Was the PLO founded in 1964 mainly to give Palestinians their own voice, or to let Arab governments control Palestinian resistance?"
           },
           "perspective_pair": {
-            "framing_note": "Both texts come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
+            "framing_note": "Both perspectives come from 1964, the year the PLO was founded and Israel's water carrier opened; reading them together shows how each side interpreted the other's actions as a threat.",
             "side_a": {
               "actor_badge": "Palestine Liberation Organisation (PLO)",
               "title": "Palestinian National Charter, Articles 1 and 17",
@@ -8667,13 +8668,14 @@
               "text": "Article 1: \"Palestine is an Arab homeland bound by strong Arab national ties to the rest of the Arab countries and which together form the great Arab homeland.\" Article 17: \"The partitioning of Palestine, which took place in 1947, and the establishment of Israel are illegal and null and void, regardless of the loss of time, because they were contrary to the will of the Palestinian people and its natural right to its homeland …\"",
               "text_type": "verbatim",
               "provenance": "Palestinian National Charter (1964), English translation; adopted by the first Palestine National Council, East Jerusalem.",
-              "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg"
+              "image": "/images/upgraded/gcse-cw-cme/cme_l4_srca_ahmad_shukeiri_1965.jpg",
+              "image_caption": "PLO founding chairman Ahmad Shukeiri speaking at a rally, c. 1965."
             },
             "side_b": {
               "actor_badge": "Government of Israel",
               "title": "Prime Minister Levi Eshkol on the Jordan waters",
               "date": "1964",
-              "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the amounts proposed by the American Johnston Plan of 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
+              "text": "Eshkol told Israelis and foreign governments that the National Water Carrier took only Israel's fair share of Jordan water, within the water-sharing limits proposed by the United States in 1955. He warned that Arab plans to divert the river's headwaters were an attack on Israel's vital rights and that Israel would defend its water supply. Israeli leaders saw the new PLO and its charter as evidence that Arab states still rejected Israel's existence.",
               "text_type": "summary",
               "provenance": "Summary of Israeli government statements to the Knesset and foreign governments, 1964.",
               "image": "/units/cme_new/assets/card_eshkol.png"

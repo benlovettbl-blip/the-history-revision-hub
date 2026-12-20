@@ -707,12 +707,90 @@
     min-height: 44px !important;
   }
 
-  details.cme-source-drawer > summary > div:first-child,
-  details.archival-drawer > summary > div:first-child,
+  /* Compact 2-zone mobile header: Row 1 = badge (left) + speaker & chevron (right); Row 2+ = full-width title & pills */
+  details.cme-source-drawer > summary:has(> .hh-source-summary-left),
+  details.archival-drawer > summary:has(> .hh-source-summary-left) {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) auto !important;
+    align-items: center !important;
+    gap: 6px 8px !important;
+    padding: 9px 11px !important;
+  }
+
+  details.cme-source-drawer > summary > div.hh-source-summary-left,
+  details.archival-drawer > summary > div.hh-source-summary-left,
   .standard-narrative-container.is-unified-stage-card > details.cme-source-drawer > summary > div.hh-source-summary-left,
   .standard-narrative-container.is-unified-stage-card > details.archival-drawer > summary > div.hh-source-summary-left,
   .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary > div.hh-source-summary-left,
   .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary > div.hh-source-summary-left {
+    display: contents !important;
+  }
+
+  details.cme-source-drawer > summary:has(> .hh-source-summary-left) .archival-meta-tag,
+  details.archival-drawer > summary:has(> .hh-source-summary-left) .archival-meta-tag {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    justify-self: start !important;
+    margin-top: 0 !important;
+    max-width: 100% !important;
+    white-space: normal !important;
+  }
+
+  details.cme-source-drawer > summary:has(> .hh-source-summary-left) .hh-source-summary-body,
+  details.archival-drawer > summary:has(> .hh-source-summary-left) .hh-source-summary-body {
+    grid-column: 1 / -1 !important;
+    grid-row: 2 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 5px !important;
+  }
+
+  details.cme-source-drawer > summary:has(> .hh-source-summary-left) > div:last-child,
+  details.archival-drawer > summary:has(> .hh-source-summary-left) > div:last-child {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    justify-self: end !important;
+    width: auto !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: 6px !important;
+    padding-top: 0 !important;
+  }
+
+  details.cme-source-drawer > summary .drawer-toggle-indicator .drawer-state-expand,
+  details.cme-source-drawer > summary .drawer-toggle-indicator .drawer-state-collapse,
+  details.archival-drawer > summary .drawer-toggle-indicator .drawer-state-expand,
+  details.archival-drawer > summary .drawer-toggle-indicator .drawer-state-collapse {
+    display: none !important;
+  }
+
+  details.cme-source-drawer > summary .drawer-toggle-indicator,
+  details.archival-drawer > summary .drawer-toggle-indicator {
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+    padding: 0 !important;
+    border-radius: 999px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0 !important;
+  }
+
+  details.cme-source-drawer > summary .drawer-toggle-indicator .drawer-caret,
+  details.archival-drawer > summary .drawer-toggle-indicator .drawer-caret {
+    margin: 0 !important;
+    font-size: 0.72rem !important;
+    line-height: 1 !important;
+  }
+
+  details.cme-source-drawer > summary > div:first-child:not(.hh-source-summary-left),
+  details.archival-drawer > summary > div:first-child:not(.hh-source-summary-left) {
     flex: 1 1 100% !important;
     width: 100% !important;
     max-width: 100% !important;
@@ -721,18 +799,6 @@
     display: flex !important;
     flex-direction: column !important;
     flex-wrap: nowrap !important;
-    align-items: flex-start !important;
-    gap: 5px !important;
-  }
-
-  details.cme-source-drawer > summary .hh-source-summary-body,
-  details.archival-drawer > summary .hh-source-summary-body {
-    width: 100% !important;
-    max-width: 100% !important;
-    flex: 0 1 auto !important;
-    min-width: 0 !important;
-    display: flex !important;
-    flex-direction: column !important;
     align-items: flex-start !important;
     gap: 5px !important;
   }
