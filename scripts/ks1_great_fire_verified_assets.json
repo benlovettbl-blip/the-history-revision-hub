@@ -1,7 +1,7 @@
 {
   "unit_id": "ks1_great_fire_of_london",
   "fetched_at": "2026-12-19T08:33:26.690Z",
-  "count": 29,
+  "count": 30,
   "assets": [
     {
       "file": "anker_smith_1809_thames_escape.jpg",
@@ -566,6 +566,23 @@
       "source_title": "Overhanging timber-framed houses, The Shambles, York (upper-storey crop)",
       "verified_era": "Modern photograph cropped to historic timber-framed upper storeys",
       "verified_visual_notes": "Tight upper-storey crop of overhanging timber-framed houses leaning closely across The Shambles lane in York; zero modern shop signs or tourists."
+    },
+    {
+      "file": "bartmann_stoneware_jug_17c.jpg",
+      "asset_path": "/images/ks1_great_fire_of_london/museum/bartmann_stoneware_jug_17c.jpg",
+      "source_title": "Beardman (Bartmann) Salt-Glazed Stoneware Jug (17th Century)",
+      "wikimedia_title": "File:Beardman or Bellarmine jug MET SF08 56 1 img2.jpg",
+      "creator": "Frechen pottery workshop, Cologne (imported widely to 17th-century London)",
+      "repository": "The Metropolitan Museum of Art, New York (Acc. 08.56.1)",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Beardman_or_Bellarmine_jug_MET_SF08_56_1_img2.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "17th-century Frechen stoneware jug (1600s)",
+      "verified_visual_notes": "Round speckled brown salt-glazed stoneware jug photographed against neutral grey, showing a moulded bearded face with blue glaze accents below the neck and a stamped portrait medallion on the belly.",
+      "width": 1118,
+      "height": 1400,
+      "bytes": 207435,
+      "sha256": "627e69f0b7fff9195cf378ec23c1e170f2f29bdc8faf1f6c2f29552710c5bf41"
     }
   ]
 }

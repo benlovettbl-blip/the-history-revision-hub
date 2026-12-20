@@ -10316,6 +10316,1182 @@
           "text": "Yet even crisp prints need grandparents’ spoken stories or pencilled notes on the back to name smiling faces."
         }
       ]
+    },
+    {
+      "id": "ks1_toys_01",
+      "unitId": "ks1_toys_homes_seaside",
+      "title": "Wind-Up Tin Toy Car",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_story_grandad",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_toys_homes_seaside/assets/tin_toy_car.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Silver Rack & Tiny Keyhole",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 66,
+          "spotlight": {
+            "xPct": 62,
+            "yPct": 68,
+            "rxPct": 6,
+            "ryPct": 5
+          },
+          "text": "Spot that tiny round keyhole down on the blue side step! Where could the batteries hide?",
+          "spokenText": "Spot that tiny round keyhole down on the blue side step! <short pause> Where could the batteries hide?"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Cold Tin & Winding Spring",
+          "scale": 1.55,
+          "originX": 40,
+          "originY": 32,
+          "text": "There are none at all! Cold painted metal felt smooth and light, and winding a key spun the wheels with a cheerful whirr.",
+          "spokenText": "There are none at all! <short pause> Cold painted metal felt smooth and light, and winding a key spun the wheels with a cheerful whirr."
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Toy Floor Race",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Would you pack tiny luggage onto that shiny roof rack? Tell your partner where this little car is driving!",
+          "spokenText": "Would you pack tiny luggage onto that shiny roof rack? <short pause> Tell your partner where this little car is driving!"
+        }
+      ]
+    },
+    {
+      "id": "ks1_toys_02",
+      "unitId": "ks1_toys_homes_seaside",
+      "title": "Button-in-Ear Teddy Bear",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_yorkshire_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_toys_homes_seaside/assets/teddy_bear_1903.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Shiny Ear Button",
+          "scale": 2.2,
+          "originX": 70,
+          "originY": 18,
+          "spotlight": {
+            "xPct": 72,
+            "yPct": 19,
+            "rxPct": 7,
+            "ryPct": 5
+          },
+          "text": "Tucked right inside this brown bear’s ear gleams a tiny round metal button!",
+          "spokenText": "Tucked right inside this brown bear’s ear gleams a tiny round metal button!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Firm Old Fur",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 58,
+          "text": "This copy shows a bear from nineteen oh-three. Early teddies were packed tight with wood curls, so hugs felt firm and scratchy!",
+          "spokenText": "This copy shows a bear from nineteen oh-three. <short pause> Early teddies were packed tight with wood curls, so hugs felt firm and scratchy!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Favourite Toys",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why do you think children still cuddle teddy bears over a hundred years later?",
+          "spokenText": "Why do you think children still cuddle teddy bears over a hundred years later?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_toys_03",
+      "unitId": "ks1_toys_homes_seaside",
+      "title": "1950s Box Television Set",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_story_grandad",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_toys_homes_seaside/assets/tv_1950s.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Five Round Dials",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 32,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 33,
+            "rxPct": 15,
+            "ryPct": 5
+          },
+          "text": "Count five round knobs lined up below that curved little glass window!",
+          "spokenText": "Count five round knobs lined up below that curved little glass window!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Click, Clack, Wait",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 22,
+          "text": "In the nineteen fifties, pictures glowed only grey and white. You jumped off the footstool, turned a clicky dial, and waited for it to warm up!",
+          "spokenText": "In the nineteen fifties, pictures glowed only grey and white. <short pause> You jumped off the footstool, turned a clicky dial, and waited for it to warm up!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Family Living Room",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "What would feel strangest if your screen had no colour and no pause button?",
+          "spokenText": "What would feel strangest if your screen had no colour and no pause button?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_toys_04",
+      "unitId": "ks1_toys_homes_seaside",
+      "title": "British Black Rotary Telephone",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_yorkshire_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_toys_homes_seaside/museum/gpo_332_bakelite_telephone.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Shiny Finger Wheel",
+          "scale": 2.1,
+          "originX": 43,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 43,
+            "yPct": 47,
+            "rxPct": 13,
+            "ryPct": 12
+          },
+          "text": "Ten shiny finger holes circle this silver wheel, with the word Enterprise printed right in the middle!",
+          "spokenText": "Ten shiny finger holes circle this silver wheel, with the word Enterprise printed right in the middle!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Heavy Handset & Whirr",
+          "scale": 1.55,
+          "originX": 55,
+          "originY": 24,
+          "text": "Lifting that smooth black handset felt surprisingly heavy! You spun the dial round, let go, and heard tick-tick-tick as it clicked back.",
+          "spokenText": "Lifting that smooth black handset felt surprisingly heavy! <short pause> You spun the dial round, let go, and heard tick-tick-tick as it clicked back."
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Stuck to the Hallway",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "With that curly cord tied to the wall, who would you call first from the hallway?",
+          "spokenText": "With that curly cord tied to the wall, who would you call first from the hallway?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_gfol_01",
+      "unitId": "ks1_great_fire_of_london",
+      "title": "Stitched Leather Fire Bucket",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_london_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_great_fire_of_london/assets/leather_fire_bucket_historic.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Painted Name & Stitches",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 68,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 60,
+            "rxPct": 18,
+            "ryPct": 9
+          },
+          "text": "Bold pale letters spell Smith across the front, right above neat thick stitches circling the bottom.",
+          "spokenText": "Bold pale letters spell Smith across the front, right above neat thick stitches circling the bottom."
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Heavy Cowhide Splash",
+          "scale": 1.65,
+          "originX": 50,
+          "originY": 22,
+          "text": "This nineteen thirties painting shows an antique bucket like those swung in sixteen sixty-six. Filled with Thames water, stiff cowhide felt soaked and super heavy!",
+          "spokenText": "This nineteen thirties painting shows an antique bucket like those swung in sixteen sixty-six. <short pause> Filled with Thames water, stiff cowhide felt soaked and super heavy!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Passing Down the Line",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why did families paint their own name on a fire bucket? Tell your partner!",
+          "spokenText": "Why did families paint their own name on a fire bucket? <short pause> Tell your partner!"
+        }
+      ]
+    },
+    {
+      "id": "ks1_gfol_02",
+      "unitId": "ks1_great_fire_of_london",
+      "title": "Iron Fire Hooks & Chains",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_story_grandad",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Curved Hooks & Chains",
+          "scale": 1.9,
+          "originX": 36,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 35,
+            "yPct": 30,
+            "rxPct": 11,
+            "ryPct": 11
+          },
+          "text": "Two giant curved iron claws hang high over this old church doorway with long clanking chains.",
+          "spokenText": "Two giant curved iron claws hang high over this old church doorway with long clanking chains."
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Heaving Together",
+          "scale": 1.55,
+          "originX": 64,
+          "originY": 42,
+          "text": "In sixteen sixty-six, strong neighbours lashed heavy steel claws onto tall poles, gripped smoking roofs, and tugged hard together!",
+          "spokenText": "In sixteen sixty-six, strong neighbours lashed heavy steel claws onto tall poles, gripped smoking roofs, and tugged hard together!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Stopping the Flames",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why did leaving an empty space in the street help slow the blaze right down?",
+          "spokenText": "Why did leaving an empty space in the street help slow the blaze right down?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_gfol_03",
+      "unitId": "ks1_great_fire_of_london",
+      "title": "1670s Brass Hand-Pump Tub",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_london_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_great_fire_of_london/assets/keeling_17th_c_fire_engine.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Shiny Metal Nozzle",
+          "scale": 1.9,
+          "originX": 44,
+          "originY": 52,
+          "spotlight": {
+            "xPct": 44,
+            "yPct": 52,
+            "rxPct": 12,
+            "ryPct": 12
+          },
+          "text": "Right inside this wide oak barrel stands a tall grey metal pipe with two chunky iron ears!",
+          "spokenText": "Right inside this wide oak barrel stands a tall grey metal pipe with two chunky iron ears!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Shooting Cold Spray",
+          "scale": 1.6,
+          "originX": 30,
+          "originY": 22,
+          "text": "Craftsman John Keeling forged this Blackfriars engine in the sixteen seventies. People tipped splashes in and rocked long handles to shoot cold jets sky-high!",
+          "spokenText": "Craftsman John Keeling forged this Blackfriars engine in the sixteen seventies. <short pause> People tipped splashes in and rocked long handles to shoot cold jets sky-high!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Better Fire Safety",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Would shooting a steady jet beat throwing single splashes by hand? Tell your partner!",
+          "spokenText": "Would shooting a steady jet beat throwing single splashes by hand? <short pause> Tell your partner!"
+        }
+      ]
+    },
+    {
+      "id": "ks1_gfol_04",
+      "unitId": "ks1_great_fire_of_london",
+      "title": "Bearded-Face Clay Jug",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_story_grandad",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_great_fire_of_london/museum/bartmann_stoneware_jug_17c.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Grumpy Bearded Face",
+          "scale": 2.3,
+          "originX": 49,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 49,
+            "yPct": 37,
+            "rxPct": 9,
+            "ryPct": 9
+          },
+          "text": "Right under the narrow rim, two wide eyes and a grumpy moustache peek out of the brown clay!",
+          "spokenText": "Right under the narrow rim, two wide eyes and a grumpy moustache peek out of the brown clay!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Speckled Cool Stoneware",
+          "scale": 1.6,
+          "originX": 49,
+          "originY": 66,
+          "text": "Ships brought thousands of speckled jugs like this up the River Thames in the sixteen hundreds. Hard baked stoneware felt bumpy like orange peel and stayed cool to pour!",
+          "spokenText": "Ships brought thousands of speckled jugs like this up the River Thames in the sixteen hundreds. <short pause> Hard baked stoneware felt bumpy like orange peel and stayed cool to pour!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Clues Under London",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why do you think potters liked putting funny faces on everyday kitchen jugs?",
+          "spokenText": "Why do you think potters liked putting funny faces on everyday kitchen jugs?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_nurses_01",
+      "unitId": "ks1_nurses_who_changed_history",
+      "title": "1860 Glass & Tin Night Lantern",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_yorkshire_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_nurses_who_changed_history/museum/hand_lantern_1860_smithsonian.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Diamond Air Holes",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 26,
+          "spotlight": {
+            "xPct": 75,
+            "yPct": 26,
+            "rxPct": 12,
+            "ryPct": 7
+          },
+          "text": "Little diamond shapes are punched right round the dark metal cap and brass bottom of this eighteen sixty lantern!",
+          "spokenText": "Little diamond shapes are punched right round the dark metal cap and brass bottom of this eighteen sixty lantern!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Warm Glass & Cloth Strap",
+          "scale": 1.6,
+          "originX": 52,
+          "originY": 58,
+          "text": "Clear glass kept the gentle flame safe in draughty corridors, while the woven strap hooked over an arm so hands stayed free to help!",
+          "spokenText": "Clear glass kept the gentle flame safe in draughty corridors, while the woven strap hooked over an arm so hands stayed free to help!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Night Rounds",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "How might seeing a warm glowing lamp make a tired patient feel in the dark?",
+          "spokenText": "How might seeing a warm glowing lamp make a tired patient feel in the dark?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_nurses_02",
+      "unitId": "ks1_nurses_who_changed_history",
+      "title": "Victorian Leather Medicine Case",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_scottish_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_nurses_who_changed_history/assets/medicine_bottles_old.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Gold Words on Dark Green",
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 44,
+          "spotlight": {
+            "xPct": 48,
+            "yPct": 44,
+            "rxPct": 20,
+            "ryPct": 12
+          },
+          "text": "Sparkling gold curls frame neat Victorian letters stamped right across this round dark-green lid!",
+          "spokenText": "Sparkling gold curls frame neat Victorian letters stamped right across this round dark-green lid!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Pocket-Sized & Safe",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 55,
+          "text": "Snug enough to slip inside an apron pocket, the stiff criss-cross box shielded breakable cups on bumpy horse-cart rides in the eighteen hundreds.",
+          "spokenText": "Snug enough to slip inside an apron pocket, the stiff criss-cross box shielded breakable cups on bumpy horse-cart rides in the eighteen hundreds."
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Careful Healers",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why do kind carers always count tiny amounts so carefully before helping someone poorly?",
+          "spokenText": "Why do kind carers always count tiny amounts so carefully before helping someone poorly?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_nurses_03",
+      "unitId": "ks1_nurses_who_changed_history",
+      "title": "Bronze Herb-Grinding Bowl",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_yorkshire_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_nurses_who_changed_history/museum/bronze_apothecary_mortar_pestle.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Raised Shell Pattern",
+          "scale": 2,
+          "originX": 50,
+          "originY": 66,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 66,
+            "rxPct": 18,
+            "ryPct": 7
+          },
+          "text": "Raised shells and curling leaves wrap right around the waist of this thick English bronze bowl from the seventeen hundreds!",
+          "spokenText": "Raised shells and curling leaves wrap right around the waist of this thick English bronze bowl from the seventeen hundreds!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Heavy Grinding & Herbal Scents",
+          "scale": 1.65,
+          "originX": 66,
+          "originY": 32,
+          "text": "Grip that solid metal pestle! Healers like Mary Seacole pressed dried leaves, ginger, and spices round and round until warm soothing smells filled the room.",
+          "spokenText": "Grip that solid metal pestle! <short pause> Healers like Mary Seacole pressed dried leaves, ginger, and spices round and round until warm soothing smells filled the room."
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Kindness & Care",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "What kind things besides medicine help a poorly person feel comforted?",
+          "spokenText": "What kind things besides medicine help a poorly person feel comforted?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_nurses_04",
+      "unitId": "ks1_nurses_who_changed_history",
+      "title": "Florence’s Number Flower Chart",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_scottish_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_nurses_who_changed_history/assets/nightingale_rose_diagram.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Giant Blue Wedges",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 58,
+          "spotlight": {
+            "xPct": 72,
+            "yPct": 62,
+            "rxPct": 14,
+            "ryPct": 16
+          },
+          "text": "On the right side of this eighteen fifty-eight page, giant pale-blue slices fan out like flower petals!",
+          "spokenText": "On the right side of this eighteen fifty-eight page, giant pale-blue slices fan out like flower petals!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Shrinking to the Left",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 34,
+          "spotlight": {
+            "xPct": 24,
+            "yPct": 33,
+            "rxPct": 12,
+            "ryPct": 14
+          },
+          "text": "Now follow the dotted line across to the left circle. Once nurses scrubbed wards and opened windows, those blue sickness wedges shrank tiny!",
+          "spokenText": "Now follow the dotted line across to the left circle. <short pause> Once nurses scrubbed wards and opened windows, those blue sickness wedges shrank tiny!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Pictures That Persuade",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why was Florence’s colourful number flower such a clever way to ask leaders for cleaner hospitals?",
+          "spokenText": "Why was Florence’s colourful number flower such a clever way to ask leaders for cleaner hospitals?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_flight_01",
+      "unitId": "ks1_pioneers_flight_exploration",
+      "title": "1903 Wright Flyer Engine",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_london_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/wright_flyer_engine.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Bike Chains on a Wing",
+          "scale": 2,
+          "originX": 44,
+          "originY": 58,
+          "spotlight": {
+            "xPct": 46,
+            "yPct": 58,
+            "rxPct": 10,
+            "ryPct": 8
+          },
+          "text": "Spot those bumpy bike links looping across the shiny metal block bolted to this wing!",
+          "spokenText": "Spot those bumpy bike links looping across the shiny metal block bolted to this wing!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Light Wood & Cloth",
+          "scale": 1.6,
+          "originX": 42,
+          "originY": 22,
+          "text": "In nineteen oh-three, Orville and Wilbur bolted this compact silver motor straight onto stretched cotton fabric, whirling two wooden blades behind!",
+          "spokenText": "In nineteen oh-three, Orville and Wilbur bolted this compact silver motor straight onto stretched cotton fabric, whirling two wooden blades behind!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Twelve Seconds Aloft",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "How do you think Orville and Wilbur felt when their homemade bike-chain flyer lifted off the sand?",
+          "spokenText": "How do you think Orville and Wilbur felt when their homemade bike-chain flyer lifted off the sand?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_flight_02",
+      "unitId": "ks1_pioneers_flight_exploration",
+      "title": "1920s Wooden Aeroplane Propeller",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_scottish_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/vintage_biplane_1920s.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Eight Silver Bolts",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 48,
+          "spotlight": {
+            "xPct": 67,
+            "yPct": 49,
+            "rxPct": 9,
+            "ryPct": 12
+          },
+          "text": "Eight gleaming silver bolts lock this smooth golden blade onto the front nose of a nineteen twenties biplane!",
+          "spokenText": "Eight gleaming silver bolts lock this smooth golden blade onto the front nose of a nineteen twenties biplane!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Carved Wood & Windy Roar",
+          "scale": 1.55,
+          "originX": 46,
+          "originY": 74,
+          "text": "Craftspeople glued thin wood layers and sanded them silky smooth. When pilots like Bessie Coleman started the engine, it roared and whipped up a huge wind!",
+          "spokenText": "Craftspeople glued thin wood layers and sanded them silky smooth. <short pause> When pilots like Bessie Coleman started the engine, it roared and whipped up a huge wind!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Open-Air Flying",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Would you feel excited or chilly sitting in an open cockpit behind this big wooden blade?",
+          "spokenText": "Would you feel excited or chilly sitting in an open cockpit behind this big wooden blade?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_flight_03",
+      "unitId": "ks1_pioneers_flight_exploration",
+      "title": "Jean Batten’s Brass Flying Compass",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_london_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_pioneers_flight_exploration/museum/jean_batten_flying_compass_1936.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Bold Letters W & E",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 52,
+            "yPct": 50,
+            "rxPct": 14,
+            "ryPct": 16
+          },
+          "text": "Pop open the little brass lid to reveal bold black letters W and E ringing a tiny pointer!",
+          "spokenText": "Pop open the little brass lid to reveal bold black letters W and E ringing a tiny pointer!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Cool Pocket Brass",
+          "scale": 1.65,
+          "originX": 70,
+          "originY": 32,
+          "text": "In nineteen thirty-six, pilot Jean Batten slipped this cool brass compass into her flying gear to steer solo all the way from England to New Zealand!",
+          "spokenText": "In nineteen thirty-six, pilot Jean Batten slipped this cool brass compass into her flying gear to steer solo all the way from England to New Zealand!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Across the Clouds",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "With no sat-nav screen in the cockpit, what else could a brave pilot watch from the sky?",
+          "spokenText": "With no sat-nav screen in the cockpit, what else could a brave pilot watch from the sky?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_flight_04",
+      "unitId": "ks1_pioneers_flight_exploration",
+      "title": "Astronaut Bootprint on the Moon",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_scottish_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_pioneers_flight_exploration/assets/apollo11_bootprint.jpg",
+      "styleSuffix": "warm, clear, lively 105 WPM museum guide pace for 6 and 7 year olds with crisp phonics clarity and gentle curiosity",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Crisp Boot Stripes",
+          "scale": 2,
+          "originX": 52,
+          "originY": 66,
+          "spotlight": {
+            "xPct": 52,
+            "yPct": 66,
+            "rxPct": 14,
+            "ryPct": 16
+          },
+          "text": "Nine deep horizontal ridges cut cleanly into powdery soil, casting a sharp dark shadow!",
+          "spokenText": "Nine deep horizontal ridges cut cleanly into powdery soil, casting a sharp dark shadow!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Soft as Baking Flour",
+          "scale": 1.5,
+          "originX": 50,
+          "originY": 42,
+          "text": "Stepping down from Apollo Eleven in July nineteen sixty-nine, the explorer found ground as fine as flour — with zero breezes or showers to sweep marks away!",
+          "spokenText": "Stepping down from Apollo Eleven in July nineteen sixty-nine, the explorer found ground as fine as flour. <short pause> Zero breezes or showers ever sweep marks away!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Still There Today",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "If you stepped onto the Moon, what would you notice first up in that black sky?",
+          "spokenText": "If you stepped onto the Moon, what would you notice first up in that black sky?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_castles_01",
+      "unitId": "ks1_castles_and_monarchs",
+      "title": "Pointed Steel Knight’s Helmet",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_scottish_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_castles_and_monarchs/museum/visored_bascinet_helmet_1425.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Narrow Eye Slit",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 68,
+            "yPct": 47,
+            "rxPct": 14,
+            "ryPct": 5
+          },
+          "text": "Only one thin letterbox slit lets a knight peek out of this pointed steel helmet from around fourteen twenty-five!",
+          "spokenText": "Only one thin letterbox slit lets a knight peek out of this pointed steel helmet from around fourteen twenty-five!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Heavy Steel & Clover Clasp",
+          "scale": 2.1,
+          "originX": 36,
+          "originY": 58,
+          "spotlight": {
+            "xPct": 37,
+            "yPct": 58,
+            "rxPct": 9,
+            "ryPct": 8
+          },
+          "text": "Spot the cute clover-shaped metal clasp on the cheek! Heavy hammered steel felt cold and clanky, so lifting the visor brought cool fresh air.",
+          "spokenText": "Spot the cute clover-shaped metal clasp on the cheek! <short pause> Heavy hammered steel felt cold and clanky, so lifting the visor brought cool fresh air."
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Inside a Knight’s Helmet",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Would your voice sound echoey inside a steel hat? Whisper to your partner and guess!",
+          "spokenText": "Would your voice sound echoey inside a steel hat? <short pause> Whisper to your partner and guess!"
+        }
+      ]
+    },
+    {
+      "id": "ks1_castles_02",
+      "unitId": "ks1_castles_and_monarchs",
+      "title": "Heavy Iron Castle Key",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_london_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_castles_and_monarchs/museum/medieval_iron_key_15c.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Three Clover Loops",
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 26,
+            "yPct": 50,
+            "rxPct": 14,
+            "ryPct": 24
+          },
+          "text": "Three curved metal loops form a grand clover grip forged over a glowing fire in the fourteen hundreds!",
+          "spokenText": "Three curved metal loops form a grand clover grip forged over a glowing fire in the fourteen hundreds!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Missing Tip & Rough Metal",
+          "scale": 1.95,
+          "originX": 76,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 76,
+            "yPct": 52,
+            "rxPct": 12,
+            "ryPct": 10
+          },
+          "text": "Slide your eyes right to the hollow end. Cold rough metal felt mighty strong, yet the little bolt-turning end broke cleanly away!",
+          "spokenText": "Slide your eyes right to the hollow end. <short pause> Cold rough metal felt mighty strong, yet the little bolt-turning end broke cleanly away!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Behind the Tall Gate",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Which secret tower room or wooden box do you imagine this giant opener locked at bedtime?",
+          "spokenText": "Which secret tower room or wooden box do you imagine this giant opener locked at bedtime?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_castles_03",
+      "unitId": "ks1_castles_and_monarchs",
+      "title": "King Edward I’s Tiny Silver Penny",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_scottish_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/ks1_castles_and_monarchs/museum/edward_i_silver_penny_pas.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Little Crown on Metal",
+          "scale": 2.1,
+          "originX": 34,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 34,
+            "yPct": 48,
+            "rxPct": 14,
+            "ryPct": 18
+          },
+          "text": "On the left, a tiny royal ruler peers straight out from a gleaming little circle!",
+          "spokenText": "On the left, a tiny royal ruler peers straight out from a gleaming little circle!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Tinier Than a 5p",
+          "scale": 2,
+          "originX": 70,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 70,
+            "yPct": 49,
+            "rxPct": 14,
+            "ryPct": 18
+          },
+          "text": "Hammered in the twelve eighties for Edward the First, this real find is barely wider than your fingernail, showing a neat cross and twelve dots on the back!",
+          "spokenText": "Hammered in the twelve eighties for Edward the First, this real find is barely wider than your fingernail, showing a neat cross and twelve dots on the back!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Dropped in a Field",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Why do British coins still put the king or queen’s picture on our money today?",
+          "spokenText": "Why do British coins still put the king or queen’s picture on our money today?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_castles_04",
+      "unitId": "ks1_castles_and_monarchs",
+      "title": "The Sparkling Imperial State Crown",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_london_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_castles_and_monarchs/assets/imperial_crown_heraldry.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Glowing Red Jewel",
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 60,
+          "spotlight": {
+            "xPct": 65,
+            "yPct": 58,
+            "rxPct": 11,
+            "ryPct": 12
+          },
+          "text": "Glowing bright crimson right on the front sits one of the most famous red jewels in royal history!",
+          "spokenText": "Glowing bright crimson right on the front sits one of the most famous red jewels in royal history!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Soft Velvet, Heavy Gold",
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 84,
+          "text": "Soft spotted fur and purple velvet look cosy, yet solid gold and thousands of sparkling stones make this crown heavier than a big bag of sugar!",
+          "spokenText": "Soft spotted fur and purple velvet look cosy, yet solid gold and thousands of sparkling stones make this crown heavier than a big bag of sugar!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Special Royal Days",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Could you keep your head still wearing a heavy sparkling crown? Give a tiny royal nod!",
+          "spokenText": "Could you keep your head still wearing a heavy sparkling crown? <short pause> Give a tiny royal nod!"
+        }
+      ]
+    },
+    {
+      "id": "ks1_local_01",
+      "unitId": "ks1_local_history_doorstep",
+      "title": "Queen Victoria’s Red VR Postbox",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_yorkshire_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_local_history_doorstep/assets/postbox_vr.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Secret Letters VR",
+          "scale": 2.2,
+          "originX": 40,
+          "originY": 58,
+          "spotlight": {
+            "xPct": 40,
+            "yPct": 58,
+            "rxPct": 9,
+            "ryPct": 7
+          },
+          "text": "Two curly letters twist together on this bright red iron side — V and R!",
+          "spokenText": "Two curly letters twist together on this bright red iron side. <short pause> V and R!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Six-Sided Victorian Iron",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 16,
+          "text": "Topped with a fancy red acorn in the eighteen seventies, bumpy cast iron stood strong through wind and rain while people posted letters for Queen Victoria!",
+          "spokenText": "Topped with a fancy red acorn in the eighteen seventies, bumpy cast iron stood strong through wind and rain while people posted letters for Queen Victoria!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Street Detective Walk",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Next time you walk past a red postbox, which royal letters will you look for first?",
+          "spokenText": "Next time you walk past a red postbox, which royal letters will you look for first?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_local_02",
+      "unitId": "ks1_local_history_doorstep",
+      "title": "Wooden School Slate & Beads",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_story_grandad",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_local_history_doorstep/assets/slate_writing_old.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Ten Counting Beads",
+          "scale": 2.2,
+          "originX": 38,
+          "originY": 88,
+          "spotlight": {
+            "xPct": 36,
+            "yPct": 88,
+            "rxPct": 16,
+            "ryPct": 6
+          },
+          "text": "Five red beads and five dark beads slide neatly along a wire tucked right inside this wooden frame!",
+          "spokenText": "Five red beads and five dark beads slide neatly along a wire tucked right inside this wooden frame!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Squeaky Stone Pencil",
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 46,
+          "text": "Over a hundred years ago, children scratched sums onto cold dark slate rock with a squeaky stone pencil, then wiped it clean with a damp sponge!",
+          "spokenText": "Over a hundred years ago, children scratched sums onto cold dark slate rock with a squeaky stone pencil, then wiped it clean with a damp sponge!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Old & New Classrooms",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "Would you rather write on a squeaky rock slate or a paper book? Tell your partner why!",
+          "spokenText": "Would you rather write on a squeaky rock slate or a paper book? <short pause> Tell your partner why!"
+        }
+      ]
+    },
+    {
+      "id": "ks1_local_03",
+      "unitId": "ks1_local_history_doorstep",
+      "title": "Carved 1909 Stone Wall Plaque",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_yorkshire_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_local_history_doorstep/assets/datestone_uk.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Four Deep Numbers",
+          "scale": 2,
+          "originX": 50,
+          "originY": 54,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 54,
+            "rxPct": 22,
+            "ryPct": 12
+          },
+          "text": "Four deep numbers are chiseled neatly right into this grey stone badge: nineteen oh-nine!",
+          "spokenText": "Four deep numbers are chiseled neatly right into this grey stone badge: nineteen oh-nine!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Tap-Tap With a Chisel",
+          "scale": 1.8,
+          "originX": 50,
+          "originY": 26,
+          "text": "A skilled stonemason tapped a sharp chisel to carve leafy curls and a little star on top, giving this brick wall its very own birthday!",
+          "spokenText": "A skilled stonemason tapped a sharp chisel to carve leafy curls and a little star on top, giving this brick wall its very own birthday!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Look Up Outside!",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "What hidden clues might you discover if you look up high above old shop windows on your next walk?",
+          "spokenText": "What hidden clues might you discover if you look up high above old shop windows on your next walk?"
+        }
+      ]
+    },
+    {
+      "id": "ks1_local_04",
+      "unitId": "ks1_local_history_doorstep",
+      "title": "1813 Hand-Drawn Map of Hills & Lanes",
+      "keyStage": "KS1",
+      "voiceKey": "ks1_story_grandad",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/units/ks1_local_history_doorstep/assets/old_os_map.jpg",
+      "styleSuffix": "unhurried, warm, playful 100 to 105 WPM storytelling pace for 5 and 6 year olds with crisp consonants and natural wonder",
+      "defaultPauseAfterSec": 0.65,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Look: Shaded Hills & Lanes",
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 56,
+            "yPct": 36,
+            "rxPct": 18,
+            "ryPct": 12
+          },
+          "text": "Tiny feathery pencil strokes shade every bumpy hill and wiggly lane across this big sheet of paper!",
+          "spokenText": "Tiny feathery pencil strokes shade every bumpy hill and wiggly lane across this big sheet of paper!"
+        },
+        {
+          "id": "b2",
+          "label": "Touch: Measuring on Foot in 1813",
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 92,
+          "text": "Signed down in the corner in eighteen thirteen, map makers had no aeroplanes at all — they tramped over muddy fields with long iron chains and dip pens!",
+          "spokenText": "Signed down in the corner in eighteen thirteen, map makers had no aeroplanes at all. <short pause> They tramped over muddy fields with long iron chains and dip pens!"
+        },
+        {
+          "id": "b3",
+          "label": "Wonder: Comparing Maps",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.45,
+          "text": "What brand-new things in your town today would never appear on a map from two hundred years ago?",
+          "spokenText": "What brand-new things in your town today would never appear on a map from two hundred years ago?"
+        }
+      ]
     }
   ]
 }

@@ -14,6 +14,7 @@ import { GREAT_WAR_CURATED } from './great_war.js';
 import { GREAT_WAR_PART2_CURATED } from './great_war_part2.js';
 import { INDUSTRIALISATION_AND_EMPIRE_CURATED } from './industrialisation_and_empire.js';
 import { INTERWAR_WW2_CURATED } from './interwar_ww2.js';
+import { KS1_MUSEUM_CURATED } from './ks1_museum.js';
 import { KS2_ANCIENT_EGYPT_CURATED } from './ks2_ancient_egypt.js';
 import { KS2_ANCIENT_GREECE_CURATED } from './ks2_ancient_greece.js';
 import { KS2_ANGLO_SAXONS_VIKINGS_CURATED } from './ks2_anglo_saxons_vikings.js';
@@ -48,6 +49,7 @@ export const ALL_UNIT_CURATED = {
   ...GREAT_WAR_PART2_CURATED,
   ...INDUSTRIALISATION_AND_EMPIRE_CURATED,
   ...INTERWAR_WW2_CURATED,
+  ...KS1_MUSEUM_CURATED,
   ...KS2_ANCIENT_EGYPT_CURATED,
   ...KS2_ANCIENT_GREECE_CURATED,
   ...KS2_ANGLO_SAXONS_VIKINGS_CURATED,

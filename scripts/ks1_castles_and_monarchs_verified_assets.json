@@ -433,6 +433,58 @@
       "commercial_use_permitted": true,
       "verified_era": "CC BY-SA 3.0",
       "verified_visual_notes": "Windsor Castle, Berkshire"
+    },
+    {
+      "file": "visored_bascinet_helmet_1425.jpg",
+      "asset_path": "/images/ks1_castles_and_monarchs/museum/visored_bascinet_helmet_1425.jpg",
+      "source_title": "Visored Steel Bascinet Knight’s Helmet (c. 1425)",
+      "wikimedia_title": "File:Visored Bascinet MET 29.158.46 005AA2015.jpg",
+      "creator": "European armourer, Italian workshop (c. 1425)",
+      "repository": "The Metropolitan Museum of Art, New York (Acc. 29.158.46)",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Visored_Bascinet_MET_29.158.46_005AA2015.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "c. 1425 European medieval visored steel helmet",
+      "verified_visual_notes": "Pointed grey forged-steel medieval knight helmet on a museum stand, showing a narrow horizontal eye slit across the curved visor, hammered texture, side rivet pins, and a clover-shaped metal hinge on the cheek.",
+      "width": 1000,
+      "height": 1400,
+      "bytes": 382941,
+      "sha256": "bffd3c12bb60bf2177ad7bbd11d0ffaea22a2fedf736c81f8eb5a4d20e2fb0bb"
+    },
+    {
+      "file": "medieval_iron_key_15c.jpg",
+      "asset_path": "/images/ks1_castles_and_monarchs/museum/medieval_iron_key_15c.jpg",
+      "source_title": "Forged Medieval Iron Key with Trefoil Bow (15th Century)",
+      "wikimedia_title": "File:Key MET sf87-11-90s1.jpg",
+      "creator": "European blacksmith (15th century)",
+      "repository": "The Metropolitan Museum of Art, New York (Acc. 87.11.90)",
+      "license": "CC0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Key_MET_sf87-11-90s1.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "15th-century forged medieval iron key",
+      "verified_visual_notes": "Horizontal museum photograph of a weathered grey forged iron key with a three-looped trefoil handle topped by a small finial and a hollow stem whose original bit teeth have broken away over time.",
+      "width": 1400,
+      "height": 785,
+      "bytes": 77214,
+      "sha256": "716998b4a50d02a97f4c1642e217cf449cef323d22adb866a33c1f6d04a4501e"
+    },
+    {
+      "file": "edward_i_silver_penny_pas.jpg",
+      "asset_path": "/images/ks1_castles_and_monarchs/museum/edward_i_silver_penny_pas.jpg",
+      "source_title": "Medieval Silver Penny of King Edward I, London Mint (1282–1289)",
+      "wikimedia_title": "File:A Medieval silver penny of Edward I (AD. 1272-1307), dating to AD. 1282-1289. (FindID 997816).jpg",
+      "creator": "Royal Mint, London (photo: Sasha Cobby, Portable Antiquities Scheme)",
+      "repository": "Portable Antiquities Scheme (PAS FindID 997816)",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_Medieval_silver_penny_of_Edward_I_(AD._1272-1307),_dating_to_AD._1282-1289._(FindID_997816).jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "1282–1289 English silver penny of King Edward I",
+      "verified_visual_notes": "Both sides of a tiny hammered silver penny of King Edward I photographed beside a 3 cm ruler scale: crowned facing head of the king on the left and a long cross with three tiny pellets in each quarter on the right.",
+      "width": 1400,
+      "height": 1000,
+      "bytes": 166806,
+      "sha256": "67ed90d6a52c8034817737309c71d7d045b3af0fae7562132f12e694cfed7d47"
     }
-  ]
+  ],
+  "count": 27
 }

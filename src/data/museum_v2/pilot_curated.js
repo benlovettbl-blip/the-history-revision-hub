@@ -15,8 +15,10 @@ import {
   isMuseumExcludedUnit,
 } from '../unit_relics.js';
 import { resolveMuseumInstitution } from '../museum_institutions.js';
+import { isKs1UnitId } from '../../utils/ks1_mode.js';
 import { isKs2UnitId } from '../../utils/ks2_mode.js';
 import { ALL_UNIT_CURATED } from './units/index.js';
+import { KS1_MUSEUM_CURATED, KS1_MUSEUM_UNIT_IDS, getKs1MuseumUnitMeta } from './units/ks1_museum.js';
 import { THE_SHOAH_COLLECTION_META, THE_SHOAH_CURATED } from './units/the_shoah.js';
 import { MUSEUM_V2_AUDIO_CLOSE_LOOKS } from './audio_close_looks.js';
 
@@ -826,24 +828,38 @@ export function getMuseumV2UnitMeta(unitId) {
       exhibits: Object.values(THE_SHOAH_CURATED),
     };
   }
+  if (isKs1UnitId(clean)) {
+    return getKs1MuseumUnitMeta(clean);
+  }
   return getUnitRelicCollection(clean) || null;
 }
 
-export function getAllMuseumV2UnitIds({ ks2Only = false } = {}) {
+export function getAllMuseumV2UnitIds({ ks1Only = false, ks2Only = false } = {}) {
+  if (ks1Only) {
+    return KS1_MUSEUM_UNIT_IDS.slice();
+  }
   const base = ALL_PILOT_UNIT_IDS.filter((uid) => !isMuseumExcludedUnit(uid) && (!ks2Only || isKs2UnitId(uid)));
   if (!ks2Only && !base.includes('the_shoah')) {
     base.push('the_shoah');
   }
+  if (!ks2Only) {
+    for (const ks1Id of KS1_MUSEUM_UNIT_IDS) {
+      if (!base.includes(ks1Id)) base.push(ks1Id);
+    }
+  }
   return base;
 }
 
-export function getMuseumV2Exhibits({ unitId = 'ALL', ks2Only = false } = {}) {
+export function getMuseumV2Exhibits({ unitId = 'ALL', ks1Only = false, ks2Only = false } = {}) {
   const cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
-  if (cleanUnit !== 'ALL' && isMuseumExcludedUnit(cleanUnit) && (cleanUnit !== 'the_shoah' || ks2Only)) {
+  if (ks1Only && cleanUnit !== 'ALL' && !isKs1UnitId(cleanUnit)) {
+    return [];
+  }
+  if (cleanUnit !== 'ALL' && isMuseumExcludedUnit(cleanUnit) && (cleanUnit !== 'the_shoah' || ks2Only || ks1Only)) {
     return [];
   }
 
-  const allIds = getAllMuseumV2UnitIds({ ks2Only });
+  const allIds = getAllMuseumV2UnitIds({ ks1Only, ks2Only });
   const unitIds =
     cleanUnit !== 'ALL' && allIds.includes(cleanUnit)
       ? [cleanUnit]
@@ -851,7 +867,26 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks2Only = false } = {}) {
 
   const out = [];
   for (const uid of unitIds) {
-    if (ks2Only && !isKs2UnitId(uid)) continue;
+    if (ks1Only && !isKs1UnitId(uid)) continue;
+    if (!ks1Only && ks2Only && !isKs2UnitId(uid)) continue;
+    if (isKs1UnitId(uid)) {
+      const ks1Items = Object.values(KS1_MUSEUM_CURATED).filter((x) => x.unitId === uid);
+      for (const rawKs1 of ks1Items) {
+        const filteredLessons = (rawKs1.lessons || []).filter((l) => isKs1UnitId(l.unitId));
+        const filteredConnected = (rawKs1.connected || []).filter((c) => {
+          const target = KS1_MUSEUM_CURATED[c.id];
+          return Boolean(target && target.keyStage === 'KS1' && target.tone !== 'solemn');
+        });
+        out.push({
+          ...rawKs1,
+          isCuratedV2: true,
+          lessons: filteredLessons,
+          connected: filteredConnected,
+          storyTour: MUSEUM_V2_AUDIO_CLOSE_LOOKS[rawKs1.id] || null,
+        });
+      }
+      continue;
+    }
     if (uid === 'the_shoah') {
       for (const rawShoah of Object.values(THE_SHOAH_CURATED)) {
         out.push({
@@ -908,9 +943,9 @@ export function getMuseumV2Exhibits({ unitId = 'ALL', ks2Only = false } = {}) {
   return out;
 }
 
-export function getMuseumV2ExhibitById(exhibitId, { ks2Only = false } = {}) {
+export function getMuseumV2ExhibitById(exhibitId, { ks1Only = false, ks2Only = false } = {}) {
   const clean = String(exhibitId || '').trim();
   if (!clean) return null;
-  const all = getMuseumV2Exhibits({ unitId: 'ALL', ks2Only });
+  const all = getMuseumV2Exhibits({ unitId: 'ALL', ks1Only, ks2Only });
   return all.find((x) => x.id === clean) || null;
 }

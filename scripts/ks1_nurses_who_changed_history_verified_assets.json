@@ -533,6 +533,41 @@
       "bytes": 180992,
       "verified_era": "5 July 1948 UK Crown Copyright (Expired)",
       "verified_visual_notes": "Smiling Aneurin Bevan, matron, and nurse beside young patient Sylvia Diggory under bright sunlit windows on the first day of the NHS."
+    },
+    {
+      "file": "hand_lantern_1860_smithsonian.jpg",
+      "asset_path": "/images/ks1_nurses_who_changed_history/museum/hand_lantern_1860_smithsonian.jpg",
+      "source_title": "1860 Handheld Glass, Tin & Brass Oil Lantern",
+      "wikimedia_title": "File:Lantern (USA), 1860 (CH 18565165).jpg",
+      "creator": "Unknown 19th-century maker (1860)",
+      "repository": "Cooper Hewitt, Smithsonian Design Museum (Acc. 1945-55-43-a/d)",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lantern_(USA),_1860_(CH_18565165).jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "1860 handheld glass, tin, and brass oil lantern",
+      "verified_visual_notes": "Clear ovoid glass lantern shade fitted between a dark pierced tin chimney cap and brass oil base with diamond air vents, metal wick burner inside, red-painted curved carrying bracket, and woven striped cloth arm strap.",
+      "width": 1162,
+      "height": 1400,
+      "bytes": 181298,
+      "sha256": "5d84c4bf7f7d7728bdb6e0b477ff441d5511ab358c7f06298de6d6993a0b9a90"
+    },
+    {
+      "file": "bronze_apothecary_mortar_pestle.jpg",
+      "asset_path": "/images/ks1_nurses_who_changed_history/museum/bronze_apothecary_mortar_pestle.jpg",
+      "source_title": "English Bronze Apothecary Mortar and Brass Pestle (1766–1788)",
+      "wikimedia_title": "File:Bronze mortar, England, 1766-1788 Wellcome L0057968.jpg",
+      "creator": "English foundry (1766–1788)",
+      "repository": "Wellcome Collection, London (L0057968)",
+      "license": "CC BY 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bronze_mortar,_England,_1766-1788_Wellcome_L0057968.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "1766–1788 English bronze mortar and pestle",
+      "verified_visual_notes": "Studio photograph of a flared dark bronze mortar with an embossed floral and shell band around its waist, hammered inner bowl with small sticker 59, and a matching metal pestle resting inside.",
+      "width": 953,
+      "height": 1400,
+      "bytes": 168457,
+      "sha256": "ea2894dc667c1a924f5335b97a68cb9a3ae6503c0b06729519ed3553bdae1d14"
     }
-  ]
+  ],
+  "count": 30
 }

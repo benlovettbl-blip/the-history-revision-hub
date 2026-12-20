@@ -609,6 +609,24 @@
       "bytes": 144421,
       "verified_era": "1895 portrait photograph (NPG / Wikimedia CC0)",
       "verified_visual_notes": "Clean studio portrait of Alexander Graham Bell, famous for his early telephone invention."
+    },
+    {
+      "file": "gpo_332_bakelite_telephone.jpg",
+      "asset_path": "/images/ks1_toys_homes_seaside/museum/gpo_332_bakelite_telephone.jpg",
+      "source_title": "British GPO 332 Black Bakelite Rotary Dial Telephone (c. 1950s)",
+      "wikimedia_title": "File:GPO 332 Director Telephone.JPG",
+      "creator": "Deben Dave (Public Domain)",
+      "repository": "Wikimedia Commons (British GPO 332 Archival Specimen)",
+      "license": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:GPO_332_Director_Telephone.JPG",
+      "commercial_use_permitted": true,
+      "verified_era": "Mid-20th-century British GPO 332 Bakelite rotary telephone (c. 1950s–1960s)",
+      "verified_visual_notes": "Glossy black British GPO 332 Bakelite rotary dial telephone with chrome finger wheel, central card reading ENTERPRISE 1193, coiled handset cord, and front GPO dialling instruction strip.",
+      "width": 1400,
+      "height": 1280,
+      "bytes": 207806,
+      "sha256": "532d77a6882d01a6fa71843165ca4a1b3b802077e45219e2bf7a6d02107de105"
     }
-  ]
+  ],
+  "count": 33
 }

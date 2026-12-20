@@ -97,11 +97,15 @@ async function main() {
   const pilotMod = await import(
     pathToFileURL(path.join(ROOT, 'src', 'data', 'museum_v2', 'pilot_curated.js')).href
   );
+  const ks1Mod = await import(
+    pathToFileURL(path.join(ROOT, 'src', 'utils', 'ks1_mode.js')).href
+  );
   const ks2Mod = await import(
     pathToFileURL(path.join(ROOT, 'src', 'utils', 'ks2_mode.js')).href
   );
 
   const { MUSEUM_V2_CURATED, getMuseumV2Exhibits } = pilotMod;
+  const { isKs1UnitId } = ks1Mod;
   const { isKs2UnitId } = ks2Mod;
 
   const rightsIndex = buildRightsIndex();
@@ -140,12 +144,18 @@ async function main() {
   // Check curated exhibits strictly
   for (const ex of curatedExhibits) {
     const rawCurated = MUSEUM_V2_CURATED[ex.id];
-    const maxWords = ex.keyStage === 'KS2' ? 55 : 70;
+    const maxWords = ex.keyStage === 'KS1' ? 30 : ex.keyStage === 'KS2' ? 55 : 70;
     const wc = countWords(ex.wallLabel);
     if (wc === 0) {
       errors.push(`[${ex.id}] Empty wallLabel`);
     } else if (wc > maxWords) {
       errors.push(`[${ex.id}] wallLabel word count ${wc}w exceeds ${maxWords}w cap (${ex.keyStage})`);
+    }
+    if (ex.keyStage === 'KS1') {
+      const ks1Blob = `${ex.title} ${ex.hook} ${ex.wallLabel} ${ex.hideLabelPrompt || ''} ${ex.grownUpNote || ''}`;
+      if (/\b(?:Hinge|Provenance:|Exam Practice|SEN)\b/i.test(ks1Blob)) {
+        errors.push(`[${ex.id}] Secondary jargon found in KS1 exhibit copy`);
+      }
     }
 
     // Banned phrases across all narrative/UI copy
@@ -197,6 +207,9 @@ async function main() {
             `[${ex.id}] Lesson bridge ${link.unitId}[${link.lessonIndex}] out of range (0..${lessonCount - 1})`
           );
         }
+        if (ex.keyStage === 'KS1' && !isKs1UnitId(link.unitId)) {
+          errors.push(`[${ex.id}] KS1 safeguarding breach: KS1 exhibit links to non-KS1 unit ${link.unitId}`);
+        }
         if (ex.keyStage === 'KS2' && !isKs2UnitId(link.unitId)) {
           errors.push(`[${ex.id}] KS2 safeguarding breach: KS2 exhibit links to non-KS2 unit ${link.unitId}`);
         }
@@ -222,6 +235,9 @@ async function main() {
       }
       if (target.tone === 'solemn') {
         errors.push(`[${ex.id}] Standard exhibit must never link into solemn exhibit "${conn.id}"`);
+      }
+      if (ex.keyStage === 'KS1' && target.keyStage !== 'KS1') {
+        errors.push(`[${ex.id}] KS1 safeguarding breach: KS1 exhibit connects to ${target.keyStage} "${conn.id}"`);
       }
       if (ex.keyStage === 'KS2' && target.keyStage !== 'KS2') {
         errors.push(`[${ex.id}] KS2 safeguarding breach: KS2 exhibit connects to ${target.keyStage} "${conn.id}"`);
@@ -300,6 +316,25 @@ async function main() {
         );
       }
     }
+  }
+
+  // Verify KS1 safeguard filter on getMuseumV2Exhibits({ ks1Only: true })
+  const ks1Filtered = getMuseumV2Exhibits({ unitId: 'ALL', ks1Only: true });
+  if (ks1Filtered.length < 24) {
+    errors.push(`ks1Only filter returned only ${ks1Filtered.length} exhibits (expected >= 24)`);
+  }
+  for (const ex of ks1Filtered) {
+    if (!isKs1UnitId(ex.unitId)) {
+      errors.push(`ks1Only filter leaked non-KS1 unit: ${ex.unitId} (${ex.id})`);
+    }
+  }
+  const shoahKs1Leak = getMuseumV2Exhibits({ unitId: 'the_shoah', ks1Only: true });
+  if (shoahKs1Leak.length > 0) {
+    errors.push(`ks1Only direct unit request leaked ${shoahKs1Leak.length} the_shoah exhibits`);
+  }
+  const ww2Ks1Leak = getMuseumV2Exhibits({ unitId: 'ks2_ww2', ks1Only: true });
+  if (ww2Ks1Leak.length > 0) {
+    errors.push(`ks1Only direct unit request leaked ${ww2Ks1Leak.length} ks2_ww2 exhibits`);
   }
 
   // Verify KS2 safeguard filter on getMuseumV2Exhibits({ ks2Only: true })

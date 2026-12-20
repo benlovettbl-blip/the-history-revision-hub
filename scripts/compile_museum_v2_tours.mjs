@@ -33,6 +33,10 @@ const MUSEUM_VOICE_LABELS = {
   rev_female_scottish_gb: 'Scottish Historian',
   ks2_storyteller_female: 'KS2 Storyteller',
   ks2_storyteller_male: 'KS2 Storyteller',
+  ks1_yorkshire_female: 'Clara · KS1 Storyteller',
+  ks1_london_male: 'Sam · KS1 Storyteller',
+  ks1_scottish_female: 'Isla · KS1 Storyteller',
+  ks1_story_grandad: 'Arthur · KS1 Storyteller',
 };
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -126,11 +130,12 @@ async function synthesizeGeminiBeat(apiKey, voiceId, stylePrompt, text, outMp3Pa
 function synthesizeEdgeFallbackBeat(voiceKey, text, outMp3Path, rate = '-5%') {
   const gender = ALL_STUDIO_VOICES[voiceKey]?.gender || 'male';
   const voiceName = gender === 'female' ? 'en-GB-SoniaNeural' : 'en-GB-RyanNeural';
+  const cleanEdgeText = String(text || '').replace(/<short pause>/gi, ', ').replace(/\s+/g, ' ').trim();
   const rawMp3 = `${outMp3Path}.edge.mp3`;
   fs.mkdirSync(path.dirname(outMp3Path), { recursive: true });
   execFileSync(
     PYTHON_EXE,
-    ['-m', 'edge_tts', '--voice', voiceName, `--rate=${rate}`, '--text', text, '--write-media', rawMp3],
+    ['-m', 'edge_tts', '--voice', voiceName, `--rate=${rate}`, '--text', cleanEdgeText, '--write-media', rawMp3],
     { stdio: 'pipe' }
   );
   execFileSync(
@@ -209,9 +214,97 @@ function appendBacklogEntries(entries) {
   fs.appendFileSync(BACKLOG_PATH, toAppend, 'utf8');
 }
 
+async function synthesizeGeminiBatchClips(apiKey, jobs) {
+  if (!jobs.length) return;
+  const CHUNK_SIZE = 15;
+  const ENGINE = 'gemini-3.8-flash-tts';
+  for (let offset = 0; offset < jobs.length; offset += CHUNK_SIZE) {
+    const chunk = jobs.slice(offset, offset + CHUNK_SIZE);
+    const chunkNum = Math.floor(offset / CHUNK_SIZE) + 1;
+    const totalChunks = Math.ceil(jobs.length / CHUNK_SIZE);
+    console.log(`📦 [Batch TTS ${chunkNum}/${totalChunks}] Submitting ${chunk.length} beat clip(s) at 50% discount...`);
+    const inlineRequests = chunk.map((job) => {
+      const cleanBody = String(job.spokenText).replace(/\s+/g, ' ').trim();
+      const withTail = cleanBody.endsWith('<short pause>') ? cleanBody : `${cleanBody} <short pause>`;
+      return {
+        request: {
+          contents: [{ role: 'user', parts: [{ text: withTail, speech_metadata: { style: job.stylePrompt } }] }],
+          generationConfig: {
+            responseModalities: ['AUDIO'],
+            speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: job.voiceId } } },
+          },
+        },
+      };
+    });
+
+    let batchName = null;
+    for (let attempt = 1; attempt <= 5; attempt++) {
+      const createRes = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${ENGINE}:batchGenerateContent`,
+        {
+          method: 'POST',
+          headers: { 'x-goog-api-key': apiKey, 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            batch: {
+              display_name: `hs-museum-tts-${Date.now()}-${chunkNum}`,
+              input_config: { requests: { requests: inlineRequests } },
+            },
+          }),
+        },
+      );
+      if (createRes.ok) {
+        batchName = (await createRes.json()).name;
+        break;
+      }
+      if (attempt === 5) throw new Error(`Batch create failed (${createRes.status}): ${(await createRes.text()).slice(0, 260)}`);
+      await new Promise((r) => setTimeout(r, attempt * 10000));
+    }
+
+    let batchResult = null;
+    for (let poll = 1; poll <= 180; poll++) {
+      await new Promise((r) => setTimeout(r, 8000));
+      const pollRes = await fetch(`https://generativelanguage.googleapis.com/v1beta/${batchName}`, {
+        headers: { 'x-goog-api-key': apiKey },
+      }).catch(() => null);
+      if (!pollRes?.ok) continue;
+      const pollJson = await pollRes.json();
+      const st = pollJson.metadata?.state || '';
+      if (st === 'BATCH_STATE_SUCCEEDED') {
+        batchResult = pollJson;
+        break;
+      }
+      if (st === 'BATCH_STATE_FAILED' || st === 'BATCH_STATE_CANCELLED') {
+        throw new Error(`Batch ${batchName} ended in ${st}`);
+      }
+    }
+    if (!batchResult) throw new Error(`Timed out waiting for ${batchName}`);
+
+    const responses =
+      batchResult.response?.inlinedResponses?.inlinedResponses ||
+      batchResult.response?.inlinedResponses ||
+      [];
+    for (let idx = 0; idx < chunk.length; idx++) {
+      const job = chunk[idx];
+      const b64 = responses[idx]?.response?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData?.data)?.inlineData?.data;
+      if (b64) {
+        encodeWavToMp3(Buffer.from(b64, 'base64'), job.clipPath);
+        job.engine = 'gemini_studio';
+      } else {
+        job.engine = await synthesizeGeminiBeat(apiKey, job.voiceId, job.stylePrompt, job.spokenText, job.clipPath);
+      }
+    }
+  }
+}
+
 async function run() {
+  const cliArgs = process.argv.slice(2);
+  const onlyPrefix = (cliArgs.find((a) => a.startsWith('--prefix=')) || '').slice('--prefix='.length).trim();
+  const useBatch = cliArgs.includes('--batch');
+  const dryRun = cliArgs.includes('--dry-run');
+
   const spec = JSON.parse(fs.readFileSync(SPEC_PATH, 'utf8'));
-  const tours = spec.tours || [];
+  const allTours = spec.tours || [];
+  const tours = onlyPrefix ? allTours.filter((t) => String(t.id || '').startsWith(onlyPrefix)) : allTours;
   if (!tours.length) throw new Error('No tours found in museum_v2_tours_specs.json');
 
   fs.mkdirSync(AUDIO_DIR, { recursive: true });
@@ -239,7 +332,68 @@ async function run() {
   };
 
   const compiledMap = {};
+  if (onlyPrefix && fs.existsSync(OUT_JS_PATH)) {
+    try {
+      const prevMod = await import(`../src/data/museum_v2/audio_close_looks.js?t=${Date.now()}`);
+      Object.assign(compiledMap, prevMod.MUSEUM_V2_AUDIO_CLOSE_LOOKS || {});
+    } catch (_) {}
+  }
   const edgeFallbacks = [];
+  const pendingBatchJobs = [];
+
+  if (dryRun) {
+    console.log(`🧪 Dry-run validated ${tours.length} tour spec(s)${onlyPrefix ? ` (prefix=${onlyPrefix})` : ''}. Zero audio synthesized.`);
+    for (const tour of tours) {
+      const imgDisk = path.join(ROOT, 'public', String(tour.image || '').replace(/^\/+/, ''));
+      if (!fs.existsSync(imgDisk)) throw new Error(`Missing exhibit image on disk for ${tour.id}: ${imgDisk}`);
+      const fullText = tour.beats.map((b) => `${b.text || ''} ${b.spokenText || ''}`).join(' ');
+      for (const pat of BANNED_SPOKEN_PATTERNS) {
+        if (pat.test(fullText)) throw new Error(`[${tour.id}] Evergreen/sanitization violation matching ${pat}`);
+      }
+      if (!ALL_STUDIO_VOICES[tour.voiceKey] && !HOUSE_VOICES[tour.voiceKey]) {
+        throw new Error(`[${tour.id}] Unknown voiceKey '${tour.voiceKey}'`);
+      }
+      const pre1900Years = tour.beats.map((b) => b.spokenText || b.text).join(' ').match(/\b1[0-8]\d\d\b/g);
+      if (pre1900Years?.length) {
+        console.warn(`   ⚠️ [${tour.id}] bare pre-1900 year in spokenText: ${pre1900Years.join(', ')}`);
+      }
+    }
+    console.log('✅ Dry-run spec validation passed cleanly!');
+    return;
+  }
+
+  if (useBatch && apiKey) {
+    for (const tour of tours) {
+      const persona = ALL_STUDIO_VOICES[tour.voiceKey] || HOUSE_VOICES[tour.voiceKey];
+      const stylePrompt = tour.styleSuffix ? `${persona.style}, ${tour.styleSuffix}` : persona.style;
+      const clipCacheDir = path.join(CACHE_DIR, tour.id);
+      fs.mkdirSync(clipCacheDir, { recursive: true });
+      const prevMeta = prevHashes[tour.id];
+      const prevBeatHashes = prevMeta?.beatHashes || {};
+      for (const beat of tour.beats) {
+        const spokenText = expandBritishDatesForSpeech(beat.spokenText || beat.text);
+        const clipPath = path.join(clipCacheDir, `${beat.id}.mp3`);
+        const beatHash = crypto.createHash('sha256').update(`${tour.voiceKey}|${stylePrompt}|${spokenText}`).digest('hex').slice(0, 12);
+        if (prevBeatHashes[beat.id]?.hash === beatHash && prevBeatHashes[beat.id]?.engine === 'gemini_studio' && fs.existsSync(clipPath) && fs.statSync(clipPath).size > 2000) {
+          continue;
+        }
+        const voiceId = await getVoiceId(tour.voiceKey);
+        if (voiceId) {
+          pendingBatchJobs.push({ tourId: tour.id, beatId: beat.id, beatHash, voiceId, stylePrompt, spokenText, clipPath, engine: null });
+        }
+      }
+    }
+    if (pendingBatchJobs.length) {
+      await synthesizeGeminiBatchClips(apiKey, pendingBatchJobs);
+      for (const job of pendingBatchJobs) {
+        if (job.engine === 'gemini_studio') {
+          prevHashes[job.tourId] = prevHashes[job.tourId] || {};
+          prevHashes[job.tourId].beatHashes = prevHashes[job.tourId].beatHashes || {};
+          prevHashes[job.tourId].beatHashes[job.beatId] = { hash: job.beatHash, engine: 'gemini_studio' };
+        }
+      }
+    }
+  }
 
   for (const tour of tours) {
     const imgDisk = path.join(ROOT, 'public', String(tour.image || '').replace(/^\/+/, ''));

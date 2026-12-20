@@ -12,6 +12,7 @@
 import { getAssetUrl, resolveAudioUrl, resolvePdfUrl } from './assets.js';
 import { openKs1CarpetPresenter } from '../ks1_carpet_presenter.js';
 import { translateKs1SourceBadge } from '../utils/ks1_mode.js';
+import { getKs1LessonMuseumObject } from '../data/museum_v2/units/ks1_museum.js';
 import { getStepIntoForLesson, getStepIntoForUnit } from '../data/step_into_catalog.js';
 import {
   isKs1SfxEnabled,
@@ -695,6 +696,7 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
   const showStepIntoBtn = Boolean(stepIntoPlace && stepIntoPlace.ks1Safe === true);
   const stepIntoStandIdx = stepIntoMatch ? Number(stepIntoMatch.standIdx) || 0 : 0;
   const stepIntoLabel = stepIntoMatch?.label || stepIntoPlace?.title || 'Step Into: 1666 London';
+  const lessonMuseumObj = getKs1LessonMuseumObject(unitId, currentIdx);
 
   const resources = [
     {
@@ -768,6 +770,9 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
           </button>
           <button type="button" class="ks1-pill-btn" id="ks1-open-timeline">
             <i class="fa-solid fa-timeline" aria-hidden="true"></i> <span>Story Timeline</span>
+          </button>
+          <button type="button" class="ks1-pill-btn" id="ks1-open-museum" style="background:#fffbeb;border-color:#d97706;color:#78350f;">
+            <i class="fa-solid fa-landmark" style="color:#c2410c;" aria-hidden="true"></i> <span>Object Museum</span>
           </button>
         </div>
         <div class="ks1-nav-group">
@@ -982,6 +987,32 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
         </div>
       </section>
 
+      ${
+        lessonMuseumObj
+          ? `<!-- Quiet KS1 Object Museum Bridge -->
+      <section class="ks1-section" aria-label="Object Museum Spotlight">
+        <div class="ks1-mini-card" style="background:#fffbeb;border:2px solid #d97706;border-radius:18px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+          <div style="display:flex;align-items:center;gap:14px;min-width:240px;flex:1;">
+            <img src="${esc(getAssetUrl(lessonMuseumObj.image, unitId))}" alt="${esc(lessonMuseumObj.alt || lessonMuseumObj.title)}" style="width:76px;height:76px;object-fit:contain;border-radius:12px;background:#ffffff;border:1.5px solid #e2d6c3;padding:4px;flex-shrink:0;" />
+            <div style="min-width:0;">
+              <div style="font-size:0.78rem;font-weight:700;color:#c2410c;margin-bottom:2px;">From Our Object Museum &middot; ${esc(lessonMuseumObj.date)}</div>
+              <strong style="display:block;font-size:1.08rem;color:#7c2d12;line-height:1.25;">${esc(lessonMuseumObj.title)}</strong>
+              <span style="display:block;font-size:0.88rem;color:#334155;margin-top:3px;line-height:1.4;">${esc(lessonMuseumObj.hook)}</span>
+            </div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="ks1-audio-btn" id="ks1-inspect-museum-obj" data-obj-id="${esc(lessonMuseumObj.id)}" style="background:#0f766e;">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> <span>Look Closer</span>
+            </button>
+            <button type="button" class="ks1-pill-btn" id="ks1-open-unit-museum">
+              <i class="fa-solid fa-landmark" aria-hidden="true"></i> <span>All 4 Objects</span>
+            </button>
+          </div>
+        </div>
+      </section>`
+          : ''
+      }
+
       <!-- Practical Drama & Glue-In Table Time -->
       <section class="ks1-section">
         <div class="ks1-mini-card" style="background:#ecfdf5;border:2px solid #10b981;border-radius:18px;padding:18px;">
@@ -1114,6 +1145,24 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
   root.querySelector('#ks1-open-timeline')?.addEventListener('click', () => {
     stopKs1LessonAudio();
     if (typeof window.switchView === 'function') window.switchView('timeline', unitId);
+  });
+  root.querySelector('#ks1-open-museum')?.addEventListener('click', () => {
+    playKs1Tap();
+    stopKs1LessonAudio();
+    if (typeof window.switchView === 'function') window.switchView('museum', unitId);
+  });
+  root.querySelector('#ks1-open-unit-museum')?.addEventListener('click', () => {
+    playKs1Tap();
+    stopKs1LessonAudio();
+    if (typeof window.switchView === 'function') window.switchView('museum', unitId);
+  });
+  root.querySelector('#ks1-inspect-museum-obj')?.addEventListener('click', (e) => {
+    playKs1Tap();
+    stopKs1LessonAudio();
+    const objId = e.currentTarget.getAttribute('data-obj-id');
+    if (objId && typeof window.hhOpenMuseumExhibit === 'function') {
+      window.hhOpenMuseumExhibit({ exhibitId: objId, unitId });
+    }
   });
   root.querySelector('#ks1-launch-carpet')?.addEventListener('click', () => {
     playKs1Tap();

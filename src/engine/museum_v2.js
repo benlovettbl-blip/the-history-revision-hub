@@ -9,7 +9,9 @@
 
 import './museum_v2.css';
 import { getAssetUrl, resolveAudioUrl } from './assets.js';
+import { hasOnlyKs1PinnedUnits, isKs1ActiveContext, isKs1PortalSession, isKs1UnitId } from '../utils/ks1_mode.js';
 import { isKs2ActiveContext, isKs2PortalSession, isKs2UnitId } from '../utils/ks2_mode.js';
+import { openKs1MuseumObject, renderKs1MuseumView } from './ks1_museum_view.js';
 import {
   MUSEUM_V2_ERAS,
   MUSEUM_V2_WINGS,
@@ -95,7 +97,16 @@ function isUnitLockedMode() {
   }
 }
 
+function isKs1Scope(explicitUnitId = '') {
+  if (isKs1PortalSession()) return true;
+  const clean = String(explicitUnitId || '').trim();
+  if (clean && clean !== 'ALL' && isKs1UnitId(clean)) return true;
+  if (isStaffModeDomActive()) return false;
+  return Boolean(hasOnlyKs1PinnedUnits() || isKs1ActiveContext(clean));
+}
+
 function isKs2Scope(explicitUnitId = '') {
+  if (isKs1Scope(explicitUnitId)) return false;
   if (isKs2PortalSession()) return true;
   if (isStaffModeDomActive()) return false;
   const clean = String(explicitUnitId || '').trim();
@@ -652,6 +663,9 @@ function renderLightboxContent(ex) {
 export function openMuseumV2Exhibit(exhibitId, options = {}) {
   stopTourAudio();
   const explicitUnit = String(options?.unitId || '').trim();
+  if (isKs1Scope(explicitUnit) || String(exhibitId || '').trim().toLowerCase().startsWith('ks1_')) {
+    return openKs1MuseumObject(exhibitId, options);
+  }
   if (explicitUnit) {
     state.unitScope = explicitUnit;
     state.wing = 'all';
@@ -785,6 +799,10 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
   if (!mainContent) return;
 
   let cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
+  if (isKs1Scope(cleanUnit === 'ALL' ? '' : cleanUnit) || (cleanUnit !== 'ALL' && isKs1UnitId(cleanUnit))) {
+    const safeKs1Unit = cleanUnit !== 'ALL' && isKs1UnitId(cleanUnit) ? cleanUnit : 'ALL';
+    return renderKs1MuseumView(safeKs1Unit);
+  }
   if (cleanUnit === 'ALL') {
     if (state.pendingKs2AllScope) {
       state.activeKs2AllScope = true;
@@ -883,6 +901,7 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
                        <option value="KS3" ${state.keyStage === 'KS3' ? 'selected' : ''}>KS3 (11–14)</option>
                        <option value="GCSE" ${state.keyStage === 'GCSE' ? 'selected' : ''}>GCSE (14–16)</option>
                        <option value="KS2" ${state.keyStage === 'KS2' ? 'selected' : ''}>KS2 (7–11)</option>
+                       <option value="KS1" ${state.keyStage === 'KS1' ? 'selected' : ''}>KS1 (5–7)</option>
                      </select>`
               }
               <select id="mv2-unit-select" class="mv2-select" aria-label="Jump to unit gallery">

@@ -11331,5 +11331,1177 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Yet even crisp prints need grandparents’ spoken stories or pencilled notes on the back to name smiling faces."
       }
     ]
+  },
+  "ks1_toys_01": {
+    "audio": "/audio/museum_tours/ks1_toys_01.mp3?v=32bd9456",
+    "durationSec": 31.52,
+    "voiceLabel": "Arthur · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Silver Rack & Tiny Keyhole",
+        "startSec": 0,
+        "endSec": 7.94,
+        "scale": 1.9,
+        "originX": 54,
+        "originY": 66,
+        "spotlight": {
+          "xPct": 62,
+          "yPct": 68,
+          "rxPct": 6,
+          "ryPct": 5
+        },
+        "text": "Spot that tiny round keyhole down on the blue side step! Where could the batteries hide?"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Cold Tin & Winding Spring",
+        "startSec": 8.59,
+        "endSec": 20.72,
+        "scale": 1.55,
+        "originX": 40,
+        "originY": 32,
+        "spotlight": null,
+        "text": "There are none at all! Cold painted metal felt smooth and light, and winding a key spun the wheels with a cheerful whirr."
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Toy Floor Race",
+        "startSec": 21.37,
+        "endSec": 31.07,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Would you pack tiny luggage onto that shiny roof rack? Tell your partner where this little car is driving!"
+      }
+    ]
+  },
+  "ks1_toys_02": {
+    "audio": "/audio/museum_tours/ks1_toys_02.mp3?v=eb435c35",
+    "durationSec": 31.74,
+    "voiceLabel": "Clara · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Shiny Ear Button",
+        "startSec": 0,
+        "endSec": 9.58,
+        "scale": 2.2,
+        "originX": 70,
+        "originY": 18,
+        "spotlight": {
+          "xPct": 72,
+          "yPct": 19,
+          "rxPct": 7,
+          "ryPct": 5
+        },
+        "text": "Tucked right inside this brown bear’s ear gleams a tiny round metal button!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Firm Old Fur",
+        "startSec": 10.23,
+        "endSec": 23.71,
+        "scale": 1.5,
+        "originX": 50,
+        "originY": 58,
+        "spotlight": null,
+        "text": "This copy shows a bear from nineteen oh-three. Early teddies were packed tight with wood curls, so hugs felt firm and scratchy!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Favourite Toys",
+        "startSec": 24.36,
+        "endSec": 31.29,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why do you think children still cuddle teddy bears over a hundred years later?"
+      }
+    ]
+  },
+  "ks1_toys_03": {
+    "audio": "/audio/museum_tours/ks1_toys_03.mp3?v=9e5e0303",
+    "durationSec": 28.65,
+    "voiceLabel": "Arthur · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Five Round Dials",
+        "startSec": 0,
+        "endSec": 6.53,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 32,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 33,
+          "rxPct": 15,
+          "ryPct": 5
+        },
+        "text": "Count five round knobs lined up below that curved little glass window!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Click, Clack, Wait",
+        "startSec": 7.18,
+        "endSec": 19.52,
+        "scale": 1.55,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "In the nineteen fifties, pictures glowed only grey and white. You jumped off the footstool, turned a clicky dial, and waited for it to warm up!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Family Living Room",
+        "startSec": 20.17,
+        "endSec": 28.2,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "What would feel strangest if your screen had no colour and no pause button?"
+      }
+    ]
+  },
+  "ks1_toys_04": {
+    "audio": "/audio/museum_tours/ks1_toys_04.mp3?v=77995889",
+    "durationSec": 35.61,
+    "voiceLabel": "Clara · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Shiny Finger Wheel",
+        "startSec": 0,
+        "endSec": 12.12,
+        "scale": 2.1,
+        "originX": 43,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 43,
+          "yPct": 47,
+          "rxPct": 13,
+          "ryPct": 12
+        },
+        "text": "Ten shiny finger holes circle this silver wheel, with the word Enterprise printed right in the middle!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Heavy Handset & Whirr",
+        "startSec": 12.77,
+        "endSec": 27.41,
+        "scale": 1.55,
+        "originX": 55,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Lifting that smooth black handset felt surprisingly heavy! You spun the dial round, let go, and heard tick-tick-tick as it clicked back."
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Stuck to the Hallway",
+        "startSec": 28.06,
+        "endSec": 35.16,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "With that curly cord tied to the wall, who would you call first from the hallway?"
+      }
+    ]
+  },
+  "ks1_gfol_01": {
+    "audio": "/audio/museum_tours/ks1_gfol_01.mp3?v=9a0b68da",
+    "durationSec": 32.65,
+    "voiceLabel": "Sam · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Painted Name & Stitches",
+        "startSec": 0,
+        "endSec": 9.28,
+        "scale": 1.95,
+        "originX": 50,
+        "originY": 68,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 60,
+          "rxPct": 18,
+          "ryPct": 9
+        },
+        "text": "Bold pale letters spell Smith across the front, right above neat thick stitches circling the bottom."
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Heavy Cowhide Splash",
+        "startSec": 9.93,
+        "endSec": 25.89,
+        "scale": 1.65,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "This nineteen thirties painting shows an antique bucket like those swung in sixteen sixty-six. Filled with Thames water, stiff cowhide felt soaked and super heavy!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Passing Down the Line",
+        "startSec": 26.54,
+        "endSec": 32.2,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why did families paint their own name on a fire bucket? Tell your partner!"
+      }
+    ]
+  },
+  "ks1_gfol_02": {
+    "audio": "/audio/museum_tours/ks1_gfol_02.mp3?v=814331a0",
+    "durationSec": 33.37,
+    "voiceLabel": "Arthur · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Curved Hooks & Chains",
+        "startSec": 0,
+        "endSec": 11.56,
+        "scale": 1.9,
+        "originX": 36,
+        "originY": 36,
+        "spotlight": {
+          "xPct": 35,
+          "yPct": 30,
+          "rxPct": 11,
+          "ryPct": 11
+        },
+        "text": "Two giant curved iron claws hang high over this old church doorway with long clanking chains."
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Heaving Together",
+        "startSec": 12.21,
+        "endSec": 25.63,
+        "scale": 1.55,
+        "originX": 64,
+        "originY": 42,
+        "spotlight": null,
+        "text": "In sixteen sixty-six, strong neighbours lashed heavy steel claws onto tall poles, gripped smoking roofs, and tugged hard together!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Stopping the Flames",
+        "startSec": 26.28,
+        "endSec": 32.92,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why did leaving an empty space in the street help slow the blaze right down?"
+      }
+    ]
+  },
+  "ks1_gfol_03": {
+    "audio": "/audio/museum_tours/ks1_gfol_03.mp3?v=1aefaf74",
+    "durationSec": 32.49,
+    "voiceLabel": "Sam · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Shiny Metal Nozzle",
+        "startSec": 0,
+        "endSec": 10.22,
+        "scale": 1.9,
+        "originX": 44,
+        "originY": 52,
+        "spotlight": {
+          "xPct": 44,
+          "yPct": 52,
+          "rxPct": 12,
+          "ryPct": 12
+        },
+        "text": "Right inside this wide oak barrel stands a tall grey metal pipe with two chunky iron ears!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Shooting Cold Spray",
+        "startSec": 10.87,
+        "endSec": 24.46,
+        "scale": 1.6,
+        "originX": 30,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Craftsman John Keeling forged this Blackfriars engine in the sixteen seventies. People tipped splashes in and rocked long handles to shoot cold jets sky-high!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Better Fire Safety",
+        "startSec": 25.11,
+        "endSec": 32.04,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Would shooting a steady jet beat throwing single splashes by hand? Tell your partner!"
+      }
+    ]
+  },
+  "ks1_gfol_04": {
+    "audio": "/audio/museum_tours/ks1_gfol_04.mp3?v=ef2ec8c2",
+    "durationSec": 33.82,
+    "voiceLabel": "Arthur · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Grumpy Bearded Face",
+        "startSec": 0,
+        "endSec": 9.33,
+        "scale": 2.3,
+        "originX": 49,
+        "originY": 36,
+        "spotlight": {
+          "xPct": 49,
+          "yPct": 37,
+          "rxPct": 9,
+          "ryPct": 9
+        },
+        "text": "Right under the narrow rim, two wide eyes and a grumpy moustache peek out of the brown clay!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Speckled Cool Stoneware",
+        "startSec": 9.98,
+        "endSec": 25.89,
+        "scale": 1.6,
+        "originX": 49,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Ships brought thousands of speckled jugs like this up the River Thames in the sixteen hundreds. Hard baked stoneware felt bumpy like orange peel and stayed cool to pour!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Clues Under London",
+        "startSec": 26.54,
+        "endSec": 33.37,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why do you think potters liked putting funny faces on everyday kitchen jugs?"
+      }
+    ]
+  },
+  "ks1_nurses_01": {
+    "audio": "/audio/museum_tours/ks1_nurses_01.mp3?v=5c312b21",
+    "durationSec": 32.44,
+    "voiceLabel": "Clara · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Diamond Air Holes",
+        "startSec": 0,
+        "endSec": 11.25,
+        "scale": 2.1,
+        "originX": 74,
+        "originY": 26,
+        "spotlight": {
+          "xPct": 75,
+          "yPct": 26,
+          "rxPct": 12,
+          "ryPct": 7
+        },
+        "text": "Little diamond shapes are punched right round the dark metal cap and brass bottom of this eighteen sixty lantern!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Warm Glass & Cloth Strap",
+        "startSec": 11.9,
+        "endSec": 24.67,
+        "scale": 1.6,
+        "originX": 52,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Clear glass kept the gentle flame safe in draughty corridors, while the woven strap hooked over an arm so hands stayed free to help!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Night Rounds",
+        "startSec": 25.32,
+        "endSec": 31.99,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "How might seeing a warm glowing lamp make a tired patient feel in the dark?"
+      }
+    ]
+  },
+  "ks1_nurses_02": {
+    "audio": "/audio/museum_tours/ks1_nurses_02.mp3?v=428faf33",
+    "durationSec": 36.22,
+    "voiceLabel": "Isla · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Gold Words on Dark Green",
+        "startSec": 0,
+        "endSec": 11.02,
+        "scale": 1.9,
+        "originX": 48,
+        "originY": 44,
+        "spotlight": {
+          "xPct": 48,
+          "yPct": 44,
+          "rxPct": 20,
+          "ryPct": 12
+        },
+        "text": "Sparkling gold curls frame neat Victorian letters stamped right across this round dark-green lid!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Pocket-Sized & Safe",
+        "startSec": 11.67,
+        "endSec": 25.78,
+        "scale": 1.55,
+        "originX": 50,
+        "originY": 55,
+        "spotlight": null,
+        "text": "Snug enough to slip inside an apron pocket, the stiff criss-cross box shielded breakable cups on bumpy horse-cart rides in the eighteen hundreds."
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Careful Healers",
+        "startSec": 26.43,
+        "endSec": 35.77,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why do kind carers always count tiny amounts so carefully before helping someone poorly?"
+      }
+    ]
+  },
+  "ks1_nurses_03": {
+    "audio": "/audio/museum_tours/ks1_nurses_03.mp3?v=4c642a58",
+    "durationSec": 37.48,
+    "voiceLabel": "Clara · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Raised Shell Pattern",
+        "startSec": 0,
+        "endSec": 11.45,
+        "scale": 2,
+        "originX": 50,
+        "originY": 66,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 66,
+          "rxPct": 18,
+          "ryPct": 7
+        },
+        "text": "Raised shells and curling leaves wrap right around the waist of this thick English bronze bowl from the seventeen hundreds!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Heavy Grinding & Herbal Scents",
+        "startSec": 12.1,
+        "endSec": 29.44,
+        "scale": 1.65,
+        "originX": 66,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Grip that solid metal pestle! Healers like Mary Seacole pressed dried leaves, ginger, and spices round and round until warm soothing smells filled the room."
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Kindness & Care",
+        "startSec": 30.09,
+        "endSec": 37.03,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "What kind things besides medicine help a poorly person feel comforted?"
+      }
+    ]
+  },
+  "ks1_nurses_04": {
+    "audio": "/audio/museum_tours/ks1_nurses_04.mp3?v=33630bed",
+    "durationSec": 34.08,
+    "voiceLabel": "Isla · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Giant Blue Wedges",
+        "startSec": 0,
+        "endSec": 10.2,
+        "scale": 1.9,
+        "originX": 74,
+        "originY": 58,
+        "spotlight": {
+          "xPct": 72,
+          "yPct": 62,
+          "rxPct": 14,
+          "ryPct": 16
+        },
+        "text": "On the right side of this eighteen fifty-eight page, giant pale-blue slices fan out like flower petals!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Shrinking to the Left",
+        "startSec": 10.85,
+        "endSec": 24.44,
+        "scale": 1.95,
+        "originX": 24,
+        "originY": 34,
+        "spotlight": {
+          "xPct": 24,
+          "yPct": 33,
+          "rxPct": 12,
+          "ryPct": 14
+        },
+        "text": "Now follow the dotted line across to the left circle. Once nurses scrubbed wards and opened windows, those blue sickness wedges shrank tiny!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Pictures That Persuade",
+        "startSec": 25.09,
+        "endSec": 33.63,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why was Florence’s colourful number flower such a clever way to ask leaders for cleaner hospitals?"
+      }
+    ]
+  },
+  "ks1_flight_01": {
+    "audio": "/audio/museum_tours/ks1_flight_01.mp3?v=7c650b68",
+    "durationSec": 29.56,
+    "voiceLabel": "Sam · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Bike Chains on a Wing",
+        "startSec": 0,
+        "endSec": 6.23,
+        "scale": 2,
+        "originX": 44,
+        "originY": 58,
+        "spotlight": {
+          "xPct": 46,
+          "yPct": 58,
+          "rxPct": 10,
+          "ryPct": 8
+        },
+        "text": "Spot those bumpy bike links looping across the shiny metal block bolted to this wing!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Light Wood & Cloth",
+        "startSec": 6.88,
+        "endSec": 20.52,
+        "scale": 1.6,
+        "originX": 42,
+        "originY": 22,
+        "spotlight": null,
+        "text": "In nineteen oh-three, Orville and Wilbur bolted this compact silver motor straight onto stretched cotton fabric, whirling two wooden blades behind!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Twelve Seconds Aloft",
+        "startSec": 21.17,
+        "endSec": 29.11,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "How do you think Orville and Wilbur felt when their homemade bike-chain flyer lifted off the sand?"
+      }
+    ]
+  },
+  "ks1_flight_02": {
+    "audio": "/audio/museum_tours/ks1_flight_02.mp3?v=6bde28b7",
+    "durationSec": 37.32,
+    "voiceLabel": "Isla · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Eight Silver Bolts",
+        "startSec": 0,
+        "endSec": 11.69,
+        "scale": 2.05,
+        "originX": 66,
+        "originY": 48,
+        "spotlight": {
+          "xPct": 67,
+          "yPct": 49,
+          "rxPct": 9,
+          "ryPct": 12
+        },
+        "text": "Eight gleaming silver bolts lock this smooth golden blade onto the front nose of a nineteen twenties biplane!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Carved Wood & Windy Roar",
+        "startSec": 12.34,
+        "endSec": 27.01,
+        "scale": 1.55,
+        "originX": 46,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Craftspeople glued thin wood layers and sanded them silky smooth. When pilots like Bessie Coleman started the engine, it roared and whipped up a huge wind!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Open-Air Flying",
+        "startSec": 27.66,
+        "endSec": 36.87,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Would you feel excited or chilly sitting in an open cockpit behind this big wooden blade?"
+      }
+    ]
+  },
+  "ks1_flight_03": {
+    "audio": "/audio/museum_tours/ks1_flight_03.mp3?v=fbbbde69",
+    "durationSec": 31.64,
+    "voiceLabel": "Sam · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Bold Letters W & E",
+        "startSec": 0,
+        "endSec": 9.35,
+        "scale": 2.05,
+        "originX": 52,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 52,
+          "yPct": 50,
+          "rxPct": 14,
+          "ryPct": 16
+        },
+        "text": "Pop open the little brass lid to reveal bold black letters W and E ringing a tiny pointer!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Cool Pocket Brass",
+        "startSec": 10,
+        "endSec": 23.82,
+        "scale": 1.65,
+        "originX": 70,
+        "originY": 32,
+        "spotlight": null,
+        "text": "In nineteen thirty-six, pilot Jean Batten slipped this cool brass compass into her flying gear to steer solo all the way from England to New Zealand!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Across the Clouds",
+        "startSec": 24.47,
+        "endSec": 31.19,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "With no sat-nav screen in the cockpit, what else could a brave pilot watch from the sky?"
+      }
+    ]
+  },
+  "ks1_flight_04": {
+    "audio": "/audio/museum_tours/ks1_flight_04.mp3?v=7f2d961e",
+    "durationSec": 37.35,
+    "voiceLabel": "Isla · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Crisp Boot Stripes",
+        "startSec": 0,
+        "endSec": 12.71,
+        "scale": 2,
+        "originX": 52,
+        "originY": 66,
+        "spotlight": {
+          "xPct": 52,
+          "yPct": 66,
+          "rxPct": 14,
+          "ryPct": 16
+        },
+        "text": "Nine deep horizontal ridges cut cleanly into powdery soil, casting a sharp dark shadow!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Soft as Baking Flour",
+        "startSec": 13.36,
+        "endSec": 29.65,
+        "scale": 1.5,
+        "originX": 50,
+        "originY": 42,
+        "spotlight": null,
+        "text": "Stepping down from Apollo Eleven in July nineteen sixty-nine, the explorer found ground as fine as flour — with zero breezes or showers to sweep marks away!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Still There Today",
+        "startSec": 30.3,
+        "endSec": 36.9,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "If you stepped onto the Moon, what would you notice first up in that black sky?"
+      }
+    ]
+  },
+  "ks1_castles_01": {
+    "audio": "/audio/museum_tours/ks1_castles_01.mp3?v=4efd8b95",
+    "durationSec": 35.76,
+    "voiceLabel": "Isla · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Narrow Eye Slit",
+        "startSec": 0,
+        "endSec": 11.62,
+        "scale": 2.05,
+        "originX": 66,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 68,
+          "yPct": 47,
+          "rxPct": 14,
+          "ryPct": 5
+        },
+        "text": "Only one thin letterbox slit lets a knight peek out of this pointed steel helmet from around fourteen twenty-five!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Heavy Steel & Clover Clasp",
+        "startSec": 12.27,
+        "endSec": 26.58,
+        "scale": 2.1,
+        "originX": 36,
+        "originY": 58,
+        "spotlight": {
+          "xPct": 37,
+          "yPct": 58,
+          "rxPct": 9,
+          "ryPct": 8
+        },
+        "text": "Spot the cute clover-shaped metal clasp on the cheek! Heavy hammered steel felt cold and clanky, so lifting the visor brought cool fresh air."
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Inside a Knight’s Helmet",
+        "startSec": 27.23,
+        "endSec": 35.31,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Would your voice sound echoey inside a steel hat? Whisper to your partner and guess!"
+      }
+    ]
+  },
+  "ks1_castles_02": {
+    "audio": "/audio/museum_tours/ks1_castles_02.mp3?v=ff92b2d8",
+    "durationSec": 35.32,
+    "voiceLabel": "Sam · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Three Clover Loops",
+        "startSec": 0,
+        "endSec": 10.68,
+        "scale": 1.95,
+        "originX": 25,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 26,
+          "yPct": 50,
+          "rxPct": 14,
+          "ryPct": 24
+        },
+        "text": "Three curved metal loops form a grand clover grip forged over a glowing fire in the fourteen hundreds!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Missing Tip & Rough Metal",
+        "startSec": 11.33,
+        "endSec": 24.86,
+        "scale": 1.95,
+        "originX": 76,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 76,
+          "yPct": 52,
+          "rxPct": 12,
+          "ryPct": 10
+        },
+        "text": "Slide your eyes right to the hollow end. Cold rough metal felt mighty strong, yet the little bolt-turning end broke cleanly away!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Behind the Tall Gate",
+        "startSec": 25.51,
+        "endSec": 34.87,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Which secret tower room or wooden box do you imagine this giant opener locked at bedtime?"
+      }
+    ]
+  },
+  "ks1_castles_03": {
+    "audio": "/audio/museum_tours/ks1_castles_03.mp3?v=3c8bdcb3",
+    "durationSec": 31.06,
+    "voiceLabel": "Isla · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Little Crown on Metal",
+        "startSec": 0,
+        "endSec": 8.95,
+        "scale": 2.1,
+        "originX": 34,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 34,
+          "yPct": 48,
+          "rxPct": 14,
+          "ryPct": 18
+        },
+        "text": "On the left, a tiny royal ruler peers straight out from a gleaming little circle!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Tinier Than a 5p",
+        "startSec": 9.6,
+        "endSec": 23.27,
+        "scale": 2,
+        "originX": 70,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 70,
+          "yPct": 49,
+          "rxPct": 14,
+          "ryPct": 18
+        },
+        "text": "Hammered in the twelve eighties for Edward the First, this real find is barely wider than your fingernail, showing a neat cross and twelve dots on the back!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Dropped in a Field",
+        "startSec": 23.92,
+        "endSec": 30.61,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Why do British coins still put the king or queen’s picture on our money today?"
+      }
+    ]
+  },
+  "ks1_castles_04": {
+    "audio": "/audio/museum_tours/ks1_castles_04.mp3?v=4369cce5",
+    "durationSec": 34.28,
+    "voiceLabel": "Sam · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Glowing Red Jewel",
+        "startSec": 0,
+        "endSec": 9.98,
+        "scale": 2.05,
+        "originX": 66,
+        "originY": 60,
+        "spotlight": {
+          "xPct": 65,
+          "yPct": 58,
+          "rxPct": 11,
+          "ryPct": 12
+        },
+        "text": "Glowing bright crimson right on the front sits one of the most famous red jewels in royal history!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Soft Velvet, Heavy Gold",
+        "startSec": 10.63,
+        "endSec": 24.81,
+        "scale": 1.75,
+        "originX": 50,
+        "originY": 84,
+        "spotlight": null,
+        "text": "Soft spotted fur and purple velvet look cosy, yet solid gold and thousands of sparkling stones make this crown heavier than a big bag of sugar!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Special Royal Days",
+        "startSec": 25.46,
+        "endSec": 33.83,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Could you keep your head still wearing a heavy sparkling crown? Give a tiny royal nod!"
+      }
+    ]
+  },
+  "ks1_local_01": {
+    "audio": "/audio/museum_tours/ks1_local_01.mp3?v=0e0efc03",
+    "durationSec": 34.29,
+    "voiceLabel": "Clara · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Secret Letters VR",
+        "startSec": 0,
+        "endSec": 10.48,
+        "scale": 2.2,
+        "originX": 40,
+        "originY": 58,
+        "spotlight": {
+          "xPct": 40,
+          "yPct": 58,
+          "rxPct": 9,
+          "ryPct": 7
+        },
+        "text": "Two curly letters twist together on this bright red iron side — V and R!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Six-Sided Victorian Iron",
+        "startSec": 11.13,
+        "endSec": 25.51,
+        "scale": 1.85,
+        "originX": 48,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Topped with a fancy red acorn in the eighteen seventies, bumpy cast iron stood strong through wind and rain while people posted letters for Queen Victoria!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Street Detective Walk",
+        "startSec": 26.16,
+        "endSec": 33.84,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Next time you walk past a red postbox, which royal letters will you look for first?"
+      }
+    ]
+  },
+  "ks1_local_02": {
+    "audio": "/audio/museum_tours/ks1_local_02.mp3?v=dce507a6",
+    "durationSec": 38.27,
+    "voiceLabel": "Arthur · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Ten Counting Beads",
+        "startSec": 0,
+        "endSec": 12.72,
+        "scale": 2.2,
+        "originX": 38,
+        "originY": 88,
+        "spotlight": {
+          "xPct": 36,
+          "yPct": 88,
+          "rxPct": 16,
+          "ryPct": 6
+        },
+        "text": "Five red beads and five dark beads slide neatly along a wire tucked right inside this wooden frame!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Squeaky Stone Pencil",
+        "startSec": 13.37,
+        "endSec": 27.9,
+        "scale": 1.55,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Over a hundred years ago, children scratched sums onto cold dark slate rock with a squeaky stone pencil, then wiped it clean with a damp sponge!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Old & New Classrooms",
+        "startSec": 28.55,
+        "endSec": 37.82,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Would you rather write on a squeaky rock slate or a paper book? Tell your partner why!"
+      }
+    ]
+  },
+  "ks1_local_03": {
+    "audio": "/audio/museum_tours/ks1_local_03.mp3?v=29c3ed1a",
+    "durationSec": 36.33,
+    "voiceLabel": "Clara · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Four Deep Numbers",
+        "startSec": 0,
+        "endSec": 10.18,
+        "scale": 2,
+        "originX": 50,
+        "originY": 54,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 54,
+          "rxPct": 22,
+          "ryPct": 12
+        },
+        "text": "Four deep numbers are chiseled neatly right into this grey stone badge: nineteen oh-nine!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Tap-Tap With a Chisel",
+        "startSec": 10.83,
+        "endSec": 25.26,
+        "scale": 1.8,
+        "originX": 50,
+        "originY": 26,
+        "spotlight": null,
+        "text": "A skilled stonemason tapped a sharp chisel to carve leafy curls and a little star on top, giving this brick wall its very own birthday!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Look Up Outside!",
+        "startSec": 25.91,
+        "endSec": 35.88,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "What hidden clues might you discover if you look up high above old shop windows on your next walk?"
+      }
+    ]
+  },
+  "ks1_local_04": {
+    "audio": "/audio/museum_tours/ks1_local_04.mp3?v=104a1812",
+    "durationSec": 35.35,
+    "voiceLabel": "Arthur · KS1 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_paper",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Look: Shaded Hills & Lanes",
+        "startSec": 0,
+        "endSec": 8.58,
+        "scale": 2.1,
+        "originX": 55,
+        "originY": 36,
+        "spotlight": {
+          "xPct": 56,
+          "yPct": 36,
+          "rxPct": 18,
+          "ryPct": 12
+        },
+        "text": "Tiny feathery pencil strokes shade every bumpy hill and wiggly lane across this big sheet of paper!"
+      },
+      {
+        "id": "b2",
+        "label": "Touch: Measuring on Foot in 1813",
+        "startSec": 9.23,
+        "endSec": 25.6,
+        "scale": 2.1,
+        "originX": 84,
+        "originY": 92,
+        "spotlight": null,
+        "text": "Signed down in the corner in eighteen thirteen, map makers had no aeroplanes at all — they tramped over muddy fields with long iron chains and dip pens!"
+      },
+      {
+        "id": "b3",
+        "label": "Wonder: Comparing Maps",
+        "startSec": 26.25,
+        "endSec": 34.9,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "What brand-new things in your town today would never appear on a map from two hundred years ago?"
+      }
+    ]
   }
 };

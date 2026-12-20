@@ -552,6 +552,24 @@
       "bytes": 65884,
       "verified_era": "1937 photograph (Public Domain)",
       "verified_visual_notes": "Amelia Earhart smiling inside her aeroplane cockpit wearing a brown leather jacket."
+    },
+    {
+      "file": "jean_batten_flying_compass_1936.jpg",
+      "asset_path": "/images/ks1_pioneers_flight_exploration/museum/jean_batten_flying_compass_1936.jpg",
+      "source_title": "Jean Batten’s Brass Pocket Flying Compass (1936)",
+      "wikimedia_title": "File:Jean Batten's compass - 1974.103.10.jpg",
+      "creator": "T. Peacock & Son (photo: Richard Ng, Auckland Museum)",
+      "repository": "Auckland War Memorial Museum (Acc. 1974.103.10)",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jean_Batten's_compass_-_1974.103.10.jpg",
+      "commercial_use_permitted": true,
+      "verified_era": "1936 brass flying compass (England to New Zealand solo record flight)",
+      "verified_visual_notes": "Close-up museum studio photograph on black backdrop of an open brass pocket compass with hinged lid, cream dial showing bold W and E markings and numbered degrees, brass thumb ring, and sighting prism.",
+      "width": 1400,
+      "height": 933,
+      "bytes": 94934,
+      "sha256": "aa2cd35fbb211bd8aa5293d65d2c872ed12e31a70eccae74d622e7b157005efd"
     }
-  ]
+  ],
+  "count": 30
 }

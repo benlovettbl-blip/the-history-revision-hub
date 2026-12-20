@@ -217,6 +217,88 @@ async function main() {
     await new Promise((r) => setTimeout(r, 1500));
     await checkSafeguard('Dashboard (post-lesson re-check)');
 
+    // Check KS1 Object Museum ("Our Handling Table") global & single-unit safeguarding fence!
+    await page.goto(`${url}/?view=museum&portal=ks1&locked=true`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForSelector('#hh-ks1-museum-root', { timeout: 15000 });
+    await new Promise((r) => setTimeout(r, 1000));
+    await checkSafeguard('KS1 Object Museum (All 6 Topics)');
+    const museumCheck = await page.evaluate(() => {
+      const root = document.getElementById('hh-ks1-museum-root');
+      const cards = root ? root.querySelectorAll('.ks1m-card').length : 0;
+      const text = root ? root.innerText : '';
+      return {
+        cards,
+        hasBannedJargon: /\b(?:Hinge|Provenance:|Exam Practice|SEN)\b/i.test(text),
+      };
+    });
+    console.log('  KS1 Object Museum (global):', museumCheck);
+    if (museumCheck.cards !== 24 || museumCheck.hasBannedJargon) {
+      throw new Error(`[Gate 5 HARD-FAIL] KS1 Object Museum global check failed: ${JSON.stringify(museumCheck)}`);
+    }
+    await page.screenshot({ path: path.join(OUT_DIR, 'ks1_museum_global.png'), fullPage: false });
+
+    // Open first object modal and check Look / Touch / Wonder + Audio Close-Look bar
+    await page.click('.ks1m-card');
+    await page.waitForSelector('#hh-ks1-museum-dialog[open]', { timeout: 8000 });
+    await new Promise((r) => setTimeout(r, 400));
+    const modalCheck = await page.evaluate(() => {
+      const dlg = document.getElementById('hh-ks1-museum-dialog');
+      const ltw = dlg ? dlg.querySelectorAll('.ks1m-ltw-card').length : 0;
+      const title = dlg?.querySelector('#ks1m-dlg-title')?.textContent || '';
+      const hasPlayBtn = Boolean(dlg?.querySelector('#ks1m-play-btn'));
+      const beatPills = dlg ? dlg.querySelectorAll('.ks1m-beat-pill').length : 0;
+      const trBtn = dlg?.querySelector('#ks1m-tr-btn');
+      const trCollapsed = trBtn ? trBtn.getAttribute('aria-expanded') === 'false' : false;
+      return { open: Boolean(dlg?.open), ltw, title, hasPlayBtn, beatPills, trCollapsed };
+    });
+    console.log('  KS1 Object Modal:', modalCheck);
+    if (
+      !modalCheck.open ||
+      modalCheck.ltw !== 3 ||
+      !modalCheck.hasPlayBtn ||
+      modalCheck.beatPills !== 3 ||
+      !modalCheck.trCollapsed
+    ) {
+      throw new Error(`[Gate 5 HARD-FAIL] KS1 Object Modal check failed: ${JSON.stringify(modalCheck)}`);
+    }
+    await page.click('.ks1m-beat-pill[data-ks1m-beat="1"]');
+    await new Promise((r) => setTimeout(r, 250));
+    const beat2Caption = await page.evaluate(() => {
+      const cap = document.getElementById('ks1m-beat-caption');
+      return {
+        text: cap?.textContent?.trim() || '',
+        visible: Boolean(cap?.classList?.contains('is-visible')),
+      };
+    });
+    console.log('  KS1 Object Modal Beat 2:', beat2Caption);
+    if (!beat2Caption.visible || !beat2Caption.text.includes('2 / 3')) {
+      throw new Error(`[Gate 5 HARD-FAIL] KS1 Object Modal Beat 2 caption did not update: ${JSON.stringify(beat2Caption)}`);
+    }
+    await new Promise((r) => setTimeout(r, 650));
+    await page.screenshot({ path: path.join(OUT_DIR, 'ks1_museum_modal.png'), fullPage: false });
+    await page.keyboard.press('Escape');
+    await new Promise((r) => setTimeout(r, 200));
+
+    // Check single-unit locked KS1 Museum (Great Fire)
+    await page.goto(`${url}/?unit=ks1_great_fire_of_london&view=museum&portal=ks1&locked=true`, {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000,
+    });
+    await page.waitForSelector('#hh-ks1-museum-root', { timeout: 15000 });
+    await new Promise((r) => setTimeout(r, 800));
+    await checkSafeguard('KS1 Object Museum (Great Fire locked)');
+    const gfolCount = await page.evaluate(() => document.querySelectorAll('#hh-ks1-museum-root .ks1m-card').length);
+    if (gfolCount !== 4) {
+      throw new Error(`[Gate 5 HARD-FAIL] Expected 4 Great Fire museum objects, got ${gfolCount}`);
+    }
+    await page.screenshot({ path: path.join(OUT_DIR, 'ks1_museum_gfol.png'), fullPage: false });
+
+    // Check neighbour surface (Dark Museum V2 KS2 untouched!)
+    await page.goto(`${url}/?unit=ks2_ww2&view=museum&portal=ks2`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForSelector('#hh-museum-v2-root', { timeout: 15000 });
+    await new Promise((r) => setTimeout(r, 800));
+    await page.screenshot({ path: path.join(OUT_DIR, 'neighbour_ks2_museum_v2.png'), fullPage: false });
+
     if (errors.length > 0) {
       throw new Error(`[Gate 5 HARD-FAIL] Console/Page errors detected: ${errors.slice(0, 8).join(' | ')}`);
     }
