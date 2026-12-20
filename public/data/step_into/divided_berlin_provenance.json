@@ -358,5 +358,277 @@
     "width": 1500,
     "height": 992,
     "notes": "Zero-pad landmark-registered crop (1500×992) pixel-locked to gate_1978_aligned.jpg and gate_1989_aligned.jpg; illuminated reunited Brandenburg Gate and Pariser Platz at dusk"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_germany_1945_clean.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Clean May 1945 Germany base map before Allied division — zero zones, zero Inner German Border, zero air corridors"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_sectors_1948.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Open Four-Sector Berlin (1945–1961) base map highlighting Tempelhof Airfield with zero Berlin Wall"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_germany_reunited_today.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Unified modern Germany map (3 Oct 1990 – Today) with Inner German Border and Berlin Wall removed"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/charlie_1961_sign_guards.jpg",
+    "wikimediaTitle": "File:Bundesarchiv Bild 183-87664-0001, Berlin, Mauerbau, Checkpoint Charlie.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-87664-0001,_Berlin,_Mauerbau,_Checkpoint_Charlie.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "commercial_use_permitted": true,
+    "artist": "Unknown author Unknown author",
+    "date": "30 October 1961 date QS:P571,+1961-10-30T00:00:00Z/11",
+    "width": 800,
+    "height": 567,
+    "notes": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . ADN-ZB-30.10.1961-Durchführung der Grenzsicherungsmaßnahmen vom 13.8.1961 in Berlin, Friedrichstr"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/potsdamer_1945_ruins.jpg",
+    "wikimediaTitle": "File:Bundesarchiv Bild 183-R97862, Berlin, Potsdamer, Ecke Linkstraße.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R97862,_Berlin,_Potsdamer,_Ecke_Linkstra%C3%9Fe.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "commercial_use_permitted": true,
+    "artist": "Cürlis, Peter",
+    "date": "July 1945 date QS:P571,+1945-07-00T00:00:00Z/10",
+    "width": 800,
+    "height": 583,
+    "notes": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Berlin, Potsdamer, Ecke Linkstraße ADN-ZB-Illus-Cürlis Berlin im Juli 1945 Potsdamer - Ecke Links"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/leipzig_monday_protest_1989.jpg",
+    "wikimediaTitle": "File:Bundesarchiv Bild 183-1989-1023-022, Leipzig, Montagsdemonstration.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1023-022,_Leipzig,_Montagsdemonstration.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "commercial_use_permitted": true,
+    "artist": "Friedrich Gahlbeck",
+    "date": "Taken on 23 October 1989",
+    "width": 779,
+    "height": 532,
+    "notes": "Leipzig, Montagsdemonstration ADN-ZB Gahlbeck 23.10.89 Leipzig: Manifestation- Ihre Forderungen nach spürbaren Veränderungen der gesellschaftlichen Entwicklung in der DDR brachten in Leipzig über 100.000 Bürger auf einer Demonstration zum Ausdruck. Nach Friede"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/gate_1970s_achtung_sign_uncropped.jpg",
+    "wikimediaTitle": "File:Bundesarchiv Bild 173-1282, Berlin, Brandenburger Tor, Wasserwerfer.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1282,_Berlin,_Brandenburger_Tor,_Wasserwerfer.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "commercial_use_permitted": true,
+    "artist": "Helmut J. Wolf",
+    "date": "August 1961 date QS:P571,+1961-08-00T00:00:00Z/10",
+    "width": 779,
+    "height": 495,
+    "notes": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Berlin.- Wasserwerfer am Brandenburger Tor, davor ein Hinweisschild \"Achtung! Sie verlassen jetzt"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/airlift_unloading_coal_1948.jpg",
+    "wikimediaTitle": "File:Bundesarchiv Bild 146-1985-064-02A, Frankfurt-Main, Luftbrücke, Beladung.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-064-02A,_Frankfurt-Main,_Luftbr%C3%BCcke,_Beladung.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "commercial_use_permitted": true,
+    "artist": "Unknown author Unknown author",
+    "date": "Taken on 26 July 1949",
+    "width": 800,
+    "height": 560,
+    "notes": ""
+  },
+  {
+    "file": "/images/step_into/divided_berlin/west_berlin_kudamm_1950s.jpg",
+    "wikimediaTitle": "File:Berlin Kurfürstendamm 044699.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Kurf%C3%BCrstendamm_044699.jpg",
+    "license": "CC BY 3.0",
+    "commercial_use_permitted": true,
+    "artist": "Willy Pragher",
+    "date": "1955",
+    "width": 1152,
+    "height": 752,
+    "notes": "Ecke Kurfürstendamm / Joachimsthaler Straße in Berlin-Charlottenburg ."
+  },
+  {
+    "file": "/images/step_into/divided_berlin/marienfelde_refugees_1950s.jpg",
+    "wikimediaTitle": "File:Bundesarchiv B 145 Bild-F005835-0004, Marienfelde, Flüchtlingslager.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F005835-0004,_Marienfelde,_Fl%C3%BCchtlingslager.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "commercial_use_permitted": true,
+    "artist": "Müller, Simon",
+    "date": "July 1958 date QS:P571,+1958-07-00T00:00:00Z/10",
+    "width": 800,
+    "height": 550,
+    "notes": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Juli 1958 Flüchtlingslager Marienfelde"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/bernauer_1961_bricked_windows.jpg",
+    "wikimediaTitle": "File:Bernauer Strasse Berlin 1978.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bernauer_Strasse_Berlin_1978.jpg",
+    "license": "CC BY 2.0",
+    "commercial_use_permitted": true,
+    "artist": "John Spooner",
+    "date": "1978-01-05 09:41:49",
+    "width": 1600,
+    "height": 1086,
+    "notes": "Bricked-up ground-floor windows and sealed doorway of former factory building on Bernauer Straße border line (1978)"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/bernauer_1961_window_escape.jpg",
+    "wikimediaTitle": "File:1982 West-Berlin Wedding Gesundbrunnen Bernauer Straße Wolliner Straße.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:1982_West-Berlin_Wedding_Gesundbrunnen_Bernauer_Stra%C3%9Fe_Wolliner_Stra%C3%9Fe.jpg",
+    "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
+    "artist": "Lothar Weber",
+    "date": "1982",
+    "width": 1297,
+    "height": 846,
+    "notes": "View over the concrete Berlin Wall at Bernauer Straße and Wolliner Straße, 1982"
+  },
+  {
+    "file": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+    "wikimediaTitle": "IWM BU 8573",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_Reichstag_in_Berlin,_3_June_1945._BU8573.jpg",
+    "license": "Public Domain — UK Crown Copyright Expired (CDPA 1988 s.163; Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "artist": "No. 5 Army Film & Photographic Unit (British Army)",
+    "date": "3 June 1945",
+    "notes": "Ruins of the German Reichstag in Berlin (3 June 1945)"
+  },
+  {
+    "file": "/images/cold_war/berlin_ruins_brandenburg_gate_1945.jpg",
+    "wikimediaTitle": "IWM BU 8529 / RGAKFD 0-248102",
+    "descriptionUrl": "https://www.iwm.org.uk/collections/item/object/205193652",
+    "license": "Public Domain (USSR pre-1954 creation)",
+    "commercial_use_permitted": true,
+    "artist": "Evgeny Khaldei / Red Army Photo Directorate",
+    "date": "July 1945",
+    "notes": "Ruins of the Brandenburg Gate and Pariser Platz in Allied-Occupied Berlin (Summer 1945)"
+  },
+  {
+    "file": "/images/cold_war/potsdam_conference_1945.jpg",
+    "wikimediaTitle": "NARA ARC 198958 / Truman Library 63-1457",
+    "descriptionUrl": "https://www.trumanlibrary.gov/photograph-records/63-1457",
+    "license": "Public Domain (US Federal Government - 17 U.S. Code § 105)",
+    "commercial_use_permitted": true,
+    "artist": "US Army Signal Corps / Harry S. Truman Library",
+    "date": "28 July 1945",
+    "notes": "Attlee, Truman, and Stalin Seated in the Garden of Cecilienhof Palace, Potsdam (July 1945)"
+  },
+  {
+    "file": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
+    "wikimediaTitle": "Commons: Berlin-Mauerfall-2-10-November-1989.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Berlin-Mauerfall-2-10-November-1989.jpg",
+    "license": "CC0 1.0 Universal Public Domain Dedication (CC0)",
+    "commercial_use_permitted": true,
+    "artist": "Raphaël Thiémard",
+    "date": "10 November 1989",
+    "notes": "Berliners Climbing Atop the Graffiti-Covered Berlin Wall Following the Opening of the Border"
+  },
+  {
+    "file": "/images/gcse_cold_war/kt1/cw_l3_b0_wahrungsreform_essen_june_1948.jpg",
+    "wikimediaTitle": "BArch Bild 183-2005-1017-513",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-1017-513,_Essen,_W%C3%A4hrungsreform.jpg",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE)",
+    "commercial_use_permitted": true,
+    "artist": "German Federal Archives (Bundesarchiv)",
+    "date": "June 1948",
+    "notes": "West German Citizens Queuing Outside the Sparkasse in Essen During the June 1948 Deutsche Mark Currency Reform"
+  },
+  {
+    "file": "/images/upgraded/gcse-cw-cme/cw_l3_berlin_airlift_tempelhof_runway_1948.jpg",
+    "wikimediaTitle": "USACE p15141coll5-630",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:C-54_landing_on_old_Tempelhof_runway_as_work_continues_-_USACE-p15141coll5-630.jpeg",
+    "license": "Public Domain (US Federal Government Work, 17 U.S.C. § 105)",
+    "commercial_use_permitted": true,
+    "artist": "US Army Corps of Engineers",
+    "date": "September 1948",
+    "notes": "Douglas C-54 Skymaster Landing at Tempelhof Airport During Berlin Airlift Runway Construction"
+  },
+  {
+    "file": "/images/cold_war/candy_bomber_gail_halvorsen_1948.jpg",
+    "wikimediaTitle": "NARA 342-AF-542289",
+    "descriptionUrl": "https://catalog.archives.gov/id/542289",
+    "license": "Public Domain (US Federal Government - 17 U.S. Code § 105)",
+    "commercial_use_permitted": true,
+    "artist": "US Air Force Official Photograph",
+    "date": "1948",
+    "notes": "Lieutenant Gail Halvorsen and German Children during 'Operation Little Vittles' (1948)"
+  },
+  {
+    "file": "/images/gcse_cold_war/kt1/cw_l3_b2_gdr_founding_pieck_grotewohl_1949.jpg",
+    "wikimediaTitle": "BArch Bild 183-S88643",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S88643,_Berlin,_DDR-Gr%C3%BCndung,_Ulbricht,_Pieck,_Grotewohl.jpg",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE)",
+    "commercial_use_permitted": true,
+    "artist": "Walter Heilig / German Federal Archives (Bundesarchiv)",
+    "date": "7 October 1949",
+    "notes": "Walter Ulbricht, Wilhelm Pieck, and Otto Grotewohl at the Founding of the German Democratic Republic (GDR), East Berlin"
+  },
+  {
+    "file": "/images/gcse_cold_war/kt2/cw_parallel_kampfgruppen_wall_1961.jpg",
+    "wikimediaTitle": "Bundesarchiv Bild 183-85458-0002",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-85458-0002,_Berlin,_Mauerbau,_Kampfgruppen_am_Brandenburger_Tor.jpg",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 de — Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "artist": "Peter Heinz Junge / Bundesarchiv",
+    "date": "August 1961",
+    "notes": "East German Kampfgruppen Militia Sealing the Sector Border at the Brandenburg Gate (August 1961)"
+  },
+  {
+    "file": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
+    "wikimediaTitle": "BArch Bild 183-85458-0001 / AMB 1961-08-15",
+    "descriptionUrl": "https://www.bundesarchiv.de/bildarchiv/",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE)",
+    "commercial_use_permitted": true,
+    "artist": "Central Intelligence Agency / Allied Kommandatura",
+    "date": "August 1961",
+    "notes": "East German Border Troops Stringing Barbed Wire Along Bernauer Straße (August 1961)"
+  },
+  {
+    "file": "/images/gcse_cold_war/kt2/cw_l5_b2_jfk_khrushchev_vienna_1961.jpg",
+    "wikimediaTitle": "NARA ARC 193204",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:JFK_Khrushchev_Handshake_1961.jpg",
+    "license": "Public Domain (US Federal Government / NARA Release, 17 U.S.C. § 105)",
+    "commercial_use_permitted": true,
+    "artist": "Stanley Tretick / White House / Look Magazine Collection",
+    "date": "4 June 1961",
+    "notes": "Soviet Premier Nikita Khrushchev and US President John F. Kennedy Shaking Hands at the Vienna Summit"
+  },
+  {
+    "file": "/images/cold_war/mikhail_gorbachev_kremlin_1991.jpg",
+    "wikimediaTitle": "RIAN Archive #850809",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0 — RIA Novosti)",
+    "commercial_use_permitted": true,
+    "artist": "Yuri Somov / RIA Novosti",
+    "date": "1987",
+    "notes": "Mikhail Gorbachev Delivering Farewell Resignation Address in the Kremlin (25 December 1991)"
+  },
+  {
+    "file": "/images/cold_war/schabowski_press_conference_1989.jpg",
+    "wikimediaTitle": "BArch Bild 183-1989-1109-030",
+    "descriptionUrl": "https://www.bundesarchiv.de/bildarchiv/",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE)",
+    "commercial_use_permitted": true,
+    "artist": "ADN-Zentralbild / German Federal Archives (Bundesarchiv)",
+    "date": "9 November 1989",
+    "notes": "Günter Schabowski Inadvertently Announcing the Opening of the Berlin Border at International Press Conference (9 November 1989)"
+  },
+  {
+    "file": "/images/gcse_cold_war/kt3/cw_parallel_bornholmer_crossing_1989.jpg",
+    "wikimediaTitle": "Bundesarchiv Bild 183-1989-1118-028",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1118-028,_Berlin,_Grenz%C3%BCbergang_Bornholmer_Stra%C3%9Fe.jpg",
+    "license": "Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 de — Commercial Use Permitted)",
+    "commercial_use_permitted": true,
+    "artist": "Hans Peter Lochmann / Bundesarchiv",
+    "date": "18 November 1989",
+    "notes": "East Berliners Crossing Bornholmer Straße with Trabant Cars and \"Test the West!\" Banner (18 November 1989)"
   }
 ]

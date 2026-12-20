@@ -20,12 +20,12 @@ const sources = prov.map((item) => {
   const file = item.file;
   let lessonNum = 0;
   let lessonTitle = 'Overview & Berlin Cartography';
-  if (/tempelhof/.test(file)) { lessonNum = 1; lessonTitle = 'Site 1: Tempelhof Airport (1948–49 Airlift)'; }
-  else if (/bernauer/.test(file)) { lessonNum = 2; lessonTitle = 'Site 2: Bernauer Straße (Aug 1961)'; }
-  else if (/charlie/.test(file)) { lessonNum = 3; lessonTitle = 'Site 3: Checkpoint Charlie (Oct 1961)'; }
+  if (/tempelhof|airlift|wahrungsreform|gdr_founding|candy_bomber/.test(file)) { lessonNum = 1; lessonTitle = 'Site 1: Tempelhof Airport (1948–49 Airlift)'; }
+  else if (/bernauer|west_berlin_kudamm|marienfelde|barbed_wire|kampfgruppen|full_ring/.test(file)) { lessonNum = 2; lessonTitle = 'Site 2: Bernauer Straße (Aug 1961)'; }
+  else if (/charlie|jfk_khrushchev/.test(file)) { lessonNum = 3; lessonTitle = 'Site 3: Checkpoint Charlie (Oct 1961)'; }
   else if (/potsdamer|ghost_station|wall_cobbles_chaussee/.test(file)) { lessonNum = 4; lessonTitle = 'Site 4: Potsdamer Platz & Ghost Stations'; }
-  else if (/bornholmer|east_side/.test(file)) { lessonNum = 5; lessonTitle = 'Site 5: Bornholmer Straße & East Side Gallery (1989)'; }
-  else if (/gate_|wall_cobbles_brunnen/.test(file)) { lessonNum = 6; lessonTitle = 'Site 6: Brandenburg Gate (Full Circle)'; }
+  else if (/bornholmer|east_side|gorbachev|leipzig|schabowski/.test(file)) { lessonNum = 5; lessonTitle = 'Site 5: Bornholmer Straße & East Side Gallery (1989)'; }
+  else if (/gate_|wall_cobbles_brunnen|mauerfall|reunited/.test(file)) { lessonNum = 6; lessonTitle = 'Site 6: Brandenburg Gate (Full Circle)'; }
 
   const isMap = Boolean(item.source && !item.wikimediaTitle);
   const lic = item.license || 'Public domain';
@@ -47,7 +47,7 @@ const sources = prov.map((item) => {
 
 db.units.step_into_divided_berlin = {
   unit_id: 'step_into_divided_berlin',
-  unit_title: 'Step Into: Divided Berlin (1945–1989) (v2.3 Interactive Location Study)',
+  unit_title: 'Step Into: Divided Berlin (1945–1989) (v3.0 Documentary Edition)',
   key_stage: 'KS3 / GCSE',
   exam_board: 'Edexcel / AQA / Cambridge IGCSE / KS3 Cold War',
   total_lessons: 7,

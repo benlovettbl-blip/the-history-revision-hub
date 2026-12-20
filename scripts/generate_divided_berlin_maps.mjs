@@ -557,6 +557,135 @@ async function run() {
   });
 
   try {
+    if (process.argv.includes('--v3-plates')) {
+      // Plate V3-1: Clean Germany May 1945 (ZERO zones, ZERO Inner German Border, ZERO Air Corridors)
+      console.log('Rendering V3 Plate 1: Clean Germany (May 1945)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_germany_1945_clean.png'),
+        buildOverlay: (d) => `
+          <style>.haloL { paint-order: stroke; stroke: rgba(255,255,255,0.92); stroke-width: 4px; stroke-linejoin: round; }</style>
+          <defs>
+            <filter id="v3Shadow" x="-30%" y="-30%" width="160%" height="160%">
+              <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="rgba(15,23,42,0.45)"/>
+            </filter>
+          </defs>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="rgba(71,85,105,0.22)" stroke="#334155" stroke-width="2"/>`).join('')}
+
+          <text x="${d.lblNL.x}" y="${d.lblNL.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.2" class="haloL">NETHERLANDS</text>
+          <text x="${d.lblBE.x}" y="${d.lblBE.y}" text-anchor="middle" fill="#475569" font-size="11" font-weight="700" letter-spacing="1" class="haloL">BELGIUM</text>
+          <text x="${d.lblFR.x}" y="${d.lblFR.y}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">FRANCE</text>
+          <text x="${d.lblPL.x}" y="${d.lblPL.y}" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="700" letter-spacing="1.5" class="haloL">POLAND</text>
+          <text x="${d.lblCS.x}" y="${d.lblCS.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.1" class="haloL">CZECHOSLOVAKIA</text>
+
+          <text x="${((d.lblBriZone.x + d.lblSovZone.x) / 2 - 20).toFixed(0)}" y="${((d.lblBriZone.y + d.lblUsZone.y) / 2 - 12).toFixed(0)}" text-anchor="middle" fill="#1e293b" font-size="22" font-weight="800" letter-spacing="4" class="haloL">GERMANY</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="13" fill="rgba(245,200,92,0.34)" stroke="#b45309" stroke-width="2.4"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+          <g transform="translate(${d.berlin.x + 17}, ${d.berlin.y - 12})" filter="url(#v3Shadow)">
+            <rect x="0" y="0" width="96" height="24" rx="12" fill="#0f172a" stroke="#f5c85c" stroke-width="1.6"/>
+            <text x="48" y="16" text-anchor="middle" fill="#fde68a" font-size="11" font-weight="800" letter-spacing="0.9">BERLIN</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v3Shadow)">
+            <rect x="0" y="0" width="320" height="44" rx="10" fill="rgba(15,23,42,0.9)" stroke="rgba(245,200,92,0.5)" stroke-width="1.2"/>
+            <text x="14" y="19" fill="#fde68a" font-size="10.5" font-weight="800" letter-spacing="1.1">GERMANY · MAY 1945</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">End of World War II in Europe — before division</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_germany_1945_clean.png');
+
+      // Plate V3-2: Four-Sector Berlin 1948 (Open border, Tempelhof marked, ZERO 1961 Wall, ZERO East Side Gallery)
+      console.log('Rendering V3 Plate 2: Four-Sector Berlin 1948 (No Wall)...');
+      await renderPlate(browser, {
+        style: makeDarkBerlinStyle(baseStyle, { sectors: true }),
+        center: BERLIN_CENTER,
+        zoom: BERLIN_ZOOM,
+        outPath: path.join(OUT_DIR, 'berlin_sectors_1948.png'),
+        buildOverlay: (d) => {
+          const wallLine = ptsToPath(d.innerWall);
+          const fbLine = ptsToPath(d.fbBorder);
+          const busLine = ptsToPath(d.busBorder);
+          return `
+            <style>.halo { paint-order: stroke; stroke: #07101f; stroke-width: 4.5px; stroke-linejoin: round; }</style>
+            <path d="${wallLine} L ${WIDTH + 40} ${HEIGHT + 40} L ${WIDTH + 40} -40 Z" fill="rgba(220,38,38,0.16)" stroke="none"/>
+            <path d="${fbLine}" fill="none" stroke="rgba(165,180,252,0.82)" stroke-width="2.6" stroke-dasharray="8 6"/>
+            <path d="${busLine}" fill="none" stroke="rgba(251,191,36,0.84)" stroke-width="2.6" stroke-dasharray="8 6"/>
+            <path d="${wallLine}" fill="none" stroke="rgba(248,250,252,0.82)" stroke-width="2.8" stroke-dasharray="10 6"/>
+
+            <text x="${d.lblFrench.x}" y="${d.lblFrench.y}" text-anchor="middle" fill="#c7d2fe" font-size="13.5" font-weight="800" letter-spacing="1.8" class="halo">FRENCH SECTOR</text>
+            <text x="${d.lblBritish.x - 14}" y="${d.lblBritish.y - 6}" text-anchor="middle" fill="#7dd3fc" font-size="13.5" font-weight="800" letter-spacing="1.8" class="halo">BRITISH SECTOR</text>
+            <text x="${d.lblUS.x - 24}" y="${d.lblUS.y - 4}" text-anchor="middle" fill="#fde68a" font-size="13.5" font-weight="800" letter-spacing="1.8" class="halo">AMERICAN SECTOR</text>
+            <text x="${d.lblSoviet.x + 8}" y="${d.lblSoviet.y}" text-anchor="middle" fill="#fca5a5" font-size="14.5" font-weight="800" letter-spacing="2" class="halo">SOVIET SECTOR</text>
+            <text x="${d.lblSoviet.x + 8}" y="${d.lblSoviet.y + 16}" text-anchor="middle" fill="#fecaca" font-size="10" font-weight="700" class="halo">East Berlin</text>
+
+            <text x="${d.lblSpree.x - 14}" y="${d.lblSpree.y + 3}" text-anchor="end" fill="#7dd3fc" font-size="9.5" font-weight="700" opacity="0.88" class="halo">River Spree</text>
+
+            <!-- Subtle Tempelhof Airfield marker (1948 focus) -->
+            <circle cx="${d.tempelhof.x}" cy="${d.tempelhof.y}" r="11" fill="rgba(245,200,92,0.22)" stroke="#f5c85c" stroke-width="2"/>
+            <circle cx="${d.tempelhof.x}" cy="${d.tempelhof.y}" r="4" fill="#f5c85c"/>
+            <text x="${d.lblTemp.x}" y="${d.lblTemp.y + 24}" text-anchor="middle" fill="#fde68a" font-size="10" font-weight="800" class="halo">Tempelhof Airfield</text>
+
+            <g transform="translate(20, 20)">
+              <rect x="0" y="0" width="336" height="34" rx="17" fill="rgba(7,16,31,0.9)" stroke="rgba(245,200,92,0.55)" stroke-width="1.2"/>
+              <text x="168" y="21" text-anchor="middle" fill="#fde68a" font-size="10.2" font-weight="800" letter-spacing="1.0">FOUR-SECTOR BERLIN · 1945–1961 (OPEN · NO WALL)</text>
+            </g>
+            ${svgChrome({ scalePx: d.scale2km, scaleLabel: '2 km', dark: true })}
+          `;
+        },
+      });
+      console.log('✓ berlin_sectors_1948.png');
+
+      // Plate V3-3: Reunited Germany (3 Oct 1990 – Today)
+      console.log('Rendering V3 Plate 3: Reunited Germany (1990–Today)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_germany_reunited_today.png'),
+        buildOverlay: (d) => `
+          <style>.haloL { paint-order: stroke; stroke: rgba(255,255,255,0.92); stroke-width: 4px; stroke-linejoin: round; }</style>
+          <defs>
+            <filter id="v3ShadowR" x="-30%" y="-30%" width="160%" height="160%">
+              <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="rgba(15,23,42,0.45)"/>
+            </filter>
+          </defs>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="rgba(212,175,55,0.22)" stroke="#b45309" stroke-width="2.2"/>`).join('')}
+
+          <text x="${d.lblNL.x}" y="${d.lblNL.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.2" class="haloL">NETHERLANDS</text>
+          <text x="${d.lblBE.x}" y="${d.lblBE.y}" text-anchor="middle" fill="#475569" font-size="11" font-weight="700" letter-spacing="1" class="haloL">BELGIUM</text>
+          <text x="${d.lblFR.x}" y="${d.lblFR.y}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">FRANCE</text>
+          <text x="${d.lblPL.x}" y="${d.lblPL.y}" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="700" letter-spacing="1.5" class="haloL">POLAND</text>
+          <text x="${d.lblCS.x}" y="${d.lblCS.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.1" class="haloL">CZECHIA</text>
+
+          <text x="${((d.lblBriZone.x + d.lblSovZone.x) / 2 - 20).toFixed(0)}" y="${((d.lblBriZone.y + d.lblUsZone.y) / 2 - 12).toFixed(0)}" text-anchor="middle" fill="#78350f" font-size="22" font-weight="800" letter-spacing="4" class="haloL">GERMANY</text>
+          <text x="${((d.lblBriZone.x + d.lblSovZone.x) / 2 - 20).toFixed(0)}" y="${((d.lblBriZone.y + d.lblUsZone.y) / 2 + 8).toFixed(0)}" text-anchor="middle" fill="#92400e" font-size="11.5" font-weight="700" letter-spacing="1.4" class="haloL">One Reunited Country</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="14" fill="rgba(245,200,92,0.4)" stroke="#b45309" stroke-width="2.4"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="5.5" fill="#d97706" stroke="#ffffff" stroke-width="2"/>
+          <g transform="translate(${d.berlin.x + 17}, ${d.berlin.y - 12})" filter="url(#v3ShadowR)">
+            <rect x="0" y="0" width="166" height="24" rx="12" fill="#0f172a" stroke="#f5c85c" stroke-width="1.6"/>
+            <text x="83" y="16" text-anchor="middle" fill="#fde68a" font-size="10.2" font-weight="800" letter-spacing="0.7">BERLIN · CAPITAL</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v3ShadowR)">
+            <rect x="0" y="0" width="320" height="44" rx="10" fill="rgba(15,23,42,0.9)" stroke="rgba(245,200,92,0.55)" stroke-width="1.2"/>
+            <text x="14" y="19" fill="#fde68a" font-size="10.5" font-weight="800" letter-spacing="1.1">REUNITED GERMANY · 3 OCT 1990 – TODAY</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">Inner German Border and Berlin Wall gone</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_germany_reunited_today.png');
+      return;
+    }
+
     let deData = null;
     let wallData = null;
     if (process.argv.includes('--only-6')) {

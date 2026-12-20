@@ -14,6 +14,7 @@
 
 import { resolveAudioUrl as resolveCdnAudioUrl } from './assets.js';
 import { tryConfigureIosPlaybackSession } from './ios_audio_unlock.js';
+import { hasSvgScene, renderSvgScene, applySvgSceneStep } from './step_into_svg_scenes.js';
 
 const ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const esc = (val) => String(val ?? '').replace(/[&<>"']/g, (ch) => ESC_MAP[ch]);
@@ -213,6 +214,11 @@ export class StepIntoEngine {
       wipePair: null,
       activeCalloutId: null,
       currentTravelLabel: '',
+      activeSvgSceneId: null,
+      activeSvgStep: 0,
+      activeEraStamp: '',
+      activeCaptionKey: '',
+      currentMapStyle: 'wartime',
     };
 
     this._hasDiscussionPrompts = !this._isKs1 && this.stands.some((s) => !s.isIntro && Boolean(s.discussionPrompt));
@@ -221,12 +227,15 @@ export class StepIntoEngine {
     this._audio = null;
     this._audioEl = null;
     this._audioRunId = 0;
+    this._rafId = null;
     this._firedCues = new Set();
     this._preloadedUrls = new Set();
     this._timers = new Set();
     this._els = {};
     this._resizeObserver = null;
     this._lastEraKey = '';
+    this._lastCaptionText = '';
+    this._activePhotoNaturalAspect = 16 / 10;
     this._photoReqId = 0;
     this._photoCleanupTimer = null;
 
@@ -279,8 +288,24 @@ export class StepIntoEngine {
     return [];
   }
 
+  _cueTimeSec(cue, dur = 10) {
+    if (cue && cue.atSec !== undefined && cue.atSec !== null && cue.atSec !== '') {
+      const n = Number(cue.atSec);
+      if (Number.isFinite(n)) return Math.max(0, n);
+    }
+    const safeDur = Number.isFinite(Number(dur)) && Number(dur) > 0 ? Number(dur) : 10;
+    return ((Number(cue?.atPct) || 0) / 100) * safeDur;
+  }
+
   getBeatCues(stand, beat) {
     if (Array.isArray(beat?.visualCues) && beat.visualCues.length) {
+      const hasAtSec = beat.visualCues.some(
+        (c) => c && c.atSec !== undefined && c.atSec !== null && c.atSec !== '' && Number.isFinite(Number(c.atSec)),
+      );
+      if (hasAtSec) {
+        const estDur = Number(beat?.durationSec) > 0 ? Number(beat.durationSec) : 12;
+        return [...beat.visualCues].sort((a, b) => this._cueTimeSec(a, estDur) - this._cueTimeSec(b, estDur));
+      }
       return [...beat.visualCues].sort((a, b) => (Number(a.atPct) || 0) - (Number(b.atPct) || 0));
     }
     const photos = this.getStandPhotos(stand);
@@ -509,6 +534,7 @@ export class StepIntoEngine {
                 <img class="si-photo-img" alt="" draggable="false" />
               </div>
             </div>
+            <div class="si-photo-callouts-box" data-el="photoCalloutsBox" aria-hidden="true"></div>
             <div class="si-wipe-stage" data-el="wipeStage" aria-hidden="true">
               <img class="si-photo-backdrop" data-el="wipeBackdrop" alt="" aria-hidden="true" draggable="false" />
               <div class="si-wipe-box" data-el="wipeBox">
@@ -527,9 +553,19 @@ export class StepIntoEngine {
             <div class="si-photo-location-pill" data-el="photoLocationPill" role="status" aria-live="polite"></div>
           </div>
 
+          <!-- Layer 3b: Side-by-Side Split Archival Comparison (v3.0) -->
+          <div class="si-layer si-layer-split" data-layer="split">
+            <div class="si-split-grid" data-el="splitGrid"></div>
+          </div>
+
           <!-- Layer 4: Elevation Sightline SVG (only if defined) -->
           <div class="si-layer si-layer-elevation" data-layer="elevation">
             <div class="si-elev-wrap">${elevProfile ? buildElevationSvg(elevProfile) : ''}</div>
+          </div>
+
+          <!-- Layer 4b: Generalised Documentary Animated SVG Stage (v3.0) -->
+          <div class="si-layer si-layer-svg" data-layer="svg">
+            <div class="si-svg-wrap" data-el="svgWrap"></div>
           </div>
         </div>
 
@@ -537,7 +573,7 @@ export class StepIntoEngine {
 
         <!-- Layer 5: Whisper-Quiet Corner Radar Stamp (Desktop/Board only) -->
         <button type="button" class="si-radar-stamp" data-si-action="toggle-map" data-el="radarStamp" aria-label="Open full map">
-          <img class="si-radar-img" src="${esc(locatorImg)}" alt="" aria-hidden="true" draggable="false" />
+          <img class="si-radar-img" data-el="radarImg" src="${esc(locatorImg)}" alt="" aria-hidden="true" draggable="false" />
           <svg class="si-radar-svg" viewBox="0 0 ${vw} 100" preserveAspectRatio="none" aria-hidden="true">
             <polygon class="si-sightline-cone is-visible" data-el="radarCone" points="" />
           </svg>
@@ -554,6 +590,7 @@ export class StepIntoEngine {
               <span class="si-place-name"><span class="si-place-prefix">Step Into: </span>${esc(this.data.placeName || '')}</span>
               <span class="si-site-sub" data-el="siteSub">Site 1 of ${siteCount}</span>
             </div>
+            <span class="si-era-stamp" data-el="eraStamp" aria-live="polite"></span>
           </div>
           <div class="si-topbar-right">
             ${teacherGuide ? `<button type="button" class="si-ctrl-btn si-teacher-btn" data-si-action="toggle-teacher" data-el="teacherBtn" aria-expanded="false">Teachers</button>` : ''}
@@ -624,10 +661,17 @@ export class StepIntoEngine {
       photoLayer: this.root.querySelector('[data-layer="photo"]'),
       slotA: this.root.querySelector('.si-photo-buf[data-slot="a"]'),
       slotB: this.root.querySelector('.si-photo-buf[data-slot="b"]'),
+      photoCalloutsBox: this.root.querySelector('[data-el="photoCalloutsBox"]'),
+      splitLayer: this.root.querySelector('[data-layer="split"]'),
+      splitGrid: this.root.querySelector('[data-el="splitGrid"]'),
       elevLayer: this.root.querySelector('[data-layer="elevation"]'),
+      svgLayer: this.root.querySelector('[data-layer="svg"]'),
+      svgWrap: this.root.querySelector('[data-el="svgWrap"]'),
+      eraStamp: this.root.querySelector('[data-el="eraStamp"]'),
       credit: this.root.querySelector('[data-el="credit"]'),
       photoLocationPill: this.root.querySelector('[data-el="photoLocationPill"]'),
       radarStamp: this.root.querySelector('[data-el="radarStamp"]'),
+      radarImg: this.root.querySelector('[data-el="radarImg"]'),
       radarCone: this.root.querySelector('[data-el="radarCone"]'),
       radarPulse: this.root.querySelector('[data-el="radarPulse"]'),
       radarActiveDot: this.root.querySelector('[data-el="radarActiveDot"]'),
@@ -682,16 +726,163 @@ export class StepIntoEngine {
     fitOne(this.root.querySelector('[data-si-fit="region"]'), this._regionAspect, isMobile ? 20 : 48, isMobile ? 185 : 168);
     fitOne(this.root.querySelector('[data-si-fit="map"]'), this._mapAspect, isMobile ? 20 : 48, isMobile ? 196 : 176);
     if (this.state.wipeActive) this.fitWipeBox();
+    this.fitCalloutBox();
+  }
+
+  fitCalloutBox() {
+    const box = this._els.photoCalloutsBox;
+    const stage = this.root.querySelector('.si-stage');
+    if (!box || !stage) return;
+    const activeBuf = this._els[`slot${this.state.activeSlot.toUpperCase()}`];
+    const isCover = Boolean(activeBuf?.classList.contains('is-cover'));
+    const fgImg = activeBuf?.querySelector('.si-photo-img');
+    const sw = stage.clientWidth || window.innerWidth;
+    const sh = stage.clientHeight || window.innerHeight;
+    if (isCover) {
+      box.style.width = `${Math.floor(sw)}px`;
+      box.style.height = `${Math.floor(sh)}px`;
+      return;
+    }
+    const nw = fgImg?.naturalWidth || 0;
+    const nh = fgImg?.naturalHeight || 0;
+    const aspect = nw > 0 && nh > 0 ? nw / nh : this._activePhotoNaturalAspect || 16 / 10;
+    if (nw > 0 && nh > 0) this._activePhotoNaturalAspect = aspect;
+    let w = sw;
+    let h = w / aspect;
+    if (h > sh) {
+      h = sh;
+      w = h * aspect;
+    }
+    box.style.width = `${Math.floor(w)}px`;
+    box.style.height = `${Math.floor(h)}px`;
+  }
+
+  renderPhotoCallouts(callouts) {
+    const box = this._els.photoCalloutsBox;
+    if (!box) return;
+    if (!Array.isArray(callouts) || !callouts.length) {
+      box.innerHTML = '';
+      box.classList.remove('is-visible');
+      return;
+    }
+    const toneSet = new Set(['gold', 'red', 'sky']);
+    box.innerHTML = callouts
+      .filter((c) => c && Number.isFinite(Number(c.x)) && Number.isFinite(Number(c.y)))
+      .map((c) => {
+        const x = Number(c.x);
+        const y = Number(c.y);
+        const tone = toneSet.has(String(c.tone || '').toLowerCase()) ? String(c.tone).toLowerCase() : 'gold';
+        const hasBox = c.box && Number(c.box.w) > 0 && Number(c.box.h) > 0;
+        const alignCls = x > 68 ? ' is-align-left' : x < 24 ? ' is-align-right' : '';
+        const boxHtml = hasBox
+          ? `<span class="si-photo-callout-rect is-tone-${tone}" style="left:${Number(c.box.x ?? x)}%;top:${Number(c.box.y ?? y)}%;width:${Number(c.box.w)}%;height:${Number(c.box.h)}%;"></span>`
+          : '';
+        const labelHtml = c.label ? `<span class="si-photo-callout-label">${esc(c.label)}</span>` : '';
+        return `${boxHtml}<span class="si-photo-callout is-tone-${tone}${alignCls}" style="left:${x}%;top:${y}%;"><span class="si-photo-callout-dot"></span>${labelHtml}</span>`;
+      })
+      .join('');
+    this.fitCalloutBox();
+    box.classList.add('is-visible');
+  }
+
+  setEraStamp(stampText) {
+    const next = String(stampText || '').trim();
+    if (this.state.activeEraStamp === next) return;
+    this.state.activeEraStamp = next;
+    const el = this._els.eraStamp;
+    if (!el) return;
+    el.textContent = next;
+    el.classList.toggle('is-visible', Boolean(next));
+  }
+
+  showSvgScene({ sceneId, step = 1, credit = '' } = {}) {
+    if (!this._els.svgWrap || !sceneId || !hasSvgScene(sceneId)) {
+      this.showMapLayer({ focus: { x: 50, y: 52, zoom: 1 } });
+      return;
+    }
+    this.renderPhotoCallouts(null);
+    if (this.state.activeSvgSceneId !== sceneId) {
+      const rendered = renderSvgScene(sceneId, this.data);
+      if (!rendered) {
+        this.showMapLayer({ focus: { x: 50, y: 52, zoom: 1 } });
+        return;
+      }
+      this._els.svgWrap.innerHTML = rendered.html;
+      this.state.activeSvgSceneId = sceneId;
+      this._activeSvgCredit = rendered.credit || '';
+    }
+    this.state.activeSvgStep = Number.isFinite(Number(step)) ? Number(step) : 1;
+    applySvgSceneStep(this._els.svgWrap, this.state.activeSvgStep);
+    const creditText = String(credit || this._activeSvgCredit || '').trim();
+    if (this._els.credit) this._els.credit.textContent = creditText;
+    this.updatePhotoLocationPill(null);
+    this.setActiveLayer('svg');
+    this.updateEraButtons();
+  }
+
+  showSplitView(stand, { leftPhotoId, rightPhotoId, leftLabel, rightLabel, photoIds } = {}) {
+    if (!this._els.splitGrid) return;
+    this.renderPhotoCallouts(null);
+    const photos = this.getStandPhotos(stand);
+    const resolvedIds = [
+      leftPhotoId || (Array.isArray(photoIds) ? photoIds[0] : null),
+      rightPhotoId || (Array.isArray(photoIds) ? photoIds[1] : null),
+    ];
+    const panels = resolvedIds
+      .map((pid, idx) => {
+        const photo = photos.find((p) => p.id === pid) || photos[idx];
+        if (!photo) return null;
+        const customLbl = idx === 0 ? leftLabel : rightLabel;
+        const badge = customLbl || photo.eraLabel || photo.label || '';
+        return { photo, badge };
+      })
+      .filter(Boolean);
+    if (!panels.length) {
+      this.showMapLayer({ focus: { x: 50, y: 52, zoom: 1 } });
+      return;
+    }
+    this._els.splitGrid.innerHTML = panels
+      .map(
+        ({ photo, badge }) => `
+          <figure class="si-split-panel">
+            <img class="si-split-img" src="${esc(photo.src)}" alt="${esc(photo.alt || photo.label || '')}" draggable="false" />
+            ${badge ? `<figcaption class="si-split-badge">${esc(badge)}</figcaption>` : ''}
+          </figure>
+        `,
+      )
+      .join('');
+    const credits = [...new Set(panels.map((p) => p.photo.credit).filter(Boolean))];
+    if (this._els.credit) this._els.credit.textContent = credits.join(' / ');
+    this.updatePhotoLocationPill(null);
+    this.setActiveLayer('split');
+    this.updateEraButtons();
   }
 
   preloadStandPhotos(standIdx) {
     const stand = this.stands[standIdx];
     if (!stand) return;
-    for (const p of this.getStandPhotos(stand)) {
-      if (!p?.src || this._preloadedUrls.has(p.src)) continue;
-      this._preloadedUrls.add(p.src);
+    const photos = this.getStandPhotos(stand);
+    const preloadUrl = (src) => {
+      if (!src || this._preloadedUrls.has(src)) return;
+      this._preloadedUrls.add(src);
       const img = new Image();
-      img.src = p.src;
+      img.src = src;
+    };
+    for (const p of photos) preloadUrl(p?.src);
+    for (const beat of stand.audio?.beats || []) {
+      for (const cue of beat?.visualCues || []) {
+        if (cue?.view === 'split') {
+          const ids = [
+            cue.leftPhotoId,
+            cue.rightPhotoId,
+            ...(Array.isArray(cue.photoIds) ? cue.photoIds : []),
+          ].filter(Boolean);
+          for (const id of ids) {
+            const match = photos.find((p) => p.id === id);
+            if (match?.src) preloadUrl(match.src);
+          }
+        }
+      }
     }
   }
 
@@ -1005,6 +1196,8 @@ export class StepIntoEngine {
       this.state.paused = false;
     }
     this.hideCarpetTalk();
+    this.exitWipeMode();
+    this.renderPhotoCallouts(null);
     this.state.userBrowsingMap = false;
     this.state.wipeActive = true;
     this.state.wipePair = pair;
@@ -1034,6 +1227,7 @@ export class StepIntoEngine {
     this.updatePhotoLocationPill(null);
 
     this.setActiveLayer('photo');
+    this.renderPhotoCallouts(null);
     this._els.wipeStage.classList.add('is-active');
     this._els.wipeStage.setAttribute('aria-hidden', 'false');
     this._els.radarStamp?.classList.remove('is-visible');
@@ -1072,16 +1266,25 @@ export class StepIntoEngine {
     this._els.regionLayer?.classList.toggle('is-active', viewName === 'region');
     this._els.mapLayer?.classList.toggle('is-active', viewName === 'map');
     this._els.photoLayer?.classList.toggle('is-active', viewName === 'photo');
+    this._els.splitLayer?.classList.toggle('is-active', viewName === 'split');
     this._els.elevLayer?.classList.toggle('is-active', viewName === 'elevation');
+    this._els.svgLayer?.classList.toggle('is-active', viewName === 'svg');
 
-    const curBeat = this.stands[this.state.standIdx]?.audio?.beats?.[this.state.beatIdx];
+    if (viewName !== 'photo') {
+      this._els.photoCalloutsBox?.classList.remove('is-visible');
+    }
+
+    const curStand = this.stands[this.state.standIdx];
+    const curBeat = curStand?.audio?.beats?.[this.state.beatIdx];
     const showRadar =
       !this._isKs1 &&
       !this.state.wipeActive &&
-      (viewName === 'photo' || viewName === 'elevation') &&
+      !curStand?.isIntro &&
+      (viewName === 'photo' || viewName === 'split' || viewName === 'elevation') &&
       !curBeat?.hideRadar;
     this._els.radarStamp?.classList.toggle('is-visible', showRadar);
-    this._els.credit?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.credit.textContent));
+    const showCreditLayer = viewName === 'photo' || viewName === 'split' || viewName === 'svg';
+    this._els.credit?.classList.toggle('is-visible', showCreditLayer && Boolean(this._els.credit.textContent));
     this._els.photoLocationPill?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.photoLocationPill.innerHTML));
 
     if (this._els.mapBtn) {
@@ -1167,6 +1370,8 @@ export class StepIntoEngine {
 
   showMapLayer({ focus = null, routeFromPrev = false, highlightCalloutId = null, travelLabel = '', mapStyle = 'wartime', hidePins = false } = {}) {
     this.setActiveLayer('map');
+    this.state.currentMapStyle = mapStyle;
+    this.syncRadarImage(mapStyle);
     const stand = this.stands[this.state.standIdx];
     const [ax, ay] = this.getStandCoords(stand);
     const isIntroStand = Boolean(stand?.isIntro);
@@ -1264,13 +1469,22 @@ export class StepIntoEngine {
     this.updateEraButtons();
   }
 
-  showPhoto(stand, photoId, { camera = null, durSec = 8, fadeDurSec = null } = {}) {
+  showPhoto(stand, photoId, { camera = null, durSec = 8, fadeDurSec = null, transition = null, callouts = null } = {}) {
     const photos = this.getStandPhotos(stand);
     const photo = photos.find((p) => p.id === photoId) || photos[0];
     if (!photo) {
       this.showMapLayer({ focus: { x: 50, y: 52, zoom: 1 } });
       return;
     }
+
+    const computedFadeSec =
+      transition === 'cut'
+        ? 0.08
+        : transition === 'fast'
+          ? 0.32
+          : Number(fadeDurSec) > 0
+            ? Number(fadeDurSec)
+            : 0.75;
 
     this.state.activePhotoId = photo.id;
     const activeBuf = this._els[`slot${this.state.activeSlot.toUpperCase()}`];
@@ -1290,7 +1504,7 @@ export class StepIntoEngine {
         const targetTransform = this.computePhotoTransform(tx, ty, ts);
         if (hasCamMove || fgImg.style.transform !== targetTransform) {
           fgImg.style.transformOrigin = '50% 50%';
-          fgImg.style.transition = `transform ${Math.max(2, Number(camera.durSec) || durSec)}s ease-in-out`;
+          fgImg.style.transition = `transform ${Math.max(0.6, Number(camera.durSec) || durSec)}s ease-in-out`;
           fgImg.style.transform = targetTransform;
         }
       }
@@ -1299,6 +1513,7 @@ export class StepIntoEngine {
       }
       this.updatePhotoLocationPill(photo);
       this.setActiveLayer('photo');
+      this.renderPhotoCallouts(callouts);
       this.updateEraButtons();
       return;
     }
@@ -1314,10 +1529,13 @@ export class StepIntoEngine {
     const prevBuf = nextSlotKey === 'a' ? this._els.slotB : this._els.slotA;
     if (!nextBuf) return;
 
-    // Ensure target buffer is strictly hidden before mutating src (prevents flash on rapid clicks)
+    // Rapid-cut safety: strip any stale underlay before mutating src so fast 2.5s cuts never stick
     nextBuf.classList.add('is-instant');
     nextBuf.classList.remove('is-active', 'is-underlay');
     nextBuf.style.removeProperty('--si-photo-fade-dur');
+    if (prevBuf && !prevBuf.classList.contains('is-active')) {
+      prevBuf.classList.remove('is-underlay');
+    }
     void nextBuf.offsetWidth;
 
     const bgImg = nextBuf.querySelector('.si-photo-backdrop');
@@ -1350,12 +1568,15 @@ export class StepIntoEngine {
 
     readyPromise.then(() => {
       if (reqId !== this._photoReqId) return;
+      if (fgImg && fgImg.naturalWidth > 0 && fgImg.naturalHeight > 0) {
+        this._activePhotoNaturalAspect = fgImg.naturalWidth / fgImg.naturalHeight;
+      }
       if (fgImg && hasCamMove) {
         void fgImg.offsetWidth;
         const [tx, ty, ts] = camera.to;
         requestAnimationFrame(() => {
           if (reqId !== this._photoReqId) return;
-          fgImg.style.transition = `transform ${Math.max(2, Number(camera.durSec) || durSec)}s ease-in-out`;
+          fgImg.style.transition = `transform ${Math.max(0.6, Number(camera.durSec) || durSec)}s ease-in-out`;
           fgImg.style.transform = this.computePhotoTransform(tx, ty, ts);
         });
       }
@@ -1365,7 +1586,7 @@ export class StepIntoEngine {
       const photoLayerHidden = this.state.activeView !== 'photo' && photoLayerOp < 0.05;
 
       if (photoLayerHidden) {
-        // Case A: Coming from Map/Region/Elevation while photo layer is fully hidden — swap buffers instantly off-screen
+        // Case A: Coming from Map/Region/Elevation/SVG/Split while photo layer is fully hidden — swap buffers instantly off-screen
         if (prevBuf) {
           prevBuf.classList.add('is-instant');
           prevBuf.classList.remove('is-active', 'is-underlay');
@@ -1375,8 +1596,7 @@ export class StepIntoEngine {
         nextBuf.classList.remove('is-instant');
         if (prevBuf) prevBuf.classList.remove('is-instant');
       } else {
-        // Case B: Photo -> Photo cross-dissolve (hold outgoing solid underneath so there is zero dark dip)
-        const fadeSec = Number(fadeDurSec) > 0 ? Number(fadeDurSec) : 0.75;
+        // Case B: Photo -> Photo cross-dissolve / fast cut (hold outgoing solid underneath so there is zero dark dip)
         if (prevBuf && prevBuf.classList.contains('is-active')) {
           prevBuf.classList.add('is-underlay');
           prevBuf.classList.remove('is-active', 'is-instant');
@@ -1386,7 +1606,7 @@ export class StepIntoEngine {
           void prevBuf.offsetWidth;
           prevBuf.classList.remove('is-instant');
         }
-        nextBuf.style.setProperty('--si-photo-fade-dur', `${fadeSec}s`);
+        nextBuf.style.setProperty('--si-photo-fade-dur', `${computedFadeSec}s`);
         nextBuf.classList.remove('is-instant');
         void nextBuf.offsetWidth;
         nextBuf.classList.add('is-active');
@@ -1398,7 +1618,7 @@ export class StepIntoEngine {
           prevBuf.classList.remove('is-underlay');
           void prevBuf.offsetWidth;
           prevBuf.classList.remove('is-instant');
-        }, Math.round(fadeSec * 1000) + 140);
+        }, Math.round(computedFadeSec * 1000) + 140);
       }
 
       this.state.activeSlot = nextSlotKey;
@@ -1407,6 +1627,7 @@ export class StepIntoEngine {
       }
       this.updatePhotoLocationPill(photo);
       this.setActiveLayer('photo');
+      this.renderPhotoCallouts(callouts);
       this.updateEraButtons();
     });
   }
@@ -1428,9 +1649,29 @@ export class StepIntoEngine {
     }
   }
 
+  syncRadarImage(mapStyle = null) {
+    const img = this._els.radarImg;
+    if (!img) return;
+    const style = mapStyle || this.state.currentMapStyle || 'wartime';
+    const layer = this.data.mapConfig?.mapLayers?.find((l) => l && l.id === style && l.src);
+    const fallback = this.data.mapConfig?.locatorImage || this.data.mapConfig?.tileImage || '';
+    const targetSrc = layer?.src || fallback;
+    if (!targetSrc) return;
+    if (img.getAttribute('src') !== targetSrc) {
+      img.setAttribute('src', targetSrc);
+    }
+  }
+
   updateRadarStamp() {
     const stand = this.stands[this.state.standIdx];
     if (!stand) return;
+    const openMapCue = stand.audio?.beats?.[0]?.visualCues?.find((c) => c && c.view === 'map' && c.mapStyle);
+    if (openMapCue?.mapStyle) {
+      this.state.currentMapStyle = openMapCue.mapStyle;
+      this.syncRadarImage(openMapCue.mapStyle);
+    } else {
+      this.syncRadarImage();
+    }
     const [ax, ay] = this.getStandCoords(stand);
     if (this._els.radarPulse) {
       this._els.radarPulse.style.left = `${ax}%`;
@@ -1468,6 +1709,8 @@ export class StepIntoEngine {
     if (
       this.state.activeView === 'map' ||
       this.state.activeView === 'region' ||
+      this.state.activeView === 'svg' ||
+      this.state.activeView === 'split' ||
       stand?.isIntro ||
       curBeat?.hideRadar ||
       eraPhotos.length < 2
@@ -1503,6 +1746,46 @@ export class StepIntoEngine {
     }
   }
 
+  _resolveCaptionText(beat, timeSec = null) {
+    if (Array.isArray(beat?.captionChunks) && beat.captionChunks.length) {
+      let targetSec = timeSec;
+      if (targetSec === null || !Number.isFinite(Number(targetSec))) {
+        const stand = this.stands[this.state.standIdx];
+        const cues = this.getBeatCues(stand, beat);
+        const curCue = cues[this.state.cueIdx || 0];
+        targetSec = this._cueTimeSec(curCue, Number(beat?.durationSec) || 12);
+      }
+      const chunks = beat.captionChunks;
+      const exact = chunks.find((c) => targetSec >= Number(c.startSec) && targetSec <= Number(c.endSec));
+      if (exact?.text) return exact.text;
+      let latest = chunks[0];
+      for (const c of chunks) {
+        if (targetSec >= Number(c.startSec)) latest = c;
+      }
+      return latest?.text || beat?.caption || beat?.text || '';
+    }
+    return beat?.caption || beat?.text || '';
+  }
+
+  _syncCaptionText(beat, timeSec = null) {
+    if (!this._els.captions) return;
+    const text = this._resolveCaptionText(beat, timeSec);
+    const badgeKey = beat?.speakerBadge || '';
+    const cacheKey = `${badgeKey}::${text}`;
+    if (this._lastCaptionText === cacheKey) return;
+    this._lastCaptionText = cacheKey;
+    const speakerBadge = badgeKey ? `<span class="si-speaker-badge">${esc(badgeKey)}</span>` : '';
+    if (this._isKs1) {
+      const formatted = esc(text).replace(/\*\*([^*]+)\*\*/g, '<strong class="si-ks1-star">$1</strong>');
+      this._els.captions.innerHTML = speakerBadge + formatted;
+    } else if (speakerBadge) {
+      this._els.captions.innerHTML = speakerBadge + esc(text);
+    } else {
+      this._els.captions.textContent = text;
+    }
+    this._els.captions.classList.toggle('is-hidden', !this.state.ccEnabled || !text);
+  }
+
   updateCaptionsAndControls() {
     const stand = this.stands[this.state.standIdx];
     const beats = stand?.audio?.beats || [];
@@ -1521,24 +1804,19 @@ export class StepIntoEngine {
       'is-visible',
       !this._isKs1 &&
         !this.state.wipeActive &&
-        (this.state.activeView === 'photo' || this.state.activeView === 'elevation') &&
+        !stand?.isIntro &&
+        (this.state.activeView === 'photo' ||
+          this.state.activeView === 'split' ||
+          this.state.activeView === 'elevation') &&
         !beat?.hideRadar,
     );
 
     if (this._els.captions) {
-      const text = beat?.caption || beat?.text || '';
-      const speakerBadge = beat?.speakerBadge
-        ? `<span class="si-speaker-badge">${esc(beat.speakerBadge)}</span>`
-        : '';
-      if (this._isKs1) {
-        const formatted = esc(text).replace(/\*\*([^*]+)\*\*/g, '<strong class="si-ks1-star">$1</strong>');
-        this._els.captions.innerHTML = speakerBadge + formatted;
-      } else if (speakerBadge) {
-        this._els.captions.innerHTML = speakerBadge + esc(text);
-      } else {
-        this._els.captions.textContent = text;
-      }
-      this._els.captions.classList.toggle('is-hidden', !this.state.ccEnabled || !text);
+      const audioTime =
+        this._audio && Number.isFinite(this._audio.currentTime) && this.state.playing ? this._audio.currentTime : null;
+      this._syncCaptionText(beat, audioTime);
+      const hasText = Boolean(this._resolveCaptionText(beat, audioTime));
+      this._els.captions.classList.toggle('is-hidden', !this.state.ccEnabled || !hasText);
     }
 
     if (this._els.ccBtn) {
@@ -1581,9 +1859,12 @@ export class StepIntoEngine {
     this.updateRadarStamp();
   }
 
-  executeCue(stand, cue, { beatDurSec = 10, isInitialJump = false } = {}) {
+  executeCue(stand, cue, { beatDurSec = 10, isInitialJump = false, beat = null } = {}) {
     if (!cue) return;
+    const activeBeat = beat || stand?.audio?.beats?.[this.state.beatIdx] || null;
+    this.setEraStamp(cue.eraStamp !== undefined ? cue.eraStamp : activeBeat?.eraStamp || '');
     if (cue.view === 'region') {
+      this.renderPhotoCallouts(null);
       this.showRegionLayer({
         fromScale: isInitialJump ? 1 : (cue.fromScale ?? 1),
         zoomTo: isInitialJump ? (cue.targetPin ? (cue.zoomTo || 1.35) : 1) : (cue.zoomTo || 1.9),
@@ -1594,6 +1875,7 @@ export class StepIntoEngine {
         routeFrom: cue.routeFrom || null,
       });
     } else if (cue.view === 'map') {
+      this.renderPhotoCallouts(null);
       this.showMapLayer({
         focus: cue.mapFocus || null,
         routeFromPrev: Boolean(cue.routeFromPrev),
@@ -1603,12 +1885,29 @@ export class StepIntoEngine {
         hidePins: Boolean(cue.hidePins),
       });
     } else if (cue.view === 'elevation') {
+      this.renderPhotoCallouts(null);
       this.setActiveLayer('elevation');
+    } else if (cue.view === 'svg') {
+      this.showSvgScene({
+        sceneId: cue.sceneId,
+        step: cue.step ?? 1,
+        credit: cue.credit || '',
+      });
+    } else if (cue.view === 'split') {
+      this.showSplitView(stand, {
+        leftPhotoId: cue.leftPhotoId || null,
+        rightPhotoId: cue.rightPhotoId || null,
+        leftLabel: cue.leftLabel || '',
+        rightLabel: cue.rightLabel || '',
+        photoIds: cue.photoIds || null,
+      });
     } else if (cue.view === 'photo') {
       this.showPhoto(stand, cue.photoId, {
         camera: isInitialJump && !cue.camera ? null : cue.camera || null,
-        durSec: cue.durSec || Math.max(4, beatDurSec * 0.8),
+        durSec: cue.durSec || Math.max(2.5, beatDurSec * 0.8),
         fadeDurSec: cue.fadeDurSec || null,
+        transition: cue.transition || null,
+        callouts: cue.callouts || null,
       });
     }
   }
@@ -1721,6 +2020,10 @@ export class StepIntoEngine {
         this.showRegionLayer({ zoomTo: 1.0, durSec: 0.6 });
       } else if (this.state.lastNonMapView === 'elevation') {
         this.setActiveLayer('elevation');
+      } else if (this.state.lastNonMapView === 'svg' && this.state.activeSvgSceneId) {
+        this.setActiveLayer('svg');
+      } else if (this.state.lastNonMapView === 'split') {
+        this.setActiveLayer('split');
       } else {
         this.showPhoto(stand, this.state.activePhotoId, { camera: null });
       }
@@ -1754,7 +2057,59 @@ export class StepIntoEngine {
     return this._audioEl;
   }
 
+  _stopSyncLoop() {
+    if (this._rafId !== null && typeof cancelAnimationFrame === 'function') {
+      cancelAnimationFrame(this._rafId);
+    }
+    this._rafId = null;
+  }
+
+  _startSyncLoop(audio, stand, beat, cues, runId) {
+    this._stopSyncLoop();
+    if (typeof requestAnimationFrame !== 'function') return;
+    const loop = () => {
+      if (this._audioRunId !== runId || this._audio !== audio || !this.state.playing) {
+        this._rafId = null;
+        return;
+      }
+      this._tickAudioSync(audio, stand, beat, cues, runId);
+      this._rafId = requestAnimationFrame(loop);
+    };
+    this._rafId = requestAnimationFrame(loop);
+  }
+
+  _tickAudioSync(audio, stand, beat, cues, runId) {
+    if (this._audioRunId !== runId || this._audio !== audio || !this.state.playing) return;
+    const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
+    if (dur <= 0) return;
+    const curTime = audio.currentTime || 0;
+    const pct = (curTime / dur) * 100;
+    this.state.beatProgressPct = pct;
+
+    // Fire declarative mid-beat visual cues at 60fps precision (supports exact atSec or legacy atPct)
+    if (!this.state.userBrowsingMap) {
+      for (let i = 1; i < cues.length; i++) {
+        if (!this._firedCues.has(i) && curTime >= this._cueTimeSec(cues[i], dur)) {
+          this._firedCues.add(i);
+          this.state.cueIdx = i;
+          const nextSec = i + 1 < cues.length ? this._cueTimeSec(cues[i + 1], dur) : dur;
+          const spanSec = Math.max(1.5, nextSec - this._cueTimeSec(cues[i], dur));
+          this.executeCue(stand, cues[i], { beatDurSec: spanSec, beat });
+        }
+      }
+    }
+
+    // Update active scrubber bar width + short-chunk captions without thrashing full DOM
+    const beats = stand?.audio?.beats || [];
+    const nBeats = Math.max(1, beats.length);
+    const standPct = ((this.state.beatIdx + pct / 100) / nBeats) * 100;
+    const fill = this.root.querySelector(`[data-scrub-fill="${this.state.standIdx}"]`);
+    if (fill) fill.style.width = `${Math.min(100, standPct).toFixed(2)}%`;
+    this._syncCaptionText(beat, curTime);
+  }
+
   stopAudio() {
+    this._stopSyncLoop();
     this._audioRunId += 1;
     if (this._audioEl) {
       this._audioEl.ontimeupdate = null;
@@ -1772,6 +2127,7 @@ export class StepIntoEngine {
     this.hideCarpetTalk();
     this.exitWipeMode();
     if (this.state.playing) {
+      this._stopSyncLoop();
       this.state.playing = false;
       this.state.paused = Boolean(this._audio);
       if (this._audio) {
@@ -1787,8 +2143,12 @@ export class StepIntoEngine {
       this.state.playing = true;
       this.state.paused = false;
       this.state.userBrowsingMap = false;
+      const stand = this.stands[this.state.standIdx];
+      const beat = stand?.audio?.beats?.[this.state.beatIdx];
+      const cues = this.getBeatCues(stand, beat);
       const p = this._audio.play();
       if (p && typeof p.catch === 'function') p.catch(() => this.fallbackAdvance());
+      this._startSyncLoop(this._audio, stand, beat, cues, this._audioRunId);
       this.updateCaptionsAndControls();
       return;
     }
@@ -1802,7 +2162,8 @@ export class StepIntoEngine {
     const beat = stand?.audio?.beats?.[this.state.beatIdx];
     const cues = this.getBeatCues(stand, beat);
     this._firedCues.add(0);
-    this.executeCue(stand, cues[0], { beatDurSec: 12 });
+    this.state.cueIdx = 0;
+    this.executeCue(stand, cues[0], { beatDurSec: 12, beat });
     this.playCurrentBeat();
     this.updateCaptionsAndControls();
   }
@@ -1830,29 +2191,14 @@ export class StepIntoEngine {
     audio.preload = 'auto';
     this._audio = audio;
 
+    // Background-tab safety net alongside 60fps rAF loop
     audio.ontimeupdate = () => {
-      if (this._audioRunId !== runId || this._audio !== audio || !this.state.playing) return;
-      const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
-      if (dur <= 0) return;
-      const pct = (audio.currentTime / dur) * 100;
-      this.state.beatProgressPct = pct;
-
-      // Fire declarative mid-beat visual cues exactly once
-      if (!this.state.userBrowsingMap) {
-        for (let i = 1; i < cues.length; i++) {
-          if (!this._firedCues.has(i) && pct >= (Number(cues[i].atPct) || 0)) {
-            this._firedCues.add(i);
-            const nextPct = i + 1 < cues.length ? Number(cues[i + 1].atPct) || 100 : 100;
-            const spanSec = Math.max(2, ((nextPct - (Number(cues[i].atPct) || 0)) / 100) * dur);
-            this.executeCue(stand, cues[i], { beatDurSec: spanSec });
-          }
-        }
-      }
-      this.updateCaptionsAndControls();
+      this._tickAudioSync(audio, stand, beat, cues, runId);
     };
 
     audio.onended = () => {
       if (this._audioRunId !== runId || this._audio !== audio) return;
+      this._stopSyncLoop();
       this._audio = null;
       if (!this.state.playing) return;
       this.advanceAuto();
@@ -1860,16 +2206,19 @@ export class StepIntoEngine {
 
     audio.onerror = () => {
       if (this._audioRunId !== runId || this._audio !== audio) return;
+      this._stopSyncLoop();
       this._audio = null;
       if (this.state.playing) this.fallbackAdvance();
     };
 
     audio.src = resolveCdnAudioUrl(beat.audioSrc);
     const p = audio.play();
+    this._startSyncLoop(audio, stand, beat, cues, runId);
     if (p && typeof p.catch === 'function') {
       p.catch((err) => {
         if (this._audioRunId !== runId || this._audio !== audio) return;
         if (err && err.name === 'AbortError') return;
+        this._stopSyncLoop();
         this.state.playing = false;
         this.state.paused = true;
         this.updateCaptionsAndControls();

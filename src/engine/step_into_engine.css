@@ -1172,7 +1172,12 @@
   .si-photo-img,
   .si-radar-stamp,
   .si-region-canvas,
-  .si-scrub-fill {
+  .si-scrub-fill,
+  .si-svg-wrap [data-step-min],
+  .si-svg-draw,
+  .si-photo-callout,
+  .si-photo-callout-rect,
+  .si-era-stamp {
     transition: none !important;
     animation: none !important;
   }
@@ -1835,5 +1840,253 @@
 
   .si-wipe-tag-right {
     right: 8px;
+  }
+}
+
+/* ============================================================================
+ * v3.0 Documentary Mode: Year Stamp, Animated SVG Stage, Photo Callouts & Split
+ * Strictly inert unless a tour supplies `eraStamp`, `view: "svg"`, `callouts`,
+ * or `view: "split"`. Zero effect on KS1, KS2, or existing Ypres layouts.
+ * ============================================================================ */
+
+/* Live Documentary Date / Era Stamp */
+.si-era-stamp {
+  display: none;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(9, 14, 26, 0.88);
+  border: 1px solid rgba(245, 200, 92, 0.58);
+  color: #fde68a;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.7rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.si-era-stamp.is-visible {
+  display: inline-flex;
+}
+
+/* Generalised Documentary Animated SVG Stage (Layer 4b) */
+.si-layer-svg {
+  padding: 64px 28px 128px;
+}
+
+.si-svg-wrap {
+  width: min(1080px, 100%);
+  max-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.si-svg-wrap svg {
+  width: 100%;
+  height: auto;
+  max-height: calc(100dvh - 196px);
+  border-radius: 12px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.si-svg-wrap [data-step-min] {
+  opacity: 0;
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.si-svg-wrap [data-step-min].is-shown {
+  opacity: 1;
+}
+
+.si-svg-wrap .si-svg-draw {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  transition: stroke-dashoffset 1.1s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+}
+
+.si-svg-wrap .si-svg-draw.is-shown {
+  stroke-dashoffset: 0;
+}
+
+.si-svg-wrap [data-step-focus].is-focused {
+  filter: drop-shadow(0 0 8px rgba(245, 200, 92, 0.65));
+}
+
+/* Photo Callout Pin & Box Layer (locked to natural image aspect box) */
+.si-photo-callouts-box {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 4;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.si-photo-callouts-box.is-visible {
+  opacity: 1;
+}
+
+.si-photo-callout-rect {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border-radius: 8px;
+  border: 2px solid #f5c85c;
+  background: rgba(245, 200, 92, 0.08);
+  box-shadow: 0 0 0 2px rgba(7, 11, 20, 0.45), 0 0 18px rgba(245, 200, 92, 0.35);
+}
+
+.si-photo-callout-rect.is-tone-red {
+  border-color: #f87171;
+  background: rgba(239, 68, 68, 0.1);
+  box-shadow: 0 0 0 2px rgba(7, 11, 20, 0.45), 0 0 18px rgba(239, 68, 68, 0.38);
+}
+
+.si-photo-callout-rect.is-tone-sky {
+  border-color: #38bdf8;
+  background: rgba(56, 189, 248, 0.1);
+  box-shadow: 0 0 0 2px rgba(7, 11, 20, 0.45), 0 0 18px rgba(56, 189, 248, 0.35);
+}
+
+.si-photo-callout {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  pointer-events: none;
+}
+
+.si-photo-callout-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #f5c85c;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 0 0 5px rgba(245, 200, 92, 0.28), 0 4px 12px rgba(0, 0, 0, 0.65);
+  flex-shrink: 0;
+  animation: siPulseRing 2s ease-out infinite;
+}
+
+.si-photo-callout.is-tone-red .si-photo-callout-dot {
+  background: #ef4444;
+  box-shadow: 0 0 0 5px rgba(239, 68, 68, 0.32), 0 4px 12px rgba(0, 0, 0, 0.65);
+}
+
+.si-photo-callout.is-tone-sky .si-photo-callout-dot {
+  background: #38bdf8;
+  box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.3), 0 4px 12px rgba(0, 0, 0, 0.65);
+}
+
+.si-photo-callout-label {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(9, 14, 26, 0.92);
+  border: 1.5px solid rgba(245, 200, 92, 0.72);
+  color: #fde68a;
+  font-family: var(--si-font-sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.65);
+}
+
+.si-photo-callout.is-tone-red .si-photo-callout-label {
+  border-color: rgba(248, 113, 113, 0.8);
+  color: #fecaca;
+}
+
+.si-photo-callout.is-tone-sky .si-photo-callout-label {
+  border-color: rgba(56, 189, 248, 0.78);
+  color: #bae6fd;
+}
+
+.si-photo-callout.is-align-left {
+  flex-direction: row-reverse;
+}
+
+/* 2-Up Side-by-Side Split Archival Comparison (Layer 3b) */
+.si-layer-split {
+  padding: 66px 24px 132px;
+}
+
+.si-split-grid {
+  width: min(1240px, 100%);
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+
+.si-split-panel {
+  position: relative;
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0b1220;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.si-split-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.si-split-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(9, 14, 26, 0.88);
+  border: 1px solid rgba(245, 200, 92, 0.6);
+  color: #fde68a;
+  font-family: var(--si-font-sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  backdrop-filter: blur(8px);
+}
+
+@media (max-width: 768px) {
+  .si-era-stamp {
+    padding: 3px 7px;
+    font-size: 0.6rem;
+    letter-spacing: 0.05em;
+  }
+
+  .si-layer-svg {
+    padding: 62px 10px 136px;
+  }
+
+  .si-layer-split {
+    padding: 62px 10px 136px;
+  }
+
+  .si-split-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .si-photo-callout-label {
+    font-size: 0.64rem;
+    padding: 3px 8px;
   }
 }

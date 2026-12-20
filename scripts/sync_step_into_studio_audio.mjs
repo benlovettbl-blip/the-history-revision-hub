@@ -261,7 +261,7 @@ async function main() {
       const styleHint = isSolemn
         ? `${persona.style}, speaking in a measured, quiet, respectful tone`
         : persona.style;
-      enqueue(clipId, voiceKey, beat.text, styleHint, (src, vKey) => {
+      enqueue(clipId, voiceKey, beat.ttsText || beat.text, styleHint, (src, vKey) => {
         if (beat.audioSrc !== src || beat.voiceKey !== vKey) {
           beat.audioSrc = src;
           beat.voiceKey = vKey;

@@ -250,13 +250,13 @@ export const STEP_INTO_CATALOG = [
     ks2Safe: false,
     stageProfile: 'ks3_gcse',
     standCount: 6,
-    audioClipCount: 23,
+    audioClipCount: 28,
     heroImage: '/images/step_into/divided_berlin/gate_today_aligned.jpg',
     heroAlt: 'The illuminated reunited Brandenburg Gate at dusk across Pariser Platz in Berlin',
     shortHook:
-      'Trace six real places along the Berlin Wall — from the 1948–49 Tempelhof Airlift and Bernauer Straße to Checkpoint Charlie, ghost stations, Bornholmer Straße, and the Brandenburg Gate.',
+      'Trace Berlin from May 1945 ruins and the 1948–49 Airlift to the 1961 Wall, Checkpoint Charlie, ghost stations, and the night the barrier fell.',
     summary:
-      'Start above Divided Germany (1945–49) and watch Four-Sector Berlin snap shut into the 155 km Wall. Walk six real Cold War landmarks with pixel-locked Tempelhof & Brandenburg Gate wipes, woven eyewitness voices, and Berlin\'s double cobblestone line.',
+      'Built for total beginners: start in May 1945 with animated German zone-and-sector diagrams, fly the 1948–49 Airlift with zero anachronisms, and walk six real Cold War landmarks with word-locked documentary cuts, eyewitness voices, and reunited-Germany pull-back.',
     comparePair: {
       title: 'Brandenburg Gate (Feb 1978 Sealed ↔ Today Reunited)',
       thenSrc: '/images/step_into/divided_berlin/gate_1978_aligned.jpg',
@@ -288,7 +288,7 @@ export const STEP_INTO_CATALOG = [
       label: 'Edexcel GCSE Cold War (1941–91)',
     },
     dataUrl: '/data/step_into/divided_berlin.json',
-    featureBadges: ['6 Berlin Sites', '4-Sector → Wall Map', '3-Era Gate Wipe', 'Eyewitness Voices'],
+    featureBadges: ['6 Berlin Sites', 'Animated Diagrams', '3-Era Gate Wipe', 'Eyewitness Voices'],
     examTags: ['Edexcel Cold War', 'AQA Cold War', 'Edexcel IGCSE', 'CIE 20c Core', 'KS3 Cold War'],
     linkedUnits: ['gcse_cold_war', 'aqa_cold_war', 'igcse_edexcel_cold_war', 'cie_20c_core', 'cold_war'],
     unitLabel: 'Step Into: Divided Berlin',

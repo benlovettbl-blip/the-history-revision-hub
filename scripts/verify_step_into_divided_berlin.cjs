@@ -2,17 +2,8 @@
 /**
  * scripts/verify_step_into_divided_berlin.cjs
  *
- * Headless Chromium QA suite for `Step Into: Divided Berlin (1945–1989)` (v2.3):
- *   1. Direct share URL `/step-into/divided_berlin/` (1280x800):
- *      - Regional Divided Germany (1945–49) intro
- *      - 4-Sector Berlin (`sectors_1945`, hidePins: true) -> 1961 Wall (`wall_1961`, 6 pins, zero overlaps)
- *      - Stop 1 Tempelhof `⇄ Slide` wipe mode at ~45%
- *      - Stop 2 Bernauer Straße (Gene Mater speakerBadge + Pause at Stops Class Discussion card, zero "Hinge")
- *      - Stop 4 Potsdamer Platz (double cobblestone line / ghost station)
- *      - Stop 5 Bornholmer Straße (Harald Jäger speakerBadge)
- *      - Stop 6 Brandenburg Gate 3-era pixel-locked `⇄ Slide` wipe at ~45% + Epilogue pullback + Completion overlay
- *   2. Mobile `390x844`: 0px horizontal overflow, Pause at Stops hidden, readable topbar
- *   3. Neighbour regression check: `ypres` (KS3/GCSE) + `gcse_cold_war` lesson 5 launch button
+ * Headless Chromium QA suite for `Step Into: Divided Berlin (1945–1989)` (v3.0 Documentary Edition).
+ * Uses server.closeAllConnections() to exit immediately after finishing.
  */
 
 const fs = require('node:fs');
@@ -80,6 +71,16 @@ function startServer() {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+async function stepUntil(page, predicateFn, maxSteps = 18, delayMs = 350) {
+  for (let i = 0; i < maxSteps; i++) {
+    const ok = await page.evaluate(predicateFn);
+    if (ok) return true;
+    await page.click('[data-el="nextBtn"]');
+    await sleep(delayMs);
+  }
+  return await page.evaluate(predicateFn);
+}
+
 async function main() {
   const { server, url } = await startServer();
   const browser = await puppeteer.launch({
@@ -97,24 +98,33 @@ async function main() {
       if (m.type() === 'error') errors.push(`CONSOLE: ${m.text()}`);
     });
 
-    console.log('1) Opening /step-into/divided_berlin/ (1280x800)...');
+    console.log('1) Opening /step-into/divided_berlin/ v3.0 (1280x800)...');
     await page.goto(`${url}/step-into/divided_berlin/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForSelector('.si-root', { timeout: 20000 });
-    await sleep(1000);
-    await page.screenshot({ path: path.join(OUT_DIR, '01_berlin_region_intro.png') });
+    await sleep(900);
 
-    // Check zero "Hinge" anywhere in rendered DOM
-    const hasHinge = await page.evaluate(() => /\bhinge\b/i.test(document.body.innerText || ''));
-    if (hasHinge) throw new Error('Forbidden label "Hinge" detected in rendered text!');
+    const introMeta = await page.evaluate(() => ({
+      eraStamp: document.querySelector('[data-el="eraStamp"]')?.textContent?.trim() || '',
+      hasHinge: /\bhinge\b/i.test(document.body.innerText || ''),
+      captionLen: (document.querySelector('[data-el="captions"]')?.textContent || '').length,
+    }));
+    console.log('   Intro meta:', JSON.stringify(introMeta));
+    if (introMeta.hasHinge) throw new Error('Forbidden label "Hinge" detected!');
+    if (!introMeta.eraStamp.includes('1945')) throw new Error(`Expected MAY 1945 eraStamp, got "${introMeta.eraStamp}"`);
+    await page.screenshot({ path: path.join(OUT_DIR, '01_berlin_v3_1945_intro.png') });
 
-    // Step to Beat 2 cue 1 -> sectors_1945 (hidePins: true)
-    await page.click('[data-el="nextBtn"]');
-    await sleep(1200);
-    await page.screenshot({ path: path.join(OUT_DIR, '02_berlin_sectors_1945.png') });
+    // Step to Russian Doll SVG Step 5
+    const hitRd = await stepUntil(page, () => {
+      const svg = document.querySelector('[data-el="svgWrap"]');
+      return document.querySelector('[data-layer="svg"]')?.classList.contains('is-active') && svg?.dataset.step === '5';
+    }, 15, 320);
+    if (!hitRd) throw new Error('Did not reach berlin_russian_doll step 5');
+    await sleep(1100);
+    await page.screenshot({ path: path.join(OUT_DIR, '02_berlin_v3_svg_russian_doll.png') });
 
-    // Step to Beat 2 cue 2 -> wall_1961 (6 clickable pins, zero overlaps!)
-    await page.click('[data-el="nextBtn"]');
-    await sleep(1300);
+    // Check Explore Map 6 pins & zero overlaps
+    await page.click('[data-el="mapBtn"]');
+    await sleep(900);
     const mapStats = await page.evaluate(() => {
       const pins = [...document.querySelectorAll('.si-map-pin')].map((p) => {
         const r = p.getBoundingClientRect();
@@ -127,19 +137,40 @@ async function main() {
           if (a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y) overlaps++;
         }
       }
-      return { pinCount: pins.length, overlaps, pins };
+      return { pinCount: pins.length, overlaps };
     });
-    console.log('   Wall map stats:', JSON.stringify(mapStats));
-    if (mapStats.pinCount !== 6) throw new Error(`Expected 6 pins, got ${mapStats.pinCount}`);
-    if (mapStats.overlaps > 0) throw new Error(`Pin overlap detected (${mapStats.overlaps}): ${JSON.stringify(mapStats.pins)}`);
-    await page.screenshot({ path: path.join(OUT_DIR, '03_berlin_wall_map_6pins.png') });
+    console.log('   Explore Map stats:', JSON.stringify(mapStats));
+    if (mapStats.pinCount !== 6 || mapStats.overlaps > 0) throw new Error(`Map pin issue: ${JSON.stringify(mapStats)}`);
 
-    // Stop 1 (Tempelhof) + open Slide wipe at 45%
-    await page.click('.si-map-pin[data-stand-idx="1"]');
-    await sleep(1600);
-    await page.waitForSelector('.si-wipe-btn', { timeout: 10000 });
+    // Stop 1 (Tempelhof) -> Airlift SVG Step 3 + Slide wipe
+    await page.click('.si-scrub-seg[data-stand-idx="1"]');
+    await sleep(1300);
+    const hitAir = await stepUntil(page, () => {
+      const svg = document.querySelector('[data-el="svgWrap"]');
+      return document.querySelector('[data-layer="svg"]')?.classList.contains('is-active') && svg?.dataset.step === '3';
+    }, 15, 320);
+    if (!hitAir) throw new Error('Did not reach berlin_blockade_airlift step 3');
+    await sleep(1200);
+    await page.screenshot({ path: path.join(OUT_DIR, '03_berlin_v3_svg_airlift.png') });
+
+    const svgRadarVisible = await page.evaluate(() =>
+      Boolean(document.querySelector('[data-el="radarStamp"]')?.classList.contains('is-visible')),
+    );
+    if (svgRadarVisible) throw new Error('Corner radarStamp must be hidden on full-canvas SVG view');
+
+    const hitWipeBtn = await stepUntil(page, () => Boolean(document.querySelector('.si-wipe-btn')), 10, 320);
+    if (!hitWipeBtn) throw new Error('Did not reach Tempelhof photo cue with .si-wipe-btn');
+
+    const radarSrc1948 = await page.evaluate(() =>
+      document.querySelector('[data-el="radarImg"]')?.getAttribute('src') || '',
+    );
+    console.log('   Stand 1 radar src:', radarSrc1948);
+    if (!radarSrc1948.includes('berlin_sectors_1948.png')) {
+      throw new Error(`Expected 1948 sectors map in Stand 1 corner radar, got: ${radarSrc1948}`);
+    }
+
     await page.click('.si-wipe-btn');
-    await sleep(600);
+    await sleep(500);
     await page.evaluate(() => {
       const box = document.querySelector('[data-el="wipeBox"]');
       if (!box) return;
@@ -147,71 +178,59 @@ async function main() {
       box.dispatchEvent(new PointerEvent('pointerdown', { clientX: r.left + r.width * 0.45, pointerId: 1, bubbles: true }));
       box.dispatchEvent(new PointerEvent('pointerup', { clientX: r.left + r.width * 0.45, pointerId: 1, bubbles: true }));
     });
-    await sleep(400);
-    await page.screenshot({ path: path.join(OUT_DIR, '04_tempelhof_slide_wipe.png') });
+    await sleep(300);
+    await page.screenshot({ path: path.join(OUT_DIR, '04_berlin_v3_tempelhof_wipe.png') });
 
-    // Stop 2 (Bernauer Str.) + Beat 2 (Gene Mater speakerBadge) + Pause at Stops Class Discussion card
+    // Stop 2 (Bernauer Str.) -> Eyewitness badge (bricked facade) + Death Strip SVG Step 3 + Class Discussion card
     await page.click('[data-el="pauseStopsBtn"]');
     await page.click('.si-scrub-seg[data-stand-idx="2"]');
-    await sleep(1500);
-    for (let i = 0; i < 4; i++) {
-      const b = await page.evaluate(() => document.querySelector('.si-speaker-badge')?.textContent?.trim() || '');
-      if (b) break;
-      await page.click('[data-el="nextBtn"]');
-      await sleep(500);
-    }
-    await sleep(600);
-    const badge2 = await page.evaluate(() => document.querySelector('.si-speaker-badge')?.textContent?.trim() || '');
-    console.log('   Stop 2 Beat 2 speakerBadge:', badge2);
-    if (!badge2.includes('Eyewitness')) throw new Error(`Expected Eyewitness badge, got "${badge2}"`);
-    await page.screenshot({ path: path.join(OUT_DIR, '05_bernauer_eyewitness_badge.png') });
-
-    // Trigger Class Discussion card visibly
-    await page.evaluate(() => {
-      const card = document.querySelector('[data-el="carpetTalk"]');
-      const pr = document.querySelector('[data-el="carpetTalkPrompt"]');
-      if (pr) pr.textContent = "East German propaganda called the Wall an 'Anti-Fascist Protective Barrier.' Which physical feature along Bernauer Straße best exposes what it was really built to stop?";
-      card?.classList.add('is-visible');
-    });
-    await sleep(350);
-    await page.screenshot({ path: path.join(OUT_DIR, '05b_bernauer_discussion_card.png') });
-
-    // Stop 6 (Brandenburg Gate) -> 3-era pixel-locked Slide wipe at 45%
-    await page.click('.si-scrub-seg[data-stand-idx="6"]');
-    await sleep(1600);
-    await page.waitForSelector('.si-wipe-btn', { timeout: 10000 });
-    await page.click('.si-wipe-btn');
-    await sleep(600);
-    await page.evaluate(() => {
-      const box = document.querySelector('[data-el="wipeBox"]');
-      if (!box) return;
-      const r = box.getBoundingClientRect();
-      box.dispatchEvent(new PointerEvent('pointerdown', { clientX: r.left + r.width * 0.45, pointerId: 2, bubbles: true }));
-      box.dispatchEvent(new PointerEvent('pointerup', { clientX: r.left + r.width * 0.45, pointerId: 2, bubbles: true }));
-    });
-    await sleep(400);
-    await page.screenshot({ path: path.join(OUT_DIR, '06_brandenburg_gate_slide_wipe.png') });
-
-    // Exit wipe -> step to final Epilogue beat (region pull-back) -> completion overlay
-    await page.click('.si-wipe-btn');
-    await sleep(400);
-    await page.evaluate(() => {
-      const seg = document.querySelector('.si-scrub-seg[data-stand-idx="6"]');
-      if (seg) seg.click();
-    });
     await sleep(1200);
-    // Navigate to Beat 4 (index 3) via nextBtn presses
-    let epilogueSub = '';
-    for (let i = 0; i < 12; i++) {
-      epilogueSub = await page.evaluate(() => document.querySelector('[data-el="siteSub"]')?.textContent?.trim() || '');
-      if (/Epilogue/i.test(epilogueSub)) break;
-      await page.click('[data-el="nextBtn"]');
-      await sleep(350);
-    }
-    console.log('   Stand 6 Epilogue sub:', epilogueSub);
-    if (!/Epilogue/i.test(epilogueSub)) throw new Error(`Expected Epilogue beat, got "${epilogueSub}"`);
+    const hitEye = await stepUntil(page, () => (document.querySelector('.si-speaker-badge')?.textContent || '').includes('Eyewitness'), 18, 300);
+    if (!hitEye) throw new Error('Did not reach Bernauer Eyewitness beat');
+    await sleep(600);
+    await page.screenshot({ path: path.join(OUT_DIR, '05_berlin_v3_bernauer_bricked.png') });
+
+    const hitDs = await stepUntil(page, () => {
+      const svg = document.querySelector('[data-el="svgWrap"]');
+      return document.querySelector('[data-layer="svg"]')?.classList.contains('is-active') && svg?.dataset.step === '3';
+    }, 10, 300);
+    if (!hitDs) throw new Error('Did not reach berlin_death_strip step 3');
     await sleep(900);
-    await page.screenshot({ path: path.join(OUT_DIR, '07_berlin_epilogue_pullback.png') });
+    await page.screenshot({ path: path.join(OUT_DIR, '05b_berlin_v3_svg_death_strip.png') });
+
+    // Stop 3 (Checkpoint Charlie) -> Callout pins on tanks
+    await page.click('.si-scrub-seg[data-stand-idx="3"]');
+    await sleep(1300);
+    const hitCo = await stepUntil(page, () => {
+      const box = document.querySelector('[data-el="photoCalloutsBox"]');
+      return box?.classList.contains('is-visible') && /M48|Soviet|Booth|Sector/i.test(box.textContent || '');
+    }, 10, 300);
+    if (!hitCo) throw new Error('Did not reach Checkpoint Charlie callout cue');
+    await sleep(500);
+    await page.screenshot({ path: path.join(OUT_DIR, '06_berlin_v3_charlie_callouts.png') });
+
+    // Stop 4 (Potsdamer Platz) -> Ghost Stations SVG Step 3
+    await page.click('.si-scrub-seg[data-stand-idx="4"]');
+    await sleep(1300);
+    const hitGs = await stepUntil(page, () => {
+      const svg = document.querySelector('[data-el="svgWrap"]');
+      return document.querySelector('[data-layer="svg"]')?.classList.contains('is-active') && svg?.dataset.step === '3';
+    }, 14, 300);
+    if (!hitGs) throw new Error('Did not reach berlin_ghost_stations step 3');
+    await sleep(1100);
+    await page.screenshot({ path: path.join(OUT_DIR, '07_berlin_v3_svg_ghost_stations.png') });
+
+    // Stop 6 (Brandenburg Gate) -> Epilogue Reunited Germany SVG Step 3
+    await page.click('.si-scrub-seg[data-stand-idx="6"]');
+    await sleep(1300);
+    const hitEp = await stepUntil(page, () => {
+      const sub = document.querySelector('[data-el="siteSub"]')?.textContent || '';
+      const svg = document.querySelector('[data-el="svgWrap"]');
+      return /Epilogue/i.test(sub) && document.querySelector('[data-layer="svg"]')?.classList.contains('is-active') && svg?.dataset.step === '3';
+    }, 22, 280);
+    if (!hitEp) throw new Error('Did not reach Epilogue Reunification SVG step 3');
+    await sleep(900);
+    await page.screenshot({ path: path.join(OUT_DIR, '08_berlin_v3_epilogue_reunited.png') });
 
     // 2. Mobile 390x844
     console.log('2) Checking Mobile 390x844...');
@@ -219,38 +238,31 @@ async function main() {
     await page.goto(`${url}/step-into/divided_berlin/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForSelector('.si-root', { timeout: 20000 });
     await sleep(900);
-    await page.click('.si-scrub-seg[data-stand-idx="6"]');
-    await sleep(1600);
     const mobCheck = await page.evaluate(() => ({
       overflowX: document.documentElement.scrollWidth - window.innerWidth,
       pauseBtnDisplay: getComputedStyle(document.querySelector('[data-el="pauseStopsBtn"]')).display,
+      eraStampVisible: document.querySelector('[data-el="eraStamp"]')?.classList.contains('is-visible'),
     }));
     console.log('   Mobile check:', JSON.stringify(mobCheck));
     if (mobCheck.overflowX > 1) throw new Error(`Mobile horizontal overflow: ${mobCheck.overflowX}px`);
-    if (mobCheck.pauseBtnDisplay !== 'none') throw new Error(`Pause at Stops should be hidden on mobile, got ${mobCheck.pauseBtnDisplay}`);
-    await page.screenshot({ path: path.join(OUT_DIR, '08_berlin_mobile_390.png') });
+    if (mobCheck.pauseBtnDisplay !== 'none') throw new Error('Pause at Stops should be hidden on mobile');
+    await page.screenshot({ path: path.join(OUT_DIR, '09_berlin_v3_mobile_390.png') });
 
-    // 3. Neighbour check: ypres (KS3/GCSE)
+    // 3. Neighbour check: ypres
     console.log('3) Neighbour sanity check: ypres...');
     await page.setViewport({ width: 1280, height: 800, deviceScaleFactor: 1.5 });
     await page.goto(`${url}/step-into/ypres/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
     await page.waitForSelector('.si-root', { timeout: 20000 });
-    await sleep(900);
-    await page.screenshot({ path: path.join(OUT_DIR, '09_neighbour_ypres.png') });
-
-    // Check gcse_cold_war lesson 5 deep-link button
-    console.log('4) Checking gcse_cold_war lesson 5 Step Into hook...');
-    await page.goto(`${url}/?unit=gcse_cold_war&view=lessons&lesson=5`, { waitUntil: 'domcontentloaded', timeout: 30000 });
-    await sleep(1600);
-    const hasBerlinBtn = await page.evaluate(() => /Step Into/i.test(document.body.innerText || '') && /Bernauer|Berlin Wall/i.test(document.body.innerText || ''));
-    console.log('   gcse_cold_war L5 Step Into visible:', hasBerlinBtn);
+    await sleep(800);
+    await page.screenshot({ path: path.join(OUT_DIR, '10_neighbour_ypres.png') });
 
     if (errors.length) {
-      throw new Error(`Console/Page errors detected (${errors.length}): ${errors.slice(0, 5).join(' | ')}`);
+      throw new Error(`Console/Page errors (${errors.length}): ${errors.slice(0, 5).join(' | ')}`);
     }
-    console.log(`\n✅ All Step Into: Divided Berlin QA checks PASSED! Screenshots: ${OUT_DIR}`);
+    console.log(`\n✅ All Step Into: Divided Berlin v3.0 QA checks PASSED! Screenshots: ${OUT_DIR}`);
   } finally {
     await browser.close();
+    server.closeAllConnections?.();
     server.close();
   }
 }

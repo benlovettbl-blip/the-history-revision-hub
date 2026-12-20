@@ -1,9 +1,9 @@
 ---
 name: Step Into Engine
-description: Official v2.3 architecture, place-selection gate, stage-calibrated pacing, Pull-Back Epilogue law, pixel-locked Slide wipe, multi-layer mapLayers, Class Discussion conductor mode, Eyes-First visual provenance, and 3-stage Chromium QA standard for HistoryStep: Step Into interactive historic places.
+description: Official v3.0 architecture (Documentary Mode + v2.3 place-first compatibility), place-selection gate, stage-calibrated pacing, Pull-Back Epilogue law, pixel-locked Slide wipe, multi-layer mapLayers, animated SVG scenes, faster-whisper word-lock sync, Class Discussion conductor mode, Eyes-First visual provenance, and 3-stage Chromium QA standard for HistoryStep: Step Into interactive historic places.
 ---
 
-# HistoryStep: Step Into — Official Engine & Publishing Standard (v2.3)
+# HistoryStep: Step Into — Official Engine & Publishing Standard (v3.0)
 
 Use this standard whenever designing, authoring, upgrading, or auditing any **`Step Into`** interactive historic place (`public/data/step_into/<slug>.json`, `src/data/step_into_catalog.js`, `src/engine/step_into_engine.js`, `src/engine/step_into_engine.css`).
 
@@ -75,10 +75,26 @@ Every `Step Into` journey must end with a single, clean **pull-back finale** (ne
 
 ---
 
-## 6. Mandatory Audio, Build & 3-Stage QA Gates
+## 6. v3.0 Documentary Mode (Zero-Prior-Knowledge Storytelling)
+All new or upgraded KS3/GCSE documentary tours use the backwards-compatible **v3.0 Documentary Mode** (leaving existing v2.3 tours untouched unless explicitly upgraded):
+1. **Visual Rhythm & Chronological Lock:**
+   - Target **`2.5–4.5s` average visual rhythm** (`max-hold <= 8.0s` — zero 20–30s static photo droughts).
+   - Attach an `eraStamp` pill (e.g. `MAY 1945`, `JUNE 1948`, `13 AUG 1961`, `TODAY`) on beats/cues and NEVER display future borders/walls/corridors before the narration introduces them.
+2. **Word-Locked `60fps` Sync (`atSec` + `faster-whisper`):**
+   - The engine runs a `requestAnimationFrame` clock synced to `audio.currentTime` (with `ontimeupdate` fallback for background tabs) supporting exact `atSec` alongside legacy `atPct`.
+   - Declare human-readable `triggerPhrase` anchors on visual cues and run `.\.venv\Scripts\python.exe scripts/align_step_into_cues.py <slug> --overwrite-chunks` to compute exact `atSec` timestamps and short 1–2 line `captionChunks[]` subtitles offline (`$0.00`).
+3. **Animated Explanatory SVG Stage (`src/engine/step_into_svg_scenes.js`):**
+   - Register Hub-IP vector diagrams with `registerSvgScene(sceneId, fn)` and drive reveals declaratively via `{ "view": "svg", "sceneId": "...", "step": N }` (`data-step-min`, `data-step-max`, `data-step-focus`, `.si-svg-draw` with `pathLength="100"`).
+4. **Rapid Cuts, Callouts & Split Comparisons:**
+   - Use `transition: "cut" | "fast" | "dissolve"` (`0.08s` / `0.32s` / `0.75s+`) inside `photo` cues, timed `callouts: [{ x, y, label, tone, box }]` locked to the natural image aspect box, and `view: "split"` (`leftPhotoId`, `rightPhotoId`, `leftLabel`, `rightLabel`) for side-by-side archival comparisons.
+
+---
+
+## 7. Mandatory Audio, Sync, Build & 3-Stage QA Gates
 1. **Audio & R2:** Synthesise narration via `node scripts/sync_step_into_studio_audio.mjs <slug>` (hash-cached, `gemini-3.8-flash-tts`, **never** edit existing `beat.text` on finished tours unless factual/safeguarding error or explicit rewrite request), then run `npm run sync:audio:r2` (and `npm run sync:pdfs:r2` if bibliography PDFs changed).
-2. **Audits:** Pass `npm run build`, `npm run audit:provenance`, `npm run audit:security`, and `node scripts/verify_sanitization.cjs`.
-3. **Chromium Visual QA:** Capture & inspect via `read_file`:
+2. **Sync & Pacing Gate:** Run `node scripts/audit_step_into_sync.cjs <slug>` (add `--strict --max-hold 8.0` for v3.0 Documentary tours) to verify valid assets, monotonic `atSec` timings, zero holds above ceiling, zero chronological anachronisms, and zero `"Hinge"` / school-name leaks.
+3. **Audits:** Pass `npm run build`, `npm run audit:provenance`, `npm run audit:security`, and `node scripts/verify_sanitization.cjs`.
+4. **Chromium Visual QA:** Capture & inspect via `read_file`:
    - Target tour (map intro, `⇄ Slide` wipe mode at ~40–50%, `Pause at Stops` / `Look & Talk` card, Epilogue pullback + closing view, completion overlay)
    - `390×844` mobile (`0px` horizontal overflow, clean topbar)
    - Neighbour stage sanity check across KS1 (`london_1666`), KS2 (`wartime_london`), and KS3/GCSE (`ypres`).
