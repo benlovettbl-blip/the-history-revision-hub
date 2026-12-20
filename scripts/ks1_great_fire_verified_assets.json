@@ -1,7 +1,7 @@
 {
   "unit_id": "ks1_great_fire_of_london",
   "fetched_at": "2026-12-19T08:33:26.690Z",
-  "count": 28,
+  "count": 29,
   "assets": [
     {
       "file": "anker_smith_1809_thames_escape.jpg",
@@ -266,6 +266,26 @@
       "height": 464,
       "bytes": 95484,
       "sha256": "ef469e7ddeab6cdf5d31ade8c3da4e5013519538497c9b6c8de87f610ca0c1c4"
+    },
+    {
+      "file": "john_evelyn_portrait.jpg",
+      "asset_path": "/units/ks1_great_fire_of_london/assets/john_evelyn_portrait.jpg",
+      "wikimedia_title": "File:Godfrey Kneller, John Evelyn (1620–1706), 1687, Royal Society RS.9268.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Godfrey_Kneller,_John_Evelyn_(1620%E2%80%931706),_1687,_Royal_Society_RS.9268.jpg",
+      "creator": "Sir Godfrey Kneller",
+      "date": "c. 1687",
+      "credit": "The Royal Society (RS.9268) / Wikimedia Commons",
+      "description": "Original 1687 oil portrait of English diarist and writer John Evelyn (1620–1706) by Sir Godfrey Kneller, painted for Samuel Pepys and held by the Royal Society.",
+      "license": "Public domain",
+      "commercial_use_permitted": true,
+      "repository": "The Royal Society / Wikimedia Commons",
+      "width": 669,
+      "height": 800,
+      "bytes": 60770,
+      "sha256": "7fde1e036b028b3c2d19c364f5c2ed8427148d8e835d075b0743d723173a1d59",
+      "source_title": "Portrait of John Evelyn (1620–1706) by Sir Godfrey Kneller (1687)",
+      "verified_era": "c. 1687 oil portrait",
+      "verified_visual_notes": "Original 1687 oil painting by Sir Godfrey Kneller showing John Evelyn in a loose brown robe over a white collar, silver collar-length hair, holding a bound volume (Sylva), with period gold Latin inscription JOANNES EVELYN ARMIG. REG. SOCIETATIS SOC. along the top."
     },
     {
       "file": "keeling_17th_c_fire_engine.jpg",

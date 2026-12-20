@@ -144,7 +144,7 @@ const KEY_INDIVIDUALS = [
     summary: 'Like Pepys, he kept a diary. He walked through the city and saw families camping safely in open fields.',
     famous_for: 'Giving historians a second eyewitness account of 1666.',
     cool_clue: 'He drew plans to rebuild London with wider streets.',
-    image: ASSET('hollar_burning_old_st_pauls_ycba.jpg'),
+    image: ASSET('john_evelyn_portrait.jpg'),
     initials: 'JE',
     studio_audio: `/audio/people/${UNIT_ID}/person_john_evelyn.mp3`,
   },

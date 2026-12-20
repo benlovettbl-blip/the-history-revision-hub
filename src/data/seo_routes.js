@@ -783,9 +783,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
     heading: 'Toys, Homes & Seaside Holidays — Year 1 History',
     seoTitle:
-      'KS1 Toys, Homes & Seaside Holidays | Living Memory, Audio & Print Packs | HistoryStep',
+      'KS1 Toys, Homes & Seaside | Free Lessons, Audio & Print Packs',
     metaDescription:
-      'Year 1 (ages 5–6) UK National Curriculum Primary History unit on changes within living memory: toys, wood vs plastic, inside old homes, seaside holidays, British audio Carpet Story Mode, and print packs.',
+      'Free Year 1 KS1 History unit on living memory: old toys, homes & seaside holidays with British Carpet Story audio, slides & printable packs.',
     priority: '0.85',
   },
   {
@@ -796,9 +796,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
     heading: 'History on Our Doorstep (Local Clues & Royal Postboxes) — Year 1',
     seoTitle:
-      'KS1 Local History & Royal Postboxes | Audio, White-Label & Print Packs | HistoryStep',
+      'KS1 Local History & Postboxes | Free Lessons & Print Packs',
     metaDescription:
-      'Year 1 (ages 5–6) UK National Curriculum local history unit exploring VR/GR/EIIR/CIIIR postboxes, 1894 schools, slates, 1909 datestones, old maps, steam trains, and white-label school/town customisation.',
+      'Free Year 1 KS1 local history unit exploring VR–CIIIR royal postboxes, Victorian schools, old maps & steam trains, with audio & print packs.',
     priority: '0.85',
   },
   {
@@ -809,9 +809,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
     heading: 'Castles, Kings & Queens (1066–Today) — Year 1 History',
     seoTitle:
-      'KS1 Castles, Kings & Queens (1066–Today) | Audio & Print Packs | HistoryStep',
+      'KS1 Castles, Kings & Queens | Free Lessons, Audio & PDFs',
     metaDescription:
-      'Year 1 (ages 5–6) UK National Curriculum Primary History unit exploring everyday castle life, moats, Great Halls, Elizabeth I, Victoria, Elizabeth II, King Charles III, and modern palaces.',
+      'Free Year 1 KS1 History unit on castle life, moats, Great Halls, Elizabeth I, Victoria, Elizabeth II & Charles III, with audio & print packs.',
     priority: '0.85',
   },
   {
@@ -822,9 +822,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
     heading: 'The Great Fire of London (1666) — Year 2 History',
     seoTitle:
-      'KS1 Great Fire of London (1666) | Carpet Story Mode, Audio & Print Packs | HistoryStep',
+      'KS1 Great Fire of London (1666) | Free Audio & Print Packs',
     metaDescription:
-      'Year 2 (ages 6–7) UK National Curriculum Primary History unit on the Great Fire of London (1666): British audio Carpet Story Mode, editable PowerPoint/PDF slides, Floorbook & glue-in sheets, Knowledge Organiser, and verified museum archives.',
+      'Free Year 2 KS1 History unit on the 1666 Great Fire of London: British Carpet Story audio, editable slides, Floorbook sheets & museum archives.',
     priority: '0.85',
   },
   {
@@ -835,9 +835,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
     heading: 'Nurses & Healers: Florence Nightingale & Mary Seacole (1854–1860) — Year 2',
     seoTitle:
-      'KS1 Florence Nightingale & Mary Seacole | Audio & Print Packs | HistoryStep',
+      'KS1 Nightingale & Mary Seacole | Free Audio & Print Packs',
     metaDescription:
-      'Year 2 (ages 6–7) UK National Curriculum Primary History comparing Florence Nightingale and Mary Seacole with British audio Carpet Story Mode, verified museum archives, Floorbook packs, and editable slides.',
+      'Free Year 2 KS1 History unit comparing Florence Nightingale and Mary Seacole with British Carpet Story audio, Floorbook packs & museum sources.',
     priority: '0.85',
   },
   {
@@ -848,9 +848,9 @@ export const SEO_UNIT_ROUTES = [
     examBoard: 'UK National Curriculum Key Stage 1 Primary History',
     heading: 'Up, Up & Away! Pioneers of Flight & Exploration (1903–1969) — Year 2',
     seoTitle:
-      'KS1 Pioneers of Flight & Moon Landing | Audio & Print Packs | HistoryStep',
+      'KS1 Pioneers of Flight & Space | Free Audio & Print Packs',
     metaDescription:
-      'Year 2 (ages 6–7) UK National Curriculum Primary History exploring the Montgolfier balloon, Wright Brothers, Bessie Coleman, Amelia Earhart, Katherine Johnson, and Apollo 11.',
+      'Free Year 2 KS1 History unit on the Wright Brothers, Bessie Coleman, Amelia Earhart, Katherine Johnson & Apollo 11, with audio & print packs.',
     priority: '0.85',
   },
 

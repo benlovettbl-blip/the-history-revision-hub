@@ -3625,7 +3625,7 @@ window.ks1_great_fire_of_london_data = {
       "summary": "Like Pepys, he kept a diary. He walked through the city and saw families camping safely in open fields.",
       "famous_for": "Giving historians a second eyewitness account of 1666.",
       "cool_clue": "He drew plans to rebuild London with wider streets.",
-      "image": "/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg",
+      "image": "/units/ks1_great_fire_of_london/assets/john_evelyn_portrait.jpg",
       "initials": "JE",
       "studio_audio": "/audio/people/ks1_great_fire_of_london/person_john_evelyn.mp3"
     },
