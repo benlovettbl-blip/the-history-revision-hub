@@ -337,6 +337,11 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
   const cfg = getUnitCatalogEntry(unitId) || {};
   const staffActive = isStaffModeActive();
   const isKs2 = unitId === 'ks2_ww2' || String(unitId).startsWith('ks2');
+  const hasStartHereStrip =
+    !isKs2 &&
+    !String(unitId || '').startsWith('ks1_') &&
+    unitData?.type !== 'trip' &&
+    unitId !== 'trip_ypres';
 
   // 1. Check last visited lesson on this device for 1-click Resume (or Start Lesson 1)
   let resumePillHtml = '';
@@ -847,9 +852,15 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
           <!-- Left: Daily Lesson Speed Launch -->
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">
-            ${resumePillHtml}
+            ${hasStartHereStrip ? '' : resumePillHtml}
             ${ktPillsHtml}
-            ${!resumePillHtml && !ktPillsHtml ? `<span style="font-size: 0.76rem; font-weight: 700; color: #94a3b8; letter-spacing: 0.03em;"><i class="fa-solid fa-compass" style="color:#38bdf8;margin-right:5px;"></i>Select an enquiry below to begin</span>` : ''}
+            ${
+              hasStartHereStrip && !ktPillsHtml
+                ? `<span style="font-size: 0.76rem; font-weight: 700; color: #94a3b8; letter-spacing: 0.03em;">Course Tools</span>`
+                : !hasStartHereStrip && !resumePillHtml && !ktPillsHtml
+                  ? `<span style="font-size: 0.76rem; font-weight: 700; color: #94a3b8; letter-spacing: 0.03em;"><i class="fa-solid fa-compass" style="color:#38bdf8;margin-right:5px;"></i>Select an enquiry below to begin</span>`
+                  : ''
+            }
           </div>
 
           <!-- Right: Single-Home On-Demand Resource Drawers (Unique Unit Actions Only) -->

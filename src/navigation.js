@@ -3693,7 +3693,7 @@ export function syncSidebarExploreDrawer(viewOverride = null, isKs2Override = nu
   details.style.display = visibleCount > 0 ? 'block' : 'none';
 
   const curView = String(viewOverride || appStore.state.currentView || state.currentView || 'lessons');
-  const shouldOpen = isStaffModeActive() || SECONDARY_EXPLORE_VIEWS.has(curView);
+  const shouldOpen = isStaffModeActive() || isKs2 || SECONDARY_EXPLORE_VIEWS.has(curView);
   details.open = Boolean(shouldOpen);
 }
 if (typeof window !== 'undefined') {
