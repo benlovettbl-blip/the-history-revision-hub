@@ -638,6 +638,7 @@
 
 /* Native Modal Detail Dialog (Modern Web Guidance compliant) */
 dialog.ps2-dialog {
+  margin: auto;
   padding: 0;
   border: none;
   border-radius: 16px;

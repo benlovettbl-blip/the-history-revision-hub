@@ -2468,7 +2468,7 @@ export async function renderMindMapView() {
   });
 }
 
-export function renderIndividualsView() {
+export async function renderIndividualsView(options = {}) {
   const container = document.getElementById('main-content');
   if (!container) return;
   const unitId = state.selectedUnitId || window.currentUnitId;
@@ -2492,15 +2492,13 @@ export function renderIndividualsView() {
   }
 
   if (isPeopleStudioV2Unit(unitId)) {
-    import('./people_studio_v2.js').then(({ renderPeopleStudioV2 }) => {
-      renderPeopleStudioV2(container, data, unitId);
-    });
+    const { renderPeopleStudioV2 } = await import('./people_studio_v2.js');
+    renderPeopleStudioV2(container, data, unitId, options);
     return;
   }
 
-  import('./key_individuals.js').then(({ initKeyIndividualsTask }) => {
-    initKeyIndividualsTask(container, agents);
-  });
+  const { initKeyIndividualsTask } = await import('./key_individuals.js');
+  initKeyIndividualsTask(container, agents);
 }
 
 export async function renderLessonsView() {

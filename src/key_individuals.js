@@ -1262,16 +1262,24 @@ export async function jumpToKeyIndividual(personName) {
     'cme_new';
 
   if (targetUnit && typeof window.switchView === 'function') {
-    await window.switchView('individuals', targetUnit);
+    await window.switchView('individuals', targetUnit, false, {
+      skipScrollToTop: true,
+      skipTransition: true,
+      skipFocusRoute: true,
+      focusPerson: cleanTarget,
+    });
   }
 
   if (typeof window.updateHeaderBackBtn === 'function') {
     window.updateHeaderBackBtn('individuals');
   }
 
-  setTimeout(() => {
+  requestAnimationFrame(() => {
     if (typeof window.focusPeopleStudioV2Card === 'function' && document.querySelector('.ps2-shell')) {
-      window.focusPeopleStudioV2Card(cleanTarget);
+      const dialog = document.getElementById('ps2-detail-dialog');
+      if (!dialog || !dialog.open) {
+        window.focusPeopleStudioV2Card(cleanTarget, { openModal: true });
+      }
       return;
     }
 
@@ -1332,7 +1340,7 @@ export async function jumpToKeyIndividual(personName) {
         targetCard.classList.remove(ringCls);
       }, 2800);
     }
-  }, 140);
+  });
 }
 
 if (typeof window !== 'undefined') {

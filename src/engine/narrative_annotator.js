@@ -921,7 +921,7 @@ export function initDossierPopover() {
           ${ks2DossierExtHtml}
           <button type="button" class="dossier-pop-jump-btn" style="color: ${accentBg}; border-color: ${isOrg ? '#99f6e4' : '#bfdbfe'}; background: ${isOrg ? '#f0fdfa' : '#eff6ff'};" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
             <i class="fa-solid fa-users"></i>
-            <span>Key People in This Topic &rarr;</span>
+            <span>Open Full Card &rarr;</span>
           </button>
         </div>
       `;
@@ -983,8 +983,8 @@ export function initDossierPopover() {
             ${listenBtnHtml}
             ${v2ExtHtml}
           </div>
-          <button type="button" class="cast-peek-link-btn" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
-            <span>Key People &rarr;</span>
+          <button type="button" class="cast-peek-link-btn" title="Open full profile in Key People" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
+            <span>Full Profile &rarr;</span>
           </button>
         </div>
       `;

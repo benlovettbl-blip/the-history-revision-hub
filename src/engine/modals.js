@@ -810,19 +810,38 @@ export function initGlossaryPopover() {
   }
 
   if (typeof window !== 'undefined' && !window.speakVocabWord) {
-    window.speakVocabWord = function (word) {
-      if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+    window.speakVocabWord = function (word, btnEl) {
+      if (typeof window === 'undefined' || !('speechSynthesis' in window) || !word) return;
       try {
         window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(word);
+        if (typeof document !== 'undefined') {
+          document.querySelectorAll('.is-speaking').forEach((el) => {
+            if (el !== btnEl) el.classList.remove('is-speaking');
+          });
+        }
+        const utter = new SpeechSynthesisUtterance(String(word).trim());
+        utter.lang = 'en-GB';
         utter.rate = 0.88;
-        const voices = window.speechSynthesis.getVoices();
-        const ukVoice = voices.find(
-          (v) => (v.lang === 'en-GB' || v.lang === 'en_GB') && !v.name.includes('espeak'),
-        );
+        const voices = window.speechSynthesis.getVoices() || [];
+        const ukVoice =
+          voices.find(
+            (v) =>
+              /en[-_]GB/i.test(v.lang) &&
+              !/espeak/i.test(v.name) &&
+              /natural|sonia|ryan|libby|maisie|thomas|google|serena|daniel|martha|arthur/i.test(v.name),
+          ) ||
+          voices.find((v) => /en[-_]GB/i.test(v.lang) && !/espeak/i.test(v.name)) ||
+          voices.find((v) => /en[-_]GB/i.test(v.lang));
         if (ukVoice) utter.voice = ukVoice;
+        if (btnEl && btnEl.classList) {
+          btnEl.classList.add('is-speaking');
+          const reset = () => btnEl.classList.remove('is-speaking');
+          utter.onend = reset;
+          utter.onerror = reset;
+        }
         window.speechSynthesis.speak(utter);
       } catch (err) {
+        if (btnEl && btnEl.classList) btnEl.classList.remove('is-speaking');
         console.warn('Speech synthesis error on vocab word:', err);
       }
     };

@@ -2526,7 +2526,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
   } else if (viewName === 'individuals') {
     const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
     await loadUnit(targetUnit);
-    renderIndividualsView();
+    await renderIndividualsView(options || {});
   } else if (viewName === 'booklet') {
     const targetUnit =
       param && param !== 'all'

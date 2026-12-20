@@ -28,6 +28,7 @@ import {
   mapIndividualsToLessons,
   shortenGroupLabel,
 } from './people_v2_data.js';
+import { extractKs2ShortHook } from './utils/ks2_mode.js';
 
 function esc(val) {
   return String(val ?? '')
@@ -128,6 +129,13 @@ function attachLightDismissFallback(dialog) {
 function matchPersonByName(individuals, nameNeedle) {
   const needle = String(nameNeedle || '').trim().toLowerCase();
   if (!needle) return null;
+  const stripParen = (val) =>
+    String(val || '')
+      .replace(/\s*\([^)]*\)\s*/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+  const strippedNeedle = stripParen(needle);
   return (
     individuals.find((p) => String(p?.name || '').trim().toLowerCase() === needle) ||
     individuals.find((p) =>
@@ -135,7 +143,19 @@ function matchPersonByName(individuals, nameNeedle) {
         (a) => String(a || '').trim().toLowerCase() === needle,
       ),
     ) ||
+    individuals.find((p) => {
+      const strippedName = stripParen(p?.name);
+      return strippedName && (strippedName === needle || (strippedNeedle && strippedName === strippedNeedle));
+    }) ||
     individuals.find((p) => String(p?.name || '').toLowerCase().includes(needle)) ||
+    individuals.find((p) => {
+      const name = String(p?.name || '').trim().toLowerCase();
+      const strippedName = stripParen(p?.name);
+      return (
+        (needle.length > 2 && name.length > 2 && needle.includes(name)) ||
+        (strippedNeedle.length > 2 && strippedName.length > 2 && strippedNeedle.includes(strippedName))
+      );
+    }) ||
     null
   );
 }
@@ -257,7 +277,7 @@ function playKs2CardAudio(unitId, personName, btnEl) {
   audio.play().catch(cleanup);
 }
 
-export function renderPeopleStudioV2(container, unitData, unitId) {
+export function renderPeopleStudioV2(container, unitData, unitId, options = {}) {
   if (!container) return;
   const individuals = Array.isArray(unitData?.key_individuals)
     ? unitData.key_individuals
@@ -478,6 +498,32 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
   const dialogContentEl = shell.querySelector('#ps2-dialog-content');
   attachLightDismissFallback(dialogEl);
 
+  let activeHighlightName = null;
+  let highlightTimer = null;
+  let activeDialogItem = null;
+  const scheduleHighlightClear = (delayMs = 2600) => {
+    if (highlightTimer) clearTimeout(highlightTimer);
+    highlightTimer = setTimeout(() => {
+      const prevName = activeHighlightName;
+      activeHighlightName = null;
+      highlightTimer = null;
+      if (prevName) {
+        const prevLower = String(prevName).toLowerCase();
+        stageEl.querySelectorAll('.ps2-card.ps2-highlight-ring').forEach((el) => {
+          if ((el.dataset.agentName || '').toLowerCase() === prevLower) {
+            el.classList.remove('ps2-highlight-ring');
+          }
+        });
+      }
+    }, delayMs);
+  };
+  dialogEl.addEventListener('close', () => {
+    activeDialogItem = null;
+    if (activeHighlightName) {
+      scheduleHighlightClear(2600);
+    }
+  });
+
   const renderListenButton = (item, compact = true) => {
     const tour = getPortraitAudioForPerson(item.raw, unitId);
     if (!tour) return '';
@@ -644,10 +690,13 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
       });
     }
 
-    if (typeof dialogEl.showModal === 'function') {
-      dialogEl.showModal();
-    } else {
-      dialogEl.setAttribute('open', 'open');
+    activeDialogItem = item;
+    if (!dialogEl.open) {
+      if (typeof dialogEl.showModal === 'function') {
+        dialogEl.showModal();
+      } else {
+        dialogEl.setAttribute('open', 'open');
+      }
     }
   };
 
@@ -918,6 +967,16 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
         switchMode('compare');
       });
     });
+
+    if (activeHighlightName) {
+      const targetLower = String(activeHighlightName).toLowerCase();
+      const highlightedCard = Array.from(stageEl.querySelectorAll('.ps2-card')).find(
+        (el) => (el.dataset.agentName || '').toLowerCase() === targetLower,
+      );
+      if (highlightedCard) {
+        highlightedCard.classList.add('ps2-highlight-ring');
+      }
+    }
   };
 
   const renderQuizMode = () => {
@@ -1233,38 +1292,69 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
     btn.addEventListener('click', () => switchMode(btn.dataset.ps2Mode));
   });
 
-  window.focusPeopleStudioV2Card = (personName) => {
+  window.focusPeopleStudioV2Card = (personName, focusOpts = {}) => {
+    const openModal = focusOpts.openModal !== false;
     uiState.mode = 'cast';
     uiState.searchQuery = '';
     uiState.typeFilter = 'all';
     uiState.groupFilter = 'all';
     uiState.lessonFilter = 'all';
-    renderActiveMode();
     const target = matchPersonByName(individuals, personName);
-    if (!target) return;
+    if (!target) return false;
+    const targetItem =
+      enriched.find((e) => e.raw === target) ||
+      enriched.find(
+        (e) => String(e.raw.name || '').toLowerCase() === String(target.name || '').toLowerCase(),
+      );
+    activeHighlightName = target.name;
+    if (highlightTimer) {
+      clearTimeout(highlightTimer);
+      highlightTimer = null;
+    }
+    if (!openModal || !targetItem) {
+      scheduleHighlightClear(3200);
+    }
+    renderActiveMode();
     const targetCard = Array.from(stageEl.querySelectorAll('.ps2-card')).find(
       (el) => (el.dataset.agentName || '').toLowerCase() === String(target.name || '').toLowerCase(),
     );
     if (targetCard) {
       targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
       targetCard.classList.add('ps2-highlight-ring');
-      setTimeout(() => targetCard.classList.remove('ps2-highlight-ring'), 2600);
     }
+    if (openModal && targetItem) {
+      openDetailModal(targetItem);
+    }
+    return true;
   };
 
   renderActiveMode();
 
+  if (options?.focusPerson) {
+    requestAnimationFrame(() => {
+      if (shell.isConnected && typeof window.focusPeopleStudioV2Card === 'function') {
+        window.focusPeopleStudioV2Card(options.focusPerson, { openModal: true });
+      }
+    });
+  }
+
   // Hydrate Portrait Audio badges, Go Deeper extensions, and KS2 Read Aloud MP3s without blocking first paint
   if (unitId && !isUnitSourceToursLoaded(unitId)) {
     preloadUnitSourceTours(unitId).then((loaded) => {
-      if (loaded && shell.isConnected) renderActiveMode();
+      if (loaded && shell.isConnected) {
+        renderActiveMode();
+        if (dialogEl.open && activeDialogItem) openDetailModal(activeDialogItem);
+      }
     });
   }
   if (!isKs2) {
     preloadExtensionIndex().catch(() => {});
   } else if (!ks2AudioMap) {
     loadKs2AudioManifest().then(() => {
-      if (shell.isConnected && uiState.mode === 'cast') renderCastMode();
+      if (shell.isConnected && uiState.mode === 'cast') {
+        renderCastMode();
+        if (dialogEl.open && activeDialogItem) openDetailModal(activeDialogItem);
+      }
     });
   }
 }
