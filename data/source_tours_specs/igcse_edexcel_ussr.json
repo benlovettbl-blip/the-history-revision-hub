@@ -453,10 +453,10 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "igcse_edexcel_ussr_l5_src_a"
+        "igcse_edexcel_ussr_l5_src_b"
       ],
       "title": "Stalin & Nikolai Yezhov at the Volga Dam (April 1937)",
-      "eyebrow": "SOURCE A • KT 3.1",
+      "eyebrow": "SOURCE B • KT 3.1",
       "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
       "credit": "Nikolai Yezhov with Stalin along the Volga Dam, original. Yezhov would later be removed from the image after the great purge, an example of Damnatio memoriae. Stalin in center, Yezhov right, Molotov left. Shot sometime in April 1937. (Taken on 15 April 1937) • https://ww2db.com/image.php?image_id=10792",
       "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
@@ -1022,10 +1022,10 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "igcse_edexcel_ussr_l10_src_e"
+        "igcse_edexcel_ussr_l10_src_a"
       ],
       "title": "Allied Conference at Tehran (November 1943)",
-      "eyebrow": "SOURCE E • KT 5.1",
+      "eyebrow": "SOURCE A • KT 5.1",
       "image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
       "credit": "Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill Seated on the Portico of the Soviet Embassy at the Tehran Conference (28 November 1943) • U.S. National Archives and Records Administration (NARA) / Library of Congress / Wikimedia Commons",
       "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
@@ -1184,10 +1184,10 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "igcse_edexcel_ussr_l12_src_d"
+        "igcse_edexcel_ussr_l12_src_b"
       ],
       "title": "US–Soviet Potsdam Tension (July 1945)",
-      "eyebrow": "SOURCE D • KT 5.3",
+      "eyebrow": "SOURCE B • KT 5.3",
       "image": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
       "credit": "President Harry S. Truman, Secretary of State James F. Byrnes, Premier Joseph Stalin, and Foreign Minister Vyacheslav Molotov at Potsdam (July 1945) • Harry S. Truman Library & U.S. National Archives and Records Administration (NARA)",
       "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",

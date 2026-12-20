@@ -212,7 +212,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cie_20c_core_l4_src_b"
+        "cie_20c_core_l4_src_d"
       ],
       "matchImageSubstrings": [
         "l08_src_b_haile_selassie_geneva_1936.jpg"
@@ -295,7 +295,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cie_20c_core_l5_src_a"
+        "cie_20c_core_l5_src_b"
       ],
       "matchImageSubstrings": [
         "l09_src_c_rearmament_rhineland_cartoon.jpg"
@@ -337,7 +337,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cie_20c_core_l5_src_c"
+        "cie_20c_core_l5_src_e"
       ],
       "matchImageSubstrings": [
         "l10_src_c_anschluss_ballot_1938.jpg"
@@ -420,7 +420,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cie_20c_core_l6_src_b"
+        "cie_20c_core_l6_src_d"
       ],
       "matchImageSubstrings": [
         "l12_src_a_berryman_honeymoon_1939.jpg"
@@ -545,7 +545,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cie_20c_core_l7_src_e"
+        "cie_20c_core_l7_src_a"
       ],
       "matchImageSubstrings": [
         "l01_s2_potsdam_truman_stalin_1945.jpg"
@@ -880,7 +880,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cie_20c_core_l11_src_b"
+        "cie_20c_core_l11_src_c"
       ],
       "matchImageSubstrings": [
         "l09_s1_conrad_schumann_1961.jpg"
@@ -924,7 +924,7 @@
       "ctaLabel": "Archival Context",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "cie_20c_core_l11_src_c"
+        "cie_20c_core_l11_src_d"
       ],
       "matchImageSubstrings": [
         "l11_s3_prague_street_protest_1968.jpg"
@@ -1007,7 +1007,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cie_20c_core_l12_src_d"
+        "cie_20c_core_l12_src_e"
       ],
       "matchImageSubstrings": [
         "reagan_brandenburg_gate_1987.jpg"
@@ -1133,7 +1133,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "cie_20c_core_l9_src_c"
+        "cie_20c_core_l9_src_d"
       ],
       "matchImageSubstrings": [
         "l10_s3_adlai_stevenson_un_1962.jpg"

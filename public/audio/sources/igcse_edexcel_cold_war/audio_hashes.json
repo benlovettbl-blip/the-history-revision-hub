@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_12_sC": {
-      "hash": "a999bf23e3bc4903",
-      "bytes": 46508,
-      "voiceKey": "female_historian",
-      "badge": "Shanghai Communiqué",
-      "updatedAt": "2026-12-19T17:05:06.828Z"
-    },
-    "lesson_12_sE": {
-      "hash": "c7fab3ddd36e83cb",
-      "bytes": 61676,
-      "voiceKey": "female_historian",
-      "badge": "Basic Treaty Between West and Ea…",
-      "updatedAt": "2026-12-19T17:05:07.138Z"
-    },
     "lesson_5_sE": {
       "hash": "bc30b75d9944af38",
       "bytes": 85484,
@@ -414,7 +400,21 @@
       "badge": "Extract from the Anti-Ballistic…",
       "updatedAt": "2026-12-19T17:07:18.991Z"
     },
+    "lesson_12_sC": {
+      "hash": "c7fab3ddd36e83cb",
+      "bytes": 61676,
+      "voiceKey": "female_historian",
+      "badge": "Basic Treaty Between West and Ea…",
+      "updatedAt": "2026-12-19T17:05:07.138Z"
+    },
     "lesson_12_sD": {
+      "hash": "a999bf23e3bc4903",
+      "bytes": 46508,
+      "voiceKey": "female_historian",
+      "badge": "Shanghai Communiqué",
+      "updatedAt": "2026-12-19T17:05:06.828Z"
+    },
+    "lesson_12_sE": {
       "hash": "1fe266a30782a983",
       "bytes": 49676,
       "voiceKey": "male_historian",

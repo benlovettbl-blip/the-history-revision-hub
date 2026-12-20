@@ -299,6 +299,64 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
   });
 });
 
+// 4. Global monotonic target_stage gate across ALL data/*.json units using root sources + target_stage
+console.log('\n▶ Auditing Global Monotonic Source Ordering Across All data/*.json Units...');
+const dataDir = path.join(ROOT_DIR, 'data');
+let globalUnitsChecked = 0;
+let globalLessonsChecked = 0;
+for (const file of fs.readdirSync(dataDir).filter((f) => f.endsWith('.json')).sort()) {
+  let raw;
+  try {
+    raw = JSON.parse(fs.readFileSync(path.join(dataDir, file), 'utf8'));
+  } catch {
+    continue;
+  }
+  const lessons = Array.isArray(raw) ? raw : Array.isArray(raw && raw.lessons) ? raw.lessons : null;
+  if (!lessons || !lessons.length || !Array.isArray(lessons[0].narrative_blocks)) continue;
+  const unitLabel = file.replace(/\.json$/, '');
+  let unitUsesRootTS = false;
+
+  lessons.forEach((lesson, lIdx) => {
+    const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
+    const rootSources = Array.isArray(lesson.sources) ? lesson.sources : [];
+    if (rootSources.length < 2) return;
+    const hasEmbedded = blocks.some((b) => Array.isArray(b.sources) || Boolean(b.source));
+    if (hasEmbedded) return;
+    const hasTS = rootSources.some(
+      (s) => s && Number.isInteger(Number(s.target_stage)) && Number(s.target_stage) >= 1,
+    );
+    if (!hasTS) return;
+
+    unitUsesRootTS = true;
+    globalLessonsChecked++;
+    let prevStage = 0;
+    rootSources.forEach((s, sIdx) => {
+      const expectedLetter = String.fromCharCode(65 + sIdx);
+      const actualLetter = String((s && s.letter) || '').trim().toUpperCase();
+      if (actualLetter && actualLetter !== expectedLetter) {
+        console.error(
+          `   ❌ [${unitLabel} ${lesson.id || `L${lIdx + 1}`}] Source #${sIdx + 1} letter is '${actualLetter}', expected '${expectedLetter}'!`,
+        );
+        totalErrors++;
+      }
+      const st = Number(s && s.target_stage);
+      if (Number.isInteger(st) && st >= 1) {
+        if (st < prevStage) {
+          console.error(
+            `   ❌ [${unitLabel} ${lesson.id || `L${lIdx + 1}`}] Source ${actualLetter || expectedLetter} target_stage (${st}) < previous (${prevStage}) — sources are out of stage order!`,
+          );
+          totalErrors++;
+        }
+        prevStage = st;
+      }
+    });
+  });
+
+  if (unitUsesRootTS) globalUnitsChecked++;
+}
+console.log(`   Global Root-TS Units Checked:   ${globalUnitsChecked}`);
+console.log(`   Global Root-TS Lessons Checked: ${globalLessonsChecked}`);
+
 console.log('\n======================================================================');
 console.log(`Audited Units:   ${FIVE_BLOCK_UNITS.length}`);
 console.log(`Lessons Audited: ${totalLessonsAudited}`);

@@ -1,34 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_4_sB": {
-      "hash": "3aa7c6a41f19ba2a",
-      "bytes": 31436,
-      "voiceKey": "female_historian",
-      "badge": "Front Page of Völkischer Beobach…",
-      "updatedAt": "2026-12-19T16:32:09.401Z"
-    },
-    "lesson_4_sD": {
-      "hash": "8a4b1da0859c1663",
-      "bytes": 49100,
-      "voiceKey": "female_historian",
-      "badge": "An SPD Trade Unionist Warning Ab…",
-      "updatedAt": "2026-12-19T16:32:09.656Z"
-    },
-    "lesson_5_sB": {
-      "hash": "45535c0eb3cd85ab",
-      "bytes": 40844,
-      "voiceKey": "female_historian",
-      "badge": "Unemployed Men Outside Berlin La…",
-      "updatedAt": "2026-12-19T16:32:09.905Z"
-    },
-    "lesson_5_sD": {
-      "hash": "21341d52e6536e7c",
-      "bytes": 59180,
-      "voiceKey": "female_historian",
-      "badge": "A Hamburg Dockworker’s Wife on D…",
-      "updatedAt": "2026-12-19T16:32:10.179Z"
-    },
     "lesson_6_sB": {
       "hash": "186c5c2daccaadc5",
       "bytes": 42668,
@@ -57,76 +29,6 @@
       "badge": "Kindertransport Arrival at Harwi…",
       "updatedAt": "2026-12-19T16:32:11.239Z"
     },
-    "lesson_1_sB": {
-      "hash": "725bcf15341d29e9",
-      "bytes": 27596,
-      "voiceKey": "female_historian",
-      "badge": "Stab-in-the-Back Postcard (1919)",
-      "updatedAt": "2026-12-19T16:32:12.093Z"
-    },
-    "lesson_1_sC": {
-      "hash": "9237c2f790fa92c8",
-      "bytes": 42476,
-      "voiceKey": "female_historian",
-      "badge": "Marie Juchacz’s Maiden Speech (1…",
-      "updatedAt": "2026-12-19T16:32:12.352Z"
-    },
-    "lesson_1_sD": {
-      "hash": "5e4d74c620fa5587",
-      "bytes": 60524,
-      "voiceKey": "female_historian",
-      "badge": "A Berlin Worker’s Wife on the 19…",
-      "updatedAt": "2026-12-19T16:32:12.627Z"
-    },
-    "lesson_2_sB": {
-      "hash": "9a9982782454c425",
-      "bytes": 41132,
-      "voiceKey": "female_historian",
-      "badge": "One-Billion-Mark Reichsbank Note…",
-      "updatedAt": "2026-12-19T16:32:12.872Z"
-    },
-    "lesson_2_sD": {
-      "hash": "bcfcb9d142fe0646",
-      "bytes": 42668,
-      "voiceKey": "female_historian",
-      "badge": "A German Housewife on Shopping i…",
-      "updatedAt": "2026-12-19T16:32:13.113Z"
-    },
-    "lesson_3_sB": {
-      "hash": "32e97bfea41f764f",
-      "bytes": 35372,
-      "voiceKey": "female_historian",
-      "badge": "Anti-Young Plan Nationalist Post…",
-      "updatedAt": "2026-12-19T16:32:13.331Z"
-    },
-    "lesson_3_sD": {
-      "hash": "92a6635a1d6dcb38",
-      "bytes": 58700,
-      "voiceKey": "female_historian",
-      "badge": "A Bavarian Smallholder on Late-1…",
-      "updatedAt": "2026-12-19T16:32:13.602Z"
-    },
-    "lesson_3_sE": {
-      "hash": "876815ba455c3add",
-      "bytes": 52172,
-      "voiceKey": "female_historian",
-      "badge": "A Berlin Woman on Weimar Nightli…",
-      "updatedAt": "2026-12-19T16:32:13.857Z"
-    },
-    "lesson_5_sC": {
-      "hash": "f3c04e05cbcdceb9",
-      "bytes": 36620,
-      "voiceKey": "male_historian",
-      "badge": "British Cartoon",
-      "updatedAt": "2026-12-19T16:32:14.136Z"
-    },
-    "lesson_5_sE": {
-      "hash": "83287b9f36c81cb0",
-      "bytes": 28076,
-      "voiceKey": "male_historian",
-      "badge": "Franz von Papen’s Boast",
-      "updatedAt": "2026-12-19T16:32:14.351Z"
-    },
     "lesson_6_sA": {
       "hash": "6fcb2d9ba8f62448",
       "bytes": 71276,
@@ -147,153 +49,6 @@
       "voiceKey": "male_historian",
       "badge": "Personal Army Oath to Hitler",
       "updatedAt": "2026-12-19T16:32:15.411Z"
-    },
-    "lesson_7_sA": {
-      "hash": "9f69a2c86b439f2d",
-      "bytes": 34700,
-      "voiceKey": "male_historian",
-      "badge": "Confessing Church \"Red Card\"",
-      "updatedAt": "2026-12-19T16:32:15.966Z"
-    },
-    "lesson_1_sA": {
-      "hash": "b79d29bdc255c132",
-      "bytes": 35564,
-      "voiceKey": "male_historian",
-      "badge": "Imperial Abdication Proclamation…",
-      "updatedAt": "2026-12-19T16:32:17.208Z"
-    },
-    "lesson_1_sE": {
-      "hash": "8e2c6b00b73e2b62",
-      "bytes": 51788,
-      "voiceKey": "male_historian",
-      "badge": "Article 48 of the Weimar Constit…",
-      "updatedAt": "2026-12-19T16:32:17.476Z"
-    },
-    "lesson_2_sA": {
-      "hash": "76e8212cd82bbafd",
-      "bytes": 29036,
-      "voiceKey": "male_historian",
-      "badge": "Berlin Crowds Protesting Versail…",
-      "updatedAt": "2026-12-19T16:32:18.063Z"
-    },
-    "lesson_2_sC": {
-      "hash": "2898012c341e5e73",
-      "bytes": 47180,
-      "voiceKey": "male_historian",
-      "badge": "SPD & Trade Union General Strike…",
-      "updatedAt": "2026-12-19T16:32:18.323Z"
-    },
-    "lesson_2_sE": {
-      "hash": "53dad1e58a858404",
-      "bytes": 14252,
-      "voiceKey": "male_historian",
-      "badge": "General Hans von Seeckt on the K…",
-      "updatedAt": "2026-12-19T16:32:18.537Z"
-    },
-    "lesson_9_sA": {
-      "hash": "f0ac8ba5b297bd1e",
-      "bytes": 31724,
-      "voiceKey": "male_historian",
-      "badge": "Baldur von Schirach Inspecting Y…",
-      "updatedAt": "2026-12-19T16:32:19.510Z"
-    },
-    "lesson_9_sC": {
-      "hash": "66d322f26d17bc9f",
-      "bytes": 42284,
-      "voiceKey": "male_historian",
-      "badge": "A Former Hitler Youth Member Rec…",
-      "updatedAt": "2026-12-19T16:32:19.768Z"
-    },
-    "lesson_10_sC": {
-      "hash": "2c445c0a5f90ab2a",
-      "bytes": 31724,
-      "voiceKey": "male_historian",
-      "badge": "KdF-WagenPrototype Display (1938)",
-      "updatedAt": "2026-12-19T16:32:20.281Z"
-    },
-    "lesson_10_sE": {
-      "hash": "8a31a983dcb45efb",
-      "bytes": 33068,
-      "voiceKey": "male_historian",
-      "badge": "Hermann Göring at Nuremberg",
-      "updatedAt": "2026-12-19T16:32:20.502Z"
-    },
-    "lesson_11_sA": {
-      "hash": "6fad67ef15499d90",
-      "bytes": 49292,
-      "voiceKey": "male_historian",
-      "badge": "The Sixth White Rose Leaflet",
-      "updatedAt": "2026-12-19T16:32:21.087Z"
-    },
-    "lesson_3_sA": {
-      "hash": "680b8b142600246a",
-      "bytes": 36140,
-      "voiceKey": "male_historian",
-      "badge": "Metropolis Theatrical Film Poste…",
-      "updatedAt": "2026-12-19T16:32:22.032Z"
-    },
-    "lesson_3_sC": {
-      "hash": "ba32575d84e7345c",
-      "bytes": 51596,
-      "voiceKey": "male_historian",
-      "badge": "Gustav Stresemann’s \"Dancing on…",
-      "updatedAt": "2026-12-19T16:32:22.305Z"
-    },
-    "lesson_4_sA": {
-      "hash": "37fbda4b4283b891",
-      "bytes": 32972,
-      "voiceKey": "male_historian",
-      "badge": "Anton Drexler at His Desk (1920)",
-      "updatedAt": "2026-12-19T16:32:22.856Z"
-    },
-    "lesson_4_sC": {
-      "hash": "868ebf309f87f66e",
-      "bytes": 52268,
-      "voiceKey": "male_historian",
-      "badge": "Hitler’s Speech at His Munich Tr…",
-      "updatedAt": "2026-12-19T16:32:23.093Z"
-    },
-    "lesson_4_sE": {
-      "hash": "662111ec2722b516",
-      "bytes": 54188,
-      "voiceKey": "male_historian",
-      "badge": "A Munich Shopkeeper on the Beer…",
-      "updatedAt": "2026-12-19T16:32:23.363Z"
-    },
-    "lesson_5_sA": {
-      "hash": "7b8497bd645c480c",
-      "bytes": 36620,
-      "voiceKey": "male_historian",
-      "badge": "Nazi Poster (1932)",
-      "updatedAt": "2026-12-19T16:32:23.906Z"
-    },
-    "lesson_7_sB": {
-      "hash": "009af3db16975621",
-      "bytes": 44204,
-      "voiceKey": "male_historian",
-      "badge": "Pope Pius XI Portrait (1924)",
-      "updatedAt": "2026-12-19T16:32:24.214Z"
-    },
-    "lesson_7_sC": {
-      "hash": "63ad87e5da2731e2",
-      "bytes": 47372,
-      "voiceKey": "male_historian",
-      "badge": "A Worker on Gestapo Fear & Infor…",
-      "updatedAt": "2026-12-19T16:32:24.488Z"
-    },
-    "lesson_7_sD": {
-      "hash": "5cada8545a84da64",
-      "bytes": 46700,
-      "voiceKey": "male_historian",
-      "badge": "Martin Niemöller’s Post-War Refl…",
-      "updatedAt": "2026-12-19T16:32:24.740Z"
-    },
-    "lesson_7_sE": {
-      "hash": "553012c63a202ec8",
-      "bytes": 34892,
-      "voiceKey": "male_historian",
-      "badge": "Roland Freisler & the People’s C…",
-      "updatedAt": "2026-12-19T16:32:24.973Z"
     },
     "lesson_8_sA": {
       "hash": "5cd779819610de5d",
@@ -316,75 +71,250 @@
       "badge": "Wannsee Protocol Population Tabl…",
       "updatedAt": "2026-12-19T16:32:26.069Z"
     },
-    "lesson_11_sC": {
-      "hash": "09f327a53bddfe1d",
-      "bytes": 48236,
-      "voiceKey": "male_historian",
-      "badge": "Bishop Galen’s Sermon Against T4…",
-      "updatedAt": "2026-12-19T16:32:26.703Z"
-    },
-    "lesson_11_sD": {
-      "hash": "6d1853c0cdf12a89",
-      "bytes": 40844,
-      "voiceKey": "male_historian",
-      "badge": "Bonhoeffer Memorial Sculpture, H…",
-      "updatedAt": "2026-12-19T16:32:26.931Z"
-    },
-    "lesson_11_sE": {
-      "hash": "beea44fa6f384f72",
-      "bytes": 10508,
-      "voiceKey": "male_historian",
-      "badge": "Claus von Stauffenberg’s Last Wo…",
-      "updatedAt": "2026-12-19T16:32:27.117Z"
-    },
-    "lesson_12_sA": {
-      "hash": "76d146d53dfcbd65",
-      "bytes": 34988,
-      "voiceKey": "male_historian",
-      "badge": "German Passport Stamped \"J\"",
-      "updatedAt": "2026-12-19T16:32:27.632Z"
-    },
-    "lesson_12_sC": {
-      "hash": "796b52bd537dd7a4",
-      "bytes": 40940,
-      "voiceKey": "male_historian",
-      "badge": "Joseph Goebbels’s Sportpalast Sp…",
-      "updatedAt": "2026-12-19T16:32:27.855Z"
-    },
-    "lesson_12_sE": {
-      "hash": "6b1c630996700414",
-      "bytes": 57452,
-      "voiceKey": "male_historian",
-      "badge": "A Polish Forced Labourer’s Testi…",
-      "updatedAt": "2026-12-19T16:32:28.109Z"
-    },
-    "lesson_12_sD": {
-      "hash": "6524f42cd1e060ca",
-      "bytes": 44972,
+    "lesson_1_sA": {
+      "hash": "5e4d74c620fa5587",
+      "bytes": 60524,
       "voiceKey": "female_historian",
-      "badge": "Weimar Reichstag Election Ballot…",
-      "updatedAt": "2026-12-19T16:34:14.512Z"
+      "badge": "A Berlin Worker’s Wife on the 19…",
+      "updatedAt": "2026-12-19T16:32:12.627Z"
+    },
+    "lesson_1_sB": {
+      "hash": "b79d29bdc255c132",
+      "bytes": 35564,
+      "voiceKey": "male_historian",
+      "badge": "Imperial Abdication Proclamation…",
+      "updatedAt": "2026-12-19T16:32:17.208Z"
+    },
+    "lesson_1_sC": {
+      "hash": "725bcf15341d29e9",
+      "bytes": 27596,
+      "voiceKey": "female_historian",
+      "badge": "Stab-in-the-Back Postcard (1919)",
+      "updatedAt": "2026-12-19T16:32:12.093Z"
+    },
+    "lesson_1_sD": {
+      "hash": "9237c2f790fa92c8",
+      "bytes": 42476,
+      "voiceKey": "female_historian",
+      "badge": "Marie Juchacz’s Maiden Speech (1…",
+      "updatedAt": "2026-12-19T16:32:12.352Z"
+    },
+    "lesson_1_sE": {
+      "hash": "8e2c6b00b73e2b62",
+      "bytes": 51788,
+      "voiceKey": "male_historian",
+      "badge": "Article 48 of the Weimar Constit…",
+      "updatedAt": "2026-12-19T16:32:17.476Z"
+    },
+    "lesson_2_sA": {
+      "hash": "76e8212cd82bbafd",
+      "bytes": 29036,
+      "voiceKey": "male_historian",
+      "badge": "Berlin Crowds Protesting Versail…",
+      "updatedAt": "2026-12-19T16:32:18.063Z"
+    },
+    "lesson_2_sB": {
+      "hash": "2898012c341e5e73",
+      "bytes": 47180,
+      "voiceKey": "male_historian",
+      "badge": "SPD & Trade Union General Strike…",
+      "updatedAt": "2026-12-19T16:32:18.323Z"
+    },
+    "lesson_2_sC": {
+      "hash": "53dad1e58a858404",
+      "bytes": 14252,
+      "voiceKey": "male_historian",
+      "badge": "General Hans von Seeckt on the K…",
+      "updatedAt": "2026-12-19T16:32:18.537Z"
+    },
+    "lesson_2_sD": {
+      "hash": "9a9982782454c425",
+      "bytes": 41132,
+      "voiceKey": "female_historian",
+      "badge": "One-Billion-Mark Reichsbank Note…",
+      "updatedAt": "2026-12-19T16:32:12.872Z"
+    },
+    "lesson_2_sE": {
+      "hash": "bcfcb9d142fe0646",
+      "bytes": 42668,
+      "voiceKey": "female_historian",
+      "badge": "A German Housewife on Shopping i…",
+      "updatedAt": "2026-12-19T16:32:13.113Z"
+    },
+    "lesson_3_sA": {
+      "hash": "680b8b142600246a",
+      "bytes": 36140,
+      "voiceKey": "male_historian",
+      "badge": "Metropolis Theatrical Film Poste…",
+      "updatedAt": "2026-12-19T16:32:22.032Z"
+    },
+    "lesson_3_sB": {
+      "hash": "876815ba455c3add",
+      "bytes": 52172,
+      "voiceKey": "female_historian",
+      "badge": "A Berlin Woman on Weimar Nightli…",
+      "updatedAt": "2026-12-19T16:32:13.857Z"
+    },
+    "lesson_3_sC": {
+      "hash": "ba32575d84e7345c",
+      "bytes": 51596,
+      "voiceKey": "male_historian",
+      "badge": "Gustav Stresemann’s \"Dancing on…",
+      "updatedAt": "2026-12-19T16:32:22.305Z"
+    },
+    "lesson_3_sD": {
+      "hash": "92a6635a1d6dcb38",
+      "bytes": 58700,
+      "voiceKey": "female_historian",
+      "badge": "A Bavarian Smallholder on Late-1…",
+      "updatedAt": "2026-12-19T16:32:13.602Z"
+    },
+    "lesson_3_sE": {
+      "hash": "32e97bfea41f764f",
+      "bytes": 35372,
+      "voiceKey": "female_historian",
+      "badge": "Anti-Young Plan Nationalist Post…",
+      "updatedAt": "2026-12-19T16:32:13.331Z"
+    },
+    "lesson_4_sA": {
+      "hash": "37fbda4b4283b891",
+      "bytes": 32972,
+      "voiceKey": "male_historian",
+      "badge": "Anton Drexler at His Desk (1920)",
+      "updatedAt": "2026-12-19T16:32:22.856Z"
+    },
+    "lesson_4_sB": {
+      "hash": "3aa7c6a41f19ba2a",
+      "bytes": 31436,
+      "voiceKey": "female_historian",
+      "badge": "Front Page of Völkischer Beobach…",
+      "updatedAt": "2026-12-19T16:32:09.401Z"
+    },
+    "lesson_4_sC": {
+      "hash": "8a4b1da0859c1663",
+      "bytes": 49100,
+      "voiceKey": "female_historian",
+      "badge": "An SPD Trade Unionist Warning Ab…",
+      "updatedAt": "2026-12-19T16:32:09.656Z"
+    },
+    "lesson_4_sD": {
+      "hash": "662111ec2722b516",
+      "bytes": 54188,
+      "voiceKey": "male_historian",
+      "badge": "A Munich Shopkeeper on the Beer…",
+      "updatedAt": "2026-12-19T16:32:23.363Z"
+    },
+    "lesson_4_sE": {
+      "hash": "868ebf309f87f66e",
+      "bytes": 52268,
+      "voiceKey": "male_historian",
+      "badge": "Hitler’s Speech at His Munich Tr…",
+      "updatedAt": "2026-12-19T16:32:23.093Z"
+    },
+    "lesson_5_sA": {
+      "hash": "45535c0eb3cd85ab",
+      "bytes": 40844,
+      "voiceKey": "female_historian",
+      "badge": "Unemployed Men Outside Berlin La…",
+      "updatedAt": "2026-12-19T16:32:09.905Z"
+    },
+    "lesson_5_sB": {
+      "hash": "21341d52e6536e7c",
+      "bytes": 59180,
+      "voiceKey": "female_historian",
+      "badge": "A Hamburg Dockworker’s Wife on D…",
+      "updatedAt": "2026-12-19T16:32:10.179Z"
+    },
+    "lesson_5_sC": {
+      "hash": "7b8497bd645c480c",
+      "bytes": 36620,
+      "voiceKey": "male_historian",
+      "badge": "Nazi Poster (1932)",
+      "updatedAt": "2026-12-19T16:32:23.906Z"
+    },
+    "lesson_5_sD": {
+      "hash": "f3c04e05cbcdceb9",
+      "bytes": 36620,
+      "voiceKey": "male_historian",
+      "badge": "British Cartoon",
+      "updatedAt": "2026-12-19T16:32:14.136Z"
+    },
+    "lesson_5_sE": {
+      "hash": "83287b9f36c81cb0",
+      "bytes": 28076,
+      "voiceKey": "male_historian",
+      "badge": "Franz von Papen’s Boast",
+      "updatedAt": "2026-12-19T16:32:14.351Z"
+    },
+    "lesson_7_sA": {
+      "hash": "63ad87e5da2731e2",
+      "bytes": 47372,
+      "voiceKey": "male_historian",
+      "badge": "A Worker on Gestapo Fear & Infor…",
+      "updatedAt": "2026-12-19T16:32:24.488Z"
+    },
+    "lesson_7_sB": {
+      "hash": "553012c63a202ec8",
+      "bytes": 34892,
+      "voiceKey": "male_historian",
+      "badge": "Roland Freisler & the People’s C…",
+      "updatedAt": "2026-12-19T16:32:24.973Z"
+    },
+    "lesson_7_sC": {
+      "hash": "009af3db16975621",
+      "bytes": 44204,
+      "voiceKey": "male_historian",
+      "badge": "Pope Pius XI Portrait (1924)",
+      "updatedAt": "2026-12-19T16:32:24.214Z"
+    },
+    "lesson_7_sD": {
+      "hash": "9f69a2c86b439f2d",
+      "bytes": 34700,
+      "voiceKey": "male_historian",
+      "badge": "Confessing Church \"Red Card\"",
+      "updatedAt": "2026-12-19T16:32:15.966Z"
+    },
+    "lesson_7_sE": {
+      "hash": "5cada8545a84da64",
+      "bytes": 46700,
+      "voiceKey": "male_historian",
+      "badge": "Martin Niemöller’s Post-War Refl…",
+      "updatedAt": "2026-12-19T16:32:24.740Z"
+    },
+    "lesson_9_sA": {
+      "hash": "f0ac8ba5b297bd1e",
+      "bytes": 31724,
+      "voiceKey": "male_historian",
+      "badge": "Baldur von Schirach Inspecting Y…",
+      "updatedAt": "2026-12-19T16:32:19.510Z"
     },
     "lesson_9_sB": {
+      "hash": "66d322f26d17bc9f",
+      "bytes": 42284,
+      "voiceKey": "male_historian",
+      "badge": "A Former Hitler Youth Member Rec…",
+      "updatedAt": "2026-12-19T16:32:19.768Z"
+    },
+    "lesson_9_sC": {
+      "hash": "2e98528ffd62e08c",
+      "bytes": 43052,
+      "voiceKey": "female_historian",
+      "badge": "A Mother’s Frustration Over Sund…",
+      "updatedAt": "2026-12-19T16:34:16.371Z"
+    },
+    "lesson_9_sD": {
       "hash": "6fb97fd28b8da79b",
       "bytes": 42476,
       "voiceKey": "female_historian",
       "badge": "Nazi Pedagogical Wallchart on Fa…",
       "updatedAt": "2026-12-19T16:34:15.834Z"
     },
-    "lesson_9_sD": {
+    "lesson_9_sE": {
       "hash": "bd3e780941e656a9",
       "bytes": 65036,
       "voiceKey": "female_historian",
       "badge": "Sample Nazi School Mathematics P…",
       "updatedAt": "2026-12-19T16:34:16.109Z"
-    },
-    "lesson_9_sE": {
-      "hash": "2e98528ffd62e08c",
-      "bytes": 43052,
-      "voiceKey": "female_historian",
-      "badge": "A Mother’s Frustration Over Sund…",
-      "updatedAt": "2026-12-19T16:34:16.371Z"
     },
     "lesson_10_sA": {
       "hash": "04f4cefab52a37f9",
@@ -400,26 +330,96 @@
       "badge": "NS-Frauenschaft Meeting in Sigma…",
       "updatedAt": "2026-12-19T16:34:16.837Z"
     },
+    "lesson_10_sC": {
+      "hash": "8a31a983dcb45efb",
+      "bytes": 33068,
+      "voiceKey": "male_historian",
+      "badge": "Hermann Göring at Nuremberg",
+      "updatedAt": "2026-12-19T16:32:20.502Z"
+    },
     "lesson_10_sD": {
+      "hash": "2c445c0a5f90ab2a",
+      "bytes": 31724,
+      "voiceKey": "male_historian",
+      "badge": "KdF-WagenPrototype Display (1938)",
+      "updatedAt": "2026-12-19T16:32:20.281Z"
+    },
+    "lesson_10_sE": {
       "hash": "3e6474dd2c6f3719",
       "bytes": 57260,
       "voiceKey": "female_historian",
       "badge": "A Ruhr Miner’s Wife on Grocery P…",
       "updatedAt": "2026-12-19T16:34:17.108Z"
     },
-    "lesson_11_sB": {
+    "lesson_11_sA": {
       "hash": "2cf62ba781813df4",
       "bytes": 32108,
       "voiceKey": "female_historian",
       "badge": "Louis Armstrong Jazz Photograph…",
       "updatedAt": "2026-12-19T16:34:17.325Z"
     },
+    "lesson_11_sB": {
+      "hash": "09f327a53bddfe1d",
+      "bytes": 48236,
+      "voiceKey": "male_historian",
+      "badge": "Bishop Galen’s Sermon Against T4…",
+      "updatedAt": "2026-12-19T16:32:26.703Z"
+    },
+    "lesson_11_sC": {
+      "hash": "6d1853c0cdf12a89",
+      "bytes": 40844,
+      "voiceKey": "male_historian",
+      "badge": "Bonhoeffer Memorial Sculpture, H…",
+      "updatedAt": "2026-12-19T16:32:26.931Z"
+    },
+    "lesson_11_sD": {
+      "hash": "6fad67ef15499d90",
+      "bytes": 49292,
+      "voiceKey": "male_historian",
+      "badge": "The Sixth White Rose Leaflet",
+      "updatedAt": "2026-12-19T16:32:21.087Z"
+    },
+    "lesson_11_sE": {
+      "hash": "beea44fa6f384f72",
+      "bytes": 10508,
+      "voiceKey": "male_historian",
+      "badge": "Claus von Stauffenberg’s Last Wo…",
+      "updatedAt": "2026-12-19T16:32:27.117Z"
+    },
+    "lesson_12_sA": {
+      "hash": "796b52bd537dd7a4",
+      "bytes": 40940,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Goebbels’s Sportpalast Sp…",
+      "updatedAt": "2026-12-19T16:32:27.855Z"
+    },
     "lesson_12_sB": {
+      "hash": "76d146d53dfcbd65",
+      "bytes": 34988,
+      "voiceKey": "male_historian",
+      "badge": "German Passport Stamped \"J\"",
+      "updatedAt": "2026-12-19T16:32:27.632Z"
+    },
+    "lesson_12_sC": {
+      "hash": "6b1c630996700414",
+      "bytes": 57452,
+      "voiceKey": "male_historian",
+      "badge": "A Polish Forced Labourer’s Testi…",
+      "updatedAt": "2026-12-19T16:32:28.109Z"
+    },
+    "lesson_12_sD": {
       "hash": "613a712e1b5dedf7",
       "bytes": 59660,
       "voiceKey": "female_historian",
       "badge": "A Berlin Mother on Bombing & Bas…",
       "updatedAt": "2026-12-19T16:34:17.573Z"
+    },
+    "lesson_12_sE": {
+      "hash": "6524f42cd1e060ca",
+      "bytes": 44972,
+      "voiceKey": "female_historian",
+      "badge": "Weimar Reichstag Election Ballot…",
+      "updatedAt": "2026-12-19T16:34:14.512Z"
     }
   }
 }

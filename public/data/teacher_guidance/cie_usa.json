@@ -24,11 +24,11 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the American economy boom so rapidly during the 1920s?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Coolidge cut federal taxes sharply and rarely regulated stock speculation. Class Discussion: Why did voters in 1924 and 1928 strongly support laissez-faire presidents?",
-        "Source B": "By 1929, roughly 75 per cent of cars and 60 per cent of furniture were bought on credit. Class Discussion: What risk did hire purchase create if a breadwinner suddenly lost his job?",
+        "Source B": "Coolidge cut federal taxes sharply and rarely regulated stock speculation. Class Discussion: Why did voters in 1924 and 1928 strongly support laissez-faire presidents?",
+        "Source E": "By 1929, roughly 75 per cent of cars and 60 per cent of furniture were bought on credit. Class Discussion: What risk did hire purchase create if a breadwinner suddenly lost his job?",
         "Source C": "Farmers suffered falling overseas sales throughout the 1920s. Class Discussion: Who benefited most from high tariffs: factory owners or cotton farmers?",
-        "Source D": "Millions of families kept thick Sears and Montgomery Ward catalogues beside the kitchen table. Class Discussion: Compare Source D with Source B: how did catalogues and credit reinforce each other?",
-        "Source E": "Stock trading and retail sales soared throughout the decade until October 1929. Class Discussion: Why did booming Wall Street confidence encourage ordinary savers to ignore financial risks?"
+        "Source D": "Millions of families kept thick Sears and Montgomery Ward catalogues beside the kitchen table. Class Discussion: Compare Source D with Source E: how did catalogues and credit reinforce each other?",
+        "Source A": "Stock trading and retail sales soared throughout the decade until October 1929. Class Discussion: Why did booming Wall Street confidence encourage ordinary savers to ignore financial risks?"
       }
     },
     "lesson_2": {
@@ -49,11 +49,11 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Henry Ford’s moving assembly line transform American industry and society?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Ford employed a private “Service Department” led by Harry Bennett to intimidate union activists. Class Discussion: Would you have traded freedom and comfort for Henry Ford’s five-dollar daily wage?",
-        "Source B": "Ford also lowered hours to eight per day so workers had energy and leisure to spend wages. Class Discussion: Did Ford double pay out of kindness, or smart business calculation?",
-        "Source C": "By 1929, over 26 million motor vehicles were registered on US roads. Class Discussion: Why did the Model T transform society as dramatically as the factory economy?",
-        "Source D": "Highway building also fuelled demand for concrete, gravel, and heavy trucks. Class Discussion: If car sales suddenly stalled, what would happen to all those linked industries?",
-        "Source E": "Rival firm General Motors soon surpassed Ford by offering varied colours and annual styles. Class Discussion: How did repeating one tiny job affect workers’ pride compared with traditional craftwork?"
+        "Source E": "Ford employed a private “Service Department” led by Harry Bennett to intimidate union activists. Class Discussion: Would you have traded freedom and comfort for Henry Ford’s five-dollar daily wage?",
+        "Source A": "Ford also lowered hours to eight per day so workers had energy and leisure to spend wages. Class Discussion: Did Ford double pay out of kindness, or smart business calculation?",
+        "Source D": "By 1929, over 26 million motor vehicles were registered on US roads. Class Discussion: Why did the Model T transform society as dramatically as the factory economy?",
+        "Source C": "Highway building also fuelled demand for concrete, gravel, and heavy trucks. Class Discussion: If car sales suddenly stalled, what would happen to all those linked industries?",
+        "Source B": "Rival firm General Motors soon surpassed Ford by offering varied colours and annual styles. Class Discussion: How did repeating one tiny job affect workers’ pride compared with traditional craftwork?"
       }
     },
     "lesson_3": {
@@ -77,8 +77,8 @@
         "Source A": "Many banks foreclosed on family farms across Iowa, Kansas, and Oklahoma. Class Discussion: Why did Republican presidents refuse to buy up spare grain to help struggling farmers?",
         "Source B": "Bituminous coal wages tumbled throughout the 1920s, sparking violent Appalachian strikes. Class Discussion: Why do textbooks sometimes exaggerate the 1920s boom when studying northern car cities alone?",
         "Source C": "Most southern farms and rural homes lacked grid electricity throughout the 1920s. Class Discussion: Compare Source C with Ford’s moving assembly line: why did prosperity spread so unevenly?",
-        "Source D": "The 1928 Meriam Report later confirmed shocking poverty and disease rates across reservations. Class Discussion: Why is including Zitkala-Sa’s voice vital when evaluating “How far did America boom?”",
-        "Source E": "The wealthiest 5 per cent earned roughly one-third of all American income. Class Discussion: Link Source E back to Lesson 1: why did unequal wealth weaken the entire economy by 1929?"
+        "Source E": "The 1928 Meriam Report later confirmed shocking poverty and disease rates across reservations. Class Discussion: Why is including Zitkala-Sa’s voice vital when evaluating “How far did America boom?”",
+        "Source D": "The wealthiest 5 per cent earned roughly one-third of all American income. Class Discussion: Link Source D back to Lesson 1: why did unequal wealth weaken the entire economy by 1929?"
       }
     },
     "lesson_4": {
@@ -99,11 +99,11 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How far did popular culture and women’s lives change in the 1920s?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Jazz clubs and dance crazes spread rapidly through northern cities via radio and records. Class Discussion: Why did traditional rural parents view dances like the Charleston with suspicion?",
-        "Source B": "The number of women in paid jobs grew roughly 25 per cent across the decade. Class Discussion: Compare Source B with Source C: who gained the biggest share of 1920s freedom?",
-        "Source C": "Fewer than one in ten US farms had electricity by 1929. Class Discussion: Why must historians weigh rural women alongside city flappers when answering “How far did women’s lives change?”",
-        "Source D": "By 1929, sound talkies quickly replaced silent films inside major theatres. Class Discussion: How did Hollywood movies help fuel mass advertising and consumer spending?",
-        "Source E": "Over 600 licensed radio stations operated nationwide by 1924. Class Discussion: Why did older conservative groups sometimes fear radio and cinema together?"
+        "Source C": "Jazz clubs and dance crazes spread rapidly through northern cities via radio and records. Class Discussion: Why did traditional rural parents view dances like the Charleston with suspicion?",
+        "Source D": "The number of women in paid jobs grew roughly 25 per cent across the decade. Class Discussion: Compare Source D with Source E: who gained the biggest share of 1920s freedom?",
+        "Source E": "Fewer than one in ten US farms had electricity by 1929. Class Discussion: Why must historians weigh rural women alongside city flappers when answering “How far did women’s lives change?”",
+        "Source B": "By 1929, sound talkies quickly replaced silent films inside major theatres. Class Discussion: How did Hollywood movies help fuel mass advertising and consumer spending?",
+        "Source A": "Over 600 licensed radio stations operated nationwide by 1924. Class Discussion: Why did older conservative groups sometimes fear radio and cinema together?"
       }
     },
     "lesson_5": {
@@ -126,9 +126,9 @@
       "source_context": {
         "Source A": "Many moonshiners diluted spirits dangerously, poisoning thousands during the 1920s. Class Discussion: Why did banning alcohol turn millions of law-abiding Americans into everyday lawbreakers?",
         "Source B": "Over 500 gang-related murders occurred in Chicago during the 1920s. Class Discussion: Did Prohibition cause less harm or more harm than legal alcohol before 1920?",
-        "Source C": "Capone was sent to prison in 1931 owing huge unpaid income taxes. Class Discussion: Why did ordinary newspaper readers sometimes treat Capone like a celebrity?",
-        "Source D": "Pauline Sabin’s women’s repeal group recruited over a million members. Class Discussion: How did the Great Depression finish off Prohibition once and for all?",
-        "Source E": "Many raided clubs simply paid fines and reopened inside a week. Class Discussion: Compare Source E with Source B: which gives a more reliable picture of Prohibition?"
+        "Source D": "Capone was sent to prison in 1931 owing huge unpaid income taxes. Class Discussion: Why did ordinary newspaper readers sometimes treat Capone like a celebrity?",
+        "Source E": "Pauline Sabin’s women’s repeal group recruited over a million members. Class Discussion: How did the Great Depression finish off Prohibition once and for all?",
+        "Source C": "Many raided clubs simply paid fines and reopened inside a week. Class Discussion: Compare Source C with Source B: which gives a more reliable picture of Prohibition?"
       }
     },
     "lesson_6": {
@@ -151,8 +151,8 @@
       "source_context": {
         "Source A": "Massachusetts officially acknowledged the trial’s unfairness fifty years later in 1977. Class Discussion: What does executing two men on weak proof tell us about civil rights during a panic?",
         "Source B": "Huge solidarity protests swept London, Paris, Rome, and New York. Class Discussion: Compare Source B with the 1919 Red Scare cartoon: how did fear shape public opinion?",
-        "Source C": "Over one million Black Americans moved north between 1915 and 1930. Class Discussion: Why did moving north bring partial freedom rather than full equality?",
-        "Source D": "Japanese and other Asian immigration was blocked completely under the same law. Class Discussion: Compare Source D with Source A’s funnel cartoon: how differently did insiders and newcomers view quotas?",
+        "Source D": "Over one million Black Americans moved north between 1915 and 1930. Class Discussion: Why did moving north bring partial freedom rather than full equality?",
+        "Source C": "Japanese and other Asian immigration was blocked completely under the same law. Class Discussion: Compare Source C with Source A’s funnel cartoon: how differently did insiders and newcomers view quotas?",
         "Source E": "Tennessee’s anti-evolution law remained formally on the books until 1967. Class Discussion: Why did modern city reporters mock rural believers, and how did that deepen divides?"
       }
     },
@@ -174,11 +174,11 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the booming Wall Street stock market crash so suddenly in October 1929?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Many middle-income Americans treated shares like guaranteed savings accounts. Class Discussion: Why did optimism make warning signs so easy for ordinary buyers to ignore?",
-        "Source B": "Almost 42 per cent of US families lived below modest comfort levels in 1929. Class Discussion: Could higher wages or lower tariffs have prevented the crash?",
-        "Source C": "By midday on Black Tuesday, prices of giants like General Electric had plunged sharply. Class Discussion: Compare Black Thursday with Black Tuesday: why could bankers not stop the second wave?",
-        "Source D": "Federal deposit insurance did not exist until 1933. Class Discussion: Why did bank failures spread fear far faster than falling share prices alone?",
-        "Source E": "Hoover had famously declared in 1928 that America stood near ending poverty. Class Discussion: Was it fair for angry voters to blame Hoover personally for a crash caused across the whole 1920s?"
+        "Source B": "Many middle-income Americans treated shares like guaranteed savings accounts. Class Discussion: Why did optimism make warning signs so easy for ordinary buyers to ignore?",
+        "Source A": "Almost 42 per cent of US families lived below modest comfort levels in 1929. Class Discussion: Could higher wages or lower tariffs have prevented the crash?",
+        "Source D": "By midday on Black Tuesday, prices of giants like General Electric had plunged sharply. Class Discussion: Compare Black Thursday with Black Tuesday: why could bankers not stop the second wave?",
+        "Source E": "Federal deposit insurance did not exist until 1933. Class Discussion: Why did bank failures spread fear far faster than falling share prices alone?",
+        "Source C": "Hoover had famously declared in 1928 that America stood near ending poverty. Class Discussion: Was it fair for angry voters to blame Hoover personally for a crash caused across the whole 1920s?"
       }
     },
     "lesson_8": {
@@ -199,11 +199,11 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How severely did the Great Depression and Dust Bowl devastate ordinary Americans?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Many cities ran out of local charity funds by late 1931. Class Discussion: Why did Americans resist asking for charity before 1929?",
-        "Source B": "Over 300,000 migrants entered California during the 1930s. Class Discussion: Why did existing Californian workers often resent arriving Okie families?",
-        "Source C": "Southern relief committees frequently gave smaller rations to Black households. Class Discussion: Compare Source C with Source B: how did race reshape experiences of rural poverty?",
+        "Source B": "Many cities ran out of local charity funds by late 1931. Class Discussion: Why did Americans resist asking for charity before 1929?",
+        "Source E": "Over 300,000 migrants entered California during the 1930s. Class Discussion: Why did existing Californian workers often resent arriving Okie families?",
+        "Source C": "Southern relief committees frequently gave smaller rations to Black households. Class Discussion: Compare Source C with Source E: how did race reshape experiences of rural poverty?",
         "Source D": "Photographer Dorothea Lange documented migrant camps to spur federal relief. Class Discussion: Why did photographs like Source D shift public support towards stronger government action?",
-        "Source E": "Industrial cities like Detroit and Cleveland saw joblessness exceed forty per cent. Class Discussion: Which figure do you think frightened ordinary citizens most: job losses or bank closures?"
+        "Source A": "Industrial cities like Detroit and Cleveland saw joblessness exceed forty per cent. Class Discussion: Which figure do you think frightened ordinary citizens most: job losses or bank closures?"
       }
     },
     "lesson_9": {
@@ -225,10 +225,10 @@
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
         "Source A": "Hoover believed Congress should protect balanced budgets rather than borrow heavily for welfare. Class Discussion: Compare Hoover’s stance with modern government responses to economic crises.",
-        "Source B": "Many newspapers printed dramatic photographs of burning veteran tents against the Capitol dome. Class Discussion: Why did General MacArthur push past Hoover’s direct order to stop at the river bridge?",
-        "Source C": "Global trade fell dramatically between 1929 and 1933 after foreign nations struck back. Class Discussion: Why might politicians back high tariffs even when economists warn against them?",
-        "Source D": "Roosevelt’s campaign song was “Happy Days Are Here Again.” Class Discussion: Did voters pick FDR for a fixed blueprint or simply because they rejected Hoover?",
-        "Source E": "Democratic critics accused Hoover of rescuing boardrooms while ignoring breadlines. Class Discussion: Was Hoover’s RFC completely worthless, or simply mis-timed and poorly explained?"
+        "Source D": "Many newspapers printed dramatic photographs of burning veteran tents against the Capitol dome. Class Discussion: Why did General MacArthur push past Hoover’s direct order to stop at the river bridge?",
+        "Source B": "Global trade fell dramatically between 1929 and 1933 after foreign nations struck back. Class Discussion: Why might politicians back high tariffs even when economists warn against them?",
+        "Source E": "Roosevelt’s campaign song was “Happy Days Are Here Again.” Class Discussion: Did voters pick FDR for a fixed blueprint or simply because they rejected Hoover?",
+        "Source C": "Democratic critics accused Hoover of rescuing boardrooms while ignoring breadlines. Class Discussion: Was Hoover’s RFC completely worthless, or simply mis-timed and poorly explained?"
       }
     },
     "lesson_10": {
@@ -251,9 +251,9 @@
       "source_context": {
         "Source A": "Over sixty million Americans listened around living-room radios. Class Discussion: How did radio transform the link between US presidents and ordinary citizens?",
         "Source B": "Most CCC camps remained racially segregated despite enrolling over 250,000 Black youths. Class Discussion: Why did critics call the CCC one of the most popular New Deal agencies?",
-        "Source C": "Some small employers complained codes favoured wealthy big corporations. Class Discussion: Why did many firms drop Blue Eagle badges once enforcement weakened?",
-        "Source D": "Roughly 200,000 tenant farmers lost cabins and plots during the 1930s. Class Discussion: Should historians judge the AAA a success because farm prices doubled?",
-        "Source E": "Before the TVA, nine out of ten rural homes in the valley had zero electricity. Class Discussion: Compare Source E with Source D: why did New Deal results vary so sharply by region?"
+        "Source D": "Some small employers complained codes favoured wealthy big corporations. Class Discussion: Why did many firms drop Blue Eagle badges once enforcement weakened?",
+        "Source C": "Roughly 200,000 tenant farmers lost cabins and plots during the 1930s. Class Discussion: Should historians judge the AAA a success because farm prices doubled?",
+        "Source E": "Before the TVA, nine out of ten rural homes in the valley had zero electricity. Class Discussion: Compare Source E with Source C: why did New Deal results vary so sharply by region?"
       }
     },
     "lesson_11": {
@@ -274,11 +274,11 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Over seven million Americans joined Share Our Wealth clubs before Long’s assassination. Class Discussion: Were Long’s proposals realistic mathematics or brilliant populist slogans?",
-        "Source B": "Despite Liberty League attacks, FDR swept 46 of 48 states in November 1936. Class Discussion: Could any part of the business critique about federal debt still carry merit?",
-        "Source C": "The Schechter brothers ran a tiny Brooklyn poultry business accused of selling an unhealthy chicken. Class Discussion: Why did a unanimous 9–0 ruling undercut FDR’s later complaint about “old conservative judges”?",
-        "Source D": "Crucial gaps persisted: domestic workers and farm labourers—disproportionately Black and female—were excluded initially. Class Discussion: Why did Southern Democrats insist farmhands and maids stay outside early Social Security?",
-        "Source E": "After 44 days, General Motors recognised the United Auto Workers—spurring union rolls past eight million. Class Discussion: Compare Source E with Source B: why did bosses and workers see the same Wagner Act so differently?"
+        "Source D": "Over seven million Americans joined Share Our Wealth clubs before Long’s assassination. Class Discussion: Were Long’s proposals realistic mathematics or brilliant populist slogans?",
+        "Source C": "Despite Liberty League attacks, FDR swept 46 of 48 states in November 1936. Class Discussion: Could any part of the business critique about federal debt still carry merit?",
+        "Source E": "The Schechter brothers ran a tiny Brooklyn poultry business accused of selling an unhealthy chicken. Class Discussion: Why did a unanimous 9–0 ruling undercut FDR’s later complaint about “old conservative judges”?",
+        "Source A": "Crucial gaps persisted: domestic workers and farm labourers—disproportionately Black and female—were excluded initially. Class Discussion: Why did Southern Democrats insist farmhands and maids stay outside early Social Security?",
+        "Source B": "After 44 days, General Motors recognised the United Auto Workers—spurring union rolls past eight million. Class Discussion: Compare Source B with Source C: why did bosses and workers see the same Wagner Act so differently?"
       }
     },
     "lesson_12": {
@@ -299,10 +299,10 @@
       "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How successful was the New Deal before war production ended the Depression in 1941?",
       "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
       "source_context": {
-        "Source A": "Over seventy per cent of northern Black voters backed FDR by 1936. Class Discussion: Were Black voters praising full equality or choosing the lesser of two evils?",
-        "Source B": "Women gained roughly 25 per cent of WPA clerical roles yet few top building positions. Class Discussion: Contrast Source B with Frances Perkins’s seat in the Cabinet: which reflects daily life better?",
-        "Source C": "Roughly two-thirds of tribes voted to accept the Act; several, including the Navajo, voted no over herd reductions. Class Discussion: Why did stopping land loss matter so deeply to tribal survival?",
-        "Source D": "The 1937 recession briefly reversed four years of steady job recovery. Class Discussion: Why does historians’ verdict depend on whether you judge “relief” or “full recovery”?",
+        "Source B": "Over seventy per cent of northern Black voters backed FDR by 1936. Class Discussion: Were Black voters praising full equality or choosing the lesser of two evils?",
+        "Source C": "Women gained roughly 25 per cent of WPA clerical roles yet few top building positions. Class Discussion: Contrast Source C with Frances Perkins’s seat in the Cabinet: which reflects daily life better?",
+        "Source D": "Roughly two-thirds of tribes voted to accept the Act; several, including the Navajo, voted no over herd reductions. Class Discussion: Why did stopping land loss matter so deeply to tribal survival?",
+        "Source A": "The 1937 recession briefly reversed four years of steady job recovery. Class Discussion: Why does historians’ verdict depend on whether you judge “relief” or “full recovery”?",
         "Source E": "Congress passed the Lend-Lease Act less than three months later in March 1941. Class Discussion: Could Roosevelt have spent as massively on peacetime relief as Congress allowed for war?"
       }
     }

@@ -47,7 +47,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l1_src_b"
+        "igcse_edexcel_germany_l1_src_c"
       ],
       "title": "Antisemitic \"Stab-in-the-Back\" Postcard (1919)",
       "eyebrow": "PRIMARY SOURCE ANALYSIS • AUSTRIA / GERMANY, 1919",
@@ -168,7 +168,7 @@
       "mode": "source_zoom",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l2_src_b"
+        "igcse_edexcel_germany_l2_src_d"
       ],
       "matchImageSubstrings": [
         "l03_src_d_hyperinflation_billion_note_1923.jpg"
@@ -416,7 +416,7 @@
       "mode": "source_zoom",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l5_src_a"
+        "igcse_edexcel_germany_l5_src_c"
       ],
       "matchImageSubstrings": [
         "l06_src_a_nazi_poster_our_last_hope_1932.jpg"
@@ -459,7 +459,7 @@
       "mode": "source_zoom",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l5_src_c"
+        "igcse_edexcel_germany_l5_src_d"
       ],
       "matchImageSubstrings": [
         "l07_src_b_papen_hitler_punch_cartoon_1933.jpg"
@@ -627,7 +627,7 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l7_src_a"
+        "igcse_edexcel_germany_l7_src_d"
       ],
       "title": "Confessing Church Membership Card (19 July 1934)",
       "eyebrow": "PRIMARY SOURCE ANALYSIS • BERLIN-DAHLEM, 19 JULY 1934",
@@ -996,7 +996,7 @@
       "mode": "source_zoom",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l11_src_a"
+        "igcse_edexcel_germany_l11_src_d"
       ],
       "matchImageSubstrings": [
         "l10_src_a_mutter_und_kind_poster_1934.jpg"
@@ -1081,7 +1081,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Guided Source Tour",
       "matchSourceIds": [
-        "igcse_edexcel_germany_l12_src_a"
+        "igcse_edexcel_germany_l12_src_b"
       ],
       "title": "German Jewish Passport Stamped \"J\" (3 April 1939)",
       "eyebrow": "PRIMARY SOURCE ANALYSIS • STETTIN, 3 APRIL 1939",

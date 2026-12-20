@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_1_sB": {
-      "hash": "0c843bf22e17fb36",
-      "bytes": 56780,
-      "voiceKey": "male_historian",
-      "badge": "Peasant Petitions on Land and Re…",
-      "updatedAt": "2026-12-19T12:59:58.301Z"
-    },
-    "lesson_1_sD": {
-      "hash": "4dea8394b3229499",
-      "bytes": 47084,
-      "voiceKey": "male_historian",
-      "badge": "Programme of the Russian Social…",
-      "updatedAt": "2026-12-19T12:59:58.562Z"
-    },
     "lesson_2_sA": {
       "hash": "d2f24e8c0289b407",
       "bytes": 49676,
@@ -35,41 +21,6 @@
       "voiceKey": "male_historian",
       "badge": "Stolypin on Peasant Land Reform…",
       "updatedAt": "2026-12-19T12:59:59.348Z"
-    },
-    "lesson_3_sD": {
-      "hash": "24367faa0471ba0a",
-      "bytes": 52652,
-      "voiceKey": "male_historian",
-      "badge": "Rodzianko’s Urgent Telegram to N…",
-      "updatedAt": "2026-12-19T12:59:59.605Z"
-    },
-    "lesson_4_sB": {
-      "hash": "f52eba325de40cc4",
-      "bytes": 49964,
-      "voiceKey": "male_historian",
-      "badge": "Minister Kerensky Inspecting Fro…",
-      "updatedAt": "2026-12-19T12:59:59.850Z"
-    },
-    "lesson_4_sD": {
-      "hash": "d849be48b9bbf52c",
-      "bytes": 47756,
-      "voiceKey": "male_historian",
-      "badge": "Peasant Village Resolution on La…",
-      "updatedAt": "2026-12-19T13:00:00.136Z"
-    },
-    "lesson_5_sB": {
-      "hash": "8f5e28fa4aacb354",
-      "bytes": 45068,
-      "voiceKey": "male_historian",
-      "badge": "Contemporary Map of the Treaty o…",
-      "updatedAt": "2026-12-19T13:00:00.991Z"
-    },
-    "lesson_5_sD": {
-      "hash": "1fa853d10c3f02d6",
-      "bytes": 34316,
-      "voiceKey": "male_historian",
-      "badge": "SR Protest Against Closing the C…",
-      "updatedAt": "2026-12-19T13:00:01.243Z"
     },
     "lesson_6_sB": {
       "hash": "c0de38154b26e84d",
@@ -99,118 +50,6 @@
       "badge": "Nikolai Bukharin’s Warning Again…",
       "updatedAt": "2026-12-19T13:00:02.300Z"
     },
-    "lesson_8_sA": {
-      "hash": "12e29246e818a797",
-      "bytes": 41324,
-      "voiceKey": "male_historian",
-      "badge": "Stalin & Nikolai Yezhov at the V…",
-      "updatedAt": "2026-12-19T13:00:02.561Z"
-    },
-    "lesson_8_sB": {
-      "hash": "b2e7e3010a59637d",
-      "bytes": 42764,
-      "voiceKey": "male_historian",
-      "badge": "Bukharin’s Final Plea at the 193…",
-      "updatedAt": "2026-12-19T13:00:02.814Z"
-    },
-    "lesson_11_sE": {
-      "hash": "d1b81d871129bbb0",
-      "bytes": 104300,
-      "voiceKey": "female_historian",
-      "badge": "Official Five-Year Plan Output F…",
-      "updatedAt": "2026-12-19T13:00:03.188Z"
-    },
-    "lesson_12_sA": {
-      "hash": "55634ff89196c6fa",
-      "bytes": 30188,
-      "voiceKey": "female_historian",
-      "badge": "Female Factory Workers’ Dormitor…",
-      "updatedAt": "2026-12-19T13:00:03.742Z"
-    },
-    "lesson_12_sC": {
-      "hash": "cf80bd32747fb1a4",
-      "bytes": 33164,
-      "voiceKey": "female_historian",
-      "badge": "The Serp i Molot Workers’ Club i…",
-      "updatedAt": "2026-12-19T13:00:03.979Z"
-    },
-    "lesson_12_sD": {
-      "hash": "ce6676ec11ab41e8",
-      "bytes": 44876,
-      "voiceKey": "female_historian",
-      "badge": "Soviet Mother’s Reflection on th…",
-      "updatedAt": "2026-12-19T13:00:04.235Z"
-    },
-    "lesson_12_sE": {
-      "hash": "6000590835ffb743",
-      "bytes": 59948,
-      "voiceKey": "female_historian",
-      "badge": "Soviet Korean Family Deportation…",
-      "updatedAt": "2026-12-19T13:00:04.507Z"
-    },
-    "lesson_9_sA": {
-      "hash": "c3a749bdc3c97650",
-      "bytes": 37676,
-      "voiceKey": "female_historian",
-      "badge": "“Down with Illiteracy!” Soviet L…",
-      "updatedAt": "2026-12-19T13:00:05.603Z"
-    },
-    "lesson_9_sE": {
-      "hash": "cc21ec12d88a0eb5",
-      "bytes": 29900,
-      "voiceKey": "female_historian",
-      "badge": "Young Pioneer Camp Account at Ar…",
-      "updatedAt": "2026-12-19T13:00:05.828Z"
-    },
-    "lesson_10_sA": {
-      "hash": "3b8291f4611f2e85",
-      "bytes": 31148,
-      "voiceKey": "female_historian",
-      "badge": "“No Place for Priests and Kulaks…",
-      "updatedAt": "2026-12-19T13:00:06.416Z"
-    },
-    "lesson_10_sC": {
-      "hash": "21f7dbfea7ce57df",
-      "bytes": 52748,
-      "voiceKey": "female_historian",
-      "badge": "British Journalist Gareth Jones…",
-      "updatedAt": "2026-12-19T13:00:06.729Z"
-    },
-    "lesson_10_sE": {
-      "hash": "ed115cb107e1d46d",
-      "bytes": 46988,
-      "voiceKey": "female_historian",
-      "badge": "Stalin’s “Dizzy with Success” Ar…",
-      "updatedAt": "2026-12-19T13:00:06.980Z"
-    },
-    "lesson_11_sC": {
-      "hash": "9dd1e859e5e72ec4",
-      "bytes": 65228,
-      "voiceKey": "female_historian",
-      "badge": "American Engineer John Scott at…",
-      "updatedAt": "2026-12-19T13:00:07.628Z"
-    },
-    "lesson_1_sA": {
-      "hash": "db22a8b465e8ed3b",
-      "bytes": 35756,
-      "voiceKey": "female_historian",
-      "badge": "Imperial State Duma Admission Pa…",
-      "updatedAt": "2026-12-19T13:00:08.466Z"
-    },
-    "lesson_1_sC": {
-      "hash": "988fb836cbcc2aaa",
-      "bytes": 51116,
-      "voiceKey": "female_historian",
-      "badge": "St Petersburg Metalworker’s Acco…",
-      "updatedAt": "2026-12-19T13:00:08.825Z"
-    },
-    "lesson_1_sE": {
-      "hash": "a1dd7a4f3611815d",
-      "bytes": 56876,
-      "voiceKey": "female_historian",
-      "badge": "Jewish Pale of Settlement Compla…",
-      "updatedAt": "2026-12-19T13:00:09.090Z"
-    },
     "lesson_2_sC": {
       "hash": "8202abeb323616b0",
       "bytes": 58508,
@@ -224,55 +63,6 @@
       "voiceKey": "female_historian",
       "badge": "Eyewitness Summary of the Lena G…",
       "updatedAt": "2026-12-19T13:00:09.943Z"
-    },
-    "lesson_3_sA": {
-      "hash": "05fcbb6f010d8c5f",
-      "bytes": 46124,
-      "voiceKey": "female_historian",
-      "badge": "“The Russian Ruling House” (1916)",
-      "updatedAt": "2026-12-19T13:00:11.402Z"
-    },
-    "lesson_3_sB": {
-      "hash": "b701057f65fd5c6a",
-      "bytes": 63500,
-      "voiceKey": "female_historian",
-      "badge": "Petrograd Textile Worker’s Accou…",
-      "updatedAt": "2026-12-19T13:00:11.708Z"
-    },
-    "lesson_3_sC": {
-      "hash": "ab4d68d982568853",
-      "bytes": 49196,
-      "voiceKey": "female_historian",
-      "badge": "Front-Line Soldier’s Letter on S…",
-      "updatedAt": "2026-12-19T13:00:12.008Z"
-    },
-    "lesson_3_sE": {
-      "hash": "f58af40b262045c3",
-      "bytes": 61868,
-      "voiceKey": "female_historian",
-      "badge": "Abdication Manifesto of Nicholas…",
-      "updatedAt": "2026-12-19T13:00:12.271Z"
-    },
-    "lesson_4_sA": {
-      "hash": "2262f2a6548d4a75",
-      "bytes": 48716,
-      "voiceKey": "female_historian",
-      "badge": "Petrograd Soviet Order No. 1",
-      "updatedAt": "2026-12-19T13:00:12.872Z"
-    },
-    "lesson_4_sC": {
-      "hash": "98f29109172ef1c1",
-      "bytes": 53132,
-      "voiceKey": "female_historian",
-      "badge": "Extracts from Lenin’s April Thes…",
-      "updatedAt": "2026-12-19T13:00:13.159Z"
-    },
-    "lesson_4_sE": {
-      "hash": "002a9a81d88870bd",
-      "bytes": 62924,
-      "voiceKey": "female_historian",
-      "badge": "Railway Worker’s Account of Halt…",
-      "updatedAt": "2026-12-19T13:00:13.434Z"
     },
     "lesson_7_sA": {
       "hash": "86e86d5abc4aaf96",
@@ -295,41 +85,6 @@
       "badge": "Peasant Woman’s Letter on the Le…",
       "updatedAt": "2026-12-19T13:00:14.594Z"
     },
-    "lesson_8_sC": {
-      "hash": "63b44a580ac44b41",
-      "bytes": 63596,
-      "voiceKey": "female_historian",
-      "badge": "Family Waiting Outside a Leningr…",
-      "updatedAt": "2026-12-19T13:00:15.136Z"
-    },
-    "lesson_8_sE": {
-      "hash": "0bcbb776e678a713",
-      "bytes": 53324,
-      "voiceKey": "female_historian",
-      "badge": "NKVD Secret Order No. 00447 Arre…",
-      "updatedAt": "2026-12-19T13:00:15.379Z"
-    },
-    "lesson_5_sA": {
-      "hash": "d3db6dda5b373b0a",
-      "bytes": 38828,
-      "voiceKey": "female_historian",
-      "badge": "Decree on Land in Izvestia",
-      "updatedAt": "2026-12-19T13:00:16.778Z"
-    },
-    "lesson_5_sC": {
-      "hash": "a6f1c227533890d6",
-      "bytes": 26348,
-      "voiceKey": "female_historian",
-      "badge": "Trotsky Inspecting Revolutionary…",
-      "updatedAt": "2026-12-19T13:00:17.041Z"
-    },
-    "lesson_5_sE": {
-      "hash": "0d8b1e71fb1e3b47",
-      "bytes": 46412,
-      "voiceKey": "female_historian",
-      "badge": "Ukrainian Peasant’s Reaction to…",
-      "updatedAt": "2026-12-19T13:00:17.311Z"
-    },
     "lesson_6_sA": {
       "hash": "b2ee39ab4fcb296b",
       "bytes": 30092,
@@ -351,35 +106,231 @@
       "badge": "Peasant Reaction to the New Econ…",
       "updatedAt": "2026-12-19T13:00:18.455Z"
     },
+    "lesson_1_sA": {
+      "hash": "db22a8b465e8ed3b",
+      "bytes": 35756,
+      "voiceKey": "female_historian",
+      "badge": "Imperial State Duma Admission Pa…",
+      "updatedAt": "2026-12-19T13:00:08.466Z"
+    },
+    "lesson_1_sB": {
+      "hash": "0c843bf22e17fb36",
+      "bytes": 56780,
+      "voiceKey": "male_historian",
+      "badge": "Peasant Petitions on Land and Re…",
+      "updatedAt": "2026-12-19T12:59:58.301Z"
+    },
+    "lesson_1_sC": {
+      "hash": "988fb836cbcc2aaa",
+      "bytes": 51116,
+      "voiceKey": "female_historian",
+      "badge": "St Petersburg Metalworker’s Acco…",
+      "updatedAt": "2026-12-19T13:00:08.825Z"
+    },
+    "lesson_1_sD": {
+      "hash": "a1dd7a4f3611815d",
+      "bytes": 56876,
+      "voiceKey": "female_historian",
+      "badge": "Jewish Pale of Settlement Compla…",
+      "updatedAt": "2026-12-19T13:00:09.090Z"
+    },
+    "lesson_1_sE": {
+      "hash": "4dea8394b3229499",
+      "bytes": 47084,
+      "voiceKey": "male_historian",
+      "badge": "Programme of the Russian Social…",
+      "updatedAt": "2026-12-19T12:59:58.562Z"
+    },
+    "lesson_3_sA": {
+      "hash": "b701057f65fd5c6a",
+      "bytes": 63500,
+      "voiceKey": "female_historian",
+      "badge": "Petrograd Textile Worker’s Accou…",
+      "updatedAt": "2026-12-19T13:00:11.708Z"
+    },
+    "lesson_3_sB": {
+      "hash": "ab4d68d982568853",
+      "bytes": 49196,
+      "voiceKey": "female_historian",
+      "badge": "Front-Line Soldier’s Letter on S…",
+      "updatedAt": "2026-12-19T13:00:12.008Z"
+    },
+    "lesson_3_sC": {
+      "hash": "05fcbb6f010d8c5f",
+      "bytes": 46124,
+      "voiceKey": "female_historian",
+      "badge": "“The Russian Ruling House” (1916)",
+      "updatedAt": "2026-12-19T13:00:11.402Z"
+    },
+    "lesson_3_sD": {
+      "hash": "24367faa0471ba0a",
+      "bytes": 52652,
+      "voiceKey": "male_historian",
+      "badge": "Rodzianko’s Urgent Telegram to N…",
+      "updatedAt": "2026-12-19T12:59:59.605Z"
+    },
+    "lesson_3_sE": {
+      "hash": "f58af40b262045c3",
+      "bytes": 61868,
+      "voiceKey": "female_historian",
+      "badge": "Abdication Manifesto of Nicholas…",
+      "updatedAt": "2026-12-19T13:00:12.271Z"
+    },
+    "lesson_4_sA": {
+      "hash": "2262f2a6548d4a75",
+      "bytes": 48716,
+      "voiceKey": "female_historian",
+      "badge": "Petrograd Soviet Order No. 1",
+      "updatedAt": "2026-12-19T13:00:12.872Z"
+    },
+    "lesson_4_sB": {
+      "hash": "f52eba325de40cc4",
+      "bytes": 49964,
+      "voiceKey": "male_historian",
+      "badge": "Minister Kerensky Inspecting Fro…",
+      "updatedAt": "2026-12-19T12:59:59.850Z"
+    },
+    "lesson_4_sC": {
+      "hash": "d849be48b9bbf52c",
+      "bytes": 47756,
+      "voiceKey": "male_historian",
+      "badge": "Peasant Village Resolution on La…",
+      "updatedAt": "2026-12-19T13:00:00.136Z"
+    },
+    "lesson_4_sD": {
+      "hash": "98f29109172ef1c1",
+      "bytes": 53132,
+      "voiceKey": "female_historian",
+      "badge": "Extracts from Lenin’s April Thes…",
+      "updatedAt": "2026-12-19T13:00:13.159Z"
+    },
+    "lesson_4_sE": {
+      "hash": "002a9a81d88870bd",
+      "bytes": 62924,
+      "voiceKey": "female_historian",
+      "badge": "Railway Worker’s Account of Halt…",
+      "updatedAt": "2026-12-19T13:00:13.434Z"
+    },
+    "lesson_5_sA": {
+      "hash": "a6f1c227533890d6",
+      "bytes": 26348,
+      "voiceKey": "female_historian",
+      "badge": "Trotsky Inspecting Revolutionary…",
+      "updatedAt": "2026-12-19T13:00:17.041Z"
+    },
+    "lesson_5_sB": {
+      "hash": "d3db6dda5b373b0a",
+      "bytes": 38828,
+      "voiceKey": "female_historian",
+      "badge": "Decree on Land in Izvestia",
+      "updatedAt": "2026-12-19T13:00:16.778Z"
+    },
+    "lesson_5_sC": {
+      "hash": "0d8b1e71fb1e3b47",
+      "bytes": 46412,
+      "voiceKey": "female_historian",
+      "badge": "Ukrainian Peasant’s Reaction to…",
+      "updatedAt": "2026-12-19T13:00:17.311Z"
+    },
+    "lesson_5_sD": {
+      "hash": "1fa853d10c3f02d6",
+      "bytes": 34316,
+      "voiceKey": "male_historian",
+      "badge": "SR Protest Against Closing the C…",
+      "updatedAt": "2026-12-19T13:00:01.243Z"
+    },
+    "lesson_5_sE": {
+      "hash": "8f5e28fa4aacb354",
+      "bytes": 45068,
+      "voiceKey": "male_historian",
+      "badge": "Contemporary Map of the Treaty o…",
+      "updatedAt": "2026-12-19T13:00:00.991Z"
+    },
+    "lesson_8_sA": {
+      "hash": "b2e7e3010a59637d",
+      "bytes": 42764,
+      "voiceKey": "male_historian",
+      "badge": "Bukharin’s Final Plea at the 193…",
+      "updatedAt": "2026-12-19T13:00:02.814Z"
+    },
+    "lesson_8_sB": {
+      "hash": "12e29246e818a797",
+      "bytes": 41324,
+      "voiceKey": "male_historian",
+      "badge": "Stalin & Nikolai Yezhov at the V…",
+      "updatedAt": "2026-12-19T13:00:02.561Z"
+    },
+    "lesson_8_sC": {
+      "hash": "63b44a580ac44b41",
+      "bytes": 63596,
+      "voiceKey": "female_historian",
+      "badge": "Family Waiting Outside a Leningr…",
+      "updatedAt": "2026-12-19T13:00:15.136Z"
+    },
     "lesson_8_sD": {
+      "hash": "0bcbb776e678a713",
+      "bytes": 53324,
+      "voiceKey": "female_historian",
+      "badge": "NKVD Secret Order No. 00447 Arre…",
+      "updatedAt": "2026-12-19T13:00:15.379Z"
+    },
+    "lesson_8_sE": {
       "hash": "d64e43dafdf48a4a",
       "bytes": 50252,
       "voiceKey": "male_historian",
       "badge": "Survivor Account of Labour in a…",
       "updatedAt": "2026-12-19T13:02:01.336Z"
     },
-    "lesson_9_sB": {
-      "hash": "66d0d8791baf44ad",
-      "bytes": 30860,
-      "voiceKey": "male_historian",
-      "badge": "Anti-Religious Poster by Dmitry…",
-      "updatedAt": "2026-12-19T13:02:01.559Z"
-    },
-    "lesson_9_sC": {
+    "lesson_9_sA": {
       "hash": "2bbd99f56dec9e0d",
       "bytes": 30476,
       "voiceKey": "male_historian",
       "badge": "Stalin and His Daughter Svetlana…",
       "updatedAt": "2026-12-19T13:02:01.783Z"
     },
+    "lesson_9_sB": {
+      "hash": "c3a749bdc3c97650",
+      "bytes": 37676,
+      "voiceKey": "female_historian",
+      "badge": "“Down with Illiteracy!” Soviet L…",
+      "updatedAt": "2026-12-19T13:00:05.603Z"
+    },
+    "lesson_9_sC": {
+      "hash": "cc21ec12d88a0eb5",
+      "bytes": 29900,
+      "voiceKey": "female_historian",
+      "badge": "Young Pioneer Camp Account at Ar…",
+      "updatedAt": "2026-12-19T13:00:05.828Z"
+    },
     "lesson_9_sD": {
+      "hash": "66d0d8791baf44ad",
+      "bytes": 30860,
+      "voiceKey": "male_historian",
+      "badge": "Anti-Religious Poster by Dmitry…",
+      "updatedAt": "2026-12-19T13:02:01.559Z"
+    },
+    "lesson_9_sE": {
       "hash": "06cec9b09b84c346",
       "bytes": 56396,
       "voiceKey": "male_historian",
       "badge": "Village Believer’s Quiet Reflect…",
       "updatedAt": "2026-12-19T13:02:02.064Z"
     },
+    "lesson_10_sA": {
+      "hash": "3b8291f4611f2e85",
+      "bytes": 31148,
+      "voiceKey": "female_historian",
+      "badge": "“No Place for Priests and Kulaks…",
+      "updatedAt": "2026-12-19T13:00:06.416Z"
+    },
     "lesson_10_sB": {
+      "hash": "ed115cb107e1d46d",
+      "bytes": 46988,
+      "voiceKey": "female_historian",
+      "badge": "Stalin’s “Dizzy with Success” Ar…",
+      "updatedAt": "2026-12-19T13:00:06.980Z"
+    },
+    "lesson_10_sC": {
       "hash": "96f3c9bf8b31429c",
       "bytes": 53036,
       "voiceKey": "male_historian",
@@ -387,6 +338,13 @@
       "updatedAt": "2026-12-19T13:02:02.318Z"
     },
     "lesson_10_sD": {
+      "hash": "21f7dbfea7ce57df",
+      "bytes": 52748,
+      "voiceKey": "female_historian",
+      "badge": "British Journalist Gareth Jones…",
+      "updatedAt": "2026-12-19T13:00:06.729Z"
+    },
+    "lesson_10_sE": {
       "hash": "4b23fbb41f0ce8a3",
       "bytes": 53420,
       "voiceKey": "male_historian",
@@ -401,6 +359,13 @@
       "updatedAt": "2026-12-19T13:02:02.834Z"
     },
     "lesson_11_sB": {
+      "hash": "9dd1e859e5e72ec4",
+      "bytes": 65228,
+      "voiceKey": "female_historian",
+      "badge": "American Engineer John Scott at…",
+      "updatedAt": "2026-12-19T13:00:07.628Z"
+    },
+    "lesson_11_sC": {
       "hash": "9322c9434a43aa81",
       "bytes": 31436,
       "voiceKey": "male_historian",
@@ -408,18 +373,53 @@
       "updatedAt": "2026-12-19T13:02:03.048Z"
     },
     "lesson_11_sD": {
+      "hash": "d1b81d871129bbb0",
+      "bytes": 104300,
+      "voiceKey": "female_historian",
+      "badge": "Official Five-Year Plan Output F…",
+      "updatedAt": "2026-12-19T13:00:03.188Z"
+    },
+    "lesson_11_sE": {
       "hash": "3b08363eb3ddd2e6",
       "bytes": 51212,
       "voiceKey": "male_historian",
       "badge": "Factory Worker’s Complaint on Sh…",
       "updatedAt": "2026-12-19T13:02:04.259Z"
     },
+    "lesson_12_sA": {
+      "hash": "cf80bd32747fb1a4",
+      "bytes": 33164,
+      "voiceKey": "female_historian",
+      "badge": "The Serp i Molot Workers’ Club i…",
+      "updatedAt": "2026-12-19T13:00:03.979Z"
+    },
     "lesson_12_sB": {
+      "hash": "55634ff89196c6fa",
+      "bytes": 30188,
+      "voiceKey": "female_historian",
+      "badge": "Female Factory Workers’ Dormitor…",
+      "updatedAt": "2026-12-19T13:00:03.742Z"
+    },
+    "lesson_12_sC": {
+      "hash": "ce6676ec11ab41e8",
+      "bytes": 44876,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Mother’s Reflection on th…",
+      "updatedAt": "2026-12-19T13:00:04.235Z"
+    },
+    "lesson_12_sD": {
       "hash": "9015a59f3504fdc8",
       "bytes": 35564,
       "voiceKey": "male_historian",
       "badge": "Hujum Unveiling Ceremony",
       "updatedAt": "2026-12-19T13:02:04.486Z"
+    },
+    "lesson_12_sE": {
+      "hash": "6000590835ffb743",
+      "bytes": 59948,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Korean Family Deportation…",
+      "updatedAt": "2026-12-19T13:00:04.507Z"
     }
   }
 }

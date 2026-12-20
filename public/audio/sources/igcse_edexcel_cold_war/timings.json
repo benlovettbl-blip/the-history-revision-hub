@@ -745,6 +745,15 @@
     ]
   },
   "lesson_12_sC": {
+    "dur": 15.31,
+    "sentences": [
+      [
+        0.27,
+        15
+      ]
+    ]
+  },
+  "lesson_12_sD": {
     "dur": 11.52,
     "sentences": [
       [
@@ -753,21 +762,12 @@
       ]
     ]
   },
-  "lesson_12_sD": {
+  "lesson_12_sE": {
     "dur": 12.29,
     "sentences": [
       [
         0.08,
         11.86
-      ]
-    ]
-  },
-  "lesson_12_sE": {
-    "dur": 15.31,
-    "sentences": [
-      [
-        0.27,
-        15
       ]
     ]
   }

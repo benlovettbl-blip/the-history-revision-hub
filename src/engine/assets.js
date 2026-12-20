@@ -15,6 +15,19 @@ const KS1_STUDIO_AUDIO_VERSIONS = {
   ks1_local_history_doorstep: 'ks1s2',
 };
 
+const SOURCE_AUDIO_CACHE_VERSIONS = {
+  cie_20c_core: 'sord2',
+  cie_germany: 'sord2',
+  cie_russia: 'sord2',
+  cie_usa: 'sord2',
+  cie_ww1: 'sord2',
+  igcse_edexcel_cold_war: 'sord2',
+  igcse_edexcel_germany: 'sord2',
+  igcse_edexcel_usa: 'sord2',
+  igcse_edexcel_ussr: 'sord2',
+  igcse_edexcel_ww1: 'sord2',
+};
+
 export function resolveAudioUrl(path) {
   if (!path || typeof path !== 'string') return '';
   const trimmed = path.trim();
@@ -35,6 +48,14 @@ export function resolveAudioUrl(path) {
   const ks1Match = normalized.match(/^\/audio\/(?:lessons|sources|vocab|people|quiz)\/(ks1_[^/]+)\//);
   if (ks1Match && !/[?&]v=/.test(normalized)) {
     const ver = KS1_STUDIO_AUDIO_VERSIONS[ks1Match[1]];
+    if (ver) {
+      normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
+    }
+  }
+
+  const srcCacheMatch = normalized.match(/^\/audio\/sources\/([^/]+)\//);
+  if (srcCacheMatch && !/[?&]v=/.test(normalized)) {
+    const ver = SOURCE_AUDIO_CACHE_VERSIONS[srcCacheMatch[1]];
     if (ver) {
       normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
     }

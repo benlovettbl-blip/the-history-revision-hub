@@ -467,7 +467,7 @@
       "matchSourceIds": [
         "cier_l03_b2",
         "ki_rasputin",
-        "cie_russia_l3_src_a"
+        "cie_russia_l3_src_c"
       ],
       "title": "Grigory Rasputin (1869–1916), royal confidant whose scandal tarnished Tsarism on the eve of the February 1917 Revolution",
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.2 • 23 FEB–3 MAR 1917",
@@ -780,9 +780,9 @@
       "matchSourceIds": [
         "cier_l05_src_a",
         "l04_src_b_decree_peace_land",
-        "cie_russia_l5_src_a",
         "cie_russia_l5_src_b",
-        "cie_russia_l5_src_c",
+        "cie_russia_l5_src_e",
+        "cie_russia_l5_src_a",
         "cie_russia_l5_src_d"
       ],
       "matchImageSubstrings": [
@@ -1101,7 +1101,7 @@
       "matchSourceIds": [
         "cier_l08_b1",
         "ki_kirov",
-        "cie_russia_l8_src_a",
+        "cie_russia_l8_src_b",
         "cie_russia_lesson_8_banner"
       ],
       "title": "Sergei Kirov (1886–1934), popular Leningrad Communist leader whose murder opened the Great Purges",
@@ -1282,10 +1282,10 @@
       "matchSourceIds": [
         "cier_l09_b3",
         "l12_b1_soviet_schoolroom_1930s",
-        "cie_russia_l9_src_a",
         "cie_russia_l9_src_b",
-        "cie_russia_l9_src_c",
-        "cie_russia_l9_src_e"
+        "cie_russia_l9_src_d",
+        "cie_russia_l9_src_a",
+        "cie_russia_l9_src_c"
       ],
       "title": "Education, Youth & Rewriting the Past",
       "eyebrow": "LESSON SCENE SETTER • KT 3.4 • 1931 – 1941",
@@ -1559,7 +1559,7 @@
       "matchSourceIds": [
         "cier_l11_b2",
         "l14_b2_dnieproges_hydro_dam",
-        "cie_russia_l11_src_b"
+        "cie_russia_l11_src_c"
       ],
       "title": "Industrialisation, Five-Year Plans & Stakhanovites",
       "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1928 – 1941",
@@ -1693,9 +1693,9 @@
       "matchSourceIds": [
         "cier_l12_b1",
         "l15_b1_urban_barracks_magnitogorsk",
-        "cie_russia_l12_src_a",
         "cie_russia_l12_src_b",
-        "cie_russia_l12_src_c"
+        "cie_russia_l12_src_d",
+        "cie_russia_l12_src_a"
       ],
       "title": "Living & Working Conditions: Towns vs Countryside",
       "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1928 – 1941",

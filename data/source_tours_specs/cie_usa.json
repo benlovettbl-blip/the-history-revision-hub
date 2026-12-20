@@ -181,10 +181,10 @@
       "matchSourceIds": [
         "cieu_l02_src_e",
         "l01_cameo_model_t_advert",
-        "cie_usa_l2_src_e"
+        "cie_usa_l2_src_b"
       ],
       "title": "Model T Advertising Campaign (1920)",
-      "eyebrow": "SOURCE E • KT 1.2",
+      "eyebrow": "SOURCE B • KT 1.2",
       "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
       "credit": "Illustrated magazine advertisement promoting mass-market consumer technology, 1920 (Public Domain).",
       "styleSuffix": "speaking with crisp BBC documentary clarity and calm historical authority",
@@ -433,12 +433,12 @@
       "matchSourceIds": [
         "cieu_l04_src_a",
         "l02_ex_charleston_dancers_1920s",
-        "cie_usa_l4_src_a",
-        "cie_usa_l4_src_d",
-        "cie_usa_l4_src_e"
+        "cie_usa_l4_src_c",
+        "cie_usa_l4_src_b",
+        "cie_usa_l4_src_a"
       ],
       "title": "Charleston Dancers Outside the US Capitol (1920s)",
-      "eyebrow": "SOURCE A • KT 2.1",
+      "eyebrow": "SOURCE C • KT 2.1",
       "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
       "credit": "Archival photograph of two young women performing the Charleston dance near the US Capitol, 1920s (Public Domain).",
       "styleSuffix": "speaking with crisp BBC documentary clarity and calm historical authority",
@@ -562,11 +562,11 @@
         "cieu_l05_src_a",
         "l03_cameo_moonshine_still_seized",
         "cie_usa_l5_src_a",
-        "cie_usa_l5_src_c",
-        "cie_usa_l5_src_e"
+        "cie_usa_l5_src_d",
+        "cie_usa_l5_src_c"
       ],
       "title": "Seized Moonshine Still (1921)",
-      "eyebrow": "SOURCE A • KT 2.2",
+      "eyebrow": "SOURCE D • KT 2.2",
       "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
       "credit": "Archival photograph of an illegal moonshine still confiscated by Internal Revenue officers, 1921 (Public Domain).",
       "styleSuffix": "speaking with crisp BBC documentary clarity and calm historical authority",
@@ -815,10 +815,10 @@
       "matchSourceIds": [
         "cieu_l07_src_e",
         "ki_herbert_hoover",
-        "cie_usa_l7_src_e"
+        "cie_usa_l7_src_c"
       ],
       "title": "Commerce Secretary & President Herbert Hoover (Archival Portrait)",
-      "eyebrow": "SOURCE E • KT 3.1",
+      "eyebrow": "SOURCE C • KT 3.1",
       "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
       "credit": "Official portrait of President Herbert Hoover, who entered office in March 1929 months before the crash (Public Domain).",
       "styleSuffix": "speaking with crisp BBC documentary clarity and calm historical authority",
@@ -1067,10 +1067,10 @@
       "matchSourceIds": [
         "cieu_l09_src_e",
         "l05_b2_bank_run_depression",
-        "cie_usa_l9_src_e"
+        "cie_usa_l9_src_c"
       ],
       "title": "Crowds Outside the American Union Bank (1930)",
-      "eyebrow": "SOURCE E • KT 3.3",
+      "eyebrow": "SOURCE C • KT 3.3",
       "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
       "credit": "Archival photograph of crowds outside the American Union Bank during the bank-failure crisis (Public Domain).",
       "styleSuffix": "speaking with crisp BBC documentary clarity and calm historical authority",
@@ -1193,10 +1193,10 @@
       "matchSourceIds": [
         "cieu_l10_src_c",
         "l06_cameo_nra_blue_eagle",
-        "cie_usa_l10_src_c"
+        "cie_usa_l10_src_d"
       ],
       "title": "NRA Blue Eagle Emblem (1933)",
-      "eyebrow": "SOURCE C • KT 4.1",
+      "eyebrow": "SOURCE D • KT 4.1",
       "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
       "credit": "Stamped National Recovery Administration emblem reading “NRA MEMBER / U.S. / WE DO OUR PART” (Public Domain).",
       "styleSuffix": "speaking with crisp BBC documentary clarity and calm historical authority",
