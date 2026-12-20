@@ -6036,7 +6036,12 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
             <div id="wb-quick-pills" class="wb-quick-pills-list"></div>
           </div>
 
-          <div id="wb-dispatch-card-body" class="wb-dispatch-card-body"></div>
+          <div class="wb-dispatch-scroll-wrap">
+            <div id="wb-dispatch-card-body" class="wb-dispatch-card-body"></div>
+            <div class="wb-scroll-more-cue" aria-hidden="true">
+              <span>Scroll for more <i class="fa-solid fa-chevron-down"></i></span>
+            </div>
+          </div>
 
           <div class="wb-stepper-footer">
             <button type="button" id="wb-prev-pin-btn" class="wb-stepper-btn wb-stepper-prev">
@@ -6060,7 +6065,16 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
   const wbCanvas = modal.querySelector('#wb-map-canvas');
   const wbStage = modal.querySelector('#wb-map-stage');
   const wbPins = modal.querySelectorAll('.wb-hotspot-pin');
+  const dispatchScrollWrap = modal.querySelector('.wb-dispatch-scroll-wrap');
   const dispatchBody = modal.querySelector('#wb-dispatch-card-body');
+  const updateDispatchScrollCue = () => {
+    if (!dispatchScrollWrap || !dispatchBody) return;
+    const hasMore = dispatchBody.scrollHeight - dispatchBody.scrollTop - dispatchBody.clientHeight > 12;
+    dispatchScrollWrap.classList.toggle('has-scroll-more', hasMore);
+  };
+  if (dispatchBody) {
+    dispatchBody.addEventListener('scroll', updateDispatchScrollCue, { passive: true });
+  }
   const quickPillsWrap = modal.querySelector('#wb-quick-pills');
   const exploredTextEl = modal.querySelector('#wb-explored-text');
   const exploredCounterEl = modal.querySelector('#wb-explored-counter');
@@ -6220,6 +6234,7 @@ export function openHotspotWhiteboardModal(mapBlock, bridge = {}) {
         }
       `;
       dispatchBody.scrollTop = 0;
+      requestAnimationFrame(updateDispatchScrollCue);
     }
 
     if (quickPillsWrap) {
@@ -6661,6 +6676,22 @@ export function initCrummackInteractiveFeatures() {
           width: 15px !important;
           height: 15px !important;
           font-size: 0.56rem !important;
+        }
+        #hotspot-whiteboard-lightbox .wb-hotspot-pin {
+          width: 24px !important;
+          height: 24px !important;
+        }
+        #hotspot-whiteboard-lightbox .wb-hotspot-pin .pin-marker {
+          width: 19px !important;
+          height: 19px !important;
+          font-size: 0.66rem !important;
+          border-width: 1.5px !important;
+        }
+        #hotspot-whiteboard-lightbox .wb-hotspot-pin.active-pin .pin-marker {
+          width: 21px !important;
+          height: 21px !important;
+          transform: translate(-50%, -50%) scale(1.08) !important;
+          box-shadow: 0 0 0 2.5px rgba(251, 191, 36, 0.52), 0 2px 8px rgba(0, 0, 0, 0.78) !important;
         }
         #hotspot-whiteboard-lightbox .wb-hotspot-pin .pin-label {
           display: none !important;

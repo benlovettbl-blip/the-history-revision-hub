@@ -8440,8 +8440,8 @@ export default {
               },
               {
                 "id": "spot-2",
-                "x": 53.9,
-                "y": 21.9,
+                "x": 51.8,
+                "y": 18.8,
                 "color": "#d97706",
                 "label": "Headwater Diversion",
                 "badge": "Border Skirmishes",
@@ -8452,8 +8452,8 @@ export default {
               },
               {
                 "id": "spot-3",
-                "x": 54.9,
-                "y": 28.5,
+                "x": 56.2,
+                "y": 31.2,
                 "align": "left",
                 "color": "#be123c",
                 "label": "Golan & Fatah Raids",
