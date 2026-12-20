@@ -32,6 +32,13 @@ const BANNED_PATTERNS = [
   /\btoday it is kept in\b/i,
 ];
 
+const MUTABLE_EVERGREEN_PATTERNS = [
+  { key: 'sourceLetter', label: 'Source A–E', rx: /\bSource\s+[A-E]\b/i },
+  { key: 'ktRef', label: 'KT X.Y', rx: /\bKT\s*\d+(?:\.\d+)?\b/i },
+  { key: 'slotRef', label: 'Lesson/Enquiry/Stage N', rx: /\b(?:Lesson|Enquiry|Stage)\s+\d+\b/i },
+  { key: 'metaLeak', label: 'PD/Composite metadata', rx: /\(Public Domain[^)]*\)|\bAdapted composite reflecting\b/i },
+];
+
 function matchesTour(tours, imgUrl = '', srcId = '') {
   const nUrl = String(imgUrl || '').toLowerCase();
   const nId = String(srcId || '').toLowerCase();
@@ -68,7 +75,9 @@ function matchesTour(tours, imgUrl = '', srcId = '') {
 }
 
 async function main() {
-  const cliUnits = process.argv.slice(2);
+  const rawArgs = process.argv.slice(2);
+  const strictEvergreen = rawArgs.includes('--strict-evergreen');
+  const cliUnits = rawArgs.filter((a) => !a.startsWith('--'));
   const allUnits = fs
     .readdirSync(path.join(ROOT, 'public', 'units'), { withFileTypes: true })
     .filter((d) => d.isDirectory())
@@ -80,6 +89,8 @@ async function main() {
   let totalTours = 0;
   let totalMale = 0;
   let totalFemale = 0;
+  const evergreenCounts = { sourceLetter: 0, ktRef: 0, slotRef: 0, metaLeak: 0 };
+  let evergreenToursFlagged = 0;
 
   for (const u of targetUnits) {
     if (u.startsWith('ks1_')) {
@@ -147,6 +158,19 @@ async function main() {
       for (const pat of BANNED_PATTERNS) {
         if (pat.test(allText)) {
           console.error(`❌ [${u}:${tid}] Banned spoken phrase (${pat}): "${allText}"`);
+          totalErrors++;
+        }
+      }
+      const matchedMut = MUTABLE_EVERGREEN_PATTERNS.filter((p) => p.rx.test(allText));
+      if (matchedMut.length > 0) {
+        evergreenToursFlagged++;
+        matchedMut.forEach((p) => {
+          evergreenCounts[p.key]++;
+        });
+        if (strictEvergreen) {
+          console.error(
+            `❌ [${u}:${tid}] Non-evergreen spoken ref (${matchedMut.map((p) => p.label).join(', ')}): "${allText.slice(0, 120)}"`,
+          );
           totalErrors++;
         }
       }
@@ -243,6 +267,9 @@ async function main() {
   console.log(`\n================ SOURCE TOURS AUDIT SUMMARY ================`);
   console.log(`Units inspected: ${targetUnits.length}`);
   console.log(`Total tours:     ${totalTours} (Male: ${totalMale}, Female: ${totalFemale})`);
+  console.log(
+    `Evergreen flags: ${evergreenToursFlagged} legacy tours (Source A–E: ${evergreenCounts.sourceLetter}, KT X.Y: ${evergreenCounts.ktRef}, Lesson/Stage N: ${evergreenCounts.slotRef}, PD/Composite: ${evergreenCounts.metaLeak})${strictEvergreen ? ' [STRICT]' : ' [INFO]'}`
+  );
   console.log(`Total errors:    ${totalErrors}`);
   console.log(`============================================================`);
   if (totalErrors > 0) process.exit(1);

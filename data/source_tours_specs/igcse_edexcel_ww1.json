@@ -588,23 +588,23 @@
           "scale": 1.42,
           "originX": 48,
           "originY": 42,
-          "text": "Examine Source B from KT 1.3: British Artillerymen Hauling a Gun at Passchendaele (1917). Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood, autumn 1917 (Public Domain / IWM)."
+          "text": "Count the silhouettes straining against this single eighteen-pounder field gun near Chateau Wood in autumn 1917. Over twenty British artillerymen in muddy greatcoats are needed just to drag one cannon forward."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
+          "label": "2. The Mud Trap",
+          "scale": 1.55,
           "originX": 54,
-          "originY": 48,
-          "text": "What does Source B reveal about the physical conditions slowing Third Ypres? Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck."
+          "originY": 78,
+          "text": "Drop your eyes to those splintered wooden duckboards tossed across liquid clay. Weeks of heavy shellfire had smashed Flanders drainage ditches before the heaviest rains in thirty years turned the battlefield into a swamp."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Beyond the Frame",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source B leaves out, and how it shifts your answer to the lesson question: How costly were the great battles of attrition in 1916 and 1917?"
+          "originY": 50,
+          "text": "This official wartime photograph captured exhaustion and teamwork—not the dead hidden beneath the mud. Ask what a state photographer chose to show, and how that shapes our view of attrition in 1917."
         }
       ],
       "watchQuestion": "Should Haig have called off Passchendaele once heavy autumn rain began?"
@@ -907,27 +907,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 4.3: Official Abdication Notice in Berlin Newspaper (9 November 1918). Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s announcement of Kaiser Wilhelm II’s abdication (Public Domain)."
+          "label": "1. Official Gazette",
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 16,
+          "text": "Read the imperial eagle masthead across this evening edition of Berlin’s official gazette, dated Saturday 9 November 1918. Even its Gothic typeface still proclaimed a monarchy that was collapsing by the hour."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "text": "What does Source A show about the speed and finality of imperial collapse? Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government."
+          "label": "2. The Decree",
+          "scale": 1.65,
+          "originX": 18,
+          "originY": 58,
+          "text": "Zoom into the left column marked Amtliches. Chancellor Max von Baden announces that the Kaiser and King has resolved to renounce the throne—before Wilhelm had even formally signed—handing government to Social Democrat Friedrich Ebert."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Speed of Collapse",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did Germany finally sign the Armistice on 11 November 1918?"
+          "originY": 50,
+          "text": "With sailors mutinying at Kiel and revolution spreading through Berlin, imperial officials rushed the abdication into print to stave off civil war. Notice how swiftly authority dissolved just forty-eight hours before the Armistice."
         }
       ],
       "watchQuestion": "Why did generals step aside quietly to let civilian politicians sign the Armistice?"

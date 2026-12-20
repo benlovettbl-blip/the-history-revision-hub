@@ -61,6 +61,14 @@ const BANNED_SPOKEN_PATTERNS = [
   /\btoday it is kept in\b/i,
 ];
 
+const EVERGREEN_MUTABLE_PATTERNS = [
+  /\bSource\s+[A-E]\b/i,
+  /\bKT\s*\d+(?:\.\d+)?\b/i,
+  /\b(?:Lesson|Enquiry|Stage)\s+\d+\b/i,
+  /\(Public Domain[^)]*\)/i,
+  /\bAdapted composite reflecting\b/i,
+];
+
 function validateTourSpec(unitId, t) {
   const isWrittenNote = t.mode === 'written_utility_note';
   if (!t.id || (!isWrittenNote && !t.image) || !Array.isArray(t.beats) || t.beats.length < (isWrittenNote ? 1 : 2)) {
@@ -306,7 +314,19 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
       .slice(0, 16);
 
     nextHashes[tour.id] = hash;
-    if (prevHashes[tour.id] === hash && fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 8000) {
+    const isCached = prevHashes[tour.id] === hash && fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 8000;
+    const fullPlainText = tour.beats.map((b) => String(b.text || b.subtitle || '')).join(' ');
+    for (const pat of EVERGREEN_MUTABLE_PATTERNS) {
+      if (pat.test(fullPlainText)) {
+        if (!isCached) {
+          throw new Error(
+            `[${unitId}] ${tour.id}: Evergreen Audio violation on new/updated tour matching ${pat} in "${fullPlainText.slice(0, 140)}..."`,
+          );
+        }
+        console.warn(`   ⚠️  [${unitId}] ${tour.id}: legacy cached tour matches ${pat} (re-write when upgrading unit)`);
+      }
+    }
+    if (isCached) {
       continue;
     }
     const job = { tour, outMp3Path, stylePrompt, fullScript };
@@ -327,7 +347,8 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
   const prevExistingTours = fs.existsSync(existingOutPath)
     ? JSON.parse(fs.readFileSync(existingOutPath, 'utf8')).tours || {}
     : {};
-  const outTours = spec.preserveExisting ? { ...prevExistingTours } : {};
+  // Always preserve existing tour keys not declared in spec.tours (e.g. unit_cover overtures & plate tours)
+  const outTours = { ...prevExistingTours };
 
   for (const tour of toursList) {
     const outMp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
@@ -384,6 +405,7 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId) {
       eyebrow: tour.eyebrow,
       image: tour.image,
       audio: `/audio/source_tours/${tour.id}.mp3`,
+      audioHash: nextHashes[tour.id],
       credit: tour.credit,
       durationSec: Number(dur.toFixed(1)),
       beats: computedBeats,

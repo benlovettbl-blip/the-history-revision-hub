@@ -56,7 +56,7 @@ Every unit stores its tour metadata in a lazy-loaded JSON sidecar (`public/data/
    - **KS3 (Ages 11–14):** `25–38s` (`62–80w`), every sentence strictly `<= 25w`.
    - **GCSE (Ages 14–16):** `25–40s` (`62–82w`), every sentence strictly `<= 30w`, British `-ise` spelling, zero banned Tier-2 bloat.
 3. **100% Evergreen Audio Law:**
-   - **NEVER** speak current museum/gallery/loan locations (*"hanging today in"*, *"currently in the British Museum"*) in MP3 scripts. Speak only permanent historical facts; put holding repositories in the editable JSON `credit` field only.
+   - **NEVER** speak current museum/gallery/loan locations (*"hanging today in"*, *"currently in the British Museum"*), **mutable curriculum/slot identifiers** (`Source A–E`, `KT X.Y`, `Lesson N`, `Enquiry N`, `Stage N`), or **raw credit/metadata boilerplate** (`(Public Domain / IWM)`, `Adapted composite reflecting...`) in MP3 scripts. Always identify each artefact by its real historical subject, date, and maker/origin so audio stays 100% evergreen across source reorders, exam boards, and Museum views. Put holding repositories and provenance metadata in the editable JSON `credit` / `eyebrow` fields only.
 4. **50/50 British Male & Female Historian Rotation (`en-GB`):**
    - Checkerboard `male_historian` and `female_historian` (`scripts/studio_voice_registry.mjs`) across every unit so every lesson features both voices.
 5. **Solemn Atrocity & Safeguarding Rule:**

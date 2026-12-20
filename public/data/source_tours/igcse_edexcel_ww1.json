@@ -6,48 +6,48 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice Documentary Overture",
-      "ctaLabel": "Unit Trailer · The Big Story (2:10)",
+      "ctaLabel": "Unit Trailer · The Big Story (2:54)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_unit_cover"
       ],
       "title": "First World War, 1905–18 — The Big Story",
       "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A1",
-      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
       "audio": "/audio/source_tours/igcse_edexcel_ww1_unit_cover_voice.mp3",
-      "audioHash": "535cdad34954",
+      "audioHash": "b6ebffcccd3c",
       "scoreAudio": "/audio/source_tours/igcse_edexcel_ww1_unit_cover_score.mp3",
-      "scoreHash": "f46bb614e8d0",
-      "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1905–1918).",
-      "durationSec": 130.1,
+      "scoreHash": "67fef37590b1",
+      "credit": "Archival plates & documents: Nine Sovereigns at Windsor (1910), Sarajevo Arrest (1914), Western Front Trenches (1915), Somme, Passchendaele, Jutland & Amiens (Imperial War Museum / Public Domain), Puck & Punch Cartoons (Library of Congress / British Cartoon Archive, PD), Schlieffen Plan & Operation Michael Maps (USMA / PD), Petrograd 1917, Zimmermann Telegram (NARA, PD), Abdication Decree (Bundesarchiv, PD) & Compiègne Armistice (PD)",
+      "durationSec": 174,
       "openingTitle": {
-        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A1 • 1905–1918",
+        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • OPTION A1 • 1905–1918",
         "title": "First World War, 1905–18",
-        "subtitle": "From alliances and the road to Sarajevo to the Western Front, Gallipoli, Jutland, and the Armistice"
+        "subtitle": "From rival alliances and Sarajevo to trench stalemate, war at sea, and the 1918 Armistice"
       },
       "closingTitle": {
-        "eyebrow": "4HI1/02 • Option A1 • 1905–1918",
+        "eyebrow": "4HI1/02 • OPTION A1 • 1905–1918",
         "title": "How rival empires stumbled into industrial war—and fought to exhaustion by November 1918",
-        "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/02"
+        "tagline": "Five Key Topics • 12 Lessons • You Decide"
       },
       "endDilemma": {
         "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
         "question": "Across 1905–1918, what mattered most in deciding the war’s outcome: alliance diplomacy, industrial deadlock on the Western Front, war at sea, or Allied entry in 1917?",
-        "tip": "Choose one turning point—1914 Sarajevo, 1916 Somme/Jutland, 1917 U-boats & USA, or 1918 Hundred Days—and defend your view.",
+        "tip": "Pick one scene from the trailer—Windsor’s royal gathering, Sarajevo, Jutland, or the 9 November decree—and defend your view.",
         "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
         "keyTopics": [
           {
             "index": 0,
             "num": "KT1–2",
-            "title": "Origins & Stalemate (1905–15)"
+            "title": "Origins & Road to War (1905–14)"
           },
           {
-            "index": 5,
-            "num": "KT3",
-            "title": "Somme, Gallipoli & Sea (1915–17)"
+            "index": 4,
+            "num": "KT3–4",
+            "title": "Stalemate & War at Sea (1914–17)"
           },
           {
-            "index": 9,
-            "num": "KT4–5",
+            "index": 8,
+            "num": "KT5",
             "title": "1917–18 & Armistice"
           }
         ]
@@ -55,117 +55,310 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. The Alliance System: Triple Alli",
-          "eraBadge": "1882–1894",
+          "label": "1. Cousins in Uniform",
+          "eraBadge": "1905–1918",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
+          "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+          "pauseAfterSec": 0.08,
+          "objectPosition": "52% 40%",
+          "startScale": 2.08,
           "startSec": 0,
-          "speechStartSec": 2.2,
-          "speechEndSec": 20.51,
-          "durSec": 20.51,
+          "speechStartSec": 2.4,
+          "speechEndSec": 14.97,
+          "durSec": 14.97,
           "isPullBack": false,
-          "scale": 1.2,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "By the late 1800s, proud empires watched their borders closely across a nervous continent. As fearful rulers made secret deals for safety, nobody knew whether those promises would keep peace or spark war."
+          "scale": 1.74,
+          "originX": 52,
+          "originY": 40,
+          "subtitle": "Gold braid, dress swords, and royal cousins posed side by side inside Windsor Castle—just four years before their empires tore Europe apart."
         },
         {
           "id": "b2",
-          "label": "2. Moroccan Crises, Bosnian Crisis ",
-          "eraBadge": "1905–1906",
-          "speaker": "Chronicle Lens",
+          "label": "2. Rival Armed Camps",
+          "eraBadge": "ALLIANCES • 1905–1914",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg",
+          "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+          "pauseAfterSec": 0.14,
           "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 20.81,
-          "speechStartSec": 21.36,
-          "speechEndSec": 38.09,
-          "durSec": 17.28,
-          "isPullBack": false,
-          "scale": 1.2,
+          "startSec": 15.05,
+          "speechStartSec": 15.05,
+          "speechEndSec": 27.35,
+          "durSec": 12.3,
+          "isPullBack": true,
+          "scale": 1.04,
           "originX": 50,
           "originY": 45,
-          "subtitle": "By 1904, competing empires watched every move abroad, yet their fresh treaties stood untried under strain. When Berlin faced Paris in North Africa, the powers waited to see who would hold firm or give way."
+          "subtitle": "Step back to Europe on the brink. Behind royal courtesy, the Triple Alliance and Triple Entente divided the continent—while Britain and Germany raced to build giant Dreadnought battleships."
         },
         {
           "id": "b3",
-          "label": "3. Trench Life, Conditions & Indust",
-          "eraBadge": "1914–1915",
+          "label": "3. Crises & Boiling Point",
+          "eraBadge": "CRISES • 1905–1913",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 38.39,
-          "speechStartSec": 38.94,
-          "speechEndSec": 61.44,
-          "durSec": 23.05,
+          "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
+              "label": "Puck: Naval Race • 1909",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
+              "label": "Punch: The Boiling Point • 1912",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 27.35,
+          "speechStartSec": 27.49,
+          "speechEndSec": 41.47,
+          "durSec": 14.12,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Across hundreds of miles, zig-zag trenches became grim homes filled with mud, rats, lice, and rotting trench foot. Machine guns, barbed wire, and heavy artillery crushed open attacks—and even poison gas, tanks, flamethrowers, and aircraft struggled to deliver lasting breakthroughs."
+          "originY": 50,
+          "subtitle": "Clashes over Morocco, the Bosnian Crisis, and two brutal Balkan Wars turned southeastern Europe into a steaming cauldron—leaving Austria-Hungary determined to crush rising Serbia."
         },
         {
           "id": "b4",
-          "label": "4. War at Sea: Jutland, U-Boats & t",
-          "eraBadge": "1914–1915",
-          "speaker": "Chronicle Lens",
+          "label": "4. Sarajevo & July Crisis",
+          "eraBadge": "JULY CRISIS • 1914",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 61.74,
-          "speechStartSec": 62.29,
-          "speechEndSec": 84.6,
-          "durSec": 22.86,
+          "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
+              "label": "Sarajevo Arrest • 28 June 1914",
+              "objectPosition": "50% 45%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
+              "label": "Punch: Belgium • Aug 1914",
+              "objectPosition": "50% 46%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 41.55,
+          "speechStartSec": 41.61,
+          "speechEndSec": 54.87,
+          "durSec": 13.32,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Far from Europe’s trenches, two giant fleets fought to control global sea lanes. Britain’s quiet naval blockade slowly starved Germany, the 1916 Battle of Jutland locked Germany’s battleships in port, and German U-boats nearly starved Britain until Allied."
+          "originY": 50,
+          "subtitle": "When Gavrilo Princip shot Archduke Franz Ferdinand in Sarajevo, mobilisation timetables took over. Germany’s Blank Cheque, Russian mobilisation, and invading neutral Belgium dragged Britain into war."
         },
         {
           "id": "b5",
-          "label": "5. Russian Withdrawal & US Entry in",
-          "eraBadge": "Mar 1917",
+          "label": "5. Schlieffen & Stalemate",
+          "eraBadge": "AUTUMN 1914",
           "speaker": "Chronicle Lens",
           "voiceKey": "male_historian",
-          "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 84.9,
-          "speechStartSec": 85.45,
-          "speechEndSec": 102.86,
-          "durSec": 17.96,
+          "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+              "label": "Schlieffen Plan Map • 1914",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l06_b2_german_trench_1915.jpg",
+              "label": "Western Front Trenches • 1915",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 54.95,
+          "speechStartSec": 55.01,
+          "speechEndSec": 68.64,
+          "durSec": 13.69,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "By autumn 1917, crushing wartime strain had pushed armies and cities across eastern Europe close to collapse. As unrest tore through one major Ally, both sides wondered which power would tip the balance next."
+          "originY": 50,
+          "subtitle": "Germany’s Schlieffen Plan stalled against Belgian defiance, British troops, and the Battle of the Marne. Both armies dug zig-zag trenches from Switzerland to the North Sea—locking Europe into stalemate."
         },
         {
           "id": "b6",
-          "label": "6. Kiel Mutiny, Abdication & Armist",
-          "eraBadge": "Sep–Oct 1918",
-          "speaker": "Chronicle Lens",
+          "label": "6. Mud & Attrition",
+          "eraBadge": "WESTERN FRONT • 1915–1917",
+          "speaker": "Archivist Lens",
           "voiceKey": "female_historian",
-          "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
-          "objectPosition": "50% 45%",
-          "startScale": 1.45,
-          "startSec": 103.16,
-          "speechStartSec": 103.71,
-          "speechEndSec": 126.59,
-          "durSec": 23.43,
+          "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+              "label": "Battle of the Somme • Sept 1916",
+              "objectPosition": "50% 52%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+              "label": "Flooded Ypres Trench • 1917",
+              "objectPosition": "44% 48%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.72,
+          "startSec": 68.72,
+          "speechStartSec": 68.78,
+          "speechEndSec": 86.95,
+          "durSec": 18.23,
           "isPullBack": false,
-          "scale": 1.2,
+          "scale": 1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "By autumn 1918, Bulgaria, the Ottoman Empire, and Austria-Hungary surrendered before the Kiel Mutiny ignited nationwide revolution across Germany. Kaiser Wilhelm II abdicated on 9 November—and two days later at Compiègne, the guns finally fell silent."
+          "originY": 50,
+          "subtitle": "Machine guns, barbed wire, gas, and early tanks turned attacks into slaughter. Across Verdun, the Somme, and Passchendaele’s flooded mud, months of attrition bought only metres of shattered earth."
+        },
+        {
+          "id": "b7",
+          "label": "7. War at Sea & Blockade",
+          "eraBadge": "AT SEA • 1914–1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+              "label": "Grand Fleet Dreadnoughts • 1910",
+              "objectPosition": "50% 50%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+              "label": "Battle of Jutland • 1916",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.14,
+          "startSec": 87.12,
+          "speechStartSec": 87.67,
+          "speechEndSec": 105.76,
+          "durSec": 18.64,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Far from the trenches, two giant fleets fought for the sea lanes. Britain’s naval blockade slowly starved Germany through the Turnip Winter, Jutland trapped Germany’s battleships in port, and Allied convoys finally defeated the U-boats."
+        },
+        {
+          "id": "b8",
+          "label": "8. Russia Out, USA In",
+          "eraBadge": "TURNING POINT • 1917",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+              "label": "Petrograd Revolution • 1917",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l09_b3_zimmermann_telegram_1917.jpg",
+              "label": "Zimmermann Telegram • Jan 1917",
+              "objectPosition": "50% 48%",
+              "fit": "contain"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.14,
+          "startSec": 105.84,
+          "speechStartSec": 105.9,
+          "speechEndSec": 121.96,
+          "durSec": 16.12,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "In 1917, the war’s balance shifted sharply. Revolution knocked exhausted Russia out of the conflict—while unrestricted U-boat attacks and the coded Zimmermann Telegram brought fresh American power in."
+        },
+        {
+          "id": "b9",
+          "label": "9. Spring & Hundred Days",
+          "eraBadge": "1918 OFFENSIVES",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_ww1/l10_b2_operation_michael_1918.jpg",
+              "label": "Operation Michael • Mar 1918",
+              "objectPosition": "50% 50%",
+              "fit": "contain"
+            },
+            {
+              "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+              "label": "Battle of Amiens • Aug 1918",
+              "objectPosition": "48% 46%"
+            }
+          ],
+          "cutMode": "hard",
+          "pauseAfterSec": 0.8,
+          "startSec": 122.04,
+          "speechStartSec": 122.1,
+          "speechEndSec": 134.83,
+          "durSec": 12.79,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Ludendorff’s 1918 Spring Offensive gambled everything before American divisions arrived, surging forty miles—before Foch’s combined-arms Hundred Days offensive smashed the Hindenburg Line."
+        },
+        {
+          "id": "b10",
+          "label": "10. Mutiny & Collapse",
+          "eraBadge": "REVOLUTION • NOV 1918",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+          "cutMode": "dip-black",
+          "scoreDrop": true,
+          "pauseAfterSec": 0.85,
+          "objectPosition": "50% 48%",
+          "fit": "contain",
+          "startScale": 0.94,
+          "startSec": 135.31,
+          "speechStartSec": 135.63,
+          "speechEndSec": 153.01,
+          "durSec": 17.7,
+          "isPullBack": false,
+          "scale": 1.03,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Starved by blockade and shaken by the Kiel Mutiny, revolution swept Germany—forcing Kaiser Wilhelm II’s abdication on 9 November after nearly ten million military deaths."
+        },
+        {
+          "id": "b11",
+          "label": "11. The Big Question",
+          "eraBadge": "1905–1918 • YOU DECIDE",
+          "speaker": "The Big Enquiry",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+          "cutMode": "crossfade",
+          "scoreGain": 0.14,
+          "objectPosition": "52% 46%",
+          "startScale": 1.56,
+          "startSec": 153.31,
+          "speechStartSec": 153.86,
+          "speechEndSec": 170.47,
+          "durSec": 17.16,
+          "isPullBack": true,
+          "scale": 1,
+          "originX": 52,
+          "originY": 46,
+          "subtitle": "From Windsor’s royal halls to this railway carriage at Compiègne on 11 November 1918—why did Europe stumble into war, and what finally decided victory? You decide."
         }
       ]
     },
@@ -180,6 +373,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l01_banner.mp3",
+      "audioHash": "27c8d16e46fff28e",
       "credit": "Russian Lithograph Soglasie (Triple Entente Concord, Moscow, 1914) • Russian State Library (Public Domain)",
       "durationSec": 39.2,
       "beats": [
@@ -224,6 +418,7 @@
       "eyebrow": "SOURCE A • KT 1.1",
       "image": "/images/aqa_conflict_ww1/l01_src_c_alsace_1871.jpg",
       "audio": "/audio/source_tours/ed4ww_l01_src_a.mp3",
+      "audioHash": "c607c54c73685c6e",
       "credit": "L’Alsace. Elle attend (\"Alsace: She Waits\") — Allegory of French Mourning and Revanche After 1871 (1871) • Musée national Jean-Jacques Henner, Paris / Wikimedia Commons",
       "durationSec": 39.6,
       "beats": [
@@ -267,6 +462,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
       "audio": "/audio/source_tours/ed4ww_l02_banner.mp3",
+      "audioHash": "4d859edc7f5922ef",
       "credit": "The First Battle Squadron of Dreadnoughts, 1910 (1910) • Wikimedia Commons Maritime Collection",
       "durationSec": 32.2,
       "beats": [
@@ -311,6 +507,7 @@
       "eyebrow": "SOURCE B • KT 1.2",
       "image": "/images/aqa_conflict_ww1/l02_src_b_berlin_colonial.jpg",
       "audio": "/audio/source_tours/ed4ww_l02_src_b.mp3",
+      "audioHash": "d356bc1b21158bb5",
       "credit": "Chancellor Otto von Bismarck Presiding Over the Berlin West Africa Conference (1884–1885) (1884) • Allgemeine Illustrirte Zeitung / Wikimedia Commons",
       "durationSec": 38.1,
       "beats": [
@@ -355,6 +552,7 @@
       "eyebrow": "SOURCE E • KT 1.2",
       "image": "/images/aqa_conflict_ww1/l02_src_c_naval_race_cartoon_1909.jpg",
       "audio": "/audio/source_tours/ed4ww_l02_src_e.mp3",
+      "audioHash": "c987b339c6558df1",
       "credit": "Louis M. Glackens: 'No Limit' (Global Dreadnought Arms Race Poker Satire, Puck Magazine) (22 September 1909) • Library of Congress Prints and Photographs Division, Washington D.C.",
       "durationSec": 35.1,
       "beats": [
@@ -398,6 +596,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg",
       "audio": "/audio/source_tours/ed4ww_l03_banner.mp3",
+      "audioHash": "b296249db86d2df4",
       "credit": "Algeciras Conference Photograph, Le Petit Parisien (18 February 1906) • BnF (Public Domain)",
       "durationSec": 33.9,
       "beats": [
@@ -442,6 +641,7 @@
       "eyebrow": "SOURCE D • KT 2.1",
       "image": "/images/aqa_conflict_ww1/l03_src_b_punch_boiling_point_1912.jpg",
       "audio": "/audio/source_tours/ed4ww_l03_src_d.mp3",
+      "audioHash": "a8427a5d9f75784b",
       "credit": "Leonard Raven-Hill Political Cartoon \"The Boiling Point\" (Punch, or the London Charivari, Vol. 143, p. 275) (2 October 1912) • Punch Magazine Archive / Internet Archive & Wikimedia Commons",
       "durationSec": 37.9,
       "beats": [
@@ -485,6 +685,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l04_banner.mp3",
+      "audioHash": "663d7b7398c9825b",
       "credit": "Arrest After Assassination in Sarajevo, 28 June 1914 • Nationaal Archief SFA022822425 (Public Domain)",
       "durationSec": 37.3,
       "beats": [
@@ -529,6 +730,7 @@
       "eyebrow": "SOURCE C • KT 2.2",
       "image": "/images/aqa_conflict_ww1/l04_src_b_punch_bravo_belgium_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l04_src_c.mp3",
+      "audioHash": "729a1549de9c5870",
       "credit": "F. H. Townsend Cartoon \"Bravo, Belgium!\" (Punch, or the London Charivari, 12 August 1914, p. 143) (12 August 1914) • British Library / Punch Magazine Archive / Wikimedia Commons",
       "durationSec": 36.2,
       "beats": [
@@ -572,6 +774,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l05_banner.mp3",
+      "audioHash": "0a25c7235a9979c3",
       "credit": "bataille de la Marne, retrait des allemands ou première bataille de l'Aisne. septembre 1914 (1914) • Wikimedia Commons",
       "durationSec": 34.7,
       "beats": [
@@ -616,6 +819,7 @@
       "eyebrow": "SOURCE A • KT 3.1",
       "image": "/images/aqa_conflict_ww1/l05_src_b_louvain_ruins_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l05_src_a.mp3",
+      "audioHash": "4c8f5daab8f4531f",
       "credit": "Gutted Interior Ruins of the Catholic University Library of Louvain After the August 1914 Fire (August–September 1914) • Library of Congress / Wikimedia Commons",
       "durationSec": 44.9,
       "beats": [
@@ -660,6 +864,7 @@
       "eyebrow": "SOURCE B • KT 3.1",
       "image": "/images/aqa_conflict_ww1/l05_src_d_recruits_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l05_src_b.mp3",
+      "audioHash": "4467552b0fc09f2e",
       "credit": "New Recruits to the Lincolnshire Regiment Parading on Lincoln Racecourse (September 1914) (September 1914) • Imperial War Museums, London",
       "durationSec": 34,
       "beats": [
@@ -703,6 +908,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
       "audio": "/audio/source_tours/ed4ww_l06_banner.mp3",
+      "audioHash": "d1dd0c3ddb6a0c60",
       "credit": "Vertical Aerial Reconnaissance Photograph of Opposing British and German Multi-Tier Trench Systems at Loos–Hulluch (22 July 1917) • Imperial War Museums / Wikimedia Commons",
       "durationSec": 32.3,
       "beats": [
@@ -746,6 +952,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
       "audio": "/audio/source_tours/ed4ww_l07_banner.mp3",
+      "audioHash": "e15ea77b0e023bd0",
       "credit": "British Supporting Troops Advancing Under Shellfire at the Battle of Ginchy, Somme (9 September 1916) (9 September 1916) • Imperial War Museums, London",
       "durationSec": 36.4,
       "beats": [
@@ -781,7 +988,7 @@
     "ed4ww_l07_src_b": {
       "mode": "source_zoom",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:47)",
+      "ctaLabel": "Guided Source Tour (0:45)",
       "watchQuestion": "Should Haig have called off Passchendaele once heavy autumn rain began?",
       "matchSourceIds": [
         "igcse_edexcel_ww1_l7_src_d"
@@ -790,8 +997,9 @@
       "eyebrow": "SOURCE D • KT 4.2",
       "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
       "audio": "/audio/source_tours/ed4ww_l07_src_b.mp3",
+      "audioHash": "5e2e24cae12c0e3e",
       "credit": "IWM caption : \"THE THIRD BATTLE OF YPRES. Battle of Poelcappelle: Manhandling an 18-pounder field gun through the mud near Langemarck, 16 October 1917.\"\n\nComment : The Battle of Poelcappelle was fought on 9th October. If (1917-10-16) • Wikimedia Commons",
-      "durationSec": 47.4,
+      "durationSec": 44.7,
       "beats": [
         {
           "id": "b1",
@@ -800,25 +1008,25 @@
           "scale": 1.42,
           "originX": 48,
           "originY": 42,
-          "subtitle": "Examine Source B from KT 1.3: British Artillerymen Hauling a Gun at Passchendaele (1917). Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood, autumn 1917 (Public Domain / IWM)."
+          "subtitle": "Count the silhouettes straining against this single eighteen-pounder field gun near Chateau Wood in autumn 1917. Over twenty British artillerymen in muddy greatcoats are needed just to drag one cannon forward."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "startSec": 19.5,
-          "scale": 1.62,
+          "label": "2. The Mud Trap",
+          "startSec": 14.1,
+          "scale": 1.55,
           "originX": 54,
-          "originY": 48,
-          "subtitle": "What does Source B reveal about the physical conditions slowing Third Ypres? Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck."
+          "originY": 78,
+          "subtitle": "Drop your eyes to those splintered wooden duckboards tossed across liquid clay. Weeks of heavy shellfire had smashed Flanders drainage ditches before the heaviest rains in thirty years turned the battlefield into a swamp."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "startSec": 32.3,
-          "scale": 1.15,
+          "label": "3. Beyond the Frame",
+          "startSec": 29.5,
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Ask what Source B leaves out, and how it shifts your answer to the lesson question: How costly were the great battles of attrition in 1916 and 1917?"
+          "originY": 50,
+          "subtitle": "This official wartime photograph captured exhaustion and teamwork—not the dead hidden beneath the mud. Ask what a state photographer chose to show, and how that shapes our view of attrition in 1917."
         }
       ]
     },
@@ -834,6 +1042,7 @@
       "eyebrow": "SOURCE E • KT 4.2",
       "image": "/images/aqa_conflict_ww1/l07_src_d_thiepval_somme.jpg",
       "audio": "/audio/source_tours/ed4ww_l07_src_d.mp3",
+      "audioHash": "ed3d3d1504d8c99c",
       "credit": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme Viewed from Beaumont-Hamel (1932 Monument (Photograph 2016)) • Commonwealth War Graves Commission Site / Wikimedia Commons",
       "durationSec": 35.9,
       "beats": [
@@ -877,6 +1086,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
       "audio": "/audio/source_tours/ed4ww_l08_banner.mp3",
+      "audioHash": "e1782d361b5899b7",
       "credit": "HMS 'Maenad' at the Battle of Jutland, 31 May-1 June 1916\nSigned in red by the artist, lower right, 'J. Feteridge' and inscribed 'MAENAD' on the stern of the ship lower left. This (unframed) oil painting is executed on t (circa 1916 ?) • Wikimedia Commons",
       "durationSec": 37.3,
       "beats": [
@@ -920,6 +1130,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l09_banner.mp3",
+      "audioHash": "196d6ea345b84022",
       "credit": "Crowds packing Berlin streets in November 1918 rallying behind a new civilian government ending the war (Public Domain).",
       "durationSec": 40.9,
       "beats": [
@@ -963,6 +1174,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l10_banner.mp3",
+      "audioHash": "2b46436f2070e10e",
       "credit": "30th Infantry Division Commanding General E. M. Lewis and Staff Montbrehain, France 20 October 1918 (1936) • Wikimedia Commons",
       "durationSec": 36.9,
       "beats": [
@@ -1007,6 +1219,7 @@
       "eyebrow": "SOURCE D • KT 5.2",
       "image": "/images/aqa_conflict_ww1/l09_src_c_wilson_congress_war_1917.jpg",
       "audio": "/audio/source_tours/ed4ww_l10_src_d.mp3",
+      "audioHash": "e19437be896aaef9",
       "credit": "President Woodrow Wilson asking Congress to declare war on Germany, causing the United States to enter World War I. (1917-04-02) • Wikimedia Commons",
       "durationSec": 35.7,
       "beats": [
@@ -1050,6 +1263,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.3 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l11_banner.mp3",
+      "audioHash": "d29c7d67f00499a8",
       "credit": "A message-carrying pigeon being released from a port-hole in the side of a British tank, near Albert, France. It's a Mark V tank of the 10th Battalion, Tank Corps attached to the III Corps during the Battle of Amiens. (1918-08-09) • Wikimedia Commons",
       "durationSec": 34.7,
       "beats": [
@@ -1093,6 +1307,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.4 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l12_banner.mp3",
+      "audioHash": "5d4db7beda182729",
       "credit": "Mutiny of German Sailors at Kiel (November 1918) • German Federal Archives (Bundesarchiv), Koblenz",
       "durationSec": 35.3,
       "beats": [
@@ -1128,7 +1343,7 @@
     "ed4ww_l12_src_a": {
       "mode": "source_zoom",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:48)",
+      "ctaLabel": "Guided Source Tour (0:50)",
       "watchQuestion": "Why did generals step aside quietly to let civilian politicians sign the Armistice?",
       "matchSourceIds": [
         "igcse_edexcel_ww1_l12_src_b"
@@ -1137,35 +1352,36 @@
       "eyebrow": "SOURCE B • KT 5.4",
       "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l12_src_a.mp3",
+      "audioHash": "fcf06292fea85e65",
       "credit": "Proclamation of Abdication of Wilhelm II by Prince Max von Baden (9 November 1918) • German Federal Archives (Bundesarchiv), Berlin",
-      "durationSec": 48,
+      "durationSec": 49.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Official Gazette",
           "startSec": 0,
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "subtitle": "Examine Source A from KT 4.3: Official Abdication Notice in Berlin Newspaper (9 November 1918). Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s announcement of Kaiser Wilhelm II’s abdication (Public Domain)."
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "Read the imperial eagle masthead across this evening edition of Berlin’s official gazette, dated Saturday 9 November 1918. Even its Gothic typeface still proclaimed a monarchy that was collapsing by the hour."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "startSec": 20.1,
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "subtitle": "What does Source A show about the speed and finality of imperial collapse? Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government."
+          "label": "2. The Decree",
+          "startSec": 15.8,
+          "scale": 1.65,
+          "originX": 18,
+          "originY": 58,
+          "subtitle": "Zoom into the left column marked Amtliches. Chancellor Max von Baden announces that the Kaiser and King has resolved to renounce the throne—before Wilhelm had even formally signed—handing government to Social Democrat Friedrich Ebert."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "startSec": 33.4,
-          "scale": 1.15,
+          "label": "3. Speed of Collapse",
+          "startSec": 32.6,
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did Germany finally sign the Armistice on 11 November 1918?"
+          "originY": 50,
+          "subtitle": "With sailors mutinying at Kiel and revolution spreading through Berlin, imperial officials rushed the abdication into print to stave off civil war. Notice how swiftly authority dissolved just forty-eight hours before the Armistice."
         }
       ]
     },
@@ -1180,6 +1396,7 @@
       "eyebrow": "KT 1.1 • 1882–1894",
       "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
       "audio": "/audio/source_tours/ed4ww_l01_plate_1.mp3",
+      "audioHash": "2501c2a31e7c4a0d",
       "credit": "The Nine Sovereigns at Windsor for the Funeral of King Edward VII (20 May 1910) (20 May 1910) • Royal Collection / National Portrait Gallery / Wikimedia Commons",
       "durationSec": 18.7,
       "beats": [

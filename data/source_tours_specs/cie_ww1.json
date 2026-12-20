@@ -370,23 +370,23 @@
           "scale": 1.42,
           "originX": 48,
           "originY": 42,
-          "text": "Examine Source B from KT 1.3: British Artillerymen Hauling a Gun at Passchendaele (1917). Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood, autumn 1917 (Public Domain / IWM)."
+          "text": "Count the silhouettes straining against this single eighteen-pounder field gun near Chateau Wood in autumn 1917. Over twenty British artillerymen in muddy greatcoats are needed just to drag one cannon forward."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
+          "label": "2. The Mud Trap",
+          "scale": 1.55,
           "originX": 54,
-          "originY": 48,
-          "text": "What does Source B reveal about the physical conditions slowing Third Ypres? Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck."
+          "originY": 78,
+          "text": "Drop your eyes to those splintered wooden duckboards tossed across liquid clay. Weeks of heavy shellfire had smashed Flanders drainage ditches before the heaviest rains in thirty years turned the battlefield into a swamp."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Beyond the Frame",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source B leaves out, and how it shifts your answer to the lesson question: How costly were the great battles of attrition in 1916 and 1917?"
+          "originY": 50,
+          "text": "This official wartime photograph captured exhaustion and teamwork—not the dead hidden beneath the mud. Ask what a state photographer chose to show, and how that shapes our view of attrition in 1917."
         }
       ]
     },
@@ -882,27 +882,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 3.1: Munitionette’s Letter on Yellow TNT Skin (1917). Adapted composite reflecting testimonies of British women shell-fillers at Woolwich and Gretna, 1917."
+          "label": "1. Scale of Industry",
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 52,
+          "text": "Follow the wooden aisle stretching through bay K-31 of a British National Shell Filling Factory. Thousands of heavy artillery casings sit stacked like timber, waiting to be packed with volatile TNT."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
+          "label": "2. Hidden Danger",
+          "scale": 1.58,
+          "originX": 64,
           "originY": 48,
-          "text": "What dangers and pride appear together in Source A? Over 600 British women died from munitions explosions and TNT poisoning during the war."
+          "text": "Spot the printed warning notices bolted to the steel pillars—fire or explosion. Women shell-fillers worked twelve-hour shifts beside toxic yellow powder that stained their skin and killed over six hundred British workers."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Pride and Risk",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How deeply did total war reshape daily life on the British Home Front?"
+          "originY": 50,
+          "text": "This factory photograph showcases industrial order under a bowler-hatted inspector, yet leaves out the women whose hands filled these shells. Weigh that pride in war work against the bodily cost on the Home Front."
         }
       ]
     },
@@ -1011,27 +1011,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Sea Power",
           "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 3.2: Berlin Mother’s Diary During the Turnip Winter (January 1917). Adapted composite reflecting surviving civilian diaries written in Berlin during the 1916–1917 winter."
+          "originX": 44,
+          "originY": 48,
+          "text": "Look along this unbroken column of British Dreadnoughts steaming across the North Sea, smoke streaming from their funnels. Distant blockade rarely looked dramatic, yet it slowly strangled German trade."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "text": "What does Source A show about everyday suffering inside German cities? Rations dropped to roughly 1,000 calories per day in urban centres—below starvation thresholds."
+          "label": "2. Empty Tables",
+          "scale": 1.52,
+          "originX": 74,
+          "originY": 66,
+          "text": "While warships sealed off vital imports of grain and fertiliser, a failed potato harvest plunged German cities into the Turnip Winter of 1916 to 1917. Urban rations fell to roughly a thousand calories a day."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Silent Weapon",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How severely did the Allied blockade break the German Home Front?"
+          "originY": 50,
+          "text": "Naval power never needed a decisive sea battle to break morale on land. Compare this distant fleet with civilian diaries from Berlin to judge how hunger wore down the German Home Front."
         }
       ]
     },
@@ -1140,27 +1140,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 3.3: Richmond Sixteen Pencil Graffiti on Castle Cell Walls (1916). Adapted record of messages scratched onto stone walls inside Richmond Castle cells by imprisoned COs, May 1916."
+          "label": "1. Moral Pressure",
+          "scale": 1.44,
+          "originX": 52,
+          "originY": 32,
+          "text": "Look at the bold command filling this 1915 Parliamentary Recruiting Committee poster: Women of Britain say go. Two women and a young boy gaze from an open window as khaki columns march past with rifles shouldered."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "text": "What does Source A reveal about the motives of absolutist conscientious objectors? Sixteen men were sent to Boulogne, France, where refusing orders carried the death penalty."
+          "label": "2. Refusing to Fight",
+          "scale": 1.54,
+          "originX": 24,
+          "originY": 66,
+          "text": "Propaganda painted enlistment as a test of family duty and honour. Yet when conscription arrived in 1916, sixteen absolutist conscientious objectors held at Richmond Castle refused military orders altogether—even facing the death penalty in France."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Two Sides of Duty",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How did governments control public opinion and punish war dissent?"
+          "originY": 50,
+          "text": "Posters were designed to make dissent feel shameful and lonely. Put this public call to arms beside prison-wall graffiti to weigh how fiercely governments policed conscience in wartime."
         }
       ]
     },
@@ -1269,27 +1269,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Fresh Command",
           "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 4.1: Decoded Zimmermann Telegram Extract (January 1917). Translation of the secret German telegram decoded by British Room 40 and published in the USA, March 1917."
+          "originX": 50,
+          "originY": 44,
+          "text": "Study this official Signal Corps group portrait of Major General Lewis and his American staff officers in France in October 1918. Just eighteen months earlier, most Americans still wanted no part in Europe’s war."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "text": "Why did Source A destroy remaining American resistance to entering the war? Mexico swiftly declined Zimmermann’s unrealistic offer, lacking weapons and strength to fight the USA."
+          "label": "2. The Turning Spark",
+          "scale": 1.55,
+          "originX": 52,
+          "originY": 60,
+          "text": "What changed American minds? Alongside unrestricted U-boat attacks, British codebreakers intercepted Germany’s secret Zimmermann Telegram of January 1917, urging Mexico to invade the United States—an offer Mexico swiftly rejected."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Weight of Numbers",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did the United States join the First World War in April 1917?"
+          "originY": 50,
+          "text": "Once Washington declared war in April 1917, fresh troops, supplies, and credit poured across the Atlantic. Ask whether Germany’s own diplomatic gamble proved more decisive than submarine warfare in bringing America in."
         }
       ]
     },
@@ -1398,27 +1398,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 4.2: Ludendorff on the “Black Day” at Amiens (8 August 1918). Recorded wartime memoir reflection of German General Erich Ludendorff describing 8 August 1918."
+          "label": "1. Steel and Wings",
+          "scale": 1.46,
+          "originX": 42,
+          "originY": 36,
+          "text": "Focus on that single gloved hand emerging from the riveted armoured side of a British tank at Amiens in August 1918. Beside a jutting machine-gun barrel, a crewman releases a white carrier pigeon carrying battlefield news."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "text": "Why did 8 August 1918 mark the psychological collapse of German command? Over 15,000 German soldiers surrendered on the very first day of the Battle of Amiens."
+          "label": "2. The Black Day",
+          "scale": 1.54,
+          "originX": 58,
+          "originY": 32,
+          "text": "Hundreds of Allied tanks, aircraft, and creeping barrages struck together in dense morning fog, advancing eight miles in a single day. General Ludendorff called 8 August the black day of the German Army."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Shift in Momentum",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How did the war swing from near-German victory to Allied triumph in 1918?"
+          "originY": 50,
+          "text": "Even cutting-edge armour still relied on pigeons when radio failed, yet combined-arms tactics shattered German morale. Compare this breakthrough with Ludendorff’s admission to explain why the war swung decisively in 1918."
         }
       ]
     },
@@ -1528,27 +1528,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "text": "Examine Source A from KT 4.3: Official Abdication Notice in Berlin Newspaper (9 November 1918). Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s announcement of Kaiser Wilhelm II’s abdication (Public Domain)."
+          "label": "1. Official Gazette",
+          "scale": 1.45,
+          "originX": 50,
+          "originY": 16,
+          "text": "Read the imperial eagle masthead across this evening edition of Berlin’s official gazette, dated Saturday 9 November 1918. Even its Gothic typeface still proclaimed a monarchy that was collapsing by the hour."
         },
         {
           "id": "b2",
-          "label": "2. Enquiry Focus",
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "text": "What does Source A show about the speed and finality of imperial collapse? Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government."
+          "label": "2. The Decree",
+          "scale": 1.65,
+          "originX": 18,
+          "originY": 58,
+          "text": "Zoom into the left column marked Amtliches. Chancellor Max von Baden announces that the Kaiser and King has resolved to renounce the throne—before Wilhelm had even formally signed—handing government to Social Democrat Friedrich Ebert."
         },
         {
           "id": "b3",
-          "label": "3. Big Picture",
-          "scale": 1.15,
+          "label": "3. Speed of Collapse",
+          "scale": 1.04,
           "originX": 50,
-          "originY": 45,
-          "text": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did Germany finally sign the Armistice on 11 November 1918?"
+          "originY": 50,
+          "text": "With sailors mutinying at Kiel and revolution spreading through Berlin, imperial officials rushed the abdication into print to stave off civil war. Notice how swiftly authority dissolved just forty-eight hours before the Armistice."
         }
       ]
     }
