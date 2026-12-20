@@ -107,15 +107,24 @@
     "height": 1440
   },
   {
-    "file": "/images/step_into/ypres/essex_farm_canal_view.jpg",
-    "wikimediaTitle": "File:Essex Farm Cemetery, Ypres (DSCF9509).jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Essex_Farm_Cemetery,_Ypres_(DSCF9509).jpg",
-    "license": "CC BY 4.0",
+    "file": "/images/step_into/ypres/ypres_ads_dressing_station_1917.jpg",
+    "wikimediaTitle": "File:An advanced dressing station, Western Front (21480831230).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:An_advanced_dressing_station,_Western_Front_(21480831230).jpg",
+    "license": "No restrictions",
     "commercial_use_permitted": true,
-    "artist": "Trougnouf (Benoit Brummer)",
-    "date": "2018-09-11",
-    "width": 4893,
-    "height": 2714
+    "artist": "Henry Armytage Sanders (National Library NZ / Alexander Turnbull Library H282)",
+    "date": "1917-10",
+    "width": 1500,
+    "height": 960,
+    "notes": "Cropped cleanly (top damaged emulsion trimmed) showing a late-1917 Ypres Salient Advanced Dressing Station at Somme Farm in active operation with motor ambulance, stretcher case, and dugout"
+  },
+  {
+    "file": "/images/step_into/ypres/ypres_evacuation_corridor.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Offline static 2x RAMC Chain of Evacuation corridor map linking Frontline RAP, Essex Farm ADS, Lijssenthoek CCS (Poperinghe), St-Omer rail/canal hub, and Boulogne & Étaples Base Hospitals"
   },
   {
     "file": "/images/step_into/ypres/passchendaele_farmland_today.jpg",

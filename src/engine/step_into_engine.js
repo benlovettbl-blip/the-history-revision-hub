@@ -829,7 +829,8 @@ export class StepIntoEngine {
     });
 
     if (this._els.mapPulse) {
-      this._els.mapPulse.style.opacity = isIntroStand || hidePins || isModern ? '0' : '';
+      const hidePulse = Boolean(isIntroStand || hidePins || isModern);
+      this._els.mapPulse.classList.toggle('is-hidden', hidePulse);
       this._els.mapPulse.style.left = `${ax}%`;
       this._els.mapPulse.style.top = `${ay}%`;
     }
@@ -1314,6 +1315,7 @@ export class StepIntoEngine {
     });
     if (this._els.mapPulse && stand && !stand.isIntro) {
       const [ax, ay] = this.getStandCoords(stand);
+      this._els.mapPulse.classList.remove('is-hidden');
       this._els.mapPulse.style.left = `${ax}%`;
       this._els.mapPulse.style.top = `${ay}%`;
     }

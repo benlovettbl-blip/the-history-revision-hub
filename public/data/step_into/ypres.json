@@ -33,40 +33,40 @@
     "regionAnchorY": 36.24,
     "routePaths": {
       "1-2": [
-        [33.46, 64.3],
-        [34.76, 66.57],
-        [35.71, 68.21]
+        [37.27, 70.81],
+        [38.32, 72.65],
+        [39.1, 73.99]
       ],
       "2-3": [
-        [35.71, 68.21],
-        [34.35, 58.75],
-        [31.96, 51.54],
-        [29.76, 43.62]
+        [39.1, 73.99],
+        [38, 66.3],
+        [36.05, 60.45],
+        [34.27, 54.01]
       ],
       "3-4": [
-        [29.76, 43.62],
-        [39.03, 48.46],
-        [45.67, 51.03],
-        [52.02, 53.09]
+        [34.27, 54.01],
+        [41.79, 57.94],
+        [47.19, 60.03],
+        [52.34, 61.7]
       ],
       "4-5": [
-        [52.02, 53.09],
-        [57.36, 46.4],
-        [61.98, 36.83],
-        [66.17, 27.15]
+        [52.34, 61.7],
+        [56.68, 56.27],
+        [60.43, 48.5],
+        [63.83, 40.63]
       ],
       "5-6": [
-        [66.17, 27.15],
-        [59.53, 44.34],
-        [47.98, 56.69],
-        [35.02, 63.38]
+        [63.83, 40.63],
+        [58.44, 54.6],
+        [49.06, 64.63],
+        [38.53, 70.06]
       ]
     },
     "extraCallouts": {
       "langemark": {
-        "label": "↑ Langemark (5 km WNW)",
-        "x": 42.35,
-        "y": 10.5
+        "label": "Langemark German Cemetery (5 km WNW)",
+        "x": 44.61,
+        "y": 12.86
       }
     }
   },
@@ -169,8 +169,8 @@
       "title": "The Cloth Hall (Grote Markt)",
       "tone": "standard",
       "orientation": {
-        "locatorX": 33.46,
-        "locatorY": 64.3,
+        "locatorX": 37.27,
+        "locatorY": 70.81,
         "compassBearingDeg": 15,
         "compassLabel": "NNE · Across Grote Markt",
         "labelOffsetX": -46,
@@ -221,8 +221,8 @@
                 "atPct": 0,
                 "view": "map",
                 "mapFocus": {
-                  "x": 34,
-                  "y": 64,
+                  "x": 38,
+                  "y": 70,
                   "zoom": 1.85
                 },
                 "travelLabel": "Site 1 · Cloth Hall — Grote Markt, Ypres"
@@ -304,8 +304,8 @@
       "title": "The Ramparts, Lille Gate & Salient Ridges",
       "tone": "standard",
       "orientation": {
-        "locatorX": 35.71,
-        "locatorY": 68.21,
+        "locatorX": 39.1,
+        "locatorY": 73.99,
         "compassBearingDeg": 120,
         "compassLabel": "SE · Lille Gate & Toward the Ridges",
         "labelOffsetX": 54,
@@ -356,9 +356,9 @@
                 "view": "map",
                 "routeFromPrev": true,
                 "mapFocus": {
-                  "x": 35.5,
-                  "y": 66.5,
-                  "zoom": 1.9
+                  "x": 39,
+                  "y": 72,
+                  "zoom": 1.85
                 },
                 "travelLabel": "Heading SE to the Ramparts · Cloth Hall → Vauban Ramparts & Lille Gate"
               },
@@ -430,8 +430,8 @@
       "title": "Essex Farm Dressing Station (Yser Canal)",
       "tone": "standard",
       "orientation": {
-        "locatorX": 29.76,
-        "locatorY": 43.62,
+        "locatorX": 34.27,
+        "locatorY": 54.01,
         "compassBearingDeg": 160,
         "compassLabel": "SSE · Along Yser Canal Bank",
         "labelOffsetX": -56,
@@ -441,17 +441,29 @@
       "photos": [
         {
           "id": "bunkers",
-          "label": "Canal Bunkers",
+          "label": "Canal Bunkers Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
           "src": "/images/step_into/ypres/essex_farm_bunkers_today.jpg",
           "alt": "Concrete First World War dressing station bunkers dug into the grass-topped Yser canal bank at Essex Farm",
           "credit": "R/DV/RS · Wikimedia Commons (CC BY 2.0)"
         },
         {
-          "id": "canal_view",
-          "label": "Cemetery & Bank",
-          "src": "/images/step_into/ypres/essex_farm_canal_view.jpg",
-          "alt": "Rows of headstones beside the sloped Yser Canal bank and Cross of Sacrifice at Essex Farm",
-          "credit": "Wikimedia Commons (CC BY 4.0)"
+          "id": "ads_1917",
+          "label": "1917 Dressing Station",
+          "eraLabel": "1917 ADS",
+          "inEraSwitch": true,
+          "src": "/images/step_into/ypres/ypres_ads_dressing_station_1917.jpg",
+          "alt": "Contemporary late-1917 photograph of a busy Advanced Dressing Station at Somme Farm in the Ypres Salient, showing medics tending a stretcher case beside a Red Cross motor ambulance and dugout",
+          "credit": "Henry Armytage Sanders · Alexander Turnbull Library (H282) / No restrictions"
+        },
+        {
+          "id": "evac_map",
+          "label": "Evacuation Chain Map",
+          "inEraSwitch": false,
+          "src": "/images/step_into/ypres/ypres_evacuation_corridor.png",
+          "alt": "Map of the RAMC Chain of Evacuation linking the Frontline Regimental Aid Post and Essex Farm ADS west through Lijssenthoek CCS near Poperinghe and St-Omer to the coastal Base Hospitals at Boulogne and Étaples",
+          "credit": "HistoryStep Cartography · © OpenMapTiles © OpenStreetMap contributors"
         }
       ],
       "audio": {
@@ -468,9 +480,9 @@
                 "view": "map",
                 "routeFromPrev": true,
                 "mapFocus": {
-                  "x": 31,
-                  "y": 50,
-                  "zoom": 1.5
+                  "x": 35,
+                  "y": 58,
+                  "zoom": 1.48
                 },
                 "travelLabel": "Heading NNW along the Canal · Ramparts → Essex Farm Bunkers (2.5 km)"
               },
@@ -487,38 +499,38 @@
           },
           {
             "speaker": "coGuide",
-            "label": "2. Poppies Beside the Bank",
-            "text": "Step beside these low concrete doorways tucked beneath the grass slope. Right here in May 1915, Canadian doctor John McCrae tended wounded men by candlelight — and wrote In Flanders Fields after spotting red poppies growing between the fresh graves.",
+            "label": "2. Inside a Ypres Dressing Station",
+            "text": "This late-1917 photograph from nearby Somme Farm captures a Ypres Salient Advanced Dressing Station in real operation — medics bandaging a stretcher case beside a waiting motor ambulance and Red Cross dugout. Right beside Essex Farm's canal bank in May 1915, Canadian doctor John McCrae tended wounded men just like this and wrote In Flanders Fields.",
             "voiceKey": "rev_female_modern_gb",
             "audioSrc": "/audio/step_into/ypres/s03_b2.mp3",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "photo",
-                "photoId": "canal_view",
+                "photoId": "ads_1917",
                 "camera": {
-                  "from": [46, 52, 1],
-                  "to": [54, 48, 1.08]
+                  "from": [32, 46, 1.12],
+                  "to": [64, 48, 1.06]
                 }
               }
             ]
           },
           {
             "speaker": "guide",
-            "label": "3. West to Poperinghe",
-            "text": "From this sheltered western bank, ambulances followed quiet roads twelve kilometres west out of shell range toward Poperinghe — the first safe staging post on the long evacuation chain back to the Channel base hospitals.",
+            "label": "3. The Chain of Evacuation",
+            "text": "Follow the triage line west from the front. Stretcher-bearers carried wounded men from the frontline Regimental Aid Post to Essex Farm's dressing station, then motor ambulances raced twelve kilometres west out of shellfire to Lijssenthoek Casualty Clearing Station near Poperinghe. From there, ambulance trains and smooth canal barges linked through St-Omer to the huge coastal Base Hospitals at Boulogne and Étaples.",
             "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s03_b3.mp3",
+            "hideRadar": true,
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "map",
-                "mapFocus": {
-                  "x": 22,
-                  "y": 54,
-                  "zoom": 1.12
-                },
-                "travelLabel": "Evacuation Chain · 12 km West Out of Shell Range Toward Poperinghe"
+                "view": "photo",
+                "photoId": "evac_map",
+                "camera": {
+                  "from": [50, 50, 1],
+                  "to": [50, 50, 1]
+                }
               }
             ]
           }
@@ -532,8 +544,8 @@
       "title": "Passchendaele Floor (1917 & Today)",
       "tone": "standard",
       "orientation": {
-        "locatorX": 52.02,
-        "locatorY": 53.09,
+        "locatorX": 52.34,
+        "locatorY": 61.7,
         "compassBearingDeg": 72,
         "compassLabel": "ENE · Looking up toward the Ridge",
         "labelOffsetX": 0,
@@ -656,8 +668,8 @@
       "title": "Tyne Cot Cemetery (Passchendaele Ridge)",
       "tone": "solemn",
       "orientation": {
-        "locatorX": 66.17,
-        "locatorY": 27.15,
+        "locatorX": 63.83,
+        "locatorY": 40.63,
         "compassBearingDeg": 55,
         "compassLabel": "NE · Up Toward Memorial Wall",
         "labelOffsetX": 46,
@@ -770,11 +782,11 @@
                 "view": "map",
                 "mapFocus": {
                   "x": 52,
-                  "y": 24,
-                  "zoom": 1.25
+                  "y": 26,
+                  "zoom": 1.15
                 },
                 "highlightCalloutId": "langemark",
-                "travelLabel": "Nearby Contrast · Langemark German Cemetery (5 km WNW)"
+                "travelLabel": ""
               },
               {
                 "atPct": 66,
@@ -797,8 +809,8 @@
       "title": "The Menin Gate — Full Circle Back in Ypres",
       "tone": "solemn",
       "orientation": {
-        "locatorX": 35.02,
-        "locatorY": 63.38,
+        "locatorX": 38.53,
+        "locatorY": 70.06,
         "compassBearingDeg": 270,
         "compassLabel": "W · Facing West Along Menin Road",
         "labelOffsetX": 54,

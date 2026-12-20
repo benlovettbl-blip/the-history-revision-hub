@@ -16,11 +16,11 @@
       "updatedAt": "2026-12-20T02:40:46.999Z"
     },
     "s03_b2": {
-      "hash": "a16e1db801ac1525",
-      "bytes": 63116,
+      "hash": "5fec3ab974f6e527",
+      "bytes": 91724,
       "voiceKey": "rev_female_modern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-20T02:40:47.424Z"
+      "updatedAt": "2026-12-20T10:21:55.058Z"
     },
     "s01_v2": {
       "hash": "00138775ac6bd12a",
@@ -135,11 +135,11 @@
       "updatedAt": "2026-12-20T02:40:51.643Z"
     },
     "s03_b3": {
-      "hash": "ca5cc5a0fb8d32a8",
-      "bytes": 51116,
+      "hash": "15a3172d583e8881",
+      "bytes": 96908,
       "voiceKey": "rev_male_northern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-20T02:40:51.864Z"
+      "updatedAt": "2026-12-20T10:21:50.193Z"
     },
     "s04_b1": {
       "hash": "0383bec84ec2839b",

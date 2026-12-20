@@ -28,6 +28,7 @@ const OUT_DIR = path.join(ROOT, 'public', 'images', 'step_into', 'ypres');
 const OUT_EUROPE = path.join(OUT_DIR, 'ypres_europe_modern.png');
 const OUT_MODERN = path.join(OUT_DIR, 'ypres_modern_base.png');
 const OUT_WARTIME = path.join(OUT_DIR, 'ypres_topo_locator.png');
+const OUT_EVAC = path.join(OUT_DIR, 'ypres_evacuation_corridor.png');
 const CACHE_PATH = path.join(ROOT, 'temp_backups', 'ypres_copernicus_dem_v2_grid.json');
 const VERIFY_DIR = path.join(ROOT, 'temp_backups', 'ypres_candidates');
 const OUT_VERIFY = path.join(VERIFY_DIR, 'verify_map_lock.png');
@@ -36,9 +37,13 @@ const WIDTH = 1350;
 const HEIGHT = 600;
 
 // Shared pixel-locked camera for Plate 2 (Modern Ypres) & Plate 3 (1914–18 Wartime Relief)
-// Centered so Ypres town sits ~30% from left, Passchendaele/Tyne Cot sits ~70% from left
-const YPRES_CENTER = [2.943, 50.865];
-const YPRES_ZOOM = 11.42;
+// Shifted slightly north so Langemark German Cemetery (50.9204°N) sits cleanly INSIDE the frame!
+const YPRES_CENTER = [2.940, 50.876];
+const YPRES_ZOOM = 11.12;
+
+// Plate 4 camera: Full RAMC Chain of Evacuation corridor from Passchendaele to Boulogne, Étaples & Dover
+const EVAC_CENTER = [2.16, 50.74];
+const EVAC_ZOOM = 8.22;
 
 // Plate 1 camera: Southern England, English Channel, Belgium, N. France & W. Germany
 const EUROPE_CENTER = [2.55, 50.35];
@@ -54,11 +59,11 @@ const SITES = [
 ];
 
 const EXTRA_CALLOUTS = [
-  { id: 'langemark', label: 'Langemark (5 km WNW)', lon: 2.9165, lat: 50.9195 },
+  { id: 'langemark', label: 'Langemark German Cemetery (5 km WNW)', lon: 2.9170, lat: 50.9204 },
 ];
 
-const GRID_COLS = 72;
-const GRID_ROWS = 32;
+const GRID_COLS = 60;
+const GRID_ROWS = 28;
 
 function findChrome() {
   for (const c of [
@@ -598,11 +603,12 @@ async function renderPlate(browser, { style, center, zoom, outPath, bg = '#0b122
 
     // Label positions for wartime plate
     const lblYpres = p(2.8615, 50.8485);
-    const lblCanal = p(2.8495, 50.8920);
+    const lblCanal = p(2.8450, 50.8960);
     const lblMenin = p(2.9680, 50.8355);
     const lblPass = p(3.0460, 50.8980);
     const lblGhel = p(3.0500, 50.8425);
     const lblPop = p(2.7720, 50.8580);
+    const lblLang = p(2.9170, 50.9204);
     const lblPot = p(2.9280, 50.8555);
     const lblZon = p(2.9885, 50.8710);
 
@@ -634,6 +640,7 @@ async function renderPlate(browser, { style, center, zoom, outPath, bg = '#0b122
       lblPass,
       lblGhel,
       lblPop,
+      lblLang,
       lblPot,
       lblZon,
       ypresWall,
@@ -794,6 +801,11 @@ async function run() {
           <text x="${d.lblGhel.x.toFixed(1)}" y="${d.lblGhel.y.toFixed(1)}" text-anchor="middle" fill="#fde68a" font-size="17" font-weight="800" letter-spacing="1" class="lbl-halo">GHELUVELT PLATEAU</text>
           <text x="${d.lblGhel.x.toFixed(1)}" y="${(d.lblGhel.y + 18).toFixed(1)}" text-anchor="middle" fill="#f5c85c" font-size="13.5" font-weight="700" class="lbl-halo-sm">50–60m high ground</text>
 
+          <!-- Real Langemark German Cemetery Marker -->
+          <circle cx="${d.lblLang.x.toFixed(1)}" cy="${d.lblLang.y.toFixed(1)}" r="6" fill="#0f172a" stroke="#38bdf8" stroke-width="2.4"/>
+          <circle cx="${d.lblLang.x.toFixed(1)}" cy="${d.lblLang.y.toFixed(1)}" r="2.2" fill="#e0f2fe"/>
+          <text x="${(d.lblLang.x + 12).toFixed(1)}" y="${(d.lblLang.y + 4).toFixed(1)}" text-anchor="start" fill="#bae6fd" font-size="12.5" font-weight="700" class="lbl-halo-sm">Langemark Cemetery</text>
+
           <text x="34" y="${d.lblPop.y.toFixed(1)}" text-anchor="start" fill="#cbd5e1" font-size="13.5" font-weight="700" class="lbl-halo-sm">&#8592; Poperinghe (12 km)</text>
 
           ${svgChrome({ scalePx: d.scale2KmPx, scaleLabel: '2 km', dark: true, creditText: 'Copernicus DEM (ESA) · © OpenMapTiles © OSM' })}
@@ -801,6 +813,242 @@ async function run() {
       },
     });
     console.log('✓ ypres_topo_locator.png');
+
+    // Plate 4: Accurate RAMC Chain of Evacuation Triage Corridor Map (Passchendaele -> Essex Farm -> Lijssenthoek -> St-Omer -> Boulogne & Étaples -> Dover)
+    console.log('Rendering Plate 4: RAMC Chain of Evacuation Corridor Map...');
+    function makeEvacDarkStyle(base) {
+      const s = structuredClone(base);
+      const hidePrefixes = [
+        'poi_', 'highway-name-', 'highway-shield-', 'road_shield_',
+        'road_oneway', 'airport', 'label_', 'water_name_', 'waterway_line_label',
+        'cablecar', 'ferry',
+      ];
+      const outLayers = [];
+      for (const layer of s.layers) {
+        if (hidePrefixes.some((p) => layer.id.startsWith(p))) continue;
+        const id = layer.id, type = layer.type;
+        const paint = { ...(layer.paint || {}) };
+        if (id === 'background') {
+          paint['background-color'] = '#0b1424';
+        } else if (type === 'fill') {
+          if (id === 'water' || id === 'water-intermittent') {
+            paint['fill-color'] = '#133b6e';
+            paint['fill-outline-color'] = '#38bdf8';
+          } else if (id === 'park' || id.startsWith('landcover-wood') || id.startsWith('landcover-grass')) {
+            paint['fill-color'] = '#0e1e2b';
+          } else {
+            paint['fill-color'] = '#111d30';
+          }
+        } else if (type === 'line') {
+          if (id.startsWith('waterway-')) {
+            paint['line-color'] = '#38bdf8';
+            paint['line-opacity'] = 0.62;
+          } else if (id.includes('railway')) {
+            paint['line-color'] = '#94a3b8';
+            paint['line-opacity'] = 0.45;
+          } else if (id.startsWith('boundary')) {
+            paint['line-color'] = '#64748b';
+            paint['line-opacity'] = 0.52;
+          } else if (id.includes('motorway') || id.includes('trunk') || id.includes('primary')) {
+            paint['line-color'] = '#2c4160';
+            paint['line-opacity'] = 0.65;
+          } else {
+            paint['line-color'] = '#1b2940';
+            paint['line-opacity'] = 0.4;
+          }
+        }
+        outLayers.push({ ...layer, paint });
+      }
+      s.layers = outLayers;
+      return s;
+    }
+
+    const evacPage = await browser.newPage();
+    await evacPage.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 2 });
+    await evacPage.setContent(mapPageHtml('#0b1424'), { waitUntil: 'load' });
+    await evacPage.evaluate(async ({ st, ctr, zm }) => {
+      const m = new window.maplibregl.Map({
+        container: 'map', style: st, center: ctr, zoom: zm,
+        preserveDrawingBuffer: true, fadeDuration: 0, attributionControl: false,
+      });
+      window.__map = m;
+      await new Promise((res) => m.once('load', res));
+    }, { st: makeEvacDarkStyle(baseStyle), ctr: EVAC_CENTER, zm: EVAC_ZOOM });
+    await waitForMapIdle(evacPage);
+
+    const evacPts = await evacPage.evaluate(() => {
+      const m = window.__map;
+      const p = (lon, lat) => {
+        const pt = m.project([lon, lat]);
+        return { x: Number(pt.x.toFixed(1)), y: Number(pt.y.toFixed(1)) };
+      };
+      const s20a = p(2.0, 50.6);
+      const s20b = p(2.0 + 20 / (111.32 * Math.cos((50.6 * Math.PI) / 180)), 50.6);
+      return {
+        rap: p(2.965, 50.878),         // Passchendaele / Pilckem frontline RAP
+        essex: p(2.8729, 50.8712),     // Essex Farm ADS (Yser Canal)
+        ypres: p(2.8857, 50.8511),     // Ypres town reference
+        lijss: p(2.7010, 50.8295),     // Lijssenthoek CCS (Poperinghe)
+        haze: p(2.536, 50.725),        // Hazebrouck rail junction
+        stOmer: p(2.252, 50.750),      // St-Omer rail & Aa Canal hub
+        calais: p(1.858, 50.951),      // Calais port / FANY hub
+        boulogne: p(1.613, 50.726),    // Boulogne Base Hospitals
+        etaples: p(1.638, 50.517),     // Étaples Base Hospitals
+        dover: p(1.313, 51.128),       // Dover / UK hospital ships
+        channel: p(1.42, 50.93),
+        frontNorth: p(2.755, 51.14),
+        frontMid: p(2.965, 50.878),
+        frontSouth: p(2.835, 50.56),
+        scale20KmPx: Math.abs(s20b.x - s20a.x),
+      };
+    });
+
+    const evacSvg = `
+      <defs>
+        <filter id="evGlow" x="-30%" y="-30%" width="160%" height="160%">
+          <feGaussianBlur stdDeviation="2.5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <marker id="arrBlue" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+          <path d="M0,1 L7,4 L0,7 Z" fill="#7dd3fc"/>
+        </marker>
+      </defs>
+      <style>
+        .ev-h { paint-order: stroke fill; stroke: #07101f; stroke-width: 5px; stroke-linejoin: round; font-family: 'Inter', system-ui, sans-serif; }
+        .ev-h-sm { paint-order: stroke fill; stroke: #07101f; stroke-width: 3.8px; stroke-linejoin: round; font-family: 'Inter', system-ui, sans-serif; }
+      </style>
+
+      <!-- Subtle Western Front line -->
+      <path d="M ${evacPts.frontNorth.x} ${evacPts.frontNorth.y} Q ${evacPts.frontMid.x + 18} ${evacPts.frontMid.y} ${evacPts.frontSouth.x} ${evacPts.frontSouth.y}"
+            fill="none" stroke="#ef4444" stroke-width="2.6" stroke-dasharray="8 6" opacity="0.82"/>
+      <text x="${evacPts.frontMid.x + 16}" y="${evacPts.frontMid.y + 42}" fill="#fca5a5" font-size="11.5" font-weight="800" letter-spacing="1" class="ev-h-sm">1914–18 FRONT LINE</text>
+
+      <!-- Stage 1 -> 2: Frontline RAP -> Essex Farm ADS (Stretcher-bearers, crimson) -->
+      <path d="M ${evacPts.rap.x} ${evacPts.rap.y} L ${evacPts.essex.x} ${evacPts.essex.y}"
+            fill="none" stroke="#f87171" stroke-width="4.2" stroke-linecap="round" filter="url(#evGlow)"/>
+
+      <!-- Stage 2 -> 3: Essex Farm ADS -> Lijssenthoek CCS near Poperinghe (Motor Ambulance, gold) -->
+      <path d="M ${evacPts.essex.x} ${evacPts.essex.y} Q ${(evacPts.essex.x + evacPts.lijss.x)/2 - 8} ${evacPts.essex.y - 6} ${evacPts.lijss.x} ${evacPts.lijss.y}"
+            fill="none" stroke="#f5c85c" stroke-width="4.2" stroke-linecap="round" filter="url(#evGlow)"/>
+
+      <!-- Stage 3 -> 4 -> 5: Lijssenthoek CCS -> Hazebrouck -> St-Omer -> Boulogne & Étaples (Ambulance Train & Canal Barge, cyan) -->
+      <path d="M ${evacPts.lijss.x} ${evacPts.lijss.y} L ${evacPts.haze.x} ${evacPts.haze.y} L ${evacPts.stOmer.x} ${evacPts.stOmer.y} Q ${(evacPts.stOmer.x + evacPts.boulogne.x)/2} ${evacPts.stOmer.y - 14} ${evacPts.boulogne.x} ${evacPts.boulogne.y}"
+            fill="none" stroke="#38bdf8" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round" filter="url(#evGlow)"/>
+      <path d="M ${evacPts.stOmer.x} ${evacPts.stOmer.y} Q ${(evacPts.stOmer.x + evacPts.etaples.x)/2 + 12} ${(evacPts.stOmer.y + evacPts.etaples.y)/2 + 18} ${evacPts.etaples.x} ${evacPts.etaples.y}"
+            fill="none" stroke="#38bdf8" stroke-width="3.2" stroke-dasharray="9 5" stroke-linecap="round" opacity="0.9"/>
+
+      <!-- Optional branch St-Omer -> Calais hospital port -->
+      <path d="M ${evacPts.stOmer.x} ${evacPts.stOmer.y} Q ${(evacPts.stOmer.x + evacPts.calais.x)/2 + 4} ${(evacPts.stOmer.y + evacPts.calais.y)/2 - 4} ${evacPts.calais.x} ${evacPts.calais.y}"
+            fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-dasharray="6 5" opacity="0.78"/>
+
+      <!-- Cross-Channel Hospital Ships -->
+      <path d="M ${evacPts.boulogne.x} ${evacPts.boulogne.y} Q ${evacPts.boulogne.x - 42} ${evacPts.boulogne.y - 84} ${evacPts.dover.x} ${evacPts.dover.y}"
+            fill="none" stroke="#7dd3fc" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#arrBlue)" opacity="0.9"/>
+      <path d="M ${evacPts.calais.x} ${evacPts.calais.y} Q ${(evacPts.calais.x + evacPts.dover.x)/2} ${(evacPts.calais.y + evacPts.dover.y)/2 - 20} ${evacPts.dover.x + 12} ${evacPts.dover.y + 8}"
+            fill="none" stroke="#7dd3fc" stroke-width="2.2" stroke-dasharray="6 5" opacity="0.78"/>
+
+      <!-- Map Context Water Labels -->
+      <text x="${evacPts.channel.x - 95}" y="${evacPts.channel.y + 42}" text-anchor="middle" fill="#7dd3fc" font-size="13" font-weight="800" letter-spacing="2.2" opacity="0.88" class="ev-h-sm">ENGLISH CHANNEL</text>
+      <text x="${evacPts.dover.x}" y="${evacPts.dover.y - 14}" text-anchor="middle" fill="#e0f2fe" font-size="12" font-weight="800" class="ev-h-sm">Dover (UK Hospital Ships)</text>
+      <circle cx="${evacPts.dover.x}" cy="${evacPts.dover.y}" r="5" fill="#7dd3fc" stroke="#07101f" stroke-width="1.5"/>
+
+      <!-- Calais Context Node -->
+      <circle cx="${evacPts.calais.x}" cy="${evacPts.calais.y}" r="5" fill="#38bdf8" stroke="#07101f" stroke-width="1.5"/>
+      <text x="${evacPts.calais.x + 12}" y="${evacPts.calais.y - 10}" text-anchor="start" fill="#bae6fd" font-size="12" font-weight="700" class="ev-h-sm">Calais (Port Hospitals)</text>
+
+      <!-- Ypres Town Reference -->
+      <circle cx="${evacPts.ypres.x}" cy="${evacPts.ypres.y}" r="3.5" fill="#cbd5e1" stroke="#07101f" stroke-width="1.2"/>
+      <text x="${evacPts.ypres.x + 8}" y="${evacPts.ypres.y + 14}" text-anchor="start" fill="#cbd5e1" font-size="11" font-weight="600" class="ev-h-sm">Ypres</text>
+
+      <!-- Stage 1: Frontline RAP -->
+      <g transform="translate(${evacPts.rap.x}, ${evacPts.rap.y})">
+        <circle r="11" fill="#ef4444" stroke="#ffffff" stroke-width="2.2"/>
+        <text y="4" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">1</text>
+      </g>
+      <g transform="translate(${evacPts.rap.x + 18}, ${evacPts.rap.y - 32})">
+        <rect width="194" height="44" rx="8" fill="rgba(9,14,26,0.92)" stroke="#f87171" stroke-width="1.5"/>
+        <text x="10" y="18" fill="#fecaca" font-size="11.5" font-weight="800">1. Frontline RAP</text>
+        <text x="10" y="34" fill="#cbd5e1" font-size="10.2" font-weight="600">Stretcher-bearers from trenches</text>
+      </g>
+
+      <!-- Stage 2: Essex Farm ADS -->
+      <g transform="translate(${evacPts.essex.x}, ${evacPts.essex.y})">
+        <circle r="11" fill="#f59e0b" stroke="#ffffff" stroke-width="2.2"/>
+        <text y="4" text-anchor="middle" fill="#090e1a" font-size="11" font-weight="800">2</text>
+      </g>
+      <g transform="translate(${evacPts.essex.x - 165}, ${evacPts.essex.y - 68})">
+        <rect width="208" height="44" rx="8" fill="rgba(9,14,26,0.92)" stroke="#f5c85c" stroke-width="1.6"/>
+        <text x="10" y="18" fill="#fde68a" font-size="11.5" font-weight="800">2. Essex Farm ADS (Yser Canal)</text>
+        <text x="10" y="34" fill="#cbd5e1" font-size="10.2" font-weight="600">Triage, dressings &amp; sheltered bunkers</text>
+      </g>
+
+      <!-- Stage 3: Lijssenthoek CCS (Poperinghe) -->
+      <g transform="translate(${evacPts.lijss.x}, ${evacPts.lijss.y})">
+        <circle r="11" fill="#f5c85c" stroke="#090e1a" stroke-width="2.2"/>
+        <text y="4" text-anchor="middle" fill="#090e1a" font-size="11" font-weight="800">3</text>
+      </g>
+      <g transform="translate(${evacPts.lijss.x - 86}, ${evacPts.lijss.y + 22})">
+        <rect width="228" height="44" rx="8" fill="rgba(9,14,26,0.92)" stroke="#f5c85c" stroke-width="1.5"/>
+        <text x="10" y="18" fill="#fde68a" font-size="11.5" font-weight="800">3. Lijssenthoek CCS (Poperinghe)</text>
+        <text x="10" y="34" fill="#cbd5e1" font-size="10.2" font-weight="600">12 km W · Urgent surgery out of shellfire</text>
+      </g>
+
+      <!-- Stage 4: Hazebrouck & St-Omer Hub -->
+      <circle cx="${evacPts.haze.x}" cy="${evacPts.haze.y}" r="5.5" fill="#38bdf8" stroke="#07101f" stroke-width="1.5"/>
+      <text x="${evacPts.haze.x}" y="${evacPts.haze.y + 18}" text-anchor="middle" fill="#bae6fd" font-size="11" font-weight="700" class="ev-h-sm">Hazebrouck</text>
+      <g transform="translate(${evacPts.stOmer.x}, ${evacPts.stOmer.y})">
+        <circle r="11" fill="#0ea5e9" stroke="#ffffff" stroke-width="2.2"/>
+        <text y="4" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">4</text>
+      </g>
+      <g transform="translate(${evacPts.stOmer.x - 102}, ${evacPts.stOmer.y - 66})">
+        <rect width="214" height="44" rx="8" fill="rgba(9,14,26,0.92)" stroke="#38bdf8" stroke-width="1.5"/>
+        <text x="10" y="18" fill="#bae6fd" font-size="11.5" font-weight="800">4. St-Omer Rail &amp; Canal Hub</text>
+        <text x="10" y="34" fill="#cbd5e1" font-size="10.2" font-weight="600">Ambulance trains &amp; smooth barges</text>
+      </g>
+
+      <!-- Stage 5: Boulogne & Étaples Base Hospitals -->
+      <g transform="translate(${evacPts.boulogne.x}, ${evacPts.boulogne.y})">
+        <circle r="11" fill="#38bdf8" stroke="#090e1a" stroke-width="2.2"/>
+        <text y="4" text-anchor="middle" fill="#090e1a" font-size="11" font-weight="800">5</text>
+      </g>
+      <circle cx="${evacPts.etaples.x}" cy="${evacPts.etaples.y}" r="7.5" fill="#38bdf8" stroke="#ffffff" stroke-width="1.8"/>
+      <text x="${evacPts.etaples.x - 14}" y="${evacPts.etaples.y + 4}" text-anchor="end" fill="#e0f2fe" font-size="12" font-weight="800" class="ev-h-sm">Étaples Base Hospitals</text>
+      <g transform="translate(${Math.max(18, evacPts.boulogne.x - 246)}, ${evacPts.boulogne.y - 24})">
+        <rect width="228" height="48" rx="8" fill="rgba(9,14,26,0.92)" stroke="#38bdf8" stroke-width="1.6"/>
+        <text x="10" y="19" fill="#bae6fd" font-size="11.5" font-weight="800">5. Boulogne Base Hospitals</text>
+        <text x="10" y="36" fill="#cbd5e1" font-size="10.2" font-weight="600">20,000+ beds · Ships to Britain</text>
+      </g>
+
+      <!-- Title Banner (Top-Right clear of Dover, Calais & North Arrow) -->
+      <g transform="translate(${WIDTH - 476}, 20)">
+        <rect width="388" height="58" rx="10" fill="rgba(7,16,31,0.9)" stroke="rgba(245,200,92,0.55)" stroke-width="1.4"/>
+        <text x="16" y="24" fill="#f5c85c" font-size="10.5" font-weight="800" letter-spacing="1.4">RAMC CHAIN OF EVACUATION · 1915–1918</text>
+        <text x="16" y="45" fill="#f8fafc" font-size="16" font-weight="800">Frontline Triage to Coastal Base Hospitals</text>
+      </g>
+
+      <!-- Legend Strip -->
+      <g transform="translate(24, ${HEIGHT - 108})">
+        <rect width="330" height="52" rx="8" fill="rgba(7,16,31,0.88)" stroke="rgba(148,163,184,0.3)"/>
+        <line x1="12" y1="18" x2="36" y2="18" stroke="#f87171" stroke-width="3.2"/>
+        <text x="44" y="22" fill="#e2e8f0" font-size="10" font-weight="600">Stretcher Relay (RAP → ADS)</text>
+        <line x1="12" y1="36" x2="36" y2="36" stroke="#f5c85c" stroke-width="3.2"/>
+        <text x="44" y="40" fill="#e2e8f0" font-size="10" font-weight="600">Motor Ambulance → CCS</text>
+        <line x1="186" y1="18" x2="210" y2="18" stroke="#38bdf8" stroke-width="3.2"/>
+        <text x="218" y="22" fill="#e2e8f0" font-size="10" font-weight="600">Rail / Canal Barge</text>
+        <line x1="186" y1="36" x2="210" y2="36" stroke="#7dd3fc" stroke-width="2.4" stroke-dasharray="5 4"/>
+        <text x="218" y="40" fill="#e2e8f0" font-size="10" font-weight="600">Hospital Ship (UK)</text>
+      </g>
+
+      ${svgChrome({ scalePx: evacPts.scale20KmPx, scaleLabel: '20 km', dark: true })}
+    `;
+
+    await evacPage.evaluate((inner) => {
+      document.getElementById('overlay').innerHTML = inner;
+    }, evacSvg);
+    await new Promise((r) => setTimeout(r, 150));
+    await evacPage.screenshot({ path: OUT_EVAC, type: 'png' });
+    await evacPage.close();
+    console.log('✓ ypres_evacuation_corridor.png');
 
     // Create 50/50 blend verification image for zero-drift check
     const modBuf = await sharp(OUT_MODERN).resize(1350, 600).ensureAlpha().raw().toBuffer();

@@ -104392,7 +104392,7 @@
       "key_stage": "KS3 & GCSE (Fieldwork / Western Front)",
       "exam_board": "Edexcel 1HI0 (Medicine KT5) / AQA 8145 (Conflict WW1) / KS3",
       "total_lessons": 6,
-      "total_sources": 23,
+      "total_sources": 24,
       "sources": [
         {
           "lesson_num": 0,
@@ -104537,16 +104537,30 @@
         {
           "lesson_num": 3,
           "lesson_title": "Site 3: Essex Farm Dressing Station (Yser Canal)",
-          "source_id": "Cemetery & Bank",
-          "artifact_title": "Rows of headstones beside the sloped Yser Canal bank and Cross of Sacrifice at Essex Farm",
-          "date": "2018-09-11 09:56:16",
-          "creator": "Trougnouf (Benoit Brummer)",
-          "repository": "Wikimedia Commons",
-          "accession_id": "File:Essex Farm Cemetery, Ypres (DSCF9509).jpg",
-          "rights_status": "CC BY 4.0 — Commercial Educational Use Permitted",
+          "source_id": "1917 Dressing Station",
+          "artifact_title": "Contemporary late-1917 photograph of a busy Advanced Dressing Station at Somme Farm in the Ypres Salient, showing medics tending a stretcher case beside a Red Cross motor ambulance and dugout",
+          "date": "1917-10",
+          "creator": "Henry Armytage Sanders (National Library NZ / Alexander Turnbull Library H282)",
+          "repository": "Alexander Turnbull Library / Wikimedia Commons",
+          "accession_id": "File:An advanced dressing station, Western Front (21480831230).jpg",
+          "rights_status": "No restrictions — Commercial Educational Use Permitted",
           "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:Essex_Farm_Cemetery,_Ypres_(DSCF9509).jpg",
-          "asset_path": "/images/step_into/ypres/essex_farm_canal_view.jpg"
+          "source_url": "https://commons.wikimedia.org/wiki/File:An_advanced_dressing_station,_Western_Front_(21480831230).jpg",
+          "asset_path": "/images/step_into/ypres/ypres_ads_dressing_station_1917.jpg"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "Site 3: Essex Farm Dressing Station (Yser Canal)",
+          "source_id": "Evacuation Chain Map",
+          "artifact_title": "Map of the RAMC Chain of Evacuation linking the Frontline Regimental Aid Post and Essex Farm ADS west through Lijssenthoek CCS near Poperinghe and St-Omer to the coastal Base Hospitals at Boulogne and Étaples",
+          "date": "2026",
+          "creator": "HistoryStep Cartography / OpenFreeMap / OpenStreetMap contributors",
+          "repository": "OpenFreeMap / OpenMapTiles / OpenStreetMap (offline static bake)",
+          "accession_id": "step_into_ypres_evacuation_corridor",
+          "rights_status": "ODbL 1.0 / MIT — Commercial Educational Use Permitted",
+          "commercial_use_permitted": true,
+          "source_url": "https://openfreemap.org/",
+          "asset_path": "/images/step_into/ypres/ypres_evacuation_corridor.png"
         },
         {
           "lesson_num": 4,

@@ -120,9 +120,22 @@
   overflow: visible;
 }
 
+.si-layer:not(.is-active) .si-region-ring,
+.si-layer:not(.is-active) .si-map-marker-pulse {
+  animation: none !important;
+  opacity: 0 !important;
+  visibility: hidden;
+}
+
 .si-region-target-ring {
   opacity: 0;
   transition: opacity 0.45s ease;
+}
+
+.si-region-target-ring:not(.is-visible) {
+  animation: none !important;
+  opacity: 0 !important;
+  visibility: hidden;
 }
 
 .si-region-target-ring.is-visible {
@@ -212,6 +225,14 @@
 .si-map-canvas.is-pins-hidden .si-map-marker-pulse {
   opacity: 0;
   pointer-events: none;
+}
+
+.si-map-marker-pulse.is-hidden,
+.si-map-canvas.is-modern-mode .si-map-marker-pulse,
+.si-map-canvas.is-pins-hidden .si-map-marker-pulse {
+  animation: none !important;
+  opacity: 0 !important;
+  visibility: hidden;
 }
 
 .si-map-svg {
