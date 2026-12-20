@@ -82,6 +82,7 @@ const CANONICAL_UNITS = [
   'ocr_foundations_of_rome',
   'aqa_germany',
   'aqa_conflict_interwar',
+  'aqa_conflict_ww1',
   'aqa_cold_war',
   'aqa_conflict_asia',
   'aqa_health_people',
@@ -91,6 +92,16 @@ const CANONICAL_UNITS = [
   'aqa_norman_england',
   'aqa_america_opportunity',
   'cie_20c_core',
+  'cie_germany',
+  'cie_russia',
+  'cie_usa',
+  'cie_ww1',
+  'igcse_edexcel_cold_war',
+  'igcse_edexcel_germany',
+  'igcse_edexcel_medicine',
+  'igcse_edexcel_usa',
+  'igcse_edexcel_ussr',
+  'igcse_edexcel_ww1',
 ];
 
 function stripHtmlNormalized(html) {
@@ -448,6 +459,45 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
       }
 
       // Audit quality gates on `current`
+      if (auditOnly) {
+        const BAD_HINT_END_RX = /(?:^&\s*|\s+(?:&|the|a|an|and|or|of|to|with|by|toward|towards|into|from))$/i;
+        const DATE_ONLY_HINT_RX = /^\d{3,4}(\s*[–-]\s*\d{2,4})?$/;
+        const TEMPLATE_CONTEXT_RX = /^(?:Leads to Stage|Builds on Stage|Bridges to |Next Stage|AQA KT|AQA Paper)/i;
+        const TEMPLATE_WATCHOUT_RX = /^(?:Link facts directly|Anchor .+ clearly|Stay inside |Keep within |Explain both why .+ AND its lasting impact)/i;
+        for (const p of current.passage || []) {
+          const h = String(p.hint || '').trim();
+          const b = String(p.bullet || '').trim();
+          if (/^(?:Key outcome|Key point \d+)$/i.test(h)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Generic placeholder hint "${h}"`);
+          }
+          if (DATE_ONLY_HINT_RX.test(h)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Date-only hint "${h}"`);
+          }
+          if (BAD_HINT_END_RX.test(h)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Dangling truncated hint "${h}"`);
+          }
+          if (/->/.test(b)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] ASCII arrow "->" in passage bullet: "${b}"`);
+          }
+          if (h && b.startsWith(`${h} →`)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Echo-prefix passage bullet starting with "${h} →"`);
+          }
+        }
+        for (const c of current.context || []) {
+          const ch = String(c.hint || '').trim();
+          const cb = String(c.bullet || '').trim();
+          if (TEMPLATE_CONTEXT_RX.test(ch)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Template context hint "${ch}"`);
+          }
+          if (/->/.test(cb)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] ASCII arrow "->" in context bullet: "${cb}"`);
+          }
+        }
+        if (current.watch_out && TEMPLATE_WATCHOUT_RX.test(String(current.watch_out).trim())) {
+          errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Template watch_out boilerplate: "${current.watch_out}"`);
+        }
+      }
+
       const serializedStrings = [
         ...(current.passage || []).flatMap((x) => [x.hint, x.bullet]),
         ...(current.context || []).flatMap((x) => [x.hint, x.bullet]),
@@ -494,8 +544,13 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
   });
 
   if (!auditOnly && updatedCount > 0) {
+    const serialized = `${JSON.stringify(bank, null, 2)}\n`;
     fs.mkdirSync(STAGE_ANSWERS_DIR, { recursive: true });
-    fs.writeFileSync(ansPath, `${JSON.stringify(bank, null, 2)}\n`, 'utf8');
+    fs.writeFileSync(ansPath, serialized, 'utf8');
+    const dataMirrorPath = path.join(ROOT_DIR, 'data', 'stage_answers', `${unitId}.json`);
+    if (fs.existsSync(dataMirrorPath)) {
+      fs.writeFileSync(dataMirrorPath, serialized, 'utf8');
+    }
   }
 
   return { skipped: false, errors, updated: updatedCount };

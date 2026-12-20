@@ -41,7 +41,7 @@
           },
           {
             "badge": "WINNING TRUST",
-            "stem": "Fawcett believed calm lobbying at Westminster would prove to male MPs that women were..."
+            "stem": "Fawcett believed calm lobbying at Westminster would prove to ____________ that women were..."
           }
         ],
         "watch_out": "Do not mix up Suffragists and Suffragettes. Millicent Fawcett led the peaceful NUWSS Suffragists, not the militant WSPU.",
@@ -268,7 +268,7 @@
           },
           {
             "badge": "POST-WAR RESOLVE",
-            "stem": "This new cross-class unity convinced millions that peacetime Britain must never..."
+            "stem": "This new cross-class unity convinced millions that peacetime Britain must never return to ____________ because..."
           }
         ],
         "watch_out": "Evacuation did not end poverty by itself. Its big impact was exposing hidden city poverty to wealthier Britons and building support for welfare reform.",
@@ -673,7 +673,7 @@
           },
           {
             "badge": "LASTING LEGACY",
-            "stem": "Refusing to let violence silence Black Britons, Jones’s celebration planted the seed of..."
+            "stem": "Refusing to let violence silence Black Britons, Jones’s celebration planted the seed of ____________, which..."
           }
         ],
         "watch_out": "Claudia Jones’s January 1959 carnival took place indoors at St Pancras Town Hall. The outdoor Notting Hill street carnival grew later in the 1960s.",
@@ -990,7 +990,7 @@
           },
           {
             "badge": "UNILATERAL GOAL",
-            "stem": "Unilateral nuclear disarmament meant Britain should give up its own weapons without waiting for..."
+            "stem": "Unilateral nuclear disarmament meant Britain should give up its own ____________ without waiting for..."
           },
           {
             "badge": "PEACE SYMBOL",
@@ -1143,39 +1143,47 @@
         "question_hash": "5c529b3a4d",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Inside the loud sewing room at Ford Dagenham in June 1968, 187 female machinists stitched leather car seats"
+            "hint": "187 female machinists",
+            "bullet": "187 women stitched leather car seats at Ford Dagenham in June 1968 → paid 15 per cent less than unskilled men"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Led by Rose Boland and Lil O’Callaghan, the women walked out, halting British car output within days"
+            "hint": "Walkout halts production",
+            "bullet": "Rose Boland and Lil O’Callaghan led the women out → halted British car output within days"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Better still, the strike pushed Parliament to pass Castle’s Equal Pay Act 1970, making unequal pay for equal work unlawful"
+            "hint": "Whitehall pay deal",
+            "bullet": "Barbara Castle brokered a deal over tea at Whitehall → raised machinists’ pay to 92 per cent of male rates"
+          },
+          {
+            "hint": "1970 Equal Pay Act",
+            "bullet": "Strike pushed Parliament to pass the Equal Pay Act 1970 → made unequal pay for equal work unlawful"
           }
         ],
         "context": [
           {
-            "hint": "Operation Hurricane & The British H-Bomb",
-            "bullet": "Operation Hurricane & The British H-Bomb → Maintained independent nuclear deterrence against the USSR, but awakened public terror over radioactive fallout"
+            "hint": "Equal vote legacy",
+            "bullet": "Women had won equal voting rights by 1928 → forty years later many still faced unequal workplace wages"
+          },
+          {
+            "hint": "Industrial leverage",
+            "bullet": "Ford relied on Dagenham seat covers to finish every car → a small skilled team held huge economic power"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "UNFAIR PAY GAP",
+            "stem": "At Ford Dagenham in June 1968, ____________ female machinists walked out after managers paid them ____________ less than unskilled men."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "CASTLE’S DEAL",
+            "stem": "After the strike halted ____________ within days, Employment Secretary ____________ brokered a deal raising wages because..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "NATIONAL LAW",
+            "stem": "Beyond winning higher Dagenham wages, the women’s protest pushed Parliament to pass the ____________, which..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Showed women workers could use industrial strike power to force national equality laws.",
+        "watch_out": "The Ford Dagenham strike did not win 100 per cent equal pay immediately. Barbara Castle’s 1968 deal raised rates to 92 per cent before the 1970 Act outlawed unequal pay.",
         "prose_fp": "cb453db7"
       },
       {
@@ -1184,39 +1192,47 @@
         "question_hash": "9e7f2dc9b7",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Private love still carried prison terms"
+            "hint": "1967 partial law",
+            "bullet": "Sexual Offences Act 1967 lifted the ban for men over twenty-one → applied only in England and Wales"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Scotland kept its ban until 1980, Northern Ireland until 1982, and club raids went on"
+            "hint": "Uneven British law",
+            "bullet": "Scotland kept its ban until 1980 and Northern Ireland until 1982 → club raids continued across Britain"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "When the 1988 Section 28 law barred councils from teaching positively about gay rights, protests sparked the launch of Stonewall in 1989"
+            "hint": "First Pride march",
+            "bullet": "Gay Liberation Front led 2,000 people to Hyde Park on 1 July 1972 → staged Britain’s first public Pride march"
+          },
+          {
+            "hint": "Section 28 backlash",
+            "bullet": "1988 Section 28 barred councils from teaching positively about gay rights → protests sparked the launch of Stonewall in 1989"
           }
         ],
         "context": [
           {
-            "hint": "Operation Hurricane & The British H-Bomb",
-            "bullet": "Operation Hurricane & The British H-Bomb → Maintained independent nuclear deterrence against the USSR, but awakened public terror over radioactive fallout"
+            "hint": "Private vs public",
+            "bullet": "Decriminalisation ended prison for some private relationships → did not grant equal legal rights or stop police raids"
+          },
+          {
+            "hint": "Organised campaigning",
+            "bullet": "Backlash against Section 28 echoed earlier civil rights campaigns → turned street protest into lasting lobbying"
           }
         ],
         "stems": [
           {
-            "badge": "TURNING POINT",
-            "stem": "Through ____________, control over ____________ transformed daily life by..."
+            "badge": "PARTIAL REFORM",
+            "stem": "The ____________ of 1967 only lifted the ban for men over ____________ in England and Wales, while..."
           },
           {
-            "badge": "LIMITS & REACH",
-            "stem": "While ____________ changed rapidly, ____________ remained difficult to..."
+            "badge": "PUBLIC VISIBILITY",
+            "stem": "On 1 July 1972, the ____________ led Britain’s first ____________ march to Hyde Park, showing..."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Linking this to earlier developments in ____________ shows how..."
+            "badge": "SECTION 28",
+            "stem": "When ____________ barred councils from teaching positively about gay rights in 1988, protests sparked the creation of ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Backed backlash against Section 28 into lasting advocacy groups like Stonewall.",
+        "watch_out": "The Sexual Offences Act 1967 did not bring full equality across the UK. It applied only to England and Wales, and Scotland and Northern Ireland kept their bans into the 1980s.",
         "prose_fp": "ef1a4fad"
       },
       {
@@ -1225,39 +1241,47 @@
         "question_hash": "2ee45cc412",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "“What you are running here is not a factory, it is a zoo.” On a hot August day in 1976"
+            "hint": "Walkout against bullying",
+            "bullet": "Jayaben Desai and East African Asian women walked out of Grunwick in August 1976 → protested low wages, bullying, and forced overtime"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "Dubbed the Strikers in Saris, Desai’s small team stood firm outside the gates for nearly two years"
+            "hint": "Strikers in Saris",
+            "bullet": "Dubbed the Strikers in Saris in Willesden, London → stood outside the photo plant gates for nearly two years"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "Though Grunwick kept union bans, Desai reshaped how British unions backed Asian and women workers"
+            "hint": "Mass union backing",
+            "bullet": "Postal staff refused to sort Grunwick mail and 20,000 pickets rallied → brought national solidarity to a small workforce"
+          },
+          {
+            "hint": "Changing British unions",
+            "bullet": "Grunwick bosses kept their union bans → Desai still reshaped how British unions backed Asian and women workers"
           }
         ],
         "context": [
           {
-            "hint": "Operation Hurricane & The British H-Bomb",
-            "bullet": "Operation Hurricane & The British H-Bomb → Maintained independent nuclear deterrence against the USSR, but awakened public terror over radioactive fallout"
+            "hint": "New migrant workforce",
+            "bullet": "Many East African Asian families settled in Britain during the late 1960s and 1970s → often pushed into low-paid factory jobs"
+          },
+          {
+            "hint": "Post-1968 equality laws",
+            "bullet": "Earlier Race Relations and Equal Pay Acts existed on paper → Grunwick proved migrant women still had to fight unfair bosses"
           }
         ],
         "stems": [
           {
-            "badge": "COMPETING PRESSURES",
-            "stem": "Pressured by ____________ on one side and ____________ on the other, ..."
+            "badge": "FACTORY WALKOUT",
+            "stem": "In August 1976, ____________ and East African Asian women walked out of the ____________ photo plant after facing..."
           },
           {
-            "badge": "DECISIVE FACTOR",
-            "stem": "The crucial reason was ____________, which meant that ____________."
+            "badge": "UNION SOLIDARITY",
+            "stem": "As the ____________ held out for nearly two years, postal workers refused to sort mail while ____________ rallied outside."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Alongside wider pressures such as ____________, this forced..."
+            "badge": "LONG-TERM SHIFT",
+            "stem": "Even though Grunwick kept its ____________, Desai’s stand reshaped how British unions supported ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Pushed British trade unions to champion Black and Asian women workers.",
+        "watch_out": "Do not judge Grunwick only by its short-term defeat. Bosses kept union bans, yet the strike transformed how British unions supported Asian and women workers.",
         "prose_fp": "1803cd15"
       },
       {
@@ -1266,39 +1290,47 @@
         "question_hash": "62a80d4b89",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Over 140,000 coal miners launched a bitter year-long strike in March 1984 against Prime Minister Margaret Thatcher’s plan to shut twenty pits"
+            "hint": "Pit closure strike",
+            "bullet": "Over 140,000 coal miners struck from March 1984 against Margaret Thatcher’s plan to shut twenty pits → clashes shook Orgreave in June"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "The strike also forged new bonds"
+            "hint": "Why miners lost",
+            "bullet": "Ministers used new trade union laws and huge coal stocks → forced miners back to work in 1985"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "In return, Welsh miners led London Pride in 1985 and backed gay rights inside Labour"
+            "hint": "LGSM fundraising",
+            "bullet": "Mark Ashton started Lesbians and Gays Support the Miners in London → raised cash for struggling Welsh pit villages"
+          },
+          {
+            "hint": "Pride solidarity",
+            "bullet": "Welsh miners led London Pride in 1985 → backed gay rights inside the Labour Party"
           }
         ],
         "context": [
           {
-            "hint": "Operation Hurricane & The British H-Bomb",
-            "bullet": "Operation Hurricane & The British H-Bomb → Maintained independent nuclear deterrence against the USSR, but awakened public terror over radioactive fallout"
+            "hint": "Shared opponents",
+            "bullet": "Both mining towns and gay campaigners faced hostile policing and press attacks in the 1980s → built unexpected cross-community trust"
+          },
+          {
+            "hint": "Declining heavy industry",
+            "bullet": "Thatcher’s economic reforms cut deep into traditional coal, steel, and factory jobs → weakened trade union power"
           }
         ],
         "stems": [
           {
-            "badge": "UNDERLYING MOTIVE",
-            "stem": "Seeking to secure ____________ without provoking ____________, ..."
+            "badge": "DEFEAT AT PITS",
+            "stem": "Armed with new ____________ and huge ____________, Margaret Thatcher’s government forced over 140,000 miners back to work."
           },
           {
-            "badge": "IMMEDIATE TRIGGER",
-            "stem": "Once ____________ occurred, ____________ became unavoidable because..."
+            "badge": "UNEXPECTED ALLIES",
+            "stem": "In London, ____________ founded ____________ to raise cash for struggling Welsh pit villages."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "Given contemporary fears over ____________, this mattered because..."
+            "badge": "PRIDE RETURN",
+            "stem": "In return for that solidarity, ____________ marched at the front of ____________ in 1985 and backed gay rights."
           }
         ],
-        "watch_out": "Link facts directly to the question: Turned union defeat into Welsh mining solidarity at London Pride 1985.",
+        "watch_out": "The miners did not defeat pit closures in 1985. New union laws and large coal stocks beat the strike, yet LGSM forged lasting solidarity between miners and gay rights campaigners.",
         "prose_fp": "59403af1"
       },
       {
@@ -1307,39 +1339,47 @@
         "question_hash": "505d3c43e4",
         "passage": [
           {
-            "hint": "Key point 1",
-            "bullet": "Steep bus steps and heavy office doors still shut wheelchair users out of public life in the 1990s"
+            "hint": "Social model shift",
+            "bullet": "Campaigners backed the social model of disability → argued steep bus steps and heavy doors disabled people, not their bodies"
           },
           {
-            "hint": "Key point 2",
-            "bullet": "From 1993, DAN protesters handcuffed wheelchairs to double-decker buses and blocked Whitehall traffic, chanting “Rights not charity” and “Piss on pity”"
+            "hint": "DAN direct action",
+            "bullet": "From 1993, DAN protesters handcuffed wheelchairs to double-decker buses and blocked Whitehall → chanted “Rights not charity”"
           },
           {
-            "hint": "Key point 3",
-            "bullet": "From Edwardian banners to Whitehall bus stops, ordinary Britons had proved rights were rarely gifted — they were won"
+            "hint": "1995 Disability Act",
+            "bullet": "Front-page photos shamed Westminster into passing the Disability Discrimination Act 1995 → turned physical access into a legal right"
+          },
+          {
+            "hint": "Rights are won",
+            "bullet": "From Edwardian banners to Whitehall bus stops → ordinary Britons proved rights were won through persistent protest"
           }
         ],
         "context": [
           {
-            "hint": "Operation Hurricane & The British H-Bomb",
-            "bullet": "Operation Hurricane & The British H-Bomb → Maintained independent nuclear deterrence against the USSR, but awakened public terror over radioactive fallout"
+            "hint": "Charity vs rights",
+            "bullet": "Traditional British attitudes treated disabled people as objects of pity or charity → campaigners demanded equal citizenship instead"
+          },
+          {
+            "hint": "Long protest tradition",
+            "bullet": "Like Suffragettes, Bristol boycotters, and Dagenham machinists → DAN used peaceful disruption and media pressure to move Parliament"
           }
         ],
         "stems": [
           {
-            "badge": "STRATEGIC BALANCE",
-            "stem": "Combining ____________ with ____________ made it possible to..."
+            "badge": "SOCIAL MODEL",
+            "stem": "Backed by the ____________, disabled campaigners argued that society’s ____________ shut them out rather than their bodies."
           },
           {
-            "badge": "OVERCOMING OBSTACLES",
-            "stem": "Despite resistance from ____________, ____________ succeeded in..."
+            "badge": "BUS PROTESTS",
+            "stem": "From 1993, ____________ handcuffed wheelchairs to double-decker buses in ____________ to demand legal rights."
           },
           {
-            "badge": "WIDER CONTEXT",
-            "stem": "In a society shaped by ____________, controlling ____________ mattered enormously."
+            "badge": "LEGAL ACCESS",
+            "stem": "Embarrassed by front-page photos, Westminster passed the ____________, turning everyday access into a ____________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Made physical access a legal civil right rather than charity.",
+        "watch_out": "DAN did not campaign for larger charity donations or sympathy. Its slogan “Rights not charity” demanded legal access and equal civil rights written into law.",
         "prose_fp": "ac0e9bf4"
       }
     ]

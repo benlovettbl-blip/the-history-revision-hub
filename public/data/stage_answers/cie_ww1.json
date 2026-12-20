@@ -5,1285 +5,2957 @@
     "lesson_1": [
       {
         "stage": 1,
-        "prose_hash": "8ad0580013",
-        "prose_fp": "f6d3bb34",
-        "question_hash": "769713d7ef",
         "passage": [
           {
-            "hint": "Schlieffen Plan Assumptions",
-            "bullet": "Germany feared fighting a war on two fronts against France and Russia together."
+            "hint": "Two-front war gamble",
+            "bullet": "Germany feared fighting France and Russia together → the Schlieffen Plan struck via Belgium to beat France in six weeks"
           },
           {
-            "hint": "1905–1914",
-            "bullet": "The Schlieffen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks"
+            "hint": "Belgium and Britain assumptions",
+            "bullet": "Planners assumed Belgium would yield and Britain stay neutral → expected a fast march without the BEF or Royal Navy"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Those bold Schlieffen Plan assumptions rested on three fragile beliefs."
+            "hint": "Russian timing assumption",
+            "bullet": "German strategists believed Russia needed six slow weeks to mobilise → counted on shifting armies east only after crushing France"
+          },
+          {
+            "hint": "Fragile guesses shattered",
+            "bullet": "Every core assumption behind the Schlieffen Plan failed → trapped Germany in the exact two-front war it feared"
           }
         ],
-        "answer_summary": "The Schlieffen Plan gambled on sweeping through Belgium to defeat France in six weeks before Russia could mobilise."
+        "context": [
+          {
+            "hint": "Original 1905 blueprint",
+            "bullet": "Schlieffen retired in 1906 leaving a rigid plan → Moltke later weakened its right wing to guard Alsace-Lorraine"
+          },
+          {
+            "hint": "French Plan XVII mistake",
+            "bullet": "France's Plan XVII sent troops east into Lorraine, not north → briefly helped Germany push deep toward Paris"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CENTRAL GAMBLE",
+            "stem": "To avoid a ____________, the Schlieffen Plan aimed to sweep through ____________ and defeat France within ____________ weeks before turning east."
+          },
+          {
+            "badge": "WESTERN ASSUMPTIONS",
+            "stem": "German planners dangerously assumed that ____________ would refuse to fight and that ____________ would stay neutral despite its treaty pledge."
+          },
+          {
+            "badge": "EASTERN ASSUMPTION",
+            "stem": "The entire timetable also depended on ____________ needing ____________ weeks to mobilise, yet every single guess proved ____________."
+          }
+        ],
+        "watch_out": "The Schlieffen Plan was not designed to invade Britain or occupy Belgium permanently—Belgium was a shortcut to knock France out before Russia could attack.",
+        "prose_hash": "8ad0580013",
+        "prose_fp": "f6d3bb34",
+        "question_hash": "769713d7ef"
       },
       {
         "stage": 2,
-        "prose_hash": "d27cb7677c",
-        "prose_fp": "050cfaaa",
-        "question_hash": "e3933b24dd",
         "passage": [
           {
-            "hint": "Belgian Resistance &",
-            "bullet": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Liège delayed the timetable."
+            "hint": "Fortress defence at Liège",
+            "bullet": "Belgian defenders at Liège slowed Germany despite heavy siege guns → shattered hopes of a swift crossing"
           },
           {
-            "hint": "August 1914",
-            "bullet": "Heavy siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons heading west."
+            "hint": "Sabotaged bridges and supplies",
+            "bullet": "Belgian soldiers blew up bridges across key routes → slowed vital German supply wagons heading west into France"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Invading Belgium also triggered Britain’s treaty pledge, bringing the small but highly trained British Expeditionary Force, or BEF"
+            "hint": "BEF treaty arrival",
+            "bullet": "Invading Belgium triggered Britain's treaty pledge → brought the small, professional BEF directly into Germany's path"
+          },
+          {
+            "hint": "Rapid fire at Mons",
+            "bullet": "At Mons on 23 August British rifles fired remarkably fast → won vital days slowing Germany's right wing"
           }
         ],
-        "answer_summary": "Belgian resistance at Liège and fast rifle fire by the BEF at Mons slowed the German timetable."
+        "context": [
+          {
+            "hint": "Big Bertha siege guns",
+            "bullet": "Krupp 420 mm siege guns smashed Liège's forts in days → cratered roads and blown bridges still delayed marching"
+          },
+          {
+            "hint": "Old Contemptibles skill",
+            "bullet": "BEF troops drilled to fire fifteen aimed rounds a minute → punched far above their 100,000-man size"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BELGIAN DELAY",
+            "stem": "Unexpected Belgian resistance at ____________ held up German schedules, while soldiers blew up ____________ to slow advancing ____________ wagons."
+          },
+          {
+            "badge": "BRITISH ENTRY",
+            "stem": "Germany's invasion triggered Britain's treaty pledge and brought the small, highly trained ____________ across the Channel to fight at ____________."
+          },
+          {
+            "badge": "TACTICAL IMPACT",
+            "stem": "On 23 August British rifle fire was so rapid Germans briefly mistook it for ____________, winning ____________ that helped wreck German timing."
+          }
+        ],
+        "watch_out": "Belgium and the BEF did not defeat Germany outright in August 1914—they stole priceless days from its six-week timetable.",
+        "prose_hash": "d27cb7677c",
+        "prose_fp": "050cfaaa",
+        "question_hash": "e3933b24dd"
       },
       {
         "stage": 3,
-        "prose_hash": "3e8231a128",
-        "prose_fp": "bd3c0648",
-        "question_hash": "a1b9b6ea83",
         "passage": [
           {
-            "hint": "Russian Rapid Mobilisation",
-            "bullet": "Planners had counted on Russia needing six slow weeks to gather soldiers."
+            "hint": "Ten-day Russian push",
+            "bullet": "Russia attacked East Prussia within ten days, not six weeks → shattered Germany's core Schlieffen timetable"
           },
           {
-            "hint": "August 1914",
-            "bullet": "Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days, spreading panic among"
+            "hint": "East Prussian panic",
+            "bullet": "Advancing Russian armies spread panic among German landowners fleeing west → pressured Berlin's leadership to respond immediately"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Commander Moltke nervously pulled 100,000 troops away from the right wing attacking Paris and rushed them east"
+            "hint": "Moltke splits his forces",
+            "bullet": "Moltke sent 100,000 troops east by train from the Paris wing → drained power from Germany's main blow"
+          },
+          {
+            "hint": "Weakened knockout blow",
+            "bullet": "Splitting troops hit exhausted German infantry inside France → left the attack force too weak to circle Paris"
           }
         ],
-        "answer_summary": "Russian rapid mobilisation struck East Prussia in ten days, forcing Germany to divert troops away from France."
+        "context": [
+          {
+            "hint": "Tannenberg irony",
+            "bullet": "German troops crushed Russia at Tannenberg before Moltke's extra men arrived → weakened the west for nothing"
+          },
+          {
+            "hint": "French alliance plea",
+            "bullet": "Russia attacked half-ready because Paris begged for help → loyalty saved France at huge Russian cost"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SHATTERED TIMETABLE",
+            "stem": "Rather than needing six weeks, Russian rapid mobilisation pushed two armies into ____________ within just ____________ days."
+          },
+          {
+            "badge": "PANIC AND REDEPLOYMENT",
+            "stem": "Alarmed by fleeing ____________, Commander ____________ diverted ____________ troops by train away from the attack on ____________."
+          },
+          {
+            "badge": "WESTERN CONSEQUENCE",
+            "stem": "That split weakened Germany's main ____________ just as exhausted infantry marched deeper into ____________."
+          }
+        ],
+        "watch_out": "The 100,000 German troops arrived too late to help win Tannenberg—yet losing them weakened the drive on Paris at the Marne.",
+        "prose_hash": "3e8231a128",
+        "prose_fp": "bd3c0648",
+        "question_hash": "a1b9b6ea83"
       },
       {
         "stage": 4,
-        "prose_hash": "52d1fda300",
-        "prose_fp": "104650f6",
-        "question_hash": "46e58f9297",
         "passage": [
           {
-            "hint": "Battle of the Marne",
-            "bullet": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two"
+            "hint": "Exhausted armies and gap",
+            "bullet": "Heat left German troops outrunning food and wagons, opening a gap → exposed Germany's advance to counter-attack"
           },
           {
-            "hint": "September 1914",
-            "bullet": "In early September, French and British troops counter-attacked during the Battle of the Marne, rushing reserve soldiers forward"
+            "hint": "Marne counter-attack",
+            "bullet": "In September Allied troops struck at the Marne using Paris taxis → halted Germany thirty miles from Paris"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Halted just thirty miles from Paris, Germany ordered a retreat to the Aisne river ridge."
+            "hint": "Retreat to Aisne ridge",
+            "bullet": "Stopped near Paris, Germany pulled back to the Aisne ridge → shifted from open movement into static defence"
+          },
+          {
+            "hint": "Entrenching on high ground",
+            "bullet": "German engineers dug deep trenches with barbed wire overlooking Allied attackers → proved modern rifles could stop open charges cold"
           }
         ],
-        "answer_summary": "Allied troops halted Germany at the Battle of the Marne, forcing a German retreat to the Aisne where digging began."
+        "context": [
+          {
+            "hint": "Exhausted logistics limit",
+            "bullet": "Past 150 miles from railheads, horse wagons could not haul enough shells → outrunning supplies broke the advance"
+          },
+          {
+            "hint": "First war trenches",
+            "bullet": "Germany dug in first on dry high ground above the Aisne → forced Allies to attack uphill for years"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUPPLY OVERSTRETCH",
+            "stem": "Blistering marches left German soldiers outrunning ____________ and ____________ wagons, exposing a wide gap between two armies near ____________."
+          },
+          {
+            "badge": "TURNING POINT",
+            "stem": "Allied troops counter-attacked during the ____________, rushing reserves forward in ____________ and halting Germany just ____________ miles from the capital."
+          },
+          {
+            "badge": "DIGGING IN",
+            "stem": "Retreating to the ____________ river ridge, German engineers dug deep ____________ behind barbed wire, proving ____________ could defeat open charges."
+          }
+        ],
+        "watch_out": "Trench warfare did not begin on day one in August 1914—open movement ended in mid-September on the Aisne ridge.",
+        "prose_hash": "52d1fda300",
+        "prose_fp": "104650f6",
+        "question_hash": "46e58f9297"
       },
       {
         "stage": 5,
-        "prose_hash": "894ec9ddf7",
-        "prose_fp": "89e9a873",
-        "question_hash": "d104456d30",
         "passage": [
           {
-            "hint": "Race to the Sea",
-            "bullet": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first."
+            "hint": "Flanking race northwards",
+            "bullet": "In autumn 1914 armies marched north seeking Channel ports and open flanks → launched the Race to the Sea"
           },
           {
-            "hint": "Sept–Nov 1914",
-            "bullet": "Known as the Race to the Sea, bloody clashes around Ypres halted both armies after terrible losses among"
+            "hint": "Bloody clashes at Ypres",
+            "bullet": "Fierce fighting at Ypres halted both sides with heavy losses → stopped either army turning the northern flank"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "By November, no open flank remained anywhere on the map."
+            "hint": "No open flank left",
+            "bullet": "By November muddy trenches ran from Switzerland to the North Sea → ended hopes of open flanking battles"
+          },
+          {
+            "hint": "Years of siege stalemate",
+            "bullet": "Total stalemate replaced home-by-Christmas promises → trapped generals in years of grinding Western Front siege war"
           }
         ],
-        "answer_summary": "The Race to the Sea ended all open flanks, locking Europe into stalemate from the Swiss border to the North Sea."
+        "context": [
+          {
+            "hint": "Why Channel ports mattered",
+            "bullet": "Capturing Calais, Boulogne, or Dunkirk would cut British supply lines → made northern Flanders fiercely fought over"
+          },
+          {
+            "hint": "Indian Corps at Ypres",
+            "bullet": "Indian Expeditionary Force troops reached France in autumn 1914 → helped hold Ypres and showed the war's global reach"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RACE FOR PORTS",
+            "stem": "During autumn 1914 both sides pushed north in the ____________, aiming to outflank the enemy and capture vital ____________."
+          },
+          {
+            "badge": "YPRES DEADLOCK",
+            "stem": "Bloody clashes around ____________ devastated early ____________ and ____________ troops, leaving no open flank anywhere on the map."
+          },
+          {
+            "badge": "TOTAL STALEMATE",
+            "stem": "By November a continuous line of trenches stretched from the ____________ to the ____________, replacing Christmas promises with grinding ____________."
+          }
+        ],
+        "watch_out": "The Race to the Sea was not a sprint to escape—both armies rushed north to flank each other before reaching the coast.",
+        "prose_hash": "894ec9ddf7",
+        "prose_fp": "89e9a873",
+        "question_hash": "d104456d30"
       }
     ],
     "lesson_2": [
       {
         "stage": 1,
-        "prose_hash": "dc4d72284a",
-        "prose_fp": "6f08ffd5",
-        "question_hash": "b13778b8b6",
         "passage": [
           {
-            "hint": "Trench System Design &",
-            "bullet": "Armies never dug straight lines because one blast could sweep an entire ditch."
+            "hint": "Zig-zag multi-line layout",
+            "bullet": "Armies avoided straight ditches so blasts could not sweep them → dug zig-zagged front, support, and reserve lines"
           },
           {
-            "hint": "1914–1917",
-            "bullet": "Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches."
+            "hint": "Sandbags and duckboards",
+            "bullet": "Sandbags topped front walls while duckboards kept boots above pooling rainwater → gave basic protection against bullets and flooding"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Sandbags topped front walls while duckboards kept boots above pooling rainwater."
+            "hint": "No-man's-land barrier",
+            "bullet": "No-man's-land held shattered trees, flooded craters, and thick barbed wire → slowed and exposed any attacking troops"
+          },
+          {
+            "hint": "German vs Allied depth",
+            "bullet": "German trenches had deep dry concrete dugouts to hold land → Allied trenches stayed shallower to launch attacks"
           }
         ],
-        "answer_summary": "Zig-zag trench systems with sandbags, duckboards, and dugouts faced deadly barbed wire across no-man’s-land."
+        "context": [
+          {
+            "hint": "Defence in depth",
+            "bullet": "By 1916–17 Germany built deep layered defence zones behind the front → absorbed heavy shelling without breaking"
+          },
+          {
+            "hint": "Traverse blast walls",
+            "bullet": "Right-angled corners trapped shrapnel and raiders inside single bays → stopped blasts racing down long trench stretches"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROTECTIVE DESIGN",
+            "stem": "To stop a single blast sweeping the line, trenches were ____________ into front-line, support, and reserve rows linked by ____________ trenches."
+          },
+          {
+            "badge": "NO-MAN'S-LAND",
+            "stem": "Between enemy lines stretched ____________, packed with flooded ____________, shattered trees, and thick coils of rusted ____________."
+          },
+          {
+            "badge": "DIFFERENT AIMS",
+            "stem": "German trenches used deeper, dry ____________ to hold captured ground, whereas Allied lines stayed ____________ because planners wanted to ____________."
+          }
+        ],
+        "watch_out": "Soldiers did not spend every day in one long straight ditch—Western Front positions were complex multi-row networks of zig-zag trenches with distinct defensive roles.",
+        "prose_hash": "dc4d72284a",
+        "prose_fp": "6f08ffd5",
+        "question_hash": "b13778b8b6"
       },
       {
         "stage": 2,
-        "prose_hash": "28279e6a2c",
-        "prose_fp": "fe985b94",
-        "question_hash": "f7585e63ef",
         "passage": [
           {
-            "hint": "Mud, Rats, Lice &",
-            "bullet": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men."
+            "hint": "Waist-deep mud hazards",
+            "bullet": "Endless rain turned smashed clay into waist-deep mud → swallowed mules, guns, and exhausted soldiers trying to move forward"
           },
           {
-            "hint": "1914–1917",
-            "bullet": "Giant rats fed on discarded tins and corpses, scuttling over sleeping faces in pitch dark."
+            "hint": "Rats and lice plague",
+            "bullet": "Rats fed on corpses while lice bred inside uniform seams → spread itchy bites, fear, and trench fever"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Tiny lice bred inside warm uniform seams, spreading itchy bites and painful trench fever."
+            "hint": "Trench foot rot",
+            "bullet": "Standing in freezing water rotted feet and caused trench foot → turned toes black, sometimes forcing amputation"
+          },
+          {
+            "hint": "Rotation and shellfire stress",
+            "bullet": "Most soldiers rotated four days in the front line before resting further back → still stayed haunted by constant, deafening shellfire"
           }
         ],
-        "answer_summary": "Deep mud, rats, lice, freezing rain, and trench foot tormented soldiers across every season in the trenches."
+        "context": [
+          {
+            "hint": "Rotation reality",
+            "bullet": "Commanders rotated units through front, support, and rear billets → front-line spells averaged roughly a week or less"
+          },
+          {
+            "hint": "Shell shock trauma",
+            "bullet": "Constant shelling and watching friends die caused shell shock → many doctors wrongly mistook trauma for cowardice"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ENVIRONMENTAL MISERY",
+            "stem": "Endless rain turned churned clay into ____________ capable of swallowing ____________, guns, and exhausted soldiers."
+          },
+          {
+            "badge": "PESTS AND DISEASE",
+            "stem": "Giant ____________ fed on corpses and tins, while tiny ____________ hid in uniform seams spreading painful ____________."
+          },
+          {
+            "badge": "ROT AND ROTATION",
+            "stem": "Standing in freezing water caused ____________ requiring amputation, though most men rotated through the front line for roughly ____________ before resting."
+          }
+        ],
+        "watch_out": "Soldiers did not stay trapped continuously in the front-line trench for four straight years—battalions rotated between front, support, reserve, and rear rest areas.",
+        "prose_hash": "28279e6a2c",
+        "prose_fp": "fe985b94",
+        "question_hash": "f7585e63ef"
       },
       {
         "stage": 3,
-        "prose_hash": "9c7d069e15",
-        "prose_fp": "688ad076",
-        "question_hash": "bcac41b99e",
         "passage": [
           {
-            "hint": "Machine Guns, Wire &",
-            "bullet": "Modern weapons tipped the balance firmly toward defence beating attack."
+            "hint": "Rapid machine-gun fire",
+            "bullet": "One water-cooled machine gun fired 500 rounds a minute → cut down advancing infantry crossing open ground"
           },
           {
-            "hint": "1914–1917",
-            "bullet": "One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders or infantry"
+            "hint": "Barbed wire killing zones",
+            "bullet": "Tangled barbed wire slowed attacking soldiers directly in front of defending trenches → trapped men inside deadly machine-gun killing zones"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Tangled barbed wire slowed attackers directly inside killing zones."
+            "hint": "Heavy artillery destruction",
+            "bullet": "Heavy artillery fired exploding shells from miles behind the front → smashed trenches and killed far more soldiers than rifles"
+          },
+          {
+            "hint": "Bombardment paradox",
+            "bullet": "Heavy shelling churned ground into mud and warned defenders → ruined surprise and bogged down advancing soldiers"
           }
         ],
-        "answer_summary": "Machine guns, barbed wire, and heavy artillery ensured defence beat attack across no-man’s-land."
+        "context": [
+          {
+            "hint": "Old tactics, new steel",
+            "bullet": "Generals initially relied on dense lines of walking infantry trained in earlier colonial wars → suffered appalling losses against industrial firepower"
+          },
+          {
+            "hint": "Artillery shell shortage",
+            "bullet": "In 1915 Britain faced a severe shell crisis lacking high-explosive munitions → forced governments to turn civilian factories into wartime arsenals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DEADLY DEFENCE",
+            "stem": "Water-cooled ____________ firing ____________ bullets per minute combined with tangled ____________ to trap attackers inside killing zones."
+          },
+          {
+            "badge": "ARTILLERY DOMINANCE",
+            "stem": "Exploding shells from ____________ killed far more soldiers than rifles by smashing ____________ from miles behind the front line."
+          },
+          {
+            "badge": "LOSS OF SURPRISE",
+            "stem": "Yet heavy bombardments often backfired because they turned ground into ____________ and warned the enemy exactly ____________."
+          }
+        ],
+        "watch_out": "Machine guns are the famous image of trench killing, yet heavy artillery shells actually caused most battlefield deaths.",
+        "prose_hash": "9c7d069e15",
+        "prose_fp": "688ad076",
+        "question_hash": "bcac41b99e"
       },
       {
         "stage": 4,
-        "prose_hash": "ac7cb9fefd",
-        "prose_fp": "8586acb0",
-        "question_hash": "793a9a4d3d",
         "passage": [
           {
-            "hint": "Poison Gas & Flamethrowers",
-            "bullet": "In April 1915 at Ypres, Germany unleashed chlorine poison gas, choking unprepared troops with blistering green clouds."
+            "hint": "Chlorine gas at Ypres",
+            "bullet": "In April 1915 at Ypres Germany released chlorine gas clouds → choked unprepared Allied troops and broke the line"
           },
           {
-            "hint": "1915–1917",
-            "bullet": "Phosgene and mustard gas followed, burning eyes and lungs cruelly."
+            "hint": "Gas wind and masks",
+            "bullet": "Phosgene and mustard gas followed, yet winds blew clouds back → gas masks quickly cut their shock value"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Yet shifting winds blew gas back onto attackers, and gas masks soon blunted its shock value."
+            "hint": "Flamethrower bunker shock",
+            "bullet": "Close-range flamethrowers sprayed burning oil into bunkers and dugouts → terrified trapped defenders inside confined shelters"
+          },
+          {
+            "hint": "Flamethrower mobility flaws",
+            "bullet": "Heavy fuel tanks made carriers slow, easy targets with short flame reach → prevented flamethrowers from winning wide open-field breakthroughs"
           }
         ],
-        "answer_summary": "Poison gas and flamethrowers caused horrific suffering yet struggled against wind shifts, masks, and short range."
+        "context": [
+          {
+            "hint": "International law breach",
+            "bullet": "The 1899 and 1907 Hague Conventions had banned asphyxiating gas projectiles → Germany releasing chlorine from cylinders shocked Allied propaganda worldwide"
+          },
+          {
+            "hint": "Both sides retaliated",
+            "bullet": "Within months Britain and France fired their own gas shells → turned gas into a grim hazard, not a winner"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "CHEMICAL WEAPONS",
+            "stem": "First released at ____________ in April 1915, ____________, phosgene, and mustard gas burned lungs and eyes but lost shock value due to ____________ and ____________."
+          },
+          {
+            "badge": "CLOSE-RANGE TERROR",
+            "stem": "Flamethrowers fired burning ____________ straight into enemy ____________, making them terrifying weapons during tight trench raids."
+          },
+          {
+            "badge": "LIMITS IN ATTACK",
+            "stem": "Because heavy ____________ made operators slow targets and streams had only ____________ reach, neither weapon produced a lasting ____________."
+          }
+        ],
+        "watch_out": "Poison gas caused horrific injuries and panic, yet it killed far fewer men than artillery and rarely held ground once masks arrived.",
+        "prose_hash": "ac7cb9fefd",
+        "prose_fp": "8586acb0",
+        "question_hash": "793a9a4d3d"
       },
       {
         "stage": 5,
-        "prose_hash": "9e223a09e5",
-        "prose_fp": "16507038",
-        "question_hash": "3e93592aaa",
         "passage": [
           {
-            "hint": "Tanks, Aircraft & Limited",
-            "bullet": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches."
+            "hint": "Early Somme tank flaws",
+            "bullet": "Britain launched tanks on the Somme in 1916 to crush wire → early models broke down, sank, and choked crews"
           },
           {
-            "hint": "1916–1917",
-            "bullet": "Early models broke down constantly, sank in mud, crawled slower than walking speed, and choked crews inside baking"
+            "hint": "Aircraft scouting role",
+            "bullet": "Fragile aircraft scouted enemy trenches, spotted artillery targets, and fought dogfights → improved reconnaissance across battlefields"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Overhead, fragile aircraft scouted enemy trenches, spotted artillery targets, and fought dramatic dogfights."
+            "hint": "Biplane technology limits",
+            "bullet": "Lightweight biplanes carried few bombs and poor radios → limited their direct striking power against deep concrete trenches"
+          },
+          {
+            "hint": "Unbroken stalemate before 1918",
+            "bullet": "Without mature combined-arms tactics before 1918, new machines achieved only limited breakthroughs → left the Western Front deadlock intact"
           }
         ],
-        "answer_summary": "Early tanks broke down in mud and fragile aircraft lacked radios, leaving breakthroughs limited before 1918."
+        "context": [
+          {
+            "hint": "Secrecy behind the name",
+            "bullet": "Britain disguised early armoured vehicles as water tanks for Mesopotamia → hid their true battlefield purpose from German spies"
+          },
+          {
+            "hint": "Evolution by 1918",
+            "bullet": "Later Whippet and Mark V tanks ran faster and better → teamed with artillery and aircraft in the 1918 Hundred Days"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EARLY TANK LIMITS",
+            "stem": "Introduced on the ____________ in 1916 to crush ____________, early tanks struggled because they ____________, sank in mud, and choked crews with ____________."
+          },
+          {
+            "badge": "AIR RECONNAISSANCE",
+            "stem": "Fragile biplanes transformed reconnaissance by scouting ____________ and spotting ____________ targets, yet carried weak ____________ and few ____________."
+          },
+          {
+            "badge": "TACTICAL GAP",
+            "stem": "Before ____________ tactics matured, new industrial weapons delivered only ____________, leaving the bloody stalemate unbroken."
+          }
+        ],
+        "watch_out": "Tanks did not break stalemate in September 1916—early breakdowns meant they became decisive only with improved 1918 combined tactics.",
+        "prose_hash": "9e223a09e5",
+        "prose_fp": "16507038",
+        "question_hash": "3e93592aaa"
       }
     ],
     "lesson_3": [
       {
         "stage": 1,
-        "prose_hash": "828ba78e4a",
-        "prose_fp": "a1cb5fdf",
-        "question_hash": "4c5c5bb6f0",
         "passage": [
           {
-            "hint": "Verdun: Bleeding France White",
-            "bullet": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun."
+            "hint": "Falkenhayn's attrition aim",
+            "bullet": "In February 1916 Falkenhayn struck fortress Verdun → aimed not to break through, but to bleed France white"
           },
           {
-            "hint": "Feb–Dec 1916",
-            "bullet": "He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French"
+            "hint": "Sacred Way supply line",
+            "bullet": "Under Pétain, France defended Verdun via the Sacred Way → poured endless lorries and fresh divisions forward"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Under General Pétain, heroic French defence kept the Sacred Way road running constantly with supply lorries and fresh"
+            "hint": "Massive two-sided toll",
+            "bullet": "Ten months of brutal shelling caused over 700,000 combined casualties → exhausted German divisions almost as severely as France"
           }
         ],
-        "answer_summary": "Falkenhayn aimed to bleed France white at Verdun, yet stubborn French defence cost over 700,000 casualties on both sides."
+        "context": [
+          {
+            "hint": "Symbol of French pride",
+            "bullet": "French leaders could not politically abandon Verdun's historic forts → ensured Paris kept feeding reserve armies in"
+          },
+          {
+            "hint": "Noria troop rotation",
+            "bullet": "Pétain rotated over two-thirds of France's army through Verdun → boosted morale yet drained French manpower deeply"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ATTRITION STRATEGY",
+            "stem": "In February 1916 German commander ____________ attacked ____________ not for a breakthrough, but to ____________ inside a deadly artillery trap."
+          },
+          {
+            "badge": "FRENCH LIFELINE",
+            "stem": "General ____________ sustained heroic French resistance by keeping the ____________ road moving constantly with fresh ____________ and supplies."
+          },
+          {
+            "badge": "MUTUAL EXHAUSTION",
+            "stem": "Ten months of shelling inflicted over ____________ combined casualties, exhausting ____________ divisions nearly as badly as ____________."
+          }
+        ],
+        "watch_out": "Germany did not launch Verdun expecting an easy race to Paris—Falkenhayn deliberately fought a grinding meat-grinder designed to destroy French manpower.",
+        "prose_hash": "828ba78e4a",
+        "prose_fp": "a1cb5fdf",
+        "question_hash": "4c5c5bb6f0"
       },
       {
         "stage": 2,
-        "prose_hash": "2808a36ea3",
-        "prose_fp": "7eff7abb",
-        "question_hash": "0cdb618d2c",
         "passage": [
           {
-            "hint": "The Battle",
-            "bullet": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure"
+            "hint": "Somme launched for Verdun",
+            "bullet": "On 1 July 1916 Haig launched the Battle of the Somme → aimed to ease German pressure on Verdun"
           },
           {
-            "hint": "July 1916",
-            "bullet": "A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers."
+            "hint": "Failed shell bombardment",
+            "bullet": "1.5 million shells tried to cut wire and crush bunkers → many duds failed while Germans sheltered underground"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Many shells failed to explode, while Germans survived inside deep chalk dugouts."
+            "hint": "Slow walk across no-man's-land",
+            "bullet": "Overloaded British volunteers walked slowly into uncut wire and machine guns → made 1 July a catastrophic disaster"
+          },
+          {
+            "hint": "Worst British single day",
+            "bullet": "First-day British losses reached 57,470 casualties including 19,240 dead → remains the deadliest single day in British army history"
           }
         ],
-        "answer_summary": "Haig’s preliminary barrage failed to cut wire or destroy deep bunkers, causing 57,470 British casualties on 1 July 1916."
+        "context": [
+          {
+            "hint": "Kitchener's Pals Battalions",
+            "bullet": "Pals Battalions grouped friends from the same towns and factories → wiped out whole streets in one morning"
+          },
+          {
+            "hint": "Shrapnel vs high explosive",
+            "bullet": "Shrapnel shells suited open troops, not heavy bunkers → bounced off deep concrete shelters and thick barbed wire"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PLANNING FAILURE",
+            "stem": "Opened on 1 July 1916 to relieve ____________, Haig's week-long barrage fired ____________ shells, yet many failed to explode and Germans survived in ____________."
+          },
+          {
+            "badge": "LETHAL ADVANCE",
+            "stem": "When heavily packed ____________ walked slowly across ____________, surviving German ____________ swept down entire lines before they reached the wire."
+          },
+          {
+            "badge": "APPALLING TOLL",
+            "stem": "On that single morning Britain suffered ____________ casualties, including ____________ killed outright."
+          }
+        ],
+        "watch_out": "The Somme was not just Haig chasing tiny villages—Britain attacked partly to stop French forces collapsing at Verdun.",
+        "prose_hash": "2808a36ea3",
+        "prose_fp": "7eff7abb",
+        "question_hash": "0cdb618d2c"
       },
       {
         "stage": 3,
-        "prose_hash": "62bf6446da",
-        "prose_fp": "cf91a7c6",
-        "question_hash": "fbcc2ba04d",
         "passage": [
           {
-            "hint": "Creeping Barrage, Tanks &",
-            "bullet": "Learning painfully from July, Allied gunners adopted the creeping barrage, moving a curtain of shellfire slowly ahead"
+            "hint": "Creeping barrage innovation",
+            "bullet": "After July, gunners used the creeping barrage ahead of infantry → kept defenders pinned down while attackers closed in"
           },
           {
-            "hint": "July–Nov 1916",
-            "bullet": "In September, Britain also debuted armoured tanks, though mechanical faults kept gains small."
+            "hint": "September tank debut",
+            "bullet": "In September Britain debuted armoured tanks on the Somme → showed future promise despite mechanical faults keeping territorial gains small"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "When snow halted fighting in November, total losses topped one million men across both sides for roughly seven"
+            "hint": "Huge losses, tiny advance",
+            "bullet": "By November total losses topped one million for seven miles gained → showed the grim cost of attrition"
+          },
+          {
+            "hint": "Strategic drain on Germany",
+            "bullet": "Still, the Somme pulled Germans off Verdun → caused veteran losses that Germany struggled to replace"
           }
         ],
-        "answer_summary": "The creeping barrage and debut tanks aided limited Somme gains, saving Verdun at the cost of over one million casualties."
+        "context": [
+          {
+            "hint": "Learning curve debate",
+            "bullet": "Haig faced Europe's strongest defensive army with expanding citizen volunteers → modern historians still debate blunder versus steep learning curve"
+          },
+          {
+            "hint": "German Hindenburg retreat",
+            "bullet": "Heavy Somme losses shook German leaders fearing another battle → pushed Berlin back to the Hindenburg Line in 1917"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TACTICAL ADAPTATION",
+            "stem": "After July disasters, Allied gunners used the ____________ to walk a curtain of shells ahead of infantry, keeping defenders ____________ inside dugouts."
+          },
+          {
+            "badge": "LIMITED GAINS",
+            "stem": "Even after Britain debuted ____________ in September, November snow ended the Somme with over ____________ total casualties for roughly ____________ miles gained."
+          },
+          {
+            "badge": "STRATEGIC VERDICT",
+            "stem": "Yet historians point out the campaign relieved pressure on ____________ and inflicted severe German losses that Berlin ____________."
+          }
+        ],
+        "watch_out": "Do not treat the whole Somme like 1 July—Allied tactics improved by November with creeping barrages and early tanks.",
+        "prose_hash": "62bf6446da",
+        "prose_fp": "cf91a7c6",
+        "question_hash": "fbcc2ba04d"
       },
       {
         "stage": 4,
-        "prose_hash": "12c24fb92d",
-        "prose_fp": "1b536ceb",
-        "question_hash": "a7c69c93a9",
         "passage": [
           {
-            "hint": "Passchendaele: Third Ypres",
-            "bullet": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to capture Belgian"
+            "hint": "Coastal U-boat port aim",
+            "bullet": "In July 1917 Haig launched Third Ypres, called Passchendaele → aimed to reach Belgian U-boat ports on the coast"
           },
           {
-            "hint": "July–Nov 1917",
-            "bullet": "Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded mud."
+            "hint": "Drainage smashed, record rain",
+            "bullet": "Heavy shelling shattered underground drainage pipes right before weeks of record rain → turned low Flanders clay into treacherous flooded mud"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Men, horses, and artillery sank into bottomless craters off narrow wooden duckboards."
+            "hint": "Bottomless crater hazards",
+            "bullet": "Men, horses, and artillery sank into bottomless craters off narrow wooden duckboards → turned simple movement into a deadly struggle"
+          },
+          {
+            "hint": "Canadian ridge capture",
+            "bullet": "Canadian troops captured Passchendaele ridge in November winning five miles → cost over half a million combined casualties in grinding exhaustion"
           }
         ],
-        "answer_summary": "Shattered drainage and record rain turned Passchendaele into flooded mud, exhaustion, and massive loss."
+        "context": [
+          {
+            "hint": "Flanders geology trap",
+            "bullet": "Passchendaele sat on drained marshland kept dry by canals → four million shells shattered the entire drainage system"
+          },
+          {
+            "hint": "Relieving French mutinies",
+            "bullet": "French failures in spring 1917 sparked army mutinies → forced Britain to keep attacking to shield its ally"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC AIM",
+            "stem": "Haig opened ____________ in July 1917 intending to push towards Belgian ____________ ports used to starve Britain."
+          },
+          {
+            "badge": "FLOODED LANDSCAPE",
+            "stem": "Intense shelling smashed underground ____________ before weeks of record rain turned the battlefield into ____________ off narrow wooden ____________."
+          },
+          {
+            "badge": "EXHAUSTING COST",
+            "stem": "Although ____________ troops finally seized Passchendaele ridge in November, winning five miles cost over ____________ combined casualties."
+          }
+        ],
+        "watch_out": "Passchendaele did not become flooded purely by bad weather luck—millions of Allied shells destroyed Belgium's historic drainage pipes before the rain poured down.",
+        "prose_hash": "12c24fb92d",
+        "prose_fp": "1b536ceb",
+        "question_hash": "a7c69c93a9"
       },
       {
         "stage": 5,
-        "prose_hash": "b2cdb5a157",
-        "prose_fp": "43bee543",
-        "question_hash": "afd78bf269",
         "passage": [
           {
-            "hint": "Price of Attrition &",
-            "bullet": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly."
+            "hint": "Officer corps hollowed out",
+            "bullet": "None of 1916–17's attrition battles broke trench deadlock openly → yet grinding combat hollowed out Germany's experienced officer corps"
           },
           {
-            "hint": "1916–1917",
-            "bullet": "Yet grinding attrition hollowed out Germany’s experienced officer corps while forcing fresh imperial regiments, including African, Indian, ANZAC"
+            "hint": "Imperial regiments called up",
+            "bullet": "Losses pulled African, Indian, ANZAC, Canadian, and West Indian troops to Europe → made stalemate a global imperial fight"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "By late 1917, French morale trembled after mutinies, Britain lay exhausted, and Germany faced growing hunger at home."
+            "hint": "Widespread 1917 exhaustion",
+            "bullet": "By late 1917 France faced mutinies, Britain tired, and Germany hungered → pushed every nation near breaking point"
+          },
+          {
+            "hint": "Memorials for the missing",
+            "bullet": "Huge stone memorials rose across France and Flanders after 1918 → honoured countless missing soldiers with no grave"
           }
         ],
-        "answer_summary": "Attrition broke neither line cleanly yet hollowed Germany’s veteran army and drew global imperial soldiers into immense sacrifice."
+        "context": [
+          {
+            "hint": "Thiepval and Menin Gate",
+            "bullet": "The Menin Gate and Thiepval Memorial list tens of thousands of missing → prove artillery destroyed whole bodies"
+          },
+          {
+            "hint": "Irreplaceable German losses",
+            "bullet": "Germany lacked Britain's vast empire and America's approaching manpower → made losing experienced NCOs and junior officers far harder to replace"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HOLLOWED ARMIES",
+            "stem": "Although no 1916–17 battle openly broke the ____________, attrition fatally weakened Germany's experienced ____________."
+          },
+          {
+            "badge": "GLOBAL EMPIRE",
+            "stem": "Replacing shattered units drew fresh imperial regiments including ____________, ____________, ____________, and ____________ troops onto European fronts."
+          },
+          {
+            "badge": "LATE-1917 STRAIN",
+            "stem": "By late 1917 ____________ suffered mutinies, Britain lay exhausted, and Germany faced rising ____________, leaving vast stone ____________ to honour the missing."
+          }
+        ],
+        "watch_out": "Attrition battles did not leave everything unchanged—they drained Germany's veteran officers while pulling Britain's empire deeper into the fight.",
+        "prose_hash": "b2cdb5a157",
+        "prose_fp": "43bee543",
+        "question_hash": "afd78bf269"
       }
     ],
     "lesson_4": [
       {
         "stage": 1,
-        "prose_hash": "b1609cb1cd",
-        "prose_fp": "b50705f2",
-        "question_hash": "029694d34e",
         "passage": [
           {
-            "hint": "War of Movement: Tannenberg",
-            "bullet": "Unlike the narrow Western Front, the Eastern Front stretched over a thousand miles, allowing rapid sweeps"
+            "hint": "Vast Eastern Front scale",
+            "bullet": "Over a thousand miles wide rather than narrow trenches → allowed fast sweeps in open warfare"
           },
           {
-            "hint": "1914–1915",
-            "bullet": "Russia possessed huge peasant armies yet terrible railways, uncoded radios, and rival generals who refused to cooperate."
+            "hint": "Weak Russian infrastructure",
+            "bullet": "Huge peasant armies lacked reliable railways, coded radios, and cooperative generals → left moving columns exposed to interception and confusion"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "In August and September 1914, German commanders Hindenburg and Ludendorff smashed two Russian armies at Tannenberg"
+            "hint": "Tannenberg and Masurian Lakes",
+            "bullet": "Hindenburg and Ludendorff smashed two Russian armies in 1914, capturing 90,000 at Tannenberg → dealt early defeats"
+          },
+          {
+            "hint": "Austrian offset, shaken morale",
+            "bullet": "Russia defeated weaker Austria-Hungary further south yet suffered catastrophic losses against Germany → shook Tsarist confidence right from the start"
           }
         ],
-        "answer_summary": "Poor railways and uncoded radios led to early Russian disasters at Tannenberg and the Masurian Lakes in 1914."
+        "context": [
+          {
+            "hint": "Intercepted wireless orders",
+            "bullet": "Russian officers sent uncoded radio orders without cipher books → let Germany read plans before Tannenberg"
+          },
+          {
+            "hint": "Rival generals clash",
+            "bullet": "Samsonov and Rennenkampf failed to coordinate two armies → let Germany move by rail and beat both"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GEOGRAPHIC SCALE",
+            "stem": "Unlike the narrow Western Front, the Eastern Front stretched over ____________ miles, enabling rapid sweeps in a ____________."
+          },
+          {
+            "badge": "INTERNAL WEAKNESSES",
+            "stem": "Russia struggled with huge peasant armies hampered by terrible ____________, ____________ radios, and rival ____________ who refused to cooperate."
+          },
+          {
+            "badge": "EARLY DISASTERS",
+            "stem": "At ____________ and the Masurian Lakes, Hindenburg and Ludendorff captured over ____________ prisoners at Tannenberg alone, badly shaking Russian confidence."
+          }
+        ],
+        "watch_out": "Russia did not lose every battle on the Eastern Front in 1914—its armies defeated Austria-Hungary further south even while suffering catastrophic defeats against Germany.",
+        "prose_hash": "b1609cb1cd",
+        "prose_fp": "b50705f2",
+        "question_hash": "029694d34e"
       },
       {
         "stage": 2,
-        "prose_hash": "4594594456",
-        "prose_fp": "564ce7cf",
-        "question_hash": "d9a018015c",
         "passage": [
           {
-            "hint": "Supply Collapse &",
-            "bullet": "Millions of Russian conscripts lacked rifles, winter boots, and basic shells, forcing unarmed replacements to pick up weapons"
+            "hint": "Chronic kit shortages",
+            "bullet": "Millions of Russian conscripts lacked rifles, winter boots, and basic shells → forced unarmed replacements to scavenge weapons from fallen comrades"
           },
           {
-            "hint": "1915–1916",
-            "bullet": "By 1915, grim supply collapse stalled trains carrying bread and coal to freezing cities back home."
+            "hint": "Crippled home rail supply",
+            "bullet": "By 1915 supply collapse stalled bread and coal trains → turned army failure into civilian hardship"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Yet in June 1916, General Aleksei Brusilov surprised Austria-Hungary with the bold Brusilov Offensive, smashing deeply through enemy"
+            "hint": "Brusilov shock-team breakthrough",
+            "bullet": "In June 1916 Brusilov broke Austro-Hungarian lines with shock teams → showed Russia could still win"
+          },
+          {
+            "hint": "Exhausting victory price",
+            "bullet": "Roughly one million Russian casualties drained the last veteran strength → left the Tsarist army brittle despite tactical brilliance"
           }
         ],
-        "answer_summary": "Despite the bold 1916 Brusilov Offensive, severe supply collapse and taking personal command ruined Tsar Nicholas II’s standing."
+        "context": [
+          {
+            "hint": "Great Retreat of 1915",
+            "bullet": "Germany drove Russia across Poland in 1915 → pushed Tsar Nicholas II to take army command"
+          },
+          {
+            "hint": "Short-lived Allied relief",
+            "bullet": "Brusilov attacked to ease pressure on Verdun and Italy → pulled German units east from France"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SUPPLY BREAKDOWN",
+            "stem": "Millions of Russian conscripts lacked ____________, winter boots, and basic shells, forcing replacements to take weapons from ____________."
+          },
+          {
+            "badge": "TACTICAL BREAKTHROUGH",
+            "stem": "During June ____________, General Aleksei Brusilov surprised Austria-Hungary using ____________ and tight ____________ to shatter enemy lines."
+          },
+          {
+            "badge": "PYRRHIC COST",
+            "stem": "Despite its brilliance, the Brusilov Offensive cost Russia roughly ____________ casualties, draining the army of its last ____________."
+          }
+        ],
+        "watch_out": "Do not confuse Brusilov with Tannenberg—Brusilov won Russia’s greatest victory against Austria-Hungary, though huge losses exhausted the army.",
+        "prose_hash": "4594594456",
+        "prose_fp": "564ce7cf",
+        "question_hash": "d9a018015c"
       },
       {
         "stage": 3,
-        "prose_hash": "7e46cd78aa",
-        "prose_fp": "b556ef27",
-        "question_hash": "50d8b01ad1",
         "passage": [
           {
-            "hint": "Declining Tsarist Morale",
-            "bullet": "Taking personal command in 1915 tied Tsar Nicholas II directly to every bloody retreat."
+            "hint": "Tsar takes personal blame",
+            "bullet": "Taking command in 1915 tied Tsar Nicholas II to every retreat → shifted blame onto him"
           },
           {
-            "hint": "1916–1917",
-            "bullet": "Leaving Empress Alexandra and the unpopular mystic Rasputin guiding ministers in Petrograd deepened fury across nobles, workers"
+            "hint": "Court scandal in Petrograd",
+            "bullet": "Empress Alexandra and the unpopular mystic Rasputin guided ministers back in Petrograd → deepened fury among nobles, workers, and starving families"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "With food soaring in price and over 1.7 million dead, declining Tsarist morale turned into mass desertion."
+            "hint": "Inflation and mass death",
+            "bullet": "Soaring food prices combined with over 1.7 million dead → pushed declining Tsarist morale straight into mass desertion across the ranks"
+          },
+          {
+            "hint": "Peasant demands for peace",
+            "bullet": "Exhausted peasant troops wanted land, bread, and peace → stopped dying for an uncaring Tsar"
           }
         ],
-        "answer_summary": "Heavy losses, soaring food prices, and anger at Tsarist rule crushed morale across Russian trenches and cities."
+        "context": [
+          {
+            "hint": "German-born Empress suspicion",
+            "bullet": "Alexandra’s German heritage fuelled wild Petrograd rumours of treason at court → made Rasputin’s influence over ministerial appointments appear catastrophic"
+          },
+          {
+            "hint": "Desertion drains authority",
+            "bullet": "Peasant soldiers heard villages were seizing estates back home → deserted the front to claim land"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PERSONAL RESPONSIBILITY",
+            "stem": "Taking personal command in ____________ linked Tsar Nicholas II directly to every ____________, ending excuses that blamed advisers alone."
+          },
+          {
+            "badge": "HOME-FRONT FURY",
+            "stem": "Leaving Empress ____________ and the mystic ____________ to guide ministers in ____________ alienated nobles, workers, and families alike."
+          },
+          {
+            "badge": "MORALE COLLAPSE",
+            "stem": "With food prices soaring and over ____________ dead, tired peasant soldiers turned to ____________ in pursuit of land, ____________, and peace."
+          }
+        ],
+        "watch_out": "Rasputin alone did not topple the Tsar—scandal damaged the court, yet defeats, rising prices, and 1.7 million deaths drove desertion.",
+        "prose_hash": "7e46cd78aa",
+        "prose_fp": "b556ef27",
+        "question_hash": "50d8b01ad1"
       },
       {
         "stage": 4,
-        "prose_hash": "0ad0a54d04",
-        "prose_fp": "c21bba08",
-        "question_hash": "9fd79f435d",
         "passage": [
           {
-            "hint": "The 1917 Russian Revolution",
-            "bullet": "In March 1917, striking women textile workers and mutinying Petrograd soldiers toppled Tsar Nicholas II during the first"
+            "hint": "March revolution topples Tsar",
+            "bullet": "Striking women workers and Petrograd soldiers toppled Nicholas II in March 1917 → ended Romanov rule"
           },
           {
-            "hint": "March–Nov 1917",
-            "bullet": "Yet the new Provisional Government unwisely kept fighting alongside Britain and France, losing public trust quickly."
+            "hint": "Provisional Government war blunder",
+            "bullet": "The new Provisional Government unwisely kept fighting alongside Britain and France → lost public trust rapidly as hunger and casualties continued"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Seizing the moment, Vladimir Lenin’s Bolsheviks promised “Peace, Bread, and Land.” Their November 1917 revolution overthrew the Provisional"
+            "hint": "Bolshevik slogan wins backing",
+            "bullet": "Vladimir Lenin’s Bolsheviks promised Peace, Bread, and Land → captured urgent anger among exhausted workers, peasants, and soldiers"
+          },
+          {
+            "hint": "November seizure and exit",
+            "bullet": "November 1917 overturned the Provisional Government and opened peace talks → pulled Russia from the war"
           }
         ],
-        "answer_summary": "Two 1917 Russian revolutions toppled first the Tsar and then the war-supporting Provisional Government, bringing Lenin to power."
+        "context": [
+          {
+            "hint": "Two calendar systems",
+            "bullet": "Russia’s Julian calendar ran thirteen days behind Europe → explains February and October labels in Russian sources"
+          },
+          {
+            "hint": "Germany smuggles Lenin home",
+            "bullet": "Berlin sent exiled Lenin home in a sealed train → hoped he would end Russia’s war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FIRST REVOLUTION",
+            "stem": "In March ____________, striking ____________ workers and mutinying ____________ soldiers forced Tsar Nicholas II to give up power."
+          },
+          {
+            "badge": "FATAL MISCALCULATION",
+            "stem": "The new ____________ rapidly lost public support because it kept ____________ alongside Britain and ____________."
+          },
+          {
+            "badge": "BOLSHEVIK TAKEOVER",
+            "stem": "Promising ____________, ____________, and ____________, Lenin’s Bolsheviks seized power in November 1917 and opened immediate peace talks."
+          }
+        ],
+        "watch_out": "Russia did not leave the war in March 1917—the Provisional Government kept fighting until Lenin’s Bolsheviks took power in November.",
+        "prose_hash": "0ad0a54d04",
+        "prose_fp": "c21bba08",
+        "question_hash": "9fd79f435d"
       },
       {
         "stage": 5,
-        "prose_hash": "d1fb84d450",
-        "prose_fp": "0dbbc0a4",
-        "question_hash": "cbb4b91c07",
         "passage": [
           {
-            "hint": "Treaty of Brest-Litovsk &",
-            "bullet": "On 3 March 1918, Bolshevik Russia signed the crippling Treaty of Brest-Litovsk with Germany."
+            "hint": "Punitive Brest-Litovsk terms",
+            "bullet": "In March 1918 Bolshevik Russia signed Brest-Litovsk → accepted harsh terms to survive civil war"
           },
           {
-            "hint": "March 1918",
-            "bullet": "Lenin surrendered one-third of Russia’s population, rich Ukrainian farmland, major coal mines, and vast Baltic lands simply"
+            "hint": "Massive territory losses",
+            "bullet": "Lenin gave up one-third of Russia’s people, Ukrainian farms, coal, and Baltic lands → enriched Germany"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Peace in the east transformed Germany’s fortunes overnight."
+            "hint": "Western Front troop transfer",
+            "bullet": "Eastern peace let Berlin send one million troops and heavy guns west → strengthened Germany’s attack"
+          },
+          {
+            "hint": "Spring Offensive launchpad",
+            "bullet": "Freed eastern troops powered Ludendorff’s Spring Offensive → made Brest-Litovsk vital to the whole war"
           }
         ],
-        "answer_summary": "The March 1918 Treaty of Brest-Litovsk cost Russia huge lands while freeing a million German soldiers for the Western Front."
+        "context": [
+          {
+            "hint": "Harsh precedent for Versailles",
+            "bullet": "Germany’s harsh terms at Brest-Litovsk showed how it treated losers → hardened Allies at 1919 talks"
+          },
+          {
+            "hint": "Grain lifeline delayed",
+            "bullet": "Local resistance and wrecked railways slowed Ukrainian food trains → stopped Germany breaking Britain’s blockade"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SEVERE SACRIFICE",
+            "stem": "Under the March 1918 Treaty of ____________, Lenin gave up ____________ of Russia’s population, Ukrainian ____________, coal mines, and Baltic lands."
+          },
+          {
+            "badge": "BOLSHEVIK MOTIVE",
+            "stem": "Bolshevik leaders accepted those crippling losses simply to stop ____________ and survive the looming ____________ inside Russia."
+          },
+          {
+            "badge": "GLOBAL RIPPLE",
+            "stem": "Eastern peace allowed Berlin to transfer roughly ____________ veteran troops and heavy artillery west, preparing Ludendorff’s desperate ____________."
+          }
+        ],
+        "watch_out": "Brest-Litovsk affected more than Russia—it freed roughly one million German troops to attack west in 1918.",
+        "prose_hash": "d1fb84d450",
+        "prose_fp": "0dbbc0a4",
+        "question_hash": "cbb4b91c07"
       }
     ],
     "lesson_5": [
       {
         "stage": 1,
-        "prose_hash": "a03dfdfbfd",
-        "prose_fp": "924ca173",
-        "question_hash": "63b378e1ac",
         "passage": [
           {
-            "hint": "Dardanelles Failure & Anzac",
-            "bullet": "Seeking a way around Western Front deadlock in the Gallipoli campaign, Winston Churchill urged forcing the Dardanelles strait"
+            "hint": "Churchill’s flanking gamble",
+            "bullet": "Churchill urged forcing the Dardanelles to defeat the Ottoman Empire → sought to supply Russia"
           },
           {
-            "hint": "Feb–April 1915",
-            "bullet": "Yet hidden mines and cliffside forts sank three Allied battleships during March’s Dardanelles failure."
+            "hint": "Naval mine disaster",
+            "bullet": "Hidden mines and cliffside forts sank three Allied battleships in March → ended hopes of forcing the strait by warships alone"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Switching to land invasion in April 1915, troops landed under fierce fire on steep, wrong beaches including Anzac"
+            "hint": "Botched April landings",
+            "bullet": "April 1915 landings struck steep, wrong beaches including Anzac Cove → lost surprise under heavy fire"
+          },
+          {
+            "hint": "Towering Ottoman ridges",
+            "bullet": "Australian and New Zealand units found narrow gravel strips overlooked by commanding ridges → trapped attackers below determined Ottoman gunners"
           }
         ],
-        "answer_summary": "Minefields caused Dardanelles failure before troops landed on exposed cliffs at Anzac Cove against determined Ottoman defence."
+        "context": [
+          {
+            "hint": "Warning given by navy",
+            "bullet": "February and March naval raids warned Ottoman defenders → gave Turkish troops weeks to defend cliffs"
+          },
+          {
+            "hint": "Maps failed invaders",
+            "bullet": "Planners used outdated tourist maps without ridge detail → left troops climbing steep cliffs blindly"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STRATEGIC GOAL",
+            "stem": "Seeking a way past ____________ deadlock, Winston Churchill urged forcing the ____________ to defeat the Ottoman Empire and reopen supply routes to ____________."
+          },
+          {
+            "badge": "NAVAL SETBACK",
+            "stem": "Hidden ____________ and cliffside forts sank ____________ Allied battleships in March, ending plans for a pure naval breakthrough."
+          },
+          {
+            "badge": "DEADLY BEACHES",
+            "stem": "In April 1915, Australian and New Zealand troops landed at ____________ on narrow gravel strips overlooked by towering ____________."
+          }
+        ],
+        "watch_out": "Gallipoli did not fail only on April beaches—the March naval attack sank three battleships and warned Ottoman defenders weeks earlier.",
+        "prose_hash": "a03dfdfbfd",
+        "prose_fp": "924ca173",
+        "question_hash": "63b378e1ac"
       },
       {
         "stage": 2,
-        "prose_hash": "4031bdfc80",
-        "prose_fp": "f1ba9564",
-        "question_hash": "2be5553968",
         "passage": [
           {
-            "hint": "Ottoman Defence & Evacuation",
-            "bullet": "At Gallipoli, Mustafa Kemal rallied Ottoman defence, ordering soldiers not to retreat a step and sealing Allied troops"
+            "hint": "Mustafa Kemal’s resolve",
+            "bullet": "Mustafa Kemal rallied Ottoman defence and ordered soldiers not to retreat a step → sealed Allied troops near the exposed shoreline"
           },
           {
-            "hint": "1915–Jan 1916",
-            "bullet": "Blazing heat, swarming flies, dysentery, and freezing winter storms tormented cramped dugouts just yards from enemy rifles."
+            "hint": "Brutal climate and sickness",
+            "bullet": "Heat, flies, dysentery, and winter storms hit cramped dugouts → broke morale and fighting strength"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Unable to climb the cliffs, Britain quietly evacuated everyone by January 1916, its cleanest operation of the whole"
+            "hint": "Clean January evacuation",
+            "bullet": "Unable to climb the cliffs, Britain evacuated by January 1916 → its cleanest step in defeat"
+          },
+          {
+            "hint": "Shared national memory",
+            "bullet": "Over 250,000 Allied and similar Ottoman casualties fell → forged enduring national pride across Australia, New Zealand, and Turkey"
           }
         ],
-        "answer_summary": "Strong Ottoman defence, disease, and heat trapped invaders, forcing Allied evacuation by January 1916 after massive losses."
+        "context": [
+          {
+            "hint": "Birth of modern Turkey",
+            "bullet": "Mustafa Kemal later became Atatürk, Turkey’s founder → turned Gallipoli into a key national founding story"
+          },
+          {
+            "hint": "Clever evacuation tricks",
+            "bullet": "Troops rigged drip-rifles firing after men left on night boats → fooled defenders during evacuation"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OTTOMAN LEADERSHIP",
+            "stem": "Commander ____________ rallied Ottoman defenders with orders not to retreat, pinning Allied units tightly against the ____________."
+          },
+          {
+            "badge": "HARSH CONDITIONS",
+            "stem": "Beyond enemy fire, cramped dugouts endured ____________, swarming flies, ____________, and freezing ____________ storms."
+          },
+          {
+            "badge": "CAMPAIGN OUTCOME",
+            "stem": "Britain silently evacuated all forces by ____________, leaving over ____________ Allied casualties yet forging proud identity in Australia, New Zealand, and ____________."
+          }
+        ],
+        "watch_out": "Gallipoli was a bitter Allied defeat, not a victory—its only success was evacuating troops quietly in January 1916.",
+        "prose_hash": "4031bdfc80",
+        "prose_fp": "f1ba9564",
+        "question_hash": "2be5553968"
       },
       {
         "stage": 3,
-        "prose_hash": "23bd0127e9",
-        "prose_fp": "7cfeafea",
-        "question_hash": "360b91001f",
         "passage": [
           {
-            "hint": "Middle East, Arab Revolt",
-            "bullet": "Across the Middle East, British and Indian armies fought Ottoman forces defending Palestine and Mesopotamia."
+            "hint": "Palestine and Mesopotamia fronts",
+            "bullet": "British and Indian armies fought Ottoman forces across Palestine and Mesopotamia → stretched Ottoman manpower over vast desert territories"
           },
           {
-            "hint": "1916–1918",
-            "bullet": "Britain also encouraged the 1916 Arab Revolt, promising Arab leaders independence if they rebelled against Ottoman rule."
+            "hint": "Independence pledge sparks revolt",
+            "bullet": "Britain backed the 1916 Arab Revolt by promising Arab leaders independence → encouraged rebellion directly inside Ottoman territory"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Working alongside Emir Faisal, British officer T."
+            "hint": "Guerrilla raids on Hejaz",
+            "bullet": "With Emir Faisal, T. E. Lawrence led camel raids hitting the Hejaz railway → trapped Ottoman troops"
+          },
+          {
+            "hint": "Jerusalem and Damascus fall",
+            "bullet": "Allied armies captured Jerusalem in 1917 and Damascus in 1918 → ended centuries of Ottoman rule across the Middle East"
           }
         ],
-        "answer_summary": "The Arab Revolt, T. E. Lawrence, and Allied armies dismantled Ottoman control across the Middle East by late 1918."
+        "context": [
+          {
+            "hint": "Conflicting British promises",
+            "bullet": "Despite promising Arab independence, Britain signed Sykes-Picot with France → sparked bitter postwar resentment"
+          },
+          {
+            "hint": "Indian Army backbone",
+            "bullet": "Indian divisions formed most troops fighting in Mesopotamia → endured desert heat and defeat at Kut"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DESERT CAMPAIGNS",
+            "stem": "British and ____________ armies confronted Ottoman forces across ____________ and Mesopotamia while backing the 1916 ____________."
+          },
+          {
+            "badge": "RAILWAY SABOTAGE",
+            "stem": "Alongside Emir ____________, T. E. Lawrence led camel-back raids that blew up the ____________, tying down thousands of Ottoman soldiers."
+          },
+          {
+            "badge": "COLLAPSE OF RULE",
+            "stem": "Allied forces captured ____________ in 1917 and ____________ in 1918, bringing ____________ power in the region to an end."
+          }
+        ],
+        "watch_out": "T. E. Lawrence did not defeat the Ottoman Empire alone—Arab fighters under Emir Faisal and British and Indian armies bore the fight.",
+        "prose_hash": "23bd0127e9",
+        "prose_fp": "7cfeafea",
+        "question_hash": "360b91001f"
       },
       {
         "stage": 4,
-        "prose_hash": "319445db24",
-        "prose_fp": "af8d45ed",
-        "question_hash": "2cf5b75b7c",
         "passage": [
           {
-            "hint": "Fighting Across German Colonies",
-            "bullet": "Within months of August 1914, fighting swept through German colonies in Togo, Cameroon, South-West Africa, East Africa"
+            "hint": "Global colonial battlegrounds",
+            "bullet": "Fighting hit German colonies in Togo, Cameroon, Africa, and the Pacific → made this a world war"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Allied armies seized German radio stations and deep harbours rapidly to deny enemy raiders safe refuelling bases."
+            "hint": "Seizing radios and harbours",
+            "bullet": "Allied armies captured German radio stations and deep harbours quickly → denied enemy naval raiders safe refuelling bases across global oceans"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "In East Africa, German commander Lettow-Vorbeck waged hit-and-run guerrilla war until late November 1918."
+            "hint": "East African guerrilla war",
+            "bullet": "German commander Lettow-Vorbeck waged hit-and-run guerrilla war until late November 1918 → kept fighting even after the European Armistice"
+          },
+          {
+            "hint": "Suffering of African porters",
+            "bullet": "Over one million African porters hauled guns and food off-road → many died of malaria and hunger"
           }
         ],
-        "answer_summary": "Campaigns seized German colonies while over a million African porters endured huge hardship moving guns and supplies."
+        "context": [
+          {
+            "hint": "Unrecognised carrier sacrifices",
+            "bullet": "Forcibly recruited African porters died in unmarked graves → got far less honour than European troops"
+          },
+          {
+            "hint": "Last surrender of war",
+            "bullet": "Surrender news reached East Africa slowly → Lettow-Vorbeck stopped fighting on 25 November 1918"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "WORLDWIDE REACH",
+            "stem": "Within months of August 1914, war engulfed German colonies across ____________, ____________, East Africa, and the ____________."
+          },
+          {
+            "badge": "NAVAL TARGETS",
+            "stem": "Allied units seized German ____________ and deep ____________ swiftly so enemy raiders lost safe refuelling bases."
+          },
+          {
+            "badge": "AFRICAN TOLL",
+            "stem": "While ____________ fought until late November 1918, over ____________ African porters hauled heavy loads and died from ____________, exhaustion, and hunger."
+          }
+        ],
+        "watch_out": "The First World War spread beyond European trenches—fighting in Africa and the Pacific killed huge numbers, including one million African porters.",
+        "prose_hash": "319445db24",
+        "prose_fp": "af8d45ed",
+        "question_hash": "2cf5b75b7c"
       },
       {
         "stage": 5,
-        "prose_hash": "48cefadca2",
-        "prose_fp": "b269ddd5",
-        "question_hash": "9b37f5a0c9",
         "passage": [
           {
-            "hint": "Indian, African, Canadian, ANZAC",
-            "bullet": "Without empire support, Britain could never have held Europe’s trenches."
+            "hint": "Massive Indian military role",
+            "bullet": "Over 1.3 million Indian troops fought worldwide, winning eleven Victoria Crosses → vital to Britain’s war"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East, winning eleven Victoria Crosses."
+            "hint": "Dominion troops lead breakthroughs",
+            "bullet": "African, Canadian, and ANZAC troops led attacks at Vimy Ridge, Amiens, and Passchendaele → key Allied strength"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "African, Canadian, and ANZAC corps led key battles at Vimy Ridge, Amiens, and Passchendaele."
+            "hint": "Caribbean and Chinese labourers",
+            "bullet": "15,000 Caribbean volunteers and nearly 100,000 Chinese workers hauled shells and dug → kept supply moving"
+          },
+          {
+            "hint": "Unequal treatment after victory",
+            "bullet": "Many imperial troops faced unequal pay and broken promises → sparked postwar calls for self-rule"
           }
         ],
-        "answer_summary": "Indian, African, Canadian, ANZAC, and Caribbean troops and workers provided essential fighting and supply strength."
+        "context": [
+          {
+            "hint": "Racial barriers behind lines",
+            "bullet": "West Indies Regiment troops faced hard labour instead of frontline combat → sparked mutiny and protest"
+          },
+          {
+            "hint": "Vimy Ridge national pride",
+            "bullet": "All four Canadian divisions fought together at Vimy Ridge in 1917 → symbol of Dominion pride"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EMPIRE BACKBONE",
+            "stem": "Over ____________ Indian soldiers fought across three continents, winning ____________ Victoria Crosses while holding key Allied fronts."
+          },
+          {
+            "badge": "KEY OFFENSIVES",
+            "stem": "African, Canadian, and ____________ corps led pivotal battles at ____________, ____________, and Passchendaele."
+          },
+          {
+            "badge": "HIDDEN LABOUR",
+            "stem": "Roughly ____________ Caribbean volunteers and nearly ____________ Chinese Labour Corps workers maintained vital ____________, yet later faced unequal ____________."
+          }
+        ],
+        "watch_out": "Empire aid went far beyond white Dominion armies—Indian, African, Caribbean, and Chinese troops and workers kept Britain fighting.",
+        "prose_hash": "48cefadca2",
+        "prose_fp": "b269ddd5",
+        "question_hash": "9b37f5a0c9"
       }
     ],
     "lesson_6": [
       {
         "stage": 1,
-        "prose_hash": "82d19d1464",
-        "prose_fp": "ebfa7207",
-        "question_hash": "498e463360",
         "passage": [
           {
-            "hint": "The British Naval Blockade",
-            "bullet": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade."
+            "hint": "North Sea Grand Fleet",
+            "bullet": "Britain's Grand Fleet sealed the North Sea and stopped neutral ships → seized food, rubber, nitrates, and cotton"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates"
+            "hint": "Crippling import shortages",
+            "bullet": "Cutting sea trade deprived Germany of vital food, fuel, and raw materials → starved both industrial factories and ordinary kitchens"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Deprived of vital imports, Germany suffered crippling shortages of food, fuel, and raw materials."
+            "hint": "Agricultural and textile collapse",
+            "bullet": "Fertiliser vanished, grain harvests plunged, civilians ate turnip rations, and army uniforms wore thin → eroded fighting strength and morale steadily"
+          },
+          {
+            "hint": "Silent monthly choke",
+            "bullet": "Unlike loud trench offensives, the blockade tightened silently every single month → slowly undermined Germany's capacity to continue total war"
           }
         ],
-        "answer_summary": "The British naval blockade cut German imports of food, fuel, and raw materials, causing deep civilian hunger by 1916."
+        "context": [
+          {
+            "hint": "Distant blockade shift",
+            "bullet": "Fearing mines and torpedoes near Germany, Britain dropped close blockades → closed the gap from Scotland to Norway"
+          },
+          {
+            "hint": "Nitrates dual purpose",
+            "bullet": "Chilean saltpetre nitrates supplied both farm fertiliser and gunpowder explosives → blocking them crippled German food production and shell output together"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SEALING THE SEAS",
+            "stem": "Controlling North Sea exits with the ____________, Royal Navy cruisers stopped even ____________ ships to seize wheat, meat, rubber, and ____________."
+          },
+          {
+            "badge": "HOME-FRONT CRIPPLING",
+            "stem": "Without vital ____________, German grain harvests plunged, civilians endured ____________ rations, and army ____________ wore thin."
+          },
+          {
+            "badge": "SLOW ATTRITION",
+            "stem": "Unlike dramatic land battles, Britain's blockade worked as a ____________ that tightened steadily every month."
+          }
+        ],
+        "watch_out": "Britain's naval blockade did not stop only German warships—it intercepted neutral cargo vessels carrying everyday essentials like grain and fertiliser headed to Germany.",
+        "prose_hash": "82d19d1464",
+        "prose_fp": "ebfa7207",
+        "question_hash": "498e463360"
       },
       {
         "stage": 2,
-        "prose_hash": "a5d05ad1af",
-        "prose_fp": "8ce6e3ae",
-        "question_hash": "08bd0a19b7",
         "passage": [
           {
-            "hint": "Battle of Jutland: Tactical",
-            "bullet": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle"
+            "hint": "Only Dreadnought duel",
+            "bullet": "On 31 May 1916 rival Dreadnought fleets met at Jutland → fought the war's only major battleship duel"
           },
           {
-            "hint": "May–June 1916",
-            "bullet": "Britain lost more ships and sailors, letting Berlin boast of a scoreboard win."
+            "hint": "Berlin's tactical scoreboard",
+            "bullet": "Britain lost 14 ships and 6,094 men; Germany lost 11 and 2,551 → let Berlin claim a scoreboard win"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Yet Jutland was a tactical draw versus strategic sea control."
+            "hint": "High Seas Fleet trapped",
+            "bullet": "Germany's High Seas Fleet returned to port after Jutland → never risked another major sea battle again"
+          },
+          {
+            "hint": "Strategic North Sea control",
+            "bullet": "Britain retained complete mastery over the North Sea → kept the devastating naval blockade unbroken until November 1918"
           }
         ],
-        "answer_summary": "Despite losing more ships in a tactical draw, Britain kept Germany’s fleet trapped in port—preserving strategic sea control."
+        "context": [
+          {
+            "hint": "British shell-handling flaw",
+            "bullet": "Weak anti-flash doors let turret fires reach British magazines → caused heavier explosion losses despite larger numbers"
+          },
+          {
+            "hint": "Turn towards U-boats",
+            "bullet": "Surface battleships proved unable to shatter Britain's blockade → drove German admirals increasingly towards submarine warfare after 1916"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "TACTICAL LOSSES",
+            "stem": "On ____________ at Jutland, Britain lost ____________ ships and ____________ sailors compared to Germany's ____________ ships and ____________ men."
+          },
+          {
+            "badge": "GERMAN RETREAT",
+            "stem": "Despite Berlin boasting of a scoreboard win, Germany's ____________ fled safely back to ____________ and never challenged Britain again."
+          },
+          {
+            "badge": "STRATEGIC VERDICT",
+            "stem": "As a result, Jutland gave Britain lasting ____________ over the North Sea, keeping the ____________ intact until 1918."
+          }
+        ],
+        "watch_out": "Do not confuse ship losses with overall victory: Germany sank more ships at Jutland, yet Britain kept Germany locked in port.",
+        "prose_hash": "a5d05ad1af",
+        "prose_fp": "8ce6e3ae",
+        "question_hash": "08bd0a19b7"
       },
       {
         "stage": 3,
-        "prose_hash": "d9fc0d0856",
-        "prose_fp": "2890eb39",
-        "question_hash": "8effbb728b",
         "passage": [
           {
-            "hint": "German U-Boats & Sinking",
-            "bullet": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America."
+            "hint": "U-boats target North Atlantic",
+            "bullet": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America → threatened Britain’s vital transatlantic lifeline"
           },
           {
-            "hint": "1915",
-            "bullet": "In May 1915, submarine U-20 torpedoed the British passenger liner Lusitania off Ireland without warning, killing 1,198 civilians"
+            "hint": "Lusitania torpedoed off Ireland",
+            "bullet": "In May 1915 U-20 sank the Lusitania, killing 1,198 including 128 Americans → shocked neutral nations"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Fury erupted straight across the neutral United States."
+            "hint": "American public fury erupts",
+            "bullet": "Outrage swept across the neutral United States → risked pulling a massive new superpower directly into the Allied camp"
+          },
+          {
+            "hint": "Temporary German restraint",
+            "bullet": "Fearing US entry, Berlin eased U-boat attacks on liners → bought Britain vital shipping time"
           }
         ],
-        "answer_summary": "Sinking the Lusitania in May 1915 killed 1,198 civilians including 128 Americans, sparking fierce US outrage."
+        "context": [
+          {
+            "hint": "Hidden munitions cargo",
+            "bullet": "The Lusitania carried rifle cartridges beside civilian passengers → fed German claims it was a target"
+          },
+          {
+            "hint": "British propaganda poster boost",
+            "bullet": "Allied posters framed the sinking as cold-blooded murder of innocent mothers and children → turned neutral international sympathy sharply against Berlin"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "ATLANTIC THREAT",
+            "stem": "Stealthy German ____________ hunted Allied merchant ships bringing ____________ and ____________ across the ocean from North America."
+          },
+          {
+            "badge": "LUSITANIA SHOCK",
+            "stem": "In May ____________, U-20 sank the passenger liner ____________ off Ireland, killing ____________ civilians including ____________ Americans."
+          },
+          {
+            "badge": "DIPLOMATIC PAUSE",
+            "stem": "Fearing American fury, Berlin temporarily ____________ attacks on passenger liners, giving Britain vital ____________ space for over a year."
+          }
+        ],
+        "watch_out": "Sinking the Lusitania in May 1915 did not bring America straight into war—the United States waited until April 1917.",
+        "prose_hash": "d9fc0d0856",
+        "prose_fp": "2890eb39",
+        "question_hash": "8effbb728b"
       },
       {
         "stage": 4,
-        "prose_hash": "696e126743",
-        "prose_fp": "544fd304",
-        "question_hash": "c74b9795c5",
         "passage": [
           {
-            "hint": "Unrestricted Submarine Warfare",
-            "bullet": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February"
+            "hint": "Gambling before US arrives",
+            "bullet": "Desperate to starve Britain into surrender before American armies reached Europe → Germany restarted unrestricted submarine warfare in February 1917"
           },
           {
-            "hint": "Feb–April 1917",
-            "bullet": "By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain barely six"
+            "hint": "No-warning sinkings return",
+            "bullet": "U-boats began sinking every Allied or neutral vessel around Britain without warning → aimed to sever all imports completely"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Starvation looked terrifyingly close unless the Royal Navy found an answer fast."
+            "hint": "Peak April shipping crisis",
+            "bullet": "By April 1917 U-boats sank over 860,000 tons monthly → threatened to snap British supply lines"
+          },
+          {
+            "hint": "Six weeks of grain",
+            "bullet": "Food fell to barely six weeks of grain → pushed Britain dangerously close to starvation"
           }
         ],
-        "answer_summary": "Unrestricted U-boat warfare sank massive shipping in early 1917, threatening Britain with severe food shortages."
+        "context": [
+          {
+            "hint": "Admiralty resists convoys",
+            "bullet": "Navy chiefs doubted merchant ships could sail tightly → delayed convoys until Lloyd George stepped in"
+          },
+          {
+            "hint": "Turnip Winter pressure",
+            "bullet": "Hunger during Germany’s 1916 to 1917 Turnip Winter → pushed admirals to risk American war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DESPERATE GAMBLE",
+            "stem": "In February ____________, Germany restarted ____________ warfare hoping to starve Britain before ____________ armies could reach Europe."
+          },
+          {
+            "badge": "UNRESTRICTED RULES",
+            "stem": "Submarines sank every ____________ or ____________ ship approaching Britain without warning, regardless of flag."
+          },
+          {
+            "badge": "BRINK OF STARVATION",
+            "stem": "By April, over ____________ tons sank in one month, leaving Britain with barely ____________ weeks of ____________ supplies in store."
+          }
+        ],
+        "watch_out": "Germany knew America might enter in 1917—admirals accepted that risk, betting Britain would starve inside six months.",
+        "prose_hash": "696e126743",
+        "prose_fp": "544fd304",
+        "question_hash": "c74b9795c5"
       },
       {
         "stage": 5,
-        "prose_hash": "28f745586f",
-        "prose_fp": "8f8dd337",
-        "question_hash": "669a4b68c7",
         "passage": [
           {
-            "hint": "The Allied Convoy System",
-            "bullet": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917."
+            "hint": "Lloyd George forces reform",
+            "bullet": "Backed by Lloyd George, admirals adopted the convoy system in May 1917 → protected merchant ships sailing together"
           },
           {
-            "hint": "1917–1918",
-            "bullet": "Instead of lone ships wandering helplessly, clusters of twenty or more merchant vessels sailed tightly guarded by fast"
+            "hint": "Escorted ship clusters",
+            "bullet": "Groups of twenty merchant ships sailed with destroyers, depth charges, and aircraft → made lone vessels harder to sink"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Shipping losses plummeted dramatically while U-boat sinkings climbed."
+            "hint": "Plunging losses, rising kills",
+            "bullet": "Shipping losses plummeted dramatically while U-boat sinkings climbed → reversed Germany's spring 1917 Atlantic stranglehold"
+          },
+          {
+            "hint": "Two million Americans crossed",
+            "bullet": "Convoys safely brought food, fuel, shells, and two million US troops → defeated Germany's U-boat gamble"
           }
         ],
-        "answer_summary": "Armed escorts under the Allied convoy system slashed shipping losses and carried vital food and American troops to Europe."
+        "context": [
+          {
+            "hint": "Convoy search maths",
+            "bullet": "Grouping ships cut the number of lone dots at sea → made ocean targets far harder for U-boats to spot"
+          },
+          {
+            "hint": "Hydrophones and Q-ships",
+            "bullet": "Underwater listening hydrophones, aircraft patrols, and disguised Q-ships reinforced destroyers → turned submerged attacks increasingly suicidal for German crews"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "POLICY BREAKTHROUGH",
+            "stem": "Backed by Prime Minister ____________, admirals launched the ____________ in May 1917, ending vulnerable solo merchant crossings."
+          },
+          {
+            "badge": "ESCORT PROTECTION",
+            "stem": "Groups of ____________ or more merchant ships sailed guarded by fast ____________, ____________, and scouting ____________."
+          },
+          {
+            "badge": "DECISIVE OUTCOME",
+            "stem": "Allied losses plunged as U-boat sinkings rose, safely carrying vital supplies and ____________ American soldiers to France."
+          }
+        ],
+        "watch_out": "Convoys did more than shoot back—tightly escorted groups made ships far harder for U-boats to locate across the ocean.",
+        "prose_hash": "28f745586f",
+        "prose_fp": "8f8dd337",
+        "question_hash": "669a4b68c7"
       }
     ],
     "lesson_7": [
       {
         "stage": 1,
-        "prose_hash": "bd3bb5602d",
-        "prose_fp": "51e36659",
-        "question_hash": "5a3324e49c",
         "passage": [
           {
-            "hint": "DORA Controls, Censorship &",
-            "bullet": "Days after war began, Parliament passed the Defence of the Realm Act, or DORA."
+            "hint": "Sweeping emergency DORA law",
+            "bullet": "Parliament passed the Defence of the Realm Act → let ministers seize factories, limit pubs, and enforce blackouts"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Ministers gained sweeping DORA controls to seize factories, cut pub hours, enforce blackout curtains, and apply strict newspaper"
+            "hint": "Strict wartime censorship",
+            "bullet": "DORA allowed officials to censor newspapers tightly → hid battlefield defeats and heavy casualty lists from anxious British families"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Danger no longer stopped at the Channel coast."
+            "hint": "Air raids hit civilians",
+            "bullet": "German Zeppelins and Gotha bombers hit London and coastal towns → showed homes faced real danger"
+          },
+          {
+            "hint": "Deadly home-front frontline",
+            "bullet": "Explosives killed over 1,400 British civilians → turned darkened bedrooms and ordinary streets into wartime frontline targets"
           }
         ],
-        "answer_summary": "DORA controls gave ministers power over factories, pub hours, censorship, and blackout defences during Zeppelin raids."
+        "context": [
+          {
+            "hint": "Pub licensing restriction",
+            "bullet": "Ministers watered down beer and cut pub opening hours under DORA → feared drunk munition workers would cause fatal shell-factory accidents"
+          },
+          {
+            "hint": "Early blackouts and searchlights",
+            "bullet": "Cities dimmed streetlamps and painted kerbs white after dusk → forced air-raid wardens and fighters to patrol dark skies above London"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "EMERGENCY POWERS",
+            "stem": "Passed days after war began, the ____________ Act let ministers seize ____________, cut pub hours, and enforce ____________ curtains."
+          },
+          {
+            "badge": "INFORMATION CONTROL",
+            "stem": "Strict newspaper ____________ under DORA hid military ____________ and soaring ____________ lists from the public."
+          },
+          {
+            "badge": "WAR FROM ABOVE",
+            "stem": "German ____________ raids and ____________ bombers killed over ____________ civilians, turning ordinary towns into frontline targets."
+          }
+        ],
+        "watch_out": "DORA was not solely about stopping German spies—it reshaped everyday British life including beer strength, pub hours, newspaper news, and bedtime blackout curtains.",
+        "prose_hash": "bd3bb5602d",
+        "prose_fp": "51e36659",
+        "question_hash": "5a3324e49c"
       },
       {
         "stage": 2,
-        "prose_hash": "e1bdb7cc2e",
-        "prose_fp": "7c4f375e",
-        "question_hash": "524137d9e6",
         "passage": [
           {
-            "hint": "Food Queues & Compulsory",
-            "bullet": "When unrestricted U-boat attacks sank grain ships in 1917, prices soared while long food queues coiled outside bakeries"
+            "hint": "U-boats trigger soaring prices",
+            "bullet": "U-boats sank grain ships in 1917 → drove up prices and caused long dawn food queues"
           },
           {
-            "hint": "1917–1918",
-            "bullet": "Working families grew furious watching wealthy buyers hoard scarce butter and sugar."
+            "hint": "Class anger over hoarding",
+            "bullet": "Working families grew furious watching wealthy buyers hoard scarce butter and sugar → threatened home-front unity and war morale"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "To protect fairness and morale, ministers introduced compulsory rationing in early 1918 using coupon books for sugar, butter"
+            "hint": "Coupon-based compulsory rationing",
+            "bullet": "Early 1918 brought compulsory rationing with coupon books for sugar, butter, meat, and jam → enforced equal shares regardless of wealth"
+          },
+          {
+            "hint": "Allotments and shared survival",
+            "bullet": "Posters urged families to grow vegetables in parks alongside rationing → helped Britain avoid Germany’s deadly wartime starvation"
           }
         ],
-        "answer_summary": "Soaring prices and long food queues forced Britain into compulsory 1918 rationing, preventing mass starvation."
+        "context": [
+          {
+            "hint": "Voluntary scheme failed first",
+            "bullet": "1917 pleas to eat less bread failed to stop hoarding → led to strict 1918 rationing"
+          },
+          {
+            "hint": "Public parks ploughed up",
+            "bullet": "Even lawns near palaces and town cricket grounds grew potatoes and cabbages → raised domestic food output while U-boats patrolled offshore"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "RISING SCARCITY",
+            "stem": "After ____________ sank grain ships in 1917, prices soared and long ____________ coiled outside bakeries and butchers before dawn."
+          },
+          {
+            "badge": "MORALE THREAT",
+            "stem": "Working families grew angry watching wealthy shoppers hoard scarce ____________ and ____________, undermining wartime unity."
+          },
+          {
+            "badge": "FAIR SHARES",
+            "stem": "Compulsory rationing began in early ____________ using ____________ books for sugar, butter, meat, and jam, sparing Britain from ____________."
+          }
+        ],
+        "watch_out": "Rationing did not begin in 1914—it arrived only in early 1918 after 1917 U-boat sinkings and unfair hoarding pushed Britain towards severe food anger.",
+        "prose_hash": "e1bdb7cc2e",
+        "prose_fp": "7c4f375e",
+        "question_hash": "524137d9e6"
       },
       {
         "stage": 3,
-        "prose_hash": "444d69a00f",
-        "prose_fp": "0e0716fa",
-        "question_hash": "63acf46759",
         "passage": [
           {
-            "hint": "Recruitment, Pals Battalions &",
-            "bullet": "Early voluntary recruitment brought hundreds of thousands of eager men into local Pals battalions, letting friends, football teams"
+            "hint": "Local Pals battalions enthusiasm",
+            "bullet": "Friends, teams, and workmates joined local Pals battalions together → drew huge waves of eager volunteers"
           },
           {
-            "hint": "1914–1916",
-            "bullet": "Yet terrible Somme and Gallipoli losses devastated whole hometown streets at once."
+            "hint": "Whole hometowns devastated",
+            "bullet": "Heavy Somme and Gallipoli losses hit tight-knit battalions all at once → left whole streets mourning"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Volunteer numbers fell sharply during 1915."
+            "hint": "Falling 1915 volunteers",
+            "bullet": "News of slaughter caused voluntary recruitment to drop sharply during 1915 → proved enthusiasm alone could not replace mounting trench losses"
+          },
+          {
+            "hint": "Military Service Act 1916",
+            "bullet": "In January 1916 Parliament brought in conscription for men aged 18 to 41 → ended voluntary-only recruiting"
           }
         ],
-        "answer_summary": "Heavy casualties among voluntary Pals battalions forced Britain to introduce compulsory 1916 conscription."
+        "context": [
+          {
+            "hint": "Kitchener’s famous poster",
+            "bullet": "Posters used pride and peer pressure to raise Kitchener’s armies → won early recruits before losses mounted"
+          },
+          {
+            "hint": "End of Pals experiment",
+            "bullet": "Shocked by mass local grief after July 1916, officials stopped raising single-town battalions → mixed new conscripts across varied units afterwards"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOCAL RECRUITMENT",
+            "stem": "Early volunteers joined local ____________ alongside friends, ____________ teams, and workmates, boosting enlistment rapidly."
+          },
+          {
+            "badge": "SHARED TRAGEDY",
+            "stem": "Massive casualties at the ____________ and ____________ shattered whole hometown ____________ on the exact same day."
+          },
+          {
+            "badge": "COMPULSORY SERVICE",
+            "stem": "As volunteer numbers dropped in 1915, Parliament passed the ____________ Act in January ____________, conscripting men aged ____________ to 41."
+          }
+        ],
+        "watch_out": "Britain did NOT introduce conscription when war started in August 1914—for nearly eighteen months it fought exclusively with volunteers until January 1916.",
+        "prose_hash": "444d69a00f",
+        "prose_fp": "0e0716fa",
+        "question_hash": "63acf46759"
       },
       {
         "stage": 4,
-        "prose_hash": "47fa91592a",
-        "prose_fp": "d98b874e",
-        "question_hash": "8b658a51d4",
         "passage": [
           {
-            "hint": "The Shell Crisis &",
-            "bullet": "In spring 1915, newspapers revealed a shocking shell crisis: front-line gunners ran dangerously short of high-explosive shells."
+            "hint": "Spring 1915 shell crisis",
+            "bullet": "Newspapers revealed front-line gunners running dangerously short of high-explosive shells → forced urgent government overhaul of war industry"
           },
           {
-            "hint": "1915–1917",
-            "bullet": "David Lloyd George became Minister of Munitions, building giant state workshops and standardising output."
+            "hint": "Lloyd George reorganises factories",
+            "bullet": "Appointed Minister of Munitions, David Lloyd George built giant state workshops and standardised output → turned chaotic workshops into mass-production lines"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "With men away in France, nearly one million women poured into hazardous munitions factories."
+            "hint": "Million women fill workshops",
+            "bullet": "With men serving in France, nearly one million women entered hazardous munitions factories → kept shells pouring continuously to the front"
+          },
+          {
+            "hint": "Toxic canary factory risks",
+            "bullet": "Nicknamed canaries for yellow TNT skin, women braved fumes and blasts → kept guns firing"
           }
         ],
-        "answer_summary": "Lloyd George solved the 1915 shell crisis by mobilising nearly a million women inside dangerous munitions factories."
+        "context": [
+          {
+            "hint": "Dilution trade-union tension",
+            "bullet": "Male unions feared women would lower wages → agreed only after promises men would reclaim jobs"
+          },
+          {
+            "hint": "Deadly factory explosions",
+            "bullet": "Explosions at Silvertown and Chilwell killed dozens instantly → proved factory work carried battlefield risk"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FRONT-LINE SHORTAGE",
+            "stem": "In spring ____________, newspapers exposed a shocking ____________ that left British gunners short of ____________ shells."
+          },
+          {
+            "badge": "STATE ACTION",
+            "stem": "Minister of Munitions ____________ solved shortages by building giant state ____________ and ____________ shell output."
+          },
+          {
+            "badge": "WOMEN’S SACRIFICE",
+            "stem": "Nearly ____________ women entered dangerous factories, nicknamed ____________ because handling ____________ turned their skin yellow."
+          }
+        ],
+        "watch_out": "Munitions factories were not safe behind the lines—women faced TNT poisoning, fires, and blasts on exhausting twelve-hour shifts.",
+        "prose_hash": "47fa91592a",
+        "prose_fp": "d98b874e",
+        "question_hash": "8b658a51d4"
       },
       {
         "stage": 5,
-        "prose_hash": "3c66ee9391",
-        "prose_fp": "0017bc0a",
-        "question_hash": "f2a85607c4",
         "passage": [
           {
-            "hint": "Women in Transport, Farming",
-            "bullet": "Across Britain, women drove buses and trams in transport, ploughed fields in the Women’s Land Army for vital"
+            "hint": "Expanding female wartime jobs",
+            "bullet": "Women drove buses, farmed in the Land Army, and nursed troops → kept Britain running"
           },
           {
-            "hint": "1915–1918",
-            "bullet": "Though paid less than men and often urged home after peace, stereotypes crumbled fast."
+            "hint": "Stereotypes cracked despite inequality",
+            "bullet": "Although paid less than men and often urged back home afterwards → women’s vital performance shattered outdated myths about female capability"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Recognising women’s indispensable war service, Parliament passed the Representation of the People Act in February 1918."
+            "hint": "February 1918 voting Act",
+            "bullet": "Recognising indispensable war service, Parliament passed the February 1918 Act → enfranchised women aged thirty and over meeting property rules"
+          },
+          {
+            "hint": "Partial yet historic milestone",
+            "bullet": "Granting the 1918 vote marked a landmark breakthrough → yet younger working-class women waited another ten years for equal rights"
           }
         ],
-        "answer_summary": "Essential work in transport, farming, munitions, and nursing helped win the partial 1918 vote for women over thirty."
+        "context": [
+          {
+            "hint": "Pre-war suffragist pressure",
+            "bullet": "Pre-war suffragist and suffragette campaigns laid the groundwork → paired with war work to sway MPs"
+          },
+          {
+            "hint": "1928 equal franchise follow-up",
+            "bullet": "MPs limited 1918 votes to older property-holding women → full equal voting waited until 1928"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VISIBLE ROLES",
+            "stem": "Across wartime Britain, women ran ____________ and trams, ploughed fields in the ____________, and saved lives through brave front-line ____________."
+          },
+          {
+            "badge": "UNEQUAL REWARDS",
+            "stem": "Although paid ____________ than men and often pressed to return home afterwards, their performance made old ____________ crumble."
+          },
+          {
+            "badge": "HISTORIC REFORM",
+            "stem": "In February ____________, the Representation of the People Act gave votes to women aged ____________ and over meeting ____________ rules."
+          }
+        ],
+        "watch_out": "Not all women won the vote in 1918—younger munitions workers waited until 1928 because of age thirty and property rules.",
+        "prose_hash": "3c66ee9391",
+        "prose_fp": "0017bc0a",
+        "question_hash": "f2a85607c4"
       }
     ],
     "lesson_8": [
       {
         "stage": 1,
-        "prose_hash": "ac3db2faa8",
-        "prose_fp": "c6281ff9",
-        "question_hash": "82fa135c87",
         "passage": [
           {
-            "hint": "Allied Naval Blockade &",
-            "bullet": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea."
+            "hint": "Heavy reliance on imports",
+            "bullet": "Germany imported a third of its food and most fertiliser nitrates → left it exposed when sea lanes closed"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials"
+            "hint": "Blockade severs essentials",
+            "bullet": "Britain's Allied naval blockade blocked imports of grain, fats, coffee, and raw materials → rapidly crippled civilian food supplies across Germany"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Because generals claimed first share of meat and flour for front-line trenches, causing severe civilian hunger across ordinary"
+            "hint": "Front-line army priority",
+            "bullet": "Generals claimed the first share of meat and flour for front-line trenches → triggered severe civilian hunger inside ordinary German towns"
+          },
+          {
+            "hint": "Failed rationing, black markets",
+            "bullet": "Rationing failed while black markets fed the rich → left working families hungry, bitter, and exhausted"
           }
         ],
-        "answer_summary": "The Allied naval blockade cut imports of food and fertiliser, causing severe civilian hunger and thriving black markets."
+        "context": [
+          {
+            "hint": "Conscripted farm labour",
+            "bullet": "Drafting farmers and horses cut German harvests sharply → worsened shortages caused by the British blockade"
+          },
+          {
+            "hint": "Dividing rich and poor",
+            "bullet": "Wealthy citizens could buy butter and meat illicitly from black-market smugglers → fuelled fierce class resentment inside German cities during wartime"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "IMPORT DEPENDENCE",
+            "stem": "Before 1914 Germany relied on sea trade for roughly ____________ of its food and most ____________, making the ____________ devastatingly effective."
+          },
+          {
+            "badge": "MILITARY PRIORITY",
+            "stem": "Because commanders gave ____________ priority on meat and flour, ordinary towns suffered severe ____________."
+          },
+          {
+            "badge": "SOCIAL BREAKDOWN",
+            "stem": "Official ____________ failed without enough stock to distribute, leaving ____________ flourishing for the rich while working families grew exhausted."
+          }
+        ],
+        "watch_out": "Germany's food crisis was caused by the Allied blockade combined with army priority and farm labour shortages—not simply lazy wartime planning.",
+        "prose_hash": "ac3db2faa8",
+        "prose_fp": "c6281ff9",
+        "question_hash": "82fa135c87"
       },
       {
         "stage": 2,
-        "prose_hash": "627e94e770",
-        "prose_fp": "ef4c2fec",
-        "question_hash": "2a9f5e8f60",
         "passage": [
           {
-            "hint": "The Turnip Winter &",
-            "bullet": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit."
+            "hint": "Potato blight and frost",
+            "bullet": "Blight ruined Germany's 1916 potato crop before winter frosts hit → wiped out its main staple food"
           },
           {
-            "hint": "1916–1917",
-            "bullet": "Through the infamous Turnip Winter, families ate cattle turnips boiled for soup, mashed as potatoes, baked into soggy"
+            "hint": "Turnip Winter diet",
+            "bullet": "In the 1916–17 Turnip Winter families ate cattle turnips as soup, bread, and coffee → turned survival into misery"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Average city rations plunged near 1,000 calories daily, less than half what heavy workers needed to stay healthy."
+            "hint": "Ersatz fake substitutes",
+            "bullet": "Ersatz goods mixed sawdust in flour, acorns in coffee, and nettles in cloth → replaced real food with poor substitutes"
+          },
+          {
+            "hint": "1,000-calorie starvation",
+            "bullet": "City rations fell near 1,000 calories daily → gave under half the energy heavy workers needed"
           }
         ],
-        "answer_summary": "Failed potato harvests forced the Turnip Winter, feeding freezing civilians cattle turnips and ersatz food."
+        "context": [
+          {
+            "hint": "The 1915 Pig Massacre",
+            "bullet": "In 1915 officials culled millions of pigs to save grain → briefly flooded markets, then erased future fat reserves"
+          },
+          {
+            "hint": "Psychological turning point",
+            "bullet": "The Turnip Winter broke the home-front spirit of endurance → turned ordinary mothers and workers decisively against continuing the war"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "STAPLE CROP FAILURE",
+            "stem": "After wet blight ruined the autumn 1916 ____________ crop before hard frost, German families survived on ____________ during the infamous ____________."
+          },
+          {
+            "badge": "ERSATZ SUBSTITUTES",
+            "stem": "Shops resorted to fake ____________ products, mixing ____________ into flour, roasted ____________ into coffee, and ____________ into cloth."
+          },
+          {
+            "badge": "CALORIE COLLAPSE",
+            "stem": "City rations fell near ____________ calories each day, less than half what ____________ needed to remain healthy."
+          }
+        ],
+        "watch_out": "Ersatz foods were not clever healthy wartime inventions—they were desperate substitutes like sawdust bread and acorn coffee showing how badly Germany was starving.",
+        "prose_hash": "627e94e770",
+        "prose_fp": "ef4c2fec",
+        "question_hash": "2a9f5e8f60"
       },
       {
         "stage": 3,
-        "prose_hash": "c39f6a4e9e",
-        "prose_fp": "ca647e93",
-        "question_hash": "16e535cf73",
         "passage": [
           {
-            "hint": "Coal Shortages & Rising",
-            "bullet": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities."
+            "hint": "Coal and transport drain",
+            "bullet": "Drafting miners and seizing trains caused severe coal shortages → left German homes desperate for winter heat"
           },
           {
-            "hint": "1916–1918",
-            "bullet": "Apartments went unheated, gas lights shut down early, and schools closed simply to save precious fuel for steelworks"
+            "hint": "Steelworks over civilians",
+            "bullet": "Homes froze, gas lights dimmed, and schools closed to fuel gun factories → put munitions before civilian warmth"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Malnutrition weakened immune systems fatally against pneumonia, rickets, and tuberculosis."
+            "hint": "Disease attacks the weak",
+            "bullet": "Malnutrition shattered immune systems against pneumonia, rickets, and tuberculosis → turned treatable illnesses into fatal epidemics"
+          },
+          {
+            "hint": "Mass excess civilian deaths",
+            "bullet": "Hunger and cold caused 420,000 to 760,000 excess civilian deaths → made children and elderly silent casualties"
           }
         ],
-        "answer_summary": "Coal shortages left homes freezing while malnutrition drove over 420,000 excess German civilian deaths."
+        "context": [
+          {
+            "hint": "Hindenburg Programme strain",
+            "bullet": "Late-1916 war plans raised gun and shell targets → pulled coal and trains from civilian heating and food"
+          },
+          {
+            "hint": "Post-war propaganda use",
+            "bullet": "Right-wing politicians later exploited Germany's blockade death toll → fuelled deep bitterness against the Allies and the 1919 peace treaty"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FUEL SHORTAGES",
+            "stem": "Conscripting ____________ and seizing ____________ for the army produced severe ____________ shortages across freezing German cities."
+          },
+          {
+            "badge": "WEAPONS BEFORE HOMES",
+            "stem": "Authorities shut down ____________ early, closed schools, and left apartments ____________ to reserve fuel for ____________ producing guns and shells."
+          },
+          {
+            "badge": "SILENT WAR VICTIMS",
+            "stem": "Weakened by hunger, civilians died in huge numbers from ____________, ____________, and ____________, totalling between ____________ excess deaths."
+          }
+        ],
+        "watch_out": "Germany's blockade deaths came from hunger and cold making everyday illnesses like pneumonia fatal—not one sudden famine day.",
+        "prose_hash": "c39f6a4e9e",
+        "prose_fp": "ca647e93",
+        "question_hash": "16e535cf73"
       },
       {
         "stage": 4,
-        "prose_hash": "bda10c6fd1",
-        "prose_fp": "0159f5d0",
-        "question_hash": "69a3956778",
         "passage": [
           {
-            "hint": "Wartime Strikes & Spanish",
-            "bullet": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes."
+            "hint": "Anger sparks mass strikes",
+            "bullet": "Hunger, black markets, and endless war exploded into massive wartime strikes across Germany → weakened domestic support for military rule"
           },
           {
-            "hint": "1917–1918",
-            "bullet": "In January 1918, roughly one million German metal and munitions workers walked out demanding peace without conquest, bread"
+            "hint": "January 1918 walkout",
+            "bullet": "One million German munitions workers struck in January 1918 → demanded peace, bread, and fair voting rights"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Then in summer 1918, the lethal Spanish flu pandemic swept across Europe, hitting half-starved German civilians and exhausted"
+            "hint": "Lethal Spanish flu wave",
+            "bullet": "In summer 1918 the Spanish flu pandemic swept across Europe → struck half-starved civilians and exhausted German troops especially hard"
+          },
+          {
+            "hint": "Overcrowded factory toll",
+            "bullet": "Weak bodies and crowded factories turned coughs into deadly fevers → drained factory output and army reserves together"
           }
         ],
-        "answer_summary": "Massive January 1918 wartime strikes and lethal Spanish flu crippled German war industry and public endurance."
+        "context": [
+          {
+            "hint": "Crackdown on strikers",
+            "bullet": "Authorities broke January 1918 strikes by sending workers to the front → spread anger inside factories and trenches"
+          },
+          {
+            "hint": "Spanish flu name origin",
+            "bullet": "Neutral Spain reported the flu without censorship → led people wrongly to name a global outbreak Spanish flu"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FACTORY UNREST",
+            "stem": "In January 1918 roughly one million ____________ and ____________ workers walked out, demanding ____________, bread, and fair ____________."
+          },
+          {
+            "badge": "DISEASE SHOCK",
+            "stem": "In summer 1918 the ____________ pandemic swept Europe, hitting half-starved German ____________ and exhausted ____________ particularly severely."
+          },
+          {
+            "badge": "COMPOUNDING CRISIS",
+            "stem": "Inside overcrowded ____________, weakened bodies succumbed to deadly ____________ within days, undermining Germany's ability to keep fighting."
+          }
+        ],
+        "watch_out": "The January 1918 strikers were not simply demanding higher wages—their political demands included peace without conquest, bread, and democratic voting reforms.",
+        "prose_hash": "bda10c6fd1",
+        "prose_fp": "0159f5d0",
+        "question_hash": "69a3956778"
       },
       {
         "stage": 5,
-        "prose_hash": "758d9791d9",
-        "prose_fp": "ca31bdfa",
-        "question_hash": "67b944a5ba",
         "passage": [
           {
-            "hint": "Crumbling Trust in Kaiser",
-            "bullet": "Censored newspapers kept boasting Germany stood on the edge of victory, even while soldiers wrote home describing empty"
+            "hint": "Censored victory lies",
+            "bullet": "Newspapers promised victory while soldiers' letters exposed hunger → shattered public trust in official propaganda"
           },
           {
-            "hint": "1917–1918",
-            "bullet": "By 1917, Generals Hindenburg and Ludendorff virtually ran the country, sidelining Parliament and silencing peace campaigners."
+            "hint": "Generals sideline Parliament",
+            "bullet": "By 1917 Hindenburg and Ludendorff sidelined Parliament and silenced critics → ran Germany like a military dictatorship"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Seeing rich war profiteers eating meat while children starved produced crumbling trust in Kaiser Wilhelm II."
+            "hint": "Profiteers fuel outrage",
+            "bullet": "Rich profiteers ate meat while children starved → destroyed faith that Wilhelm II protected ordinary Germans"
+          },
+          {
+            "hint": "Ripe for revolution",
+            "bullet": "Deep anger, exhaustion, defeat, and hunger hollowed out imperial loyalty by autumn 1918 → left Germany poised for sudden political revolution"
           }
         ],
-        "answer_summary": "Censored victory headlines, generals sidelining Parliament, and bitter inequality shattered trust in Kaiser Wilhelm II by autumn 1918."
+        "context": [
+          {
+            "hint": "July 1917 Peace Resolution",
+            "bullet": "The Reichstag backed a negotiated peace in July 1917 → Hindenburg and Ludendorff ignored deputies and fought on"
+          },
+          {
+            "hint": "Silent dictator Kaiser",
+            "bullet": "Wilhelm II stepped back from daily rule yet stayed monarch → still took the blame when defeat struck in 1918"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PROPAGANDA GAP",
+            "stem": "Censored ____________ kept promising imminent victory, clashing sharply with soldiers' letters describing empty ____________ and crumbling ____________."
+          },
+          {
+            "badge": "MILITARY DICTATORSHIP",
+            "stem": "By 1917 Generals ____________ and ____________ effectively governed Germany, sidelining ____________ and silencing ____________ campaigners."
+          },
+          {
+            "badge": "COLLAPSING LOYALTY",
+            "stem": "Watching wealthy ____________ dine on meat while children starved destroyed trust in ____________, leaving Germany ripe for ____________ by autumn 1918."
+          }
+        ],
+        "watch_out": "By 1917–18 Kaiser Wilhelm II no longer ran Germany alone—Generals Hindenburg and Ludendorff held effective dictatorship behind the throne while silencing Parliament.",
+        "prose_hash": "758d9791d9",
+        "prose_fp": "ca31bdfa",
+        "question_hash": "67b944a5ba"
       }
     ],
     "lesson_9": [
       {
         "stage": 1,
-        "prose_hash": "07d47280dc",
-        "prose_fp": "ff9db957",
-        "question_hash": "4a046a31b8",
         "passage": [
           {
-            "hint": "Posters, Newspapers & Official",
-            "bullet": "Before radio or television, colourful posters delivered powerful messages on every street corner, shaming men to enlist"
+            "hint": "Street-corner propaganda posters",
+            "bullet": "Before radio or TV, street posters shamed young men → urged enlistment after Germany invaded Belgium"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Patriotism also filled daily newspapers printing stories of Allied bravery alongside exaggerated enemy atrocities."
+            "hint": "Patriotic press exaggeration",
+            "bullet": "Daily newspapers blended stories of Allied bravery with exaggerated enemy atrocities → whipped up public anger and backing for total war"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Cinema transformed wartime messaging completely."
+            "hint": "Somme film reaches millions",
+            "bullet": "The Battle of the Somme drew twenty million viewers in 1916 → brought trenches to cinemas"
+          },
+          {
+            "hint": "Real and staged footage",
+            "bullet": "Filmmakers blended grim real trench footage with staged combat scenes → harnessed modern cinema to rally emotional public support"
           }
         ],
-        "answer_summary": "Posters, newspapers, and official war films rallied patriotism and demonised Germany to sustain public support."
+        "context": [
+          {
+            "hint": "Wellington House secret bureau",
+            "bullet": "Britain’s War Propaganda Bureau hired famous writers for pamphlets → aimed at neutral US readers too"
+          },
+          {
+            "hint": "Unexpected viewer reaction",
+            "bullet": "Cinema crowds gasped and wept at the Somme film → showed reality could unsettle audiences"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "VISUAL PERSUASION",
+            "stem": "Without radio or television, colourful ____________ shamed men to ____________ and demonised Germany after the invasion of ____________."
+          },
+          {
+            "badge": "PRESS MESSAGING",
+            "stem": "Daily newspapers boosted morale by highlighting Allied ____________ alongside exaggerated reports of German ____________."
+          },
+          {
+            "badge": "CINEMA POWER",
+            "stem": "The 1916 official film ____________ drew ____________ million viewers by combining grim real footage with ____________ trench scenes."
+          }
+        ],
+        "watch_out": "War films did not show only cheerful heroism—The Battle of the Somme shocked twenty million viewers with mud, wounded, and dead.",
+        "prose_hash": "07d47280dc",
+        "prose_fp": "ff9db957",
+        "question_hash": "4a046a31b8"
       },
       {
         "stage": 2,
-        "prose_hash": "d7748c28ae",
-        "prose_fp": "8032a9b1",
-        "question_hash": "74facb8fdd",
         "passage": [
           {
-            "hint": "Censoring Battlefield Casualties",
-            "bullet": "Controlling truth mattered just as much as inspiring pride."
+            "hint": "Silencing grim reality",
+            "bullet": "DORA censorship delayed casualty lists and blurred corpse photos → aimed to guard public morale"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Under DORA, war offices practised strict censoring of battlefield casualties, delaying terrible loss lists, blurring photographs of corpses"
+            "hint": "Letters checked and censored",
+            "bullet": "Officers read every envelope mailed home by soldiers → blacked out place names, weapon faults, and complaints about harsh trench life"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Officers blacked out place names, weapon faults, and complaints inside envelopes."
+            "hint": "Truth leaks past censors",
+            "bullet": "Returning wounded veterans whispered candid battlefield accounts to relatives → undermined official claims that armies were winning easily"
+          },
+          {
+            "hint": "Visible grief on streets",
+            "bullet": "Mourners wearing black ribbons appeared across quiet hometown streets → reminded every neighbour of losses newspapers refused to print"
           }
         ],
-        "answer_summary": "Officials censored battlefield casualties, checked soldiers’ letters, and hid failures to protect fragile civilian morale."
+        "context": [
+          {
+            "hint": "Operational secrecy motive",
+            "bullet": "Officers censored front-line town names partly to stop German spies mapping troop movements → mixed legitimate security with deliberate morale control"
+          },
+          {
+            "hint": "Self-censorship among troops",
+            "bullet": "Many soldiers softened horror voluntarily even without officer scissors → wished to spare mothers and wives unbearable worry back home"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OFFICIAL CONTROL",
+            "stem": "Under ____________, war offices delayed heavy ____________ lists and deliberately ____________ photographs showing dead soldiers."
+          },
+          {
+            "badge": "SOLDIERS’ MAIL",
+            "stem": "Military censors checked mailed letters and blacked out ____________, ____________ faults, and front-line complaints."
+          },
+          {
+            "badge": "UNSTOPPABLE TRUTH",
+            "stem": "Despite tight censorship, harsh reality still leaked through returning ____________ and grieving mourners wearing ____________."
+          }
+        ],
+        "watch_out": "Censorship never hid Britain’s heavy losses—wounded soldiers and mourning ribbons on local streets showed what newspapers left out.",
+        "prose_hash": "d7748c28ae",
+        "prose_fp": "8032a9b1",
+        "question_hash": "74facb8fdd"
       },
       {
         "stage": 3,
-        "prose_hash": "d38d74dc0d",
-        "prose_fp": "05577605",
-        "question_hash": "6d14d5e925",
         "passage": [
           {
-            "hint": "White Feathers & Anti-German",
-            "bullet": "Neighbourhood scrutiny created intense patriotic pressure."
+            "hint": "White feather shaming campaigns",
+            "bullet": "Some women handed out white feathers signifying cowardice to young men out of uniform → piled crushing neighbourhood pressure onto civilians"
           },
           {
-            "hint": "1914–1918",
-            "bullet": "Some women handed out white feathers as symbols of cowardice to young men out of uniform in public"
+            "hint": "Wrongful shaming mistakes",
+            "bullet": "Feather campaigns mistakenly humiliated wounded veterans on leave or essential munitions workers → showed how blindly peer pressure judged strangers"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Wartime fear also sparked ugly anti-German hostility."
+            "hint": "Attacks on German shops",
+            "bullet": "Wartime fear sparked anti-German mobs smashing German-named bakeries and butchers while innocent residents were interned → turned neighbours into suspects"
+          },
+          {
+            "hint": "Royal family renames itself",
+            "bullet": "Even Britain’s royal family dropped Saxe-Coburg-Gotha to adopt Windsor in 1917 → proved how fiercely anti-German feeling penetrated society"
           }
         ],
-        "answer_summary": "White feathers shamed men out of uniform while anti-German hostility targeted shops, immigrants, and even royal names."
+        "context": [
+          {
+            "hint": "Silver War Badge response",
+            "bullet": "Silver War Badges from 1916 marked discharged wounded men → helped veterans avoid street harassment"
+          },
+          {
+            "hint": "Internment camp removals",
+            "bullet": "Over 30,000 German-born civilians were held on the Isle of Man → lost homes and shops"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "PEER PRESSURE",
+            "stem": "Some women handed out ____________ as symbols of cowardice, even mistakenly shaming wounded ____________ or vital ____________ workers."
+          },
+          {
+            "badge": "ANTI-GERMAN MOBS",
+            "stem": "Wartime hysteria saw crowds smash German-named ____________ and ____________ while innocent German residents faced ____________."
+          },
+          {
+            "badge": "ROYAL REBRANDING",
+            "stem": "Sensitivity grew so fierce that Britain’s royal family abandoned ____________ and became the House of ____________ in 1917."
+          }
+        ],
+        "watch_out": "Anti-German anger hit more than spies—shopkeepers, bakers, and even the royal family changed names or faced angry mobs.",
+        "prose_hash": "d38d74dc0d",
+        "prose_fp": "05577605",
+        "question_hash": "6d14d5e925"
       },
       {
         "stage": 4,
-        "prose_hash": "eecd5b7ae5",
-        "prose_fp": "ae326719",
-        "question_hash": "237c9cc6f4",
         "passage": [
           {
-            "hint": "Conscientious Objectors & Tribunals",
-            "bullet": "Roughly 16,000 British men registered as conscientious objectors, refusing military service for religious beliefs, moral horror at killing"
+            "hint": "Sixteen thousand refuse arms",
+            "bullet": "Roughly 16,000 British men registered as conscientious objectors → refused military service on religious, moral, or political grounds"
           },
           {
-            "hint": "1916–1918",
-            "bullet": "Local tribunals questioned them sternly, often mocking their faith or calling them cowards."
+            "hint": "Hostile local tribunal panels",
+            "bullet": "Stern local tribunals questioned objectors closely, often mocking Quaker beliefs or branding applicants cowards → stacked the odds against exemption"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Many “alternativists” agreed to drive ambulances or farm instead of carrying rifles."
+            "hint": "Alternativists refuse armed service",
+            "bullet": "Many alternativists agreed to drive ambulances or work on farms rather than carry rifles → contributed peacefully without killing"
+          },
+          {
+            "hint": "Absolutists refuse war machine",
+            "bullet": "Stubborn absolutists rejected every task supporting the war effort whatsoever → insisted participating in killing could never be morally justified"
           }
         ],
-        "answer_summary": "Around 16,000 conscientious objectors faced hostile local tribunals testing religious, moral, or political refusal to fight."
+        "context": [
+          {
+            "hint": "No-Conscription Fellowship aid",
+            "bullet": "Campaign groups like the No-Conscription Fellowship coached objectors facing hostile questioning → helped isolated young men endure public hostility"
+          },
+          {
+            "hint": "Diverse beliefs beyond religion",
+            "bullet": "Socialists argued working men should not slaughter fellow workers for empires → stood alongside Christian Quakers before the same stern tribunals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "GROUNDS OF REFUSAL",
+            "stem": "Around ____________ British men became conscientious objectors, refusing arms for religious faith such as ____________, moral horror, or ____________ opposition."
+          },
+          {
+            "badge": "TRIBUNAL SCRUTINY",
+            "stem": "Local ____________ questioned men harshly, frequently mocking their ____________ or accusing applicants of ____________."
+          },
+          {
+            "badge": "TWO PATHWAYS",
+            "stem": "While ____________ drove ambulances or worked on farms, ____________ refused any task supporting the war machine."
+          }
+        ],
+        "watch_out": "Not all conscientious objectors refused to help during the war—alternativists served bravely driving unarmed ambulances near front lines or farming vital food at home.",
+        "prose_hash": "eecd5b7ae5",
+        "prose_fp": "ae326719",
+        "question_hash": "237c9cc6f4"
       },
       {
         "stage": 5,
-        "prose_hash": "10bc607ab4",
-        "prose_fp": "41879eb8",
-        "question_hash": "43e3fdb8ba",
         "passage": [
           {
-            "hint": "Prison & Resistance",
-            "bullet": "Over 6,000 conscientious objectors were jailed in brutal prison cells under hard labour and strict silence rules, leaving"
+            "hint": "Brutal silent prison regimes",
+            "bullet": "Over 6,000 objectors faced jail with hard labour and silence → left dozens broken or dead"
           },
           {
-            "hint": "1916–1918",
-            "bullet": "Thirty-five objectors, including the Richmond Sixteen, were shipped to France and sentenced to death."
+            "hint": "Richmond Sixteen death sentence",
+            "bullet": "Thirty-five objectors including the Richmond Sixteen were shipped to France and sentenced to death → faced terror designed to force obedience"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Last-minute reprieves changed those sentences to ten years’ hard labour."
+            "hint": "Last-minute hard labour reprieve",
+            "bullet": "Urgent reprieves commuted those death sentences to ten years’ hard labour → spared their lives only at the final moment"
+          },
+          {
+            "hint": "Long-term rights legacy",
+            "bullet": "Despite scorn and losing votes for a time → their stands inspired lasting conscience rights"
           }
         ],
-        "answer_summary": "Over 6,000 objectors endured brutal prison terms, with the Richmond Sixteen briefly facing death sentences in France."
+        "context": [
+          {
+            "hint": "Five-year voting ban",
+            "bullet": "Parliament stripped jailed objectors of voting rights until 1923 → sought to punish non-conformity even after peace returned in 1918"
+          },
+          {
+            "hint": "Public campaign saves lives",
+            "bullet": "MPs and families protested furiously when news of French death sentences leaked home → pressured Prime Minister Asquith to commute executions"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "HARSH IMPRISONMENT",
+            "stem": "More than ____________ objectors faced brutal cells under ____________ and strict ____________ rules, leaving dozens broken or dead."
+          },
+          {
+            "badge": "FRENCH SENTENCES",
+            "stem": "Thirty-five men including the ____________ were sent to France and sentenced to ____________ before reprieves substituted ____________ years’ hard labour."
+          },
+          {
+            "badge": "LASTING LEGACY",
+            "stem": "Although punished with public scorn and temporary loss of ____________, their defiance later shaped global protections for ____________."
+          }
+        ],
+        "watch_out": "The Richmond Sixteen were NOT executed—last-minute reprieves changed their death sentences to ten years’ hard labour after public protest halted military shootings.",
+        "prose_hash": "10bc607ab4",
+        "prose_fp": "41879eb8",
+        "question_hash": "43e3fdb8ba"
       }
     ],
     "lesson_10": [
       {
         "stage": 1,
-        "prose_hash": "68aa3013fb",
-        "prose_fp": "1f81153b",
-        "question_hash": "776ebf6daf",
         "passage": [
           {
-            "hint": "Neutrality, Lusitania Outrage &",
-            "bullet": "President Woodrow Wilson vowed to keep America neutral when Europe tore itself apart in 1914."
+            "hint": "Wilson’s early neutrality vow",
+            "bullet": "President Wilson kept America neutral in 1914 → reflected strong US desire to avoid European wars"
           },
           {
-            "hint": "1914–1917",
-            "bullet": "Yet American trade ties pulled heavily toward the Allies, Britain and France: US banks lent billions of dollars"
+            "hint": "Lopsided Allied trade ties",
+            "bullet": "US banks lent billions and shipped steel and shells to Allies → tied wealth to Allied victory"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Germany’s naval blockade prevented equal trade with Berlin."
+            "hint": "Blockade blocks German trade",
+            "bullet": "Britain’s naval blockade stopped equal trade with Berlin → pushed American commerce almost exclusively into Allied ports"
+          },
+          {
+            "hint": "Lingering Lusitania outrage",
+            "bullet": "128 Americans drowned on the Lusitania in May 1915 → hardened anger at German actions"
           }
         ],
-        "answer_summary": "Billions in Allied trade ties and lingering Lusitania outrage leaned neutral America steadily toward Britain and France."
+        "context": [
+          {
+            "hint": "Wall Street financial stakes",
+            "bullet": "Lenders like J. P. Morgan backed huge Allied bonds → Allied defeat risked heavy US bank losses"
+          },
+          {
+            "hint": "Wilson’s peace campaign",
+            "bullet": "Wilson actually won re-election in November 1916 promising peace → proved Americans still preferred neutrality right before Berlin’s 1917 blunders"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "OFFICIAL NEUTRALITY",
+            "stem": "President ____________ vowed to keep America ____________ in 1914 even as Europe plunged into destructive conflict."
+          },
+          {
+            "badge": "ECONOMIC TILT",
+            "stem": "Because Germany’s path was shut by the ____________, US banks lent ____________ while factories exported steel, ____________, and shells to the Allies."
+          },
+          {
+            "badge": "SHIFTING SYMPATHY",
+            "stem": "Memory of ____________ Americans drowned on the ____________ in May 1915 steadily turned public feeling against ____________."
+          }
+        ],
+        "watch_out": "America stayed neutral in politics from 1914 to 1917, yet British sea control meant US loans and trade mostly backed the Allies.",
+        "prose_hash": "68aa3013fb",
+        "prose_fp": "1f81153b",
+        "question_hash": "776ebf6daf"
       },
       {
         "stage": 2,
-        "prose_hash": "3caab48da7",
-        "prose_fp": "68b9e32d",
-        "question_hash": "81905d59c7",
         "passage": [
           {
-            "hint": "Unrestricted U-Boat Warfare Returns",
-            "bullet": "Germany broke its promise to protect passenger ships on 1 February 1917, restarting unrestricted U-boat warfare around Britain."
+            "hint": "Broken submarine pledge",
+            "bullet": "On 1 February 1917 Germany broke its promise to protect passenger ships → restarted unrestricted U-boat warfare right around Britain"
           },
           {
-            "hint": "Feb–March 1917",
-            "bullet": "Berlin knew this risked US war entry yet gambled Britain would starve inside six months."
+            "hint": "Six-month starvation gamble",
+            "bullet": "Berlin knowingly risked US war entry → gambled submarines would starve Britain into surrender inside six months before American power counted"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Within weeks, U-boats sank several American merchant vessels without warning, drowning US sailors and destroying trade cargoes."
+            "hint": "American merchant ships sunk",
+            "bullet": "Within weeks U-boats torpedoed several American merchant vessels without warning → drowned US sailors and destroyed neutral trade cargoes"
+          },
+          {
+            "hint": "Diplomatic ties snapped immediately",
+            "bullet": "Wilson severed diplomatic relations with Berlin at once → denounced unrestricted sinkings as a reckless assault on peaceful nations"
           }
         ],
-        "answer_summary": "Restarting unrestricted U-boat warfare in February 1917 sank US ships without warning, shattering Wilson’s neutrality."
+        "context": [
+          {
+            "hint": "Sussex Pledge broken",
+            "bullet": "After the 1916 Sussex sinking Germany promised warnings → breaking that vow destroyed Wilson’s trust"
+          },
+          {
+            "hint": "Neutral rights principle",
+            "bullet": "Wilson stressed freedom of the seas for all traders → treated U-boats as an attack on US rights"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "BROKEN PROMISE",
+            "stem": "On ____________ 1917 Germany resumed ____________ around Britain, abandoning earlier promises to spare ____________ ships."
+          },
+          {
+            "badge": "CALCULATED RISK",
+            "stem": "Berlin accepted the danger of US entry, gambling that submarines would ____________ Britain inside ____________ months."
+          },
+          {
+            "badge": "DIRECT TRIGGER",
+            "stem": "When U-boats sank US ____________ ships without warning, drowning American ____________, Wilson immediately broke off ____________ ties."
+          }
+        ],
+        "watch_out": "Germany’s 1917 U-boat gamble was no mistake—admirals broke their vow expecting Britain to collapse before America got ready.",
+        "prose_hash": "3caab48da7",
+        "prose_fp": "68b9e32d",
+        "question_hash": "81905d59c7"
       },
       {
         "stage": 3,
-        "prose_hash": "5bef0462d1",
-        "prose_fp": "3e768851",
-        "question_hash": "456df9c6a5",
         "passage": [
           {
-            "hint": "The Zimmermann Telegram",
-            "bullet": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded message to Mexico."
+            "hint": "Secret coded Mexican offer",
+            "bullet": "In January 1917 Arthur Zimmermann sent a coded message to Mexico → sought an alliance against America"
           },
           {
-            "hint": "Jan–March 1917",
-            "bullet": "British intelligence decoded the secret Zimmermann Telegram and handed it straight to Wilson, who published it nationwide"
+            "hint": "British Room 40 decode",
+            "bullet": "British intelligence intercepted and decoded the telegram before passing it to Wilson → timed its March publication for maximum American shock"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "The telegram came urging Mexico to attack the United States if America joined the war, promising Mexico back"
+            "hint": "Lost US land promised",
+            "bullet": "Germany offered Mexico Texas, New Mexico, and Arizona to attack America → brought war to US borders"
+          },
+          {
+            "hint": "Nationwide call for war",
+            "bullet": "Outraged citizens from New York to California demanded immediate action → united previously divided American regions firmly behind Wilson"
           }
         ],
-        "answer_summary": "The Zimmermann Telegram urged Mexico to attack the United States for lost land, turning hesitant Americans furious."
+        "context": [
+          {
+            "hint": "Protecting Britain’s secret edge",
+            "bullet": "British codebreakers delayed sharing the telegram to hide cracked codes → blamed a stolen Mexico City copy"
+          },
+          {
+            "hint": "Zimmermann openly confirms truth",
+            "bullet": "Instead of denying the telegram as fake, Arthur Zimmermann foolishly admitted sending it → killed any lingering anti-war doubts across America"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "INTERCEPTED MESSAGE",
+            "stem": "In January ____________, Minister ____________ sent a coded proposal to Mexico that ____________ intelligence decoded and shared with Wilson."
+          },
+          {
+            "badge": "PROVOCATIVE BRIBE",
+            "stem": "If America entered the war, Germany promised Mexico lost territory across ____________, ____________, and ____________ in return for attacking."
+          },
+          {
+            "badge": "PUBLIC FURY",
+            "stem": "Published nationwide in ____________, the telegram outraged citizens from ____________ to ____________, demanding urgent action against Berlin."
+          }
+        ],
+        "watch_out": "Mexico never accepted Germany’s offer—its army was exhausted by civil war—yet publishing the Zimmermann Telegram shattered American reluctance to declare war on Germany.",
+        "prose_hash": "5bef0462d1",
+        "prose_fp": "3e768851",
+        "question_hash": "456df9c6a5"
       },
       {
         "stage": 4,
-        "prose_hash": "286fc9a543",
-        "prose_fp": "eb8df129",
-        "question_hash": "d6200acb9a",
         "passage": [
           {
-            "hint": "Declaration of War, Loans",
-            "bullet": "Congress declared war on Germany on 6 April 1917, vowing to make the world safe for democracy."
+            "hint": "Congress declares war",
+            "bullet": "On 6 April 1917 Congress declared war for democracy → brought full US power to the Allies"
           },
           {
-            "hint": "April 1917–1918",
-            "bullet": "Even before big armies reached Europe, US entry delivered massive emergency loans saving exhausted Britain and France"
+            "hint": "Emergency loans avert bankruptcy",
+            "bullet": "Even before mass armies arrived, giant US loans rescued exhausted Britain and France → prevented sudden Allied financial collapse"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "American ships immediately joined Royal Navy destroyers escorting Atlantic convoys, laying minefields, and pouring steel, oil, and grain"
+            "hint": "Destroyers and convoy boost",
+            "bullet": "American warships joined Royal Navy destroyers escorting Atlantic convoys and laying minefields → tightened defence right against German U-boats"
+          },
+          {
+            "hint": "Unbeatable industrial supply line",
+            "bullet": "Factories poured steel, oil, and grain straight into Allied ports → unleashed an industrial giant Germany could never out-produce"
           }
         ],
-        "answer_summary": "Declaring war on 6 April 1917 immediately brought massive US loans and ships reinforcing Atlantic convoys."
+        "context": [
+          {
+            "hint": "Immediate money outpaced troops",
+            "bullet": "America’s small peacetime army needed a year to train → meant loans and grain helped first"
+          },
+          {
+            "hint": "Economic exhaustion hit Allies",
+            "bullet": "By spring 1917 Britain nearly ran out of gold → US credit kept Allied guns firing"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FORMAL ENTRY",
+            "stem": "Congress declared war on ____________ 1917, promising to make the world safe for ____________."
+          },
+          {
+            "badge": "FINANCIAL RESCUE",
+            "stem": "Before large armies crossed, massive US ____________ rescued exhausted Britain and France from sudden ____________."
+          },
+          {
+            "badge": "NAVAL SUPPLY EDGE",
+            "stem": "American ships escorted Atlantic ____________ and poured ____________, oil, and ____________ into Allied ports, out-producing Germany effortlessly."
+          }
+        ],
+        "watch_out": "America’s 1917 impact was not millions of troops straight away—loans, destroyers, steel, and grain kept the Allies alive while armies trained.",
+        "prose_hash": "286fc9a543",
+        "prose_fp": "eb8df129",
+        "question_hash": "d6200acb9a"
       },
       {
         "stage": 5,
-        "prose_hash": "df3e247b16",
-        "prose_fp": "6b721fb5",
-        "question_hash": "5874b85ae4",
         "passage": [
           {
-            "hint": "Fresh American Troops &",
-            "bullet": "Mobilising quickly, America shipped over two million fresh American troops across the Atlantic by autumn 1918, arriving"
+            "hint": "Two million fresh Doughboys",
+            "bullet": "America shipped two million fresh troops by autumn 1918, adding 250,000 monthly → flooded the Western Front"
           },
           {
-            "hint": "1917–1918",
-            "bullet": "Coming straight after Russia’s exit and French mutinies, US arrival delivered a decisive boost to Allied morale while"
+            "hint": "Healthy well-fed fighting force",
+            "bullet": "New arrivals reached France healthy, well-fed, and eager to fight → stood in stark contrast to starving, worn-out European armies"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Even exhausted Berlin generals knew Germany could never outlast America’s endless reserves."
+            "hint": "Morale rescued after crisis",
+            "bullet": "After Russia’s exit and French mutinies, US arrival lifted morale → stopped Allies feeling alone"
+          },
+          {
+            "hint": "German attrition hopes shattered",
+            "bullet": "Endless American reserves crushed German hopes of winning a war of attrition → convinced exhausted Berlin generals that victory was impossible"
           }
         ],
-        "answer_summary": "Two million fresh American troops boosted shattered Allied morale and convinced Germany attrition was unwinnable."
+        "context": [
+          {
+            "hint": "Meuse-Argonne offensive impact",
+            "bullet": "Over a million American soldiers fought in the autumn 1918 Meuse-Argonne offensive → stretched collapsing German reserves beyond breaking point"
+          },
+          {
+            "hint": "Clock ticked against Germany",
+            "bullet": "Every month without victory added another quarter-million fresh US troops → forced Ludendorff’s desperate 1918 Spring Offensive before numbers overwhelmed Berlin"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MASS DEPLOYMENT",
+            "stem": "By autumn ____________, America transported over ____________ fresh Doughboys across the Atlantic at roughly ____________ soldiers per month."
+          },
+          {
+            "badge": "TIMELY BOOST",
+            "stem": "Arriving directly after Russia’s ____________ and French ____________, healthy troops transformed fragile Allied ____________."
+          },
+          {
+            "badge": "ATTRITION DEFEATED",
+            "stem": "America’s vast reserves ended German hopes of winning a ____________, proving Berlin generals could never ____________ the Allies."
+          }
+        ],
+        "watch_out": "Fresh US troops arrived mainly in 1918, not 1917—yet the steady promise of 250,000 men monthly shattered German morale.",
+        "prose_hash": "df3e247b16",
+        "prose_fp": "6b721fb5",
+        "question_hash": "5874b85ae4"
       }
     ],
     "lesson_11": [
       {
         "stage": 1,
-        "prose_hash": "5870fc09b8",
-        "prose_fp": "7c844ca9",
-        "question_hash": "26eb44d3e4",
         "passage": [
           {
-            "hint": "Germany’s Gamble Using Eastern",
-            "bullet": "After Russia left the war, nearly one million eastern German troops raced west by train."
+            "hint": "One million eastern troops",
+            "bullet": "After Russia exited, nearly a million German troops raced west → gave Ludendorff his strongest army since 1914"
           },
           {
-            "hint": "March 1918",
-            "bullet": "General Erich Ludendorff knew Germany faced a ticking clock: he had to crush Britain and France before millions"
+            "hint": "Ticking clock before USA",
+            "bullet": "Ludendorff had to beat Britain and France before US millions arrived → made spring 1918 an urgent gamble"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "On 21 March 1918, Operation Michael unleashed Germany’s Spring Offensive."
+            "hint": "Operation Michael launch",
+            "bullet": "On 21 March 1918 Operation Michael opened Germany's Spring Offensive → caught Allied front lines off guard in dense morning fog"
+          },
+          {
+            "hint": "Stormtrooper infiltration tactics",
+            "bullet": "Lightly armed stormtroopers followed brief shock barrages and bypassed strongpoints → tore straight through Allied trenches at high speed"
           }
         ],
-        "answer_summary": "Using freed eastern troops after Brest-Litovsk, Ludendorff’s March 1918 gamble struck rapidly with stormtroopers."
+        "context": [
+          {
+            "hint": "No long warning barrage",
+            "bullet": "German gunner Georg Bruchmüller replaced week-long bombardments with short five-hour hurricane barrages of gas and high explosives → preserved total surprise"
+          },
+          {
+            "hint": "Weakest Allied seam hit",
+            "bullet": "Ludendorff hit where British and French lines met near St Quentin → aimed to split the allies apart"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "MANPOWER WINDOW",
+            "stem": "Freed by Russia's exit, nearly ____________ eastern troops travelled west, letting Ludendorff strike before millions of fresh ____________ arrived."
+          },
+          {
+            "badge": "OPERATION MICHAEL",
+            "stem": "Unleashed on ____________ inside dense ____________, Germany's Spring Offensive struck swiftly after brief ____________ barrages."
+          },
+          {
+            "badge": "NEW TACTICS",
+            "stem": "Fast, lightly armed ____________ bypassed strongpoints instead of pausing to fight, smashing straight through ____________ front lines."
+          }
+        ],
+        "watch_out": "Operation Michael was not fought with slow weeks-long shelling like the 1916 Somme—stormtroopers used brief surprise barrages and fog to infiltrate rapidly.",
+        "prose_hash": "5870fc09b8",
+        "prose_fp": "7c844ca9",
+        "question_hash": "26eb44d3e4"
       },
       {
         "stage": 2,
-        "prose_hash": "3b5292d7a8",
-        "prose_fp": "391ad116",
-        "question_hash": "7afbbd22c8",
         "passage": [
           {
-            "hint": "Early Breakthroughs & Overstretched",
-            "bullet": "Allied armies reeled backwards as stormtroopers drove early breakthroughs up to forty miles deep."
+            "hint": "Forty-mile breakthrough gain",
+            "bullet": "Stormtroopers drove forty miles through reeling Allied lines → retook Somme ruins and shelled Paris from afar"
           },
           {
-            "hint": "March–June 1918",
-            "bullet": "They reclaimed shattered Somme ground and shelled Paris with giant long-range guns."
+            "hint": "Exposed curved bulges",
+            "bullet": "Fast advances carved wide bulges across ruined land without intact roads → created longer, weaker front lines"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Yet fast advances carved huge curved bulges across ruined farmland with no good roads or rail lines."
+            "hint": "Supply line breakdown",
+            "bullet": "Infantry raced ahead of heavy guns, water, and food wagons → crippled Germany's push to hold new ground"
+          },
+          {
+            "hint": "Echo of 1914 Schlieffen",
+            "bullet": "Outrunning logistics repeated the fatal weakness that wrecked 1914's Schlieffen Plan → showed speed alone could not beat industrial attrition"
           }
         ],
-        "answer_summary": "Operation Michael gained forty miles yet stretched German troops across devastated ground far ahead of supplies."
+        "context": [
+          {
+            "hint": "Paris Gun psychological terror",
+            "bullet": "Long-range German guns shelled Paris from over 75 miles away → scared civilians but barely affected the front"
+          },
+          {
+            "hint": "No strategic goal chosen",
+            "bullet": "Ludendorff chased gaps instead of one clear prize like Amiens → wasted elite troops on empty ruins"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "DRAMATIC ADVANCE",
+            "stem": "German stormtroopers pushed Allied lines back up to ____________ miles, retaking old ____________ ground and even shelling ____________."
+          },
+          {
+            "badge": "VULNERABLE BULGES",
+            "stem": "Those fast gains created wide ____________ across ruined farmland with no good ____________ or ____________ lines to carry supplies."
+          },
+          {
+            "badge": "REPEATED FLAW",
+            "stem": "Outrunning heavy ____________, clean water, and food repeated the same logistics weakness that ruined Germany's ____________ in 1914."
+          }
+        ],
+        "watch_out": "Advancing forty miles looked like victory on a map, yet carving deep vulnerable bulges across bombed wasteland actually stretched Germany's exhausted army to breaking point.",
+        "prose_hash": "3b5292d7a8",
+        "prose_fp": "391ad116",
+        "question_hash": "7afbbd22c8"
       },
       {
         "stage": 3,
-        "prose_hash": "71aed2f71b",
-        "prose_fp": "fdb5c360",
-        "question_hash": "12543ca244",
         "passage": [
           {
-            "hint": "Exhausted Supplies & American",
-            "bullet": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead"
+            "hint": "Looting Allied supply depots",
+            "bullet": "Hungry Germans raided captured depots full of wine, chocolate, and boots → stopped chasing retreating Allied troops"
           },
           {
-            "hint": "June–July 1918",
-            "bullet": "Total German exhausted supplies and elite losses fatally drained momentum during the Spring Offensive by July 1918."
+            "hint": "Exhausted elite losses",
+            "bullet": "Exhausted supplies and severe losses among elite stormtroopers drained momentum by July 1918 → stripped Germany of its best attacking units"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Meanwhile, unified under French General Ferdinand Foch, Allies poured American reinforcements into the Second Battle of the Marne."
+            "hint": "Unified Allied command",
+            "bullet": "Allied armies finally united under French General Ferdinand Foch → coordinated reserves far more effectively than rival national commands"
+          },
+          {
+            "hint": "Second Marne reversal",
+            "bullet": "Fresh US troops entered the Second Battle of the Marne → halted Germany's final push and turned the tide"
           }
         ],
-        "answer_summary": "Exhausted supplies, elite losses, and fresh American reinforcements halted Germany at the Second Battle of the Marne."
+        "context": [
+          {
+            "hint": "Shaken German illusions",
+            "bullet": "Rich supplies in British depots shocked starving German soldiers → exposed wartime lies about starving Britain"
+          },
+          {
+            "hint": "Irreplaceable casualties",
+            "bullet": "Germany lost over 800,000 men by summer 1918 → left trenches manned by tired boys and battered survivors"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "COLLAPSING MOMENTUM",
+            "stem": "Starving troops stopped to loot captured Allied depots full of ____________, ____________, and boots, while heavy ____________ losses drained German drive."
+          },
+          {
+            "badge": "ALLIED UNITY",
+            "stem": "Uniting Allied armies under French General ____________ let commanders pool reserves and direct fresh ____________ swiftly into danger spots."
+          },
+          {
+            "badge": "JULY TURNING POINT",
+            "stem": "At the ____________ in July 1918, fresh US troops stopped Germany's last push cold and shifted the ____________ firmly towards the Allies."
+          }
+        ],
+        "watch_out": "Germany's Spring Offensive burned out from heavy losses, failed supplies, Foch's united command, and US troops at the Marne—not secret weapons.",
+        "prose_hash": "71aed2f71b",
+        "prose_fp": "fdb5c360",
+        "question_hash": "12543ca244"
       },
       {
         "stage": 4,
-        "prose_hash": "23de9a5a15",
-        "prose_fp": "689dd9b5",
-        "question_hash": "31157acfb0",
         "passage": [
           {
-            "hint": "Allied Hundred Days: Tanks",
-            "bullet": "On 8 August 1918, called the “Black Day of the German Army” by Ludendorff, Allies launched the Allied"
+            "hint": "Black Day at Amiens",
+            "bullet": "On 8 August 1918 Allies launched the Hundred Days at Amiens → Ludendorff called it Germany's Black Day"
           },
           {
-            "hint": "Aug–Sept 1918",
-            "bullet": "Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery."
+            "hint": "Combined-arms precision",
+            "bullet": "Commanders teamed tanks, aircraft, and artillery in tight coordination → broke through German defences together"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Short surprise artillery strikes pinpointed enemy guns precisely, hundreds of faster tanks punched straight through barbed wire"
+            "hint": "Surprise guns, tanks, aircraft",
+            "bullet": "Short accurate artillery pinpointed enemy guns, hundreds of faster tanks crushed wire, and low-flying aircraft strafed retreats → prevented Germans regrouping"
+          },
+          {
+            "hint": "Multinational Allied drive",
+            "bullet": "Canadian, ANZAC, British, French, and US armies pushed forward non-stop across France → maintained relentless pressure until surrender"
           }
         ],
-        "answer_summary": "The Allied Hundred Days combined accurate artillery, tanks, and aircraft to shatter German lines starting 8 August 1918."
+        "context": [
+          {
+            "hint": "Mass German surrenders",
+            "bullet": "Unlike earlier battles where Germans fought to the death, thousands surrendered willingly at Amiens → proved army morale was snapping irreversibly"
+          },
+          {
+            "hint": "Locating guns by sound",
+            "bullet": "Allied scientists used microphones to calculate enemy gun positions accurately without warning test shots → allowed devastating first-round surprise barrages"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "AMIENS SHOCK",
+            "stem": "Launched on ____________ at Amiens, the ____________ counter-offensive caused Ludendorff to brand it the ____________."
+          },
+          {
+            "badge": "COMBINED ARMS",
+            "stem": "Unlike 1916, short accurate ____________ silenced enemy guns while faster ____________ broke barbed wire and low-flying ____________ strafed retreating columns."
+          },
+          {
+            "badge": "NON-STOP ADVANCE",
+            "stem": "Working together, ____________, ____________, British, French, and US armies drove steadily forwards across France."
+          }
+        ],
+        "watch_out": "The Hundred Days victory was not won by tanks alone or America alone—it succeeded through tightly coordinated combined-arms teamwork across five Allied forces.",
+        "prose_hash": "23de9a5a15",
+        "prose_fp": "689dd9b5",
+        "question_hash": "31157acfb0"
       },
       {
         "stage": 5,
-        "prose_hash": "fef61cb7eb",
-        "prose_fp": "32c6a64f",
-        "question_hash": "3db08c55f9",
         "passage": [
           {
-            "hint": "Breaching the Hindenburg Line",
-            "bullet": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line."
+            "hint": "Hindenburg Line defences",
+            "bullet": "Germany staked its remaining strength on the Hindenburg Line bunkers → hoped to hold out through winter"
           },
           {
-            "hint": "Sept–Oct 1918",
-            "bullet": "Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps, Allied troops blasted straight across it"
+            "hint": "Global behind-the-lines labour",
+            "bullet": "Backed by the Chinese Labour Corps, Allies smashed the line in September → broke Germany's strongest shield"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Exhausted German soldiers surrendered in record tens of thousands rather than keep dying for a lost cause."
+            "hint": "Record German surrenders",
+            "bullet": "Exhausted German troops surrendered in tens of thousands → revealed total collapse in front-line morale"
+          },
+          {
+            "hint": "Ludendorff urges armistice",
+            "bullet": "With Allies nearing Germany's border, Ludendorff urged an armistice → ended military leaders' hopes of victory"
           }
         ],
-        "answer_summary": "Breaching the Hindenburg Line triggered mass German surrenders, forcing Ludendorff to admit defeat."
+        "context": [
+          {
+            "hint": "Chinese Labour Corps service",
+            "bullet": "140,000 Chinese workers and 100,000 colonial labourers built trenches and rails → freed Allied soldiers for combat"
+          },
+          {
+            "hint": "Handing blame to civilians",
+            "bullet": "Ludendorff told the Kaiser to install a civilian government → shifted surrender blame onto politicians, not generals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "FORTRESS BREACHED",
+            "stem": "By late September 1918 Allied troops supported behind the lines by the ____________ blasted straight through the concrete bunkers and ____________ of the ____________."
+          },
+          {
+            "badge": "MORALE COLLAPSE",
+            "stem": "Rather than keep dying for a lost cause, exhausted German soldiers surrendered in ____________."
+          },
+          {
+            "badge": "ADMITTING DEFEAT",
+            "stem": "As Allied forces closed on Germany's ____________, even General ____________ admitted to the Kaiser that seeking an ____________ was unavoidable."
+          }
+        ],
+        "watch_out": "Germany's army was beaten before the armistice—Ludendorff urged peace once the Hindenburg Line broke in late September 1918.",
+        "prose_hash": "fef61cb7eb",
+        "prose_fp": "32c6a64f",
+        "question_hash": "3db08c55f9"
       }
     ],
     "lesson_12": [
       {
         "stage": 1,
-        "prose_hash": "50a1bb9931",
-        "prose_fp": "e61aacbf",
-        "question_hash": "387dfc4e6a",
         "passage": [
           {
-            "hint": "Collapse of Bulgaria, Ottomans",
-            "bullet": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes."
+            "hint": "Bulgaria quits first",
+            "bullet": "In autumn 1918 Germany's allies fell like dominoes → Bulgaria surrendered first in September, exposing southern borders"
           },
           {
-            "hint": "Sept–Nov 1918",
-            "bullet": "Exhausted Bulgaria surrendered first in late September, exposing southern borders."
+            "hint": "Ottoman Empire armistice",
+            "bullet": "Beaten in Palestine and Mesopotamia, the Ottoman Empire quit on 30 October → cut Germany's eastern lifeline"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "One month later, defeated across Palestine and Mesopotamia, the Ottoman Empire signed an armistice on 30 October."
+            "hint": "Austria-Hungary splinters",
+            "bullet": "Breaking apart into separate nations demanding independence, Austria-Hungary quit on 3 November → removed Germany's last major military partner"
+          },
+          {
+            "hint": "Berlin completely isolated",
+            "bullet": "Standing entirely alone, Germany faced invading Allied armies from France to the southern Alps → made continued resistance militarily hopeless"
           }
         ],
-        "answer_summary": "Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Germany totally alone."
+        "context": [
+          {
+            "hint": "Salonika and Italian fronts",
+            "bullet": "Allied breakthroughs in northern Greece and Italy's victory at Vittorio Veneto → snapped the Central Powers' southern defences and broke Austria-Hungary"
+          },
+          {
+            "hint": "Bavaria suddenly exposed",
+            "bullet": "Austria-Hungary's exit cleared routes north across the Alps → left unprotected southern Germany vulnerable to Allied invasion"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SOUTHERN COLLAPSE",
+            "stem": "Late in September 1918 ____________ surrendered first, exposing southern borders before defeats in Palestine and Mesopotamia forced the ____________ to quit on 30 October."
+          },
+          {
+            "badge": "FINAL ALLY GONE",
+            "stem": "On 3 November ____________ splintered into separate nations and exited the conflict, leaving ____________ standing completely alone."
+          },
+          {
+            "badge": "ENCIRCLED DEFEAT",
+            "stem": "Without coalition partners, Germany faced advancing Allied armies stretching all the way from ____________ to the ____________."
+          }
+        ],
+        "watch_out": "Germany did not surrender in isolation from the wider war—Bulgaria, the Ottoman Empire, and Austria-Hungary had all already collapsed before 11 November 1918.",
+        "prose_hash": "50a1bb9931",
+        "prose_fp": "e61aacbf",
+        "question_hash": "387dfc4e6a"
       },
       {
         "stage": 2,
-        "prose_hash": "f9782367ba",
-        "prose_fp": "2fcda991",
-        "question_hash": "996b7fa7d5",
         "passage": [
           {
-            "hint": "The Kiel Mutiny &",
-            "bullet": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal Navy."
+            "hint": "Admirals' suicidal battle plan",
+            "bullet": "Admirals secretly planned a hopeless final battle against Britain → asked sailors to die for officers' pride"
           },
           {
-            "hint": "Late Oct–Nov 1918",
-            "bullet": "Sailors at Wilhelmshaven and Kiel flatly refused to die for officers’ pride, sparking the famous Kiel Mutiny"
+            "hint": "Sailors spark Kiel Mutiny",
+            "bullet": "Sailors at Wilhelmshaven and Kiel flatly refused orders to sail → ignited the Kiel Mutiny in early November 1918"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Within days, red flags flew over Hamburg, Munich, and Berlin as workers’ and soldiers’ councils seized town halls"
+            "hint": "Red flags across cities",
+            "bullet": "Red flags flew over Hamburg, Munich, and Berlin under workers' councils → turned naval mutiny into revolution"
+          },
+          {
+            "hint": "Peace and bread demands",
+            "bullet": "Ordinary Germans demanded immediate peace, bread, and an end to imperial rule → stripped the monarchy of armed authority nationwide"
           }
         ],
-        "answer_summary": "Refusing a final hopeless sea battle, the Kiel Mutiny ignited nationwide revolution across German ports and cities."
+        "context": [
+          {
+            "hint": "1917 Russian echo",
+            "bullet": "Workers' and soldiers' councils echoed 1917 Russian soviets → alarmed German leaders into fearing Bolshevik revolution"
+          },
+          {
+            "hint": "No final sea battle",
+            "bullet": "Sailors put out boiler fires and arrested officers → directly sped up Kaiser Wilhelm II's downfall"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "NAVAL DEFIANCE",
+            "stem": "Refusing admirals' secret order for a final ____________ against the Royal Navy, sailors at ____________ and ____________ launched the Kiel Mutiny."
+          },
+          {
+            "badge": "SPREADING REVOLT",
+            "stem": "Red flags rapidly flew above ____________, ____________, and ____________ as workers' and soldiers' ____________ seized local town halls."
+          },
+          {
+            "badge": "PUBLIC DEMANDS",
+            "stem": "Revolutionary crowds demanded immediate ____________, ____________, and an end to ____________ across Germany."
+          }
+        ],
+        "watch_out": "German admirals triggered the Kiel Mutiny by planning a doomed last battle—sailors rebelled to save their lives and end the war.",
+        "prose_hash": "f9782367ba",
+        "prose_fp": "2fcda991",
+        "question_hash": "996b7fa7d5"
       },
       {
         "stage": 3,
-        "prose_hash": "577bc5ee11",
-        "prose_fp": "9037d1da",
-        "question_hash": "5cf78378d7",
         "passage": [
           {
-            "hint": "Abdication of Kaiser Wilhelm",
-            "bullet": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser"
+            "hint": "Revolution paralyses Berlin",
+            "bullet": "With Berlin in revolt and troops refusing orders, Wilhelm II lost power → abdicated on 9 November 1918"
           },
           {
-            "hint": "9 November 1918",
-            "bullet": "He fled quietly across the border into exile in the neutral Netherlands."
+            "hint": "Exile to the Netherlands",
+            "bullet": "Wilhelm II fled to exile in the neutral Netherlands → ended the German Empire and Hohenzollern rule"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "That same afternoon, Social Democrat leader Philipp Scheidemann leaned from a Reichstag window proclaiming Germany a republic before"
+            "hint": "Republic proclaimed at Reichstag",
+            "bullet": "That afternoon Social Democrat Philipp Scheidemann proclaimed Germany a republic from a Reichstag window → greeted by cheering crowds wanting peace"
+          },
+          {
+            "hint": "Civilians inherit surrender",
+            "bullet": "Fragile civilian ministers took power at defeat → inherited the grim job of signing the Armistice"
           }
         ],
-        "answer_summary": "Losing army and public loyalty, Kaiser Wilhelm II abdicated on 9 November 1918 as Berlin proclaimed a republic."
+        "context": [
+          {
+            "hint": "Wilson insisted on reform",
+            "bullet": "President Woodrow Wilson hinted Allies would refuse peace talks with Germany's old autocratic monarchy → added diplomatic pressure to abdicate"
+          },
+          {
+            "hint": "Rival proclamations same day",
+            "bullet": "Scheidemann proclaimed a parliamentary republic from the Reichstag → pre-empted communist Karl Liebknecht declaring a Soviet-style state hours later"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "LOSS OF OBEDIENCE",
+            "stem": "Because revolution paralysed ____________ and generals admitted ____________ would no longer obey him, ____________ abdicated on 9 November 1918."
+          },
+          {
+            "badge": "EXILE AND REPUBLIC",
+            "stem": "After the Kaiser fled into exile in the neutral ____________, Social Democrat ____________ leaned from a Reichstag window proclaiming Germany a ____________."
+          },
+          {
+            "badge": "GRIM INHERITANCE",
+            "stem": "Fragile ____________ ministers immediately faced the painful responsibility of signing ____________."
+          }
+        ],
+        "watch_out": "Wilhelm II did not step down kindly to stop bloodshed—his generals warned troops would no longer fight for his throne.",
+        "prose_hash": "577bc5ee11",
+        "prose_fp": "9037d1da",
+        "question_hash": "5cf78378d7"
       },
       {
         "stage": 4,
-        "prose_hash": "56b0d1d425",
-        "prose_fp": "b107afd1",
-        "question_hash": "07bd6bfc7f",
         "passage": [
           {
-            "hint": "Armistice Signed at Compiègne",
-            "bullet": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne, German civilian delegates signed the 11 November"
+            "hint": "Compiègne railway carriage",
+            "bullet": "In Foch's railway carriage at Compiègne, German civilians signed on 11 November 1918 → ended four years of war"
           },
           {
-            "hint": "11 November 1918",
-            "bullet": "Taking effect at the eleventh hour of the eleventh day of the eleventh month, artillery guns finally fell"
+            "hint": "Eleventh hour ceasefire",
+            "bullet": "The ceasefire began at 11 a.m. on 11 November → artillery guns finally fell quiet across Europe"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Terms were strict: Germany evacuated France and Belgium and surrendered 5,000 guns, thousands of aircraft, lorries, and submarines."
+            "hint": "Strict military handover",
+            "bullet": "Germany quit France and Belgium and gave up 5,000 guns, aircraft, and U-boats → could not restart fighting"
+          },
+          {
+            "hint": "Rhine occupation, blockade kept",
+            "bullet": "Allied troops held the Rhineland while the blockade stayed → pressured Germany into signing a final treaty"
           }
         ],
-        "answer_summary": "Signed in Compiègne forest, the 11 November 1918 Armistice halted fighting at 11 a.m. under strict military surrender terms."
+        "context": [
+          {
+            "hint": "Armistice versus peace treaty",
+            "bullet": "An armistice only halts fighting during peace talks → the Treaty of Versailles came in June 1919"
+          },
+          {
+            "hint": "Civilian signature, army absent",
+            "bullet": "General Ludendorff sent civilian politician Matthias Erzberger to sign → unfair future blame fell onto democratic politicians rather than defeated generals"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SIGNING THE CEASEFIRE",
+            "stem": "German civilian delegates signed the Armistice shortly after 5:00 a.m. inside Marshal Foch's ____________ in the Forest of ____________, silencing guns at ____________."
+          },
+          {
+            "badge": "DISARMAMENT TERMS",
+            "stem": "Germany had to evacuate ____________ and ____________ while surrendering ____________ guns plus thousands of aircraft, lorries, and ____________."
+          },
+          {
+            "badge": "CONTINUED PRESSURE",
+            "stem": "To prevent fighting resuming, Allied forces occupied land west of the ____________ while keeping the naval ____________ firmly active."
+          }
+        ],
+        "watch_out": "The 11 November 1918 Armistice was a ceasefire agreement ending the fighting—not the Treaty of Versailles, which came seven months later in June 1919.",
+        "prose_hash": "56b0d1d425",
+        "prose_fp": "b107afd1",
+        "question_hash": "07bd6bfc7f"
       },
       {
         "stage": 5,
-        "prose_hash": "ff126d4c4c",
-        "prose_fp": "c9be8713",
-        "question_hash": "edfb6151ef",
         "passage": [
           {
-            "hint": "Silence, Grief &",
-            "bullet": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered"
+            "hint": "Joy beside massive grief",
+            "bullet": "Church bells rang while troops left trenches safely → yet ten million soldiers and millions of civilians lay dead"
           },
           {
-            "hint": "November 1918",
-            "bullet": "Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across the First"
+            "hint": "Four empires shattered",
+            "bullet": "The German, Austro-Hungarian, Russian, and Ottoman empires lay smashed in ruins → completely redrew maps of Europe and the Middle East"
           },
           {
-            "hint": "Key outcome",
-            "bullet": "Four ancient empires lay smashed in ruins: German, Austro-Hungarian, Russian, and Ottoman."
+            "hint": "Foreign soil surrender myth",
+            "bullet": "Armistice came while German troops stood abroad → let myths claim politicians betrayed undefeated soldiers"
           }
         ],
-        "answer_summary": "Ten million troops lay dead and four empires collapsed, ending the First World War amid relief, grief, and fragile peace."
+        "context": [
+          {
+            "hint": "Stab-in-the-back legend",
+            "bullet": "Right-wing groups spread the false Dolchstoss myth blaming Jews and socialists → weakened Weimar and aided Hitler"
+          },
+          {
+            "hint": "Remembering global sacrifice",
+            "bullet": "Indian, African, Caribbean, Chinese, Canadian, ANZAC, and Middle Eastern communities sacrificed millions → made bereavement a deeply global legacy beyond Europe"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "SCALE OF LOSS",
+            "stem": "Joyful bells across London, Paris, and New York sat beside grief for roughly ____________ troops and millions of ____________ killed since August 1914."
+          },
+          {
+            "badge": "SHATTERED EMPIRES",
+            "stem": "Four ancient empires collapsed completely: the ____________, ____________, ____________, and ____________ empires."
+          },
+          {
+            "badge": "DANGEROUS AFTERMATH",
+            "stem": "Ending fighting while German troops remained on ____________ allowed dangerous myths to claim ____________ had betrayed ____________."
+          }
+        ],
+        "watch_out": "The claim that politicians betrayed Germany's undefeated army was a false myth—Germany had already lost on land and sea.",
+        "prose_hash": "ff126d4c4c",
+        "prose_fp": "c9be8713",
+        "question_hash": "edfb6151ef"
       }
     ]
   }

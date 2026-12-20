@@ -372,12 +372,12 @@
         "question_hash": "9ee8d4cc31",
         "passage": [
           {
-            "hint": "narrow wooded valley",
-            "bullet": "narrow wooded valley → suetonius Paulinus positioned his 10,000 legionaries inside a narrow wooded funnel that protected his flanks and squashed the Britons"
+            "hint": "Narrow wooded valley",
+            "bullet": "Suetonius Paulinus picked a narrow wooded valley with protected flanks → outnumbered Roman troops stopped the Britons from surrounding them"
           },
           {
-            "hint": "tight wedges",
-            "bullet": "tight wedges → disciplined Roman soldiers hurled javelins and advanced shoulder-to-shoulder in sharp, unstoppable wedges"
+            "hint": "Tight Roman wedges",
+            "bullet": "Legionaries hurled javelins and advanced shoulder-to-shoulder in tight wedges → squashed Iceni warriors could barely swing their long swords"
           }
         ],
         "context": [
@@ -404,7 +404,7 @@
             "stem": "Given contemporary fears over ____________, this mattered because..."
           }
         ],
-        "watch_out": "Link facts directly to the question: Ended the revolt and led Rome to rebuild Londinium inside strong stone walls.",
+        "watch_out": "Rome did not win Watling Street by having more soldiers—terrain, shields, and disciplined wedges beat a much larger Iceni army.",
         "prose_fp": "23c97d3b"
       }
     ],

@@ -232,7 +232,27 @@ function buildTimeline() {
   });
 }
 
+function shouldPreserveAuthoredStageAnswers(unitId) {
+  if (process.argv.includes('--force-stage-answers')) return false;
+  const p = path.join(ROOT, 'public', 'data', 'stage_answers', `${unitId}.json`);
+  if (!fs.existsSync(p)) return false;
+  try {
+    const existing = JSON.parse(fs.readFileSync(p, 'utf8'));
+    if (!existing || existing.plain_english_verified !== true || !existing.lessons) return false;
+    const all = Object.values(existing.lessons).flat();
+    if (all.length === 0) return false;
+    const hasPlaceholder = all.some((s) => (s.passage || []).some((x) => /^(?:Key outcome|Key point \d+)$/i.test(String(x.hint || '').trim())));
+    return !hasPlaceholder;
+  } catch {
+    return false;
+  }
+}
+
 function buildStageAnswers() {
+  if (shouldPreserveAuthoredStageAnswers(UNIT_ID)) {
+    console.log(`⏭️  Preserving verified authored stage_answers for ${UNIT_ID} (pass --force-stage-answers to overwrite).`);
+    return;
+  }
   const lessonsObj = {};
   for (const l of unitData.lessons) {
     lessonsObj[l.id] = l.narrative_blocks.map((b, bIdx) => {

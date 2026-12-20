@@ -557,11 +557,11 @@
             "bullet": "Stadiums, parks, and town squares staged giant mass accusation rallies broadcast over loudspeakers and newspapers."
           },
           {
-            "hint": "700",
+            "hint": "700,000+ shot",
             "bullet": "Crowds chanted condemnation before condemned prisoners were paraded and shot immediately before horrified neighbours."
           },
           {
-            "hint": "000+ shot",
+            "hint": "Execution quotas",
             "bullet": "[2.2] Mao himself urged officials to avoid being \"soft-hearted,\" approving execution quotas reaching one in every thousand residents in parts of China."
           }
         ],
@@ -696,11 +696,11 @@
         "stage": 5,
         "passage": [
           {
-            "hint": "450",
+            "hint": "Urban purges",
             "bullet": "[5.1] By summer 1952, the Three Antis and Five Antis campaigns had transformed urban society."
           },
           {
-            "hint": "000 firms fined",
+            "hint": "450,000 firms fined",
             "bullet": "Over 450,000 private businesses faced investigation, paying staggering fines that filled state coffers for the Korean War."
           },
           {
@@ -853,7 +853,7 @@
             "bullet": "Writers and students denounced CCP censorship, Soviet copying, rigged elections, and incompetent Party secretaries running universities."
           },
           {
-            "hint": "Party monopoly -> Mao branded \"poisonous weeds\"",
+            "hint": "Party monopoly attacked",
             "bullet": "One lecturer even compared Communist control to the brutal ancient Qin emperors."
           },
           {
@@ -864,7 +864,7 @@
         "context": [
           {
             "hint": "Period Context",
-            "bullet": "Attacks on censorship, rigged elections & Party monopoly -> Mao branded \"poisonous weeds\""
+            "bullet": "Attacks on censorship, rigged elections & Party monopoly → Mao branded \"poisonous weeds\""
           },
           {
             "hint": "Causal Bridge",
@@ -898,11 +898,11 @@
             "bullet": "[4.1] In June 1957, Mao ordered Deng Xiaoping to lead a ruthless counter-offensive known as the Anti-Rightist purge."
           },
           {
-            "hint": "500",
+            "hint": "5% Rightist quotas",
             "bullet": "Workplaces, ministries, and universities received quotas forcing committees to unmask roughly five per cent of staff as dangerous \"Rightists.\" [4.2] Victims such as acclaimed woman writer Ding Ling and outspoken student Lin Zhao faced relentless struggle meetings, public confessions, and dismissal."
           },
           {
-            "hint": "000 purged including Ding Ling",
+            "hint": "500,000 intellectuals purged",
             "bullet": "Half a million intellectuals, teachers, and engineers were stripped of careers and banished to harsh countryside labour camps for years."
           }
         ],

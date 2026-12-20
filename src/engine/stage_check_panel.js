@@ -16,7 +16,7 @@ import { buildQuestionGroundedStarters } from './writing_workspace.js';
 const stageAnswersCache = {};
 const stageAnswersInflight = {};
 
-const GENERIC_HINT_RX = /^Key point \d+$/i;
+const GENERIC_HINT_RX = /^(?:Key point \d+|Key outcome)$/i;
 const BOILERPLATE_WATCHOUT_RX = /^Link facts directly to the question:/i;
 
 function escHtml(str) {

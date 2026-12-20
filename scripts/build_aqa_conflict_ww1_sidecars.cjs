@@ -1364,8 +1364,20 @@ function main() {
   const tl = buildTimelineSidecar();
   writeDualJson('timelines', tl);
 
-  const sa = buildStageAnswersSidecar();
-  writeDualJson('stage_answers', sa);
+  const saPath = path.join(ROOT, 'public', 'data', 'stage_answers', 'aqa_conflict_ww1.json');
+  const preserveSa = !process.argv.includes('--force-stage-answers') && fs.existsSync(saPath) && (() => {
+    try {
+      const existing = JSON.parse(fs.readFileSync(saPath, 'utf8'));
+      const all = Object.values(existing.lessons || {}).flat();
+      return existing.plain_english_verified === true && all.length > 0 && !all.some((s) => (s.passage || []).some((x) => /^(?:Key outcome|Key point \d+)$/i.test(String(x.hint || '').trim())));
+    } catch { return false; }
+  })();
+  if (preserveSa) {
+    console.log('⏭️  Preserving verified authored stage_answers for aqa_conflict_ww1 (pass --force-stage-answers to overwrite).');
+  } else {
+    const sa = buildStageAnswersSidecar();
+    writeDualJson('stage_answers', sa);
+  }
 
   const mm = buildMindmapSidecar();
   writeDualJson('mindmaps', mm);

@@ -144,7 +144,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: turned Petrograd and Moscow factories into centres of open political protest.",
+        "watch_out": "Town workers were not protesting only over wages—freezing overcrowded flats and halved coal and flour deliveries turned factories into political flashpoints.",
         "prose_hash": "073c0f5047",
         "prose_fp": "67fbb308",
         "question_hash": "53d408f82e"
@@ -193,7 +193,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: tied every future defeat directly to the Tsar’s own name while destabilising Petrograd.",
+        "watch_out": "Nicholas II did not strengthen morale by moving to Mogilev—personal command tied every military defeat directly to the Tsar while leaving Petrograd leaderless.",
         "prose_hash": "f98f4f5c84",
         "prose_fp": "09c8782f",
         "question_hash": "115cd218b1"
@@ -440,7 +440,7 @@
             "stem": "By closing this stage, __________ left opponents __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: forced Duma liberals and socialist councils to seize authority before Nicholas could return.",
+        "watch_out": "Both rival bodies formed inside the same Tauride Palace—Duma deputies and the Petrograd Soviet filled the power vacuum together, creating fragile Dual Power.",
         "prose_hash": "949a6073b1",
         "prose_fp": "47103b23",
         "question_hash": "910a682d14"
@@ -1626,7 +1626,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Driving Russia to economic breaking point",
+        "watch_out": "The 1921 famine was not caused by drought alone—armed squads seizing spring seed grain pushed peasants to kill cattle, hide crops, and cut sowing sharply.",
         "prose_hash": "d8a637cb95",
         "prose_fp": "03651dbb",
         "question_hash": "e1caa46aa8"
@@ -1824,7 +1824,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Weighing rapid recovery against sharp tensions",
+        "watch_out": "NEP recovery did not benefit every group equally—grain harvests doubled by 1925, yet rising anger over Nepmen profits and kulak wealth split the Bolshevik Party.",
         "prose_hash": "8f118ffdc8",
         "prose_fp": "fde23b72",
         "question_hash": "1a9af3f1cd"
@@ -2169,7 +2169,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Eliminating old Bolshevik rivals step by step",
+        "watch_out": "The United Opposition failed because it came too late—Trotsky, Kamenev, and Zinoviev united only after Stalin already controlled Party branches and delegates.",
         "prose_hash": "906570bfc4",
         "prose_fp": "e9263ccf",
         "question_hash": "710d8276d8"
@@ -2218,7 +2218,7 @@
             "stem": "Ultimately, __________ altered Russia because __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Backers from Stalin’s Secretariat expelled Right Deviationist Bukharin from the Politburo in 1929, completing the removal of leadership rivals.",
+        "watch_out": "Stalin did not stick consistently to one ideology—he defended the NEP against Trotsky first, then adopted forced grain and fast industry in 1928 to crush Bukharin.",
         "prose_hash": "a57ffc4dff",
         "prose_fp": "ec2cedc4",
         "question_hash": "a00e97032f"
@@ -2712,7 +2712,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Turning fear into staged and real worship",
+        "watch_out": "The Cult of Stalin was not purely forced obedience—censorship and giant rallies mixed with sincere pride among young workers who gained promotion and education.",
         "prose_hash": "bfa087f70f",
         "prose_fp": "fb8ac14f",
         "question_hash": "8460b53865"
@@ -3651,7 +3651,7 @@
             "stem": "As a result, tensions pushed Russia directly toward __________."
           }
         ],
-        "watch_out": "Link facts directly to the question: Measuring winners and losers across classes",
+        "watch_out": "The 1936 Constitution claimed Russia was classless, yet ending equal pay in 1931 created a privileged elite of directors and officials far above collective farmers.",
         "prose_hash": "5398ef3760",
         "prose_fp": "07ad97dd",
         "question_hash": "a5c7b4a631"

@@ -136,6 +136,19 @@ function buildTimeline() {
 // 2. STAGE ANSWERS SPOTLIGHT (Zero parentheses, short hints & concise bullets)
 // ---------------------------------------------------------------------------
 function buildStageAnswers() {
+  if (!process.argv.includes('--force-stage-answers')) {
+    const saPath = path.join(ROOT, 'public', 'data', 'stage_answers', 'aqa_migration_empires.json');
+    if (fs.existsSync(saPath)) {
+      try {
+        const existing = JSON.parse(fs.readFileSync(saPath, 'utf8'));
+        const all = Object.values(existing.lessons || {}).flat();
+        if (existing.plain_english_verified === true && all.length > 0 && !all.some((s) => (s.passage || []).some((x) => /^(?:Key outcome|Key point \d+)$/i.test(String(x.hint || '').trim())))) {
+          console.log('⏭️  Preserving verified authored stage_answers for aqa_migration_empires (pass --force-stage-answers to overwrite).');
+          return;
+        }
+      } catch {}
+    }
+  }
   const lessonsObj = {};
   for (const l of unit.lessons) {
     const arr = [];
