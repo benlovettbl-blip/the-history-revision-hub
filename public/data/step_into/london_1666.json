@@ -54,20 +54,50 @@
     "regionAnchorY": 68.55,
     "routePaths": {
       "1-2": [
-        [62.47, 61.41],
-        [61.12, 70.1],
-        [59.77, 79.88]
+        [
+          62.47,
+          61.41
+        ],
+        [
+          61.12,
+          70.1
+        ],
+        [
+          59.77,
+          79.88
+        ]
       ],
       "2-3": [
-        [59.77, 79.88],
-        [54.06, 66.3],
-        [48.2, 53.26],
-        [43.69, 41.31]
+        [
+          59.77,
+          79.88
+        ],
+        [
+          54.06,
+          66.3
+        ],
+        [
+          48.2,
+          53.26
+        ],
+        [
+          43.69,
+          41.31
+        ]
       ],
       "3-4": [
-        [43.69, 41.31],
-        [40.08, 32.62],
-        [38.13, 21.75]
+        [
+          43.69,
+          41.31
+        ],
+        [
+          40.08,
+          32.62
+        ],
+        [
+          38.13,
+          21.75
+        ]
       ]
     },
     "extraCallouts": {}
@@ -99,7 +129,7 @@
             "text": "Welcome to London! Look down at the south-east of our map. That bright blue ribbon is the River Thames, flowing right through our capital city.",
             "caption": "Welcome to London! Look down at the south-east of our map. That bright blue ribbon is the River Thames, flowing right through our capital city.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s00_b1.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s00_b1.mp3?v=b2dcc72f",
             "visualCues": [
               {
                 "atPct": 0,
@@ -116,14 +146,18 @@
             "text": "Now let's travel back over three hundred and sixty years to September 1666. Follow four real places along the river to see how one tiny spark changed London forever.",
             "caption": "Now let's travel back over 360 years to September 1666. Follow four real places along the river to see how one tiny spark changed London forever.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s00_b2.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s00_b2.mp3?v=9a76ea18",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "map",
                 "mapStyle": "modern",
                 "hidePins": true,
-                "mapFocus": { "x": 50, "y": 52, "zoom": 1 },
+                "mapFocus": {
+                  "x": 50,
+                  "y": 52,
+                  "zoom": 1
+                },
                 "travelLabel": "London Today · River Thames & City Streets"
               },
               {
@@ -131,7 +165,11 @@
                 "view": "map",
                 "mapStyle": "wartime",
                 "hidePins": false,
-                "mapFocus": { "x": 50, "y": 52, "zoom": 1 },
+                "mapFocus": {
+                  "x": 50,
+                  "y": 52,
+                  "zoom": 1
+                },
                 "travelLabel": "1666 London · 4 Real Stops Along the River"
               }
             ]
@@ -202,20 +240,44 @@
             "text": "Early on Sunday morning, a spark jumped out of Thomas Farriner's bakery oven on Pudding Lane. The houses were dry timber and leaned close together. A strong east wind helped the fire spread very fast.",
             "caption": "Early on Sunday morning, a spark jumped out of Thomas Farriner's **bakery** oven on Pudding Lane. The houses were dry **timber** and leaned close together. A strong east wind helped the fire **spread** very fast.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s01_b1.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s01_b1.mp3?v=3ebcfa3b",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "bakery_oven",
-                "camera": { "from": [50, 50, 1.0], "to": [50, 54, 1.12], "durSec": 6 }
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    54,
+                    1.12
+                  ],
+                  "durSec": 6
+                }
               },
               {
                 "atPct": 42,
                 "view": "photo",
                 "photoId": "timber_1666",
                 "fadeDurSec": 0.9,
-                "camera": { "from": [50, 46, 1.0], "to": [50, 38, 1.08], "durSec": 7 }
+                "camera": {
+                  "from": [
+                    50,
+                    46,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    38,
+                    1.08
+                  ],
+                  "durSec": 7
+                }
               }
             ]
           },
@@ -225,20 +287,44 @@
             "text": "Today, Pudding Lane has a bronze plaque to mark where the bakery stood. Just around the corner stands a giant stone monument with a shining golden flame on top — built the exact distance from the bakery!",
             "caption": "Today, Pudding Lane has a bronze plaque to mark where the bakery stood. Just around the corner stands a giant stone **monument** with a shining golden flame on top — built the exact distance from the bakery!",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s01_b2.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s01_b2.mp3?v=efe55e43",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "pudding_plaque",
-                "camera": { "from": [50, 72, 1.04], "to": [50, 70, 1.12], "durSec": 5 }
+                "camera": {
+                  "from": [
+                    50,
+                    72,
+                    1.04
+                  ],
+                  "to": [
+                    50,
+                    70,
+                    1.12
+                  ],
+                  "durSec": 5
+                }
               },
               {
                 "atPct": 38,
                 "view": "photo",
                 "photoId": "monument_today",
                 "fadeDurSec": 0.9,
-                "camera": { "from": [50, 56, 1.0], "to": [50, 22, 1.12], "durSec": 8 }
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    22,
+                    1.12
+                  ],
+                  "durSec": 8
+                }
               }
             ]
           }
@@ -302,28 +388,56 @@
             "text": "Look at Old London Bridge — it had real houses and shops built right on top! Families hurried down to the River Thames and climbed safely into wooden boats. Nearby, Samuel Pepys wrote everything down in his secret diary — and even buried his big round cheese in his garden!",
             "caption": "Look at Old London Bridge — it had real houses and shops built right on top! Families hurried down to the River Thames and climbed safely into wooden boats. Nearby, Samuel Pepys wrote everything down in his secret **diary** — and even buried his big round cheese in his garden!",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s02_b1.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s02_b1.mp3?v=5f8b557c",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "map",
                 "mapStyle": "wartime",
                 "routeFromPrev": true,
-                "mapFocus": { "x": 60, "y": 68, "zoom": 1.18 },
+                "mapFocus": {
+                  "x": 60,
+                  "y": 68,
+                  "zoom": 1.18
+                },
                 "travelLabel": "Stop 2 · Old London Bridge & River Thames"
               },
               {
                 "atPct": 16,
                 "view": "photo",
                 "photoId": "bridge_1666",
-                "camera": { "from": [46, 52, 1.0], "to": [54, 48, 1.1], "durSec": 8 }
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.1
+                  ],
+                  "durSec": 8
+                }
               },
               {
                 "atPct": 50,
                 "view": "photo",
                 "photoId": "thames_boats",
                 "fadeDurSec": 0.9,
-                "camera": { "from": [50, 56, 1.0], "to": [56, 62, 1.1], "durSec": 8 }
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    62,
+                    1.1
+                  ],
+                  "durSec": 8
+                }
               }
             ]
           },
@@ -333,7 +447,7 @@
             "text": "Look at London Bridge today. The wooden shops on the bridge are long gone, and wide modern lanes carry buses and walkers safely across the river.",
             "caption": "Look at London Bridge today. The wooden shops on the bridge are long gone, and wide modern lanes carry buses and walkers safely across the river.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s02_b2.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s02_b2.mp3?v=2e5a055e",
             "visualCues": [
               {
                 "atPct": 0,
@@ -344,7 +458,7 @@
                 "atPct": 12,
                 "view": "photo",
                 "photoId": "bridge_today",
-                "fadeDurSec": 4.0
+                "fadeDurSec": 4
               }
             ]
           }
@@ -399,21 +513,37 @@
             "text": "By Tuesday, flames reached the huge old St Paul's Cathedral. People fought bravely with leather buckets, water squirts, and iron hooks. Pulling down houses to make a wide gap — called a firebreak — finally helped stop the flames.",
             "caption": "By Tuesday, flames reached the huge old St Paul's Cathedral. People fought bravely with leather buckets, water squirts, and iron hooks. Pulling down houses to make a wide gap — called a **firebreak** — finally helped stop the flames.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s03_b1.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s03_b1.mp3?v=8699b5dd",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "map",
                 "mapStyle": "wartime",
                 "routeFromPrev": true,
-                "mapFocus": { "x": 50, "y": 54, "zoom": 1.15 },
+                "mapFocus": {
+                  "x": 50,
+                  "y": 54,
+                  "zoom": 1.15
+                },
                 "travelLabel": "Stop 3 · Old St Paul's Cathedral"
               },
               {
                 "atPct": 18,
                 "view": "photo",
                 "photoId": "st_pauls_1666",
-                "camera": { "from": [50, 56, 1.0], "to": [52, 46, 1.1], "durSec": 8 }
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    52,
+                    46,
+                    1.1
+                  ],
+                  "durSec": 8
+                }
               }
             ]
           },
@@ -423,7 +553,7 @@
             "text": "Look at the very same hill today! Sir Christopher Wren designed a gleaming white stone St Paul's Cathedral with a giant round dome that still towers over London.",
             "caption": "Look at the very same hill today! Sir Christopher Wren designed a gleaming white stone St Paul's Cathedral with a giant round dome that still towers over London.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s03_b2.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s03_b2.mp3?v=8fb19e06",
             "visualCues": [
               {
                 "atPct": 0,
@@ -506,28 +636,56 @@
             "text": "After four days, a huge part of the old city had burned down. King Charles II made new safety rules. London was rebuilt with wider streets and strong brick and stone houses instead of crowded wooden lanes.",
             "caption": "After four days, a huge part of the old city had burned down. King Charles II made new safety rules. London was rebuilt with wider streets and strong **brick** and stone houses instead of crowded wooden lanes.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s04_b1.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s04_b1.mp3?v=6aa88ec0",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "map",
                 "mapStyle": "wartime",
                 "routeFromPrev": true,
-                "mapFocus": { "x": 42, "y": 34, "zoom": 1.15 },
+                "mapFocus": {
+                  "x": 42,
+                  "y": 34,
+                  "zoom": 1.15
+                },
                 "travelLabel": "Stop 4 · Safe Brick Streets"
               },
               {
                 "atPct": 16,
                 "view": "photo",
                 "photoId": "gutted_map_1666",
-                "camera": { "from": [50, 50, 1.0], "to": [50, 50, 1.08], "durSec": 6 }
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1.08
+                  ],
+                  "durSec": 6
+                }
               },
               {
                 "atPct": 50,
                 "view": "photo",
                 "photoId": "rebuilt_street",
                 "fadeDurSec": 0.9,
-                "camera": { "from": [46, 54, 1.0], "to": [54, 48, 1.08], "durSec": 7 }
+                "camera": {
+                  "from": [
+                    46,
+                    54,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.08
+                  ],
+                  "durSec": 7
+                }
               }
             ]
           },
@@ -537,20 +695,44 @@
             "text": "Today, London is built to keep everyone safe. We have strong brick homes, smoke alarms, and fast red fire engines ready to help in minutes.",
             "caption": "Today, London is built to keep everyone safe. We have strong **brick** homes, smoke alarms, and fast red fire engines ready to help in minutes.",
             "voiceKey": "ks1_london_male",
-            "audioSrc": "/audio/step_into/london_1666/s04_b2.mp3",
+            "audioSrc": "/audio/step_into/london_1666/s04_b2.mp3?v=8546e28c",
             "visualCues": [
               {
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "buckets_1666",
-                "camera": { "from": [50, 50, 1.0], "to": [50, 46, 1.08], "durSec": 5 }
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    46,
+                    1.08
+                  ],
+                  "durSec": 5
+                }
               },
               {
                 "atPct": 44,
                 "view": "photo",
                 "photoId": "fire_engine_today",
                 "fadeDurSec": 0.9,
-                "camera": { "from": [46, 52, 1.0], "to": [56, 48, 1.08], "durSec": 6 }
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    48,
+                    1.08
+                  ],
+                  "durSec": 6
+                }
               }
             ]
           }

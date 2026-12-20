@@ -214,8 +214,8 @@ async function main() {
 
   const enqueue = (clipId, voiceKey, text, styleHint, assignFn) => {
     const outMp3Path = path.join(outDir, `${clipId}.mp3`);
-    const publicSrc = `/audio/step_into/${slug}/${clipId}.mp3`;
     const hash = sha256(`${voiceKey}::${styleHint}::${cleanSpeechText(text)}`);
+    const publicSrc = `/audio/step_into/${slug}/${clipId}.mp3?v=${hash.slice(0, 8)}`;
     const prev = manifest.clips[clipId];
     if (assignFn(publicSrc, voiceKey)) jsonUpdated = true;
 
