@@ -747,7 +747,7 @@ function buildCatalogueHtml(inv, logoUri) {
       </div>
       <div class="card is-accent-teal">
         <h3>Cultural Capital &amp; R&amp;D</h3>
-        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>Step Into</strong> (<em>Wartime London</em> &amp; <em>Ypres</em>), Escape Rooms, and <em>Catch the AI</em> claim checks.</p>
+        <p><strong>The Library</strong> (173 read-aloud stories), <strong>Museum V2</strong> (192 Audio Close-Looks), <strong>The Gallery</strong> (64 Two-Voice artworks), <strong>Step Into</strong> (<em>Wartime London</em> &amp; <em>Ypres</em>), and <em>Catch the AI</em> claim checks.</p>
       </div>
     </div>
 

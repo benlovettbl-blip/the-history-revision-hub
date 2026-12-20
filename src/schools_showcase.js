@@ -9,13 +9,13 @@
  */
 
 import './schools_showcase.css';
-import { SEO_UNIT_ROUTES } from './data/seo_routes.js';
+import { SEO_UNIT_ROUTES, isInternationalPathname } from './data/seo_routes.js';
 import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samples.js';
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
   lessons: 742,
-  pdfs: 1511,
+  pdfs: 1514,
   audioTracks: 36028,
   sourceTours: 2410,
   museumCloseLooks: 192,
@@ -25,7 +25,7 @@ const VERIFIED_STATS = {
   verifiedAssets: 4667,
   keyPeopleUnits: 65,
   stepIntoTrips: 2,
-  escapeRooms: 4,
+  galleryArtworks: 64,
 };
 
 const ROLE_ALIASES = {
@@ -70,11 +70,16 @@ function escapeHtml(str = '') {
     .replace(/"/g, '&quot;');
 }
 
-function resolveInitialRole() {
+function resolveInitialRole(override) {
+  if (override && ROLE_ALIASES[String(override).trim().toLowerCase()]) {
+    return ROLE_ALIASES[String(override).trim().toLowerCase()];
+  }
   if (typeof window === 'undefined') return 'secondary';
   try {
     const raw = (new URLSearchParams(window.location.search).get('for') || '').trim().toLowerCase();
-    return ROLE_ALIASES[raw] || 'secondary';
+    if (ROLE_ALIASES[raw]) return ROLE_ALIASES[raw];
+    if (isInternationalPathname(window.location.pathname)) return 'international';
+    return 'secondary';
   } catch {
     return 'secondary';
   }
@@ -312,9 +317,24 @@ function wireShowcaseInteractions(root, { roleDemoDefaults, pilotMetaByRole }) {
     });
   });
 
-  // 2. Flagship 1:05 tour chapter seek controls
+  // 2. Flagship 1:39 tour play overlay & chapter seek controls
   const tourVideo = root.querySelector('#schools-tour-video');
+  const playOverlay = root.querySelector('#schools-tour-play-overlay');
   const chapterBtns = Array.from(root.querySelectorAll('.schools-chapter-btn'));
+  if (tourVideo && playOverlay) {
+    const hideOverlay = () => playOverlay.classList.add('is-hidden');
+    const showOverlay = () => playOverlay.classList.remove('is-hidden');
+    playOverlay.addEventListener('click', () => {
+      hideOverlay();
+      if (typeof tourVideo.play === 'function') {
+        const playPromise = tourVideo.play();
+        if (playPromise && typeof playPromise.catch === 'function') playPromise.catch(() => {});
+      }
+    });
+    tourVideo.addEventListener('play', hideOverlay);
+    tourVideo.addEventListener('playing', hideOverlay);
+    tourVideo.addEventListener('ended', showOverlay);
+  }
   if (tourVideo && chapterBtns.length) {
     const syncActiveChapter = () => {
       const t = tourVideo.currentTime || 0;
@@ -503,7 +523,7 @@ function wireShowcaseInteractions(root, { roleDemoDefaults, pilotMetaByRole }) {
   }
 }
 
-export function renderSchoolsShowcase() {
+export function renderSchoolsShowcase(options = {}) {
   const container = document.getElementById('main-content');
   if (!container) return;
 
@@ -521,7 +541,7 @@ export function renderSchoolsShowcase() {
   const totalCourses = SEO_UNIT_ROUTES.length;
   const secondaryCount = ks3Routes.length + gcseRoutes.length;
 
-  const initialRole = resolveInitialRole();
+  const initialRole = resolveInitialRole(options?.initialRoleOverride);
   const roleDemoDefaults = {
     secondary: 'print',
     teacher: 'print',
@@ -531,14 +551,16 @@ export function renderSchoolsShowcase() {
   };
   const initialDemo = roleDemoDefaults[initialRole] || 'print';
 
-  // Existing Studio-voiced media (untouched per $0.00 TTS lock)
-  const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_55s.mp4');
-  const demoPrintUrl = resolveVideoUrl('/video/schools_showcase/demo_lesson_to_print.mp4');
-  const demoAudioUrl = resolveVideoUrl('/video/schools_showcase/demo_studio_audio_send.mp4');
-  const demoMuseumUrl = resolveVideoUrl('/video/schools_showcase/demo_masterpiece_two_voice.mp4');
+  // Verified v2 real-motion British-voiced media & same-origin WebVTT captions
+  const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_v2.mp4');
+  const demoPrintUrl = resolveVideoUrl('/video/schools_showcase/demo_lesson_to_print_v2.mp4');
+  const demoAudioUrl = resolveVideoUrl('/video/schools_showcase/demo_send_eal_audio_v2.mp4');
+  const demoMuseumUrl = resolveVideoUrl('/video/schools_showcase/demo_museum_gallery_stepinto_v2.mp4');
 
-  // Verified live PDFs on disk
-  const wholeSchoolOverviewPdf = resolvePdfUrl('/pdfs/whole_school_curriculum_overview.pdf');
+  // Verified live PDFs on disk (including 3 new institutional forwardable PDFs)
+  const wholeSchoolOverviewPdf = resolvePdfUrl('/pdfs/historystep_whole_school_course_catalogue.pdf');
+  const dpoSummaryPdf = resolvePdfUrl('/pdfs/historystep_school_dpo_safeguarding_summary.pdf');
+  const hodBriefPdf = resolvePdfUrl('/pdfs/historystep_teacher_hod_brief.pdf');
   const ks1StorybookPdf = resolvePdfUrl('/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_storybook.pdf');
   const ks1QuickCardPdf = resolvePdfUrl('/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf');
   const ks2EgyptTextbookPdf = resolvePdfUrl('/pdfs/ks2_ancient_egypt_textbook.pdf');
@@ -549,10 +571,11 @@ export function renderSchoolsShowcase() {
   const igcseEdexcelGermanyPdf = resolvePdfUrl('/pdfs/igcse_edexcel_germany_textbook.pdf');
 
   const tourChapters = [
-    { seek: 0, title: 'Zero-Login Access', detail: 'Open lessons in one click' },
-    { seek: 13, title: 'Print & Studio Audio', detail: 'Booklets + live narration' },
-    { seek: 32, title: 'Guides & Models', detail: 'Teacher Copies & Grade 9' },
-    { seek: 49, title: 'Two-Voice Proof', detail: 'Armada Portrait dialogue' },
+    { seek: 0, title: 'Zero-Login 70 Courses', detail: 'KS1 to GCSE & IGCSE' },
+    { seek: 17, title: 'Print & Covers', detail: '1,514 matched PDFs' },
+    { seek: 30, title: 'British Studio Audio', detail: 'Live SEND & EAL sample' },
+    { seek: 50, title: 'Guides & Grade 9', detail: 'ECT primer & Weimar WAGOLL' },
+    { seek: 64, title: 'Two-Voice Museum Proof', detail: 'Armada, Museum & Step Into' },
   ];
 
   const roleConfigs = [
@@ -652,9 +675,12 @@ export function renderSchoolsShowcase() {
         { icon: 'fa-tablet-screen-button', title: '1-Tap iPad Teacher Mode', body: 'Zero-login lesson sharing plus Whiteboard Spotlight and teacher controls right from a portrait iPad.' },
         { icon: 'fa-print', title: 'Sheet + Worked Teacher Copy', body: 'Print a crisp black-and-white double-page spread and follow the page-matched answer copy live.' },
         { icon: 'fa-universal-access', title: 'SEND & Laptop Coach Lens', body: 'Calm Read, Easy Read, gentle page tints, and local-only writing feedback with instant document export.' },
-        { icon: 'fa-wand-magic-sparkles', title: 'Built-In Class Hooks', body: `Escape Rooms (${VERIFIED_STATS.escapeRooms}), Catch the AI claim checks, Compare Two cards, and map-to-photo plates.` },
+        { icon: 'fa-wand-magic-sparkles', title: 'Built-In Class Hooks', body: `Two-Voice Gallery tours (${VERIFIED_STATS.galleryArtworks}), Catch the AI claim checks, Compare Two cards, and map-to-photo plates.` },
       ],
-      ctaLabel: 'Request a 1-Page Summary for Your HoD',
+      ctaLabel: 'Forward to Your HoD (1-Page PDF)',
+      ctaHref: hodBriefPdf,
+      ctaExternal: true,
+      ctaIcon: 'fa-file-pdf',
       mailto: 'mailto:contact@historystep.co.uk?subject=HistoryStep%201-Page%20HoD%20Summary%20Request',
     },
     {
@@ -664,9 +690,10 @@ export function renderSchoolsShowcase() {
       tag: `International Schools • ${igcseRoutes.length} Complete IGCSE Courses (${igcseCieCount} Cambridge + ${igcseEdexcelCount} Edexcel)`,
       title: 'UK-calibre IGCSE History built for EAL cohorts — zero overseas shipping',
       pain: 'Stop paying heavy freight fees for static textbooks every autumn. Give multilingual learners and newly arriving teachers word-locked Cambridge 0470/0977 and Pearson Edexcel 4HI1 courses with instant local printing and full British narration.',
-      thumb: '/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg',
-      thumbAlt: '1989 archival photograph of a crane lifting a breached section of the Berlin Wall at the Brandenburg Gate',
-      thumbCaption: 'From Cambridge IGCSE 0470/0977 Option B Core — Berlin Wall breach at the Brandenburg Gate, 1989.',
+      thumb: '/images/schools_showcase/sample_igcse_cie_20c_spread.webp',
+      thumbContain: true,
+      thumbAlt: 'Double-page pupil workbook spread from Cambridge IGCSE 0470 20th Century Core',
+      thumbCaption: 'Sample: Cambridge IGCSE 0470/0977 Option B Core pupil workbook spread (ready to print locally).',
       primaryPdf: { url: cie20cTextbookPdf, label: 'Open Cambridge 0470 PDF' },
       secondaryAction: {
         href: '/cambridge-igcse-20th-century-core-1919-1989/',
@@ -696,9 +723,10 @@ export function renderSchoolsShowcase() {
       tag: `UK Home Education & Supporting Families • Years 1–11`,
       title: 'A calm, secular, museum-verified History path from ages 5 to 16',
       pain: 'No overwhelming worksheets, no adverts, no account sign-ups, and no AI guesswork. Mix printable illustrated booklets, studio read-aloud stories, and private-candidate GCSE or IGCSE courses at a pace that suits your child.',
-      thumb: '/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg',
-      thumbAlt: 'Seventeenth-century oil painting of the Great Fire of London burning along the Thames beside the Tower of London',
-      thumbCaption: 'Authentic archive art — from the new KS1 Great Fire of London pilot through GCSE & IGCSE.',
+      thumb: '/images/schools_showcase/sample_ks1_great_fire_storybook.webp',
+      thumbContain: true,
+      thumbAlt: 'Illustrated double-page storybook spread from the KS1 Great Fire of London pilot',
+      thumbCaption: 'Sample: New KS1 Great Fire of London illustrated storybook — authentic archive art, ages 5–7.',
       primaryPdf: { url: '/home-ed/', label: 'Open Full Home-Ed Guide', sameTab: true, icon: 'fa-house-user' },
       secondaryAction: {
         href: '/library/',
@@ -731,26 +759,29 @@ export function renderSchoolsShowcase() {
     {
       id: 'print',
       label: 'Print & Copy',
-      poster: '/images/schools_showcase/poster_lesson_to_print.webp',
+      poster: '/images/schools_showcase/poster_lesson_to_print_v2.webp',
       src: demoPrintUrl,
-      ariaLabel: '16-second preview showing how a digital lesson pairs with a printable spread and Teacher Copy',
-      caption: '16s preview: live lesson paired with a photocopy-ready double-page spread and Teacher Copy.',
+      captions: '/captions/schools_showcase/demo_lesson_to_print_v2.vtt',
+      ariaLabel: '22-second preview showing how a digital lesson pairs with a printable spread and Teacher Copy',
+      caption: '22s preview: live lesson paired with a photocopy-ready double-page spread and Weimar KT1 Teacher Copy.',
     },
     {
       id: 'audio',
       label: 'Audio & Coach',
-      poster: '/images/schools_showcase/poster_studio_audio_send.webp',
+      poster: '/images/schools_showcase/poster_send_eal_audio_v2.webp',
       src: demoAudioUrl,
-      ariaLabel: '18-second preview showing British studio audio, Calm Read, and accessible reading controls',
-      caption: '18s preview: British studio narration, Calm Read, page tints, and accessible scaffolds for SEND & EAL.',
+      captions: '/captions/schools_showcase/demo_send_eal_audio_v2.vtt',
+      ariaLabel: '24-second preview showing British studio audio, Calm Read, and accessible reading controls',
+      caption: '24s preview: real British studio narration, Calm Read, page tints, and accessible scaffolds for SEND & EAL.',
     },
     {
       id: 'museum',
       label: 'Museum & Gallery',
-      poster: '/images/schools_showcase/poster_masterpiece_two_voice.webp',
+      poster: '/images/schools_showcase/poster_museum_gallery_stepinto_v2.webp',
       src: demoMuseumUrl,
-      ariaLabel: '18-second preview of the Two-Voice Armada Portrait inspection experience',
-      caption: '18s preview: two-voice historian dialogue zooming across authentic museum artwork.',
+      captions: '/captions/schools_showcase/demo_museum_gallery_stepinto_v2.vtt',
+      ariaLabel: '36-second preview of Step Into field trips, Museum V2, and the Two-Voice Armada Portrait dialogue',
+      caption: '36s preview: Step Into field trips, Museum V2 artefacts, and two-voice Armada Portrait dialogue.',
     },
   ];
 
@@ -827,7 +858,7 @@ export function renderSchoolsShowcase() {
             <div class="schools-hero-actions">
               <a href="#schools-tour" class="schools-btn schools-btn-primary">
                 <i class="fa-solid fa-circle-play" aria-hidden="true"></i>
-                <span>Watch 1-Minute Tour</span>
+                <span>Watch 1:39 Tour</span>
               </a>
               <a
                 href="/"
@@ -867,11 +898,22 @@ export function renderSchoolsShowcase() {
                 playsinline
                 width="1280"
                 height="720"
-                poster="/images/schools_showcase/poster_schools_tour_55s.webp"
-                aria-label="1-minute HistoryStep walkthrough for educators and school leaders"
+                poster="/images/schools_showcase/poster_schools_tour_v2.webp"
+                aria-label="1 minute 39 second HistoryStep walkthrough for educators and school leaders"
               >
                 <source src="${escapeHtml(tourVideoUrl)}" type="video/mp4" />
+                <track kind="captions" src="/captions/schools_showcase/historystep_schools_tour_v2.vtt" srclang="en-GB" label="English (UK)" default />
               </video>
+              <button
+                type="button"
+                id="schools-tour-play-overlay"
+                class="schools-video-play-overlay"
+                aria-label="Play 1 minute 39 second educator walkthrough video"
+              >
+                <span class="schools-video-play-circle" aria-hidden="true">
+                  <i class="fa-solid fa-play"></i>
+                </span>
+              </button>
             </div>
             <div class="schools-chapters-grid" role="group" aria-label="Jump to section in walkthrough video">
               ${tourChapters
@@ -892,9 +934,6 @@ export function renderSchoolsShowcase() {
                 )
                 .join('')}
             </div>
-            <p class="schools-tour-note">
-              Recorded at our 58-course milestone &mdash; now expanded to <strong>${totalCourses} courses</strong> (${VERIFIED_STATS.lessons} lessons), including the KS1 pilot and <strong>${igcseRoutes.length} IGCSE units</strong>.
-            </p>
           </div>
         </div>
       </section>
@@ -1011,7 +1050,9 @@ export function renderSchoolsShowcase() {
                             }
                             const exOnclick = ex.unitId
                               ? `onclick="if(window.switchView){event.preventDefault();window.switchView('lessons','${escapeHtml(ex.unitId)}');}"`
-                              : '';
+                              : ex.viewName
+                                ? `onclick="if(window.switchView){event.preventDefault();window.switchView('${escapeHtml(ex.viewName)}');}"`
+                                : '';
                             return `<a href="${escapeHtml(ex.href)}"${ex.external ? ' target="_blank" rel="noopener"' : ''} class="schools-inline-link" ${exOnclick}>${escapeHtml(ex.label)}</a>`;
                           })
                           .join(' &middot; ')}
@@ -1039,8 +1080,8 @@ export function renderSchoolsShowcase() {
                         .join('')}
                     </div>
                     <div class="schools-role-cta-bar">
-                      <a href="${escapeHtml(rc.mailto)}" class="schools-btn schools-btn-primary">
-                        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                      <a href="${escapeHtml(rc.ctaHref || rc.mailto)}"${rc.ctaExternal ? ' target="_blank" rel="noopener"' : ''} class="schools-btn schools-btn-primary">
+                        <i class="fa-solid ${escapeHtml(rc.ctaIcon || 'fa-paper-plane')}" aria-hidden="true"></i>
                         <span>${escapeHtml(rc.ctaLabel)}</span>
                       </a>
                       <a href="#schools-approval-pack" class="schools-inline-link">Leadership &amp; privacy docs &darr;</a>
@@ -1112,6 +1153,7 @@ export function renderSchoolsShowcase() {
                       aria-label="${escapeHtml(dt.ariaLabel)}"
                     >
                       <source src="${escapeHtml(dt.src)}" type="video/mp4" />
+                      <track kind="captions" src="${escapeHtml(dt.captions)}" srclang="en-GB" label="English (UK)" default />
                     </video>
                   </div>
                   <p class="schools-demo-caption">${escapeHtml(dt.caption)}</p>
@@ -1206,7 +1248,8 @@ export function renderSchoolsShowcase() {
             </div>
             <p>Printable 3-page summary across KS1–KS2, KS3, GCSE (Edexcel, AQA, OCR), and International GCSE (0470 &amp; 4HI1) — plus the KS1 Teacher Quick Card.</p>
             <div class="schools-proof-links">
-              <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Course Catalogue (PDF)</a>
+              <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Course Catalogue (3p PDF)</a>
+              <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page HoD Brief (PDF)</a>
               <a href="${escapeHtml(ks1QuickCardPdf)}" target="_blank" rel="noopener" class="schools-inline-link">KS1 Quick Card (PDF)</a>
             </div>
           </div>
@@ -1216,8 +1259,9 @@ export function renderSchoolsShowcase() {
               <span class="schools-proof-icon is-green"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
               <h3>Privacy, Safeguarding &amp; Terms</h3>
             </div>
-            <p>No student logins, no ads, strict KS1–KS2 separation from secondary content, and local-only Laptop Coach Lens drafts. Review full UK GDPR &amp; PECR details.</p>
+            <p>No student logins, no ads, strict KS1–KS2 separation from secondary content, and local-only Laptop Coach Lens drafts. Forward the 1-page DPO summary or review full policy pages.</p>
             <div class="schools-proof-links">
+              <a href="${escapeHtml(dpoSummaryPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page DPO Summary (PDF)</a>
               <a href="/privacy" class="schools-inline-link">Privacy &amp; Cookies</a>
               <a href="/terms" class="schools-inline-link">Terms of Use</a>
               <a href="/about" class="schools-inline-link">About &amp; Standards</a>
@@ -1332,7 +1376,9 @@ export function renderSchoolsShowcase() {
       <p class="schools-quiet-signpost">
         <span>Revising as a pupil? <a href="/" class="schools-inline-link" onclick="if(window.switchView){event.preventDefault();window.switchView('dashboard');}">Jump straight into all ${totalCourses} courses &rarr;</a></span>
         <span>&middot;</span>
-        <span>Home educating in the UK? <a href="/home-ed/" class="schools-inline-link">Open the Home Education guide &rarr;</a></span>
+        <span>Teaching IGCSE abroad? <a href="/international/" class="schools-inline-link">International Schools (IGCSE) &rarr;</a></span>
+        <span>&middot;</span>
+        <span>Home educating in the UK? <a href="/home-ed/" class="schools-inline-link">Home Education guide &rarr;</a></span>
       </p>
 
       <!-- Read-Only Teacher & Family Guide Modal (<dialog closedby="any">) -->
