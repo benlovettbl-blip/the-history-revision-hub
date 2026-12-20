@@ -6,46 +6,6 @@
 
 export const SITE_ORIGIN = 'https://historystep.co.uk';
 
-export const SCHOOLS_SEO_PAGE = {
-  slug: 'schools',
-  aliases: ['for-schools', 'departments', 'for-departments'],
-  heading: 'For UK Primary (KS1–KS2), KS3, GCSE & IGCSE History Teachers',
-  seoTitle:
-    'For UK Primary, KS3, GCSE & IGCSE History Teachers | 75 Courses | HistoryStep',
-  metaDescription:
-    'Built by a practising UK History teacher across 75 courses (772 lessons) for Key Stage 1 (6 units), Key Stage 2 (12 units), Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), Cambridge IGCSE (0470/0977) & Pearson Edexcel International GCSE (4HI1): studio audio, illustrated primary books, photocopy-ready workbooks, and zero student logins.',
-  priority: '0.9',
-};
-
-export const INTERNATIONAL_SEO_PAGE = {
-  slug: 'international',
-  aliases: ['international-schools', 'igcse-schools'],
-  heading: 'For International Schools: Cambridge IGCSE (0470/0977) & Edexcel International GCSE (4HI1) History',
-  seoTitle:
-    'International Schools History | Cambridge IGCSE 0470 & Edexcel 4HI1 | HistoryStep',
-  metaDescription:
-    '11 complete International GCSE History courses (5 Cambridge 0470/0977 & 6 Edexcel 4HI1) with British studio audio for EAL learners, print-anywhere booklets, zero overseas shipping, and zero student logins.',
-  priority: '0.88',
-};
-
-const SCHOOLS_SLUGS = new Set([SCHOOLS_SEO_PAGE.slug, ...SCHOOLS_SEO_PAGE.aliases]);
-const INTERNATIONAL_SLUGS = new Set([
-  INTERNATIONAL_SEO_PAGE.slug,
-  ...INTERNATIONAL_SEO_PAGE.aliases,
-]);
-
-export function isInternationalPathname(pathname) {
-  if (!pathname || typeof pathname !== 'string') return false;
-  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
-  return INTERNATIONAL_SLUGS.has(cleaned);
-}
-
-export function isSchoolsPathname(pathname) {
-  if (!pathname || typeof pathname !== 'string') return false;
-  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
-  return SCHOOLS_SLUGS.has(cleaned) || INTERNATIONAL_SLUGS.has(cleaned);
-}
-
 export const SEO_UNIT_ROUTES = [
   // Key Stage 4: Pearson Edexcel GCSE (9–1) History
   {
@@ -1012,6 +972,73 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
 ];
+
+export function getCourseDirectoryCounts() {
+  let ks1 = 0;
+  let ks2 = 0;
+  let ks3 = 0;
+  let gcse = 0;
+  let igcse = 0;
+  let cie = 0;
+  let edexcelIgcse = 0;
+  for (const r of SEO_UNIT_ROUTES) {
+    const id = r.unitId || '';
+    const ks = r.keyStage || '';
+    if (id.startsWith('ks1_') || /KS1|Key Stage 1/i.test(ks)) ks1++;
+    else if (id.startsWith('ks2_') || /KS2|Key Stage 2/i.test(ks)) ks2++;
+    else if (id.startsWith('cie_')) {
+      igcse++;
+      cie++;
+    } else if (id.startsWith('igcse_edexcel_')) {
+      igcse++;
+      edexcelIgcse++;
+    } else if (/KS3|Key Stage 3/i.test(ks)) ks3++;
+    else gcse++;
+  }
+  return { total: SEO_UNIT_ROUTES.length, ks1, ks2, ks3, gcse, igcse, cie, edexcelIgcse };
+}
+
+const _dirCounts = getCourseDirectoryCounts();
+
+export const SCHOOLS_SEO_PAGE = {
+  slug: 'schools',
+  aliases: ['for-schools', 'departments', 'for-departments'],
+  heading: 'For UK Primary (KS1–KS2), KS3, GCSE & IGCSE History Teachers',
+  seoTitle:
+    `For UK Primary, KS3, GCSE & IGCSE History Teachers | ${_dirCounts.total} Courses | HistoryStep`,
+  metaDescription:
+    `Built by a practising UK History teacher across ${_dirCounts.total} courses (772 lessons) for Key Stage 1 (${_dirCounts.ks1} units), Key Stage 2 (${_dirCounts.ks2} units), Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), Cambridge IGCSE (0470/0977) & Pearson Edexcel International GCSE (4HI1): studio audio, illustrated primary books, photocopy-ready workbooks, and zero student logins.`,
+  priority: '0.9',
+};
+
+export const INTERNATIONAL_SEO_PAGE = {
+  slug: 'international',
+  aliases: ['international-schools', 'igcse-schools'],
+  heading: 'For International Schools: Cambridge IGCSE (0470/0977) & Edexcel International GCSE (4HI1) History',
+  seoTitle:
+    'International Schools History | Cambridge IGCSE 0470 & Edexcel 4HI1 | HistoryStep',
+  metaDescription:
+    `${_dirCounts.igcse} complete International GCSE History courses (${_dirCounts.cie} Cambridge 0470/0977 & ${_dirCounts.edexcelIgcse} Edexcel 4HI1) with British studio audio for EAL learners, print-anywhere booklets, zero overseas shipping, and zero student logins.`,
+  priority: '0.88',
+};
+
+const SCHOOLS_SLUGS = new Set([SCHOOLS_SEO_PAGE.slug, ...SCHOOLS_SEO_PAGE.aliases]);
+const INTERNATIONAL_SLUGS = new Set([
+  INTERNATIONAL_SEO_PAGE.slug,
+  ...INTERNATIONAL_SEO_PAGE.aliases,
+]);
+
+export function isInternationalPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return false;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  return INTERNATIONAL_SLUGS.has(cleaned);
+}
+
+export function isSchoolsPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return false;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  return SCHOOLS_SLUGS.has(cleaned) || INTERNATIONAL_SLUGS.has(cleaned);
+}
 
 const SLUG_TO_ROUTE = new Map();
 const UNIT_TO_ROUTE = new Map();

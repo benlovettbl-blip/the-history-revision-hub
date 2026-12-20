@@ -18,6 +18,7 @@ import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { resolvePdfUrl } from './engine/assets.js';
 import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources_catalog.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
+import { SEO_UNIT_ROUTES } from './data/seo_routes.js';
 import { renderSequenceView } from './curriculum_map.js';
 
 let activePortalTab = 'tracker';
@@ -1521,7 +1522,7 @@ function renderGovernanceTab(container) {
               <h4 style="margin: 0; font-size: 0.95rem; font-weight: 800; color: #ffffff;">Cover Studio</h4>
             </div>
             <p style="margin: 0 0 14px 0; font-size: 0.82rem; color: #cbd5e1; line-height: 1.45;">
-              60-second cover builder generating Cover Manager emails, Pupil VLE posts, and printable A4 supply sheets with QR codes across all 58 units.
+              60-second cover builder generating Cover Manager emails, Pupil VLE posts, and printable A4 supply sheets with QR codes across all ${SEO_UNIT_ROUTES.length} courses.
             </p>
           </div>
           <button type="button" onclick="window.openCoverStudio && window.openCoverStudio()" style="width: 100%; padding: 8px 12px; background: #d97706; color: #ffffff; border: none; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">

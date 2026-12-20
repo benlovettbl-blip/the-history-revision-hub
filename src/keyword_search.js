@@ -2027,7 +2027,7 @@ export function openKeywordSearch(initialQuery = '') {
     input.value = initialQuery;
   }
 
-  // On mobile viewports (< 933px), NEVER auto-download all 58 units (~200 MB JS heap — triggers iOS JetSam crash).
+  // On mobile viewports (< 933px), NEVER auto-download all canonical units (~200 MB JS heap — triggers iOS JetSam crash).
   // Hydrate only the active unit + up to 4 pinned courses; course titles/lessons from database_index.json are already searchable.
   if (typeof window !== 'undefined' && !window.__isFullDbHydrated) {
     const isMobileViewport = window.innerWidth < 933;

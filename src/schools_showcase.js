@@ -9,7 +9,7 @@
  */
 
 import './schools_showcase.css';
-import { SEO_UNIT_ROUTES, isInternationalPathname } from './data/seo_routes.js';
+import { SEO_UNIT_ROUTES, getCourseDirectoryCounts, isInternationalPathname } from './data/seo_routes.js';
 import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samples.js';
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
@@ -642,7 +642,8 @@ export function renderSchoolsShowcase(options = {}) {
   const ocrRoutes = gcseRoutes.filter((r) => r.examBoard.includes('OCR'));
   const igcseCieCount = igcseRoutes.filter((r) => !r.examBoard.includes('Edexcel')).length;
   const igcseEdexcelCount = igcseRoutes.filter((r) => r.examBoard.includes('Edexcel')).length;
-  const totalCourses = SEO_UNIT_ROUTES.length;
+  const dirCounts = getCourseDirectoryCounts();
+  const totalCourses = dirCounts.total;
   const secondaryCount = ks3Routes.length + gcseRoutes.length;
 
   const initialRole = resolveInitialRole(options?.initialRoleOverride);
@@ -1421,7 +1422,7 @@ export function renderSchoolsShowcase(options = {}) {
               <span class="schools-proof-icon"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i></span>
               <h3>Whole-School Course Catalogue</h3>
             </div>
-            <p>Printable 3-page summary across all 75 courses (6 KS1, 12 KS2, 16 KS3, 30 GCSE &amp; 11 IGCSE) — plus the KS1 Teacher Quick Card.</p>
+            <p>Printable 3-page summary across all ${dirCounts.total} courses (${dirCounts.ks1} KS1, ${dirCounts.ks2} KS2, ${dirCounts.ks3} KS3, ${dirCounts.gcse} GCSE &amp; ${dirCounts.igcse} IGCSE) — plus the KS1 Teacher Quick Card.</p>
             <div class="schools-proof-links">
               <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link">Course Catalogue (3p PDF)</a>
               <a href="${escapeHtml(hodBriefPdf)}" target="_blank" rel="noopener" class="schools-inline-link">1-Page HoD Brief (PDF)</a>

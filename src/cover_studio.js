@@ -5,7 +5,7 @@
  *   1. Pick Date (Today / Tomorrow / Date Picker) + optional personal Timetable loader
  *   2. Add only the periods you need covered (1–6), reusing Homework Studio's Class Roster
  *   3. Choose mode in 1 tap: Workbook | Laptops / Digital | Paper Only | Standalone Pack | Supervision Only
- *   4. Auto-resolves all 58 canonical units, clean HistoryStep URLs, exact Workbook & Textbook pages
+ *   4. Auto-resolves all canonical units, clean HistoryStep URLs, exact Workbook & Textbook pages
  *   5. Produces 3 instant outputs: Cover Manager Email, Pupil VLE Post (Rich/Plain), and Printable A4 Supply Desk Sheets with QR codes
  */
 
