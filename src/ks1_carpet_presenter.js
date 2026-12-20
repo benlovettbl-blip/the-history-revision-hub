@@ -10,6 +10,7 @@
  */
 
 import { getAssetUrl } from './engine/assets.js';
+import { playKs1Tap } from './utils/ks1_sfx.js';
 
 let activeAudio = null;
 let keyHandler = null;
@@ -168,11 +169,13 @@ function renderCurrentSlide() {
   overlay.querySelector('#ks1-carpet-close')?.addEventListener('click', closeKs1CarpetPresenter);
   overlay.querySelector('#ks1-carpet-prev')?.addEventListener('click', () => {
     if (currentIdx > 0) {
+      playKs1Tap();
       currentIdx--;
       renderCurrentSlide();
     }
   });
   overlay.querySelector('#ks1-carpet-next')?.addEventListener('click', () => {
+    playKs1Tap();
     if (currentIdx < activeSlides.length - 1) {
       currentIdx++;
       renderCurrentSlide();

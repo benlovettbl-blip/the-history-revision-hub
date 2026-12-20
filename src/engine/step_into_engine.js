@@ -186,6 +186,7 @@ export class StepIntoEngine {
 
     this._onExit = typeof options.onExit === 'function' ? options.onExit : null;
     this._backLabel = options.backLabel || 'Back';
+    this._isKs1 = this.data?.stageProfile === 'ks1';
     this._mapAspect = Number(this.data.mapConfig?.locatorAspect) || 2.25;
     this._regionAspect = Number(this.data.mapConfig?.regionAspect) || 2.25;
 
@@ -204,6 +205,8 @@ export class StepIntoEngine {
       paused: false,
       beatProgressPct: 0,
       completeVisible: false,
+      carpetTalkVisible: false,
+      teacherDrawerOpen: false,
       activeCalloutId: null,
       currentTravelLabel: '',
     };
@@ -342,6 +345,7 @@ export class StepIntoEngine {
       .join('');
 
     // Interactive site markers (1-N, skip intro stand)
+    const siteLabelWord = this._isKs1 ? 'Stop' : 'Site';
     const markersHtml = this.stands
       .map((s, idx) => {
         if (s.isIntro) return '';
@@ -358,7 +362,7 @@ export class StepIntoEngine {
             data-si-action="map-jump"
             data-stand-idx="${idx}"
             style="left:${x}%;top:${y}%;${transform}"
-            aria-label="Go to Site ${s.order}: ${esc(s.shortTitle)}"
+            aria-label="Go to ${siteLabelWord} ${s.order}: ${esc(s.shortTitle)}"
           >
             <span class="si-map-pin-num">${s.order}</span>
             <span class="si-map-pin-label">${esc(s.shortTitle)}</span>
@@ -392,14 +396,51 @@ export class StepIntoEngine {
             tabindex="0"
             data-si-action="scrub-jump"
             data-stand-idx="${idx}"
-            aria-label="${s.isIntro ? 'Jump to Overview' : `Jump to Site ${s.order}: ${esc(s.shortTitle)}`}"
-            title="${s.isIntro ? 'Overview' : `${s.order}. ${esc(s.shortTitle)}`}"
+            aria-label="${s.isIntro ? 'Jump to Start' : `Jump to ${siteLabelWord} ${s.order}: ${esc(s.shortTitle)}`}"
+            title="${s.isIntro ? (this._isKs1 ? 'Start' : 'Overview') : `${s.order}. ${esc(s.shortTitle)}`}"
           >
             <div class="si-scrub-fill" data-scrub-fill="${idx}"></div>
           </div>
         `,
       )
       .join('');
+
+    this.root.classList.toggle('si-profile-ks1', this._isKs1);
+    const teacherGuide = this._isKs1 && this.data?.teacherGuide ? this.data.teacherGuide : null;
+    const teacherUnitHref = teacherGuide?.unitId
+      ? `/?unit=${encodeURIComponent(teacherGuide.unitId)}&view=lessons&portal=ks1`
+      : '';
+    const teacherDrawerHtml = teacherGuide
+      ? `
+        <aside class="si-teacher-drawer" data-el="teacherDrawer" aria-label="For Teachers" aria-hidden="true">
+          <div class="si-teacher-drawer-head">
+            <div>
+              <div class="si-teacher-kicker">For Teachers &middot; Years 1–2</div>
+              <h3 class="si-teacher-title">${esc(teacherGuide.unitTitle || this.data.placeName || 'Carpet Guide')}</h3>
+            </div>
+            <button type="button" class="si-teacher-close" data-si-action="toggle-teacher" aria-label="Close teacher notes">&times;</button>
+          </div>
+          ${teacherGuide.durationNote ? `<p class="si-teacher-meta">${esc(teacherGuide.durationNote)}</p>` : ''}
+          ${
+            Array.isArray(teacherGuide.prompts) && teacherGuide.prompts.length
+              ? `<ol class="si-teacher-prompts">
+                  ${teacherGuide.prompts
+                    .map(
+                      (pr) => `<li><strong>${esc(pr.stop || '')}:</strong> ${esc(pr.question || '')}</li>`,
+                    )
+                    .join('')}
+                </ol>`
+              : ''
+          }
+          ${teacherGuide.reassurance ? `<p class="si-teacher-reassurance"><strong>Gentle reassurance:</strong> &ldquo;${esc(teacherGuide.reassurance)}&rdquo;</p>` : ''}
+          ${
+            teacherUnitHref
+              ? `<a class="si-teacher-unit-link" href="${esc(teacherUnitHref)}">Open full KS1 lesson pack &rarr;</a>`
+              : ''
+          }
+        </aside>
+      `
+      : '';
 
     this.root.innerHTML = `
       <div class="si-shell">
@@ -478,20 +519,33 @@ export class StepIntoEngine {
         <!-- Top Floating Chrome (3 calm items) -->
         <header class="si-topbar">
           <div class="si-topbar-left">
-            ${this._onExit ? `<button type="button" class="si-ctrl-btn" data-si-action="exit">&larr; ${esc(this._backLabel)}</button>` : ''}
+            ${this._onExit ? `<button type="button" class="si-ctrl-btn si-exit-btn" data-si-action="exit" aria-label="${esc(this._backLabel)}">&larr;<span class="si-exit-label"> ${esc(this._backLabel)}</span></button>` : ''}
             <div class="si-breadcrumb">
               <span class="si-place-name"><span class="si-place-prefix">Step Into: </span>${esc(this.data.placeName || '')}</span>
               <span class="si-site-sub" data-el="siteSub">Site 1 of ${siteCount}</span>
             </div>
           </div>
           <div class="si-topbar-right">
+            ${teacherGuide ? `<button type="button" class="si-ctrl-btn si-teacher-btn" data-si-action="toggle-teacher" data-el="teacherBtn" aria-expanded="false">Teachers</button>` : ''}
             <button type="button" class="si-ctrl-btn" data-si-action="toggle-map" data-el="mapBtn" aria-pressed="false">Map</button>
             <button type="button" class="si-ctrl-btn is-active" data-si-action="toggle-cc" data-el="ccBtn" aria-pressed="true">CC</button>
           </div>
         </header>
+        ${teacherDrawerHtml}
 
         <!-- Bottom Floating Dock (Captioned subtitles + transport + conditional Era toggle + journey scrubber) -->
         <footer class="si-dock">
+          ${
+            this._isKs1
+              ? `<div class="si-carpet-talk-card" data-el="carpetTalk" role="region" aria-label="Look and Talk prompt">
+                  <div class="si-carpet-talk-text">
+                    <span class="si-carpet-talk-kicker">Look &amp; Talk</span>
+                    <p class="si-carpet-talk-prompt" data-el="carpetTalkPrompt"></p>
+                  </div>
+                  <button type="button" class="si-carpet-next-btn" data-si-action="carpet-next" data-el="carpetTalkBtn">Next Stop &rsaquo;</button>
+                </div>`
+              : ''
+          }
           <div class="si-captions" data-el="captions" aria-live="polite"></div>
           <div class="si-dock-row">
             <div class="si-transport-pill">
@@ -509,11 +563,11 @@ export class StepIntoEngine {
         <!-- Calm Completion Overlay -->
         <div class="si-complete-overlay" data-el="completeOverlay" role="dialog" aria-modal="false" aria-label="Field trip complete">
           <div class="si-complete-card">
-            <span class="si-complete-kicker">Journey Complete &middot; ${siteCount} Places</span>
+            <span class="si-complete-kicker">${this._isKs1 ? `Trip Complete &middot; ${siteCount} Stops` : `Journey Complete &middot; ${siteCount} Places`}</span>
             <h2 class="si-complete-title">${esc(this.data.placeName || 'Step Into')}</h2>
             <p class="si-complete-copy">${esc(this.data.completionSummary || this.data.themeSentence || '')}</p>
             <div class="si-complete-actions">
-              <button type="button" class="si-play-btn" data-si-action="replay">&#x21BA; Replay from Site 1</button>
+              <button type="button" class="si-play-btn" data-si-action="replay">&#x21BA; Replay from ${siteLabelWord} 1</button>
               <button type="button" class="si-ctrl-btn" data-si-action="complete-map">Explore Map</button>
               ${this._onExit ? `<button type="button" class="si-ctrl-btn" data-si-action="exit">&larr; ${esc(this._backLabel)}</button>` : ''}
             </div>
@@ -555,6 +609,11 @@ export class StepIntoEngine {
       nextBtn: this.root.querySelector('[data-el="nextBtn"]'),
       eraSwitch: this.root.querySelector('[data-el="eraSwitch"]'),
       completeOverlay: this.root.querySelector('[data-el="completeOverlay"]'),
+      carpetTalk: this.root.querySelector('[data-el="carpetTalk"]'),
+      carpetTalkPrompt: this.root.querySelector('[data-el="carpetTalkPrompt"]'),
+      carpetTalkBtn: this.root.querySelector('[data-el="carpetTalkBtn"]'),
+      teacherBtn: this.root.querySelector('[data-el="teacherBtn"]'),
+      teacherDrawer: this.root.querySelector('[data-el="teacherDrawer"]'),
     };
   }
 
@@ -605,6 +664,16 @@ export class StepIntoEngine {
           this.destroy();
           cb();
         }
+      } else if (act === 'toggle-teacher') {
+        this.toggleTeacherDrawer();
+      } else if (act === 'carpet-next') {
+        this.hideCarpetTalk();
+        if (this.state.standIdx < this.stands.length - 1) {
+          this.enterStand(this.state.standIdx + 1, { beatIdx: 0, fromUserJump: true, autoPlay: true });
+        } else {
+          this.state.completeVisible = true;
+          this._els.completeOverlay?.classList.add('is-visible');
+        }
       } else if (act === 'toggle-map') {
         this.toggleMapExplore();
       } else if (act === 'toggle-cc') {
@@ -622,6 +691,7 @@ export class StepIntoEngine {
           const wasPlaying = this.state.playing;
           this.state.userBrowsingMap = false;
           this.hideComplete();
+          this.hideCarpetTalk();
           this.enterStand(target, { beatIdx: 0, fromUserJump: true, autoPlay: wasPlaying });
         }
       } else if (act === 'set-era') {
@@ -645,6 +715,7 @@ export class StepIntoEngine {
         }
       } else if (act === 'replay') {
         this.hideComplete();
+        this.hideCarpetTalk();
         this.enterStand(0, { beatIdx: 0, fromUserJump: true, autoPlay: true });
       } else if (act === 'complete-map') {
         this.hideComplete();
@@ -683,7 +754,9 @@ export class StepIntoEngine {
         this.updateCaptionsAndControls();
       } else if (e.key === 'Escape') {
         e.preventDefault();
-        if (this.state.completeVisible) {
+        if (this.state.teacherDrawerOpen) {
+          this.toggleTeacherDrawer(false);
+        } else if (this.state.completeVisible) {
           this.hideComplete();
         } else if (this.state.userBrowsingMap) {
           this.toggleMapExplore();
@@ -706,6 +779,7 @@ export class StepIntoEngine {
   destroy() {
     this._clearTimers();
     this.stopAudio();
+    this.hideCarpetTalk();
     this._audioEl = null;
     if (this._resizeObserver) {
       this._resizeObserver.disconnect();
@@ -715,6 +789,36 @@ export class StepIntoEngine {
       document.removeEventListener('keydown', this._onKeyDown);
       this._onKeyDown = null;
     }
+    this.root.classList.remove('si-profile-ks1');
+  }
+
+  toggleTeacherDrawer(forceState = null) {
+    const next = typeof forceState === 'boolean' ? forceState : !this.state.teacherDrawerOpen;
+    this.state.teacherDrawerOpen = next;
+    this._els.teacherDrawer?.classList.toggle('is-open', next);
+    this._els.teacherDrawer?.setAttribute('aria-hidden', String(!next));
+    if (this._els.teacherBtn) {
+      this._els.teacherBtn.classList.toggle('is-active', next);
+      this._els.teacherBtn.setAttribute('aria-expanded', String(next));
+    }
+  }
+
+  showCarpetTalk(stand) {
+    if (!this._isKs1 || !this._els.carpetTalk || !stand?.carpetPrompt) return;
+    this.state.carpetTalkVisible = true;
+    if (this._els.carpetTalkPrompt) {
+      this._els.carpetTalkPrompt.textContent = stand.carpetPrompt;
+    }
+    const isLast = this.state.standIdx >= this.stands.length - 1;
+    if (this._els.carpetTalkBtn) {
+      this._els.carpetTalkBtn.innerHTML = isLast ? 'Finish Trip &#9733;' : 'Next Stop &rsaquo;';
+    }
+    this._els.carpetTalk.classList.add('is-visible');
+  }
+
+  hideCarpetTalk() {
+    this.state.carpetTalkVisible = false;
+    this._els.carpetTalk?.classList.remove('is-visible');
   }
 
   setActiveLayer(viewName) {
@@ -726,7 +830,7 @@ export class StepIntoEngine {
     this._els.elevLayer?.classList.toggle('is-active', viewName === 'elevation');
 
     const curBeat = this.stands[this.state.standIdx]?.audio?.beats?.[this.state.beatIdx];
-    const showRadar = (viewName === 'photo' || viewName === 'elevation') && !curBeat?.hideRadar;
+    const showRadar = !this._isKs1 && (viewName === 'photo' || viewName === 'elevation') && !curBeat?.hideRadar;
     this._els.radarStamp?.classList.toggle('is-visible', showRadar);
     this._els.credit?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.credit.textContent));
     this._els.photoLocationPill?.classList.toggle('is-visible', viewName === 'photo' && Boolean(this._els.photoLocationPill.innerHTML));
@@ -838,8 +942,8 @@ export class StepIntoEngine {
       this._els.mapPulse.style.top = `${ay}%`;
     }
 
-    // Compass cone at active stop
-    const bearing = isIntroStand ? null : stand?.orientation?.compassBearingDeg;
+    // Compass cone at active stop (suppressed in KS1 calm map mode)
+    const bearing = isIntroStand || this._isKs1 ? null : stand?.orientation?.compassBearingDeg;
     const hasBearing = !isModern && !hidePins && bearing !== null && bearing !== undefined && Number.isFinite(Number(bearing));
     if (this._els.sightlineCone) {
       if (hasBearing) {
@@ -892,7 +996,7 @@ export class StepIntoEngine {
 
     // Travel label pill
     const pillText = travelLabel || (routeFromPrev && stand?.orientation?.walkBridgeFromPrev
-      ? `Site ${stand.order} · ${stand.shortTitle} — ${stand.orientation.walkBridgeFromPrev}`
+      ? `${this._isKs1 ? 'Stop' : 'Site'} ${stand.order} · ${stand.shortTitle} — ${stand.orientation.walkBridgeFromPrev}`
       : '');
     if (this._els.travelPill) {
       this._els.travelPill.textContent = pillText;
@@ -1095,7 +1199,11 @@ export class StepIntoEngine {
   updateEraButtons() {
     const stand = this.stands[this.state.standIdx];
     const curBeat = stand?.audio?.beats?.[this.state.beatIdx];
-    const eraPhotos = this.getStandPhotos(stand).filter((p) => p.inEraSwitch && p.provenanceTier !== 'comparison' && p.provenanceTier !== 'nearby');
+    const eraPhotos = this.getStandPhotos(stand).filter((p) => {
+      if (!p.inEraSwitch) return false;
+      if (this._isKs1) return true;
+      return p.provenanceTier !== 'comparison' && p.provenanceTier !== 'nearby';
+    });
     const wrap = this._els.eraSwitch;
     if (!wrap) return;
     if (
@@ -1136,18 +1244,25 @@ export class StepIntoEngine {
       this._els.siteSub.textContent = beat?.breadcrumbSub
         ? beat.breadcrumbSub
         : stand.isIntro
-          ? stand.breadcrumbSub || 'Overview · Before We Begin'
-          : `Site ${stand.order} of ${siteCount} · ${stand.shortTitle}`;
+          ? stand.breadcrumbSub || (this._isKs1 ? 'Start · Finding London' : 'Overview · Before We Begin')
+          : `${this._isKs1 ? 'Stop' : 'Site'} ${stand.order} of ${siteCount} · ${stand.shortTitle}`;
     }
 
     this._els.radarStamp?.classList.toggle(
       'is-visible',
-      (this.state.activeView === 'photo' || this.state.activeView === 'elevation') && !beat?.hideRadar,
+      !this._isKs1 && (this.state.activeView === 'photo' || this.state.activeView === 'elevation') && !beat?.hideRadar,
     );
 
     if (this._els.captions) {
       const text = beat?.caption || beat?.text || '';
-      this._els.captions.textContent = text;
+      if (this._isKs1) {
+        this._els.captions.innerHTML = esc(text).replace(
+          /\*\*([^*]+)\*\*/g,
+          '<strong class="si-ks1-star">$1</strong>',
+        );
+      } else {
+        this._els.captions.textContent = text;
+      }
       this._els.captions.classList.toggle('is-hidden', !this.state.ccEnabled || !text);
     }
 
@@ -1224,6 +1339,7 @@ export class StepIntoEngine {
 
     this._clearTimers();
     this.stopAudio();
+    this.hideCarpetTalk();
 
     if (safeIdx !== this.state.standIdx) {
       this.state.prevStandIdx = this.state.standIdx;
@@ -1292,6 +1408,7 @@ export class StepIntoEngine {
     const safeBeat = Math.max(0, Math.min(beats.length - 1, beatIdx));
     this._clearTimers();
     this.stopAudio();
+    this.hideCarpetTalk();
     this.state.beatIdx = safeBeat;
     this.state.cueIdx = 0;
     this.state.beatProgressPct = 0;
@@ -1333,7 +1450,9 @@ export class StepIntoEngine {
       routeFromPrev: false,
       mapStyle: 'wartime',
       hidePins: false,
-      travelLabel: `${this.data.placeName} — Click any site (1–${siteCount}) to jump`,
+      travelLabel: this._isKs1
+        ? `${this.data.placeName} — Tap any stop (1–${siteCount})`
+        : `${this.data.placeName} — Click any site (1–${siteCount}) to jump`,
     });
     if (this._els.mapPulse && stand && !stand.isIntro) {
       const [ax, ay] = this.getStandCoords(stand);
@@ -1366,6 +1485,7 @@ export class StepIntoEngine {
 
   togglePlay() {
     this.hideComplete();
+    this.hideCarpetTalk();
     if (this.state.playing) {
       this.state.playing = false;
       this.state.paused = Boolean(this._audio);
@@ -1485,6 +1605,14 @@ export class StepIntoEngine {
       this.enterBeat(this.state.beatIdx + 1, { autoPlay: true });
       return;
     }
+    if (this._isKs1 && !stand?.isIntro && stand?.carpetPrompt) {
+      this.state.playing = false;
+      this.state.paused = false;
+      this.state.beatProgressPct = 100;
+      this.updateCaptionsAndControls();
+      this.showCarpetTalk(stand);
+      return;
+    }
     if (this.state.standIdx < this.stands.length - 1) {
       this.enterStand(this.state.standIdx + 1, { beatIdx: 0, fromUserJump: false, autoPlay: true });
       return;
@@ -1508,6 +1636,7 @@ export class StepIntoEngine {
 
   stepBeat(delta) {
     this.hideComplete();
+    this.hideCarpetTalk();
     const wasPlaying = this.state.playing;
     const stand = this.stands[this.state.standIdx];
     const beats = stand?.audio?.beats || [];

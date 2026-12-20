@@ -1164,3 +1164,438 @@
     animation: none !important;
   }
 }
+
+/* ============================================================================
+ * KS1 Calm Primary Mode (strictly scoped to `.si-profile-ks1`, Ages 5–7)
+ * Zero effect on KS2 (`wartime_london`) or KS3/GCSE (`ypres`).
+ * ============================================================================ */
+.si-root.si-profile-ks1 {
+  --si-bg: #261b12;
+  --si-glass: rgba(58, 36, 20, 0.86);
+  --si-glass-strong: rgba(52, 32, 17, 0.94);
+  --si-border: rgba(254, 215, 170, 0.34);
+  --si-border-gold: rgba(251, 191, 36, 0.72);
+  --si-gold: #d97706;
+  --si-gold-bright: #fbbf24;
+  --si-font-sans: 'Lexend', 'Trebuchet MS', Arial, sans-serif;
+  --si-font-display: 'Lexend', 'Trebuchet MS', Arial, sans-serif;
+  --si-font-prose: 'Lexend', 'Trebuchet MS', Arial, sans-serif;
+}
+
+.si-profile-ks1 .si-radar-stamp,
+.si-profile-ks1 .si-sightline-cone {
+  display: none !important;
+}
+
+.si-profile-ks1 .si-map-fit {
+  background: #f4ead5;
+  border: 2px solid rgba(251, 191, 36, 0.52);
+}
+
+.si-profile-ks1 .si-route-base {
+  stroke: rgba(154, 52, 18, 0.42);
+  stroke-width: 1.1;
+}
+
+.si-profile-ks1 .si-route-active {
+  stroke: #c2410c;
+  stroke-width: 1.65;
+}
+
+.si-profile-ks1 .si-map-pin {
+  padding: 5px 13px 5px 6px;
+  gap: 7px;
+  background: rgba(253, 248, 238, 0.97);
+  border: 2.2px solid #c2410c;
+  color: #431407;
+  font-size: 0.88rem;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(67, 20, 7, 0.32);
+}
+
+.si-profile-ks1 .si-map-pin-num {
+  width: 28px;
+  height: 28px;
+  background: #c2410c;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+.si-profile-ks1 .si-map-pin.is-active {
+  background: #fef3c7;
+  border-color: #b45309;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.si-profile-ks1 .si-map-pin.is-visited .si-map-pin-num {
+  background: #0f766e;
+}
+
+.si-profile-ks1 .si-map-pin-label {
+  color: #431407;
+}
+
+.si-profile-ks1 .si-map-travel-pill {
+  background: rgba(254, 243, 199, 0.96);
+  border: 1.8px solid #d97706;
+  color: #78350f;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.si-profile-ks1 .si-place-name {
+  font-size: 1.15rem;
+}
+
+.si-profile-ks1 .si-site-sub {
+  font-size: 0.82rem;
+  color: #fde68a;
+}
+
+.si-profile-ks1 .si-ctrl-btn {
+  height: 44px;
+  padding: 0 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.si-profile-ks1 .si-captions {
+  max-width: min(56ch, calc(100vw - 44px));
+  font-size: clamp(0.98rem, 1.45vw, 1.18rem);
+  line-height: 1.48;
+  padding: 10px 18px;
+  border-color: rgba(251, 191, 36, 0.42);
+}
+
+.si-profile-ks1 .si-ks1-star {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(251, 191, 36, 0.28);
+  color: #fef3c7;
+  font-weight: 700;
+}
+
+.si-profile-ks1 .si-transport-pill {
+  padding: 6px;
+  gap: 8px;
+}
+
+.si-profile-ks1 .si-icon-btn {
+  width: 44px;
+  height: 44px;
+  font-size: 1.2rem;
+}
+
+.si-profile-ks1 .si-play-btn {
+  height: 46px;
+  min-width: 118px;
+  padding: 0 22px;
+  font-size: 0.96rem;
+  background: linear-gradient(135deg, #f59e0b, #c2410c);
+  border-color: #fde68a;
+  color: #ffffff;
+}
+
+.si-profile-ks1 .si-era-switch {
+  padding: 5px;
+  gap: 4px;
+  border: 2px solid #fbbf24;
+  background: rgba(253, 248, 238, 0.96);
+}
+
+.si-profile-ks1 .si-era-seg {
+  height: 42px;
+  padding: 0 18px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #7c2d12;
+}
+
+.si-profile-ks1 .si-era-seg:hover {
+  color: #431407;
+  background: rgba(254, 243, 199, 0.8);
+}
+
+.si-profile-ks1 .si-era-seg.is-active {
+  background: #c2410c;
+  color: #ffffff;
+}
+
+.si-profile-ks1 .si-scrub-seg {
+  height: 7px;
+}
+
+/* Pause-and-Talk Carpet Card */
+.si-carpet-talk-card {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  max-width: min(740px, calc(100vw - 32px));
+  padding: 12px 14px 12px 18px;
+  border-radius: 16px;
+  background: #fef3c7;
+  border: 2.5px solid #d97706;
+  color: #451a03;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.45);
+  pointer-events: auto;
+}
+
+.si-carpet-talk-card.is-visible {
+  display: flex;
+}
+
+.si-carpet-talk-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+}
+
+.si-carpet-talk-kicker {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #b45309;
+}
+
+.si-carpet-talk-prompt {
+  margin: 0;
+  font-size: clamp(0.95rem, 1.35vw, 1.08rem);
+  font-weight: 700;
+  line-height: 1.35;
+  color: #451a03;
+}
+
+.si-carpet-next-btn {
+  flex-shrink: 0;
+  min-height: 46px;
+  padding: 0 18px;
+  border-radius: 999px;
+  border: 0;
+  background: #c2410c;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(194, 65, 12, 0.35);
+}
+
+.si-carpet-next-btn:hover {
+  background: #9a3412;
+}
+
+/* Quiet "For Teachers" Drawer (closed by default on the child-facing board) */
+.si-teacher-drawer {
+  position: absolute;
+  top: 66px;
+  right: 18px;
+  z-index: 20;
+  width: min(390px, calc(100vw - 24px));
+  max-height: calc(100% - 140px);
+  overflow-y: auto;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: #fdf8ee;
+  border: 2px solid #d97706;
+  color: #1e293b;
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.55);
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: auto;
+}
+
+.si-teacher-drawer.is-open {
+  display: flex;
+}
+
+.si-teacher-drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.si-teacher-kicker {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #b45309;
+  letter-spacing: 0.04em;
+}
+
+.si-teacher-title {
+  margin: 2px 0 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #431407;
+}
+
+.si-teacher-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #d6c7b2;
+  background: #ffffff;
+  color: #431407;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.si-teacher-meta {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0f766e;
+}
+
+.si-teacher-prompts {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.si-teacher-reassurance {
+  margin: 0;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  font-size: 0.8rem;
+  line-height: 1.42;
+  color: #134e4a;
+}
+
+.si-teacher-unit-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: #c2410c;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.si-profile-ks1 .si-complete-card {
+  background: #fdf8ee;
+  border: 2.5px solid #d97706;
+  color: #431407;
+}
+
+.si-profile-ks1 .si-complete-kicker {
+  color: #b45309;
+}
+
+.si-profile-ks1 .si-complete-title {
+  color: #431407;
+}
+
+.si-profile-ks1 .si-complete-copy {
+  color: #57361f;
+}
+
+.si-profile-ks1 .si-complete-actions .si-ctrl-btn {
+  background: #ffffff;
+  border-color: #d6c7b2;
+  color: #431407;
+}
+
+@media (max-width: 768px) {
+  .si-exit-label {
+    display: none;
+  }
+
+  .si-exit-btn {
+    min-width: 36px;
+    padding: 0 10px !important;
+  }
+
+  .si-profile-ks1 .si-topbar {
+    gap: 6px;
+    padding: 10px 10px;
+  }
+
+  .si-profile-ks1 .si-topbar-left,
+  .si-profile-ks1 .si-topbar-right {
+    gap: 6px;
+  }
+
+  .si-profile-ks1 .si-place-name {
+    font-size: 0.94rem;
+  }
+
+  .si-profile-ks1 .si-site-sub {
+    font-size: 0.72rem;
+  }
+
+  .si-profile-ks1 .si-ctrl-btn {
+    height: 36px;
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+
+  .si-profile-ks1 .si-captions {
+    font-size: 0.88rem;
+    padding: 8px 12px;
+  }
+
+  .si-profile-ks1 .si-era-seg {
+    height: 36px;
+    padding: 0 12px;
+    font-size: 0.8rem;
+  }
+
+  .si-profile-ks1 .si-play-btn {
+    height: 40px;
+    min-width: 96px;
+    padding: 0 14px;
+    font-size: 0.84rem;
+  }
+
+  .si-profile-ks1 .si-icon-btn {
+    width: 36px;
+    height: 36px;
+  }
+
+  .si-carpet-talk-card {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .si-carpet-talk-text {
+    text-align: center;
+  }
+
+  .si-carpet-talk-prompt {
+    font-size: 0.88rem;
+  }
+
+  .si-carpet-next-btn {
+    min-height: 40px;
+    font-size: 0.86rem;
+  }
+
+  .si-teacher-drawer {
+    top: 56px;
+    right: 12px;
+    left: 12px;
+    width: auto;
+  }
+}

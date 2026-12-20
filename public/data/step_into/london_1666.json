@@ -1,0 +1,561 @@
+{
+  "schemaVersion": "2.2",
+  "placeId": "london_1666",
+  "slug": "london_1666",
+  "route": "/step-into/london_1666/",
+  "placeName": "1666 London",
+  "eraPill": "1666 · Today",
+  "themeSentence": "Follow four real London places along the River Thames — from the Pudding Lane bakery spark to boats on the river, St Paul's Cathedral, and safe brick streets today.",
+  "completionSummary": "Well done, History Detective! You stepped into four real places in 1666 London and saw how the city was rebuilt with wide streets, strong brick homes, and modern fire safety.",
+  "stageProfile": "ks1",
+  "ageBand": "5-7",
+  "ks1Safe": true,
+  "ks2Safe": false,
+  "voiceCast": {
+    "guide": {
+      "key": "ks1_london_male",
+      "label": "Sam (London Storyteller)"
+    }
+  },
+  "teacherGuide": {
+    "unitId": "ks1_great_fire_of_london",
+    "unitTitle": "KS1: The Great Fire of London (1666)",
+    "durationNote": "About 4 minutes of audio (8–10 minutes with carpet talk)",
+    "reassurance": "This fire happened over 360 years ago when streets were packed wooden lanes with no smoke alarms. Today our homes use brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+    "prompts": [
+      {
+        "stop": "Stop 1 · Pudding Lane",
+        "question": "Tap 1666 and Today. Why could a spark jump so easily from house to house in 1666?"
+      },
+      {
+        "stop": "Stop 2 · London Bridge",
+        "question": "Tap between 1666 and Today! What was built on top of Old London Bridge that is gone now?"
+      },
+      {
+        "stop": "Stop 3 · St Paul's",
+        "question": "Tap 1666 and Today! Spot two big differences between Old St Paul's and Wren's new cathedral."
+      },
+      {
+        "stop": "Stop 4 · Safe Streets",
+        "question": "Tell your partner two things that keep homes much safer today than in 1666!"
+      }
+    ]
+  },
+  "mapConfig": {
+    "locatorImage": "/images/step_into/london_1666/london_1666_parchment_locator.png",
+    "locatorAlt": "Warm parchment map of the City of London showing the River Thames, the 1666 fire area, an east wind arrow, and four stops",
+    "modernLocatorImage": "/images/step_into/london_1666/london_1666_modern_base.png",
+    "modernLocatorAlt": "Modern daylight map of the City of London and River Thames",
+    "locatorAspect": 2.25,
+    "regionImage": "/images/step_into/london_1666/london_uk_modern.png",
+    "regionAlt": "Friendly map of the United Kingdom and English Channel highlighting London in south-east England",
+    "regionAspect": 2.25,
+    "regionAnchorX": 54.11,
+    "regionAnchorY": 68.55,
+    "routePaths": {
+      "1-2": [
+        [62.47, 61.41],
+        [61.12, 70.1],
+        [59.77, 79.88]
+      ],
+      "2-3": [
+        [59.77, 79.88],
+        [54.06, 66.3],
+        [48.2, 53.26],
+        [43.69, 41.31]
+      ],
+      "3-4": [
+        [43.69, 41.31],
+        [40.08, 32.62],
+        [38.13, 21.75]
+      ]
+    },
+    "extraCallouts": {}
+  },
+  "stands": [
+    {
+      "id": "stand_00_london_overview",
+      "order": 0,
+      "isIntro": true,
+      "shortTitle": "Start",
+      "title": "Finding London on the Map",
+      "breadcrumbSub": "Start · Finding London",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 50,
+        "locatorY": 52,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": 0,
+        "labelOffsetY": 0,
+        "walkBridgeFromPrev": null
+      },
+      "photos": [],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Finding London",
+            "text": "Welcome to London! Look down at the south-east of our map. That bright blue ribbon is the River Thames, flowing right through our capital city.",
+            "caption": "Welcome to London! Look down at the south-east of our map. That bright blue ribbon is the River Thames, flowing right through our capital city.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s00_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "region",
+                "fromScale": 1,
+                "zoomTo": 2.25,
+                "durSec": 8
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. Back to 1666",
+            "text": "Now let's travel back over three hundred and sixty years to September 1666. Follow four real places along the river to see how one tiny spark changed London forever.",
+            "caption": "Now let's travel back over 360 years to September 1666. Follow four real places along the river to see how one tiny spark changed London forever.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s00_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "modern",
+                "hidePins": true,
+                "mapFocus": { "x": 50, "y": 52, "zoom": 1 },
+                "travelLabel": "London Today · River Thames & City Streets"
+              },
+              {
+                "atPct": 28,
+                "view": "map",
+                "mapStyle": "wartime",
+                "hidePins": false,
+                "mapFocus": { "x": 50, "y": 52, "zoom": 1 },
+                "travelLabel": "1666 London · 4 Real Stops Along the River"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_01_pudding_lane",
+      "order": 1,
+      "shortTitle": "Pudding Lane",
+      "title": "Pudding Lane & The Monument",
+      "carpetPrompt": "Tap 1666 and Today. Why could a spark jump so easily from house to house in 1666?",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 62.47,
+        "locatorY": 61.41,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": 68,
+        "labelOffsetY": -16,
+        "walkBridgeFromPrev": null
+      },
+      "photos": [
+        {
+          "id": "bakery_oven",
+          "label": "Bakery Oven",
+          "src": "/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg",
+          "alt": "Inside a glowing traditional brick bread oven with bright flames and wood embers",
+          "credit": "Wikimedia Commons (CC BY-SA 3.0)",
+          "inEraSwitch": false
+        },
+        {
+          "id": "timber_1666",
+          "label": "Wooden Street",
+          "eraLabel": "Long Ago · 1666",
+          "inEraSwitch": true,
+          "provenanceTier": "comparison",
+          "locationNote": "Like 1666 London · Historic overhanging timber street (The Shambles, York)",
+          "src": "/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg",
+          "alt": "Close-up of overhanging historic timber-framed houses leaning closely across a narrow lane",
+          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "id": "pudding_plaque",
+          "label": "Pudding Lane Plaque",
+          "src": "/units/ks1_great_fire_of_london/assets/london_fire_plaque_pudding_lane.jpg",
+          "alt": "Bronze commemorative plaque on Pudding Lane marking Thomas Farriner's bakery where the 1666 fire began",
+          "credit": "Geograph / Wikimedia Commons (CC BY-SA 2.0)",
+          "inEraSwitch": false
+        },
+        {
+          "id": "monument_today",
+          "label": "The Monument",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "locationNote": "The Monument today — built 202 feet tall, the exact distance from the bakery!",
+          "src": "/images/step_into/london_1666/monument_golden_flame_today.jpg",
+          "alt": "Tall white Portland stone Monument to the Great Fire of London topped with a shining golden flame against a blue sky",
+          "credit": "Wikimedia Commons (CC0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Spark in the Bakery",
+            "text": "Early on Sunday morning, a spark jumped out of Thomas Farriner's bakery oven on Pudding Lane. The houses were dry timber and leaned close together. A strong east wind helped the fire spread very fast.",
+            "caption": "Early on Sunday morning, a spark jumped out of Thomas Farriner's **bakery** oven on Pudding Lane. The houses were dry **timber** and leaned close together. A strong east wind helped the fire **spread** very fast.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s01_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "bakery_oven",
+                "camera": { "from": [50, 50, 1.0], "to": [50, 54, 1.12], "durSec": 6 }
+              },
+              {
+                "atPct": 42,
+                "view": "photo",
+                "photoId": "timber_1666",
+                "fadeDurSec": 0.9,
+                "camera": { "from": [50, 46, 1.0], "to": [50, 38, 1.08], "durSec": 7 }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. The Monument Today",
+            "text": "Today, Pudding Lane has a bronze plaque to mark where the bakery stood. Just around the corner stands a giant stone monument with a shining golden flame on top — built the exact distance from the bakery!",
+            "caption": "Today, Pudding Lane has a bronze plaque to mark where the bakery stood. Just around the corner stands a giant stone **monument** with a shining golden flame on top — built the exact distance from the bakery!",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s01_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "pudding_plaque",
+                "camera": { "from": [50, 72, 1.04], "to": [50, 70, 1.12], "durSec": 5 }
+              },
+              {
+                "atPct": 38,
+                "view": "photo",
+                "photoId": "monument_today",
+                "fadeDurSec": 0.9,
+                "camera": { "from": [50, 56, 1.0], "to": [50, 22, 1.12], "durSec": 8 }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_02_london_bridge",
+      "order": 2,
+      "shortTitle": "London Bridge",
+      "title": "River Thames & Old London Bridge",
+      "carpetPrompt": "Tap between 1666 and Today! What was built on top of Old London Bridge that is gone now?",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 59.77,
+        "locatorY": 79.88,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": -78,
+        "labelOffsetY": 6,
+        "walkBridgeFromPrev": "Down the lane to the River Thames"
+      },
+      "photos": [
+        {
+          "id": "bridge_1666",
+          "label": "Old London Bridge",
+          "eraLabel": "Long Ago · 1666",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
+          "locationNote": "Old London Bridge (painted c. 1650) with houses and shops built right on top",
+          "src": "/images/step_into/london_1666/london_bridge_1666_aligned.jpg",
+          "alt": "Painting of Old London Bridge crowded with tall houses and shops sitting above stone river arches, aligned to London Bridge today",
+          "credit": "Claude de Jongh (c. 1650) / Public Domain"
+        },
+        {
+          "id": "thames_boats",
+          "label": "Boats on the Thames",
+          "inEraSwitch": false,
+          "locationNote": "Painting from c. 1675 showing families escaping safely by boat on the River Thames",
+          "src": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
+          "alt": "Painting of the Great Fire seen across the River Thames with wooden boats carrying people safely away",
+          "credit": "Dutch School (c. 1675) / Public Domain"
+        },
+        {
+          "id": "bridge_today",
+          "label": "London Bridge Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
+          "locationNote": "Modern London Bridge today — aligned over the exact same River Thames",
+          "src": "/images/step_into/london_1666/london_bridge_today_aligned.jpg",
+          "alt": "Modern London Bridge crossing the River Thames with a red double-decker bus, aligned to Old London Bridge",
+          "credit": "Geograph / Wikimedia Commons (CC BY-SA 2.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Houses on the Bridge",
+            "text": "Look at Old London Bridge — it had real houses and shops built right on top! Families hurried down to the River Thames and climbed safely into wooden boats. Nearby, Samuel Pepys wrote everything down in his secret diary — and even buried his big round cheese in his garden!",
+            "caption": "Look at Old London Bridge — it had real houses and shops built right on top! Families hurried down to the River Thames and climbed safely into wooden boats. Nearby, Samuel Pepys wrote everything down in his secret **diary** — and even buried his big round cheese in his garden!",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s02_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "wartime",
+                "routeFromPrev": true,
+                "mapFocus": { "x": 60, "y": 68, "zoom": 1.18 },
+                "travelLabel": "Stop 2 · Old London Bridge & River Thames"
+              },
+              {
+                "atPct": 16,
+                "view": "photo",
+                "photoId": "bridge_1666",
+                "camera": { "from": [46, 52, 1.0], "to": [54, 48, 1.1], "durSec": 8 }
+              },
+              {
+                "atPct": 50,
+                "view": "photo",
+                "photoId": "thames_boats",
+                "fadeDurSec": 0.9,
+                "camera": { "from": [50, 56, 1.0], "to": [56, 62, 1.1], "durSec": 8 }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. London Bridge Today",
+            "text": "Look at London Bridge today. The wooden shops on the bridge are long gone, and wide modern lanes carry buses and walkers safely across the river.",
+            "caption": "Look at London Bridge today. The wooden shops on the bridge are long gone, and wide modern lanes carry buses and walkers safely across the river.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s02_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "bridge_1666"
+              },
+              {
+                "atPct": 12,
+                "view": "photo",
+                "photoId": "bridge_today",
+                "fadeDurSec": 4.0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_03_st_pauls",
+      "order": 3,
+      "shortTitle": "St Paul's",
+      "title": "Old St Paul's & Wren's Dome",
+      "carpetPrompt": "Tap 1666 and Today! Spot two big differences between Old St Paul's and Wren's new cathedral.",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 43.69,
+        "locatorY": 41.31,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": -66,
+        "labelOffsetY": -10,
+        "walkBridgeFromPrev": "West along the river to St Paul's hill"
+      },
+      "photos": [
+        {
+          "id": "st_pauls_1666",
+          "label": "Old St Paul's (1666)",
+          "eraLabel": "Long Ago · 1666",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
+          "locationNote": "Real 1666 drawing by Wenceslaus Hollar — aligned to Wren's Cathedral today",
+          "src": "/images/step_into/london_1666/st_pauls_1666_aligned.jpg",
+          "alt": "1666 etching by Wenceslaus Hollar showing flames and smoke rising from Old St Paul's Cathedral, aligned to St Paul's today",
+          "credit": "Wenceslaus Hollar (1666) / YCBA CC0"
+        },
+        {
+          "id": "st_pauls_today",
+          "label": "Wren's Dome Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
+          "locationNote": "Sir Christopher Wren's St Paul's Cathedral today — aligned to the 1666 etching",
+          "src": "/images/step_into/london_1666/st_pauls_today_aligned.jpg",
+          "alt": "South view of Sir Christopher Wren's white stone St Paul's Cathedral and round dome, aligned directly over Hollar's 1666 etching",
+          "credit": "Geograph / Wikimedia Commons (CC BY-SA 2.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Stopping the Fire",
+            "text": "By Tuesday, flames reached the huge old St Paul's Cathedral. People fought bravely with leather buckets, water squirts, and iron hooks. Pulling down houses to make a wide gap — called a firebreak — finally helped stop the flames.",
+            "caption": "By Tuesday, flames reached the huge old St Paul's Cathedral. People fought bravely with leather buckets, water squirts, and iron hooks. Pulling down houses to make a wide gap — called a **firebreak** — finally helped stop the flames.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s03_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "wartime",
+                "routeFromPrev": true,
+                "mapFocus": { "x": 50, "y": 54, "zoom": 1.15 },
+                "travelLabel": "Stop 3 · Old St Paul's Cathedral"
+              },
+              {
+                "atPct": 18,
+                "view": "photo",
+                "photoId": "st_pauls_1666",
+                "camera": { "from": [50, 56, 1.0], "to": [52, 46, 1.1], "durSec": 8 }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. Wren's Giant Dome",
+            "text": "Look at the very same hill today! Sir Christopher Wren designed a gleaming white stone St Paul's Cathedral with a giant round dome that still towers over London.",
+            "caption": "Look at the very same hill today! Sir Christopher Wren designed a gleaming white stone St Paul's Cathedral with a giant round dome that still towers over London.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s03_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "st_pauls_1666"
+              },
+              {
+                "atPct": 12,
+                "view": "photo",
+                "photoId": "st_pauls_today",
+                "fadeDurSec": 4.2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "stand_04_safe_london",
+      "order": 4,
+      "shortTitle": "Safe Streets",
+      "title": "Rebuilt Brick Streets & Safety Today",
+      "carpetPrompt": "Tell your partner two things that keep homes much safer today than in 1666!",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 38.13,
+        "locatorY": 21.75,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": 68,
+        "labelOffsetY": -6,
+        "walkBridgeFromPrev": "North to where the fire stopped"
+      },
+      "photos": [
+        {
+          "id": "gutted_map_1666",
+          "label": "1666 Fire Map",
+          "inEraSwitch": false,
+          "locationNote": "1666 map showing how much of the old wooden city burned in four days",
+          "src": "/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg",
+          "alt": "1666 survey map of London showing the white central area destroyed by the fire",
+          "credit": "Wenceslaus Hollar (1666) / Public Domain"
+        },
+        {
+          "id": "rebuilt_street",
+          "label": "Wide City Street",
+          "inEraSwitch": false,
+          "locationNote": "Wide, safe modern Cheapside street lined with brick and stone buildings",
+          "src": "/images/step_into/london_1666/rebuilt_city_street_today.jpg",
+          "alt": "Wide modern London street on Cheapside with stone and brick buildings, green trees, and a red double-decker bus",
+          "credit": "Geograph / Wikimedia Commons (CC BY-SA 2.0)"
+        },
+        {
+          "id": "buckets_1666",
+          "label": "Old Buckets & Pumps",
+          "eraLabel": "Long Ago · 1666",
+          "inEraSwitch": true,
+          "provenanceTier": "comparison",
+          "locationNote": "1690s drawing showing leather buckets, iron hooks, and hand water pumps",
+          "src": "/units/ks1_great_fire_of_london/assets/fire_squirt_english_historic.jpg",
+          "alt": "17th-century engraving of firefighters using leather buckets, ladders, hooks, and a hand water pump",
+          "credit": "Jan van der Heyden (c. 1690) / Public Domain"
+        },
+        {
+          "id": "fire_engine_today",
+          "label": "Modern Fire Engine",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "locationNote": "London Fire Brigade engine today — carrying hoses, ladders, and smoke-alarm reminders",
+          "src": "/units/ks1_great_fire_of_london/assets/modern_uk_fire_engine.jpg",
+          "alt": "Modern red London Fire Brigade engine with blue lights, ladders, and a smoke-alarm safety reminder",
+          "credit": "Wikimedia Commons (CC BY 2.0)"
+        }
+      ],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. New Brick Rules",
+            "text": "After four days, a huge part of the old city had burned down. King Charles II made new safety rules. London was rebuilt with wider streets and strong brick and stone houses instead of crowded wooden lanes.",
+            "caption": "After four days, a huge part of the old city had burned down. King Charles II made new safety rules. London was rebuilt with wider streets and strong **brick** and stone houses instead of crowded wooden lanes.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s04_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "wartime",
+                "routeFromPrev": true,
+                "mapFocus": { "x": 42, "y": 34, "zoom": 1.15 },
+                "travelLabel": "Stop 4 · Safe Brick Streets"
+              },
+              {
+                "atPct": 16,
+                "view": "photo",
+                "photoId": "gutted_map_1666",
+                "camera": { "from": [50, 50, 1.0], "to": [50, 50, 1.08], "durSec": 6 }
+              },
+              {
+                "atPct": 50,
+                "view": "photo",
+                "photoId": "rebuilt_street",
+                "fadeDurSec": 0.9,
+                "camera": { "from": [46, 54, 1.0], "to": [54, 48, 1.08], "durSec": 7 }
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. Safe Homes Today",
+            "text": "Today, London is built to keep everyone safe. We have strong brick homes, smoke alarms, and fast red fire engines ready to help in minutes.",
+            "caption": "Today, London is built to keep everyone safe. We have strong **brick** homes, smoke alarms, and fast red fire engines ready to help in minutes.",
+            "voiceKey": "ks1_london_male",
+            "audioSrc": "/audio/step_into/london_1666/s04_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "buckets_1666",
+                "camera": { "from": [50, 50, 1.0], "to": [50, 46, 1.08], "durSec": 5 }
+              },
+              {
+                "atPct": 44,
+                "view": "photo",
+                "photoId": "fire_engine_today",
+                "fadeDurSec": 0.9,
+                "camera": { "from": [46, 52, 1.0], "to": [56, 48, 1.08], "durSec": 6 }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

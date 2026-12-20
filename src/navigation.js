@@ -3447,9 +3447,14 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     }
   }
   const navUnitStepInto = document.getElementById('nav-unit-step-into');
+  const isKs1UnitNav = String(unitId || '').toLowerCase().startsWith('ks1_');
   const rawStepIntoPlace = !isLocked && unitId ? getStepIntoForUnit(unitId) : null;
   const unitStepIntoPlace =
-    rawStepIntoPlace && (!isKs2Active || rawStepIntoPlace.ks2Safe === true) ? rawStepIntoPlace : null;
+    rawStepIntoPlace &&
+    (!isKs1UnitNav || rawStepIntoPlace.ks1Safe === true) &&
+    (!isKs2Active || rawStepIntoPlace.ks2Safe === true)
+      ? rawStepIntoPlace
+      : null;
   const showUnitStepInto = Boolean(unitStepIntoPlace);
   if (navUnitStepInto) {
     if (showUnitStepInto) {
@@ -3462,6 +3467,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
           window.hhOpenStepInto(unitStepIntoPlace.id, {
             standIdx: 0,
             backLabel: 'Back to Unit',
+            ...(isKs1UnitNav ? { ks1Only: true } : {}),
           });
         }
       };

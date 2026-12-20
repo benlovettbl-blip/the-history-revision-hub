@@ -6,6 +6,15 @@ export const AUDIO_CDN_ORIGIN =
   (typeof RAW_AUDIO_CDN_URL === 'string' && RAW_AUDIO_CDN_URL.trim().replace(/\/+$/, '')) ||
   'https://media.historystep.co.uk';
 
+const KS1_STUDIO_AUDIO_VERSIONS = {
+  ks1_great_fire_of_london: 'ks1s2',
+  ks1_toys_homes_seaside: 'ks1s2',
+  ks1_castles_and_monarchs: 'ks1s2',
+  ks1_nurses_who_changed_history: 'ks1s2',
+  ks1_pioneers_flight_exploration: 'ks1s2',
+  ks1_local_history_doorstep: 'ks1s2',
+};
+
 export function resolveAudioUrl(path) {
   if (!path || typeof path !== 'string') return '';
   const trimmed = path.trim();
@@ -17,11 +26,19 @@ export function resolveAudioUrl(path) {
   ) {
     return trimmed;
   }
-  const normalized = trimmed.startsWith('/audio/')
+  let normalized = trimmed.startsWith('/audio/')
     ? trimmed
     : trimmed.startsWith('audio/')
       ? `/${trimmed}`
       : trimmed;
+
+  const ks1Match = normalized.match(/^\/audio\/(?:lessons|sources|vocab|people|quiz)\/(ks1_[^/]+)\//);
+  if (ks1Match && !/[?&]v=/.test(normalized)) {
+    const ver = KS1_STUDIO_AUDIO_VERSIONS[ks1Match[1]];
+    if (ver) {
+      normalized = `${normalized}${normalized.includes('?') ? '&' : '?'}v=${ver}`;
+    }
+  }
 
   if (IS_PROD && normalized.startsWith('/audio/')) {
     return `${AUDIO_CDN_ORIGIN}${normalized}`;

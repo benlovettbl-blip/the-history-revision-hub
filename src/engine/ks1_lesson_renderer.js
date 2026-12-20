@@ -12,6 +12,15 @@
 import { getAssetUrl, resolveAudioUrl, resolvePdfUrl } from './assets.js';
 import { openKs1CarpetPresenter } from '../ks1_carpet_presenter.js';
 import { translateKs1SourceBadge } from '../utils/ks1_mode.js';
+import { getStepIntoForLesson, getStepIntoForUnit } from '../data/step_into_catalog.js';
+import {
+  isKs1SfxEnabled,
+  toggleKs1Sfx,
+  playKs1Tap,
+  playKs1Correct,
+  playKs1SoftFail,
+  playKs1Complete,
+} from '../utils/ks1_sfx.js';
 
 let activeKs1Audio = null;
 let activeKs1Btn = null;
@@ -117,9 +126,6 @@ function ensureKs1LessonStyles() {
       background: #fdf8ee;
       border-radius: 22px;
     }
-    .ks1-shell.ks1-soft-page {
-      background: #f5ebd6;
-    }
     .ks1-shell em, .ks1-shell i.text {
       font-style: normal;
     }
@@ -162,6 +168,11 @@ function ensureKs1LessonStyles() {
       background: #c2410c;
       border-color: #c2410c;
       color: #ffffff;
+    }
+    .ks1-pill-btn.is-muted {
+      background: #f5f5f4;
+      border-style: dashed;
+      color: #64748b;
     }
     .ks1-lesson-strip {
       display: flex;
@@ -679,6 +690,11 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
   const keyPoints = Array.isArray(tn.key_learning_points) ? tn.key_learning_points : [];
   const mis = tn.common_misconception || null;
   const doNow = Array.isArray(lesson.do_now) ? lesson.do_now : [];
+  const stepIntoMatch = getStepIntoForLesson(unitId, lid);
+  const stepIntoPlace = stepIntoMatch?.place || getStepIntoForUnit(unitId);
+  const showStepIntoBtn = Boolean(stepIntoPlace && stepIntoPlace.ks1Safe === true);
+  const stepIntoStandIdx = stepIntoMatch ? Number(stepIntoMatch.standIdx) || 0 : 0;
+  const stepIntoLabel = stepIntoMatch?.label || stepIntoPlace?.title || 'Step Into: 1666 London';
 
   const resources = [
     {
@@ -755,8 +771,8 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
           </button>
         </div>
         <div class="ks1-nav-group">
-          <button type="button" class="ks1-pill-btn" id="ks1-soft-page-toggle" aria-pressed="false">
-            <i class="fa-solid fa-sun" aria-hidden="true"></i> <span>Soft Page</span>
+          <button type="button" class="ks1-pill-btn ${isKs1SfxEnabled() ? '' : 'is-muted'}" id="ks1-sfx-toggle" aria-pressed="${isKs1SfxEnabled() ? 'true' : 'false'}" title="Turn gentle tap and chime sounds on or off">
+            <i class="fa-solid ${isKs1SfxEnabled() ? 'fa-music' : 'fa-volume-xmark'}" ${isKs1SfxEnabled() ? 'style="color:#0f766e;"' : ''} aria-hidden="true"></i> <span>Sound FX: ${isKs1SfxEnabled() ? 'On' : 'Off'}</span>
           </button>
         </div>
       </nav>
@@ -792,6 +808,13 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
               <i class="fa-solid fa-play" aria-hidden="true"></i>
               <span>Launch Carpet Story Mode (40-min Lesson)</span>
             </button>
+            ${
+              showStepIntoBtn
+                ? `<button type="button" class="ks1-pill-btn" id="ks1-launch-step-into" style="background:#fef3c7;border-color:#d97706;color:#78350f;">
+                    <i class="fa-solid fa-location-dot" style="color:#c2410c;" aria-hidden="true"></i> <span>${esc(stepIntoLabel)}</span>
+                  </button>`
+                : ''
+            }
             ${
               lesson.prologue_audio
                 ? `<button type="button" class="ks1-audio-btn" data-ks1-audio="${esc(lesson.prologue_audio)}" data-idle-label="Hear Intro">
@@ -1093,19 +1116,34 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
     if (typeof window.switchView === 'function') window.switchView('timeline', unitId);
   });
   root.querySelector('#ks1-launch-carpet')?.addEventListener('click', () => {
+    playKs1Tap();
     stopKs1LessonAudio();
     openKs1CarpetPresenter(unitId, currentIdx);
   });
-  root.querySelector('#ks1-soft-page-toggle')?.addEventListener('click', (e) => {
+  root.querySelector('#ks1-launch-step-into')?.addEventListener('click', () => {
+    playKs1Tap();
+    stopKs1LessonAudio();
+    if (showStepIntoBtn && stepIntoPlace && typeof window.hhOpenStepInto === 'function') {
+      window.hhOpenStepInto(stepIntoPlace.id, {
+        standIdx: stepIntoStandIdx,
+        backLabel: 'Back to Lesson',
+        ks1Only: true,
+      });
+    }
+  });
+  root.querySelector('#ks1-sfx-toggle')?.addEventListener('click', (e) => {
     const btn = e.currentTarget;
-    const isSoft = root.classList.toggle('ks1-soft-page');
-    btn.classList.toggle('is-active', isSoft);
-    btn.setAttribute('aria-pressed', isSoft ? 'true' : 'false');
+    const on = toggleKs1Sfx();
+    btn.classList.toggle('is-muted', !on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.innerHTML = `<i class="fa-solid ${on ? 'fa-music' : 'fa-volume-xmark'}" ${on ? 'style="color:#0f766e;"' : ''} aria-hidden="true"></i> <span>Sound FX: ${on ? 'On' : 'Off'}</span>`;
+    if (on) playKs1Tap();
   });
 
   // Jump between lessons 1..6 cleanly
   root.querySelectorAll('[data-ks1-jump]').forEach((btn) => {
     btn.addEventListener('click', () => {
+      playKs1Tap();
       const nextIdx = Number(btn.getAttribute('data-ks1-jump'));
       stopKs1LessonAudio();
       if (typeof window.loadLesson === 'function') {
@@ -1127,6 +1165,7 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
 
   // Interactive Quiz Engine
   let score = 0;
+  let wrongStreak = 0;
   const answered = new Set();
   const scoreEl = root.querySelector('#ks1-quiz-score');
   const updateScore = () => {
@@ -1151,12 +1190,19 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
         });
         if (chosen === correctIdx) {
           score++;
+          wrongStreak = 0;
+          playKs1Correct();
           if (fb) {
             fb.className = 'ks1-quiz-fb good';
             fb.textContent = `Well done! ${exp}`;
             fb.style.display = 'block';
           }
+          if (answered.size === quiz.length) {
+            setTimeout(() => playKs1Complete(), 380);
+          }
         } else {
+          wrongStreak++;
+          playKs1SoftFail(wrongStreak);
           optBtn.classList.add('is-wrong');
           if (fb) {
             fb.className = 'ks1-quiz-fb try-again';
@@ -1170,7 +1216,9 @@ export function renderKs1Lesson(lesson, unitData = {}, unitId = '') {
   });
 
   root.querySelector('#ks1-quiz-reset')?.addEventListener('click', () => {
+    playKs1Tap();
     score = 0;
+    wrongStreak = 0;
     answered.clear();
     updateScore();
     root.querySelectorAll('.ks1-quiz-opt').forEach((b) => {

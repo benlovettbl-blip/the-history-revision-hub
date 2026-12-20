@@ -1,0 +1,227 @@
+{
+  "unit_id": "step_into_london_1666",
+  "fetched_at": "2026-12-20T11:24:56.802Z",
+  "assets": [
+    {
+      "file": "monument_golden_flame_today.jpg",
+      "asset_path": "/images/step_into/london_1666/monument_golden_flame_today.jpg",
+      "wikimedia_title": "File:Monument to the Great Fire of London 2026-09-22.jpg",
+      "source_title": "Monument to the Great Fire of London 2026-09-22",
+      "creator": "Andy Li",
+      "date": "2026-09-22 13:52:18",
+      "license": "CC0",
+      "repository": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Great_Fire_of_London_2026-09-22.jpg",
+      "description": "Monument to the Great Fire of London",
+      "commercial_use_permitted": true,
+      "width": 911,
+      "height": 1200,
+      "bytes": 226389,
+      "sha256": "31a27660f8957b4412f8d8f401227b91daee7aa2de342308dc861131ea69ee55"
+    },
+    {
+      "file": "london_bridge_today.jpg",
+      "asset_path": "/images/step_into/london_1666/london_bridge_today.jpg",
+      "wikimedia_title": "File:London Bridge over the River Thames - geograph.org.uk - 4066811.jpg",
+      "source_title": "London Bridge over the River Thames - geograph.org.uk - 4066811",
+      "creator": "Steve Daniels",
+      "date": "2014-06-04",
+      "license": "CC BY-SA 2.0",
+      "repository": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:London_Bridge_over_the_River_Thames_-_geograph.org.uk_-_4066811.jpg",
+      "description": "London Bridge over the River Thames",
+      "commercial_use_permitted": true,
+      "width": 1500,
+      "height": 999,
+      "bytes": 144463,
+      "sha256": "1de8a711794e0547833060c62a3aba85116a18e32b71ff4845009687210a2ea0"
+    },
+    {
+      "file": "rebuilt_city_street_today.jpg",
+      "asset_path": "/images/step_into/london_1666/rebuilt_city_street_today.jpg",
+      "wikimedia_title": "File:London , City of London - Cheapside - geograph.org.uk - 4449971.jpg",
+      "source_title": "London , City of London - Cheapside - geograph.org.uk - 4449971",
+      "creator": "Lewis Clarke",
+      "date": "2015-04-19",
+      "license": "CC BY-SA 2.0",
+      "repository": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:London_,_City_of_London_-_Cheapside_-_geograph.org.uk_-_4449971.jpg",
+      "description": "London : City of London - Cheapside",
+      "commercial_use_permitted": true,
+      "width": 1600,
+      "height": 1063,
+      "bytes": 418442,
+      "sha256": "b8a6b40a0b44b2ccc2a0bcfc4f4e2065f7c1eda479bbb0339c41d76684a92b32"
+    }
+  ],
+  "alternates": {
+    "monument_golden_flame_today.jpg": [
+      {
+        "title": "File:Monument to the Great Fire of London 2026-09-22.jpg",
+        "w": 5097,
+        "h": 6712,
+        "license": "CC0",
+        "date": "2026-09-22 13:52:18",
+        "desc": "Monument to the Great Fire of London",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Great_Fire_of_London_2026-09-22.jpg"
+      },
+      {
+        "title": "File:City of London - Monument to the Great Fire of London - 20230902100433.jpg",
+        "w": 800,
+        "h": 1066,
+        "license": "CC BY-SA 4.0",
+        "date": "2023-09-02 10:04:52",
+        "desc": "City of London, Monument to the Great Fire of London.",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:City_of_London_-_Monument_to_the_Great_Fire_of_London_-_20230902100433.jpg"
+      },
+      {
+        "title": "File:Monument to the Great Fire of London with another building.jpg",
+        "w": 2976,
+        "h": 3968,
+        "license": "CC BY-SA 4.0",
+        "date": "2018-05-18 11:59:58",
+        "desc": "Monument to the Great Fire of London .mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;bord",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Great_Fire_of_London_with_another_building.jpg"
+      },
+      {
+        "title": "File:Monument to the Great Fire of London 2.jpg",
+        "w": 3120,
+        "h": 4160,
+        "license": "CC BY-SA 4.0",
+        "date": "16 July 2022 (according to Exif data)",
+        "desc": "Monument to the Great Fire of London (monument in London, United Kingdom)",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Great_Fire_of_London_2.jpg"
+      },
+      {
+        "title": "File:Monumento al Gran Incendio de Londres, Londres, Inglaterra, 2014-08-11, DD 150.JPG",
+        "w": 3591,
+        "h": 5386,
+        "license": "CC BY-SA 4.0",
+        "date": "2014-08-11 12:30:07",
+        "desc": "The Monument to the Great Fire of London, London, England This is a photo of listed building number 1193901 .",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Monumento_al_Gran_Incendio_de_Londres,_Londres,_Inglaterra,_2014-08-11,_DD_150.JPG"
+      },
+      {
+        "title": "File:Monumento al Gran Incendio de Londres, Londres, Inglaterra, 2014-08-11, DD 151.JPG",
+        "w": 3038,
+        "h": 4557,
+        "license": "CC BY-SA 4.0",
+        "date": "2014-08-11 12:30:24",
+        "desc": "The Monument to the Great Fire of London, London, England This is a photo of listed building number 1193901 .",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Monumento_al_Gran_Incendio_de_Londres,_Londres,_Inglaterra,_2014-08-11,_DD_151.JPG"
+      }
+    ],
+    "london_bridge_today.jpg": [
+      {
+        "title": "File:The River Thames and London Bridge - geograph.org.uk - 2640934.jpg",
+        "w": 1024,
+        "h": 680,
+        "license": "CC BY-SA 2.0",
+        "date": "2011-10-01",
+        "desc": "The River Thames and London Bridge",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:The_River_Thames_and_London_Bridge_-_geograph.org.uk_-_2640934.jpg"
+      },
+      {
+        "title": "File:London Bridge over the River Thames - geograph.org.uk - 4066811.jpg",
+        "w": 1500,
+        "h": 999,
+        "license": "CC BY-SA 2.0",
+        "date": "2014-06-04",
+        "desc": "London Bridge over the River Thames",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:London_Bridge_over_the_River_Thames_-_geograph.org.uk_-_4066811.jpg"
+      },
+      {
+        "title": "File:The Thames Path runs in front of London Bridge Hospital - geograph.org.uk - 4066814.jpg",
+        "w": 1500,
+        "h": 999,
+        "license": "CC BY-SA 2.0",
+        "date": "2014-06-04",
+        "desc": "The Thames Path runs in front of London Bridge Hospital",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Thames_Path_runs_in_front_of_London_Bridge_Hospital_-_geograph.org.uk_-_4066814.jpg"
+      },
+      {
+        "title": "File:London Bridge over the River Thames - geograph.org.uk - 4066846.jpg",
+        "w": 1500,
+        "h": 999,
+        "license": "CC BY-SA 2.0",
+        "date": "2014-06-04",
+        "desc": "London Bridge over the River Thames",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:London_Bridge_over_the_River_Thames_-_geograph.org.uk_-_4066846.jpg"
+      },
+      {
+        "title": "File:London Bridge Hospital by the River Thames - geograph.org.uk - 4078373.jpg",
+        "w": 1500,
+        "h": 999,
+        "license": "CC BY-SA 2.0",
+        "date": "2014-06-04",
+        "desc": "London Bridge Hospital by the River Thames",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:London_Bridge_Hospital_by_the_River_Thames_-_geograph.org.uk_-_4078373.jpg"
+      },
+      {
+        "title": "File:London Bridge over the River Thames - geograph.org.uk - 4376479.jpg",
+        "w": 1500,
+        "h": 999,
+        "license": "CC BY-SA 2.0",
+        "date": "2014-06-04",
+        "desc": "London Bridge over the River Thames",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:London_Bridge_over_the_River_Thames_-_geograph.org.uk_-_4376479.jpg"
+      }
+    ],
+    "rebuilt_city_street_today.jpg": [
+      {
+        "title": "File:London , City of London - Cheapside - geograph.org.uk - 4449971.jpg",
+        "w": 4288,
+        "h": 2848,
+        "license": "CC BY-SA 2.0",
+        "date": "2015-04-19",
+        "desc": "London : City of London - Cheapside",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:London_,_City_of_London_-_Cheapside_-_geograph.org.uk_-_4449971.jpg"
+      },
+      {
+        "title": "File:Queen Victoria Street, London.jpg",
+        "w": 3872,
+        "h": 2592,
+        "license": "CC BY-SA 4.0",
+        "date": "2014-08-10 19:06:09",
+        "desc": "Queen Victoria Street, London.",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Street,_London.jpg"
+      },
+      {
+        "title": "File:Cheapside, London.JPG",
+        "w": 4320,
+        "h": 3240,
+        "license": "CC BY 3.0",
+        "date": "2012-02-24",
+        "desc": "Cheapside, City of London",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheapside,_London.JPG"
+      },
+      {
+        "title": "File:Cheapside, London - geograph.org.uk - 4301651.jpg",
+        "w": 2272,
+        "h": 1704,
+        "license": "CC BY-SA 2.0",
+        "date": "2015-01-04",
+        "desc": "Cheapside, London",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Cheapside,_London_-_geograph.org.uk_-_4301651.jpg"
+      },
+      {
+        "title": "File:Queen Victoria Street, London EC4 - geograph.org.uk - 2338287.jpg",
+        "w": 1024,
+        "h": 768,
+        "license": "CC BY-SA 2.0",
+        "date": "2011-04-01",
+        "desc": "Queen Victoria Street, London EC4",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Street,_London_EC4_-_geograph.org.uk_-_2338287.jpg"
+      },
+      {
+        "title": "File:Queen Victoria Street and the College of Arms 01.jpg",
+        "w": 4000,
+        "h": 3000,
+        "license": "CC BY-SA 4.0",
+        "date": "2022-04-22 12:42:42",
+        "desc": "Queen Victoria Street, looking towards the College of Arms, City of London, England. College of Arms late 17th century, ",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Queen_Victoria_Street_and_the_College_of_Arms_01.jpg"
+      }
+    ]
+  }
+}

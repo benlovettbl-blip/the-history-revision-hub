@@ -657,6 +657,8 @@ const bootHistoryHubApp = async () => {
       : null;
   const pathIsSchools = isSchoolsPathname(window.location.pathname);
   const pathIsLibrary = !pathReadingRoute && isLibraryPathname(window.location.pathname);
+  const pathStepIntoMatch = String(window.location.pathname || '').match(/^\/step-into(?:\/([^/]+))?\/?$/i);
+  const pathStepIntoPlace = pathStepIntoMatch ? (pathStepIntoMatch[1] || '').trim().toLowerCase() : null;
   const pathUnlistedView = resolveUnlistedPathname(window.location.pathname);
   let view =
     urlParams.get('view') ||
@@ -670,9 +672,11 @@ const bootHistoryHubApp = async () => {
           ? 'reading'
           : pathIsLibrary
             ? 'library'
-            : pathIsSchools
-              ? 'schools'
-              : pathUnlistedView || null);
+            : pathStepIntoMatch
+              ? 'step-into'
+              : pathIsSchools
+                ? 'schools'
+                : pathUnlistedView || null);
   let unit = urlParams.get('unit') || pathUnit;
   const initialArcadeGame = urlParams.get('game') || (pathEscapeRoute?.item ? pathEscapeRoute.item.id : null);
   const initialLesson = urlParams.get('lesson') ?? pathLessonSlug;
@@ -1057,12 +1061,19 @@ const bootHistoryHubApp = async () => {
       era: urlParams.get('era') || '',
     });
   } else if (view === 'step-into') {
-    const rawPlace = (urlParams.get('place') || '').trim();
+    const rawPlace = (urlParams.get('place') || pathStepIntoPlace || '').trim().toLowerCase();
     const rawStand = urlParams.get('stand');
     const parsedStand = rawStand !== null && rawStand !== '' ? parseInt(rawStand, 10) : null;
+    const isKs1ShareRoute = rawPlace === 'london_1666' || String(urlParams.get('portal') || urlParams.get('stage') || '').toLowerCase() === 'ks1';
+    if (isKs1ShareRoute && rawPlace === 'london_1666') {
+      try {
+        sessionStorage.setItem('hh_portal', 'ks1');
+      } catch (_) {}
+    }
     await switchView('step-into', null, true, {
       place: rawPlace || null,
       standIdx: Number.isInteger(parsedStand) ? parsedStand : null,
+      ...(isKs1ShareRoute ? { ks1Only: true } : {}),
     });
   } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
     await switchView(view, unit, true, { initialTab: 'review' });
