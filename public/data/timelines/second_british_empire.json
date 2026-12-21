@@ -608,6 +608,14 @@
         {
           "term": "Non-Violent Protest",
           "definition": "Mass peaceful marches and boycotts used by Gandhi to break colonial consent."
+        },
+        {
+          "term": "Salt Satyagraha",
+          "definition": "Gandhi’s 1930 civil disobedience march to Dandi defying Britain’s colonial salt monopoly and tax."
+        },
+        {
+          "term": "Post-War Bankruptcy",
+          "definition": "Britain’s severe financial exhaustion after 1945 that made policing an unwilling empire unsustainable."
         }
       ]
     },
@@ -637,6 +645,14 @@
         {
           "term": "Partition",
           "definition": "The rushed August 1947 division of British India into India and Pakistan."
+        },
+        {
+          "term": "Radcliffe Line",
+          "definition": "The hurriedly drawn August 1947 boundary dividing British India into independent India and Pakistan in five weeks."
+        },
+        {
+          "term": "Communal Violence",
+          "definition": "Widespread sectarian bloodshed across Punjab and Bengal during Partition that killed around one million people and displaced fourteen million refugees."
         }
       ]
     },
@@ -666,6 +682,14 @@
         {
           "term": "Suez Crisis",
           "definition": "The 1956 confrontation that proved Britain could no longer enforce empire without US backing."
+        },
+        {
+          "term": "Nationalisation",
+          "definition": "President Nasser’s July 1956 decision to bring the British- and French-controlled Suez Canal Company under Egyptian state ownership."
+        },
+        {
+          "term": "Sterling Pressure",
+          "definition": "President Eisenhower’s threat to block financial support and sell off British pound reserves, forcing Britain’s military retreat."
         }
       ]
     },
@@ -696,6 +720,14 @@
         {
           "term": "Wind of Change",
           "definition": "Macmillan’s 1960 acknowledgement that African nationalism made colonial rule unsustainable."
+        },
+        {
+          "term": "Decolonisation",
+          "definition": "The post-1945 dismantling of European empires as colonised nations across Asia, Africa, and the Caribbean achieved independence."
+        },
+        {
+          "term": "Windrush Generation",
+          "definition": "Caribbean British citizens who travelled to Britain from 1948 onwards to help rebuild post-war public services and industry."
         }
       ]
     }

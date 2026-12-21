@@ -1873,6 +1873,11 @@ export default defineConfig({
               priority: 98.4,
             },
             {
+              name: 'museum-v2-units-primary',
+              test: /src[\\/]data[\\/]museum_v2[\\/]units[\\/](?:ks1_|ks2_)/,
+              priority: 98.35,
+            },
+            {
               name: 'museum-v2-units-data',
               test: /src[\\/]data[\\/]museum_v2[\\/]units[\\/]/,
               priority: 98.3,
@@ -1978,6 +1983,16 @@ export default defineConfig({
               priority: 70.4,
             },
             {
+              name: 'arena-corners-igcse',
+              test: /src[\\/]engine[\\/]arena_corners[\\/](?:igcse_|cie_)/,
+              priority: 70.3,
+            },
+            {
+              name: 'arena-corners-p2',
+              test: /src[\\/]engine[\\/]arena_corners[\\/](?:warfare_british_society|migrants_britain|gcse_cold_war|cme_new|american_west|richard_and_john|eee|henry_viii_ministers|anglo_saxon_norman|maos_china)\.js/,
+              priority: 70.2,
+            },
+            {
               name: 'arena-corners',
               test: /src[\\/]engine[\\/]arena_corners/,
               priority: 70,
@@ -1991,6 +2006,21 @@ export default defineConfig({
               name: 'arena-standoffs-aqa',
               test: /src[\\/]engine[\\/]arena_standoffs[\\/]aqa_/,
               priority: 66,
+            },
+            {
+              name: 'workbook-timeline-data',
+              test: /src[\\/]engine[\\/]workbook_timeline_data\.js/,
+              priority: 65.5,
+            },
+            {
+              name: 'arena-standoffs-igcse',
+              test: /src[\\/]engine[\\/]arena_standoffs[\\/](?:igcse_|cie_|ocr_)/,
+              priority: 65.3,
+            },
+            {
+              name: 'arena-standoffs-gcse',
+              test: /src[\\/]engine[\\/]arena_standoffs[\\/](?:edexcel_medicine|migrants_britain|crime_punishment|warfare_british_society|usa|weimar_nazi_germany|cme_new|henry_viii_ministers|gcse_cold_war|anglo_saxon_norman|richard_and_john|eee|american_west|russia_soviet_union|maos_china)\.js/,
+              priority: 65.2,
             },
             {
               name: 'arena-standoffs',

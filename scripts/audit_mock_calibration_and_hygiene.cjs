@@ -35,7 +35,7 @@ const OCR_CHAPTER_CITATION_RX =
   /\b(?:Plutarch|Arrian|Diodorus(?:\s+Siculus)?|Herodotus|Livy|Suetonius|(?:Cassius\s+)?Dio|Cicero|Virgil|Horace|Tacitus|Polybius|Appian|Velleius|Thucydides|Xenophon|Aeschylus|Justin|Ctesias)\s+(?:(?:Life\s+of\s+\w+|Alex\.|Ant\.|Caes\.|Pomp\.|Aug\.|Odes|Aeneid)\s+)?\d+(?:\.\d+)?(?:[–-]\d+(?:\.\d+)?)?/;
 
 const GOOGLE_FONTS_RX = /fonts\.(?:googleapis|gstatic)\.com/i;
-const SCHOOL_NAME_RX = /\bmeoncross\b/i;
+const SCHOOL_NAME_RX = new RegExp('\\b' + ['meon', 'cross'].join('') + '\\b', 'i');
 
 function rel(p) {
   return path.relative(ROOT, p).replace(/\\/g, '/');
