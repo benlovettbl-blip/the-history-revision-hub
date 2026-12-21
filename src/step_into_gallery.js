@@ -97,7 +97,14 @@ function splitStopLabel(raw = '', fallbackNum = 1) {
   return { num: String(fallbackNum), name: str || `Stop ${fallbackNum}` };
 }
 
-export function closeStepIntoPlayer() {
+let activeStepIntoReturnUrl = null;
+let activeStepIntoPopHandler = null;
+
+export function closeStepIntoPlayer(options = {}) {
+  if (activeStepIntoPopHandler && typeof window !== 'undefined') {
+    window.removeEventListener('popstate', activeStepIntoPopHandler);
+    activeStepIntoPopHandler = null;
+  }
   if (activePlayerInstance) {
     try {
       activePlayerInstance.destroy();
@@ -111,6 +118,23 @@ export function closeStepIntoPlayer() {
   if (typeof document !== 'undefined' && document.body) {
     document.body.classList.remove('hh-si-overlay-open');
     document.body.style.overflow = '';
+  }
+  if (
+    !options?.fromPopState &&
+    activeStepIntoReturnUrl &&
+    typeof window !== 'undefined' &&
+    window.history &&
+    typeof window.history.replaceState === 'function'
+  ) {
+    const returnUrl = activeStepIntoReturnUrl;
+    activeStepIntoReturnUrl = null;
+    try {
+      if (window.location.href !== returnUrl) {
+        window.history.replaceState(window.history.state || {}, '', returnUrl);
+      }
+    } catch (_) {}
+  } else if (options?.fromPopState) {
+    activeStepIntoReturnUrl = null;
   }
   if (lastTriggerEl && typeof lastTriggerEl.focus === 'function' && document.contains(lastTriggerEl)) {
     try {
@@ -142,6 +166,29 @@ export async function openStepIntoPlayer(placeId = 'ypres', options = {}) {
 
   closeStepIntoPlayer();
   lastTriggerEl = triggerEl;
+
+  if (typeof window !== 'undefined' && window.history && typeof window.history.replaceState === 'function') {
+    try {
+      const currentUrl = new URL(window.location.href);
+      const isLocked =
+        currentUrl.searchParams.get('locked') === 'true' ||
+        currentUrl.searchParams.get('mode') === 'pupil' ||
+        currentUrl.searchParams.get('safeguard') === 'true';
+      const targetPath = place.route || `/step-into/${encodeURIComponent(place.id)}/`;
+      if (!isLocked && currentUrl.pathname !== targetPath) {
+        activeStepIntoReturnUrl = window.location.href;
+        window.history.pushState(
+          { ...(window.history.state || {}), stepIntoPlace: place.id },
+          '',
+          targetPath,
+        );
+        activeStepIntoPopHandler = () => {
+          closeStepIntoPlayer({ fromPopState: true });
+        };
+        window.addEventListener('popstate', activeStepIntoPopHandler, { once: true });
+      }
+    } catch (_) {}
+  }
 
   const overlay = document.createElement('div');
   overlay.className = 'hh-si-player-overlay';

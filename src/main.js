@@ -1464,6 +1464,9 @@ const bootHistoryHubApp = async () => {
         : resolveUnitIdFromPathname(window.location.pathname);
     const pathIsSchools = isSchoolsPathname(window.location.pathname);
     const pathIsLibrary = isLibraryPathname(window.location.pathname);
+    const popStepIntoMatch = String(window.location.pathname || '').match(
+      /^\/step-into(?:\/([^/]+))?\/?$/i,
+    );
     const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
     const urlView =
       currentUrlParams.get('view') ||
@@ -1475,9 +1478,11 @@ const bootHistoryHubApp = async () => {
           ? 'research-labs'
           : pathIsLibrary
             ? 'library'
-            : pathIsSchools
-              ? 'schools'
-              : pathUnlisted || null);
+            : popStepIntoMatch
+              ? 'step-into'
+              : pathIsSchools
+                ? 'schools'
+                : pathUnlisted || null);
     const urlUnit = currentUrlParams.get('unit') || pathUnit;
     const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
     const targetScrollY = e.state && typeof e.state.scrollY === 'number' ? e.state.scrollY : 0;

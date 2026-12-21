@@ -2048,6 +2048,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const isPureLibrary = viewName === 'library' && !isLockedSession;
     const isPureEscapeRooms = viewName === 'escape-rooms' && !isLockedSession;
     const isPureResearchLabs = viewName === 'research-labs' && !isLockedSession;
+    const isPureStepInto = viewName === 'step-into' && !isLockedSession;
     const activeEscapeRoomMeta =
       viewName === 'arcade' && options?.game && !isLockedSession
         ? getEscapeRoomById(options.game)
@@ -2085,6 +2086,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     } else if (isPureEscapeRooms) {
       url.pathname = '/escape-rooms/';
+      url.search = '';
+    } else if (isPureStepInto) {
+      const optPlace = String(options?.place || options?.placeId || '').trim().toLowerCase();
+      url.pathname = optPlace ? `/step-into/${encodeURIComponent(optPlace)}/` : '/step-into/';
       url.search = '';
     } else if (isPureResearchLabs) {
       url.pathname = getResearchLabCleanPath(options?.lab || '');

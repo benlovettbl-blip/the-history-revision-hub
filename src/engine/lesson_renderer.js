@@ -58,6 +58,7 @@ import {
   createLessonNarrativeAnnotator,
   formatVisualPlateCaption,
 } from './narrative_annotator.js';
+import { getCleanPathForLesson } from '../data/seo_routes.js';
 import { renderGcseDoNowPanelHTML, initGcseDoNowEngine } from './gcse_donow_engine.js';
 import {
   getInfographicsManifest,
@@ -222,8 +223,9 @@ window.renderLessonByIndex = function (index, skipHistory = false) {
         const shouldMergeOverviewPush = Boolean(
           window._lastLessonsOverviewPushTs &&
             Date.now() - window._lastLessonsOverviewPushTs < 220 &&
-            currentUrlObj.searchParams.get('view') === 'lessons' &&
-            !currentUrlObj.searchParams.get('lesson'),
+            ((currentUrlObj.searchParams.get('view') === 'lessons' &&
+              !currentUrlObj.searchParams.get('lesson')) ||
+              (currentState.view === 'lessons' && typeof currentState.lessonIndex !== 'number')),
         );
 
         if (!shouldMergeOverviewPush) {
@@ -256,18 +258,30 @@ window.renderLessonByIndex = function (index, skipHistory = false) {
         }
 
         const url = new URL(window.location);
-        url.pathname = '/';
-        url.searchParams.set('view', 'lessons');
-        const hasLessonZero =
-          unitDataObj.lessons[0] &&
-          (unitDataObj.lessons[0].id === 'lesson_0' ||
-            (unitDataObj.lessons[0].title &&
-              unitDataObj.lessons[0].title.includes('KT 1.0')));
-        url.searchParams.set(
-          'lesson',
-          lesson.slug || (hasLessonZero ? (index === 0 ? '0' : index) : index + 1),
-        );
-        if (unitId) url.searchParams.set('unit', unitId);
+        const isLockedSession =
+          url.searchParams.get('locked') === 'true' ||
+          url.searchParams.get('mode') === 'pupil' ||
+          url.searchParams.get('safeguard') === 'true';
+        const cleanLessonPath = !isLockedSession
+          ? getCleanPathForLesson(unitId, lesson, index, unitDataObj.lessons)
+          : null;
+        if (cleanLessonPath) {
+          url.pathname = cleanLessonPath;
+          url.search = '';
+        } else {
+          url.pathname = '/';
+          url.searchParams.set('view', 'lessons');
+          const hasLessonZero =
+            unitDataObj.lessons[0] &&
+            (unitDataObj.lessons[0].id === 'lesson_0' ||
+              (unitDataObj.lessons[0].title &&
+                unitDataObj.lessons[0].title.includes('KT 1.0')));
+          url.searchParams.set(
+            'lesson',
+            lesson.slug || (hasLessonZero ? (index === 0 ? '0' : index) : index + 1),
+          );
+          if (unitId) url.searchParams.set('unit', unitId);
+        }
 
         const nextState = {
           view: 'lessons',
