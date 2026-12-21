@@ -34,13 +34,29 @@ async function loadCuratedTimelineSidecar(unitId) {
       return null;
     }
     const json = await res.json();
-    if (json && json.schemaVersion === 'v1-curated-living-timeline' && Array.isArray(json.milestones)) {
+    const isV1 = json && json.schemaVersion === 'v1-curated-living-timeline';
+    const isV2 = json && (json.schemaVersion === 2 || json.schemaVersion === '2');
+    const isKs1Sidecar =
+      json &&
+      String(unitId).startsWith('ks1_') &&
+      Array.isArray(json.milestones) &&
+      json.milestones.length > 0;
+    if ((isV1 || isV2 || isKs1Sidecar) && Array.isArray(json.milestones) && json.milestones.length > 0) {
+      if (isKs1Sidecar && !json.cardProfile) {
+        json._isKs1Lightweight = true;
+        json.cardProfile = 'ks1';
+      }
       curatedSidecarCache.set(unitId, json);
       return json;
     }
   } catch (_) {}
   curatedSidecarCache.set(unitId, null);
   return null;
+}
+
+function isPrimaryUnitId(unitId) {
+  const s = String(unitId || '');
+  return s.startsWith('ks1_') || s.startsWith('ks2_');
 }
 
 const ERA_PALETTE = [
@@ -775,7 +791,7 @@ function synthesizeUnitMilestones(unitId, unitData, eras, lessonEraByIdx, isGcse
         turningPointHtml,
         impactHtml,
         bridgeTag,
-        bridgeSummaryHtml: impactHtml || turningPointHtml,
+        bridgeSummaryHtml: impactHtml || '',
         vocabItems,
         agentItems,
       });
@@ -861,7 +877,7 @@ export function universalTimelineStudyLesson(unitId, lessonIdx, milestoneIdx) {
       view: 'timeline',
       unitId,
       timelineMilestoneIdx: resolvedMilestoneIdx,
-      shortLabel: String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline',
+      shortLabel: isPrimaryUnitId(unitId) ? 'Story Timeline' : 'Timeline',
       scrollY: window.scrollY || 0,
     };
 
@@ -892,7 +908,7 @@ export function universalTimelineStudyLesson(unitId, lessonIdx, milestoneIdx) {
             document.querySelector('.app-header')?.classList.add('has-back-btn');
             const span = backBtn.querySelector('span');
             if (span && !/Timeline/i.test(span.textContent || '')) {
-              span.textContent = String(unitId || '').startsWith('ks2_')
+              span.textContent = isPrimaryUnitId(unitId)
                 ? 'Back to Story Timeline'
                 : 'Back to Timeline';
             }
@@ -921,7 +937,7 @@ export function universalTimelineJumpToAgent(unitId, agentName, milestoneIdx) {
     view: 'timeline',
     unitId,
     timelineMilestoneIdx: resolvedMilestoneIdx,
-    shortLabel: String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline',
+    shortLabel: isPrimaryUnitId(unitId) ? 'Story Timeline' : 'Timeline',
     scrollY: window.scrollY || 0,
   };
   window.saveUnitReturnOrigin?.(originPayload);
@@ -931,7 +947,15 @@ export function universalTimelineJumpToAgent(unitId, agentName, milestoneIdx) {
   }
 }
 
-function getCanonicalBeatLabels(isKs2, isGcse) {
+function getCanonicalBeatLabels(isKs2, isGcse, isKs1 = false) {
+  if (isKs1) {
+    return {
+      catalyst: 'What Happened',
+      turningPoint: 'What Happened',
+      impact: 'History Clue',
+      bridgeBadge: 'Next Stop →',
+    };
+  }
   if (isKs2) {
     return {
       catalyst: 'What Happened',
@@ -956,13 +980,140 @@ function getCanonicalBeatLabels(isKs2, isGcse) {
   };
 }
 
+function buildKs1DefaultEras(milestonesCount) {
+  const splitIdx = Math.ceil(milestonesCount / 2);
+  return {
+    splitIdx,
+    eras: [
+      {
+        id: 'ks1_earlier',
+        code: 'Earlier',
+        badge: 'LONG AGO',
+        pillLabel: 'Earlier in the Story',
+        title: 'Earlier in the Story',
+        color: '#0f766e',
+        accent: '#0d9488',
+        softBg: '#f0fdfa',
+        softBorder: '#99f6e4',
+      },
+      {
+        id: 'ks1_later',
+        code: 'Later',
+        badge: 'CLOSER TO TODAY',
+        pillLabel: 'Later in the Story',
+        title: 'Later in the Story',
+        color: '#b45309',
+        accent: '#d97706',
+        softBg: '#fffbeb',
+        softBorder: '#fde68a',
+      },
+    ],
+  };
+}
+
+function normalizeKs1Milestones(curatedSidecar, unitData, unitId) {
+  const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
+  const rawList = Array.isArray(curatedSidecar.milestones) ? curatedSidecar.milestones : [];
+  const { splitIdx, eras } = buildKs1DefaultEras(rawList.length);
+  const canonicalLabels = getCanonicalBeatLabels(false, false, true);
+
+  return rawList.map((m, idx) => {
+    const eraCfg = idx < splitIdx ? eras[0] : eras[1];
+    const rawLessonNum = Number(m.lesson);
+    const lIdx = Number.isFinite(rawLessonNum) && rawLessonNum >= 1
+      ? Math.min(Math.max(0, lessons.length - 1), rawLessonNum - 1)
+      : Math.min(Math.max(0, lessons.length - 1), m.lessonIndex ?? 0);
+    const lesson = lessons[lIdx] || null;
+    const lessonShort = `Lesson ${lIdx + 1}`;
+    const lessonTitleClean = stripToPlain(lesson?.title || lessonShort);
+    const cleanTitlePlain = stripToPlain(m.label || m.title || `Stop ${idx + 1}`);
+    const datePlain = stripToPlain(m.date || lessonShort);
+    const detailHtml = formatTimelineProse(m.detail || m.turningPoint || '');
+    const imgPath = resolveUnitAssetUrl(m.image || m.imageUrl || '', unitId);
+    const vocabItems = matchVocabForMilestone(
+      lesson?.vocab,
+      `${cleanTitlePlain} ${datePlain} ${stripToPlain(detailHtml)}`,
+      idx,
+    ).slice(0, 3);
+
+    const searchHaystack = [
+      cleanTitlePlain,
+      datePlain,
+      lessonShort,
+      lessonTitleClean,
+      stripToPlain(detailHtml),
+      ...vocabItems.map((v) => `${v.term} ${v.definition}`),
+    ]
+      .join(' ')
+      .toLowerCase();
+
+    return {
+      isKs1: true,
+      isKs2: false,
+      era: eraCfg.id,
+      eraBadge: eraCfg.badge,
+      eraColor: eraCfg.color,
+      eraAccent: eraCfg.accent,
+      eraSoftBg: eraCfg.softBg,
+      eraSoftBorder: eraCfg.softBorder,
+      stream: '',
+      factors: [],
+      lessonIndex: lIdx,
+      lessonShort,
+      lessonTitle: lessonTitleClean,
+      stageNum: idx + 1,
+      date: datePlain,
+      shortDate: deriveShortDate(datePlain, datePlain),
+      title: cleanTitlePlain,
+      cleanTitlePlain,
+      shortTitle: deriveShortTitle(cleanTitlePlain),
+      specTag: '',
+      enquiryQuestion: '',
+      statCallout: '',
+      imageUrl: getAssetUrl(imgPath, unitId),
+      imageCaption: stripToPlain(m.caption || `${cleanTitlePlain} (${datePlain})`),
+      provenance: `${lessonShort} • ${lessonTitleClean.replace(/^Lesson\s*\d+\s*:\s*/i, '')}`,
+      refTextbook: '',
+      textbookUrl: '',
+      worksheetUrl: '',
+      mapUrl: '',
+      mapCaption: '',
+      mapTabLabel: '🗺️ Map',
+      hasMap: false,
+      catalystHtml: '',
+      turningPointHtml: detailHtml,
+      impactHtml: '',
+      bridgeTag: '',
+      bridgeSummaryHtml: '',
+      beatCatalystLabel: canonicalLabels.catalyst,
+      beatTurningLabel: canonicalLabels.turningPoint,
+      beatImpactLabel: canonicalLabels.impact,
+      bridgeBadgeLabel: canonicalLabels.bridgeBadge,
+      ks1Block: {
+        detailHtml,
+      },
+      ks2Block: null,
+      q3Comp: null,
+      vocabItems,
+      agentItems: [],
+      globalIdx: idx,
+      num: idx + 1,
+      id: m.id || `${unitId}_ks1_ms_${idx + 1}`,
+      searchHaystack,
+    };
+  });
+}
+
 function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
+  if (curatedSidecar?._isKs1Lightweight || curatedSidecar?.cardProfile === 'ks1') {
+    return normalizeKs1Milestones(curatedSidecar, unitData, unitId);
+  }
   const lessons = Array.isArray(unitData?.lessons) ? unitData.lessons : [];
   const individualsCatalog = Array.isArray(unitData?.key_individuals) ? unitData.key_individuals : [];
   const eraById = new Map((curatedSidecar.eras || []).map((e) => [e.id, e]));
   const beatCfg = curatedSidecar.beatLabels || {};
   const isKs2 = curatedSidecar.cardProfile === 'ks2';
-  const canonicalLabels = getCanonicalBeatLabels(isKs2, isGcse);
+  const canonicalLabels = getCanonicalBeatLabels(isKs2, isGcse, false);
   const mapTabLabel = beatCfg.mapTabLabel || '🗺️ Reference Map';
 
   return (curatedSidecar.milestones || []).map((m, idx) => {
@@ -1034,6 +1185,11 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
     const shortTitle = stripToPlain(m.shortTitle || deriveShortTitle(cleanTitlePlain));
     const shortDate = stripToPlain(m.shortDate || deriveShortDate(m.date, lessonShort));
     const resolvedColor = m.badgeColor || eraCfg.color;
+    const resolvedEnquiry = stripToPlain(m.enquiryQuestion || m.stageQuestion || '');
+    const resolvedImageUrl = m.imageUrl || m.image || '';
+    const resolvedImageCaption = stripToPlain(
+      m.imageCaption || m.caption || `${cleanTitlePlain} (${m.date})`,
+    );
 
     const searchHaystack = [
       cleanTitlePlain,
@@ -1044,7 +1200,7 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
       m.categoryLabel || '',
       lessonShort,
       lessonTitleClean,
-      m.enquiryQuestion || '',
+      resolvedEnquiry,
       stripToPlain(catalystHtml),
       stripToPlain(turningPointHtml),
       stripToPlain(impactHtml),
@@ -1060,6 +1216,7 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
       .toLowerCase();
 
     return {
+      isKs1: false,
       isKs2,
       era: eraCfg.id,
       eraBadge: m.categoryLabel ? m.categoryLabel.toUpperCase() : eraCfg.badge,
@@ -1079,10 +1236,10 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
       cleanTitlePlain,
       shortTitle,
       specTag: stripToPlain(m.specTag || ''),
-      enquiryQuestion: isKs2 ? '' : stripToPlain(m.enquiryQuestion || ''),
+      enquiryQuestion: isKs2 ? '' : resolvedEnquiry,
       statCallout: stripToPlain(m.specTag || ''),
-      imageUrl: getAssetUrl(m.imageUrl || '', unitId),
-      imageCaption: stripToPlain(m.imageCaption || `${cleanTitlePlain} (${m.date})`),
+      imageUrl: getAssetUrl(resolvedImageUrl, unitId),
+      imageCaption: resolvedImageCaption,
       provenance: stripToPlain(m.provenance || ''),
       refTextbook: stripToPlain(m.refTextbook || ''),
       textbookUrl: m.textbookUrl || '',
@@ -1090,7 +1247,7 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
       mapUrl: getAssetUrl(m.mapUrl || '', unitId),
       mapCaption: stripToPlain(m.mapCaption || 'Historical Reference Map'),
       mapTabLabel,
-      hasMap: Boolean(m.mapUrl && m.mapUrl !== m.imageUrl),
+      hasMap: Boolean(m.mapUrl && m.mapUrl !== resolvedImageUrl),
       catalystHtml,
       turningPointHtml,
       impactHtml,
@@ -1100,6 +1257,7 @@ function normalizeCuratedMilestones(curatedSidecar, unitData, isGcse, unitId) {
       beatTurningLabel: canonicalLabels.turningPoint,
       beatImpactLabel: canonicalLabels.impact,
       bridgeBadgeLabel: canonicalLabels.bridgeBadge,
+      ks1Block: null,
       ks2Block,
       q3Comp,
       vocabItems,
@@ -1174,6 +1332,15 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   const curatedSidecar = await loadCuratedTimelineSidecar(resolvedUnitId);
   if (mountEl.dataset.ultReqToken !== reqToken) return;
 
+  const isKs1Profile =
+    curatedSidecar?.cardProfile === 'ks1' ||
+    String(resolvedUnitId || '').startsWith('ks1_') ||
+    hydratedData?.is_ks1 === true;
+  const isKs2Profile =
+    curatedSidecar?.cardProfile === 'ks2' ||
+    (!isKs1Profile && String(resolvedUnitId || '').startsWith('ks2_'));
+  const isPrimaryProfile = isKs1Profile || isKs2Profile;
+
   const fallbackEraInfo = buildUnitEraGroups(
     resolvedUnitId,
     hydratedData,
@@ -1183,7 +1350,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   const eras =
     curatedSidecar && Array.isArray(curatedSidecar.eras) && curatedSidecar.eras.length > 0
       ? curatedSidecar.eras
-      : fallbackEraInfo.eras;
+      : isKs1Profile && curatedSidecar?.milestones?.length
+        ? buildKs1DefaultEras(curatedSidecar.milestones.length).eras
+        : fallbackEraInfo.eras;
   const lessonEraByIdx = fallbackEraInfo.lessonEraByIdx;
   const rawStreamFilters =
     curatedSidecar && Array.isArray(curatedSidecar.streamFilters)
@@ -1211,9 +1380,15 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       ? curatedSidecar.factorFilters
       : [];
   const factorById = new Map(factorFilters.map((f) => [f.id, f]));
-  const isKs2Profile = curatedSidecar?.cardProfile === 'ks2';
-  const heroGradient = curatedSidecar?.heroGradient || '';
-  const heroSubtitle = stripToPlain(curatedSidecar?.subtitle || '');
+  const heroGradient =
+    curatedSidecar?.heroGradient ||
+    (isKs1Profile ? 'linear-gradient(135deg, #0f766e 0%, #115e59 55%, #b45309 100%)' : '');
+  const heroSubtitle = stripToPlain(
+    curatedSidecar?.subtitle ||
+      (isKs1Profile
+        ? 'Follow the history pictures in order from long ago to today!'
+        : ''),
+  );
   const ks2TextbookLabel = stripToPlain(curatedSidecar?.textbookLabel || 'Classroom Textbook');
 
   function buildMilestonesForDensity(mode) {
@@ -1283,11 +1458,98 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   let activeVocabTerm = null;
   let isTourPlaying = false;
   let recallMode = false;
+  let recallFocus = 'consequence'; // 'consequence' | 'date' | 'event' (KS3 & GCSE)
   let mobileFiltersOpen = false;
   let mobileJumpOpen = false;
   const revealedConseqIdx = new Set();
   const revealedDetectiveIdx = new Set();
   let lightboxState = { open: false, milestoneIdx: 0, mode: 'source' };
+
+  const itemNounPlural = isKs1Profile ? 'Story Stops' : 'Milestones';
+  const itemNounSingular = isKs1Profile ? 'Stop' : 'Milestone';
+
+  function getRecallButtonMeta() {
+    if (isKs1Profile) {
+      return {
+        offHtml: '👀 <span id="ult-recall-lbl">Hide<span class="ult-desk-lbl"> Clues</span></span>',
+        onHtml: '👀 <span id="ult-recall-lbl">Clues Hidden</span>',
+        title: 'Carpet game: hide dates and clues so pupils guess from the history picture!',
+      };
+    }
+    if (isKs2Profile) {
+      return {
+        offHtml: '🔍 <span id="ult-recall-lbl">Detective<span class="ult-desk-lbl"> Check</span></span>',
+        onHtml: '🔍 <span id="ult-recall-lbl">Detective ON</span>',
+        title: 'Hide Why It Mattered and open Detective Check questions to test your memory!',
+      };
+    }
+    return {
+      offHtml: '🙈 <span id="ult-recall-lbl">Recall<span class="ult-desk-lbl"> Test</span></span>',
+      onHtml: '🧠 <span id="ult-recall-lbl">Recall ON</span>',
+      title: 'Test active recall of consequences, dates, or turning-point events!',
+    };
+  }
+
+  function isMilestoneMasked(gIdx) {
+    return recallMode && !revealedConseqIdx.has(gIdx);
+  }
+
+  function renderRecallStripHTML(filtered) {
+    if (!recallMode) return '';
+    const checkedCount = filtered.filter((m) => revealedConseqIdx.has(m.globalIdx)).length;
+    const totalCount = filtered.length;
+    const allRevealed = totalCount > 0 && checkedCount >= totalCount;
+
+    if (isKs1Profile) {
+      return `
+        <div class="ult-recall-strip is-ks1" role="region" aria-label="Carpet clue guessing controls">
+          <div class="ult-recall-strip-left">
+            <span class="ult-recall-strip-badge">👀 Carpet Mode</span>
+            <span class="ult-recall-strip-copy">Look at the picture first! Say what you spot and when it was, then tap <strong>Peek</strong>.</span>
+          </div>
+          <div class="ult-recall-strip-right">
+            <span class="ult-recall-progress">${checkedCount} / ${totalCount} peeked</span>
+            <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
+            <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${allRevealed ? 'disabled' : ''}>Peek All</button>
+          </div>
+        </div>
+      `;
+    }
+
+    if (isKs2Profile) {
+      return `
+        <div class="ult-recall-strip is-ks2" role="region" aria-label="Detective Check controls">
+          <div class="ult-recall-strip-left">
+            <span class="ult-recall-strip-badge">🔍 Detective Check ON</span>
+            <span class="ult-recall-strip-copy">Say why each event mattered aloud, then tap <strong>Check Answer</strong> to see if you were right.</span>
+          </div>
+          <div class="ult-recall-strip-right">
+            <span class="ult-recall-progress">${checkedCount} / ${totalCount} checked</span>
+            <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
+            <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${allRevealed ? 'disabled' : ''}>Reveal All</button>
+          </div>
+        </div>
+      `;
+    }
+
+    return `
+      <div class="ult-recall-strip" role="region" aria-label="Active recall mode controls">
+        <div class="ult-recall-strip-left">
+          <span class="ult-recall-strip-badge">🧠 Active Recall</span>
+          <div class="ult-recall-focus-seg" role="group" aria-label="What to test">
+            <button type="button" class="ult-recall-focus-btn ${recallFocus === 'consequence' ? 'active' : ''}" data-action="set-recall-focus" data-focus="consequence">Consequences &amp; Links</button>
+            <button type="button" class="ult-recall-focus-btn ${recallFocus === 'date' ? 'active' : ''}" data-action="set-recall-focus" data-focus="date">Test Dates</button>
+            <button type="button" class="ult-recall-focus-btn ${recallFocus === 'event' ? 'active' : ''}" data-action="set-recall-focus" data-focus="event">Test Events</button>
+          </div>
+        </div>
+        <div class="ult-recall-strip-right">
+          <span class="ult-recall-progress">${checkedCount} / ${totalCount} checked</span>
+          <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
+          <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${allRevealed ? 'disabled' : ''}>Reveal All</button>
+        </div>
+      </div>
+    `;
+  }
 
   function getActiveEraList() {
     return densityMode === 'all_stages' ? fallbackEraInfo.eras : eras;
@@ -1329,7 +1591,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       parts.push(`"${searchQuery.trim()}"`);
     }
     if (parts.length === 0) {
-      return `All ${filteredCount} Milestones`;
+      return `All ${filteredCount} ${itemNounPlural}`;
     }
     return `${parts.join(' • ')} (${filteredCount})`;
   }
@@ -1354,23 +1616,31 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     return String(raw || 'Unit Overview').replace(/^[←\s]+/, '');
   }
 
-  const unitTitleClean = stripToPlain(
+  const rawUnitTitle = stripToPlain(
     curatedSidecar?.courseTitle || hydratedData.title || catalogEntry?.unitTitle || 'Course Chronology',
   );
+  const unitTitleClean = isKs1Profile
+    ? rawUnitTitle.replace(/^KS1\s*:\s*/i, '').trim()
+    : rawUnitTitle;
   const specEyebrow = stripToPlain(
-    hydratedData.exam_board ||
-      hydratedData.subtitle ||
-      catalogEntry?.specSubtitle ||
-      (isGcse ? 'Pearson Edexcel GCSE (9–1) History' : 'Key Stage 3 History Enquiry'),
+    isKs1Profile
+      ? hydratedData.yearGroup || 'Key Stage 1 Primary History'
+      : hydratedData.exam_board ||
+          hydratedData.subtitle ||
+          catalogEntry?.specSubtitle ||
+          (isGcse ? 'Pearson Edexcel GCSE (9–1) History' : 'Key Stage 3 History Enquiry'),
   );
   const headerEyebrowBase = stripToPlain(
     curatedSidecar?.eyebrow
       ? curatedSidecar.eyebrow.split('•')[0].trim()
-      : isGcse
-        ? 'GCSE Specification Chronology'
-        : 'Interactive Course Chronology',
+      : isKs1Profile
+        ? 'Key Stage 1 Story Timeline'
+        : isGcse
+          ? 'GCSE Specification Chronology'
+          : 'Interactive Course Chronology',
   );
   const unitAccent = hydratedData.color || eras[0]?.accent || '#2563eb';
+  const recallBtnInit = getRecallButtonMeta();
 
   function renderEraPillsInnerHTML() {
     const list = getActiveEraList();
@@ -1401,7 +1671,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         </button>
         <div class="ult-topbar-meta">
           <span><i class="fa-solid fa-landmark"></i> ${escapeHtml(specEyebrow)}</span>
-          <span class="ult-topbar-kbd-hint"><span class="ult-kbd">&larr;</span> <span class="ult-kbd">&rarr;</span> Step Milestones</span>
+          <span class="ult-topbar-kbd-hint"><span class="ult-kbd">&larr;</span> <span class="ult-kbd">&rarr;</span> Step ${escapeHtml(itemNounPlural)}</span>
         </div>
       </div>
 
@@ -1410,16 +1680,16 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         <div class="ult-title-col">
           <div class="ult-eyebrow">
             <i class="fa-solid fa-compass"></i>
-            <span id="ult-eyebrow-count">${escapeHtml(headerEyebrowBase)} &bull; ${allMilestones.length} Milestones</span>
+            <span id="ult-eyebrow-count">${escapeHtml(headerEyebrowBase)} &bull; ${allMilestones.length} ${escapeHtml(itemNounPlural)}</span>
           </div>
-          <h1>${escapeHtml(unitTitleClean)}: ${String(unitId || '').startsWith('ks2_') ? 'Story Timeline' : 'Timeline'}</h1>
+          <h1>${escapeHtml(unitTitleClean)}: ${isPrimaryProfile ? 'Story Timeline' : 'Timeline'}</h1>
           ${heroSubtitle ? `<p class="ult-hero-subtitle">${escapeHtml(heroSubtitle)}</p>` : ''}
         </div>
 
         <div class="ult-header-controls">
           <div class="ult-mode-seg" role="tablist" aria-label="Timeline view mode">
             <button type="button" class="ult-mode-btn ${viewMode === 'spine' ? 'active' : ''}" data-view-mode="spine" id="ult-mode-spine-btn">
-              📜 <span>Spine</span>
+              📜 <span>${isKs1Profile ? 'Story List' : 'Spine'}</span>
             </button>
             <button type="button" class="ult-mode-btn ${viewMode === 'explorer' ? 'active' : ''}" data-view-mode="explorer" id="ult-mode-explorer-btn">
               🧭 <span>Card<span class="ult-desk-lbl"> View</span></span>
@@ -1429,8 +1699,8 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             </button>
           </div>
 
-          <button type="button" class="ult-hdr-btn" id="ult-recall-btn" title="Blur Consequences & Bridges to test active recall!">
-            🙈 <span id="ult-recall-lbl">Recall<span class="ult-desk-lbl"> Test</span></span>
+          <button type="button" class="ult-hdr-btn" id="ult-recall-btn" title="${escapeAttr(recallBtnInit.title)}" aria-pressed="false">
+            ${recallBtnInit.offHtml}
           </button>
 
           <button type="button" class="ult-hdr-btn ult-staff-print-btn" id="ult-print-btn" title="Print A4 Landscape Chronological Revision or Recall Sheet">
@@ -1444,7 +1714,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         <button type="button" class="ult-mobile-filter-toggle" id="ult-mobile-filter-toggle" aria-expanded="false">
           <span class="ult-mobile-filter-summary">
             <i class="fa-solid fa-sliders" style="color: var(--ult-unit-accent, #2563eb);"></i>
-            <span id="ult-mobile-filter-summary-text">All ${allMilestones.length} Milestones</span>
+            <span id="ult-mobile-filter-summary-text">All ${allMilestones.length} ${escapeHtml(itemNounPlural)}</span>
           </span>
           <span class="ult-mobile-filter-cta" id="ult-mobile-filter-cta">🔍 Filter &amp; Search ▾</span>
         </button>
@@ -1462,8 +1732,8 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                   type="search"
                   id="ult-search-input"
                   class="ult-search-input"
-                  placeholder="${isKs2Profile ? 'Find event, person, date...' : 'Search dates, events, key terms, figures...'}"
-                  aria-label="Search timeline milestones"
+                  placeholder="${isKs1Profile ? 'Find a picture, date or clue...' : isKs2Profile ? 'Find event, person, date...' : 'Search dates, events, key terms, figures...'}"
+                  aria-label="Search timeline"
                 />
                 <button type="button" class="ult-search-clear" id="ult-search-clear" title="Clear search">&times;</button>
               </div>
@@ -1502,6 +1772,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         </div>
       </div>
 
+      <!-- Stage-Calibrated Active Recall Control Strip -->
+      <div id="ult-recall-strip-slot"></div>
+
       <!-- Dynamic Stage / Grid Container -->
       <div id="ult-dynamic-stage"></div>
 
@@ -1529,6 +1802,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   `;
 
   const rootEl = mountEl.querySelector('#ult-living-timeline-root');
+  const recallStripSlot = mountEl.querySelector('#ult-recall-strip-slot');
   const stageContainer = mountEl.querySelector('#ult-dynamic-stage');
   const searchInput = mountEl.querySelector('#ult-search-input');
   const searchClearBtn = mountEl.querySelector('#ult-search-clear');
@@ -1603,7 +1877,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     });
     const eyebrowCountEl = rootEl.querySelector('#ult-eyebrow-count');
     if (eyebrowCountEl) {
-      eyebrowCountEl.textContent = `${headerEyebrowBase} • ${totalCount} Milestones`;
+      eyebrowCountEl.textContent = `${headerEyebrowBase} • ${totalCount} ${itemNounPlural}`;
     }
     const tourBtn = rootEl.querySelector('#ult-tour-btn');
     if (tourBtn) {
@@ -1612,13 +1886,11 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     }
     const recallBtn = rootEl.querySelector('#ult-recall-btn');
     if (recallBtn) {
+      const rMeta = getRecallButtonMeta();
       recallBtn.classList.toggle('tour-active', recallMode);
-      const rLbl = recallBtn.querySelector('#ult-recall-lbl');
-      if (rLbl) {
-        rLbl.innerHTML = recallMode
-          ? 'Recall ON'
-          : 'Recall<span class="ult-desk-lbl"> Test</span>';
-      }
+      recallBtn.setAttribute('aria-pressed', recallMode ? 'true' : 'false');
+      recallBtn.title = rMeta.title;
+      recallBtn.innerHTML = recallMode ? rMeta.onHtml : rMeta.offHtml;
     }
     rootEl.querySelectorAll('.ult-stream-pill').forEach((sp) => {
       sp.classList.toggle('active', sp.dataset.stream === currentStreamFilter);
@@ -1760,12 +2032,43 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     `;
   }
 
+  function renderMaskedBlockHTML(innerHtml, gIdx, revealLabel = '👁️ Reveal & Check', tone = 'emerald') {
+    return `
+      <div class="ult-recall-mask-wrap is-tone-${escapeAttr(tone)}">
+        <div class="ult-recall-blur" aria-hidden="true">${innerHtml}</div>
+        <button
+          type="button"
+          class="ult-recall-reveal-pill is-tone-${escapeAttr(tone)}"
+          data-action="reveal-conseq"
+          data-global-idx="${gIdx}"
+        >
+          ${revealLabel}
+        </button>
+      </div>
+    `;
+  }
+
+  function renderRehideChipHTML(gIdx, label = '🙈 Hide') {
+    return `<button type="button" class="ult-recall-rehide-btn" data-action="reveal-conseq" data-global-idx="${gIdx}">${label}</button>`;
+  }
+
   function renderHighwayHTML(filtered, activePos) {
     const firstBound = filtered[0]?.shortDate || 'Start';
     const lastBound = filtered[filtered.length - 1]?.shortDate || 'End';
     const maxVal = Math.max(1, filtered.length - 1);
     const pct = filtered.length <= 1 ? 100 : Math.round((activePos / maxVal) * 1000) / 10;
     const cur = filtered[activePos];
+    const curMasked = isMilestoneMasked(cur.globalIdx);
+    const curJumpDate =
+      curMasked && (isKs1Profile || (!isKs2Profile && recallFocus === 'date'))
+        ? '????'
+        : cur.shortDate;
+    const curJumpTitle =
+      curMasked && (isKs1Profile || (!isKs2Profile && recallFocus === 'event'))
+        ? isKs1Profile
+          ? 'Look at picture'
+          : 'Recall event'
+        : cur.shortTitle;
 
     return `
       <!-- Mobile <= 932px Sticky Milestone Stepper + 1-Tap Jump Trigger -->
@@ -1775,7 +2078,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           class="ult-mob-step-arrow"
           id="ult-mob-prev-btn"
           data-action="step-prev"
-          aria-label="Previous milestone"
+          aria-label="Previous ${escapeAttr(itemNounSingular.toLowerCase())}"
           ${activePos <= 0 ? 'disabled' : ''}
         >&larr;</button>
         <button
@@ -1785,7 +2088,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           data-action="toggle-mobile-jump"
           aria-expanded="${mobileJumpOpen ? 'true' : 'false'}"
         >
-          <span class="ult-mob-jump-txt" id="ult-mob-jump-txt">#${cur.num} &bull; ${escapeHtml(cur.shortDate)} &mdash; ${escapeHtml(cur.shortTitle)}</span>
+          <span class="ult-mob-jump-txt" id="ult-mob-jump-txt">#${cur.num} &bull; ${escapeHtml(curJumpDate)} &mdash; ${escapeHtml(curJumpTitle)}</span>
           <span class="ult-mob-jump-count" id="ult-mob-jump-count">${activePos + 1}/${filtered.length} ${mobileJumpOpen ? '▴' : '▾'}</span>
         </button>
         <button
@@ -1793,16 +2096,16 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           class="ult-mob-step-arrow"
           id="ult-mob-next-btn"
           data-action="step-next"
-          aria-label="Next milestone"
+          aria-label="Next ${escapeAttr(itemNounSingular.toLowerCase())}"
           ${activePos >= filtered.length - 1 ? 'disabled' : ''}
         >&rarr;</button>
       </div>
 
-      <section class="ult-highway-card ${mobileJumpOpen ? 'mobile-jump-open' : ''}" id="ult-highway-card" aria-label="Horizontal Milestone Highway">
+      <section class="ult-highway-card ${mobileJumpOpen ? 'mobile-jump-open' : ''}" id="ult-highway-card" aria-label="Horizontal ${isKs1Profile ? 'Story Track' : 'Milestone Highway'}">
         <div class="ult-highway-top">
           <div class="ult-highway-label">
             <i class="fa-solid fa-route" style="color: #d97706;"></i>
-            <span>Milestone Highway (${escapeHtml(firstBound)} &rarr; ${escapeHtml(lastBound)})</span>
+            <span>${isKs1Profile ? 'Story Track' : 'Milestone Highway'} (${escapeHtml(firstBound)} &rarr; ${escapeHtml(lastBound)})</span>
             <span class="ult-tour-live-pill" id="ult-tour-live-pill" style="${isTourPlaying ? '' : 'display: none;'}">● Auto-Tour Active (5.5s)</span>
           </div>
 
@@ -1817,7 +2120,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
               &larr; Prev
             </button>
             <span class="ult-step-counter" id="ult-step-counter">
-              Milestone ${activePos + 1} of ${filtered.length}
+              ${escapeHtml(itemNounSingular)} ${activePos + 1} of ${filtered.length}
             </span>
             <button
               type="button"
@@ -1835,6 +2138,17 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           ${filtered
             .map((item, idx) => {
               const isAct = idx === activePos;
+              const itemMasked = isMilestoneMasked(item.globalIdx);
+              const railDate =
+                itemMasked && (isKs1Profile || (!isKs2Profile && recallFocus === 'date'))
+                  ? '????'
+                  : item.shortDate;
+              const railTitle =
+                itemMasked && (isKs1Profile || (!isKs2Profile && recallFocus === 'event'))
+                  ? isKs1Profile
+                    ? '👀 Guess this clue'
+                    : '🧠 Recall event'
+                  : item.shortTitle;
               return `
                 <button
                   type="button"
@@ -1844,8 +2158,8 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                   style="--era-color: ${item.eraColor}; --era-soft: ${item.eraSoftBg};"
                 >
                   <span class="ult-rail-dot"></span>
-                  <span class="ult-rail-meta">#${item.num} &bull; ${escapeHtml(item.shortDate)}</span>
-                  <span class="ult-rail-title">${escapeHtml(item.shortTitle)}</span>
+                  <span class="ult-rail-meta">#${item.num} &bull; ${escapeHtml(railDate)}</span>
+                  <span class="ult-rail-title">${escapeHtml(railTitle)}</span>
                 </button>
               `;
             })
@@ -1863,7 +2177,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             value="${activePos}"
             step="1"
             style="background: linear-gradient(to right, #d97706 0%, #d97706 ${pct}%, #e2e8f0 ${pct}%, #e2e8f0 100%);"
-            aria-label="Timeline milestone scrubber"
+            aria-label="Timeline scrubber"
           />
           <span class="ult-scrubber-bound">${escapeHtml(lastBound)}</span>
         </div>
@@ -1982,7 +2296,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   function renderQ3ComparisonHTML(m) {
     if (!m.q3Comp) return '';
     const q3 = m.q3Comp;
-    const isBlurred = recallMode && !revealedConseqIdx.has(m.globalIdx);
+    const isBlurred = isMilestoneMasked(m.globalIdx) && recallFocus === 'consequence';
     const pairedIdx = q3.pairedMilestoneId
       ? allMilestones.findIndex((x) => x.id === q3.pairedMilestoneId)
       : -1;
@@ -1995,14 +2309,18 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             ${q3.pairedEra ? `<span style="font-size:0.71rem;font-weight:800;color:#6d28d9;">vs ${escapeHtml(q3.pairedEra)}</span>` : ''}
           </div>
           ${
-            isBlurred
-              ? `<button type="button" data-action="reveal-conseq" data-global-idx="${m.globalIdx}" style="background:#7c3aed;color:#fff;border:none;border-radius:4px;padding:2px 8px;font-size:0.66rem;font-weight:800;cursor:pointer;">👁️ Reveal Q3</button>`
+            recallMode && recallFocus === 'consequence' && !isBlurred
+              ? renderRehideChipHTML(m.globalIdx, '🙈 Hide')
               : ''
           }
         </div>
         ${q3.examQuestion ? `<div class="ult-q3-question">${escapeHtml(q3.examQuestion)}</div>` : ''}
-        <div class="ult-q3-answer ${isBlurred ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">
-          ${q3.explanationHtml}
+        <div class="ult-q3-answer">
+          ${
+            isBlurred
+              ? renderMaskedBlockHTML(q3.explanationHtml, m.globalIdx, '👁️ Reveal Q3 Answer', 'violet')
+              : q3.explanationHtml
+          }
         </div>
         ${
           pairedMs
@@ -2017,9 +2335,101 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     `;
   }
 
+  function renderKs1RightBodyHTML(m, nextMilestone, restartTargetIdx, restartLabel) {
+    const isHidden = isMilestoneMasked(m.globalIdx);
+    return `
+      ${
+        isHidden
+          ? `
+          <div class="ult-ks1-clue-cover">
+            <div class="ult-ks1-clue-prompt">
+              <span class="ult-ks1-clue-icon" aria-hidden="true">👀</span>
+              <div>
+                <div class="ult-ks1-clue-q">Look closely at the picture!</div>
+                <div class="ult-ks1-clue-sub">What can you spot? Is it from long ago or today?</div>
+              </div>
+            </div>
+            <button
+              type="button"
+              class="ult-ks1-peek-btn"
+              data-action="reveal-conseq"
+              data-global-idx="${m.globalIdx}"
+            >
+              👀 Peek at the Clue!
+            </button>
+          </div>
+        `
+          : `
+          <div class="ult-beat-card beat-turning ult-ks1-story-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+              <span class="ult-beat-label">What Happened</span>
+              ${recallMode ? renderRehideChipHTML(m.globalIdx, '🙈 Hide Clue') : ''}
+            </div>
+            <div class="ult-beat-text ult-ks1-story-text">${m.ks1Block?.detailHtml || m.turningPointHtml}</div>
+          </div>
+        `
+      }
+
+      <div class="ult-leads-bridge ult-ks1-next-card">
+        <div class="ult-bridge-copy">
+          <div class="ult-bridge-heading">
+            <span class="ult-bridge-pill">Next Stop &rarr;</span>
+            <span>
+              ${
+                nextMilestone
+                  ? isHidden
+                    ? `Stop #${nextMilestone.num} in the Story`
+                    : `${escapeHtml(nextMilestone.shortDate)}: ${escapeHtml(nextMilestone.shortTitle)}`
+                  : 'End of Our Story Timeline!'
+              }
+            </span>
+          </div>
+          <div class="ult-bridge-text">
+            ${
+              nextMilestone
+                ? isHidden
+                  ? 'Tap Next Stop when the class is ready for the next picture!'
+                  : `Jump ahead to ${escapeHtml(nextMilestone.shortDate)} to see what came next.`
+                : 'You made it all the way from long ago to today!'
+            }
+          </div>
+        </div>
+        ${
+          nextMilestone
+            ? `
+            <button
+              type="button"
+              class="ult-leads-btn"
+              data-action="leads-to-next"
+              data-global-idx="${nextMilestone.globalIdx}"
+            >
+              <span>${isHidden ? `Next Picture (#${nextMilestone.num})` : `Next: ${escapeHtml(nextMilestone.shortTitle)}`} &rarr;</span>
+            </button>
+          `
+            : `
+            <button
+              type="button"
+              class="ult-leads-btn"
+              data-action="leads-to-next"
+              data-global-idx="${restartTargetIdx}"
+            >
+              <span>&circlearrowleft; Back to ${escapeHtml(restartLabel)}</span>
+            </button>
+          `
+        }
+      </div>
+
+      ${
+        !isHidden && m.vocabItems && m.vocabItems.length > 0
+          ? `<div class="ult-taxonomy-box">${renderVocabSectionHTML(m)}</div>`
+          : ''
+      }
+    `;
+  }
+
   function renderKs2RightBodyHTML(m) {
     const kb = m.ks2Block;
-    const whyBlurred = recallMode && !revealedConseqIdx.has(m.globalIdx);
+    const whyBlurred = isMilestoneMasked(m.globalIdx);
     const detShown = revealedDetectiveIdx.has(m.globalIdx);
     const hasExtraClues = Boolean(kb.quoteHtml || kb.detectiveQuestion);
     return `
@@ -2030,13 +2440,17 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           <div class="ult-ks2-callout-hd">
             <span><i class="fa-solid fa-lightbulb"></i> Why It Mattered</span>
             ${
-              whyBlurred
-                ? `<button type="button" data-action="reveal-conseq" data-global-idx="${m.globalIdx}" style="background:#f59e0b;color:#fff;border:none;border-radius:4px;padding:2px 7px;font-size:0.65rem;font-weight:800;cursor:pointer;">Reveal</button>`
+              recallMode && !whyBlurred
+                ? renderRehideChipHTML(m.globalIdx, '🙈 Hide')
                 : ''
             }
           </div>
-          <div class="ult-ks2-callout-txt ${whyBlurred ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">
-            ${kb.significanceHtml}
+          <div class="ult-ks2-callout-txt">
+            ${
+              whyBlurred
+                ? renderMaskedBlockHTML(kb.significanceHtml, m.globalIdx, '🔍 Check Answer', 'amber')
+                : kb.significanceHtml
+            }
           </div>
         </div>
 
@@ -2051,7 +2465,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       ${
         hasExtraClues
           ? `
-          <details class="ult-ks2-extra-clues" ${detShown ? 'open' : ''} style="margin-top:8px;background:#fffbeb;border:1.5px solid #fde68a;border-radius:9px;padding:8px 12px;">
+          <details class="ult-ks2-extra-clues" ${detShown || (recallMode && kb.detectiveQuestion) ? 'open' : ''} style="margin-top:8px;background:#fffbeb;border:1.5px solid #fde68a;border-radius:9px;padding:8px 12px;">
             <summary style="cursor:pointer;font-size:0.8rem;font-weight:800;color:#92400e;user-select:none;display:flex;align-items:center;gap:6px;">
               <i class="fa-solid fa-magnifying-glass"></i>
               <span>More Detective Clues (Quote &amp; Quick Check)</span>
@@ -2136,10 +2550,29 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     const showImpact = Boolean(
       m.impactHtml && m.impactHtml !== m.turningPointHtml && m.impactHtml !== m.catalystHtml,
     );
+    const isCardKs1 = Boolean(m.isKs1 || m.ks1Block);
+    const isCardKs2 = Boolean(m.ks2Block);
+    const itemMasked = isMilestoneMasked(m.globalIdx);
+    const maskKs1Clues = isCardKs1 && itemMasked;
+    const maskConsequence = !isCardKs1 && !isCardKs2 && itemMasked && recallFocus === 'consequence';
+    const maskDate = !isCardKs1 && !isCardKs2 && itemMasked && recallFocus === 'date';
+    const maskEvent = !isCardKs1 && !isCardKs2 && itemMasked && recallFocus === 'event';
+    const hidePlacardCaption = maskKs1Clues || maskEvent || maskDate;
+    const showLessonRefPill =
+      Boolean(m.lessonShort) &&
+      m.lessonShort.toLowerCase() !== String(m.date || '').toLowerCase();
+
+    const bridgeInnerHtml = !nextMilestone
+      ? 'Completes this chronological thread.'
+      : isCrossStream
+        ? `Parallel thread (${escapeHtml(nextMilestone.shortDate)}): ${escapeHtml(nextMilestone.cleanTitlePlain)}.`
+        : isFilteredJump
+          ? `Continues this thread (${escapeHtml(nextMilestone.shortDate)}): ${escapeHtml(nextMilestone.cleanTitlePlain)}.`
+          : `${m.bridgeTag ? `<strong>${escapeHtml(m.bridgeTag)}:</strong> ` : ''}${m.bridgeSummaryHtml || escapeHtml(`Advances into ${nextMilestone.cleanTitlePlain}.`)}`;
 
     return `
       <article
-        class="ult-showcase-stage"
+        class="ult-showcase-stage ${isCardKs1 ? 'is-ks1-stage' : ''}"
         id="ult-explorer-detail-card"
         data-active-milestone="${m.num}"
         style="--era-color: ${m.eraColor}; --era-soft: ${m.eraSoftBg}; --era-border: ${m.eraSoftBorder};"
@@ -2157,7 +2590,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                     data-action="set-vis-mode"
                     data-vis-mode="source"
                   >
-                    📷 Archival Plate
+                    📷 ${isCardKs1 ? 'History Picture' : 'Archival Plate'}
                   </button>
                   <button
                     type="button"
@@ -2171,7 +2604,15 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
               `
                 : `
                 <span class="ult-vis-static-badge">
-                  ${hasImg ? '📷 Archival Visual Plate' : '🏛️ Historical Milestone Record'}
+                  ${
+                    isCardKs1
+                      ? hasImg
+                        ? '📷 History Picture'
+                        : '📖 Story Stop'
+                      : hasImg
+                        ? '📷 Archival Visual Plate'
+                        : '🏛️ Historical Milestone Record'
+                  }
                 </span>
               `
             }
@@ -2185,7 +2626,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                   data-src="${escapeAttr(activeImgSrc)}"
                   data-global-idx="${m.globalIdx}"
                   data-vis-mode="${effectiveVisMode}"
-                  title="Enlarge visual plate"
+                  title="${isCardKs1 ? 'Make picture bigger' : 'Enlarge visual plate'}"
                 >
                   <i class="fa-solid fa-expand"></i>
                 </button>
@@ -2207,7 +2648,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 ? `
                 <img
                   src="${escapeAttr(activeImgSrc)}"
-                  alt="${escapeAttr(m.cleanTitlePlain)}"
+                  alt="${escapeAttr(hidePlacardCaption ? 'History picture clue' : m.cleanTitlePlain)}"
                   data-action="open-modal"
                   data-src="${escapeAttr(activeImgSrc)}"
                   data-global-idx="${m.globalIdx}"
@@ -2225,13 +2666,23 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
           <div class="ult-stage-placard">
             ${
-              m.statCallout
+              m.statCallout && !hidePlacardCaption
                 ? `<div class="ult-placard-stat-pill"><i class="fa-solid fa-bolt"></i> ${escapeHtml(m.statCallout)}</div>`
                 : ''
             }
-            <div>${formatTimelineProse(activeCaption || `${m.cleanTitlePlain} (${m.date})`)}</div>
+            <div>
+              ${
+                hidePlacardCaption
+                  ? maskKs1Clues
+                    ? '👀 Look at the history picture — tap <strong>Peek at the Clue</strong> to check your guess!'
+                    : maskDate
+                      ? '📅 Caption hidden while testing dates — tap <strong>Reveal Date</strong> to check!'
+                      : `🧠 Visual clue for <strong>${escapeHtml(m.shortDate)}</strong> — tap <strong>Reveal Event</strong> to check!`
+                  : formatTimelineProse(activeCaption || `${m.cleanTitlePlain} (${m.date})`)
+              }
+            </div>
             <div class="ult-placard-subrow">
-              <span>${escapeHtml(m.provenance ? m.provenance : `${m.lessonShort} • Stage ${m.stageNum}`)}</span>
+              <span>${escapeHtml(hidePlacardCaption ? `${itemNounSingular} #${m.num} • Recall Active` : m.provenance ? m.provenance : `${m.lessonShort} • Stage ${m.stageNum}`)}</span>
               ${
                 m.hasMap && m.imageUrl
                   ? `
@@ -2256,8 +2707,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             <div class="ult-stage-meta-row">
               <div class="ult-stage-badges">
                 <span class="ult-kt-badge" style="background: ${m.eraColor};">${escapeHtml(m.eraBadge)}</span>
-                <span class="ult-date-pill">${escapeHtml(m.date)}</span>
-                <span class="ult-lesson-ref-pill">${escapeHtml(m.lessonShort)}</span>
+                ${
+                  maskKs1Clues
+                    ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 When? (Peek)</button>`
+                    : maskDate
+                      ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 Reveal Date</button>`
+                      : `<span class="ult-date-pill">${escapeHtml(m.date)}</span>${recallMode && !isCardKs1 && !isCardKs2 && recallFocus === 'date' ? renderRehideChipHTML(m.globalIdx, '🙈 Hide Date') : ''}`
+                }
+                ${showLessonRefPill ? `<span class="ult-lesson-ref-pill">${escapeHtml(m.lessonShort)}</span>` : ''}
               </div>
 
               <button
@@ -2267,22 +2724,40 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 data-lesson-idx="${m.lessonIndex}"
                 data-global-idx="${m.globalIdx}"
               >
-                <span>📖 ${m.isKs2 ? `Open ${escapeHtml(m.lessonShort)} Lesson` : `Study Lesson (${escapeHtml(m.lessonShort)})`} &rarr;</span>
+                <span>📖 ${isCardKs1 || isCardKs2 ? `Open ${escapeHtml(m.lessonShort)}` : `Study Lesson (${escapeHtml(m.lessonShort)})`} &rarr;</span>
               </button>
             </div>
 
-            <h2 class="ult-stage-title">${escapeHtml(m.cleanTitlePlain)}</h2>
             ${
-              m.enquiryQuestion
+              maskKs1Clues
+                ? `<h2 class="ult-stage-title ult-stage-title-masked">Story Stop #${m.num} — What is this clue?</h2>`
+                : maskEvent
+                  ? `
+                  <div class="ult-recall-title-mask">
+                    <span class="ult-recall-title-prompt">What happened in <strong>${escapeHtml(m.date)}</strong>?</span>
+                    <button type="button" class="ult-recall-reveal-pill is-tone-indigo" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👁️ Reveal Event</button>
+                  </div>
+                `
+                  : `
+                  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                    <h2 class="ult-stage-title">${escapeHtml(m.cleanTitlePlain)}</h2>
+                    ${recallMode && !isCardKs1 && !isCardKs2 && recallFocus === 'event' ? renderRehideChipHTML(m.globalIdx, '🙈 Hide Event') : ''}
+                  </div>
+                `
+            }
+            ${
+              m.enquiryQuestion && !maskEvent && !maskKs1Clues
                 ? `<div class="ult-enquiry-prompt"><i class="fa-solid fa-circle-question" style="opacity:0.75;"></i> ${escapeHtml(m.enquiryQuestion)}</div>`
                 : ''
             }
           </div>
 
           ${
-            m.ks2Block
-              ? renderKs2RightBodyHTML(m)
-              : `
+            isCardKs1
+              ? renderKs1RightBodyHTML(m, nextMilestone, restartTargetIdx, restartLabel)
+              : isCardKs2
+                ? renderKs2RightBodyHTML(m)
+                : `
                 <!-- Historical Turning Point & Causal Beats -->
                 <div class="ult-causal-chain">
                   ${
@@ -2296,8 +2771,21 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       : ''
                   }
                   <div class="ult-beat-card beat-turning">
-                    <span class="ult-beat-label">${escapeHtml(m.beatTurningLabel || 'Key Turning Point')}</span>
-                    <div class="ult-beat-text">${m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)}</div>
+                    <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+                      <span class="ult-beat-label">${escapeHtml(m.beatTurningLabel || 'Key Turning Point')}</span>
+                    </div>
+                    <div class="ult-beat-text">
+                      ${
+                        maskEvent
+                          ? renderMaskedBlockHTML(
+                              m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle),
+                              m.globalIdx,
+                              '👁️ Reveal Turning Point',
+                              'indigo',
+                            )
+                          : m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)
+                      }
+                    </div>
                   </div>
                   ${
                     showImpact
@@ -2306,12 +2794,18 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
                           <span class="ult-beat-label">${escapeHtml(m.beatImpactLabel || 'Historical Significance')}</span>
                           ${
-                            recallMode && !revealedConseqIdx.has(m.globalIdx)
-                              ? `<button type="button" data-action="reveal-conseq" data-global-idx="${m.globalIdx}" style="background:#059669;color:#fff;border:none;border-radius:4px;padding:2px 8px;font-size:0.66rem;font-weight:800;cursor:pointer;">👁️ Reveal &amp; Check</button>`
+                            recallMode && recallFocus === 'consequence' && !maskConsequence
+                              ? renderRehideChipHTML(m.globalIdx, '🙈 Hide')
                               : ''
                           }
                         </div>
-                        <div class="ult-beat-text ${recallMode && !revealedConseqIdx.has(m.globalIdx) ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.impactHtml}</div>
+                        <div class="ult-beat-text">
+                          ${
+                            maskConsequence
+                              ? renderMaskedBlockHTML(m.impactHtml, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')
+                              : m.impactHtml
+                          }
+                        </div>
                       </div>
                     `
                       : ''
@@ -2327,21 +2821,19 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       <span class="ult-bridge-pill">${escapeHtml(effectiveBridgeBadge)}</span>
                       <span>
                         ${
-                          nextMilestone
-                            ? `${escapeHtml(nextMilestone.shortDate)}: ${escapeHtml(nextMilestone.shortTitle)}`
-                            : 'Course Synthesis & Final Legacy'
+                          maskConsequence && nextMilestone
+                            ? 'Recall what this triggered next…'
+                            : nextMilestone
+                              ? `${escapeHtml(nextMilestone.shortDate)}: ${escapeHtml(nextMilestone.shortTitle)}`
+                              : 'Course Synthesis & Final Legacy'
                         }
                       </span>
                     </div>
-                    <div class="ult-bridge-text ${recallMode && !revealedConseqIdx.has(m.globalIdx) ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">
+                    <div class="ult-bridge-text">
                       ${
-                        !nextMilestone
-                          ? 'Completes this chronological thread.'
-                          : isCrossStream
-                            ? `Parallel thread (${escapeHtml(nextMilestone.shortDate)}): ${escapeHtml(nextMilestone.cleanTitlePlain)}.`
-                            : isFilteredJump
-                              ? `Continues this thread (${escapeHtml(nextMilestone.shortDate)}): ${escapeHtml(nextMilestone.cleanTitlePlain)}.`
-                              : `${m.bridgeTag ? `<strong>${escapeHtml(m.bridgeTag)}:</strong> ` : ''}${m.bridgeSummaryHtml || escapeHtml(`Advances into ${nextMilestone.cleanTitlePlain}.`)}`
+                        maskConsequence
+                          ? renderMaskedBlockHTML(bridgeInnerHtml, m.globalIdx, '👁️ Reveal Causal Link', 'indigo')
+                          : bridgeInnerHtml
                       }
                     </div>
                   </div>
@@ -2355,7 +2847,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                         data-action="leads-to-next"
                         data-global-idx="${nextMilestone.globalIdx}"
                       >
-                        <span>${isCrossStream ? 'Next Event' : 'Leads To'}: ${escapeHtml(nextMilestone.shortTitle)} &rarr;</span>
+                        <span>${maskConsequence ? `Next ${escapeHtml(itemNounSingular)}` : `${isCrossStream ? 'Next Event' : 'Leads To'}: ${escapeHtml(nextMilestone.shortTitle)}`} &rarr;</span>
                       </button>
                     `
                       : `
@@ -2375,7 +2867,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 <div class="ult-taxonomy-box">
                   ${renderFactorChipsHTML(m)}
                   ${
-                    m.agentItems && m.agentItems.length > 0
+                    m.agentItems && m.agentItems.length > 0 && !maskEvent
                       ? `
                       <div class="ult-tax-row">
                         <span class="ult-tax-heading"><i class="fa-solid fa-address-card"></i> Key Figures:</span>
@@ -2384,13 +2876,13 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                     `
                       : ''
                   }
-                  ${renderVocabSectionHTML(m)}
+                  ${!maskEvent ? renderVocabSectionHTML(m) : ''}
                 </div>
               `
           }
 
           <!-- Docked [<- Prev] · Milestone X of N · [Next ->] Bar -->
-          <div class="ult-card-dock-nav" aria-label="Milestone step controls">
+          <div class="ult-card-dock-nav" aria-label="Step controls">
             <button
               type="button"
               class="ult-step-btn"
@@ -2400,7 +2892,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
               &larr; Prev
             </button>
             <div class="ult-dock-counter">
-              Milestone ${activePos + 1} of ${filtered.length}
+              ${escapeHtml(itemNounSingular)} ${activePos + 1} of ${filtered.length}
             </div>
             <button
               type="button"
@@ -2426,7 +2918,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     return `
       ${renderFactorEssayBannerHTML()}
       <div class="ult-spine-summary-bar">
-        <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} Milestones &bull; Tap any event to expand</span>
+        <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} ${escapeHtml(itemNounPlural)} &bull; Tap any ${escapeHtml(itemNounSingular.toLowerCase())} to expand</span>
         ${
           hasFilter
             ? `<button type="button" class="ult-grid-inspect-btn" data-action="reset-filters">Reset Filters</button>`
@@ -2438,18 +2930,54 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         ${filtered
           .map((m) => {
             const isOpen = expandedSpineGlobalIdx === m.globalIdx;
+            const isRowKs1 = Boolean(m.isKs1 || m.ks1Block);
+            const isRowKs2 = Boolean(m.ks2Block);
             const takeawayPlain = stripToPlain(
-              m.ks2Block ? m.ks2Block.storyHtml : m.turningPointHtml || m.catalystHtml,
+              isRowKs1
+                ? m.ks1Block?.detailHtml || m.turningPointHtml
+                : isRowKs2
+                  ? m.ks2Block.storyHtml
+                  : m.turningPointHtml || m.catalystHtml,
             );
             const showCat = Boolean(m.catalystHtml && m.catalystHtml !== m.turningPointHtml);
             const showImp = Boolean(
               m.impactHtml && m.impactHtml !== m.turningPointHtml && m.impactHtml !== m.catalystHtml,
             );
-            const isImpBlurred = recallMode && !revealedConseqIdx.has(m.globalIdx);
+            const itemMasked = isMilestoneMasked(m.globalIdx);
+            const isChecked = recallMode && !itemMasked;
+            const maskKs1 = isRowKs1 && itemMasked;
+            const maskKs2 = isRowKs2 && itemMasked;
+            const maskConseq = !isRowKs1 && !isRowKs2 && itemMasked && recallFocus === 'consequence';
+            const maskDate = !isRowKs1 && !isRowKs2 && itemMasked && recallFocus === 'date';
+            const maskEvent = !isRowKs1 && !isRowKs2 && itemMasked && recallFocus === 'event';
+
+            const rowDateText = maskKs1 ? '📅 When?' : maskDate ? '📅 ????' : m.shortDate;
+            const rowTitleText = maskKs1
+              ? `Story Stop #${m.num} — Look at the picture`
+              : maskEvent
+                ? `What happened in ${m.shortDate}?`
+                : m.shortTitle;
+
+            let collapsedPromptHtml = '';
+            if (!isOpen) {
+              if (maskKs1) {
+                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-amber">👀 Look at the picture — tap to peek at the clue!</div>`;
+              } else if (maskKs2) {
+                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-amber">🔍 Detective Check — tap to recall why this mattered</div>`;
+              } else if (maskConseq) {
+                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-emerald">🧠 Recall consequence &amp; link — tap to test yourself</div>`;
+              } else if (maskDate) {
+                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-indigo">📅 Recall the date for this event — tap to check</div>`;
+              } else if (maskEvent) {
+                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-indigo">🧠 Recall what happened in ${escapeHtml(m.shortDate)} — tap to check</div>`;
+              } else if (takeawayPlain) {
+                collapsedPromptHtml = `<div class="ult-spine-takeaway">${escapeHtml(takeawayPlain)}</div>`;
+              }
+            }
 
             return `
               <article
-                class="ult-spine-item ${isOpen ? 'is-open' : ''}"
+                class="ult-spine-item ${isOpen ? 'is-open' : ''} ${itemMasked ? 'is-recall-masked' : ''} ${isChecked ? 'is-recall-checked' : ''}"
                 data-milestone-id="${escapeAttr(m.id)}"
                 style="--era-color: ${m.eraColor}; --era-soft: ${m.eraSoftBg}; --era-border: ${m.eraSoftBorder};"
                 role="listitem"
@@ -2464,15 +2992,12 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 >
                   <div class="ult-spine-row-main">
                     <div class="ult-spine-meta">
-                      <span class="ult-spine-date">${escapeHtml(m.shortDate)}</span>
+                      <span class="ult-spine-date ${maskKs1 || maskDate ? 'is-masked' : ''}">${escapeHtml(rowDateText)}</span>
                       <span class="ult-spine-era">${escapeHtml(m.eraBadge)}</span>
+                      ${isChecked ? `<span class="ult-spine-checked-pill">✓ ${isRowKs1 ? 'Peeked' : 'Checked'}</span>` : ''}
                     </div>
-                    <div class="ult-spine-title">${escapeHtml(m.shortTitle)}</div>
-                    ${
-                      !isOpen && takeawayPlain
-                        ? `<div class="ult-spine-takeaway">${escapeHtml(takeawayPlain)}</div>`
-                        : ''
-                    }
+                    <div class="ult-spine-title">${escapeHtml(rowTitleText)}</div>
+                    ${collapsedPromptHtml}
                   </div>
                   <div class="ult-spine-row-aside">
                     ${
@@ -2488,57 +3013,143 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                   isOpen
                     ? `
                     <div class="ult-spine-detail">
-                      <div class="ult-spine-full-title">${escapeHtml(m.cleanTitlePlain)} <span class="ult-spine-full-date">(${escapeHtml(m.date)})</span></div>
                       ${
-                        m.ks2Block
+                        maskKs1
                           ? `
-                          <div class="ult-spine-beats">
-                            <div class="ult-spine-beat">
-                              <span class="ult-spine-beat-tag t">${escapeHtml(m.beatCatalystLabel)}</span>
-                              <div class="ult-spine-beat-copy">${m.ks2Block.storyHtml}</div>
+                          <div class="ult-ks1-clue-cover is-compact">
+                            <div class="ult-ks1-clue-prompt">
+                              <span class="ult-ks1-clue-icon" aria-hidden="true">👀</span>
+                              <div>
+                                <div class="ult-ks1-clue-q">What does this picture show? When was it?</div>
+                                <div class="ult-ks1-clue-sub">Say your guess aloud, then tap Peek!</div>
+                              </div>
                             </div>
-                            <div class="ult-spine-beat">
-                              <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
-                              <div class="ult-spine-beat-copy">${m.ks2Block.childrenLifeHtml}</div>
-                            </div>
-                            <div class="ult-spine-beat">
-                              <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
-                              <div class="ult-spine-beat-copy ${isImpBlurred ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.ks2Block.significanceHtml}</div>
-                            </div>
+                            <button type="button" class="ult-ks1-peek-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👀 Peek at the Clue!</button>
                           </div>
                         `
                           : `
-                          <div class="ult-spine-beats">
-                            ${
-                              showCat
-                                ? `
-                                <div class="ult-spine-beat">
-                                  <span class="ult-spine-beat-tag t">${escapeHtml(m.beatCatalystLabel)}</span>
-                                  <div class="ult-spine-beat-copy">${m.catalystHtml}</div>
-                                </div>
-                              `
-                                : ''
-                            }
-                            <div class="ult-spine-beat">
-                              <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
-                              <div class="ult-spine-beat-copy">${m.turningPointHtml || m.catalystHtml}</div>
+                          <div class="ult-spine-full-title-row">
+                            <div class="ult-spine-full-title">
+                              ${
+                                maskEvent
+                                  ? `What happened in <span class="ult-spine-full-date">${escapeHtml(m.date)}</span>?`
+                                  : `${escapeHtml(m.cleanTitlePlain)} <span class="ult-spine-full-date">(${maskDate ? '????' : escapeHtml(m.date)})</span>`
+                              }
                             </div>
                             ${
-                              showImp
-                                ? `
-                                <div class="ult-spine-beat">
-                                  <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
-                                  <div class="ult-spine-beat-copy ${isImpBlurred ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.impactHtml}</div>
-                                </div>
-                              `
-                                : ''
+                              maskDate
+                                ? `<button type="button" class="ult-recall-reveal-pill is-tone-indigo is-inline" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 Reveal Date</button>`
+                                : maskEvent
+                                  ? `<button type="button" class="ult-recall-reveal-pill is-tone-indigo is-inline" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👁️ Reveal Event</button>`
+                                  : isChecked
+                                    ? renderRehideChipHTML(m.globalIdx, isRowKs1 ? '🙈 Hide Clue' : '🙈 Hide')
+                                    : ''
                             }
                           </div>
+                          ${
+                            isRowKs1
+                              ? `
+                              <div class="ult-spine-beats">
+                                <div class="ult-spine-beat">
+                                  <span class="ult-spine-beat-tag a">What Happened</span>
+                                  <div class="ult-spine-beat-copy">${m.ks1Block?.detailHtml || m.turningPointHtml}</div>
+                                </div>
+                              </div>
+                            `
+                              : isRowKs2
+                                ? `
+                                <div class="ult-spine-beats">
+                                  <div class="ult-spine-beat">
+                                    <span class="ult-spine-beat-tag t">${escapeHtml(m.beatCatalystLabel)}</span>
+                                    <div class="ult-spine-beat-copy">${m.ks2Block.storyHtml}</div>
+                                  </div>
+                                  <div class="ult-spine-beat">
+                                    <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
+                                    <div class="ult-spine-beat-copy">${m.ks2Block.childrenLifeHtml}</div>
+                                  </div>
+                                  <div class="ult-spine-beat">
+                                    <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
+                                    <div class="ult-spine-beat-copy">
+                                      ${
+                                        maskKs2
+                                          ? renderMaskedBlockHTML(m.ks2Block.significanceHtml, m.globalIdx, '🔍 Check Answer', 'amber')
+                                          : m.ks2Block.significanceHtml
+                                      }
+                                    </div>
+                                  </div>
+                                </div>
+                                ${
+                                  recallMode && m.ks2Block.detectiveQuestion
+                                    ? `
+                                    <div class="ult-ks2-detective" style="margin:0;">
+                                      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px;">
+                                        <span style="font-size:0.72rem;font-weight:800;text-transform:uppercase;color:#92400e;"><i class="fa-solid fa-magnifying-glass"></i> Quick Detective Check</span>
+                                        <button type="button" data-action="toggle-detective" data-global-idx="${m.globalIdx}" style="background:#ca8a04;color:#fff;border:none;border-radius:5px;padding:3px 9px;font-size:0.71rem;font-weight:800;cursor:pointer;">
+                                          ${revealedDetectiveIdx.has(m.globalIdx) ? 'Hide Answer' : 'Reveal Answer'}
+                                        </button>
+                                      </div>
+                                      <div style="font-size:0.84rem;font-weight:700;">${escapeHtml(m.ks2Block.detectiveQuestion)}</div>
+                                      ${
+                                        revealedDetectiveIdx.has(m.globalIdx)
+                                          ? `<div class="ult-ks2-det-ans"><strong>Answer:</strong> ${m.ks2Block.detectiveAnswerHtml}</div>`
+                                          : ''
+                                      }
+                                    </div>
+                                  `
+                                    : ''
+                                }
+                              `
+                                : `
+                                <div class="ult-spine-beats">
+                                  ${
+                                    showCat
+                                      ? `
+                                      <div class="ult-spine-beat">
+                                        <span class="ult-spine-beat-tag t">${escapeHtml(m.beatCatalystLabel)}</span>
+                                        <div class="ult-spine-beat-copy">${m.catalystHtml}</div>
+                                      </div>
+                                    `
+                                      : ''
+                                  }
+                                  <div class="ult-spine-beat">
+                                    <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
+                                    <div class="ult-spine-beat-copy">
+                                      ${
+                                        maskEvent
+                                          ? renderMaskedBlockHTML(
+                                              m.turningPointHtml || m.catalystHtml,
+                                              m.globalIdx,
+                                              '👁️ Reveal Turning Point',
+                                              'indigo',
+                                            )
+                                          : m.turningPointHtml || m.catalystHtml
+                                      }
+                                    </div>
+                                  </div>
+                                  ${
+                                    showImp
+                                      ? `
+                                      <div class="ult-spine-beat">
+                                        <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
+                                        <div class="ult-spine-beat-copy">
+                                          ${
+                                            maskConseq
+                                              ? renderMaskedBlockHTML(m.impactHtml, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')
+                                              : m.impactHtml
+                                          }
+                                        </div>
+                                      </div>
+                                    `
+                                      : ''
+                                  }
+                                </div>
+                              `
+                          }
                         `
                       }
-                      ${renderQ3ComparisonHTML(m)}
-                      ${renderFactorChipsHTML(m)}
-                      ${renderVocabSectionHTML(m)}
+                      ${!maskKs1 ? renderQ3ComparisonHTML(m) : ''}
+                      ${!maskKs1 ? renderFactorChipsHTML(m) : ''}
+                      ${!maskKs1 && !maskEvent ? renderVocabSectionHTML(m) : ''}
                       <div class="ult-spine-actions">
                         <button type="button" class="ult-spine-action-btn primary" data-action="inspect-on-timeline" data-global-idx="${m.globalIdx}">
                           🧭 Open Full Card &rarr;
@@ -2568,7 +3179,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     return `
       ${renderFactorEssayBannerHTML()}
       <div class="ult-grid-summary-bar">
-        <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} Milestones</span>
+        <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} ${escapeHtml(itemNounPlural)}</span>
         ${
           hasFilter
             ? `<button type="button" class="ult-grid-inspect-btn" data-action="reset-filters">Reset Filters</button>`
@@ -2580,32 +3191,60 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         ${filtered
           .map((m) => {
             const hasImg = Boolean(m.imageUrl);
+            const isCardKs1 = Boolean(m.isKs1 || m.ks1Block);
+            const isCardKs2 = Boolean(m.ks2Block);
+            const itemMasked = isMilestoneMasked(m.globalIdx);
+            const isChecked = recallMode && !itemMasked;
+            const maskKs1 = isCardKs1 && itemMasked;
+            const maskKs2 = isCardKs2 && itemMasked;
+            const maskConseq = !isCardKs1 && !isCardKs2 && itemMasked && recallFocus === 'consequence';
+            const maskDate = !isCardKs1 && !isCardKs2 && itemMasked && recallFocus === 'date';
+            const maskEvent = !isCardKs1 && !isCardKs2 && itemMasked && recallFocus === 'event';
+            const hideCaption = maskKs1 || maskDate || maskEvent;
+
             return `
-              <article class="ult-grid-card" data-milestone-id="${escapeAttr(m.id)}" style="--era-color: ${m.eraColor};">
+              <article class="ult-grid-card ${isChecked ? 'is-recall-checked' : ''}" data-milestone-id="${escapeAttr(m.id)}" style="--era-color: ${m.eraColor};">
                 <div class="ult-grid-card-hdr">
                   <div class="ult-grid-hdr-top">
                     <div style="display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap;">
                       <span class="ult-kt-badge" style="background: ${m.eraColor};">#${m.num} &bull; ${escapeHtml(m.eraBadge)}</span>
-                      <span class="ult-date-pill">${escapeHtml(m.date)}</span>
+                      ${
+                        maskKs1
+                          ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 When?</button>`
+                          : maskDate
+                            ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 Reveal Date</button>`
+                            : `<span class="ult-date-pill">${escapeHtml(m.date)}</span>`
+                      }
                     </div>
-                    ${
-                      m.hasMap
-                        ? `
-                        <button
-                          type="button"
-                          class="ult-grid-map-btn"
-                          data-action="open-modal"
-                          data-src="${escapeAttr(m.mapUrl)}"
-                          data-global-idx="${m.globalIdx}"
-                          data-vis-mode="map"
-                        >
-                          🗺️ Map
-                        </button>
-                      `
-                        : ''
-                    }
+                    <div style="display:inline-flex;align-items:center;gap:6px;">
+                      ${isChecked ? renderRehideChipHTML(m.globalIdx, isCardKs1 ? '🙈 Hide' : '🙈 Hide') : ''}
+                      ${
+                        m.hasMap
+                          ? `
+                          <button
+                            type="button"
+                            class="ult-grid-map-btn"
+                            data-action="open-modal"
+                            data-src="${escapeAttr(m.mapUrl)}"
+                            data-global-idx="${m.globalIdx}"
+                            data-vis-mode="map"
+                          >
+                            🗺️ Map
+                          </button>
+                        `
+                          : ''
+                      }
+                    </div>
                   </div>
-                  <h3 class="ult-grid-title">${escapeHtml(m.cleanTitlePlain)}</h3>
+                  <h3 class="ult-grid-title">
+                    ${
+                      maskKs1
+                        ? `Story Stop #${m.num} — Guess from the picture!`
+                        : maskEvent
+                          ? `What happened in ${escapeHtml(m.shortDate)}?`
+                          : escapeHtml(m.cleanTitlePlain)
+                    }
+                  </h3>
                 </div>
 
                 <div
@@ -2621,7 +3260,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       ? `
                       <img
                         src="${escapeAttr(m.imageUrl)}"
-                        alt="${escapeAttr(m.cleanTitlePlain)}"
+                        alt="${escapeAttr(hideCaption ? 'History picture clue' : m.cleanTitlePlain)}"
                         loading="lazy"
                         data-action="open-modal"
                         data-src="${escapeAttr(m.imageUrl)}"
@@ -2637,41 +3276,97 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 </div>
 
                 ${
-                  m.imageCaption
+                  m.imageCaption && !hideCaption
                     ? `<div class="ult-grid-caption">${formatTimelineProse(m.imageCaption)}</div>`
                     : ''
                 }
 
                 <div class="ult-grid-body">
-                  <div class="ult-grid-beats">
-                    ${
-                      m.catalystHtml && m.catalystHtml !== m.turningPointHtml
+                  ${
+                    isCardKs1
+                      ? maskKs1
                         ? `
-                        <div class="ult-grid-beat-row">
-                          <span class="ult-grid-beat-tag t">${escapeHtml(m.beatCatalystLabel || 'Context')}</span>
-                          <span>${m.catalystHtml}</span>
+                        <div class="ult-ks1-clue-cover is-compact">
+                          <div class="ult-ks1-clue-sub" style="font-weight:700;">What can you spot in this picture?</div>
+                          <button type="button" class="ult-ks1-peek-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👀 Peek at the Clue!</button>
                         </div>
                       `
-                        : ''
-                    }
-                    <div class="ult-grid-beat-row">
-                      <span class="ult-grid-beat-tag a">${escapeHtml(m.beatTurningLabel || 'Turning Point')}</span>
-                      <span>${m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)}</span>
-                    </div>
-                    ${
-                      m.impactHtml && m.impactHtml !== m.turningPointHtml
-                        ? `
-                        <div class="ult-grid-beat-row">
-                          <span class="ult-grid-beat-tag c">${escapeHtml(m.beatImpactLabel || 'Impact')}</span>
-                          <span class="${recallMode && !revealedConseqIdx.has(m.globalIdx) ? 'ult-recall-blur' : ''}" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">${m.impactHtml}</span>
+                        : `
+                        <div class="ult-grid-beats">
+                          <div class="ult-grid-beat-row">
+                            <span class="ult-grid-beat-tag a">What Happened</span>
+                            <span>${m.ks1Block?.detailHtml || m.turningPointHtml}</span>
+                          </div>
                         </div>
                       `
-                        : ''
-                    }
-                  </div>
+                      : isCardKs2
+                        ? `
+                        <div class="ult-grid-beats">
+                          <div class="ult-grid-beat-row">
+                            <span class="ult-grid-beat-tag t">What Happened</span>
+                            <span>${m.ks2Block.storyHtml}</span>
+                          </div>
+                          <div class="ult-grid-beat-row">
+                            <span class="ult-grid-beat-tag c">Why It Mattered</span>
+                            <div style="flex:1;min-width:0;">
+                              ${
+                                maskKs2
+                                  ? renderMaskedBlockHTML(m.ks2Block.significanceHtml, m.globalIdx, '🔍 Check Answer', 'amber')
+                                  : m.ks2Block.significanceHtml
+                              }
+                            </div>
+                          </div>
+                        </div>
+                      `
+                        : `
+                        <div class="ult-grid-beats">
+                          ${
+                            m.catalystHtml && m.catalystHtml !== m.turningPointHtml
+                              ? `
+                              <div class="ult-grid-beat-row">
+                                <span class="ult-grid-beat-tag t">${escapeHtml(m.beatCatalystLabel || 'Context')}</span>
+                                <span>${m.catalystHtml}</span>
+                              </div>
+                            `
+                              : ''
+                          }
+                          <div class="ult-grid-beat-row">
+                            <span class="ult-grid-beat-tag a">${escapeHtml(m.beatTurningLabel || 'Turning Point')}</span>
+                            <div style="flex:1;min-width:0;">
+                              ${
+                                maskEvent
+                                  ? renderMaskedBlockHTML(
+                                      m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle),
+                                      m.globalIdx,
+                                      '👁️ Reveal Event',
+                                      'indigo',
+                                    )
+                                  : m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)
+                              }
+                            </div>
+                          </div>
+                          ${
+                            m.impactHtml && m.impactHtml !== m.turningPointHtml
+                              ? `
+                              <div class="ult-grid-beat-row">
+                                <span class="ult-grid-beat-tag c">${escapeHtml(m.beatImpactLabel || 'Impact')}</span>
+                                <div style="flex:1;min-width:0;">
+                                  ${
+                                    maskConseq
+                                      ? renderMaskedBlockHTML(m.impactHtml, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')
+                                      : m.impactHtml
+                                  }
+                                </div>
+                              </div>
+                            `
+                              : ''
+                          }
+                        </div>
+                      `
+                  }
 
                   ${
-                    m.agentItems && m.agentItems.length > 0
+                    m.agentItems && m.agentItems.length > 0 && !maskEvent
                       ? `<div class="ult-tax-row" style="margin-top: auto; padding-top: 6px; border-top: 1px dashed rgba(148, 163, 184, 0.35);">${renderAgentChipsHTML(m)}</div>`
                       : ''
                   }
@@ -2684,7 +3379,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                     data-action="inspect-on-timeline"
                     data-global-idx="${m.globalIdx}"
                   >
-                    <i class="fa-solid fa-compass"></i> Inspect on Timeline
+                    <i class="fa-solid fa-compass"></i> ${isCardKs1 ? 'Open Story Card' : 'Inspect on Timeline'}
                   </button>
                   <button
                     type="button"
@@ -2694,7 +3389,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                     data-lesson-idx="${m.lessonIndex}"
                     data-global-idx="${m.globalIdx}"
                   >
-                    <span>📖 Study Lesson (${escapeHtml(m.lessonShort)}) &rarr;</span>
+                    <span>📖 ${isCardKs1 || isCardKs2 ? `Open ${escapeHtml(m.lessonShort)}` : `Study Lesson (${escapeHtml(m.lessonShort)})`} &rarr;</span>
                   </button>
                 </div>
               </article>
@@ -2729,7 +3424,20 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       const mJumpBtn = mobBar.querySelector('#ult-mob-jump-btn');
       if (mJumpBtn) mJumpBtn.setAttribute('aria-expanded', mobileJumpOpen ? 'true' : 'false');
       const mTxt = mobBar.querySelector('#ult-mob-jump-txt');
-      if (mTxt) mTxt.textContent = `#${activeItem.num} • ${activeItem.shortDate} — ${activeItem.shortTitle}`;
+      if (mTxt) {
+        const curMasked = isMilestoneMasked(activeItem.globalIdx);
+        const jDate =
+          curMasked && (isKs1Profile || (!isKs2Profile && recallFocus === 'date'))
+            ? '????'
+            : activeItem.shortDate;
+        const jTitle =
+          curMasked && (isKs1Profile || (!isKs2Profile && recallFocus === 'event'))
+            ? isKs1Profile
+              ? 'Look at picture'
+              : 'Recall event'
+            : activeItem.shortTitle;
+        mTxt.textContent = `#${activeItem.num} • ${jDate} — ${jTitle}`;
+      }
       const mCnt = mobBar.querySelector('#ult-mob-jump-count');
       if (mCnt) mCnt.textContent = `${activePos + 1}/${filtered.length} ${mobileJumpOpen ? '▴' : '▾'}`;
     }
@@ -2739,7 +3447,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     const nextBtn = highwayEl.querySelector('#ult-step-next-btn');
     if (nextBtn) nextBtn.disabled = activePos >= filtered.length - 1;
     const counterEl = highwayEl.querySelector('#ult-step-counter');
-    if (counterEl) counterEl.textContent = `Milestone ${activePos + 1} of ${filtered.length}`;
+    if (counterEl) counterEl.textContent = `${itemNounSingular} ${activePos + 1} of ${filtered.length}`;
     const tourPill = highwayEl.querySelector('#ult-tour-live-pill');
     if (tourPill) tourPill.style.display = isTourPlaying ? '' : 'none';
 
@@ -2759,15 +3467,18 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     syncHeaderButtons();
 
     const filtered = getFilteredList();
+    if (recallStripSlot) {
+      recallStripSlot.innerHTML = renderRecallStripHTML(filtered);
+    }
     if (filtered.length === 0) {
       renderedHighwayKey = '';
       stageContainer.innerHTML = `
         <div class="ult-empty-box">
           <p style="margin: 0 0 12px 0; font-size: 0.95rem; font-weight: 700;">
-            No milestones matched "${escapeHtml(searchQuery)}".
+            No ${escapeHtml(itemNounPlural.toLowerCase())} matched "${escapeHtml(searchQuery)}".
           </p>
           <button type="button" class="ult-study-lesson-btn" data-action="reset-filters">
-            Clear Search &amp; Show All ${allMilestones.length} Milestones
+            Clear Search &amp; Show All ${allMilestones.length} ${escapeHtml(itemNounPlural)}
           </button>
         </div>
       `;
@@ -2786,7 +3497,11 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       return;
     }
 
-    const nextHighwayKey = `${densityMode}|${currentFactorFilter}|${filtered.map((m) => m.globalIdx).join(',')}`;
+    const railRecallSig =
+      recallMode && (isKs1Profile || (!isKs2Profile && recallFocus !== 'consequence'))
+        ? `|R:${recallFocus}:${Array.from(revealedConseqIdx).sort((a, b) => a - b).join('.')}`
+        : '';
+    const nextHighwayKey = `${densityMode}|${currentFactorFilter}|${filtered.map((m) => m.globalIdx).join(',')}${railRecallSig}`;
     const existingSlot = stageContainer.querySelector('#ult-showcase-card-slot');
     const existingHighway = stageContainer.querySelector('#ult-highway-card');
 
@@ -2804,11 +3519,13 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     }
 
     renderedHighwayKey = nextHighwayKey;
+    const anchorsBeforeFull = existingHighway ? getScrollAnchors() : null;
     stageContainer.innerHTML = `
       ${renderFactorEssayBannerHTML()}
       ${renderHighwayHTML(filtered, activePos)}
       <div id="ult-showcase-card-slot">${renderShowcaseCardHTML(filtered, activePos)}</div>
     `;
+    if (anchorsBeforeFull) restoreScrollAnchors(anchorsBeforeFull);
 
     const scrubber = stageContainer.querySelector('#ult-range-scrubber');
     if (scrubber) {
@@ -2924,19 +3641,25 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       openTimelinePrintModal({
         courseTitle: unitTitleClean,
         subtitle: specEyebrow,
-        colHeaders: [
-          'Date & Era',
-          'Turning Point & Key Terms',
-          allMilestones[0]?.beatCatalystLabel || 'Context & Turning Point',
-          allMilestones[0]?.beatImpactLabel || 'Consequence & Causal Link',
-        ],
+        colHeaders: isKs1Profile
+          ? ['When', 'Story Stop', 'What Happened', 'Class Clue / Picture Note']
+          : [
+              'Date & Era',
+              'Turning Point & Key Terms',
+              allMilestones[0]?.beatCatalystLabel || 'Context & Turning Point',
+              allMilestones[0]?.beatImpactLabel || 'Consequence & Causal Link',
+            ],
         rows: allMilestones.map((m) => ({
           eraBadge: m.eraBadge,
           date: m.date,
           title: m.cleanTitlePlain,
           terms: (m.vocabItems || []).map((v) => v.term).join(' • '),
-          col3: `${stripToPlain(m.catalystHtml)} ${stripToPlain(m.turningPointHtml)}`.trim(),
-          col4: `${stripToPlain(m.impactHtml)}${m.bridgeSummaryHtml ? ` → ${stripToPlain(m.bridgeSummaryHtml)}` : ''}`.trim(),
+          col3: isKs1Profile
+            ? stripToPlain(m.ks1Block?.detailHtml || m.turningPointHtml)
+            : `${stripToPlain(m.catalystHtml)} ${stripToPlain(m.turningPointHtml)}`.trim(),
+          col4: isKs1Profile
+            ? `${m.lessonShort}: ${m.lessonTitle}`
+            : `${stripToPlain(m.impactHtml)}${m.bridgeSummaryHtml ? ` → ${stripToPlain(m.bridgeSummaryHtml)}` : ''}`.trim(),
         })),
       });
       return;
@@ -3138,10 +3861,26 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       if (agentName) universalTimelineJumpToAgent(resolvedUnitId, agentName, gIdx);
     } else if (action === 'reveal-conseq' && recallMode) {
       const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
-      if (!Number.isNaN(gIdx) && !revealedConseqIdx.has(gIdx)) {
-        revealedConseqIdx.add(gIdx);
+      if (!Number.isNaN(gIdx)) {
+        const anchors = getScrollAnchors();
+        if (revealedConseqIdx.has(gIdx)) revealedConseqIdx.delete(gIdx);
+        else revealedConseqIdx.add(gIdx);
+        renderStageArea(false);
+        restoreScrollAnchors(anchors);
+      }
+    } else if (action === 'set-recall-focus') {
+      const nextFocus = actionEl.dataset.focus;
+      if (['consequence', 'date', 'event'].includes(nextFocus) && nextFocus !== recallFocus) {
+        recallFocus = nextFocus;
+        revealedConseqIdx.clear();
         renderStageArea(false);
       }
+    } else if (action === 'recall-hide-all') {
+      revealedConseqIdx.clear();
+      renderStageArea(false);
+    } else if (action === 'recall-reveal-all') {
+      getFilteredList().forEach((m) => revealedConseqIdx.add(m.globalIdx));
+      renderStageArea(false);
     } else if (action === 'reset-filters') {
       currentEraFilter = 'all';
       currentStreamFilter = 'all';

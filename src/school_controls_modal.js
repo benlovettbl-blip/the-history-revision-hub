@@ -47,6 +47,11 @@ const COURSE_GROUPS = [
     label: 'Cambridge IGCSE (0470/0977)',
     filter: (c) => c.group === 'gcse' && String(c.badge || '').startsWith('CIE'),
   },
+  {
+    key: 'igcse_edexcel',
+    label: 'Pearson Edexcel IGCSE (4HI1)',
+    filter: (c) => c.group === 'gcse' && String(c.badge || '').includes('4HI1'),
+  },
 ];
 
 function escHtml(str) {
