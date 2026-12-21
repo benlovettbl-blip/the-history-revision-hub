@@ -33,7 +33,7 @@ import {
   isChessClubEnabledForSchool,
   applySchoolBrandingAndNavGuards,
 } from './engine/school_config.js';
-import { getCanonicalUnitTitle, getSidebarUnitTitle } from './data/unit_titles.js';
+import { getCanonicalUnitTitle, getSidebarUnitTitle, UNIT_TITLE_REGISTRY } from './data/unit_titles.js';
 import {
   getCleanPathForUnit,
   getCleanPathForLesson,
@@ -212,13 +212,18 @@ export function syncKs2PortalState(unitId = null, unitData = null, viewName = nu
   if (typeof window === 'undefined' || typeof document === 'undefined') return false;
   const urlParams = new URLSearchParams(window.location.search);
   const portalParam = (urlParams.get('portal') || '').toLowerCase();
+  const isKs1OrKs2Portal = portalParam === 'ks1' || portalParam === 'ks2';
   const isLockedKs2 =
     portalParam === 'ks2' &&
     (urlParams.get('locked') === 'true' ||
       urlParams.get('mode') === 'pupil' ||
       urlParams.get('safeguard') === 'true');
 
-  if (!isLockedKs2) {
+  if (isKs1OrKs2Portal) {
+    try {
+      sessionStorage.setItem('hh_portal', portalParam);
+    } catch (e) {}
+  } else if (!isLockedKs2) {
     try {
       sessionStorage.removeItem('hh_portal');
     } catch (e) {}
@@ -2164,7 +2169,8 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       } else {
         url.searchParams.delete('book');
       }
-      if (!isLockedSession) {
+      const curPortal = String(url.searchParams.get('portal') || '').toLowerCase();
+      if (!isLockedSession && curPortal !== 'ks1' && curPortal !== 'ks2') {
         url.searchParams.delete('portal');
       }
       if (viewName === 'arcade') {
@@ -2559,7 +2565,13 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     }, 80);
     return;
   } else if (viewName === 'mock-exams' || viewName === 'exam-practice') {
-    const targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
+    let targetUnit = param || state.selectedUnitId || window.currentUnitId || 'cme_new';
+    if (options?.initialTab === 'review') {
+      const regEntry = UNIT_TITLE_REGISTRY[targetUnit];
+      if (!regEntry || regEntry.board !== 'Edexcel') {
+        targetUnit = isUnitAllowedForSchool('cme_new') ? 'cme_new' : 'edexcel_medicine';
+      }
+    }
     if (targetUnit === 'ks2_ww2') {
       await switchView('lessons', 'ks2_ww2');
       return;
@@ -3275,7 +3287,20 @@ function updateSidebarForUnit(unitId, unitData = {}) {
         item.className = 'sidebar-lesson-item';
         item.setAttribute('data-lesson-index', idx);
         const rawTitle = sub.title || (hasLessonZero && idx === 0 ? 'Intro Lesson' : `Lesson ${hasLessonZero ? idx : idx + 1}`);
-        const cleanTitle = rawTitle.replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '').trim();
+        let cleanTitle = rawTitle.replace(/^(?:Enquiry|Lesson)\s*\d+:\s*/i, '').trim();
+        if (isKs1UnitNav) {
+          try {
+            const p = new URLSearchParams(window.location.search || '');
+            const wlSchool = (p.get('school') || '').trim().slice(0, 60);
+            const wlTown = (p.get('town') || '').trim().slice(0, 60);
+            if (wlSchool) {
+              cleanTitle = cleanTitle.replace(/\{\{SCHOOL\}\}/g, wlSchool).replace(/\bour school\b/gi, wlSchool);
+            }
+            if (wlTown) {
+              cleanTitle = cleanTitle.replace(/\{\{TOWN\}\}/g, wlTown).replace(/\bour town\b/gi, wlTown);
+            }
+          } catch (_) {}
+        }
         const badgeText = hasLessonZero ? (idx === 0 ? '0' : idx) : (idx + 1);
         item.innerHTML = `
           <span class="sidebar-lesson-badge">${badgeText}</span>

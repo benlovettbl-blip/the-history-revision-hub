@@ -75,23 +75,32 @@ function playStudyClip(audioPath, btn) {
 function getWhiteLabelTokens() {
   let school = 'Our School';
   let town = 'Our Town';
+  let hasCustomSchool = false;
+  let hasCustomTown = false;
   try {
     const params = new URLSearchParams(window.location.search || '');
     const s = (params.get('school') || '').trim().slice(0, 60);
     const t = (params.get('town') || '').trim().slice(0, 60);
-    if (s) school = s;
-    if (t) town = t;
+    if (s) {
+      school = s;
+      hasCustomSchool = true;
+    }
+    if (t) {
+      town = t;
+      hasCustomTown = true;
+    }
   } catch (_) {}
-  return { school, town };
+  return { school, town, hasCustomSchool, hasCustomTown };
 }
 
 function applyKs1WhiteLabel(text) {
-  const { school, town } = getWhiteLabelTokens();
-  return String(text ?? '')
+  const { school, town, hasCustomSchool, hasCustomTown } = getWhiteLabelTokens();
+  let out = String(text ?? '')
     .replace(/\{\{SCHOOL\}\}/g, school)
-    .replace(/\{\{TOWN\}\}/g, town)
-    .replace(/\bOur School\b/g, school)
-    .replace(/\bOur Town\b/g, town);
+    .replace(/\{\{TOWN\}\}/g, town);
+  if (hasCustomSchool) out = out.replace(/\bour school\b/gi, school);
+  if (hasCustomTown) out = out.replace(/\bour town\b/gi, town);
+  return out;
 }
 
 function esc(s) {

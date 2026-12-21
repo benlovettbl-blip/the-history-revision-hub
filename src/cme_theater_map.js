@@ -112,15 +112,6 @@ export const CME_REGIONAL_MAPS = {
       'Palestinian Authority Areas A (18%) & B (22%), Israeli-controlled Area C (60%), Jerusalem final-status & 1994 Jordan treaty',
     image: '/images/cme_gcse_map_1995_oslo_accords.svg',
   },
-  live: {
-    id: 'live',
-    pillLabel: 'Live',
-    shortTag: 'Satellite',
-    title: 'Live Interactive Map (Satellite & Street Engine)',
-    subtitle:
-      'Real-time slippy map: Zoom seamlessly from regional topography down to street level • Toggle Satellite / Street layers',
-    isLive: true,
-  },
 };
 
 const DEFAULT_ERA_KEY = '1947';
@@ -134,9 +125,6 @@ let startX = 0;
 let startY = 0;
 let startPanX = 0;
 let startPanY = 0;
-
-let leafletMapInstance = null;
-let leafletLoadingPromise = null;
 
 /**
  * Resolves the target era key from `opts`:
@@ -176,28 +164,8 @@ export function resolveCmeAtlasEra(opts) {
 }
 
 // ============================================================================
-// DYNAMIC LEAFLET LOADER (No local build dependency, 100% lightweight)
+// 100% OFFLINE HISTORICAL ATLAS (Zero third-party CDN or map-tile pings)
 // ============================================================================
-
-function loadLeaflet() {
-  if (window.L) return Promise.resolve(window.L);
-  if (leafletLoadingPromise) return leafletLoadingPromise;
-
-  leafletLoadingPromise = new Promise((resolve, reject) => {
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
-    document.head.appendChild(link);
-
-    const script = document.createElement('script');
-    script.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-    script.onload = () => resolve(window.L);
-    script.onerror = (err) => reject(err);
-    document.head.appendChild(script);
-  });
-
-  return leafletLoadingPromise;
-}
 
 // ============================================================================
 // MODAL HTML GENERATOR & OPEN / CLOSE LOGIC
@@ -287,7 +255,7 @@ function injectAtlasScopedStyles() {
 }
 
 function renderEraPillsHTML() {
-  const eraButtons = CME_ERA_ORDER.map((eraKey) => {
+  return CME_ERA_ORDER.map((eraKey) => {
     const item = CME_REGIONAL_MAPS[eraKey];
     const activeCls = currentMapKey === eraKey ? ' is-active' : '';
     return `
@@ -306,27 +274,6 @@ function renderEraPillsHTML() {
       </button>
     `;
   }).join('');
-
-  const liveActiveCls = currentMapKey === 'live' ? ' is-active' : '';
-  const liveButton = `
-    <span style="width: 1px; height: 20px; background: #334155; margin: 0 3px; flex-shrink: 0;" aria-hidden="true"></span>
-    <button
-      type="button"
-      role="tab"
-      aria-selected="${currentMapKey === 'live' ? 'true' : 'false'}"
-      id="btn-cme-map-live"
-      data-era="live"
-      class="cme-era-pill${liveActiveCls}"
-      onclick="window.switchCmeRegionalMap('live');"
-      title="Interactive live slippy map with satellite imagery and street borders"
-    >
-      <i class="fa-solid fa-satellite" style="font-size: 0.72rem;"></i>
-      <span>Live</span>
-      <span class="cme-era-tag">Satellite</span>
-    </button>
-  `;
-
-  return eraButtons + liveButton;
 }
 
 export function ensureCmeTheaterMapModalInDOM() {
@@ -393,26 +340,12 @@ export function ensureCmeTheaterMapModalInDOM() {
         </div>
       </div>
 
-      <!-- Main Map Body: Dual Containers (GCSE Vector SVG Viewer vs Live Leaflet Slippy Map) -->
+      <!-- Main Map Body: Offline GCSE Vector SVG Viewer (Full Space, Drag-to-Pan, Smooth Zoom) -->
       <div style="flex: 1; position: relative; overflow: hidden; background: #030712; display: flex;">
-        
-        <!-- 1. Crisp GCSE Vector SVG Viewport (Full Space, Drag-to-Pan, Smooth Zoom) -->
         <div id="cme-map-viewport" style="flex: 1; position: relative; overflow: hidden; background: #030712; cursor: grab; display: flex; align-items: center; justify-content: center; user-select: none;">
           <div id="cme-map-stage" style="position: absolute; transform-origin: center center; transition: transform 0.08s linear;">
             <img id="cme-regional-map-img" src="${getAssetUrl(initialMap.image || CME_REGIONAL_MAPS[DEFAULT_ERA_KEY].image)}" alt="${initialMap.title}" style="max-height: calc(95vh - 152px); max-width: min(94vw, 1480px); width: auto; height: auto; object-fit: contain; display: block; border-radius: 6px; background: #f8fafc; box-shadow: 0 12px 42px rgba(0, 0, 0, 0.88); pointer-events: none;" draggable="false">
           </div>
-        </div>
-
-        <!-- 2. Live Interactive Slippy Map Container (Leaflet Engine with Satellite & Street Layers) -->
-        <div id="cme-leaflet-container" style="display: none; width: 100%; height: 100%; background: #030712; position: absolute; inset: 0; z-index: 10;">
-          <!-- Loaded dynamically on switch to 'live' -->
-        </div>
-
-        <!-- Google Maps External Link Launcher (Visible when in Live Map mode) -->
-        <div id="cme-live-gmaps-link" style="display: none; position: absolute; bottom: 12px; right: 14px; z-index: 1000; background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(4px); border: 1px solid #334155; border-radius: 6px; padding: 6px 12px; font-size: 0.74rem;">
-          <a href="https://www.google.com/maps/@31.4,34.9,7z" target="_blank" rel="noopener noreferrer" style="color: #38bdf8; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 5px;">
-            <i class="fa-solid fa-arrow-up-right-from-square"></i> Open in Google Maps
-          </a>
         </div>
       </div>
 
@@ -548,84 +481,6 @@ function updateMapTransform() {
 }
 
 // ============================================================================
-// LEAFLET LIVE INTERACTIVE ENGINE INITIALIZATION
-// ============================================================================
-
-async function ensureLeafletMapInitialized() {
-  const container = document.getElementById('cme-leaflet-container');
-  if (!container) return;
-
-  if (leafletMapInstance) {
-    setTimeout(() => {
-      leafletMapInstance.invalidateSize();
-    }, 100);
-    return;
-  }
-
-  container.innerHTML = `
-    <div style="position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #38bdf8; font-weight: 700; font-size: 0.9rem; gap: 8px;">
-      <i class="fa-solid fa-spinner fa-spin"></i> Initializing Real-Time Map Engine...
-    </div>
-  `;
-
-  try {
-    const L = await loadLeaflet();
-    container.innerHTML = '';
-
-    leafletMapInstance = L.map('cme-leaflet-container', {
-      center: [31.4, 34.9],
-      zoom: 7,
-      minZoom: 3,
-      maxZoom: 18,
-      zoomControl: true,
-    });
-
-    const satelliteLayer = L.tileLayer(
-      'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-      {
-        maxZoom: 18,
-        attribution: 'Tiles &copy; Esri &mdash; Earthstar Geographics',
-      },
-    );
-
-    const streetLayer = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; OpenStreetMap contributors',
-    });
-
-    satelliteLayer.addTo(leafletMapInstance);
-
-    const baseMaps = {
-      '🛰️ Satellite View': satelliteLayer,
-      '🗺️ Street & Borders': streetLayer,
-    };
-    L.control
-      .layers(baseMaps, null, { position: 'topright', collapsed: false })
-      .addTo(leafletMapInstance);
-
-    leafletMapInstance.on('zoomend', () => {
-      const zoomLevelEl = document.getElementById('cme-map-zoom-level');
-      if (zoomLevelEl && currentMapKey === 'live') {
-        zoomLevelEl.textContent = `z${leafletMapInstance.getZoom()}`;
-      }
-    });
-
-    setTimeout(() => {
-      leafletMapInstance.invalidateSize();
-    }, 150);
-  } catch (err) {
-    console.error('Failed to load Leaflet:', err);
-    container.innerHTML = `
-      <div style="padding: 40px; text-align: center; color: #ef4444;">
-        <i class="fa-solid fa-circle-exclamation" style="font-size: 2rem; margin-bottom: 12px;"></i>
-        <div style="font-size: 1rem; font-weight: 700;">Interactive Map Engine Offline</div>
-        <div style="font-size: 0.8rem; color: #94a3b8; margin-top: 6px;">Please check your internet connection or use the 1922–1995 Historical Atlas tabs.</div>
-      </div>
-    `;
-  }
-}
-
-// ============================================================================
 // PUBLIC MODAL CONTROLS
 // ============================================================================
 
@@ -660,49 +515,28 @@ export function switchCmeRegionalMap(mapKey) {
   const title = document.getElementById('cme-map-dialog-title');
   const subtitle = document.getElementById('cme-map-dialog-subtitle');
   const viewport = document.getElementById('cme-map-viewport');
-  const leafletContainer = document.getElementById('cme-leaflet-container');
-  const gmapsLink = document.getElementById('cme-live-gmaps-link');
   const bottomHint = document.getElementById('cme-bottom-hint');
-  const zoomLevelEl = document.getElementById('cme-map-zoom-level');
 
   if (title) title.textContent = mapData.title;
   if (subtitle) subtitle.textContent = mapData.subtitle;
 
   updateMapSwitcherButtonStyles();
 
-  if (currentMapKey === 'live') {
-    if (viewport) viewport.style.display = 'none';
-    if (leafletContainer) leafletContainer.style.display = 'block';
-    if (gmapsLink) gmapsLink.style.display = 'block';
-    if (bottomHint) {
-      bottomHint.innerHTML =
-        '<strong>Live Engine:</strong> Pan anywhere across the Middle East. Zoom with mouse wheel or <kbd style="background: #1e293b; padding: 1px 4px; border-radius: 3px; color: #e2e8f0;">+</kbd>/<kbd style="background: #1e293b; padding: 1px 4px; border-radius: 3px; color: #e2e8f0;">−</kbd>. Switch between <strong>Satellite</strong> and <strong>Street</strong> in the top-right corner.';
-    }
+  if (viewport) viewport.style.display = 'flex';
+  if (bottomHint) {
+    bottomHint.innerHTML =
+      '<strong>Historical Atlas:</strong> Switch era pills (<strong>1922–1995</strong>) to trace territorial changes &bull; Drag to pan &bull; Use wheel or <kbd style="background: #1e293b; padding: 1px 4px; border-radius: 3px; color: #e2e8f0;">+</kbd>/<kbd style="background: #1e293b; padding: 1px 4px; border-radius: 3px; color: #e2e8f0;">−</kbd> to inspect crisp vector borders.';
+  }
 
-    ensureLeafletMapInitialized();
+  currentZoom = 1;
+  panX = 0;
+  panY = 0;
+  updateMapTransform();
 
-    if (zoomLevelEl && leafletMapInstance) {
-      zoomLevelEl.textContent = `z${leafletMapInstance.getZoom()}`;
-    }
-  } else {
-    if (leafletContainer) leafletContainer.style.display = 'none';
-    if (gmapsLink) gmapsLink.style.display = 'none';
-    if (viewport) viewport.style.display = 'flex';
-    if (bottomHint) {
-      bottomHint.innerHTML =
-        '<strong>Historical Atlas:</strong> Switch era pills (<strong>1922–1995</strong>) to trace territorial changes &bull; Drag to pan &bull; Use wheel or <kbd style="background: #1e293b; padding: 1px 4px; border-radius: 3px; color: #e2e8f0;">+</kbd>/<kbd style="background: #1e293b; padding: 1px 4px; border-radius: 3px; color: #e2e8f0;">−</kbd> to inspect crisp vector borders.';
-    }
-
-    currentZoom = 1;
-    panX = 0;
-    panY = 0;
-    updateMapTransform();
-
-    const img = document.getElementById('cme-regional-map-img');
-    if (img && mapData.image) {
-      img.src = getAssetUrl(mapData.image);
-      img.alt = mapData.title;
-    }
+  const img = document.getElementById('cme-regional-map-img');
+  if (img && mapData.image) {
+    img.src = getAssetUrl(mapData.image);
+    img.alt = mapData.title;
   }
 }
 
@@ -721,20 +555,11 @@ function updateMapSwitcherButtonStyles() {
 }
 
 export function zoomCmeMap(delta) {
-  if (currentMapKey === 'live' && leafletMapInstance) {
-    if (delta > 0) leafletMapInstance.zoomIn();
-    else leafletMapInstance.zoomOut();
-    return;
-  }
   currentZoom = Math.min(Math.max(0.6, parseFloat((currentZoom + delta).toFixed(2))), 4.0);
   updateMapTransform();
 }
 
 export function resetCmeMapZoom() {
-  if (currentMapKey === 'live' && leafletMapInstance) {
-    leafletMapInstance.setView([31.4, 34.9], 7);
-    return;
-  }
   currentZoom = 1;
   panX = 0;
   panY = 0;

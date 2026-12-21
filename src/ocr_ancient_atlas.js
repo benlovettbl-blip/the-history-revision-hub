@@ -2,12 +2,12 @@
  * src/ocr_ancient_atlas.js
  *
  * Interactive Classical World Historical Atlas for Cambridge OCR GCSE (9–1) Ancient History (J198).
- * Uses clean physical-terrain cartography (zero modern border clutter) via lazy-loaded Leaflet,
- * with Key-Topic era filters, animated campaign route polylines, and clickable ancient site dossiers.
+ * Uses 100% self-hosted Natural Earth 50m physical coastline data (`/data/ocr_atlas_land_50m.json`)
+ * rendered as an interactive SVG map — zero modern border clutter, zero external CDN or tile-server pings.
  */
 
-let leafletLoadPromise = null;
-let activeAtlasMap = null;
+let landDataPromise = null;
+let activeAtlasCleanup = null;
 
 function escHtml(str) {
   return String(str || '')
@@ -17,32 +17,37 @@ function escHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
-function ensureLeafletLoaded() {
-  if (typeof window !== 'undefined' && window.L) {
-    return Promise.resolve(window.L);
-  }
-  if (leafletLoadPromise) return leafletLoadPromise;
+function loadOfflineLandData() {
+  if (landDataPromise) return landDataPromise;
+  landDataPromise = fetch('/data/ocr_atlas_land_50m.json')
+    .then((res) => {
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return res.json();
+    })
+    .catch((err) => {
+      landDataPromise = null;
+      throw err;
+    });
+  return landDataPromise;
+}
 
-  leafletLoadPromise = new Promise((resolve, reject) => {
-    if (!document.getElementById('ocr-leaflet-css')) {
-      const link = document.createElement('link');
-      link.id = 'ocr-leaflet-css';
-      link.rel = 'stylesheet';
-      link.href = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';
-      document.head.appendChild(link);
-    }
-    const existingScript = document.querySelector('script[src*="leaflet"]');
-    if (existingScript && window.L) {
-      resolve(window.L);
-      return;
-    }
-    const script = document.createElement('script');
-    script.src = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';
-    script.onload = () => resolve(window.L);
-    script.onerror = (e) => reject(e);
-    document.head.appendChild(script);
-  });
-  return leafletLoadPromise;
+const SVG_NS = 'http://www.w3.org/2000/svg';
+const MAP_VB_W = 1000;
+const MAP_VB_H = 620;
+
+function mercY(lat) {
+  const rad = (Math.max(-80, Math.min(80, lat)) * Math.PI) / 180;
+  return Math.log(Math.tan(Math.PI / 4 + rad / 2));
+}
+
+function buildRingPath(ring, project) {
+  if (!ring || ring.length < 3) return '';
+  let d = '';
+  for (let i = 0; i < ring.length; i++) {
+    const [x, y] = project(ring[i][1], ring[i][0]);
+    d += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1);
+  }
+  return d + 'Z';
 }
 
 export const OCR_ATLAS_CONFIGS = {
@@ -703,11 +708,11 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
   const cfg = OCR_ATLAS_CONFIGS[unitId] || OCR_ATLAS_CONFIGS.ocr_persian_empire;
 
   document.getElementById('ocr-ancient-atlas-modal')?.remove();
-  if (activeAtlasMap) {
+  if (activeAtlasCleanup) {
     try {
-      activeAtlasMap.remove();
+      activeAtlasCleanup();
     } catch (_) {}
-    activeAtlasMap = null;
+    activeAtlasCleanup = null;
   }
 
   if (!document.getElementById('ocr-ancient-atlas-styles')) {
@@ -727,10 +732,75 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
         overflow-y: auto;
         padding: 12px;
       }
+      .ocr-atlas-canvas {
+        width: 100%;
+        height: 100%;
+        background: #cfe4f2;
+        position: relative;
+        overflow: hidden;
+        cursor: grab;
+        user-select: none;
+        touch-action: none;
+      }
+      .ocr-atlas-canvas.is-dragging { cursor: grabbing; }
+      .ocr-atlas-site-dot { cursor: pointer; transition: r 0.12s ease; }
+      .ocr-atlas-site-dot:hover { filter: brightness(1.12); }
+      .ocr-atlas-zoom-controls {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        z-index: 5;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        background: rgba(255,255,255,0.92);
+        border: 1.5px solid #cbd5e1;
+        border-radius: 10px;
+        padding: 4px;
+        box-shadow: 0 4px 14px rgba(15,23,42,0.12);
+      }
+      .ocr-atlas-zoom-controls button {
+        width: 30px;
+        height: 30px;
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        color: #1e293b;
+        border-radius: 6px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        cursor: pointer;
+        line-height: 1;
+      }
+      .ocr-atlas-zoom-controls button:hover { background: #f1f5f9; }
+      .ocr-atlas-popup {
+        position: absolute;
+        left: 12px;
+        bottom: 34px;
+        z-index: 6;
+        max-width: min(310px, calc(100% - 24px));
+        background: rgba(255,255,255,0.97);
+        border: 1.5px solid #cbd5e1;
+        border-radius: 12px;
+        padding: 12px 14px;
+        box-shadow: 0 10px 28px rgba(15,23,42,0.22);
+        font-family: 'Inter', sans-serif;
+      }
+      .ocr-atlas-attrib {
+        position: absolute;
+        right: 8px;
+        bottom: 6px;
+        z-index: 4;
+        font-size: 0.66rem;
+        color: #334155;
+        background: rgba(255,255,255,0.82);
+        padding: 2px 7px;
+        border-radius: 4px;
+        pointer-events: none;
+      }
       @media (max-width: 820px) {
         .ocr-atlas-body-grid {
           grid-template-columns: minmax(0, 1fr);
-          grid-template-rows: minmax(210px, 46%) minmax(0, 1fr);
+          grid-template-rows: minmax(220px, 46%) minmax(0, 1fr);
         }
         .ocr-atlas-site-pane {
           border-left: none;
@@ -750,7 +820,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
     <div style="background:#ffffff;border-radius:16px;width:100%;max-width:1180px;height:90vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,0.48);border:1.5px solid #cbd5e1;">
       <div style="background:linear-gradient(135deg,#431407 0%,#7c2d12 55%,#9a3412 100%);color:#ffffff;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;flex-shrink:0;">
         <div>
-          <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fed7aa;">Interactive Classical World Atlas • Physical Terrain (No Modern Borders)</div>
+          <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fed7aa;">Interactive Classical World Atlas • Offline Natural Earth (No Modern Borders)</div>
           <h3 style="margin:2px 0 0 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.28rem;color:#ffffff;">${escHtml(cfg.title)}</h3>
         </div>
         <button type="button" id="ocr-atlas-close" style="background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.35);color:#ffffff;padding:7px 14px;border-radius:8px;font-weight:800;font-size:0.84rem;cursor:pointer;">✕ Close</button>
@@ -769,12 +839,12 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
             )
             .join('')}
         </div>
-        <span style="font-size:0.78rem;font-weight:600;color:#64748b;">Click any pin or location card to fly there</span>
+        <span style="font-size:0.78rem;font-weight:600;color:#64748b;">Drag to pan • Scroll to zoom • Click any pin or card</span>
       </div>
 
-      <!-- Split Body: Real Physical Terrain Map + Site Directory -->
+      <!-- Split Body: Offline Natural Earth Parchment Map + Site Directory -->
       <div class="ocr-atlas-body-grid">
-        <div id="ocr-atlas-map-canvas" style="width:100%;height:100%;background:#dbeafe;position:relative;">
+        <div id="ocr-atlas-map-canvas" class="ocr-atlas-canvas">
           <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;color:#334155;">Loading Classical Terrain Atlas…</div>
         </div>
         <div id="ocr-atlas-site-list" class="ocr-atlas-site-pane"></div>
@@ -784,18 +854,18 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
 
   document.body.appendChild(modal);
 
-  const closeAtlas = () => {
-    document.removeEventListener('keydown', onEsc);
-    if (activeAtlasMap) {
-      try {
-        activeAtlasMap.remove();
-      } catch (_) {}
-      activeAtlasMap = null;
-    }
-    modal.remove();
-  };
   const onEsc = (e) => {
     if (e.key === 'Escape') closeAtlas();
+  };
+  const closeAtlas = () => {
+    document.removeEventListener('keydown', onEsc);
+    if (activeAtlasCleanup) {
+      try {
+        activeAtlasCleanup();
+      } catch (_) {}
+      activeAtlasCleanup = null;
+    }
+    modal.remove();
   };
   document.addEventListener('keydown', onEsc);
   modal.querySelector('#ocr-atlas-close')?.addEventListener('click', closeAtlas);
@@ -804,72 +874,244 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
   });
 
   try {
-    const L = await ensureLeafletLoaded();
+    const landData = await loadOfflineLandData();
     if (!modal.isConnected) return;
     const mapEl = document.getElementById('ocr-atlas-map-canvas');
     if (!mapEl) return;
-    mapEl.innerHTML = '';
 
-    const map = L.map(mapEl, { zoomControl: true, scrollWheelZoom: true }).setView(cfg.center, cfg.zoom);
-    activeAtlasMap = map;
-
-    // Esri World Physical Map: gorgeous ancient-world physical geography with ZERO modern political borders/cities!
-    L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}', {
-      attribution: 'Terrain: Esri World Physical • Classical overlays: HistoryStep',
-      maxZoom: 8,
-      minZoom: 3,
-    }).addTo(map);
-
-    const layerGroup = L.layerGroup().addTo(map);
     const eraColorMap = Object.fromEntries(cfg.eras.map((e) => [e.id, e.color]));
+    const bbox = landData.bbox || { minLng: -14, maxLng: 84, minLat: 16, maxLat: 54 };
+    const DEG2RAD = Math.PI / 180;
+    const xMin = bbox.minLng * DEG2RAD;
+    const xSpan = (bbox.maxLng - bbox.minLng) * DEG2RAD;
+    const yMinMerc = mercY(bbox.minLat);
+    const yMaxMerc = mercY(bbox.maxLat);
+    const ySpanMerc = yMaxMerc - yMinMerc;
+    const scale = Math.min(MAP_VB_W / xSpan, MAP_VB_H / ySpanMerc);
+    const offsetX = (MAP_VB_W - xSpan * scale) / 2;
+    const offsetY = (MAP_VB_H - ySpanMerc * scale) / 2;
 
+    const project = (lat, lng) => [
+      offsetX + (lng * DEG2RAD - xMin) * scale,
+      offsetY + (yMaxMerc - mercY(lat)) * scale,
+    ];
+
+    const landPathD = (landData.land || [])
+      .map((ring) => buildRingPath(ring, project))
+      .filter(Boolean)
+      .join(' ');
+    const holePathD = (landData.waterHoles || [])
+      .map((ring) => buildRingPath(ring, project))
+      .filter(Boolean)
+      .join(' ');
+
+    mapEl.innerHTML = `
+      <div class="ocr-atlas-zoom-controls" role="group" aria-label="Map zoom controls">
+        <button type="button" id="ocr-atlas-zoom-in" title="Zoom in">+</button>
+        <button type="button" id="ocr-atlas-zoom-out" title="Zoom out">−</button>
+        <button type="button" id="ocr-atlas-zoom-reset" title="Fit active era" style="font-size:0.78rem;">↺</button>
+      </div>
+      <div id="ocr-atlas-popup-slot"></div>
+      <div class="ocr-atlas-attrib">Physical coastlines: Natural Earth (Public Domain) • Classical overlays: HistoryStep</div>
+    `;
+
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('viewBox', `0 0 ${MAP_VB_W} ${MAP_VB_H}`);
+    svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
+    svg.style.cssText = 'width:100%;height:100%;display:block;';
+
+    const graticuleLines = [];
+    for (let lng = -10; lng <= 80; lng += 10) {
+      const [x1, y1] = project(bbox.minLat, lng);
+      const [x2, y2] = project(bbox.maxLat, lng);
+      graticuleLines.push(`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#b8d5e8" stroke-width="0.6" stroke-dasharray="3 4"/>`);
+    }
+    for (let lat = 20; lat <= 50; lat += 10) {
+      const [x1, y1] = project(lat, bbox.minLng);
+      const [x2, y2] = project(lat, bbox.maxLng);
+      graticuleLines.push(`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#b8d5e8" stroke-width="0.6" stroke-dasharray="3 4"/>`);
+    }
+
+    svg.innerHTML = `
+      <rect x="-500" y="-500" width="2200" height="1800" fill="#cfe4f2"/>
+      <g id="ocr-atlas-viewport">
+        <g id="ocr-atlas-graticule">${graticuleLines.join('')}</g>
+        <path d="${landPathD}" fill="#ebe2cd" stroke="#a89368" stroke-width="1.1" stroke-linejoin="round"/>
+        ${holePathD ? `<path d="${holePathD}" fill="#cfe4f2" stroke="#a89368" stroke-width="1.0" stroke-linejoin="round"/>` : ''}
+        <g id="ocr-atlas-routes"></g>
+        <g id="ocr-atlas-markers"></g>
+      </g>
+    `;
+    mapEl.insertBefore(svg, mapEl.firstChild);
+
+    let viewBox = { x: 0, y: 0, w: MAP_VB_W, h: MAP_VB_H };
+    const applyViewBox = () => {
+      svg.setAttribute('viewBox', `${viewBox.x.toFixed(1)} ${viewBox.y.toFixed(1)} ${viewBox.w.toFixed(1)} ${viewBox.h.toFixed(1)}`);
+      const z = viewBox.w / MAP_VB_W;
+      const dotR = Math.max(2.4, Math.min(7.5, 8.2 * z)).toFixed(2);
+      const fontSize = Math.max(3.4, Math.min(9.5, 10.5 * z)).toFixed(2);
+      const haloW = Math.max(0.9, Math.min(2.6, 2.8 * z)).toFixed(2);
+      const offX = Math.max(3.5, Math.min(9.5, 10.5 * z));
+      const offY = Math.max(1.2, Math.min(3.2, 3.4 * z));
+      svg.querySelectorAll('.ocr-atlas-site-dot').forEach((el) => {
+        el.setAttribute('r', dotR);
+      });
+      svg.querySelectorAll('.ocr-atlas-site-label').forEach((el) => {
+        el.setAttribute('font-size', fontSize);
+        el.setAttribute('stroke-width', haloW);
+        el.setAttribute('x', (Number(el.dataset.sx) + offX).toFixed(1));
+        el.setAttribute('y', (Number(el.dataset.sy) + offY).toFixed(1));
+      });
+    };
+
+    const fitSites = (sites) => {
+      if (!sites || sites.length === 0) {
+        viewBox = { x: 0, y: 0, w: MAP_VB_W, h: MAP_VB_H };
+        applyViewBox();
+        return;
+      }
+      const pts = sites.map((s) => project(s.lat, s.lng));
+      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      for (const [x, y] of pts) {
+        if (x < minX) minX = x;
+        if (x > maxX) maxX = x;
+        if (y < minY) minY = y;
+        if (y > maxY) maxY = y;
+      }
+      const padLeft = 70;
+      const padRight = 135;
+      const padY = 65;
+      let w = Math.max(200, maxX - minX + padLeft + padRight);
+      let h = Math.max(130, maxY - minY + padY * 2);
+      const aspect = MAP_VB_W / MAP_VB_H;
+      if (w / h > aspect) h = w / aspect;
+      else w = h * aspect;
+      const cx = (minX - padLeft + maxX + padRight) / 2;
+      const cy = (minY + maxY) / 2;
+      viewBox = { x: cx - w / 2, y: cy - h / 2, w, h };
+      applyViewBox();
+    };
+
+    const zoomAround = (factor) => {
+      const cx = viewBox.x + viewBox.w / 2;
+      const cy = viewBox.y + viewBox.h / 2;
+      const nextW = Math.max(85, Math.min(MAP_VB_W * 1.15, viewBox.w * factor));
+      const nextH = nextW * (MAP_VB_H / MAP_VB_W);
+      viewBox = { x: cx - nextW / 2, y: cy - nextH / 2, w: nextW, h: nextH };
+      applyViewBox();
+    };
+
+    const popupSlot = mapEl.querySelector('#ocr-atlas-popup-slot');
+    const closePopup = () => {
+      if (popupSlot) popupSlot.innerHTML = '';
+    };
+    const showPopup = (s) => {
+      if (!popupSlot || !s) return;
+      const col = eraColorMap[s.era] || '#9a3412';
+      popupSlot.innerHTML = `
+        <div class="ocr-atlas-popup" role="dialog" aria-label="${escHtml(s.name)}">
+          <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:2px;">
+            <div style="font-size:0.68rem;font-weight:800;color:${col};text-transform:uppercase;letter-spacing:0.04em;">${escHtml(s.era)} • ${escHtml(s.date)}</div>
+            <button type="button" id="ocr-atlas-popup-close" aria-label="Close site details" style="border:none;background:transparent;color:#64748b;font-weight:900;font-size:0.95rem;cursor:pointer;line-height:1;padding:0 2px;">×</button>
+          </div>
+          <div style="font-size:0.98rem;font-weight:800;color:#0f172a;margin:2px 0;">${escHtml(s.name)}</div>
+          <div style="font-size:0.74rem;color:#64748b;margin-bottom:5px;">${escHtml(s.modern)}</div>
+          <div style="font-size:0.82rem;line-height:1.45;color:#1e293b;">${escHtml(s.summary)}</div>
+        </div>
+      `;
+      popupSlot.querySelector('#ocr-atlas-popup-close')?.addEventListener('click', closePopup);
+    };
+
+    let currentSites = [];
     const renderEra = (eraId) => {
-      layerGroup.clearLayers();
+      closePopup();
+      const routesG = svg.querySelector('#ocr-atlas-routes');
+      const markersG = svg.querySelector('#ocr-atlas-markers');
+      if (!routesG || !markersG) return;
+      routesG.innerHTML = '';
+      markersG.innerHTML = '';
 
       const visibleRoutes = (cfg.routes || []).filter((r) => eraId === 'all' || r.era === eraId);
       visibleRoutes.forEach((r) => {
-        L.polyline(r.coords, {
-          color: r.color || '#9a3412',
-          weight: 3.5,
-          opacity: 0.85,
-          dashArray: '8, 6',
-        })
-          .bindTooltip(r.label, { sticky: true })
-          .addTo(layerGroup);
+        const d = r.coords
+          .map(([lat, lng], i) => {
+            const [x, y] = project(lat, lng);
+            return `${i === 0 ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`;
+          })
+          .join(' ');
+        const p = document.createElementNS(SVG_NS, 'path');
+        p.setAttribute('d', d);
+        p.setAttribute('fill', 'none');
+        p.setAttribute('stroke', r.color || '#9a3412');
+        p.setAttribute('stroke-width', '2.8');
+        p.setAttribute('stroke-opacity', '0.82');
+        p.setAttribute('stroke-dasharray', '7 5');
+        p.setAttribute('vector-effect', 'non-scaling-stroke');
+        const t = document.createElementNS(SVG_NS, 'title');
+        t.textContent = r.label;
+        p.appendChild(t);
+        routesG.appendChild(p);
       });
 
-      const visibleSites = (cfg.sites || []).filter((s) => eraId === 'all' || s.era === eraId);
-      const markerMap = new Map();
-
-      visibleSites.forEach((s, idx) => {
+      currentSites = (cfg.sites || []).filter((s) => eraId === 'all' || s.era === eraId);
+      const placedLabels = [];
+      currentSites.forEach((s, idx) => {
         const col = eraColorMap[s.era] || '#9a3412';
-        const marker = L.circleMarker([s.lat, s.lng], {
-          radius: 8,
-          fillColor: col,
-          color: '#ffffff',
-          weight: 2.5,
-          opacity: 1,
-          fillOpacity: 0.96,
-        }).addTo(layerGroup);
+        const [x, y] = project(s.lat, s.lng);
+        const g = document.createElementNS(SVG_NS, 'g');
+        const c = document.createElementNS(SVG_NS, 'circle');
+        c.setAttribute('cx', x.toFixed(1));
+        c.setAttribute('cy', y.toFixed(1));
+        c.setAttribute('r', '7.5');
+        c.setAttribute('fill', col);
+        c.setAttribute('stroke', '#ffffff');
+        c.setAttribute('stroke-width', '2');
+        c.setAttribute('vector-effect', 'non-scaling-stroke');
+        c.setAttribute('class', 'ocr-atlas-site-dot');
+        const titleEl = document.createElementNS(SVG_NS, 'title');
+        titleEl.textContent = `${s.name} (${s.date})`;
+        c.appendChild(titleEl);
+        g.appendChild(c);
 
-        marker.bindTooltip(`<strong>${escHtml(s.name)}</strong> (${escHtml(s.date)})`, {
-          direction: 'top',
-          offset: [0, -6],
+        // Simple collision-aware label placement
+        const lx = x + 9;
+        const ly = y + 3;
+        const shortName = s.name.split('(')[0].trim();
+        const estW = shortName.length * 4.8;
+        const collides = placedLabels.some((b) => Math.abs(b.x - lx) < Math.max(b.w, estW) * 0.6 && Math.abs(b.y - ly) < 11);
+        if (!collides) {
+          placedLabels.push({ x: lx, y: ly, w: estW });
+          const txt = document.createElementNS(SVG_NS, 'text');
+          txt.setAttribute('class', 'ocr-atlas-site-label');
+          txt.setAttribute('data-sx', x.toFixed(1));
+          txt.setAttribute('data-sy', y.toFixed(1));
+          txt.setAttribute('x', lx.toFixed(1));
+          txt.setAttribute('y', ly.toFixed(1));
+          txt.setAttribute('font-size', '9.5');
+          txt.setAttribute('font-weight', '700');
+          txt.setAttribute('font-family', 'Inter, sans-serif');
+          txt.setAttribute('fill', '#1e293b');
+          txt.setAttribute('stroke', 'rgba(255,255,255,0.88)');
+          txt.setAttribute('stroke-width', '2.5');
+          txt.setAttribute('paint-order', 'stroke');
+          txt.style.pointerEvents = 'none';
+          txt.textContent = shortName;
+          g.appendChild(txt);
+        }
+
+        g.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          showPopup(s);
+          listEl?.querySelectorAll('[data-site-idx]').forEach((b) => {
+            b.style.background = Number(b.getAttribute('data-site-idx')) === idx ? '#fff7ed' : '#ffffff';
+          });
         });
-        marker.bindPopup(
-          `<div style="max-width:260px;font-family:'Inter',sans-serif;">
-            <div style="font-size:0.7rem;font-weight:800;color:${col};text-transform:uppercase;">${escHtml(s.era)} • ${escHtml(s.date)}</div>
-            <div style="font-size:1rem;font-weight:800;color:#0f172a;margin:2px 0;">${escHtml(s.name)}</div>
-            <div style="font-size:0.75rem;color:#64748b;margin-bottom:6px;">${escHtml(s.modern)}</div>
-            <div style="font-size:0.84rem;line-height:1.45;color:#1e293b;">${escHtml(s.summary)}</div>
-          </div>`,
-        );
-        markerMap.set(idx, marker);
+        markersG.appendChild(g);
       });
 
       const listEl = document.getElementById('ocr-atlas-site-list');
       if (listEl) {
-        listEl.innerHTML = visibleSites
+        listEl.innerHTML = currentSites
           .map((s, idx) => {
             const col = eraColorMap[s.era] || '#9a3412';
             return `
@@ -888,20 +1130,64 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
         listEl.querySelectorAll('[data-site-idx]').forEach((btn) => {
           btn.addEventListener('click', () => {
             const i = Number(btn.getAttribute('data-site-idx'));
-            const s = visibleSites[i];
-            const m = markerMap.get(i);
-            if (s && m) {
-              map.flyTo([s.lat, s.lng], Math.min(7, cfg.zoom + 2), { duration: 0.7 });
-              m.openPopup();
-            }
+            const s = currentSites[i];
+            if (!s) return;
+            const [sx, sy] = project(s.lat, s.lng);
+            const focusW = Math.min(viewBox.w, 260);
+            const focusH = focusW * (MAP_VB_H / MAP_VB_W);
+            viewBox = { x: sx - focusW / 2, y: sy - focusH / 2, w: focusW, h: focusH };
+            applyViewBox();
+            showPopup(s);
+            listEl.querySelectorAll('[data-site-idx]').forEach((b) => {
+              b.style.background = Number(b.getAttribute('data-site-idx')) === i ? '#fff7ed' : '#ffffff';
+            });
           });
         });
       }
 
-      if (visibleSites.length > 1) {
-        const bounds = L.latLngBounds(visibleSites.map((s) => [s.lat, s.lng]));
-        map.fitBounds(bounds.pad(0.22), { maxZoom: 7 });
-      }
+      fitSites(currentSites);
+    };
+
+    // Drag-to-pan & wheel zoom
+    let dragging = false;
+    let startClient = null;
+    let startVB = null;
+    const onPointerDown = (e) => {
+      if (e.target.closest('button, .ocr-atlas-popup, .ocr-atlas-zoom-controls')) return;
+      dragging = true;
+      startClient = { x: e.clientX, y: e.clientY };
+      startVB = { ...viewBox };
+      mapEl.classList.add('is-dragging');
+    };
+    const onPointerMove = (e) => {
+      if (!dragging || !startClient || !startVB) return;
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const dx = ((e.clientX - startClient.x) / rect.width) * startVB.w;
+      const dy = ((e.clientY - startClient.y) / rect.height) * startVB.h;
+      viewBox = { ...startVB, x: startVB.x - dx, y: startVB.y - dy };
+      applyViewBox();
+    };
+    const onPointerUp = () => {
+      dragging = false;
+      mapEl.classList.remove('is-dragging');
+    };
+    const onWheel = (e) => {
+      e.preventDefault();
+      zoomAround(e.deltaY > 0 ? 1.18 : 0.85);
+    };
+
+    mapEl.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('pointermove', onPointerMove);
+    window.addEventListener('pointerup', onPointerUp);
+    mapEl.addEventListener('wheel', onWheel, { passive: false });
+    mapEl.querySelector('#ocr-atlas-zoom-in')?.addEventListener('click', () => zoomAround(0.78));
+    mapEl.querySelector('#ocr-atlas-zoom-out')?.addEventListener('click', () => zoomAround(1.28));
+    mapEl.querySelector('#ocr-atlas-zoom-reset')?.addEventListener('click', () => fitSites(currentSites));
+
+    activeAtlasCleanup = () => {
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerup', onPointerUp);
     };
 
     renderEra(initialEra);
@@ -920,16 +1206,10 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
         renderEra(targetEra);
       });
     });
-
-    setTimeout(() => {
-      if (activeAtlasMap === map && map._container && map._container.isConnected) {
-        map.invalidateSize();
-      }
-    }, 150);
   } catch (err) {
     const mapEl = document.getElementById('ocr-atlas-map-canvas');
     if (mapEl) {
-      mapEl.innerHTML = `<div style="padding:24px;color:#991b1b;">Unable to load map tiles offline. Check your internet connection and retry.</div>`;
+      mapEl.innerHTML = `<div style="padding:24px;color:#991b1b;">Unable to load offline Natural Earth coastlines (${escHtml(err?.message || 'error')}).</div>`;
     }
   }
 }

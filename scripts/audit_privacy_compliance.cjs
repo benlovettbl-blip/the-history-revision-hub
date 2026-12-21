@@ -108,6 +108,11 @@ const trackerPatterns = [
   { label: 'Google Tag Manager / Analytics', re: /googletagmanager\.com|google-analytics\.com/i },
   { label: 'Meta Pixel', re: /connect\.facebook\.net|fbevents\.js/i },
   { label: 'Third-party Ad / Analytics Tracker', re: /hotjar\.com|doubleclick\.net|googlesyndication\.com/i },
+  { label: 'External unpkg CDN ping', re: /unpkg\.com/i },
+  { label: 'External Esri ArcGIS map-tile ping', re: /server\.arcgisonline\.com/i },
+  { label: 'External OpenStreetMap tile ping', re: /tile\.openstreetmap\.org/i },
+  { label: 'External cdnjs CDN ping', re: /cdnjs\.cloudflare\.com/i },
+  { label: 'External jsDelivr CDN ping', re: /cdn\.jsdelivr\.net/i },
 ];
 
 const filesToScanForTrackers = [

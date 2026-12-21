@@ -1,0 +1,1247 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Age of Revolutions &amp; Votes for Women (1789–1928) • Walk-In Teacher Guide &amp; Scheme of Work (8 Pages) | HistoryStep</title>
+  <style>
+    @import url('/fonts/editorial-fonts.css');
+    :root {
+      --accent: #7c3aed;
+      --accent-dark: #4c1d95;
+      --accent-soft: #f5f3ff;
+      --accent-border: #ddd6fe;
+      --brass: #b45309;
+      --brass-light: #c89b3c;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    @page {
+      size: 210mm 297mm;
+      margin: 0;
+    }
+    body {
+      background: #cbd5e1;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: #0f172a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .screen-toolbar {
+      width: 100%;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 9px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #f59e0b;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .screen-toolbar-actions a,
+    .screen-toolbar-actions button {
+      background: var(--accent-dark);
+      color: #ffffff;
+      border: 1px solid #fbbf24;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      margin-left: 6px;
+    }
+    .page.sow-page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #ffffff;
+      margin: 7mm auto;
+      padding: 8mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.16);
+    }
+    .page-inner {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 2.1mm;
+      min-height: 0;
+    }
+    .sow-masthead,
+    .sow-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1.5px solid var(--accent-dark);
+      border-bottom: 1px solid #c89b3c;
+      padding: 0.7mm 0;
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .sow-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid var(--accent-dark);
+      padding-top: 1.1mm;
+      margin-top: 1.4mm;
+      font-size: 8.2pt;
+      color: #475569;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sow-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1px 8px;
+      border-radius: 3px;
+      font-weight: 800;
+      font-size: 8.2pt;
+    }
+    .hero-banner {
+      background: linear-gradient(135deg, #0f172a 0%, var(--accent-dark) 100%);
+      color: #ffffff;
+      border-radius: 4px;
+      padding: 2.9mm 4.0mm;
+      border-bottom: 2.5px solid #c89b3c;
+    }
+    .hero-kicker {
+      font-size: 8.2pt;
+      font-weight: 800;
+      color: #fde68a;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(253, 230, 138, 0.55);
+      color: #fef3c7;
+      padding: 0.5mm 2.2mm;
+      border-radius: 3px;
+      font-size: 8.2pt;
+      font-weight: 700;
+    }
+    .hero-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 13.2pt;
+      line-height: 1.16;
+      margin-top: 0.8mm;
+      color: #ffffff;
+    }
+    .matrix-bar {
+      background: var(--accent-dark);
+      color: #ffffff;
+      padding: 1.1mm 2.4mm;
+      border-radius: 4px 4px 0 0;
+      display: flex;
+      justify-content: space-between;
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .enquiry-banner {
+      background: var(--accent-soft);
+      border: 1.2px solid var(--accent-border);
+      border-left: 4.5px solid var(--accent);
+      border-radius: 5px;
+      padding: 2.0mm 3.0mm;
+    }
+    .enquiry-title-row {
+      display: flex;
+      align-items: center;
+      gap: 2mm;
+    }
+    .enquiry-code-pill {
+      background: var(--accent-dark);
+      color: #ffffff;
+      font-size: 8.2pt;
+      font-weight: 800;
+      padding: 0.5mm 2.0mm;
+      border-radius: 3px;
+      white-space: nowrap;
+    }
+    .enquiry-h2 {
+      font-size: 11.2pt;
+      font-weight: 800;
+      color: #0f172a;
+      line-height: 1.18;
+    }
+    .enquiry-eq-line {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 9.0pt;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin-top: 0.7mm;
+    }
+    .two-col-grid {
+      display: grid;
+      gap: 2.2mm;
+    }
+    .crib-card {
+      border: 1px solid #cbd5e1;
+      border-left: 3.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.8mm 2.6mm;
+      background: #ffffff;
+    }
+    .card-heading {
+      font-size: 8.6pt;
+      font-weight: 800;
+      color: var(--accent-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.8mm;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 0.5mm;
+    }
+    .body-copy {
+      font-size: 8.5pt;
+      line-height: 1.25;
+      color: #1e293b;
+    }
+    .sow-matrix-table thead th {
+      color: #ffffff !important;
+      background: #0f2440 !important;
+      border-bottom: 1.5px solid #c89b3c !important;
+    }
+    .crib-ul {
+      padding-left: 4.2mm;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7mm;
+    }
+    .phase-row {
+      margin-bottom: 0.7mm;
+    }
+    .phase-row:last-child {
+      margin-bottom: 0;
+    }
+    .time-chip {
+      display: inline-block;
+      background: #e2e8f0;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 8.2pt;
+      padding: 0 1.3mm;
+      border-radius: 2px;
+      margin-right: 0.6mm;
+    }
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .screen-toolbar {
+        display: none !important;
+      }
+      .page.sow-page {
+        margin: 0 !important;
+        box-shadow: none !important;
+      }
+      .page.sow-page:last-of-type {
+        page-break-after: avoid !important;
+        break-after: avoid !important;
+      }
+      .crib-card,
+      .enquiry-banner,
+      .hero-banner,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="screen-toolbar">
+    <div>
+      <strong style="font-size:9.2pt;">Age of Revolutions &amp; Votes for Women (1789–1928) &bull; Walk-In Teacher Guide &amp; SOW</strong>
+      <span style="margin-left:8px;font-size:8pt;color:#fde68a;font-weight:700;">Staff Planning Pack &bull; 8 Pages (A4 Portrait &bull; Corner Staple)</span>
+    </div>
+    <div class="screen-toolbar-actions">
+      <a href="/?view=lessons&amp;unit=age_of_revolutions">&larr; Back to Unit Hub</a>
+      <a href="/pdfs/age_of_revolutions_scheme_of_work.pdf" download>&darr; Download PDF (8p)</a>
+      <button type="button" onclick="window.print()">&#128424; Print Teacher Guide</button>
+    </div>
+  </div>
+
+  
+  <section class="page sow-page" data-page="1" data-page-kind="overview">
+    <div class="page-inner">
+      <div class="sow-masthead">
+        <span>HISTORYSTEP &bull; WALK-IN TEACHER GUIDE &amp; SCHEME OF WORK</span>
+        <span class="school-brand-target" data-department-name="The History Department">The History Department</span>
+      </div>
+
+      <div class="hero-banner">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:2mm; flex-wrap:wrap;">
+          <span class="hero-kicker">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</span>
+          <span class="hero-pill">Staff Guide &bull; 7 Enquiries &bull; 8 Pages A4</span>
+        </div>
+        <h1 class="hero-title">Age of Revolutions &amp; Votes for Women (1789–1928)</h1>
+        <div class="body-copy" style="color:#f1f5f9; margin-top:0.7mm;">
+          <strong>Curriculum Specification:</strong> KS3 National Curriculum: Ideas, political power, industry &amp; empire (1789–1928) — French Revolution &amp; Terror, Haitian abolition, Napoleon, Peterloo to 1832, Chartism, NUWSS vs WSPU, WWI suffrage truce, and the…
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="grid-template-columns: 1.22fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Non-Specialist Executive Summary &amp; Core Threads</div>
+          <p class="body-copy" style="margin-bottom:1mm;">From the Storming of the Bastille and Haiti’s 1794 emancipation decree through Napoleon’s Code Civil, 1830–1848 European barricades, British Chartism, and the fierce 1866–1928 Votes for Women campaign, trace how excluded citizens forged modern democracy.</p>
+          <div class="body-copy" style="padding-top:0.8mm; border-top:1px dashed #cbd5e1;">
+            <strong style="color:var(--accent-dark);">Disciplinary Threads:</strong> Cause &amp; Consequence, Continuity &amp; Change, Historical Interpretations (militancy vs reform), and Evidential Weight across speeches, petitions, and satires.
+          </div>
+        </div>
+        <div class="crib-card" style="background:var(--accent-soft); border-left-color:var(--accent);">
+          <div class="card-heading">Curricular Pillar Reprographics Map</div>
+          <div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Classroom Textbook:</strong> 20 Pages • Pure reading narrative</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Pupil Workbook:</strong> 20 Pages • 5-Stage Spine + Tasks + Staff Mark Scheme</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Retrieval Companion:</strong> 82 Qs • 12 Pages + Rear Marking Bank</div><div class="body-copy" style="margin-bottom:0.8mm;"><strong style="color:var(--accent-dark);">Literary Anthology:</strong> 12 Pages • Optional Home/Tutor Read-Aloud</div>
+        </div>
+      </div>
+
+      
+    <div class="crib-card safeguarding-box" style="border-left:4px solid #b45309; background:#faf8f5; padding:1.6mm 2.6mm;">
+      <div class="body-copy" style="color:#78350f;">
+        <strong style="color:#92400e; text-transform:uppercase;">Safeguarding &amp; Statutory Impartiality Guidance:</strong>
+        Pastoral &amp; Pedagogical Framing: Teach force-feeding, prison hunger strikes, and the Terror factually without graphic imagery; balance militant and constitutional suffrage tactics neutrally without endorsing political violence.
+      </div>
+    </div>
+
+      <div style="flex:1; display:flex; flex-direction:column; justify-content:flex-start;">
+        <div class="matrix-bar">
+          <span>SCHEME OF WORK OVERVIEW MATRIX (ALL 7 ENQUIRIES)</span>
+          <span>2 &times; 50 MIN DELIVERY SEQUENCE PER ENQUIRY</span>
+        </div>
+        
+    <table class="sow-matrix-table" style="width:100%; border-collapse:collapse; border:1px solid #94a3b8;">
+      <thead>
+        <tr style="background:#0f2440; color:#ffffff;">
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:13mm; font-weight:800; color:#ffffff; background:#0f2440;">Enq #</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:86mm; font-weight:800; color:#ffffff; background:#0f2440;">Title &amp; Key Enquiry Question</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:52mm; font-weight:800; color:#ffffff; background:#0f2440;">Core Concepts / Spec Focus</th>
+          <th class="body-copy" style="padding:1.2mm 1.5mm; text-align:left; width:38mm; font-weight:800; color:#ffffff; background:#0f2440;">Assessment / Exam Tariff</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E01</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">The Fall of the Old Regime (1789)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did France explode into revolution in 1789?</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Causal Explanation (2 Paragr…</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E02</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">Liberty, Equality and the Terror (1791–1794)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the French Revolution turn radical and violent?</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Analytical Explanation (2…</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E03</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">Napoleon Bonaparte (1799–1815)</strong>
+          <span style="color:#475569; font-style:italic;"> — Was Napoleon the heir to the French Revolution or a new European tyrant?</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Balanced Judgement (3 Paragr…</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E04</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">Revolution Abroad and Reform at Home (1792–1848)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did revolutions shake Europe (1830 &amp; 1848) while Britain chose gradual…</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Comparative Explanation (2…</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E05</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">From Petitions to “Deeds, Not Words” (1866–1910)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did the Votes for Women movement split into Suffragists and…</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Causal Explanation (2 Paragr…</td>
+      </tr>
+      <tr style="background:#f8fafc; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E06</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">Militancy, Martyrdom &amp; Backlash (1909–1914)</strong>
+          <span style="color:#475569; font-style:italic;"> — Did Suffragette militancy help or harm the fight for the vote?</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Balanced Judgement (3 Paragr…</td>
+      </tr>
+      <tr style="background:#ffffff; border-bottom:1px solid #cbd5e1;">
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:800; color:var(--accent-dark); white-space:nowrap; vertical-align:top;">E07</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; vertical-align:top;">
+          <strong style="color:#0f172a;">War, 1918 &amp; the Ten-Year Wait (1914–1928)</strong>
+          <span style="color:#475569; font-style:italic;"> — Why did women win partial votes in 1918 before gaining equal votes in 1928?</span>
+        </td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; color:#1e293b; vertical-align:top;">Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)</td>
+        <td class="body-copy" style="padding:1.7mm 2.0mm; line-height:1.24; font-weight:700; color:#0f172a; vertical-align:top;">Enquiry Writing • Two-Part Explanation (2…</td>
+      </tr>
+      </tbody>
+    </table>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; Walk-In Teacher Guide &amp; SOW (KS3)</span>
+      <span class="sow-pill">Page 1 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="2" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 1 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E01</span>
+            <h2 class="enquiry-h2">The Fall of the Old Regime (1789)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did France explode into revolution in 1789?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Grounds the outbreak of 1789 in two forces working together—top-down bankruptcy plus harvest hunger, and bottom-up agency from Third Estate pamphlets to Paris market women—without spoiling 1793 Terror in Enquiry 1.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain how France’s three-estate tax system and American war debt destabilised the monarchy.</li><li class="body-copy">Trace how Estates-General voting rules led directly to the Tennis Court Oath and Bastille crisis.</li><li class="body-copy">Assess the role of Parisian women and rural peasants alongside male lawmakers in 1789.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Before 1789, what name described France’s old unequal royal system?</div>
+        <div><strong style="color:#166534;">Correction:</strong> The Ancien Régime divided French people into three estates under an absolute king.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which French social order made up roughly 98 in every 100 citizens?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Lawyers, merchants, artisans, and millions of peasants belonged to the Third Estate.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Which costly overseas war left King Louis XVI nearly broke before 1789?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Helping American colonists fight Britain drained the French royal treasury.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why could Louis XVI no longer govern through royal decrees alone by May 1789?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Connect Block [1.1] and Source A with the Awakening print.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Ancien Régime, Estates-General), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why does the October Women’s March force historians to look beyond Versailles speeches?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Bill of Rights • Q2: The American colonies • Q3: Yorktown • Q4: Landowners (taxpayers via Parliament) • Q5: Ship Money
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Peasants deeply resented paying unfair salt taxes and lordly labour while nobles paid…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Arthur Young travelled slowly through French villages right as the crisis hit, giving vivid…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Sieyès wrote to persuade Third Estate deputies that commoners already did France’s real…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Male commoners gained equal law and ended noble privileges, yet the charter spoke only of…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Market women linked feeding hungry families directly to royal power, believing the king…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Causal Explanation (2 Paragraphs • KS3)]</strong>
+          <em>Explain why France exploded into revolution in 1789.</em>
+          &rarr; <strong>Core Model Argument:</strong> Long-term unfairness boiled over in 1789 because France’s Ancien Régime forced the Third Estate to carry the kingdom while sparing the rich.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 2 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="3" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 2 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E02</span>
+            <h2 class="enquiry-h2">Liberty, Equality and the Terror (1791–1794)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the French Revolution turn radical and violent?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Pairs Enquiry 2 with David’s 1793 Death of Marat and contrasting voices from Olympe de Gouges and Jean-Baptiste Belley/Saint-Domingue without duplicating the full Haiti enquiry from first_british_empire L6.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Explain why Varennes and foreign war ended France’s constitutional monarchy.</li><li class="body-copy">Analyse how emergency survival measures escalated into the Reign of Terror.</li><li class="body-copy">Recognise the contradiction between executing feminist Olympe de Gouges and passing the 4 Feb 1794 Abolition Decree.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Where was Louis XVI captured trying to flee France in June 1791?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Caught near Varennes, the king looked guilty of plotting foreign help.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Who wrote the Declaration of the Rights of Woman in September 1791?</div>
+        <div><strong style="color:#166534;">Correction:</strong> De Gouges demanded full legal and political rights for women.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: With which two monarchs did France go to war in April 1792?</div>
+        <div><strong style="color:#166534;">Correction:</strong> War with Austria and Prussia turned fear of defeat into panic in Paris.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did war with Austria and Prussia make Paris workers distrust Louis XVI completely?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Cover Blocks [2.1]–[2.2] and the sans-culottes painting.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Jacobin, Sans-culottes), and chunk the Verso 5-Stage Chronological…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> How did Black rebels in Saint-Domingue push Paris lawmakers further than 1789 deputies ever went?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Ancien Régime • Q2: Costly wars in America • Q3: Hailstorms • Q4: Four fifths • Q5: National Assembly
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> De Gouges copied the 1789 male charter to expose lawmakers’ hypocrisy in excluding women…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Instead of requiring proof of an actual crime, the law allowed committees to jail citizens…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Robespierre argued that terrifying traitors was the only shield protecting honest citizens…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Corday justified stabbing Marat to halt civil bloodshed and look calm facing the…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Paris did not abolish slavery purely out of abstract goodwill; Louverture’s rebel armies…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Analytical Explanation (2 Paragraphs •…]</strong>
+          <em>Explain why the French Revolution turned radical and violent between 1791 and 1794.</em>
+          &rarr; <strong>Core Model Argument:</strong> Moderate reform collapsed after 1791 largely because royal betrayal and foreign invasion made survival seem impossible without force. When Louis XVI fled in disguise toward Austria in June 1791, trust vanished.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 3 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="4" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 3 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E03</span>
+            <h2 class="enquiry-h2">Napoleon Bonaparte (1799–1815)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Was Napoleon the heir to the French Revolution or a new European tyrant?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Built around the genuine historiographical paradox: Napoleon as consolidator of 1789 civil order vs military autocrat who restored slavery (linking back to Toussaint Louverture) and met Waterloo.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Contrast Napoleon’s 1799 coup and 1804 self-coronation against the 1804 Code Civil.</li><li class="body-copy">Explain why British naval power, Spanish guerrilla resistance, and the 1812 Moscow retreat broke his empire.</li><li class="body-copy">Evaluate the lasting post-1815 legacy of Napoleonic law across Europe.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Which weak five-man French government did Napoleon topple in November 1799?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Unpopular and divided, the Directory fell easily to Napoleon’s military coup.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Where did Napoleon lift the golden crown onto his own head on 2 December 1804?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Taking the crown himself inside Notre-Dame signalled he owed power to no priest or king.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: What term describes Napoleon’s sudden armed takeover of government in 1799?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Army backing removed France’s elected chambers in November 1799.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why could a middle-class Frenchman praise the Code Civil while French wives and Haitians saw tyranny?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use Blocks [3.1]–[3.2] and Source B.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Coup d’État, Code Civil), and chunk the Verso 5-Stage Chronological…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Why could returning kings after 1815 never fully wipe out 1789 ideas?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Varennes • Q2: Olympe de Gouges • Q3: The Tuileries Palace • Q4: The Vendée civil war • Q5: Maximilien Robespierre
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> By trying to restore slavery after France’s 1794 abolition, Napoleon proved empire and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Article 8 ended noble birth privileges by granting equal civil law to all French men, yet…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Commissioned for royal celebration, Turner’s canvas dramatises British naval glory, yet it…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Bourgogne shows Napoleon’s once-glorious army reduced to frostbitten, starving survivors…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Disciplined Allied infantry squares refused to crack under cavalry charges long enough for…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Balanced Judgement (3 Paragraphs • KS3)]</strong>
+          <em>“Napoleon was a tyrant who betrayed the French Revolution.” How far do you agree?</em>
+          &rarr; <strong>Core Model Argument:</strong> There is strong evidence that Napoleon governed as a tyrant who rolled back key revolutionary freedoms. He seized power by armed force in 1799 and crowned himself hereditary Emperor in 1804, ending elected democracy.
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 4 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="5" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 4 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E04</span>
+            <h2 class="enquiry-h2">Revolution Abroad and Reform at Home (1792–1848)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did revolutions shake Europe (1830 &amp; 1848) while Britain chose gradual reform?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Connects 1792–1848 continental revolutions smoothly to British radicalism (skipping Tolpuddle/Luddites/Swing already taught in industrialisation_and_empire) while foregrounding women’s exclusion in 1832.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Compare causes and imagery of Paris 1830/1848 barricades against British Chartist petitions.</li><li class="body-copy">Trace women’s early political ideas and active campaigning from Wollstonecraft (1792) to Female Chartists (1839).</li><li class="body-copy">Explain why British elites used cautious male compromises in 1832, 1867, and 1884 as safety valves.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Who wrote Rights of Woman in 1792 backing girls’ schooling and women’s rights?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Wollstonecraft backed equal schooling and rights for women in 1792.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which king sparked Paris’s July 1830 revolution by shutting newspapers and stripping votes?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Charles X’s repressive rules drove workers and shopkeepers onto street barricades.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Which groups united behind Paris street barricades to drive Charles X abroad in July 1830?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Both workers and middle-class shopkeepers rallied under the Tricolour flag.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;What does comparing Delacroix and Vernet with Kilburn’s Kennington photo tell us about why Britain stayed stable?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Use Delacroix, Vernet, and Kilburn Kennington photo.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (July Revolution, Peterloo), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> If Chartist petitions failed three times in 1839–1848, why did nearly all their male demands eventually become law?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Directory • Q2: Inside Notre-Dame • Q3: Coup d’État • Q4: Code Civil • Q5: Trafalgar
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Wollstonecraft argued women held equal human reason; denying them proper schooling and…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> As an organiser who marched beside female reformers at Peterloo, Bamford gives vivid…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> They linked unjust Parliament laws directly to household hunger, arguing that protecting…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Whereas Paris shows rifles and torn paving stones on a war-torn street, Kilburn’s rare…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Absolute European kings had crushed presses and denied elected parliaments for decades…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Comparative Explanation (2 Paragraphs •…]</strong>
+          <em>Explain why revolutions rocked continental Europe in 1830 and 1848 while Britain chose gradual reform.</em>
+          &rarr; <strong>Core Model Argument:</strong> Revolutions rocked continental Europe in 1830 and 1848 because rigid rulers left citizens no peaceful valve for anger. In July 1830, French King Charles X shut newspapers and cut votes, uniting workers behind Paris…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 5 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="6" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 5 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E05</span>
+            <h2 class="enquiry-h2">From Petitions to “Deeds, Not Words” (1866–1910)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did the Votes for Women movement split into Suffragists and Suffragettes?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Steps decisively above a generic &quot;Fawcett good / Pankhurst wild&quot; summary by centring 1866–1897 parliamentary deadlock, working-class organiser Annie Kenney, Indian princess Sophia Duleep Singh, and the 1910 Black Friday turning point.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Contrast NUWSS constitutional methods with WSPU militant tactics after 1903.</li><li class="body-copy">Recognise the class and imperial diversity inside the suffrage campaign.</li><li class="body-copy">Explain why 1910 marked the final break between peaceful spectacle and militancy.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: Which MP presented the 1,499-signature Ladies’ Petition to Parliament in 1866?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Philosopher and MP John Stuart Mill backed votes for women inside the Commons.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Which local voting rights did unmarried British women ratepayers win in 1869–1870?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Women gained municipal votes (1869) and could stand for school boards (1870).</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Who led Manchester’s suffrage society and edited the Women’s Suffrage Journal for twenty…</div>
+        <div><strong style="color:#166534;">Correction:</strong> Botanist Lydia Becker built a strong northern campaign from 1867 onward.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why did Annie Kenney choose strangeways prison in 1905 rather than wait patiently with Fawcett?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Review Blocks [5.1]–[5.3] and Sources A, C, and D.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Suffrage, Suffragist), and chunk the Verso 5-Stage Chronological…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> How did Asquith shelving the 1910 Conciliation Bill accidentally push women toward property destruction?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: Mary Wollstonecraft • Q2: Charles X • Q3: Cavalry charged sixty thousand peaceful marchers… • Q4: MPs feared copying Paris • Q5: Male person
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Becker argued that taxpayers who must obey laws deserve a vote in making them, echoing the…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Fawcett feared physical violence handed anti-suffrage MPs an easy excuse to label women…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Kenney felt quiet lobbying achieved nothing for working women; forcing an arrest got “Votes…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> As an Indian Sikh princess living at royal Hampton Court and goddaughter of Queen Victoria…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Carefully choreographed routes and matching dresses projected huge popularity, peaceful…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Causal Explanation (2 Paragraphs • KS3)]</strong>
+          <em>Explain why the Votes for Women movement split into Suffragists and Suffragettes between 1866 and 1910.</em>
+          &rarr; <strong>Core Model Argument:</strong> Deep frustration split the suffrage campaign because nearly forty years of polite lobbying failed to move Westminster. After John Stuart Mill’s 1866 petition and Lydia Becker’s clubs, women won local votes, yet MPs…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 6 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="7" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 6 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E06</span>
+            <h2 class="enquiry-h2">Militancy, Martyrdom &amp; Backlash (1909–1914)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Did Suffragette militancy help or harm the fight for the vote?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Treats 1909–1914 militancy with mature evidential subtlety: moving away from cartoonish &quot;goodies vs baddies&quot; into 1911 census resistance, prison class disparity (Constance Lytton), Cat and Mouse propaganda, and the open Derby forensic evidence.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Distinguish creative peaceful militancy (1911 Census Boycott) from destructive property attacks (1912–1913).</li><li class="body-copy">Analyse prison hunger strikes, class inequality in jails, and the 1913 Cat and Mouse propaganda war.</li><li class="body-copy">Weigh forensic evidence from Emily Davison’s 1913 Derby protest against pre-1914 parliamentary backlash.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: What protest did thousands of suffragettes stage on night of 2 April 1911?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Women dodged official census count forms or wrote defiant slogans across them.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: On which date did thousands launch the “No vote, no census” Census Boycott?</div>
+        <div><strong style="color:#166534;">Correction:</strong> On 2 April 1911, thousands stayed walking overnight or refused official census forms.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Who taught thirty women jiu-jitsu to shield Emmeline Pankhurst from police?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Trainer Edith Garrud taught thirty women jiu-jitsu self-defence.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why was “No vote, no census” harder for anti-suffrage MPs to dismiss as mindless crime?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Examine Block [6.1], Edith Garrud Cartoon (Source A), and census schedule.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Census Boycott, Hunger Strike), and chunk the Verso 5-Stage…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Does 1912–1914 evidence suggest militancy brought votes closer—or actually delayed Parliament until war intervened?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: John Stuart Mill • Q2: Town council and school-board votes • Q3: Lydia Becker • Q4: Millicent Fawcett • Q5: Red, white, and green
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Although exaggerated for comic shock, the cartoon reveals both real jiu-jitsu training…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Doctors protected her titled aristocratic body from force-feeding, yet treated…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> Film confirms she deliberately stepped onto the track right in front of the king’s horse…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> The poster warned male voters that giving women political rights would destroy homes…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> It reveals ministers were trapped on force-feeding, yet shows undecided MPs using…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Balanced Judgement (3 Paragraphs • KS3)]</strong>
+          <em>“Suffragette militancy did more harm than good to the campaign for women’s votes before 1914.” How far do you agree?</em>
+          &rarr; <strong>Core Model Argument:</strong> There is strong evidence that violent militancy harmed immediate voting bills before 1914. After Asquith dropped the Conciliation Bill, 1912–1913 campaigns turned to smashing shop windows, burning pavilions, and pouring…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 7 of 8</span>
+    </div>
+  </section>
+
+  <section class="page sow-page" data-page="8" data-page-kind="crib">
+    <div class="page-inner">
+      <div class="sow-head">
+        <span>3-MINUTE WALK-IN TEACHER CRIB SHEET &bull; ENQUIRY 7 OF 7</span>
+        <span>Age of Revolutions &amp; Votes for Women (1789–1928)</span>
+      </div>
+
+      <!-- (a) Header Bar -->
+      <div class="enquiry-banner">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; gap:2mm;">
+          <div class="enquiry-title-row">
+            <span class="enquiry-code-pill">E07</span>
+            <h2 class="enquiry-h2">War, 1918 &amp; the Ten-Year Wait (1914–1928)</h2>
+          </div>
+        </div>
+        <div class="enquiry-eq-line">Central Enquiry: Why did women win partial votes in 1918 before gaining equal votes in 1928?</div>
+        <div class="body-copy" style="color:#334155; margin-top:0.6mm;">
+          <strong style="color:var(--accent-dark);">Curriculum / Spec Anchor:</strong> Year 8/9 • KS3 Political Change &amp; Protest (1789–1928)
+        </div>
+      </div>
+
+      
+
+      <!-- (b) Subject Knowledge Primer + Learning Objectives -->
+      <div class="two-col-grid" style="grid-template-columns: 1.28fr 1fr;">
+        <div class="crib-card">
+          <div class="card-heading">Subject Knowledge Primer (Non-Specialist Walk-In Briefing)</div>
+          <p class="body-copy">Pairs a clear Revisionist lens on 1918 (soldiers’ residency crisis + war work + pre-war campaigning) with a full explanation of why 1918 excluded millions of Canary Girls until 1928.</p>
+        </div>
+        <div class="crib-card" style="background:#f8fafc;">
+          <div class="card-heading">Core Learning Objectives</div>
+          <ul class="crib-ul">
+            <li class="body-copy">Weigh Traditional (&quot;War Reward&quot;) vs Revisionist (soldiers’ rules, unrest fear, pre-war base) explanations for 1918.</li><li class="body-copy">Analyse why 1918 left deep gaps across age and class, championed by Sylvia Pankhurst.</li><li class="body-copy">Trace the ten-year campaign from Nancy Astor (1919) to the Equal Franchise Act (1928).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- (c) 2-Lesson Delivery Plan (2 x 50 mins) -->
+      <div class="two-col-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="crib-card" style="border-left-color:#1d4ed8;">
+          <div class="card-heading" style="color:#1e3a8a;">Lesson 1: Context, Shared Reading &amp; Stages 1–3 (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–08m</span> <strong>Spaced Retrieval:</strong> Complete 5-question Do Now retrieving prior lesson &amp; unit knowledge.</div><div class="body-copy phase-row"><span class="time-chip">08–26m</span> <strong>Narrative &amp; Spine 1–3:</strong> Read Blocks 1–3 aloud and complete Verso Chronology Spine Stages 1–3.</div><div class="body-copy phase-row"><span class="time-chip">26–42m</span> <strong>Source Scrutiny:</strong> Examine Sources A–C in pairs and model concise 1–2 sentence inferences.</div><div class="body-copy phase-row"><span class="time-chip">42–50m</span> <strong>Quick Check:</strong> Run whole-class diagnostic Class Discussion check before Lesson 2.</div>
+        </div>
+        <div class="crib-card" style="border-left-color:#15803d;">
+          <div class="card-heading" style="color:#14532d;">Lesson 2: Stages 4–5, Sources D–E &amp; Extended Writing (50 mins)</div>
+          <div class="body-copy phase-row"><span class="time-chip">00–06m</span> <strong>Oral Recap:</strong> Cold-call Stage 1–3 causal links and key vocabulary terms.</div><div class="body-copy phase-row"><span class="time-chip">06–20m</span> <strong>Narrative &amp; Spine 4–5:</strong> Read Blocks 4–5 and complete Verso Chronology Spine Stages 4–5.</div><div class="body-copy phase-row"><span class="time-chip">20–30m</span> <strong>Sources D–E &amp; Plan:</strong> Interrogate Sources D–E and model paragraph structure on board.</div><div class="body-copy phase-row"><span class="time-chip">30–50m</span> <strong>Independent Writing:</strong> Complete Recto Workbook / GCSE task and self-assess against WAGOLL.</div>
+        </div>
+      </div>
+
+      <!-- (d) Misconceptions & Corrections + Hinge Question + SEND & Stretch -->
+      <div class="two-col-grid" style="grid-template-columns: 1.15fr 1fr;">
+        <div class="crib-card" style="border-left-color:#b91c1c;">
+          <div class="card-heading" style="color:#7f1d1d;">Common Pupil Misconceptions &amp; Historical Corrections</div>
+          
+      <div class="body-copy misc-item" style="">
+        <div><strong style="color:#991b1b;">Misconception 1:</strong> Confusion on: How did the NUWSS and WSPU react when war broke out in August 1914?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Fawcett’s NUWSS and Pankhurst’s WSPU called a truce and ministers freed jailed suffragettes.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 2:</strong> Confusion on: Why were wartime shell workers nicknamed “Canary Girls”?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Handling toxic TNT explosive stained workers’ skin bright yellow.</div>
+      </div>
+      <div class="body-copy misc-item" style="border-top:1px dashed #cbd5e1; padding-top:0.9mm; margin-top:0.9mm;">
+        <div><strong style="color:#991b1b;">Misconception 3:</strong> Confusion on: Roughly how many women ran buses, banks, farms, and shell plants during WWI?</div>
+        <div><strong style="color:#166534;">Correction:</strong> Over 900,000 women filled vital wartime industries.</div>
+      </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:2mm; justify-content:space-between;">
+          <div class="crib-card" style="border-left-color:#d97706; background:#fffbeb; flex:1;">
+            <div class="card-heading" style="color:#92400e;">Targeted Diagnostic Class Discussion / Quick Check</div>
+            <div class="body-copy" style="font-weight:700; color:#0f172a; margin-bottom:0.7mm;">&ldquo;Why does the age-30 rule in Source C make it hard to say 1918 was purely a &quot;reward&quot; to young munitions girls?&rdquo;</div>
+            <div class="body-copy" style="color:#334155;"><strong>Look For:</strong> Connect Blocks [7.1]–[7.2], Source A (Webb), and Source D (Fawcett) on p. 17.</div>
+          </div>
+          <div class="crib-card" style="border-left-color:#6d28d9; background:#faf5ff; flex:1;">
+            <div class="card-heading" style="color:#4c1d95;">SEND Scaffold &amp; High-Ceiling Stretch</div>
+            <div class="body-copy" style="margin-bottom:0.7mm;"><strong style="color:#5b21b6;">SEND:</strong> Project the 1-page Visual Story Sheet or play Studio Audio alongside shared reading; pre-teach key terms (Canary Girls, Representation of the People Act (1918)), and chunk…</div>
+            <div class="body-copy"><strong style="color:#5b21b6;">Stretch:</strong> Looking across 1789–1928 as a whole, did democratic rights expand smoothly—or in hard-fought jumps?</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- (e) Quick Classroom Answer Crib -->
+      <div class="crib-card answer-crib-box" style="border-left-color:#0f172a; background:#f8fafc;">
+        <div class="card-heading" style="color:#0f172a;">Quick Classroom Answer Crib (Do Now &bull; Sources A–E &bull; Workbook / Exam Key)</div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <strong style="color:var(--accent-dark);">Do Now Key:</strong>
+          Q1: The Census Boycott (“No vote, no census”) • Q2: Edith Garrud • Q3: Marion Wallace Dunlop • Q4: A fierce black cat holding a limp woman • Q5: At the crowded Epsom Derby
+        </div>
+        <div class="body-copy" style="margin-bottom:0.8mm; padding-bottom:0.8mm; border-bottom:1px solid #e2e8f0;">
+          <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src A:</strong> Women proved extraordinary bravery enduring dangerous toxic TNT work on long shifts, yet…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src B:</strong> Sylvia championed poor working mothers under thirty, who stayed locked out by 1918’s age-30…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src C:</strong> With huge numbers of young men killed on the Western Front, male MPs feared women aged…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src D:</strong> Fawcett recognised war shattered MPs’ old doubts about women’s capability, yet insisted…</span> <span style="margin-right:2.2mm;"><strong style="color:var(--accent-dark);">Src E:</strong> Equal voting was not a sudden wartime gift: it took sixty-two years of British suffrage…</span>
+        </div>
+        <div class="body-copy">
+          <strong style="color:#0f172a;">[Enquiry Writing • Two-Part Explanation (2 Paragraphs •…]</strong>
+          <em>Explain why some women won the vote in 1918 — and why full equality took until 1928.</em>
+          &rarr; <strong>Core Model Argument:</strong> Women won partial votes in 1918 through wartime proof, fifty years of campaigning, and urgent law changes for soldiers. Over 900,000 women built shells as “Canary Girls,” drove buses, and worked farms, shattering claims…
+        </div>
+      </div>
+    </div>
+
+    <div class="sow-foot">
+      <span>HistoryStep &bull; <span class="school-brand-target" data-department-name="The History Department">The History Department</span> &bull; Confidential Staff Guide</span>
+      <span class="sow-pill">Page 8 of 8</span>
+    </div>
+  </section>
+
+  
+  <script>
+    (function () {
+      // 1. Commercial School Cover Customizer (?school=School+Name)
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var customSchool = (params.get('school') || '').trim();
+        if (customSchool) {
+          var targets = document.querySelectorAll('.school-brand-target');
+          for (var i = 0; i < targets.length; i++) {
+            targets[i].textContent = customSchool;
+          }
+        }
+      } catch (e) {}
+
+      // 2. Zero-Overflow A4 Portrait Auto-Fit Engine (Strictly preserves body prose >= 8.2pt!)
+      window.autoFitPages = function () {
+        var pages = document.querySelectorAll('.page');
+        for (var p = 0; p < pages.length; p++) {
+          var page = pages[p];
+          var inner = page.querySelector('.page-inner');
+          var bodyEls = page.querySelectorAll('.body-copy');
+          var cards = page.querySelectorAll('.crib-card, .enquiry-banner, .hero-banner');
+          var grids = page.querySelectorAll('.two-col-grid');
+          var cells = page.querySelectorAll('.sow-matrix-table td, .sow-matrix-table th');
+          var headings = page.querySelectorAll('.card-heading');
+
+          var bodyPt = 8.5;
+          var bodyLh = 1.25;
+          var gapMm = 2.1;
+          var padY = 8.0;
+          var guard = 0;
+
+          while ((page.scrollHeight > page.clientHeight || (inner && inner.scrollHeight > inner.clientHeight)) && guard < 46) {
+            guard++;
+            if (guard <= 14) {
+              // Phase 1: Tighten vertical gaps & card/table padding first (0pt font loss)
+              gapMm = Math.max(0.85, gapMm - 0.12);
+              if (inner) inner.style.gap = gapMm.toFixed(2) + 'mm';
+              for (var g = 0; g < grids.length; g++) {
+                grids[g].style.gap = Math.max(1.0, gapMm).toFixed(2) + 'mm';
+              }
+              var cardPadY = Math.max(0.85, 1.8 - guard * 0.08);
+              for (var c = 0; c < cards.length; c++) {
+                cards[c].style.paddingTop = cardPadY.toFixed(2) + 'mm';
+                cards[c].style.paddingBottom = cardPadY.toFixed(2) + 'mm';
+              }
+              var cellPadY = Math.max(0.42, 0.9 - guard * 0.045);
+              for (var td = 0; td < cells.length; td++) {
+                cells[td].style.paddingTop = cellPadY.toFixed(2) + 'mm';
+                cells[td].style.paddingBottom = cellPadY.toFixed(2) + 'mm';
+              }
+            } else if (guard <= 26) {
+              // Phase 2: Step body copy gently from 8.5pt toward 8.20pt floor & tighter line-height
+              bodyPt = Math.max(8.2, bodyPt - 0.03);
+              bodyLh = Math.max(1.13, bodyLh - 0.01);
+              for (var b = 0; b < bodyEls.length; b++) {
+                bodyEls[b].style.fontSize = bodyPt.toFixed(2) + 'pt';
+                bodyEls[b].style.lineHeight = bodyLh.toFixed(2);
+              }
+            } else {
+              // Phase 3: Tighten outer page vertical margin & heading margins while locking bodyPt >= 8.2pt!
+              padY = Math.max(5.0, padY - 0.2);
+              page.style.paddingTop = padY.toFixed(2) + 'mm';
+              page.style.paddingBottom = padY.toFixed(2) + 'mm';
+              bodyLh = Math.max(1.10, bodyLh - 0.004);
+              for (var b2 = 0; b2 < bodyEls.length; b2++) {
+                bodyEls[b2].style.lineHeight = bodyLh.toFixed(2);
+              }
+              for (var h = 0; h < headings.length; h++) {
+                headings[h].style.fontSize = '8.25pt';
+                headings[h].style.marginBottom = '0.4mm';
+                headings[h].style.paddingBottom = '0.3mm';
+              }
+              var foot = page.querySelector('.sow-foot');
+              if (foot) {
+                foot.style.marginTop = '0.6mm';
+                foot.style.paddingTop = '0.6mm';
+              }
+            }
+          }
+        }
+      };
+
+      if (document.readyState === 'complete') {
+        window.autoFitPages();
+      } else {
+        window.addEventListener('load', window.autoFitPages);
+      }
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(window.autoFitPages);
+      }
+    })();
+  </script>
+</body>
+</html>

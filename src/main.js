@@ -616,10 +616,17 @@ const bootHistoryHubApp = async () => {
     urlParams.get('locked') === 'true' ||
     urlParams.get('mode') === 'pupil' ||
     urlParams.get('safeguard') === 'true';
+  const rawBootPortal = String(urlParams.get('portal') || '').toLowerCase();
+  const isPrimaryPortalBoot = rawBootPortal === 'ks1' || rawBootPortal === 'ks2';
+  if (isPrimaryPortalBoot) {
+    try {
+      sessionStorage.setItem('hh_portal', rawBootPortal);
+    } catch (e) {}
+  }
   const isLibraryKs2Boot =
     isLibraryPathname(window.location.pathname) &&
     String(urlParams.get('portal') || urlParams.get('stage') || '').toLowerCase() === 'ks2';
-  if (!isLockedBoot && !isLibraryKs2Boot && urlParams.has('portal')) {
+  if (!isLockedBoot && !isLibraryKs2Boot && !isPrimaryPortalBoot && urlParams.has('portal')) {
     urlParams.delete('portal');
     try {
       const cleanedBootUrl = new URL(window.location.href);

@@ -1635,6 +1635,17 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'KS3_Age_of_Revolutions_Literary_Companion_Anthology.pdf',
       printSpec: PRINT_SPEC_A3,
     },
+    schemeOfWork: {
+      title: 'Walk-In Secondary Teacher Guide & 7-Enquiry Scheme of Work',
+      label: 'Teacher Guide & SOW',
+      pages: '8 Pages',
+      desc: 'Ready-to-teach 7-enquiry Year 8/9 scheme of work, pastoral framing notes, walk-in lesson cribs, misconceptions, and classroom answer keys.',
+      htmlUrl: '/units/age_of_revolutions/age_of_revolutions_scheme_of_work.html',
+      pdfUrl: '/pdfs/age_of_revolutions_scheme_of_work.pdf',
+      downloadName: 'KS3_Age_of_Revolutions_Teacher_Guide_and_SOW.pdf',
+      printSpec: PRINT_SPEC_A4,
+      staffOnly: true,
+    },
     eraAtlases: [
       {
         id: 'aor_map_l1',
@@ -2235,6 +2246,17 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'KS3_Interwar_and_WWII_Literary_Companion_Anthology.pdf',
       printSpec: PRINT_SPEC_A3,
     },
+    schemeOfWork: {
+      title: 'Walk-In Secondary Teacher Guide & 6-Enquiry Scheme of Work',
+      label: 'Teacher Guide & SOW',
+      pages: '7 Pages',
+      desc: 'Ready-to-teach 6-enquiry Year 9 scheme of work, pastoral framing notes, walk-in lesson cribs, misconceptions, and classroom answer keys.',
+      htmlUrl: '/units/interwar_ww2/interwar_ww2_scheme_of_work.html',
+      pdfUrl: '/pdfs/interwar_ww2_scheme_of_work.pdf',
+      downloadName: 'KS3_Interwar_and_WWII_Teacher_Guide_and_SOW.pdf',
+      printSpec: PRINT_SPEC_A4,
+      staffOnly: true,
+    },
     eraAtlases: [
       {
         id: 'iww2_map_l1',
@@ -2343,6 +2365,17 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/medieval_world_connected_literary_companion.pdf',
       downloadName: 'KS3_Medieval_World_Connected_Literary_Companion_Anthology.pdf',
       printSpec: PRINT_SPEC_A3,
+    },
+    schemeOfWork: {
+      title: 'Walk-In Secondary Teacher Guide & 6-Enquiry Scheme of Work',
+      label: 'Teacher Guide & SOW',
+      pages: '7 Pages',
+      desc: 'Ready-to-teach 6-enquiry Year 7/8 scheme of work, pastoral framing notes, walk-in lesson cribs, misconceptions, and classroom answer keys.',
+      htmlUrl: '/units/medieval_world_connected/medieval_world_connected_scheme_of_work.html',
+      pdfUrl: '/pdfs/medieval_world_connected_scheme_of_work.pdf',
+      downloadName: 'KS3_Medieval_World_Connected_Teacher_Guide_and_SOW.pdf',
+      printSpec: PRINT_SPEC_A4,
+      staffOnly: true,
     },
     eraAtlases: [
       {

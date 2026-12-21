@@ -1,0 +1,1007 @@
+{
+  "unitId": "medieval_world_connected",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "The Medieval World Connected, c. 900–1500",
+  "examDateBoundary": "c. 900–1500",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Medieval World Connected",
+    "subLabel": "KS3 Year 7/8",
+    "dateChip": "c. 900–1500",
+    "gloss": "Global learning in Baghdad, Cairo & Córdoba, Silk & Monsoon trade, the Crusades, Mali, Songhai, Benin, and Great Zimbabwe.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "Part 1: Cities & Trade Networks",
+        "dateChip": "c. 900–1350",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Silk Road",
+        "gloss": "Islamic capitals of learning, shared Arabic science, Cairo Genizah, monsoon seas, and Mongol Eurasia.",
+        "children": [
+          {
+            "id": "mwc_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. Baghdad, Cairo & Córdoba",
+            "dateChip": "c. 900–1100",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Córdoba",
+            "gloss": "Three rival Islamic capitals linked by Arabic scholarship, rag paper, and Genizah trade.",
+            "children": [
+              {
+                "id": "mwc_l1_s1",
+                "tier": 3,
+                "label": "Three Connected Capitals",
+                "dateChip": "900–1100",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Baghdad",
+                "gloss": "Baghdad, Fatimid Cairo, and Umayyad Córdoba powered medieval learning.",
+                "children": [
+                  {
+                    "id": "mwc_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Baghdad & Fatimid Cairo (969)",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Cairo",
+                    "gloss": "100+ booksellers lined Baghdad street; 969: Fatimids built walled Cairo",
+                    "children": [
+                      {
+                        "id": "mwc_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "100+ booksellers lined Baghdad street",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Cairo",
+                        "gloss": "100+ booksellers lined Baghdad street"
+                      },
+                      {
+                        "id": "mwc_l1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "969: Fatimids built walled Cairo",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Cairo",
+                        "gloss": "969: Fatimids built walled Cairo"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l1_s1_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Umayyad Córdoba (929–1031)",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Al-Andalus",
+                    "gloss": "929: paved lit streets & baths; Major library city of Al-Andalus",
+                    "children": [
+                      {
+                        "id": "mwc_l1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "929: paved lit streets & baths",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Al-Andalus",
+                        "gloss": "929: paved lit streets & baths"
+                      },
+                      {
+                        "id": "mwc_l1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Major library city of Al-Andalus",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Al-Andalus",
+                        "gloss": "Major library city of Al-Andalus"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mwc_l1_s2",
+                "tier": 3,
+                "label": "Paper & Cairo Genizah Trust",
+                "dateChip": "c. 970–1100",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Genizah",
+                "gloss": "Cheap rag paper and interfaith merchant networks carried science and goods.",
+                "children": [
+                  {
+                    "id": "mwc_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Rag Paper → Borderless Science",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "paper",
+                    "gloss": "Linen paper beat costly parchment; Scholars crossed political borders",
+                    "children": [
+                      {
+                        "id": "mwc_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Linen paper beat costly parchment",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "paper",
+                        "gloss": "Linen paper beat costly parchment"
+                      },
+                      {
+                        "id": "mwc_l1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Scholars crossed political borders",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "paper",
+                        "gloss": "Scholars crossed political borders"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l1_s2_c2",
+                    "tier": 4,
+                    "tag": "Evidence",
+                    "label": "Letters of the Cairo Genizah",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Cairo Genizah",
+                    "gloss": "Saved in Cairo synagogue archive; Showed cross-faith trade trust",
+                    "children": [
+                      {
+                        "id": "mwc_l1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Saved in Cairo synagogue archive",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Cairo Genizah",
+                        "gloss": "Saved in Cairo synagogue archive"
+                      },
+                      {
+                        "id": "mwc_l1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Showed cross-faith trade trust",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Cairo Genizah",
+                        "gloss": "Showed cross-faith trade trust"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mwc_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Silk, Silver & Ideas",
+            "dateChip": "c. 900–1350",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Mongol",
+            "gloss": "Relay caravans, monsoon sea routes, Mongol sack of Baghdad, Polo & Bar Sauma, and Plague.",
+            "children": [
+              {
+                "id": "mwc_l2_s1",
+                "tier": 3,
+                "label": "Overland Relays & Monsoon Seas",
+                "dateChip": "900–1250",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Al-Idrisi",
+                "gloss": "Relay traders and monsoon ships hauled cargo far more cheaply than myth claims.",
+                "children": [
+                  {
+                    "id": "mwc_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Relay Routes, Not One Single Road",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "caravan",
+                    "gloss": "Bales shifted stage by stage; Oasis towns linked China & West",
+                    "children": [
+                      {
+                        "id": "mwc_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Bales shifted stage by stage",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "caravan",
+                        "gloss": "Bales shifted stage by stage"
+                      },
+                      {
+                        "id": "mwc_l2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Oasis towns linked China & West",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "caravan",
+                        "gloss": "Oasis towns linked China & West"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l2_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Monsoon Dhows & Song Junks",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "monsoon",
+                    "gloss": "Ships hauled tons cheaply by sea; Al-Idrisi mapped Afro-Eurasia (1154)",
+                    "children": [
+                      {
+                        "id": "mwc_l2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Ships hauled tons cheaply by sea",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "monsoon",
+                        "gloss": "Ships hauled tons cheaply by sea"
+                      },
+                      {
+                        "id": "mwc_l2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Al-Idrisi mapped Afro-Eurasia (1154)",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "monsoon",
+                        "gloss": "Al-Idrisi mapped Afro-Eurasia (1154)"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mwc_l2_s2",
+                "tier": 3,
+                "label": "Mongols, Travellers & Cargo",
+                "dateChip": "1224–1350",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Marco Polo",
+                "gloss": "Mongol conquest devastated Baghdad yet accelerated travel, tech, and disease.",
+                "children": [
+                  {
+                    "id": "mwc_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1258 Baghdad → Linked Eurasia",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Hulagu Khan",
+                    "gloss": "1258: Mongols sacked Baghdad; Linked travel for Bar Sauma & Polo",
+                    "children": [
+                      {
+                        "id": "mwc_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1258: Mongols sacked Baghdad",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Hulagu Khan",
+                        "gloss": "1258: Mongols sacked Baghdad"
+                      },
+                      {
+                        "id": "mwc_l2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Linked travel for Bar Sauma & Polo",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Hulagu Khan",
+                        "gloss": "Linked travel for Bar Sauma & Polo"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l2_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Trade Routes → Tech & Black Death",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Black Death",
+                    "gloss": "Greek texts & gunpowder spread west; Black Death travelled same routes",
+                    "children": [
+                      {
+                        "id": "mwc_l2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Greek texts & gunpowder spread west",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Black Death",
+                        "gloss": "Greek texts & gunpowder spread west"
+                      },
+                      {
+                        "id": "mwc_l2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Black Death travelled same routes",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Black Death",
+                        "gloss": "Black Death travelled same routes"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#b45309",
+        "label": "Part 2: Crusades & Outremer",
+        "dateChip": "1071–1291",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Jerusalem",
+        "gloss": "First Crusade causes, Rhineland massacres, 1099 sack, coexistence in Outremer, Saladin, and Mamluks.",
+        "children": [
+          {
+            "id": "mwc_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. The First Crusade",
+            "dateChip": "1095–1099",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "First Crusade",
+            "gloss": "Fractured Levant, Clermont speech, 1096 Rhineland attacks, Antioch, and 1099 Jerusalem.",
+            "children": [
+              {
+                "id": "mwc_l3_s1",
+                "tier": 3,
+                "label": "Levant & Clermont Appeal",
+                "dateChip": "1071–1096",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Clermont",
+                "gloss": "Rival Seljuk and Fatimid powers met Pope Urban II’s call to crusade.",
+                "children": [
+                  {
+                    "id": "mwc_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Levant Split → Clermont Call (1095)",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Seljuk",
+                    "gloss": "Seljuks fought Fatimids across Levant; Nov 1095: Clermont promised remission",
+                    "children": [
+                      {
+                        "id": "mwc_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Seljuks fought Fatimids across Levant",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Seljuk",
+                        "gloss": "Seljuks fought Fatimids across Levant"
+                      },
+                      {
+                        "id": "mwc_l3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Nov 1095: Clermont promised remission",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Seljuk",
+                        "gloss": "Nov 1095: Clermont promised remission"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l3_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "1096 Rhineland Attacks on Jews",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Rhineland",
+                    "gloss": "May 1096 mobs led by Count Emicho; Targeted Jewish towns on Rhine",
+                    "children": [
+                      {
+                        "id": "mwc_l3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "May 1096 mobs led by Count Emicho",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Rhineland",
+                        "gloss": "May 1096 mobs led by Count Emicho"
+                      },
+                      {
+                        "id": "mwc_l3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Targeted Jewish towns on Rhine",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Rhineland",
+                        "gloss": "Targeted Jewish towns on Rhine"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mwc_l3_s2",
+                "tier": 3,
+                "label": "Mutual Shock & July 1099",
+                "dateChip": "1097–1099",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "Anna Komnene",
+                "gloss": "Franks, Byzantines, and Muslims clashed at Antioch and Jerusalem.",
+                "children": [
+                  {
+                    "id": "mwc_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Franks & Byzantines (1097–98)",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Antioch",
+                    "gloss": "Anna Komnene recorded mutual shock; Captured Antioch after bitter siege",
+                    "children": [
+                      {
+                        "id": "mwc_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Anna Komnene recorded mutual shock",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Antioch",
+                        "gloss": "Anna Komnene recorded mutual shock"
+                      },
+                      {
+                        "id": "mwc_l3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Captured Antioch after bitter siege",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Antioch",
+                        "gloss": "Captured Antioch after bitter siege"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l3_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1099 Siege → Jerusalem Sacked",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Jerusalem",
+                    "gloss": "Siege towers breached city walls; Slow, divided Muslim response",
+                    "children": [
+                      {
+                        "id": "mwc_l3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Siege towers breached city walls",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Jerusalem",
+                        "gloss": "Siege towers breached city walls"
+                      },
+                      {
+                        "id": "mwc_l3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Slow, divided Muslim response",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Jerusalem",
+                        "gloss": "Slow, divided Muslim response"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mwc_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Coexistence & Outremer",
+            "dateChip": "1099–1291",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Saladin",
+            "gloss": "Melisende’s blended courts, borderland trade, Saladin, Richard I truce, and Mamluk end.",
+            "children": [
+              {
+                "id": "mwc_l4_s1",
+                "tier": 3,
+                "label": "Blended Life in Outremer",
+                "dateChip": "1099–1184",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Outremer",
+                "gloss": "Four coastal states relied on local skills, mixed courts, and daily trade.",
+                "children": [
+                  {
+                    "id": "mwc_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Queen Melisende & Blended Rule",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Melisende",
+                    "gloss": "Too few knights to run Outremer alone; Mixed courts & local administration",
+                    "children": [
+                      {
+                        "id": "mwc_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Too few knights to run Outremer alone",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Melisende",
+                        "gloss": "Too few knights to run Outremer alone"
+                      },
+                      {
+                        "id": "mwc_l4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Mixed courts & local administration",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Melisende",
+                        "gloss": "Mixed courts & local administration"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l4_s1_c2",
+                    "tier": 4,
+                    "tag": "Evidence",
+                    "label": "Usama ibn Munqidh & Ibn Jubayr",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Usama",
+                    "gloss": "Border raids mixed with hunting/trade; Recorded everyday shared medicine",
+                    "children": [
+                      {
+                        "id": "mwc_l4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Border raids mixed with hunting/trade",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Usama",
+                        "gloss": "Border raids mixed with hunting/trade"
+                      },
+                      {
+                        "id": "mwc_l4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Recorded everyday shared medicine",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Usama",
+                        "gloss": "Recorded everyday shared medicine"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mwc_l4_s2",
+                "tier": 3,
+                "label": "Saladin, 1192 & Mamluks",
+                "dateChip": "1169–1291",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Shajar al-Durr",
+                "gloss": "Saladin united Egypt & Syria before Mamluks ended Outremer in 1291.",
+                "children": [
+                  {
+                    "id": "mwc_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Saladin, Hattin & 1192 Truce",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Hattin",
+                    "gloss": "1169: took Egypt; retook Jerusalem; Never met Richard I face to face",
+                    "children": [
+                      {
+                        "id": "mwc_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1169: took Egypt; retook Jerusalem",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Hattin",
+                        "gloss": "1169: took Egypt; retook Jerusalem"
+                      },
+                      {
+                        "id": "mwc_l4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Never met Richard I face to face",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "Hattin",
+                        "gloss": "Never met Richard I face to face"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l4_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Shajar al-Durr → Mamluk Rule",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Mamluks",
+                    "gloss": "1250: hid Sultan’s death vs Louis IX; Mamluks ended Outremer by 1291",
+                    "children": [
+                      {
+                        "id": "mwc_l4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1250: hid Sultan’s death vs Louis IX",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Mamluks",
+                        "gloss": "1250: hid Sultan’s death vs Louis IX"
+                      },
+                      {
+                        "id": "mwc_l4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Mamluks ended Outremer by 1291",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Mamluks",
+                        "gloss": "Mamluks ended Outremer by 1291"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#7c2d12",
+        "label": "Part 3: Connected Africa",
+        "dateChip": "c. 1235–1500",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Mansa Musa",
+        "gloss": "Mali, Timbuktu, Great Zimbabwe, Kilwa Kisiwani, Songhai, Kingdom of Benin, and Fra Mauro’s map.",
+        "children": [
+          {
+            "id": "mwc_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. Mansa Musa, Mali & Timbuktu",
+            "dateChip": "c. 1235–1450",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Timbuktu",
+            "gloss": "Sundiata Keita, gold-salt-copper economy, 1324–25 Hajj, and banco architecture.",
+            "children": [
+              {
+                "id": "mwc_l5_s1",
+                "tier": 3,
+                "label": "Building Mali & Gold Law",
+                "dateChip": "c. 1235–1353",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Sundiata",
+                "gloss": "Sundiata united Manden clans around gold-salt taxes and royal law.",
+                "children": [
+                  {
+                    "id": "mwc_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Sundiata Keita Founded Mali",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Sundiata Keita",
+                    "gloss": "c. 1235: united Manden river clans; Built empire on upper Niger River",
+                    "children": [
+                      {
+                        "id": "mwc_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "c. 1235: united Manden river clans",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Sundiata Keita",
+                        "gloss": "c. 1235: united Manden river clans"
+                      },
+                      {
+                        "id": "mwc_l5_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Built empire on upper Niger River",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Sundiata Keita",
+                        "gloss": "Built empire on upper Niger River"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l5_s1_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Gold, Salt, Copper & Law",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "gold",
+                    "gloss": "Nuggets went to royal court; Gold dust remained with miners",
+                    "children": [
+                      {
+                        "id": "mwc_l5_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Nuggets went to royal court",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "gold",
+                        "gloss": "Nuggets went to royal court"
+                      },
+                      {
+                        "id": "mwc_l5_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Gold dust remained with miners",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "gold",
+                        "gloss": "Gold dust remained with miners"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mwc_l5_s2",
+                "tier": 3,
+                "label": "Hajj & Earthen Timbuktu",
+                "dateChip": "1324–1450",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "banco",
+                "gloss": "Mansa Musa’s Hajj displayed Mali’s reach alongside sturdy local banco architecture.",
+                "children": [
+                  {
+                    "id": "mwc_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "1324–25 Hajj → Fame in Cairo",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Hajj",
+                    "gloss": "Gold dust amazed Cairo chroniclers; No tax records back modern guesses",
+                    "children": [
+                      {
+                        "id": "mwc_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Gold dust amazed Cairo chroniclers",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Hajj",
+                        "gloss": "Gold dust amazed Cairo chroniclers"
+                      },
+                      {
+                        "id": "mwc_l5_s2_c1_t2",
+                        "tier": 5,
+                        "label": "No tax records back modern guesses",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Hajj",
+                        "gloss": "No tax records back modern guesses"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l5_s2_c2",
+                    "tier": 4,
+                    "tag": "Culture",
+                    "label": "Timbuktu & Diverse Beliefs",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Djenné",
+                    "gloss": "Local banco clay walls lasted centuries; Local faiths thrived beside Islam",
+                    "children": [
+                      {
+                        "id": "mwc_l5_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Local banco clay walls lasted centuries",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Djenné",
+                        "gloss": "Local banco clay walls lasted centuries"
+                      },
+                      {
+                        "id": "mwc_l5_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Local faiths thrived beside Islam",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Djenné",
+                        "gloss": "Local faiths thrived beside Islam"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mwc_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Songhai, Benin & Zimbabwe",
+            "dateChip": "c. 1350–1500",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Great Zimbabwe",
+            "gloss": "Mortarless stone towers, Kilwa monsoon gold, Songhai river navy, Benin brass, and Fra Mauro.",
+            "children": [
+              {
+                "id": "mwc_l6_s1",
+                "tier": 3,
+                "label": "Great Zimbabwe & Kilwa",
+                "dateChip": "c. 1250–1450",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Kilwa",
+                "gloss": "Southern African stone masonry linked directly into Indian Ocean monsoon trade.",
+                "children": [
+                  {
+                    "id": "mwc_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Culture",
+                    "label": "Great Zimbabwe Stone Towers",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Shona",
+                    "gloss": "Nearly 1m mortarless granite blocks; 11m curving royal plateau walls",
+                    "children": [
+                      {
+                        "id": "mwc_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Nearly 1m mortarless granite blocks",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Shona",
+                        "gloss": "Nearly 1m mortarless granite blocks"
+                      },
+                      {
+                        "id": "mwc_l6_s1_c1_t2",
+                        "tier": 5,
+                        "label": "11m curving royal plateau walls",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Shona",
+                        "gloss": "11m curving royal plateau walls"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l6_s1_c2",
+                    "tier": 4,
+                    "tag": "Context",
+                    "label": "Highland Gold → Kilwa Monsoon Port",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "dhows",
+                    "gloss": "Coral-stone island port in Tanzania; Dhows traded gold across Indian Ocean",
+                    "children": [
+                      {
+                        "id": "mwc_l6_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Coral-stone island port in Tanzania",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "dhows",
+                        "gloss": "Coral-stone island port in Tanzania"
+                      },
+                      {
+                        "id": "mwc_l6_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Dhows traded gold across Indian Ocean",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "dhows",
+                        "gloss": "Dhows traded gold across Indian Ocean"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "mwc_l6_s2",
+                "tier": 3,
+                "label": "Songhai, Benin & Edge of 1500",
+                "dateChip": "1440–1500",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Benin",
+                "gloss": "Thriving West African states met Europe on equal terms on the eve of 1500.",
+                "children": [
+                  {
+                    "id": "mwc_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Songhai Navy & Benin Walls",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Sonni Ali",
+                    "gloss": "1464: Sonni Ali built river war canoes; Benin: Ewuare walls & brass casting",
+                    "children": [
+                      {
+                        "id": "mwc_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1464: Sonni Ali built river war canoes",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Sonni Ali",
+                        "gloss": "1464: Sonni Ali built river war canoes"
+                      },
+                      {
+                        "id": "mwc_l6_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Benin: Ewuare walls & brass casting",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Sonni Ali",
+                        "gloss": "Benin: Ewuare walls & brass casting"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "mwc_l6_s2_c2",
+                    "tier": 4,
+                    "tag": "Evidence",
+                    "label": "Fra Mauro’s 1450s World Map",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Fra Mauro",
+                    "gloss": "Venetian map showed sea south of Africa; Decades before da Gama sailed (1498)",
+                    "children": [
+                      {
+                        "id": "mwc_l6_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Venetian map showed sea south of Africa",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Fra Mauro",
+                        "gloss": "Venetian map showed sea south of Africa"
+                      },
+                      {
+                        "id": "mwc_l6_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Decades before da Gama sailed (1498)",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Fra Mauro",
+                        "gloss": "Decades before da Gama sailed (1498)"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

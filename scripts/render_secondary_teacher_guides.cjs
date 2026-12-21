@@ -60,6 +60,9 @@ const ALL_SECONDARY_UNITS = [
   'cold_war',
   'post_war_britain',
   'us_civil_rights',
+  'age_of_revolutions',
+  'interwar_ww2',
+  'medieval_world_connected',
   // GCSE Units
   'american_west',
   'anglo_saxon_norman',
@@ -269,6 +272,54 @@ const UNIT_META = {
       'Traces how Black Americans and allies broke written Jim Crow segregation from 1954 to 1968 through courtroom breakthroughs, boycotts, student sit-ins, Freedom Rides, and Northern urban campaigns—while inspiring British protest from the 1963 Bristol Bus Boycott to the 1968 Mexico City Olympics.',
     safeguardingDefault:
       'Pastoral & Pedagogical Framing: Teach Jim Crow violence, Emmett Till (1955), Birmingham (1963), and Bloody Sunday (1965) with solemn dignity and human agency; never simulate racist slurs, lynchings, or white-supremacist/KKK roleplay.',
+  },
+  age_of_revolutions: {
+    stage: 'KS3',
+    cohortBadge: 'Year 8/9 • KS3 Political Change & Protest (1789–1928)',
+    accent: '#7c3aed',
+    accentDark: '#4c1d95',
+    accentSoft: '#f5f3ff',
+    accentBorder: '#ddd6fe',
+    curriculumFocus:
+      'KS3 National Curriculum: Ideas, political power, industry & empire (1789–1928) — French Revolution & Terror, Haitian abolition, Napoleon, Peterloo to 1832, Chartism, NUWSS vs WSPU, WWI suffrage truce, and the 1918–1928 Voting Acts.',
+    disciplinaryThreads:
+      'Cause & Consequence, Continuity & Change, Historical Interpretations (militancy vs reform), and Evidential Weight across speeches, petitions, and satires.',
+    summaryFallback:
+      'Traces how demands for fair representation travelled from 1789 Paris and Saint-Domingue through British Chartism, Millicent Fawcett’s peaceful NUWSS, and the Pankhursts’ WSPU to the 1918 Representation of the People Act and the 1928 Equal Franchise Act.',
+    safeguardingDefault:
+      'Pastoral & Pedagogical Framing: Teach force-feeding, prison hunger strikes, and the Terror factually without graphic imagery; balance militant and constitutional suffrage tactics neutrally without endorsing political violence.',
+  },
+  interwar_ww2: {
+    stage: 'KS3',
+    cohortBadge: 'Year 9 • KS3 Dictatorships & Global Conflict (1919–1945)',
+    accent: '#b91c1c',
+    accentDark: '#7f1d1d',
+    accentSoft: '#fef2f2',
+    accentBorder: '#fecaca',
+    curriculumFocus:
+      'KS3 National Curriculum: Challenges for Britain, Europe & the wider world (1919–1945) — Interwar dictatorships, Appeasement & Road to War, Dunkirk/Battle of Britain/Blitz, Global Turning Points, Empire & Commonwealth forces, and the Pacific War/atomic dawn.',
+    disciplinaryThreads:
+      'Cause & Consequence, Significance & Turning Points, Historical Interpretations (appeasement & Hiroshima), and Multi-Perspective Global History.',
+    summaryFallback:
+      'Examines how economic crisis and democratic collapse led to WWII, how Britain and global Empire/Commonwealth allies fought from Dunkirk and Stalingrad to Burma and Normandy, and how 1945 reshaped the world order.',
+    safeguardingDefault:
+      'Pastoral & Pedagogical Framing: Teach Blitz casualties, the Eastern Front, and Hiroshima/Nagasaki with calm dignity and human testimony; strictly zero dictator roleplay, zero extremist propaganda games, and zero graphic atrocity photos.',
+  },
+  medieval_world_connected: {
+    stage: 'KS3',
+    cohortBadge: 'Year 7/8 • KS3 Global Medieval Connections (c. 900–1500)',
+    accent: '#0f766e',
+    accentDark: '#134e4a',
+    accentSoft: '#f0fdfa',
+    accentBorder: '#99f6e4',
+    curriculumFocus:
+      'KS3 National Curriculum: A study of a significant society or issue in world history and its interconnections — Baghdad, Fatimid Cairo & Córdoba, Silk & Monsoon trade, First Crusade & Outremer, Mali & Timbuktu, Songhai, Benin, and Great Zimbabwe.',
+    disciplinaryThreads:
+      'Similarity & Difference, Global Interconnections, Source Reliability & Perspective (Arabic, Byzantine, Latin & African evidence), and Challenging Eurocentric Myths.',
+    summaryFallback:
+      'Reframes the medieval centuries around interconnected Afro-Eurasian networks — tracing shared Arabic science, Cairo Genizah trade, monsoon shipping, Outremer diplomacy, Mansa Musa’s Mali, Great Zimbabwe, Songhai, and the Kingdom of Benin.',
+    safeguardingDefault:
+      'Pastoral & Pedagogical Framing: Teach the 1096 Rhineland attacks on Jewish communities and the 1099 sack of Jerusalem solemnly using balanced primary voices; present African and Islamic civilisations with equal scholarly respect and agency.',
   },
 
   // --- PEARSON EDEXCEL GCSE (9–1) ---

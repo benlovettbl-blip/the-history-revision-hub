@@ -1034,11 +1034,14 @@ function searchCurriculumWithCounts(
     hasKs2SessionPortal =
       typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
   } catch (_) {}
+  const unlockAllStages =
+    typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true;
   const isKs1PortalActive =
-    isLocked && (hasKs1SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks1'));
+    !unlockAllStages &&
+    (hasKs1SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks1'));
   const isKs2PortalActive =
     !isKs1PortalActive &&
-    isLocked &&
+    !unlockAllStages &&
     (hasKs2SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks2'));
 
   const directScored = [];
@@ -1979,31 +1982,47 @@ export function openKeywordSearch(initialQuery = '') {
   const stageSelect = document.getElementById('keyword-search-stage-select');
   if (!modal || !input) return;
 
+  const ks1Safeguard =
+    isKs1ActiveContext(getActiveUnitId()) &&
+    !(typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true);
   const ks2Safeguard =
+    !ks1Safeguard &&
     isKs2ActiveContext(getActiveUnitId()) &&
     !(typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true);
+  const primarySafeguard = ks1Safeguard || ks2Safeguard;
+  modal.classList.toggle('ks1-safeguard-search', ks1Safeguard);
   modal.classList.toggle('ks2-safeguard-search', ks2Safeguard);
-  input.placeholder = ks2Safeguard
-    ? "Search people, key words, or lessons (e.g. 'Stonehenge', 'Boudicca')..."
-    : "Search people, key terms, lessons, or dates...";
+  input.placeholder = ks1Safeguard
+    ? "Search people, stories, or clue words (e.g. 'Pepys', 'Castle')..."
+    : ks2Safeguard
+      ? "Search people, key words, or lessons (e.g. 'Stonehenge', 'Boudicca')..."
+      : "Search people, key terms, lessons, or dates...";
 
   if (stageSelect) {
+    const ks2Opt = stageSelect.querySelector('option[value="Key Stage 2"]');
     const ks3Opt = stageSelect.querySelector('option[value="Key Stage 3"]');
     const gcseOpt = stageSelect.querySelector('option[value="GCSE"]');
     const allOpt = stageSelect.querySelector('option[value="all"]');
-    if (ks3Opt) ks3Opt.hidden = ks2Safeguard;
-    if (gcseOpt) gcseOpt.hidden = ks2Safeguard;
-    if (allOpt) allOpt.textContent = ks2Safeguard ? 'All KS2' : 'All Stages';
+    if (ks2Opt) ks2Opt.hidden = ks1Safeguard;
+    if (ks3Opt) ks3Opt.hidden = primarySafeguard;
+    if (gcseOpt) gcseOpt.hidden = primarySafeguard;
+    if (allOpt) {
+      allOpt.textContent = ks1Safeguard ? 'All KS1' : ks2Safeguard ? 'All KS2' : 'All Stages';
+    }
   }
 
-  if (ks2Safeguard) {
+  if (primarySafeguard) {
     if (activeFilter === 'exam') {
       activeFilter = 'all';
       modal.querySelectorAll('.search-filter-chip').forEach((c) => {
         c.classList.toggle('active', c.getAttribute('data-filter') === 'all');
       });
     }
-    if (activeStageFilter === 'Key Stage 3' || activeStageFilter === 'GCSE') {
+    if (
+      activeStageFilter === 'Key Stage 3' ||
+      activeStageFilter === 'GCSE' ||
+      (ks1Safeguard && activeStageFilter === 'Key Stage 2')
+    ) {
       activeStageFilter = 'all';
       if (stageSelect) stageSelect.value = 'all';
     }

@@ -1,0 +1,1007 @@
+{
+  "unitId": "interwar_ww2",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Interwar Dictatorships & The Second World War, 1919–1945",
+  "examDateBoundary": "1919–1945",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Interwar Europe & WWII",
+    "subLabel": "KS3 Year 9",
+    "dateChip": "1919–1945",
+    "gloss": "Rise of European dictators, appeasement, 1940 survival, global turning points, Empire forces, and the atomic end of WWII.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#b91c1c",
+        "label": "Part 1: Dictators & War",
+        "dateChip": "1919–1939",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Appeasement",
+        "gloss": "Fragile democracies, Stalin and Hitler, appeasement, Munich, Prague, and Poland.",
+        "children": [
+          {
+            "id": "iww2_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. Democracy vs Dictatorship",
+            "dateChip": "1919–1933",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Enabling Act",
+            "gloss": "Italy’s Fascism, Wall Street Crash, Stalin’s Five-Year Plans, and Hitler’s 1933 takeover.",
+            "children": [
+              {
+                "id": "iww2_l1_s1",
+                "tier": 3,
+                "label": "Fascism & Economic Crash",
+                "dateChip": "1919–1932",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Wall Street Crash",
+                "gloss": "War debt and the 1929 slump crippled Europe’s young democracies.",
+                "children": [
+                  {
+                    "id": "iww2_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Italy’s Fascist Takeover (1919–25)",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Italy",
+                    "gloss": "Post-war anger & shortages split voters; Mussolini dismantled free elections",
+                    "children": [
+                      {
+                        "id": "iww2_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Post-war anger & shortages split voters",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Italy",
+                        "gloss": "Post-war anger & shortages split voters"
+                      },
+                      {
+                        "id": "iww2_l1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Mussolini dismantled free elections",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Italy",
+                        "gloss": "Mussolini dismantled free elections"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l1_s1_c2",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1929 Crash → Trade Collapse",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Wall Street Crash",
+                    "gloss": "Oct 1929 slump smashed world trade; US loans dried up across Europe",
+                    "children": [
+                      {
+                        "id": "iww2_l1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Oct 1929 slump smashed world trade",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Wall Street Crash",
+                        "gloss": "Oct 1929 slump smashed world trade"
+                      },
+                      {
+                        "id": "iww2_l1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "US loans dried up across Europe",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Wall Street Crash",
+                        "gloss": "US loans dried up across Europe"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iww2_l1_s2",
+                "tier": 3,
+                "label": "Stalin & Hitler in Power",
+                "dateChip": "1928–1933",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Stalin",
+                "gloss": "One-party terror took hold in both the USSR and Nazi Germany.",
+                "children": [
+                  {
+                    "id": "iww2_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Stalin’s Plans & Terror (1928–38)",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Five-Year Plans",
+                    "gloss": "Built giant steelworks & tank plants; Enforced harsh one-man rule & terror",
+                    "children": [
+                      {
+                        "id": "iww2_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Built giant steelworks & tank plants",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Five-Year Plans",
+                        "gloss": "Built giant steelworks & tank plants"
+                      },
+                      {
+                        "id": "iww2_l1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Enforced harsh one-man rule & terror",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Five-Year Plans",
+                        "gloss": "Enforced harsh one-man rule & terror"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l1_s2_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Hitler Named → Enabling Act (1933)",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Hindenburg",
+                    "gloss": "30 Jan 1933: named Chancellor; Enabling Act ended German democracy",
+                    "children": [
+                      {
+                        "id": "iww2_l1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "30 Jan 1933: named Chancellor",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Hindenburg",
+                        "gloss": "30 Jan 1933: named Chancellor"
+                      },
+                      {
+                        "id": "iww2_l1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Enabling Act ended German democracy",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Hindenburg",
+                        "gloss": "Enabling Act ended German democracy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "iww2_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Appeasement & Road to War",
+            "dateChip": "1933–1939",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Munich",
+            "gloss": "Abyssinia, Rhineland, Spain, Anschluss, Munich, Prague, and Poland.",
+            "children": [
+              {
+                "id": "iww2_l2_s1",
+                "tier": 3,
+                "label": "Aggressive Tests (1935–1938)",
+                "dateChip": "1935–1938",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Abyssinia",
+                "gloss": "The League failed as Fascist powers armed and moved into neighbouring lands.",
+                "children": [
+                  {
+                    "id": "iww2_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Abyssinia & Rhineland Gamble",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Haile Selassie",
+                    "gloss": "1935: Italy invaded Abyssinia; 1936: League failed to deter aggression",
+                    "children": [
+                      {
+                        "id": "iww2_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "1935: Italy invaded Abyssinia",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Haile Selassie",
+                        "gloss": "1935: Italy invaded Abyssinia"
+                      },
+                      {
+                        "id": "iww2_l2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1936: League failed to deter aggression",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Haile Selassie",
+                        "gloss": "1936: League failed to deter aggression"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l2_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Spain, Guernica & Anschluss",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Guernica",
+                    "gloss": "Apr 1937: German planes bombed Guernica; 1938: Austrian Anschluss completed",
+                    "children": [
+                      {
+                        "id": "iww2_l2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Apr 1937: German planes bombed Guernica",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Guernica",
+                        "gloss": "Apr 1937: German planes bombed Guernica"
+                      },
+                      {
+                        "id": "iww2_l2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "1938: Austrian Anschluss completed",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Guernica",
+                        "gloss": "1938: Austrian Anschluss completed"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iww2_l2_s2",
+                "tier": 3,
+                "label": "Munich to Poland (1938–1939)",
+                "dateChip": "1938–1939",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Chamberlain",
+                "gloss": "Appeasement broke when Hitler seized Prague and invaded Poland.",
+                "children": [
+                  {
+                    "id": "iww2_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Munich → Prague Broken (1938–39)",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Sudetenland",
+                    "gloss": "Sept 1938: Munich ceded Sudetenland; Mar 1939: German troops entered Prague",
+                    "children": [
+                      {
+                        "id": "iww2_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Sept 1938: Munich ceded Sudetenland",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Sudetenland",
+                        "gloss": "Sept 1938: Munich ceded Sudetenland"
+                      },
+                      {
+                        "id": "iww2_l2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Mar 1939: German troops entered Prague",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Sudetenland",
+                        "gloss": "Mar 1939: German troops entered Prague"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l2_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Poland Invaded → War Declared",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Poland",
+                    "gloss": "1 Sept 1939: Germany attacked Poland; 3 Sept: Britain declared war",
+                    "children": [
+                      {
+                        "id": "iww2_l2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1 Sept 1939: Germany attacked Poland",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Poland",
+                        "gloss": "1 Sept 1939: Germany attacked Poland"
+                      },
+                      {
+                        "id": "iww2_l2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "3 Sept: Britain declared war",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Poland",
+                        "gloss": "3 Sept: Britain declared war"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1d4ed8",
+        "label": "Part 2: Survival & Turning Points",
+        "dateChip": "1940–1944",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "Blitz",
+        "gloss": "Dunkirk, Battle of Britain, Blitz, Bletchley Park, Stalingrad, El Alamein, Atlantic, and D-Day.",
+        "children": [
+          {
+            "id": "iww2_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. 1940 Survival & The Blitz",
+            "dateChip": "1940–1941",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Dunkirk",
+            "gloss": "Blitzkrieg, Dunkirk, radar, the Blitz, women’s war work, and cracking Enigma.",
+            "children": [
+              {
+                "id": "iww2_l3_s1",
+                "tier": 3,
+                "label": "Dunkirk & Skies of 1940",
+                "dateChip": "May–Oct 1940",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Britain",
+                "gloss": "Allied forces evacuated Dunkirk before radar helped win air superiority.",
+                "children": [
+                  {
+                    "id": "iww2_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Blitzkrieg → Dunkirk Rescue (1940)",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Blitzkrieg",
+                    "gloss": "Tanks punched through Ardennes forest; Trapped Allied armies rescued at sea",
+                    "children": [
+                      {
+                        "id": "iww2_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Tanks punched through Ardennes forest",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Blitzkrieg",
+                        "gloss": "Tanks punched through Ardennes forest"
+                      },
+                      {
+                        "id": "iww2_l3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Trapped Allied armies rescued at sea",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Blitzkrieg",
+                        "gloss": "Trapped Allied armies rescued at sea"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l3_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Radar & Battle of Britain",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Dowding System",
+                    "gloss": "Hitler needed air control to invade; Radar guided RAF fighter defence",
+                    "children": [
+                      {
+                        "id": "iww2_l3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Hitler needed air control to invade",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Dowding System",
+                        "gloss": "Hitler needed air control to invade"
+                      },
+                      {
+                        "id": "iww2_l3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Radar guided RAF fighter defence",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Dowding System",
+                        "gloss": "Radar guided RAF fighter defence"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iww2_l3_s2",
+                "tier": 3,
+                "label": "Home Front & Bletchley Park",
+                "dateChip": "1940–1941",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Bletchley Park",
+                "gloss": "Over 40,000 died in the Blitz as Britain rationed and cracked Enigma.",
+                "children": [
+                  {
+                    "id": "iww2_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Blitz & Wartime Mobilisation",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "rationing",
+                    "gloss": "Sept 1940–May 1941: 40,000+ killed; Strict rationing & women’s war work",
+                    "children": [
+                      {
+                        "id": "iww2_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Sept 1940–May 1941: 40,000+ killed",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "rationing",
+                        "gloss": "Sept 1940–May 1941: 40,000+ killed"
+                      },
+                      {
+                        "id": "iww2_l3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Strict rationing & women’s war work",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "rationing",
+                        "gloss": "Strict rationing & women’s war work"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l3_s2_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Turing, Clarke & Enigma Codes",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Enigma",
+                    "gloss": "Secret wooden huts at Bletchley Park; Cracked German naval & army ciphers",
+                    "children": [
+                      {
+                        "id": "iww2_l3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Secret wooden huts at Bletchley Park",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Enigma",
+                        "gloss": "Secret wooden huts at Bletchley Park"
+                      },
+                      {
+                        "id": "iww2_l3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Cracked German naval & army ciphers",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Enigma",
+                        "gloss": "Cracked German naval & army ciphers"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "iww2_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Global Turning Points",
+            "dateChip": "1941–1944",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Stalingrad",
+            "gloss": "Barbarossa, El Alamein, Battle of the Atlantic, Stalingrad, and D-Day.",
+            "children": [
+              {
+                "id": "iww2_l4_s1",
+                "tier": 3,
+                "label": "Eastern Front & Atlantic",
+                "dateChip": "1941–1943",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Barbarossa",
+                "gloss": "Three million Axis troops invaded the USSR while U-boats hunted convoys.",
+                "children": [
+                  {
+                    "id": "iww2_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Operation Barbarossa (Jun 1941)",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Barbarossa",
+                    "gloss": "22 June 1941: broke Nazi–Soviet pact; 3m Axis troops invaded Soviet Union",
+                    "children": [
+                      {
+                        "id": "iww2_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "22 June 1941: broke Nazi–Soviet pact",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Barbarossa",
+                        "gloss": "22 June 1941: broke Nazi–Soviet pact"
+                      },
+                      {
+                        "id": "iww2_l4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "3m Axis troops invaded Soviet Union",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Barbarossa",
+                        "gloss": "3m Axis troops invaded Soviet Union"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l4_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "El Alamein & Atlantic Convoys",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "El Alamein",
+                    "gloss": "Defended Suez Canal lifeline in Egypt; Convoys beat German U-boat wolfpacks",
+                    "children": [
+                      {
+                        "id": "iww2_l4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Defended Suez Canal lifeline in Egypt",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "El Alamein",
+                        "gloss": "Defended Suez Canal lifeline in Egypt"
+                      },
+                      {
+                        "id": "iww2_l4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Convoys beat German U-boat wolfpacks",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "El Alamein",
+                        "gloss": "Convoys beat German U-boat wolfpacks"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iww2_l4_s2",
+                "tier": 3,
+                "label": "Stalingrad & D-Day",
+                "dateChip": "1942–1945",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "D-Day",
+                "gloss": "Soviet victory at Stalingrad and Normandy landings closed the two-front vice.",
+                "children": [
+                  {
+                    "id": "iww2_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Stalingrad → Broken Axis Advance",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "Stalingrad",
+                    "gloss": "Ruined Volga city broke German army; Decisive turning point in the East",
+                    "children": [
+                      {
+                        "id": "iww2_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Ruined Volga city broke German army",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Stalingrad",
+                        "gloss": "Ruined Volga city broke German army"
+                      },
+                      {
+                        "id": "iww2_l4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Decisive turning point in the East",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "Stalingrad",
+                        "gloss": "Decisive turning point in the East"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l4_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "D-Day Landings (6 June 1944)",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Normandy",
+                    "gloss": "7,000 ships & 156,000 Allied troops; Opened western front to May 1945",
+                    "children": [
+                      {
+                        "id": "iww2_l4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "7,000 ships & 156,000 Allied troops",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Normandy",
+                        "gloss": "7,000 ships & 156,000 Allied troops"
+                      },
+                      {
+                        "id": "iww2_l4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Opened western front to May 1945",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Normandy",
+                        "gloss": "Opened western front to May 1945"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#0f766e",
+        "label": "Part 3: Empire & Pacific",
+        "dateChip": "1939–1945",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Hiroshima",
+        "gloss": "Empire & Commonwealth troops, anti-colonial protest, Pacific war, atomic bombs, and 1945 handover.",
+        "children": [
+          {
+            "id": "iww2_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. Empire & Commonwealth Forces",
+            "dateChip": "1939–1945",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Indian Army",
+            "gloss": "2.5m Indian volunteers, African brigades, Caribbean recruits, famine, and independence calls.",
+            "children": [
+              {
+                "id": "iww2_l5_s1",
+                "tier": 3,
+                "label": "Global Allied Volunteers",
+                "dateChip": "1939–1945",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Commonwealth",
+                "gloss": "Britain never fought alone — millions served from Asia, Africa, and the Caribbean.",
+                "children": [
+                  {
+                    "id": "iww2_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "2.5m Indian Volunteer Army",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Indian Army",
+                    "gloss": "Largest volunteer army in history; Fought in N. Africa, Italy & Burma",
+                    "children": [
+                      {
+                        "id": "iww2_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Largest volunteer army in history",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Indian Army",
+                        "gloss": "Largest volunteer army in history"
+                      },
+                      {
+                        "id": "iww2_l5_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Fought in N. Africa, Italy & Burma",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Indian Army",
+                        "gloss": "Fought in N. Africa, Italy & Burma"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l5_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "African & Caribbean Contributions",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Ulric Cross",
+                    "gloss": "500k+ African troops in two forces; 10k Caribbean volunteers incl. RAF",
+                    "children": [
+                      {
+                        "id": "iww2_l5_s1_c2_t1",
+                        "tier": 5,
+                        "label": "500k+ African troops in two forces",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Ulric Cross",
+                        "gloss": "500k+ African troops in two forces"
+                      },
+                      {
+                        "id": "iww2_l5_s1_c2_t2",
+                        "tier": 5,
+                        "label": "10k Caribbean volunteers incl. RAF",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Ulric Cross",
+                        "gloss": "10k Caribbean volunteers incl. RAF"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iww2_l5_s2",
+                "tier": 3,
+                "label": "Cost of Empire & 1945 Shift",
+                "dateChip": "1942–1948",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "Quit India",
+                "gloss": "Sacrifice sharpened demands for freedom across British colonies.",
+                "children": [
+                  {
+                    "id": "iww2_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Quit India & Imperial Strain",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Gandhi",
+                    "gloss": "Aug 1942: Gandhi urged independence; War left deep debt & protest",
+                    "children": [
+                      {
+                        "id": "iww2_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Aug 1942: Gandhi urged independence",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Gandhi",
+                        "gloss": "Aug 1942: Gandhi urged independence"
+                      },
+                      {
+                        "id": "iww2_l5_s2_c1_t2",
+                        "tier": 5,
+                        "label": "War left deep debt & protest",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "Gandhi",
+                        "gloss": "War left deep debt & protest"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l5_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Veterans Returned → Decolonisation",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "veterans",
+                    "gloss": "Challenged colonial rule after 1945; Accelerated post-war decolonisation",
+                    "children": [
+                      {
+                        "id": "iww2_l5_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Challenged colonial rule after 1945",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "veterans",
+                        "gloss": "Challenged colonial rule after 1945"
+                      },
+                      {
+                        "id": "iww2_l5_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Accelerated post-war decolonisation",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "veterans",
+                        "gloss": "Accelerated post-war decolonisation"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "iww2_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Pacific War & 1945",
+            "dateChip": "1941–1945",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Potsdam",
+            "gloss": "Pearl Harbor, Midway, island-hopping, Hiroshima & Nagasaki, and Cold War origins.",
+            "children": [
+              {
+                "id": "iww2_l6_s1",
+                "tier": 3,
+                "label": "Pearl Harbor to Island-Hopping",
+                "dateChip": "1941–1945",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Midway",
+                "gloss": "Japan struck Pearl Harbor before US carriers turned the tide at Midway.",
+                "children": [
+                  {
+                    "id": "iww2_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Pearl Harbor & Singapore Fall",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Pearl Harbor",
+                    "gloss": "7 Dec 1941: US base bombed; Japan swept Malaya & Hong Kong",
+                    "children": [
+                      {
+                        "id": "iww2_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "7 Dec 1941: US base bombed",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Pearl Harbor",
+                        "gloss": "7 Dec 1941: US base bombed"
+                      },
+                      {
+                        "id": "iww2_l6_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Japan swept Malaya & Hong Kong",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Pearl Harbor",
+                        "gloss": "Japan swept Malaya & Hong Kong"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l6_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Midway & Island-Hopping",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Midway",
+                    "gloss": "June 1942: sank 4 Japanese carriers; Costly island-by-island advance",
+                    "children": [
+                      {
+                        "id": "iww2_l6_s1_c2_t1",
+                        "tier": 5,
+                        "label": "June 1942: sank 4 Japanese carriers",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Midway",
+                        "gloss": "June 1942: sank 4 Japanese carriers"
+                      },
+                      {
+                        "id": "iww2_l6_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Costly island-by-island advance",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Midway",
+                        "gloss": "Costly island-by-island advance"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "iww2_l6_s2",
+                "tier": 3,
+                "label": "Atomic Bombs & Cold War",
+                "dateChip": "Feb–Sept 1945",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Nagasaki",
+                "gloss": "Atomic blasts preceded Japan’s surrender as Big Three trust fractured.",
+                "children": [
+                  {
+                    "id": "iww2_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Atomic Bombs → Surrender (Aug 1945)",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Hiroshima",
+                    "gloss": "6–9 Aug: Manhattan Project bombs; 15 Aug: Emperor broadcast surrender",
+                    "children": [
+                      {
+                        "id": "iww2_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "6–9 Aug: Manhattan Project bombs",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Hiroshima",
+                        "gloss": "6–9 Aug: Manhattan Project bombs"
+                      },
+                      {
+                        "id": "iww2_l6_s2_c1_t2",
+                        "tier": 5,
+                        "label": "15 Aug: Emperor broadcast surrender",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Hiroshima",
+                        "gloss": "15 Aug: Emperor broadcast surrender"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "iww2_l6_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Yalta & Potsdam → Cold War Shift",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Yalta",
+                    "gloss": "Feb 1945: split Germany agreed; Trust broke as WWII ended",
+                    "children": [
+                      {
+                        "id": "iww2_l6_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Feb 1945: split Germany agreed",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Yalta",
+                        "gloss": "Feb 1945: split Germany agreed"
+                      },
+                      {
+                        "id": "iww2_l6_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Trust broke as WWII ended",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Yalta",
+                        "gloss": "Trust broke as WWII ended"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

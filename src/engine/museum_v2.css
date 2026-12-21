@@ -362,6 +362,9 @@
   flex-direction: column;
   gap: 6px;
   flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 
 .mv2-card-kicker {
@@ -370,6 +373,9 @@
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: var(--mv2-gold);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
 }
 
 .mv2-card-title {
@@ -379,6 +385,7 @@
   line-height: 1.24;
   color: #ffffff;
   margin: 0;
+  overflow-wrap: anywhere;
 }
 
 .mv2-card-hook {
@@ -386,17 +393,25 @@
   color: var(--mv2-body);
   line-height: 1.46;
   margin: 2px 0 0;
+  overflow-wrap: anywhere;
 }
 
 .mv2-card-meta {
   margin-top: auto;
   padding-top: 10px;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 10px;
+  row-gap: 4px;
   font-size: 0.73rem;
   color: var(--mv2-muted);
+}
+
+.mv2-card-meta > span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .mv2-card-cta {

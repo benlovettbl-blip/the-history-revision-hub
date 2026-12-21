@@ -1044,18 +1044,14 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
 
   const urlParams = new URLSearchParams(window.location.search);
   const portalParam = (urlParams.get('portal') || '').toLowerCase();
-  const isLockedKs2Portal =
-    portalParam === 'ks2' &&
-    (urlParams.get('locked') === 'true' ||
-      urlParams.get('mode') === 'pupil' ||
-      urlParams.get('safeguard') === 'true');
-  const isLockedKs1Portal =
-    portalParam === 'ks1' &&
-    (urlParams.get('locked') === 'true' ||
-      urlParams.get('mode') === 'pupil' ||
-      urlParams.get('safeguard') === 'true');
+  const isKs2Portal = portalParam === 'ks2';
+  const isLockedKs1Portal = portalParam === 'ks1';
 
-  if (!isLockedKs2Portal && !isLockedKs1Portal) {
+  if (isKs2Portal || isLockedKs1Portal) {
+    try {
+      sessionStorage.setItem('hh_portal', portalParam);
+    } catch (e) {}
+  } else {
     try {
       sessionStorage.removeItem('hh_portal');
       if (urlParams.has('portal') || urlParams.has('stage')) {
@@ -1066,8 +1062,6 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       }
     } catch (e) {}
   }
-
-  const isKs2Portal = isLockedKs2Portal;
 
   const ks1Blocks = container.querySelectorAll('.stage-block-ks1');
   const ks2Blocks = container.querySelectorAll('.stage-block-ks2');

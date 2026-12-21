@@ -1,0 +1,1164 @@
+{
+  "unitId": "age_of_revolutions",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "KS3",
+  "paperType": "KS3",
+  "paperLabel": "Key Stage 3 History",
+  "courseTitle": "Age of Revolutions & Votes for Women, 1789–1928",
+  "examDateBoundary": "1789–1928",
+  "disclaimer": "HistoryStep — Key Stage 3 Curriculum Knowledge & Revision Mind Map.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Revolutions & Votes for Women",
+    "subLabel": "KS3 Year 8/9",
+    "dateChip": "1789–1928",
+    "gloss": "From the fall of France’s Old Regime and Napoleon to British reform, suffragists, suffragettes, and the 1928 Equal Franchise Act.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#dc2626",
+        "label": "Part 1: France & Napoleon",
+        "dateChip": "1789–1815",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Bastille",
+        "gloss": "Old Regime crisis, the Republic, the Terror, Haitian abolition, and Napoleon’s rise and defeat.",
+        "children": [
+          {
+            "id": "aor_l1",
+            "code": "1",
+            "tier": 2,
+            "label": "1. Fall of the Old Regime",
+            "dateChip": "1789",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Estates-General",
+            "gloss": "Three Estates, bread crisis, Tennis Court Oath, Bastille, and Women’s March.",
+            "children": [
+              {
+                "id": "aor_l1_s1",
+                "tier": 3,
+                "label": "Three Estates & Bread Crisis",
+                "dateChip": "1788–May 1789",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Three Estates",
+                "gloss": "Unfair taxes and hailstorm harvest failures pushed France to bankruptcy.",
+                "children": [
+                  {
+                    "id": "aor_l1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Three Estates Divided French Law",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Ancien Régime",
+                    "gloss": "Clergy & nobles avoided most tax; Workers carried heavy royal debts",
+                    "children": [
+                      {
+                        "id": "aor_l1_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Clergy & nobles avoided most tax",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Ancien Régime",
+                        "gloss": "Clergy & nobles avoided most tax"
+                      },
+                      {
+                        "id": "aor_l1_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Workers carried heavy royal debts",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Ancien Régime",
+                        "gloss": "Workers carried heavy royal debts"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l1_s1_c2",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Hailstorms → Bread Crisis (1789)",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "bread",
+                    "gloss": "Paris workers spent 4/5 pay on bread; Louis XVI called Estates-General",
+                    "children": [
+                      {
+                        "id": "aor_l1_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Paris workers spent 4/5 pay on bread",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "bread",
+                        "gloss": "Paris workers spent 4/5 pay on bread"
+                      },
+                      {
+                        "id": "aor_l1_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Louis XVI called Estates-General",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "bread",
+                        "gloss": "Louis XVI called Estates-General"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l1_s2",
+                "tier": 3,
+                "label": "National Assembly & Bastille",
+                "dateChip": "Jun–Oct 1789",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Bastille",
+                "gloss": "Commoners seized power, stormed the Bastille, and marched on Versailles.",
+                "children": [
+                  {
+                    "id": "aor_l1_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Tennis Court Oath (June 1789)",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Tennis Court Oath",
+                    "gloss": "Commoners formed National Assembly; Vowed to write a constitution",
+                    "children": [
+                      {
+                        "id": "aor_l1_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Commoners formed National Assembly",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Tennis Court Oath",
+                        "gloss": "Commoners formed National Assembly"
+                      },
+                      {
+                        "id": "aor_l1_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Vowed to write a constitution",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Tennis Court Oath",
+                        "gloss": "Vowed to write a constitution"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l1_s2_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Bastille → Women’s March (1789)",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Versailles",
+                    "gloss": "14 July crowd stormed the Bastille; Oct: women marched king to Paris",
+                    "children": [
+                      {
+                        "id": "aor_l1_s2_c2_t1",
+                        "tier": 5,
+                        "label": "14 July crowd stormed the Bastille",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Versailles",
+                        "gloss": "14 July crowd stormed the Bastille"
+                      },
+                      {
+                        "id": "aor_l1_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Oct: women marched king to Paris",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Versailles",
+                        "gloss": "Oct: women marched king to Paris"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aor_l2",
+            "code": "2",
+            "tier": 2,
+            "label": "2. Liberty, Equality & Terror",
+            "dateChip": "1791–1794",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Terror",
+            "gloss": "Flight to Varennes, the sans-culottes republic, mass trials, and abolition of slavery.",
+            "children": [
+              {
+                "id": "aor_l2_s1",
+                "tier": 3,
+                "label": "Republic & War Crisis",
+                "dateChip": "1791–1793",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "sans-culottes",
+                "gloss": "King’s flight shattered trust as foreign armies attacked the new Republic.",
+                "children": [
+                  {
+                    "id": "aor_l2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Flight to Varennes & de Gouges",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Varennes",
+                    "gloss": "June 1791: royal escape caught; Olympe de Gouges pressed women’s rights",
+                    "children": [
+                      {
+                        "id": "aor_l2_s1_c1_t1",
+                        "tier": 5,
+                        "label": "June 1791: royal escape caught",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Varennes",
+                        "gloss": "June 1791: royal escape caught"
+                      },
+                      {
+                        "id": "aor_l2_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Olympe de Gouges pressed women’s rights",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "Varennes",
+                        "gloss": "Olympe de Gouges pressed women’s rights"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l2_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Tuileries Stormed → Republic (1792)",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Tuileries",
+                    "gloss": "Aug 1792 crowd ended monarchy; Foreign wars sparked Vendée revolt",
+                    "children": [
+                      {
+                        "id": "aor_l2_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Aug 1792 crowd ended monarchy",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Tuileries",
+                        "gloss": "Aug 1792 crowd ended monarchy"
+                      },
+                      {
+                        "id": "aor_l2_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Foreign wars sparked Vendée revolt",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "Tuileries",
+                        "gloss": "Foreign wars sparked Vendée revolt"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l2_s2",
+                "tier": 3,
+                "label": "Terror & Abolition",
+                "dateChip": "1793–1794",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "Robespierre",
+                "gloss": "Mass trials gripped Paris while Saint-Domingue forced abolition in 1794.",
+                "children": [
+                  {
+                    "id": "aor_l2_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Marat’s Murder → Terror Trials",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Marat",
+                    "gloss": "July 1793: Corday killed Marat; Suspicion drove mass executions",
+                    "children": [
+                      {
+                        "id": "aor_l2_s2_c1_t1",
+                        "tier": 5,
+                        "label": "July 1793: Corday killed Marat",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Marat",
+                        "gloss": "July 1793: Corday killed Marat"
+                      },
+                      {
+                        "id": "aor_l2_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Suspicion drove mass executions",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "Marat",
+                        "gloss": "Suspicion drove mass executions"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l2_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Feb 1794: France Abolished Slavery",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Saint-Domingue",
+                    "gloss": "1791 revolt led by Toussaint Louverture; Paris ratified freedom in Feb 1794",
+                    "children": [
+                      {
+                        "id": "aor_l2_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1791 revolt led by Toussaint Louverture",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Saint-Domingue",
+                        "gloss": "1791 revolt led by Toussaint Louverture"
+                      },
+                      {
+                        "id": "aor_l2_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Paris ratified freedom in Feb 1794",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "Saint-Domingue",
+                        "gloss": "Paris ratified freedom in Feb 1794"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aor_l3",
+            "code": "3",
+            "tier": 2,
+            "label": "3. Napoleon Bonaparte",
+            "dateChip": "1799–1815",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Napoleon",
+            "gloss": "1799 coup, Code Civil double standard, Trafalgar, Russia retreat, and Waterloo.",
+            "children": [
+              {
+                "id": "aor_l3_s1",
+                "tier": 3,
+                "label": "Rise & Code Civil",
+                "dateChip": "1799–1804",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Code Civil",
+                "gloss": "Napoleon replaced the Directory with strong rule and unequal family law.",
+                "children": [
+                  {
+                    "id": "aor_l3_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "1799 Coup → 1804 Coronation",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Directory",
+                    "gloss": "Corrupt Directory lost public trust; Napoleon crowned himself in 1804",
+                    "children": [
+                      {
+                        "id": "aor_l3_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Corrupt Directory lost public trust",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Directory",
+                        "gloss": "Corrupt Directory lost public trust"
+                      },
+                      {
+                        "id": "aor_l3_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Napoleon crowned himself in 1804",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Directory",
+                        "gloss": "Napoleon crowned himself in 1804"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l3_s1_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Code Civil Double Standard (1804)",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Code Civil",
+                    "gloss": "Equal courts for French men; Curbed legal rights of married women",
+                    "children": [
+                      {
+                        "id": "aor_l3_s1_c2_t1",
+                        "tier": 5,
+                        "label": "Equal courts for French men",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Code Civil",
+                        "gloss": "Equal courts for French men"
+                      },
+                      {
+                        "id": "aor_l3_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Curbed legal rights of married women",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "Code Civil",
+                        "gloss": "Curbed legal rights of married women"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l3_s2",
+                "tier": 3,
+                "label": "Trafalgar, 1812 & Waterloo",
+                "dateChip": "1805–1815",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Waterloo",
+                "gloss": "Naval defeat, Spain, the Russian winter retreat, and Waterloo ended the empire.",
+                "children": [
+                  {
+                    "id": "aor_l3_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Trafalgar & Goya’s Spain Witness",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Trafalgar",
+                    "gloss": "1805: Nelson secured British sea control; Spanish war drained French armies",
+                    "children": [
+                      {
+                        "id": "aor_l3_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1805: Nelson secured British sea control",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Trafalgar",
+                        "gloss": "1805: Nelson secured British sea control"
+                      },
+                      {
+                        "id": "aor_l3_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Spanish war drained French armies",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "Trafalgar",
+                        "gloss": "Spanish war drained French armies"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l3_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1812 Retreat → Waterloo (1815)",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Moscow",
+                    "gloss": "600,000 invaded Russia in June 1812; 1815: final defeat at Waterloo",
+                    "children": [
+                      {
+                        "id": "aor_l3_s2_c2_t1",
+                        "tier": 5,
+                        "label": "600,000 invaded Russia in June 1812",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Moscow",
+                        "gloss": "600,000 invaded Russia in June 1812"
+                      },
+                      {
+                        "id": "aor_l3_s2_c2_t2",
+                        "tier": 5,
+                        "label": "1815: final defeat at Waterloo",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "Moscow",
+                        "gloss": "1815: final defeat at Waterloo"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#2563eb",
+        "label": "Part 2: Reform & Suffrage",
+        "dateChip": "1792–1910",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "Peterloo",
+        "gloss": "Britain’s reform path vs European barricades, NUWSS suffragists, and WSPU suffragettes.",
+        "children": [
+          {
+            "id": "aor_l4",
+            "code": "4",
+            "tier": 2,
+            "label": "4. Reform vs Barricades",
+            "dateChip": "1792–1848",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Chartism",
+            "gloss": "Wollstonecraft, Peterloo, 1832 Reform Act, Chartism, and Europe’s 1848 revolutions.",
+            "children": [
+              {
+                "id": "aor_l4_s1",
+                "tier": 3,
+                "label": "Peterloo & 1832 Reform",
+                "dateChip": "1792–1832",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Wollstonecraft",
+                "gloss": "Calls for rights met cavalry at Peterloo before cautious parliamentary reform.",
+                "children": [
+                  {
+                    "id": "aor_l4_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Wollstonecraft & 1830 Barricades",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Rights of Woman",
+                    "gloss": "1792: urged equal girls’ schooling; 1830: Paris street revolts erupted",
+                    "children": [
+                      {
+                        "id": "aor_l4_s1_c1_t1",
+                        "tier": 5,
+                        "label": "1792: urged equal girls’ schooling",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Rights of Woman",
+                        "gloss": "1792: urged equal girls’ schooling"
+                      },
+                      {
+                        "id": "aor_l4_s1_c1_t2",
+                        "tier": 5,
+                        "label": "1830: Paris street revolts erupted",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "Rights of Woman",
+                        "gloss": "1830: Paris street revolts erupted"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l4_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Peterloo (1819) → 1832 Reform Act",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Reform Act",
+                    "gloss": "60,000 marched peacefully at Peterloo; 1832 Act widened middle-class votes",
+                    "children": [
+                      {
+                        "id": "aor_l4_s1_c2_t1",
+                        "tier": 5,
+                        "label": "60,000 marched peacefully at Peterloo",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Reform Act",
+                        "gloss": "60,000 marched peacefully at Peterloo"
+                      },
+                      {
+                        "id": "aor_l4_s1_c2_t2",
+                        "tier": 5,
+                        "label": "1832 Act widened middle-class votes",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Reform Act",
+                        "gloss": "1832 Act widened middle-class votes"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l4_s2",
+                "tier": 3,
+                "label": "Chartism & 1848 Europe",
+                "dateChip": "1838–1884",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "1848",
+                "gloss": "Chartists petitioned calmly while revolutions swept Europe in 1848.",
+                "children": [
+                  {
+                    "id": "aor_l4_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Chartism & People’s Charter (1838)",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "People’s Charter",
+                    "gloss": "Workers & women’s unions rallied; 1848 Kennington meeting stayed calm",
+                    "children": [
+                      {
+                        "id": "aor_l4_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Workers & women’s unions rallied",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "People’s Charter",
+                        "gloss": "Workers & women’s unions rallied"
+                      },
+                      {
+                        "id": "aor_l4_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1848 Kennington meeting stayed calm",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "People’s Charter",
+                        "gloss": "1848 Kennington meeting stayed calm"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l4_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Gradual Reform Beat Revolution",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Corn Laws",
+                    "gloss": "1846: repealed Corn Laws to ease anger; MPs widened male votes by 1884",
+                    "children": [
+                      {
+                        "id": "aor_l4_s2_c2_t1",
+                        "tier": 5,
+                        "label": "1846: repealed Corn Laws to ease anger",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Corn Laws",
+                        "gloss": "1846: repealed Corn Laws to ease anger"
+                      },
+                      {
+                        "id": "aor_l4_s2_c2_t2",
+                        "tier": 5,
+                        "label": "MPs widened male votes by 1884",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Corn Laws",
+                        "gloss": "MPs widened male votes by 1884"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aor_l5",
+            "code": "5",
+            "tier": 2,
+            "label": "5. Petitions to Deeds Not Words",
+            "dateChip": "1866–1910",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "NUWSS",
+            "gloss": "1866 petition, Fawcett’s NUWSS, Pankhursts’ WSPU, Women’s Sunday, and Black Friday.",
+            "children": [
+              {
+                "id": "aor_l5_s1",
+                "tier": 3,
+                "label": "NUWSS Peaceful Campaign",
+                "dateChip": "1866–1897",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Fawcett",
+                "gloss": "Suffragists built decades of petitions, local gains, and lawful lobbying.",
+                "children": [
+                  {
+                    "id": "aor_l5_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1866 Petition & Lydia Becker",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Lydia Becker",
+                    "gloss": "1,499 signatures taken by J. S. Mill; Early local-council voting gains",
+                    "children": [
+                      {
+                        "id": "aor_l5_s1_c1_t1",
+                        "tier": 5,
+                        "label": "1,499 signatures taken by J. S. Mill",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Lydia Becker",
+                        "gloss": "1,499 signatures taken by J. S. Mill"
+                      },
+                      {
+                        "id": "aor_l5_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Early local-council voting gains",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "Lydia Becker",
+                        "gloss": "Early local-council voting gains"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l5_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Fawcett Founded NUWSS (1897)",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Millicent Fawcett",
+                    "gloss": "United 17 suffrage societies; Used peaceful, lawful arguments",
+                    "children": [
+                      {
+                        "id": "aor_l5_s1_c2_t1",
+                        "tier": 5,
+                        "label": "United 17 suffrage societies",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Millicent Fawcett",
+                        "gloss": "United 17 suffrage societies"
+                      },
+                      {
+                        "id": "aor_l5_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Used peaceful, lawful arguments",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Millicent Fawcett",
+                        "gloss": "Used peaceful, lawful arguments"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l5_s2",
+                "tier": 3,
+                "label": "WSPU & Black Friday",
+                "dateChip": "1903–1910",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "WSPU",
+                "gloss": "Pankhursts launched militant campaigning and vast pageants before 1910 backlash.",
+                "children": [
+                  {
+                    "id": "aor_l5_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "1903: WSPU & “Deeds, Not Words”",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Pankhurst",
+                    "gloss": "Emmeline Pankhurst led Manchester launch; 1908 Hyde Park pageant drew crowds",
+                    "children": [
+                      {
+                        "id": "aor_l5_s2_c1_t1",
+                        "tier": 5,
+                        "label": "Emmeline Pankhurst led Manchester launch",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Pankhurst",
+                        "gloss": "Emmeline Pankhurst led Manchester launch"
+                      },
+                      {
+                        "id": "aor_l5_s2_c1_t2",
+                        "tier": 5,
+                        "label": "1908 Hyde Park pageant drew crowds",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Pankhurst",
+                        "gloss": "1908 Hyde Park pageant drew crowds"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l5_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Bill Dropped → Black Friday (1910)",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Black Friday",
+                    "gloss": "PM Asquith dropped compromise bill; 1910 clash outside Parliament",
+                    "children": [
+                      {
+                        "id": "aor_l5_s2_c2_t1",
+                        "tier": 5,
+                        "label": "PM Asquith dropped compromise bill",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Black Friday",
+                        "gloss": "PM Asquith dropped compromise bill"
+                      },
+                      {
+                        "id": "aor_l5_s2_c2_t2",
+                        "tier": 5,
+                        "label": "1910 clash outside Parliament",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Black Friday",
+                        "gloss": "1910 clash outside Parliament"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#7c3aed",
+        "label": "Part 3: Militancy & Victory",
+        "dateChip": "1909–1928",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "Equal Franchise",
+        "gloss": "Hunger strikes, Cat & Mouse Act, Epsom Derby, WWI truce, and the 1918–1928 Voting Acts.",
+        "children": [
+          {
+            "id": "aor_l6",
+            "code": "6",
+            "tier": 2,
+            "label": "6. Militancy, Martyrdom & Backlash",
+            "dateChip": "1909–1914",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Cat and Mouse",
+            "gloss": "Census boycott, prison force-feeding, Cat & Mouse Act, and Emily Wilding Davison.",
+            "children": [
+              {
+                "id": "aor_l6_s1",
+                "tier": 3,
+                "label": "Resistance & Prison Struggle",
+                "dateChip": "1909–1913",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "force-feeding",
+                "gloss": "Activists turned to boycotts, arson, and hunger strikes met by harsh laws.",
+                "children": [
+                  {
+                    "id": "aor_l6_s1_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "1911 Census Boycott & Arson",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Census Boycott",
+                    "gloss": "Thousands dodged 2 April 1911 census; Militants also broke glass & burned post",
+                    "children": [
+                      {
+                        "id": "aor_l6_s1_c1_t1",
+                        "tier": 5,
+                        "label": "Thousands dodged 2 April 1911 census",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Census Boycott",
+                        "gloss": "Thousands dodged 2 April 1911 census"
+                      },
+                      {
+                        "id": "aor_l6_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Militants also broke glass & burned post",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Census Boycott",
+                        "gloss": "Militants also broke glass & burned post"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l6_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Hunger Strikes → Cat & Mouse Act",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Marion Wallace Dunlop",
+                    "gloss": "July 1909: first Holloway hunger strike; 1913 Act released & re-arrested women",
+                    "children": [
+                      {
+                        "id": "aor_l6_s1_c2_t1",
+                        "tier": 5,
+                        "label": "July 1909: first Holloway hunger strike",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Marion Wallace Dunlop",
+                        "gloss": "July 1909: first Holloway hunger strike"
+                      },
+                      {
+                        "id": "aor_l6_s1_c2_t2",
+                        "tier": 5,
+                        "label": "1913 Act released & re-arrested women",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Marion Wallace Dunlop",
+                        "gloss": "1913 Act released & re-arrested women"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l6_s2",
+                "tier": 3,
+                "label": "Derby & Divided Public",
+                "dateChip": "1913–1914",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Davison",
+                "gloss": "Emily Wilding Davison’s death sparked fierce debate over militancy’s impact.",
+                "children": [
+                  {
+                    "id": "aor_l6_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "Emily Wilding Davison (June 1913)",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Epsom Derby",
+                    "gloss": "4 June 1913: stepped onto Derby track; Became a potent suffragette symbol",
+                    "children": [
+                      {
+                        "id": "aor_l6_s2_c1_t1",
+                        "tier": 5,
+                        "label": "4 June 1913: stepped onto Derby track",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Epsom Derby",
+                        "gloss": "4 June 1913: stepped onto Derby track"
+                      },
+                      {
+                        "id": "aor_l6_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Became a potent suffragette symbol",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Epsom Derby",
+                        "gloss": "Became a potent suffragette symbol"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l6_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "Public Opinion Split by July 1914",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "backlash",
+                    "gloss": "Horror at force-feeding & Black Friday; Others rejected arson & property damage",
+                    "children": [
+                      {
+                        "id": "aor_l6_s2_c2_t1",
+                        "tier": 5,
+                        "label": "Horror at force-feeding & Black Friday",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "backlash",
+                        "gloss": "Horror at force-feeding & Black Friday"
+                      },
+                      {
+                        "id": "aor_l6_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Others rejected arson & property damage",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "backlash",
+                        "gloss": "Others rejected arson & property damage"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aor_l7",
+            "code": "7",
+            "tier": 2,
+            "label": "7. War, 1918 & Equal Vote",
+            "dateChip": "1914–1928",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "1918 Act",
+            "gloss": "WWI truce, soldiers’ voting crisis, 1918 partial vote, and 1928 full equality.",
+            "children": [
+              {
+                "id": "aor_l7_s1",
+                "tier": 3,
+                "label": "WWI Truce & 1918 Act",
+                "dateChip": "1914–1918",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Representation of the People",
+                "gloss": "War work and soldiers’ registration problems pushed MPs to reform voting law.",
+                "children": [
+                  {
+                    "id": "aor_l7_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "1914 Truce → Troops’ Vote Crisis",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Canary Girls",
+                    "gloss": "NUWSS & WSPU paused campaigns; Old law blocked returning soldiers",
+                    "children": [
+                      {
+                        "id": "aor_l7_s1_c1_t1",
+                        "tier": 5,
+                        "label": "NUWSS & WSPU paused campaigns",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Canary Girls",
+                        "gloss": "NUWSS & WSPU paused campaigns"
+                      },
+                      {
+                        "id": "aor_l7_s1_c1_t2",
+                        "tier": 5,
+                        "label": "Old law blocked returning soldiers",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Canary Girls",
+                        "gloss": "Old law blocked returning soldiers"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l7_s1_c2",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "6 Feb 1918 Representation Act",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "1918",
+                    "gloss": "8.4m women over 30 won the vote; Broke the 1832 male-only rule",
+                    "children": [
+                      {
+                        "id": "aor_l7_s1_c2_t1",
+                        "tier": 5,
+                        "label": "8.4m women over 30 won the vote",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "1918",
+                        "gloss": "8.4m women over 30 won the vote"
+                      },
+                      {
+                        "id": "aor_l7_s1_c2_t2",
+                        "tier": 5,
+                        "label": "Broke the 1832 male-only rule",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "1918",
+                        "gloss": "Broke the 1832 male-only rule"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "aor_l7_s2",
+                "tier": 3,
+                "label": "Ten-Year Wait to 1928",
+                "dateChip": "1919–1928",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "Baldwin",
+                "gloss": "Women entered Parliament before the 1928 Act won equal votes at 21.",
+                "children": [
+                  {
+                    "id": "aor_l7_s2_c1",
+                    "tier": 4,
+                    "tag": "Event",
+                    "label": "First Women MPs (1918–1927)",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "Markievicz",
+                    "gloss": "1918: Markievicz elected (refused seat); Ten-year campaign for equal age",
+                    "children": [
+                      {
+                        "id": "aor_l7_s2_c1_t1",
+                        "tier": 5,
+                        "label": "1918: Markievicz elected (refused seat)",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Markievicz",
+                        "gloss": "1918: Markievicz elected (refused seat)"
+                      },
+                      {
+                        "id": "aor_l7_s2_c1_t2",
+                        "tier": 5,
+                        "label": "Ten-year campaign for equal age",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "Markievicz",
+                        "gloss": "Ten-year campaign for equal age"
+                      }
+                    ]
+                  },
+                  {
+                    "id": "aor_l7_s2_c2",
+                    "tier": 4,
+                    "tag": "Impact",
+                    "label": "1928 Equal Franchise Act",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Equal Franchise",
+                    "gloss": "2 July 1928: signed by PM Baldwin; Women & men gained equal vote at 21",
+                    "children": [
+                      {
+                        "id": "aor_l7_s2_c2_t1",
+                        "tier": 5,
+                        "label": "2 July 1928: signed by PM Baldwin",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Equal Franchise",
+                        "gloss": "2 July 1928: signed by PM Baldwin"
+                      },
+                      {
+                        "id": "aor_l7_s2_c2_t2",
+                        "tier": 5,
+                        "label": "Women & men gained equal vote at 21",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Equal Franchise",
+                        "gloss": "Women & men gained equal vote at 21"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

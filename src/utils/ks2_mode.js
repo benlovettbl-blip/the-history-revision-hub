@@ -65,11 +65,20 @@ export function isKs2ActiveContext(explicitUnitId = '', explicitUnitData = null)
   if (explicitUnitId || explicitUnitData) {
     if (isKs2UnitId(explicitUnitId, explicitUnitData)) return true;
   }
+  // Explicit ?unit=<id> in URL takes precedence over portal fallback
+  if (typeof window !== 'undefined') {
+    try {
+      const urlUnit = String(new URLSearchParams(window.location.search).get('unit') || '').trim();
+      if (urlUnit && urlUnit.toLowerCase() !== 'all') {
+        return isKs2UnitId(urlUnit, explicitUnitData || window.currentUnitData || null);
+      }
+    } catch (_) {}
+  }
+  if (isKs2PortalSession()) return true;
   const activeId = getCurrentActiveUnitId();
   if (activeId) {
     return isKs2UnitId(activeId, explicitUnitData || (typeof window !== 'undefined' ? window.currentUnitData : null));
   }
-  if (isKs2PortalSession()) return true;
   if (hasOnlyKs2PinnedUnits()) return true;
   return false;
 }
