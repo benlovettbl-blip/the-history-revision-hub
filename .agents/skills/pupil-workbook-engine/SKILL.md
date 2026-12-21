@@ -18,7 +18,7 @@ Activate this skill whenever creating, modifying, auditing, or compiling any pri
    - **Responsive Artwork Aspect-Ratio Gate (`detectArtworkAspectRatioSync`):**
      * **Landscape (`>= 1.15`, `top-showcase`):** `89–90mm` full-width cinematic top plate (`object-fit: contain`) + dual-column analytical deck underneath.
      * **Portrait (`< 1.15`, `split-column`):** `70mm` split grid with `118–122mm` framed portrait plate (`object-fit: contain`) + vertical analytical deck.
-   - **Cover Pedagogical Components:** 4 Core Features, 3-Pillar Visual Matrix, Disciplinary Significance Anchor, Targeted Hinge Question, Museum Provenance Strip, Pupil Info (`Name`, `Class`, `Teacher` — zero target grades on KS3 covers), and dynamically padded Course Specification Table (`>= 98%` fill, `0px` overflow).
+   - **Cover Pedagogical Components:** 4 Core Features, 3-Pillar Visual Matrix, Disciplinary Significance Anchor, Targeted Class Discussion, Museum Provenance Strip, Pupil Info (`Name`, `Class`, `Teacher` — zero target grades on KS3 covers), and dynamically padded Course Specification Table (`>= 98%` fill, `0px` overflow).
 3. **Pure `#000000` Monochrome Interior (Pages 2 to `N-1`):**
    - Strictly `#000000` text, borders, and ruled lines on `#ffffff` (subtle `#f8fafc` tint only where required). Eliminate interior navy (`#0f284e`), green, or amber fills to prevent school photocopier dithering.
 4. **Universal Narrow Mirrored Margins & Open Exercise-Book Ruled Lines (Gold Standard — Apply to All Future Workbooks, incl. First British Empire):**
