@@ -423,33 +423,12 @@ function createSoundAndSpeechController() {
     } catch (_) {}
   }
 
-  function speak(text, forceUnmute = false) {
+  function speak(_text, forceUnmute = false) {
     if (forceUnmute && muted) muted = false;
-    if (muted || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-    try {
-      window.speechSynthesis.cancel();
-      const clean = String(text || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
-      if (!clean) return;
-      const utter = new window.SpeechSynthesisUtterance(clean);
-      utter.lang = 'en-GB';
-      utter.rate = 0.97;
-      utter.pitch = 1.0;
-      const voices = window.speechSynthesis.getVoices?.() || [];
-      const gbVoice =
-        voices.find((v) => /^en[-_]GB/i.test(v.lang) && /Libby|Sonia|Ryan|Google|Natural|Martha|Daniel/i.test(v.name)) ||
-        voices.find((v) => /^en[-_]GB/i.test(v.lang)) ||
-        voices.find((v) => /^en/i.test(v.lang));
-      if (gbVoice) utter.voice = gbVoice;
-      window.speechSynthesis.speak(utter);
-    } catch (_) {}
   }
 
   function stopSpeech() {
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch (_) {}
-    }
+    // Browser Web Speech TTS is disabled platform-wide; Studio MP3 audio is handled by cinemaVoice.
   }
 
   return {
@@ -1015,9 +994,9 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
 
       <div class="ks2lab-ctrl-group">
         <span class="ks2lab-score-chip" title="Egyptologist Field Points">☥ ${state.score} pts</span>
-        <button type="button" class="ks2lab-ctrl-btn ${!sound.muted ? 'is-active' : ''}" data-action="toggle-sound" title="Toggle Web Speech Read-Aloud and Sound Effects">
+        <button type="button" class="ks2lab-ctrl-btn ${!sound.muted ? 'is-active' : ''}" data-action="toggle-sound" title="Toggle Studio Audio and Sound Effects">
           <span>${sound.muted ? '🔇' : '🔊'}</span>
-          <span class="ks2lab-btn-label">${sound.muted ? 'Muted' : 'Read Aloud'}</span>
+          <span class="ks2lab-btn-label">${sound.muted ? 'Muted' : 'Sound On'}</span>
         </button>
         <button type="button" class="ks2lab-ctrl-btn ${state.resetArmed ? 'is-warn' : ''}" data-action="reset-lab" title="${state.resetArmed ? 'Tap again to confirm reset' : 'Restart Lab'}">
           <span>↺</span>
@@ -1042,11 +1021,6 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
       <div class="ks2lab-speech-content">
         <div class="ks2lab-speech-meta">
           <span class="ks2lab-speaker-name">${state.speakerName}</span>
-          <span class="ks2lab-speech-actions">
-            <button type="button" class="ks2lab-replay-btn" data-action="speak-current" title="Read current narration aloud">
-              🔊 Listen
-            </button>
-          </span>
         </div>
         <p class="ks2lab-speech-quote">“${state.speechText}”</p>
       </div>
@@ -1674,11 +1648,6 @@ export function mountKs2TutankhamunLab(container, opts = {}, legacyCtx = {}) {
         const isStage = !['cover', 'prologue', 'epilogue'].includes(state.step);
         const nowMuted = sound.toggleMute(isStage ? state.speechText : '');
         cinemaVoice.setMuted(nowMuted);
-        render(false);
-      } else if (act === 'speak-current') {
-        cinemaVoice.stop();
-        sound.speak(state.speechText, true);
-        cinemaVoice.setMuted(false);
         render(false);
       } else if (act === 'reset-lab') {
         if (!state.resetArmed) {

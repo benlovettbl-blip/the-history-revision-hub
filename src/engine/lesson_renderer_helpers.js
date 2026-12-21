@@ -4021,7 +4021,8 @@ export function renderLaunchpadInfographicPanelHTML(lesson, unitId, infographics
       // If this mat has an interactive HTML or 1-Page Visual Story Sheet version, embed it directly!
       if (mat.interactiveUrl) {
         const isStorySheet = mat.type === 'visual_story_sheet';
-        const badgeLabel = isStorySheet ? '1-Page Quick Story' : 'Quick Story';
+        const isKs2Mat = String(effectiveUnitId || '').toLowerCase().startsWith('ks2');
+        const badgeLabel = isKs2Mat ? 'Storytime Cinema' : '2-Min Story';
         const frameHeightStyle = isStorySheet
           ? 'width: 100%; aspect-ratio: 1123 / 794; max-height: 760px;'
           : 'width: 100%; height: 860px;';
@@ -4561,6 +4562,10 @@ export function renderVocabLaunchpadPanelHTML(lesson, unitId = '', htmlVocabInne
 export function openLessonEraAtlas(unitId, lessonIndex = 0, lessonTitle = '') {
   if (typeof window === 'undefined' || !unitId) return;
   const idx = Number.isFinite(Number(lessonIndex)) ? Number(lessonIndex) : 0;
+  if (String(unitId).startsWith('ocr_')) {
+    import('../ocr_ancient_atlas.js').then((m) => m.openOcrAncientAtlasModal?.(unitId, 'all'));
+    return;
+  }
   if (unitId === 'cme_new' || unitId === 'gcse_middle_east_1945_1995') {
     import('../cme_theater_map.js').then((m) => m.openCmeTheaterMapModal?.({ lessonIndex: idx }));
     return;
@@ -4698,8 +4703,8 @@ export function renderLessonLaunchpad({
     const isKs2Tab = String(effectiveUnitId || '').toLowerCase().startsWith('ks2');
     tabs.push({
       key: 'infographic',
-      label: isKs2Tab ? 'Quick Story' : '2-Min Story',
-      mobileLabel: isKs2Tab ? 'Quick Story' : '2-Min Story',
+      label: isKs2Tab ? 'Storytime Cinema' : '2-Min Story',
+      mobileLabel: isKs2Tab ? 'Storytime' : '2-Min Story',
       icon: hasInteractive
         ? 'fa-solid fa-wand-magic-sparkles icon-infographic'
         : 'fa-solid fa-image icon-infographic',

@@ -697,7 +697,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       (info) => `
       <div onclick="if(window.openInfographicModal){window.openInfographicModal('${info.slug}');}" style="background: #ffffff; border: 1.5px solid #e2e8f0; border-radius: 10px; overflow: hidden; cursor: pointer; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.15s ease, box-shadow 0.15s ease;" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 18px rgba(15,23,42,0.08)';" onmouseout="this.style.transform='none';this.style.boxShadow='none';">
         <div style="height: 112px; background-image: url('${info.thumbUrl}'); background-size: cover; background-position: top center; position: relative; border-bottom: 1px solid #e2e8f0;">
-          <span style="position: absolute; bottom: 7px; right: 7px; background: rgba(15, 23, 42, 0.88); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.45); font-size: 0.62rem; font-weight: 800; text-transform: uppercase; padding: 2px 7px; border-radius: 4px;">1-Page Story + Audio</span>
+          <span style="position: absolute; bottom: 7px; right: 7px; background: rgba(15, 23, 42, 0.88); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.45); font-size: 0.62rem; font-weight: 800; text-transform: uppercase; padding: 2px 7px; border-radius: 4px;">Visual Overview</span>
         </div>
         <div style="padding: 11px 13px; display: flex; flex-direction: column; gap: 6px; flex: 1; justify-content: space-between;">
           <div>
@@ -705,7 +705,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             <p style="margin: 0; font-size: 0.73rem; color: #64748b; line-height: 1.38;">${info.desc || ''}</p>
           </div>
           <span style="font-size: 0.75rem; font-weight: 700; color: #0284c7; display: inline-flex; align-items: center; gap: 5px;">
-            <i class="fa-solid fa-magnifying-glass-plus"></i> View Full Size
+            <i class="fa-solid fa-magnifying-glass-plus"></i> Open Visual
           </span>
         </div>
       </div>
@@ -900,6 +900,34 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     }
   }
 
+  if (typeof window !== 'undefined' && !window.__hhOpenUnitTopBarAtlas) {
+    window.__hhOpenUnitTopBarAtlas = function (uId) {
+      const id = String(uId || '').trim();
+      if (!id) return;
+      if (id.startsWith('ocr_')) {
+        import('../ocr_ancient_atlas.js').then((m) => m.openOcrAncientAtlasModal?.(id, 'all'));
+        return;
+      }
+      if (id === 'first_british_empire') {
+        import('../fbe_empire_atlas.js').then((m) => m.openFbeEmpireAtlasModal?.({ lessonIndex: 0 }));
+        return;
+      }
+      if (id === 'cme_new') {
+        import('../cme_theater_map.js').then((m) => m.openCmeTheaterMapModal?.({ lessonIndex: 0 }));
+        return;
+      }
+      if (id === 'american_west') {
+        import('../aw_frontier_atlas.js').then((m) => m.openAwFrontierAtlasModal?.({ lessonIndex: 0 }));
+        return;
+      }
+      if (id === 'crime_punishment') {
+        import('../cp_britain_whitechapel_atlas.js').then((m) => m.openCpBritainAtlasModal?.({ lessonIndex: 16 }));
+        return;
+      }
+      import('../unit_era_atlas_modal.js').then((m) => m.openUnitEraAtlasModal?.(id, { lessonIndex: 0 }));
+    };
+  }
+
   return `
     <div id="unit-sticky-bar-wrapper" data-unit-id="${unitId}" class="no-print" style="position: sticky; top: 0; z-index: 45;">
       ${mobilePupilStripHtml}
@@ -978,23 +1006,31 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             ${
               unitId === 'american_west'
                 ? `
-              <button type="button" onclick="window.openAwFrontierAtlasModal && window.openAwFrontierAtlasModal({ lessonIndex: 0 })" style="background: #78350f; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive 3-Era American West Frontier Atlas (M)">
+              <button type="button" onclick="window.__hhOpenUnitTopBarAtlas && window.__hhOpenUnitTopBarAtlas('${unitId}')" style="background: #78350f; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive 3-Era American West Frontier Atlas (M)">
                 <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
                 <span>Frontier Era Atlas</span>
               </button>`
                 : unitId === 'crime_punishment'
                   ? `
-              <button type="button" onclick="window.openCpBritainAtlasModal && window.openCpBritainAtlasModal({ lessonIndex: 16 })" style="background: #312e81; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (M)">
+              <button type="button" onclick="window.__hhOpenUnitTopBarAtlas && window.__hhOpenUnitTopBarAtlas('${unitId}')" style="background: #312e81; color: #fef3c7; border: 1px solid #f59e0b; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Whitechapel Historic Environment Street &amp; Booth 1889 Explorer (M)">
                 <i class="fa-solid fa-map-location-dot" style="color: #fbbf24;"></i>
                 <span>Whitechapel Street Map</span>
               </button>`
-                  : Array.isArray(cfg.eraAtlases) && cfg.eraAtlases.length > 0
+                  : String(unitId).startsWith('ocr_')
                     ? `
-              <button type="button" onclick="window.openUnitEraAtlasModal && window.openUnitEraAtlasModal('${unitId}', { lessonIndex: 0 })" style="background: #0c4a6e; color: #e0f2fe; border: 1px solid #38bdf8; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive Unit Maps (M)">
+              <button type="button" onclick="window.__hhOpenUnitTopBarAtlas && window.__hhOpenUnitTopBarAtlas('${unitId}')" style="background: #0c4a6e; color: #e0f2fe; border: 1px solid #38bdf8; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive Ancient History Atlas &amp; Campaign Tour">
                 <i class="fa-solid fa-map-location-dot" style="color: #38bdf8;"></i>
                 <span>Atlas</span>
               </button>`
-                    : ''
+                    : unitId === 'first_british_empire' ||
+                        unitId === 'cme_new' ||
+                        (Array.isArray(cfg.eraAtlases) && cfg.eraAtlases.length > 0)
+                      ? `
+              <button type="button" onclick="window.__hhOpenUnitTopBarAtlas && window.__hhOpenUnitTopBarAtlas('${unitId}')" style="background: #0c4a6e; color: #e0f2fe; border: 1px solid #38bdf8; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive Unit Maps (M)">
+                <i class="fa-solid fa-map-location-dot" style="color: #38bdf8;"></i>
+                <span>Atlas</span>
+              </button>`
+                      : ''
             }
             ${
               !isKs1

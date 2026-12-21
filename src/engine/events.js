@@ -1430,10 +1430,6 @@ export function initEventDelegation() {
           window.submitQuizAnswer(target.dataset.id, target.dataset.opt, target);
         break;
 
-      case 'print-booklet':
-        if (window.printBooklet) window.printBooklet();
-        break;
-
       case 'view-lesson-detail':
         if (window.viewLessonDetail) window.viewLessonDetail(parseInt(target.dataset.index, 10));
         break;
@@ -1442,28 +1438,6 @@ export function initEventDelegation() {
         const hintBox = document.getElementById('taboo-hint-box');
         if (hintBox) hintBox.style.display = 'block';
         target.style.display = 'none';
-        break;
-
-      case 'next-taboo-card':
-        if (window.showRandomTabooCard) window.showRandomTabooCard();
-        break;
-
-      case 'play-decisions-scenario':
-        if (window.playDecisionsScenario) window.playDecisionsScenario(target.dataset.id);
-        break;
-
-      case 'play-decisions-phase2':
-        if (window.playDecisionsPhase2)
-          window.playDecisionsPhase2(target.dataset.id, target.dataset.choice);
-        break;
-
-      case 'play-decisions-phase3':
-        if (window.playDecisionsPhase3)
-          window.playDecisionsPhase3(
-            target.dataset.id,
-            target.dataset.choice,
-            target.dataset.phase,
-          );
         break;
 
       case 'quiz-zone-back':
@@ -1582,7 +1556,30 @@ export function toggleMap(btn) {
   }
 }
 
+export function seekTheaterVideo(seconds, youtubeId = '') {
+  const sec = Math.max(0, Math.floor(Number(seconds) || 0));
+  const iframe = document.querySelector('.video-theater-overlay #theater-player-frame');
+  if (!iframe) return;
+  const currentSrc = String(iframe.getAttribute('src') || '');
+  const targetId = String(youtubeId || '').trim();
+  if (targetId && !currentSrc.includes(`/embed/${targetId}`)) {
+    iframe.src = `https://www.youtube-nocookie.com/embed/${targetId}?autoplay=1&start=${sec}&enablejsapi=1&rel=0`;
+    return;
+  }
+  try {
+    iframe.contentWindow?.postMessage(
+      JSON.stringify({ event: 'command', func: 'seekTo', args: [sec, true] }),
+      'https://www.youtube-nocookie.com',
+    );
+    iframe.contentWindow?.postMessage(
+      JSON.stringify({ event: 'command', func: 'playVideo', args: [] }),
+      'https://www.youtube-nocookie.com',
+    );
+  } catch (_) {}
+}
+
 if (typeof window !== 'undefined') {
   window.toggleAllAnswers = toggleAllAnswers;
   window.toggleMap = toggleMap;
+  window.seekTheaterVideo = seekTheaterVideo;
 }

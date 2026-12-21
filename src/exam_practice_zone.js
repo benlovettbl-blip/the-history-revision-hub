@@ -1460,7 +1460,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
                 <span style="background: #d97706; color: #ffffff; font-size: 0.70rem; font-weight: 800; padding: 2px 7px; border-radius: 4px; text-transform: uppercase;">INTERP ${idx + 1}</span>
                 ${voicePill}
               </div>
-              <div class="source-audio-bar"><button type="button" class="btn-read-aloud" onclick="window.toggleReadAloud && window.toggleReadAloud(this)" style="background: #ffffff; border: 1px solid #f59e0b; color: #92400e; border-radius: 6px; padding: 3px 9px; font-size: 0.76rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-play"></i> Listen</button></div>
+              <div class="source-audio-bar"><button type="button" class="btn-read-aloud" onclick="window.readAloudText && window.readAloudText(this)" style="background: #ffffff; border: 1px solid #f59e0b; color: #92400e; border-radius: 6px; padding: 3px 9px; font-size: 0.76rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-play"></i> Listen</button></div>
             </div>
             <div style="font-size: 0.82rem; font-style: italic; color: #78350f; margin-bottom: 6px; font-weight: 600;">${prov}</div>
             <div class="archival-source-body" style="font-family: Georgia, serif; font-size: 0.94rem; line-height: 1.55; color: #1e293b;">${body}</div>

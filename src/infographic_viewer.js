@@ -849,7 +849,7 @@ function renderMobileStoryCarouselSlide() {
               .join('')}
           </div>
         </div>
-        <button type="button" id="msc-btn-full-sheet" class="msc-fullsheet-btn" title="Switch to Full Visual Story Sheet">
+        <button type="button" id="msc-btn-full-sheet" class="msc-fullsheet-btn" title="Switch to 1-Page Visual Summary">
           <i class="fa-solid fa-table-cells-large"></i> <span>Full Sheet View</span>
         </button>
       </div>
@@ -2035,7 +2035,8 @@ function renderCurrentItem() {
 
   let typeLabel = 'Revision Mat';
   if (currentItem.type === 'visual_story_sheet') {
-    typeLabel = currentItem.cinemaMode ? 'Cinema Quick Story' : 'Visual Story Sheet';
+    const isKs2Item = String(currentItem.unit || '').startsWith('ks2');
+    typeLabel = isKs2Item ? 'Storytime Cinema' : (currentItem.cinemaMode ? '2-Min Story' : 'Visual Summary');
   }
   else if (currentItem.type === 'unit_roadmap') typeLabel = 'Roadmap';
   else if (currentItem.type === 'thematic_timeline') typeLabel = 'Timeline';
@@ -2412,7 +2413,7 @@ function renderCurrentItem() {
         btnMobileStoryToggle.title = 'Switch to 1-Card-at-a-Time Story View';
       } else {
         btnMobileStoryToggle.innerHTML = '<i class="fa-solid fa-table-cells-large"></i> <span>Full Sheet View</span>';
-        btnMobileStoryToggle.title = 'Switch to Full 6-Card Visual Story Sheet';
+        btnMobileStoryToggle.title = 'Switch to 1-Page Visual Summary';
       }
     } else {
       btnMobileStoryToggle.style.display = 'none';

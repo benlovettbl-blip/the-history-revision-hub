@@ -1465,8 +1465,8 @@ export function buildHomeworkPackage(hwState) {
 
     if (burst.story !== false) {
       burstLinks.push({
-        baseLabel: 'Watch/Listen: Quick Story (90s)',
-        shortLabel: 'Quick Story',
+        baseLabel: 'Watch/Listen: 2-Min Story',
+        shortLabel: '2-Min Story',
         url: buildPublicShareUrl({
           unitId: canonBurstUnit,
           lessonIndex: burst.lessonIndex,
@@ -2358,7 +2358,7 @@ function renderRotationPanelHtml({ hwState, surface = 'studio', availableUnits =
                   </div>
                   <div style="display:flex;flex-wrap:wrap;gap:5px;margin-top:8px;">
                     ${[
-                      { key: 'story', label: 'Quick Story', active: burst.story !== false },
+                      { key: 'story', label: '2-Min Story', active: burst.story !== false },
                       { key: 'quiz', label: 'Lesson Quiz', active: burst.quiz !== false },
                       { key: 'cloze', label: 'Gap Fill', active: Boolean(burst.cloze) },
                     ]
@@ -2386,7 +2386,7 @@ function renderRotationPanelHtml({ hwState, surface = 'studio', availableUnits =
           <i class="fa-solid fa-rotate" style="color:#059669;margin-right:6px;"></i>Set ${escHtml(activeCls)}’s Prior Units to Rotate
         </div>
         <div style="font-size:0.74rem;color:#475569;margin-top:2px;margin-bottom:8px;">
-          Pick units ${escHtml(activeCls)} already studied so every homework can attach a 5-min Quick Story + Quiz + Gap Fill burst.
+          Pick units ${escHtml(activeCls)} already studied so every homework can attach a 5-min 2-Min Story + Quiz + Gap Fill burst.
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <select id="${selectId}" class="hh-studio-select" style="flex:1;min-width:170px;padding:6px 9px;font-size:0.78rem;background:#ffffff;">
@@ -2426,7 +2426,7 @@ function renderRotationPanelHtml({ hwState, surface = 'studio', availableUnits =
         <div style="font-size:0.82rem;font-weight:800;color:#0f172a;">
           <i class="fa-solid fa-rotate" style="color:#059669;margin-right:6px;"></i>${escHtml(activeCls)} Rotation Queue
         </div>
-        <span style="font-size:0.7rem;color:#475569;font-weight:600;">Quick Story + Quiz + Gap Fill</span>
+        <span style="font-size:0.7rem;color:#475569;font-weight:600;">2-Min Story + Quiz + Gap Fill</span>
       </div>
 
       <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px;">
@@ -3184,7 +3184,7 @@ function renderStudioBuilderHtml() {
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:10px;">
             <div>
               <h2 style="margin:0;font-size:1rem;font-weight:800;color:#0f172a;">2. Spaced Revision Rotation <span style="font-weight:500;font-size:0.82rem;color:#64748b;">(Lesson-by-Lesson)</span></h2>
-              <div style="font-size:0.76rem;color:#475569;margin-top:2px;">Methodically rotate prior units lesson by lesson (Quick Story + Lesson Quiz + Gap Fill) without forgetting what was covered.</div>
+              <div style="font-size:0.76rem;color:#475569;margin-top:2px;">Methodically rotate prior units lesson by lesson (2-Min Story + Lesson Quiz + Gap Fill) without forgetting what was covered.</div>
             </div>
           </div>
 

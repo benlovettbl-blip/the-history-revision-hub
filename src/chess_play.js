@@ -3331,6 +3331,41 @@ export function registerVirtualChessHandlers(ctx) {
     rerenderBoardOnly();
   };
 
+  window.toggleChessClubFullscreen = function (forceVal) {
+    const st = ctx.getState();
+    const next = typeof forceVal === 'boolean' ? forceVal : !Boolean(st.chessFullscreen);
+    st.chessFullscreen = next;
+    const mount = document.getElementById('virtual-chess-mount');
+    if (next) {
+      if (mount) {
+        mount.style.position = 'fixed';
+        mount.style.inset = '0';
+        mount.style.zIndex = '9990';
+        mount.style.overflow = 'auto';
+        mount.style.background = '#f8fafc';
+        mount.style.padding = '12px';
+      }
+      if (document.body) document.body.style.overflow = 'hidden';
+      if (mount?.requestFullscreen && !document.fullscreenElement) {
+        mount.requestFullscreen().catch(() => {});
+      }
+    } else {
+      if (mount) {
+        mount.style.position = '';
+        mount.style.inset = '';
+        mount.style.zIndex = '';
+        mount.style.overflow = '';
+        mount.style.background = '';
+        mount.style.padding = '';
+      }
+      if (document.body) document.body.style.overflow = '';
+      if (document.fullscreenElement && document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    }
+    rerenderBoardOnly();
+  };
+
   window.setVirtualBoardTheme = function (theme) {
     const vc = getVc();
     if (['green', 'wood', 'slate', 'walnut'].includes(theme)) {

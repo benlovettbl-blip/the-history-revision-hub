@@ -26,7 +26,6 @@ import {
   renderInlineTaskTimerBarHTML,
   renderLevel2ExaminerCapCalloutHTML,
 } from './lesson_exam_practice_panel.js';
-import { isVivaEnabledForSchool } from './school_config.js';
 import { highlightGreenQuotesHtml } from '../ocr_prescribed_sources_vault.js';
 import {
   buildFollowUpExamLayoutHTML,
@@ -985,11 +984,6 @@ export function renderStage5ExamSection(ctx = {}) {
           <button type="button" class="btn btn-pedagogy btn-pedagogy-sm btn-pedagogy-model hh-s5-header-btn" data-action="reveal-all-models">
             <i class="fa-solid fa-eye" aria-hidden="true"></i> <span>Reveal Models</span>
           </button>
-          ${
-            !isKs2 && isVivaEnabledForSchool()
-              ? `<button type="button" class="hh-quick-tip hh-s5-header-btn hh-s5-viva-btn" onclick="window.launchLessonViva && window.launchLessonViva('${escStimAttr(lesson.id || '')}')" data-hh-tip="Talk through your essay in 90s → get a 1-page plan for next lesson (or type quietly)."><i class="fa-solid fa-microphone" style="color:#4f46e5;" aria-hidden="true"></i> <span>90s Viva Plan</span></button>`
-              : ''
-          }
           <button type="button" class="hh-s5-header-btn" data-s5-expand-all aria-expanded="false" onclick="window.toggleAllWorkbookStrips && window.toggleAllWorkbookStrips(this)">
             <i class="fa-solid fa-expand" aria-hidden="true"></i> <span>Expand All</span>
           </button>

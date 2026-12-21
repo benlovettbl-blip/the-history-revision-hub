@@ -2837,32 +2837,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'cold_war_l02_visual_story_sheet',
-        label: 'Enquiry 02: From Yalta to Potsdam (Feb–Aug 1945)',
-        desc: '1-page visual story with studio audio: Divided zones, Poland clash, Trinity test & Grand Alliance collapse.',
-        thumbUrl: '/images/cold_war/yalta_conference_1945.jpg',
-      },
-      {
-        slug: 'cold_war_l03_visual_story_sheet',
-        label: 'Enquiry 03: Iron Curtain & Berlin Blockade (1946–55)',
-        desc: '1-page visual story with studio audio: Truman Doctrine, Marshall Aid, Berlin Airlift, NATO & Warsaw Pact.',
-        thumbUrl: '/images/cold_war/berlin_airlift_c54_tempelhof.jpg',
-      },
-      {
-        slug: 'cold_war_l04_visual_story_sheet',
-        label: 'Enquiry 04: The Cuban Missile Crisis (1959–63)',
-        desc: '1-page visual story with studio audio: Bay of Pigs, U-2 photos, quarantine, Arkhipov & 1963 Hotline.',
-        thumbUrl: '/images/cold_war/jfk_excomm_cabinet_room_1962.jpg',
-      },
-      {
-        slug: 'cold_war_l06_visual_story_sheet',
-        label: 'Enquiry 06: Berlin Wall & Soviet Collapse (1961–91)',
-        desc: '1-page visual story with studio audio: 1961 Wall, Afghanistan, Gorbachev’s reforms & Nov 1989 fall.',
-        thumbUrl: '/images/cold_war/berlin_wall_fall_1989.jpg',
-      },
-    ],
     eraAtlases: [
       {
         id: 'cw_era_1',
@@ -2989,32 +2963,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'med_l01_visual_story_sheet',
-        label: 'KT 1.1: Medieval Church & Supernatural Beliefs (c1250–1500)',
-        desc: '1-page visual story with studio audio: Sin, Zodiac Man, Canterbury relics & monastic censorship.',
-        thumbUrl: '/images/medieval_church_interior.jpg',
-      },
-      {
-        slug: 'med_l14_visual_story_sheet',
-        label: 'KT 3.4: Simpson, Lister & Safe Surgery (1847–1890s)',
-        desc: '1-page visual story with studio audio: Chloroform, surgery’s Black Period, carbolic spray & aseptic theatres.',
-        thumbUrl: '/images/med_banner_kt3_4_lister_antiseptic.jpg',
-      },
-      {
-        slug: 'med_l19_visual_story_sheet',
-        label: 'KT 4.4: Fleming, Florey, Chain & Penicillin (1928–Present)',
-        desc: '1-page visual story with studio audio: 1928 petri dish, Oxford trials, US deep-vat tanks & 2.3m D-Day doses.',
-        thumbUrl: '/images/fleming_petri_dish.jpg',
-      },
-      {
-        slug: 'med_l24_visual_story_sheet',
-        label: 'KT 5.4: Western Front Chain of Evacuation (1914–18)',
-        desc: '1-page visual story with studio audio: Stretcher bearers, RAPs, Dressing Stations, CCS surgery & barges.',
-        thumbUrl: '/images/stretcher_bearers_passchendaele.jpg',
-      },
-    ],
     eraAtlases: [
       {
         id: 'med_era_1',
@@ -3159,32 +3107,6 @@ export const UNIT_RESOURCES_CATALOG = {
       ],
     },
     bibliographyPdfUrl: '/pdfs/crime_punishment/crime_punishment_source_bibliography.pdf',
-    courseInfographics: [
-      {
-        slug: 'cp_l01_visual_story_sheet',
-        label: 'KT 1.1: Anglo-Saxon Crime, Tithings & the Saxon Wergild',
-        desc: '1-page visual story: King’s Peace, ten-man tithings, hue and cry, trial by ordeal & Wergild.',
-        thumbUrl: '/units/ks2_crime_and_punishment/assets/west_stow_anglo_saxon_village.jpg',
-      },
-      {
-        slug: 'cp_l07_visual_story_sheet',
-        label: 'KT 2.3: Gunpowder Plotters (1605), Transportation & Bloody Code',
-        desc: '1-page visual story: Monteagle letter, Guy Fawkes in the cellar, Tower rack & 1606 deterrence.',
-        thumbUrl: '/images/crime_punishment/kt2_gunpowder_plot_execution_1606.jpg',
-      },
-      {
-        slug: 'cp_l11_visual_story_sheet',
-        label: 'KT 3.3: Fielding Brothers, Peel’s 1829 Met & Rise of CID',
-        desc: '1-page visual story: 1749 Bow Street Runners, 1829 blue-coated Bobbies, 1856 Police Act & 1878 CID.',
-        thumbUrl: '/images/crime_punishment/kt3_bow_street_public_office.jpg',
-      },
-      {
-        slug: 'cp_l17_visual_story_sheet',
-        label: 'KT 5.1: Whitechapel Rookeries, 4d Doss-Houses & Peabody Estate',
-        desc: '1-page visual story: Flower & Dean Street rookery, 4d/2d lodging beds, 1881 Peabody flats & casual wards.',
-        thumbUrl: '/images/crime_punishment/kt5_peabody_buildings_whitechapel.jpg',
-      },
-    ],
   },
 
   eee: {
@@ -3262,32 +3184,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'eee_l02_visual_story_sheet',
-        label: 'KT 1.2: The 1559 Religious Settlement',
-        desc: '1-page visual story with studio audio: Supremacy, Uniformity, 57 Injunctions & Elizabeth’s Middle Way.',
-        thumbUrl: '/images/book_of_common_prayer_1559_authentic.png',
-      },
-      {
-        slug: 'eee_l05_visual_story_sheet',
-        label: 'KT 2.1: Catholic Plots & Mary’s Execution (1569–87)',
-        desc: '1-page visual story with studio audio: Northern Earls, Ridolfi, Throckmorton, Babington & Fotheringhay.',
-        thumbUrl: '/images/mary_queen_of_scots_execution_fotheringhay_1587.jpg',
-      },
-      {
-        slug: 'eee_l08_visual_story_sheet',
-        label: 'KT 2.4: Defeat of the Spanish Armada (1588)',
-        desc: '1-page visual story with studio audio: Channel running fight, Calais fireships, Gravelines & Atlantic gales.',
-        thumbUrl: '/images/battle_of_gravelines_1588.jpg',
-      },
-      {
-        slug: 'eee_l12_visual_story_sheet',
-        label: 'KT 3.4: Raleigh & The Roanoke Colonies (1584–90)',
-        desc: '1-page visual story with studio audio: 1584 patent, Tiger wreck, Wingina clash & the 1587 Lost Colony.',
-        thumbUrl: '/images/john_white_roanoke_map_1585_authentic.jpg',
-      },
-    ],
   },
 
   aqa_germany: {
@@ -5551,32 +5447,6 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/migrants_britain/atlas/mb_atlas_era_5_notting_hill_1948_70.svg',
       },
     ],
-    courseInfographics: [
-      {
-        slug: 'mb_l04_visual_story_sheet',
-        label: 'KT 1.4: Case Study — Viking York (Jorvik)',
-        desc: '1-page visual story: Coppergate crafts, North Sea trade, Danelaw coinage & urban transformation.',
-        thumbUrl: '/images/migrants_britain/l04_b1_york_coppergate_helmet.jpg',
-      },
-      {
-        slug: 'mb_l08_visual_story_sheet',
-        label: 'KT 2.4: Huguenot Refugees in 17th-Century England',
-        desc: '1-page visual story: Revocation of Edict of Nantes (1685), Spitalfields silk weaving & Bank of England.',
-        thumbUrl: '/images/migrants_britain/l06_banner_hollar_royal_exchange.jpg',
-      },
-      {
-        slug: 'mb_l15_visual_story_sheet',
-        label: 'KT 4.3: Mid-20th-Century Bristol & 1963 Bus Boycott',
-        desc: '1-page visual story: Caribbean migration, colour bar, Paul Stephenson, Roy Hackett & 1965 Race Relations Act.',
-        thumbUrl: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
-      },
-      {
-        slug: 'mb_l20_visual_story_sheet',
-        label: 'KT 5.4: Notting Hill Black Activism & the Mangrove Nine',
-        desc: '1-page visual story: Claudia Jones, 1959 Caribbean Carnival, Frank Crichlow, British Black Panthers & 1970 trial.',
-        thumbUrl: '/images/migrants_britain/unit_cover_hmt_empire_windrush.jpg',
-      },
-    ],
   },
 
   warfare_british_society: {
@@ -5692,32 +5562,6 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg',
       },
     ],
-    courseInfographics: [
-      {
-        slug: 'wb_l04_visual_story_sheet',
-        label: 'KT 1.4: Case Study — The Battle of Agincourt (1415)',
-        desc: '1-page visual story: Henry V’s archers, wooden stakes, narrow woods & heavy plate failure.',
-        thumbUrl: '/images/warfare_british_society/l01_banner_medieval_army.jpg',
-      },
-      {
-        slug: 'wb_l08_visual_story_sheet',
-        label: 'KT 2.4: Case Study — The Battle of Naseby (1645)',
-        desc: '1-page visual story: Cromwell’s Ironsides, Prince Rupert’s pursuit & New Model Army victory.',
-        thumbUrl: '/images/warfare_british_society/l05_banner_de_gheyn_musketeer.jpg',
-      },
-      {
-        slug: 'wb_l15_visual_story_sheet',
-        label: 'KT 4.3: Case Study — The Battle of the Somme (1916)',
-        desc: '1-page visual story: Preliminary barrage, chalk dugouts, Pals battalions, Mark I tanks & Haig debate.',
-        thumbUrl: '/images/warfare_british_society/l13_banner_mark_iv_tank.jpg',
-      },
-      {
-        slug: 'wb_l19_visual_story_sheet',
-        label: 'KT 5.3a: Blitz Shelters & Disasters (1940–43)',
-        desc: '1-page visual story: Underground bunks, Mickey’s Shelter, South Hallsville (1940) & Bethnal Green (1943).',
-        thumbUrl: '/images/warfare_british_society/l17_banner_london_evacuation_1939.jpg',
-      },
-    ],
   },
 
   henry_viii_ministers: {
@@ -5815,32 +5659,6 @@ export const UNIT_RESOURCES_CATALOG = {
         label: 'Era Atlas 3: Dissolved Monasteries & Pilgrimage of Grace (1536–40)',
         desc: 'Fountains, Rievaulx, Glastonbury, Reading, Colchester, and the 1536 Lincolnshire & Yorkshire muster routes.',
         svgUrl: '/images/henry_viii_ministers/atlas/h8_atlas_era_3_monasteries_pilgrimage_1536_40.svg',
-      },
-    ],
-    courseInfographics: [
-      {
-        slug: 'h8_l01_visual_story_sheet',
-        label: 'KT 1.1: Henry VIII, Renaissance Prince (1509)',
-        desc: '1-page visual story: Tudor hierarchy, sovereignty, Privy Chamber, strengths & aims.',
-        thumbUrl: '/images/henry_viii_ministers/l01_b1_young_henry_viii_1509.jpg',
-      },
-      {
-        slug: 'h8_l04_visual_story_sheet',
-        label: 'KT 1.4: Catherine of Aragon, Annulment & Wolsey’s Fall',
-        desc: '1-page visual story: Great Matter, Pope Clement VII, Blackfriars legatine court & Boleyn faction.',
-        thumbUrl: '/images/henry_viii_ministers/l04_b1_arthur_prince_of_wales_portrait.jpg',
-      },
-      {
-        slug: 'h8_l09_visual_story_sheet',
-        label: 'KT 3.1: The Break with Rome (1529–34)',
-        desc: '1-page visual story: Defender of the Faith, Act of Succession, Act of Supremacy & Treason Act.',
-        thumbUrl: '/images/henry_viii_ministers/l05_b4_great_seal_henry_viii.jpg',
-      },
-      {
-        slug: 'h8_l12_visual_story_sheet',
-        label: 'KT 3.4: The Pilgrimage of Grace (1536)',
-        desc: '1-page visual story: Lincolnshire & Yorkshire uprisings, Robert Aske, Pontefract Articles & Norfolk.',
-        thumbUrl: '/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg',
       },
     ],
   },
@@ -5942,32 +5760,6 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/richard_and_john/atlas/rj_atlas_era_3_interdict_barons_war_1205_16.svg',
       },
     ],
-    courseInfographics: [
-      {
-        slug: 'rj_l01_visual_story_sheet',
-        label: 'KT 1.1: Feudal England & Angevin Kingship (1189–1216)',
-        desc: '1-page visual story: Feudal homage, primogeniture, royal chancery & Angevin Empire.',
-        thumbUrl: '/images/richard_and_john/l01_banner_canterbury_cathedral_quire.jpg',
-      },
-      {
-        slug: 'rj_l06_visual_story_sheet',
-        label: 'KT 2.2: The Third Crusade — Acre, Arsuf & Jerusalem',
-        desc: '1-page visual story: Siege of Acre (1191), Battle of Arsuf, Saladin & Treaty of Jaffa.',
-        thumbUrl: '/images/richard_and_john/l06_banner_acre_crusader_walls.jpg',
-      },
-      {
-        slug: 'rj_l08_visual_story_sheet',
-        label: 'KT 2.4: Château Gaillard & the Loss of Normandy (1204)',
-        desc: '1-page visual story: Arthur of Brittany, Philip II, Château Gaillard & English finances.',
-        thumbUrl: '/images/richard_and_john/l08_banner_chateau_gaillard_bastion.jpg',
-      },
-      {
-        slug: 'rj_l11_visual_story_sheet',
-        label: 'KT 3.3: Magna Carta at Runnymede (June 1215)',
-        desc: '1-page visual story: Articles of the Barons, Clauses 39–40 & 61, Papal annulment.',
-        thumbUrl: '/images/richard_and_john/l11_banner_lincoln_magna_carta_cathedral.jpg',
-      },
-    ],
   },
 
   anglo_saxon_norman: {
@@ -6067,32 +5859,6 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/anglo_saxon_norman/atlas/asn_atlas_era_3_castles_cathedrals_domesday_1066_88.svg',
       },
     ],
-    courseInfographics: [
-      {
-        slug: 'asn_l01_visual_story_sheet',
-        label: 'KT 1.1: Anglo-Saxon Society, Economy & Earldoms (c1060)',
-        desc: '1-page visual story: Social hierarchy, Witan, shire reeves, tithings, wergild, burhs & Church.',
-        thumbUrl: '/images/anglo_saxon_norman/l01_b1_saxon_ploughmen_ms.jpg',
-      },
-      {
-        slug: 'asn_l04_visual_story_sheet',
-        label: 'KT 1.4: The Battle of Hastings (14 October 1066)',
-        desc: '1-page visual story: Senlac Hill shield wall, cavalry, archers, feigned retreat & Harold’s death.',
-        thumbUrl: '/images/anglo_saxon_norman/l04_b1_pevensey_castle_keep.jpg',
-      },
-      {
-        slug: 'asn_l07_visual_story_sheet',
-        label: 'KT 2.3: Harrying of the North & Landholding Revolution',
-        desc: '1-page visual story: Scorched-earth devastation, Domesday waste, forfeiture & royal land tenure.',
-        thumbUrl: '/images/anglo_saxon_norman/l07_b1_domesday_sneculfcros_yorkshire.jpg',
-      },
-      {
-        slug: 'asn_l11_visual_story_sheet',
-        label: 'KT 3.3: Norman Government, Forest Laws & Domesday Book',
-        desc: '1-page visual story: Royal writs, sheriffs, regents, Forest Laws & the 1086 Domesday survey.',
-        thumbUrl: '/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg',
-      },
-    ],
   },
 
   american_west: {
@@ -6172,32 +5938,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'aw_l01_visual_story_sheet',
-        label: 'KT 1.1: Indigenous Peoples of the Plains (c1835–50)',
-        desc: '1-page visual story: Bands, buffalo economy, tipis/travois, Wakan Tanka, Pahá Sápa & counting coup.',
-        thumbUrl: '/images/american_west/l01_p1_catlin_buffalo_chase.jpg',
-      },
-      {
-        slug: 'aw_l05_visual_story_sheet',
-        label: 'KT 2.1: Railroads, Homesteads & Farming Tech (1862–76)',
-        desc: '1-page visual story: Promontory 1869, 160-acre Homesteads, Timber Culture, wind pumps & barbed wire.',
-        thumbUrl: '/images/american_west/l05_banner_sod_house_nebraska.jpg',
-      },
-      {
-        slug: 'aw_l08_visual_story_sheet',
-        label: 'KT 2.4: Plains Wars & 1868 Fort Laramie Treaty (1862–75)',
-        desc: '1-page visual story: Little Crow, Sand Creek, Red Cloud’s War, 1868 Treaty & 1874 Black Hills gold.',
-        thumbUrl: '/images/american_west/l08_banner_fort_laramie_1868.jpg',
-      },
-      {
-        slug: 'aw_l11_visual_story_sheet',
-        label: 'KT 3.3: Little Bighorn (1876) to Wounded Knee (1890)',
-        desc: '1-page visual story: Greasy Grass victory, 1877 Black Hills seizure, Ghost Dance & Wounded Knee.',
-        thumbUrl: '/images/american_west/l11_banner_amos_bad_heart_bull_warriors.jpg',
-      },
-    ],
   },
 
   gcse_cold_war: {
@@ -6276,32 +6016,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'gcse_cw_l01_visual_story_sheet',
-        label: 'KT 1.1: Grand Alliance & Wartime Conferences (1941–45)',
-        desc: '1-page visual story with studio audio: Tehran, Yalta, Potsdam, Truman & the US atomic bomb.',
-        thumbUrl: '/images/gcse_cold_war/tehran_conference_1943.jpg',
-      },
-      {
-        slug: 'gcse_cw_l03_visual_story_sheet',
-        label: 'KT 1.3: Berlin Blockade, NATO & Arms Race (1948–55)',
-        desc: '1-page visual story with studio audio: Trizonia, Operation Vittles, FRG/GDR, NATO & Warsaw Pact.',
-        thumbUrl: '/images/cold_war/berlin_airlift_c54_tempelhof.jpg',
-      },
-      {
-        slug: 'gcse_cw_l06_visual_story_sheet',
-        label: 'KT 2.2: Cuba, Bay of Pigs & Thirteen Days (1959–68)',
-        desc: '1-page visual story with studio audio: Castro, Brigade 2506, U-2 photos, Quarantine & Nuclear Treaties.',
-        thumbUrl: '/images/cold_war/u2_cuba_missile_site_1962.jpg',
-      },
-      {
-        slug: 'gcse_cw_l12_visual_story_sheet',
-        label: 'KT 3.4: Fall of the Berlin Wall & Collapse of the USSR (1989–91)',
-        desc: '1-page visual story with studio audio: Sinatra Doctrine, 9 Nov 1989, German Unity, Yeltsin & 1991.',
-        thumbUrl: '/images/cold_war/berlin_wall_fall_1989.jpg',
-      },
-    ],
   },
 
   cme_new: {
@@ -6389,32 +6103,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'cme_kt1_1_visual_story_sheet',
-        label: 'KT 1.1: End of Mandate & Birth of Israel (1945–48)',
-        desc: '1-page visual story with studio audio: Survivors, Irgun, King David Hotel & UN 55%/45% split.',
-        thumbUrl: '/images/cme_plate_king_david_etzel_1946.jpg',
-      },
-      {
-        slug: 'cme_kt1_3_visual_story_sheet',
-        label: 'KT 1.3: Nasser & The Suez Crisis (1955–58)',
-        desc: '1-page visual story with studio audio: Gaza Raid, Czech Arms, Suez Canal & US ultimatum.',
-        thumbUrl: '/images/cme_port_said_british_troops_1956.jpg',
-      },
-      {
-        slug: 'cme_kt2_2_visual_story_sheet',
-        label: 'KT 2.2: The Six-Day War (May–June 1967)',
-        desc: '1-page visual story with studio audio: Tiran blockade, Operation Focus & 3-front victory.',
-        thumbUrl: '/images/cme_six_day_war_airfield_1967.jpg',
-      },
-      {
-        slug: 'cme_kt3_3_visual_story_sheet',
-        label: 'KT 3.3: Madrid, Oslo & Rabin’s Murder (1991–95)',
-        desc: '1-page visual story with studio audio: Secret Oslo channel, handshake, Areas A–C & 1995.',
-        thumbUrl: '/images/cme_oslo_handshake_1993.jpg',
-      },
-    ],
   },
 
   maos_china: {
@@ -6527,32 +6215,6 @@ export const UNIT_RESOURCES_CATALOG = {
         label: 'Era Atlas 4: Laogai Camps, Model Brigades & Faith Centres (1949–76)',
         desc: 'Dazhai model terrace, Qinghai Laogai network, Qingdao textile mills, Lhasa & coastal treaty cities.',
         svgUrl: '/images/maos_china/atlas/maos_china_era_4_life_society_1949_76.svg',
-      },
-    ],
-    courseInfographics: [
-      {
-        slug: 'maos_china_l01_visual_story_sheet',
-        label: 'KT 1.1: The Civil War, 1945–49',
-        desc: '1-page visual story: Chongqing talks, Yan’an evacuation, Huaihai campaign, hyperinflation & 1949 PRC.',
-        thumbUrl: '/images/maos_china/cover_kt1_civil_war.jpg',
-      },
-      {
-        slug: 'maos_china_l07_visual_story_sheet',
-        label: 'KT 2.3: The Great Leap Forward & Communes, 1958–62',
-        desc: '1-page visual story: People’s Communes, backyard steel, Four Pests, Lysenkoism & Peng Dehuai.',
-        thumbUrl: '/images/maos_china/cover_kt2_economy_glf.jpg',
-      },
-      {
-        slug: 'maos_china_l10_visual_story_sheet',
-        label: 'KT 3.2: The Red Guards and the Red Terror, 1966–67',
-        desc: '1-page visual story: Song Binbin armband, Four Olds, Jiang Qing, January Storm & Wuhan anarchy.',
-        thumbUrl: '/images/maos_china/cover_kt3_cultural_rev.jpg',
-      },
-      {
-        slug: 'maos_china_l14_visual_story_sheet',
-        label: 'KT 4.1: Women, Marriage & Family Transformation',
-        desc: '1-page visual story: 1950 Marriage Law, foot-binding abolition, textile brigades & communal dining.',
-        thumbUrl: '/images/maos_china/cover_kt4_life_society.jpg',
       },
     ],
   },
@@ -6669,32 +6331,6 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg',
       },
     ],
-    courseInfographics: [
-      {
-        slug: 'russia_l01_visual_story_sheet',
-        label: 'KT 1.1: Growth of Opposition to the Tsar (Early 1917)',
-        desc: '1-page visual story with studio audio: WW1 defeats, economic strain, Mogilev HQ, Alexandra & Rasputin.',
-        thumbUrl: '/images/russia_soviet_union/cover_kt1_1917_revolution.jpg',
-      },
-      {
-        slug: 'russia_l04_visual_story_sheet',
-        label: 'KT 1.4: The Bolshevik Seizure of Power (Oct 1917)',
-        desc: '1-page visual story with studio audio: April Theses, MRC planning, Aurora blank shot, Winter Palace & Smolny.',
-        thumbUrl: '/images/russia_soviet_union/l03_b2_july_days_shooting.jpg',
-      },
-      {
-        slug: 'russia_l09_visual_story_sheet',
-        label: 'KT 3.1: How Stalin Won the Leadership Struggle (1924–29)',
-        desc: '1-page visual story with studio audio: Lenin’s Testament, General Secretary patronage & Socialism in One Country.',
-        thumbUrl: '/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg',
-      },
-      {
-        slug: 'russia_l13_visual_story_sheet',
-        label: 'KT 4.1: Collectivisation & the 1932–33 Famine',
-        desc: '1-page visual story with studio audio: grain procurements, dekulakisation, kolkhozes & Holodomor famine.',
-        thumbUrl: '/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg',
-      },
-    ],
   },
 
   weimar_nazi_germany: {
@@ -6776,32 +6412,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'weimar_l02_visual_story_sheet',
-        label: 'KT 1.2: Versailles, Coups & 1923 Hyperinflation',
-        desc: '1-page visual story with studio audio: Spartacists, Versailles Diktat, Kapp Putsch & Ruhr hyperinflation.',
-        thumbUrl: '/images/weimar_versailles_losses_1919_map_auth.png',
-      },
-      {
-        slug: 'weimar_l08_visual_story_sheet',
-        label: 'KT 2.4: How Hitler Became Chancellor (1932–33)',
-        desc: '1-page visual story with studio audio: Papen vs Schleicher, secret Cologne deal & 30 Jan 1933.',
-        thumbUrl: '/images/weimar_torchlight_parade_30jan1933.jpg',
-      },
-      {
-        slug: 'weimar_l09_visual_story_sheet',
-        label: 'KT 3.1: Creation of the Dictatorship (1933–34)',
-        desc: '1-page visual story with studio audio: Reichstag Fire, Enabling Act, Night of the Long Knives & Führer oath.',
-        thumbUrl: '/images/kroll_opera_enabling_act_1933.jpg',
-      },
-      {
-        slug: 'weimar_l16_visual_story_sheet',
-        label: 'KT 4.4: Persecution of Minorities (1933–39)',
-        desc: '1-page visual story with studio audio: 1933 boycott, Nuremberg Laws, Kristallnacht & 1bn mark fine.',
-        thumbUrl: '/images/kristallnacht_berlin_aftermath_1938.jpg',
-      },
-    ],
     eraAtlases: [
       {
         id: 'wng_era_1',
@@ -6932,32 +6542,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'usa_l02_visual_story_sheet',
-        label: 'KT 1.2: Brown v. Board & Little Rock Nine (1954–59)',
-        desc: '1-page visual story with studio audio: Unanimous 1954 verdict, Massive Resistance & 101st Airborne.',
-        thumbUrl: '/images/usa/kt1/usa_l02_101st_airborne_little_rock_1957.jpg',
-      },
-      {
-        slug: 'usa_l06_visual_story_sheet',
-        label: 'KT 2.2: Birmingham, Selma & 1964–65 Acts',
-        desc: '1-page visual story with studio audio: Children’s Crusade, March on Washington, Bloody Sunday & Voting Rights.',
-        thumbUrl: '/units/usa/assets/sources/birmingham-protests-dogs-1963.jpg',
-      },
-      {
-        slug: 'usa_l10_visual_story_sheet',
-        label: 'KT 3.2: Gulf of Tonkin & US Escalation (1963–65)',
-        desc: '1-page visual story with studio audio: August 1964 incident, Rolling Thunder & US Marines at Da Nang.',
-        thumbUrl: '/units/usa/assets/sources/b52_rolling_thunder_vietnam.jpg',
-      },
-      {
-        slug: 'usa_l16_visual_story_sheet',
-        label: 'KT 4.4: Fall of Saigon & Why the US Failed (1954–75)',
-        desc: '1-page visual story with studio audio: 1975 Spring Offensive, Frequent Wind airlift & 4 core failure factors.',
-        thumbUrl: '/units/usa/assets/sources/ch53_frequent_wind_saigon_1975.jpg',
-      },
-    ],
     eraAtlases: [
       {
         id: 'usa_era_1',
@@ -7099,32 +6683,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'ocr_persian_empire_l02_visual_story_sheet',
-        label: 'KT 1.2: Conquest of Babylon & Cyrus Cylinder (539–538 BC)',
-        desc: '1-page visual story: Battle of Opis, Ugbaru’s entry, Cyrus Cylinder & return of Jewish exiles.',
-        thumbUrl: '/images/ocr_ancient/persia_ishtar_gate_babylon.jpg',
-      },
-      {
-        slug: 'ocr_persian_empire_l06_visual_story_sheet',
-        label: 'KT 2.3: Cambyses’ Death & Darius’ 522 BC Coup',
-        desc: '1-page visual story: Bardiya/Gaumata mystery, Seven Conspirators & the Bisitun Inscription.',
-        thumbUrl: '/images/ocr_ancient/persia_susa_guards_louvre.jpg',
-      },
-      {
-        slug: 'ocr_persian_empire_l09_visual_story_sheet',
-        label: 'KT 3.3: Mardonius & The Battle of Marathon (493–486 BC)',
-        desc: '1-page visual story: Datis & Artaphernes, Miltiades’ hoplite charge & the Soros burial mound.',
-        thumbUrl: '/images/ocr_ancient/persia_marathon_soros_tumulus.jpg',
-      },
-      {
-        slug: 'ocr_persian_empire_l12_visual_story_sheet',
-        label: 'KT 4.3: Salamis, Persepolis & Eurymedon (480–465 BC)',
-        desc: '1-page visual story: Themistocles’ ruse, Salamis straits, Gate of All Nations & Eurymedon.',
-        thumbUrl: '/images/ocr_ancient/persia_xerxes_gate_all_nations.jpg',
-      },
-    ],
   },
 
   ocr_alexander: {
@@ -7213,32 +6771,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'ocr_alexander_l02_visual_story_sheet',
-        label: 'KT 1.2: Murder of Philip II & Accession (336–334 BC)',
-        desc: '1-page visual story: Pausanias at Aegae, destruction of Thebes & crossing the Hellespont.',
-        thumbUrl: '/images/ocr_ancient/alex_vergina_larnax.jpg',
-      },
-      {
-        slug: 'ocr_alexander_l05_visual_story_sheet',
-        label: 'KT 2.2: Issus, Siege of Tyre & Egypt (333–331 BC)',
-        desc: '1-page visual story: Charge at Issus, 7-month Tyre mole, Alexandria & Siwa Oracle.',
-        thumbUrl: '/images/ocr_ancient/alex_darius_iii_mosaic.jpg',
-      },
-      {
-        slug: 'ocr_alexander_l06_visual_story_sheet',
-        label: 'KT 3.1: Gaugamela & Burning of Persepolis (331–330 BC)',
-        desc: '1-page visual story: Wedge charge at Gaugamela, Babylon entry & Persepolis palace fire.',
-        thumbUrl: '/images/ocr_ancient/persia_ishtar_gate_babylon.jpg',
-      },
-      {
-        slug: 'ocr_alexander_l10_visual_story_sheet',
-        label: 'KT 4.2: Gedrosia, Susa Weddings & Opis (325–324 BC)',
-        desc: '1-page visual story: Makran desert march, Susa mass marriages & Opis mutiny.',
-        thumbUrl: '/images/ocr_ancient/alex_makran_gedrosia.jpg',
-      },
-    ],
   },
 
   ocr_foundations_of_rome: {
@@ -7327,32 +6859,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'ocr_foundations_of_rome_l01_visual_story_sheet',
-        label: 'KT 1.1: Aeneas, Romulus & Palatine Archaeology',
-        desc: '1-page visual story: Trojan myth, Romulus & Remus augury vs Iron Age Palatine huts.',
-        thumbUrl: '/images/ocr_ancient/rome_aeneas_anchises_amphora.jpg',
-      },
-      {
-        slug: 'ocr_foundations_of_rome_l05_visual_story_sheet',
-        label: 'KT 2.2: Servius Tullius, Census & Hoplite Army',
-        desc: '1-page visual story: Wealth census classes, Comitia Centuriata, Servian Wall & Mastarna.',
-        thumbUrl: '/images/ocr_ancient/rome_etruscan_spouses.jpg',
-      },
-      {
-        slug: 'ocr_foundations_of_rome_l07_visual_story_sheet',
-        label: 'KT 3.1: Fall of Superbus & Birth of the Republic (509 BC)',
-        desc: '1-page visual story: Lucretia, Brutus’ oath, two annual consuls & Valerian provocatio.',
-        thumbUrl: '/images/ocr_ancient/rome_rostra_forum.jpg',
-      },
-      {
-        slug: 'ocr_foundations_of_rome_l12_visual_story_sheet',
-        label: 'KT 4.3: The Twelve Tables & Second Secession (451–440 BC)',
-        desc: '1-page visual story: Decemvirate, bronze law tables, Appius Claudius & 449 BC settlement.',
-        thumbUrl: '/images/ocr_ancient/rome_servian_wall.jpg',
-      },
-    ],
   },
 
   ocr_cleopatra: {
@@ -7441,32 +6947,6 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A4,
       staffOnly: true,
     },
-    courseInfographics: [
-      {
-        slug: 'ocr_cleopatra_l03_visual_story_sheet',
-        label: 'KT 1.3: Meeting Caesar, Alexandrian War & Caesarion',
-        desc: '1-page visual story: Palace arrival, Pharos harbour battle, Nile cruise & birth of Caesarion.',
-        thumbUrl: '/images/ocr_ancient/cleo_caesar_tusculum.jpg',
-      },
-      {
-        slug: 'ocr_cleopatra_l07_visual_story_sheet',
-        label: 'KT 3.1: Mark Antony & The Meeting at Tarsus (41 BC)',
-        desc: '1-page visual story: Philippi aftermath, golden barge as Aphrodite & winter in Alexandria.',
-        thumbUrl: '/images/ocr_ancient/cleo_mark_antony_vatican.jpg',
-      },
-      {
-        slug: 'ocr_cleopatra_l11_visual_story_sheet',
-        label: 'KT 4.2: The Naval Battle of Actium (2 Sept 31 BC)',
-        desc: '1-page visual story: Agrippa’s blockade, malaria in camp, Cleopatra’s breakout & Roman verse.',
-        thumbUrl: '/images/ocr_ancient/cleo_praeneste_bireme.jpg',
-      },
-      {
-        slug: 'ocr_cleopatra_l12_visual_story_sheet',
-        label: 'KT 4.3: Fall of Alexandria & Death of Cleopatra (30 BC)',
-        desc: '1-page visual story: Mausoleum siege, Antony’s suicide, Octavian’s interview & Aegypto Capta.',
-        thumbUrl: '/images/ocr_ancient/cleo_aegypto_capta_coin.jpg',
-      },
-    ],
   },
 };
 
