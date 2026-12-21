@@ -11,7 +11,20 @@
 
 import { resolveAudioUrl } from './engine/assets.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new']);
+
+function getLensFooterLabels(lens) {
+  switch (String(lens || '').toLowerCase()) {
+    case 'narrative':
+      return { normalTag: 'LINK →', winTag: '★ TURNING POINT →', winPill: '★ Turning Point' };
+    case 'consequence':
+      return { normalTag: 'IMPACT →', winTag: '★ KEY IMPACT →', winPill: '★ Key Impact' };
+    case 'importance':
+      return { normalTag: 'SHIFT →', winTag: '★ BIGGEST SHIFT →', winPill: '★ Biggest Shift' };
+    default:
+      return { normalTag: 'ROLE →', winTag: '★ DECISIVE →', winPill: '★ Decisive' };
+  }
+}
 
 const manifestCache = new Map();
 let activeState = {
@@ -749,7 +762,8 @@ function syncVisuals(t) {
     if (jbar) {
       if (isStamped && lesson.nodes[idx]?.judgementLine) {
         jbar.classList.add('stamped');
-        const role = idx === winIdx ? '★ DECISIVE →' : 'ROLE →';
+        const lensLabels = getLensFooterLabels(lesson.lens);
+        const role = idx === winIdx ? lensLabels.winTag : lensLabels.normalTag;
         jbar.innerHTML = `<span class="hrm-jrole">${role}</span><span>${escHtml(lesson.nodes[idx].judgementLine)}</span>`;
       } else {
         jbar.classList.remove('stamped');
@@ -785,6 +799,7 @@ function renderLesson(idx, autoplay = false) {
 
   const nodesHost = modalEl.querySelector('#hrm-nodes');
   nodesHost.innerHTML = '';
+  const lensLabels = getLensFooterLabels(lesson.lens);
   lesson.nodes.forEach((n, nIdx) => {
     const el = document.createElement('div');
     el.className = `hrm-node${activeState.blurtOn ? ' hrm-blurt' : ''}`;
@@ -792,7 +807,7 @@ function renderLesson(idx, autoplay = false) {
     el.style.setProperty('--nc', n.color);
     const chipsHtml = (n.chips || []).map((c) => `<span class="hrm-chip">${escHtml(c)}</span>`).join('');
     el.innerHTML = `
-      <div class="hrm-node-top"><span class="hrm-node-tag">${escHtml(n.tag)}</span><span class="hrm-win-pill">★ Decisive</span></div>
+      <div class="hrm-node-top"><span class="hrm-node-tag">${escHtml(n.tag)}</span><span class="hrm-win-pill">${escHtml(lensLabels.winPill)}</span></div>
       <div class="hrm-node-head hrm-mask">${escHtml(n.headline)}</div>
       <div class="hrm-chips hrm-mask">${chipsHtml}</div>
       <div class="hrm-jbar hrm-mask" data-jbar="1">JUDGEMENT PASS NEXT</div>

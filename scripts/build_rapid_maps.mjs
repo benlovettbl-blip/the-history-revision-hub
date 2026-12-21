@@ -494,7 +494,49 @@ function buildFactChipsSvg(chips, xStart, yTop, maxRowW, accentHex, visibleCount
   }).join('');
 }
 
+function getLensFooterLabels(lens) {
+  switch (String(lens || '').toLowerCase()) {
+    case 'narrative':
+      return {
+        normalTag: 'LINK →',
+        normalOffset: 88,
+        winTag: '★ TURNING POINT →',
+        winOffset: 196,
+        winPill: '★ TURNING POINT',
+        winPillW: 186,
+      };
+    case 'consequence':
+      return {
+        normalTag: 'IMPACT →',
+        normalOffset: 108,
+        winTag: '★ KEY IMPACT →',
+        winOffset: 168,
+        winPill: '★ KEY IMPACT',
+        winPillW: 162,
+      };
+    case 'importance':
+      return {
+        normalTag: 'SHIFT →',
+        normalOffset: 98,
+        winTag: '★ BIGGEST SHIFT →',
+        winOffset: 196,
+        winPill: '★ BIGGEST SHIFT',
+        winPillW: 186,
+      };
+    default:
+      return {
+        normalTag: 'ROLE →',
+        normalOffset: 88,
+        winTag: '★ DECISIVE →',
+        winOffset: 138,
+        winPill: '★ DECISIVE FACTOR',
+        winPillW: 198,
+      };
+  }
+}
+
 function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
+  const lensLabels = getLensFooterLabels(lesson.lens);
   const cardX = 68, cardW = 812, rootY = 338, rootH = 100;
   const qRaw = String(lesson.hookQuestion || '');
   const qLines = qRaw.length > 28 ? wrapLines(qRaw, 28, 2) : [qRaw];
@@ -559,8 +601,8 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
       const chipsMarkup = buildFactChipsSvg(n.chips || [], nodeX + 24, ny + 72, nodeW - 44, strokeColor, visChips, isPass1Active);
 
       const winnerPill = isEmerald
-        ? `<rect x="${nodeX + nodeW - 216}" y="${ny + 9}" width="198" height="24" rx="12" fill="#10B981"/>
-           <text x="${nodeX + nodeW - 117}" y="${ny + 26}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900" letter-spacing="0.9" fill="#052E16">★ DECISIVE FACTOR</text>`
+        ? `<rect x="${nodeX + nodeW - lensLabels.winPillW - 18}" y="${ny + 9}" width="${lensLabels.winPillW}" height="24" rx="12" fill="#10B981"/>
+           <text x="${nodeX + nodeW - 18 - Math.round(lensLabels.winPillW / 2)}" y="${ny + 26}" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900" letter-spacing="0.9" fill="#052E16">${escXml(lensLabels.winPill)}</text>`
         : '';
 
       const bx = nodeX + 16, bw = nodeW - 32, by = ny + 112, bh = 38;
@@ -569,9 +611,9 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
         const isWinBox = idx === winIdx;
         const barFill = isWinBox ? '#052E16' : '#1B263B';
         const barStroke = isWinBox ? '#34D399' : '#F59E0B';
-        const roleTag = isWinBox ? '★ DECISIVE →' : 'ROLE →';
+        const roleTag = isWinBox ? lensLabels.winTag : lensLabels.normalTag;
         const roleColor = isWinBox ? '#34D399' : '#FBBF24';
-        const lineX = isWinBox ? bx + 138 : bx + 88;
+        const lineX = isWinBox ? bx + lensLabels.winOffset : bx + lensLabels.normalOffset;
         const availW = bx + bw - lineX - 14;
         const jFont = fitFontSize(n.judgementLine, availW, 19, 14, 0.52);
         footerBarSvg = `

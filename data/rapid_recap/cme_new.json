@@ -1,0 +1,599 @@
+{
+  "schemaVersion": "v3-rapid-map-2pass",
+  "unitId": "cme_new",
+  "unitTitle": "Conflict in the Middle East, 1945–95",
+  "boards": [
+    "Edexcel 1HI0 Paper 2 (P1)",
+    "AQA 8145",
+    "Cambridge iGCSE",
+    "Edexcel iGCSE"
+  ],
+  "designNotes": "Board-agnostic 2-Pass Rapid Maps (Facts -> Box-by-Box Judgement) for the 13-lesson Conflict in the Middle East Period Study. Balanced UK statutory impartiality, pure British Studio voices (Orus 1.06x Pass 1, Kore 1.04x Pass 2), zero background music, tactile micro-clicks, bread-and-butter AO1 Fact Chips (<=24 chars), and zero exam boards, mark tariffs, paper numbers, or paragraph counts inside scripts or cards.",
+  "lessons": [
+    {
+      "id": "lesson_0",
+      "kt": "KT 1.0",
+      "title": "Imperial Promises & The British Mandate, 1915–1939",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "Why Did British Rule Plant Conflict?",
+      "hookSpoken": "Why did British rule in Palestine plant lasting conflict?",
+      "nodes": [
+        {
+          "tag": "1915–1917",
+          "headline": "Clashing Wartime Promises",
+          "chips": ["1915 McMahon letters", "1916 Sykes-Picot", "1917 Balfour pledge"],
+          "color": "#38BDF8",
+          "spoken": "First, vague McMahon promises, secret Sykes-Picot borders, and the 1917 Balfour pledge gave rivals clashing hopes.",
+          "judgementLine": "Two national hopes over one small land",
+          "judgementSpoken": "Conflicting pledges raised rival claims over the exact same land."
+        },
+        {
+          "tag": "1922–1936",
+          "headline": "Mandate & Rising Immigration",
+          "chips": ["1922 League Mandate", "Jewish share ~30%", "Jaffa & Jerusalem riots"],
+          "color": "#F59E0B",
+          "spoken": "Second, under the 1922 Mandate, European refugees lifted the Jewish share near thirty percent, sparking violent riots.",
+          "judgementLine": "Land sales & riots deepened communal fear",
+          "judgementSpoken": "Rapid immigration and land loss turned rival promises into street violence."
+        },
+        {
+          "tag": "1936–1939",
+          "headline": "Arab Revolt & 1939 White Paper",
+          "chips": ["1936–39 Arab Revolt", "75,000 refugee cap", "Both sides alienated"],
+          "color": "#FB7185",
+          "spoken": "Third, after crushing the Arab Revolt, Britain capped Jewish refugees at seventy-five thousand in the 1939 White Paper.",
+          "judgementLine": "Lost trust of Arabs & Zionists before war",
+          "judgementSpoken": "The quota pleased neither side and turned former Zionist allies against Britain."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 0,
+        "headline": "Balfour & Pledges Set the Divide",
+        "sub": "Mandate tension and 1939 limits lit that fuse",
+        "introSpoken": "Verdict: clashing wartime pledges mattered most — here's why."
+      }
+    },
+    {
+      "id": "lesson_1",
+      "kt": "KT 1.1",
+      "title": "The End of the British Mandate, 1945–1947",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + TURNING POINT",
+      "hookQuestion": "Why Did Britain Quit Palestine (1947)?",
+      "hookSpoken": "How did Britain end its Palestine Mandate in 1947?",
+      "nodes": [
+        {
+          "tag": "1945–1946",
+          "headline": "Refugee Cap & Militia Attacks",
+          "chips": ["1,500 monthly limit", "100k British troops", "King David blast (1946)"],
+          "color": "#38BDF8",
+          "spoken": "First, keeping a fifteen hundred monthly refugee limit sparked underground attacks, peaking in the King David Hotel bombing.",
+          "judgementLine": "Drove British officials behind barbed wire",
+          "judgementSpoken": "The King David blast killed ninety-one people and broke British confidence."
+        },
+        {
+          "tag": "JULY 1947",
+          "headline": "Sergeants Affair & SS Exodus",
+          "chips": ["2 sergeants hanged", "4,500 on SS Exodus", "Post-war debt crisis"],
+          "color": "#F59E0B",
+          "spoken": "Second, the Sergeants Affair shocked Britain, while sending the SS Exodus refugees back ruined Britain's global image.",
+          "judgementLine": "Lost public support at home & abroad",
+          "judgementSpoken": "Debt, backlash, and the Exodus scandal destroyed Britain's will to stay."
+        },
+        {
+          "tag": "NOV 1947",
+          "headline": "UN Partition Resolution 181",
+          "chips": ["Handed to UN (1947)", "Two-state UN plan", "Civil war broke out"],
+          "color": "#FB7185",
+          "spoken": "Third, Britain passed Palestine to the UN; Resolution 181 proposed partition, accepted by Zionists but rejected by Arabs.",
+          "judgementLine": "Ended Mandate, triggered local civil war",
+          "judgementSpoken": "Partition ended British rule yet immediately plunged Palestine into civil war."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 1,
+        "headline": "1947 Backlash Forced Britain Out",
+        "sub": "King David shook rule — Exodus & debt broke it",
+        "introSpoken": "Verdict: July 1947 was the turning point — here's why."
+      }
+    },
+    {
+      "id": "lesson_2",
+      "kt": "KT 1.2",
+      "title": "The Creation of Israel & The 1948–49 War",
+      "lens": "consequence",
+      "lensLabel": "3 CONSEQUENCES + KEY IMPACT",
+      "hookQuestion": "What Followed the 1948–49 War?",
+      "hookSpoken": "What were the key consequences of the 1948 war?",
+      "nodes": [
+        {
+          "tag": "MAY 1948–1950",
+          "headline": "Israel Survived & Grew Fast",
+          "chips": ["14 May 1948 statehood", "Czech arms & IDF", "1950 Law of Return"],
+          "color": "#38BDF8",
+          "spoken": "First, Israel defeated five Arab armies with Czech arms, then doubled its population under the 1950 Law of Return.",
+          "judgementLine": "Built a lasting state backed by open entry",
+          "judgementSpoken": "Victory and open immigration secured Israel's survival as a Jewish state."
+        },
+        {
+          "tag": "1948–1949",
+          "headline": "Al-Nakba & Refugee Camps",
+          "chips": ["~700,000 displaced", "400+ villages emptied", "UNRWA camps (1949)"],
+          "color": "#F59E0B",
+          "spoken": "Second, in the catastrophe Palestinians call Al-Nakba, around seven hundred thousand fled or were expelled into camps.",
+          "judgementLine": "Locked families in permanent refugee life",
+          "judgementSpoken": "Barring refugees from returning created a grievance that shaped every decade."
+        },
+        {
+          "tag": "1949 RHODES",
+          "headline": "Green Line Without Peace",
+          "chips": ["Israel held 78%", "Jordan: West Bank", "No peace treaties"],
+          "color": "#FB7185",
+          "spoken": "Third, the 1949 Rhodes armistices drew the Green Line, giving Israel 78 percent but no final peace treaties.",
+          "judgementLine": "Froze conflict instead of solving it",
+          "judgementSpoken": "Armistices paused the fighting, leaving borders and rights fiercely disputed."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 1,
+        "headline": "Refugee Crisis Outlasted the Truce",
+        "sub": "Israeli statehood & Al-Nakba defined the future",
+        "introSpoken": "Verdict: the refugee crisis hit hardest — here's why."
+      }
+    },
+    {
+      "id": "lesson_3",
+      "kt": "KT 1.3",
+      "title": "Nasser and the Suez Crisis, 1955–1957",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "Why Did the 1956 Suez Crisis Matter?",
+      "hookSpoken": "Why was the 1956 Suez Crisis so important?",
+      "nodes": [
+        {
+          "tag": "1955–JULY 1956",
+          "headline": "Nasser Turned to Moscow & Suez",
+          "chips": ["Gaza raid (Feb 1955)", "Czech arms deal", "Canal nationalised"],
+          "color": "#38BDF8",
+          "spoken": "First, after Israel's Gaza raid, Nasser bought Soviet arms through Prague and nationalised the Suez Canal.",
+          "judgementLine": "Brought Cold War rivalry into the region",
+          "judgementSpoken": "Arms deals and nationalisation drew the Cold War straight into Cairo."
+        },
+        {
+          "tag": "OCT 1956",
+          "headline": "Secret Sèvres Invasion Plot",
+          "chips": ["Israel invaded Sinai", "UK & France landed", "Port Said airstrikes"],
+          "color": "#F59E0B",
+          "spoken": "Second, under the secret Sèvres plot, Israel invaded Sinai so Britain and France could seize Port Said.",
+          "judgementLine": "Showed Israel's sharp military reach",
+          "judgementSpoken": "The invasion opened the Straits of Tiran, yet exposed secret collusion."
+        },
+        {
+          "tag": "NOV 1956–1958",
+          "headline": "US Pressure Broke UK Empire",
+          "chips": ["US blocked UK loans", "UNEF on Sinai border", "1958 Arab Republic"],
+          "color": "#FB7185",
+          "spoken": "Third, President Eisenhower forced a rapid ceasefire, leaving UN peacekeepers in Sinai and Nasser an Arab hero.",
+          "judgementLine": "Ended British clout, lifted Nasser high",
+          "judgementSpoken": "Washington's financial ultimatum broke British power and crowned Pan-Arabism."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 2,
+        "headline": "Superpowers Replaced Old Empires",
+        "sub": "US & USSR took over while Nasser won prestige",
+        "introSpoken": "Verdict: superpower intervention mattered most — here's why."
+      }
+    },
+    {
+      "id": "lesson_4",
+      "kt": "KT 2.1",
+      "title": "Rising Tensions: Water & Border Raids, 1964–1967",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + TURNING POINT",
+      "hookQuestion": "How Did Water & Raids Lead to 1967?",
+      "hookSpoken": "How did water disputes and raids push toward war by 1967?",
+      "nodes": [
+        {
+          "tag": "1964–1966",
+          "headline": "PLO Formed & Jordan Water Row",
+          "chips": ["1964 PLO founded", "Israel Water Carrier", "Syria canal shelled"],
+          "color": "#38BDF8",
+          "spoken": "First, Arab leaders founded the PLO in 1964, while rival River Jordan water plans sparked heavy border shelling.",
+          "judgementLine": "Hardened Arab unity & northern tension",
+          "judgementSpoken": "Water clashes gave Syria and Israel a fierce frontline before 1967."
+        },
+        {
+          "tag": "1965–NOV 1966",
+          "headline": "Fatah Raids & Samu Reprisal",
+          "chips": ["Arafat's Fatah raids", "Syria backed fighters", "Samu raid (100+ homes)"],
+          "color": "#F59E0B",
+          "spoken": "Second, Arafat's Fatah launched sabotage raids, triggering Israel's huge Samu raid that levelled over a hundred homes.",
+          "judgementLine": "Shook Jordan & raised war pressure",
+          "judgementSpoken": "Samu humiliated King Hussein and pushed Arab states closer to war."
+        },
+        {
+          "tag": "7 APRIL 1967",
+          "headline": "Six Syrian MiGs Shot Down",
+          "chips": ["Golan tractor clash", "6 Syrian jets lost", "Jets over Damascus"],
+          "color": "#FB7185",
+          "spoken": "Third, in April 1967, Israeli jets shot down six Syrian MiGs and roared directly over Damascus.",
+          "judgementLine": "Humiliated Syria & pulled Egypt into crisis",
+          "judgementSpoken": "Defeat above Damascus pushed Syria to demand Egyptian military backing."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 2,
+        "headline": "April 1967 Air Battle Lit the Fuse",
+        "sub": "Water & raids built anger — jets pulled Egypt in",
+        "introSpoken": "Verdict: the April air battle was the turning point — here's why."
+      }
+    },
+    {
+      "id": "lesson_5",
+      "kt": "KT 2.2",
+      "title": "The Six-Day War, May–June 1967",
+      "lens": "consequence",
+      "lensLabel": "3 CONSEQUENCES + KEY IMPACT",
+      "hookQuestion": "What Changed in Just Six Days (1967)?",
+      "hookSpoken": "What changed during the Six-Day War of June 1967?",
+      "nodes": [
+        {
+          "tag": "5 JUNE 1967",
+          "headline": "Operation Focus Air Strike",
+          "chips": ["UNEF out; Tiran shut", "300+ jets destroyed", "Total air control"],
+          "color": "#38BDF8",
+          "spoken": "First, after Nasser shut the Straits of Tiran, Operation Focus destroyed over three hundred Egyptian jets in hours.",
+          "judgementLine": "Decided victory on the very first morning",
+          "judgementSpoken": "Wiping out Arab airforces left Egyptian tanks defenceless across Sinai."
+        },
+        {
+          "tag": "5–10 JUNE 1967",
+          "headline": "Land Tripled on Three Fronts",
+          "chips": ["Sinai & Gaza taken", "East Jerusalem seized", "Golan Heights won"],
+          "color": "#F59E0B",
+          "spoken": "Second, Israeli forces took Sinai, Gaza, the West Bank, East Jerusalem, and Syria's Golan Heights in six days.",
+          "judgementLine": "Gave buffer zones, sparked new disputes",
+          "judgementSpoken": "Israel tripled its territory, yet took charge of hostile borderlands."
+        },
+        {
+          "tag": "JUNE–SEPT 1967",
+          "headline": "Occupation & Arab Defiance",
+          "chips": ["1M+ under occupation", "300k–350k displaced", "Khartoum Three Noes"],
+          "color": "#FB7185",
+          "spoken": "Third, over one million Palestinians came under military rule, while Arab states vowed the Three Noes at Khartoum.",
+          "judgementLine": "Created core conflict issues still open",
+          "judgementSpoken": "New occupation and Arab defiance locked both sides deeper into stalemate."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 2,
+        "headline": "New Occupation Hardened the Divide",
+        "sub": "Air power won fast — occupation lasted",
+        "introSpoken": "Verdict: the occupation mattered most — here's why."
+      }
+    },
+    {
+      "id": "lesson_6",
+      "kt": "KT 2.3",
+      "title": "Occupied Territories & UN Resolution 242",
+      "lens": "consequence",
+      "lensLabel": "3 CONSEQUENCES + KEY IMPACT",
+      "hookQuestion": "Why Couldn't Peace Follow June 1967?",
+      "hookSpoken": "Why did peace stay out of reach after June 1967?",
+      "nodes": [
+        {
+          "tag": "1967 ANNEXATION",
+          "headline": "East Jerusalem & Three Noes",
+          "chips": ["East Jerusalem annexed", "UN called it invalid", "No peace, no talks"],
+          "color": "#38BDF8",
+          "spoken": "First, Israel annexed East Jerusalem while Arab leaders at Khartoum rejected peace, recognition, or direct talks.",
+          "judgementLine": "Closed diplomatic doors on both sides",
+          "judgementSpoken": "Annexation and the Three Noes left almost no room to compromise."
+        },
+        {
+          "tag": "NOV 1967",
+          "headline": "UN Resolution 242 Disputes",
+          "chips": ["'Land for Peace' plan", "Missing word 'the'", "PLO rejected 242"],
+          "color": "#F59E0B",
+          "spoken": "Second, UN Resolution 242 offered land for peace, yet omitted the word 'the', letting rivals argue over borders.",
+          "judgementLine": "Vague wording blocked one clear deal",
+          "judgementSpoken": "Because 242 ignored Palestinian statehood, the PLO rejected it outright."
+        },
+        {
+          "tag": "1968 ONWARDS",
+          "headline": "Settlements & Bar-Lev Line",
+          "chips": ["Allon Plan buffers", "West Bank settlements", "Suez sand rampart"],
+          "color": "#FB7185",
+          "spoken": "Third, West Bank settlements grew across disputed hilltops while Israel fortified Suez with the towering Bar-Lev Line.",
+          "judgementLine": "Changed facts on ground, cut future land",
+          "judgementSpoken": "Building permanent settlements sliced up land claimed for a Palestinian state."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 2,
+        "headline": "Settlements Reshaped the Map",
+        "sub": "Talks stalled while new towns hardened borders",
+        "introSpoken": "Verdict: expanding settlements had the deepest impact — here's why."
+      }
+    },
+    {
+      "id": "lesson_7",
+      "kt": "KT 2.4",
+      "title": "The PLO, Black September & Munich, 1968–1972",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + TURNING POINT",
+      "hookQuestion": "How Did Palestinian Resistance Shift?",
+      "hookSpoken": "How did Palestinian resistance transform from 1968 to 1972?",
+      "nodes": [
+        {
+          "tag": "1968–1969",
+          "headline": "Karameh Made Arafat PLO Head",
+          "chips": ["21 Mar 1968 battle", "28 Israeli troops lost", "Arafat led PLO (1969)"],
+          "color": "#38BDF8",
+          "spoken": "First, standing firm at Karameh boosted Fatah fighters and lifted Yasser Arafat to lead the PLO in 1969.",
+          "judgementLine": "Turned Palestinians into active movement",
+          "judgementSpoken": "Karameh put armed guerrillas at the heart of Palestinian politics."
+        },
+        {
+          "tag": "SEPT 1970",
+          "headline": "Hijacks & Black September",
+          "chips": ["Dawson's Field jets", "Jordan crushed PLO", "Moved to Lebanon"],
+          "color": "#F59E0B",
+          "spoken": "Second, after PFLP jets burned at Dawson's Field, King Hussein crushed the PLO in Black September, forcing it into Lebanon.",
+          "judgementLine": "Ended Jordan base, lit Lebanon's fuse",
+          "judgementSpoken": "Expulsion from Jordan shifted the entire conflict onto Israel's northern border."
+        },
+        {
+          "tag": "SEPT 1972",
+          "headline": "Munich Massacre & Reprisals",
+          "chips": ["11 Israelis murdered", "900M watched on TV", "Wrath of God reprisals"],
+          "color": "#FB7185",
+          "spoken": "Third, Black September murdered eleven Israelis at the Munich Olympics, triggering Mossad's covert Wrath of God reprisals.",
+          "judgementLine": "Won global eyes, hardened Western anger",
+          "judgementSpoken": "Munich horrified the West yet kept Palestinian statelessness on world screens."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 1,
+        "headline": "Black September Redrew the Arena",
+        "sub": "Moved the PLO north & sparked deadly retaliation",
+        "introSpoken": "Verdict: Black September was the turning point — here's why."
+      }
+    },
+    {
+      "id": "lesson_8",
+      "kt": "KT 2.5",
+      "title": "The War of Attrition & Yom Kippur War, 1969–1973",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "Why Was the 1973 War a Turning Point?",
+      "hookSpoken": "Why was the 1973 Yom Kippur War so important?",
+      "nodes": [
+        {
+          "tag": "6 OCT 1973",
+          "headline": "Surprise Attack Shook Israel",
+          "chips": ["Yom Kippur & Ramadan", "Bar-Lev Line breached", "1,400 Syrian tanks"],
+          "color": "#38BDF8",
+          "spoken": "First, on Yom Kippur, Egyptian troops smashed the Bar-Lev Line while Syrian tanks surged across the Golan Heights.",
+          "judgementLine": "Shattered myth of Israeli invincibility",
+          "judgementSpoken": "Heavy losses proved Israel could never rely on fixed borders alone."
+        },
+        {
+          "tag": "OCT 1973",
+          "headline": "Superpower Airlifts & Alert",
+          "chips": ["US airlift: 22k tonnes", "Soviet arms to Cairo", "US nuclear alert"],
+          "color": "#F59E0B",
+          "spoken": "Second, huge US and Soviet airlifts backed both sides until Sharon crossed Suez and Washington raised nuclear alert.",
+          "judgementLine": "Showed local war risked global clash",
+          "judgementSpoken": "Fear of nuclear conflict pushed both superpowers to force a ceasefire."
+        },
+        {
+          "tag": "17–22 OCT 1973",
+          "headline": "Oil Weapon & Resolution 338",
+          "chips": ["Oil prices quadrupled", "West faced fuel queues", "UN Resolution 338"],
+          "color": "#FB7185",
+          "spoken": "Third, Arab states cut oil exports, quadrupling fuel prices before UN Resolution 338 opened the door to talks.",
+          "judgementLine": "Forced USA to drive real peace talks",
+          "judgementSpoken": "The oil shock gave Washington urgent reason to broker real peace."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 2,
+        "headline": "Oil Shock & Loss Opened Diplomacy",
+        "sub": "Restored Arab pride, forced active US mediation",
+        "introSpoken": "Verdict: the oil weapon and ceasefire mattered most — here's why."
+      }
+    },
+    {
+      "id": "lesson_9",
+      "kt": "KT 3.1",
+      "title": "Shuttle Diplomacy to Camp David, 1974–1981",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + TURNING POINT",
+      "hookQuestion": "How Did Egypt & Israel Make Peace?",
+      "hookSpoken": "How did Egypt and Israel reach peace by 1979?",
+      "nodes": [
+        {
+          "tag": "1974–1975",
+          "headline": "Kissinger's Shuttle Diplomacy",
+          "chips": ["Sinai I & II deals", "Suez reopened (1975)", "Sidelined the USSR"],
+          "color": "#38BDF8",
+          "spoken": "First, Henry Kissinger flew between capitals to agree Sinai pullbacks, reopening the Suez Canal in June 1975.",
+          "judgementLine": "Built trust & drew Egypt toward the USA",
+          "judgementSpoken": "Step-by-step deals showed both rivals diplomacy could deliver real gains."
+        },
+        {
+          "tag": "NOV 1977–1978",
+          "headline": "Jerusalem Visit & Camp David",
+          "chips": ["Sadat in Jerusalem", "13 days at Camp David", "Carter mediated"],
+          "color": "#F59E0B",
+          "spoken": "Second, Anwar Sadat flew to Jerusalem in 1977, before Jimmy Carter brokered thirteen days of Camp David Accords.",
+          "judgementLine": "Broke thirty years of diplomatic taboo",
+          "judgementSpoken": "Sadat's bold trip shattered old refusals and unlocked Sinai's return."
+        },
+        {
+          "tag": "1979–1981",
+          "headline": "Peace Treaty & Sadat's Murder",
+          "chips": ["Sinai returned (1982)", "Egypt boycotted", "Sadat killed (1981)"],
+          "color": "#FB7185",
+          "spoken": "Third, the 1979 treaty returned Sinai for peace, yet Arab states boycotted Egypt and extremists murdered Sadat in 1981.",
+          "judgementLine": "Lasting peace — left Palestinians out",
+          "judgementSpoken": "Sinai peace endured, though leaving Palestinians unresolved fuelled anger."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 1,
+        "headline": "Jerusalem & Camp David Broke Taboo",
+        "sub": "Kissinger warmed ties — 1977–78 sealed peace",
+        "introSpoken": "Verdict: Camp David was the turning point — here's why."
+      }
+    },
+    {
+      "id": "lesson_10",
+      "kt": "KT 3.2",
+      "title": "The PLO in Lebanon & The 1982 Invasion, 1974–1985",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + TURNING POINT",
+      "hookQuestion": "How Did the 1982 Lebanon War Unfold?",
+      "hookSpoken": "How did the PLO in Lebanon lead to the 1982 war?",
+      "nodes": [
+        {
+          "tag": "1974–1978",
+          "headline": "UN Speech & Fatahland Raids",
+          "chips": ["1974 UN observer seat", "Lebanon Civil War", "1978 Operation Litani"],
+          "color": "#38BDF8",
+          "spoken": "First, Arafat won UN observer status in 1974, while PLO bases in Lebanon triggered Israel's 1978 Litani invasion.",
+          "judgementLine": "Lifted PLO profile, destabilised Lebanon",
+          "judgementSpoken": "Global recognition grew alongside fierce cross-border rocket raids."
+        },
+        {
+          "tag": "JUNE–SEPT 1982",
+          "headline": "Beirut Siege, Sabra & Shatila",
+          "chips": ["PLO sent to Tunis", "800–3,500 massacred", "Sharon forced to quit"],
+          "color": "#F59E0B",
+          "spoken": "Second, Israel besieged West Beirut to expel the PLO, before allied militias massacred refugees at Sabra and Shatila.",
+          "judgementLine": "Shocked world, divided Israeli society",
+          "judgementSpoken": "Civilian deaths wrecked Israel's image and triggered protests inside Tel Aviv."
+        },
+        {
+          "tag": "1983–1985",
+          "headline": "Buffer Zone & Rise of Hezbollah",
+          "chips": ["1985 partial pullback", "South buffer zone", "Iran-backed Hezbollah"],
+          "color": "#FB7185",
+          "spoken": "Third, Israel pulled back to a southern buffer zone in 1985, yet occupation sparked a new enemy: Hezbollah.",
+          "judgementLine": "Swapped old PLO threat for a tougher foe",
+          "judgementSpoken": "Removing the PLO failed to secure lasting calm on Israel's border."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 1,
+        "headline": "Beirut & Sabra Redrew the Cost",
+        "sub": "PLO left — moral damage & Hezbollah remained",
+        "introSpoken": "Verdict: the 1982 siege and massacre were the turning point — here's why."
+      }
+    },
+    {
+      "id": "lesson_11",
+      "kt": "KT 3.3",
+      "title": "The Occupied Territories, First Intifada & 1988 UN Speech, 1987–1993",
+      "lens": "consequence",
+      "lensLabel": "3 CONSEQUENCES + KEY IMPACT",
+      "hookQuestion": "What Changed in the First Intifada?",
+      "hookSpoken": "What were the key consequences of the First Intifada?",
+      "nodes": [
+        {
+          "tag": "DEC 1987",
+          "headline": "Boycotts, Stones & Hamas",
+          "chips": ["20 years army rule", "Boycotts & strikes", "Hamas founded (1987)"],
+          "color": "#38BDF8",
+          "spoken": "First, after twenty years of occupation, the 1987 Intifada sparked boycotts, strikes, stone-throwing, and the rise of Hamas.",
+          "judgementLine": "United locals & alarmed exiled PLO",
+          "judgementSpoken": "Local resistance surprised Israel and pressured Arafat's exiled leadership."
+        },
+        {
+          "tag": "1987–1993",
+          "headline": "Iron Fist & Global TV Sympathy",
+          "chips": ["1,200 Palestinians dead", "160 Israelis killed", "Global TV backlash"],
+          "color": "#F59E0B",
+          "spoken": "Second, Rabin's Iron Fist killed around twelve hundred Palestinians, while TV images swung Western sympathy toward them.",
+          "judgementLine": "Proved military rule couldn't hold calm",
+          "judgementSpoken": "Daily TV coverage hurt Israel abroad and pushed voters toward talks."
+        },
+        {
+          "tag": "DEC 1988",
+          "headline": "Arafat Renounced Terror at UN",
+          "chips": ["Accepted UN Res 242", "Two-state goal backed", "USA began PLO talks"],
+          "color": "#FB7185",
+          "spoken": "Third, in December 1988, Arafat renounced terrorism at the UN, unlocking official peace talks with Washington.",
+          "judgementLine": "Opened the real path to 1990s talks",
+          "judgementSpoken": "Backing a two-state deal unlocked direct US diplomacy with the PLO."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 2,
+        "headline": "1988 UN Speech Opened Peace Talks",
+        "sub": "Street protests forced diplomacy to begin",
+        "introSpoken": "Verdict: Arafat's 1988 UN shift had the key impact — here's why."
+      }
+    },
+    {
+      "id": "lesson_12",
+      "kt": "KT 3.4",
+      "title": "Superpower Shifts, the Oslo Accords & Oslo II, 1989–1995",
+      "lens": "importance",
+      "lensLabel": "3 WAYS IT MATTERED + VERDICT",
+      "hookQuestion": "Why Did the Oslo Accords Matter?",
+      "hookSpoken": "Why were the 1993 to 1995 Oslo Accords so important?",
+      "nodes": [
+        {
+          "tag": "1991–1993",
+          "headline": "Madrid & Secret Oslo Talks",
+          "chips": ["USSR collapsed (1991)", "14 secret Oslo rounds", "Mutual recognition"],
+          "color": "#38BDF8",
+          "spoken": "First, Soviet collapse weakened hardliners, leading Madrid talks and fourteen secret Oslo rounds to mutual recognition.",
+          "judgementLine": "Turned sworn enemies into talking partners",
+          "judgementSpoken": "Secret talks in Norway built trust impossible beneath television lights."
+        },
+        {
+          "tag": "1993–1995",
+          "headline": "Oslo I, Jordan Deal & Oslo II",
+          "chips": ["1993 handshake & PNA", "1994 Jordan treaty", "Area C: 73% Israeli"],
+          "color": "#F59E0B",
+          "spoken": "Second, Oslo One built the Palestinian Authority, Jordan signed peace, and Oslo Two left Area C under Israeli control.",
+          "judgementLine": "First self-rule — core issues delayed",
+          "judgementSpoken": "Self-rule began, yet Jerusalem, refugees, and borders stayed unsolved."
+        },
+        {
+          "tag": "1994–NOV 1995",
+          "headline": "Extremist Violence & Rabin Shot",
+          "chips": ["Hebron attack (1994)", "Hamas bus bombings", "Rabin killed (Nov '95)"],
+          "color": "#FB7185",
+          "spoken": "Third, the Hebron mosque massacre, Hamas bus bombings, and Yitzhak Rabin's murder dealt a severe blow to peace.",
+          "judgementLine": "Extremists on both sides stalled trust",
+          "judgementSpoken": "Violence from extremists shattered public faith in lasting compromise."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • BIGGEST SHIFT",
+        "winningNodeIndex": 1,
+        "headline": "Oslo Created Historic Self-Rule",
+        "sub": "Broke taboo — core disputes & terror left open",
+        "introSpoken": "Verdict: mutual recognition and Oslo One mattered most — here's why."
+      }
+    }
+  ]
+}

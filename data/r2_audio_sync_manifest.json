@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-21T16:48:57.253Z",
+  "updatedAt": "2026-12-21T19:23:47.386Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -272610,6 +272610,97 @@
       "bytes": 22796,
       "mtimeMs": 1797871584746,
       "uploadedAt": "2026-12-21T16:48:57.253Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_1.mp3": {
+      "sha256": "f06cbdba1726d591566b5c1d79460f25fcf7f6e7d88de3c4848124752e9cfbbf",
+      "md5": "06b083ebdadf508f3f7145c06cff56f8",
+      "bytes": 669740,
+      "mtimeMs": 1797880733932,
+      "uploadedAt": "2026-12-21T19:23:47.110Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_3.mp3": {
+      "sha256": "2d7230cc76041af8a1dfe2fed931bba55d346020b9e652401bd88b807b89a5a0",
+      "md5": "817a4284cd2062cd2800ad161ad02e07",
+      "bytes": 614444,
+      "mtimeMs": 1797879497873,
+      "uploadedAt": "2026-12-21T19:23:47.149Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_8.mp3": {
+      "sha256": "c9022fe4ed7cc52f0bcbba089a413158d6ff7a613e7b6530128c3b9dc301f41a",
+      "md5": "b16aa433f43ea16ba0cf999a08c80119",
+      "bytes": 655148,
+      "mtimeMs": 1797880124135,
+      "uploadedAt": "2026-12-21T19:23:47.154Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_5.mp3": {
+      "sha256": "7d93b4391293007bdc3fdb330e2aa5f91f2fe51cbf137642523fba8f83588143",
+      "md5": "5867b18f60653d64fb064c89cc8a18c3",
+      "bytes": 655916,
+      "mtimeMs": 1797879739451,
+      "uploadedAt": "2026-12-21T19:23:47.167Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_0.mp3": {
+      "sha256": "77b0330faf21e142279cd4984beb6c7767687778c611c4482136bc82bd84e497",
+      "md5": "b45c8b4b0869d6e67c1f0a1a57f41a99",
+      "bytes": 655916,
+      "mtimeMs": 1797879141121,
+      "uploadedAt": "2026-12-21T19:23:47.171Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_6.mp3": {
+      "sha256": "6699ec9ff3d987228123be75dd92a6eeda7c5a61534cdbd004968bb50a7e3a26",
+      "md5": "251fd30cd2c5554862782ae4d0c86c4c",
+      "bytes": 652076,
+      "mtimeMs": 1797879861435,
+      "uploadedAt": "2026-12-21T19:23:47.179Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_11.mp3": {
+      "sha256": "1533678a55373202dd3c6caf33b6da2f1764dcf790094a15e3b640217376e56b",
+      "md5": "6d01011c75f3454a4719e262b0a669c2",
+      "bytes": 681644,
+      "mtimeMs": 1797880493181,
+      "uploadedAt": "2026-12-21T19:23:47.197Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_4.mp3": {
+      "sha256": "bedc0aa696e689a25883bddc5d60248d804e0b89d85caa7eb2d93298c4f1cf23",
+      "md5": "1ec6bc205d826d10ca1f2b1d98ef3e7b",
+      "bytes": 669356,
+      "mtimeMs": 1797880793613,
+      "uploadedAt": "2026-12-21T19:23:47.222Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_7.mp3": {
+      "sha256": "6c7f11365b88a9ff4cae35d0d87f74b5bc7430d6086c6414c80b06e3f64be9bf",
+      "md5": "b76d3cacd2bb2710549d5050e7c99d7e",
+      "bytes": 660524,
+      "mtimeMs": 1797879983335,
+      "uploadedAt": "2026-12-21T19:23:47.234Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_12.mp3": {
+      "sha256": "299796f0f72a82152f62621939bdcd779957b33f17ae0f5aa493feeed8df35f9",
+      "md5": "e72eb6903e5b943033ad48835aa07ba2",
+      "bytes": 670508,
+      "mtimeMs": 1797880956465,
+      "uploadedAt": "2026-12-21T19:23:47.290Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_9.mp3": {
+      "sha256": "ba576797c8ce7963ec54310650a762a88f46a0272c8e822d47a425344f4d5b38",
+      "md5": "7bcf636a6ba1791c56b3154991bb7b3b",
+      "bytes": 686252,
+      "mtimeMs": 1797880870280,
+      "uploadedAt": "2026-12-21T19:23:47.291Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_10.mp3": {
+      "sha256": "e4357657c41e6dadf68a48815f8a65d1c1ffce7a6db1426e65147aef51b4d112",
+      "md5": "2307e872d09071f73019dab4882acc82",
+      "bytes": 698924,
+      "mtimeMs": 1797880367936,
+      "uploadedAt": "2026-12-21T19:23:47.321Z"
+    },
+    "audio/rapid_recap/cme_new/rapid_map_lesson_2.mp3": {
+      "sha256": "efc29c892086f6685004da82356c9084e81b556f4483d53df67b4b12893619fd",
+      "md5": "5f1d66686323290c8a001f95cbc174cf",
+      "bytes": 654764,
+      "mtimeMs": 1797879381050,
+      "uploadedAt": "2026-12-21T19:23:47.385Z"
     }
   }
 }
