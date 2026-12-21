@@ -20,6 +20,7 @@
  *   node scripts/upload_youtube_api.mjs --upload-lesson <unit_id> <lessonFolder> [--start-date YYYY-MM-DD] [--time 16:00] [--privacy scheduled|unlisted|private] [--dry-run]
  *   node scripts/upload_youtube_api.mjs --upload-kt <UPLOAD_METADATA.json> [--privacy public|scheduled|unlisted|private] [--publish-at YYYY-MM-DDTHH:MM:SSZ] [--dry-run]
  *   node scripts/upload_youtube_api.mjs --upload-v4-shorts [--ids=id1,id2] [--schedule-dates=YYYY-MM-DD,...] [--time=16:00] [--privacy=scheduled] [--dry-run]
+ *   node scripts/upload_youtube_api.mjs --upload-rapid-maps --unit=<unit_id> --lessons=lesson_2_4,... --schedule-dates=YYYY-MM-DD,... [--time=16:00] [--privacy=scheduled] [--allow-protected] [--dry-run]
  */
 
 import fs from 'node:fs';
@@ -922,11 +923,245 @@ async function handleUploadV4Shorts(flags) {
   console.log(`\n🎉 V4 Shorts batch upload complete (${newBatchCount} uploaded, ${mergedMap.size} total in receipt)! Receipt -> ${path.relative(ROOT, batchReceiptPath)}`);
 }
 
+const RAPID_MAP_PROTECTED_UNTIL = {
+  weimar_nazi_germany: {
+    until: '2027-01-15T00:00:00Z',
+    lessons: new Set(['lesson_1_1', 'lesson_2_1', 'lesson_2_2']),
+    reason: 'Legacy Weimar performers active on channel — wait until mid-January 2027 to avoid duplicate/cannibalisation.',
+  },
+};
+
+const RAPID_MAP_HASHTAGS = {
+  weimar_nazi_germany: '#GCSEHistory #WeimarGermany #EdexcelHistory #AQAHistory #HistoryRevision',
+  edexcel_medicine: '#GCSEHistory #MedicineThroughTime #EdexcelHistory #AQAHistory #HistoryRevision',
+  aqa_elizabethan_england: '#GCSEHistory #ElizabethanEngland #EdexcelHistory #AQAHistory #HistoryRevision',
+  gcse_cold_war: '#GCSEHistory #ColdWar #EdexcelHistory #AQAHistory #HistoryRevision',
+};
+
+async function handleUploadRapidMaps(flags) {
+  const unitId = typeof flags.unit === 'string' ? flags.unit.trim() : '';
+  if (!unitId) {
+    throw new Error('Missing --unit=<unit_id> for --upload-rapid-maps.');
+  }
+  const datasetPath = path.join(ROOT, 'data', 'rapid_recap', `${unitId}.json`);
+  if (!fs.existsSync(datasetPath)) {
+    throw new Error(`Missing Rapid Map dataset: ${datasetPath}`);
+  }
+  const data = JSON.parse(fs.readFileSync(datasetPath, 'utf8'));
+  const lessonList = Array.isArray(data.lessons) ? data.lessons : [];
+  const lessonMap = new Map(lessonList.map((l) => [l.id, l]));
+
+  const requestedLessons = typeof flags.lessons === 'string'
+    ? flags.lessons.split(',').map((s) => s.trim()).filter(Boolean)
+    : [];
+  if (requestedLessons.length === 0) {
+    throw new Error('Missing --lessons=lesson_2_4,... for --upload-rapid-maps.');
+  }
+
+  const protect = RAPID_MAP_PROTECTED_UNTIL[unitId];
+  const allowProtected = Boolean(flags['allow-protected']);
+  if (protect && !allowProtected && Date.now() < new Date(protect.until).getTime()) {
+    const blocked = requestedLessons.filter((id) => protect.lessons.has(id));
+    if (blocked.length > 0) {
+      throw new Error(
+        `Active-performer shield blocked [${blocked.join(', ')}] until ${protect.until}. ${protect.reason} (Pass --allow-protected only if intentional.)`
+      );
+    }
+  }
+
+  const privacy = typeof flags.privacy === 'string' ? flags.privacy.trim() : 'scheduled';
+  if (!['scheduled', 'unlisted', 'private'].includes(privacy)) {
+    throw new Error(`Invalid --privacy "${privacy}". Use scheduled, unlisted, or private.`);
+  }
+  const timeStr = typeof flags.time === 'string' ? flags.time.trim() : '16:00';
+  const scheduleDates = typeof flags['schedule-dates'] === 'string'
+    ? flags['schedule-dates'].split(',').map((s) => s.trim()).filter(Boolean)
+    : [];
+  if (privacy === 'scheduled') {
+    if (scheduleDates.length !== requestedLessons.length) {
+      throw new Error(
+        `--schedule-dates count (${scheduleDates.length}) must match --lessons count (${requestedLessons.length}) for scheduled uploads.`
+      );
+    }
+    for (const d of scheduleDates) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) throw new Error(`Invalid schedule date "${d}" (expected YYYY-MM-DD).`);
+    }
+  }
+
+  const hashtags = RAPID_MAP_HASHTAGS[unitId] || '#GCSEHistory #HistoryRevision #EdexcelHistory #AQAHistory';
+  const boardsLine = (Array.isArray(data.boards) && data.boards.length > 0)
+    ? data.boards.join(', ')
+    : 'GCSE History';
+  const playlist = V4_UNIT_PLAYLISTS[unitId] || null;
+
+  const jobs = requestedLessons.map((lessonId, idx) => {
+    const lesson = lessonMap.get(lessonId);
+    if (!lesson) throw new Error(`Lesson "${lessonId}" not found in ${datasetPath}`);
+    const outDir = path.join(ROOT, 'exports', 'youtube', unitId, `RAPID_MAP_${lessonId}`);
+    const mp4Path = path.join(outDir, `SHORT_RAPID_MAP_${unitId}_${lessonId}.mp4`);
+    if (!fs.existsSync(mp4Path)) {
+      throw new Error(`Missing compiled Rapid Map MP4: ${mp4Path}`);
+    }
+    const title = String(lesson.hookQuestion || lesson.title || '').trim();
+    if (!title || title.length > 100) {
+      throw new Error(`Invalid title length (${title.length}) for ${lessonId}: "${title}"`);
+    }
+    const description = [
+      `2-Pass GCSE Rapid Map: 3 key factors + box-by-box judgement on ${lesson.title}.`,
+      '',
+      'Play the free interactive Rapid Map (with Hide & Blurt + quizzes, zero cookies): https://historystep.co.uk',
+      '',
+      `Board-aligned revision for ${boardsLine}. Independent educational publisher — not affiliated with or endorsed by Pearson Edexcel, AQA, OCR, or Cambridge.`,
+      '',
+      hashtags,
+    ].join('\n');
+    const publishAt = privacy === 'scheduled' ? buildIsoSchedule(scheduleDates[idx], 0, timeStr) : null;
+    return {
+      key: `${unitId}:${lessonId}`,
+      unitId,
+      lessonId,
+      lesson,
+      outDir,
+      mp4Path,
+      title,
+      description,
+      publishAt,
+      playlist,
+    };
+  });
+
+  console.log(`\n⚡ Rapid Maps Upload Plan (${unitId}, ${jobs.length} items, privacy=${privacy}, time=${timeStr} UTC):`);
+  for (const job of jobs) {
+    const mb = (fs.statSync(job.mp4Path).size / (1024 * 1024)).toFixed(1);
+    console.log(
+      `  - ${job.lessonId.padEnd(11)} | "${job.title}" (${job.title.length}c) | ${mb} MiB | ${job.publishAt || privacy} | Playlist: ${job.playlist || 'none'}`
+    );
+  }
+
+  if (flags['dry-run']) {
+    console.log('\n[DRY RUN] No files were uploaded.');
+    return;
+  }
+
+  const token = await getAccessToken();
+  const existingVideos = await listChannelVideos(token, 150);
+  const existingTitles = new Map(
+    existingVideos.map((v) => [String(v.snippet?.title || '').trim().toLowerCase(), v.contentDetails?.videoId || v.snippet?.resourceId?.videoId])
+  );
+  const existingPlaylists = await listPlaylists(token);
+  const playlistCache = new Map(existingPlaylists.map((p) => [p.snippet.title, p.id]));
+
+  const batchReceiptPath = path.join(ROOT, 'exports', 'youtube', 'RAPID_MAPS_UPLOAD_RECEIPT.json');
+  const existingReceipt = fs.existsSync(batchReceiptPath)
+    ? JSON.parse(fs.readFileSync(batchReceiptPath, 'utf8'))
+    : { items: [] };
+  const mergedMap = new Map((existingReceipt.items || []).map((x) => [x.key || `${x.unitId}:${x.lessonId}`, x]));
+  const writeMergedReceipt = (extra = {}) => {
+    fs.writeFileSync(
+      batchReceiptPath,
+      JSON.stringify(
+        {
+          generatedAt: new Date().toISOString(),
+          format: 'rapid_map_2pass',
+          engine: 'gcp_chirp3',
+          ...extra,
+          items: [...mergedMap.values()],
+        },
+        null,
+        2
+      ),
+      'utf8'
+    );
+  };
+  let newBatchCount = 0;
+
+  try {
+    for (const job of jobs) {
+      const dupId = existingTitles.get(job.title.trim().toLowerCase());
+      if (dupId) {
+        console.warn(`⚠️  Skipping "${job.title}" — already uploaded on channel as https://youtu.be/${dupId}`);
+        if (!mergedMap.has(job.key)) {
+          mergedMap.set(job.key, {
+            key: job.key,
+            unitId: job.unitId,
+            lessonId: job.lessonId,
+            kt: job.lesson.kt || '',
+            videoId: dupId,
+            url: `https://youtu.be/${dupId}`,
+            studioUrl: `https://studio.youtube.com/video/${dupId}/edit`,
+            title: job.title,
+            publishAt: job.publishAt,
+            privacyStatus: 'already_uploaded',
+            playlist: job.playlist,
+            mp4File: path.relative(ROOT, job.mp4Path),
+          });
+        }
+        continue;
+      }
+
+      const uploaded = await uploadVideoResumable(token, {
+        filePath: job.mp4Path,
+        title: job.title,
+        description: job.description,
+        privacy,
+        publishAt: job.publishAt,
+      });
+
+      let playlistId = null;
+      if (job.playlist) {
+        playlistId = await ensurePlaylist(token, job.playlist, playlistCache);
+        if (playlistId) await addVideoToPlaylist(token, playlistId, uploaded.id);
+      }
+
+      const entry = {
+        key: job.key,
+        unitId: job.unitId,
+        lessonId: job.lessonId,
+        kt: job.lesson.kt || '',
+        lessonTitle: job.lesson.title || '',
+        videoId: uploaded.id,
+        url: `https://youtu.be/${uploaded.id}`,
+        studioUrl: `https://studio.youtube.com/video/${uploaded.id}/edit`,
+        title: job.title,
+        publishAt: job.publishAt,
+        privacyStatus: privacy === 'scheduled' ? 'private' : privacy,
+        playlist: job.playlist,
+        playlistId,
+        mp4File: path.relative(ROOT, job.mp4Path),
+        uploadedAt: new Date().toISOString(),
+      };
+      mergedMap.set(job.key, entry);
+      newBatchCount++;
+
+      fs.writeFileSync(
+        path.join(job.outDir, 'UPLOAD_RECEIPT.json'),
+        JSON.stringify(entry, null, 2),
+        'utf8'
+      );
+      writeMergedReceipt();
+    }
+  } catch (err) {
+    if (newBatchCount > 0 || mergedMap.size > 0) {
+      writeMergedReceipt({ partialError: String(err.message || err) });
+      console.error(`⚠️  Saved partial merged Rapid Maps receipt (${mergedMap.size} items) to ${batchReceiptPath}`);
+    }
+    throw err;
+  }
+
+  writeMergedReceipt();
+  console.log(`\n🎉 Rapid Maps batch upload complete (${newBatchCount} uploaded, ${mergedMap.size} total in receipt)! Receipt -> ${path.relative(ROOT, batchReceiptPath)}`);
+}
+
 async function main() {
   const { flags, positional } = parseArgs(process.argv.slice(2));
 
   if (flags['upload-v4-shorts']) {
     await handleUploadV4Shorts(flags);
+    return;
+  }
+
+  if (flags['upload-rapid-maps']) {
+    await handleUploadRapidMaps(flags);
     return;
   }
 
