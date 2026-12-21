@@ -315,6 +315,19 @@ export function ensureGuidedReadingStyles() {
       .reading-v3-spread:not(.is-plain-open) {
         grid-template-columns: minmax(0, 1fr) 288px;
         gap: 24px;
+        align-items: stretch;
+      }
+      .reading-v3-spread:not(.is-plain-open) .reading-whispers-panel {
+        position: sticky;
+        top: 90px;
+        max-height: calc(100vh - 104px);
+        overflow-y: auto;
+        scrollbar-width: thin;
+      }
+    }
+    @container reading-card (inline-size < 940px) {
+      .reading-tap-hint {
+        display: none;
       }
     }
     .reading-margin-rail {
@@ -398,13 +411,7 @@ export function ensureGuidedReadingStyles() {
       padding: 8px 11px;
       font-size: 0.8rem;
       color: #334155;
-      max-width: 68ch;
       width: 100%;
-    }
-    .reading-main-col.is-wide .reading-provenance-drawer {
-      max-width: 75ch;
-    }
-    .reading-main-col.is-plain-open .reading-provenance-drawer {
       max-width: 100%;
     }
     .reading-provenance-drawer > summary {
@@ -435,11 +442,24 @@ export function ensureGuidedReadingStyles() {
       word-break: break-word;
       overflow-wrap: break-word;
     }
-    .reading-extract-section {
+    .guided-reading-card .reading-extract-section {
       padding: 16px 24px 26px 24px;
       background: #ffffff;
       width: 100%;
       box-sizing: border-box;
+    }
+    .reading-story-zone {
+      position: relative;
+    }
+    .reading-audio-sticky-dock {
+      position: sticky;
+      top: 0;
+      z-index: 25;
+      background: #ffffff;
+      margin: -16px -24px 12px -24px;
+      padding: 10px 24px 10px 24px;
+      border-bottom: 1px solid #e2e8f0;
+      box-shadow: 0 4px 12px -4px rgba(15, 23, 42, 0.08);
     }
     .vocab-pronounce-btn {
       font-size: 0.74rem;
@@ -463,16 +483,13 @@ export function ensureGuidedReadingStyles() {
       border-color: #0369a1;
     }
     .audio-docked-bar {
-      position: sticky;
-      top: 12px;
-      z-index: 25;
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       color: #ffffff;
       padding: 11px 16px;
       border-radius: 10px;
       border: 1.5px solid #334155;
-      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
-      margin-bottom: 16px;
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.14);
+      margin-bottom: 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -480,7 +497,8 @@ export function ensureGuidedReadingStyles() {
       gap: 10px;
     }
     .reading-extract-sheet {
-      max-width: 68ch;
+      width: 100%;
+      max-width: 100%;
       margin: 0;
       padding: 24px 28px;
       border-radius: 11px;
@@ -489,7 +507,7 @@ export function ensureGuidedReadingStyles() {
       transition: background-color 0.2s ease, max-width 0.15s ease;
     }
     .reading-extract-sheet.sheet-wide {
-      max-width: 75ch;
+      max-width: 100%;
     }
     .reading-extract-sheet.plain-english-open {
       max-width: 100%;
@@ -854,6 +872,7 @@ export function ensureGuidedReadingStyles() {
       .reading-mode-helper,
       .reading-col-pill,
       #extract-plain-english-panel,
+      .reading-audio-sticky-dock,
       .audio-docked-bar,
       .reading-comfort-toolbar,
       .reading-story-check-card,
@@ -994,6 +1013,14 @@ export function ensureGuidedReadingStyles() {
       #reading-mobile-enquiry-select {
         font-size: 16px !important;
       }
+      .reading-audio-sticky-dock {
+        position: static !important;
+        margin: 0 0 10px 0 !important;
+        padding: 0 !important;
+        background: transparent !important;
+        border-bottom: none !important;
+        box-shadow: none !important;
+      }
       .audio-docked-bar {
         position: static !important;
         padding: 9px 11px !important;
@@ -1041,6 +1068,17 @@ export function ensureGuidedReadingStyles() {
         padding: 13px 12px !important;
         flex-direction: column !important;
         align-items: stretch !important;
+      }
+    }
+
+    @media (max-width: 768px), (max-width: 932px) and (orientation: landscape) and (max-height: 500px) {
+      .reading-audio-sticky-dock {
+        position: static !important;
+        margin: 0 0 10px 0 !important;
+        padding: 0 !important;
+        background: transparent !important;
+        border-bottom: none !important;
+        box-shadow: none !important;
       }
     }
   `;
@@ -2151,34 +2189,37 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         <!-- Main Reading Body (Prose + Margin Rail Directly Above the Fold) -->
         <div class="reading-extract-section">
 
-          <!-- Sticky Docked Audio Player -->
-          <div class="audio-docked-bar${comfort.readMode === 'listen' ? ' audio-bar-emphasized' : ''}">
-            <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
-              <button type="button" id="btn-read-aloud-play" class="btn btn-primary" style="padding: 7px 14px; font-size: 0.86rem; font-weight: 800; background: #2563eb; color: #ffffff; border: 1.5px solid #3b82f6; border-radius: 6px; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap; box-shadow: 0 2px 6px rgba(37,99,235,0.35);">
-                <i class="fa-solid fa-play" id="play-icon"></i> <span id="play-btn-text">Listen Aloud</span>
-              </button>
-              <button type="button" id="btn-read-aloud-stop" class="btn btn-secondary" style="display: none; padding: 7px 11px; font-size: 0.82rem; font-weight: 700; background: rgba(255,255,255,0.12); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; align-items: center; gap: 5px; cursor: pointer; white-space: nowrap;">
-                <i class="fa-solid fa-stop"></i> <span>Stop</span>
-              </button>
+          <div class="reading-story-zone">
+            <!-- Sticky Docked Audio Player -->
+            <div class="reading-audio-sticky-dock no-print-reading">
+              <div class="audio-docked-bar${comfort.readMode === 'listen' ? ' audio-bar-emphasized' : ''}">
+                <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+                  <button type="button" id="btn-read-aloud-play" class="btn btn-primary" style="padding: 7px 14px; font-size: 0.86rem; font-weight: 800; background: #2563eb; color: #ffffff; border: 1.5px solid #3b82f6; border-radius: 6px; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap; box-shadow: 0 2px 6px rgba(37,99,235,0.35);">
+                    <i class="fa-solid fa-play" id="play-icon"></i> <span id="play-btn-text">Listen Aloud</span>
+                  </button>
+                  <button type="button" id="btn-read-aloud-stop" class="btn btn-secondary" style="display: none; padding: 7px 11px; font-size: 0.82rem; font-weight: 700; background: rgba(255,255,255,0.12); color: #e2e8f0; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; align-items: center; gap: 5px; cursor: pointer; white-space: nowrap;">
+                    <i class="fa-solid fa-stop"></i> <span>Stop</span>
+                  </button>
 
-              <div class="reading-speed-group" style="display: inline-flex; background: rgba(0,0,0,0.3); border: 1px solid #334155; border-radius: 6px; padding: 2px; gap: 2px;">
-                <button type="button" class="speed-pill" data-rate="0.85" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: transparent; color: #94a3b8;">0.85x</button>
-                <button type="button" class="speed-pill active-speed" data-rate="1.0" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: #3b82f6; color: #ffffff;">1.0x</button>
-                <button type="button" class="speed-pill" data-rate="1.15" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: transparent; color: #94a3b8;">1.15x</button>
+                  <div class="reading-speed-group" style="display: inline-flex; background: rgba(0,0,0,0.3); border: 1px solid #334155; border-radius: 6px; padding: 2px; gap: 2px;">
+                    <button type="button" class="speed-pill" data-rate="0.85" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: transparent; color: #94a3b8;">0.85x</button>
+                    <button type="button" class="speed-pill active-speed" data-rate="1.0" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: #3b82f6; color: #ffffff;">1.0x</button>
+                    <button type="button" class="speed-pill" data-rate="1.15" style="padding: 4px 8px; font-size: 0.74rem; font-weight: 700; border-radius: 4px; border: none; cursor: pointer; background: transparent; color: #94a3b8;">1.15x</button>
+                  </div>
+                  <span class="reading-tap-hint no-print-reading" style="font-size: 0.72rem; color: #94a3b8; font-weight: 600;">
+                    Tap any sentence to play from there
+                  </span>
+                </div>
+
+                <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+                  <i class="fa-solid fa-microphone-lines" style="color: #f59e0b; font-size: 0.78rem;" aria-hidden="true"></i>
+                  <span id="speech-status-indicator" style="font-size: 0.75rem; color: #bae6fd; font-weight: 600;">
+                    ${resolvedStudioReadingLabel}
+                  </span>
+                  <span id="reading-voice-name-label" style="display: none;">${resolvedStudioReadingLabel}</span>
+                </div>
               </div>
-              <span class="no-print-reading" style="font-size: 0.72rem; color: #94a3b8; font-weight: 600;">
-                Tap any sentence to play from there
-              </span>
             </div>
-
-            <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
-              <i class="fa-solid fa-microphone-lines" style="color: #f59e0b; font-size: 0.78rem;" aria-hidden="true"></i>
-              <span id="speech-status-indicator" style="font-size: 0.75rem; color: #bae6fd; font-weight: 600;">
-                ${resolvedStudioReadingLabel}
-              </span>
-              <span id="reading-voice-name-label" style="display: none;">${resolvedStudioReadingLabel}</span>
-            </div>
-          </div>
 
           <!-- Slim Unified Mode & Comfort Strip -->
           <div class="reading-v3-controls-bar no-print-reading">
@@ -2266,7 +2307,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
                 readingData.author_context || provNote
                   ? `<details class="reading-provenance-drawer no-print-reading">
                       <summary>
-                        <span><i class="fa-solid fa-scroll" style="margin-right: 5px; color: #2563eb;"></i>Historical Context &amp; Provenance</span>
+                        <span><i class="fa-solid fa-scroll" style="margin-right: 5px; color: #2563eb;"></i>Behind the Story &amp; Source Note</span>
                         <i class="fa-solid fa-chevron-down prov-chevron" style="font-size: 0.7rem; color: #64748b; transition: transform 0.15s ease;"></i>
                       </summary>
                       <div style="margin-top: 7px; padding-top: 7px; border-top: 1px dashed #cbd5e1; line-height: 1.46;">
@@ -2297,6 +2338,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
             </aside>
 
           </div>
+          </div><!-- /.reading-story-zone -->
 
           <!-- Discussion Prompts: After You Read · Spark a Chat -->
           <div class="reading-discussion-card" style="margin-top: 24px; background: #ffffff; border: 2px solid #bfdbfe; border-left: 5px solid #1e40af; border-radius: 10px; padding: 18px 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
