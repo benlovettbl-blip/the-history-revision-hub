@@ -312,7 +312,7 @@
                   ]
                 },
                 "atSec": 11.06,
-                "atPct": 56.0
+                "atPct": 56
               },
               {
                 "triggerPhrase": "four victorious Allies",
@@ -340,7 +340,7 @@
             "durationSec": 19.76,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 6.14,
                 "text": "Welcome to Step Into Divided Berlin. In May 1945, World War Two ended in Europe,"
               },
@@ -491,7 +491,7 @@
                     "cx": 58.6,
                     "cy": 35,
                     "rx": 2.2,
-                    "ry": 5.0,
+                    "ry": 5,
                     "tone": "gold"
                   }
                 ]
@@ -1272,7 +1272,7 @@
             "durationSec": 16.84,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 5.84,
                 "text": "Stalin backed down in May 1949 — but Germany split for good into democratic West Germany"
               },
@@ -1836,7 +1836,7 @@
                     1.08
                   ]
                 },
-                "atSec": 7.0,
+                "atSec": 7,
                 "atPct": 49.4
               }
             ],
@@ -2601,7 +2601,7 @@
             "durationSec": 21.72,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 7.58,
                 "text": "On 27 October 1961, American M48 tanks rolled up to the white line facing Soviet T-55"
               },
@@ -2671,7 +2671,7 @@
                     1
                   ]
                 },
-                "atSec": 2.0,
+                "atSec": 2,
                 "atPct": 12.5
               },
               {
@@ -2720,7 +2720,7 @@
             "durationSec": 16.04,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.08,
                 "text": "Today, cafés and visitors fill the junction around a replica guard booth."
               },
@@ -3426,7 +3426,7 @@
                   ]
                 },
                 "atSec": 8.36,
-                "atPct": 43.0
+                "atPct": 43
               },
               {
                 "triggerPhrase": "Thousands rushed straight",
@@ -3454,7 +3454,7 @@
             "durationSec": 19.45,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 5.92,
                 "text": "Then came the mistake that changed history. On live television on 9 November 1989,"
               },
@@ -3853,9 +3853,9 @@
           },
           {
             "speaker": "coGuide",
-            "label": "2. Watch Three Eras Lock Into One",
+            "label": "2. From Sealed Wall to Open Gate",
             "eraStamp": "1978 → TODAY",
-            "text": "Now watch these exact same six columns stay locked across decades. In winter 1978, the Wall blocked the arch completely. In late 1989, joyful crowds climbed straight onto the concrete as cranes hoisted slabs clear. And when Germany reunited in 1990, the dead-end became an open walkway again.",
+            "text": "Through the cold winters of the 1970s, the Wall sealed the archway into a silent dead-end. Then, in November 1989, joyful crowds climbed straight onto the concrete beside the Gate — and weeks later, cranes lifted the first slabs clear. When Germany reunited in 1990, the blocked frontier became an open walkway once again.",
             "voiceKey": "rev_female_modern_gb",
             "visualCues": [
               {
@@ -3878,7 +3878,7 @@
                 }
               },
               {
-                "triggerPhrase": "In late 1989",
+                "triggerPhrase": "in November 1989",
                 "view": "photo",
                 "photoId": "mauerfall_1989",
                 "transition": "dissolve",
@@ -3895,11 +3895,11 @@
                     1.06
                   ]
                 },
-                "atSec": 7.8,
-                "atPct": 39.7
+                "atSec": 7.2,
+                "atPct": 31.8
               },
               {
-                "triggerPhrase": "as cranes hoisted",
+                "triggerPhrase": "cranes lifted",
                 "view": "photo",
                 "photoId": "1989_aligned",
                 "transition": "dissolve",
@@ -3916,8 +3916,8 @@
                     1
                   ]
                 },
-                "atSec": 12.22,
-                "atPct": 62.1
+                "atSec": 14.0,
+                "atPct": 61.9
               },
               {
                 "triggerPhrase": "reunited in 1990",
@@ -3937,32 +3937,32 @@
                     1
                   ]
                 },
-                "atSec": 15.22,
-                "atPct": 77.4
+                "atSec": 17.1,
+                "atPct": 75.6
               }
             ],
-            "audioSrc": "/audio/step_into/divided_berlin/s06_b2.mp3?v=b7790296",
-            "durationSec": 19.67,
+            "audioSrc": "/audio/step_into/divided_berlin/s06_b2.mp3?v=c4b28754",
+            "durationSec": 22.61,
             "captionChunks": [
               {
-                "startSec": 0,
-                "endSec": 4.12,
-                "text": "Now watch these exact same six columns stay locked across decades."
+                "startSec": 0.0,
+                "endSec": 5.8,
+                "text": "Through the cold winters of the 1970s, the Wall sealed the archway into a silent dead-end."
               },
               {
-                "startSec": 5,
-                "endSec": 7.82,
-                "text": "In winter 1978, the Wall blocked the arch completely."
+                "startSec": 6.72,
+                "endSec": 12.44,
+                "text": "Then, in November 1989, joyful crowds climbed straight onto the concrete beside the Gate —"
               },
               {
-                "startSec": 8.64,
-                "endSec": 14.22,
-                "text": "In late 1989, joyful crowds climbed straight onto the concrete as cranes hoisted slabs clear."
+                "startSec": 12.94,
+                "endSec": 15.76,
+                "text": "and weeks later, cranes lifted the first slabs clear."
               },
               {
-                "startSec": 14.94,
-                "endSec": 19.67,
-                "text": "And when Germany reunited in 1990, the dead-end became an open walkway again."
+                "startSec": 16.64,
+                "endSec": 22.61,
+                "text": "When Germany reunited in 1990, the blocked frontier became an open walkway once again."
               }
             ]
           },
@@ -4127,7 +4127,7 @@
                   ]
                 },
                 "atSec": 2.6,
-                "atPct": 11.0
+                "atPct": 11
               },
               {
                 "triggerPhrase": "Six real places",

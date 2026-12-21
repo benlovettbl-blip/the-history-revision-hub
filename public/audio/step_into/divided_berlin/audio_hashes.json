@@ -51,11 +51,11 @@
       "updatedAt": "2026-12-20T22:35:30.354Z"
     },
     "s06_b2": {
-      "hash": "b77902963984208c",
-      "bytes": 79148,
+      "hash": "c4b2875430961d1a",
+      "bytes": 90956,
       "voiceKey": "rev_female_modern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-20T22:35:36.047Z"
+      "updatedAt": "2026-12-21T10:29:30.631Z"
     },
     "s00_b1": {
       "hash": "8546798dff37252a",
