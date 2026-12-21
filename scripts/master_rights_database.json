@@ -130865,7 +130865,7 @@
       "key_stage": "KS3 / GCSE",
       "exam_board": "Edexcel / AQA / Cambridge IGCSE / KS3 Cold War",
       "total_lessons": 7,
-      "total_sources": 68,
+      "total_sources": 69,
       "sources": [
         {
           "lesson_num": 0,
@@ -131818,14 +131818,28 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Berlin_Potsdamer_Platz_Potsdamer_Stra%C3%9Fe_097277.jpg",
           "asset_path": "/images/step_into/divided_berlin/potsdamer_1973_sign.jpg"
+        },
+        {
+          "lesson_num": 0,
+          "lesson_title": "Overview & Berlin Cartography",
+          "source_id": "berlin_germany_two_states_1949",
+          "artifact_title": "Offline static 2x regional map of Two Germanies (May–October 1949) showing West Germany (FRG · Democracy), East Germany (GDR · Communist), and open four-sector Berlin with no wall yet (pixel-locked to berlin_germany_4zones_1945.png and berlin_germany_divided_1961.png)",
+          "date": "2026",
+          "creator": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+          "repository": "HistoryStep Cartography / OpenFreeMap / OpenStreetMap",
+          "accession_id": "HS-DB-berlin_germany_two_states_1949",
+          "rights_status": "ODbL 1.0 / MIT / Public Domain (Commercial Use Permitted — Offline Static Bake)",
+          "commercial_use_permitted": true,
+          "source_url": "https://openfreemap.org/",
+          "asset_path": "/images/step_into/divided_berlin/berlin_germany_two_states_1949.png"
         }
       ]
     }
   },
   "total_units": 82,
-  "total_sources": 9400,
+  "total_sources": 9401,
   "total_lessons": 571,
-  "total_registered_sources": 9400,
+  "total_registered_sources": 9401,
   "last_audit": "2026-12-21",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",
@@ -132483,7 +132497,7 @@
     "rights_status": "Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0 — Commercial Use Permitted with Attribution)",
     "source_url": "https://commons.wikimedia.org/wiki/File:Cyrus_Cylinder_front.jpg"
   },
-  "total_sources_documented": 9400,
+  "total_sources_documented": 9401,
   "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg": {
     "lesson_num": 0,
     "lesson_title": "KT1 Cover",

@@ -256,7 +256,7 @@ export const STEP_INTO_CATALOG = [
     shortHook:
       'Trace Berlin from May 1945 ruins and the 1948–49 Airlift to the 1961 Wall, Checkpoint Charlie, ghost stations, and the night the barrier fell.',
     summary:
-      'Built for total beginners: start in May 1945 with animated German zone-and-sector diagrams, fly the 1948–49 Airlift with zero anachronisms, and walk six real Cold War landmarks with word-locked documentary cuts, eyewitness voices, and reunited-Germany pull-back.',
+      'Built for total beginners: start in May 1945 with pixel-locked German zone-and-sector maps, fly the 1948–49 Airlift with zero anachronisms, and walk six real Cold War landmarks with smooth Then & Now cross-fades, full-screen eyewitness quotes, and a reunited-Germany pull-back.',
     comparePair: {
       title: 'Brandenburg Gate (Feb 1978 Sealed ↔ Today Reunited)',
       thenSrc: '/images/step_into/divided_berlin/gate_1978_aligned.jpg',
@@ -282,13 +282,13 @@ export const STEP_INTO_CATALOG = [
       ],
     },
     teacherTip:
-      'Built for KS3, GCSE (Edexcel & AQA) and Cambridge IGCSE Cold War teaching: includes Pause at Stops Class Discussion prompts, woven primary eyewitness voices, pixel-locked ⇄ Slide wipes, and deep links to all 5 Cold War units.',
+      'Built for KS3, GCSE (Edexcel & AQA) and Cambridge IGCSE Cold War teaching: includes Pause at Stops Class Discussion prompts, woven primary eyewitness quotes, pixel-locked map plates, smooth Then & Now cross-fades, and deep links to all 5 Cold War units.',
     primaryUnitLink: {
       unitId: 'gcse_cold_war',
       label: 'Edexcel GCSE Cold War (1941–91)',
     },
     dataUrl: '/data/step_into/divided_berlin.json',
-    featureBadges: ['6 Berlin Sites', '4 Live Time-Wipes', 'Sketched Photo Highlights', 'Eyewitness Quotes'],
+    featureBadges: ['6 Berlin Sites', 'Then & Now Fades', 'Real Berlin Maps', 'Eyewitness Quotes'],
     examTags: ['Edexcel Cold War', 'AQA Cold War', 'Edexcel IGCSE', 'CIE 20c Core', 'KS3 Cold War'],
     linkedUnits: ['gcse_cold_war', 'aqa_cold_war', 'igcse_edexcel_cold_war', 'cie_20c_core', 'cold_war'],
     unitLabel: 'Step Into: Divided Berlin',

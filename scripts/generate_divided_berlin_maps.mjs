@@ -717,6 +717,62 @@ async function run() {
       return;
     }
 
+    if (process.argv.includes('--two-states-1949')) {
+      const haloL = '.haloL { paint-order: stroke; stroke: rgba(255,255,255,0.93); stroke-width: 4px; stroke-linejoin: round; }';
+      const v4Shadow = `<filter id="v4Shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="rgba(15,23,42,0.45)"/></filter>`;
+      console.log('Rendering Plate: Two Germanies (May–Oct 1949, No Wall yet)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_germany_two_states_1949.png'),
+        buildOverlay: (d) => `
+          <style>${haloL}</style>
+          <defs>
+            ${v4Shadow}
+            <clipPath id="v41DeClip1949">${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}"/>`).join('')}</clipPath>
+          </defs>
+          <g clip-path="url(#v41DeClip1949)">
+            <path d="${ptsToPath(d.bri, true)}" fill="rgba(30,64,175,0.20)"/>
+            <path d="${ptsToPath(d.fr, true)}" fill="rgba(30,64,175,0.20)"/>
+            <path d="${ptsToPath(d.us, true)}" fill="rgba(30,64,175,0.20)"/>
+            <path d="${ptsToPath(d.sov, true)}" fill="rgba(185,28,28,0.32)"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#b91c1c" stroke-width="3.6"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#ffffff" stroke-width="1.1" stroke-dasharray="5 5"/>
+          </g>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="none" stroke="#1e293b" stroke-width="2"/>`).join('')}
+
+          <text x="${d.lblNL.x}" y="${d.lblNL.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.2" class="haloL">NETHERLANDS</text>
+          <text x="${d.lblBE.x}" y="${d.lblBE.y}" text-anchor="middle" fill="#475569" font-size="11" font-weight="700" letter-spacing="1" class="haloL">BELGIUM</text>
+          <text x="${d.lblFR.x}" y="${d.lblFR.y}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">FRANCE</text>
+          <text x="${d.lblPL.x}" y="${d.lblPL.y}" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="700" letter-spacing="1.5" class="haloL">POLAND</text>
+          <text x="${d.lblCS.x}" y="${d.lblCS.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.1" class="haloL">CZECHOSLOVAKIA</text>
+
+          <text x="${d.lblBriZone.x + 14}" y="${d.lblBriZone.y + 42}" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="800" letter-spacing="1.8" class="haloL">WEST GERMANY</text>
+          <text x="${d.lblBriZone.x + 14}" y="${d.lblBriZone.y + 60}" text-anchor="middle" fill="#1e40af" font-size="11" font-weight="700" class="haloL">(FRG · Democracy)</text>
+          <text x="${d.lblSovZone.x - 4}" y="${d.lblSovZone.y - 10}" text-anchor="middle" fill="#7f1d1d" font-size="15.5" font-weight="800" letter-spacing="1.5" class="haloL">EAST GERMANY</text>
+          <text x="${d.lblSovZone.x - 4}" y="${d.lblSovZone.y + 8}" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="700" class="haloL">(GDR · Communist)</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="13" fill="rgba(245,200,92,0.34)" stroke="#b45309" stroke-width="2.4"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="5" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+          <g transform="translate(${d.berlin.x + 17}, ${d.berlin.y - 12})" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="196" height="24" rx="12" fill="#0f172a" stroke="#f5c85c" stroke-width="1.5"/>
+            <text x="98" y="16" text-anchor="middle" fill="#fde68a" font-size="9.4" font-weight="800" letter-spacing="0.5">BERLIN · OPEN CITY (NO WALL)</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="356" height="44" rx="10" fill="rgba(15,23,42,0.92)" stroke="rgba(245,200,92,0.65)" stroke-width="1.2"/>
+            <text x="14" y="19" fill="#fde68a" font-size="10.5" font-weight="800" letter-spacing="1.1">TWO GERMANIES · MAY–OCT 1949</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">West Germany (FRG) &amp; East Germany (GDR) — No Wall yet</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_germany_two_states_1949.png');
+      return;
+    }
+
     if (process.argv.includes('--v4-plates')) {
       const haloL = '.haloL { paint-order: stroke; stroke: rgba(255,255,255,0.93); stroke-width: 4px; stroke-linejoin: round; }';
       const v4Shadow = `<filter id="v4Shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="rgba(15,23,42,0.45)"/></filter>`;

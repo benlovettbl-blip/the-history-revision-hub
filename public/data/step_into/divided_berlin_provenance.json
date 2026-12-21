@@ -730,5 +730,13 @@
     "width": 1181,
     "height": 800,
     "notes": "Potsdamer Platz and Potsdamer Straße street signs standing directly before the concrete Berlin Wall (24 February 1973)"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_germany_two_states_1949.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Offline static 2x regional map of Two Germanies (May–October 1949) showing West Germany (FRG · Democracy), East Germany (GDR · Communist), and open four-sector Berlin with no wall yet (pixel-locked to berlin_germany_4zones_1945.png and berlin_germany_divided_1961.png)"
   }
 ]

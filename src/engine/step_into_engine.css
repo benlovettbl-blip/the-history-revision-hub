@@ -476,14 +476,13 @@
 
 .si-photo-img {
   position: relative;
-  max-width: 100%;
-  max-height: 100%;
-  width: auto;
-  height: auto;
+  width: 100%;
+  height: 100%;
   display: block;
   object-fit: contain;
   transform-origin: 50% 50%;
   will-change: transform;
+  transition: filter 0.65s ease;
 }
 
 .si-photo-buf.is-cover .si-photo-img {
@@ -2217,9 +2216,24 @@
 }
 
 /* Full-screen documentary eyewitness typography */
-.si-layer-photo.is-eyewitness-active .si-photo-buf.is-active .si-photo-img {
+.si-layer-photo.is-eyewitness-active .si-photo-buf.is-active .si-photo-img,
+.si-photo-buf.is-was-eyewitness .si-photo-img {
   filter: brightness(0.32) contrast(1.06) saturate(0.75);
+}
+
+.si-layer-photo.is-eyewitness-active .si-photo-buf.is-active .si-photo-backdrop,
+.si-photo-buf.is-was-eyewitness .si-photo-backdrop {
+  filter: blur(28px) brightness(0.18) saturate(0.7);
   transition: filter 0.65s ease;
+}
+
+.si-ew-chunk {
+  opacity: 0.22;
+  transition: opacity 0.45s ease;
+}
+
+.si-ew-chunk.is-lit {
+  opacity: 1;
 }
 
 .si-eyewitness-overlay {

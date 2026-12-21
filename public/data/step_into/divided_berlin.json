@@ -1,5 +1,6 @@
 {
-  "schemaVersion": "4.0",
+  "schemaVersion": "4.1",
+  "disableWipeButton": true,
   "placeId": "divided_berlin",
   "slug": "divided_berlin",
   "route": "/step-into/divided_berlin/",
@@ -231,6 +232,14 @@
           "alt": "Map of Berlin split into French, British, American, and Soviet occupation sectors with an open border and no wall",
           "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
           "fit": "contain"
+        },
+        {
+          "id": "germany_clean_1945",
+          "label": "Germany (May 1945 — Before Division)",
+          "src": "/images/step_into/divided_berlin/berlin_germany_1945_clean.png",
+          "alt": "Clean map of defeated Germany in May 1945 before Allied division into four zones",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
         }
       ],
       "audio": {
@@ -323,47 +332,6 @@
                     1
                   ]
                 },
-                "highlights": [
-                  {
-                    "shape": "ellipse",
-                    "cx": 26,
-                    "cy": 46,
-                    "rx": 6,
-                    "ry": 12,
-                    "tone": "sky",
-                    "label": "Attlee (UK)",
-                    "labelPos": [
-                      26,
-                      28
-                    ]
-                  },
-                  {
-                    "shape": "ellipse",
-                    "cx": 52,
-                    "cy": 42,
-                    "rx": 6,
-                    "ry": 12,
-                    "tone": "gold",
-                    "label": "Truman (US)",
-                    "labelPos": [
-                      52,
-                      24
-                    ]
-                  },
-                  {
-                    "shape": "ellipse",
-                    "cx": 79,
-                    "cy": 44,
-                    "rx": 6,
-                    "ry": 12,
-                    "tone": "red",
-                    "label": "Stalin (USSR)",
-                    "labelPos": [
-                      79,
-                      26
-                    ]
-                  }
-                ],
                 "atSec": 13.54,
                 "atPct": 68.5
               }
@@ -403,9 +371,9 @@
               {
                 "atPct": 0,
                 "view": "photo",
-                "photoId": "germany_4zones_1945",
+                "photoId": "germany_clean_1945",
                 "transition": "dissolve",
-                "eraStamp": "JULY 1945",
+                "eraStamp": "MAY 1945",
                 "camera": {
                   "from": [
                     50,
@@ -420,10 +388,11 @@
                 }
               },
               {
-                "triggerPhrase": "British in the north-west",
+                "triggerPhrase": "into four occupation zones",
                 "view": "photo",
                 "photoId": "germany_4zones_1945",
-                "eraStamp": "WESTERN ZONES",
+                "fadeDurSec": 1.4,
+                "eraStamp": "JULY 1945 · 4 ZONES",
                 "camera": {
                   "from": [
                     50,
@@ -431,14 +400,13 @@
                     1
                   ],
                   "to": [
-                    42,
-                    54,
-                    1.24
-                  ],
-                  "durSec": 5.5
+                    50,
+                    50,
+                    1
+                  ]
                 },
-                "atSec": 6.74,
-                "atPct": 38.6
+                "atSec": 5.5,
+                "atPct": 31.5
               },
               {
                 "triggerPhrase": "In the east sat",
@@ -447,17 +415,23 @@
                 "eraStamp": "SOVIET ZONE",
                 "camera": {
                   "from": [
-                    42,
-                    54,
-                    1.24
+                    50,
+                    50,
+                    1
                   ],
                   "to": [
-                    58,
-                    38,
-                    1.28
-                  ],
-                  "durSec": 3.5
+                    50,
+                    50,
+                    1
+                  ]
                 },
+                "highlights": [
+                  {
+                    "shape": "path",
+                    "d": "M 50.2,17 L 49.4,28 L 51.6,34 L 48.2,44 L 46.8,51 L 47.4,57 L 54.4,59",
+                    "tone": "red"
+                  }
+                ],
                 "atSec": 13.42,
                 "atPct": 76.9
               }
@@ -797,6 +771,15 @@
           "label": "Allied Airlift Corridors (26 June 1948)",
           "src": "/images/step_into/divided_berlin/berlin_airlift_corridors_1948.png",
           "alt": "Map of Germany on 26 June 1948 showing the three 32-kilometre Allied air corridors from Hamburg, Hanover, and Frankfurt into West Berlin",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
+        },
+        {
+          "id": "germany_two_states_1949",
+          "label": "Two Germanies (May–Oct 1949)",
+          "inEraSwitch": false,
+          "src": "/images/step_into/divided_berlin/berlin_germany_two_states_1949.png",
+          "alt": "Map of Germany in May to October 1949 split into West Germany (FRG · Democracy) and East Germany (GDR · Communist), with open four-sector Berlin and no wall yet",
           "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
           "fit": "contain"
         }
@@ -1205,63 +1188,28 @@
               {
                 "atPct": 0,
                 "view": "photo",
-                "photoId": "gdr_founding_1949",
-                "transition": "fast",
-                "eraStamp": "OCT 1949",
+                "photoId": "airlift_1948_map",
+                "transition": "dissolve",
+                "eraStamp": "MAY 1949 · BLOCKADE ENDS",
                 "camera": {
                   "from": [
-                    46,
-                    48,
+                    50,
+                    50,
                     1
                   ],
                   "to": [
-                    56,
-                    46,
-                    1.08
+                    50,
+                    50,
+                    1
                   ]
                 }
               },
               {
-                "triggerPhrase": "West Germany and communist",
+                "triggerPhrase": "Germany split for good",
                 "view": "photo",
-                "photoId": "gdr_founding_1949",
-                "eraStamp": "MAY–OCT 1949 · SPLIT",
-                "camera": {
-                  "from": [
-                    56,
-                    46,
-                    1.08
-                  ],
-                  "to": [
-                    48,
-                    44,
-                    1.16
-                  ]
-                },
-                "atSec": 4.9,
-                "atPct": 29.1
-              },
-              {
-                "triggerPhrase": "exact curving apron",
-                "view": "wipe",
-                "beforePhotoId": "1948_aerial",
-                "afterPhotoId": "today",
-                "beforeLabel": "1948–49 · AIRLIFT",
-                "afterLabel": "TODAY · PUBLIC PARK",
-                "fromPct": 86,
-                "toPct": 14,
-                "sweepSec": 4.2,
-                "startDelayMs": 400,
-                "eraStamp": "1948 ↔ TODAY",
-                "atSec": 8.7,
-                "atPct": 51.7
-              },
-              {
-                "triggerPhrase": "largest public parks",
-                "view": "photo",
-                "photoId": "today",
-                "transition": "fast",
-                "eraStamp": "TODAY · PUBLIC PARK",
+                "photoId": "germany_two_states_1949",
+                "fadeDurSec": 1.6,
+                "eraStamp": "MAY–OCT 1949 · TWO GERMANIES",
                 "camera": {
                   "from": [
                     50,
@@ -1269,13 +1217,55 @@
                     1
                   ],
                   "to": [
-                    48,
-                    48,
-                    1.06
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "atSec": 14.98,
-                "atPct": 89.0
+                "atSec": 2.6,
+                "atPct": 15.4
+              },
+              {
+                "triggerPhrase": "exact curving apron",
+                "view": "photo",
+                "photoId": "1948_aerial",
+                "transition": "fast",
+                "eraStamp": "1948–1949",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 8.7,
+                "atPct": 51.7
+              },
+              {
+                "triggerPhrase": "fade from 1948 to today",
+                "view": "photo",
+                "photoId": "today",
+                "fadeDurSec": 2.6,
+                "eraStamp": "TODAY · TEMPELHOFER FELD",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 10.2,
+                "atPct": 60.6
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s01_b4.mp3?v=4e845d1d",
@@ -1734,25 +1724,25 @@
                 "highlights": [
                   {
                     "shape": "rect",
-                    "x": 1,
-                    "y": 38,
-                    "w": 22,
-                    "h": 28,
+                    "x": 2,
+                    "y": 45,
+                    "w": 30,
+                    "h": 19,
                     "tone": "red",
                     "label": "East · Front Doors",
                     "labelPos": [
-                      14,
-                      28
+                      17,
+                      36
                     ]
                   },
                   {
                     "shape": "polygon",
-                    "points": "58,68 100,66 100,98 52,98",
+                    "points": "62,72 95,72 95,96 55,96",
                     "tone": "sky",
                     "label": "West · French Footpath",
                     "labelPos": [
                       76,
-                      86
+                      63
                     ]
                   }
                 ],
@@ -1814,7 +1804,7 @@
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "bricked_facade",
-                "transition": "cut",
+                "transition": "dissolve",
                 "eraStamp": "EYEWITNESS · AUG 1961",
                 "camera": {
                   "from": [
@@ -1823,51 +1813,31 @@
                     1
                   ],
                   "to": [
-                    50,
-                    50,
-                    1
+                    51,
+                    49,
+                    1.04
                   ]
                 }
               },
               {
-                "triggerPhrase": "workmen in there knocking out",
+                "triggerPhrase": "knocking out all the windows",
                 "view": "photo",
                 "photoId": "bricked_facade",
                 "eraStamp": "EYEWITNESS · AUG 1961",
                 "camera": {
                   "from": [
-                    50,
-                    50,
-                    1
+                    51,
+                    49,
+                    1.04
                   ],
                   "to": [
-                    56,
-                    56,
+                    52,
+                    48,
                     1.08
                   ]
                 },
-                "atSec": 4.22,
-                "atPct": 29.8
-              },
-              {
-                "triggerPhrase": "apartment houses became part",
-                "view": "photo",
-                "photoId": "bricked_facade",
-                "eraStamp": "EYEWITNESS · AUG 1961",
-                "camera": {
-                  "from": [
-                    56,
-                    56,
-                    1.08
-                  ],
-                  "to": [
-                    50,
-                    50,
-                    1
-                  ]
-                },
-                "atSec": 10.82,
-                "atPct": 76.4
+                "atSec": 7.0,
+                "atPct": 49.4
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s02_b4.mp3?v=68244481",
@@ -1904,7 +1874,7 @@
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "tunnel57",
-                "transition": "fast",
+                "transition": "dissolve",
                 "eraStamp": "OCT 1964",
                 "camera": {
                   "from": [
@@ -1980,12 +1950,12 @@
                 "highlights": [
                   {
                     "shape": "polygon",
-                    "points": "46,42 100,43 100,51 46,47",
+                    "points": "66,42 98,43 98,51 66,49",
                     "tone": "gold",
                     "label": "Outer Concrete Wall",
                     "labelPos": [
-                      76,
-                      36
+                      82,
+                      35
                     ]
                   }
                 ],
@@ -2012,12 +1982,12 @@
                 "highlights": [
                   {
                     "shape": "polygon",
-                    "points": "18,52 50,58 50,68 18,62",
+                    "points": "18,49 49,57 49,67 18,57",
                     "tone": "red",
                     "label": "Alarm Signal Fence",
                     "labelPos": [
-                      30,
-                      44
+                      32,
+                      42
                     ]
                   }
                 ],
@@ -2044,12 +2014,12 @@
                 "highlights": [
                   {
                     "shape": "polygon",
-                    "points": "15,74 52,66 52,71 17,80",
+                    "points": "14,75 51,67 51,71 16,79",
                     "tone": "sky",
                     "label": "Patrol Track",
                     "labelPos": [
                       26,
-                      63
+                      62
                     ]
                   },
                   {
@@ -2086,12 +2056,12 @@
                 "highlights": [
                   {
                     "shape": "polygon",
-                    "points": "0,80 100,63 100,72 0,94",
+                    "points": "2,82 98,63 98,73 2,94",
                     "tone": "red",
                     "label": "Anti-Vehicle Hedgehogs",
                     "labelPos": [
-                      56,
-                      86
+                      78,
+                      56
                     ]
                   }
                 ],
@@ -2119,11 +2089,11 @@
                 "highlights": [
                   {
                     "shape": "polygon",
-                    "points": "40,26 48,26 49,52 36,50",
+                    "points": "45.5,25 47.5,39 47.5,52 40,51 36.5,45 40,38 43.5,38",
                     "tone": "gold",
                     "label": "Trapped Between Walls",
                     "labelPos": [
-                      44,
+                      45,
                       18
                     ]
                   }
@@ -2162,16 +2132,43 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "wipe",
-                "beforePhotoId": "bernauer_1989_aligned",
-                "afterPhotoId": "bernauer_today_aligned",
-                "beforeLabel": "1989 · DEATH STRIP",
-                "afterLabel": "TODAY · MEMORIAL",
-                "fromPct": 86,
-                "toPct": 14,
-                "sweepSec": 3.6,
-                "startDelayMs": 300,
-                "eraStamp": "1989 ↔ TODAY"
+                "view": "photo",
+                "photoId": "bernauer_1989_aligned",
+                "transition": "dissolve",
+                "eraStamp": "1989 · DEATH STRIP",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "triggerPhrase": "quiet steel posts",
+                "view": "photo",
+                "photoId": "bernauer_today_aligned",
+                "fadeDurSec": 2.2,
+                "eraStamp": "TODAY · MEMORIAL",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 1.6,
+                "atPct": 10.7
               },
               {
                 "triggerPhrase": "Look down at the road",
@@ -2365,26 +2362,26 @@
                     "shape": "rect",
                     "x": 31,
                     "y": 37,
-                    "w": 15,
-                    "h": 21,
+                    "w": 16,
+                    "h": 20,
                     "tone": "gold",
                     "label": "US Army Booth",
                     "labelPos": [
-                      38,
+                      39,
                       28
                     ]
                   },
                   {
                     "shape": "rect",
                     "x": 78,
-                    "y": 26,
-                    "w": 14,
-                    "h": 16,
+                    "y": 27,
+                    "w": 14.5,
+                    "h": 15.5,
                     "tone": "sky",
                     "label": "Sector Sign",
                     "labelPos": [
                       84,
-                      18
+                      19
                     ]
                   }
                 ],
@@ -2420,14 +2417,14 @@
                 "eraStamp": "OCT 1961 · FRIEDRICHSTR.",
                 "camera": {
                   "from": [
-                    70,
-                    42,
-                    1.16
+                    50,
+                    50,
+                    1
                   ],
                   "to": [
-                    82,
-                    36,
-                    1.28
+                    50,
+                    50,
+                    1
                   ]
                 },
                 "atSec": 12.08,
@@ -2487,22 +2484,17 @@
                 "highlights": [
                   {
                     "shape": "polygon",
-                    "points": "0,44 26,44 30,86 0,88",
-                    "tone": "gold",
-                    "label": "US M48 Tanks",
-                    "labelPos": [
-                      16,
-                      36
-                    ]
+                    "points": "2,42 29,42 31,86 2,86",
+                    "tone": "gold"
                   },
                   {
                     "shape": "polygon",
-                    "points": "46,38 70,38 72,62 46,62",
+                    "points": "47,35 71,35 72,63 47,63",
                     "tone": "gold",
-                    "label": "100 m Apart",
+                    "label": "US M48 Tanks",
                     "labelPos": [
                       60,
-                      28
+                      26
                     ]
                   }
                 ]
@@ -2528,14 +2520,14 @@
                   {
                     "shape": "rect",
                     "x": 29,
-                    "y": 20,
+                    "y": 22,
                     "w": 30,
-                    "h": 16,
+                    "h": 13.5,
                     "tone": "red",
                     "label": "Soviet T-55 Tanks",
                     "labelPos": [
                       44,
-                      12
+                      13
                     ]
                   }
                 ],
@@ -2555,8 +2547,8 @@
                   ],
                   "to": [
                     50,
-                    44,
-                    1.12
+                    50,
+                    1
                   ]
                 },
                 "atSec": 11.64,
@@ -2644,16 +2636,43 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "wipe",
-                "beforePhotoId": "charlie_1961_aligned",
-                "afterPhotoId": "charlie_today_aligned",
-                "beforeLabel": "OCT 1961 · TANKS",
-                "afterLabel": "TODAY · FRIEDRICHSTR.",
-                "fromPct": 84,
-                "toPct": 16,
-                "sweepSec": 4,
-                "startDelayMs": 350,
-                "eraStamp": "1961 ↔ TODAY"
+                "view": "photo",
+                "photoId": "charlie_1961_aligned",
+                "transition": "dissolve",
+                "eraStamp": "OCT 1961 · TANKS",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "triggerPhrase": "fill the junction",
+                "view": "photo",
+                "photoId": "charlie_today_aligned",
+                "fadeDurSec": 2.4,
+                "eraStamp": "TODAY · FRIEDRICHSTR.",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 2.0,
+                "atPct": 12.5
               },
               {
                 "triggerPhrase": "10 November 1989",
@@ -3353,7 +3372,7 @@
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "schabowski_1989",
-                "transition": "cut",
+                "transition": "dissolve",
                 "eraStamp": "9 NOV 1989 · 18:57",
                 "camera": {
                   "from": [
@@ -3366,25 +3385,10 @@
                     50,
                     1
                   ]
-                },
-                "highlights": [
-                  {
-                    "shape": "ellipse",
-                    "cx": 79,
-                    "cy": 36,
-                    "rx": 9,
-                    "ry": 22,
-                    "tone": "gold",
-                    "label": "Günter Schabowski",
-                    "labelPos": [
-                      62,
-                      22
-                    ]
-                  }
-                ]
+                }
               },
               {
-                "triggerPhrase": "On live television",
+                "triggerPhrase": "9 November 1989",
                 "view": "photo",
                 "photoId": "schabowski_1989",
                 "eraStamp": "9 NOV 1989 · 18:57 LIVE TV",
@@ -3395,28 +3399,13 @@
                     1
                   ],
                   "to": [
-                    50,
-                    50,
-                    1
+                    54,
+                    46,
+                    1.06
                   ]
                 },
-                "highlights": [
-                  {
-                    "shape": "rect",
-                    "x": 64,
-                    "y": 58,
-                    "w": 28,
-                    "h": 24,
-                    "tone": "sky",
-                    "label": "Misread Travel Notes",
-                    "labelPos": [
-                      50,
-                      70
-                    ]
-                  }
-                ],
-                "atSec": 3.0,
-                "atPct": 15.4
+                "atSec": 4.2,
+                "atPct": 21.6
               },
               {
                 "triggerPhrase": "stumbled over his notes",
@@ -3537,7 +3526,7 @@
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "test_the_west_1989",
-                "transition": "fast",
+                "transition": "dissolve",
                 "eraStamp": "10 NOV 1989",
                 "camera": {
                   "from": [
@@ -3889,10 +3878,32 @@
                 }
               },
               {
-                "triggerPhrase": "In winter 1978",
+                "triggerPhrase": "In late 1989",
                 "view": "photo",
-                "photoId": "1978_aligned",
-                "eraStamp": "FEB 1978 · SEALED ARCH",
+                "photoId": "mauerfall_1989",
+                "transition": "dissolve",
+                "eraStamp": "NOV 1989",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    46,
+                    1.06
+                  ]
+                },
+                "atSec": 7.8,
+                "atPct": 39.7
+              },
+              {
+                "triggerPhrase": "as cranes hoisted",
+                "view": "photo",
+                "photoId": "1989_aligned",
+                "transition": "dissolve",
+                "eraStamp": "DEC 1989",
                 "camera": {
                   "from": [
                     50,
@@ -3905,53 +3916,29 @@
                     1
                   ]
                 },
-                "highlights": [
-                  {
-                    "shape": "rect",
-                    "x": 18,
-                    "y": 36,
-                    "w": 64,
-                    "h": 48,
-                    "tone": "gold",
-                    "label": "Same 6 Columns Locked",
-                    "labelPos": [
-                      50,
-                      26
-                    ]
-                  }
-                ],
-                "atSec": 4.88,
-                "atPct": 24.8
-              },
-              {
-                "triggerPhrase": "joyful crowds climbed",
-                "view": "wipe",
-                "beforePhotoId": "1978_aligned",
-                "afterPhotoId": "1989_aligned",
-                "beforeLabel": "FEB 1978 · SEALED",
-                "afterLabel": "DEC 1989 · OPENING",
-                "fromPct": 88,
-                "toPct": 12,
-                "sweepSec": 2.2,
-                "startDelayMs": 120,
-                "eraStamp": "1978 ↔ 1989",
-                "atSec": 9.88,
-                "atPct": 50.2
-              },
-              {
-                "triggerPhrase": "as cranes hoisted",
-                "view": "wipe",
-                "beforePhotoId": "1989_aligned",
-                "afterPhotoId": "today_aligned",
-                "beforeLabel": "DEC 1989 · CRANES",
-                "afterLabel": "TODAY · OPEN ARCH",
-                "fromPct": 88,
-                "toPct": 12,
-                "sweepSec": 3.4,
-                "startDelayMs": 150,
-                "eraStamp": "1989 ↔ TODAY",
                 "atSec": 12.22,
                 "atPct": 62.1
+              },
+              {
+                "triggerPhrase": "reunited in 1990",
+                "view": "photo",
+                "photoId": "today_aligned",
+                "fadeDurSec": 2.6,
+                "eraStamp": "TODAY",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 15.22,
+                "atPct": 77.4
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s06_b2.mp3?v=b7790296",
@@ -4104,23 +4091,48 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "wipe",
-                "beforePhotoId": "divided_germany_1961",
-                "afterPhotoId": "reunited_map",
-                "beforeLabel": "1961–1989 · DIVIDED",
-                "afterLabel": "3 OCT 1990 · REUNITED",
-                "fromPct": 86,
-                "toPct": 12,
-                "sweepSec": 4,
-                "startDelayMs": 350,
-                "hideLabels": true,
-                "eraStamp": "1961–89 ↔ 1990"
+                "view": "photo",
+                "photoId": "divided_germany_1961",
+                "transition": "dissolve",
+                "eraStamp": "1961–1989 · DIVIDED",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "triggerPhrase": "vanish into one reunited",
+                "view": "photo",
+                "photoId": "reunited_map",
+                "fadeDurSec": 2.6,
+                "eraStamp": "3 OCT 1990 · REUNITED",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 2.6,
+                "atPct": 11.0
               },
               {
                 "triggerPhrase": "Six real places",
                 "view": "photo",
                 "photoId": "reunited_map",
-                "transition": "dissolve",
                 "eraStamp": "TODAY · REUNITED",
                 "camera": {
                   "from": [
@@ -4134,8 +4146,8 @@
                     1.04
                   ]
                 },
-                "atSec": 6.32,
-                "atPct": 26.7
+                "atSec": 9.5,
+                "atPct": 40.1
               },
               {
                 "triggerPhrase": "leave one lasting question",
