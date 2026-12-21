@@ -748,9 +748,32 @@ export function buildKeywordSearchIndex(db) {
     }
 
     const seenSlugs = new Set();
+    const unitManifestItems = Array.isArray(manifestMap[unitId]) ? manifestMap[unitId] : [];
+    const hasManifestStorySheets = unitManifestItems.some((mInf) => mInf && mInf.type === 'visual_story_sheet');
+    if (unitManifestItems.length > 0) {
+      unitManifestItems.forEach((mInf) => {
+        if (!mInf || !mInf.slug || !(mInf.image || mInf.interactiveUrl) || seenSlugs.has(mInf.slug)) return;
+        seenSlugs.add(mInf.slug);
+        index.push({
+          type: 'resource',
+          resourceKind: 'infographic',
+          infographicId: mInf.slug,
+          term: `${mInf.title} (${unitTitle})`,
+          subtitle: mInf.type === 'visual_story_sheet'
+            ? (stageBadge === 'KS2' ? 'Storytime Cinema' : '2-Min Story')
+            : 'Quick Story',
+          definition: `${mInf.topic || ''} ${unitTitle} quick story visual story sheet infographic`.trim(),
+          image: mInf.thumbUrl || mInf.image || '',
+          unitId,
+          unitTitle,
+          stageBadge,
+        });
+      });
+    }
     if (Array.isArray(cat.courseInfographics)) {
       cat.courseInfographics.forEach((info) => {
-        if (!info.slug) return;
+        if (!info || !info.slug || seenSlugs.has(info.slug)) return;
+        if (hasManifestStorySheets && /_visual_story_sheet$/i.test(String(info.slug))) return;
         seenSlugs.add(info.slug);
         index.push({
           type: 'resource',
@@ -766,7 +789,7 @@ export function buildKeywordSearchIndex(db) {
         });
       });
     }
-    if (cat.examInfographic && cat.examInfographic.slug) {
+    if (cat.examInfographic && cat.examInfographic.slug && !seenSlugs.has(cat.examInfographic.slug)) {
       seenSlugs.add(cat.examInfographic.slug);
       index.push({
         type: 'resource',
@@ -779,24 +802,6 @@ export function buildKeywordSearchIndex(db) {
         unitId,
         unitTitle,
         stageBadge,
-      });
-    }
-    if (Array.isArray(manifestMap[unitId])) {
-      manifestMap[unitId].forEach((mInf) => {
-        if (!mInf || !mInf.slug || !(mInf.image || mInf.interactiveUrl) || seenSlugs.has(mInf.slug)) return;
-        seenSlugs.add(mInf.slug);
-        index.push({
-          type: 'resource',
-          resourceKind: 'infographic',
-          infographicId: mInf.slug,
-          term: `${mInf.title} (${unitTitle})`,
-          subtitle: mInf.type === 'visual_story_sheet' ? '1-Page Quick Story' : 'Quick Story',
-          definition: `${mInf.topic || ''} ${unitTitle} quick story visual story sheet infographic`.trim(),
-          image: mInf.thumbUrl || mInf.image || '',
-          unitId,
-          unitTitle,
-          stageBadge,
-        });
       });
     }
   }

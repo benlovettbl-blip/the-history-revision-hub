@@ -675,8 +675,15 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       </div>`;
   })();
 
-  const courseInfos = Array.isArray(cfg.courseInfographics) && cfg.courseInfographics.length > 0
-    ? cfg.courseInfographics
+  const storySlugSet = new Set(storyItems.map((it) => it.slug).filter(Boolean));
+  const filteredCatalogInfos = (Array.isArray(cfg.courseInfographics) ? cfg.courseInfographics : []).filter((info) => {
+    if (!info || !info.slug) return false;
+    if (storySlugSet.has(info.slug)) return false;
+    if (storyItems.length > 0 && /_visual_story_sheet$/i.test(String(info.slug))) return false;
+    return true;
+  });
+  const courseInfos = filteredCatalogInfos.length > 0
+    ? filteredCatalogInfos
     : nonStoryManifestItems.slice(0, 4).map((it) => ({
         slug: it.slug,
         label: it.title,
