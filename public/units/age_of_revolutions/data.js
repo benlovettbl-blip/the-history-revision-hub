@@ -10073,10 +10073,10 @@ export default {
         {
           "question": "Where did fruit-seller Reine Audu and other hungry mothers first start gathering at dawn on 5 October 1789?",
           "options": [
-            "Inside Notre-Dame Cathedral",
-            "At Paris’s central food market at Les Halles",
-            "Outside Waterloo farmhouse gates",
-            "Along the docks of Calais"
+            "Inside the stone nave of Notre-Dame Cathedral",
+            "At Paris’s great food market at Les Halles",
+            "Outside the walled farmhouse gates at Waterloo",
+            "Along the busy fishing docks of northern Calais"
           ],
           "correctIndex": 1,
           "feedback": "Exact match — Paris’s market stalls at Les Halles sparked the march once bakers’ shutters stayed closed."
@@ -10095,10 +10095,10 @@ export default {
         {
           "question": "What lasting political shift did bringing the royal family back to Paris achieve on 6 October?",
           "options": [
-            "It crowned Napoleon inside Versailles",
-            "It doubled wheat prices across Normandy",
-            "It ended royal isolation and kept Louis XVI under Paris’s close watch",
-            "It closed every market across France"
+            "It crowned General Napoleon inside golden Versailles",
+            "It immediately doubled wheat prices across Normandy",
+            "It kept French monarchs living under watch in Paris",
+            "It forced bakers to close every market across France"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. From that morning onward, French kings governed directly beneath the watchful eyes of Paris’s streets."
@@ -10175,10 +10175,10 @@ export default {
         {
           "question": "According to Dickens’s opening paragraph from 1859, how did the same historical moment look to people living through it?",
           "options": [
-            "Calm, peaceful, and completely predictable",
-            "Full of clashing opposites—light and darkness, hope and despair",
-            "Quiet except for distant sea battles",
-            "Exactly like Victorian London factories"
+            "Calm, peaceful, and completely predictable everywhere",
+            "Full of stark contrasts—light and darkness, wisdom and folly",
+            "Quiet across Paris except for distant sea skirmishes",
+            "Identical to smoky Victorian cotton mills in London"
           ],
           "correctIndex": 1,
           "feedback": "Spot on — Dickens’s famous opening pairs light and darkness, wisdom and foolishness, to show a world torn in two."
@@ -10197,10 +10197,10 @@ export default {
         {
           "question": "Why does Dickens tell Time to trace those carts back to palaces, nobles’ coaches, and starving huts?",
           "options": [
-            "To show the Terror grew out of centuries of old injustice and peasant hunger",
-            "To prove the peasants loved paying taxes",
-            "To praise wooden cart builders",
-            "To argue no king ever ruled France"
+            "To show royal greed and peasant hunger fuelled the Terror",
+            "To prove starving French peasants gladly paid feudal taxes",
+            "To praise the craftsmanship of Paris wooden cart builders",
+            "To argue that no absolute king had ever ruled over France"
           ],
           "correctIndex": 0,
           "feedback": "Well noticed! Dickens saw both the horror of the scaffold and the deep old cruelty that had helped spark it."
@@ -10287,10 +10287,10 @@ export default {
         {
           "question": "What did starving soldiers in Sergeant Bourgogne’s column cook over broken wagon wheels when rations ran dry?",
           "options": [
-            "Loaves bought in Russian bakeries",
-            "Fresh oats from roadside barns",
-            "Pieces of dead horseflesh roasted on iron ramrods",
-            "Salted fish from naval ships"
+            "Warm wheat loaves bought from Russian bakeries",
+            "Fresh oats and hay taken from roadside barns",
+            "Tough horseflesh roasted over iron ramrods",
+            "Barrels of salted fish carried from naval ships"
           ],
           "correctIndex": 2,
           "feedback": "True to his memoir — with towns and grain burned, men hacked meat from fallen horses and roasted it over shattered wagons."
@@ -10298,10 +10298,10 @@ export default {
         {
           "question": "Who shadowed the struggling French column from the pine trees during the day?",
           "options": [
-            "British naval marines",
-            "Prussian tax clerks",
-            "Cossack cavalry horsemen with lowered lances",
-            "Paris market women"
+            "British naval marines marching from the coast",
+            "Prussian tax officials inspecting army wagons",
+            "Cossack horsemen watching with lowered lances",
+            "Armed Paris market women pulling brass cannon"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. Swift Russian Cossacks waited in the woods to pick off stragglers who fell behind."
@@ -10378,10 +10378,10 @@ export default {
         {
           "question": "Which shocking Manchester event in August 1819 inspired Shelley to write these stanzas?",
           "options": [
-            "The Storming of the Bastille",
-            "The Peterloo Massacre, when cavalry slashed peaceful reform marchers",
-            "The 1848 Kennington Common picnic",
-            "Black Friday in Westminster"
+            "The Storming of the Bastille prison fortress in Paris",
+            "The Peterloo Massacre of peaceful Manchester marchers",
+            "The 1848 Chartist rally held on Kennington Common",
+            "The Black Friday clashes outside Parliament in London"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Eighteen people died and hundreds were wounded on St Peter’s Field in Manchester—nicknamed 'Peterloo' in bitter irony."
@@ -10389,10 +10389,10 @@ export default {
         {
           "question": "In Shelley’s poem, what posture do ordinary protesters hold while watching rulers’ anger die away?",
           "options": [
-            "Fleeing across rooftops",
-            "Standing 'calm and resolute' with 'folded arms and steady eyes'",
-            "Firing hidden cannon from alleys",
-            "Signing tax cheques"
+            "Fleeing silently across damp factory rooftops at dusk",
+            "Standing calm and resolute with folded arms and steady eyes",
+            "Firing hidden brass cannon from narrow cobbled alleys",
+            "Signing emergency tax cheques for local magistrates"
           ],
           "correctIndex": 1,
           "feedback": "Spot on. Shelley pictured quiet solidarity—'folded arms and looks which are weapons of unvanquished war'—as stronger than bullets."
@@ -10400,10 +10400,10 @@ export default {
         {
           "question": "To what natural wonder does Shelley compare ordinary people’s old chains when they wake and rise together?",
           "options": [
-            "Heavy iron anchors",
-            "Morning dew shaken easily off after sleep",
-            "Winter frost from Moscow",
-            "Bricks from Paris walls"
+            "Heavy iron ship anchors sunk in mud",
+            "Dew shaken to earth after sleep",
+            "Deep winter frost from the Moscow road",
+            "Fallen stone bricks from Paris walls"
           ],
           "correctIndex": 1,
           "feedback": "Yes! 'Shake your chains to earth like dew / Which in sleep had fallen on you'—meaning fear vanishes once people stand united."
@@ -10479,10 +10479,10 @@ export default {
         {
           "question": "Where did Princess Sophia Duleep Singh famously stand selling copies of The Suffragette in April 1913?",
           "options": [
-            "Inside Westminster Abbey",
-            "Beside the public iron gates outside Hampton Court Palace",
-            "At Epsom Downs stables",
-            "Inside Manchester cotton mills"
+            "Inside the quiet nave of Westminster Abbey",
+            "Beside the iron gates of Hampton Court Palace",
+            "Outside the wooden stables at Epsom Downs",
+            "Inside noisy cotton mills in Manchester"
           ],
           "correctIndex": 1,
           "feedback": "Exact match — standing right at the royal gates of Hampton Court made King George V’s courtiers frantic."
@@ -10490,10 +10490,10 @@ export default {
         {
           "question": "What possessions did court bailiffs seize from Faraday House when Sophia refused to pay royal taxes?",
           "options": [
-            "Her brass cannon",
-            "Her library of Dickens novels",
-            "A diamond ring and pearl bangle for public auction",
-            "Her winter coat"
+            "Her heirloom brass cannon and silk flag",
+            "Her leather-bound set of Dickens novels",
+            "A diamond ring and a pearl bangle",
+            "Her dark winter coat and newspaper bag"
           ],
           "correctIndex": 2,
           "feedback": "Yes — bailiffs auctioned her diamond ring and pearl bangle, and fellow suffrage supporters promptly bought them back for her!"
@@ -10501,10 +10501,10 @@ export default {
         {
           "question": "What principle united Sophia’s tax strike with earlier American and British democratic protests?",
           "options": [
-            "Ending all dog ownership in London",
-            "No taxation without a vote in making the laws",
-            "Banning newspapers across palaces",
-            "Moving Parliament to Portsmouth"
+            "Ending all dog and carriage licences in London",
+            "No taxation without a vote in making laws",
+            "Banning political newspapers near royal palaces",
+            "Moving the Houses of Parliament to Portsmouth"
           ],
           "correctIndex": 1,
           "feedback": "Spot on — her tax stand proved Votes for Women reached from Lancashire mill workers all the way to royal households."
@@ -10580,10 +10580,10 @@ export default {
         {
           "question": "Why did Lady Constance Lytton adopt the disguise of seamstress 'Jane Warton' in January 1910?",
           "options": [
-            "To audition for a Liverpool play",
-            "To test whether poor prisoners suffered forced feeding while titled women escaped it",
-            "To dodge train ticket inspectors",
-            "To sneak into Hyde Park rallies"
+            "To audition secretly for a working-class play in Liverpool",
+            "To test if jails treated poor women far worse than titled ones",
+            "To dodge railway ticket inspectors on trains from London",
+            "To slip unnoticed into open-air rallies inside Hyde Park"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! She wanted undeniable proof of the class bias hiding inside Edwardian prison cells."
@@ -10591,10 +10591,10 @@ export default {
         {
           "question": "Inside Walton Gaol, what happened to 'Jane Warton' that had NOT happened when she gave her real noble name in 1909?",
           "options": [
-            "Guards brought her warm soup and soft pillows",
-            "Ministers gave her a free pardon at the gate",
-            "Six wardresses pinned her down and force-fed her eight times without checking her heart",
-            "The prison governor let her paint banners"
+            "Guards brought her warm soup and soft feather pillows",
+            "Ministers signed a free pardon right at the jail gate",
+            "She was force-fed eight times without a heart check",
+            "The prison governor let her paint banners in her cell"
           ],
           "correctIndex": 2,
           "feedback": "Yes — nobody checked her weak heart until her family revealed 'Jane Warton' was an aristocrat."
@@ -10602,10 +10602,10 @@ export default {
         {
           "question": "What lasting impact did Constance Lytton’s 1914 memoir about Walton Gaol have on British readers?",
           "options": [
-            "It persuaded newspapers prison cells were comfortable",
-            "It exposed brutal forced feeding and class injustice across Britain",
-            "It ended all newspaper printing during WWI",
-            "It closed Liverpool harbour"
+            "It convinced newspapers that British prison cells were comfortable",
+            "It exposed Britain’s hidden prison cruelty to millions of readers",
+            "It stopped all daily newspapers from printing during wartime",
+            "It forced authorities to close Liverpool’s main harbour docks"
           ],
           "correctIndex": 1,
           "feedback": "Exact match — her eyewitness account disgusted neutral readers and stripped away government excuses."
@@ -10681,10 +10681,10 @@ export default {
         {
           "question": "Why did munitions workers wear special wooden-pegged boots inside Woolwich shell huts in 1917?",
           "options": [
-            "To look smart for royal parades",
-            "Because steel nails might strike a fatal spark near TNT and cordite explosives",
-            "Because wool shoes were too warm",
-            "To march faster to Trafalgar Square"
+            "To look smart during royal visits to Woolwich Arsenal",
+            "So stray nail sparks could not blow up the shell shed",
+            "Because thick woollen slippers grew too hot near boilers",
+            "To march faster along wet roads toward Trafalgar Square"
           ],
           "correctIndex": 1,
           "feedback": "Exact match — iron boot nails could ignite yellow explosive dust, showing the daily courage behind WWI shell work."
@@ -10692,10 +10692,10 @@ export default {
         {
           "question": "According to the February 1918 Reform Act, what minimum age did British women still have to reach before voting?",
           "options": [
-            "Age eighteen",
-            "Age twenty-one",
-            "Age thirty (plus property rules)",
-            "Age fifty"
+            "Age eighteen (with factory work)",
+            "Age twenty-one (like all men)",
+            "Age thirty (with property rules)",
+            "Age fifty (for widows only)"
           ],
           "correctIndex": 2,
           "feedback": "Spot on! That age-thirty wall excluded millions of the very twenty-something women who ran wartime factories and buses."
@@ -10703,10 +10703,10 @@ export default {
         {
           "question": "What final breakthrough arrived on 2 July 1928 when Stanley Baldwin signed the Equal Franchise Act?",
           "options": [
-            "Women aged twenty-one and over gained equal voting rights beside men without property tests",
-            "Only munitions workers over thirty kept the vote",
-            "Local councils closed all London polling booths",
-            "Voting was restricted back to wealthy landowners"
+            "Women aged twenty-one won equal voting rights with men",
+            "Only wartime munitions workers over thirty kept the vote",
+            "Local councils closed down all London wooden polling booths",
+            "Parliament restricted ballots back to wealthy male landowners"
           ],
           "correctIndex": 0,
           "feedback": "Yes! At last—139 years after 1789—young women walked into British polling booths on equal legal footing."

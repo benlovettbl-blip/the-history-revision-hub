@@ -6468,9 +6468,9 @@
           "question": "How did Queen Victoria describe steam rail travel compared with dusty summer horse roads?",
           "options": [
             "Too terrifying to ever try a second time",
-            "Slower than walking beside a canal",
+            "Slower and bumpier than a horse-drawn coach",
             "Charming and free from dust, crowd, and heat",
-            "Colder than an iceberg"
+            "Far too cold, noisy, and smoky for royal rides"
           ],
           "correctIndex": 2,
           "feedback": "Well remembered! Queen Victoria loved rail travel so much she soon used royal trains to reach Scotland and seaside ports."
@@ -6552,10 +6552,10 @@
         {
           "question": "What was a child 'trapper's' job deep inside a Victorian coal mine?",
           "options": [
-            "Driving express steam trains to London",
-            "Sitting beside an underground ventilation door to pull it open when coal tubs passed",
-            "Polishing brass bells in a Board School",
-            "Selling tickets at the Crystal Palace"
+            "Shovelling black coal into fast express locomotive engines",
+            "Pulling underground air doors open for passing coal tubs",
+            "Weighing heavy wooden coal baskets at the pit entrance",
+            "Lighting tall gas lamps along the factory weaving floor"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Trappers kept fresh air flowing round the pit tunnels so explosive gas did not build up."
@@ -6660,7 +6660,7 @@
           "question": "Which real 1834 law inspired Charles Dickens to write 'Oliver Twist' four years later?",
           "options": [
             "The 1871 Bank Holidays Act",
-            "The 1834 Poor Law Amendment Act creating harsh Union Workhouses",
+            "The 1834 Poor Law",
             "The 1840 Penny Postage Act",
             "The 1880 Education Act"
           ],
@@ -6744,10 +6744,10 @@
         {
           "question": "Which writing tools did older Victorian pupils graduate to once their slate handwriting grew neat?",
           "options": [
-            "Plastic ballpoint biros",
-            "Scratched Roman lead tablets",
-            "Steel-nibbed dip pens and porcelain desk inkwells for copperplate script",
-            "Typewriters on every desk"
+            "Coloured wax crayons and thick paper notebooks",
+            "Pointed wooden styluses and soft wax boards",
+            "Steel-nibbed dip pens and desk inkwells",
+            "Clattering brass typewriters on every bench"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! One careless drip from a steel dip pen left an ink blot on paper—and left-handers were forced to use their right hand!"
@@ -6832,7 +6832,7 @@
             "Hyde Park",
             "St James's Stadium",
             "Saltaire Park",
-            " Sherwood Forest"
+            "Sherwood Forest"
           ],
           "correctIndex": 0,
           "feedback": "Spot on! Built in Hyde Park in under nine months from prefab iron girders and 300,000 glass panes, it amazed the world."
@@ -6840,9 +6840,9 @@
         {
           "question": "Roughly how many people—many riding cheap 'shilling day' excursion trains—visited the 1851 Great Exhibition?",
           "options": [
-            "Six hundred people",
-            "Six thousand people",
-            "Six million visitors (equal to a third of Britain's population!)",
+            "Around six hundred people",
+            "Roughly sixty thousand visitors",
+            "Six million visitors",
             "Only royal dukes and earls"
           ],
           "correctIndex": 2,
@@ -6851,10 +6851,10 @@
         {
           "question": "Why was Victorian Britain nicknamed 'the Workshop of the World' in 1851?",
           "options": [
-            "Because everyone worked in wooden toy shops",
-            "Because Britain mined the most coal and built world-leading steam engines, ships, and textiles",
-            "Because Britain banned all machines",
-            "Because schools only taught woodwork"
+            "Because London streets were packed with wooden toy shops",
+            "Because British steam engines, mills, and shipyards led the world",
+            "Because Parliament banned steam machines in foreign factories",
+            "Because every Victorian Board School taught carpentry all day"
           ],
           "correctIndex": 1,
           "feedback": "Well remembered! Half the space inside the Crystal Palace displayed British inventions, locomotives, telegraphs, and looms."
@@ -6947,10 +6947,10 @@
         {
           "question": "Which 1871 law gave Victorian bank and factory workers official public holidays for seaside train trips?",
           "options": [
-            "The 1842 Mines Act",
-            "The 1834 Poor Law",
+            "The 1842 Coal Mines Regulation Act",
+            "The 1834 Poor Law Amendment Act",
             "The 1871 Bank Holidays Act",
-            "The 1840 Penny Post Act"
+            "The 1840 Uniform Penny Post Act"
           ],
           "correctIndex": 2,
           "feedback": "Well remembered! Championed by Sir John Lubbock in 1871, Bank Holidays sparked seaside pier trips, donkey rides, and Punch and Judy shows!"

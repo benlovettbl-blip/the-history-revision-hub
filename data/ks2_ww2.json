@@ -10506,34 +10506,34 @@
         {
           "question": "What was the government’s codename for the September 1939 evacuation of children?",
           "options": [
-            "Operation Pied Piper",
-            "Operation Market Garden",
             "Operation Sea Lion",
-            "Operation Overlord"
+            "Operation Pied Piper",
+            "Operation Overlord",
+            "Operation Victory Garden"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "feedback": "Operation Pied Piper moved 1.5 million people from dangerous cities to safer country villages in September 1939."
         },
         {
           "question": "What hung in a square brown cardboard box over every evacuee’s shoulder?",
           "options": [
             "A wireless radio",
-            "A pair of winter boots",
-            "A school workbook",
-            "A rubber gas mask"
+            "A rubber gas mask",
+            "A pair of Wellington boots",
+            "A school textbook"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Every child had to carry their rubber gas mask in its cardboard box in case of poison-gas air raids."
         },
         {
           "question": "Who met the evacuees at country village halls to match them with local host families?",
           "options": [
             "Air Raid Wardens",
-            "Factory Supervisors",
             "Billeting Officers",
+            "Factory managers",
             "Codebreakers"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "Billeting Officers matched arriving city children with country householders who had spare rooms."
         }
       ],
@@ -10610,20 +10610,20 @@
           "question": "In which German town did Marta Appel and her daughters live?",
           "options": [
             "Munich",
-            "Hanover",
             "Dortmund",
-            "Hamburg"
+            "Hamburg",
+            "Cologne"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "Marta Appel lived with her family in the German town of Dortmund."
         },
         {
           "question": "What happened outside Jewish-owned shops on 1 April 1933?",
           "options": [
-            "Local council volunteers handed out free bread loaves to shoppers",
-            "Uniformed men held signs warning shoppers not to enter",
-            "City clerks collected extra ration coupons from shoppers outside",
-            "Crowds of evacuated schoolchildren arrived at the market square"
+            "Town officials handed out free loaves of bread",
+            "Uniformed men warned shoppers not to go inside",
+            "Local clerks collected weekly food ration books",
+            "Crowded evacuee trains pulled into the station"
           ],
           "correctIndex": 1,
           "feedback": "Nazi men stood outside Jewish shops on 1 April 1933 ordering a boycott so customers stayed away."
@@ -10631,12 +10631,12 @@
         {
           "question": "Which public places shut their doors to Jewish families during the 1930s?",
           "options": [
-            "Mainline railway stations and bus depots only",
-            "Coal mines, steelworks, and northern shipyards",
-            "Military airfields, radar huts, and naval docks",
-            "Swimming baths, libraries, and sports clubs"
+            "Main railway stations, post offices, and bus depots",
+            "Swimming baths, libraries, and sports clubs",
+            "Deep coal mines, steel mills, and coastal shipyards",
+            "Military airfields, radar huts, and harbour docks"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Jewish families were banned from park benches, swimming baths, libraries, and sports clubs."
         }
       ],
@@ -10712,12 +10712,12 @@
         {
           "question": "Roughly how many children reached safety in Britain on the Kindertransport?",
           "options": [
-            "Nearly 10,000",
             "Around 500",
+            "Nearly 10,000",
             "Over 500,000",
-            "About 150,000"
+            "1.5 million"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "feedback": "Nearly 10,000 endangered children under seventeen reached safety in Britain on the Kindertransport."
         },
         {
@@ -10734,10 +10734,10 @@
         {
           "question": "Why did Vera Löwyová’s parents stay on the platform at Prague’s Wilson Station?",
           "options": [
-            "They arrived at the ticket hall too late and missed the express train",
-            "Adults were not allowed to board Kindertransport rescue trains",
-            "They had already booked sea tickets to sail directly to Harwich later",
-            "The special rescue carriages were reserved strictly for wounded soldiers"
+            "They arrived too late and missed the departure",
+            "Grown-ups could not board the rescue trains",
+            "They already owned a family home in Harwich",
+            "The carriages were reserved only for soldiers"
           ],
           "correctIndex": 1,
           "feedback": "The British permit applied only to unaccompanied children under seventeen, so parents had to stay behind."
@@ -10919,33 +10919,33 @@
           "question": "Who patrolled dark streets shouting \"Put that light out!\" if any chink of light showed?",
           "options": [
             "Billeting Officers",
+            "ARP Wardens",
             "Merchant sailors",
-            "Country Land Girls",
-            "ARP Wardens"
+            "Land Girls"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "ARP (Air Raid Precautions) Wardens patrolled streets in steel helmets to enforce the nightly blackout."
         },
         {
           "question": "Why were garden Anderson shelters half-buried and covered on top with thick soil?",
           "options": [
-            "To keep bottles of fresh milk and butter cool during warm summer raids",
-            "To hide secret military radio transmitters from enemy bomber pilots",
-            "To absorb shockwaves and flying shrapnel from nearby bomb blasts",
-            "To store winter coal sacks and garden tools safely near the kitchen door"
+            "To keep bottled milk and butter cold in summer",
+            "To protect families from nearby bomb blasts",
+            "To hide secret codebreaking radio sets indoors",
+            "To store sacks of dry coal for steam trains"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "Curved corrugated steel covered in earth absorbed blast waves and flying debris remarkably well."
         },
         {
           "question": "What humorous sign did London shopkeepers hang over smashed window frames after raids?",
           "options": [
-            "\"More Open Than Usual\"",
-            "\"Closed Until Victory\"",
-            "\"Dig for Victory Today\"",
-            "\"Keep Calm and Carry On\""
+            "Closed Until Peace",
+            "Dig for Victory",
+            "More Open Than Usual",
+            "Action This Day"
           ],
-          "correctIndex": 0,
+          "correctIndex": 2,
           "feedback": "Shopkeepers joked they were \"More Open Than Usual\" because their glass windows had been blown clean out!"
         }
       ],
@@ -11021,10 +11021,10 @@
         {
           "question": "Why did Potato Pete’s song tell children to eat more British \"spuds\"?",
           "options": [
-            "Potatoes were brought safely from America aboard underwater cargo submarines",
-            "Spuds grew at home and needed no dangerous Atlantic ships",
-            "Imported wheat bread cost ten Ration Book coupons for every small loaf",
-            "Children under twelve were banned from eating carrots or green vegetables"
+            "Potatoes crossed the Atlantic by submarine",
+            "Spuds grew at home and needed no ships",
+            "Potatoes cost ten ration coupons per pound",
+            "Children were not allowed to eat carrots"
           ],
           "correctIndex": 1,
           "feedback": "Home-grown potatoes needed no cargo ships, freeing space on Atlantic convoys and sparing sailors from U-boats."
@@ -11032,12 +11032,12 @@
         {
           "question": "Which of these foods could families grow at home WITHOUT needing ration coupons?",
           "options": [
-            "Tea leaves and cane sugar",
-            "Imported yellow bananas",
+            "White sugar and black tea",
             "Potatoes and carrots",
+            "Sweet imported bananas",
             "Smoked bacon and butter"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "Home-grown vegetables like potatoes and carrots needed no ships and no coupons at all."
         },
         {
@@ -11045,7 +11045,7 @@
           "options": [
             "Dried egg powder",
             "Melted chocolate bars",
-            "White chalk powder",
+            "White chalk dust",
             "Imported bananas"
           ],
           "correctIndex": 0,
@@ -11125,8 +11125,8 @@
           "question": "Roughly how many women worked on British farms in the Women’s Land Army?",
           "options": [
             "Over 80,000",
-            "About 500",
-            "Nearly 2,000",
+            "Around 500",
+            "Around 2,000",
             "Ten million"
           ],
           "correctIndex": 0,
@@ -11135,10 +11135,10 @@
         {
           "question": "What remarkable job did Maureen Dunlop and female pilots in the Air Transport Auxiliary do?",
           "options": [
-            "Drove late-night London Underground trains safely during heavy air raids",
-            "Flew new Spitfires and bombers solo from factories to RAF bases",
-            "Captained Royal Navy destroyer warships guarding Atlantic food convoys",
-            "Printed and stamped Ration Books inside Ministry of Food warehouses"
+            "Drove busy London Underground trains at night",
+            "Flew new Spitfires and bombers to RAF bases",
+            "Captained armoured warships across the Atlantic",
+            "Designed weekly Ration Books for food shops"
           ],
           "correctIndex": 1,
           "feedback": "ATA female pilots ferried new and repaired Spitfires and bombers from factory runways to RAF stations without radios!"
@@ -11227,23 +11227,23 @@
         {
           "question": "What was the job of the ticking Bombe machine designed by Alan Turing and Gordon Welchman?",
           "options": [
-            "Aiming heavy bombs onto German airfields and submarine docks at night",
-            "Printing and sorting millions of wartime Ration Books for British towns",
-            "Sending secret BBC radio news broadcasts to resistance fighters abroad",
-            "Testing thousands of letter patterns to find daily Enigma settings"
+            "Dropping heavy bombs on airfields",
+            "Testing letter patterns to crack Enigma",
+            "Printing wartime Ration Books",
+            "Sending live BBC news broadcasts"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "The Bombe spun dozens of wired drums to rapidly test thousands of scrambled letter patterns and find the day’s Enigma settings."
         },
         {
           "question": "Who wired up dozens of spinning drums on the giant Bombe machines next door to Hut 8?",
           "options": [
-            "Women of the Royal Naval Service known as \"Wrens\"",
-            "Experienced Land Girls brought in from country farms",
-            "Volunteer Air Raid Wardens travelling from central London",
-            "Steam train drivers seconded from Paddington railway depot"
+            "Land Girls from busy country farms",
+            "Royal Naval women known as \"Wrens\"",
+            "Air Raid Wardens from central London",
+            "Express train drivers from Paddington"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "feedback": "Spot on! Young women known as Wrens wired up the spinning Bombe drums, working alongside codebreakers like Alan Turing and Joan Clarke."
         },
         {
@@ -11252,7 +11252,7 @@
             "DIG FOR VICTORY!",
             "PUT THAT LIGHT OUT!",
             "ACTION THIS DAY!",
-            "KEEP CALM TODAY!"
+            "KEEP CALM!"
           ],
           "correctIndex": 2,
           "feedback": "Churchill’s famous \"ACTION THIS DAY!\" red sticker ordered top-priority staff and machines for Bletchley Park."
@@ -11341,12 +11341,12 @@
         {
           "question": "Why wasn’t the entire Second World War completely over on VE Day?",
           "options": [
-            "Heavy fighting across northern France was still continuing",
-            "German U-boat captains in the Atlantic refused to surrender",
-            "Italian armies had just launched a fresh invasion in Europe",
-            "Japan had not yet surrendered in the Far East"
+            "Heavy fighting in France was still going on",
+            "Japan was still undefeated in the Far East",
+            "German U-boats refused to leave the Atlantic",
+            "Italian troops had just entered the conflict"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Spot on! Churchill reminded the crowd that Japan remained undefeated in the Far East."
         },
         {
@@ -11433,10 +11433,10 @@
         {
           "question": "How did the 300 child survivors travel from Prague to Carlisle in August 1945?",
           "options": [
-            "By Channel passenger ferry to the port of Dover",
-            "Airlifted aboard ten RAF Stirling bomber aircraft",
-            "By Royal Navy submarine across the cold North Sea",
-            "On express steam trains running through northern France"
+            "By passenger ferry across the Channel",
+            "Aboard ten RAF Stirling bombers",
+            "By naval submarine across the North Sea",
+            "On overnight steam trains through France"
           ],
           "correctIndex": 1,
           "feedback": "Ten Royal Air Force Stirling bombers flew the 300 children on a mission of mercy from Prague to Carlisle."
@@ -11444,23 +11444,23 @@
         {
           "question": "Why did some newly arrived boys tuck slices of white bread under their pillows on the first night?",
           "options": [
-            "They wanted to save snacks for a midnight picnic game outdoors",
-            "They planned to feed wild ducks beside Lake Windermere at dawn",
-            "Years of camp starvation made them fear food might run out",
-            "Bread was still rationed to one thin slice per child each week"
+            "To save snacks for a midnight picnic game",
+            "Starvation made them fear bread might run out",
+            "To feed wild ducks along Lake Windermere",
+            "Because bread was rationed to one slice a day"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "After years of starvation, some boys hid spare slices until they saw the baskets of fresh bread never ran out."
         },
         {
           "question": "What sporting honour did fifteen-year-old Windermere survivor Ben Helfgott later achieve?",
           "options": [
             "Winning the FA Cup Final at Wembley Stadium",
-            "Swimming across the English Channel in winter",
-            "Winning the men’s singles trophy at Wimbledon",
-            "Captaining Britain’s Olympic weightlifting team"
+            "Captaining Britain’s Olympic weightlifting team",
+            "Swimming across the choppy English Channel",
+            "Winning the singles final at Wimbledon"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Spot on! Ben Helfgott went on to captain Britain’s Olympic weightlifting team!"
         }
       ],

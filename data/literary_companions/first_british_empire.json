@@ -57,10 +57,10 @@
       {
         "question": "How did Emperor Jahangir’s court craftsmen respond to Sir Thomas Roe’s gift of an English velvet coach in 1616?",
         "options": [
-          "They burned it outside the palace gates",
-          "They built an even finer copy lined in silver brocade within weeks",
-          "They traded it to Portuguese sailors",
-          "They could not figure out how its wheels turned"
+          "They burned the wooden carriage outside the marble palace gates",
+          "They built a finer copy lined in silver brocade within weeks",
+          "They traded the velvet coach to visiting Portuguese sea captains",
+          "They dismantled the frame because they could not repair its wheels"
         ],
         "correctIndex": 1,
         "feedback": "Correct! Mughal artisans swiftly built a superior silver-brocade coach, reminding Roe how advanced Indian craftsmanship was."
@@ -68,10 +68,10 @@
       {
         "question": "What advice did Sir Thomas Roe send back to the East India Company in 1616?",
         "options": [
-          "March immediately on Delhi with cannons",
-          "Abandon Asia and sail only to Virginia",
-          "Seek profit at sea and in quiet trade rather than land wars",
-          "Refuse to bow to the Mughal Emperor"
+          "March on Delhi with heavy bronze cannons",
+          "Abandon Asia and trade only with Virginia",
+          "Seek profit at sea and in quiet trade",
+          "Refuse to bow before the Mughal Emperor"
         ],
         "correctIndex": 2,
         "feedback": "Spot on. Humbled by Mughal wealth and horsemen, Roe told the Company to seek profit at sea and in quiet trade."
@@ -79,10 +79,10 @@
       {
         "question": "What massive power passed to Robert Clive and the East India Company inside the tent at Allahabad in August 1765?",
         "options": [
-          "The Diwani—collecting land taxes from 20 million people in Bengal",
-          "Ownership of the port of Liverpool",
-          "A monopoly on North American fur trading",
-          "Command of the French navy"
+          "The Diwani, collecting Bengal’s land taxes",
+          "Direct ownership of the port of Liverpool",
+          "A monopoly over North American fur trades",
+          "Full command of the captured French fleet"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right. Winning the Diwani turned a London trading company into the tax-collecting ruler of Bengal, Bihar, and Orissa."
@@ -160,10 +160,10 @@
       {
         "question": "What did the slave-ship crew immediately do when young Olaudah Equiano was carried onto the deck?",
         "options": [
-          "Handed him pen and paper",
-          "Handled and tossed him to test whether his body was strong",
-          "Allowed him to stay on the upper deck for the voyage",
-          "Taught him to steer the ship’s wheel"
+          "Handed him a quill pen and blank ledger paper",
+          "Handled and tossed him to check he was strong",
+          "Let him stay freely on the upper deck all voyage",
+          "Taught him how to steer the wooden ship’s wheel"
         ],
         "correctIndex": 1,
         "feedback": "Correct! Sailors inspected and tossed captives like marketplace goods before forcing them below decks."
@@ -171,10 +171,10 @@
       {
         "question": "Why did the air below decks become 'unfit to breathe' during the Atlantic crossing?",
         "options": [
-          "Cold Arctic snow blocked the hatches",
-          "Coal smoke leaked from a steam engine",
-          "Crushing overcrowding, tropical heat, sweat, and filth suffocated chained captives",
-          "The ship carried barrels of gunpowder"
+          "Heavy winter ice and snow sealed the upper wooden hatches",
+          "Thick black coal smoke leaked from a broken steam boiler",
+          "Fierce tropical heat, crushing crowds, and heavy sweat",
+          "Leaking barrels of damp gunpowder poisoned the lower hold"
         ],
         "correctIndex": 2,
         "feedback": "Spot on. Packing hundreds of chained people into low, unventilated timber holds bred suffocating heat and deadly epidemics."
@@ -182,10 +182,10 @@
       {
         "question": "What moral flaw in the slave traders ('purchasers') did Equiano blame for so many deaths on board?",
         "options": [
-          "Avarice—short-sighted greed for profit",
-          "Poor map-reading skills",
-          "Fear of Spanish pirates",
-          "Ignorance of tropical weather"
+          "Avarice, or short-sighted greed",
+          "Clumsy Atlantic map-reading skills",
+          "Constant fear of Spanish warships",
+          "Ignorance of fierce tropical gales"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right. Equiano named 'avarice'—ruthless greed—as the cause of cramming human beings into deadly holds."
@@ -263,10 +263,10 @@
       {
         "question": "What instrument did Maroon lookouts blow to send coded military signals across Jamaica’s mountain valleys?",
         "options": [
-          "A brass naval bugle",
-          "The abeng—a curved cow-horn",
-          "An iron church bell",
-          "A bamboo flute"
+          "A polished brass naval bugle",
+          "The abeng, a curved cow-horn",
+          "A cast-iron plantation bell",
+          "A carved mountain bamboo flute"
         ],
         "correctIndex": 1,
         "feedback": "Correct! Maroon scouts blew the curved cow-horn called the abeng to send coded warnings across miles of mountain valleys."
@@ -285,10 +285,10 @@
       {
         "question": "What was the outcome of the eleven years of mountain fighting in Jamaica by March 1739?",
         "options": [
-          "Britain abandoned Jamaica completely",
-          "Britain signed treaties recognising Maroon freedom and 1,500 acres of land, alongside a harsh runaway-return promise",
-          "Sugar plantations were outlawed across the Caribbean",
-          "The Maroons sailed to Nova Scotia"
+          "Britain abandoned Jamaica and withdrew all redcoats to London",
+          "Treaties gave Maroons freedom and land, but required returning runaways",
+          "Parliament outlawed sugar plantations across every Caribbean island",
+          "Windward Maroon families boarded British warships for Nova Scotia"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right. Exhausted by Maroon guerrilla tactics, Governor Trelawny signed treaties recognising Maroon freedom and 1,500 acres of land, but demanded they return future runaways."
@@ -366,10 +366,10 @@
       {
         "question": "Why did Phillis Wheatley say she understood 'tyrannic sway' better than anyone in Boston?",
         "options": [
-          "She had paid heavy London taxes on tea",
-          "She had been kidnapped as a child from West Africa into slavery",
-          "She owned a Boston tea warehouse",
-          "She served in the Royal Navy"
+          "She had paid heavy London taxes on imported East India tea",
+          "She was snatched as a child from Africa into slavery",
+          "She owned a large merchant warehouse on Griffin’s Wharf",
+          "She had served for years aboard a British Royal Navy ship"
         ],
         "correctIndex": 1,
         "feedback": "Correct! Snatched from West Africa as a young girl, Wheatley reminded British and colonial leaders alike what real loss of freedom meant."
@@ -377,10 +377,10 @@
       {
         "question": "How did shoemaker George Hewes disguise himself before boarding the tea ships on 16 December 1773?",
         "options": [
-          "In a British redcoat uniform",
-          "In a judge’s white wig",
-          "In Mohawk dress with coal dust smeared on his face and hands",
-          "In a sailor’s tarpaulin coat"
+          "In a borrowed British redcoat officer’s uniform",
+          "In a royal magistrate’s powdered white wig and gown",
+          "As a Mohawk warrior with coal dust on his face",
+          "In a tarred sailor’s rain coat and wide leather hat"
         ],
         "correctIndex": 2,
         "feedback": "Spot on. Hewes stopped at a blacksmith’s shop to darken his face with coal dust and carried a small hatchet to split the wooden chests."
@@ -470,10 +470,10 @@
       {
         "question": "How did Boston King escape his South Carolina plantation to reach British lines at Charleston in 1780?",
         "options": [
-          "He swam out to a French warship",
-          "He borrowed a horse at midnight and slipped past American patrols",
-          "His master paid for his train ticket",
-          "He hid inside a tea chest from Boston"
+          "He swam out at night to a waiting French warship",
+          "He borrowed a horse at midnight past Rebel patrols",
+          "His plantation master paid for his river passage",
+          "He hid inside a wooden tea chest bound for port"
         ],
         "correctIndex": 1,
         "feedback": "Correct! Choosing to risk death rather than stay in chains, Boston King rode past Rebel patrols by night to claim British protection."
@@ -481,10 +481,10 @@
       {
         "question": "Why couldn’t Boston and Violet King eat or sleep in New York when peace was announced in 1783?",
         "options": [
-          "The city had run out of drinking water",
-          "They feared being handed back to American slaveholders who were seizing people off the streets",
-          "Spanish warships were bombarding the harbour",
-          "Smallpox had closed the port"
+          "The crowded city had run completely short of clean drinking water",
+          "They feared being returned to masters seizing people off streets",
+          "Armed Spanish warships were bombarding New York’s outer harbour",
+          "A sudden smallpox lockdown had sealed every dock and departure ship"
         ],
         "correctIndex": 1,
         "feedback": "Spot on. Rumours spread that former slaves would be returned, and angry Southern planters were seizing people right off New York’s pavements."
@@ -573,10 +573,10 @@
       {
         "question": "In stanza three, what does Cowper ask \"iron-hearted\" masters at their tables to remember about sugar cane?",
         "options": [
-          "How many human backs were whipped amid tears and sweat to grow their sweet cane",
-          "How cheap porcelain teapots were shipped from Staffordshire",
-          "How the East India Company held a tea monopoly in Boston",
-          "How sailors mapped hurricane winds across Jamaica"
+          "How many backs have smarted for the sweets their cane affords",
+          "How fine porcelain teapots were shipped out from Staffordshire",
+          "How the East India Company kept its tea monopoly in Boston",
+          "How Royal Navy sailors charted hurricane winds across Jamaica"
         ],
         "correctIndex": 0,
         "feedback": "Correct! Stanza three reminds masters at jovial boards how many backs have smarted for the sweets their cane affords."
@@ -595,10 +595,10 @@
       {
         "question": "Who does the final stanza call \"Slaves of gold\"?",
         "options": [
-          "Greedy British slave-traders and plantation masters ruled by profit",
-          "Miners working in Spanish silver mines",
-          "Bank clerks at the Bank of England",
-          "Pirates in Port Royal"
+          "Greedy masters ruled by profit and gold",
+          "Forced miners in Spanish silver mines",
+          "Ledger clerks at the Bank of England",
+          "Armed buccaneers raiding Port Royal"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right. Cowper flips the word \"slave\" onto greedy masters enslaved to gold who must prove they have human feelings."
@@ -688,10 +688,10 @@
       {
         "question": "What happened if an exhausted prisoner strapped to the overhead rail slipped on the Jamaican penal treadmill?",
         "options": [
-          "The spinning wooden boards battered their shins while the driver lashed them",
-          "The wheel stopped automatically for safety",
-          "They were given water and five minutes of rest",
-          "Their unpaid hours were reduced"
+          "Turning boards tore their shins while the driver lashed them",
+          "An iron brake halted the heavy wooden wheel at once for safety",
+          "Guards unstrapped their wrists for water and five minutes’ rest",
+          "The visiting magistrate cut their unpaid labour hours in half"
         ],
         "correctIndex": 0,
         "feedback": "Spot on. Hanging by strapped wrists above revolving wooden steps tore prisoners’ shins and exposed the brutality of Apprenticeship."
@@ -699,10 +699,10 @@
       {
         "question": "What happened within a year of James Williams publishing his sworn narrative in Britain in 1837?",
         "options": [
-          "Apprenticeship was ended two years early on 1 August 1838",
-          "Parliament doubled compensation payments to planters",
-          "Treadmills were built in every British school",
-          "The 1807 Slave Trade Act was repealed"
+          "Apprenticeship ended early on 1 August 1838",
+          "Parliament doubled cash payments to planters",
+          "Wooden treadmills were placed in British towns",
+          "The 1807 Slave Trade ban was swiftly reversed"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right. Verified by a government inquiry, Williams’s courageous testimony helped bring full emancipation on 1 August 1838."

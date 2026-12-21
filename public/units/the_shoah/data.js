@@ -13178,10 +13178,10 @@ export default {
         {
           "question": "Roughly how many Jewish people lived across Europe in 1933, and which country had the largest community?",
           "options": [
-            "About 525,000 across Europe, mostly in Germany",
+            "About 525,000 across Europe, with most families living in Germany",
             "About 9.5 million across Europe, with over 3 million in Poland",
-            "About 2 million across Europe, mostly in Britain and France",
-            "About 15 million across Europe, mostly in Italy"
+            "About 2 million across Europe, mostly living in Britain and France",
+            "About 15 million across Europe, concentrated mainly in northern Italy"
           ],
           "correctIndex": 1,
           "feedback": "Roughly 9.5 million Jews lived across Europe in 1933, with Poland home to over three million—the largest community in Europe."
@@ -13189,10 +13189,10 @@ export default {
         {
           "question": "What do the surviving YIVO youth notebooks from Vilna—such as the 1934 notebook of a sixteen-year-old Polish girl—reveal about pre-war Jewish teenagers?",
           "options": [
-            "Military training manuals for the Polish army",
-            "Translations of ancient Latin church laws",
-            "Their real everyday lives, clubs, lessons, and dreams of university",
-            "Government tax registers for Berlin"
+            "A uniform rural lifestyle identical in every European city and town",
+            "Formal religious commentaries written strictly in medieval Latin",
+            "Their everyday lives, lessons, clubs, and dreams of university",
+            "Official municipal tax and population registers compiled in Berlin"
           ],
           "correctIndex": 2,
           "feedback": "The YIVO youth notebooks show there was no single uniform 'Jewish life'—including a sixteen-year-old Polish girl rushing from Hebrew lessons to her cycling club and dreaming of university."
@@ -13200,10 +13200,10 @@ export default {
         {
           "question": "How did post-1879 'racial antisemitism' differ from earlier Christian anti-Judaism?",
           "options": [
-            "It falsely claimed Jews were a fixed biological 'race' by blood",
-            "It applied only to people who spoke Ladino in Greece",
-            "It ended as soon as a person converted to Christianity",
-            "It honoured Jewish veterans who had won First World War medals"
+            "It falsely claimed Jewish identity was fixed forever in blood",
+            "It targeted only Ladino-speaking Sephardic families in Salonica",
+            "It ceased to apply whenever a person chose religious conversion",
+            "It exempted Jewish veterans who had won First World War medals"
           ],
           "correctIndex": 0,
           "feedback": "Coined by Wilhelm Marr in 1879, racial antisemitism falsely defined Jews as a fixed biological race that conversion could never change."
@@ -13286,10 +13286,10 @@ export default {
         {
           "question": "Why did Victor Klemperer feel it was so shocking to be stripped of German citizenship overnight in September 1935?",
           "options": [
-            "He had won an Iron Cross at the front in 1915 and taught German literature for twenty years",
-            "He held a diplomatic passport from neutral Switzerland",
-            "He worked as a foreign correspondent for a London newspaper",
-            "He had moved to Dresden only after 1935"
+            "He had won a 1915 Iron Cross and taught German literature for twenty years",
+            "He held a protected diplomatic passport issued by neutral Switzerland",
+            "He served as an accredited foreign correspondent for a London newspaper",
+            "He had settled in Dresden as a foreign guest lecturer after the Great War"
           ],
           "correctIndex": 0,
           "feedback": "Klemperer had won an Iron Cross at the front in 1915 and taught German literature for twenty years—none of which counted once citizenship hung on a chart of four grandparents."
@@ -13297,10 +13297,10 @@ export default {
         {
           "question": "How did fire brigades behave while synagogues burned in Klemperer’s 11 November 1938 diary entry?",
           "options": [
-            "They extinguished every synagogue fire within minutes",
-            "They stood by while synagogues burned, watering only neighbouring roofs",
-            "They arrested the attackers who smashed shop windows",
-            "They refused to leave their fire stations anywhere in Dresden"
+            "They rushed in immediately and extinguished the synagogue fires fast",
+            "They stood watching synagogues burn, watering only roofs next door",
+            "They protected the Jewish congregations and detained the arsonists",
+            "They stayed inside their fire stations across Dresden throughout the day"
           ],
           "correctIndex": 1,
           "feedback": "Across Dresden and every town in the Reich, fire brigades stood watching synagogues burn in broad daylight and watered only the roofs next door."
@@ -13394,10 +13394,10 @@ export default {
         {
           "question": "Why did Dr Emanuel Ringelblum insist on collecting diaries, ration cards, and essays inside the Warsaw Ghetto?",
           "options": [
-            "So future historians could hear Jewish voices directly rather than Nazi propaganda",
-            "To satisfy weekly inspections by German SS guards",
-            "To trade old books for extra coal at the ghetto gate",
-            "To apply for travel visas to South America"
+            "So future historians could read Jewish voices rather than Nazi propaganda",
+            "To submit required weekly community records to German SS ghetto officials",
+            "To compile a single official catalogue for Warsaw’s pre-war public library",
+            "To assemble identity documents for families seeking foreign exit visas"
           ],
           "correctIndex": 0,
           "feedback": "Ringelblum wanted every angle of ghetto life recorded in victims' own voices so future generations could judge truth from German propaganda."
@@ -13416,10 +13416,10 @@ export default {
         {
           "question": "In what everyday containers did David Graber pack diaries, sweet wrappers, and children’s drawings underground?",
           "options": [
-            "Wooden violin cases and leather suitcases",
-            "Metal boxes and milk cans buried beneath a school cellar",
-            "Glass apothecary jars sealed with wax",
-            "Iron church bells hidden in the river"
+            "Wooden packing crates and leather suitcases stored in attics",
+            "Metal boxes and milk cans buried in a school cellar",
+            "Sealed glass apothecary jars hidden inside brick courtyards",
+            "Canvas postal sacks buried beside the ghetto’s outer wall"
           ],
           "correctIndex": 1,
           "feedback": "David Graber packed the archive into metal boxes and milk cans in a school cellar at Nowolipki 68, later dug up from Warsaw’s ruins in 1946 and 1950."
@@ -13497,10 +13497,10 @@ export default {
         {
           "question": "Who was Hermann Friedrich Graebe, whose sworn testimony (2992-PS) was read at the Nuremberg Trials?",
           "options": [
-            "A German railway engineer in Ukraine who rescued workers and testified as an eyewitness",
-            "A Soviet general who liberated Kyiv in 1943",
-            "A policeman serving inside Reserve Police Battalion 101",
-            "An American judge presiding at Nuremberg"
+            "A German railway engineer in Ukraine who rescued Jewish workers",
+            "A Soviet commander whose division liberated Kyiv and Dubno",
+            "A Hamburg policeman serving in Reserve Police Battalion 101",
+            "An American prosecutor presenting evidence at the Nuremberg Trials"
           ],
           "correctIndex": 0,
           "feedback": "Hermann Graebe was a German railway engineer working in Ukraine who risked his life to save Jews and gave sworn eyewitness testimony in November 1945."
@@ -13508,10 +13508,10 @@ export default {
         {
           "question": "What happened when Major Wilhelm Trapp offered the 500 Hamburg policemen of Battalion 101 the chance to step out at Józefów?",
           "options": [
-            "Over 400 men refused to shoot and were imprisoned",
-            "Every man in the battalion refused the order",
-            "Ten policemen were executed on the spot as a warning",
-            "Fewer than fifteen men stepped aside, and none were punished for refusing"
+            "Over four hundred policemen refused to take part and were arrested",
+            "Nearly the whole battalion stepped out and asked for transfer home",
+            "A dozen policemen who stepped aside were punished immediately",
+            "Fewer than fifteen men stepped aside, without punishment"
           ],
           "correctIndex": 3,
           "feedback": "Fewer than fifteen out of five hundred policemen stepped aside, even though Major Trapp openly offered permission to step out without punishment."
@@ -13616,10 +13616,10 @@ export default {
         {
           "question": "What weapons did Anielewicz report that the ghetto fighters actually possessed against German flamethrowers and incendiary shells?",
           "options": [
-            "Heavy anti-tank artillery dropped by Allied planes",
-            "Captured German machine-gun armoured cars",
-            "Virtually no rifles—only pistols, home-made grenades, and Molotov cocktails",
-            "Hundreds of modern automatic rifles"
+            "Heavy anti-tank guns and mortar shells dropped by Allied aircraft",
+            "Captured German armoured cars fitted with heavy machine guns",
+            "Almost no rifles—only pistols, home-made grenades, and Molotov cocktails",
+            "Hundreds of modern submachine guns smuggled in from outside Warsaw"
           ],
           "correctIndex": 2,
           "feedback": "With virtually no rifles, the young ŻOB fighters stood fast using pistols, home-made grenades, mines, and Molotov cocktails."
@@ -13627,10 +13627,10 @@ export default {
         {
           "question": "What did German forces do after being driven back twice during the opening street battles?",
           "options": [
-            "They set entire streets on fire block by block with flamethrowers and shells",
-            "They signed a ceasefire allowing civilians to leave for Sweden",
-            "They withdrew permanently outside Warsaw",
-            "They handed administration back to the Polish mayor"
+            "They burned streets block by block using flamethrowers and shells",
+            "They agreed to a temporary ceasefire allowing civilians to leave Warsaw",
+            "They pulled their units back permanently behind the outer ghetto wall",
+            "They handed daily control of the district back to Warsaw’s civic council"
           ],
           "correctIndex": 0,
           "feedback": "Unable to break the fighters in street combat, German forces burned the ghetto block by block to fill underground bunkers with heat and thick smoke."
@@ -13708,10 +13708,10 @@ export default {
         {
           "question": "What crime did Sophie and Hans Scholl openly name inside Germany in their 1942–1943 White Rose leaflets?",
           "options": [
-            "The mass murder of hundreds of thousands of Jews in occupied Poland",
-            "Food rationing shortages in German cities",
-            "Naval losses in the Atlantic Ocean",
-            "Tax increases on Munich university students"
+            "The murder of three hundred thousand Jews in conquered Poland",
+            "Wartime food and fuel rationing shortages across German cities",
+            "Heavy German U-boat and naval losses across the Atlantic Ocean",
+            "Strict university curfews and tuition rises for Munich students"
           ],
           "correctIndex": 0,
           "feedback": "Their White Rose leaflet explicitly named the murder of 300,000 Jews in Poland and challenged German citizens to tear away 'the cloak of indifference.'"
@@ -13719,10 +13719,10 @@ export default {
         {
           "question": "How did Copenhagen’s Jewish community receive advance warning of the October 1943 SS roundup?",
           "options": [
-            "British BBC radio broadcast the SS timetable a month early",
-            "German diplomat Georg Duckwitz leaked the plan, and Rabbi Melchior halted morning prayers to warn everyone",
-            "Swedish warships sailed into Copenhagen harbour",
-            "The roundup was announced in Danish newspapers"
+            "British BBC radio broadcast the full SS raid timetable across Denmark a month early",
+            "Diplomat Georg Duckwitz leaked the raid, and Rabbi Melchior halted prayers to warn people",
+            "Swedish diplomats drove directly to the Copenhagen synagogue with official warnings",
+            "Danish underground newspapers published stolen SS arrest lists throughout September"
           ],
           "correctIndex": 1,
           "feedback": "German official Georg Ferdinand Duckwitz secretly tipped off Danish leaders, enabling Rabbi Marcus Melchior to warn worshippers on 29 September 1943."
@@ -13730,10 +13730,10 @@ export default {
         {
           "question": "Roughly how many of Denmark’s 7,800 Jews reached safety across the water in neutral Sweden?",
           "options": [
-            "About 500 people",
-            "About 2,100 people",
-            "7,220 people—over ninety percent of the community",
-            "Fewer than one hundred people"
+            "About 500 people, mostly coastal families",
+            "About 2,100 people, roughly a quarter",
+            "7,220 people, over ninety percent",
+            "Fewer than 1,000 people before winter"
           ],
           "correctIndex": 2,
           "feedback": "Danish citizens and fishermen hid and ferried 7,220 Jewish men, women, and children across the Øresund Strait to Sweden."
@@ -13812,9 +13812,9 @@ export default {
           "question": "Which Allied army liberated Bergen-Belsen in April 1945 when BBC reporter Richard Dimbleby recorded his dispatch?",
           "options": [
             "The British 11th Armoured Division",
-            "The Red Army on the Vistula River",
-            "Canadian forces in Rome",
-            "Swedish peacekeeping soldiers"
+            "The Soviet Red Army’s 1st Front",
+            "The Canadian First Infantry Corps",
+            "United States Seventh Army troops"
           ],
           "correctIndex": 0,
           "feedback": "British forces of the 11th Armoured Division entered Bergen-Belsen on 15 April 1945, accompanied by BBC correspondent Richard Dimbleby."
@@ -13822,10 +13822,10 @@ export default {
         {
           "question": "Why did Dimbleby insist on speaking 'without a single word of exaggeration'?",
           "options": [
-            "To save space on his wax recording disc",
-            "Because military censors banned mentioning medical doctors",
-            "So nobody in future years could ever claim the camps were wartime propaganda",
-            "To keep listeners in London from donating medical supplies"
+            "Because BBC editors limited wartime dispatches to short factual bulletins",
+            "Because Allied military censors banned reporters from naming camp locations",
+            "So no one could ever claim the camps were wartime propaganda",
+            "Because he feared emotional language would upset British radio listeners"
           ],
           "correctIndex": 2,
           "feedback": "Dimbleby deliberately avoided exaggeration so his eyewitness testimony would stand forever against denial."
@@ -13833,10 +13833,10 @@ export default {
         {
           "question": "Why did nearly fourteen thousand prisoners still die at Bergen-Belsen even after British medical teams arrived in April 1945?",
           "options": [
-            "British doctors had no medicine or ambulances",
+            "British medical units arrived without emergency food or supplies",
             "Typhus and starvation had already wrecked their bodies",
-            "The camp was caught in an air raid the next morning",
-            "Prisoners refused to leave the barracks"
+            "The surrounding region was struck by heavy artillery the next day",
+            "Quarantine orders delayed British doctors from entering the huts"
           ],
           "correctIndex": 1,
           "feedback": "Liberation could not instantly undo years of abuse: typhus and starvation had already wrecked thousands of bodies, while hundreds of thousands of lone survivors waited years in Displaced Persons camps."

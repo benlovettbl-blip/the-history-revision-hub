@@ -548,10 +548,10 @@
         {
           "question": "What had Mississippi officials done to Emmett Till’s coffin before it reached Chicago in September 1955?",
           "options": [
-            "They left it open at the railway station",
-            "They padlocked it and instructed the undertaker never to break the seal",
-            "They sent it straight to Jet magazine",
-            "They buried it in Mississippi first"
+            "They left the pine crate unsealed at Chicago’s railway station",
+            "They padlocked it and ordered the undertaker not to open it",
+            "They sent photographs of the casket straight to Jet magazine",
+            "They held a private burial in Mississippi before shipping it"
           ],
           "correctIndex": 1,
           "feedback": "Mississippi officials padlocked the pine crate and ordered it kept sealed so the murder would not shock the public."
@@ -559,10 +559,10 @@
         {
           "question": "How long did the all-white jury in Mississippi take to free Emmett Till’s killers?",
           "options": [
-            "Four full days",
-            "Six months",
-            "Just sixty-seven minutes",
-            "Ten days"
+            "Four full days of talks",
+            "Nearly six whole months",
+            "Sixty-seven minutes",
+            "Almost ten working days"
           ],
           "correctIndex": 2,
           "feedback": "The all-white jury acquitted both men in sixty-seven minutes, sharpening Black Americans’ anger at Southern courts."
@@ -651,10 +651,10 @@
         {
           "question": "Roughly how many boycott leaflets did Jo Ann Robinson and her students print on the night of 1 December 1955?",
           "options": [
-            "Three hundred",
+            "Around three hundred flyers",
             "Over thirty-five thousand",
-            "One thousand",
-            "One hundred thousand"
+            "Nearly one thousand flyers",
+            "Roughly one hundred thousand"
           ],
           "correctIndex": 1,
           "feedback": "Robinson and two students worked through the night to roll out more than 35,000 mimeographed leaflets across Montgomery."
@@ -673,10 +673,10 @@
         {
           "question": "Which US military force did President Eisenhower send to escort the Little Rock Nine into Central High in 1957?",
           "options": [
-            "The US Coast Guard",
+            "The US Coast Guard Reserve",
             "The Arkansas National Guard",
             "The US 101st Airborne Division",
-            "Local Montgomery police"
+            "The Montgomery City Police"
           ],
           "correctIndex": 2,
           "feedback": "Eisenhower sent elite paratroopers of the US 101st Airborne Division after Arkansas guardsmen had blocked the teenagers."
@@ -754,10 +754,10 @@
         {
           "question": "What smart detail did Franklin McCain point to when the Greensboro Woolworth’s waitress refused to serve the four students in February 1960?",
           "options": [
-            "A letter from the President",
-            "Receipts showing Woolworth’s had just taken their money for notebooks and toothpaste",
-            "A ticket from Montgomery",
-            "A newspaper headline"
+            "A signed letter from President Eisenhower supporting lunch-counter protests",
+            "Store receipts showing Woolworth’s had just taken their money",
+            "A bus ticket proving they had travelled from Montgomery that morning",
+            "A front-page newspaper article announcing new state integration rules"
           ],
           "correctIndex": 1,
           "feedback": "Holding up their store receipts exposed the unfairness of welcoming Black customers’ money at one counter while refusing coffee three steps away."
@@ -766,9 +766,9 @@
           "question": "What student civil rights organisation grew out of the 1960 wave of sit-ins across fifty-five cities?",
           "options": [
             "SNCC (Student Nonviolent Coordinating Committee)",
-            "The 101st Airborne",
-            "The British Omnibus Union",
-            "The Women’s Political Council"
+            "The US 101st Airborne Paratrooper Division",
+            "The Southern Interstate Bus Riders Union",
+            "The Montgomery Women’s Political Council"
           ],
           "correctIndex": 0,
           "feedback": "Sit-in organisers met in April 1960 to found SNCC, giving young campaigners a South-wide network."
@@ -776,10 +776,10 @@
         {
           "question": "What did Diane Nash do in May 1961 after mobs firebombed a Freedom Ride bus in Anniston and beat riders in Birmingham?",
           "options": [
-            "She cancelled all future bus journeys",
-            "She sent a fresh group of trained Nashville students to continue the rides",
-            "She moved the protest to New York City",
-            "She closed Woolworth’s stores permanently"
+            "She cancelled all remaining bus journeys to prevent further mob attacks",
+            "She sent fresh trained Nashville students to keep the rides going",
+            "She moved the student campaign north to safer protests in New York",
+            "She called off sit-ins at Woolworth’s lunch counters across Tennessee"
           ],
           "correctIndex": 1,
           "feedback": "Diane Nash insisted violence must not stop the movement, dispatching fresh Freedom Riders who forced federal desegregation of interstate travel."
@@ -868,10 +868,10 @@
         {
           "question": "What does the poet say the marchers’ path has come through in the second stanza?",
           "options": [
-            "A quiet, easy road without struggle",
-            "A path 'with tears has been watered' and 'through the blood of the slaughtered'",
-            "An empty desert in California",
-            "A railway line through Chicago"
+            "A smooth, peaceful road that avoided hardship and conflict",
+            "A way watered with tears and 'the blood of the slaughtered'",
+            "A winding mountain trail stretching west toward California",
+            "A busy northern railway line running directly into Chicago"
           ],
           "correctIndex": 1,
           "feedback": "Johnson’s second verse honours past ancestors’ tears and bloodshed while affirming that 'now we stand at last where the white gleam of our bright star is cast'."
@@ -879,9 +879,9 @@
         {
           "question": "How many marchers gathered at the March on Washington on 28 August 1963?",
           "options": [
-            "Fifty thousand",
-            "Five hundred",
-            "Thirty-five thousand",
+            "Around fifty thousand marchers",
+            "Roughly five hundred students",
+            "Over thirty-five thousand people",
             "Two hundred and fifty thousand"
           ],
           "correctIndex": 3,
@@ -960,10 +960,10 @@
         {
           "question": "How long had Fannie Lou Hamer picked cotton on the Mississippi plantation before being evicted in August 1962?",
           "options": [
-            "Two years",
+            "About two years",
             "Eighteen years",
-            "Four months",
-            "Five years"
+            "Fourteen months",
+            "Roughly six years"
           ],
           "correctIndex": 1,
           "feedback": "Hamer had worked the plantation for eighteen years, yet was evicted the very night she tried to register to vote."
@@ -971,10 +971,10 @@
         {
           "question": "Why did Fannie Lou Hamer say families in Mississippi slept with their telephones off the hooks in 1964?",
           "options": [
-            "Because they could not hear the television",
-            "Because their lives were threatened daily simply for trying to register and vote",
-            "Because lines were busy with election results",
-            "Because plantation bosses paid for new phones"
+            "Because loud telephone rings drowned out the evening television news",
+            "Because they faced daily death threats for trying to register",
+            "Because local phone lines stayed jammed with state election reports",
+            "Because county officials cut off telephone service after midnight"
           ],
           "correctIndex": 1,
           "feedback": "Racist callers threatened voter-registration activists day and night, forcing families to take their phones off the hook."
@@ -983,9 +983,9 @@
           "question": "Which federal law was passed in 1965 after Hamer’s testimony and the Bloody Sunday march across Selma’s Edmund Pettus Bridge?",
           "options": [
             "The Voting Rights Act (1965)",
-            "The Stamp Act",
-            "The Clean Air Act",
-            "The Railway Safety Act"
+            "The Federal Clean Air Act",
+            "The Interstate Highway Act",
+            "The National Railway Act"
           ],
           "correctIndex": 0,
           "feedback": "President Johnson signed the Voting Rights Act in August 1965, outlawing rigged literacy tests and sending federal registrars into the South."
@@ -1063,10 +1063,10 @@
         {
           "question": "According to Paul Laurence Dunbar’s 1899 poem 'Sympathy', what is the caged bird’s song really?",
           "options": [
-            "A simple song about spring sunshine",
-            "A happy carol of joy and glee",
-            "A heartfelt prayer and plea for freedom from cruel bars",
-            "A warning to other birds in the forest"
+            "A cheerful tune celebrating warm spring sunshine outside",
+            "A carefree carol of joy and glee perched on a green bough",
+            "A prayer and plea flung upward from cruel bars",
+            "A loud warning calling to free birds in the distant trees"
           ],
           "correctIndex": 2,
           "feedback": "Dunbar stresses that the bruised bird sings 'not a carol of joy or glee, But a prayer... A plea' for freedom."
@@ -1074,10 +1074,10 @@
         {
           "question": "Which Northern city problems did Malcolm X, the Black Panthers, and 1966 campaigns challenge after Southern legal signs fell?",
           "options": [
-            "Bus laws in Greensboro only",
-            "Poverty, crowded housing, barred mortgages, and biased policing",
-            "School prayers in Washington",
-            "Cotton taxes in Mississippi"
+            "Segregated lunch counters and bus laws in Greensboro alone",
+            "Poverty, barred mortgages, crowded housing, and biased police",
+            "Disputes over public school prayers and curricula in Washington",
+            "Sharecropper cotton prices and plantation taxes in Mississippi"
           ],
           "correctIndex": 1,
           "feedback": "By 1966, Northern cities suffered deep economic and housing barriers that Southern voting laws alone had not solved."
@@ -1166,10 +1166,10 @@
         {
           "question": "Why did eighteen-year-old Guy Bailey get turned away within sixty seconds of arriving for his Bristol bus interview in April 1963?",
           "options": [
-            "He arrived an hour late",
-            "Staff realised he was Black and immediately claimed every vacancy was gone",
-            "He could not read a bus timetable",
-            "All buses in Bristol had broken down"
+            "He arrived an hour after his scheduled two o’clock interview slot",
+            "Staff saw he was Black and lied that every vacancy was gone",
+            "He failed a written test on Bristol’s evening bus timetables",
+            "A citywide strike had stopped all Bristol Omnibus routes that day"
           ],
           "correctIndex": 1,
           "feedback": "Although newspapers begged for crews, the manager cancelled Guy’s interview the instant a clerk saw he was Black."
@@ -1177,10 +1177,10 @@
         {
           "question": "What remarkable coincidence happened on 28 August 1963?",
           "options": [
-            "The Mexico City Olympics opened",
-            "Bristol’s bus company surrendered on the exact afternoon Martin Luther King spoke at the March on Washington",
-            "Montgomery’s buses stopped running",
-            "Parliament repealed the 1968 Race Relations Act"
+            "Athletes marched into the Mexico City Olympic stadium for the opening ceremony",
+            "Bristol’s bus company gave in the afternoon Dr King spoke in Washington",
+            "Montgomery’s bus company ended segregated seating across Alabama’s capital",
+            "Parliament passed Britain’s first Race Relations Act covering public places"
           ],
           "correctIndex": 1,
           "feedback": "Both the Bristol Bus Boycott victory and the March on Washington happened on the same afternoon—28 August 1963."
@@ -1188,10 +1188,10 @@
         {
           "question": "How did Australian silver medallist Peter Norman support Tommie Smith and John Carlos on the 1968 Mexico City podium?",
           "options": [
-            "He wore a human rights badge over his heart alongside them",
-            "He left the stadium before the anthem",
-            "He gave a speech in Bristol",
-            "He drove a bus for the Olympic team"
+            "He wore a borrowed human rights badge over his heart",
+            "He left the Olympic stadium before the anthem began",
+            "He sent a telegram of support to Bristol marchers",
+            "He refused to accept his silver medal on the podium"
           ],
           "correctIndex": 0,
           "feedback": "Peter Norman stood beside Smith and Carlos wearing an Olympic Project for Human Rights badge in quiet solidarity."

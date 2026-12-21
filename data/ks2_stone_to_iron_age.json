@@ -6276,9 +6276,9 @@
           "question": "Where in Britain did Middle Stone Age families lay Britain's oldest wooden platform and carve twenty-one red-deer antler masks?",
           "options": [
             "Star Carr in North Yorkshire",
-            "Skara Brae on Orkney",
-            "Maiden Castle in Dorset",
-            "Great Orme in North Wales"
+            "Skara Brae on windy Orkney",
+            "Maiden Castle hillfort in Dorset",
+            "Great Orme copper mines in Wales"
           ],
           "correctIndex": 0,
           "feedback": "Spot on! Around 9000 BC, families at Star Carr in North Yorkshire laid birch platforms over the marshland and carved twenty-one red-deer skull masks."
@@ -6286,10 +6286,10 @@
         {
           "question": "What was Doggerland before around 6500 BC?",
           "options": [
-            "A snowy mountain range in Wales",
-            "A green land bridge joining Britain to mainland Europe",
-            "A stone fortress built by Celtic kings",
-            "An underground copper mine"
+            "A snowy mountain range stretching across north Wales",
+            "A grassy land bridge joining Britain to Europe",
+            "A stone hillfort built by Celtic kings near the coast",
+            "A deep underground copper mine carved into cliff rock"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Families could walk from Britain to Europe across grassy Doggerland until melting ice flooded the North Sea."
@@ -6297,10 +6297,10 @@
         {
           "question": "What turned Britain into an island around 6500 BC?",
           "options": [
-            "Volcanoes erupting along the English Channel",
-            "Builders digging a giant defensive ditch",
-            "Melting northern ice sheets raising sea levels over Doggerland",
-            "Beavers damming every river in Yorkshire"
+            "Fierce volcanoes erupting along the English Channel coast",
+            "Stone Age builders digging a giant defensive sea trench",
+            "Melting northern ice sheets flooding Doggerland",
+            "Giant beavers damming every winding river in Yorkshire"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Melting northern ice sheets poured water into the sea, drowning low-lying Doggerland and surrounding Britain with water."
@@ -6382,10 +6382,10 @@
         {
           "question": "Why did villagers at Skara Brae build beds and dressers from flat flagstones instead of oak timber?",
           "options": [
-            "Stone beds floated during floods",
-            "Few trees grew on windy Orkney, whereas flat coastal stones lay everywhere",
-            "Bronze axes had not been invented anywhere on earth",
-            "Roman laws banned cutting down trees"
+            "Stone box beds floated safely whenever winter storms hit the bay",
+            "Few trees grew on windy Orkney, so they used flat flagstones",
+            "Bronze axes had not yet been invented anywhere on earth",
+            "Strict Roman laws banned cutting down Scottish oak forests"
           ],
           "correctIndex": 1,
           "feedback": "Well spotted! Windy Orkney had very few trees, so clever builders stacked flat coastal flagstones instead."
@@ -6393,9 +6393,9 @@
         {
           "question": "What cosy bedding softened Skara Brae's hard stone box beds at night?",
           "options": [
-            "Silk cushions from China",
-            "Iron springs and cotton sheets",
-            "Woven papyrus reed mats",
+            "Soft silk cushions traded from China",
+            "Springy iron coils and cotton sheets",
+            "Thick mats woven from Egyptian papyrus",
             "Springy heather and warm sheepskins"
           ],
           "correctIndex": 3,
@@ -6468,9 +6468,9 @@
           "question": "From which Welsh hills did builders haul eighty spotted bluestones 140 miles to Stonehenge?",
           "options": [
             "The Preseli Hills",
-            "Cheddar Gorge",
+            "The Mendip Hills",
             "The Pennine Hills",
-            "Maiden Castle"
+            "The Chiltern Hills"
           ],
           "correctIndex": 0,
           "feedback": "Correct! Spotted bluestones travelled 140 miles from the Preseli Hills in west Wales to Salisbury Plain."
@@ -6478,10 +6478,10 @@
         {
           "question": "Where did Stonehenge's hungry builders sleep at night, two miles from the stones?",
           "options": [
-            "Inside Gough's Cave in Somerset",
-            "Two miles away at Durrington Walls village",
-            "Inside wooden stilt houses at Must Farm",
-            "Behind Hadrian's Wall"
+            "Inside limestone caves at Gough's Cave",
+            "In warm chalk houses at Durrington Walls",
+            "In wooden stilt roundhouses at Must Farm",
+            "Inside Roman stone forts along Hadrian's Wall"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Two miles away at Durrington Walls, diggers found hundreds of warm chalk houses where workers and feast travellers stayed."
@@ -6563,10 +6563,10 @@
         {
           "question": "Roughly how many grave goods were buried alongside the Amesbury Archer around 2300 BC?",
           "options": [
-            "Only two chipped flint handaxes",
-            "Over a hundred treasures including beakers, arrowheads, copper knives, and gold rings",
-            "Fifteen thousand Roman silver coins",
-            "Twenty-one red-deer antler masks"
+            "Only two chipped flint handaxes and a rough bone needle",
+            "Over a hundred rich gifts, like beakers and copper knives",
+            "Fifteen thousand Roman silver coins inside a locked chest",
+            "Twenty-one carved red-deer antler masks pierced with holes"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Over a hundred rich gifts packed his tomb—the richest Bronze Age grave ever uncovered in Britain."
@@ -6574,10 +6574,10 @@
         {
           "question": "How did scientists discover where the Amesbury Archer grew up as a boy?",
           "options": [
-            "They read a Latin wooden postcard in his pocket",
-            "They deciphered runes carved on his shield",
-            "They tested childhood water chemicals locked inside his tooth enamel",
-            "They matched his leather boots to an Italian workshop"
+            "They read a Latin wooden ink letter found in his pocket",
+            "They translated Viking runes carved across his bronze shield",
+            "They tested childhood water clues in his tooth enamel",
+            "They matched his leather sandals to a workshop in Italy"
           ],
           "correctIndex": 2,
           "feedback": "Correct! Tooth enamel forms in childhood and preserves the chemical fingerprint of local drinking water."
@@ -6587,8 +6587,8 @@
           "options": [
             "Near the snowy Alps in central Europe",
             "On windy Orkney in northern Scotland",
-            "Beside the River Nile in Egypt",
-            "In Baghdad along the Tigris"
+            "Beside the warm River Nile in Egypt",
+            "In Baghdad beside the River Tigris"
           ],
           "correctIndex": 0,
           "feedback": "Exactly right! His tooth enamel matched cold mountain water from the Alpine region of central Europe."
@@ -6659,10 +6659,10 @@
         {
           "question": "Why is Must Farm in Cambridgeshire nicknamed 'Britain's Pompeii'?",
           "options": [
-            "A volcano erupted in Cambridgeshire in 900 BC",
-            "Roman emperors built marble villas on the river",
-            "A sudden fire dropped stilt houses into wet mud, freezing everyday life in time",
-            "All the houses were stacked from coastal flagstones"
+            "A giant volcano buried Cambridgeshire under thick hot ash",
+            "Roman emperors built grand marble villas beside the river",
+            "Fire dropped the stilt homes into wet, airless river mud",
+            "Every roundhouse wall was stacked from flat coastal flagstones"
           ],
           "correctIndex": 2,
           "feedback": "Spot on! Just as volcanic ash froze Pompeii, airless river mud sealed Must Farm's everyday treasures the moment it burned."
@@ -6670,10 +6670,10 @@
         {
           "question": "What astonishing half-eaten meal did diggers find inside a scorched clay bowl at Must Farm?",
           "options": [
-            "Charred wheat porridge with a wooden spoon still inside",
-            "Salted Roman garum fish sauce",
-            "Roasted potatoes and tomatoes",
-            "Honey mead in a glass claw beaker"
+            "Wheat porridge with its wooden spoon still inside",
+            "Salted Roman garum fish sauce sealed inside a jar",
+            "Roasted potatoes and ripe tomatoes on a clay dish",
+            "Sweet honey mead poured inside a glass claw beaker"
           ],
           "correctIndex": 0,
           "feedback": "Correct! Someone dropped their wooden spoon into a bowl of wheat porridge and fled as the roof caught fire."
@@ -6681,10 +6681,10 @@
         {
           "question": "Which record-breaking transport object from around 900 BC lay preserved in Must Farm's mud?",
           "options": [
-            "An iron steam engine wheel",
+            "An iron railway steam engine wheel",
             "Britain's oldest complete wooden wheel",
-            "A Viking oak dragon prow",
-            "A Roman milestone"
+            "A carved Viking oak longship prow",
+            "A carved Roman stone road milestone"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Sealed safely in the wet river mud, Must Farm's wheel is the oldest complete wooden wheel ever found in Britain."
@@ -6766,10 +6766,10 @@
         {
           "question": "What trick proved how much daily practice British chariot teams did?",
           "options": [
-            "Diving chariots underwater across rivers",
-            "Pulling chariots with African elephants",
-            "Halting horses on a steep slope and running out along the wooden chariot pole",
-            "Firing iron cannons from moving wheels"
+            "Steering wooden chariots underwater across deep British rivers",
+            "Pulling two-wheeled chariots with towering African war elephants",
+            "Halting on steep slopes and running along the chariot pole",
+            "Firing heavy iron cannons straight from galloping wooden carts"
           ],
           "correctIndex": 2,
           "feedback": "Spot on! Caesar marvelled at warriors halting horses on steep slopes and balancing out along the chariot pole."
@@ -6777,10 +6777,10 @@
         {
           "question": "According to Julius Caesar's account, what did the Britons use for money?",
           "options": [
-            "Bronze or gold coins, or iron bars weighed to an exact measure",
+            "Bronze or gold coins, or weighed iron bars",
             "Painted wooden beads and red-deer antlers",
-            "Paper notes printed in Rome",
-            "Bags of blue woad dye and hazelnuts"
+            "Printed paper banknotes brought from Rome",
+            "Sacks of blue woad dye and wild hazelnuts"
           ],
           "correctIndex": 0,
           "feedback": "Exactly right! Caesar wrote that the Britons used bronze or gold coins, as well as iron bars weighed to an exact measure."

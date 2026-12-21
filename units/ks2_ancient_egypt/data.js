@@ -6454,10 +6454,10 @@ window.UNIT_DATA = {
         {
           "question": "What happened when the Nile flood rose on time in the second verse?",
           "options": [
-            "Families fled permanently into the dry mountains",
-            "The Black Land shouted for joy and storehouses filled with food",
-            "Farmers stopped planting wheat and barley altogether",
-            "Priests banned harp music beside the river"
+            "Families packed up and fled into the dry desert mountains",
+            "The Black Land shouted for joy and storehouses filled up",
+            "Farmers stopped planting wheat and barley along the river",
+            "Temple priests banned joyful harp music beside the water"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! The hymn celebrates how the rising flood brought dark mud, full storehouses, harp music, and laughter across Kemet."
@@ -6476,10 +6476,10 @@ window.UNIT_DATA = {
         {
           "question": "What left the soil along the Nile banks dark and rich enough to grow wheat and barley?",
           "options": [
-            "Black volcanic ash blown from Italy",
-            "Crushed charcoal spread by soldiers",
-            "Rich black silt carried downstream by summer floodwaters",
-            "Salty seawater washing inland from the sea"
+            "Dark volcanic ash blown across the sea from Italy",
+            "Crushed wood charcoal spread by royal soldiers",
+            "Rich black silt brought by summer floodwaters",
+            "Salty seawater washing inland from the north coast"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! The yearly flood washed rich black silt downstream onto Egypt's fields so wheat and barley could grow."
@@ -6550,10 +6550,10 @@ window.UNIT_DATA = {
         {
           "question": "What was Boat Inspector Merer's job in the story at Giza?",
           "options": [
-            "A Roman general attacking Alexandria",
-            "An Egyptian boat inspector floating white Tura limestone to Giza",
-            "A Greek poet writing stories about monsters",
-            "A tomb robber hiding gold inside a cave"
+            "Leading a Roman army sailing to attack Alexandria",
+            "Floating white Tura limestone by barge to Giza",
+            "Writing Greek adventure poems about sea monsters",
+            "Hiding stolen royal gold inside a desert cliff cave"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Inspector Merer wrote in his papyrus logbook as his forty-man crew floated shining white limestone blocks from Tura quarry to Giza."
@@ -6561,10 +6561,10 @@ window.UNIT_DATA = {
         {
           "question": "Why did a worker pour water onto the sand in front of each wooden sledge?",
           "options": [
-            "To grow wheat right on top of the pyramid ramp",
-            "To wash away painted hieroglyphs on the stones",
-            "To dampen the sand and halve friction under the heavy runners",
-            "To cool down bronze chariot wheels"
+            "To grow fresh wheat right on top of the stone ramp",
+            "To wash painted hieroglyphs off the limestone blocks",
+            "To wet the sand and halve friction under the sledge",
+            "To cool down hot bronze chariot wheels in the sun"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Dampening dry sand bound the grains together and cut sliding friction in half."
@@ -6646,10 +6646,10 @@ window.UNIT_DATA = {
         {
           "question": "Where was Dua-Kheti taking his young son Pepi as they sailed up the River Nile?",
           "options": [
-            "To fight chariots in Syria",
-            "To enrol him at the royal school for scribes",
-            "To hunt hippos in the northern delta",
-            "To quarry granite stones at Aswan"
+            "To train with war chariots far north in Syria",
+            "To start at the royal school for scribes",
+            "To hunt fierce hippos in the northern Nile delta",
+            "To cut red granite stones at Aswan quarry"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Kheti was taking Pepi to scribe school and wanted him to work hard at his lessons."
@@ -6668,10 +6668,10 @@ window.UNIT_DATA = {
         {
           "question": "According to the final line of Kheti's poem, what made a scribe's job different from every other trade?",
           "options": [
-            "Scribes never had to learn how to count",
-            "Scribes worked outdoors in muddy fields",
-            "Every other job had a boss, whereas the scribe gave the orders",
-            "Scribes wore heavy bronze armour all summer"
+            "Scribes never needed to learn how to read or count",
+            "Scribes worked outdoors planting crops in muddy fields",
+            "Every other job had a boss, while scribes gave orders",
+            "Scribes wore heavy bronze armour through the hot summer"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Dua-Kheti teased that every other job had a boss, while respected scribes counted taxes, kept royal records, and gave out orders."
@@ -6753,10 +6753,10 @@ window.UNIT_DATA = {
         {
           "question": "Which three fierce animals combined to form Ammit the Devourer waiting beneath the scales?",
           "options": [
-            "Eagle, cobra, and bull",
-            "Crocodile, lion, and hippopotamus",
-            "Wolf, scorpion, and vulture",
-            "Shark, leopard, and camel"
+            "Golden eagle, cobra, and bull",
+            "Crocodile, lion, and hippo",
+            "Grey wolf, scorpion, and vulture",
+            "Great shark, leopard, and camel"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Crocodile, lion, and hippo were the three deadliest animals known along Egypt's Nile valley."
@@ -6764,10 +6764,10 @@ window.UNIT_DATA = {
         {
           "question": "What happened when Ani's heart balanced lightly with Ma'at's feather of truth?",
           "options": [
-            "Ammit swallowed his heart at once",
-            "He was sent back to scribe school",
-            "Osiris welcomed him into the peaceful Field of Reeds",
-            "His tomb was opened to desert sandstorms"
+            "Ammit gobbled up his heavy heart at once",
+            "Thoth sent him straight back to scribe school",
+            "Osiris welcomed him into the sunny Field of Reeds",
+            "Desert sandstorms tore open his sealed rock tomb"
           ],
           "correctIndex": 2,
           "feedback": "Well done! A light, truthful heart earned eternal life in Osiris's green Field of Reeds."
@@ -6838,10 +6838,10 @@ window.UNIT_DATA = {
         {
           "question": "What shone on the pointed tops of Hatshepsut's red granite obelisks at Karnak?",
           "options": [
-            "Painted wooden flags",
-            "Gleaming gold caps catching sunlight across both banks of the Nile",
-            "Iron beacons burning coal",
-            "Blue glass hippo statues"
+            "Tall painted wooden banners waving in the wind",
+            "Gleaming gold tips shining across the Nile",
+            "Heavy iron fire beacons burning black coal",
+            "Carved blue glass statues of river hippos"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Shining precious metal caps caught the morning sun first so worshippers miles away saw Amun's temple gleam."
@@ -6849,10 +6849,10 @@ window.UNIT_DATA = {
         {
           "question": "How many ships did Hatshepsut send south down the Red Sea to the Land of Punt?",
           "options": [
-            "One tiny reed canoe",
+            "One small painted reed canoe",
             "Five great wooden sailing ships",
-            "Two hundred bronze triremes",
-            "Fifty camel caravans"
+            "Two hundred Greek bronze triremes",
+            "Fifty desert camel caravans"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Five large sailing ships carried Egyptian gifts south and returned laden with Punt's treasures."
@@ -6860,10 +6860,10 @@ window.UNIT_DATA = {
         {
           "question": "What rare living cargo did Hatshepsut's sailors carry home in baskets of earth?",
           "options": [
-            "Living frankincense trees for temple gardens",
-            "Snowy pine trees from Greece",
-            "Mesoamerican cacao bushes",
-            "Prickly desert cacti"
+            "Living frankincense trees for Karnak",
+            "Tall snowy pine trees from Greece",
+            "Sweet cacao bushes from the jungle",
+            "Prickly green cacti from the desert"
           ],
           "correctIndex": 0,
           "feedback": "Exactly right! Her sailors carried living frankincense trees with baskets of earth round their roots so sweet incense could fill Karnak's halls."
@@ -6935,9 +6935,9 @@ window.UNIT_DATA = {
           "question": "Who uncovered the very first buried stone step of Tutankhamun's tomb in November 1922?",
           "options": [
             "French scholar Jean-François Champollion",
-            "Young Egyptian water-boy Hussein Abdel Rassoul",
-            "Greek general Alexander the Great",
-            "Queen Cleopatra VII"
+            "Young water-boy Hussein Abdel Rassoul",
+            "Greek conqueror Alexander the Great",
+            "Famous Egyptian Queen Cleopatra VII"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Hussein Abdel Rassoul struck the top cut stone step while scooping sand for heavy clay water jars."
@@ -6945,10 +6945,10 @@ window.UNIT_DATA = {
         {
           "question": "Why did the candle flame flicker wildly when Howard Carter poked it through the small hole in the door?",
           "options": [
-            "A desert thunderstorm was blowing snow inside",
-            "Warm three-thousand-year-old air rushed out through the opening",
-            "River Nile water was flooding the steps",
-            "Bats knocked the candle out of his hand"
+            "A fierce desert thunderstorm blew cold air inside",
+            "Warm ancient air rushed out through the small hole",
+            "Nile floodwater was pouring down the stone steps",
+            "Startled bats fluttered right past his lit candle"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Escaping air from the sealed chamber made the flame dance before the gold glinted in the light."

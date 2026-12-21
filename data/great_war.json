@@ -10442,10 +10442,10 @@
         {
           "question": "Where did Otto von Bismarck stage the coronation of Kaiser Wilhelm I on 18 January 1871?",
           "options": [
-            "Windsor Castle near London",
-            "The Hall of Mirrors inside France’s Palace of Versailles",
-            "Sarajevo Town Hall",
-            "The Reichstag in Berlin"
+            "St George’s Chapel inside Windsor Castle near London",
+            "The Hall of Mirrors at the Palace of Versailles",
+            "The main assembly hall of the Reichstag in Berlin",
+            "The imperial Hofburg Palace in central Vienna"
           ],
           "correctIndex": 1,
           "feedback": "Crowning the German Kaiser inside Versailles’ Hall of Mirrors inflicted lasting national humiliation on defeated France."
@@ -10464,10 +10464,10 @@
         {
           "question": "What happened after Kaiser Wilhelm II dismissed Bismarck in 1890 and dropped the Russian treaty?",
           "options": [
-            "France gave up its claim to Alsace-Lorraine",
-            "France and Russia allied together, trapping Europe between two armed camps",
-            "Britain dismantled the Royal Navy",
-            "Austria-Hungary joined the Triple Entente"
+            "France signed a permanent friendship treaty accepting German rule in Alsace-Lorraine",
+            "France allied with Russia, trapping Europe between two rival armed camps",
+            "Britain reduced the Royal Navy to cut spending on new ironclad warships",
+            "Austria-Hungary left its alliance with Berlin to join France and Russia"
           ],
           "correctIndex": 1,
           "feedback": "Once Kaiser Wilhelm II dropped Bismarck’s Russian treaty, France allied with Russia—leaving Europe divided into two armed camps waiting for a spark."
@@ -10556,10 +10556,10 @@
         {
           "question": "What two groups is the French steamer dropping off at every African coastal port?",
           "options": [
-            "Doctors and schoolteachers",
+            "Hospital doctors and mission teachers",
             "Soldiers and custom-house officers",
-            "Botanists and astronomers",
-            "Railway engineers and miners"
+            "Mapmakers and university botanists",
+            "Railway surveyors and copper miners"
           ],
           "correctIndex": 1,
           "feedback": "The narrator observes that the French steamer called at every port solely to land soldiers and custom-house officers."
@@ -10567,10 +10567,10 @@
         {
           "question": "What is happening to the crew aboard the French warship shelling the bush?",
           "options": [
-            "They are celebrating a treaty victory",
-            "They are dying of fever at the rate of three a day",
-            "They are sailing back to Marseille with gold",
-            "They are repairing telegraph cables"
+            "They are celebrating a treaty victory on deck",
+            "They are dying of fever at three men a day",
+            "They are sailing back to Marseille with cargo",
+            "They are laying undersea telegraph cables"
           ],
           "correctIndex": 1,
           "feedback": "While firing uselessly into the empty bush, the warship’s own crew are dying of fever at three men a day."
@@ -10649,10 +10649,10 @@
         {
           "question": "Under what weather conditions do Davies and Carruthers slip across the Memmert channel to spy?",
           "options": [
-            "Blazing midsummer sunshine",
-            "Thick North Sea fog and gathering darkness",
-            "A Caribbean hurricane",
-            "Mediterranean calm"
+            "Clear midday sunshine and a flat calm sea",
+            "Thick North Sea fog and falling darkness",
+            "A fierce winter gale with driving hail",
+            "Bright moonlight and a brisk south wind"
           ],
           "correctIndex": 1,
           "feedback": "Davies asks whether Carruthers can steer by compass light through thick coastal fog and darkness without making a sound."
@@ -10660,10 +10660,10 @@
         {
           "question": "What were the \"seagoing lighters\" secretly rehearsing to carry across the North Sea?",
           "options": [
-            "Full loads of German invasion soldiers instead of coal",
-            "Australian Merino wool bales",
-            "Timber for Portsmouth Dockyard",
-            "Grain from Tsarist Russia"
+            "Full loads of infantry soldiers instead of coal",
+            "Bales of wool shipped from British colonies",
+            "Heavy Baltic timber for northern shipyards",
+            "Winter grain shipped from Tsarist Russia"
           ],
           "correctIndex": 0,
           "feedback": "The secret plan packed flat-bottomed lighters with infantry troops towed by tugs from seven shallow German outlets."
@@ -10671,10 +10671,10 @@
         {
           "question": "Why does Davies warn Carruthers that they must cross the Memmert channel before low water and without making a sound?",
           "options": [
-            "A storm is blowing their yacht back toward England",
-            "Not even a dinghy can cross the shallow watershed near low tide, and they are spying in secret",
-            "Their compass has broken in the dark",
-            "The German tugs only sail at midday"
+            "A rising gale threatens to drive their small yacht back out into the open sea",
+            "No dinghy can cross the watershed near low water, and they must stay hidden",
+            "Their hooded binnacle lamp has failed and left them without a working compass",
+            "German warships patrol the seven shallow outlets only during high afternoon tide"
           ],
           "correctIndex": 1,
           "feedback": "Davies warns that not even a dinghy can cross the watershed for an hour each side of low water—and they must load it silently to stay hidden in the fog."
@@ -10753,10 +10753,10 @@
         {
           "question": "What happened at 10:10 a.m. in Sarajevo before Franz Ferdinand reached Town Hall?",
           "options": [
-            "Gavrilo Princip shot the car’s tyres",
-            "A conspirator’s bomb bounced off the Archduke’s car hood and exploded under the vehicle behind",
-            "Serbian cavalry blocked the Latin Bridge",
-            "Heavy rain cancelled the parade"
+            "Gavrilo Princip stepped off the kerb and shot out the touring car’s tyres",
+            "A hand bomb bounced off the car’s hood and exploded beneath the car behind",
+            "Armed protesters blocked the Latin Bridge and halted the royal procession",
+            "Heavy summer rain forced officials to cancel the open-car riverfront tour"
           ],
           "correctIndex": 1,
           "feedback": "Čabrinović’s bomb bounced off the folded hood and wounded bystanders behind, prompting the Archduke’s fatal hospital visit."
@@ -10764,10 +10764,10 @@
         {
           "question": "Why did chauffeur Leopold Lojka turn right off the Appel Quay beside the Latin Bridge at 10:45 a.m.?",
           "options": [
-            "He was secretly working for the Black Hand",
-            "No one had briefed him that the original city-centre route had been cancelled",
-            "The riverside bridge had collapsed",
-            "He stopped to buy food at Schiller’s shop"
+            "He was secretly helping the Belgrade Black Hand conspirators trap the car",
+            "Nobody had clearly told him that the original return route had changed",
+            "The main road down the Appel Quay was blocked by wounded officers’ cars",
+            "Governor Oskar Potiorek ordered him to stop outside Schiller’s corner shop"
           ],
           "correctIndex": 1,
           "feedback": "Officials forgot to inform Lojka of the emergency route change, so he followed the original turn onto Franz Josef Street."
@@ -10775,10 +10775,10 @@
         {
           "question": "Where was nineteen-year-old Gavrilo Princip standing when Governor Potiorek yelled at Lojka to stop and reverse?",
           "options": [
-            "Inside Sarajevo Town Hall",
-            "Five feet away on the pavement outside Moritz Schiller’s delicatessen",
-            "At Belgrade railway station",
-            "On the roof of Sarajevo Hospital"
+            "On the stone steps outside Sarajevo Town Hall waiting for the cars",
+            "Five feet away on the pavement outside Schiller’s delicatessen",
+            "On the far riverbank beside the crowded arches of the Latin Bridge",
+            "By the main gateway of Sarajevo Hospital watching the wounded arrive"
           ],
           "correctIndex": 1,
           "feedback": "Princip happened to be standing outside Schiller’s corner delicatessen right where Lojka braked to reverse."
@@ -10796,7 +10796,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r3.mp3",
       "studio_audio": "/audio/reading/great_war/r3.mp3",
-      "studio_voice_label": "Studio Historian · Sarajevo Micro-Story"
+      "studio_voice_label": "Studio Male Historian · Historical Story"
     },
     {
       "lesson_index": 4,
@@ -10856,10 +10856,10 @@
         {
           "question": "How does Rupert Brooke’s 1914 sonnet \"The Soldier\" portray a British soldier’s death abroad?",
           "options": [
-            "As senseless industrial slaughter in winter mud",
-            "As noble, gentle peace turning foreign soil \"for ever England\"",
-            "As a betrayal by politicians in Berlin",
-            "As a mutiny against army generals"
+            "As senseless industrial slaughter in muddy winter trenches",
+            "As gentle peace making foreign earth \"for ever England\"",
+            "As a cruel betrayal planned by rival politicians in Europe",
+            "As a bitter tragedy that silences young recruits forever"
           ],
           "correctIndex": 1,
           "feedback": "Written in 1914 before Brooke saw trench combat, \"The Soldier\" romanticises death as peaceful patriotic sacrifice."
@@ -10867,10 +10867,10 @@
         {
           "question": "In Sassoon’s second stanza, what drives the cheerful young soldier boy to end his life?",
           "options": [
-            "Losing a cricket match at home",
-            "Winter trenches, exploding shells (\"crumps\"), lice, and lack of rum",
-            "A dispute over naval budgets",
-            "Reading German newspapers"
+            "Homesickness after missing summer parades and village life back in England",
+            "Winter trenches, heavy shells (\"crumps\"), lice, and lack of rum",
+            "Fierce arguments with senior officers over army discipline and drill",
+            "Exhausting marches across open country before reaching the front line"
           ],
           "correctIndex": 1,
           "feedback": "Sassoon names the grinding daily misery of winter trenches, \"crumps\" (heavy shells), lice, and lack of rum."
@@ -10878,10 +10878,10 @@
         {
           "question": "Whom does Sassoon directly attack in the closing stanza of \"Suicide in the Trenches\"?",
           "options": [
-            "His fellow soldiers in the dugout",
-            "\"Smug-faced crowds\" at home who cheer marching lads without knowing trench hell",
-            "Army doctors and nurses",
-            "French farmers"
+            "Exhausted fellow infantrymen who refuse to speak inside the dugout",
+            "\"Smug-faced crowds\" at home cheering marching lads in ignorance",
+            "Field doctors and nurses who send recovering soldiers back to France",
+            "French farmers and villagers living behind the Western Front lines"
           ],
           "correctIndex": 1,
           "feedback": "Sassoon turns furiously on cheering home-front crowds blind to the destruction of young recruits."
@@ -10899,7 +10899,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r4.mp3",
       "studio_audio": "/audio/reading/great_war/r4.mp3",
-      "studio_voice_label": "War Poets · Brooke vs Sassoon",
+      "studio_voice_label": "Frontline Poets · Brooke & Sassoon",
       "plain_english": "When war began in late 1914, twenty-seven-year-old volunteer Rupert Brooke praised fighting as noble and pure. Three winters later, decorated frontline officer Siegfried Sassoon answered cheering home-front crowds with the grim truth of the trenches.\n\nIn “The Soldier” (1914), Brooke tells readers: if I die in battle, just remember that a corner of a foreign field will belong to England forever. He pictures his body enriching the soil with peaceful memories of English countryside, laughter, and friendship under a gentle “English heaven.”\n\nIn “Suicide in the Trenches” (1918), Sassoon tells a very different story. He knew a cheerful young soldier who smiled through life, slept soundly at night, and whistled early in the morning.\n\nThen came winter in the trenches: terrified, miserable, deafened by exploding shells (“crumps”), crawling with lice, and out of rum. The young soldier shot himself—and nobody ever spoke of him again.\n\nSassoon turns angrily on the comfortable, cheering crowds watching parades at home: go home quietly, he warns, and pray you never have to see the hell where young lives and laughter are destroyed.\n\nRead side by side, the two poems trace how Europe’s mood changed—from the patriotic confidence of August 1914 to winter mud, lice, and industrial artillery."
     },
     {
@@ -10960,10 +10960,10 @@
         {
           "question": "Who warned on 3 August 1914 that \"The lamps are going out all over Europe\"?",
           "options": [
-            "Kaiser Wilhelm II",
-            "British Foreign Secretary Sir Edward Grey",
-            "Gavrilo Princip",
-            "Otto von Bismarck"
+            "German Emperor Kaiser Wilhelm II",
+            "Foreign Secretary Sir Edward Grey",
+            "English diarist Evelyn Blücher",
+            "Retired leader Otto von Bismarck"
           ],
           "correctIndex": 1,
           "feedback": "Sir Edward Grey spoke those famous words at dusk outside Whitehall in London on 3 August 1914."
@@ -10971,10 +10971,10 @@
         {
           "question": "Why did Evelyn Blücher’s train journey give her a rare view of August 1914?",
           "options": [
-            "She was driving a locomotive in Russia",
-            "She was an Englishwoman travelling from Britain to Berlin with her German husband as war began",
-            "She was an American reporter in Sarajevo",
-            "She commanded a hospital ward in Paris"
+            "She worked as a railway telegraph clerk monitoring Russian troop trains",
+            "She travelled from Britain to Berlin with her German husband as war began",
+            "She reported from Sarajevo for an American newspaper throughout the crisis",
+            "She directed a Red Cross hospital train running between London and Paris"
           ],
           "correctIndex": 1,
           "feedback": "Travelling by diplomatic train from Britain to Berlin with her German husband, Evelyn Blücher witnessed August 1914 mobilisation on both sides."
@@ -10982,10 +10982,10 @@
         {
           "question": "Where were the flower-decked German troop trains rolling when they passed Evelyn’s carriage?",
           "options": [
-            "South toward Italy",
+            "South across the Alpine passes toward northern Italy",
             "Westward into neutral Belgium under the Schlieffen Plan",
-            "North to Norway",
-            "Overseas to Morocco"
+            "North toward Baltic ports on the coast of Norway",
+            "Eastward to reinforce Austrian garrisons in Bosnia"
           ],
           "correctIndex": 1,
           "feedback": "Following the rigid Schlieffen Plan timetable, continuous streams of German troop trains rolled west toward neutral Belgium."
@@ -11003,7 +11003,7 @@
       ],
       "audio_file": "/audio/reading/great_war/r5.mp3",
       "studio_audio": "/audio/reading/great_war/r5.mp3",
-      "studio_voice_label": "Eyewitness · August 1914 Mobilisation"
+      "studio_voice_label": "Princess Evelyn Blücher · 1914 Diary"
     }
   ],
   "assessments": [

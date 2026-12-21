@@ -9825,10 +9825,10 @@
         {
           "question": "What did Marc Brunel’s steam-powered machines mass-produce at Portsmouth Dockyard in 1805?",
           "options": [
-            "130,000 wooden pulley blocks a year for Royal Navy ships",
+            "130,000 wooden pulley blocks a year for the fleet",
             "Enfield paper cartridges for the Bengal Army",
-            "Locomotive rails for the Suez Canal",
-            "Cotton cloth for Lancashire mills"
+            "Iron locomotive rails for the Suez Canal",
+            "Woven cotton cloth for Lancashire mills"
           ],
           "correctIndex": 0,
           "feedback": "Marc Brunel’s Portsmouth block mills mass-produced 130,000 pulley blocks annually to keep Royal Navy fleets at sea."
@@ -9836,10 +9836,10 @@
         {
           "question": "Why was the 1860 launch of HMS Warrior such a turning point at sea?",
           "options": [
-            "It was the first wooden sailing ship to reach Australia",
-            "Its steam engines, iron armour, and rifled guns made wooden warships outdated",
-            "It carried diplomats to sign the Treaty of Paris",
-            "It abolished customs duties across British ports"
+            "It was the first wooden clipper ship to reach eastern Australia",
+            "Its iron plates and rifled guns left wooden warships behind",
+            "It carried European diplomats across the sea to sign treaties",
+            "It replaced all Navigation Acts and port duties across Britain"
           ],
           "correctIndex": 1,
           "feedback": "HMS Warrior combined steam propulsion, wrought-iron armour, and rifled guns, rendering wooden battleships obsolete."
@@ -9847,10 +9847,10 @@
         {
           "question": "Who was missing when fourteen Western powers carved up a giant wall map of Africa in Berlin in 1884?",
           "options": [
-            "British diplomats",
-            "German officials",
-            "Every single African ruler and representative",
-            "Steamship company owners"
+            "British diplomats from London",
+            "German officials from Berlin",
+            "Every single African ruler",
+            "European steamship company owners"
           ],
           "correctIndex": 2,
           "feedback": "Not a single African leader was invited to the 1884–1885 Berlin Conference."
@@ -9928,10 +9928,10 @@
         {
           "question": "What power did the 1765 Diwani grant give to the British East India Company?",
           "options": [
-            "Permission to dig the Suez Canal",
-            "The right to collect land taxes across Bengal, Bihar, and Orissa",
-            "Control over Portsmouth Royal Dockyard",
-            "A monopoly over Australian Merino wool"
+            "Exclusive permission to dig the Suez Canal in Egypt",
+            "The right to collect land taxes across Bengal",
+            "Full command over Portsmouth Royal Naval Dockyard",
+            "A royal monopoly over Australian Merino sheep wool"
           ],
           "correctIndex": 1,
           "feedback": "The 1765 Diwani gave the East India Company tax-collecting power over millions of people in Bengal, Bihar, and Orissa."
@@ -9950,10 +9950,10 @@
         {
           "question": "Who wrote in 1834 that \"the bones of the cotton-weavers are bleaching the plains of India\"?",
           "options": [
-            "Adam Smith",
-            "Rani Lakshmibai",
-            "Governor-General Lord William Bentinck",
-            "Rudyard Kipling"
+            "Scottish thinker Adam Smith",
+            "Queen Rani Lakshmibai of Jhansi",
+            "Governor-General William Bentinck",
+            "Imperial poet Rudyard Kipling"
           ],
           "correctIndex": 2,
           "feedback": "British Governor-General Lord William Bentinck recorded that stark admission in an official 1834 report."
@@ -10031,10 +10031,10 @@
         {
           "question": "Which four groups or grievances are named in the August 1857 Azamgarh Proclamation?",
           "options": [
-            "Shipbuilders, coal miners, railway clerks, and sailors",
-            "Dispossessed landlords, heavily taxed peasants, ruined weavers, and insulted faiths",
-            "Australian squatters, gold miners, drovers, and convicts",
-            "German diplomats, Belgian traders, and French bankers"
+            "Portsmouth shipbuilders, coal miners, railway clerks, and naval sailors",
+            "Seized lands, heavy peasant taxes, ruined weavers, and insulted faiths",
+            "Australian wool squatters, goldfield miners, bush drovers, and convicts",
+            "German court diplomats, Belgian rubber traders, and Paris stock bankers"
           ],
           "correctIndex": 1,
           "feedback": "The Azamgarh Proclamation united landlords, taxed peasants, ruined weavers, and sepoys angry over religious interference."
@@ -10053,10 +10053,10 @@
         {
           "question": "What major change took place on 1 November 1858 under Queen Victoria’s Proclamation?",
           "options": [
-            "India gained full independence",
-            "The East India Company gained new tax powers",
-            "The Crown abolished the Company and began direct rule (the British Raj)",
-            "All Indian princes were stripped of their treaties"
+            "British India gained full political independence at once",
+            "The East India Company received wider army and tax powers",
+            "The Crown ended Company rule and began the British Raj",
+            "All native Indian princes were stripped of royal treaties"
           ],
           "correctIndex": 2,
           "feedback": "Parliament dissolved the East India Company and transferred India to direct Crown rule—the British Raj."
@@ -10145,10 +10145,10 @@
         {
           "question": "What does Labouchère say imperial powers actually do if a colonised person \"dares your will dispute\"?",
           "options": [
-            "Invite them to vote in Berlin",
-            "Offer fair market prices for land",
+            "Invite local leaders to vote in Berlin talks",
+            "Offer fair market prices for their farmland",
             "\"In the name of freedom, / Don’t hesitate to shoot\"",
-            "Sign an equal alliance treaty"
+            "Sign an equal alliance and trade agreement"
           ],
           "correctIndex": 2,
           "feedback": "Labouchère’s satire exposes the hypocrisy of preaching freedom while shooting anyone who resisted colonial rule."
@@ -10238,10 +10238,10 @@
         {
           "question": "What were the ships leaving Antwerp carrying back to the Congo when E. D. Morel checked their cargo manifests?",
           "options": [
-            "Lancashire cotton cloth and farm ploughs",
+            "Bales of Lancashire cotton cloth and iron ploughs",
             "Crates of rifles, ammunition, and iron chains",
-            "Gold sovereigns to pay rubber harvesters",
-            "Medical supplies and grain"
+            "Chests of gold sovereigns to pay rubber workers",
+            "Casks of medical supplies, salt, and dried grain"
           ],
           "correctIndex": 1,
           "feedback": "Morel saw ships returning to the Congo with rifles, bullets, and chains instead of trade goods—proving rubber was taken by force."
@@ -10249,10 +10249,10 @@
         {
           "question": "What milestone did Dadabhai Naoroji achieve at Westminster in 1892?",
           "options": [
-            "He opened the Great Exhibition at the Crystal Palace",
-            "He became the first Asian Member of the British Parliament",
-            "He designed HMS Warrior’s iron armour",
-            "He chaired the Berlin Conference"
+            "He opened the Great Exhibition inside the Crystal Palace",
+            "He became Britain’s first Asian Member of Parliament",
+            "He designed the iron armour plates for HMS Warrior",
+            "He chaired the European Berlin Conference on Africa"
           ],
           "correctIndex": 1,
           "feedback": "Elected to Parliament in 1892, Dadabhai Naoroji became Britain’s first Asian MP."
@@ -10352,10 +10352,10 @@
         {
           "question": "Which West African colony became independent Ghana under Kwame Nkrumah in March 1957?",
           "options": [
-            "Kenya",
+            "British Kenya",
             "The Gold Coast",
-            "Nigeria",
-            "Egypt"
+            "West Nigeria",
+            "Upper Egypt"
           ],
           "correctIndex": 1,
           "feedback": "In March 1957, Kwame Nkrumah led the Gold Coast to become independent Ghana."

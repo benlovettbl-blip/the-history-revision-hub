@@ -8368,10 +8368,10 @@ export default {
         {
           "question": "Why was being a mill 'scavenger' so physically dangerous?",
           "options": [
-            "Children had to climb outside factory chimneys in the rain",
-            "Children crawled beneath moving spinning mules where unguarded cogs could tear off fingers",
-            "Children steered canal barges at night",
-            "Children tested naval cannons"
+            "Children climbed slick brick chimneys outside in winter rain",
+            "Children crept under moving mules near unguarded cogs",
+            "Children steered heavy coal barges along dark canals at night",
+            "Children loaded white-hot iron cannons at Portsmouth Dockyard"
           ],
           "correctIndex": 1,
           "feedback": "Spot on. Scavengers had to creep underneath rapidly whirling spinning mules to sweep up cotton dust before the machines stopped."
@@ -8379,10 +8379,10 @@ export default {
         {
           "question": "What key reform did the 1833 Factory Act introduce for textile mills?",
           "options": [
-            "Equal pay for adults and children",
-            "Closing all steam-powered mills",
-            "Banning children under nine and appointing four factory inspectors",
-            "Giving every mill worker the vote"
+            "Guaranteeing equal daily wages for adult and child workers",
+            "Closing down every steam-powered cotton mill in Lancashire",
+            "Banning under-nines and appointing four inspectors",
+            "Giving every northern textile operative the right to vote"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right. The 1833 Factory Act banned children under nine from textile mills and appointed four paid inspectors to check the factories."
@@ -8460,10 +8460,10 @@ export default {
         {
           "question": "Why had Coketown’s red-brick houses turned an 'unnatural red and black' in Dickens’s Hard Times?",
           "options": [
-            "Residents painted them in town colours",
-            "Coal smoke and ashes from tall factory chimneys coated every wall",
-            "A volcanic eruption covered Lancashire",
-            "River mud washed over the roofs"
+            "Local residents painted every terrace in town colours",
+            "Smoke and ashes from tall chimneys coated the brick",
+            "Ash from a distant volcanic eruption fell on Lancashire",
+            "Dark mud from the flooding canal stained every roof"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Thick soot and ash from unceasing coal-fired steam mills blackened red brick across industrial boomtowns."
@@ -8471,10 +8471,10 @@ export default {
         {
           "question": "To what animal does Dickens compare the monotonous up-and-down piston of the factory steam engine?",
           "options": [
-            "A galloping racehorse",
-            "A swooping hawk",
-            "The head of an elephant in a state of melancholy madness",
-            "A sleeping lion"
+            "A galloping racehorse bolting down a muddy lane",
+            "A swooping hawk circling over smoking rooftops",
+            "An elephant’s head in a state of melancholy madness",
+            "A restless lion pacing inside an iron zoo cage"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. Dickens’s comparison to a trapped, mad elephant captures the relentless, joyless rhythm of steam machinery."
@@ -8482,10 +8482,10 @@ export default {
         {
           "question": "According to Edwin Chadwick’s 1842 findings, what was the average life expectancy for a labourer in smoky Manchester?",
           "options": [
-            "17 years (compared with 38 in rural Rutland)",
-            "38 years",
-            "55 years",
-            "62 years"
+            "17 years on average",
+            "38 years on average",
+            "55 years on average",
+            "62 years on average"
           ],
           "correctIndex": 0,
           "feedback": "Exactly right. Chadwick proved a labourer in smoky Manchester lived an average of just 17 years—less than half the 38-year average of farmworkers in rural Rutland."
@@ -8564,10 +8564,10 @@ export default {
         {
           "question": "What strict instruction did Samuel Bamford give his 6,000 marchers before leaving Middleton on 16 August 1819?",
           "options": [
-            "Carry iron pikes hidden under coats",
-            "Wear clean Sunday clothes and carry not a single stick or weapon",
-            "March only after midnight",
-            "Smash power looms along the road"
+            "Hide sharp iron pikes and clubs beneath their woollen coats",
+            "Wear clean Sunday clothes and carry no stick or weapon",
+            "Wait until midnight before marching quietly into Manchester",
+            "Smash steam-driven power looms along the road to St Peter’s"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Bamford forbade even walking-sticks so magistrates would have zero excuse to call the peaceful rally a riot."
@@ -8575,10 +8575,10 @@ export default {
         {
           "question": "Which mounted force charged first into the tightly packed crowd of 60,000 at St Peter’s Field?",
           "options": [
-            "The New Model Army",
-            "French Hussars",
+            "Cromwell’s New Model Army cavalry",
+            "Napoleon’s mounted French Hussars",
             "The Manchester Yeomanry Cavalry",
-            "The Tolpuddle Constables"
+            "The armed Tolpuddle parish militia"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. Nervous local magistrates sent the amateur Manchester Yeomanry charging with drawn sabres to seize Henry Hunt and the reform banners."
@@ -8667,10 +8667,10 @@ export default {
         {
           "question": "Who drafted the Six Points of the People’s Charter in London in 1838?",
           "options": [
-            "The Duke of Wellington",
+            "The aged Duke of Wellington",
             "Cabinetmaker William Lovett",
-            "Earl Grey",
-            "Sir Edwin Chadwick"
+            "Prime Minister Earl Grey",
+            "Sanitary reformer Edwin Chadwick"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Working by candlelight in a small London workshop in 1838, cabinetmaker William Lovett drafted the Six Points of the People’s Charter."
@@ -8678,10 +8678,10 @@ export default {
         {
           "question": "How did the giant 1848 Chartist Petition travel from Kennington Common to the Houses of Parliament?",
           "options": [
-            "Carried by armed cavalry",
-            "Loaded into three horse-drawn cabs after the crowd peacefully dispersed",
-            "Floated down the Thames on a steamboat",
-            "Sent by electric telegraph"
+            "Escorted over the Thames by armed cavalry",
+            "Packed into three horse-drawn cabs in peace",
+            "Carried down the river on a coal steamboat",
+            "Sent line by line via electric telegraph"
           ],
           "correctIndex": 1,
           "feedback": "Spot on. To spare lives at the guarded Thames bridges, Feargus O’Connor sent the crowd home in peace and packed the giant rolled petition into three horse-drawn cabs."
@@ -8689,8 +8689,8 @@ export default {
         {
           "question": "How many of William Lovett’s Six Points eventually became British law?",
           "options": [
-            "None of them",
-            "Only one",
+            "None out of six",
+            "One out of six",
             "Three out of six",
             "Five out of six"
           ],

@@ -60,7 +60,7 @@
           "Across Hounslow Heath near London",
           "Along the top of Hadrian's Wall",
           "Across the Irish Sea in rowboats",
-          "Inside Westminster Abbey"
+          "Inside the grand hall of Westminster Abbey"
         ],
         "correctIndex": 0,
         "feedback": "Spot on! Flat, open Hounslow Heath gave William Roy a straight five-mile stretch to measure Britain's master baseline."
@@ -68,10 +68,10 @@
       {
         "question": "What problem spoiled William Roy's first wooden pine measuring rods?",
         "options": [
-          "Rabbits chewed them overnight",
-          "Damp morning air made the wood swell and change length",
-          "They sank into hot lava",
-          "Highwaymen stole every rod"
+          "Wild rabbits chewed the pine ends overnight",
+          "Damp morning mist made the pine wood swell",
+          "Heavy rain washed away the painted inch marks",
+          "Masked highwaymen stole the rods after sunset"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Because damp wood expanded slightly, Roy switched to hollow glass rods and a calibrated steel chain."
@@ -81,7 +81,7 @@
         "options": [
           "The National Trust",
           "The Ordnance Survey",
-          "Scotland Yard",
+          "The British Museum",
           "The Royal Mint"
         ],
         "correctIndex": 1,
@@ -164,10 +164,10 @@
       {
         "question": "What colour were most British pillar postboxes painted before the 1874 switch to bright red?",
         "options": [
-          "Neon pink",
+          "Bright canary yellow",
           "Dark bronze-green",
-          "Sparkling silver",
-          "Sky blue"
+          "Sparkling metallic silver",
+          "Pale chalky sky-blue"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Dark green blended in far too well during smoky Victorian winter fogs."
@@ -175,10 +175,10 @@
       {
         "question": "What do the cast-iron letters 'V.R.' stand for on a 19th-century British postbox?",
         "options": [
-          "Village Road",
-          "Very Rapid",
-          "Victoria Regina (Latin for Queen Victoria)",
-          "Viking River"
+          "Village Road Post",
+          "Very Rapid Delivery",
+          "Victoria Regina",
+          "Victorian Railway"
         ],
         "correctIndex": 2,
         "feedback": "Well remembered! 'Regina' is Latin for Queen, while 'Rex' (as in G.R. or C.IIIR) is Latin for King!"
@@ -261,7 +261,7 @@
         "question": "What did Victorian pupils write their everyday sums on before cheap paper exercise books became common?",
         "options": [
           "Touchscreen tablets",
-          "Framed rectangles of smooth grey slate",
+          "Framed grey slates",
           "Thin sheets of Roman lead",
           "Carved stone milestones"
         ],
@@ -271,10 +271,10 @@
       {
         "question": "Where can local history detectives inspect real Victorian School Logbooks and parish registers today?",
         "options": [
-          "At their local County Record Office or town archive",
-          "Only on the Moon",
-          "Inside red pillar postboxes",
-          "Underneath canal locks"
+          "At a local county archive",
+          "Locked inside red street postboxes",
+          "Stored inside a railway signal box",
+          "Hidden beneath old stone canal locks"
         ],
         "correctIndex": 0,
         "feedback": "Well remembered! Every county in Britain has a free public archive preserving local school logbooks, maps, and registers."
@@ -358,7 +358,7 @@
         "options": [
           "Five hundred holidaymakers",
           "No one left and no one came",
-          "Twelve soldiers and a horse",
+          "Twelve soldiers on foot",
           "Twenty school inspectors"
         ],
         "correctIndex": 1,
@@ -367,10 +367,10 @@
       {
         "question": "What happened to Adlestrop's painted station sign after the country station closed to trains in 1966?",
         "options": [
-          "Local residents rescued the sign and placed it in the village bus shelter with Edward Thomas's poem",
-          "It was launched into space",
-          "Romans buried it at Bath",
-          "It was painted bronze-green"
+          "Proud villagers saved its wooden station sign",
+          "Railway chiefs burned the boards for engine fuel",
+          "Museum staff buried it beside Bath's Roman spring",
+          "Post Office workers painted it dark bronze-green"
         ],
         "correctIndex": 0,
         "feedback": "Well remembered! Saving local signs and stories is a wonderful example of community heritage conservation."
@@ -442,10 +442,10 @@
       {
         "question": "What job was Fabian Ware doing in France in 1914 when he began recording soldiers' graves?",
         "options": [
-          "Commanding a Red Cross mobile ambulance unit",
-          "Drawing medieval parish maps",
-          "Painting London postboxes red",
-          "Building canal locks"
+          "Driving a Red Cross van in France",
+          "Drawing parish maps for the Ordnance Survey",
+          "Painting cast-iron pillar postboxes bright red",
+          "Inspecting village elementary school logbooks"
         ],
         "correctIndex": 0,
         "feedback": "Spot on! Aged forty-five, Fabian Ware volunteered with the British Red Cross and began registering every grave his unit found."
@@ -453,10 +453,10 @@
       {
         "question": "Which pale British stone was chosen for uniform Commonwealth War Graves headstones?",
         "options": [
-          "Dorset Portland limestone",
-          "Soft grey Roman lead",
-          "Red Victorian brick",
-          "Cornish tin"
+          "White Portland stone",
+          "Soft grey Welsh slate",
+          "Baked red Victorian brick",
+          "Carved Cornish granite"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right! White Portland stone was chosen for both local CWGC headstones and Whitehall's Cenotaph."
@@ -464,10 +464,10 @@
       {
         "question": "How did Commonwealth War Graves cemeteries treat a high-ranking general compared with an ordinary private soldier?",
         "options": [
-          "Generals received castles ten metres tall",
-          "Privates had no headstones at all",
-          "Both received the exact same size and shape of white headstone",
-          "Only sailors had their names carved"
+          "Generals received marble monuments ten metres tall",
+          "Ordinary private soldiers received wooden crosses only",
+          "Both received the exact same white stone headstone",
+          "Only senior officers had their regiment badge carved"
         ],
         "correctIndex": 2,
         "feedback": "Well remembered! Equal honour regardless of military rank, wealth, or background remains the Commission's proudest principle."
@@ -549,10 +549,10 @@
       {
         "question": "What two kinds of places did Octavia Hill set up the National Trust to protect forever?",
         "options": [
-          "Historic buildings AND green countryside or coastlines",
-          "Motorways and airport car parks",
-          "Roman amphitheatres in Italy",
-          "Underground gold mines"
+          "Historic houses, coasts, and green fields",
+          "Busy motorways and large city car parks",
+          "Ancient Roman arenas across northern Italy",
+          "Deep underground coal and tin mine shafts"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right! From day one, Octavia Hill linked human local history (old buildings) with natural beauty (green open spaces)."

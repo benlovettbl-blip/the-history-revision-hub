@@ -13596,10 +13596,10 @@
         {
           "question": "Where was diplomat George Kennan when he dictated his famous 'Long Telegram' on 22 February 1946?",
           "options": [
-            "Sick in bed inside the snowbound US Embassy in Moscow",
-            "On a warship in the Pacific Ocean",
-            "Inside the British Parliament in London",
-            "At a press conference in West Berlin"
+            "With a fever inside the snowbound US Embassy in Moscow",
+            "Aboard an American navy flagship anchored in the Pacific",
+            "In a briefing room beside the British Parliament in London",
+            "At an Allied diplomatic conference in occupied West Berlin"
           ],
           "correctIndex": 0,
           "feedback": "Kennan dictated his 8,000-word cable from his sickbed inside the US Embassy in Moscow, explaining Soviet insecurity and proposing firm containment."
@@ -13607,10 +13607,10 @@
         {
           "question": "According to George Kennan, how would Soviet leaders react when confronted with calm, firm Western resistance?",
           "options": [
-            "They would immediately launch an invasion of France",
-            "They would hold multi-party elections in Moscow",
-            "Unlike Hitler, they were sensitive to the logic of force and would back down",
-            "They would hand Poland back to Britain"
+            "They would immediately launch a Red Army invasion of Western Europe",
+            "They would swiftly allow free multi-party elections across Moscow",
+            "Unlike Hitler, they respected firm resistance and would back down",
+            "They would withdraw Soviet troops from Warsaw and Eastern Europe"
           ],
           "correctIndex": 2,
           "feedback": "Kennan observed that Soviet leaders avoided reckless military gambles and pulled back whenever they met firm resistance."
@@ -13618,10 +13618,10 @@
         {
           "question": "Which phrase did Winston Churchill make famous in Fulton, Missouri, eleven days after Kennan’s cable?",
           "options": [
-            "The Falling Domino",
-            "An Iron Curtain from Stettin in the Baltic to Trieste in the Adriatic",
-            "Peace for Our Time",
-            "The Open Door"
+            "A row of falling dominoes across Asia",
+            "An iron curtain from Stettin to Trieste",
+            "Peace for our time across all Europe",
+            "An open door for post-war world trade"
           ],
           "correctIndex": 1,
           "feedback": "On 5 March 1946 at Fulton, Missouri, Churchill warned that 'an iron curtain has descended across the Continent' from Stettin to Trieste."
@@ -13699,10 +13699,10 @@
         {
           "question": "What coded medical message arrived on Truman’s desk at Potsdam on 18 July 1945?",
           "options": [
-            "News that Winston Churchill had caught pneumonia",
-            "Word from New Mexico ('Operated on this morning') that the world’s first atomic bomb test had succeeded",
-            "Confirmation that Japan had surrendered unconditionally",
-            "Warning of a Soviet blockade around West Berlin"
+            "Urgent word from London that Winston Churchill had fallen ill with pneumonia",
+            "A New Mexico cable showing the first atomic bomb test had succeeded",
+            "Secret confirmation from Tokyo that Japan was ready to surrender at once",
+            "An intelligence warning that Soviet troops were blockading West Berlin"
           ],
           "correctIndex": 1,
           "feedback": "The coded New Mexico cable ('Operated on this morning') reported that thirteen pounds of explosive had turned a steel tower into gas and thrown a blinding fireball 40,000 feet up."
@@ -13710,10 +13710,10 @@
         {
           "question": "How did Joseph Stalin react in person when Truman told him America possessed 'a new weapon of unusual destructive force'?",
           "options": [
-            "He stormed out of Cecilienhof Palace in anger",
-            "He offered to withdraw Red Army troops from Poland immediately",
-            "He admitted openly that Soviet spies were inside Los Alamos",
-            "He showed no special interest, calmly nodded, and hoped America would use it against Japan"
+            "He stormed out of Cecilienhof Palace and threatened to end the summit",
+            "He offered to withdraw Red Army forces from Poland within the week",
+            "He admitted openly that Soviet spies were working inside Los Alamos",
+            "He showed no special interest and hoped it was used against Japan"
           ],
           "correctIndex": 3,
           "feedback": "Stalin kept a cool poker face, nodded quietly, and that very night ordered Lavrentiy Beria to speed up the Soviet atomic bomb project."
@@ -13721,10 +13721,10 @@
         {
           "question": "Why was Stalin not surprised by Truman’s hint at Potsdam?",
           "options": [
-            "Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow",
-            "American newspapers had printed the blueprints in June 1945",
-            "Soviet scientists had already tested their own bomb in 1944",
-            "Clement Attlee had warned him the week before"
+            "Spy Klaus Fuchs inside Los Alamos had already briefed Moscow",
+            "American newspapers had accidentally leaked the test in June 1945",
+            "Soviet physicists had already exploded their own atomic bomb in 1944",
+            "British Prime Minister Clement Attlee had quietly warned him earlier"
           ],
           "correctIndex": 0,
           "feedback": "Truman thought Stalin missed the hint, but Soviet spy Klaus Fuchs inside Los Alamos had already briefed Moscow about the bomb."
@@ -13802,10 +13802,10 @@
         {
           "question": "What moved pilot Gail Halvorsen at the Tempelhof fence to promise a secret candy drop?",
           "options": [
-            "Orders from President Truman’s press office in Washington",
-            "Thirty hungry Berlin children did not beg, sharing four tiny strips of gum and sniffing the foil wrappers",
-            "A competition between RAF and US squadrons to test cargo parachutes",
-            "Mayor Ernst Reuter asked him in person at the Reichstag"
+            "Direct publicity orders sent from President Truman’s press office in Washington",
+            "Thirty thin children never begged, sharing four gum strips and sniffing wrappers",
+            "A friendly competition between British RAF and US squadrons to test parachutes",
+            "A personal request from Mayor Ernst Reuter outside the Reichstag"
           ],
           "correctIndex": 1,
           "feedback": "Halvorsen was deeply moved when none of the thirty children begged and those without gum quietly smelled the empty foil wrappers."
@@ -13813,10 +13813,10 @@
         {
           "question": "How did West Berlin children recognise Gail Halvorsen’s C-54 transport plane among hundreds of daily flights?",
           "options": [
-            "He rocked ('wiggled') his wings as he flew low toward the runway",
-            "Its nose cone was painted bright yellow",
-            "He trailed red smoke canisters behind the tail",
-            "He flew only at midnight with searchlights on"
+            "He rocked his wings left and right flying low over rooftops",
+            "Its nose and wingtips were painted in bright yellow stripes",
+            "His crew trailed coloured smoke flares behind the aircraft tail",
+            "He landed only at midnight with bright searchlights flashing"
           ],
           "correctIndex": 0,
           "feedback": "Halvorsen rocked his C-54’s wings on final approach, earning the beloved German nickname 'Onkel Wackelflügel' ('Uncle Wiggly Wings')."
@@ -13824,10 +13824,10 @@
         {
           "question": "How did Stalin’s blockade of West Berlin finally end in May 1949?",
           "options": [
-            "Allied tanks smashed through Soviet checkpoints on the Autobahn",
-            "West Berlin voted to join East Germany",
-            "After British and American planes flew coal and flour into Berlin through winter, Stalin admitted defeat and reopened the roads without a shot fired",
-            "The United Nations moved West Berlin’s population to Frankfurt"
+            "Allied tank columns forced open the Soviet checkpoints along the main Autobahn",
+            "West Berlin’s city council voted to join the Soviet zone to restore heating",
+            "Allied planes supplied the city until Stalin reopened the roads peacefully",
+            "The United Nations evacuated two million West Berliners west to Frankfurt"
           ],
           "correctIndex": 2,
           "feedback": "Round-the-clock British RAF and American flights kept two million West Berliners supplied through winter, forcing Stalin to admit defeat and reopen the roads peacefully in May 1949."
@@ -13905,10 +13905,10 @@
         {
           "question": "Why did Captain Valentin Savitsky believe World War III had already begun on 27 October 1962?",
           "options": [
-            "He received a coded launch order directly from Nikita Khrushchev",
-            "Cut off from radio contact in 50°C heat, his crew heard US Navy practice depth charges exploding outside the hull",
-            "He watched Havana burning through his periscope",
-            "Fidel Castro boarded the submarine in port"
+            "He received a direct coded launch order by radio from Nikita Khrushchev",
+            "Cut off from Moscow, he heard US practice depth charges shaking the hull",
+            "He surfaced near Cuba and spotted smoke rising over Havana harbour",
+            "American destroyers had already fired live torpedoes across his bow"
           ],
           "correctIndex": 1,
           "feedback": "With batteries dying, 50°C cabin heat, and zero radio contact with Moscow, US Navy signalling charges felt like a wartime attack."
@@ -13916,10 +13916,10 @@
         {
           "question": "Why was Second Captain Vasili Arkhipov able to stop the launch of B-59’s 10-kiloton nuclear torpedo?",
           "options": [
-            "He locked the torpedo room from the outside",
-            "He secretly radioed President Kennedy in the White House",
-            "The nuclear torpedo had been left behind in Russia",
-            "Because he was aboard as Second Captain, all three senior officers had to agree together, and he firmly said no"
+            "He secretly locked the forward torpedo room and hid the firing keys",
+            "He managed to reach Moscow by emergency radio to cancel the order",
+            "The submarine’s dying batteries could no longer power the launch tubes",
+            "All three senior officers had to agree together, and he refused"
           ],
           "correctIndex": 3,
           "feedback": "Because Arkhipov happened to be aboard as Second Captain, firing the nuclear torpedo required all three senior officers to agree—and Arkhipov gripped Savitsky’s arm and firmly refused."
@@ -13927,10 +13927,10 @@
         {
           "question": "What secret promise accompanied Kennedy’s public pledge never to invade Cuba to end the crisis?",
           "options": [
-            "Secretly agreeing to pull American missiles out of Turkey",
-            "Handing West Berlin over to East Germany",
-            "Sharing Apollo space rocket engines with Moscow",
-            "Withdrawing US troops from South Korea"
+            "Agreeing privately to pull US missiles out of Turkey",
+            "Agreeing to hand West Berlin over to East German rule",
+            "Offering to share American space rocket plans with Moscow",
+            "Promising to withdraw all US troops from South Korea"
           ],
           "correctIndex": 0,
           "feedback": "That night, Kennedy publicly promised never to invade Cuba while secretly agreeing to pull US missiles out of Turkey."
@@ -14013,10 +14013,10 @@
         {
           "question": "What metaphor did President Eisenhower coin on 7 April 1954 to explain why America had to intervene in Indochina?",
           "options": [
-            "The Iron Curtain",
-            "The Long Peace",
+            "An iron curtain across Europe",
+            "A forty-year long peace",
             "A row of falling dominoes",
-            "The Space Race"
+            "A race into outer space"
           ],
           "correctIndex": 2,
           "feedback": "Eisenhower compared Southeast Asian nations to 'a row of dominoes,' warning that knocking over the first would make all its neighbours fall."
@@ -14024,10 +14024,10 @@
         {
           "question": "Who was Dr Đặng Thùy Trâm, and what perspective does her 1969 diary add to Cold War history?",
           "options": [
-            "A 27-year-old Vietnamese field doctor recording the human toll of bombing and local desire for independence",
-            "A diplomat at the Geneva Summit",
-            "An American official in Washington",
-            "A Soviet pilot flying over Kabul"
+            "A Vietnamese field surgeon recording the human cost of war and desire for peace",
+            "A French colonial diplomat negotiating trade deals at the 1954 Geneva talks",
+            "An American defence adviser mapping out Domino Theory strategy in Washington",
+            "A Soviet military reporter covering the ten-year conflict inside Afghanistan"
           ],
           "correctIndex": 0,
           "feedback": "Dr Đặng Thùy Trâm treated wounded patients in Quảng Ngãi province, showing that Vietnamese people saw the struggle as a fight for home and independence, not a superpower chess game."
@@ -14116,10 +14116,10 @@
         {
           "question": "Why did East German spokesman Günter Schabowski say the new travel rules began 'immediately, without delay' on 9 November 1989?",
           "options": [
-            "Mikhail Gorbachev telephoned him during the broadcast",
-            "West German chancellor Helmut Kohl paid him to say it",
-            "The Berlin Wall had already been demolished that morning",
-            "He had missed the earlier briefing, hadn’t read the next-day embargo note properly, and fumbled his papers on live TV"
+            "Mikhail Gorbachev telephoned the studio mid-broadcast with new orders",
+            "East German border guards had already lifted every Berlin gate at noon",
+            "Party bosses instructed him to open the Wall before the evening news",
+            "He had missed the earlier meeting and overlooked the next-day embargo"
           ],
           "correctIndex": 3,
           "feedback": "Schabowski had not attended the drafting meeting and overlooked the embargo until the next morning, blurting out 'immediately, without delay' on live television."
@@ -14127,10 +14127,10 @@
         {
           "question": "Who gave the order at 11:30 p.m. to lift the Bornholmer Straße border barrier rather than fire on the crowd of 20,000 East Berliners?",
           "options": [
-            "US President George H. W. Bush",
-            "Border commander Lieutenant-Colonel Harald Jäger",
-            "Italian journalist Riccardo Ehrmann",
-            "East German party boss Erich Honecker"
+            "United States President George H. W. Bush",
+            "Lieutenant-Colonel Harald Jäger",
+            "Italian television reporter Riccardo Ehrmann",
+            "East German Politburo spokesman Günter Schabowski"
           ],
           "correctIndex": 1,
           "feedback": "Abandoned by dithering superiors on the phone, Lt-Col Harald Jäger refused to risk bloodshed and ordered 'Open the barrier!' at 11:30 p.m."
@@ -14138,10 +14138,10 @@
         {
           "question": "Two years after the Berlin Wall opened, on what night did Mikhail Gorbachev resign peacefully and the Soviet flag come down over the Kremlin?",
           "options": [
-            "9 November 1989",
-            "4 July 1990",
-            "Christmas Night, 1991 (25 December)",
-            "1 May 1995"
+            "May Day Night, 1990",
+            "New Year’s Eve, 1990",
+            "Christmas Night, 1991",
+            "Independence Day, 1992"
           ],
           "correctIndex": 2,
           "feedback": "Two years after the Berlin Wall opened, on Christmas Night 1991, Gorbachev resigned peacefully and the Soviet flag came down over the Kremlin."
@@ -14219,10 +14219,10 @@
         {
           "question": "Why does historian John Lewis Gaddis describe the Cold War era (1945–1991) as 'The Long Peace'?",
           "options": [
-            "Because fear of mutual destruction prevented direct war between US and Soviet armies after two catastrophic world wars",
-            "Because every nation on earth abolished its army in 1946",
-            "Because the Space Race ended superpower rivalry in 1957",
-            "Because no wars occurred anywhere in Asia or Africa"
+            "Fear of mutual destruction kept US and Soviet armies from direct war",
+            "Every major European power disbanded its standing army after 1945",
+            "The Space Race peacefully replaced military rivalry after Sputnik 1",
+            "No armed conflicts or revolutions took place across Asia or Africa"
           ],
           "correctIndex": 0,
           "feedback": "Gaddis points out that after two world wars inside 31 years, fear of mutual destruction prevented a direct US–Soviet war in Europe for 46 years."
@@ -14230,10 +14230,10 @@
         {
           "question": "Why does historian Odd Arne Westad argue that calling 1945–1991 a 'Long Peace' is a narrow European blind spot?",
           "options": [
-            "Because American and Soviet soldiers fought tank battles in Paris",
-            "Because Sputnik 1 carried nuclear weapons in orbit",
-            "Because superpower proxy wars across Asia, Africa, and Latin America killed between 14 and 20 million people",
-            "Because Europe had warmer winters in the 1970s"
+            "American and Soviet tank divisions fought major battles across Germany",
+            "Soviet Sputnik satellites launched nuclear warheads from outer space",
+            "Proxy wars in Asia, Africa, and Latin America killed 14–20 million",
+            "European capitals suffered direct atomic attacks throughout the 1960s"
           ],
           "correctIndex": 2,
           "feedback": "Westad shows that for families in Korea, Vietnam, Cambodia, Angola, Chile, or Afghanistan, superpower rivalry made the era scorchingly deadly."

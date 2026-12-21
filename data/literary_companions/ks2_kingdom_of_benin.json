@@ -79,10 +79,10 @@
       {
         "question": "Roughly how far did the full network of linked earthworks eventually stretch across the Benin rainforest?",
         "options": [
-          "Ten metres",
-          "Five kilometres",
+          "Six hundred and fifty metres",
+          "Five hundred kilometres",
           "Sixteen thousand kilometres",
-          "Fifty metres"
+          "Two hundred and forty kilometres"
         ],
         "correctIndex": 2,
         "feedback": "Well remembered! Stretching around sixteen thousand kilometres in total, the Benin earthworks are among the longest ancient structures on Earth."
@@ -156,7 +156,7 @@
           "One wooden gate",
           "Nine guarded gates",
           "Fifty iron bridges",
-          "Zero gates"
+          "Three river drawbridges"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Oba Ewuare surrounded the inner royal city with a massive moat and nine fortified gates where travellers paid tolls."
@@ -260,10 +260,10 @@
       {
         "question": "What natural material did Igun Street sculptors carve first to form every tiny bead and pattern?",
         "options": [
-          "Frozen ice",
-          "Soft yellow beeswax",
-          "Hard granite rock",
-          "Dry autumn leaves"
+          "Chilled river stone",
+          "Warm yellow beeswax",
+          "Hard grey granite rock",
+          "Pressed dry palm leaves"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Warm beeswax let skilled artists carve delicate coral beads, feathers, and armour before coating it in fine clay."
@@ -271,10 +271,10 @@
       {
         "question": "What was a 'crucible' used for inside the Igun Street foundry?",
         "options": [
-          "Storing cold drinking water",
-          "Holding solid brass inside a roaring furnace until it melted into liquid",
-          "Weighing yams at market",
-          "Catching river fish"
+          "Storing fresh rainwater beside the forge",
+          "Melting solid brass inside a hot furnace",
+          "Weighing heavy yam harvests at the market",
+          "Drying woven reed baskets in the bright sun"
         ],
         "correctIndex": 1,
         "feedback": "Well remembered! Thick clay crucibles withstood fierce charcoal heat so casters could pour liquid metal safely."
@@ -453,9 +453,9 @@
         "question": "Which Dutch town did Olfert Dapper say could fit entirely inside the grounds of the Oba's Royal Palace?",
         "options": [
           "Haarlem",
-          "York",
-          "Bath",
-          "Sparta"
+          "Antwerp",
+          "Bristol",
+          "Florence"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right! Comparing the palace complex to the entire city of Haarlem showed readers the enormous scale of Benin's royal court."
@@ -463,10 +463,10 @@
       {
         "question": "What were 'manillas' brought by European merchant ships to trade with Benin?",
         "options": [
-          "Horseshoe-shaped bracelets of brass and copper",
-          "Boxes of silk top hats",
-          "Wooden snow sledges",
-          "Lead curse tablets"
+          "Horseshoe bracelets of brass and copper",
+          "Wooden crates of finely woven silk hats",
+          "Heavy iron anchors for river trading boats",
+          "Printed paper maps of European capitals"
         ],
         "correctIndex": 0,
         "feedback": "Well remembered! Benin controlled coastal trade strictly and melted thousands of imported brass manillas to cast even more palace plaques!"
@@ -548,10 +548,10 @@
       {
         "question": "Roughly how many royal plaques, carved tusks, and coral works were packed into crates in 1897?",
         "options": [
-          "Ten small coins",
+          "About forty bronze plaques",
           "More than four thousand works",
-          "Two wooden chairs",
-          "Zero works"
+          "Just over two hundred pieces",
+          "Fewer than fifteen tusks"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Over four thousand royal works—Benin's visual palace archive—were scattered across more than 160 museums worldwide."

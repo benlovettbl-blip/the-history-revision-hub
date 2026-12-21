@@ -6332,10 +6332,10 @@
         {
           "question": "Where was the roaring fire placed inside an Anglo-Saxon king's timber mead hall?",
           "options": [
-            "Underneath brick hypocaust pillars",
-            "On top of the thatched roof",
-            "On a central hearth in the middle of the hall",
-            "Outside in a stone bathhouse"
+            "Underneath Roman brick hypocaust floor pillars",
+            "Balanced high on top of the steep thatched roof",
+            "On a central hearth inside the wooden hall",
+            "Outside beside a steaming Roman stone bathhouse"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Just like Bede wrote, a bright fire blazed on the central hearth to warm the whole timber hall."
@@ -6502,8 +6502,8 @@
         {
           "question": "On what exact date did Viking longships launch their shocking raid on Holy Island at Lindisfarne?",
           "options": [
-            "55 BC",
-            "AD 410",
+            "15 August 55 BC",
+            "12 June AD 410",
             "8 June AD 793",
             "14 October 1066"
           ],
@@ -6524,10 +6524,10 @@
         {
           "question": "What made sleek Viking longships able to glide straight onto sandy beaches like Holy Island?",
           "options": [
-            "Heavy iron steam engines",
-            "A shallow draught, meaning the hull sat high in the water",
-            "Three towering brick chimneys",
-            "Giant wooden wheels bolted to the sides"
+            "Heavy iron steam engines hidden below the wooden deck",
+            "A shallow hull draught that glided onto sandy beaches",
+            "Three towering brick chimneys puffing out black smoke",
+            "Giant wooden wagon wheels bolted onto both ship sides"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Because Viking longships had a shallow draught, they could glide straight onto sandy beaches without needing a harbour."
@@ -6598,10 +6598,10 @@
         {
           "question": "Where did King Alfred hide during winter AD 878 after Guthrum's surprise attack on Chippenham?",
           "options": [
-            "On Athelney inside the misty Somerset marshes",
-            "Inside Maiden Castle hillfort",
-            "On Holy Island at Lindisfarne",
-            "Across the Channel in Rome"
+            "On Athelney in the misty Somerset marshes",
+            "Inside Maiden Castle hillfort in Dorset",
+            "On windswept Holy Island at Lindisfarne",
+            "Across the sea in marble-walled Rome"
           ],
           "correctIndex": 0,
           "feedback": "Spot on! Hidden among marshes and reeds at Athelney in Somerset, Alfred planned his spring comeback."
@@ -6620,10 +6620,10 @@
         {
           "question": "What did King Alfred build thirty-three of across Wessex so no village lay far from safety?",
           "options": [
-            "Stone aqueducts",
-            "Step pyramids",
+            "Tall Roman stone water aqueducts",
+            "Stepped limestone burial pyramids",
             "Fortified walled towns called burhs",
-            "Bronze lighthouses"
+            "Tall bronze coastal watch lighthouses"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Ringing Wessex with thirty-three fortified walled burhs helped make sure families would never be caught off guard again."
@@ -6716,10 +6716,10 @@
         {
           "question": "How did gleaming Arabic silver dirham coins from Baghdad end up all the way back in Viking Jorvik?",
           "options": [
-            "Soldiers from Baghdad marched into Yorkshire on war elephants",
-            "Viking river-merchants traded warm northern furs for silver dirhams and carried them home",
-            "Roman legions left Arabic coins along Hadrian's Wall",
-            "Stone Age hunters dropped them on Doggerland"
+            "Baghdad armies marched into York on war elephants",
+            "Viking traders swapped northern furs for silver dirhams",
+            "Roman legions buried Arabic coins near Hadrian's Wall",
+            "Middle Stone Age hunters left them on Doggerland"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Viking river-merchants swapped warm northern furs for bags of pure Arabic silver dirhams, and many of those Baghdad coins travelled back to Jorvik."
@@ -6790,10 +6790,10 @@
         {
           "question": "What were the huge silver payments demanded by raiding Viking fleets from AD 991 onwards called?",
           "options": [
-            "Danegeld ('Dane-gold')",
+            "Danegeld",
             "Dirhams",
-            "Garum",
-            "Vellum"
+            "Sesterces",
+            "Shillings"
           ],
           "correctIndex": 0,
           "feedback": "Spot on! Danegeld ('Dane-gold') was the silver tribute raiding Danish fleets demanded to sail away."

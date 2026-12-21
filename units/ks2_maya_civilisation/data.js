@@ -6455,10 +6455,10 @@ window.UNIT_DATA = {
         {
           "question": "What was a Yucatán 'cenote'?",
           "options": [
-            "A bronze helmet worn by Greek soldiers",
-            "A deep natural limestone sinkhole filled with cool underground freshwater",
-            "A stitched wooden sailing boat",
-            "A folded bark-paper calendar book"
+            "A tall bronze battle helmet worn by Greek hoplites",
+            "A deep limestone sinkhole filled with fresh water",
+            "A stitched wooden sailing boat built for the sea",
+            "An accordion-folded bark-paper Maya calendar book"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Cenotes gave northern Maya towns reliable drinking water all year round."
@@ -6466,10 +6466,10 @@ window.UNIT_DATA = {
         {
           "question": "Which three crops made up the clever Maya 'Three Sisters' planting team?",
           "options": [
-            "Wheat, barley, and flax",
-            "Olives, grapes, and figs",
-            "Maize, climbing beans, and broad-leaved squash",
-            "Lemons, oranges, and spinach"
+            "Golden wheat, barley, and tall blue flax",
+            "Silver olives, vine grapes, and ripe figs",
+            "Maize, climbing beans, and wide squash",
+            "Sour lemons, sweet oranges, and spinach"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Planted together in one mound, maize, beans, and squash protected the soil and fed thousands."
@@ -6477,10 +6477,10 @@ window.UNIT_DATA = {
         {
           "question": "How did families at southern cities like Tikal store water for dry months?",
           "options": [
-            "In plastered plazas and underground chultun cisterns",
-            "Inside giant iron water towers",
-            "By melting snow off Mount Olympus",
-            "By pumping water with steam engines"
+            "In plastered plazas and underground chultuns",
+            "Inside giant riveted iron water towers",
+            "By melting spring snow off Mount Olympus",
+            "By pumping river water with steam engines"
           ],
           "correctIndex": 0,
           "feedback": "Well remembered! Smooth waterproof plaster turned Tikal's plazas and underground chultuns into clever monsoon rain catchers."
@@ -6562,10 +6562,10 @@ window.UNIT_DATA = {
         {
           "question": "What did Alberto Ruz Lhuillier's 1952 discovery prove for the first time?",
           "options": [
-            "That Maya builders used iron steam cranes",
-            "That some Classic Maya step-pyramids also held deep royal tombs inside",
-            "That Egyptians had sailed across the Atlantic to build Palenque",
-            "That Palenque had no written hieroglyphs"
+            "That Maya builders hauled stone with iron steam cranes",
+            "That some Maya pyramids also held hidden royal tombs",
+            "That Egyptians had sailed west to build Palenque",
+            "That Palenque scribes carved no stone hieroglyphs"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Finding Pakal's vault overturned the old textbook claim that Maya pyramids were only solid stone mounds."
@@ -6647,10 +6647,10 @@ window.UNIT_DATA = {
         {
           "question": "What were ancient Maya 'codices' like the Dresden Codex made from?",
           "options": [
-            "Pressed Nile papyrus reeds",
-            "Strips of beaten fig-tree bark coated in white lime plaster and folded like an accordion",
-            "Thin sheets of hammered copper",
-            "Scraped European calfskin parchment"
+            "Pressed Nile papyrus reeds glued into long scrolls",
+            "Folded fig-tree bark coated in white lime plaster",
+            "Thin sheets of hammered copper tied with leather",
+            "Scraped calfskin parchment bound in wooden boards"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Maya scribes painted glyphs and numbers onto accordion-folded fig-tree bark coated in smooth white lime plaster."
@@ -6658,9 +6658,9 @@ window.UNIT_DATA = {
         {
           "question": "What did Yuri Knorozov prove about how the 800+ Maya glyphs actually worked?",
           "options": [
-            "They were random decorations with no meaning",
-            "They combined whole-word signs with spoken Mayan syllable signs like 'ku' and 'tzu'",
-            "They were written in Ancient Greek capital letters",
+            "They were decorative stone patterns with no real meaning",
+            "They mixed word signs with spoken syllable sounds",
+            "They were carved using Ancient Greek capital letters",
             "They only counted cacao beans and never spelled words"
           ],
           "correctIndex": 1,
@@ -6754,10 +6754,10 @@ window.UNIT_DATA = {
         {
           "question": "Which body part did Pok-ta-Pok players use to bounce the heavy rubber ball across the court?",
           "options": [
-            "Bare hands and fingers",
-            "Kicking feet in leather boots",
-            "Padded hips (without using hands or feet)",
-            "Wooden cricket bats"
+            "Bare hands and padded leather gloves",
+            "Kicking feet in thick leather boots",
+            "Padded hips without hands or feet",
+            "Carved wooden bats shaped like oars"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Touching the ball with hands or feet broke strict rules, so players struck it with padded hips."
@@ -6839,10 +6839,10 @@ window.UNIT_DATA = {
         {
           "question": "Why were the Creator Gods unhappy with the second race of people carved out of wood?",
           "options": [
-            "They melted instantly in summer rain",
-            "They had empty hearts and forgot to thank their makers",
-            "They refused to build pyramids",
-            "They sailed away to Ancient Greece"
+            "They sagged and melted away in heavy summer rain",
+            "They had empty hearts and forgot to thank them",
+            "They refused to build tall stone step-pyramids",
+            "They built wooden ships and sailed away to Greece"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Even though wooden people could walk and talk, they lacked warm, grateful hearts."
@@ -6850,10 +6850,10 @@ window.UNIT_DATA = {
         {
           "question": "Which sacred ingredient finally created strong, thoughtful, grateful human beings in the 'Popol Vuh'?",
           "options": [
-            "River Nile black silt",
-            "Ground yellow and white maize dough",
-            "Melted green jade pebbles",
-            "Roasted cacao shells"
+            "Rich black river silt from the Nile",
+            "Yellow and white maize dough",
+            "Crushed green jade and shell powder",
+            "Roasted cacao beans and clear honey"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Yellow and white maize ground nine times formed human flesh and strength."
@@ -6863,7 +6863,7 @@ window.UNIT_DATA = {
           "options": [
             "100 steps",
             "260 steps",
-            "365 steps—matching the solar year",
+            "365 steps",
             "1,000 steps"
           ],
           "correctIndex": 2,
@@ -6935,10 +6935,10 @@ window.UNIT_DATA = {
         {
           "question": "Why does the word 'multi-causal' describe why families left southern Maya cities between AD 800 and 950?",
           "options": [
-            "Because one giant volcano buried every Maya city in a single afternoon",
-            "Because long droughts, tree-cutting, and rival wars worked together rather than one single cause",
-            "Because Roman legions conquered Tikal in AD 900",
-            "Because snow covered Mesoamerica all year"
+            "One giant volcano buried every Maya city in a single afternoon",
+            "Droughts, tree-cutting, and rival wars all worked together",
+            "Roman legions sailed across the sea and conquered Tikal",
+            "Deep winter snow covered Mesoamerica all through the year"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Multi-causal means several linked causes—drought, deforestation, and warfare—worked together."

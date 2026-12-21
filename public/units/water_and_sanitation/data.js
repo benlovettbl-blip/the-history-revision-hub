@@ -4033,7 +4033,7 @@ export default {
             "step": 1,
             "para_ref": "[3.1]",
             "date": "1500–1600",
-            "title": "The Great Metropolis & Tudor Population Boom",
+            "title": "Tudor & Stuart London’s Population Boom",
             "actor": "Rural Migrants & London Landlords",
             "tag": "📈 POPULATION EXPLOSION",
             "trigger": "England’s population doubled from 2.5 million to over 5 million, swelling London past 500,000 people packed into narrow alleys.",
@@ -4057,7 +4057,7 @@ export default {
             "step": 3,
             "para_ref": "[3.3]",
             "date": "1609–1613",
-            "title": "Sir Hugh Myddelton & The New River Project",
+            "title": "Hugh Myddelton & The New River",
             "actor": "Sir Hugh Myddelton & London Subscribers",
             "tag": "🌊 THE NEW RIVER",
             "trigger": "Sir Hugh Myddelton financed a 38-mile man-made canal to bring clean Hertfordshire spring water into an Islington reservoir, piped through hollowed elm trunks.",
@@ -4121,7 +4121,7 @@ export default {
             }
           ],
           "model_sentence": "As the <strong>National Population Doubles</strong> to four million, over <strong>500,000 London Residents</strong> were packed into towering, precarious <strong>Cantilevered Timber Tenements</strong>.",
-          "title": "The Great Metropolis & Tudor Population Boom",
+          "title": "Tudor & Stuart London’s Population Boom",
           "dates": "1500–1600",
           "question": "How did London’s fast population growth overwhelm Tudor waste systems?",
           "prose_hash": "3b25629e84"
@@ -4189,7 +4189,7 @@ export default {
             }
           ],
           "model_sentence": "Under the decisive authority of <strong>Sir Hugh Myddelton</strong>, strategic pressure surrounding <strong>38-Mile Man-Made Canal</strong> intensified, fundamentally altering the situation through <strong>Hollowed Elm Tree Trunk Pipes</strong>.",
-          "title": "Sir Hugh Myddelton & The New River Project",
+          "title": "Hugh Myddelton & The New River",
           "dates": "1609–1613",
           "question": "How did Sir Hugh Myddelton’s New River bring fresh water to London?",
           "prose_hash": "17b9adaf00"
@@ -4394,8 +4394,8 @@ export default {
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "The Great Metropolis: Tudor and Stuart London's Population Boom",
-          "theme_heading": "The Great Metropolis: Tudor and Stuart London's Population Boom",
+          "title": "Tudor & Stuart London’s Population Boom",
+          "theme_heading": "Tudor & Stuart London’s Population Boom",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Upper storeys jutted out over Tudor alleys until neighbours could shake hands across the street. England’s population doubled between 1500 and 1700 from 2.5 million to over 5 million. Crowds of country migrants swelled <strong>London</strong> past 500,000 people.</p><p class=\"prose-p\">Poorer families slept in damp cellars soaked with rotting animal waste and <strong>nightsoil</strong>. Growing crowds overwhelmed old backyard cesspits and leaky water pipes bored from hollowed elm tree trunks. Not until the 1666 Great Fire were many of those wooden slums cleared.</p>",
           "sources": [
             {
@@ -4474,8 +4474,8 @@ export default {
         },
         {
           "act": 3,
-          "title": "Private Water for Paying Homes: Hugh Myddelton and the New River (1613)",
-          "theme_heading": "Private Water for Paying Homes: Hugh Myddelton and the New River (1613)",
+          "title": "Hugh Myddelton & The New River",
+          "theme_heading": "Hugh Myddelton & The New River",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Shallow city wells tasted foul by 1609, so goldsmith <strong>Sir Hugh Myddelton</strong> launched a bold rescue plan. Backed by King James I, workers dug the <strong>New River</strong> by hand for thirty-eight miles. Opened in 1613, the canal carried fresh spring water from Hertfordshire straight into Islington.</p><p class=\"prose-p\">Hollowed elm pipes then fed clean water under busy London streets. Yet only wealthy households paying yearly fees received a piped tap. Poorer streets still paid water carriers by the bucket or dipped from muddy rivers.</p>",
           "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Shallow city wells tasted foul by 1609, so goldsmith <strong>Sir Hugh Myddelton</strong> launched a bold rescue plan. Backed by King James I, workers dug the <strong>New River</strong> by hand for thirty-eight miles. Opened in 1613, the canal carried fresh spring water from Hertfordshire straight into Islington.</p><p class=\"prose-p\">Hollowed elm pipes then fed clean water under busy London streets. Yet only wealthy households paying yearly fees received a piped tap. Poorer streets still paid water carriers by the bucket or dipped from muddy rivers.</p>",
@@ -7638,7 +7638,7 @@ export default {
             "step": 2,
             "para_ref": "[5.2]",
             "date": "September 1854",
-            "title": "Dr John Snow’s Spot Map & The Lion Brewery Anomaly",
+            "title": "Dr John Snow’s Spot Map & The Lion Brewery",
             "actor": "Dr John Snow, Brewery Workers & Workhouse Inmates",
             "tag": "🗺️ THE SPOT MAP",
             "trigger": "Dr John Snow plotted 616 deaths on a street map, proving fatalities clustered around the Broad Street pump while exempt workers drank only beer.",
@@ -7830,7 +7830,7 @@ export default {
         {
           "ref": "[5.2]",
           "period": "1854",
-          "title": "Detective Epidemiology: Dr John Snow's Soho Spot Map (1854)",
+          "title": "Dr John Snow’s Spot Map & The Lion Brewery",
           "image": "/images/ks3_was/was_l5_b1_john_snow_portrait_1856.jpg",
           "image_alt": "1856 seated studio portrait photograph of London physician Dr John Snow in dark frock coat, waistcoat, and bow tie",
           "caption": "Dr John Snow (1813–1858, 1856 studio photograph): London physician and medical detective who walked Soho door to door in September 1854, mapping 616 cholera deaths and checking the nearby Lion Brewery to prove cholera spread through dirty water.",
@@ -8600,7 +8600,7 @@ export default {
             }
           ],
           "model_sentence": "Plotting cholera fatalities on his <strong>Empirical Cholera Spot Map</strong>, Dr Snow observed fatal <strong>Broad Street Pump Clustering</strong> while noting that workers at the <strong>Lion Brewery Zero Fatalities</strong> drank only beer.",
-          "title": "Dr John Snow’s Spot Map & The Lion Brewery Anomaly",
+          "title": "Dr John Snow’s Spot Map & The Lion Brewery",
           "dates": "September 1854",
           "question": "How did Dr John Snow’s spot map link cholera deaths to Broad Street?",
           "prose_hash": "80f80044c2"
@@ -9411,7 +9411,7 @@ export default {
             "step": 2,
             "para_ref": "[6.2]",
             "date": "Scientific Epidemiology",
-            "title": "Factor 1: Dr John Snow & Scientific Epidemiology",
+            "title": "Dr John Snow & the Broad Street Pump",
             "actor": "Dr John Snow & St James Vestry",
             "tag": "🗺️ SCIENCE & DATA",
             "trigger": "Dr Snow mapped Soho fatalities, identified the Broad Street pump, and proved cholera was waterborne before germs could be seen.",
@@ -9439,7 +9439,7 @@ export default {
             "step": 4,
             "para_ref": "[6.4]",
             "date": "Germ Theory",
-            "title": "Factor 3: Louis Pasteur & The Germ Theory",
+            "title": "Louis Pasteur, Robert Koch & Germ Theory",
             "actor": "Louis Pasteur & Robert Koch",
             "tag": "🔬 BACTERIOLOGY",
             "trigger": "In 1861, Louis Pasteur proved Germ Theory with curved swan-neck flasks; in 1884, Robert Koch spotted the comma-shaped cholera microbe under his microscope.",
@@ -9509,7 +9509,7 @@ export default {
         {
           "ref": "[6.2]",
           "period": "1854",
-          "title": "Detective Epidemiology: Dr John Snow and the Broad Street Pump (1854)",
+          "title": "Dr John Snow & the Broad Street Pump",
           "image": "/images/ks3_was/was_l6_b1_john_snow_replica_pump_soho.jpg",
           "image_alt": "Cast-iron handleless replica of the 1854 Broad Street water pump standing on an octagonal granite memorial plinth with explanatory plaque on Broadwick Street in Soho, London",
           "caption": "The Handleless Broad Street Memorial Water Pump on Broadwick Street, Soho: Commemorating Dr John Snow’s September 1854 epidemiological investigation that traced 616 local cholera deaths to sewage-contaminated well water.",
@@ -9529,7 +9529,7 @@ export default {
         {
           "ref": "[6.4]",
           "period": "1861",
-          "title": "Laboratory Proof: Louis Pasteur's Germ Theory and Robert Koch (1861–1884)",
+          "title": "Louis Pasteur, Robert Koch & Germ Theory",
           "image": "/images/ks3_was/was_l6_b3_pasteur_laboratory_edelfelt_1885.jpg",
           "image_alt": "Albert Edelfelt’s 1885 oil painting showing bearded French scientist Louis Pasteur standing attentively at a wooden laboratory bench examining a glass bottle surrounded by flasks and a microscope",
           "caption": "Albert Edelfelt, Louis Pasteur in His Laboratory (1885, Musée d’Orsay): Pasteur’s 1861 Germ Theory and Robert Koch’s 1884 discovery of the cholera microbe gave councils undeniable scientific proof for clean water.",
@@ -10154,7 +10154,7 @@ export default {
             }
           ],
           "model_sentence": "Under the decisive authority of <strong>Dr John Snow</strong>, strategic pressure surrounding <strong>miasma</strong> intensified, fundamentally altering the situation through <strong>spot map</strong>.",
-          "title": "Dr John Snow and Scientific Epidemiology (1854)",
+          "title": "Dr John Snow & the Broad Street Pump",
           "dates": "Scientific Epidemiology",
           "question": "How did Dr John Snow prove in 1854 that cholera spread through water?",
           "questionHeading": "How did Dr John Snow prove in 1854 that cholera spread through water?",
@@ -10214,7 +10214,7 @@ export default {
             }
           ],
           "model_sentence": "Under the decisive authority of <strong>Louis Pasteur</strong>, strategic pressure surrounding <strong>spontaneous generation</strong> intensified, fundamentally altering the situation through <strong>Germ Theory of Disease</strong>.",
-          "title": "Louis Pasteur, Robert Koch and Germ Theory (1861–1884)",
+          "title": "Louis Pasteur, Robert Koch & Germ Theory",
           "dates": "Germ Theory",
           "question": "How did Louis Pasteur and Robert Koch prove tiny microbes caused disease?",
           "questionHeading": "How did Louis Pasteur and Robert Koch prove tiny microbes caused disease?",
@@ -10829,10 +10829,10 @@ export default {
         {
           "question": "What force moved water along Roman aqueducts from mountain springs into cities?",
           "options": [
-            "Coal-fired steam pumps",
-            "Gentle downward gravity along carefully angled stone channels",
-            "Teams of horses pulling buckets",
-            "Windmills on the city walls"
+            "Coal-fired steam water pumps",
+            "Gentle gravity along stone channels",
+            "Teams of horses lifting buckets",
+            "Tall windmills on city walls"
           ],
           "correctIndex": 1,
           "feedback": "Roman engineers angled aqueducts with millimetre precision so gravity carried water steadily downhill."
@@ -10840,10 +10840,10 @@ export default {
         {
           "question": "What happened inside the stone settling tanks built just outside Rome’s walls?",
           "options": [
-            "Water was boiled over wood fires",
-            "Pebbles and river silt sank to the bottom so water flowed clear",
-            "Soldiers swam in the tanks",
-            "Tax collectors weighed water barrels"
+            "Workers boiled the river water over oak fires",
+            "Pebbles and mud sank so water flowed clear",
+            "Roman soldiers trained and swam in the pools",
+            "Tax collectors weighed sealed water barrels"
           ],
           "correctIndex": 1,
           "feedback": "Slowing the flow in deep stone basins let grit and mud sink before clean water entered town pipes."
@@ -10851,10 +10851,10 @@ export default {
         {
           "question": "How did Romans use the spare overflow water from their public street fountains?",
           "options": [
-            "They bottled it for sale in Egypt",
-            "It continuously flushed street drains and the Cloaca Maxima sewer",
-            "They poured it into dry desert valleys",
-            "They locked it inside iron chests"
+            "Merchants bottled it to ship across to Egypt",
+            "It rushed through the Cloaca Maxima sewer",
+            "Engineers drained it into dry desert valleys",
+            "Guards locked it inside sealed iron cisterns"
           ],
           "correctIndex": 1,
           "feedback": "Surplus fountain water ran nonstop beneath the streets, washing waste out through stone sewers."
@@ -10932,10 +10932,10 @@ export default {
         {
           "question": "What job did medieval \"gong-fermors\" carry out after the nine o'clock curfew bell?",
           "options": [
-            "Ringing cathedral bells for morning prayer",
-            "Emptying backyard cesspits with buckets and carts in the dark",
-            "Testing river water with white cards",
-            "Building stone aqueduct arches"
+            "Ringing loud cathedral bells for morning prayer",
+            "Emptying backyard cesspits by bucket and cart",
+            "Testing muddy river water with torn white cards",
+            "Building tall limestone arches for aqueducts"
           ],
           "correctIndex": 1,
           "feedback": "Gong-fermors worked strictly at night, earning high pay for the foul task of digging out backyard cesspits."
@@ -10943,10 +10943,10 @@ export default {
         {
           "question": "Why did backyard cesspits make medieval town wells so dangerous to drink from?",
           "options": [
-            "Gong-fermors locked the wells at night",
-            "Human waste leaked through porous soil straight into nearby shallow drinking wells",
-            "Monks diverted all river water into priories",
-            "Wells froze solid every summer"
+            "Night-time gong-fermors locked every well at dusk",
+            "Leaky cesspits seeped through soil into wells",
+            "Wealthy monks diverted all clean streams away",
+            "Shallow backyard wells froze solid each summer"
           ],
           "correctIndex": 1,
           "feedback": "Unlined or cracked cesspits let waste seep underground into neighbouring shallow drinking wells."
@@ -10954,10 +10954,10 @@ export default {
         {
           "question": "Why did King Edward III demand that the Mayor clean London’s streets during the 1349 Black Death?",
           "options": [
-            "He knew microscopic fleas lived on black rats",
-            "His doctors believed breathing foul \"bad air\" (miasma) from street filth caused plague",
-            "He was preparing for the Great Exhibition",
-            "He wanted to build underground brick railways"
+            "He knew tiny fleas on black rats spread plague",
+            "Royal doctors warned foul \"bad air\" bred plague",
+            "He was preparing streets for a royal tournament",
+            "He wanted to dig underground brick rail tunnels"
           ],
           "correctIndex": 1,
           "feedback": "Medieval physicians blamed miasma (venomous bad air), so Edward III hoped clearing smelly waste would halt the pestilence."
@@ -11035,10 +11035,10 @@ export default {
         {
           "question": "Under the 1665 Plague Orders, what happened when someone caught the plague inside a London house?",
           "options": [
-            "They were sent by boat to France",
-            "A red cross was painted on the door and the whole family was locked in for 40 days",
-            "Free clean water was piped into their kitchen",
-            "Doctors injected them with antibiotics"
+            "Parish boats shipped the whole family across to France",
+            "Families were locked behind a red cross for forty days",
+            "Council workers piped fresh spring water to the kitchen",
+            "Royal doctors treated every relative with antibiotics"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Parish watchmen kept the entire household locked indoors for forty days behind a painted red cross."
@@ -11046,10 +11046,10 @@ export default {
         {
           "question": "Why did Pepys buy roll-tobacco to smell and chew right after walking down Drury Lane?",
           "options": [
-            "He was celebrating a naval victory",
-            "He hoped strong tobacco fumes would protect him from breathing \"bad air\"",
-            "Tobacco was rationed by coupons",
-            "Doctors knew tobacco killed fleas"
+            "He was celebrating a great English naval victory",
+            "He feared he had breathed poisoned plague air",
+            "Sweet tobacco leaves were rationed by coupons",
+            "London doctors proved tobacco smoke killed fleas"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Fearing he had breathed poisoned air on Drury Lane, Pepys smelled and chewed strong roll-tobacco to calm his dread."
@@ -11057,10 +11057,10 @@ export default {
         {
           "question": "Why were coal fires burned at London street corners for three days and nights in September 1665?",
           "options": [
-            "To light dark streets for carriages",
-            "To purify what people thought was poisoned plague air",
-            "To melt lead water pipes",
-            "To cook bread for watchmen"
+            "To light dark London streets for carriages",
+            "To cleanse what people thought was bad air",
+            "To melt cracked lead water pipes for repair",
+            "To bake warm bread for parish watchmen"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Believing poisoned air spread the plague, Londoners burned coal fires at street corners hoping to cleanse the air."
@@ -11138,9 +11138,9 @@ export default {
         {
           "question": "Why had the invention of flushing toilets actually made the River Thames MORE polluted by the 1850s?",
           "options": [
-            "Toilets used salty seawater",
-            "New flushing toilets poured raw waste straight into old drains and out into the Thames",
-            "Gong-fermors went on strike",
+            "Toilets pumped salty seawater into London",
+            "They sent raw waste straight into the Thames",
+            "Night-time gong-fermors went on strike",
             "Steamships dumped coal ash at Westminster"
           ],
           "correctIndex": 1,
@@ -11149,10 +11149,10 @@ export default {
         {
           "question": "How deep did Michael Faraday’s white card pieces sink in the Thames before disappearing completely from view?",
           "options": [
-            "Less than one inch below the surface",
-            "Six feet down",
+            "Less than one inch down",
+            "More than six feet down",
             "Twenty feet to the riverbed",
-            "They floated cleanly to the sea"
+            "Cleanly out to the sea"
           ],
           "correctIndex": 0,
           "feedback": "Even in bright July sunshine, thick sewage hid Faraday’s white cards before they sank a single inch!"
@@ -11253,10 +11253,10 @@ export default {
         {
           "question": "Why did none of the 70 men working at the Lion Brewery on Broad Street die of cholera?",
           "options": [
-            "They wore rubber masks at work",
-            "They drank free brewery beer and never drank water from the Broad Street pump",
+            "They wore thick cloth face masks during work",
+            "They drank brewery beer instead of pump water",
             "They lived in Brighton and commuted by train",
-            "They burned coal fires outside the brewery door"
+            "They burned coal fires outside the brewery gate"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Brewery workers drank a daily allowance of brewery beer and never touched the contaminated pump water."
@@ -11264,10 +11264,10 @@ export default {
         {
           "question": "What was discovered underground just three feet away from the Broad Street pump well?",
           "options": [
-            "An ancient Roman mosaic",
-            "A cracked cesspit beneath 40 Broad Street leaking contaminated baby-wash water",
-            "A broken gas main",
-            "Joseph Bazalgette’s brick sewer"
+            "An ancient Roman bathhouse mosaic floor",
+            "A cracked cesspit beneath 40 Broad Street",
+            "A leaking cast-iron street gas pipeline",
+            "Joseph Bazalgette’s new main brick sewer"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Digging uncovered a cracked brick cesspit at 40 Broad Street where Frances Lewis had rinsed her sick baby’s nappies just three feet from the well."
@@ -11345,8 +11345,8 @@ export default {
         {
           "question": "How many miles of giant main \"intercepting sewers\" did Joseph Bazalgette build beneath London?",
           "options": [
-            "5 miles",
-            "82 miles (plus over 1,000 miles of street sewers)",
+            "5 miles of stone channels",
+            "82 miles of main sewers",
             "500 miles across Scotland",
             "12 miles of wooden pipes"
           ],
@@ -11367,10 +11367,10 @@ export default {
         {
           "question": "What made the 1875 Public Health Act far more effective than the earlier 1848 Act?",
           "options": [
-            "It banned flushing toilets",
-            "It was compulsory, forcing every council in Britain to provide clean water and closed sewers",
-            "It ordered street coal fires in every town",
-            "It applied only to Westminster Palace"
+            "It banned all flushing toilets in British cities",
+            "It made clean water and sewers compulsory by law",
+            "It ordered street coal fires in every market town",
+            "It applied only to Parliament at Westminster"
           ],
           "correctIndex": 1,
           "feedback": "Unlike the weak voluntary 1848 law, the 1875 Public Health Act forced every town council to provide clean water and closed sewers."

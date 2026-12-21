@@ -9601,10 +9601,10 @@
         {
           "question": "How did King Henry VIII respond after promising a royal pardon to scatter the 30,000 Pilgrimage of Grace marchers?",
           "options": [
-            "He reopened every Yorkshire abbey",
-            "He made Robert Aske Archbishop of York",
-            "He broke his promise and hanged Robert Aske in chains at York",
-            "He fled to France for safety"
+            "He reopened every dissolved abbey across Yorkshire",
+            "He appointed Robert Aske as the new Archbishop of York",
+            "He broke his promise and hanged Aske in iron chains",
+            "He dismissed Cromwell and fled to France for safety"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right. Once the crowds went home, Henry broke his promise and hanged Robert Aske in iron chains from York’s high tower."
@@ -9682,10 +9682,10 @@
         {
           "question": "How much was the fine under Elizabeth’s 1559 Settlement for missing Sunday service without a good excuse?",
           "options": [
-            "One gold sovereign",
-            "Twelve pence, given to the parish poor",
-            "Ten years in the Tower of London",
-            "Half a farmer’s harvest"
+            "One gold sovereign paid straight to the Crown",
+            "Twelve pence, given to help the poor",
+            "Ten years imprisoned in the Tower of London",
+            "Half of a local farmer’s autumn harvest"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Parishioners who skipped Sunday service ('recusants') paid a twelve-pence fine to help the poor."
@@ -9693,10 +9693,10 @@
         {
           "question": "What event in 1570 shattered Elizabeth’s early religious truce and turned secret Catholic missions into treason suspects?",
           "options": [
-            "The Great Fire of London",
-            "Henry VIII’s marriage to Anne Boleyn",
-            "Pope Pius V excommunicating Elizabeth and urging her overthrow",
-            "The signing of the Bill of Rights"
+            "The Great Fire destroying St Paul’s Cathedral in London",
+            "Henry VIII’s royal marriage to Anne Boleyn at Greenwich",
+            "Pope Pius V excommunicating Elizabeth to depose her",
+            "Parliament signing the constitutional Bill of Rights"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. In 1570 Pope Pius V excommunicated Elizabeth and urged loyal Catholics to depose her, shattering the earlier truce."
@@ -9785,10 +9785,10 @@
         {
           "question": "What did Queen Elizabeth wear over her white velvet gown when she rode into Tilbury Camp on 9 August 1588?",
           "options": [
-            "A purple coronation cloak",
+            "A heavy purple coronation cloak",
             "A polished silver breastplate",
-            "A Spanish steel helmet",
-            "A black mourning veil"
+            "A captured Spanish steel helmet",
+            "A plain black wool mourning veil"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Wearing a polished silver breastplate visually reinforced her pledge to stand with her soldiers in battle."
@@ -9796,10 +9796,10 @@
         {
           "question": "Where did Elizabeth tell her troops she placed her 'chiefest strength and safeguard'?",
           "options": [
-            "In foreign mercenaries",
-            "In stone castle walls",
+            "In paid foreign mercenaries from Europe",
+            "In thick stone walls along the Thames",
             "In the loyal hearts of her subjects",
-            "In Spanish gold treasure"
+            "In captured Spanish galleon treasure"
           ],
           "correctIndex": 2,
           "feedback": "Spot on. Contrasting herself with fearful 'tyrants', Elizabeth praised the loyal hearts of her people."
@@ -9889,10 +9889,10 @@
         {
           "question": "Why did Charles I ask Thomas Herbert for a second shirt before walking to Whitehall?",
           "options": [
-            "To hide a secret letter to France",
-            "So he would not shiver in the frost and look afraid",
-            "To cushion his shoulders against armour",
-            "Because his royal robes had been stolen"
+            "To hide a secret royal letter bound for France",
+            "So he would not shake in the cold and seem afraid",
+            "To pad his shoulders beneath heavy armour",
+            "Because guards had taken his royal velvet robes"
           ],
           "correctIndex": 1,
           "feedback": "Correct! With the Thames frozen solid, Charles wore two shirts so nobody would mistake shivering from cold for fear of death."
@@ -9900,10 +9900,10 @@
         {
           "question": "Who recorded the famous 'dismal, universal groan' of the Whitehall crowd in his diary?",
           "options": [
-            "Oliver Cromwell",
-            "Seventeen-year-old schoolboy Philip Henry",
-            "King Philip II",
-            "Judge John Bradshaw"
+            "General Oliver Cromwell",
+            "Schoolboy Philip Henry",
+            "King Philip II of Spain",
+            "Chief Judge John Bradshaw"
           ],
           "correctIndex": 1,
           "feedback": "Spot on. Seventeen-year-old Westminster pupil Philip Henry stood in the street below the Banqueting House and wrote down the crowd’s groan."
@@ -9992,10 +9992,10 @@
         {
           "question": "In Andrew Marvell’s 1650 poem, what happens when monarchs 'plead the ancient rights in vain'?",
           "options": [
-            "Foreign kings immediately rescue them",
-            "Those rights hold or break depending on real political strength",
-            "Parliament abolishes all taxes forever",
-            "The Pope crowns a new ruler"
+            "Foreign kings march immediately to rescue them",
+            "Rights hold or break as rulers are strong or weak",
+            "Parliament abolishes all royal taxes for good",
+            "The Pope in Rome crowns a rival English ruler"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Marvell wrote that ancient rights 'hold or break, as men are strong or weak'—meaning real strength decided who ruled."

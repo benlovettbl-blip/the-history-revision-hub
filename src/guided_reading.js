@@ -1,4 +1,5 @@
-import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
+import { getAssetUrl, resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
+import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
 import { LITERARY_FURTHER_READING, buildBookshopUkUrl } from './data/literary_further_reading.js';
 import {
@@ -20,6 +21,31 @@ import {
 
 const COMFORT_STORAGE_KEY = 'hh_literary_comfort_v1';
 let cachedEditorialPromise = null;
+let cachedWordWhispersManifest = null;
+let cachedWordWhispersPromise = null;
+
+function loadWordWhispersManifest() {
+  if (cachedWordWhispersManifest) return Promise.resolve(cachedWordWhispersManifest);
+  if (typeof fetch !== 'function') return Promise.resolve(null);
+  if (!cachedWordWhispersPromise) {
+    cachedWordWhispersPromise = fetch(getAssetUrl('/data/word_whispers_audio_manifest.json'))
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data === 'object') cachedWordWhispersManifest = data;
+        return cachedWordWhispersManifest;
+      })
+      .catch(() => null);
+  }
+  return cachedWordWhispersPromise;
+}
+
+function normalizeWhisperLookupKey(raw) {
+  return String(raw || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
 
 function loadLiteraryEditorialJson() {
   if (typeof fetch !== 'function') return Promise.resolve({});
@@ -75,50 +101,38 @@ function saveComfortPrefs(prefs) {
   } catch (_) {}
 }
 
-export function cancelReadingSpeech() {
-  cancelSpeech();
-  if (typeof window !== 'undefined' && window.speechSynthesis) {
-    try {
-      window.speechSynthesis.cancel();
-    } catch (_) {}
-  }
-}
-
-let activeVocabUtterance = null;
-let vocabSpeakDelayTimer = null;
-let vocabFallbackTimer = null;
-let vocabCleanupTimer = null;
+let activeWhisperAudio = null;
 let activeVocabBtn = null;
-let vocabVoicesPrimed = false;
-
-function primeVocabVoices() {
-  if (vocabVoicesPrimed || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
-  vocabVoicesPrimed = true;
-  try {
-    window.speechSynthesis.getVoices();
-    if (typeof window.speechSynthesis.addEventListener === 'function') {
-      window.speechSynthesis.addEventListener('voiceschanged', () => {
-        try {
-          window.speechSynthesis.getVoices();
-        } catch (_) {}
-      });
-    }
-  } catch (_) {}
-}
+let vocabCleanupTimer = null;
+let whisperSessionId = 0;
 
 function clearVocabSpeechTimers() {
-  if (vocabSpeakDelayTimer) {
-    clearTimeout(vocabSpeakDelayTimer);
-    vocabSpeakDelayTimer = null;
-  }
-  if (vocabFallbackTimer) {
-    clearTimeout(vocabFallbackTimer);
-    vocabFallbackTimer = null;
-  }
   if (vocabCleanupTimer) {
     clearTimeout(vocabCleanupTimer);
     vocabCleanupTimer = null;
   }
+}
+
+function stopActiveWhisperAudio() {
+  whisperSessionId++;
+  clearVocabSpeechTimers();
+  if (activeWhisperAudio) {
+    try {
+      activeWhisperAudio.onended = null;
+      activeWhisperAudio.onerror = null;
+      activeWhisperAudio.pause();
+      activeWhisperAudio.currentTime = 0;
+    } catch (_) {}
+  }
+  if (activeVocabBtn) {
+    activeVocabBtn.classList.remove('is-speaking');
+    activeVocabBtn = null;
+  }
+}
+
+export function cancelReadingSpeech() {
+  cancelSpeech();
+  stopActiveWhisperAudio();
 }
 
 function finishVocabButtonState(btnEl) {
@@ -128,147 +142,72 @@ function finishVocabButtonState(btnEl) {
     activeVocabBtn.classList.remove('is-speaking');
   }
   activeVocabBtn = null;
-  activeVocabUtterance = null;
 }
 
-function pickLocalUkVoice(voices) {
-  if (!Array.isArray(voices) || voices.length === 0) return null;
-  const isLocalGb = (v) =>
-    /en[-_]GB/i.test(v.lang || '') && v.localService !== false && !/espeak/i.test(v.name || '');
-  return (
-    voices.find((v) => isLocalGb(v) && /natural|neural|google|serena|daniel|kate|oliver/i.test(v.name || '')) ||
-    voices.find((v) => isLocalGb(v) && !/desktop|hazel|david|zira|george|susan/i.test(v.name || '')) ||
-    voices.find((v) => isLocalGb(v)) ||
-    null
-  );
-}
+async function speakVocabularyTerm(termText, btnEl, voiceKey = 'male_historian') {
+  if (typeof window === 'undefined' || !termText) return;
+  const normKey = normalizeWhisperLookupKey(termText);
+  if (!normKey) return;
 
-function pickOnlineUkVoice(voices) {
-  if (!Array.isArray(voices) || voices.length === 0) return null;
-  return (
-    voices.find(
-      (v) =>
-        /en[-_]GB/i.test(v.lang || '') &&
-        v.localService === false &&
-        /natural|sonia|ryan|google|serena/i.test(v.name || ''),
-    ) ||
-    voices.find((v) => /en[-_]GB/i.test(v.lang || '') && v.localService === false) ||
-    null
-  );
-}
-
-function speakVocabularyTerm(termText, btnEl) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window) || !termText) return;
-  const cleanTerm = String(termText).trim();
-  if (!cleanTerm) return;
-
-  primeVocabVoices();
-  clearVocabSpeechTimers();
-  if (activeVocabBtn) {
-    activeVocabBtn.classList.remove('is-speaking');
-  }
+  const wasSameActive =
+    activeVocabBtn === btnEl && activeWhisperAudio && !activeWhisperAudio.paused && !activeWhisperAudio.ended;
+  stopActiveWhisperAudio();
+  if (wasSameActive) return;
 
   try {
     pauseSpeechIfPlaying();
   } catch (_) {}
 
-  try {
-    window.speechSynthesis.cancel();
-    if (window.speechSynthesis.paused) {
-      window.speechSynthesis.resume();
-    }
-  } catch (_) {}
-
+  const mySession = ++whisperSessionId;
   if (btnEl) {
     btnEl.classList.add('is-speaking');
     activeVocabBtn = btnEl;
   }
 
-  const runSpeakAttempt = (allowOnline) => {
-    try {
-      const voices = window.speechSynthesis.getVoices() || [];
-      const localGb = pickLocalUkVoice(voices);
-      const onlineGb = allowOnline ? pickOnlineUkVoice(voices) : null;
-      const chosenVoice = allowOnline ? localGb || onlineGb : localGb;
+  try {
+    tryConfigureIosPlaybackSession();
+  } catch (_) {}
 
-      const utter = new SpeechSynthesisUtterance(cleanTerm);
-      utter.lang = 'en-GB';
-      utter.rate = 0.88;
-      if (chosenVoice) utter.voice = chosenVoice;
+  const manifest = cachedWordWhispersManifest || (await loadWordWhispersManifest());
+  if (mySession !== whisperSessionId) return;
 
-      activeVocabUtterance = utter;
-      let started = false;
-      let retried = false;
+  const normalizedVoice = voiceKey === 'female_historian' ? 'female_historian' : 'male_historian';
+  const relPath =
+    manifest?.clips?.[`${normalizedVoice}::${normKey}`] ||
+    manifest?.byTerm?.[normKey] ||
+    '';
 
-      const retryWithLocalFallback = () => {
-        if (retried || activeVocabUtterance !== utter) return;
-        retried = true;
-        if (vocabFallbackTimer) {
-          clearTimeout(vocabFallbackTimer);
-          vocabFallbackTimer = null;
-        }
-        try {
-          window.speechSynthesis.cancel();
-          if (window.speechSynthesis.paused) window.speechSynthesis.resume();
-        } catch (_) {}
-        const fallbackVoices = window.speechSynthesis.getVoices() || [];
-        const fallbackVoice = pickLocalUkVoice(fallbackVoices);
-        const fbUtter = new SpeechSynthesisUtterance(cleanTerm);
-        fbUtter.lang = 'en-GB';
-        fbUtter.rate = 0.88;
-        if (fallbackVoice) fbUtter.voice = fallbackVoice;
-        activeVocabUtterance = fbUtter;
-        fbUtter.onend = () => {
-          if (activeVocabUtterance === fbUtter) finishVocabButtonState(btnEl);
-        };
-        fbUtter.onerror = () => {
-          if (activeVocabUtterance === fbUtter) finishVocabButtonState(btnEl);
-        };
-        window.speechSynthesis.speak(fbUtter);
-      };
+  if (!relPath) {
+    finishVocabButtonState(btnEl);
+    return;
+  }
 
-      utter.onstart = () => {
-        started = true;
-        if (vocabFallbackTimer) {
-          clearTimeout(vocabFallbackTimer);
-          vocabFallbackTimer = null;
-        }
-      };
-      utter.onend = () => {
-        if (activeVocabUtterance === utter) finishVocabButtonState(btnEl);
-      };
-      utter.onerror = () => {
-        if (activeVocabUtterance !== utter) return;
-        if (allowOnline && chosenVoice && chosenVoice.localService === false) {
-          retryWithLocalFallback();
-        } else {
-          finishVocabButtonState(btnEl);
-        }
-      };
-
-      window.speechSynthesis.speak(utter);
-
-      if (allowOnline && chosenVoice && chosenVoice.localService === false) {
-        vocabFallbackTimer = setTimeout(() => {
-          vocabFallbackTimer = null;
-          if (!started && activeVocabUtterance === utter) {
-            retryWithLocalFallback();
-          }
-        }, 750);
-      }
-
-      vocabCleanupTimer = setTimeout(() => {
-        if (activeVocabBtn === btnEl) finishVocabButtonState(btnEl);
-      }, 4000);
-    } catch (_) {
-      finishVocabButtonState(btnEl);
+  try {
+    if (!activeWhisperAudio) {
+      activeWhisperAudio = new Audio();
+      activeWhisperAudio.preload = 'auto';
     }
-  };
+    const audioEl = activeWhisperAudio;
+    audioEl.pause();
+    audioEl.src = resolveAudioUrl(relPath);
+    audioEl.playbackRate = 1.0;
+    audioEl.currentTime = 0;
 
-  vocabSpeakDelayTimer = setTimeout(() => {
-    vocabSpeakDelayTimer = null;
-    runSpeakAttempt(true);
-  }, 60);
+    audioEl.onended = () => {
+      if (mySession === whisperSessionId) finishVocabButtonState(btnEl);
+    };
+    audioEl.onerror = () => {
+      if (mySession === whisperSessionId) finishVocabButtonState(btnEl);
+    };
+
+    vocabCleanupTimer = setTimeout(() => {
+      if (mySession === whisperSessionId) finishVocabButtonState(btnEl);
+    }, 8000);
+
+    await audioEl.play();
+  } catch (_) {
+    if (mySession === whisperSessionId) finishVocabButtonState(btnEl);
+  }
 }
 
 export function ensureGuidedReadingStyles() {
@@ -1395,7 +1334,7 @@ function cleanDeduplicatedSubtype(rawSubtype, pillLabel) {
   return s;
 }
 
-function renderWordWhispersRailHTML(items) {
+function renderWordWhispersRailHTML(items, whisperVoiceKey = 'male_historian') {
   if (!items || items.length === 0) return '';
 
   return `
@@ -1408,26 +1347,24 @@ function renderWordWhispersRailHTML(items) {
       </div>
       <div>
         ${items
-          .map(
-            (item) => `
+          .map((item) => {
+            const safeTerm = String(item.term || '').replace(/"/g, '&quot;');
+            const pillLabel = item.pronunciation ? item.pronunciation : 'Hear';
+            return `
           <div class="reading-whisper-item">
             <div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-bottom: 3px;">
               <strong style="font-size: 0.85rem; color: #0f172a;">${item.term}</strong>
-              ${
-                item.pronunciation
-                  ? `<button type="button" class="vocab-pronounce-btn no-print-reading" data-speak-term="${String(item.term || '').replace(/"/g, '&quot;')}" title="Tap to hear '${String(item.term || '').replace(/"/g, '&quot;')}' pronounced aloud">
-                      <i class="fa-solid fa-volume-high" style="font-size: 0.62rem;"></i>
-                      <span>${item.pronunciation}</span>
-                    </button>`
-                  : ''
-              }
+              <button type="button" class="vocab-pronounce-btn no-print-reading" data-speak-term="${safeTerm}" data-voice-key="${whisperVoiceKey}" title="Tap to hear '${safeTerm}' pronounced aloud">
+                <i class="fa-solid fa-volume-high" style="font-size: 0.62rem;"></i>
+                <span>${pillLabel}</span>
+              </button>
             </div>
             <div style="font-size: 0.8rem; color: #475569; line-height: 1.4;">
               ${item.def}
             </div>
           </div>
-        `
-          )
+        `;
+          })
           .join('')}
       </div>
     </div>
@@ -2054,7 +1991,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
 
     const noun = resolvePassageNoun(readingData);
     const glossaryItems = extractGlossaryItems(rawExtract, readingData.vocabVault);
-    const wordWhispersHtml = renderWordWhispersRailHTML(glossaryItems);
 
     const resolvedStudioReadingUrl =
       readingData.studio_audio ||
@@ -2063,6 +1999,11 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         : '');
     const resolvedStudioReadingLabel =
       readingData.studio_voice_label || 'Studio Cast Narration';
+    const whisperVoiceKey = /female/i.test(resolvedStudioReadingLabel)
+      ? 'female_historian'
+      : 'male_historian';
+    const wordWhispersHtml = renderWordWhispersRailHTML(glossaryItems, whisperVoiceKey);
+    loadWordWhispersManifest();
 
     const prov = resolveProvenancePresentation(readingData);
     const provNote = readingData.provenance_note || prov.defaultNote;
@@ -2454,11 +2395,11 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
       </div>
     `;
 
-    // Wire Tap-to-Hear Pronunciation Pills in Step 1
+    // Wire Tap-to-Hear Studio Pronunciation Pills in Word Whispers
     target.querySelectorAll('.vocab-pronounce-btn').forEach((btn) => {
       btn.onclick = (e) => {
         e.stopPropagation();
-        speakVocabularyTerm(btn.dataset.speakTerm, btn);
+        speakVocabularyTerm(btn.dataset.speakTerm, btn, btn.dataset.voiceKey || whisperVoiceKey);
       };
     });
 

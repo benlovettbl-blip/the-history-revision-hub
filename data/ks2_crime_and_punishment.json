@@ -6456,10 +6456,10 @@
         {
           "question": "What metal did Roman Britons at Aquae Sulis (Bath) scratch their curse messages onto?",
           "options": [
-            "Heavy cast iron",
-            "Thin sheets of soft grey lead or pewter",
-            "Solid yellow gold",
-            "Shiny aluminium foil"
+            "Thick plates of heavy cast iron",
+            "Thin sheets of lead or pewter",
+            "Hammered bars of solid yellow gold",
+            "Flat sheets of shiny aluminium foil"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Thin sheets of soft lead were cheap, easy to scratch with a pointed stylus, and sank straight into the sacred spring."
@@ -6478,10 +6478,10 @@
         {
           "question": "Why did Roman victims turn to curse tablets when nobody saw who stole their belongings?",
           "options": [
-            "Because Roman courts were closed every day of the year",
-            "Because Roman Britain had no police detectives, so victims had to catch suspects themselves",
-            "Because writing on paper was banned by the Emperor",
-            "Because legionaries stole every cloak in Britain"
+            "Because Roman courts stayed closed for most of the year",
+            "Because there were no police to hunt down unseen thieves",
+            "Because writing letters on paper was banned by the Emperor",
+            "Because Roman soldiers kept every lost cloak for themselves"
           ],
           "correctIndex": 1,
           "feedback": "Well remembered! Without detectives or cameras, ordinary people hoped fear of the goddess would make guilty thieves confess."
@@ -6563,10 +6563,10 @@
         {
           "question": "What did the Old English word 'wergild' literally mean?",
           "options": [
-            "Iron prison door",
-            "Person-price (silver compensation paid to stop family blood feuds)",
-            "Royal hunting forest",
-            "Hot iron bar"
+            "Heavy iron prison gate",
+            "Person-price in silver",
+            "Royal deer-hunting wood",
+            "Trial by heated iron bar"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! 'Wer' meant person and 'gild' meant payment or price—fixing exact silver sums for every injury."
@@ -6574,10 +6574,10 @@
         {
           "question": "What had to happen the moment someone shouted the 'Hue and Cry' in an Anglo-Saxon village?",
           "options": [
-            "Everyone locked their doors and hid under beds",
+            "Everyone bolted their doors and stayed quietly indoors",
             "Only paid uniformed police officers chased the suspect",
-            "Every villager within earshot had to stop work immediately and join the chase",
-            "Villagers wrote a letter to Rome and waited six months"
+            "Every villager in earshot had to stop work and join the chase",
+            "Villagers sent a written plea to London and waited weeks"
           ],
           "correctIndex": 2,
           "feedback": "Well remembered! Community policing relied on every single neighbour dropping tools to track the suspect together."
@@ -6648,10 +6648,10 @@
         {
           "question": "What did being declared a medieval 'outlaw' actually mean?",
           "options": [
-            "You were promoted to judge in the King's court",
-            "You were placed 'outside the law's protection' for fleeing trial, forcing many fugitives into woods",
-            "You were given a free royal deer every Christmas",
-            "You wore a blue police uniform in London"
+            "You were appointed as a senior judge in the King's court",
+            "You were placed 'outside the law' after fleeing court",
+            "You were granted free hunting rights in royal woodlands",
+            "You patrolled medieval towns in a royal sheriff's badge"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Anyone who refused three court summonses was placed outside the law, losing all legal safety."
@@ -6659,10 +6659,10 @@
         {
           "question": "Who did Robin Hood tell Little John to keep firmly in mind as their main rival in the ballad?",
           "options": [
-            "Emperor Claudius",
+            "The Roman Emperor Claudius",
             "The Sheriff of Nottingham",
-            "Sir Robert Peel",
-            "Matthew Hopkins"
+            "The Mayor of medieval London",
+            "The Bishop of Canterbury"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! As the king's chief county tax collector and law officer, the Sheriff was the ballad's classic villain."
@@ -6670,10 +6670,10 @@
         {
           "question": "Why can legends like 'A Gest of Robyn Hode' still be useful clues for careful historians?",
           "options": [
-            "They prove every single word of Robin's adventures happened on camera",
-            "They reveal ordinary medieval villagers' real anger toward harsh Forest Laws and unfair sheriffs",
-            "They list modern DNA laboratory rules",
-            "They were written by Norman kings to praise deer poaching"
+            "They prove every single adventure in the ballad happened word for word",
+            "They show real anger at harsh Forest Laws and unfair sheriffs",
+            "They record the exact dates of every medieval sheriff's arrest",
+            "They were written by Norman kings to encourage deer poaching"
           ],
           "correctIndex": 1,
           "feedback": "Well remembered! Even folk ballads reveal real medieval attitudes toward justice, fair play, and royal Forest Laws."
@@ -6767,9 +6767,9 @@
           "question": "Where can visitors today still inspect the real sheet-iron lantern seized from Guy Fawkes on 5 November 1605?",
           "options": [
             "Inside the Ashmolean Museum in Oxford",
-            "At the bottom of the River Thames",
-            "Inside Bath's Roman Spring",
-            "Inside Pentonville Prison"
+            "At the bottom of the River Thames in London",
+            "Beside the steaming Roman Spring in Bath",
+            "Behind locked iron doors in Newgate Prison"
           ],
           "correctIndex": 0,
           "feedback": "Well remembered! Fawkes's iron dark lantern has been preserved at Oxford since 1641 as primary physical evidence."
@@ -6851,10 +6851,10 @@
         {
           "question": "Which practical skills did Elizabeth Fry help women and children learn inside Newgate Prison?",
           "options": [
-            "Jousting on warhorses",
-            "Reading, schooling for children, and patchwork needlework they could sell",
-            "Smuggling tea onto Cornish beaches",
-            "Building Roman aqueducts"
+            "Riding wooden warhorses in jousting tournaments",
+            "Reading lessons and sewing neat quilts to sell",
+            "Smuggling sacks of tea onto quiet coastal beaches",
+            "Carving tall stone arches for Roman aqueducts"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Reading and sewing gave women honest skills and small earnings so they did not have to steal when freed."
@@ -6862,10 +6862,10 @@
         {
           "question": "What did 'transportation' mean for over 160,000 British prisoners between 1787 and 1868?",
           "options": [
-            "Riding a free Royal Mail stagecoach to Scotland",
-            "Being shipped across the ocean to work in Australian convict colonies",
-            "Walking to the next village market",
-            "Patrolling London streets in a top hat"
+            "Riding a free Royal Mail coach across Scotland",
+            "Being shipped overseas to Australian penal colonies",
+            "Walking under guard to the next county market",
+            "Patrolling London streets in a tall top hat"
           ],
           "correctIndex": 1,
           "feedback": "Well remembered! After Britain lost American colonies, convict ships carried prisoners on long voyages to Australia."
@@ -6936,10 +6936,10 @@
         {
           "question": "Who wrote the famous Victorian detective story 'A Study in Scarlet' in 1887?",
           "options": [
-            "Sir Arthur Conan Doyle",
-            "King Henry II",
-            "Guy Fawkes",
-            "Thomas Harman"
+            "Arthur Conan Doyle",
+            "Robert Louis Stevenson",
+            "Isambard Kingdom Brunel",
+            "Professor Alec Jeffreys"
           ],
           "correctIndex": 0,
           "feedback": "Spot on! Trained as a medical doctor in Edinburgh, Conan Doyle inspired real police scientists worldwide."
@@ -6959,7 +6959,7 @@
           "question": "Which 1984 University of Leicester breakthrough can clear innocent suspects as well as identify guilty offenders?",
           "options": [
             "Wooden village stocks",
-            "DNA profiling (discovered by Professor Sir Alec Jeffreys)",
+            "DNA profiling",
             "Parish night-watch rattles",
             "Trial by cold water"
           ],

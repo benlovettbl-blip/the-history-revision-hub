@@ -10093,10 +10093,10 @@
         {
           "question": "Which fearsome weapon swung by Harold’s elite huscarls terrified Norman horsemen?",
           "options": [
-            "Heavy iron-tipped siege crossbows",
-            "Long two-handed Danish battleaxes",
-            "Early bronze gunpowder cannons",
-            "Curved Roman legionary short-swords"
+            "Heavy steel siege crossbows",
+            "Two-handed Danish battleaxes",
+            "Iron-wheeled gunpowder cannons",
+            "Curved Roman short-swords"
           ],
           "correctIndex": 1,
           "feedback": "Anglo-Saxon huscarls swung long two-handed battleaxes capable of splitting shields and chainmail."
@@ -10104,21 +10104,21 @@
         {
           "question": "What did Duke William do when a rumour spread across the battlefield that he had been killed?",
           "options": [
-            "He ordered his ships to sail back to Normandy immediately",
-            "He hid inside the wooden tower at Hastings Castle",
-            "He pushed back his iron helmet so his troops saw his face",
-            "He sent a bishop with a peace letter to King Harold"
+            "Retreated immediately to his Normandy ships",
+            "Pushed back his iron helmet to show his face",
+            "Rode away to hide inside Hastings Castle",
+            "Sent a written peace truce to King Harold"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "William rode across his retreating men’s path, lifted his helmet, and shouted, \"Look at me well! I live!\""
         },
         {
           "question": "How did the Norman \"feigned retreat\" break the English advantage on Senlac Hill?",
           "options": [
-            "Norman sappers dug a secret wooden tunnel right beneath Harold’s hill",
-            "Pretending to flee lured English fighters downhill and opened gaps in the shield-wall",
-            "Norman archers waited until heavy winter snow forced the English camp to surrender",
-            "Exhausted English soldiers ran out of drinking water at noon and abandoned the ridge"
+            "Norman sappers dug a secret tunnel under the hill",
+            "Pretending to flee made English men break ranks",
+            "Norman knights waited until winter snow arrived",
+            "English soldiers ran out of fresh water at noon"
           ],
           "correctIndex": 1,
           "feedback": "Luring defenders down onto flat ground broke the tight shield-wall so Norman cavalry could wheel round and cut them down."
@@ -10196,32 +10196,32 @@
         {
           "question": "Why did King William order the Domesday Survey at Christmas 1085?",
           "options": [
-            "To return conquered estates back to surviving Anglo-Saxon earls",
-            "To count how many stone cathedrals Archbishop Lanfranc controlled",
-            "To gather ships and timber for a planned naval invasion of Spain",
-            "To find out what England was worth and how much tax he could collect"
+            "To hand conquered estates back to Saxon earls",
+            "To learn what his kingdom was worth in tax",
+            "To count how many abbeys Thomas Becket owned",
+            "To prepare royal warships to invade Spain"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Spot on! Domesday Book told William exactly who held the land, what it was worth, and how much tax he could collect."
         },
         {
           "question": "According to the Anglo-Saxon Chronicle, what farm animals did William’s commissioners refuse to leave out?",
           "options": [
+            "Royal falcons, deer, and hunting hounds",
             "Not one ox, nor one cow, nor one pig",
-            "Not one hunting falcon, nor one royal hound",
-            "Not one Norman warhorse, nor one pack mule",
-            "Not one cathedral pigeon, nor one monastery swan"
+            "Trained warhorses, mules, and camels",
+            "Abbey swans, geese, and wild pigeons"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "feedback": "The chronicler complained bitterly that \"not one ox, nor one cow, nor one pig was left out\" of the King’s writ."
         },
         {
           "question": "Why did English villagers nickname the survey \"Domesday Book\"?",
           "options": [
-            "Because royal scribes wrote the parchment inside Dover Castle’s dome",
-            "Because its verdicts were as final as God’s Day of Judgment",
-            "Because it warned that the world would end in the year 1100",
-            "Because it was compiled by a famous Norman monk named Dominic"
+            "Scribes wrote it under Dover Castle’s dome",
+            "Like God’s Judgment Day, nobody could argue",
+            "It predicted the end of the world in 1100",
+            "It was copied by a monk named Dominic"
           ],
           "correctIndex": 1,
           "feedback": "\"Domesday\" meant Judgment Day—once your manor’s value was written inside the book, there was no appeal!"
@@ -10299,21 +10299,21 @@
         {
           "question": "What happened to the narrator (the clerk standing beside Becket) during the attack in Canterbury Cathedral?",
           "options": [
-            "He climbed a narrow spiral staircase and hid on the cathedral roof",
-            "He slammed the iron grate and locked the four knights in the crypt",
-            "His arm was deeply cut blocking the first sword blow aimed at Becket",
-            "He escaped on horseback to London to warn King Henry II of the murder"
+            "He fled up the stairs onto the cathedral roof",
+            "A sword sliced his arm as he shielded Becket",
+            "He locked the four knights inside the crypt",
+            "He rode all night to London to warn Henry II"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "Spot on! The eyewitness clerk wrapped his arms around Becket and threw his own arm forward to block the first sword blow."
         },
         {
           "question": "What had the four knights demanded Thomas Becket do immediately before attacking him?",
           "options": [
-            "Hand over the iron-bound Domesday Chest to royal guards",
-            "Lift the Church ban he had placed on the King’s bishops",
-            "Pay three years of unpaid scutage shield-money to the Crown",
-            "Travel immediately to Westminster to crown Prince John as king"
+            "Hand over the triple-locked Domesday Chest",
+            "Lift the Church ban on the King’s bishops",
+            "Pay eleven years of scutage shield-money",
+            "Crown young Prince John inside the abbey"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! The knights demanded that Becket lift the Church ban (excommunication) placed upon the King’s bishops, yet Thomas stood firm."
@@ -10321,12 +10321,12 @@
         {
           "question": "Why did Thomas Becket stop the frightened monks from bolting the heavy oak cathedral doors?",
           "options": [
-            "He said a house of prayer must not be turned into a fortress",
-            "The heavy iron door bars had rusted shut during the winter damp",
-            "He believed King Henry II was arriving peacefully for evening dinner",
-            "The panicked cathedral monks had dropped and lost the main gate keys"
+            "The heavy iron door bars had rusted shut",
+            "A house of prayer must not be a fortress",
+            "He expected King Henry II for evening supper",
+            "The frightened monks had lost the iron keys"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "feedback": "Well remembered! Becket stopped them calmly upon the steps, saying, \"It is not right to turn the house of prayer into a military fortress.\""
         }
       ],
@@ -10403,20 +10403,20 @@
           "question": "Which city threw open its gates to the rebel barons in May 1215, trapping King John?",
           "options": [
             "York",
+            "London",
             "Winchester",
-            "Canterbury",
-            "London"
+            "Canterbury"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Spot on! London citizens threw open the city gates to the rebel \"Army of God,\" leaving King John trapped."
         },
         {
           "question": "How was Magna Carta made official at Runnymede in June 1215?",
           "options": [
-            "Every peasant villager in England voted on the charter",
-            "Royal clerks pressed the King’s Great Seal into beeswax",
-            "King John carved his royal signature into a stone pillar",
-            "The Pope read the sixty-three Latin rules aloud in Rome"
+            "Every English villager voted in Runnymede",
+            "Clerks pressed the Great Seal into beeswax",
+            "King John carved his royal name into stone",
+            "The Pope read every clause aloud in Rome"
           ],
           "correctIndex": 1,
           "feedback": "Medieval charters were sealed with the royal Great Seal in wax, not signed with ink signatures."
@@ -10424,12 +10424,12 @@
         {
           "question": "Who was left OUT of Clause 39’s famous promise of fair trial in 1215?",
           "options": [
-            "Unfree peasant serfs tied to a lord’s manor",
-            "Wealthy Norman barons holding large royal estates",
-            "Rich London merchants who funded the rebel army",
-            "Mounted English knights who served in the shires"
+            "Wealthy Norman barons",
+            "Unfree peasant serfs",
+            "Rich London merchants",
+            "Armed English knights"
           ],
-          "correctIndex": 0,
+          "correctIndex": 1,
           "feedback": "Clause 39 applied specifically to \"free men,\" excluding the majority of English villagers who were unfree villeins."
         }
       ],
@@ -10506,31 +10506,31 @@
           "question": "What does Chaucer’s Middle English word \"swinker\" mean in his verse about the Ploughman?",
           "options": [
             "A royal tax collector",
-            "A castle cavalry knight",
             "A hard-working labourer",
+            "A castle knight",
             "A wealthy wool merchant"
           ],
-          "correctIndex": 2,
+          "correctIndex": 1,
           "feedback": "From Middle English swinken (to toil), a \"true swinker\" meant an honest, hard-working farm labourer."
         },
         {
           "question": "Why was the 1381 Poll Tax hated far more fiercely than earlier medieval taxes?",
           "options": [
-            "Only parish priests and monks were forced to pay it in silver",
-            "It doubled customs duties on French wine imported into London",
-            "It paid to rebuild stone Roman aqueducts across southern England",
-            "Every adult paid the exact same twelve pence, rich or poor"
+            "Only parish priests had to pay the silver fee",
+            "Poor labourers paid the same twelve pence as lords",
+            "It taxed French wine arriving at London docks",
+            "It funded new stone aqueducts across London"
           ],
-          "correctIndex": 3,
+          "correctIndex": 1,
           "feedback": "Spot on! Charging a poor villager the exact same twelve pence as a rich lord felt deeply unfair."
         },
         {
           "question": "Which legal documents did Wat Tyler’s rebels deliberately burn during the June 1381 rising?",
           "options": [
-            "Sealed parchment copies of King John’s Magna Carta",
-            "Manor rolls recording which families were unfree serfs",
-            "Geoffrey Chaucer’s hand-copied poetry manuscripts",
-            "Canterbury Priory’s painted lead water-pipe maps"
+            "Sealed copies of Magna Carta",
+            "Manor rolls recording serfdom",
+            "Geoffrey Chaucer’s poetry books",
+            "Canterbury Priory’s water maps"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Rebels burned the manor rolls to destroy the written records of their serfdom (villeinage)."

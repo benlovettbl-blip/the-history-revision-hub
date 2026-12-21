@@ -7751,10 +7751,10 @@
         {
           "question": "How does Wilfred Owen describe the exhausted soldiers trudging away from the flares in Stanza 1?",
           "options": [
-            "Marching briskly behind brass bands",
-            "\"Bent double, like old beggars under sacks\" and limping \"blood-shod\"",
-            "Riding fresh cavalry horses",
-            "Playing football in No Man’s Land"
+            "Marching briskly in step behind cheerful regimental brass bands",
+            "\"Bent double, like old beggars\" and limping \"blood-shod\"",
+            "Riding rested cavalry horses along dry French country roads",
+            "Playing lively rugby matches in the mud of No Man’s Land"
           ],
           "correctIndex": 1,
           "feedback": "Owen strips away heroic myths by comparing young frontline soldiers to exhausted \"old beggars\" marching asleep."
@@ -7762,10 +7762,10 @@
         {
           "question": "Through what object is Owen peering when he writes \"Dim through the misty panes and thick green light\"?",
           "options": [
-            "A stained-glass church window",
-            "The misty glass eyepieces of his clumsy gas helmet",
-            "A submarine periscope",
-            "A railway carriage window"
+            "The shattered stained-glass window of a village church",
+            "The misty eyepieces of his clumsy gas helmet",
+            "The fogged brass periscope of a coastal submarine",
+            "The rain-streaked glass window of a troop train"
           ],
           "correctIndex": 1,
           "feedback": "Soldiers peered out through the misted eyepieces (\"panes\") of their clumsy gas helmets into thick green poison gas."
@@ -7773,10 +7773,10 @@
         {
           "question": "What does the Latin phrase \"Dulce et decorum est pro patria mori\"—which Owen calls \"the old Lie\"—mean?",
           "options": [
-            "Victory belongs to the strongest fleet",
+            "Victory on land always belongs to the strongest navy",
             "It is sweet and honourable to die for one’s country",
-            "All soldiers will be home by Christmas",
-            "Treaties are mere scraps of paper"
+            "Every volunteer soldier will be home before Christmas",
+            "International peace treaties are mere scraps of paper"
           ],
           "correctIndex": 1,
           "feedback": "Owen attacks the ancient patriotic slogan claiming it is sweet and fitting to die for one’s homeland."
@@ -7794,7 +7794,7 @@
       ],
       "audio_file": "/audio/reading/great_war_part2/r0.mp3",
       "studio_audio": "/audio/reading/great_war_part2/r0.mp3",
-      "studio_voice_label": "Lt. Wilfred Owen · War Poetry",
+      "studio_voice_label": "Lt. Wilfred Owen · Trench Verse",
       "plain_english": "In 1914 and 1915, home-front writers like Jessie Pope encouraged teenagers to enlist as if modern warfare were an exciting game. Haunted by watching a soldier poisoned by chlorine gas thrown into an army wagon in France, frontline officer Wilfred Owen wrote this fierce reply in October 1917.\n\nBent double like exhausted beggars carrying heavy packs, knock-kneed and coughing, Owen’s soldiers drag themselves through thick mud away from the front line. Men walk half-asleep; many have lost their boots and limp on with bleeding feet—so numb with exhaustion they barely hear gas shells landing softly behind them.\n\nSuddenly someone shouts “Gas! GAS! Quick, boys!” Everyone scrambles frantically to pull on clumsy gas masks. One soldier is too late—stumbling, screaming, and thrashing as if burning alive. Through the foggy glass eyepieces of his own mask, Owen watches him choke in the thick green cloud as if drowning underwater.\n\nIn every nightmare afterwards, Owen sees that dying soldier plunging towards him, choking and drowning.\n\nOwen addresses pro-war writers directly: if you had ever walked behind that wagon and watched his eyes rolling and blood frothing from his gas-burned lungs, you would never repeat the “old Lie” to eager children—the Latin slogan <em>Dulce et decorum est pro patria mori</em> (“It is sweet and noble to die for your country”).\n\nKilled in action just one week before the November 1918 Armistice, Owen left behind a lasting warning against turning industrial slaughter into a heroic myth."
     },
     {
@@ -7855,10 +7855,10 @@
         {
           "question": "How many British casualties—and how many deaths—were suffered on 1 July 1916 alone, the first day of the Somme?",
           "options": [
-            "5,000 casualties and 800 killed",
+            "5,000 casualties, including roughly 800 killed",
             "57,470 casualties, including 19,240 killed",
-            "120,000 killed in ten minutes",
-            "Fewer than 1,000 casualties"
+            "120,000 casualties, including 45,000 killed",
+            "Fewer than 1,000 casualties across eighteen miles"
           ],
           "correctIndex": 1,
           "feedback": "The British Army suffered 57,470 casualties (19,240 killed) on 1 July 1916—the heaviest single-day loss in its history."
@@ -7866,10 +7866,10 @@
         {
           "question": "How did German machine-gunners survive the week-long 1.5-million-shell British bombardment before 7:30 a.m.?",
           "options": [
-            "They retreated twenty miles east to Belgium",
+            "They pulled back twenty miles east toward the Belgian border",
             "They sheltered inside thirty-foot-deep reinforced chalk dugouts",
-            "They hid inside armoured tanks",
-            "British guns ran out of shells on day one"
+            "They waited safely behind rows of newly built armoured tanks",
+            "British artillery batteries ran out of shells after day one"
           ],
           "correctIndex": 1,
           "feedback": "Deep underground dugouts carved into Somme chalk shielded German crews until the British barrage lifted."
@@ -7877,10 +7877,10 @@
         {
           "question": "What new combined-arms tactics broke the German trench lines at Amiens on 8 August 1918?",
           "options": [
-            "Cavalry charges with lances alone",
-            "Surprise sound-ranged artillery, a timed creeping barrage, tanks, and aircraft",
-            "A fourteen-day warning bombardment",
-            "Naval battleships sailing up the Somme"
+            "Massed cavalry charges sweeping across No Man’s Land with drawn lances",
+            "Sound-ranged guns, a creeping barrage, tanks, and aircraft",
+            "A continuous fourteen-day bombardment designed to cut all German wire",
+            "Heavy Royal Navy monitors shelling chalk trenches from the Somme river"
           ],
           "correctIndex": 1,
           "feedback": "At Amiens in August 1918, surprise artillery, creeping barrages, tanks, and aircraft worked together to achieve a decisive breakthrough."
@@ -7898,7 +7898,7 @@
       ],
       "audio_file": "/audio/reading/great_war_part2/r1.mp3",
       "studio_audio": "/audio/reading/great_war_part2/r1.mp3",
-      "studio_voice_label": "Studio Historian · Somme to Amiens"
+      "studio_voice_label": "Studio Male Historian · Historical Story"
     },
     {
       "lesson_index": 2,
@@ -7958,10 +7958,10 @@
         {
           "question": "What urgent advice did Havildar Abdul Rahman send to his brother Muhammad Yakub Khan in May 1915?",
           "options": [
-            "To join the cavalry immediately for good pay",
-            "\"For God’s sake don’t come ... don’t enlist\" because only ten men remained in his company",
-            "To visit London’s Crystal Palace",
-            "To study medicine in Brighton"
+            "To join an Indian cavalry regiment at once for higher wartime pay",
+            "Not to enlist, warning that only ten men remained in his company",
+            "To request a safe clerk’s post inside London’s India Office files",
+            "To travel to Brighton to help nurse wounded soldiers from Punjab"
           ],
           "correctIndex": 1,
           "feedback": "Shocked by relentless industrial attrition, Abdul Rahman begged his brother not to enlist—so the censor held back his letter."
@@ -7969,10 +7969,10 @@
         {
           "question": "Which famous building on England’s south coast was turned into a military hospital for wounded Indian soldiers in 1914–1915?",
           "options": [
-            "Portsmouth Block Mills",
+            "Portsmouth Royal Dockyard",
             "Brighton’s Royal Pavilion",
-            "Windsor Castle",
-            "Westminster Abbey"
+            "Windsor’s Royal Apartments",
+            "Southampton’s Civic Hall"
           ],
           "correctIndex": 1,
           "feedback": "Thousands of wounded Indian soldiers were carried across the Channel to recover inside Brighton’s domed Royal Pavilion, which had separate Hindu and Muslim kitchens."
@@ -7980,10 +7980,10 @@
         {
           "question": "Even while praising the hospital care in Brighton, what unfair restrictions did the wounded Garhwali officer point out?",
           "options": [
-            "Indian soldiers were given no warm meals or beds",
-            "They recovered behind guarded high iron gates, and Indian officers could never command white soldiers",
-            "The King-Emperor refused to visit the hospital",
-            "Wounded sepoys were forbidden to speak to doctors"
+            "Wounded Indian soldiers were denied separate kitchens, warm meals, or beds",
+            "They recovered behind guarded iron gates and could never command white troops",
+            "The King-Emperor refused to visit the Brighton hospital wards",
+            "Wounded sepoys were banned from speaking to British hospital doctors"
           ],
           "correctIndex": 1,
           "feedback": "Despite kind medical care and a royal visit, the officer noted they recovered under guard behind high iron gates, could never command white soldiers, and returned to an India still not free."
@@ -8061,10 +8061,10 @@
         {
           "question": "What did Vera Brittain give up in 1915 to volunteer as a wartime VAD nurse?",
           "options": [
-            "A job driving London buses",
+            "A wartime job driving London trams",
             "Her university studies at Oxford",
-            "A seat in Parliament",
-            "A farm in Yorkshire"
+            "A clerk’s post at the War Office",
+            "A family farm in rural Yorkshire"
           ],
           "correctIndex": 1,
           "feedback": "Vera Brittain left her quiet Oxford college in 1915 to nurse wounded soldiers in the surgical wards of London and Étaples in France."
@@ -8072,10 +8072,10 @@
         {
           "question": "Why did female munitions workers’ skin turn bright yellow inside wartime shell factories?",
           "options": [
-            "From wearing yellow safety uniforms",
-            "From handling toxic TNT explosive powder",
-            "From coal dust in steamships",
-            "From mustard rationing"
+            "From wearing dyed yellow cotton factory overalls",
+            "From packing toxic yellow TNT explosive powder",
+            "From breathing thick coal dust near shell furnaces",
+            "From washing brass shell casings in sulphur acid"
           ],
           "correctIndex": 1,
           "feedback": "Handling toxic TNT powder dyed workers’ skin and hair yellow, earning them the nickname \"Canary Girls.\""
@@ -8083,10 +8083,10 @@
         {
           "question": "What happened to thousands of female factory workers within months of the Armistice on 11 November 1918?",
           "options": [
-            "Their wages were doubled permanently",
-            "They were promoted to run every munitions shed",
+            "Their wartime factory wages were doubled under a new peace act",
+            "They were promoted to manage Britain’s peacetime munitions plants",
             "They were dismissed so returning men could reclaim their jobs",
-            "They were sent to Paris as diplomats"
+            "They were sent to France to staff the Paris Peace Conference"
           ],
           "correctIndex": 2,
           "feedback": "Despite running factories, trams, railway signals, and farms during the war, thousands of women were dismissed within months of peace so returning men could take back their jobs."
@@ -8175,10 +8175,10 @@
         {
           "question": "Why did John Maynard Keynes call the reparations demands economically impossible?",
           "options": [
-            "Germany had no banks or paper money",
-            "The treaty stripped Germany of coal, iron, and ships while demanding billions in gold payments",
-            "France refused to accept any payments",
-            "America paid Germany’s bill immediately"
+            "Germany had abolished its central bank and paper currency before the Armistice",
+            "It stripped Germany’s ships, coal, and iron while demanding billions in gold",
+            "France refused to accept German gold and demanded American bank loans instead",
+            "President Woodrow Wilson had already promised to pay Germany’s war debt"
           ],
           "correctIndex": 1,
           "feedback": "Keynes warned that stripping Germany of merchant ships, overseas trade, iron ore, and coalfields left the country no way to earn billions in gold."
@@ -8186,10 +8186,10 @@
         {
           "question": "What did Keynes prophesy in 1919 if the Allies deliberately impoverished Central Europe?",
           "options": [
-            "A century of unbroken European peace",
-            "\"Vengeance, I dare predict, will not limp\"—leading to an even worse future struggle",
-            "Immediate German membership in the British Empire",
-            "The abolition of taxes across Europe"
+            "A century of calm peace built on weak German industry",
+            "Vengeance would spark a worse struggle of despair and hate",
+            "Immediate German admission into the British Commonwealth",
+            "The swift abolition of tariffs and taxes across Europe"
           ],
           "correctIndex": 1,
           "feedback": "Keynes warned that deliberately beggaring Central Europe would unleash \"vengeance\" and \"a final struggle of despair and hate, beside which even the horrors of the late war will fade.\""

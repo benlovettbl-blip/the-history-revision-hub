@@ -57,10 +57,10 @@
       {
         "question": "What force moved water along Roman aqueducts from mountain springs into cities?",
         "options": [
-          "Coal-fired steam pumps",
-          "Gentle downward gravity along carefully angled stone channels",
-          "Teams of horses pulling buckets",
-          "Windmills on the city walls"
+          "Coal-fired steam water pumps",
+          "Gentle gravity along stone channels",
+          "Teams of horses lifting buckets",
+          "Tall windmills on city walls"
         ],
         "correctIndex": 1,
         "feedback": "Roman engineers angled aqueducts with millimetre precision so gravity carried water steadily downhill."
@@ -68,10 +68,10 @@
       {
         "question": "What happened inside the stone settling tanks built just outside Rome’s walls?",
         "options": [
-          "Water was boiled over wood fires",
-          "Pebbles and river silt sank to the bottom so water flowed clear",
-          "Soldiers swam in the tanks",
-          "Tax collectors weighed water barrels"
+          "Workers boiled the river water over oak fires",
+          "Pebbles and mud sank so water flowed clear",
+          "Roman soldiers trained and swam in the pools",
+          "Tax collectors weighed sealed water barrels"
         ],
         "correctIndex": 1,
         "feedback": "Slowing the flow in deep stone basins let grit and mud sink before clean water entered town pipes."
@@ -79,10 +79,10 @@
       {
         "question": "How did Romans use the spare overflow water from their public street fountains?",
         "options": [
-          "They bottled it for sale in Egypt",
-          "It continuously flushed street drains and the Cloaca Maxima sewer",
-          "They poured it into dry desert valleys",
-          "They locked it inside iron chests"
+          "Merchants bottled it to ship across to Egypt",
+          "It rushed through the Cloaca Maxima sewer",
+          "Engineers drained it into dry desert valleys",
+          "Guards locked it inside sealed iron cisterns"
         ],
         "correctIndex": 1,
         "feedback": "Surplus fountain water ran nonstop beneath the streets, washing waste out through stone sewers."
@@ -160,10 +160,10 @@
       {
         "question": "What job did medieval \"gong-fermors\" carry out after the nine o'clock curfew bell?",
         "options": [
-          "Ringing cathedral bells for morning prayer",
-          "Emptying backyard cesspits with buckets and carts in the dark",
-          "Testing river water with white cards",
-          "Building stone aqueduct arches"
+          "Ringing loud cathedral bells for morning prayer",
+          "Emptying backyard cesspits by bucket and cart",
+          "Testing muddy river water with torn white cards",
+          "Building tall limestone arches for aqueducts"
         ],
         "correctIndex": 1,
         "feedback": "Gong-fermors worked strictly at night, earning high pay for the foul task of digging out backyard cesspits."
@@ -171,10 +171,10 @@
       {
         "question": "Why did backyard cesspits make medieval town wells so dangerous to drink from?",
         "options": [
-          "Gong-fermors locked the wells at night",
-          "Human waste leaked through porous soil straight into nearby shallow drinking wells",
-          "Monks diverted all river water into priories",
-          "Wells froze solid every summer"
+          "Night-time gong-fermors locked every well at dusk",
+          "Leaky cesspits seeped through soil into wells",
+          "Wealthy monks diverted all clean streams away",
+          "Shallow backyard wells froze solid each summer"
         ],
         "correctIndex": 1,
         "feedback": "Unlined or cracked cesspits let waste seep underground into neighbouring shallow drinking wells."
@@ -182,10 +182,10 @@
       {
         "question": "Why did King Edward III demand that the Mayor clean London’s streets during the 1349 Black Death?",
         "options": [
-          "He knew microscopic fleas lived on black rats",
-          "His doctors believed breathing foul \"bad air\" (miasma) from street filth caused plague",
-          "He was preparing for the Great Exhibition",
-          "He wanted to build underground brick railways"
+          "He knew tiny fleas on black rats spread plague",
+          "Royal doctors warned foul \"bad air\" bred plague",
+          "He was preparing streets for a royal tournament",
+          "He wanted to dig underground brick rail tunnels"
         ],
         "correctIndex": 1,
         "feedback": "Medieval physicians blamed miasma (venomous bad air), so Edward III hoped clearing smelly waste would halt the pestilence."
@@ -263,10 +263,10 @@
       {
         "question": "Under the 1665 Plague Orders, what happened when someone caught the plague inside a London house?",
         "options": [
-          "They were sent by boat to France",
-          "A red cross was painted on the door and the whole family was locked in for 40 days",
-          "Free clean water was piped into their kitchen",
-          "Doctors injected them with antibiotics"
+          "Parish boats shipped the whole family across to France",
+          "Families were locked behind a red cross for forty days",
+          "Council workers piped fresh spring water to the kitchen",
+          "Royal doctors treated every relative with antibiotics"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Parish watchmen kept the entire household locked indoors for forty days behind a painted red cross."
@@ -274,10 +274,10 @@
       {
         "question": "Why did Pepys buy roll-tobacco to smell and chew right after walking down Drury Lane?",
         "options": [
-          "He was celebrating a naval victory",
-          "He hoped strong tobacco fumes would protect him from breathing \"bad air\"",
-          "Tobacco was rationed by coupons",
-          "Doctors knew tobacco killed fleas"
+          "He was celebrating a great English naval victory",
+          "He feared he had breathed poisoned plague air",
+          "Sweet tobacco leaves were rationed by coupons",
+          "London doctors proved tobacco smoke killed fleas"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Fearing he had breathed poisoned air on Drury Lane, Pepys smelled and chewed strong roll-tobacco to calm his dread."
@@ -285,10 +285,10 @@
       {
         "question": "Why were coal fires burned at London street corners for three days and nights in September 1665?",
         "options": [
-          "To light dark streets for carriages",
-          "To purify what people thought was poisoned plague air",
-          "To melt lead water pipes",
-          "To cook bread for watchmen"
+          "To light dark London streets for carriages",
+          "To cleanse what people thought was bad air",
+          "To melt cracked lead water pipes for repair",
+          "To bake warm bread for parish watchmen"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Believing poisoned air spread the plague, Londoners burned coal fires at street corners hoping to cleanse the air."
@@ -366,9 +366,9 @@
       {
         "question": "Why had the invention of flushing toilets actually made the River Thames MORE polluted by the 1850s?",
         "options": [
-          "Toilets used salty seawater",
-          "New flushing toilets poured raw waste straight into old drains and out into the Thames",
-          "Gong-fermors went on strike",
+          "Toilets pumped salty seawater into London",
+          "They sent raw waste straight into the Thames",
+          "Night-time gong-fermors went on strike",
           "Steamships dumped coal ash at Westminster"
         ],
         "correctIndex": 1,
@@ -377,10 +377,10 @@
       {
         "question": "How deep did Michael Faraday’s white card pieces sink in the Thames before disappearing completely from view?",
         "options": [
-          "Less than one inch below the surface",
-          "Six feet down",
+          "Less than one inch down",
+          "More than six feet down",
           "Twenty feet to the riverbed",
-          "They floated cleanly to the sea"
+          "Cleanly out to the sea"
         ],
         "correctIndex": 0,
         "feedback": "Even in bright July sunshine, thick sewage hid Faraday’s white cards before they sank a single inch!"
@@ -481,10 +481,10 @@
       {
         "question": "Why did none of the 70 men working at the Lion Brewery on Broad Street die of cholera?",
         "options": [
-          "They wore rubber masks at work",
-          "They drank free brewery beer and never drank water from the Broad Street pump",
+          "They wore thick cloth face masks during work",
+          "They drank brewery beer instead of pump water",
           "They lived in Brighton and commuted by train",
-          "They burned coal fires outside the brewery door"
+          "They burned coal fires outside the brewery gate"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Brewery workers drank a daily allowance of brewery beer and never touched the contaminated pump water."
@@ -492,10 +492,10 @@
       {
         "question": "What was discovered underground just three feet away from the Broad Street pump well?",
         "options": [
-          "An ancient Roman mosaic",
-          "A cracked cesspit beneath 40 Broad Street leaking contaminated baby-wash water",
-          "A broken gas main",
-          "Joseph Bazalgette’s brick sewer"
+          "An ancient Roman bathhouse mosaic floor",
+          "A cracked cesspit beneath 40 Broad Street",
+          "A leaking cast-iron street gas pipeline",
+          "Joseph Bazalgette’s new main brick sewer"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Digging uncovered a cracked brick cesspit at 40 Broad Street where Frances Lewis had rinsed her sick baby’s nappies just three feet from the well."
@@ -573,8 +573,8 @@
       {
         "question": "How many miles of giant main \"intercepting sewers\" did Joseph Bazalgette build beneath London?",
         "options": [
-          "5 miles",
-          "82 miles (plus over 1,000 miles of street sewers)",
+          "5 miles of stone channels",
+          "82 miles of main sewers",
           "500 miles across Scotland",
           "12 miles of wooden pipes"
         ],
@@ -595,10 +595,10 @@
       {
         "question": "What made the 1875 Public Health Act far more effective than the earlier 1848 Act?",
         "options": [
-          "It banned flushing toilets",
-          "It was compulsory, forcing every council in Britain to provide clean water and closed sewers",
-          "It ordered street coal fires in every town",
-          "It applied only to Westminster Palace"
+          "It banned all flushing toilets in British cities",
+          "It made clean water and sewers compulsory by law",
+          "It ordered street coal fires in every market town",
+          "It applied only to Parliament at Westminster"
         ],
         "correctIndex": 1,
         "feedback": "Unlike the weak voluntary 1848 law, the 1875 Public Health Act forced every town council to provide clean water and closed sewers."

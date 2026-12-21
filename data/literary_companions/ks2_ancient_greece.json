@@ -153,10 +153,10 @@
       {
         "question": "Who stood in the Athenian crowd in 431 BC and wrote down Pericles's famous speech?",
         "options": [
-          "Eyewitness Athenian historian Thucydides",
+          "Eyewitness writer Thucydides",
           "Egyptian Boat Inspector Merer",
-          "Persian King Darius I",
-          "Roman Emperor Claudius"
+          "Mighty Persian King Darius I",
+          "Famous Roman Emperor Claudius"
         ],
         "correctIndex": 0,
         "feedback": "Spot on! Thucydides lived in Athens during the war and recorded Pericles's speech for future readers."
@@ -260,10 +260,10 @@
       {
         "question": "What sprang from the dusty limestone rock when Athena knelt and touched it?",
         "options": [
-          "A fierce bronze warhorse",
-          "A river of melted silver",
-          "The first fruitful, silver-leafed olive tree",
-          "A tall cedar ship with oars"
+          "A fierce bronze warhorse ready for battle",
+          "A sparkling river of pure melted silver",
+          "A silver-leafed, fruit-filled olive tree",
+          "A tall wooden cedar warship with pine oars"
         ],
         "correctIndex": 2,
         "feedback": "Exactly right! Athena's silver-leafed olive tree gave the people of Athens wood for warmth, fruit for food, and golden oil for lamps."
@@ -271,10 +271,10 @@
       {
         "question": "What prize did victorious athletes receive at Zeus's Olympic Games from 776 BC?",
         "options": [
-          "A solid gold medal on a silk ribbon",
-          "A kotinos wreath woven from sacred wild olive leaves",
-          "A bag of Egyptian papyrus scrolls",
-          "Poseidon's bronze trident"
+          "A gleaming solid gold medal on a silk ribbon",
+          "A kotinos crown woven from sacred olive leaves",
+          "A wooden chest packed with Egyptian papyrus scrolls",
+          "A gleaming replica of Poseidon's bronze trident"
         ],
         "correctIndex": 1,
         "feedback": "Well remembered! Champions at the Ancient Olympic Games wore a simple kotinos crown woven from sacred wild olive branches."
@@ -345,10 +345,10 @@
       {
         "question": "Why did King Xerxes send a lone horseman riding towards Thermopylae before attacking?",
         "options": [
-          "To sell Persian carpets in the Athenian Agora",
-          "To spy on how many Greeks guarded the pass and what they were doing",
-          "To invite King Leonidas to the Olympic Games",
-          "To search for lost Egyptian papyrus scrolls"
+          "To sell woven Persian carpets in the Athenian Agora",
+          "To spy on King Leonidas's small camp in the pass",
+          "To invite King Leonidas to compete at the Olympics",
+          "To search the steep cliffs for lost papyrus scrolls"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Xerxes wanted his scout to count the defenders blocking the narrow pass between cliff and sea."
@@ -356,10 +356,10 @@
       {
         "question": "According to Herodotus, what did combing their long hair mean for Spartan warriors?",
         "options": [
-          "They were getting ready to sail home immediately",
-          "They were dressing up for a comedy play",
+          "They were getting ready to march back home to Sparta",
+          "They were dressing up to act in an Athenian comedy play",
           "They were calmly preparing to risk their lives in battle",
-          "They were surrendering their bronze shields"
+          "They were planning to surrender their bronze shields"
         ],
         "correctIndex": 2,
         "feedback": "Exactly right! The exiled Spartan warned Xerxes that Spartans always combed their hair neatly before risking their lives in battle."
@@ -441,10 +441,10 @@
       {
         "question": "Where did barefoot Socrates spend his days questioning citizens in Athens?",
         "options": [
-          "Hidden inside a locked royal palace",
+          "Hidden inside a locked marble palace",
           "Outdoors in the busy Agora marketplace",
-          "High atop snowy Mount Olympus",
-          "Aboard a Persian warship"
+          "High atop the peak of Mount Olympus",
+          "Aboard a wooden Persian warship"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Socrates never charged fees or hid indoors—he talked openly with potters, generals, and youths in the Agora."
@@ -452,10 +452,10 @@
       {
         "question": "Why do we still know what Socrates said at his trial in 399 BC if he never wrote a book himself?",
         "options": [
-          "His student Plato sat in the courtroom and wrote his words down",
+          "His student Plato sat in court and wrote his words",
           "Someone recorded his voice on a wax music cylinder",
-          "Pharaoh Hatshepsut carved his speech at Karnak",
-          "It was printed in an Athenian newspaper"
+          "Pharaoh Hatshepsut carved his speech onto Karnak stone",
+          "Athenian scribes printed it in a daily city newspaper"
         ],
         "correctIndex": 0,
         "feedback": "Exactly right! Young Plato sat in the courtroom and wrote down his teacher's calm words."
@@ -463,10 +463,10 @@
       {
         "question": "What did Socrates mean by comparing himself to a buzzing horsefly?",
         "options": [
-          "He wanted to bite horses in the Olympic chariot race",
-          "His sharp questions kept waking citizens up to think about truth and fairness",
-          "He studied insects at Aristotle's Lyceum",
-          "He wore a winged theatre costume every Tuesday"
+          "He wanted to startle horses in the Olympic chariot race",
+          "His sharp questions woke citizens up to think about truth",
+          "He spent his days studying winged insects at the Lyceum",
+          "He wore a winged actor's mask in the theatre every week"
         ],
         "correctIndex": 1,
         "feedback": "Brilliant! Socrates believed questioning our own habits makes both people and cities wiser."
@@ -548,10 +548,10 @@
       {
         "question": "Why had Bucephalus been rearing and kicking at King Philip's grooms?",
         "options": [
-          "A sharp stone was stuck inside his iron horseshoe",
-          "He was startled by his own moving shadow on the grass",
-          "Lions were hiding in the nearby olive trees",
-          "Thunder was rumbling over Mount Olympus"
+          "A sharp flint stone was stuck inside his iron horseshoe",
+          "His own moving shadow on the grass scared him",
+          "Hungry lions were hiding inside the nearby olive trees",
+          "Loud summer thunder was rumbling over Mount Olympus"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Young Alexander watched carefully and realised the horse feared his own darting shadow."

@@ -68,10 +68,10 @@
       {
         "question": "What lit up the dark Iraqi plain so al-Mansur could preview his Round City walls?",
         "options": [
-          "Electric floodlights on tall steel poles",
-          "Lines of oil-soaked cottonseeds set ablaze along the wall markings",
-          "Fireworks imported by Viking longships",
-          "Mirrors bouncing moonlight off snow"
+          "Bright electric floodlights mounted on tall steel poles",
+          "Trails of oil-soaked cottonseeds lit along the ash lines",
+          "Colourful fireworks carried south by Viking longships",
+          "Polished bronze mirrors bouncing moonlight off snow"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Burning cottonseed lines traced the exact two-kilometre circle in glowing fire."
@@ -153,10 +153,10 @@
       {
         "question": "Which Baghdad writer described the city's hundred bookshops around AD 891?",
         "options": [
-          "Greek historian Herodotus",
+          "Ancient Greek writer Herodotus",
           "Baghdad writer Ahmad al-Ya'qubi",
-          "Mongol general Hulagu Khan",
-          "Anglo-Saxon King Offa"
+          "Mongol army leader Hulagu Khan",
+          "Anglo-Saxon King Offa of Mercia"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Ahmad al-Ya'qubi walked through his home city around AD 891 and recorded its boats, gardens, and bookshops."
@@ -164,10 +164,10 @@
       {
         "question": "How did Baghdad's watermills make smooth white paper so much cheaper than animal skin?",
         "options": [
-          "By beating old linen and cotton rags into pulp",
-          "By scraping rare calfskin",
-          "By hammering thin sheets of silver",
-          "By carving wooden bark strips"
+          "Beating old linen and cotton rags into paper",
+          "Scraping expensive calfskin with sharp knives",
+          "Hammering gleaming silver into paper-thin sheets",
+          "Carving smooth strips from dried cedar tree bark"
         ],
         "correctIndex": 0,
         "feedback": "Correct! Watermills beat old linen and cotton rags into smooth white paper far cheaper than animal-skin parchment."
@@ -260,10 +260,10 @@
       {
         "question": "What hidden mechanism inside al-Jazari's Elephant Clock triggered the whistling bird and clashing cymbals every half hour?",
         "options": [
-          "A petrol engine under the floor",
-          "A copper bowl with a tiny hole slowly filling and sinking in water",
-          "A hamster running inside a wooden wheel",
-          "Lightning striking a brass rod"
+          "A noisy petrol engine hidden under the wooden floor",
+          "A pierced copper bowl filling and sinking in water",
+          "A tired hamster running inside a spinning oak wheel",
+          "Bolts of summer lightning striking a tall brass rod"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Water trickled steadily through a tiny hole until the bowl sank every thirty minutes and pulled the hidden cords."
@@ -271,10 +271,10 @@
       {
         "question": "Who had to pay fees for medical care inside an Islamic 'bimaristan' hospital?",
         "options": [
-          "Every patient had to pay in gold dinars",
-          "Nobody—wards and medicines were free for both rich and poor",
-          "Only foreign Silk Road merchants",
-          "Only children under ten"
+          "Every sick patient had to pay in pure gold dinars",
+          "Nobody—treatment was free for rich and poor alike",
+          "Only wealthy Silk Road merchants from China and India",
+          "Only young children and palace guards under age ten"
         ],
         "correctIndex": 1,
         "feedback": "Well remembered! Baghdad's bimaristan hospitals welcomed both rich nobles and poor guests completely free."
@@ -345,10 +345,10 @@
       {
         "question": "How were the wooden hull planks of a real Arab 'dhow' ship fastened together?",
         "options": [
-          "Welded with electric steel",
-          "Stitched tightly together with strong coconut-fibre rope",
-          "Glued with frozen honey",
-          "Bolted with Roman concrete"
+          "Welded tightly together with electric steel",
+          "Stitched tightly with strong coconut-fibre rope",
+          "Glued firmly together with cold beeswax honey",
+          "Bolted solidly together with Roman concrete"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Tall wooden dhow ships were stitched tightly together with strong coconut-fibre rope."
@@ -367,9 +367,9 @@
       {
         "question": "Who did wealthy Sinbad invite into his rosewater courtyard to hear his sea stories?",
         "options": [
-          "A tired Baghdad street-porter named Hindbad",
-          "Spartan King Leonidas",
-          "Pharaoh Khufu of Giza",
+          "A tired porter named Hindbad",
+          "Brave Spartan warrior King Leonidas",
+          "Great Pharaoh Khufu of Giza",
           "Macedonian horse Bucephalus"
         ],
         "correctIndex": 0,
@@ -443,8 +443,8 @@
         "options": [
           "Algorithm",
           "Checkmate",
-          "Cheque",
-          "Sofa"
+          "Astrolabe",
+          "Parchment"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! 'Shah mat' ('the King is helpless') travelled into European languages as 'checkmate'!"
@@ -452,10 +452,10 @@
       {
         "question": "How did tall 'badgir' towers keep Baghdad homes cool without electricity?",
         "options": [
-          "By dumping snow down the chimney every hour",
-          "By catching upper breezes and funnelling cool air down into shaded rooms",
-          "By spraying salty seawater onto the roof",
-          "By spinning giant bronze propellers"
+          "By tipping mountain snow down a chimney every hour",
+          "By scooping cool breezes down into courtyard homes",
+          "By spraying buckets of salty seawater onto the roof",
+          "By spinning giant bronze fan propellers on the wall"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Badgir windcatcher towers scooped cool breezes down into Baghdad courtyard homes."
@@ -463,10 +463,10 @@
       {
         "question": "Which pieces march across the sixty-four-square shatranj mat in the poem?",
         "options": [
-          "Boats, windmills, and ploughs",
-          "Horses, war-elephants, viziers, footmen, and a Shah (king)",
-          "Lions, eagles, and stone pyramids",
-          "Cars, trains, and aeroplanes"
+          "Wooden boats, cloth windmills, and iron ploughs",
+          "Horses, war-elephants, viziers, footmen, and a Shah",
+          "Roaring lions, golden eagles, and stone pyramids",
+          "Speeding cars, steam trains, and silver aeroplanes"
         ],
         "correctIndex": 1,
         "feedback": "Well remembered! The poem describes swift horses, war-elephants, loyal viziers, and a footmen's wall guarding their Shah."
@@ -548,10 +548,10 @@
       {
         "question": "Why didn't Golden Age science vanish forever when Baghdad's House of Wisdom was ruined?",
         "options": [
-          "Monkeys hid the scrolls at the bottom of the ocean",
-          "Star-watcher al-Tusi rescued crates of books, and paper copies survived in Cairo, Damascus, and Spain",
-          "People had already printed everything onto plastic discs",
-          "Vikings buried every Arabic maths book in York"
+          "Clever monkeys hid all the parchment scrolls at the bottom of the sea",
+          "Al-Tusi saved books, and spare copies survived in Cairo and Spain",
+          "Baghdad scribes had already copied every book onto plastic discs",
+          "Viking traders had buried every Arabic science book under York"
         ],
         "correctIndex": 1,
         "feedback": "Exactly right! Rescued scrolls and spare paper copies in Cairo, Damascus, and Spain meant no single siege could erase the knowledge."

@@ -80,10 +80,10 @@ export default {
         {
           "question": "What emergency paper did Prime Minister Luigi Facta bring to King Victor Emmanuel III at five in the morning on 28 October 1922?",
           "options": [
-            "A treaty dividing Ethiopia with Britain",
-            "A decree declaring martial law so the army could defend Rome",
-            "A trade deal for extra grain shipments from Milan",
-            "A peace offer signed by Adolf Hitler"
+            "A secret treaty dividing East Africa between Italy and Britain",
+            "A martial law decree allowing loyal soldiers to defend Rome",
+            "An urgent trade deal for extra grain and coal shipments from Milan",
+            "A coalition offer inviting Adolf Hitler’s delegates into Parliament"
           ],
           "correctIndex": 1,
           "feedback": "Correct — Facta urged the king to declare martial law and use loyal soldiers to stop the Blackshirts."
@@ -91,10 +91,10 @@ export default {
         {
           "question": "How did Benito Mussolini arrive in Rome once the king refused to sign the martial law decree?",
           "options": [
-            "He led twenty thousand tanks through heavy gunfire",
-            "He sailed down the Tiber River disguised as a sailor",
-            "He stepped calmly off an overnight sleeping car after being invited to form a government",
-            "He escaped across the Swiss border before nightfall"
+            "He led twenty thousand Blackshirts past barbed wire under heavy army gunfire",
+            "He sailed down the Tiber River disguised as an ordinary coastal merchant",
+            "He stepped calmly off an overnight sleeping car to form a government",
+            "He fled across the Swiss border from Milan before the evening trains ran"
           ],
           "correctIndex": 2,
           "feedback": "Exact match — once Victor Emmanuel III gave way, Mussolini travelled north-to-south in comfort by overnight train."
@@ -102,10 +102,10 @@ export default {
         {
           "question": "Why did European fascists study the 1922 March on Rome so closely afterwards?",
           "options": [
-            "It showed how fragile democracies could fall when conservative elites invited dictators inside Parliament",
-            "It proved rural railway workers could defeat modern armies alone",
-            "It ended street violence across Europe for twenty years",
-            "It forced every Italian monarch out of Rome immediately"
+            "It showed frightened elites would open democracy’s gates from within",
+            "It proved stalled rural militias could defeat loyal modern armies alone",
+            "It ended street violence between rival parties across Europe for decades",
+            "It forced Victor Emmanuel III to flee Rome and abolish Italy’s monarchy"
           ],
           "correctIndex": 0,
           "feedback": "Spot on — frightened elites opened the political gates from inside, giving Hitler a blueprint for 1933."
@@ -184,10 +184,10 @@ export default {
         {
           "question": "Why did the League of Nations trade ban fail to stop Mussolini’s bombers and warships in 1935–1936?",
           "options": [
-            "Britain and France left vital oil supplies flowing freely",
-            "Ethiopia refused to sign any League papers",
-            "Geneva’s Assembly was closed for two years",
-            "Mussolini bought fuel only from South America"
+            "Britain and France kept vital oil flowing to Italy",
+            "Ethiopia refused to join the League Assembly in Geneva",
+            "The League Assembly in Geneva stayed shut for two years",
+            "Mussolini bought all his aviation fuel from South America"
           ],
           "correctIndex": 0,
           "feedback": "Exact match — without an oil ban, Mussolini’s air force and navy carried on the invasion unchecked."
@@ -195,10 +195,10 @@ export default {
         {
           "question": "Within three years of Haile Selassie’s 1936 warning, which chain of events proved him right?",
           "options": [
-            "Italy returned Ethiopia and dissolved its army",
-            "The League banned every European air force",
-            "Hitler seized Austria, broke up Czechoslovakia through appeasement, and triggered world war",
-            "Britain signed a permanent military alliance with Mussolini"
+            "Italy withdrew from Ethiopia and disbanded its air force under League pressure",
+            "The League of Nations voted to disband every European bomber fleet in Geneva",
+            "Hitler swallowed Austria, carved up Czechoslovakia, and dragged Europe into war",
+            "Britain and France signed a permanent military alliance with Mussolini"
           ],
           "correctIndex": 2,
           "feedback": "Spot on — failing to stop Mussolini convinced Hitler that Britain and France would back down again over Austria and Czechoslovakia."
@@ -267,10 +267,10 @@ export default {
         {
           "question": "Why did Edward R. Murrow hold his silver microphone close to London’s pavement stones before speaking?",
           "options": [
-            "So New York radio listeners could hear hurrying footsteps as air-raid sirens started",
-            "To test whether Underground trains were still running upstairs",
-            "Because Bletchley Park coded all reporters’ scripts in Morse",
-            "To measure bomb craters for Churchill’s Dowding System"
+            "So New York listeners could hear hurrying footsteps and sirens",
+            "To check whether Underground trains were still running beneath London",
+            "Because wartime censors required radio scripts to be tapped in Morse",
+            "To record the rumble of distant bombers for Britain’s air-raid wardens"
           ],
           "correctIndex": 0,
           "feedback": "Correct — Murrow used real street sounds so listeners across the Atlantic felt London’s blackout firsthand."
@@ -278,10 +278,10 @@ export default {
         {
           "question": "How did London families first enter closed Tube shelters such as Aldwych before bunks were installed?",
           "options": [
-            "They waited for Mass Observation officers to unlock doors",
-            "They bought penny platform tickets every afternoon and stayed put",
-            "They used special BBC press passes",
-            "They travelled only after midnight bombs stopped"
+            "They waited outside until Mass Observation officers unlocked the gates",
+            "They bought penny platform tickets each afternoon and stayed until dawn",
+            "They showed special BBC press passes issued to east London residents",
+            "They boarded empty late trains only after the midnight bombing ended"
           ],
           "correctIndex": 1,
           "feedback": "Exact match — buying penny tickets turned public transport into makeshift community shelters."
@@ -289,10 +289,10 @@ export default {
         {
           "question": "What do Mass Observation diaries reveal alongside Murrow’s 1940 broadcasts?",
           "options": [
-            "Londoners felt zero fear throughout the eight-month Blitz",
-            "German night raids forced Parliament out of Britain",
-            "Ordinary families admitted fear and exhaustion yet refused to collapse",
-            "Every London shop stayed bolted until 1945"
+            "Londoners felt cheerful and fearless throughout the whole Blitz campaign",
+            "German night raids forced Parliament and shopkeepers out of London early",
+            "Families admitted fear and exhaustion yet kept going each morning",
+            "Every bombed London shop stayed bolted shut until peace returned in 1945"
           ],
           "correctIndex": 2,
           "feedback": "Spot on — real morale meant carrying on despite genuine fear and grief, not pretending bombs were harmless."
@@ -382,10 +382,10 @@ export default {
         {
           "question": "Why did Allied victory in Europe require D-Day in June 1944 alongside Stalingrad and El Alamein?",
           "options": [
-            "Normandy reopened a full Western Front to split German armies fighting Soviet forces in the east",
-            "Hitler signed peace before troops reached the beach",
-            "D-Day happened without American or Canadian units",
-            "It ended the Pacific War within three weeks"
+            "It stretched German armies further alongside Soviet and North African victories",
+            "Hitler surrendered in Paris before Allied landing craft reached the French coast",
+            "Britain launched Operation Overlord alone without American or Soviet military help",
+            "The Normandy landings forced Imperial Japan to end the Pacific War within weeks"
           ],
           "correctIndex": 0,
           "feedback": "Spot on — combined pressure across Russia, North Africa, the Atlantic, and Normandy broke German military power."
@@ -453,10 +453,10 @@ export default {
         {
           "question": "Roughly what share of the Fourteenth Army holding Kohima and Imphal against Japan in 1944 came from India?",
           "options": [
-            "Less than one in ten",
+            "Fewer than one in ten soldiers",
             "More than seven in ten soldiers",
-            "Only coastal naval officers",
-            "None until 1945"
+            "Around half of the front line",
+            "Roughly three in ten soldiers"
           ],
           "correctIndex": 1,
           "feedback": "Correct — around two and a half million Indian volunteers formed the largest volunteer army in world history."
@@ -475,10 +475,10 @@ export default {
         {
           "question": "Why did war victory in Burma and Europe speed up demands for decolonisation after 1945?",
           "options": [
-            "Britain banned Commonwealth troops from returning home",
-            "Millions who had risked their lives fighting fascism insisted on governing their own nations",
-            "African brigades were barred from serving overseas",
-            "The Fourteenth Army stayed in Germany until 1960"
+            "Britain barred Indian and Caribbean soldiers from returning home after peace",
+            "Colonial soldiers who risked their lives against fascism demanded freedom",
+            "African brigades were forbidden to serve outside their own home colonies",
+            "The Fourteenth Army remained stationed in occupied Germany until the 1960s"
           ],
           "correctIndex": 1,
           "feedback": "Spot on — having helped win global freedom, colonised peoples refused to go back to second-class rule."
@@ -571,10 +571,10 @@ export default {
         {
           "question": "Why did atomic weapons transform world history after 1945 even more deeply than conventional bombing?",
           "options": [
-            "A single bomb wiped out an entire city in seconds and left deadly radiation for years",
-            "Atomic bombs could only be dropped from ships",
-            "They ended war without injuring civilians",
-            "Every country destroyed all nuclear plans in September 1945"
+            "One blast destroyed a city in seconds and left deadly radiation for years",
+            "Atomic bombs could only be launched from battleships far out in the Pacific",
+            "Nuclear weapons ended the Pacific War swiftly without harming civilian towns",
+            "Every major power agreed to destroy its nuclear weapons programmes in autumn 1945"
           ],
           "correctIndex": 0,
           "feedback": "Spot on — humanity entered the nuclear age, turning superpower rivalry into a struggle for global survival."

@@ -55,10 +55,10 @@
       {
         "question": "Which cheap writing material travelled from Baghdad and Cairo to fill Córdoba’s shelves around 970?",
         "options": [
-          "Clay tablets",
-          "Smooth Arabic paper made from linen rags",
-          "Silver plates",
-          "Painted oak planks"
+          "Pressed clay tablets baked in kilns",
+          "Smooth Arabic paper made from rags",
+          "Hammered silver writing plates",
+          "Waxed and painted oak boards"
         ],
         "correctIndex": 1,
         "feedback": "Correct — paper craftsmanship spread westward from China through Baghdad and Cairo, transforming medieval books."
@@ -66,10 +66,10 @@
       {
         "question": "What rare skills earned Lubna her post under Caliph al-Hakam II?",
         "options": [
-          "Sailing ocean dhows through storms",
-          "Maths, poetry, and neat copying as librarian and secretary",
-          "Forging iron coats of mail",
-          "Leading knights across the Pyrenees"
+          "Sailing stitched ocean dhows through winter storms",
+          "Maths, poetry, and crisp script as royal secretary",
+          "Forging iron coats of mail for palace bodyguards",
+          "Leading mounted knights across the northern hills"
         ],
         "correctIndex": 1,
         "feedback": "Exact match — writers praised Lubna as a gifted mathematician, poet, and careful scribe."
@@ -77,10 +77,10 @@
       {
         "question": "Why did Christian monks from northern Europe later travel south toward Al-Andalus libraries?",
         "options": [
-          "To buy coral stone for castles",
-          "To copy Greek, Indian, and Arabic books of medicine and star charts",
-          "To escape monsoon winds",
-          "To trade West African gold dust"
+          "To buy white coral blocks for building northern stone castles",
+          "To copy ancient science, star tables, and Greek health books",
+          "To shelter from winter monsoon winds sweeping across Spain",
+          "To swap silver coins for sacks of West African gold dust"
         ],
         "correctIndex": 1,
         "feedback": "Spot on — libraries like Córdoba’s kept scientific knowledge alive and passed it across Europe."
@@ -161,10 +161,10 @@
       {
         "question": "How does the passage say goods moved across the ocean in “relay trade”?",
         "options": [
-          "By trading, selling, and bartering from island to island across linked ports",
-          "By marching pack mules over frozen icebergs",
-          "By banning foreign ships from every harbour",
-          "By carrying only European wool northwards"
+          "By trading, selling, and bartering across linked ports",
+          "By marching pack mules across frozen northern sea routes",
+          "By banning foreign ships from every harbour on the coast",
+          "By carrying only European woollen cloth northwards alone"
         ],
         "correctIndex": 0,
         "feedback": "Exact match — each port acted as a lively exchange stage between distant regions."
@@ -245,10 +245,10 @@
       {
         "question": "To what did eyewitness Anna Komnene compare the size of the Crusader crowds reaching Constantinople in 1097?",
         "options": [
-          "A tiny escort of fifty riders",
+          "A small armed escort of fifty mounted palace riders",
           "The stars of heaven or grains of sand along the sea",
-          "A quiet caravan of merchants",
-          "Three Byzantine galleys"
+          "A quiet desert caravan of silk and spice merchants",
+          "Three Byzantine galleys anchored beside the marble wall"
         ],
         "correctIndex": 1,
         "feedback": "Correct — Anna described countless waves of knights and ordinary pilgrims pouring toward the city."
@@ -256,10 +256,10 @@
       {
         "question": "What name did Muslim chroniclers across Syria and Egypt often use for Western Crusaders like those Anna saw?",
         "options": [
-          "Seljuk Turks",
-          "Mamluks",
-          "Al-Ifranj (the Franks)",
-          "Griots"
+          "Seljuk Turks (rulers of Anatolia)",
+          "Mamluk soldiers (Egyptian guards)",
+          "Al-Ifranj (meaning the Franks)",
+          "Griot singers (royal storytellers)"
         ],
         "correctIndex": 2,
         "feedback": "Exact match — al-Ifranj became the common Arabic term for Western European arrivals."
@@ -267,10 +267,10 @@
       {
         "question": "Why is Anna Komnene’s Alexiad so valuable when studying the First Crusade?",
         "options": [
-          "It gives a direct Byzantine eyewitness view showing tension between Eastern and Western Christians",
-          "It lists every tax collector in Timbuktu",
-          "It was written by Pope Urban II himself",
-          "It ignores religious motives completely"
+          "It gives a Byzantine eyewitness view of mistrust among Christians",
+          "It lists every silk merchant and tax collector working in Timbuktu",
+          "It was dictated directly in Rome by Pope Urban II before the march",
+          "It praises Western barons for obeying every Greek governor politely"
         ],
         "correctIndex": 0,
         "feedback": "Spot on — her Greek viewpoint reveals mistrust even among fellow Christians before the war reached Jerusalem."
@@ -341,10 +341,10 @@
       {
         "question": "Who gently stepped in to protect Usama’s prayer space inside Jerusalem when a newly arrived European tried to interrupt him?",
         "options": [
-          "Byzantine sailors",
-          "Long-settled Templar knights who called Usama “my friend”",
-          "Seljuk archers",
-          "Mamluk captains"
+          "Byzantine sailors guarding the eastern port",
+          "Friendly Templar knights who called him “my friend”",
+          "Seljuk archers patrolling the high stone wall",
+          "Mamluk captains escorting Syrian silk traders"
         ],
         "correctIndex": 1,
         "feedback": "Correct — older Templars accustomed to living beside Muslims apologised politely for the newcomer’s rudeness."
@@ -363,10 +363,10 @@
       {
         "question": "Which eastern habits did many settled Franks in Outremer adopt according to Usama around 1185?",
         "options": [
-          "Refusing all local doctors",
-          "Wearing light linen, visiting bathhouses, and eating spiced Syrian meals",
-          "Burning every caravan port",
-          "Replacing stone castles with wooden tents"
+          "Refusing Jewish and Muslim doctors in favour of harsh bloodletting",
+          "Wearing linen robes, using steam houses, and eating spiced meals",
+          "Closing coastal caravan ports to stop merchants paying market taxes",
+          "Tearing down thick stone castles to live in movable wooden tents"
         ],
         "correctIndex": 1,
         "feedback": "Spot on — everyday coexistence changed food, clothing, architecture, and medicine across Outremer."
@@ -437,10 +437,10 @@
       {
         "question": "How did Mansa Musa’s gold spending in 1324 affect Cairo’s economy for the next decade?",
         "options": [
-          "Gold grew so plentiful that its market price dropped sharply for years",
-          "Cairo stopped trading across the Mediterranean",
-          "Salt replaced gold inside Egyptian banks",
-          "Merchants refused Malian coins completely"
+          "The price of gold fell across Cairo for over ten years",
+          "Cairo halted all spice and silk trading across the Mediterranean",
+          "Slabs of desert salt replaced gold dust inside Egyptian banks",
+          "Egyptian traders refused to accept Malian gold dust in markets"
         ],
         "correctIndex": 0,
         "feedback": "Correct — flooding Cairo’s markets with gold dust briefly lowered gold’s value across Egypt and Syria."
@@ -448,10 +448,10 @@
       {
         "question": "Which building material did Timbuktu craftsmen shape into tall mosques and study halls upon Mansa Musa’s return?",
         "options": [
-          "Coral limestone",
-          "Sun-baked clay and timber called banco",
-          "Italian marble columns",
-          "Cast bronze plates"
+          "White sea coral blocks cut from coastal reefs",
+          "Sun-baked earthen clay and timber called banco",
+          "Polished white marble shipped from Italy",
+          "Heavy cast bronze sheets hammered over oak"
         ],
         "correctIndex": 1,
         "feedback": "Exact match — banco clay architecture stayed cool under desert sun and anchored Timbuktu’s skyline."
@@ -532,10 +532,10 @@
       {
         "question": "Which glistening coastal material formed the walls of mosques and Sultan al-Hasan’s palace at Kilwa in 1331?",
         "options": [
-          "Blocks cut from sea coral",
-          "Mud and straw banco",
-          "Baked Roman brick",
-          "Imported Nordic oak"
+          "White walls carved from sea coral",
+          "Sun-baked clay and timber banco",
+          "Red clay bricks shipped from Rome",
+          "Heavy planks of imported oak wood"
         ],
         "correctIndex": 0,
         "feedback": "Correct — Swahili builders carved white coral blocks straight from coastal reefs for cool arched halls."
@@ -543,10 +543,10 @@
       {
         "question": "Which mighty inland African stone city supplied much of the gold passing through Sofala and Kilwa?",
         "options": [
-          "Córdoba",
+          "Córdoba in Spain",
           "Great Zimbabwe",
           "Constantinople",
-          "Basra"
+          "Basra in Iraq"
         ],
         "correctIndex": 1,
         "feedback": "Exact match — Great Zimbabwe’s granite stone builders controlled goldfields feeding Swahili Coast ports."
@@ -554,10 +554,10 @@
       {
         "question": "What bigger historical lesson emerges from seeing Benin, Songhai, Kilwa, and Great Zimbabwe thriving before 1500?",
         "options": [
-          "African kingdoms had no coastal towns until 1600",
-          "Trade across Africa only went one way toward Rome",
-          "African empires participated in global trade, art, and scholarship as equals before European ships arrived",
-          "Chinese bowls never reached East Africa"
+          "African kingdoms built no coastal stone ports until European fleets arrived",
+          "Long-distance trade across medieval Africa travelled strictly northward to Rome",
+          "Connected African kingdoms anchored global trade as equals before European fleets",
+          "Chinese porcelain bowls and Indian spices never reached East African harbours"
         ],
         "correctIndex": 2,
         "feedback": "Spot on — these connected worlds shatter old colonial myths of an isolated Africa."

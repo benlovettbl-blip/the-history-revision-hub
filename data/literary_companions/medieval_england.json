@@ -57,9 +57,9 @@
       {
         "question": "Which fearsome weapon swung by Harold’s elite huscarls terrified Norman horsemen?",
         "options": [
-          "Crossbows",
+          "Heavy steel siege crossbows",
           "Two-handed Danish battleaxes",
-          "Gunpowder cannons",
+          "Iron-wheeled gunpowder cannons",
           "Curved Roman short-swords"
         ],
         "correctIndex": 1,
@@ -68,10 +68,10 @@
       {
         "question": "What did Duke William do when a rumour spread across the battlefield that he had been killed?",
         "options": [
-          "Sailed back to Normandy",
-          "Pushed back his iron helmet so his troops could see his bare face alive",
-          "Hid inside Hastings Castle",
-          "Sent a peace letter to King Harold"
+          "Retreated immediately to his Normandy ships",
+          "Pushed back his iron helmet to show his face",
+          "Rode away to hide inside Hastings Castle",
+          "Sent a written peace truce to King Harold"
         ],
         "correctIndex": 1,
         "feedback": "William rode across his retreating men’s path, lifted his helmet, and shouted, \"Look at me well! I live!\""
@@ -79,10 +79,10 @@
       {
         "question": "How did the Norman \"feigned retreat\" break the English advantage on Senlac Hill?",
         "options": [
-          "Normans dug a tunnel beneath the hill",
-          "Pretending to flee tricked English fighters into chasing downhill and leaving gaps in the shield-wall",
-          "Normans waited until winter snow arrived",
-          "English soldiers ran out of water at noon"
+          "Norman sappers dug a secret tunnel under the hill",
+          "Pretending to flee made English men break ranks",
+          "Norman knights waited until winter snow arrived",
+          "English soldiers ran out of fresh water at noon"
         ],
         "correctIndex": 1,
         "feedback": "Luring defenders down onto flat ground broke the tight shield-wall so Norman cavalry could wheel round and cut them down."
@@ -160,10 +160,10 @@
       {
         "question": "Why did King William order the Domesday Survey at Christmas 1085?",
         "options": [
-          "To give land back to Anglo-Saxon earls",
-          "To discover what his conquered kingdom was worth and how much tax he could squeeze from it",
-          "To count how many churches Thomas Becket owned",
-          "To prepare ships to invade Spain"
+          "To hand conquered estates back to Saxon earls",
+          "To learn what his kingdom was worth in tax",
+          "To count how many abbeys Thomas Becket owned",
+          "To prepare royal warships to invade Spain"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Domesday Book told William exactly who held the land, what it was worth, and how much tax he could collect."
@@ -171,10 +171,10 @@
       {
         "question": "According to the Anglo-Saxon Chronicle, what farm animals did William’s commissioners refuse to leave out?",
         "options": [
-          "Falcons and hunting dogs",
+          "Royal falcons, deer, and hunting hounds",
           "Not one ox, nor one cow, nor one pig",
-          "Warhorses and camels",
-          "Cathedral pigeons"
+          "Trained warhorses, mules, and camels",
+          "Abbey swans, geese, and wild pigeons"
         ],
         "correctIndex": 1,
         "feedback": "The chronicler complained bitterly that \"not one ox, nor one cow, nor one pig was left out\" of the King’s writ."
@@ -182,10 +182,10 @@
       {
         "question": "Why did English villagers nickname the survey \"Domesday Book\"?",
         "options": [
-          "It was written inside Dover Castle’s dome",
-          "Its decisions were as final and inescapable as God’s Day of Judgment",
+          "Scribes wrote it under Dover Castle’s dome",
+          "Like God’s Judgment Day, nobody could argue",
           "It predicted the end of the world in 1100",
-          "It was written by a monk named Dominic"
+          "It was copied by a monk named Dominic"
         ],
         "correctIndex": 1,
         "feedback": "\"Domesday\" meant Judgment Day—once your manor’s value was written inside the book, there was no appeal!"
@@ -263,10 +263,10 @@
       {
         "question": "What happened to the narrator (the clerk standing beside Becket) during the attack in Canterbury Cathedral?",
         "options": [
-          "He fled onto the cathedral roof",
-          "His arm was deeply cut when he threw it forward to block the first sword blow",
+          "He fled up the stairs onto the cathedral roof",
+          "A sword sliced his arm as he shielded Becket",
           "He locked the four knights inside the crypt",
-          "He rode to London to warn King Henry II"
+          "He rode all night to London to warn Henry II"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! The eyewitness clerk wrapped his arms around Becket and threw his own arm forward to block the first sword blow."
@@ -274,10 +274,10 @@
       {
         "question": "What had the four knights demanded Thomas Becket do immediately before attacking him?",
         "options": [
-          "Hand over the Domesday Chest",
-          "Lift the Church ban he had placed on the King’s bishops",
-          "Pay scutage shield-money",
-          "Crown Prince John as king"
+          "Hand over the triple-locked Domesday Chest",
+          "Lift the Church ban on the King’s bishops",
+          "Pay eleven years of scutage shield-money",
+          "Crown young Prince John inside the abbey"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! The knights demanded that Becket lift the Church ban (excommunication) placed upon the King’s bishops, yet Thomas stood firm."
@@ -285,10 +285,10 @@
       {
         "question": "Why did Thomas Becket stop the frightened monks from bolting the heavy oak cathedral doors?",
         "options": [
-          "The iron bars were rusted shut",
-          "He said it was not right to turn a house of prayer into a military fortress",
-          "He was expecting King Henry II to arrive for dinner",
-          "The monks had lost the cathedral keys"
+          "The heavy iron door bars had rusted shut",
+          "A house of prayer must not be a fortress",
+          "He expected King Henry II for evening supper",
+          "The frightened monks had lost the iron keys"
         ],
         "correctIndex": 1,
         "feedback": "Well remembered! Becket stopped them calmly upon the steps, saying, \"It is not right to turn the house of prayer into a military fortress.\""
@@ -377,10 +377,10 @@
       {
         "question": "How was Magna Carta made official at Runnymede in June 1215?",
         "options": [
-          "Every peasant in England voted on it",
-          "Royal clerks pressed the King’s Great Seal into beeswax",
-          "King John carved his initials into stone",
-          "The Pope read it aloud in Rome"
+          "Every English villager voted in Runnymede",
+          "Clerks pressed the Great Seal into beeswax",
+          "King John carved his royal name into stone",
+          "The Pope read every clause aloud in Rome"
         ],
         "correctIndex": 1,
         "feedback": "Medieval charters were sealed with the royal Great Seal in wax, not signed with ink signatures."
@@ -389,9 +389,9 @@
         "question": "Who was left OUT of Clause 39’s famous promise of fair trial in 1215?",
         "options": [
           "Wealthy Norman barons",
-          "Unfree peasant villeins (serfs) tied to a lord’s manor",
-          "London merchants",
-          "English knights"
+          "Unfree peasant serfs",
+          "Rich London merchants",
+          "Armed English knights"
         ],
         "correctIndex": 1,
         "feedback": "Clause 39 applied specifically to \"free men,\" excluding the majority of English villagers who were unfree villeins."
@@ -480,10 +480,10 @@
       {
         "question": "Why was the 1381 Poll Tax hated far more fiercely than earlier medieval taxes?",
         "options": [
-          "Only priests had to pay it",
-          "Every adult had to pay the exact same flat rate of twelve pence, rich or poor",
-          "It taxed French wine imports",
-          "It paid for aqueducts in London"
+          "Only parish priests had to pay the silver fee",
+          "Poor labourers paid the same twelve pence as lords",
+          "It taxed French wine arriving at London docks",
+          "It funded new stone aqueducts across London"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Charging a poor villager the exact same twelve pence as a rich lord felt deeply unfair."
@@ -491,9 +491,9 @@
       {
         "question": "Which legal documents did Wat Tyler’s rebels deliberately burn during the June 1381 rising?",
         "options": [
-          "Copies of Magna Carta",
-          "Manor rolls that recorded which families were unfree serfs",
-          "Chaucer’s poetry books",
+          "Sealed copies of Magna Carta",
+          "Manor rolls recording serfdom",
+          "Geoffrey Chaucer’s poetry books",
           "Canterbury Priory’s water maps"
         ],
         "correctIndex": 1,

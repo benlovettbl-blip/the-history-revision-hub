@@ -160,10 +160,10 @@
       {
         "question": "What was the government’s codename for the September 1939 evacuation of children?",
         "options": [
-          "Operation Dynamo",
+          "Operation Sea Lion",
           "Operation Pied Piper",
           "Operation Overlord",
-          "Dig for Victory"
+          "Operation Victory Garden"
         ],
         "correctIndex": 1,
         "feedback": "Operation Pied Piper moved 1.5 million people from dangerous cities to safer country villages in September 1939."
@@ -274,10 +274,10 @@
       {
         "question": "What happened outside Jewish-owned shops on 1 April 1933?",
         "options": [
-          "Free bread was handed out",
-          "Uniformed men held signs warning shoppers not to enter",
-          "Ration coupons were collected",
-          "Evacuee trains arrived"
+          "Town officials handed out free loaves of bread",
+          "Uniformed men warned shoppers not to go inside",
+          "Local clerks collected weekly food ration books",
+          "Crowded evacuee trains pulled into the station"
         ],
         "correctIndex": 1,
         "feedback": "Nazi men stood outside Jewish shops on 1 April 1933 ordering a boycott so customers stayed away."
@@ -285,10 +285,10 @@
       {
         "question": "Which public places shut their doors to Jewish families during the 1930s?",
         "options": [
-          "Railway stations only",
+          "Main railway stations, post offices, and bus depots",
           "Swimming baths, libraries, and sports clubs",
-          "Coal mines and shipyards",
-          "Airfields and docks"
+          "Deep coal mines, steel mills, and coastal shipyards",
+          "Military airfields, radar huts, and harbour docks"
         ],
         "correctIndex": 1,
         "feedback": "Jewish families were banned from park benches, swimming baths, libraries, and sports clubs."
@@ -388,10 +388,10 @@
       {
         "question": "Why did Vera Löwyová’s parents stay on the platform at Prague’s Wilson Station?",
         "options": [
-          "They missed the train",
-          "Adults were not allowed to board Kindertransport rescue trains",
-          "They lived in Harwich already",
-          "The train was only for soldiers"
+          "They arrived too late and missed the departure",
+          "Grown-ups could not board the rescue trains",
+          "They already owned a family home in Harwich",
+          "The carriages were reserved only for soldiers"
         ],
         "correctIndex": 1,
         "feedback": "The British permit applied only to unaccompanied children under seventeen, so parents had to stay behind."
@@ -583,10 +583,10 @@
       {
         "question": "Why were garden Anderson shelters half-buried and covered on top with thick soil?",
         "options": [
-          "To keep milk cold in summer",
-          "To absorb shockwaves and flying shrapnel from nearby bomb blasts",
-          "To hide secret radio transmitters",
-          "To store coal for trains"
+          "To keep bottled milk and butter cold in summer",
+          "To protect families from nearby bomb blasts",
+          "To hide secret codebreaking radio sets indoors",
+          "To store sacks of dry coal for steam trains"
         ],
         "correctIndex": 1,
         "feedback": "Curved corrugated steel covered in earth absorbed blast waves and flying debris remarkably well."
@@ -675,10 +675,10 @@
       {
         "question": "Why did Potato Pete’s song tell children to eat more British \"spuds\"?",
         "options": [
-          "Potatoes came from America by submarine",
-          "Spuds grew at home and didn’t need dangerous Atlantic ships",
-          "Potatoes cost ten coupons per pound",
-          "Children were banned from eating carrots"
+          "Potatoes crossed the Atlantic by submarine",
+          "Spuds grew at home and needed no ships",
+          "Potatoes cost ten ration coupons per pound",
+          "Children were not allowed to eat carrots"
         ],
         "correctIndex": 1,
         "feedback": "Home-grown potatoes needed no cargo ships, freeing space on Atlantic convoys and sparing sailors from U-boats."
@@ -686,10 +686,10 @@
       {
         "question": "Which of these foods could families grow at home WITHOUT needing ration coupons?",
         "options": [
-          "Sugar and tea",
+          "White sugar and black tea",
           "Potatoes and carrots",
-          "Imported bananas",
-          "Bacon and butter"
+          "Sweet imported bananas",
+          "Smoked bacon and butter"
         ],
         "correctIndex": 1,
         "feedback": "Home-grown vegetables like potatoes and carrots needed no ships and no coupons at all."
@@ -779,8 +779,8 @@
         "question": "Roughly how many women worked on British farms in the Women’s Land Army?",
         "options": [
           "Over 80,000",
-          "About 500",
-          "2,000",
+          "Around 500",
+          "Around 2,000",
           "Ten million"
         ],
         "correctIndex": 0,
@@ -789,10 +789,10 @@
       {
         "question": "What remarkable job did Maureen Dunlop and female pilots in the Air Transport Auxiliary do?",
         "options": [
-          "Drove London Underground trains",
-          "Flew brand-new Spitfires and bombers solo from factories to RAF bases",
-          "Captained Atlantic warships",
-          "Designed Ration Books"
+          "Drove busy London Underground trains at night",
+          "Flew new Spitfires and bombers to RAF bases",
+          "Captained armoured warships across the Atlantic",
+          "Designed weekly Ration Books for food shops"
         ],
         "correctIndex": 1,
         "feedback": "ATA female pilots ferried new and repaired Spitfires and bombers from factory runways to RAF stations without radios!"
@@ -881,10 +881,10 @@
       {
         "question": "What was the job of the ticking Bombe machine designed by Alan Turing and Gordon Welchman?",
         "options": [
-          "Dropping bombs on airfields",
-          "Testing thousands of letter patterns to find daily Enigma settings",
-          "Printing Ration Books",
-          "Sending BBC news broadcasts"
+          "Dropping heavy bombs on airfields",
+          "Testing letter patterns to crack Enigma",
+          "Printing wartime Ration Books",
+          "Sending live BBC news broadcasts"
         ],
         "correctIndex": 1,
         "feedback": "The Bombe spun dozens of wired drums to rapidly test thousands of scrambled letter patterns and find the day’s Enigma settings."
@@ -892,10 +892,10 @@
       {
         "question": "Who wired up dozens of spinning drums on the giant Bombe machines next door to Hut 8?",
         "options": [
-          "Land Girls from country farms",
-          "Young women of the Royal Naval Service known as \"Wrens\"",
-          "Air Raid Wardens from London",
-          "Train drivers from Paddington"
+          "Land Girls from busy country farms",
+          "Royal Naval women known as \"Wrens\"",
+          "Air Raid Wardens from central London",
+          "Express train drivers from Paddington"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Young women known as Wrens wired up the spinning Bombe drums, working alongside codebreakers like Alan Turing and Joan Clarke."
@@ -995,10 +995,10 @@
       {
         "question": "Why wasn’t the entire Second World War completely over on VE Day?",
         "options": [
-          "Fighting in France was still going on",
-          "Japan had not yet surrendered in the Far East",
-          "German U-boats refused to stop",
-          "Italy had just entered the war"
+          "Heavy fighting in France was still going on",
+          "Japan was still undefeated in the Far East",
+          "German U-boats refused to leave the Atlantic",
+          "Italian troops had just entered the conflict"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Churchill reminded the crowd that Japan remained undefeated in the Far East."
@@ -1087,10 +1087,10 @@
       {
         "question": "How did the 300 child survivors travel from Prague to Carlisle in August 1945?",
         "options": [
-          "By Channel ferry to Dover",
-          "Airlifted aboard ten RAF Stirling bomber aircraft",
-          "By submarine across the North Sea",
-          "On steam trains through France"
+          "By passenger ferry across the Channel",
+          "Aboard ten RAF Stirling bombers",
+          "By naval submarine across the North Sea",
+          "On overnight steam trains through France"
         ],
         "correctIndex": 1,
         "feedback": "Ten Royal Air Force Stirling bombers flew the 300 children on a mission of mercy from Prague to Carlisle."
@@ -1098,10 +1098,10 @@
       {
         "question": "Why did some newly arrived boys tuck slices of white bread under their pillows on the first night?",
         "options": [
-          "For a midnight picnic game",
-          "Years of camp starvation made them fear food might run out again",
-          "To feed ducks on Lake Windermere",
-          "Because bread was rationed to one slice a week"
+          "To save snacks for a midnight picnic game",
+          "Starvation made them fear bread might run out",
+          "To feed wild ducks along Lake Windermere",
+          "Because bread was rationed to one slice a day"
         ],
         "correctIndex": 1,
         "feedback": "After years of starvation, some boys hid spare slices until they saw the baskets of fresh bread never ran out."
@@ -1109,10 +1109,10 @@
       {
         "question": "What sporting honour did fifteen-year-old Windermere survivor Ben Helfgott later achieve?",
         "options": [
-          "Winning the FA Cup Final",
-          "Captaining Great Britain’s Olympic weightlifting team",
-          "Swimming the English Channel",
-          "Winning Wimbledon"
+          "Winning the FA Cup Final at Wembley Stadium",
+          "Captaining Britain’s Olympic weightlifting team",
+          "Swimming across the choppy English Channel",
+          "Winning the singles final at Wimbledon"
         ],
         "correctIndex": 1,
         "feedback": "Spot on! Ben Helfgott went on to captain Britain’s Olympic weightlifting team!"

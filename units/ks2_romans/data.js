@@ -6296,10 +6296,10 @@ window.UNIT_DATA = {
         {
           "question": "Why did Iron Age builders deliberately leave no chimney hole at the top of a thatched roundhouse?",
           "options": [
-            "They never lit fires indoors",
-            "A chimney wind-draught would blow sparks into the dry thatch, whereas slow smoke cured meat and chased bugs",
-            "Roman tax collectors counted chimneys",
-            "Rain never fell in Iron Age Britain"
+            "Iron Age families never lit cooking fires inside roundhouses",
+            "Wind would blow red sparks straight into the dry thatch",
+            "Roman tax collectors charged silver coins for every chimney",
+            "Heavy rain almost never fell across southern Iron Age Britain"
           ],
           "correctIndex": 1,
           "feedback": "Correct! Leaving no chimney hole stopped wind from blowing sparks into dry thatch while gentle smoke cured meat and chased bugs away."
@@ -6405,8 +6405,8 @@ window.UNIT_DATA = {
           "options": [
             "Colchester",
             "Manchester",
-            "Bath",
-            "York"
+            "Winchester",
+            "Canterbury"
           ],
           "correctIndex": 0,
           "feedback": "Exactly right! Claudius rode proudly into Camulodunum—modern Colchester—as eleven kings bowed to Rome."
@@ -6488,10 +6488,10 @@ window.UNIT_DATA = {
         {
           "question": "How does the story describe Queen Boudicca's hair and jewellery?",
           "options": [
-            "Short black hair and a silver Roman helmet",
-            "Thick tawny-red hair down to her hips and a heavy twisted gold torc",
-            "Braided blonde hair under a horned bronze crown",
-            "White hair hidden beneath a silk veil"
+            "Short black hair tucked under a silver Roman helmet",
+            "Long tawny-red hair and a heavy twisted gold torc",
+            "Braided blonde hair beneath a horned bronze crown",
+            "Long white hair hidden beneath a painted silk veil"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! The story describes thick tawny-red hair falling right down to her hips and a heavy twisted torc of pure gold around her neck."
@@ -6499,10 +6499,10 @@ window.UNIT_DATA = {
         {
           "question": "Why had Boudicca's husband King Prasutagus left half his wealth to Emperor Nero when he died?",
           "options": [
-            "To buy war elephants from Italy",
-            "So his family and Iceni home would stay safe under Rome",
-            "To pay for a new Roman bathhouse",
-            "To trade for Cornish tin and wheat"
+            "To buy towering war elephants from Italy",
+            "So his family and Iceni home would stay safe",
+            "To pay builders for a new Roman bathhouse",
+            "To trade for Cornish tin and yellow wheat"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Prasutagus stayed a friend to Rome and left half his wealth to Emperor Nero hoping his home would stay safe—only for greedy Romans to steal Iceni land anyway."
@@ -6576,7 +6576,7 @@ window.UNIT_DATA = {
             "They were carved into solid granite blocks",
             "Wet mud buried and preserved the wooden letters",
             "They were locked inside golden chests in Rome",
-            "Hot desert sand dried them out"
+            "Dry hot desert sand preserved them for years"
           ],
           "correctIndex": 1,
           "feedback": "Spot on! Wet mud at Vindolanda preserved hundreds of thin wooden ink letters for nearly two thousand years."
@@ -6584,10 +6584,10 @@ window.UNIT_DATA = {
         {
           "question": "What special record does the final greeting on Claudia Severa's 11 September birthday tablet hold?",
           "options": [
-            "The oldest surviving handwriting in Latin by a woman",
-            "The longest poem ever written in Rome",
-            "Emperor Hadrian's building bill for the Wall",
-            "Boudicca's battle orders"
+            "The oldest Latin handwriting by a woman",
+            "The longest epic poem ever written in Rome",
+            "Emperor Hadrian's building plan for the Wall",
+            "Queen Boudicca's secret battle orders in ink"
           ],
           "correctIndex": 0,
           "feedback": "Correct! Claudia's warm sign-off ('Farewell, my dearest soul!') is the earliest known example of writing in Latin by a woman."
@@ -6595,10 +6595,10 @@ window.UNIT_DATA = {
         {
           "question": "What cosy items were posted inside a care parcel to a shivering Vindolanda soldier?",
           "options": [
-            "Silk robes and peacocks",
-            "Gold torcs and bronze shields",
-            "Woollen socks, two pairs of sandals, and two pairs of underpants",
-            "Ice-skates and woollen sails"
+            "Fine silk robes, gold brooches, and peacocks",
+            "Twisted gold torcs, spears, and bronze shields",
+            "Warm woollen socks, sandals, and underpants",
+            "Sharp iron ice-skates and thick woollen sails"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Northern British weather made woollen socks and spare underpants prized gifts on the frontier."
@@ -6669,9 +6669,9 @@ window.UNIT_DATA = {
         {
           "question": "Why couldn't Roman writer Seneca study in peace inside his rented rooms?",
           "options": [
-            "Chariots raced through his bedroom",
-            "His rooms sat directly above a noisy public Roman bathhouse",
-            "Emperor Claudius kept elephants next door",
+            "Wooden war chariots raced right past his bedroom",
+            "His rooms sat right above a noisy Roman bathhouse",
+            "Emperor Claudius kept grey elephants next door",
             "Blacksmiths hammered iron swords on his roof"
           ],
           "correctIndex": 1,
@@ -6680,10 +6680,10 @@ window.UNIT_DATA = {
         {
           "question": "How did Romans wash sweat and dirt off their skin at the public baths?",
           "options": [
-            "By rubbing on olive oil and scraping it off with a curved bronze strigil",
-            "By scrubbing with dry chalk powder",
-            "By standing outside in freezing snow",
-            "By brushing with red-deer antlers"
+            "Rubbing on olive oil and scraping it with a strigil",
+            "Scrubbing their skin hard with dry white chalk dust",
+            "Standing outside in freezing winter rain and snow",
+            "Brushing off sweat with carved red-deer antler combs"
           ],
           "correctIndex": 0,
           "feedback": "Correct! Bathers rubbed olive oil onto warm skin and scraped away oil and grime using a curved metal strigil."
@@ -6691,10 +6691,10 @@ window.UNIT_DATA = {
         {
           "question": "What tasty treats were snack-sellers shouting out around the steaming bath pools?",
           "options": [
-            "Crisps and chocolate bars",
-            "Raw wheat and acorns",
-            "Hot sausages, sweet cakes, and steaming pies",
-            "Frozen ice lollies"
+            "Salted potato crisps and sweet chocolate bars",
+            "Uncooked wheat grain and crushed oak acorns",
+            "Hot sausages, sweet honey cakes, and pies",
+            "Frozen fruit ice lollies on wooden sticks"
           ],
           "correctIndex": 2,
           "feedback": "Exactly right! Hungry bathers bought hot sausages, sweet cakes, and pies right beside the pools."
@@ -6776,10 +6776,10 @@ window.UNIT_DATA = {
         {
           "question": "What ordinary farm tool was Eric Lawes actually looking for with his metal detector at Hoxne in 1992?",
           "options": [
-            "A lost hammer belonging to farmer Peter Whatling",
-            "A tractor wheel",
-            "A golden crown",
-            "An Iron Age plough"
+            "Farmer Peter Whatling's lost hammer",
+            "A rusted iron farm tractor wheel",
+            "A buried Anglo-Saxon golden crown",
+            "A broken Iron Age wooden plough"
           ],
           "correctIndex": 0,
           "feedback": "Correct! Searching for Peter Whatling's lost hammer led straight to nearly 15,000 gold and silver coins—Britain's greatest Roman treasure!"
@@ -6787,10 +6787,10 @@ window.UNIT_DATA = {
         {
           "question": "What famous spice container lay packed inside the Hoxne Hoard oak chest alongside 78 silver spoons?",
           "options": [
-            "A wooden porridge bowl",
-            "A gleaming silver pepper pot shaped like a noble Roman lady",
-            "A glass claw beaker",
-            "A stamped Bell Beaker pot"
+            "A charred wooden porridge bowl with its spoon",
+            "A silver pepper pot shaped like a noble lady",
+            "A tall green glass claw beaker from Suffolk",
+            "A clay Bell Beaker pot stamped with comb lines"
           ],
           "correctIndex": 1,
           "feedback": "Exactly right! Beside gold bracelets and 78 named silver spoons sat a gleaming silver pepper pot shaped like a noble Roman lady."
