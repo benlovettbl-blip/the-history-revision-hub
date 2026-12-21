@@ -434,6 +434,7 @@ export function renderDashboard() {
           ${!isLockedPrimaryDash ? parts.utilityStripHtml : ''}
           ${!isLockedPrimaryDash ? parts.resumeStripHtml : ''}
           ${!isLockedPrimaryDash ? parts.pinnedShelfHtml : ''}
+          ${!isLockedPrimaryDash ? `<div id="hh-main-quick-warmups-slot">${parts.promoteQuickPracticeToMain ? parts.quickWarmupsRailCardHtml : ''}</div>` : ''}
           ${!isLockedPrimaryDash ? parts.recentShelfHtml : ''}
           ${filterBarHtml}
   `;
@@ -883,7 +884,7 @@ export function renderDashboard() {
         <aside class="hh-dash-rail no-print" aria-label="Study Tools &amp; Daily Spotlight">
           ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.progressRailCardHtml : ''}
           ${!isLockedKs2Dash && !isLockedKs1Dash ? '<div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>' : ''}
-          ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.quickWarmupsRailCardHtml : ''}
+          ${!isLockedKs2Dash && !isLockedKs1Dash ? `<div id="hh-rail-quick-warmups-slot">${!parts.promoteQuickPracticeToMain ? parts.quickWarmupsRailCardHtml : ''}</div>` : ''}
           ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.installScreenful2CardHtml : ''}
         </aside>
       </div>

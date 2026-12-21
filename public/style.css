@@ -10650,8 +10650,8 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   color: var(--text-muted, #64748b);
-  min-width: 230px;
-  max-width: 300px;
+  min-width: 258px;
+  max-width: 320px;
   flex-shrink: 1;
   user-select: none;
   margin: 0 4px;
@@ -10740,8 +10740,8 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 /* Laptop, Tablet & Mobile Responsiveness for Header Search & Breadcrumbs */
 @media (max-width: 1540px) {
   .header-search-bar {
-    min-width: 205px;
-    max-width: 265px;
+    min-width: 248px;
+    max-width: 295px;
     padding: 6px 12px;
   }
 
@@ -10759,8 +10759,8 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 
 @media (max-width: 1200px) {
   .header-search-bar {
-    min-width: 155px;
-    max-width: 195px;
+    min-width: 175px;
+    max-width: 215px;
     padding: 5px 10px;
   }
 

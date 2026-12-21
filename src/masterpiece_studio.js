@@ -5139,7 +5139,8 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
     <div class="hrh-home-gallery-strip no-print" data-ks2-only="${ks2Only ? '1' : '0'}" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;background:radial-gradient(ellipse 60% 120% at 12% 0%,rgba(251,191,36,0.08) 0%,rgba(9,13,22,0) 60%),linear-gradient(135deg,#070b14 0%,#111827 100%);border:1px solid rgba(251,191,36,0.28);border-radius:14px;padding:12px 16px;margin-bottom:18px;box-shadow:0 10px 28px rgba(2,6,23,0.22);color:#f8fafc;">
       <div class="hrh-spot-main" style="display:flex;align-items:center;gap:14px;flex:1 1 360px;min-width:0;">
         <button type="button" class="hrh-spot-thumb" data-spot-open="${item.id}" title="Open in The Gallery Cinema Stage" style="width:118px;height:76px;flex-shrink:0;padding:5px;border:1px solid rgba(251,191,36,0.26);border-radius:8px;overflow:clip;background:radial-gradient(circle at 50% 20%,#1c263b 0%,#070a12 100%);cursor:pointer;position:relative;display:flex;align-items:center;justify-content:center;">
-          <img src="${getAssetUrl(item.image)}" alt="${escapeHtml(cleanShortTitle(item.title))}" style="max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;border-radius:2px;box-shadow:0 4px 12px rgba(0,0,0,0.82),0 0 0 1px rgba(255,248,225,0.18);" />
+          <img class="hrh-spot-thumb-bg" src="${getAssetUrl(item.image)}" alt="" aria-hidden="true" style="position:absolute;inset:-10px;width:calc(100% + 20px);height:calc(100% + 20px);object-fit:cover;filter:blur(14px) brightness(0.42) saturate(1.1);opacity:0.78;transform:scale(1.15);pointer-events:none;" />
+          <img class="hrh-spot-thumb-fg" src="${getAssetUrl(item.image)}" alt="${escapeHtml(cleanShortTitle(item.title))}" style="position:relative;z-index:2;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block;border-radius:2px;box-shadow:0 4px 12px rgba(0,0,0,0.82),0 0 0 1px rgba(255,248,225,0.22);" />
         </button>
         <div class="hrh-spot-body" style="min-width:0;flex:1;">
           <div class="hrh-spot-meta-row" style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
@@ -5154,7 +5155,10 @@ export function getHomepageGallerySpotlightHtml({ ks2Only = false } = {}) {
             </div>
           </div>
           <div class="hrh-spot-title" style="font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.02rem;font-weight:700;color:#f8fafc;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
-            ${escapeHtml(cleanShortTitle(item.title))} <span style="font-family:'Inter',sans-serif;font-size:0.76rem;font-weight:500;color:#94a3b8;margin-left:4px;">${escapeHtml(cleanArtistName(item.artist))} &middot; ${escapeHtml(item.date)}</span>
+            ${escapeHtml(cleanShortTitle(item.title))}
+          </div>
+          <div class="hrh-spot-byline" title="${escapeHtml(cleanArtistName(item.artist))} &middot; ${escapeHtml(item.date)}" style="font-family:'Inter',sans-serif;font-size:0.73rem;font-weight:500;color:#94a3b8;margin-top:2px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+            ${escapeHtml(cleanArtistName(item.artist))} &middot; ${escapeHtml(item.date)}
           </div>
           <div class="hrh-spot-hook" style="font-size:0.79rem;color:#cbd5e1;line-height:1.35;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
             ${escapeHtml(meta.hook)}

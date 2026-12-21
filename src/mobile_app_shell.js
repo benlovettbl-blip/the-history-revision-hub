@@ -524,6 +524,26 @@ function syncPinButtonsInDom(unitId, isPinned, courseTitle) {
   });
 }
 
+function syncQuickWarmupsSlots(parts) {
+  if (typeof document === 'undefined' || !parts) return;
+  const mainSlot = document.getElementById('hh-main-quick-warmups-slot');
+  const railSlot = document.getElementById('hh-rail-quick-warmups-slot');
+  if (mainSlot && railSlot) {
+    if (parts.promoteQuickPracticeToMain) {
+      mainSlot.innerHTML = parts.quickWarmupsRailCardHtml || '';
+      railSlot.innerHTML = '';
+    } else {
+      mainSlot.innerHTML = '';
+      railSlot.innerHTML = parts.quickWarmupsRailCardHtml || '';
+    }
+    return;
+  }
+  const warmupsEl = document.getElementById('hh-rail-quick-warmups');
+  if (warmupsEl && parts.quickWarmupsRailCardHtml) {
+    warmupsEl.outerHTML = parts.quickWarmupsRailCardHtml;
+  }
+}
+
 export function refreshDashboardPersonalShelves() {
   if (typeof document === 'undefined') return;
   const dash = document.querySelector('.homepage-dashboard-container');
@@ -556,10 +576,7 @@ export function refreshDashboardPersonalShelves() {
   const recentSlot = document.getElementById('hh-recent-shelf-slot');
   if (recentSlot) recentSlot.innerHTML = parts.recentShelfInnerHtml;
 
-  const warmupsEl = document.getElementById('hh-rail-quick-warmups');
-  if (warmupsEl && parts.quickWarmupsRailCardHtml) {
-    warmupsEl.outerHTML = parts.quickWarmupsRailCardHtml;
-  }
+  syncQuickWarmupsSlots(parts);
 
   const progEl = document.getElementById('hh-rail-progress');
   if (progEl && parts.progressRailCardHtml) {
@@ -1635,6 +1652,21 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
   // Band 3 (Returning with pinned courses): My Pinned Courses Shelf
   let pinnedShelfInnerHtml = '';
   if (pinnedIds.length > 0) {
+    const pinnedLayout =
+      pinnedIds.length === 1
+        ? 'single'
+        : pinnedIds.length === 2
+          ? 'pair'
+          : pinnedIds.length === 4
+            ? 'quad'
+            : 'multi';
+
+    let quickStoryAll = {};
+    try {
+      const rawQs = localStorage.getItem('hh_quick_story_progress_v1');
+      if (rawQs) quickStoryAll = JSON.parse(rawQs) || {};
+    } catch (_) {}
+
     const cardsHtml = pinnedIds
       .map((uId) => {
         const meta = COURSE_MAP.get(uId) || {
@@ -1644,17 +1676,109 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
           badge: 'History Course',
         };
         const liveUnit = unitLookup.get(uId) || {};
-        const lessonCount = Array.isArray(liveUnit.lessons) ? liveUnit.lessons.length : 0;
+        const lessonsArr = Array.isArray(liveUnit.lessons) ? liveUnit.lessons : [];
+        const lessonCount = lessonsArr.length;
+        let lastIdxNum = null;
         let savedLessonBadge = lessonCount > 0 ? `${lessonCount} Lessons` : 'Open Course';
         try {
           const lastIdxRaw = localStorage.getItem(`hh_last_lesson_${uId}`);
           if (lastIdxRaw !== null) {
             const idxNum = parseInt(lastIdxRaw, 10);
             if (!isNaN(idxNum) && idxNum >= 0) {
+              lastIdxNum = idxNum;
               savedLessonBadge = `Resume L${idxNum + 1}`;
             }
           }
         } catch (e) {}
+
+        const qsMap = quickStoryAll && typeof quickStoryAll === 'object' ? quickStoryAll[uId] || {} : {};
+        let doneCount = 0;
+        if (lessonCount > 0) {
+          lessonsArr.forEach((l) => {
+            if (!l || !l.id) return;
+            let isDone = false;
+            try {
+              if (localStorage.getItem(`history_quiz_${l.id}`)) isDone = true;
+            } catch (_) {}
+            if (!isDone && qsMap && qsMap[l.id]?.watched) isDone = true;
+            if (isDone) doneCount++;
+          });
+        }
+
+        let progressHtml = '';
+        if (lessonCount > 0) {
+          let progLabel = `${lessonCount} ${lessonCount === 1 ? 'lesson' : 'lessons'} · Ready to start`;
+          let progRight = '';
+          let progPct = 0;
+          let progStateClass = '';
+          if (doneCount > 0) {
+            const pct = Math.min(100, Math.round((doneCount / lessonCount) * 100));
+            progLabel = `${doneCount} / ${lessonCount} completed`;
+            progRight = `${pct}%`;
+            progPct = pct;
+            progStateClass = doneCount >= lessonCount ? 'is-complete' : '';
+          } else if (lastIdxNum !== null) {
+            const curNum = Math.min(lastIdxNum + 1, lessonCount);
+            progLabel = `On Lesson ${curNum} of ${lessonCount}`;
+            progPct = Math.min(100, Math.round((curNum / lessonCount) * 100));
+            progStateClass = 'is-visited';
+          }
+          progressHtml = `
+            <div class="hh-pinned-progress ${progStateClass}">
+              <div class="hh-pinned-progress-meta">
+                <span>${escapeHtml(progLabel)}</span>
+                ${progRight ? `<span class="hh-pinned-progress-pct">${escapeHtml(progRight)}</span>` : ''}
+              </div>
+              <div class="hh-pinned-progress-track" role="presentation">
+                <div class="hh-pinned-progress-fill" style="width: ${progPct}%;"></div>
+              </div>
+            </div>
+          `;
+        }
+
+        const displayTitle = resolveCourseTitle(uId, meta.title);
+        const rawEnquiry = String(liveUnit.enquiry_question || liveUnit.enquiry || '').trim();
+        const showEnquiry =
+          pinnedLayout === 'single' &&
+          rawEnquiry &&
+          rawEnquiry.toLowerCase() !== String(liveUnit.title || '').trim().toLowerCase() &&
+          rawEnquiry.toLowerCase() !== displayTitle.toLowerCase();
+        const enquiryHtml = showEnquiry
+          ? `<p class="hh-pinned-card-enquiry" title="${escapeHtml(rawEnquiry)}">${escapeHtml(rawEnquiry)}</p>`
+          : '';
+
+        const escUnitId = escapeHtml(uId);
+        const isGcseUnit = isGcseCourseId(uId);
+        const quickJumpsHtml =
+          pinnedLayout === 'single'
+            ? `
+              <div class="hh-pinned-quick-jumps" role="group" aria-label="Course quick links">
+                <button type="button" class="hh-pinned-qj-btn" onclick="event.stopPropagation(); window.launchSubApp ? window.launchSubApp('${escUnitId}') : window.switchView('lessons', '${escUnitId}')">
+                  <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+                  <span>Lessons</span>
+                </button>
+                ${
+                  isGcseUnit
+                    ? `<button type="button" class="hh-pinned-qj-btn" onclick="event.stopPropagation(); window.switchView && window.switchView('mock-exams', '${escUnitId}')">
+                        <i class="fa-solid fa-file-pen" aria-hidden="true"></i>
+                        <span>Exam Practice</span>
+                      </button>`
+                    : `<button type="button" class="hh-pinned-qj-btn" onclick="event.stopPropagation(); window.switchView && window.switchView('interactive', '${escUnitId}')">
+                        <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+                        <span>Quiz &amp; Games</span>
+                      </button>`
+                }
+                <button type="button" class="hh-pinned-qj-btn" onclick="event.stopPropagation(); window.switchView && window.switchView('interactive', '${escUnitId}', false, { mode: 'flashcards' })">
+                  <i class="fa-solid fa-clone" aria-hidden="true"></i>
+                  <span>Flashcards</span>
+                </button>
+                <button type="button" class="hh-pinned-qj-btn hh-pinned-qj-booklets" onclick="event.stopPropagation(); window.openUnitResourceDrawer && window.openUnitResourceDrawer('${escUnitId}', 'booklets')">
+                  <i class="fa-solid fa-book" aria-hidden="true"></i>
+                  <span>Booklets</span>
+                </button>
+              </div>
+            `
+            : '';
 
         const isOfflineReady = savedOfflineSet.has(uId);
         const { fullThumbUrl, thumbUrl, thumbPos } = getCourseThumbMeta(uId, liveUnit);
@@ -1670,21 +1794,24 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
                </div>`
           : '';
         return `
-          <div class="hh-pinned-card ${fullThumbUrl ? 'has-thumb' : ''}" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">
+          <div class="hh-pinned-card ${fullThumbUrl ? 'has-thumb' : ''}" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escUnitId}') : window.switchView('lessons', '${escUnitId}')">
             ${thumbHtml}
             <div class="hh-pinned-card-body">
-              <div>
+              <div class="hh-pinned-card-main">
                 <div class="hh-pinned-card-top">
                   <span class="hh-pinned-stage-tag">${escapeHtml(meta.badge)}</span>
                   <span class="hh-pinned-resume-meta">${escapeHtml(savedLessonBadge)}</span>
                 </div>
-                <h4 class="hh-pinned-card-name">${escapeHtml(resolveCourseTitle(uId, meta.title))}</h4>
+                <h4 class="hh-pinned-card-name">${escapeHtml(displayTitle)}</h4>
+                ${enquiryHtml}
+                ${progressHtml}
+                ${quickJumpsHtml}
               </div>
               <div class="hh-pinned-card-footer">
                 <button
                   type="button"
                   class="hh-offline-pill ${isOfflineReady ? 'is-saved' : ''}"
-                  onclick="event.stopPropagation(); window.hhSaveUnitOffline && window.hhSaveUnitOffline('${escapeHtml(uId)}', this)"
+                  onclick="event.stopPropagation(); window.hhSaveUnitOffline && window.hhSaveUnitOffline('${escUnitId}', this)"
                   title="Save lessons, quizzes &amp; exam trainer for offline study"
                 >
                   <i class="fa-solid ${isOfflineReady ? 'fa-check' : 'fa-download'}"></i>
@@ -1700,15 +1827,6 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
         `;
       })
       .join('');
-
-    const pinnedLayout =
-      pinnedIds.length === 1
-        ? 'single'
-        : pinnedIds.length === 2
-          ? 'pair'
-          : pinnedIds.length === 4
-            ? 'quad'
-            : 'multi';
 
     pinnedShelfInnerHtml = `
       <section class="hh-pinned-shelf no-print" aria-label="My Pinned Courses">
@@ -1750,7 +1868,10 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
   );
   const progressRailCardHtml = renderHomepageMuseumSpotlightHtml({ ks2Only: initialMuseumKs2Only });
 
-  // Right Rail / Screenful 2 Card: Quick Practice (never silently launches an unrelated course!)
+  // Right Rail / Main Column Card: Quick Practice (never silently launches an unrelated course!)
+  const promoteQuickPracticeToMain =
+    !isLockedKs2 && pinnedIds.length >= 1 && pinnedIds.length <= 2 && !showAllCoursesExpanded;
+  const resumeShowsTenMin = Boolean(lastLesson && isGcseCourseId(lastLesson.unitId));
   const hasMistakes = weakSummary.dueCount > 0;
   const targetForBadge = bestQuizUnit || bestGcseUnit || '';
   const fullWarmupTargetTitle =
@@ -1772,7 +1893,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
       </div>
       <div class="hh-rail-drill-list" role="group" aria-label="Quick Practice Tools">
         ${
-          showExamQuickChip
+          showExamQuickChip && !resumeShowsTenMin
             ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('revise')">
                 <i class="fa-solid fa-stopwatch" style="color:#2563eb;"></i>
                 <span>10-Min Revision</span>
@@ -1792,7 +1913,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
               </button>`
             : ''
         }
-        <button type="button" class="hh-rail-drill-btn ${showExamQuickChip ? 'hh-rail-drill-fc-ks2only' : ''}" id="hh-rail-drill-flashcards" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('flashcards')">
+        <button type="button" class="hh-rail-drill-btn ${showExamQuickChip && !resumeShowsTenMin ? 'hh-rail-drill-fc-ks2only' : ''}" id="hh-rail-drill-flashcards" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('flashcards')">
           <i class="fa-solid fa-clone" style="color:#7c3aed;"></i>
           <span>Flashcards</span>
         </button>
@@ -1855,6 +1976,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, act
     pinnedShelfInnerHtml,
     progressRailCardHtml,
     quickWarmupsRailCardHtml,
+    promoteQuickPracticeToMain,
     installScreenful2CardHtml,
   };
 }
@@ -1888,6 +2010,7 @@ export function toggleShowAllCourses() {
       <span>${showAllCoursesExpanded ? 'My Courses Only' : `Show All ${total}`}</span>
     `;
   }
+  refreshDashboardPersonalShelves();
 }
 
 export function pickStarterStage(choice, btnEl = null) {
