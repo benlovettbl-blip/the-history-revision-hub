@@ -1471,23 +1471,28 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   function getRecallButtonMeta() {
     if (isKs1Profile) {
       return {
-        offHtml: '👀 <span id="ult-recall-lbl">Hide<span class="ult-desk-lbl"> Clues</span></span>',
-        onHtml: '👀 <span id="ult-recall-lbl">Clues Hidden</span>',
+        offHtml: '👀 <span class="ult-recall-lbl">Hide<span class="ult-desk-lbl"> Clues</span></span>',
+        onHtml: '👀 <span class="ult-recall-lbl">Clues Hidden</span>',
         title: 'Carpet game: hide dates and clues so pupils guess from the history picture!',
       };
     }
     if (isKs2Profile) {
       return {
-        offHtml: '🔍 <span id="ult-recall-lbl">Detective<span class="ult-desk-lbl"> Check</span></span>',
-        onHtml: '🔍 <span id="ult-recall-lbl">Detective ON</span>',
+        offHtml: '🔍 <span class="ult-recall-lbl">Detective<span class="ult-desk-lbl"> Check</span></span>',
+        onHtml: '🔍 <span class="ult-recall-lbl">Detective ON</span>',
         title: 'Hide Why It Mattered and open Detective Check questions to test your memory!',
       };
     }
     return {
-      offHtml: '🙈 <span id="ult-recall-lbl">Recall<span class="ult-desk-lbl"> Test</span></span>',
-      onHtml: '🧠 <span id="ult-recall-lbl">Recall ON</span>',
+      offHtml: '🙈 <span class="ult-recall-lbl">Recall<span class="ult-desk-lbl"> Test</span></span>',
+      onHtml: '🧠 <span class="ult-recall-lbl">Recall ON</span>',
       title: 'Test active recall of consequences, dates, or turning-point events!',
     };
+  }
+
+  function renderRecallHeaderBtnInnerHTML(isOn) {
+    const rMeta = getRecallButtonMeta();
+    return `<span class="ult-stable-swap"><span class="${isOn ? 'is-ghost' : ''}"${isOn ? ' aria-hidden="true"' : ''}>${rMeta.offHtml}</span><span class="${isOn ? '' : 'is-ghost'}"${isOn ? '' : ' aria-hidden="true"'}>${rMeta.onHtml}</span></span>`;
   }
 
   function isMilestoneMasked(gIdx) {
@@ -1495,22 +1500,22 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   }
 
   function renderRecallStripHTML(filtered) {
-    if (!recallMode) return '';
     const checkedCount = filtered.filter((m) => revealedConseqIdx.has(m.globalIdx)).length;
     const totalCount = filtered.length;
     const allRevealed = totalCount > 0 && checkedCount >= totalCount;
+    const stateCls = recallMode ? 'is-active' : 'is-idle';
 
     if (isKs1Profile) {
       return `
-        <div class="ult-recall-strip is-ks1" role="region" aria-label="Carpet clue guessing controls">
+        <div class="ult-recall-strip is-ks1 ${stateCls}" role="region" aria-label="Carpet clue guessing controls">
           <div class="ult-recall-strip-left">
-            <span class="ult-recall-strip-badge">👀 Carpet Mode</span>
-            <span class="ult-recall-strip-copy">Look at the picture first! Say what you spot and when it was, then tap <strong>Peek</strong>.</span>
+            <button type="button" class="ult-recall-strip-badge ult-recall-strip-toggle" data-action="toggle-recall" aria-pressed="${recallMode ? 'true' : 'false'}">👀 Carpet Mode</button>
+            <span class="ult-recall-strip-copy">${recallMode ? 'Look at the picture first! Say what you spot and when it was, then tap <strong>Peek</strong>.' : 'Tap <strong>Carpet Mode</strong> to hide dates and clues for a class guessing game.'}</span>
           </div>
-          <div class="ult-recall-strip-right">
+          <div class="ult-recall-strip-right"${recallMode ? '' : ' aria-hidden="true"'}>
             <span class="ult-recall-progress">${checkedCount} / ${totalCount} peeked</span>
-            <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
-            <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${allRevealed ? 'disabled' : ''}>Peek All</button>
+            <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${!recallMode || checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
+            <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${!recallMode || allRevealed ? 'disabled' : ''}>Peek All</button>
           </div>
         </div>
       `;
@@ -1518,34 +1523,34 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
     if (isKs2Profile) {
       return `
-        <div class="ult-recall-strip is-ks2" role="region" aria-label="Detective Check controls">
+        <div class="ult-recall-strip is-ks2 ${stateCls}" role="region" aria-label="Detective Check controls">
           <div class="ult-recall-strip-left">
-            <span class="ult-recall-strip-badge">🔍 Detective Check ON</span>
-            <span class="ult-recall-strip-copy">Say why each event mattered aloud, then tap <strong>Check Answer</strong> to see if you were right.</span>
+            <button type="button" class="ult-recall-strip-badge ult-recall-strip-toggle" data-action="toggle-recall" aria-pressed="${recallMode ? 'true' : 'false'}">🔍 Detective Check</button>
+            <span class="ult-recall-strip-copy">${recallMode ? 'Say why each event mattered aloud, then tap <strong>Check Answer</strong> to see if you were right.' : 'Tap <strong>Detective Check</strong> to hide Why It Mattered and test your memory.'}</span>
           </div>
-          <div class="ult-recall-strip-right">
+          <div class="ult-recall-strip-right"${recallMode ? '' : ' aria-hidden="true"'}>
             <span class="ult-recall-progress">${checkedCount} / ${totalCount} checked</span>
-            <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
-            <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${allRevealed ? 'disabled' : ''}>Reveal All</button>
+            <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${!recallMode || checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
+            <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${!recallMode || allRevealed ? 'disabled' : ''}>Reveal All</button>
           </div>
         </div>
       `;
     }
 
     return `
-      <div class="ult-recall-strip" role="region" aria-label="Active recall mode controls">
+      <div class="ult-recall-strip ${stateCls}" role="region" aria-label="Active recall mode controls">
         <div class="ult-recall-strip-left">
-          <span class="ult-recall-strip-badge">🧠 Active Recall</span>
+          <button type="button" class="ult-recall-strip-badge ult-recall-strip-toggle" data-action="toggle-recall" aria-pressed="${recallMode ? 'true' : 'false'}">🧠 Active Recall</button>
           <div class="ult-recall-focus-seg" role="group" aria-label="What to test">
-            <button type="button" class="ult-recall-focus-btn ${recallFocus === 'consequence' ? 'active' : ''}" data-action="set-recall-focus" data-focus="consequence">Consequences &amp; Links</button>
-            <button type="button" class="ult-recall-focus-btn ${recallFocus === 'date' ? 'active' : ''}" data-action="set-recall-focus" data-focus="date">Test Dates</button>
-            <button type="button" class="ult-recall-focus-btn ${recallFocus === 'event' ? 'active' : ''}" data-action="set-recall-focus" data-focus="event">Test Events</button>
+            <button type="button" class="ult-recall-focus-btn ${recallMode && recallFocus === 'consequence' ? 'active' : ''}" data-action="set-recall-focus" data-focus="consequence">Consequences &amp; Links</button>
+            <button type="button" class="ult-recall-focus-btn ${recallMode && recallFocus === 'date' ? 'active' : ''}" data-action="set-recall-focus" data-focus="date">Test Dates</button>
+            <button type="button" class="ult-recall-focus-btn ${recallMode && recallFocus === 'event' ? 'active' : ''}" data-action="set-recall-focus" data-focus="event">Test Events</button>
           </div>
         </div>
-        <div class="ult-recall-strip-right">
+        <div class="ult-recall-strip-right"${recallMode ? '' : ' aria-hidden="true"'}>
           <span class="ult-recall-progress">${checkedCount} / ${totalCount} checked</span>
-          <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
-          <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${allRevealed ? 'disabled' : ''}>Reveal All</button>
+          <button type="button" class="ult-recall-util-btn" data-action="recall-hide-all" ${!recallMode || checkedCount === 0 ? 'disabled' : ''}>Hide All</button>
+          <button type="button" class="ult-recall-util-btn primary" data-action="recall-reveal-all" ${!recallMode || allRevealed ? 'disabled' : ''}>Reveal All</button>
         </div>
       </div>
     `;
@@ -1700,7 +1705,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           </div>
 
           <button type="button" class="ult-hdr-btn" id="ult-recall-btn" title="${escapeAttr(recallBtnInit.title)}" aria-pressed="false">
-            ${recallBtnInit.offHtml}
+            ${renderRecallHeaderBtnInnerHTML(recallMode)}
           </button>
 
           <button type="button" class="ult-hdr-btn ult-staff-print-btn" id="ult-print-btn" title="Print A4 Landscape Chronological Revision or Recall Sheet">
@@ -1890,7 +1895,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       recallBtn.classList.toggle('tour-active', recallMode);
       recallBtn.setAttribute('aria-pressed', recallMode ? 'true' : 'false');
       recallBtn.title = rMeta.title;
-      recallBtn.innerHTML = recallMode ? rMeta.onHtml : rMeta.offHtml;
+      recallBtn.innerHTML = renderRecallHeaderBtnInnerHTML(recallMode);
     }
     rootEl.querySelectorAll('.ult-stream-pill').forEach((sp) => {
       sp.classList.toggle('active', sp.dataset.stream === currentStreamFilter);
@@ -1996,6 +2001,17 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     }
   }
 
+  function renderPreservingScroll(fn) {
+    const anchors = getScrollAnchors();
+    fn();
+    restoreScrollAnchors(anchors);
+    const scheduleFrame =
+      typeof requestAnimationFrame === 'function'
+        ? requestAnimationFrame
+        : (cb) => setTimeout(cb, 0);
+    scheduleFrame(() => restoreScrollAnchors(anchors));
+  }
+
   function centerActiveHighwayNode(smooth = true) {
     const track = stageContainer?.querySelector('#ult-highway-scroll');
     const activeNode = track?.querySelector('.ult-rail-node.active');
@@ -2032,20 +2048,30 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     `;
   }
 
-  function renderMaskedBlockHTML(innerHtml, gIdx, revealLabel = '👁️ Reveal & Check', tone = 'emerald') {
+  function renderRecallSlotHTML(
+    innerHtml,
+    isMasked,
+    gIdx,
+    revealLabel = '👁️ Reveal & Check',
+    tone = 'emerald',
+    { softHint = '' } = {},
+  ) {
     return `
-      <div class="ult-recall-mask-wrap is-tone-${escapeAttr(tone)}">
-        <div class="ult-recall-blur" aria-hidden="true">${innerHtml}</div>
-        <button
-          type="button"
-          class="ult-recall-reveal-pill is-tone-${escapeAttr(tone)}"
-          data-action="reveal-conseq"
-          data-global-idx="${gIdx}"
-        >
-          ${revealLabel}
-        </button>
+      <div class="ult-recall-slot ${isMasked ? `is-masked is-tone-${escapeAttr(tone)}` : ''}"${isMasked ? ` data-action="reveal-conseq" data-global-idx="${gIdx}"` : ''}>
+        <div class="ult-recall-slot-content ${isMasked ? 'ult-recall-blur' : ''}"${isMasked ? ' aria-hidden="true"' : ''}>${innerHtml}</div>
+        ${
+          isMasked
+            ? softHint
+              ? `<span class="ult-recall-soft-hint">${softHint}</span>`
+              : `<button type="button" class="ult-recall-reveal-pill is-tone-${escapeAttr(tone)}" data-action="reveal-conseq" data-global-idx="${gIdx}">${revealLabel}</button>`
+            : ''
+        }
       </div>
     `;
+  }
+
+  function renderMaskedBlockHTML(innerHtml, gIdx, revealLabel = '👁️ Reveal & Check', tone = 'emerald') {
+    return renderRecallSlotHTML(innerHtml, true, gIdx, revealLabel, tone);
   }
 
   function renderRehideChipHTML(gIdx, label = '🙈 Hide') {
@@ -2316,11 +2342,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
         </div>
         ${q3.examQuestion ? `<div class="ult-q3-question">${escapeHtml(q3.examQuestion)}</div>` : ''}
         <div class="ult-q3-answer">
-          ${
-            isBlurred
-              ? renderMaskedBlockHTML(q3.explanationHtml, m.globalIdx, '👁️ Reveal Q3 Answer', 'violet')
-              : q3.explanationHtml
-          }
+          ${renderRecallSlotHTML(q3.explanationHtml, isBlurred, m.globalIdx, '👁️ Reveal Q3 Answer', 'violet')}
         </div>
         ${
           pairedMs
@@ -2446,11 +2468,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             }
           </div>
           <div class="ult-ks2-callout-txt">
-            ${
-              whyBlurred
-                ? renderMaskedBlockHTML(kb.significanceHtml, m.globalIdx, '🔍 Check Answer', 'amber')
-                : kb.significanceHtml
-            }
+            ${renderRecallSlotHTML(kb.significanceHtml, whyBlurred, m.globalIdx, '🔍 Check Answer', 'amber')}
           </div>
         </div>
 
@@ -2665,20 +2683,25 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
           </div>
 
           <div class="ult-stage-placard">
-            ${
-              m.statCallout && !hidePlacardCaption
-                ? `<div class="ult-placard-stat-pill"><i class="fa-solid fa-bolt"></i> ${escapeHtml(m.statCallout)}</div>`
-                : ''
-            }
-            <div>
+            <div class="ult-stable-swap is-block is-left">
+              <div class="${hidePlacardCaption ? 'ult-recall-blur' : ''}"${hidePlacardCaption ? ' aria-hidden="true"' : ''}>
+                ${
+                  m.statCallout
+                    ? `<div class="ult-placard-stat-pill"><i class="fa-solid fa-bolt"></i> ${escapeHtml(m.statCallout)}</div>`
+                    : ''
+                }
+                <div>${formatTimelineProse(activeCaption || `${m.cleanTitlePlain} (${m.date})`)}</div>
+              </div>
               ${
                 hidePlacardCaption
-                  ? maskKs1Clues
-                    ? '👀 Look at the history picture — tap <strong>Peek at the Clue</strong> to check your guess!'
-                    : maskDate
-                      ? '📅 Caption hidden while testing dates — tap <strong>Reveal Date</strong> to check!'
-                      : `🧠 Visual clue for <strong>${escapeHtml(m.shortDate)}</strong> — tap <strong>Reveal Event</strong> to check!`
-                  : formatTimelineProse(activeCaption || `${m.cleanTitlePlain} (${m.date})`)
+                  ? `<div style="align-self:center;font-weight:700;color:#e2e8f0;pointer-events:none;">${
+                      maskKs1Clues
+                        ? '👀 Look at the history picture — tap <strong>Peek at the Clue</strong> to check your guess!'
+                        : maskDate
+                          ? '📅 Caption hidden while testing dates — tap <strong>Reveal Date</strong> to check!'
+                          : `🧠 Visual clue for <strong>${escapeHtml(m.shortDate)}</strong> — tap <strong>Reveal Event</strong> to check!`
+                    }</div>`
+                  : ''
               }
             </div>
             <div class="ult-placard-subrow">
@@ -2709,10 +2732,10 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 <span class="ult-kt-badge" style="background: ${m.eraColor};">${escapeHtml(m.eraBadge)}</span>
                 ${
                   maskKs1Clues
-                    ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 When? (Peek)</button>`
+                    ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}"><span class="ult-stable-swap"><span class="is-ghost" aria-hidden="true">${escapeHtml(m.date)}</span><span>📅 When? (Peek)</span></span></button>`
                     : maskDate
-                      ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 Reveal Date</button>`
-                      : `<span class="ult-date-pill">${escapeHtml(m.date)}</span>${recallMode && !isCardKs1 && !isCardKs2 && recallFocus === 'date' ? renderRehideChipHTML(m.globalIdx, '🙈 Hide Date') : ''}`
+                      ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}"><span class="ult-stable-swap"><span class="is-ghost" aria-hidden="true">${escapeHtml(m.date)}</span><span>📅 Reveal Date</span></span></button>`
+                      : `<span class="ult-date-pill"><span class="ult-stable-swap"><span>${escapeHtml(m.date)}</span>${!isCardKs1 && !isCardKs2 ? `<span class="is-ghost" aria-hidden="true">📅 Reveal Date</span>` : `<span class="is-ghost" aria-hidden="true">📅 When? (Peek)</span>`}</span></span>`
                 }
                 ${showLessonRefPill ? `<span class="ult-lesson-ref-pill">${escapeHtml(m.lessonShort)}</span>` : ''}
               </div>
@@ -2728,26 +2751,38 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
               </button>
             </div>
 
+            <div class="ult-stage-title-wrap ult-stable-swap is-block is-left">
+              <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;${maskKs1Clues || maskEvent ? 'visibility:hidden;' : ''}"${maskKs1Clues || maskEvent ? ' aria-hidden="true"' : ''}>
+                <h2 class="ult-stage-title">${escapeHtml(m.cleanTitlePlain)}</h2>
+                ${
+                  recallMode && !isCardKs1 && !isCardKs2 && !itemMasked
+                    ? renderRehideChipHTML(
+                        m.globalIdx,
+                        recallFocus === 'date'
+                          ? '🙈 Hide Date'
+                          : recallFocus === 'event'
+                            ? '🙈 Hide Event'
+                            : '🙈 Hide',
+                      )
+                    : ''
+                }
+              </div>
+              ${
+                maskKs1Clues
+                  ? `<h2 class="ult-stage-title ult-stage-title-masked">Story Stop #${m.num} — What is this clue?</h2>`
+                  : maskEvent
+                    ? `
+                    <div class="ult-recall-title-mask">
+                      <span class="ult-recall-title-prompt">What happened in <strong>${escapeHtml(m.date)}</strong>?</span>
+                      <button type="button" class="ult-recall-reveal-pill is-tone-indigo is-inline" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👁️ Reveal Event</button>
+                    </div>
+                  `
+                    : ''
+              }
+            </div>
             ${
-              maskKs1Clues
-                ? `<h2 class="ult-stage-title ult-stage-title-masked">Story Stop #${m.num} — What is this clue?</h2>`
-                : maskEvent
-                  ? `
-                  <div class="ult-recall-title-mask">
-                    <span class="ult-recall-title-prompt">What happened in <strong>${escapeHtml(m.date)}</strong>?</span>
-                    <button type="button" class="ult-recall-reveal-pill is-tone-indigo" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👁️ Reveal Event</button>
-                  </div>
-                `
-                  : `
-                  <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap;">
-                    <h2 class="ult-stage-title">${escapeHtml(m.cleanTitlePlain)}</h2>
-                    ${recallMode && !isCardKs1 && !isCardKs2 && recallFocus === 'event' ? renderRehideChipHTML(m.globalIdx, '🙈 Hide Event') : ''}
-                  </div>
-                `
-            }
-            ${
-              m.enquiryQuestion && !maskEvent && !maskKs1Clues
-                ? `<div class="ult-enquiry-prompt"><i class="fa-solid fa-circle-question" style="opacity:0.75;"></i> ${escapeHtml(m.enquiryQuestion)}</div>`
+              m.enquiryQuestion
+                ? `<div class="ult-enquiry-prompt ${maskEvent || maskKs1Clues ? 'ult-recall-concealed' : ''}"${maskEvent || maskKs1Clues ? ' aria-hidden="true"' : ''}><i class="fa-solid fa-circle-question" style="opacity:0.75;"></i> ${escapeHtml(m.enquiryQuestion)}</div>`
                 : ''
             }
           </div>
@@ -2775,16 +2810,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       <span class="ult-beat-label">${escapeHtml(m.beatTurningLabel || 'Key Turning Point')}</span>
                     </div>
                     <div class="ult-beat-text">
-                      ${
-                        maskEvent
-                          ? renderMaskedBlockHTML(
-                              m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle),
-                              m.globalIdx,
-                              '👁️ Reveal Turning Point',
-                              'indigo',
-                            )
-                          : m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)
-                      }
+                      ${renderRecallSlotHTML(
+                        m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle),
+                        maskEvent,
+                        m.globalIdx,
+                        '',
+                        'indigo',
+                        { softHint: '🔒 Tap to reveal turning point' },
+                      )}
                     </div>
                   </div>
                   ${
@@ -2793,18 +2826,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       <div class="ult-beat-card beat-impact">
                         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
                           <span class="ult-beat-label">${escapeHtml(m.beatImpactLabel || 'Historical Significance')}</span>
-                          ${
-                            recallMode && recallFocus === 'consequence' && !maskConsequence
-                              ? renderRehideChipHTML(m.globalIdx, '🙈 Hide')
-                              : ''
-                          }
                         </div>
                         <div class="ult-beat-text">
-                          ${
-                            maskConsequence
-                              ? renderMaskedBlockHTML(m.impactHtml, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')
-                              : m.impactHtml
-                          }
+                          ${renderRecallSlotHTML(m.impactHtml, maskConsequence, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')}
                         </div>
                       </div>
                     `
@@ -2830,11 +2854,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       </span>
                     </div>
                     <div class="ult-bridge-text">
-                      ${
-                        maskConsequence
-                          ? renderMaskedBlockHTML(bridgeInnerHtml, m.globalIdx, '👁️ Reveal Causal Link', 'indigo')
-                          : bridgeInnerHtml
-                      }
+                      ${renderRecallSlotHTML(bridgeInnerHtml, maskConsequence, m.globalIdx, '👁️ Reveal Causal Link', 'indigo')}
                     </div>
                   </div>
 
@@ -2847,7 +2867,10 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                         data-action="leads-to-next"
                         data-global-idx="${nextMilestone.globalIdx}"
                       >
-                        <span>${maskConsequence ? `Next ${escapeHtml(itemNounSingular)}` : `${isCrossStream ? 'Next Event' : 'Leads To'}: ${escapeHtml(nextMilestone.shortTitle)}`} &rarr;</span>
+                        <span class="ult-stable-swap">
+                          <span class="${maskConsequence ? '' : 'is-ghost'}"${maskConsequence ? '' : ' aria-hidden="true"'}>Next ${escapeHtml(itemNounSingular)} &rarr;</span>
+                          <span class="${maskConsequence ? 'is-ghost' : ''}"${maskConsequence ? ' aria-hidden="true"' : ''}>${isCrossStream ? 'Next Event' : 'Leads To'}: ${escapeHtml(nextMilestone.shortTitle)} &rarr;</span>
+                        </span>
                       </button>
                     `
                       : `
@@ -2867,16 +2890,16 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 <div class="ult-taxonomy-box">
                   ${renderFactorChipsHTML(m)}
                   ${
-                    m.agentItems && m.agentItems.length > 0 && !maskEvent
+                    m.agentItems && m.agentItems.length > 0
                       ? `
-                      <div class="ult-tax-row">
+                      <div class="ult-tax-row ${maskEvent ? 'ult-recall-concealed' : ''}"${maskEvent ? ' aria-hidden="true"' : ''}>
                         <span class="ult-tax-heading"><i class="fa-solid fa-address-card"></i> Key Figures:</span>
                         ${renderAgentChipsHTML(m)}
                       </div>
                     `
                       : ''
                   }
-                  ${!maskEvent ? renderVocabSectionHTML(m) : ''}
+                  <div class="${maskEvent ? 'ult-recall-concealed' : ''}"${maskEvent ? ' aria-hidden="true"' : ''}>${renderVocabSectionHTML(m)}</div>
                 </div>
               `
           }
@@ -2919,11 +2942,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       ${renderFactorEssayBannerHTML()}
       <div class="ult-spine-summary-bar">
         <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} ${escapeHtml(itemNounPlural)} &bull; Tap any ${escapeHtml(itemNounSingular.toLowerCase())} to expand</span>
-        ${
-          hasFilter
-            ? `<button type="button" class="ult-grid-inspect-btn" data-action="reset-filters">Reset Filters</button>`
-            : ''
-        }
+        <button type="button" class="ult-grid-inspect-btn ${hasFilter ? '' : 'is-ghost'}" data-action="reset-filters"${hasFilter ? '' : ' aria-hidden="true" tabindex="-1"'}>Reset Filters</button>
       </div>
 
       <div class="ult-spine-list" role="list">
@@ -2951,29 +2970,29 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
             const maskDate = !isRowKs1 && !isRowKs2 && itemMasked && recallFocus === 'date';
             const maskEvent = !isRowKs1 && !isRowKs2 && itemMasked && recallFocus === 'event';
 
-            const rowDateText = maskKs1 ? '📅 When?' : maskDate ? '📅 ????' : m.shortDate;
-            const rowTitleText = maskKs1
+            const rowDateMasked = maskKs1 || maskDate;
+            const rowMaskedDateLabel = isRowKs1 ? 'When?' : '????';
+            const rowTitleMasked = maskKs1 || maskEvent;
+            const rowMaskedTitleText = maskKs1
               ? `Story Stop #${m.num} — Look at the picture`
-              : maskEvent
-                ? `What happened in ${m.shortDate}?`
-                : m.shortTitle;
+              : `What happened in ${m.shortDate}?`;
 
-            let collapsedPromptHtml = '';
-            if (!isOpen) {
-              if (maskKs1) {
-                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-amber">👀 Look at the picture — tap to peek at the clue!</div>`;
-              } else if (maskKs2) {
-                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-amber">🔍 Detective Check — tap to recall why this mattered</div>`;
-              } else if (maskConseq) {
-                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-emerald">🧠 Recall consequence &amp; link — tap to test yourself</div>`;
-              } else if (maskDate) {
-                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-indigo">📅 Recall the date for this event — tap to check</div>`;
-              } else if (maskEvent) {
-                collapsedPromptHtml = `<div class="ult-spine-recall-cue is-indigo">🧠 Recall what happened in ${escapeHtml(m.shortDate)} — tap to check</div>`;
-              } else if (takeawayPlain) {
-                collapsedPromptHtml = `<div class="ult-spine-takeaway">${escapeHtml(takeawayPlain)}</div>`;
-              }
+            let cueOverlayHtml = '';
+            if (maskKs1) {
+              cueOverlayHtml = `<div class="ult-spine-recall-cue is-amber">👀 Look at the picture — tap to peek at the clue!</div>`;
+            } else if (maskKs2) {
+              cueOverlayHtml = `<div class="ult-spine-recall-cue is-amber">🔍 Detective Check — tap to recall why this mattered</div>`;
+            } else if (maskConseq) {
+              cueOverlayHtml = `<div class="ult-spine-recall-cue is-emerald">🧠 Recall consequence &amp; link — tap to test yourself</div>`;
+            } else if (maskDate) {
+              cueOverlayHtml = `<div class="ult-spine-recall-cue is-indigo">📅 Recall the date for this event — tap to check</div>`;
+            } else if (maskEvent) {
+              cueOverlayHtml = `<div class="ult-spine-recall-cue is-indigo">🧠 Recall the key event — tap to expand &amp; check</div>`;
             }
+
+            const collapsedPromptHtml = !isOpen
+              ? `<div class="ult-spine-subline-slot ult-stable-swap is-block is-left"><div class="ult-spine-takeaway ${cueOverlayHtml ? 'is-ghost' : ''}"${cueOverlayHtml ? ' aria-hidden="true"' : ''}>${escapeHtml(takeawayPlain || ' ')}</div>${cueOverlayHtml}</div>`
+              : '';
 
             return `
               <article
@@ -2992,11 +3011,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 >
                   <div class="ult-spine-row-main">
                     <div class="ult-spine-meta">
-                      <span class="ult-spine-date ${maskKs1 || maskDate ? 'is-masked' : ''}">${escapeHtml(rowDateText)}</span>
+                      <span class="ult-spine-date ${rowDateMasked ? 'is-masked' : ''}"><span class="${rowDateMasked ? 'is-ghost' : ''}"${rowDateMasked ? ' aria-hidden="true"' : ''}>${escapeHtml(m.shortDate)}</span><span class="${rowDateMasked ? '' : 'is-ghost'}"${rowDateMasked ? '' : ' aria-hidden="true"'}>${escapeHtml(rowMaskedDateLabel)}</span></span>
                       <span class="ult-spine-era">${escapeHtml(m.eraBadge)}</span>
                       ${isChecked ? `<span class="ult-spine-checked-pill">✓ ${isRowKs1 ? 'Peeked' : 'Checked'}</span>` : ''}
                     </div>
-                    <div class="ult-spine-title">${escapeHtml(rowTitleText)}</div>
+                    <div class="ult-spine-title ult-stable-swap is-block is-left">
+                      <span class="${rowTitleMasked ? 'is-ghost' : ''}"${rowTitleMasked ? ' aria-hidden="true"' : ''}>${escapeHtml(m.shortTitle)}</span>
+                      ${rowTitleMasked ? `<span>${escapeHtml(rowMaskedTitleText)}</span>` : ''}
+                    </div>
                     ${collapsedPromptHtml}
                   </div>
                   <div class="ult-spine-row-aside">
@@ -3029,12 +3051,9 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                         `
                           : `
                           <div class="ult-spine-full-title-row">
-                            <div class="ult-spine-full-title">
-                              ${
-                                maskEvent
-                                  ? `What happened in <span class="ult-spine-full-date">${escapeHtml(m.date)}</span>?`
-                                  : `${escapeHtml(m.cleanTitlePlain)} <span class="ult-spine-full-date">(${maskDate ? '????' : escapeHtml(m.date)})</span>`
-                              }
+                            <div class="ult-spine-full-title ult-stable-swap is-block is-left">
+                              <span class="${maskEvent ? 'ult-recall-blur' : ''}"${maskEvent ? ' aria-hidden="true"' : ''}>${escapeHtml(m.cleanTitlePlain)} <span class="ult-spine-full-date">(<span class="ult-stable-swap"><span class="${maskDate ? 'is-ghost' : ''}"${maskDate ? ' aria-hidden="true"' : ''}>${escapeHtml(m.date)}</span><span class="${maskDate ? '' : 'is-ghost'}"${maskDate ? '' : ' aria-hidden="true"'}>????</span></span>)</span></span>
+                              ${maskEvent ? `<span class="ult-recall-inline-hint">🔒 Key event hidden — recall it, then click Reveal Event</span>` : ''}
                             </div>
                             ${
                               maskDate
@@ -3043,7 +3062,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                                   ? `<button type="button" class="ult-recall-reveal-pill is-tone-indigo is-inline" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">👁️ Reveal Event</button>`
                                   : isChecked
                                     ? renderRehideChipHTML(m.globalIdx, isRowKs1 ? '🙈 Hide Clue' : '🙈 Hide')
-                                    : ''
+                                    : `<span class="ult-spine-action-spacer" aria-hidden="true"></span>`
                             }
                           </div>
                           ${
@@ -3070,11 +3089,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                                   <div class="ult-spine-beat">
                                     <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
                                     <div class="ult-spine-beat-copy">
-                                      ${
-                                        maskKs2
-                                          ? renderMaskedBlockHTML(m.ks2Block.significanceHtml, m.globalIdx, '🔍 Check Answer', 'amber')
-                                          : m.ks2Block.significanceHtml
-                                      }
+                                      ${renderRecallSlotHTML(m.ks2Block.significanceHtml, maskKs2, m.globalIdx, '🔍 Check Answer', 'amber')}
                                     </div>
                                   </div>
                                 </div>
@@ -3114,16 +3129,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                                   <div class="ult-spine-beat">
                                     <span class="ult-spine-beat-tag a">${escapeHtml(m.beatTurningLabel)}</span>
                                     <div class="ult-spine-beat-copy">
-                                      ${
-                                        maskEvent
-                                          ? renderMaskedBlockHTML(
-                                              m.turningPointHtml || m.catalystHtml,
-                                              m.globalIdx,
-                                              '👁️ Reveal Turning Point',
-                                              'indigo',
-                                            )
-                                          : m.turningPointHtml || m.catalystHtml
-                                      }
+                                      ${renderRecallSlotHTML(
+                                        m.turningPointHtml || m.catalystHtml,
+                                        maskEvent,
+                                        m.globalIdx,
+                                        '',
+                                        'indigo',
+                                        { softHint: '🔒 Tap to reveal turning point' },
+                                      )}
                                     </div>
                                   </div>
                                   ${
@@ -3132,11 +3145,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                                       <div class="ult-spine-beat">
                                         <span class="ult-spine-beat-tag c">${escapeHtml(m.beatImpactLabel)}</span>
                                         <div class="ult-spine-beat-copy">
-                                          ${
-                                            maskConseq
-                                              ? renderMaskedBlockHTML(m.impactHtml, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')
-                                              : m.impactHtml
-                                          }
+                                          ${renderRecallSlotHTML(m.impactHtml, maskConseq, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')}
                                         </div>
                                       </div>
                                     `
@@ -3149,7 +3158,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       }
                       ${!maskKs1 ? renderQ3ComparisonHTML(m) : ''}
                       ${!maskKs1 ? renderFactorChipsHTML(m) : ''}
-                      ${!maskKs1 && !maskEvent ? renderVocabSectionHTML(m) : ''}
+                      ${!maskKs1 ? `<div class="${maskEvent ? 'ult-recall-concealed' : ''}"${maskEvent ? ' aria-hidden="true"' : ''}>${renderVocabSectionHTML(m)}</div>` : ''}
                       <div class="ult-spine-actions">
                         <button type="button" class="ult-spine-action-btn primary" data-action="inspect-on-timeline" data-global-idx="${m.globalIdx}">
                           🧭 Open Full Card &rarr;
@@ -3180,11 +3189,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       ${renderFactorEssayBannerHTML()}
       <div class="ult-grid-summary-bar">
         <span>Showing <strong>${filtered.length}</strong> of ${allMilestones.length} ${escapeHtml(itemNounPlural)}</span>
-        ${
-          hasFilter
-            ? `<button type="button" class="ult-grid-inspect-btn" data-action="reset-filters">Reset Filters</button>`
-            : ''
-        }
+        <button type="button" class="ult-grid-inspect-btn ${hasFilter ? '' : 'is-ghost'}" data-action="reset-filters"${hasFilter ? '' : ' aria-hidden="true" tabindex="-1"'}>Reset Filters</button>
       </div>
 
       <div class="ult-grid-wall">
@@ -3210,10 +3215,10 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       <span class="ult-kt-badge" style="background: ${m.eraColor};">#${m.num} &bull; ${escapeHtml(m.eraBadge)}</span>
                       ${
                         maskKs1
-                          ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 When?</button>`
+                          ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}"><span class="ult-stable-swap"><span class="is-ghost" aria-hidden="true">${escapeHtml(m.date)}</span><span>📅 When?</span></span></button>`
                           : maskDate
-                            ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}">📅 Reveal Date</button>`
-                            : `<span class="ult-date-pill">${escapeHtml(m.date)}</span>`
+                            ? `<button type="button" class="ult-date-pill ult-recall-pill-btn" data-action="reveal-conseq" data-global-idx="${m.globalIdx}"><span class="ult-stable-swap"><span class="is-ghost" aria-hidden="true">${escapeHtml(m.date)}</span><span>📅 Reveal Date</span></span></button>`
+                            : `<span class="ult-date-pill"><span class="ult-stable-swap"><span>${escapeHtml(m.date)}</span><span class="is-ghost" aria-hidden="true">${isCardKs1 ? '📅 When?' : '📅 Reveal Date'}</span></span></span>`
                       }
                     </div>
                     <div style="display:inline-flex;align-items:center;gap:6px;">
@@ -3236,13 +3241,14 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                       }
                     </div>
                   </div>
-                  <h3 class="ult-grid-title">
+                  <h3 class="ult-grid-title ult-stable-swap is-block is-left">
+                    <span class="${maskKs1 || maskEvent ? 'is-ghost' : ''}"${maskKs1 || maskEvent ? ' aria-hidden="true"' : ''}>${escapeHtml(m.cleanTitlePlain)}</span>
                     ${
                       maskKs1
-                        ? `Story Stop #${m.num} — Guess from the picture!`
+                        ? `<span>Story Stop #${m.num} — Guess from the picture!</span>`
                         : maskEvent
-                          ? `What happened in ${escapeHtml(m.shortDate)}?`
-                          : escapeHtml(m.cleanTitlePlain)
+                          ? `<span>What happened in ${escapeHtml(m.shortDate)}?</span>`
+                          : ''
                     }
                   </h3>
                 </div>
@@ -3276,8 +3282,8 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                 </div>
 
                 ${
-                  m.imageCaption && !hideCaption
-                    ? `<div class="ult-grid-caption">${formatTimelineProse(m.imageCaption)}</div>`
+                  m.imageCaption
+                    ? `<div class="ult-grid-caption ${hideCaption ? 'ult-recall-concealed' : ''}"${hideCaption ? ' aria-hidden="true"' : ''}>${formatTimelineProse(m.imageCaption)}</div>`
                     : ''
                 }
 
@@ -3309,11 +3315,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                           <div class="ult-grid-beat-row">
                             <span class="ult-grid-beat-tag c">Why It Mattered</span>
                             <div style="flex:1;min-width:0;">
-                              ${
-                                maskKs2
-                                  ? renderMaskedBlockHTML(m.ks2Block.significanceHtml, m.globalIdx, '🔍 Check Answer', 'amber')
-                                  : m.ks2Block.significanceHtml
-                              }
+                              ${renderRecallSlotHTML(m.ks2Block.significanceHtml, maskKs2, m.globalIdx, '🔍 Check Answer', 'amber')}
                             </div>
                           </div>
                         </div>
@@ -3333,16 +3335,13 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                           <div class="ult-grid-beat-row">
                             <span class="ult-grid-beat-tag a">${escapeHtml(m.beatTurningLabel || 'Turning Point')}</span>
                             <div style="flex:1;min-width:0;">
-                              ${
-                                maskEvent
-                                  ? renderMaskedBlockHTML(
-                                      m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle),
-                                      m.globalIdx,
-                                      '👁️ Reveal Event',
-                                      'indigo',
-                                    )
-                                  : m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle)
-                              }
+                              ${renderRecallSlotHTML(
+                                m.turningPointHtml || m.catalystHtml || escapeHtml(m.lessonTitle),
+                                maskEvent,
+                                m.globalIdx,
+                                '👁️ Reveal Event',
+                                'indigo',
+                              )}
                             </div>
                           </div>
                           ${
@@ -3351,11 +3350,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                               <div class="ult-grid-beat-row">
                                 <span class="ult-grid-beat-tag c">${escapeHtml(m.beatImpactLabel || 'Impact')}</span>
                                 <div style="flex:1;min-width:0;">
-                                  ${
-                                    maskConseq
-                                      ? renderMaskedBlockHTML(m.impactHtml, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')
-                                      : m.impactHtml
-                                  }
+                                  ${renderRecallSlotHTML(m.impactHtml, maskConseq, m.globalIdx, '👁️ Reveal &amp; Check', 'emerald')}
                                 </div>
                               </div>
                             `
@@ -3366,8 +3361,8 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
                   }
 
                   ${
-                    m.agentItems && m.agentItems.length > 0 && !maskEvent
-                      ? `<div class="ult-tax-row" style="margin-top: auto; padding-top: 6px; border-top: 1px dashed rgba(148, 163, 184, 0.35);">${renderAgentChipsHTML(m)}</div>`
+                    m.agentItems && m.agentItems.length > 0
+                      ? `<div class="ult-tax-row ${maskEvent ? 'ult-recall-concealed' : ''}" style="margin-top: auto; padding-top: 6px; border-top: 1px dashed rgba(148, 163, 184, 0.35);"${maskEvent ? ' aria-hidden="true"' : ''}>${renderAgentChipsHTML(m)}</div>`
                       : ''
                   }
                 </div>
@@ -3570,7 +3565,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
   rootEl.addEventListener('mousedown', (e) => {
     if (
       e.target.closest(
-        '.ult-leads-btn, .ult-step-btn, .ult-rail-node, .ult-vis-btn, .ult-vocab-chip',
+        '.ult-leads-btn, .ult-step-btn, .ult-rail-node, .ult-vis-btn, .ult-vocab-chip, .ult-recall-focus-btn, .ult-recall-util-btn, .ult-recall-reveal-pill, .ult-recall-rehide-btn, .ult-recall-pill-btn, #ult-recall-btn, .ult-recall-strip-toggle, .ult-era-filter-pill, .ult-spine-row',
       )
     ) {
       e.preventDefault();
@@ -3631,9 +3626,11 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
     }
 
     if (e.target.closest('#ult-recall-btn')) {
-      recallMode = !recallMode;
-      revealedConseqIdx.clear();
-      renderStageArea(false);
+      renderPreservingScroll(() => {
+        recallMode = !recallMode;
+        revealedConseqIdx.clear();
+        renderStageArea(false);
+      });
       return;
     }
 
@@ -3690,9 +3687,11 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
 
     const eraPill = e.target.closest('.ult-era-filter-pill');
     if (eraPill) {
-      currentEraFilter = eraPill.dataset.era || 'all';
-      activeVocabTerm = null;
-      renderStageArea(false);
+      renderPreservingScroll(() => {
+        currentEraFilter = eraPill.dataset.era || 'all';
+        activeVocabTerm = null;
+        renderStageArea(false);
+      });
       return;
     }
 
@@ -3717,6 +3716,7 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       return;
     }
 
+    if (e.target.closest('.ult-recall-concealed')) return;
     const actionEl = e.target.closest('[data-action]');
     if (!actionEl) return;
     const action = actionEl.dataset.action;
@@ -3859,28 +3859,41 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       const agentName = actionEl.dataset.agentName;
       const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
       if (agentName) universalTimelineJumpToAgent(resolvedUnitId, agentName, gIdx);
+    } else if (action === 'toggle-recall') {
+      renderPreservingScroll(() => {
+        recallMode = !recallMode;
+        revealedConseqIdx.clear();
+        renderStageArea(false);
+      });
     } else if (action === 'reveal-conseq' && recallMode) {
       const gIdx = parseInt(actionEl.dataset.globalIdx, 10);
       if (!Number.isNaN(gIdx)) {
-        const anchors = getScrollAnchors();
-        if (revealedConseqIdx.has(gIdx)) revealedConseqIdx.delete(gIdx);
-        else revealedConseqIdx.add(gIdx);
-        renderStageArea(false);
-        restoreScrollAnchors(anchors);
+        renderPreservingScroll(() => {
+          if (revealedConseqIdx.has(gIdx)) revealedConseqIdx.delete(gIdx);
+          else revealedConseqIdx.add(gIdx);
+          renderStageArea(false);
+        });
       }
     } else if (action === 'set-recall-focus') {
       const nextFocus = actionEl.dataset.focus;
-      if (['consequence', 'date', 'event'].includes(nextFocus) && nextFocus !== recallFocus) {
-        recallFocus = nextFocus;
-        revealedConseqIdx.clear();
-        renderStageArea(false);
+      if (['consequence', 'date', 'event'].includes(nextFocus) && (!recallMode || nextFocus !== recallFocus)) {
+        renderPreservingScroll(() => {
+          recallMode = true;
+          recallFocus = nextFocus;
+          revealedConseqIdx.clear();
+          renderStageArea(false);
+        });
       }
     } else if (action === 'recall-hide-all') {
-      revealedConseqIdx.clear();
-      renderStageArea(false);
+      renderPreservingScroll(() => {
+        revealedConseqIdx.clear();
+        renderStageArea(false);
+      });
     } else if (action === 'recall-reveal-all') {
-      getFilteredList().forEach((m) => revealedConseqIdx.add(m.globalIdx));
-      renderStageArea(false);
+      renderPreservingScroll(() => {
+        getFilteredList().forEach((m) => revealedConseqIdx.add(m.globalIdx));
+        renderStageArea(false);
+      });
     } else if (action === 'reset-filters') {
       currentEraFilter = 'all';
       currentStreamFilter = 'all';
