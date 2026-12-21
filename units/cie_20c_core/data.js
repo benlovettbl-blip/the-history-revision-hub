@@ -13775,6 +13775,7 @@ export default {
           "image_alt": "Armed East German Kampfgruppen factory militia lined up with submachine guns in front of armoured trucks at the Brandenburg Gate in August 1961",
           "caption": "",
           "target_stage": 2,
+          "studio_audio": "/audio/sources/cie_20c_core/lesson_11_sC.mp3",
           "studio_voice_label": "Kampfgruppen Militia at the Bran…"
         },
         {

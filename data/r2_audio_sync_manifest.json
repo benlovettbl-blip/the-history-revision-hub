@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-21T13:04:08.576Z",
+  "updatedAt": "2026-12-21T13:26:14.069Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -242421,11 +242421,11 @@
       "uploadedAt": "2026-12-19T10:20:51.322Z"
     },
     "audio/sources/cie_20c_core/lesson_11_sC.mp3": {
-      "sha256": "19070df18c02097c04fe3beefb4ba95e5d7538593a35d3f49a7aa6c60458948c",
-      "md5": "3a770a65cf1db5534d88eba5a0a994f9",
-      "bytes": 37772,
-      "mtimeMs": 1797805829172,
-      "uploadedAt": "2026-12-20T22:30:57.356Z"
+      "sha256": "eaad1dc915554431dae78dc29f5fc9c3980b1dccfa238559ed4b51abe876aee4",
+      "md5": "e54774c0fbab0eff202414493ea657b8",
+      "bytes": 43820,
+      "mtimeMs": 1797859538544,
+      "uploadedAt": "2026-12-21T13:26:14.069Z"
     },
     "audio/sources/cie_20c_core/lesson_11_sB.mp3": {
       "sha256": "5818a9a9319c17d77caab36793c4fa6ee3d7bdade9bc1620916fc71620923cff",
@@ -242680,11 +242680,11 @@
       "uploadedAt": "2026-12-19T10:20:51.626Z"
     },
     "audio/sources/cie_20c_core/timings.json": {
-      "sha256": "d85e54f7f9e4a96a03c609eca5cf499ea7ebe5570a2ba1b0133a92f581014ad5",
-      "md5": "21085253cfcf30eb5e03c450b9d87752",
-      "bytes": 7712,
-      "mtimeMs": 1797805829194,
-      "uploadedAt": "2026-12-20T22:30:57.677Z"
+      "sha256": "fc800ad7a16d528eb3db521a11c38b2b0469c0adce2ac8ba89253fc23378415c",
+      "md5": "d14b2778d908e816c1afbac37001e219",
+      "bytes": 7714,
+      "mtimeMs": 1797859538775,
+      "uploadedAt": "2026-12-21T13:26:14.033Z"
     },
     "audio/visual_sheets/cie_20c_core/l01_s2.mp3": {
       "sha256": "63abac860df8f68b6a485fca50547d1dbe2e1ea8e11b6cb94bbdb22747e7a856",
