@@ -460,7 +460,14 @@ function ensureAncientLessonStyles() {
   document.head.appendChild(st);
 }
 
-function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '') {
+function deriveOcrAtlasEra(lesson, lessonId = '') {
+  const kt = String(lesson?.key_topic || lesson?.keyTopic || '').trim().toUpperCase();
+  if (/^KT[1-4]$/.test(kt)) return kt;
+  const m = String(lessonId || lesson?.id || '').match(/lesson_([1-4])_/i);
+  return m ? `KT${m[1]}` : 'all';
+}
+
+function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '', atlasEra = 'all') {
   const widgetSvg = !block.concept_widget ? (block.concept_widget_svg || '') : '';
   if (widgetSvg) {
     const widgetBadge =
@@ -478,7 +485,7 @@ function renderVisualAnchorHtml(block, unitId, beatIdx, lessonId = '') {
           <div style="display:flex;gap:6px;">
             ${
               isMapWidget
-                ? `<button type="button" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', 'KT1')" style="background:#0284c7;border:none;color:#ffffff;border-radius:6px;padding:3px 9px;font-size:0.74rem;font-weight:800;cursor:pointer;">
+                ? `<button type="button" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', '${esc(atlasEra)}', '${esc(lessonId)}')" style="background:#0284c7;border:none;color:#ffffff;border-radius:6px;padding:3px 9px;font-size:0.74rem;font-weight:800;cursor:pointer;">
                     <i class="fa-solid fa-map-location-dot"></i> Live Atlas ↗
                   </button>`
                 : ''
@@ -888,6 +895,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
   const voBindQueue = [];
   const postStage5Organisers = [];
   const lessonSlug = String(lid || `ocr_l_${(window.currentLessonIndex || 0) + 1}`).replace(/[^a-zA-Z0-9_-]/g, '-');
+  const atlasEra = deriveOcrAtlasEra(lesson, lid || lesson.id || '');
 
   const html = `
     <div class="ocr-ancient-shell" id="ocr-lesson-root">
@@ -944,7 +952,7 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             </button>`
               : ''
           }
-          <button type="button" class="ocr-dock-btn" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', 'KT1')" style="border-color:#0284c7;color:#0369a1;background:#f0f9ff;">
+          <button type="button" class="ocr-dock-btn" onclick="window.openOcrAncientAtlas && window.openOcrAncientAtlas('${esc(unitId)}', '${esc(atlasEra)}', '${esc(lid || lesson.id || '')}')" style="border-color:#0284c7;color:#0369a1;background:#f0f9ff;">
             <i class="fa-solid fa-map-location-dot"></i> <span>Atlas Map</span>
           </button>
           <button type="button" class="ocr-dock-btn" onclick="window.switchView && window.switchView('timeline', '${esc(unitId)}')">
@@ -1033,7 +1041,8 @@ export function renderAncientLesson(lesson, unitData, unitId) {
             block,
             unitId,
             bIdx,
-            lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`
+            lesson.id || `lesson_${(window.currentLessonIndex || 0) + 1}`,
+            atlasEra
           );
           const beatTheme = isThematic
             ? stg.theme || spStg.theme || stg.date || spStg.date || ''

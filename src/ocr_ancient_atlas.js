@@ -2,8 +2,9 @@
  * src/ocr_ancient_atlas.js
  *
  * Interactive Classical World Historical Atlas for Cambridge OCR GCSE (9–1) Ancient History (J198).
- * Uses 100% self-hosted Natural Earth 50m physical coastline data (`/data/ocr_atlas_land_50m.json`)
- * rendered as an interactive SVG map — zero modern border clutter, zero external CDN or tile-server pings.
+ * Uses 100% self-hosted Natural Earth 50m physical coastline data + curated Classical hydrography,
+ * relief, ancient region overlays, directional campaign routes, and collision-aware labeling —
+ * zero modern border clutter, zero external CDN or tile-server pings.
  */
 
 let landDataPromise = null;
@@ -50,6 +51,32 @@ function buildRingPath(ring, project) {
   return d + 'Z';
 }
 
+function buildLinePath(pts, project) {
+  if (!pts || pts.length < 2) return '';
+  let d = '';
+  for (let i = 0; i < pts.length; i++) {
+    const [x, y] = project(pts[i][1], pts[i][0]);
+    d += (i === 0 ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1);
+  }
+  return d;
+}
+
+// Shared Classical Sea & Strait labels (lat, lng, text, size, minZoomRatio?)
+const SHARED_SEA_LABELS = [
+  { text: 'MEDITERRANEAN SEA', lat: 34.8, lng: 18.2, size: 11.5, ls: '1.6' },
+  { text: 'AEGEAN SEA', lat: 38.6, lng: 25.0, size: 7.4, ls: '0.8' },
+  { text: 'ADRIATIC SEA', lat: 42.7, lng: 15.6, size: 7.2, ls: '0.8' },
+  { text: 'TYRRHENIAN SEA', lat: 40.3, lng: 12.1, size: 6.5, ls: '0.6' },
+  { text: 'IONIAN SEA', lat: 37.3, lng: 18.5, size: 6.8, ls: '0.7' },
+  { text: 'BLACK SEA', lat: 43.3, lng: 34.6, size: 9.5, ls: '1.2' },
+  { text: 'CASPIAN SEA', lat: 42.1, lng: 50.8, size: 8.6, ls: '1.0' },
+  { text: 'ARAL SEA', lat: 45.1, lng: 60.0, size: 5.8, ls: '0.5' },
+  { text: 'RED SEA', lat: 21.8, lng: 37.8, size: 8.4, ls: '1.0', rotate: 58 },
+  { text: 'PERSIAN GULF', lat: 27.1, lng: 51.3, size: 6.8, ls: '0.7', rotate: 38 },
+  { text: 'ARABIAN SEA', lat: 19.6, lng: 64.0, size: 10.2, ls: '1.4' },
+  { text: 'Hellespont', lat: 40.28, lng: 26.25, size: 4.8, ls: '0.2', maxW: 360 },
+];
+
 export const OCR_ATLAS_CONFIGS = {
   ocr_persian_empire: {
     title: 'Interactive Persian Empire Atlas (559–465 BC)',
@@ -57,11 +84,25 @@ export const OCR_ATLAS_CONFIGS = {
     center: [34.5, 41.5],
     zoom: 5,
     eras: [
-      { id: 'all', label: 'All Eras (559–465 BC)', color: '#9a3412' },
-      { id: 'KT1', label: 'KT1: Cyrus (559–530 BC)', color: '#ea580c' },
-      { id: 'KT2', label: 'KT2: Cambyses (530–522 BC)', color: '#d97706' },
-      { id: 'KT3', label: 'KT3: Darius I (522–486 BC)', color: '#2563eb' },
-      { id: 'KT4', label: 'KT4: Xerxes I (486–465 BC)', color: '#7c3aed' },
+      { id: 'all', label: 'All Eras (559–465)', color: '#9a3412' },
+      { id: 'KT1', label: 'KT1: Cyrus (559–530)', color: '#ea580c' },
+      { id: 'KT2', label: 'KT2: Cambyses (530–522)', color: '#d97706' },
+      { id: 'KT3', label: 'KT3: Darius I (522–486)', color: '#2563eb' },
+      { id: 'KT4', label: 'KT4: Xerxes I (486–465)', color: '#7c3aed' },
+    ],
+    regionLabels: [
+      { text: 'GREECE', lat: 39.2, lng: 21.8, size: 7.5 },
+      { text: 'LYDIA', lat: 38.6, lng: 29.0, size: 6.8 },
+      { text: 'ASIA MINOR', lat: 39.4, lng: 33.4, size: 8.0 },
+      { text: 'SYRIA', lat: 34.8, lng: 37.8, size: 7.4 },
+      { text: 'EGYPT', lat: 26.9, lng: 30.0, size: 9.0 },
+      { text: 'MESOPOTAMIA', lat: 34.1, lng: 42.6, size: 7.2 },
+      { text: 'MEDIA', lat: 35.9, lng: 48.0, size: 7.5 },
+      { text: 'PERSIS', lat: 29.4, lng: 53.6, size: 7.8 },
+      { text: 'BACTRIA', lat: 36.8, lng: 66.2, size: 7.5 },
+      { text: 'HINDUSH', lat: 28.4, lng: 70.6, size: 7.2 },
+      { text: 'SCYTHIA', lat: 46.8, lng: 33.0, size: 8.0 },
+      { text: 'THRACE', lat: 41.9, lng: 25.4, size: 6.6 },
     ],
     routes: [
       {
@@ -69,28 +110,28 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#ea580c',
         label: 'Cyrus’ Conquests (Anshan → Ecbatana → Sardis → Opis & Babylon → Pasargadae → Massagetae Steppe)',
         coords: [
-          [30.01, 52.41], // Anshan
-          [34.80, 48.51], // Ecbatana
-          [39.88, 34.80], // Pteria / Halys
-          [38.49, 28.04], // Sardis
-          [33.18, 44.70], // Opis
-          [32.54, 44.42], // Babylon
-          [30.19, 53.17], // Pasargadae
-          [41.50, 61.00], // Jaxartes / Massagetae Steppe
+          [30.01, 52.41],
+          [34.8, 48.51],
+          [39.88, 34.8],
+          [38.49, 28.04],
+          [33.18, 44.7],
+          [32.54, 44.42],
+          [30.19, 53.17],
+          [41.5, 61.0],
         ],
       },
       {
         era: 'KT2',
         color: '#d97706',
-        label: 'Cambyses II’s Invasion of Egypt & 522 BC Crisis (Gaza → Pelusium → Sais & Memphis → Siwa → Bisitun)',
+        label: 'Cambyses II’s Invasion of Egypt & 522 BC Crisis (Susa → Gaza → Pelusium → Memphis → Siwah → Bisitun)',
         coords: [
-          [32.19, 48.25], // Susa
-          [31.50, 34.47], // Gaza
-          [31.04, 32.55], // Pelusium
-          [30.96, 30.77], // Sais
-          [29.85, 31.25], // Memphis & Saqqara
-          [29.20, 25.52], // Siwa Oasis
-          [34.39, 47.43], // Bisitun / Sikayauvati
+          [32.19, 48.25],
+          [31.5, 34.47],
+          [31.04, 32.55],
+          [30.96, 30.77],
+          [29.85, 31.25],
+          [29.2, 25.52],
+          [34.39, 47.43],
         ],
       },
       {
@@ -98,12 +139,12 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#2563eb',
         label: 'Darius I’s Royal Road & 490 BC Marathon Expedition',
         coords: [
-          [29.93, 52.89], // Persepolis
-          [32.19, 48.25], // Susa
-          [34.39, 47.43], // Bisitun
-          [38.49, 28.04], // Sardis
-          [37.53, 27.28], // Miletus
-          [38.15, 23.97], // Marathon
+          [29.93, 52.89],
+          [32.19, 48.25],
+          [34.39, 47.43],
+          [38.49, 28.04],
+          [37.53, 27.28],
+          [38.15, 23.97],
         ],
       },
       {
@@ -111,12 +152,12 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#7c3aed',
         label: 'Xerxes I’s 480–479 BC Invasion of Greece',
         coords: [
-          [38.49, 28.04], // Sardis
-          [40.15, 26.40], // Hellespont
-          [38.80, 22.54], // Thermopylae
-          [37.97, 23.73], // Athens
-          [37.95, 23.56], // Salamis
-          [38.22, 23.27], // Plataea
+          [38.49, 28.04],
+          [40.15, 26.4],
+          [38.8, 22.54],
+          [37.97, 23.73],
+          [37.95, 23.56],
+          [38.22, 23.27],
         ],
       },
     ],
@@ -126,6 +167,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Tall-e Malyan, Southern Iran',
         date: '559 BC',
         era: 'KT1',
+        priority: 2,
         lat: 30.01,
         lng: 52.41,
         summary: 'Highland homeland where Cyrus II succeeded as tributary vassal king beneath the Median Empire.',
@@ -135,6 +177,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Fars Province, Iran',
         date: 'c. 546–530 BC',
         era: 'KT1',
+        priority: 1,
         lat: 30.19,
         lng: 53.17,
         summary: 'Cyrus’ monumental garden-palace capital and stepped limestone tomb.',
@@ -144,7 +187,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Hamadan, Western Iran',
         date: '550 BC',
         era: 'KT1',
-        lat: 34.80,
+        priority: 1,
+        lat: 34.8,
         lng: 48.51,
         summary: 'Mountain capital of King Astyages; captured by Cyrus after Astyages’ Median army mutinied (Nabonidus Chronicle).',
       },
@@ -153,8 +197,10 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Central Anatolia, Turkey',
         date: 'c. 547 BC',
         era: 'KT1',
+        type: 'battle',
+        priority: 1,
         lat: 39.88,
-        lng: 34.80,
+        lng: 34.8,
         summary: 'Frontier river crossed by King Croesus after misreading Delphi’s oracle; site of the drawn autumn battle.',
       },
       {
@@ -162,6 +208,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Sart, Western Turkey',
         date: 'c. 546 BC',
         era: 'KT1',
+        type: 'siege',
+        priority: 1,
         lat: 38.49,
         lng: 28.04,
         summary: 'Gold-rich Lydian capital on the Pactolus; fell to Cyrus after his winter march, Thymbra camel stratagem, and 14-day cliff siege.',
@@ -171,8 +219,10 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Near Baghdad, Iraq',
         date: 'Autumn 539 BC',
         era: 'KT1',
+        type: 'battle',
+        priority: 2,
         lat: 33.18,
-        lng: 44.70,
+        lng: 44.7,
         summary: 'Decisive pitched battle on the Tigris where Cyrus crushed King Nabonidus’ Babylonian field army before Ugbaru entered Babylon.',
       },
       {
@@ -180,6 +230,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'South of Baghdad, Iraq',
         date: '539 BC',
         era: 'KT1',
+        priority: 1,
         lat: 32.54,
         lng: 44.42,
         summary: 'Entered without street battle after Opis; home of Marduk’s Esagila shrine, the Cyrus Cylinder, and the 538 BC Jewish Edict of Restoration.',
@@ -189,8 +240,10 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'East of the Caspian / Jaxartes, Central Asia',
         date: '530 BC',
         era: 'KT1',
-        lat: 41.50,
-        lng: 61.00,
+        type: 'battle',
+        priority: 1,
+        lat: 41.5,
+        lng: 61.0,
         summary: 'North-eastern nomadic frontier where Herodotus 1.214 places Cyrus’ fatal battle against Queen Tomyris of the Massagetae.',
       },
       {
@@ -198,6 +251,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Eastern Nile Delta, Egypt',
         date: 'Spring 525 BC',
         era: 'KT2',
+        type: 'battle',
+        priority: 2,
         lat: 31.04,
         lng: 32.55,
         summary: 'After crossing the waterless Sinai using Arabian camel-skins (advised by Phanes), Cambyses routed Psammetichus III here.',
@@ -207,6 +262,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Sa el-Hagar, Western Nile Delta',
         date: '525–522 BC',
         era: 'KT2',
+        priority: 2,
         lat: 30.96,
         lng: 30.77,
         summary: 'Saite royal city where Admiral Udjahorresnet composed Cambyses’ title "Mesuti-Re" and persuaded him to purify Neith’s temple.',
@@ -216,16 +272,18 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'South of Cairo, Egypt',
         date: '525–524 BC',
         era: 'KT2',
+        priority: 1,
         lat: 29.85,
         lng: 31.25,
         summary: 'Besieged capital of Egypt; nearby Saqqara’s Year 6 Apis Epitaph Stele proves Cambyses buried the Apis bull in pharaonic state.',
       },
       {
-        name: 'Siwa Oasis (Oracle of Amun)',
+        name: 'Siwah Oasis (Oracle of Amun)',
         modern: 'Western Desert, Egypt',
         date: 'c. 524 BC',
         era: 'KT2',
-        lat: 29.20,
+        priority: 1,
+        lat: 29.2,
         lng: 25.52,
         summary: 'Desert sanctuary towards which Herodotus 3.26 claims Cambyses dispatched 50,000 troops who vanished in a sandstorm.',
       },
@@ -234,6 +292,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Kermanshah Province, Iran',
         date: 'c. 520 BC',
         era: 'KT3',
+        priority: 2,
         lat: 34.39,
         lng: 47.43,
         summary: 'Trilingual cliff inscription where Darius I justified overthrowing Bardiya/Gaumata and crushing nine rebellions.',
@@ -243,6 +302,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Khuzestan & Fars, Iran',
         date: 'c. 518–465 BC',
         era: 'KT3',
+        priority: 2,
         lat: 29.93,
         lng: 52.89,
         summary: 'Ceremonial and administrative heart of Darius I and Xerxes I’s empire, linked to Sardis by the 1,600-mile Royal Road.',
@@ -252,6 +312,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Aegean Coast, Turkey',
         date: '499–494 BC',
         era: 'KT3',
+        type: 'siege',
+        priority: 2,
         lat: 37.53,
         lng: 27.28,
         summary: 'Epicentre of the Ionian Revolt against Darius I; its sack after Lade triggered Darius’ invasion of Greece.',
@@ -261,6 +323,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Attica, Greece',
         date: '490 BC',
         era: 'KT3',
+        type: 'battle',
+        priority: 1,
         lat: 38.15,
         lng: 23.97,
         summary: 'Athenian and Plataean hoplites defeated Darius I’s amphibious expedition under Datis and Artaphernes.',
@@ -270,8 +334,9 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Dardanelles Strait, Turkey',
         date: '480 BC',
         era: 'KT4',
+        priority: 1,
         lat: 40.15,
-        lng: 26.40,
+        lng: 26.4,
         summary: 'Pontoon bridges built by Xerxes I to march his vast multi-ethnic army from Asia into Europe.',
       },
       {
@@ -279,6 +344,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Wadi Tumilat / Suez Isthmus, Egypt',
         date: 'c. 500–497 BC',
         era: 'KT3',
+        priority: 2,
         lat: 30.55,
         lng: 32.25,
         summary: 'Completed by Darius I linking the eastern Nile to the Red Sea so cargo ships sailed directly from Egypt to Persia.',
@@ -288,8 +354,9 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Pakistan / NW India',
         date: 'c. 518 BC',
         era: 'KT3',
-        lat: 28.90,
-        lng: 70.50,
+        priority: 1,
+        lat: 28.9,
+        lng: 70.5,
         summary: 'Explored by Skylax of Caryanda and annexed by Darius I—paying 360 talents of gold dust annually as Persia’s richest satrapy.',
       },
       {
@@ -297,6 +364,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Lower Danube, Romania / Ukraine',
         date: 'c. 513 BC',
         era: 'KT3',
+        priority: 1,
         lat: 45.22,
         lng: 28.75,
         summary: 'Guarded by Histiaeus of Miletus while nomadic Scythian scorched-earth tactics forced Darius back after securing Thrace and Macedon.',
@@ -306,6 +374,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Cyclades & Euboea, Greece',
         date: '499 & 490 BC',
         era: 'KT3',
+        priority: 2,
         lat: 38.39,
         lng: 23.79,
         summary: 'Failed 499 BC Naxos siege sparked the Ionian Revolt; in 490 BC Datis burned Naxos, honoured Delos, and burned Eretria for Sardis.',
@@ -315,6 +384,7 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Chalkidiki Peninsula, Northern Greece',
         date: '492 & 483–480 BC',
         era: 'KT4',
+        priority: 2,
         lat: 40.37,
         lng: 23.92,
         summary: 'Site of Mardonius’ 300-ship storm wreck in 492 BC; Xerxes cut a 1.2-mile two-trireme canal across its neck for 480 BC.',
@@ -324,7 +394,9 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Malis & Northern Euboea, Greece',
         date: 'August 480 BC',
         era: 'KT4',
-        lat: 38.80,
+        type: 'battle',
+        priority: 1,
+        lat: 38.8,
         lng: 22.54,
         summary: 'Twin land-sea bottleneck held two days by Leonidas until Ephialtes betrayed the Anopaea mountain path on Day 3.',
       },
@@ -333,6 +405,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Attica & Saronic Gulf, Greece',
         date: 'September 480 BC',
         era: 'KT4',
+        type: 'battle',
+        priority: 2,
         lat: 37.95,
         lng: 23.56,
         summary: 'Xerxes burned the evacuated Acropolis to avenge Sardis, then lost his jammed fleet in the narrow Straits of Salamis.',
@@ -342,6 +416,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Boeotia, Greece',
         date: '479 BC',
         era: 'KT4',
+        type: 'battle',
+        priority: 2,
         lat: 38.22,
         lng: 23.27,
         summary: 'Decisive Greek hoplite victory under Pausanias killing Mardonius on the same reported day as Mycale.',
@@ -351,6 +427,8 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Köprüçay, Pamphylia, Southern Turkey',
         date: 'c. 469/466 BC',
         era: 'KT4',
+        type: 'battle',
+        priority: 1,
         lat: 36.83,
         lng: 31.17,
         summary: 'Athenian general Cimon captured 200 Persian ships and routed the land camp on one day—linked to Plutarch’s debated "famous peace".',
@@ -360,25 +438,53 @@ export const OCR_ATLAS_CONFIGS = {
 
   ocr_alexander: {
     title: 'Interactive Alexander the Great Campaign Atlas (356–323 BC)',
-    subtitle: 'Follow Alexander’s 3,000-mile march from Pella across Asia Minor, Egypt, Persia, Bactria, and India',
-    center: [34.5, 44.0],
+    subtitle: 'Follow Alexander’s 11,000-mile campaign from Pella across Asia Minor, Egypt, Persia, Bactria, and the Indus Valley',
+    center: [34.5, 48.0],
     zoom: 4,
     eras: [
-      { id: 'all', label: 'Full Campaign (356–323 BC)', color: '#9a3412' },
-      { id: 'KT1', label: 'KT1: Macedon & Greece (356–334 BC)', color: '#d97706' },
-      { id: 'KT2', label: 'KT2: Persia & Egypt (334–330 BC)', color: '#dc2626' },
-      { id: 'KT3', label: 'KT3: Bactria & India (330–325 BC)', color: '#4f46e5' },
-      { id: 'KT4', label: 'KT4: Return & Babylon (325–323 BC)', color: '#0d9488' },
+      { id: 'all', label: 'Full Campaign (356–323)', color: '#9a3412' },
+      { id: 'KT1', label: 'KT1: Macedon (356–334)', color: '#d97706' },
+      { id: 'KT2', label: 'KT2: Persia & Egypt (334–330)', color: '#dc2626' },
+      { id: 'KT3', label: 'KT3: Bactria & India (330–325)', color: '#4f46e5' },
+      { id: 'KT4', label: 'KT4: Return (325–323)', color: '#0d9488' },
+    ],
+    regionLabels: [
+      { text: 'MACEDON', lat: 41.35, lng: 21.8, size: 6.4 },
+      { text: 'THRACE', lat: 41.65, lng: 25.4, size: 6.4 },
+      { text: 'ASIA MINOR', lat: 39.2, lng: 31.8, size: 8.2 },
+      { text: 'SYRIA', lat: 35.1, lng: 37.9, size: 7.2 },
+      { text: 'PHOENICIA', lat: 33.9, lng: 35.6, size: 5.0 },
+      { text: 'EGYPT', lat: 26.8, lng: 30.1, size: 8.8 },
+      { text: 'MESOPOTAMIA', lat: 34.0, lng: 42.6, size: 7.0 },
+      { text: 'MEDIA', lat: 35.8, lng: 48.2, size: 7.4 },
+      { text: 'PERSIS', lat: 29.3, lng: 53.5, size: 7.8 },
+      { text: 'PARTHIA', lat: 36.6, lng: 56.5, size: 7.0 },
+      { text: 'ARIA', lat: 34.1, lng: 61.8, size: 6.6 },
+      { text: 'DRANGIANA', lat: 31.7, lng: 61.8, size: 6.0 },
+      { text: 'ARACHOSIA', lat: 31.4, lng: 65.8, size: 6.2 },
+      { text: 'BACTRIA', lat: 36.6, lng: 66.8, size: 7.6 },
+      { text: 'SOGDIANA', lat: 40.3, lng: 66.2, size: 7.6 },
+      { text: 'GANDHARA', lat: 34.1, lng: 71.7, size: 5.8 },
+      { text: 'PUNJAB', lat: 31.1, lng: 73.6, size: 6.6 },
+      { text: 'GEDROSIA', lat: 26.3, lng: 62.6, size: 6.8 },
+      { text: 'CARMANIA', lat: 28.4, lng: 57.6, size: 6.4 },
     ],
     routes: [
       {
         era: 'KT1',
         color: '#d97706',
-        label: 'Youth, Mieza & Chaeronea (356–336 BC)',
+        label: 'Youth, Accession & Crossing to Asia (356–334 BC)',
         coords: [
           [40.76, 22.52], // Pella
-          [40.64, 22.12], // Mieza
+          [40.48, 22.32], // Aegae
           [38.49, 22.84], // Chaeronea
+          [38.32, 23.32], // Thebes
+          [39.6, 22.42], // Thessaly
+          [40.76, 22.52], // Pella
+          [40.82, 23.85], // Thracian coast
+          [40.85, 25.6], // Thrace
+          [40.2, 26.4], // Sestos / Hellespont
+          [39.96, 26.24], // Troy
         ],
       },
       {
@@ -386,37 +492,90 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#dc2626',
         label: 'Conquest of Asia Minor, Egypt & Persia (334–330 BC)',
         coords: [
-          [40.76, 22.52], // Pella
+          [39.96, 26.24], // Troy
           [40.23, 27.24], // Granicus
+          [38.49, 28.04], // Sardis
+          [37.53, 27.28], // Miletus
+          [37.04, 27.43], // Halicarnassus
+          [36.88, 30.7], // Lycia / Pamphylia coast
           [39.65, 31.99], // Gordium
+          [37.28, 34.78], // Cilician Gates
           [36.84, 36.16], // Issus
-          [33.27, 35.20], // Tyre
-          [29.20, 25.52], // Siwah Oasis
+          [33.56, 35.37], // Sidon
+          [33.27, 35.2], // Tyre
+          [31.5, 34.47], // Gaza
+          [31.04, 32.55], // Pelusium
+          [29.85, 31.25], // Memphis
+          [31.2, 29.92], // Alexandria
+          [31.35, 27.24], // Paraetonium
+          [29.2, 25.52], // Siwah Oasis
+          [29.85, 31.25], // Memphis
+          [31.04, 32.55], // Pelusium
+          [33.27, 35.2], // Tyre
+          [35.9, 38.95], // Thapsacus (Euphrates)
           [36.36, 43.25], // Gaugamela
           [32.54, 44.42], // Babylon
+          [32.19, 48.25], // Susa
+          [30.67, 51.59], // Persian Gates
           [29.93, 52.89], // Persepolis
         ],
       },
       {
         era: 'KT3',
         color: '#4f46e5',
-        label: 'Eastern Campaigns: Maracanda to River Hyphasis (330–325 BC)',
+        label: 'Eastern Campaigns: Persia to Bactria, Sogdiana & India (330–325 BC)',
         coords: [
           [29.93, 52.89], // Persepolis
+          [34.8, 48.51], // Ecbatana
+          [35.3, 52.2], // Caspian Gates
+          [35.95, 54.35], // Hecatompylus
+          [34.34, 62.2], // Herat / Aria
+          [32.37, 62.11], // Phrada / Drangiana
+          [31.62, 65.71], // Arachosia
+          [34.53, 69.17], // Hindu Kush / Kabul
+          [36.76, 66.89], // Bactra
+          [37.25, 67.28], // Oxus Crossing
           [39.65, 66.97], // Maracanda
+          [36.76, 66.89], // Bactra
+          [34.53, 69.17], // Kabul
           [34.77, 72.76], // Rock of Aornus
-          [31.50, 75.00], // River Hyphasis
+          [33.75, 72.8], // Taxila
+          [32.93, 73.73], // Hydaspes
+          [31.5, 75.0], // Hyphasis
+          [32.93, 73.73], // Hydaspes fleet
+          [30.2, 71.47], // Mallian Citadel
+          [25.0, 68.3], // Pattala / Indus Delta
         ],
       },
       {
         era: 'KT4',
         color: '#0d9488',
-        label: 'Gedrosian Desert Return, Susa & Babylon (325–323 BC)',
+        label: 'Gedrosian Desert Return, Susa, Opis, Ecbatana & Babylon (325–323 BC)',
         coords: [
-          [31.50, 75.00], // Hyphasis
-          [25.60, 64.00], // Gedrosian Desert
+          [25.0, 68.3], // Pattala
+          [25.6, 64.0], // Gedrosian Desert
+          [27.3, 60.5], // Carmania
+          [27.9, 56.8], // Hormuz inland
+          [30.19, 53.17], // Pasargadae
           [32.19, 48.25], // Susa
+          [33.18, 44.7], // Opis
+          [34.8, 48.51], // Ecbatana
           [32.54, 44.42], // Babylon
+        ],
+      },
+      {
+        era: 'KT4',
+        color: '#0284c7',
+        style: 'sea',
+        label: 'Nearchus’ Coastal Return Fleet (Indus Delta → Persian Gulf → Susa, 325–324 BC)',
+        coords: [
+          [25.0, 68.3], // Pattala
+          [24.85, 65.0], // Makran sea
+          [24.95, 61.5], // Makran sea
+          [26.35, 56.4], // Strait of Hormuz
+          [28.1, 51.6], // Persian Gulf
+          [29.95, 48.6], // Head of Gulf
+          [32.19, 48.25], // Susa
         ],
       },
     ],
@@ -426,117 +585,364 @@ export const OCR_ATLAS_CONFIGS = {
         modern: 'Central Macedonia, Greece',
         date: '356–340 BC',
         era: 'KT1',
+        priority: 1,
+        lessonId: 'lesson_1_1',
         lat: 40.76,
         lng: 22.52,
-        summary: 'Royal capital where Alexander was born to Philip II and Olympias, tamed Bucephalas, and studied under Aristotle at Mieza.',
+        sources: ['Plutarch 2–3, 6–9'],
+        summary: 'Royal capital where Alexander was born to Philip II and Olympias, tamed Bucephalas, and studied Homer and medicine under Aristotle at nearby Mieza.',
+      },
+      {
+        name: 'Aegae (Vergina)',
+        modern: 'Imathia, Northern Greece',
+        date: 'October 336 BC',
+        era: 'KT1',
+        priority: 1,
+        lessonId: 'lesson_1_2',
+        lat: 40.48,
+        lng: 22.32,
+        sources: ['Diodorus 16.91–94', 'Plutarch 9–10'],
+        summary: 'Ceremonial royal theatre where Pausanias assassinated Philip II during his daughter’s wedding, triggering rival interpretations of Olympias’ and Alexander’s role.',
       },
       {
         name: 'Chaeronea',
-        modern: 'Boeotia, Greece',
-        date: '338 BC',
+        modern: 'Boeotia, Central Greece',
+        date: 'August 338 BC',
         era: 'KT1',
+        type: 'battle',
+        priority: 1,
+        lessonId: 'lesson_1_1',
         lat: 38.49,
         lng: 22.84,
-        summary: 'Eighteen-year-old Alexander led the Companion cavalry charge breaking the Theban Sacred Band.',
+        sources: ['Plutarch 9'],
+        summary: 'Eighteen-year-old Alexander led the Companion cavalry charge that broke the Theban Sacred Band and secured Macedonian control of Greece.',
+      },
+      {
+        name: 'Thebes',
+        modern: 'Boeotia, Central Greece',
+        date: 'Autumn 335 BC',
+        era: 'KT1',
+        type: 'siege',
+        priority: 2,
+        lessonId: 'lesson_1_2',
+        lat: 38.32,
+        lng: 23.32,
+        summary: 'Stormed and razed by Alexander after rebelling on false rumours of his death, enslaving 30,000 citizens and cementing League of Corinth obedience.',
+      },
+      {
+        name: 'Hellespont & Troy',
+        modern: 'Dardanelles & Hisarlık, NW Turkey',
+        date: 'Spring 334 BC',
+        era: 'KT1',
+        priority: 1,
+        lessonId: 'lesson_1_3',
+        lat: 39.96,
+        lng: 26.24,
+        sources: ['Arrian 1.11–12'],
+        summary: 'Leaving veteran Antipater as regent of Europe, Alexander hurled his spear into Asian soil and crowned Achilles’ tomb while Hephaestion honoured Patroclus.',
       },
       {
         name: 'River Granicus',
         modern: 'Biga Çayı, NW Turkey',
-        date: '334 BC',
+        date: 'May 334 BC',
         era: 'KT2',
+        type: 'battle',
+        priority: 1,
+        lessonId: 'lesson_2_1',
         lat: 40.23,
         lng: 27.24,
-        summary: 'First victory over Persian satraps; Cleitus the Black saved Alexander’s life in the river melee (Arrian 1.14–16).',
+        sources: ['Arrian 1.13–16'],
+        summary: 'First pitched victory over Persian satraps; Alexander charged diagonally across the river while Cleitus the Black saved him from Spithridates’ sword.',
+      },
+      {
+        name: 'Sardis',
+        modern: 'Sart, Western Turkey',
+        date: 'Summer 334 BC',
+        era: 'KT2',
+        priority: 2,
+        lessonId: 'lesson_2_1',
+        lat: 38.49,
+        lng: 28.04,
+        summary: 'Wealthy Lydian citadel surrendered without a fight after Granicus, opening western Asia Minor, Ionia, Miletus, and Halicarnassus.',
       },
       {
         name: 'Gordium',
         modern: 'Yassıhöyük, Central Turkey',
-        date: '333 BC',
+        date: 'Spring 333 BC',
         era: 'KT2',
+        priority: 1,
+        lessonId: 'lesson_2_1',
         lat: 39.65,
         lng: 31.99,
-        summary: 'Alexander solved the prophecy of the Gordian Knot—promising lordship over Asia (Arrian 2.3).',
+        sources: ['Arrian 2.3'],
+        summary: 'Alexander solved the prophecy of Midas’ Gordian Knot (sliced with his sword or released by pulling the pole-pin according to Aristobulus).',
       },
       {
         name: 'Battle of Issus',
         modern: 'Hatay, Southern Turkey',
-        date: '333 BC',
+        date: 'November 333 BC',
         era: 'KT2',
+        type: 'battle',
+        priority: 1,
+        lessonId: 'lesson_2_2',
         lat: 36.84,
         lng: 36.16,
-        summary: 'First clash against King Darius III in person; immortalised in the Pompeii Mosaic and Alexander Sarcophagus.',
+        sources: ['Pompeii Mosaic', 'Alexander Sarcophagus'],
+        summary: 'First clash against Darius III in person. Shown in the Pompeii Mosaic and Alexander Sarcophagus (carved for King Abdalonymus of Sidon, never Alexander’s tomb).',
       },
       {
         name: 'Siege of Tyre',
         modern: 'Sur, Southern Lebanon',
-        date: '332 BC',
+        date: 'Jan–July 332 BC',
         era: 'KT2',
+        type: 'siege',
+        priority: 1,
+        lessonId: 'lesson_2_2',
         lat: 33.27,
-        lng: 35.20,
-        summary: 'Seven-month siege building a half-mile mole across the sea to storm the Phoenician island fortress (Arrian 2.24).',
+        lng: 35.2,
+        sources: ['Arrian 2.24'],
+        summary: 'Seven-month island siege building a half-mile mole and using Phoenician fleets; followed southward by a two-month siege of Gaza.',
+      },
+      {
+        name: 'Alexandria',
+        modern: 'Mediterranean Coast, Egypt',
+        date: 'Spring 331 BC',
+        era: 'KT2',
+        priority: 1,
+        lessonId: 'lesson_2_2',
+        lat: 31.2,
+        lng: 29.92,
+        summary: 'After sacrificing to Memphis’ sacred Apis bull, Alexander traced Alexandria’s walls in barley meal—flagship of roughly 20 genuine foundation cities.',
       },
       {
         name: 'Oracle of Siwah Oasis',
         modern: 'Western Desert, Egypt',
-        date: '331 BC',
+        date: 'Early 331 BC',
         era: 'KT2',
-        lat: 29.20,
+        priority: 1,
+        lessonId: 'lesson_2_2',
+        lat: 29.2,
         lng: 25.52,
-        summary: 'Priests of Zeus Ammon greeted Alexander as "son of Zeus", reinforcing Olympias’ birth myths and Lysimachus’ ram’s-horn coinage.',
+        sources: ['Lysimachus Tetradrachm'],
+        summary: 'Priests of Zeus Ammon greeted Alexander as "son of Zeus", reinforcing Olympias’ birth myths and Lysimachus’ ram’s-horn silver tetradrachm.',
       },
       {
         name: 'Battle of Gaugamela',
         modern: 'Near Erbil, Northern Iraq',
-        date: '331 BC',
+        date: '1 October 331 BC',
         era: 'KT2',
+        type: 'battle',
+        priority: 1,
+        lessonId: 'lesson_2_3',
         lat: 36.36,
         lng: 43.25,
-        summary: 'Decisive defeat of Darius III’s empire recorded on the Babylonian Astronomical Diary (Plutarch 31–33; Arrian 3.9–15).',
+        sources: ['Plutarch 31–33', 'Arrian 3.9–15', 'Babylonian Astronomical Diary'],
+        summary: 'Decisive defeat of Darius III’s scythed chariots and vast army; corroborated by the contemporary Babylonian Astronomical Diary (BM 36761).',
+      },
+      {
+        name: 'Persian Gates',
+        modern: 'Zagros Mountains, Fars, Iran',
+        date: 'January 330 BC',
+        era: 'KT2',
+        type: 'battle',
+        priority: 2,
+        lessonId: 'lesson_2_3',
+        lat: 30.67,
+        lng: 51.59,
+        sources: ['Arrian 3.18'],
+        summary: 'Narrow snowy pass fortified by satrap Ariobarzanes; Alexander left Craterus burning decoy campfires and outflanked defenders overnight.',
       },
       {
         name: 'Persepolis',
         modern: 'Fars Province, Iran',
-        date: '330 BC',
+        date: 'Jan–May 330 BC',
         era: 'KT2',
+        priority: 1,
+        lessonId: 'lesson_2_3',
         lat: 29.93,
         lng: 52.89,
-        summary: 'Ceremonial Persian capital burned after a drunken banquet—revenge for Athens or Thais’ torch (Plutarch 38; Arrian 3.18).',
+        sources: ['Arrian 3.18', 'Plutarch 38'],
+        summary: 'Ceremonial Persian capital seized with 120,000 talents of treasure; burned as deliberate League revenge (Arrian) or drunken Thais torch (Plutarch).',
+      },
+      {
+        name: 'Hecatompylus & Caspian Gates',
+        modern: 'Semnan Province, Northern Iran',
+        date: 'Summer 330 BC',
+        era: 'KT3',
+        priority: 2,
+        lessonId: 'lesson_3_1',
+        lat: 35.95,
+        lng: 54.35,
+        summary: 'Relentless cavalry pursuit through the Caspian Gates where Bessus’ conspirators murdered Darius III, allowing Alexander to claim royal vengeance.',
+      },
+      {
+        name: 'Phrada (Drangiana)',
+        modern: 'Farah, Western Afghanistan',
+        date: 'Autumn 330 BC',
+        era: 'KT3',
+        priority: 2,
+        lessonId: 'lesson_3_1',
+        lat: 32.37,
+        lng: 62.11,
+        summary: 'Dimnus plot led to Philotas’ trial, torture, and execution; Alexander dispatched fast camel riders to assassinate Parmenio at Ecbatana.',
+      },
+      {
+        name: 'Bactra (Zariaspa)',
+        modern: 'Balkh, Northern Afghanistan',
+        date: '329–327 BC',
+        era: 'KT3',
+        priority: 1,
+        lessonId: 'lesson_3_2',
+        lat: 36.76,
+        lng: 66.89,
+        sources: ['Arrian 4.9–12'],
+        summary: 'Winter headquarters beyond the Hindu Kush where hybrid Persian dress, proskynesis, Callisthenes’ goblet-kiss refusal, and the Pages’ plot erupted.',
       },
       {
         name: 'Maracanda (Samarkand)',
-        modern: 'Uzbekistan',
-        date: '328 BC',
+        modern: 'Samarkand, Uzbekistan',
+        date: 'Autumn 328 BC',
         era: 'KT3',
+        priority: 1,
+        lessonId: 'lesson_3_1',
         lat: 39.65,
         lng: 66.97,
-        summary: 'Site of the drunken banquet where Alexander speared his friend Cleitus the Black after tensions over Persian customs.',
+        sources: ['Plutarch 50–51', 'Arrian 4.8–9'],
+        summary: 'After crossing the Oxus and crushing Spitamenes’ Sogdian revolt, a drunken banquet ended with Alexander spearing Cleitus the Black (nearby Sogdian Rock saw his marriage to Roxane).',
       },
       {
-        name: 'Rock of Aornus & River Hyphasis',
-        modern: 'Northern Pakistan / Punjab',
-        date: '327–326 BC',
+        name: 'Rock of Aornus',
+        modern: 'Pir Sar, Swat / Indus, Pakistan',
+        date: 'Spring 326 BC',
         era: 'KT3',
+        type: 'siege',
+        priority: 1,
+        lessonId: 'lesson_3_3',
         lat: 34.77,
         lng: 72.76,
-        summary: 'Alexander stormed Aornus to surpass Heracles (Arrian 4.28–30) before his exhausted army mutinied at the River Hyphasis.',
+        sources: ['Arrian 4.28–30'],
+        summary: 'Sheer "birdless" plateau legend said even Heracles failed to take; Alexander built a giant timber ravine ramp and climbed first with 700 hypaspists.',
+      },
+      {
+        name: 'River Hydaspes',
+        modern: 'Jhelum River, Punjab, Pakistan',
+        date: 'May 326 BC',
+        era: 'KT3',
+        type: 'battle',
+        priority: 1,
+        lessonId: 'lesson_3_3',
+        lat: 32.93,
+        lng: 73.73,
+        sources: ['Ptolemy I Tetradrachm'],
+        summary: 'Night thunderstorm crossing defeating King Porus’ 200 war elephants; Bucephala founded here. Celebrated on Ptolemy I’s elephant-scalp coin (BM 1987,0649.508).',
+      },
+      {
+        name: 'River Hyphasis',
+        modern: 'Beas River, Punjab, India',
+        date: 'Summer 326 BC',
+        era: 'KT3',
+        priority: 1,
+        lessonId: 'lesson_3_3',
+        lat: 31.5,
+        lng: 75.0,
+        summary: 'After 70 days of monsoon rain, exhausted veterans mutinied against marching toward the Ganges; Alexander cited omens, built 12 stone altars, and turned back.',
+      },
+      {
+        name: 'Mallian Citadel',
+        modern: 'Multan Region, Southern Punjab',
+        date: 'Early 325 BC',
+        era: 'KT3',
+        type: 'siege',
+        priority: 2,
+        lessonId: 'lesson_3_3',
+        lat: 30.2,
+        lng: 71.47,
+        summary: 'Fighting down the Indus with a 1,000-ship fleet, Alexander leaped inside the wall alone and survived a three-foot arrow through his lung.',
       },
       {
         name: 'Gedrosian Desert',
-        modern: 'Makran Coast, Southern Pakistan/Iran',
-        date: '325 BC',
+        modern: 'Makran Coast, Southern Pakistan / Iran',
+        date: 'Autumn 325 BC',
         era: 'KT4',
-        lat: 25.60,
-        lng: 64.00,
-        summary: 'Catastrophic desert return march costing thousands of camp followers and soldiers.',
+        priority: 1,
+        lessonId: 'lesson_4_1',
+        lat: 25.6,
+        lng: 64.0,
+        summary: 'After departing Pattala (with Nearchus’ coastal fleet offshore), blistering heat and flash floods killed thousands; Alexander famously poured out a helmet of water.',
       },
       {
-        name: 'Susa & Babylon',
-        modern: 'Iran & Iraq',
-        date: '324–323 BC',
+        name: 'Susa',
+        modern: 'Shush, Khuzestan, Iran',
+        date: 'Spring 324 BC',
         era: 'KT4',
+        priority: 1,
+        lessonId: 'lesson_4_1',
+        lat: 32.19,
+        lng: 48.25,
+        sources: ['Arrian 7.4'],
+        summary: 'Five-day mass Persian-Macedonian weddings uniting royal houses, paired with 10,000 veteran wedding gifts and 20,000 talents of soldier debt relief.',
+      },
+      {
+        name: 'Opis on the Tigris',
+        modern: 'Near Baghdad, Iraq',
+        date: 'Summer 324 BC',
+        era: 'KT4',
+        priority: 2,
+        lessonId: 'lesson_4_1',
+        lat: 33.18,
+        lng: 44.7,
+        sources: ['Arrian 7.8–11'],
+        summary: 'Veterans jeered Alexander’s retirement offer and Asian epigoni troops; after a blistering rebuke, tearful reconciliation culminated in a 9,000-man feast.',
+      },
+      {
+        name: 'Ecbatana',
+        modern: 'Hamadan, Western Iran',
+        date: 'Autumn 324 BC',
+        era: 'KT4',
+        alsoInEras: ['KT3'],
+        priority: 1,
+        lessonId: 'lesson_4_2',
+        lat: 34.8,
+        lng: 48.51,
+        sources: ['Arrian 7.14', 'Plutarch 47, 72'],
+        eraDetails: {
+          KT3: {
+            date: 'Autumn 330 BC',
+            sources: ['Arrian 3.26'],
+            summary: 'Rear treasury headquarters where royal agents raced on fast camels to assassinate seventy-year-old Parmenio before news of Philotas’ execution arrived.',
+          },
+          KT4: {
+            date: 'Autumn 324 BC',
+            sources: ['Arrian 7.14', 'Plutarch 47, 72'],
+            summary: 'Hephaestion collapsed with fever after grand festivals and died; Alexander staged Achilles-style mourning, fasting three days and refusing another Chiliarch.',
+          },
+        },
+        summary: 'Hephaestion collapsed with fever after grand festivals and died; Alexander staged Achilles-style mourning, fasting three days and refusing another Chiliarch.',
+      },
+      {
+        name: 'Babylon',
+        modern: 'South of Baghdad, Iraq',
+        date: '10–11 June 323 BC',
+        era: 'KT4',
+        alsoInEras: ['KT2'],
+        priority: 1,
+        lessonId: 'lesson_4_3',
         lat: 32.54,
         lng: 44.42,
-        summary: 'Mass Persian-Macedonian weddings at Susa (Arrian 7.4), Opis mutiny, and Alexander’s death in Babylon aged 32 (June 323 BC).',
+        sources: ['Plutarch 73–77', 'Arrian 7.24–26, 7.28–30'],
+        eraDetails: {
+          KT2: {
+            date: 'October 331 BC',
+            sources: ['Babylonian Astronomical Diary'],
+            summary: 'Entered peacefully after Gaugamela; Alexander honoured Marduk’s shrines and appointed Persian noble Mazaeus as satrap of Babylon.',
+          },
+          KT4: {
+            date: '10–11 June 323 BC',
+            sources: ['Plutarch 73–77', 'Arrian 7.24–26, 7.28–30'],
+            summary: 'Chaldean omens preceded Alexander’s 12-day fever recorded in the Royal Journals; rivals debated fever vs Antipater poison rumours as he died aged 32.',
+          },
+        },
+        summary: 'Chaldean omens preceded Alexander’s 12-day fever recorded in the Royal Journals; rivals debated fever vs Antipater poison rumours as he died aged 32.',
       },
     ],
   },
@@ -547,11 +953,18 @@ export const OCR_ATLAS_CONFIGS = {
     center: [41.95, 12.45],
     zoom: 8,
     eras: [
-      { id: 'all', label: 'All Sites (753–440 BC)', color: '#b91c1c' },
-      { id: 'KT1', label: 'KT1: Legendary Kings (753–616 BC)', color: '#ea580c' },
-      { id: 'KT2', label: 'KT2: Etruscan Kings (616–509 BC)', color: '#b91c1c' },
-      { id: 'KT3', label: 'KT3: Early Republic (509–494 BC)', color: '#2563eb' },
-      { id: 'KT4', label: 'KT4: Struggle of Orders (494–440 BC)', color: '#059669' },
+      { id: 'all', label: 'All Sites (753–440)', color: '#b91c1c' },
+      { id: 'KT1', label: 'KT1: Kings (753–616)', color: '#ea580c' },
+      { id: 'KT2', label: 'KT2: Etruscans (616–509)', color: '#b91c1c' },
+      { id: 'KT3', label: 'KT3: Republic (509–494)', color: '#2563eb' },
+      { id: 'KT4', label: 'KT4: Orders (494–440)', color: '#059669' },
+    ],
+    regionLabels: [
+      { text: 'ETRURIA', lat: 42.65, lng: 11.45, size: 7.2 },
+      { text: 'SABINUM', lat: 42.32, lng: 12.88, size: 6.4 },
+      { text: 'LATIUM', lat: 41.68, lng: 12.95, size: 7.0 },
+      { text: 'CAMPANIA', lat: 41.15, lng: 14.1, size: 7.4 },
+      { text: 'UMBRIA', lat: 43.1, lng: 12.6, size: 6.6 },
     ],
     routes: [
       {
@@ -559,12 +972,12 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#ea580c',
         label: 'Early Roman Expansion along Latium & Tiber (Alba Longa → Palatine Rome → Fidenae/Veii → Ostia)',
         coords: [
-          [41.75, 12.65], // Alba Longa
-          [41.89, 12.48], // Palatine Rome
-          [41.98, 12.51], // Fidenae
-          [42.02, 12.40], // Veii
-          [41.89, 12.48], // Rome
-          [41.76, 12.29], // Ostia
+          [41.75, 12.65],
+          [41.89, 12.48],
+          [41.98, 12.51],
+          [42.02, 12.4],
+          [41.89, 12.48],
+          [41.76, 12.29],
         ],
       },
       {
@@ -572,12 +985,12 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#b91c1c',
         label: 'Etruscan Corridor into Latium (Vulci & Tarquinii → Caere/Pyrgi → Capitoline Rome → Gabii & Suessa Pometia)',
         coords: [
-          [42.42, 11.63], // Vulci (Mastarna)
-          [42.25, 11.76], // Tarquinii
-          [42.00, 12.10], // Caere / Pyrgi
-          [41.89, 12.48], // Rome
-          [41.89, 12.72], // Gabii
-          [41.60, 12.88], // Suessa Pometia / Pomptine Plain
+          [42.42, 11.63],
+          [42.25, 11.76],
+          [42.0, 12.1],
+          [41.89, 12.48],
+          [41.89, 12.72],
+          [41.6, 12.88],
         ],
       },
       {
@@ -585,44 +998,44 @@ export const OCR_ATLAS_CONFIGS = {
         color: '#2563eb',
         label: 'Wars to Defend the Infant Republic (Clusium → Janiculum & Silva Arsia → Rome → Lake Regillus)',
         coords: [
-          [43.01, 11.95], // Clusium (Lars Porsena)
-          [41.89, 12.46], // Janiculum & Silva Arsia
-          [41.89, 12.48], // Rome
-          [41.83, 12.70], // Lake Regillus
-          [41.52, 12.78], // Satricum
+          [43.01, 11.95],
+          [41.89, 12.46],
+          [41.89, 12.48],
+          [41.83, 12.7],
+          [41.52, 12.78],
         ],
       },
       {
         era: 'KT4',
         color: '#059669',
-        label: 'Plebeian Secessions & Frontier Campaigns (Forum Romanum ↔ Mons Sacer & Aventine → Algidus Pass / Volscian Frontier)',
+        label: 'Plebeian Secessions & Frontier Campaigns (Forum Romanum ↔ Mons Sacer & Aventine → Algidus Pass)',
         coords: [
-          [41.89, 12.48], // Forum Romanum
-          [41.94, 12.53], // Mons Sacer
-          [41.88, 12.48], // Aventine Hill
-          [41.74, 12.80], // Mount Algidus (Aequi/Volsci frontier)
+          [41.89, 12.48],
+          [41.94, 12.53],
+          [41.88, 12.48],
+          [41.74, 12.8],
         ],
       },
     ],
     sites: [
-      { name: 'Palatine Hill (Romulean Huts)', modern: 'Central Rome, Italy', date: '8th Century BC', era: 'KT1', lat: 41.889, lng: 12.487, summary: 'Site of Romulus’ legendary furrow and excavated 8th-century BC Iron Age wattle-and-daub hut post-holes.' },
-      { name: 'Alba Longa', modern: 'Castel Gandolfo / Lake Albano', date: 'c. 673–642 BC', era: 'KT1', lat: 41.75, lng: 12.65, summary: 'Latin mother-city founded in myth by Ascanius; destroyed by Tullus Hostilius after the Horatii–Curiatii duel.' },
-      { name: 'Quirinal Hill & Sabine Settlements', modern: 'Northern Central Rome', date: '8th Century BC', era: 'KT1', lat: 41.901, lng: 12.486, summary: 'Tradition linked the Quirinal to Titus Tatius’ Sabines uniting with Romulus’ Palatine community.' },
-      { name: 'Temple of Vesta & Regia (Forum)', modern: 'Forum Romanum, Rome', date: 'c. 715–673 BC', era: 'KT1', lat: 41.891, lng: 12.486, summary: 'Sacred hearth of Numa Pompilius’ Vestal Virgins, Pontiffs, and Lapis Niger archaic royal inscription.' },
-      { name: 'Ostia & Tiber Mouth Salt-Pans', modern: 'Ostia Antica, Lazio', date: 'c. 640–616 BC', era: 'KT1', lat: 41.76, lng: 12.29, summary: 'Strategic river-mouth port and coastal salt-pans linked by Livy to Ancus Marcius’ expansion.' },
-      { name: 'Tarquinii & Vulci (François Tomb)', modern: 'Tarquinia & Vulci, Etruria', date: '616–535 BC', era: 'KT2', lat: 42.25, lng: 11.76, summary: 'Etruscan home of Lucumo (Tarquinius Priscus); Vulci’s François Tomb depicts Mastarna (Servius Tullius) and Caelius Vibenna.' },
-      { name: 'Cloaca Maxima & Circus Maximus', modern: 'Velabrum & Palatine Valley, Rome', date: '6th Century BC', era: 'KT2', lat: 41.888, lng: 12.481, summary: 'Monumental drainage channel turning marshland into a paved civic Forum alongside Rome’s chariot-racing valley.' },
-      { name: 'Servian Walls & Aventine Temple of Diana', modern: 'Esquiline & Aventine Hills, Rome', date: 'c. 578–535 BC', era: 'KT2', lat: 41.901, lng: 12.502, summary: 'Tufa defensive circuit and pan-Latin Aventine sanctuary ascribed to reformer king Servius Tullius.' },
-      { name: 'Temple of Jupiter Optimus Maximus', modern: 'Capitoline Hill, Rome', date: 'c. 534–509 BC', era: 'KT2', lat: 41.893, lng: 12.482, summary: 'Colossal Etrusco-Italic temple built using war spoils and forced plebeian labour under Tarquinius Superbus.' },
-      { name: 'Gabii & Pyrgi Sanctuary', modern: 'East of Rome & Santa Severa Coast', date: 'c. 520–500 BC', era: 'KT2', lat: 42.015, lng: 11.96, summary: 'Gabii fell to Sextus Tarquinius’ ruse; coastal Pyrgi yielded gold Etruscan-Phoenician tablets naming ruler Thefarie Velianas.' },
-      { name: 'Collatia & Ardea', modern: 'Latium (East & South of Rome)', date: '509 BC', era: 'KT3', lat: 41.61, lng: 12.55, summary: 'Sextus Tarquinius’ assault on Lucretia at Collatia while the army besieged Ardea sparked Brutus’ 509 BC Republican revolution.' },
-      { name: 'Silva Arsia & Janiculum Hill', modern: 'West Bank of the Tiber, Rome', date: '509–508 BC', era: 'KT3', lat: 41.891, lng: 12.461, summary: 'Consul Brutus and Arruns Tarquinius killed each other at Silva Arsia before Lars Porsena occupied the Janiculum.' },
-      { name: 'Clusium', modern: 'Chiusi, Tuscany', date: '508 BC', era: 'KT3', lat: 43.01, lng: 11.95, summary: 'Powerful Etruscan city of King Lars Porsena, whose siege of Rome inspired the legends of Horatius Cocles, Scaevola, and Cloelia.' },
-      { name: 'Lake Regillus', modern: 'Near Frascati, Latium', date: 'c. 499 / 496 BC', era: 'KT3', lat: 41.83, lng: 12.70, summary: 'Dictator Aulus Postumius defeated the Latin League and exiled Tarquins, prompting the Forum Temple of Castor and Pollux.' },
-      { name: 'Satricum (Lapis Satricanus)', modern: 'Borgo Le Ferriere, Latina', date: 'c. 500 BC', era: 'KT3', lat: 41.52, lng: 12.78, summary: 'Yielded the Lapis Satricanus stone naming the armed suodales of Poplios Valesios (Publius Valerius Publicola).' },
-      { name: 'Mons Sacer (Sacred Mount)', modern: 'Confluence of Anio & Tiber, NE Rome', date: '494 & 449 BC', era: 'KT4', lat: 41.94, lng: 12.53, summary: 'Lucius Sicinius led plebeian soldiers here in 494 BC to win sacrosanct Tribunes of the Plebs, and again in 449 BC against the Decemvirs.' },
-      { name: 'Comitium & Rostra (Twelve Tables)', modern: 'NW Roman Forum, Rome', date: '471 & 451–449 BC', era: 'KT4', lat: 41.892, lng: 12.484, summary: 'Arena of Volero Publilius’ 471 BC Tribal Assembly reform, the bronze Twelve Tables display, and the 449 BC Valerio-Horatian Laws.' },
-      { name: 'Mount Algidus (Aequi & Volsci Frontier)', modern: 'Alban Hills, Lazio', date: '494–440 BC', era: 'KT4', lat: 41.74, lng: 12.80, summary: 'Recurring frontier battleground where patrician consuls depended on plebeian hoplite conscripts, giving soldiers political leverage.' },
+      { name: 'Palatine Hill (Romulean Huts)', modern: 'Central Rome, Italy', date: '8th Century BC', era: 'KT1', priority: 1, lat: 41.889, lng: 12.487, summary: 'Site of Romulus’ legendary furrow and excavated 8th-century BC Iron Age wattle-and-daub hut post-holes.' },
+      { name: 'Alba Longa', modern: 'Castel Gandolfo / Lake Albano', date: 'c. 673–642 BC', era: 'KT1', priority: 1, lat: 41.75, lng: 12.65, summary: 'Latin mother-city founded in myth by Ascanius; destroyed by Tullus Hostilius after the Horatii–Curiatii duel.' },
+      { name: 'Quirinal Hill & Sabine Settlements', modern: 'Northern Central Rome', date: '8th Century BC', era: 'KT1', priority: 2, lat: 41.901, lng: 12.486, summary: 'Tradition linked the Quirinal to Titus Tatius’ Sabines uniting with Romulus’ Palatine community.' },
+      { name: 'Temple of Vesta & Regia (Forum)', modern: 'Forum Romanum, Rome', date: 'c. 715–673 BC', era: 'KT1', priority: 2, lat: 41.891, lng: 12.486, summary: 'Sacred hearth of Numa Pompilius’ Vestal Virgins, Pontiffs, and Lapis Niger archaic royal inscription.' },
+      { name: 'Ostia & Tiber Mouth Salt-Pans', modern: 'Ostia Antica, Lazio', date: 'c. 640–616 BC', era: 'KT1', priority: 1, lat: 41.76, lng: 12.29, summary: 'Strategic river-mouth port and coastal salt-pans linked by Livy to Ancus Marcius’ expansion.' },
+      { name: 'Tarquinii & Vulci (François Tomb)', modern: 'Tarquinia & Vulci, Etruria', date: '616–535 BC', era: 'KT2', priority: 1, lat: 42.25, lng: 11.76, summary: 'Etruscan home of Lucumo (Tarquinius Priscus); Vulci’s François Tomb depicts Mastarna (Servius Tullius) and Caelius Vibenna.' },
+      { name: 'Cloaca Maxima & Circus Maximus', modern: 'Velabrum & Palatine Valley, Rome', date: '6th Century BC', era: 'KT2', priority: 2, lat: 41.888, lng: 12.481, summary: 'Monumental drainage channel turning marshland into a paved civic Forum alongside Rome’s chariot-racing valley.' },
+      { name: 'Servian Walls & Aventine Temple of Diana', modern: 'Esquiline & Aventine Hills, Rome', date: 'c. 578–535 BC', era: 'KT2', priority: 2, lat: 41.901, lng: 12.502, summary: 'Tufa defensive circuit and pan-Latin Aventine sanctuary ascribed to reformer king Servius Tullius.' },
+      { name: 'Temple of Jupiter Optimus Maximus', modern: 'Capitoline Hill, Rome', date: 'c. 534–509 BC', era: 'KT2', priority: 2, lat: 41.893, lng: 12.482, summary: 'Colossal Etrusco-Italic temple built using war spoils and forced plebeian labour under Tarquinius Superbus.' },
+      { name: 'Gabii & Pyrgi Sanctuary', modern: 'East of Rome & Santa Severa Coast', date: 'c. 520–500 BC', era: 'KT2', priority: 1, lat: 42.015, lng: 11.96, summary: 'Gabii fell to Sextus Tarquinius’ ruse; coastal Pyrgi yielded gold Etruscan-Phoenician tablets naming ruler Thefarie Velianas.' },
+      { name: 'Collatia & Ardea', modern: 'Latium (East & South of Rome)', date: '509 BC', era: 'KT3', priority: 2, lat: 41.61, lng: 12.55, summary: 'Sextus Tarquinius’ assault on Lucretia at Collatia while the army besieged Ardea sparked Brutus’ 509 BC Republican revolution.' },
+      { name: 'Silva Arsia & Janiculum Hill', modern: 'West Bank of the Tiber, Rome', date: '509–508 BC', era: 'KT3', type: 'battle', priority: 2, lat: 41.891, lng: 12.461, summary: 'Consul Brutus and Arruns Tarquinius killed each other at Silva Arsia before Lars Porsena occupied the Janiculum.' },
+      { name: 'Clusium', modern: 'Chiusi, Tuscany', date: '508 BC', era: 'KT3', priority: 1, lat: 43.01, lng: 11.95, summary: 'Powerful Etruscan city of King Lars Porsena, whose siege of Rome inspired the legends of Horatius Cocles, Scaevola, and Cloelia.' },
+      { name: 'Lake Regillus', modern: 'Near Frascati, Latium', date: 'c. 499 / 496 BC', era: 'KT3', type: 'battle', priority: 1, lat: 41.83, lng: 12.7, summary: 'Dictator Aulus Postumius defeated the Latin League and exiled Tarquins, prompting the Forum Temple of Castor and Pollux.' },
+      { name: 'Satricum (Lapis Satricanus)', modern: 'Borgo Le Ferriere, Latina', date: 'c. 500 BC', era: 'KT3', priority: 1, lat: 41.52, lng: 12.78, summary: 'Yielded the Lapis Satricanus stone naming the armed suodales of Poplios Valesios (Publius Valerius Publicola).' },
+      { name: 'Mons Sacer (Sacred Mount)', modern: 'Confluence of Anio & Tiber, NE Rome', date: '494 & 449 BC', era: 'KT4', priority: 1, lat: 41.94, lng: 12.53, summary: 'Lucius Sicinius led plebeian soldiers here in 494 BC to win sacrosanct Tribunes of the Plebs, and again in 449 BC against the Decemvirs.' },
+      { name: 'Comitium & Rostra (Twelve Tables)', modern: 'NW Roman Forum, Rome', date: '471 & 451–449 BC', era: 'KT4', priority: 2, lat: 41.892, lng: 12.484, summary: 'Arena of Volero Publilius’ 471 BC Tribal Assembly reform, the bronze Twelve Tables display, and the 449 BC Valerio-Horatian Laws.' },
+      { name: 'Mount Algidus (Aequi & Volsci Frontier)', modern: 'Alban Hills, Lazio', date: '494–440 BC', era: 'KT4', type: 'battle', priority: 2, lat: 41.74, lng: 12.8, summary: 'Recurring frontier battleground where patrician consuls depended on plebeian hoplite conscripts, giving soldiers political leverage.' },
     ],
   },
 
@@ -632,82 +1045,613 @@ export const OCR_ATLAS_CONFIGS = {
     center: [35.5, 25.5],
     zoom: 5,
     eras: [
-      { id: 'all', label: 'All Sites (69–30 BC)', color: '#7c3aed' },
-      { id: 'KT1', label: 'KT1: Alexandria & Caesar (69–47 BC)', color: '#d97706' },
-      { id: 'KT2', label: 'KT2: Isis Queen & Rome (47–44 BC)', color: '#dc2626' },
-      { id: 'KT3', label: 'KT3: Antony & Donations (44–32 BC)', color: '#7c3aed' },
-      { id: 'KT4', label: 'KT4: Actium & Suicide (32–30 BC)', color: '#0284c7' },
+      { id: 'all', label: 'All Sites (69–30)', color: '#7c3aed' },
+      { id: 'KT1', label: 'KT1: Caesar (69–47)', color: '#d97706' },
+      { id: 'KT2', label: 'KT2: Isis & Rome (47–44)', color: '#dc2626' },
+      { id: 'KT3', label: 'KT3: Antony (44–32)', color: '#7c3aed' },
+      { id: 'KT4', label: 'KT4: Actium (32–30)', color: '#0284c7' },
+    ],
+    regionLabels: [
+      { text: 'ITALIA', lat: 43.2, lng: 12.5, size: 7.8 },
+      { text: 'GREECE', lat: 39.2, lng: 21.8, size: 7.0 },
+      { text: 'ASIA MINOR', lat: 39.1, lng: 31.8, size: 8.2 },
+      { text: 'SYRIA', lat: 34.4, lng: 37.8, size: 7.0 },
+      { text: 'EGYPT', lat: 26.8, lng: 29.6, size: 9.0 },
+      { text: 'ARMENIA', lat: 39.5, lng: 42.2, size: 7.0 },
+      { text: 'CYRENAICA', lat: 31.2, lng: 21.5, size: 6.4 },
     ],
     routes: [
       {
         era: 'KT1',
         color: '#d97706',
-        label: 'Ptolemaic Exile & Alexandrian War (Alexandria → Pelusium → Alexandria → Upper Nile Cruise)',
+        label: 'Ptolemaic Exile & Alexandrian War (Alexandria → Pelusium → Alexandria → Upper Nile)',
         coords: [
-          [31.20, 29.92], // Alexandria
-          [31.04, 32.55], // Pelusium
-          [31.20, 29.92], // Alexandria
-          [26.14, 32.67], // Dendera / Upper Nile
+          [31.2, 29.92],
+          [31.04, 32.55],
+          [31.2, 29.92],
+          [26.14, 32.67],
         ],
       },
       {
         era: 'KT2',
         color: '#dc2626',
+        style: 'sea',
         label: 'Cleopatra’s Royal Journey to Julius Caesar’s Rome (Alexandria → Cyprus → Rome → Alexandria)',
         coords: [
-          [31.20, 29.92], // Alexandria
-          [34.77, 32.42], // Cyprus
-          [41.89, 12.48], // Rome
-          [31.20, 29.92], // Alexandria
+          [31.2, 29.92],
+          [34.77, 32.42],
+          [36.1, 20.5],
+          [38.3, 15.6],
+          [41.89, 12.48],
+          [38.3, 15.6],
+          [35.2, 22.0],
+          [31.2, 29.92],
         ],
       },
       {
         era: 'KT3',
         color: '#7c3aed',
-        label: 'Cleopatra & Mark Antony’s Eastern Empire (Alexandria → Tarsus → Antioch → Armenia Frontier → Alexandria)',
+        label: 'Cleopatra & Mark Antony’s Eastern Empire (Alexandria → Tarsus → Antioch → Artaxata → Alexandria)',
         coords: [
-          [31.20, 29.92], // Alexandria
-          [36.92, 34.89], // Tarsus
-          [36.20, 36.16], // Antioch
-          [39.93, 44.58], // Artaxata (Armenia)
-          [31.20, 29.92], // Alexandria (Donations 34 BC)
+          [31.2, 29.92],
+          [34.7, 33.8],
+          [36.92, 34.89],
+          [36.2, 36.16],
+          [39.93, 44.58],
+          [36.2, 36.16],
+          [31.2, 29.92],
         ],
       },
       {
         era: 'KT4',
         color: '#0284c7',
-        label: 'The Actium Campaign & Fall of Egypt (Ephesus & Samos → Athens → Actium → Alexandria)',
+        style: 'sea',
+        label: 'The Actium Campaign & Fall of Egypt (Ephesus → Athens → Actium → Alexandria)',
         coords: [
-          [37.94, 27.34], // Ephesus
-          [37.97, 23.73], // Athens
-          [38.95, 20.77], // Actium
-          [31.20, 29.92], // Alexandria
+          [37.94, 27.34],
+          [37.97, 23.73],
+          [36.82, 21.7],
+          [38.95, 20.77],
+          [35.4, 21.2],
+          [31.2, 29.92],
         ],
       },
     ],
     sites: [
-      { name: 'Alexandria (Royal Quarter & Pharos)', modern: 'Northern Mediterranean Coast, Egypt', date: '69–30 BC', era: 'KT1', lat: 31.20, lng: 29.92, summary: 'Macedonian-Greek capital housing the Great Library, Pharos Lighthouse, Caesar’s 48–47 BC siege, 34 BC Donations, and Cleopatra’s 30 BC mausoleum.' },
-      { name: 'Pelusium', modern: 'Eastern Nile Delta, Egypt', date: '55 & 48 BC', era: 'KT1', lat: 31.04, lng: 32.55, summary: 'Frontier fortress where Gabinius restored Ptolemy XII (55 BC) and Ptolemy XIII’s advisers murdered Pompey the Great before Cleopatra’s camp (48 BC).' },
-      { name: 'Memphis & Hermonthis (Armant)', modern: 'Lower & Upper Nile Valley, Egypt', date: '51–47 BC', era: 'KT2', lat: 29.85, lng: 31.25, summary: 'Sacred Egyptian centres where Cleopatra honoured the Buchis and Apis bulls in Egyptian speech, winning native priestly loyalty.' },
-      { name: 'Temple of Hathor at Dendera', modern: 'Qena Governorate, Upper Egypt', date: 'c. 47–30 BC', era: 'KT2', lat: 26.14, lng: 32.67, summary: 'Prescribed monumental stone relief showing Cleopatra as Isis-Hathor standing behind her son Pharaoh Ptolemy XV Caesarion.' },
-      { name: 'Cyprus (Paphos & Salamis)', modern: 'Eastern Mediterranean', date: '58, 47 & 37 BC', era: 'KT2', lat: 34.77, lng: 32.42, summary: 'Annexed by Rome in 58 BC, restored to Egypt by Caesar and Antony; minted the prescribed bronze coin of Cleopatra as Isis nursing Caesarion.' },
-      { name: 'Rome (Horti Caesaris & Forum Iulium)', modern: 'Central Rome & Trastevere, Italy', date: '46–44 BC', era: 'KT2', lat: 41.89, lng: 12.48, summary: 'Cleopatra stayed at Caesar’s Tiber villa while her golden statue stood beside Venus Genetrix until Caesar’s Ides of March assassination.' },
-      { name: 'Tarsus (River Cydnus)', modern: 'Mersin Province, Southern Turkey', date: '41 BC', era: 'KT3', lat: 36.92, lng: 34.89, summary: 'Cleopatra sailed up the Cydnus in her gilded purple-sailed barge as Aphrodite meeting Dionysus to win Mark Antony’s alliance (Plutarch Antony 25–27).' },
-      { name: 'Antioch & Coele-Syria / Jericho', modern: 'Antakya, Turkey & Levant', date: '37–36 BC', era: 'KT3', lat: 36.20, lng: 36.16, summary: 'Antony reunited with Cleopatra here, granting her Cilician ship-timber, Phoenician ports, and lucrative Jericho balsam groves.' },
-      { name: 'Brundisium & Tarentum', modern: 'Southern Italy', date: '40 & 37 BC', era: 'KT3', lat: 40.63, lng: 17.94, summary: 'Italian treaty ports where Antony married Octavian’s sister Octavia to prevent civil war before returning east to Cleopatra.' },
-      { name: 'Artaxata (Armenia)', modern: 'Ararat Valley, Armenia', date: '34 BC', era: 'KT3', lat: 39.93, lng: 44.58, summary: 'Conquered by Antony in 34 BC, celebrated in an Alexandrian triumph and on the prescribed 32 BC ANTONI ARMENIA DEVICTA silver denarius.' },
-      { name: 'Ephesus, Samos & Athens', modern: 'Aegean Coast & Attica', date: '32 BC', era: 'KT4', lat: 37.94, lng: 27.34, summary: 'Allied naval mustering bases where Cleopatra contributed 200 warships and 20,000 talents while Antony sent Octavia divorce papers.' },
-      { name: 'Methone (Peloponnese)', modern: 'Messenia, SW Greece', date: 'Spring 31 BC', era: 'KT4', lat: 36.82, lng: 21.70, summary: 'Captured early in 31 BC by Octavian’s admiral Agrippa, severing Antony and Cleopatra’s Egyptian grain convoys.' },
-      { name: 'Gulf of Actium', modern: 'Preveza / Ambracian Gulf, Western Greece', date: '2 Sept 31 BC', era: 'KT4', lat: 38.95, lng: 20.77, summary: 'Decisive naval battle where Cleopatra’s 60 Egyptian ships broke through Agrippa’s blockade with the war chest, followed by Antony.' },
+      { name: 'Alexandria (Royal Quarter & Pharos)', modern: 'Northern Mediterranean Coast, Egypt', date: '69–30 BC', era: 'KT1', priority: 1, lat: 31.2, lng: 29.92, summary: 'Macedonian-Greek capital housing the Great Library, Pharos Lighthouse, Caesar’s 48–47 BC siege, 34 BC Donations, and Cleopatra’s 30 BC mausoleum.' },
+      { name: 'Pelusium', modern: 'Eastern Nile Delta, Egypt', date: '55 & 48 BC', era: 'KT1', priority: 1, lat: 31.04, lng: 32.55, summary: 'Frontier fortress where Gabinius restored Ptolemy XII (55 BC) and Ptolemy XIII’s advisers murdered Pompey the Great before Cleopatra’s camp (48 BC).' },
+      { name: 'Memphis & Hermonthis (Armant)', modern: 'Lower & Upper Nile Valley, Egypt', date: '51–47 BC', era: 'KT2', priority: 1, lat: 29.85, lng: 31.25, summary: 'Sacred Egyptian centres where Cleopatra honoured the Buchis and Apis bulls in Egyptian speech, winning native priestly loyalty.' },
+      { name: 'Temple of Hathor at Dendera', modern: 'Qena Governorate, Upper Egypt', date: 'c. 47–30 BC', era: 'KT2', priority: 1, lat: 26.14, lng: 32.67, summary: 'Prescribed monumental stone relief showing Cleopatra as Isis-Hathor standing behind her son Pharaoh Ptolemy XV Caesarion.' },
+      { name: 'Cyprus (Paphos & Salamis)', modern: 'Eastern Mediterranean', date: '58, 47 & 37 BC', era: 'KT2', priority: 1, lat: 34.77, lng: 32.42, summary: 'Annexed by Rome in 58 BC, restored to Egypt by Caesar and Antony; minted the prescribed bronze coin of Cleopatra as Isis nursing Caesarion.' },
+      { name: 'Rome (Horti Caesaris & Forum Iulium)', modern: 'Central Rome & Trastevere, Italy', date: '46–44 BC', era: 'KT2', priority: 1, lat: 41.89, lng: 12.48, summary: 'Cleopatra stayed at Caesar’s Tiber villa while her golden statue stood beside Venus Genetrix until Caesar’s Ides of March assassination.' },
+      { name: 'Tarsus (River Cydnus)', modern: 'Mersin Province, Southern Turkey', date: '41 BC', era: 'KT3', priority: 1, lat: 36.92, lng: 34.89, summary: 'Cleopatra sailed up the Cydnus in her gilded purple-sailed barge as Aphrodite meeting Dionysus to win Mark Antony’s alliance (Plutarch Antony 25–27).' },
+      { name: 'Antioch & Coele-Syria / Jericho', modern: 'Antakya, Turkey & Levant', date: '37–36 BC', era: 'KT3', priority: 2, lat: 36.2, lng: 36.16, summary: 'Antony reunited with Cleopatra here, granting her Cilician ship-timber, Phoenician ports, and lucrative Jericho balsam groves.' },
+      { name: 'Brundisium & Tarentum', modern: 'Southern Italy', date: '40 & 37 BC', era: 'KT3', priority: 1, lat: 40.63, lng: 17.94, summary: 'Italian treaty ports where Antony married Octavian’s sister Octavia to prevent civil war before returning east to Cleopatra.' },
+      { name: 'Artaxata (Armenia)', modern: 'Ararat Valley, Armenia', date: '34 BC', era: 'KT3', priority: 1, lat: 39.93, lng: 44.58, summary: 'Conquered by Antony in 34 BC, celebrated in an Alexandrian triumph and on the prescribed 32 BC ANTONI ARMENIA DEVICTA silver denarius.' },
+      { name: 'Ephesus, Samos & Athens', modern: 'Aegean Coast & Attica', date: '32 BC', era: 'KT4', priority: 1, lat: 37.94, lng: 27.34, summary: 'Allied naval mustering bases where Cleopatra contributed 200 warships and 20,000 talents while Antony sent Octavia divorce papers.' },
+      { name: 'Methone (Peloponnese)', modern: 'Messenia, SW Greece', date: 'Spring 31 BC', era: 'KT4', priority: 2, lat: 36.82, lng: 21.7, summary: 'Captured early in 31 BC by Octavian’s admiral Agrippa, severing Antony and Cleopatra’s Egyptian grain convoys.' },
+      { name: 'Gulf of Actium', modern: 'Preveza / Ambracian Gulf, Western Greece', date: '2 Sept 31 BC', era: 'KT4', type: 'battle', priority: 1, lat: 38.95, lng: 20.77, summary: 'Decisive naval battle where Cleopatra’s 60 Egyptian ships broke through Agrippa’s blockade with the war chest, followed by Antony.' },
     ],
   },
 };
 
-export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
+function getEffectiveSiteDetails(site, eraId) {
+  if (eraId && eraId !== 'all' && site.eraDetails && site.eraDetails[eraId]) {
+    const ed = site.eraDetails[eraId];
+    return {
+      date: ed.date || site.date,
+      summary: ed.summary || site.summary,
+      sources: ed.sources || site.sources || [],
+    };
+  }
+  return {
+    date: site.date,
+    summary: site.summary,
+    sources: site.sources || [],
+  };
+}
+
+function siteVisibleInEra(site, eraId) {
+  if (eraId === 'all') return true;
+  if (site.era === eraId) return true;
+  return Array.isArray(site.alsoInEras) && site.alsoInEras.includes(eraId);
+}
+
+function createPinShape(type, x, y, r, col) {
+  if (type === 'battle') {
+    const d = r * 1.18;
+    const poly = document.createElementNS(SVG_NS, 'polygon');
+    poly.setAttribute(
+      'points',
+      `${x.toFixed(1)},${(y - d).toFixed(1)} ${(x + d).toFixed(1)},${y.toFixed(1)} ${x.toFixed(1)},${(y + d).toFixed(1)} ${(x - d).toFixed(1)},${y.toFixed(1)}`,
+    );
+    poly.setAttribute('fill', col);
+    poly.setAttribute('stroke', '#ffffff');
+    poly.setAttribute('stroke-width', '1.8');
+    poly.setAttribute('vector-effect', 'non-scaling-stroke');
+    poly.setAttribute('class', 'ocr-atlas-site-dot ocr-atlas-pin-battle');
+    return poly;
+  }
+  if (type === 'siege') {
+    const s = r * 1.72;
+    const rect = document.createElementNS(SVG_NS, 'rect');
+    rect.setAttribute('x', (x - s / 2).toFixed(1));
+    rect.setAttribute('y', (y - s / 2).toFixed(1));
+    rect.setAttribute('width', s.toFixed(1));
+    rect.setAttribute('height', s.toFixed(1));
+    rect.setAttribute('rx', (r * 0.25).toFixed(1));
+    rect.setAttribute('fill', col);
+    rect.setAttribute('stroke', '#ffffff');
+    rect.setAttribute('stroke-width', '1.8');
+    rect.setAttribute('vector-effect', 'non-scaling-stroke');
+    rect.setAttribute('class', 'ocr-atlas-site-dot ocr-atlas-pin-siege');
+    return rect;
+  }
+  const c = document.createElementNS(SVG_NS, 'circle');
+  c.setAttribute('cx', x.toFixed(1));
+  c.setAttribute('cy', y.toFixed(1));
+  c.setAttribute('r', r.toFixed(2));
+  c.setAttribute('fill', col);
+  c.setAttribute('stroke', '#ffffff');
+  c.setAttribute('stroke-width', '1.8');
+  c.setAttribute('vector-effect', 'non-scaling-stroke');
+  c.setAttribute('class', 'ocr-atlas-site-dot ocr-atlas-pin-city');
+  return c;
+}
+
+function boxesOverlap(a, b, pad = 1.2) {
+  return !(
+    a.x + a.w + pad <= b.x ||
+    b.x + b.w + pad <= a.x ||
+    a.y + a.h + pad <= b.y ||
+    b.y + b.h + pad <= a.y
+  );
+}
+
+function formatNiceDistance(rawKm) {
+  const steps = [10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000];
+  let best = steps[0];
+  for (const s of steps) {
+    if (s <= rawKm * 1.15) best = s;
+  }
+  return best;
+}
+
+function injectAtlasStyles() {
+  if (document.getElementById('ocr-ancient-atlas-styles')) return;
+  const atlasStyle = document.createElement('style');
+  atlasStyle.id = 'ocr-ancient-atlas-styles';
+  atlasStyle.textContent = `
+    @property --ocr-fade-start {
+      syntax: "<length>";
+      inherits: false;
+      initial-value: 0px;
+    }
+    @property --ocr-fade-end {
+      syntax: "<length>";
+      inherits: false;
+      initial-value: 0px;
+    }
+    dialog.ocr-atlas-dialog {
+      border: none;
+      padding: 0;
+      background: transparent;
+      max-width: none;
+      max-height: none;
+      overflow: visible;
+    }
+    dialog.ocr-atlas-dialog[open] {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100vw;
+      height: 100dvh;
+      margin: 0;
+      padding: 16px;
+      box-sizing: border-box;
+    }
+    dialog.ocr-atlas-dialog:modal {
+      overscroll-behavior: contain;
+    }
+    dialog.ocr-atlas-dialog::backdrop {
+      background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(4px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+    .ocr-atlas-shell {
+      position: relative;
+      background: #ffffff;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 1200px;
+      height: min(92dvh, 880px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.48);
+      border: 1.5px solid #cbd5e1;
+      font-family: 'Inter', sans-serif;
+    }
+    .ocr-atlas-header {
+      background: linear-gradient(135deg, #431407 0%, #7c2d12 55%, #9a3412 100%);
+      color: #ffffff;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: nowrap;
+      flex-shrink: 0;
+    }
+    .ocr-atlas-eyebrow {
+      font-size: 0.67rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #fed7aa;
+    }
+    .ocr-atlas-title {
+      margin: 2px 0 0 0;
+      font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);
+      font-size: 1.18rem;
+      line-height: 1.2;
+      color: #ffffff;
+      font-weight: 800;
+    }
+    .ocr-atlas-subtitle {
+      margin: 2px 0 0 0;
+      font-size: 0.74rem;
+      color: #ffedd5;
+      opacity: 0.92;
+      line-height: 1.25;
+    }
+    .ocr-atlas-close-btn {
+      flex: none;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.38);
+      color: #ffffff;
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.82rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ocr-atlas-close-btn:hover { background: rgba(255, 255, 255, 0.25); }
+    .ocr-atlas-close-btn:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+    .ocr-atlas-toolbar {
+      background: #f8fafc;
+      border-bottom: 1.5px solid #e2e8f0;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-shrink: 0;
+      min-width: 0;
+    }
+    .ocr-atlas-era-bar {
+      display: flex;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      gap: 6px;
+      scroll-snap-type: inline proximity;
+      scrollbar-width: none;
+      padding: 2px 1px;
+      min-width: 0;
+      flex: 1 1 auto;
+      --ocr-fade-size: 2rem;
+      scroll-padding-inline: var(--ocr-fade-size);
+      mask:
+        linear-gradient(black, black) no-clip subtract,
+        linear-gradient(to right, black, transparent) 0 0 / var(--ocr-fade-start) 100% no-repeat no-clip,
+        linear-gradient(to right, transparent, black) 100% 0 / var(--ocr-fade-end) 100% no-repeat no-clip;
+      animation: ocr-reveal-fade-start linear both, ocr-hide-fade-end linear both;
+      animation-timeline: scroll(self inline);
+      animation-range: 0 var(--ocr-fade-size), calc(100% - var(--ocr-fade-size)) 100%;
+    }
+    .ocr-atlas-era-bar::-webkit-scrollbar { display: none; }
+    .ocr-atlas-era-bar.more-start { --ocr-fade-start: var(--ocr-fade-size); }
+    .ocr-atlas-era-bar.more-end { --ocr-fade-end: var(--ocr-fade-size); }
+    @keyframes ocr-reveal-fade-start { to { --ocr-fade-start: var(--ocr-fade-size); } }
+    @keyframes ocr-hide-fade-end { from { --ocr-fade-end: var(--ocr-fade-size); } }
+    .ocr-atlas-era-btn {
+      flex: none;
+      white-space: nowrap;
+      scroll-snap-align: start;
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1.5px solid #cbd5e1;
+      border-bottom-width: 2.5px;
+      background: #ffffff;
+      color: #334155;
+      transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+    }
+    .ocr-atlas-era-btn:hover { background: #f1f5f9; }
+    .ocr-atlas-era-btn[aria-pressed="true"] {
+      color: #ffffff;
+      background: var(--era-col, #9a3412);
+      border-color: var(--era-col, #9a3412);
+      border-bottom-color: #0f172a;
+    }
+    .ocr-atlas-hint {
+      flex: none;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #64748b;
+      white-space: nowrap;
+    }
+    .ocr-atlas-body-grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.65fr) minmax(290px, 370px);
+      flex: 1;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .ocr-atlas-canvas {
+      width: 100%;
+      height: 100%;
+      background: #d2e6f3;
+      position: relative;
+      overflow: hidden;
+      cursor: grab;
+      user-select: none;
+      touch-action: none;
+    }
+    .ocr-atlas-canvas.is-dragging { cursor: grabbing; }
+    .ocr-atlas-site-pane {
+      background: #f8fafc;
+      border-left: 1.5px solid #e2e8f0;
+      overflow-y: auto;
+      padding: 10px 12px 18px;
+      overscroll-behavior: contain;
+    }
+    .ocr-atlas-site-dot { cursor: pointer; }
+    .ocr-atlas-site-dot:hover { filter: brightness(1.12); }
+    .ocr-atlas-pin-pulse {
+      fill: none;
+      stroke-width: 2;
+      animation: ocr-pin-pulse 1.8s ease-out infinite;
+    }
+    @keyframes ocr-pin-pulse {
+      0% { stroke-opacity: 0.9; }
+      100% { stroke-opacity: 0.12; }
+    }
+    .ocr-atlas-zoom-controls {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 4px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+    }
+    .ocr-atlas-zoom-controls button {
+      width: 28px;
+      height: 28px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #1e293b;
+      border-radius: 6px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      cursor: pointer;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ocr-atlas-zoom-controls button:hover { background: #f1f5f9; }
+    .ocr-atlas-compass-scale {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 5px;
+      pointer-events: none;
+    }
+    .ocr-atlas-compass {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid #cbd5e1;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .ocr-atlas-scale-box {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 3px 7px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+      font-size: 0.63rem;
+      font-weight: 700;
+      color: #334155;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .ocr-atlas-scale-line {
+      height: 4px;
+      border: 1.5px solid #334155;
+      border-top: none;
+      box-sizing: border-box;
+    }
+    .ocr-atlas-legend-strip {
+      position: absolute;
+      left: 10px;
+      bottom: 6px;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(203, 213, 225, 0.9);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-size: 0.63rem;
+      font-weight: 700;
+      color: #334155;
+      pointer-events: none;
+    }
+    .ocr-atlas-legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .ocr-atlas-attrib {
+      position: absolute;
+      right: 8px;
+      bottom: 6px;
+      z-index: 4;
+      font-size: 0.63rem;
+      color: #334155;
+      background: rgba(255, 255, 255, 0.86);
+      padding: 2px 7px;
+      border-radius: 5px;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+    .ocr-attrib-short { display: none; }
+    .ocr-atlas-popup-slot {
+      position: absolute;
+      left: 12px;
+      bottom: 34px;
+      z-index: 15;
+      max-width: min(330px, calc(100% - 400px));
+      pointer-events: none;
+    }
+    .ocr-atlas-popup {
+      pointer-events: auto;
+      background: rgba(255, 255, 255, 0.97);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 11px 13px;
+      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.22);
+      font-family: 'Inter', sans-serif;
+    }
+    .ocr-atlas-src-pill {
+      display: inline-block;
+      font-size: 0.64rem;
+      font-weight: 700;
+      color: #7c2d12;
+      background: #ffedd5;
+      border: 1px solid #fed7aa;
+      border-radius: 4px;
+      padding: 1px 5px;
+    }
+    .ocr-atlas-lesson-pill {
+      display: inline-block;
+      font-size: 0.62rem;
+      font-weight: 800;
+      color: #075985;
+      background: #e0f2fe;
+      border: 1px solid #7dd3fc;
+      border-radius: 4px;
+      padding: 1px 5px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .ocr-atlas-site-card {
+      width: 100%;
+      text-align: left;
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 9px 11px;
+      margin-bottom: 8px;
+      cursor: pointer;
+      display: block;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .ocr-atlas-site-card:hover { background: #f8fafc; border-color: #cbd5e1; }
+    .ocr-atlas-site-card.is-active { background: #fff7ed; border-color: #fdba74; }
+    @media (max-width: 1180px) {
+      .ocr-atlas-hint { display: none; }
+    }
+    @media (max-width: 820px) {
+      dialog.ocr-atlas-dialog[open] { padding: 0; }
+      .ocr-atlas-shell {
+        max-width: 100%;
+        height: 100dvh;
+        border-radius: 0;
+        border: none;
+      }
+      .ocr-atlas-header {
+        padding: 9px 12px;
+      }
+      .ocr-atlas-title { font-size: 0.96rem; }
+      .ocr-atlas-subtitle { display: none; }
+      .ocr-atlas-toolbar { padding: 6px 10px; }
+      .ocr-atlas-body-grid {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(250px, 44%) minmax(0, 1fr);
+      }
+      .ocr-atlas-site-pane {
+        border-left: none;
+        border-top: 1.5px solid #e2e8f0;
+        padding: 8px 10px 18px;
+      }
+      .ocr-atlas-zoom-controls button { width: 26px; height: 26px; font-size: 0.85rem; }
+      .ocr-atlas-legend-strip { display: none; }
+      .ocr-atlas-attrib {
+        right: 6px;
+        bottom: 5px;
+        font-size: 0.6rem;
+        padding: 1px 6px;
+      }
+      .ocr-atlas-popup-slot {
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        max-width: none;
+      }
+      .ocr-atlas-popup {
+        padding: 10px 12px;
+        box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.22);
+      }
+      .ocr-atlas-site-pane.has-popup {
+        padding-bottom: 168px;
+      }
+    }
+    @media (max-width: 560px) {
+      .ocr-atlas-eyebrow { display: none; }
+      .ocr-attrib-full { display: none; }
+      .ocr-attrib-short { display: inline; }
+    }
+  `;
+  document.head.appendChild(atlasStyle);
+}
+
+export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focusLessonId = '') {
   if (typeof document === 'undefined') return;
   const cfg = OCR_ATLAS_CONFIGS[unitId] || OCR_ATLAS_CONFIGS.ocr_persian_empire;
+  const startEra = cfg.eras.some((e) => e.id === initialEra) ? initialEra : 'all';
 
-  document.getElementById('ocr-ancient-atlas-modal')?.remove();
+  const existing = document.getElementById('ocr-ancient-atlas-modal');
+  if (existing) {
+    try {
+      existing.close?.();
+    } catch (_) {}
+    existing.remove();
+  }
   if (activeAtlasCleanup) {
     try {
       activeAtlasCleanup();
@@ -715,172 +1659,124 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
     activeAtlasCleanup = null;
   }
 
-  if (!document.getElementById('ocr-ancient-atlas-styles')) {
-    const atlasStyle = document.createElement('style');
-    atlasStyle.id = 'ocr-ancient-atlas-styles';
-    atlasStyle.textContent = `
-      .ocr-atlas-body-grid {
-        display: grid;
-        grid-template-columns: minmax(0, 1.65fr) minmax(280px, 360px);
-        flex: 1;
-        min-height: 0;
-        overflow: hidden;
-      }
-      .ocr-atlas-site-pane {
-        background: #f8fafc;
-        border-left: 1.5px solid #e2e8f0;
-        overflow-y: auto;
-        padding: 12px;
-      }
-      .ocr-atlas-canvas {
-        width: 100%;
-        height: 100%;
-        background: #cfe4f2;
-        position: relative;
-        overflow: hidden;
-        cursor: grab;
-        user-select: none;
-        touch-action: none;
-      }
-      .ocr-atlas-canvas.is-dragging { cursor: grabbing; }
-      .ocr-atlas-site-dot { cursor: pointer; transition: r 0.12s ease; }
-      .ocr-atlas-site-dot:hover { filter: brightness(1.12); }
-      .ocr-atlas-zoom-controls {
-        position: absolute;
-        top: 12px;
-        left: 12px;
-        z-index: 5;
-        display: flex;
-        flex-direction: column;
-        gap: 4px;
-        background: rgba(255,255,255,0.92);
-        border: 1.5px solid #cbd5e1;
-        border-radius: 10px;
-        padding: 4px;
-        box-shadow: 0 4px 14px rgba(15,23,42,0.12);
-      }
-      .ocr-atlas-zoom-controls button {
-        width: 30px;
-        height: 30px;
-        border: 1px solid #cbd5e1;
-        background: #ffffff;
-        color: #1e293b;
-        border-radius: 6px;
-        font-weight: 800;
-        font-size: 0.95rem;
-        cursor: pointer;
-        line-height: 1;
-      }
-      .ocr-atlas-zoom-controls button:hover { background: #f1f5f9; }
-      .ocr-atlas-popup {
-        position: absolute;
-        left: 12px;
-        bottom: 34px;
-        z-index: 6;
-        max-width: min(310px, calc(100% - 24px));
-        background: rgba(255,255,255,0.97);
-        border: 1.5px solid #cbd5e1;
-        border-radius: 12px;
-        padding: 12px 14px;
-        box-shadow: 0 10px 28px rgba(15,23,42,0.22);
-        font-family: 'Inter', sans-serif;
-      }
-      .ocr-atlas-attrib {
-        position: absolute;
-        right: 8px;
-        bottom: 6px;
-        z-index: 4;
-        font-size: 0.66rem;
-        color: #334155;
-        background: rgba(255,255,255,0.82);
-        padding: 2px 7px;
-        border-radius: 4px;
-        pointer-events: none;
-      }
-      @media (max-width: 820px) {
-        .ocr-atlas-body-grid {
-          grid-template-columns: minmax(0, 1fr);
-          grid-template-rows: minmax(220px, 46%) minmax(0, 1fr);
-        }
-        .ocr-atlas-site-pane {
-          border-left: none;
-          border-top: 1.5px solid #e2e8f0;
-        }
-      }
-    `;
-    document.head.appendChild(atlasStyle);
-  }
+  injectAtlasStyles();
 
-  const modal = document.createElement('div');
+  const modal = document.createElement('dialog');
   modal.id = 'ocr-ancient-atlas-modal';
-  modal.style.cssText =
-    'position:fixed;inset:0;z-index:10070;background:rgba(15,23,42,0.78);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;padding:16px;box-sizing:border-box;';
+  modal.className = 'ocr-atlas-dialog';
+  modal.setAttribute('closedby', 'any');
+  modal.setAttribute('aria-labelledby', 'ocr-atlas-title');
 
   modal.innerHTML = `
-    <div style="background:#ffffff;border-radius:16px;width:100%;max-width:1180px;height:90vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 25px 60px rgba(0,0,0,0.48);border:1.5px solid #cbd5e1;">
-      <div style="background:linear-gradient(135deg,#431407 0%,#7c2d12 55%,#9a3412 100%);color:#ffffff;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;flex-shrink:0;">
-        <div>
-          <div style="font-size:0.7rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#fed7aa;">Interactive Classical World Atlas • Offline Natural Earth (No Modern Borders)</div>
-          <h3 style="margin:2px 0 0 0;font-family: var(--font-display, 'Outfit', 'Inter', sans-serif);font-size:1.28rem;color:#ffffff;">${escHtml(cfg.title)}</h3>
+    <div class="ocr-atlas-shell">
+      <div class="ocr-atlas-header">
+        <div style="min-width:0;">
+          <div class="ocr-atlas-eyebrow">Interactive Classical World Atlas • Offline Natural Earth (No Modern Borders)</div>
+          <h1 id="ocr-atlas-title" class="ocr-atlas-title">${escHtml(cfg.title)}</h1>
+          <div class="ocr-atlas-subtitle">${escHtml(cfg.subtitle || '')}</div>
         </div>
-        <button type="button" id="ocr-atlas-close" style="background:rgba(255,255,255,0.16);border:1px solid rgba(255,255,255,0.35);color:#ffffff;padding:7px 14px;border-radius:8px;font-weight:800;font-size:0.84rem;cursor:pointer;">✕ Close</button>
+        <button type="button" id="ocr-atlas-close" class="ocr-atlas-close-btn" aria-label="Close atlas">✕ Close</button>
       </div>
 
-      <!-- Era Filter Strip -->
-      <div style="background:#f8fafc;border-bottom:1.5px solid #e2e8f0;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;flex-shrink:0;">
-        <div style="display:flex;gap:6px;flex-wrap:wrap;" id="ocr-atlas-era-bar">
+      <div class="ocr-atlas-toolbar">
+        <div class="ocr-atlas-era-bar" id="ocr-atlas-era-bar" role="group" aria-label="Filter by Key Topic">
           ${cfg.eras
             .map(
               (e) => `
-            <button type="button" class="ocr-atlas-era-btn" data-era="${escHtml(e.id)}" style="padding:6px 12px;border-radius:999px;font-size:0.78rem;font-weight:800;cursor:pointer;border:1.5px solid ${e.id === initialEra ? e.color : '#cbd5e1'};background:${e.id === initialEra ? e.color : '#ffffff'};color:${e.id === initialEra ? '#ffffff' : '#334155'};">
+            <button type="button" class="ocr-atlas-era-btn" data-era="${escHtml(e.id)}" aria-pressed="${e.id === startEra ? 'true' : 'false'}" style="--era-col:${escHtml(e.color)};">
               ${escHtml(e.label)}
             </button>
           `,
             )
             .join('')}
         </div>
-        <span style="font-size:0.78rem;font-weight:600;color:#64748b;">Drag to pan • Scroll to zoom • Click any pin or card</span>
+        <span class="ocr-atlas-hint">Drag/pinch to pan • Click pin</span>
       </div>
 
-      <!-- Split Body: Offline Natural Earth Parchment Map + Site Directory -->
       <div class="ocr-atlas-body-grid">
         <div id="ocr-atlas-map-canvas" class="ocr-atlas-canvas">
           <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-weight:700;color:#334155;">Loading Classical Terrain Atlas…</div>
         </div>
         <div id="ocr-atlas-site-list" class="ocr-atlas-site-pane"></div>
+        <div id="ocr-atlas-popup-slot" class="ocr-atlas-popup-slot"></div>
       </div>
     </div>
   `;
 
   document.body.appendChild(modal);
+  if (typeof modal.showModal === 'function') modal.showModal();
+  else modal.setAttribute('open', '');
 
-  const onEsc = (e) => {
-    if (e.key === 'Escape') closeAtlas();
-  };
-  const closeAtlas = () => {
-    document.removeEventListener('keydown', onEsc);
+  let eraObserver = null;
+  let windowCleanup = null;
+
+  modal.addEventListener('close', () => {
+    if (eraObserver) {
+      eraObserver.disconnect();
+      eraObserver = null;
+    }
+    if (windowCleanup) {
+      windowCleanup();
+      windowCleanup = null;
+    }
     if (activeAtlasCleanup) {
-      try {
-        activeAtlasCleanup();
-      } catch (_) {}
       activeAtlasCleanup = null;
     }
     modal.remove();
-  };
-  document.addEventListener('keydown', onEsc);
-  modal.querySelector('#ocr-atlas-close')?.addEventListener('click', closeAtlas);
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) closeAtlas();
   });
+
+  // Safari fallback for closedby="any" light dismiss
+  if (!('closedBy' in HTMLDialogElement.prototype)) {
+    const shellEl = modal.querySelector('.ocr-atlas-shell');
+    const isOutside = (e) => {
+      if (!shellEl) return false;
+      const r = shellEl.getBoundingClientRect();
+      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+    };
+    let pressedOutside = false;
+    modal.addEventListener('pointerdown', (e) => {
+      pressedOutside = isOutside(e);
+    });
+    modal.addEventListener('pointerup', (e) => {
+      if (pressedOutside && isOutside(e)) modal.close();
+      pressedOutside = false;
+    });
+  }
+
+  modal.querySelector('#ocr-atlas-close')?.addEventListener('click', () => {
+    if (typeof modal.close === 'function') modal.close();
+    else modal.remove();
+  });
+
+  // IntersectionObserver fallback for horizontal era-bar edge fades
+  const eraBarEl = modal.querySelector('#ocr-atlas-era-bar');
+  if (eraBarEl && !CSS.supports('animation-timeline', 'scroll()')) {
+    const firstBtn = eraBarEl.firstElementChild;
+    const lastBtn = eraBarEl.lastElementChild;
+    if (firstBtn && lastBtn && typeof IntersectionObserver !== 'undefined') {
+      eraObserver = new IntersectionObserver(
+        (entries) => {
+          for (const { target, intersectionRatio } of entries) {
+            eraBarEl.classList.toggle(target === firstBtn ? 'more-start' : 'more-end', intersectionRatio < 1);
+          }
+        },
+        { root: eraBarEl, threshold: 1, rootMargin: '1px' },
+      );
+      eraObserver.observe(firstBtn);
+      eraObserver.observe(lastBtn);
+    }
+  }
 
   try {
     const landData = await loadOfflineLandData();
     if (!modal.isConnected) return;
-    const mapEl = document.getElementById('ocr-atlas-map-canvas');
+    const mapEl = modal.querySelector('#ocr-atlas-map-canvas');
+    const listEl = modal.querySelector('#ocr-atlas-site-list');
+    const popupSlot = modal.querySelector('#ocr-atlas-popup-slot');
     if (!mapEl) return;
 
     const eraColorMap = Object.fromEntries(cfg.eras.map((e) => [e.id, e.color]));
-    const bbox = landData.bbox || { minLng: -14, maxLng: 84, minLat: 16, maxLat: 54 };
+    const bbox = landData.bbox || { minLng: -14, maxLng: 96, minLat: 10, maxLat: 56 };
     const DEG2RAD = Math.PI / 180;
     const xMin = bbox.minLng * DEG2RAD;
     const xSpan = (bbox.maxLng - bbox.minLng) * DEG2RAD;
@@ -890,6 +1786,10 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
     const scale = Math.min(MAP_VB_W / xSpan, MAP_VB_H / ySpanMerc);
     const offsetX = (MAP_VB_W - xSpan * scale) / 2;
     const offsetY = (MAP_VB_H - ySpanMerc * scale) / 2;
+    const mapContentLeft = offsetX;
+    const mapContentRight = MAP_VB_W - offsetX;
+    const mapContentTop = offsetY;
+    const mapContentBottom = MAP_VB_H - offsetY;
 
     const project = (lat, lng) => [
       offsetX + (lng * DEG2RAD - xMin) * scale,
@@ -904,224 +1804,617 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
       .map((ring) => buildRingPath(ring, project))
       .filter(Boolean)
       .join(' ');
+    const inlandSeaPaths = (landData.inlandSeas || [])
+      .map((s) => `<path d="${buildRingPath(s.pts, project)}" fill="#d2e6f3" stroke="#9c8559" stroke-width="0.9" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>`)
+      .join('');
+
+    const desertPaths = (landData.deserts || [])
+      .map((d) => {
+        const pathD = buildRingPath(d.poly, project);
+        const [lx, ly] = project(d.labelAt[1], d.labelAt[0]);
+        return `
+          <path d="${pathD}" fill="#e3cfa6" fill-opacity="0.48" stroke="none"/>
+          <text class="ocr-phys-label" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" data-base-size="4.6" text-anchor="middle" font-family="Inter, sans-serif" font-style="italic" font-weight="600" fill="#9a7d4c" fill-opacity="0.62" letter-spacing="0.4" style="pointer-events:none;">${escHtml(d.name)}</text>
+        `;
+      })
+      .join('');
+
+    const mountainPaths = (landData.mountains || [])
+      .map((m) => {
+        const pathD = buildLinePath(m.ridge, project);
+        let ticks = '';
+        for (let i = 0; i < m.ridge.length - 1; i++) {
+          const [x1, y1] = project(m.ridge[i][1], m.ridge[i][0]);
+          const [x2, y2] = project(m.ridge[i + 1][1], m.ridge[i + 1][0]);
+          const mx = (x1 + x2) / 2;
+          const my = (y1 + y2) / 2;
+          ticks += `<path d="M${(mx - 2.6).toFixed(1)} ${(my + 1.4).toFixed(1)}L${mx.toFixed(1)} ${(my - 2.0).toFixed(1)}L${(mx + 2.6).toFixed(1)} ${(my + 1.4).toFixed(1)}" fill="none" stroke="#9e8458" stroke-opacity="0.52" stroke-width="0.9" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`;
+        }
+        const [lx, ly] = project(m.labelAt[1], m.labelAt[0]);
+        return `
+          <path d="${pathD}" fill="none" stroke="#b8a178" stroke-opacity="0.42" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          ${ticks}
+          <text class="ocr-phys-label" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" data-base-size="4.4" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" fill="#7c633b" fill-opacity="0.62" letter-spacing="0.3" style="pointer-events:none;">${escHtml(m.name)}</text>
+        `;
+      })
+      .join('');
+
+    const riverPaths = (landData.rivers || [])
+      .map((r) => {
+        const sw = r.tier === 1 ? '1.5' : '1.0';
+        const op = r.tier === 1 ? '0.88' : '0.72';
+        const pathD = buildLinePath(r.pts, project);
+        const labelHtml =
+          r.name && r.labelAt
+            ? (() => {
+                const [lx, ly] = project(r.labelAt[1], r.labelAt[0]);
+                return `<text class="ocr-river-label" x="${lx.toFixed(1)}" y="${ly.toFixed(1)}" data-base-size="4.5" text-anchor="middle" font-family="Inter, sans-serif" font-style="italic" font-weight="700" fill="#2d6890" fill-opacity="0.82" stroke="rgba(239,229,207,0.75)" stroke-width="1.5" paint-order="stroke" style="pointer-events:none;">${escHtml(r.name)}</text>`;
+              })()
+            : '';
+        return `<path d="${pathD}" fill="none" stroke="#6aa3c8" stroke-opacity="${op}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${labelHtml}`;
+      })
+      .join('');
+
+    const seaLabelsHtml = SHARED_SEA_LABELS.map((sl) => {
+      const [x, y] = project(sl.lat, sl.lng);
+      const rot = sl.rotate ? ` transform="rotate(${sl.rotate} ${x.toFixed(1)} ${y.toFixed(1)})"` : '';
+      const maxWAttr = sl.maxW ? ` data-max-w="${sl.maxW}"` : '';
+      return `<text class="ocr-sea-label" x="${x.toFixed(1)}" y="${y.toFixed(1)}" data-base-size="${sl.size}"${maxWAttr}${rot} text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#356689" fill-opacity="0.72" letter-spacing="${sl.ls}" style="pointer-events:none;">${escHtml(sl.text)}</text>`;
+    }).join('');
+
+    const regionLabelsHtml = (cfg.regionLabels || [])
+      .map((rl) => {
+        const [x, y] = project(rl.lat, rl.lng);
+        return `<text class="ocr-region-label" x="${x.toFixed(1)}" y="${y.toFixed(1)}" data-base-size="${rl.size}" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" fill="#7c6745" fill-opacity="0.52" letter-spacing="1.0" style="pointer-events:none;">${escHtml(rl.text)}</text>`;
+      })
+      .join('');
+
+    const graticuleLines = [];
+    for (let lng = -10; lng <= 90; lng += 10) {
+      const [x1, y1] = project(bbox.minLat, lng);
+      const [x2, y2] = project(bbox.maxLat, lng);
+      graticuleLines.push(
+        `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#b8d5e8" stroke-width="0.6" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>`,
+      );
+    }
+    for (let lat = 10; lat <= 55; lat += 10) {
+      if (lat < bbox.minLat || lat > bbox.maxLat) continue;
+      const [x1, y1] = project(lat, bbox.minLng);
+      const [x2, y2] = project(lat, bbox.maxLng);
+      graticuleLines.push(
+        `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#b8d5e8" stroke-width="0.6" stroke-dasharray="3 4" vector-effect="non-scaling-stroke"/>`,
+      );
+    }
 
     mapEl.innerHTML = `
       <div class="ocr-atlas-zoom-controls" role="group" aria-label="Map zoom controls">
-        <button type="button" id="ocr-atlas-zoom-in" title="Zoom in">+</button>
-        <button type="button" id="ocr-atlas-zoom-out" title="Zoom out">−</button>
-        <button type="button" id="ocr-atlas-zoom-reset" title="Fit active era" style="font-size:0.78rem;">↺</button>
+        <button type="button" id="ocr-atlas-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" id="ocr-atlas-zoom-out" title="Zoom out" aria-label="Zoom out">−</button>
+        <button type="button" id="ocr-atlas-zoom-reset" title="Fit active era" aria-label="Fit active era" style="font-size:0.78rem;">↺</button>
       </div>
-      <div id="ocr-atlas-popup-slot"></div>
-      <div class="ocr-atlas-attrib">Physical coastlines: Natural Earth (Public Domain) • Classical overlays: HistoryStep</div>
+      <div class="ocr-atlas-compass-scale" aria-hidden="true">
+        <div class="ocr-atlas-compass">
+          <svg width="20" height="20" viewBox="0 0 24 24">
+            <polygon points="12,2 15.5,12 12,10.5 8.5,12" fill="#9a3412"/>
+            <polygon points="12,22 15.5,12 12,13.5 8.5,12" fill="#64748b"/>
+            <text x="12" y="12.2" text-anchor="middle" dominant-baseline="middle" font-size="0" fill="none">N</text>
+          </svg>
+        </div>
+        <div class="ocr-atlas-scale-box">
+          <span id="ocr-atlas-scale-label">500 km / 311 mi</span>
+          <div id="ocr-atlas-scale-bar" class="ocr-atlas-scale-line" style="width:64px;"></div>
+        </div>
+      </div>
+      <div class="ocr-atlas-legend-strip" aria-hidden="true">
+        <span class="ocr-atlas-legend-item"><svg width="10" height="10" viewBox="0 0 10 10"><polygon points="5,1 9,5 5,9 1,5" fill="#475569"/></svg>Battle</span>
+        <span class="ocr-atlas-legend-item"><svg width="10" height="10" viewBox="0 0 10 10"><rect x="1.5" y="1.5" width="7" height="7" rx="1.5" fill="#475569"/></svg>Siege</span>
+        <span class="ocr-atlas-legend-item"><svg width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="3.5" fill="#475569"/></svg>Site</span>
+        <span class="ocr-atlas-legend-item"><svg width="18" height="8" viewBox="0 0 18 8"><line x1="1" y1="4" x2="17" y2="4" stroke="#0284c7" stroke-width="2" stroke-dasharray="2.5 2.5"/></svg>Fleet</span>
+      </div>
+      <div class="ocr-atlas-attrib">
+        <span class="ocr-attrib-full">Physical coastlines: Natural Earth (PD) • Classical overlays: HistoryStep</span>
+        <span class="ocr-attrib-short">Natural Earth (PD) • HistoryStep</span>
+      </div>
     `;
 
     const svg = document.createElementNS(SVG_NS, 'svg');
     svg.setAttribute('viewBox', `0 0 ${MAP_VB_W} ${MAP_VB_H}`);
     svg.setAttribute('preserveAspectRatio', 'xMidYMid meet');
     svg.style.cssText = 'width:100%;height:100%;display:block;';
-
-    const graticuleLines = [];
-    for (let lng = -10; lng <= 80; lng += 10) {
-      const [x1, y1] = project(bbox.minLat, lng);
-      const [x2, y2] = project(bbox.maxLat, lng);
-      graticuleLines.push(`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#b8d5e8" stroke-width="0.6" stroke-dasharray="3 4"/>`);
-    }
-    for (let lat = 20; lat <= 50; lat += 10) {
-      const [x1, y1] = project(lat, bbox.minLng);
-      const [x2, y2] = project(lat, bbox.maxLng);
-      graticuleLines.push(`<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="#b8d5e8" stroke-width="0.6" stroke-dasharray="3 4"/>`);
-    }
-
     svg.innerHTML = `
-      <rect x="-500" y="-500" width="2200" height="1800" fill="#cfe4f2"/>
+      <rect x="-400" y="-400" width="1800" height="1420" fill="#d2e6f3"/>
       <g id="ocr-atlas-viewport">
         <g id="ocr-atlas-graticule">${graticuleLines.join('')}</g>
-        <path d="${landPathD}" fill="#ebe2cd" stroke="#a89368" stroke-width="1.1" stroke-linejoin="round"/>
-        ${holePathD ? `<path d="${holePathD}" fill="#cfe4f2" stroke="#a89368" stroke-width="1.0" stroke-linejoin="round"/>` : ''}
+        <path d="${landPathD}" fill="#efe5cf" stroke="#9c8559" stroke-width="1.05" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        ${holePathD ? `<path d="${holePathD}" fill="#d2e6f3" stroke="#9c8559" stroke-width="0.95" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>` : ''}
+        ${inlandSeaPaths}
+        <g id="ocr-atlas-deserts">${desertPaths}</g>
+        <g id="ocr-atlas-mountains">${mountainPaths}</g>
+        <g id="ocr-atlas-rivers">${riverPaths}</g>
+        <g id="ocr-atlas-sea-labels">${seaLabelsHtml}</g>
+        <g id="ocr-atlas-region-labels">${regionLabelsHtml}</g>
         <g id="ocr-atlas-routes"></g>
+        <g id="ocr-atlas-leaders"></g>
         <g id="ocr-atlas-markers"></g>
+        <g id="ocr-atlas-labels"></g>
       </g>
     `;
     mapEl.insertBefore(svg, mapEl.firstChild);
 
     let viewBox = { x: 0, y: 0, w: MAP_VB_W, h: MAP_VB_H };
-    const applyViewBox = () => {
-      svg.setAttribute('viewBox', `${viewBox.x.toFixed(1)} ${viewBox.y.toFixed(1)} ${viewBox.w.toFixed(1)} ${viewBox.h.toFixed(1)}`);
+    let currentEra = startEra;
+    let currentSites = [];
+    let currentRoutes = [];
+    let activeSiteIdx = -1;
+    let lastLayoutW = -1;
+
+    const clampViewBox = (vb) => {
+      const aspect = MAP_VB_W / MAP_VB_H;
+      const maxW = Math.min(MAP_VB_W, mapContentRight - mapContentLeft);
+      const maxH = Math.min(MAP_VB_H, mapContentBottom - mapContentTop);
+      const safeMaxW = Math.min(maxW, maxH * aspect);
+      const w = Math.max(55, Math.min(safeMaxW, vb.w));
+      const h = w / aspect;
+      const minX = mapContentLeft;
+      const maxX = Math.max(minX, mapContentRight - w);
+      const minY = mapContentTop;
+      const maxY = Math.max(minY, mapContentBottom - h);
+      return {
+        x: Math.max(minX, Math.min(maxX, vb.x)),
+        y: Math.max(minY, Math.min(maxY, vb.y)),
+        w,
+        h,
+      };
+    };
+
+    const updateScaleBar = () => {
+      const barEl = mapEl.querySelector('#ocr-atlas-scale-bar');
+      const lblEl = mapEl.querySelector('#ocr-atlas-scale-label');
+      if (!barEl || !lblEl) return;
+      const rect = svg.getBoundingClientRect();
+      if (!rect.width) return;
+      const centerY = viewBox.y + viewBox.h / 2;
+      // Invert mercY to estimate latitude at center of viewport
+      const mercCenter = yMaxMerc - (centerY - offsetY) / scale;
+      const latRad = 2 * Math.atan(Math.exp(mercCenter)) - Math.PI / 2;
+      const kmPerRad = 6371 * Math.max(0.25, Math.cos(latRad));
+      const svgUnitsPerKm = (scale / kmPerRad);
+      const targetSvgUnits = viewBox.w * 0.14;
+      const rawKm = targetSvgUnits / svgUnitsPerKm;
+      const niceKm = formatNiceDistance(rawKm);
+      const niceMi = Math.round(niceKm * 0.621371);
+      const barSvgW = niceKm * svgUnitsPerKm;
+      const pxPerSvg = rect.width / viewBox.w;
+      const pxW = Math.max(30, Math.min(110, Math.round(barSvgW * pxPerSvg)));
+      barEl.style.width = `${pxW}px`;
+      lblEl.textContent = `${niceKm} km / ${niceMi} mi`;
+    };
+
+    const applyAmbientLabelScale = () => {
       const z = viewBox.w / MAP_VB_W;
-      const dotR = Math.max(2.4, Math.min(7.5, 8.2 * z)).toFixed(2);
-      const fontSize = Math.max(3.4, Math.min(9.5, 10.5 * z)).toFixed(2);
-      const haloW = Math.max(0.9, Math.min(2.6, 2.8 * z)).toFixed(2);
-      const offX = Math.max(3.5, Math.min(9.5, 10.5 * z));
-      const offY = Math.max(1.2, Math.min(3.2, 3.4 * z));
-      svg.querySelectorAll('.ocr-atlas-site-dot').forEach((el) => {
-        el.setAttribute('r', dotR);
+      const scaleFactor = Math.max(0.22, Math.min(1.05, Math.pow(z, 0.72)));
+      svg.querySelectorAll('.ocr-sea-label').forEach((el) => {
+        const base = Number(el.dataset.baseSize || 8);
+        const maxW = Number(el.dataset.maxW || 0);
+        el.style.display = maxW && viewBox.w > maxW ? 'none' : '';
+        el.setAttribute('font-size', (base * scaleFactor).toFixed(2));
       });
-      svg.querySelectorAll('.ocr-atlas-site-label').forEach((el) => {
-        el.setAttribute('font-size', fontSize);
-        el.setAttribute('stroke-width', haloW);
-        el.setAttribute('x', (Number(el.dataset.sx) + offX).toFixed(1));
-        el.setAttribute('y', (Number(el.dataset.sy) + offY).toFixed(1));
+      svg.querySelectorAll('.ocr-region-label').forEach((el) => {
+        const base = Number(el.dataset.baseSize || 7);
+        el.setAttribute('font-size', (base * scaleFactor).toFixed(2));
+      });
+      svg.querySelectorAll('.ocr-phys-label, .ocr-river-label').forEach((el) => {
+        const base = Number(el.dataset.baseSize || 4.5);
+        el.setAttribute('font-size', (base * Math.max(0.24, Math.min(1.0, Math.pow(z, 0.68)))).toFixed(2));
       });
     };
 
-    const fitSites = (sites) => {
-      if (!sites || sites.length === 0) {
-        viewBox = { x: 0, y: 0, w: MAP_VB_W, h: MAP_VB_H };
-        applyViewBox();
+    const relayoutLabels = () => {
+      const leadersG = svg.querySelector('#ocr-atlas-leaders');
+      const labelsG = svg.querySelector('#ocr-atlas-labels');
+      if (!leadersG || !labelsG) return;
+      leadersG.innerHTML = '';
+      labelsG.innerHTML = '';
+      lastLayoutW = viewBox.w;
+
+      const z = viewBox.w / MAP_VB_W;
+      const pinR = Math.max(1.8, Math.min(6.4, 7.6 * Math.pow(z, 0.78)));
+      const fontSize = Math.max(2.6, Math.min(9.2, 10.6 * Math.pow(z, 0.76)));
+      const haloW = Math.max(0.65, Math.min(2.4, fontSize * 0.28));
+      const padX = pinR + Math.max(1.4, fontSize * 0.26);
+      const labelH = fontSize * 1.24;
+
+      // Update pin radii to match current zoom smoothly
+      svg.querySelectorAll('.ocr-atlas-site-dot').forEach((el) => {
+        const sx = Number(el.dataset.sx);
+        const sy = Number(el.dataset.sy);
+        if (el.tagName === 'circle') {
+          el.setAttribute('r', pinR.toFixed(2));
+        } else if (el.tagName === 'polygon') {
+          const d = pinR * 1.18;
+          el.setAttribute(
+            'points',
+            `${sx.toFixed(1)},${(sy - d).toFixed(1)} ${(sx + d).toFixed(1)},${sy.toFixed(1)} ${sx.toFixed(1)},${(sy + d).toFixed(1)} ${(sx - d).toFixed(1)},${sy.toFixed(1)}`,
+          );
+        } else if (el.tagName === 'rect') {
+          const s = pinR * 1.72;
+          el.setAttribute('x', (sx - s / 2).toFixed(1));
+          el.setAttribute('y', (sy - s / 2).toFixed(1));
+          el.setAttribute('width', s.toFixed(1));
+          el.setAttribute('height', s.toFixed(1));
+          el.setAttribute('rx', (pinR * 0.25).toFixed(1));
+        }
+      });
+      svg.querySelectorAll('.ocr-atlas-pin-pulse').forEach((el) => {
+        el.setAttribute('r', (pinR * 1.95).toFixed(2));
+      });
+
+      // Register ALL pin bounding boxes FIRST so no label can ever collide with ANY dot
+      const occupied = currentSites.map((s) => {
+        const [x, y] = project(s.lat, s.lng);
+        const boxPad = pinR + Math.max(1.0, z * 1.8);
+        return { x: x - boxPad, y: y - boxPad, w: boxPad * 2, h: boxPad * 2 };
+      });
+
+      const indices = currentSites.map((_, idx) => idx);
+      indices.sort((a, b) => {
+        if (a === activeSiteIdx) return -1;
+        if (b === activeSiteIdx) return 1;
+        const pa = currentSites[a].priority || 2;
+        const pb = currentSites[b].priority || 2;
+        if (pa !== pb) return pa - pb;
+        return a - b;
+      });
+
+      const nearAnchors = [
+        { dx: 1, dy: 0, align: 'start' },
+        { dx: -1, dy: 0, align: 'end' },
+        { dx: 0, dy: -1, align: 'middle' },
+        { dx: 0, dy: 1, align: 'middle' },
+        { dx: 0.78, dy: -0.78, align: 'start' },
+        { dx: 0.78, dy: 0.78, align: 'start' },
+        { dx: -0.78, dy: -0.78, align: 'end' },
+        { dx: -0.78, dy: 0.78, align: 'end' },
+      ];
+
+      const makeBox = (sx, sy, estW, a, distMul) => {
+        const dist = padX * distMul;
+        const ax = sx + a.dx * dist;
+        const ay = sy + a.dy * dist;
+        let bx = ax;
+        if (a.align === 'end') bx = ax - estW;
+        else if (a.align === 'middle') bx = ax - estW / 2;
+        const by = a.dy < -0.5 ? ay - labelH * 0.85 : a.dy > 0.5 ? ay - labelH * 0.1 : ay - labelH * 0.52;
+        const textY = by + labelH * 0.78;
+        return { x: bx, y: by, w: estW, h: labelH, tx: ax, ty: textY, align: a.align, ax, ay };
+      };
+
+      const vbBounds = {
+        left: viewBox.x + 2,
+        right: viewBox.x + viewBox.w - 2,
+        top: viewBox.y + 2,
+        bottom: viewBox.y + viewBox.h - 2,
+      };
+
+      const placed = [];
+      for (const idx of indices) {
+        const s = currentSites[idx];
+        const [sx, sy] = project(s.lat, s.lng);
+        const shortName = s.name.split('(')[0].trim();
+        const estW = Math.max(fontSize * 1.8, shortName.length * fontSize * 0.55);
+
+        let chosen = null;
+        let usedLeader = false;
+
+        // Pass 1: 8 near anchors (skip own pin's inflated pad so uncrowded labels hug naturally without leader lines)
+        for (const a of nearAnchors) {
+          const box = makeBox(sx, sy, estW, a, 1.0);
+          if (box.x < vbBounds.left || box.x + box.w > vbBounds.right || box.y < vbBounds.top || box.y + box.h > vbBounds.bottom) continue;
+          const hitsOtherPin = occupied.some((o, oi) => oi !== idx && boxesOverlap(box, o, 0.8));
+          if (!hitsOtherPin && !placed.some((p) => boxesOverlap(box, p, 1.1))) {
+            chosen = box;
+            break;
+          }
+        }
+
+        // Pass 2: extended radial anchors with crisp leader line when crowded
+        if (!chosen) {
+          for (const mult of [2.15, 3.15]) {
+            for (const a of nearAnchors) {
+              const box = makeBox(sx, sy, estW, a, mult);
+              if (box.x < vbBounds.left || box.x + box.w > vbBounds.right || box.y < vbBounds.top || box.y + box.h > vbBounds.bottom) continue;
+              const hitsOtherPin = occupied.some((o, oi) => oi !== idx && boxesOverlap(box, o, 0.8));
+              if (!hitsOtherPin && !placed.some((p) => boxesOverlap(box, p, 1.1))) {
+                chosen = box;
+                usedLeader = true;
+                break;
+              }
+            }
+            if (chosen) break;
+          }
+        }
+
+        // Active site always gets its label even in extreme zoom
+        if (!chosen && idx === activeSiteIdx) {
+          chosen = makeBox(sx, sy, estW, nearAnchors[0], 1.1);
+        }
+
+        if (!chosen) continue;
+        placed.push(chosen);
+
+        if (usedLeader) {
+          const lx = chosen.align === 'start' ? chosen.x - 1.5 : chosen.align === 'end' ? chosen.x + chosen.w + 1.5 : chosen.x + chosen.w / 2;
+          const ly = chosen.y + chosen.h * 0.55;
+          const line = document.createElementNS(SVG_NS, 'line');
+          line.setAttribute('x1', sx.toFixed(1));
+          line.setAttribute('y1', sy.toFixed(1));
+          line.setAttribute('x2', lx.toFixed(1));
+          line.setAttribute('y2', ly.toFixed(1));
+          line.setAttribute('stroke', '#64748b');
+          line.setAttribute('stroke-width', '0.9');
+          line.setAttribute('stroke-opacity', '0.78');
+          line.setAttribute('vector-effect', 'non-scaling-stroke');
+          leadersG.appendChild(line);
+        }
+
+        const txt = document.createElementNS(SVG_NS, 'text');
+        txt.setAttribute('class', 'ocr-atlas-site-label');
+        txt.setAttribute('data-site-idx', String(idx));
+        txt.setAttribute('x', chosen.tx.toFixed(1));
+        txt.setAttribute('y', chosen.ty.toFixed(1));
+        txt.setAttribute('text-anchor', chosen.align);
+        txt.setAttribute('font-size', fontSize.toFixed(2));
+        txt.setAttribute('font-weight', idx === activeSiteIdx ? '800' : '700');
+        txt.setAttribute('font-family', 'Inter, sans-serif');
+        txt.setAttribute('fill', idx === activeSiteIdx ? '#7c2d12' : '#1e293b');
+        txt.setAttribute('stroke', 'rgba(255,255,255,0.92)');
+        txt.setAttribute('stroke-width', haloW.toFixed(2));
+        txt.setAttribute('paint-order', 'stroke');
+        txt.style.pointerEvents = 'none';
+        txt.textContent = shortName;
+        labelsG.appendChild(txt);
+      }
+    };
+
+    const applyViewBox = (forceRelayout = false) => {
+      viewBox = clampViewBox(viewBox);
+      svg.setAttribute('viewBox', `${viewBox.x.toFixed(1)} ${viewBox.y.toFixed(1)} ${viewBox.w.toFixed(1)} ${viewBox.h.toFixed(1)}`);
+      applyAmbientLabelScale();
+      updateScaleBar();
+      if (forceRelayout || lastLayoutW < 0 || Math.abs(viewBox.w - lastLayoutW) / lastLayoutW > 0.16) {
+        relayoutLabels();
+      }
+    };
+
+    const fitSites = (sites, routes) => {
+      const pts = [];
+      (sites || []).forEach((s) => pts.push(project(s.lat, s.lng)));
+      (routes || []).forEach((r) => (r.coords || []).forEach(([lat, lng]) => pts.push(project(lat, lng))));
+      if (pts.length === 0) {
+        viewBox = clampViewBox({ x: 0, y: 0, w: MAP_VB_W, h: MAP_VB_H });
+        applyViewBox(true);
         return;
       }
-      const pts = sites.map((s) => project(s.lat, s.lng));
-      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      let minX = Infinity,
+        maxX = -Infinity,
+        minY = Infinity,
+        maxY = -Infinity;
       for (const [x, y] of pts) {
         if (x < minX) minX = x;
         if (x > maxX) maxX = x;
         if (y < minY) minY = y;
         if (y > maxY) maxY = y;
       }
-      const padLeft = 70;
-      const padRight = 135;
-      const padY = 65;
-      let w = Math.max(200, maxX - minX + padLeft + padRight);
-      let h = Math.max(130, maxY - minY + padY * 2);
+      const spanX = Math.max(40, maxX - minX);
+      const spanY = Math.max(30, maxY - minY);
+      const padX = Math.max(34, spanX * 0.14);
+      const padY = Math.max(32, spanY * 0.18);
+      let w = spanX + padX * 2;
+      let h = spanY + padY * 2;
       const aspect = MAP_VB_W / MAP_VB_H;
       if (w / h > aspect) h = w / aspect;
       else w = h * aspect;
-      const cx = (minX - padLeft + maxX + padRight) / 2;
+      const cx = (minX + maxX) / 2;
       const cy = (minY + maxY) / 2;
-      viewBox = { x: cx - w / 2, y: cy - h / 2, w, h };
-      applyViewBox();
+      viewBox = clampViewBox({ x: cx - w / 2, y: cy - h / 2, w, h });
+      applyViewBox(true);
     };
 
-    const zoomAround = (factor) => {
-      const cx = viewBox.x + viewBox.w / 2;
-      const cy = viewBox.y + viewBox.h / 2;
-      const nextW = Math.max(85, Math.min(MAP_VB_W * 1.15, viewBox.w * factor));
+    const zoomAround = (factor, anchorSvgX, anchorSvgY) => {
+      const cx = anchorSvgX ?? viewBox.x + viewBox.w / 2;
+      const cy = anchorSvgY ?? viewBox.y + viewBox.h / 2;
+      const nextW = Math.max(55, Math.min(MAP_VB_W, viewBox.w * factor));
       const nextH = nextW * (MAP_VB_H / MAP_VB_W);
-      viewBox = { x: cx - nextW / 2, y: cy - nextH / 2, w: nextW, h: nextH };
+      const rx = (cx - viewBox.x) / viewBox.w;
+      const ry = (cy - viewBox.y) / viewBox.h;
+      viewBox = clampViewBox({
+        x: cx - rx * nextW,
+        y: cy - ry * nextH,
+        w: nextW,
+        h: nextH,
+      });
       applyViewBox();
     };
 
-    const popupSlot = mapEl.querySelector('#ocr-atlas-popup-slot');
     const closePopup = () => {
+      activeSiteIdx = -1;
       if (popupSlot) popupSlot.innerHTML = '';
+      listEl?.classList.remove('has-popup');
+      listEl?.querySelectorAll('[data-site-idx]').forEach((b) => b.classList.remove('is-active'));
+      svg.querySelectorAll('.ocr-atlas-pin-pulse').forEach((el) => el.remove());
+      relayoutLabels();
     };
-    const showPopup = (s) => {
+
+    const highlightActivePin = (idx) => {
+      svg.querySelectorAll('.ocr-atlas-pin-pulse').forEach((el) => el.remove());
+      const s = currentSites[idx];
+      if (!s) return;
+      const [sx, sy] = project(s.lat, s.lng);
+      const markersG = svg.querySelector('#ocr-atlas-markers');
+      if (!markersG) return;
+      const z = viewBox.w / MAP_VB_W;
+      const pinR = Math.max(1.8, Math.min(6.4, 7.6 * Math.pow(z, 0.78)));
+      const ring = document.createElementNS(SVG_NS, 'circle');
+      ring.setAttribute('class', 'ocr-atlas-pin-pulse');
+      ring.setAttribute('cx', sx.toFixed(1));
+      ring.setAttribute('cy', sy.toFixed(1));
+      ring.setAttribute('r', (pinR * 1.95).toFixed(2));
+      ring.setAttribute('stroke', eraColorMap[s.era] || '#9a3412');
+      ring.setAttribute('vector-effect', 'non-scaling-stroke');
+      ring.style.pointerEvents = 'none';
+      markersG.insertBefore(ring, markersG.firstChild);
+    };
+
+    const showPopup = (s, idx) => {
       if (!popupSlot || !s) return;
-      const col = eraColorMap[s.era] || '#9a3412';
+      activeSiteIdx = idx;
+      const detail = getEffectiveSiteDetails(s, currentEra);
+      const col = (currentEra !== 'all' && s.alsoInEras?.includes(currentEra) ? eraColorMap[currentEra] : eraColorMap[s.era]) || '#9a3412';
+      const isLesson = focusLessonId && s.lessonId === focusLessonId;
+      const srcHtml = detail.sources?.length
+        ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:7px;">${detail.sources.map((src) => `<span class="ocr-atlas-src-pill">${escHtml(src)}</span>`).join('')}</div>`
+        : '';
       popupSlot.innerHTML = `
-        <div class="ocr-atlas-popup" role="dialog" aria-label="${escHtml(s.name)}">
+        <div class="ocr-atlas-popup" aria-label="${escHtml(s.name)}">
           <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:2px;">
-            <div style="font-size:0.68rem;font-weight:800;color:${col};text-transform:uppercase;letter-spacing:0.04em;">${escHtml(s.era)} • ${escHtml(s.date)}</div>
-            <button type="button" id="ocr-atlas-popup-close" aria-label="Close site details" style="border:none;background:transparent;color:#64748b;font-weight:900;font-size:0.95rem;cursor:pointer;line-height:1;padding:0 2px;">×</button>
+            <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+              <span style="font-size:0.68rem;font-weight:800;color:${col};text-transform:uppercase;letter-spacing:0.04em;">${escHtml(currentEra !== 'all' ? currentEra : s.era)} • ${escHtml(detail.date)}</span>
+              ${isLesson ? '<span class="ocr-atlas-lesson-pill">This Lesson</span>' : ''}
+            </div>
+            <button type="button" id="ocr-atlas-popup-close" aria-label="Close site details" style="border:none;background:transparent;color:#64748b;font-weight:900;font-size:1.05rem;cursor:pointer;line-height:1;padding:0 2px;">×</button>
           </div>
-          <div style="font-size:0.98rem;font-weight:800;color:#0f172a;margin:2px 0;">${escHtml(s.name)}</div>
-          <div style="font-size:0.74rem;color:#64748b;margin-bottom:5px;">${escHtml(s.modern)}</div>
-          <div style="font-size:0.82rem;line-height:1.45;color:#1e293b;">${escHtml(s.summary)}</div>
+          <div style="font-size:0.96rem;font-weight:800;color:#0f172a;margin:2px 0;">${escHtml(s.name)}</div>
+          <div style="font-size:0.72rem;color:#64748b;margin-bottom:4px;">${escHtml(s.modern)}</div>
+          <div style="font-size:0.8rem;line-height:1.45;color:#1e293b;">${escHtml(detail.summary)}</div>
+          ${srcHtml}
         </div>
       `;
+      listEl?.classList.add('has-popup');
       popupSlot.querySelector('#ocr-atlas-popup-close')?.addEventListener('click', closePopup);
+      listEl?.querySelectorAll('[data-site-idx]').forEach((b) => {
+        const match = Number(b.getAttribute('data-site-idx')) === idx;
+        b.classList.toggle('is-active', match);
+        if (match) b.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
+      highlightActivePin(idx);
+      relayoutLabels();
     };
 
-    let currentSites = [];
+    const drawRouteChevrons = (routesG, coords, color, isSea) => {
+      for (let i = 0; i < coords.length - 1; i++) {
+        const [x1, y1] = project(coords[i][0], coords[i][1]);
+        const [x2, y2] = project(coords[i + 1][0], coords[i + 1][1]);
+        const dx = x2 - x1;
+        const dy = y2 - y1;
+        const len = Math.hypot(dx, dy);
+        if (len < 22) continue;
+        const ux = dx / len;
+        const uy = dy / len;
+        const count = Math.max(1, Math.min(3, Math.floor(len / 58)));
+        for (let k = 1; k <= count; k++) {
+          const t = k / (count + 1);
+          const mx = x1 + dx * t;
+          const my = y1 + dy * t;
+          const size = isSea ? 3.2 : 3.6;
+          const px = -uy;
+          const py = ux;
+          const tipX = mx + ux * size * 1.15;
+          const tipY = my + uy * size * 1.15;
+          const lX = mx - ux * size * 0.7 + px * size * 0.75;
+          const lY = my - uy * size * 0.7 + py * size * 0.75;
+          const rX = mx - ux * size * 0.7 - px * size * 0.75;
+          const rY = my - uy * size * 0.7 - py * size * 0.75;
+          const tri = document.createElementNS(SVG_NS, 'polygon');
+          tri.setAttribute('points', `${tipX.toFixed(1)},${tipY.toFixed(1)} ${lX.toFixed(1)},${lY.toFixed(1)} ${rX.toFixed(1)},${rY.toFixed(1)}`);
+          tri.setAttribute('fill', color);
+          tri.setAttribute('fill-opacity', isSea ? '0.82' : '0.92');
+          tri.style.pointerEvents = 'none';
+          routesG.appendChild(tri);
+        }
+      }
+    };
+
     const renderEra = (eraId) => {
-      closePopup();
+      currentEra = eraId;
+      activeSiteIdx = -1;
+      if (popupSlot) popupSlot.innerHTML = '';
+      listEl?.classList.remove('has-popup');
+
       const routesG = svg.querySelector('#ocr-atlas-routes');
       const markersG = svg.querySelector('#ocr-atlas-markers');
       if (!routesG || !markersG) return;
       routesG.innerHTML = '';
       markersG.innerHTML = '';
 
-      const visibleRoutes = (cfg.routes || []).filter((r) => eraId === 'all' || r.era === eraId);
-      visibleRoutes.forEach((r) => {
+      currentRoutes = (cfg.routes || []).filter((r) => eraId === 'all' || r.era === eraId);
+      currentRoutes.forEach((r) => {
+        const isSea = r.style === 'sea';
         const d = r.coords
           .map(([lat, lng], i) => {
             const [x, y] = project(lat, lng);
             return `${i === 0 ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`;
           })
           .join(' ');
+        const col = r.color || '#9a3412';
         const p = document.createElementNS(SVG_NS, 'path');
         p.setAttribute('d', d);
         p.setAttribute('fill', 'none');
-        p.setAttribute('stroke', r.color || '#9a3412');
-        p.setAttribute('stroke-width', '2.8');
-        p.setAttribute('stroke-opacity', '0.82');
-        p.setAttribute('stroke-dasharray', '7 5');
+        p.setAttribute('stroke', col);
+        p.setAttribute('stroke-width', isSea ? '2.1' : '2.6');
+        p.setAttribute('stroke-opacity', isSea ? '0.78' : '0.85');
+        p.setAttribute('stroke-dasharray', isSea ? '3 4' : '7 5');
+        p.setAttribute('stroke-linecap', 'round');
+        p.setAttribute('stroke-linejoin', 'round');
         p.setAttribute('vector-effect', 'non-scaling-stroke');
         const t = document.createElementNS(SVG_NS, 'title');
         t.textContent = r.label;
         p.appendChild(t);
         routesG.appendChild(p);
+        drawRouteChevrons(routesG, r.coords, col, isSea);
       });
 
-      currentSites = (cfg.sites || []).filter((s) => eraId === 'all' || s.era === eraId);
-      const placedLabels = [];
+      currentSites = (cfg.sites || []).filter((s) => siteVisibleInEra(s, eraId));
       currentSites.forEach((s, idx) => {
-        const col = eraColorMap[s.era] || '#9a3412';
+        const col = (eraId !== 'all' && s.alsoInEras?.includes(eraId) ? eraColorMap[eraId] : eraColorMap[s.era]) || '#9a3412';
         const [x, y] = project(s.lat, s.lng);
+        const detail = getEffectiveSiteDetails(s, eraId);
         const g = document.createElementNS(SVG_NS, 'g');
-        const c = document.createElementNS(SVG_NS, 'circle');
-        c.setAttribute('cx', x.toFixed(1));
-        c.setAttribute('cy', y.toFixed(1));
-        c.setAttribute('r', '7.5');
-        c.setAttribute('fill', col);
-        c.setAttribute('stroke', '#ffffff');
-        c.setAttribute('stroke-width', '2');
-        c.setAttribute('vector-effect', 'non-scaling-stroke');
-        c.setAttribute('class', 'ocr-atlas-site-dot');
+        const pin = createPinShape(s.type || 'city', x, y, 5.5, col);
+        pin.dataset.sx = x.toFixed(1);
+        pin.dataset.sy = y.toFixed(1);
         const titleEl = document.createElementNS(SVG_NS, 'title');
-        titleEl.textContent = `${s.name} (${s.date})`;
-        c.appendChild(titleEl);
-        g.appendChild(c);
-
-        // Simple collision-aware label placement
-        const lx = x + 9;
-        const ly = y + 3;
-        const shortName = s.name.split('(')[0].trim();
-        const estW = shortName.length * 4.8;
-        const collides = placedLabels.some((b) => Math.abs(b.x - lx) < Math.max(b.w, estW) * 0.6 && Math.abs(b.y - ly) < 11);
-        if (!collides) {
-          placedLabels.push({ x: lx, y: ly, w: estW });
-          const txt = document.createElementNS(SVG_NS, 'text');
-          txt.setAttribute('class', 'ocr-atlas-site-label');
-          txt.setAttribute('data-sx', x.toFixed(1));
-          txt.setAttribute('data-sy', y.toFixed(1));
-          txt.setAttribute('x', lx.toFixed(1));
-          txt.setAttribute('y', ly.toFixed(1));
-          txt.setAttribute('font-size', '9.5');
-          txt.setAttribute('font-weight', '700');
-          txt.setAttribute('font-family', 'Inter, sans-serif');
-          txt.setAttribute('fill', '#1e293b');
-          txt.setAttribute('stroke', 'rgba(255,255,255,0.88)');
-          txt.setAttribute('stroke-width', '2.5');
-          txt.setAttribute('paint-order', 'stroke');
-          txt.style.pointerEvents = 'none';
-          txt.textContent = shortName;
-          g.appendChild(txt);
-        }
+        titleEl.textContent = `${s.name} (${detail.date})`;
+        pin.appendChild(titleEl);
+        g.appendChild(pin);
 
         g.addEventListener('click', (ev) => {
           ev.stopPropagation();
-          showPopup(s);
-          listEl?.querySelectorAll('[data-site-idx]').forEach((b) => {
-            b.style.background = Number(b.getAttribute('data-site-idx')) === idx ? '#fff7ed' : '#ffffff';
-          });
+          showPopup(s, idx);
         });
         markersG.appendChild(g);
       });
 
-      const listEl = document.getElementById('ocr-atlas-site-list');
       if (listEl) {
         listEl.innerHTML = currentSites
           .map((s, idx) => {
-            const col = eraColorMap[s.era] || '#9a3412';
+            const col = (eraId !== 'all' && s.alsoInEras?.includes(eraId) ? eraColorMap[eraId] : eraColorMap[s.era]) || '#9a3412';
+            const detail = getEffectiveSiteDetails(s, eraId);
+            const isLesson = focusLessonId && s.lessonId === focusLessonId;
+            const srcHtml = detail.sources?.length
+              ? `<div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:6px;">${detail.sources.map((src) => `<span class="ocr-atlas-src-pill">${escHtml(src)}</span>`).join('')}</div>`
+              : '';
             return `
-              <button type="button" data-site-idx="${idx}" style="width:100%;text-align:left;background:#ffffff;border:1.5px solid #e2e8f0;border-left:4px solid ${col};border-radius:10px;padding:10px 12px;margin-bottom:8px;cursor:pointer;display:block;">
-                <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:2px;">
-                  <strong style="font-size:0.9rem;color:#0f172a;">${escHtml(s.name)}</strong>
-                  <span style="font-size:0.72rem;font-weight:800;color:${col};white-space:nowrap;">${escHtml(s.date)}</span>
+              <button type="button" class="ocr-atlas-site-card" data-site-idx="${idx}" style="border-left:4px solid ${col};">
+                <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:6px;margin-bottom:2px;">
+                  <strong style="font-size:0.88rem;color:#0f172a;line-height:1.25;">${escHtml(s.name)}</strong>
+                  <span style="font-size:0.69rem;font-weight:800;color:${col};white-space:nowrap;">${escHtml(detail.date)}</span>
                 </div>
-                <div style="font-size:0.75rem;color:#64748b;margin-bottom:4px;">${escHtml(s.modern)}</div>
-                <div style="font-size:0.82rem;line-height:1.45;color:#334155;">${escHtml(s.summary)}</div>
+                <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
+                  <span style="font-size:0.73rem;color:#64748b;">${escHtml(s.modern)}</span>
+                  ${isLesson ? '<span class="ocr-atlas-lesson-pill">This Lesson</span>' : ''}
+                </div>
+                <div style="font-size:0.79rem;line-height:1.42;color:#334155;">${escHtml(detail.summary)}</div>
+                ${srcHtml}
               </button>
             `;
           })
@@ -1133,81 +2426,139 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all') {
             const s = currentSites[i];
             if (!s) return;
             const [sx, sy] = project(s.lat, s.lng);
-            const focusW = Math.min(viewBox.w, 260);
+            const focusW = Math.min(viewBox.w, unitId === 'ocr_foundations_of_rome' ? 95 : 270);
             const focusH = focusW * (MAP_VB_H / MAP_VB_W);
-            viewBox = { x: sx - focusW / 2, y: sy - focusH / 2, w: focusW, h: focusH };
-            applyViewBox();
-            showPopup(s);
-            listEl.querySelectorAll('[data-site-idx]').forEach((b) => {
-              b.style.background = Number(b.getAttribute('data-site-idx')) === i ? '#fff7ed' : '#ffffff';
+            // Offset slightly left/down so the bottom-left popup & top-left zoom buttons never obscure the target pin
+            viewBox = clampViewBox({
+              x: sx - focusW * 0.56,
+              y: sy - focusH * 0.42,
+              w: focusW,
+              h: focusH,
             });
+            showPopup(s, i);
+            applyViewBox(true);
           });
         });
       }
 
-      fitSites(currentSites);
+      fitSites(currentSites, currentRoutes);
+
+      // Scroll first matching lesson card into view when launched from a lesson
+      if (focusLessonId && listEl) {
+        const matchIdx = currentSites.findIndex((s) => s.lessonId === focusLessonId);
+        if (matchIdx >= 0) {
+          const card = listEl.querySelector(`[data-site-idx="${matchIdx}"]`);
+          card?.scrollIntoView({ block: 'nearest' });
+        }
+      }
     };
 
-    // Drag-to-pan & wheel zoom
+    // Drag-to-pan, wheel zoom & two-pointer pinch-to-zoom
+    const activePointers = new Map();
     let dragging = false;
     let startClient = null;
     let startVB = null;
+    let pinchStartDist = 0;
+    let pinchStartVB = null;
+    let pinchMidSvg = null;
+
+    const getSvgPoint = (clientX, clientY) => {
+      const rect = svg.getBoundingClientRect();
+      return [
+        viewBox.x + ((clientX - rect.left) / Math.max(1, rect.width)) * viewBox.w,
+        viewBox.y + ((clientY - rect.top) / Math.max(1, rect.height)) * viewBox.h,
+      ];
+    };
+
     const onPointerDown = (e) => {
       if (e.target.closest('button, .ocr-atlas-popup, .ocr-atlas-zoom-controls')) return;
-      dragging = true;
-      startClient = { x: e.clientX, y: e.clientY };
-      startVB = { ...viewBox };
-      mapEl.classList.add('is-dragging');
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (activePointers.size === 2) {
+        dragging = false;
+        const pts = [...activePointers.values()];
+        pinchStartDist = Math.max(1, Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y));
+        pinchStartVB = { ...viewBox };
+        pinchMidSvg = getSvgPoint((pts[0].x + pts[1].x) / 2, (pts[0].y + pts[1].y) / 2);
+      } else if (activePointers.size === 1) {
+        dragging = true;
+        startClient = { x: e.clientX, y: e.clientY };
+        startVB = { ...viewBox };
+        mapEl.classList.add('is-dragging');
+      }
     };
+
     const onPointerMove = (e) => {
+      if (!activePointers.has(e.pointerId)) return;
+      activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (activePointers.size === 2 && pinchStartVB && pinchStartDist > 0) {
+        const pts = [...activePointers.values()];
+        const dist = Math.max(1, Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y));
+        const factor = pinchStartDist / dist;
+        const nextW = Math.max(55, Math.min(MAP_VB_W, pinchStartVB.w * factor));
+        const nextH = nextW * (MAP_VB_H / MAP_VB_W);
+        const rx = (pinchMidSvg[0] - pinchStartVB.x) / pinchStartVB.w;
+        const ry = (pinchMidSvg[1] - pinchStartVB.y) / pinchStartVB.h;
+        viewBox = clampViewBox({ x: pinchMidSvg[0] - rx * nextW, y: pinchMidSvg[1] - ry * nextH, w: nextW, h: nextH });
+        applyViewBox();
+        return;
+      }
       if (!dragging || !startClient || !startVB) return;
       const rect = svg.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
       const dx = ((e.clientX - startClient.x) / rect.width) * startVB.w;
       const dy = ((e.clientY - startClient.y) / rect.height) * startVB.h;
-      viewBox = { ...startVB, x: startVB.x - dx, y: startVB.y - dy };
+      viewBox = clampViewBox({ ...startVB, x: startVB.x - dx, y: startVB.y - dy });
       applyViewBox();
     };
-    const onPointerUp = () => {
-      dragging = false;
-      mapEl.classList.remove('is-dragging');
+
+    const onPointerUp = (e) => {
+      activePointers.delete(e.pointerId);
+      if (activePointers.size < 2) {
+        pinchStartDist = 0;
+        pinchStartVB = null;
+      }
+      if (activePointers.size === 0) {
+        dragging = false;
+        mapEl.classList.remove('is-dragging');
+      }
     };
+
     const onWheel = (e) => {
       e.preventDefault();
-      zoomAround(e.deltaY > 0 ? 1.18 : 0.85);
+      const [ax, ay] = getSvgPoint(e.clientX, e.clientY);
+      zoomAround(e.deltaY > 0 ? 1.18 : 0.84, ax, ay);
     };
 
     mapEl.addEventListener('pointerdown', onPointerDown);
     window.addEventListener('pointermove', onPointerMove);
     window.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointercancel', onPointerUp);
     mapEl.addEventListener('wheel', onWheel, { passive: false });
-    mapEl.querySelector('#ocr-atlas-zoom-in')?.addEventListener('click', () => zoomAround(0.78));
-    mapEl.querySelector('#ocr-atlas-zoom-out')?.addEventListener('click', () => zoomAround(1.28));
-    mapEl.querySelector('#ocr-atlas-zoom-reset')?.addEventListener('click', () => fitSites(currentSites));
+    mapEl.querySelector('#ocr-atlas-zoom-in')?.addEventListener('click', () => zoomAround(0.76));
+    mapEl.querySelector('#ocr-atlas-zoom-out')?.addEventListener('click', () => zoomAround(1.3));
+    mapEl.querySelector('#ocr-atlas-zoom-reset')?.addEventListener('click', () => fitSites(currentSites, currentRoutes));
 
-    activeAtlasCleanup = () => {
+    windowCleanup = () => {
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointercancel', onPointerUp);
     };
+    activeAtlasCleanup = windowCleanup;
 
-    renderEra(initialEra);
+    renderEra(startEra);
 
     modal.querySelectorAll('.ocr-atlas-era-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
         const targetEra = btn.getAttribute('data-era') || 'all';
         modal.querySelectorAll('.ocr-atlas-era-btn').forEach((b) => {
-          const id = b.getAttribute('data-era');
-          const active = id === targetEra;
-          const col = eraColorMap[id] || '#9a3412';
-          b.style.background = active ? col : '#ffffff';
-          b.style.color = active ? '#ffffff' : '#334155';
-          b.style.borderColor = active ? col : '#cbd5e1';
+          b.setAttribute('aria-pressed', b.getAttribute('data-era') === targetEra ? 'true' : 'false');
         });
+        btn.scrollIntoView({ block: 'nearest', inline: 'nearest' });
         renderEra(targetEra);
       });
     });
   } catch (err) {
-    const mapEl = document.getElementById('ocr-atlas-map-canvas');
+    const mapEl = modal.querySelector('#ocr-atlas-map-canvas');
     if (mapEl) {
       mapEl.innerHTML = `<div style="padding:24px;color:#991b1b;">Unable to load offline Natural Earth coastlines (${escHtml(err?.message || 'error')}).</div>`;
     }
