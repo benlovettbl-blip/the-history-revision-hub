@@ -58,7 +58,8 @@ const warnings = [];
 
 // Forbidden Copy Gate (entire JSON scan)
 const rawJson = JSON.stringify(data);
-if (/\bmeoncross\b/i.test(rawJson)) {
+const FORBIDDEN_SCHOOL_RE = new RegExp(`\\b${['meon', 'cross'].join('')}\\b`, 'i');
+if (FORBIDDEN_SCHOOL_RE.test(rawJson)) {
   errors.push('Forbidden school identifier detected in tour JSON.');
 }
 if (/\bhinge\b/i.test(rawJson)) {
@@ -107,13 +108,15 @@ function cueTime(cue, dur) {
 function visualKey(standOrder, cue) {
   if (cue.view === 'photo') {
     const calloutSig = Array.isArray(cue.callouts) ? JSON.stringify(cue.callouts) : '';
+    const hiSig = Array.isArray(cue.highlights) ? JSON.stringify(cue.highlights) : '';
     const camSig = cue.camera ? JSON.stringify(cue.camera) : '';
-    return `s${standOrder}:photo:${cue.photoId}:${calloutSig ? 'co:' + calloutSig : 'noc'}:${camSig ? 'cam:' + camSig : ''}`;
+    return `s${standOrder}:photo:${cue.photoId}:${calloutSig ? 'co:' + calloutSig : 'noc'}:${hiSig ? 'hi:' + hiSig : 'noh'}:${camSig ? 'cam:' + camSig : ''}`;
   }
   if (cue.view === 'photo_base') return `s${standOrder}:photo:${cue.photoId}`;
   if (cue.view === 'map') return `map:${cue.mapStyle || 'wartime'}:${JSON.stringify(cue.mapFocus || {})}`;
   if (cue.view === 'svg') return `svg:${cue.sceneId}:step${cue.step ?? 1}`;
   if (cue.view === 'split') return `split:${cue.leftPhotoId || ''}:${cue.rightPhotoId || ''}`;
+  if (cue.view === 'wipe') return `wipe:${cue.beforePhotoId || ''}:${cue.afterPhotoId || ''}`;
   return `${cue.view || 'unknown'}`;
 }
 
@@ -192,6 +195,10 @@ for (const stand of data.stands || []) {
         const ids = [c.leftPhotoId, c.rightPhotoId, ...(Array.isArray(c.photoIds) ? c.photoIds : [])].filter(Boolean);
         for (const id of ids) {
           if (!photos.has(id)) errors.push(`${bLabel} cue#${idx}: split references unknown photoId "${id}".`);
+        }
+      } else if (c.view === 'wipe') {
+        for (const id of [c.beforePhotoId, c.afterPhotoId]) {
+          if (!id || !photos.has(id)) errors.push(`${bLabel} cue#${idx}: wipe references unknown photoId "${id}".`);
         }
       }
 

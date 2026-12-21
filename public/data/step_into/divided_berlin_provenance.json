@@ -630,5 +630,105 @@
     "artist": "Hans Peter Lochmann / Bundesarchiv",
     "date": "18 November 1989",
     "notes": "East Berliners Crossing Bornholmer Straße with Trabant Cars and \"Test the West!\" Banner (18 November 1989)"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_germany_4zones_1945.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Occupied Germany (July 1945) map showing British, French, American, and Soviet zones with Berlin 160 km inside Soviet Zone (zero air corridors, zero 1949 labels)"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_blockade_1948.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Stalin's Blockade map (24 June 1948) showing all Western road, railway, and canal links cut off at the Soviet Zone border"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_airlift_corridors_1948.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Allied Airlift Corridors map (26 June 1948–May 1949) showing the three 32 km air lanes from Hamburg, Hanover, and Frankfurt to West Berlin"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_germany_divided_1961.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors / Natural Earth (world-atlas)",
+    "license": "ODbL 1.0 / MIT / Public Domain",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Divided Germany (1961–1989) map pixel-locked to berlin_germany_reunited_today.png showing West Germany (FRG), East Germany (GDR), Inner German Border, and walled West Berlin"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/berlin_ghost_stations_map.png",
+    "source": "HistoryStep Cartography / OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Real Central Berlin map of Geisterbahnhöfe (Ghost Stations, 1961–1989) showing West Berlin U6, U8, and Nord-Süd S-Bahn routes running non-stop beneath East Berlin"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/charlie_1961_aligned.jpg",
+    "wikimediaTitle": "File:US Army Checkpoint Charlie 1961.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:US_Army_Checkpoint_Charlie_1961.jpg",
+    "license": "Public domain",
+    "commercial_use_permitted": true,
+    "artist": "US Army Signal Corps / NARA",
+    "date": "1961-10-27",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Aligned crop (1500×1000) of Checkpoint Charlie tank standoff facing north up Friedrichstraße, paired with charlie_today_aligned.jpg"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/charlie_today_aligned.jpg",
+    "wikimediaTitle": "File:2019-08-06 Checkpoint Charlie.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:2019-08-06_Checkpoint_Charlie.jpg",
+    "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
+    "artist": "Maksym Kozlenko",
+    "date": "2019-08-06",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Aligned modern crop (1500×1000) facing north up Friedrichstraße at Checkpoint Charlie, paired with charlie_1961_aligned.jpg"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/bernauer_1989_aligned.jpg",
+    "wikimediaTitle": "File:Berlin Bernauerstraße Ackerstraße 1989.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Bernauerstra%C3%9Fe_Ackerstra%C3%9Fe_1989.jpg",
+    "license": "CC BY-SA 4.0",
+    "commercial_use_permitted": true,
+    "artist": "Gerd Danigel (ddr-fotograf.de)",
+    "date": "1989",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Aligned crop (1500×1000) of Bernauer Straße / Ackerstraße Death Strip and guard watchtower in 1989, paired with bernauer_today_aligned.jpg"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/bernauer_today_aligned.jpg",
+    "wikimediaTitle": "File:View over Ackerstrasse with Old Watchtower - Berlin Wall Memorial - Eastern Berlin - Germany.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:View_over_Ackerstrasse_with_Old_Watchtower_-_Berlin_Wall_Memorial_-_Eastern_Berlin_-_Germany.jpg",
+    "license": "CC BY-SA 3.0",
+    "commercial_use_permitted": true,
+    "artist": "Adam Jones, Ph.D.",
+    "date": "2013-06-27",
+    "width": 1500,
+    "height": 1000,
+    "notes": "Aligned modern crop (1500×1000) from the same Bernauer Straße / Ackerstraße viewpoint showing the preserved watchtower and Berlin Wall Memorial"
+  },
+  {
+    "file": "/images/step_into/divided_berlin/potsdamer_1973_sign.jpg",
+    "wikimediaTitle": "File:Berlin Potsdamer Platz Potsdamer Straße 097277.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Berlin_Potsdamer_Platz_Potsdamer_Stra%C3%9Fe_097277.jpg",
+    "license": "CC BY 3.0",
+    "commercial_use_permitted": true,
+    "artist": "Willy Pragher / Landesarchiv Baden-Württemberg",
+    "date": "1973-02-24",
+    "width": 1181,
+    "height": 800,
+    "notes": "Potsdamer Platz and Potsdamer Straße street signs standing directly before the concrete Berlin Wall (24 February 1973)"
   }
 ]

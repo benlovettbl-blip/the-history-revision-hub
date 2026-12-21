@@ -219,10 +219,16 @@ export class StepIntoEngine {
       activeEraStamp: '',
       activeCaptionKey: '',
       currentMapStyle: 'wartime',
+      autoWipeActive: false,
+      eyewitnessActive: false,
     };
 
     this._hasDiscussionPrompts = !this._isKs1 && this.stands.some((s) => !s.isIntro && Boolean(s.discussionPrompt));
     this._wipeDragging = false;
+    this._wipeRafId = null;
+    this._wipeDelayTimer = null;
+    this._autoWipePausedByUser = false;
+    this._lastEyewitnessKey = '';
 
     this._audio = null;
     this._audioEl = null;
@@ -247,6 +253,7 @@ export class StepIntoEngine {
     const startBeatIdx = Math.max(0, Number(options.initialBeatIdx) || 0);
     this.preloadStandPhotos(startIdx);
     this.preloadStandPhotos(startIdx + 1);
+    this.preloadStandPhotos(startIdx + 2);
     this.enterStand(startIdx, { beatIdx: startBeatIdx, fromUserJump: false, autoPlay: false });
   }
 
@@ -266,6 +273,7 @@ export class StepIntoEngine {
       clearTimeout(this._photoCleanupTimer);
       this._photoCleanupTimer = null;
     }
+    this._stopAutoWipeAnim();
   }
 
   getStandPhotos(stand) {
@@ -550,6 +558,13 @@ export class StepIntoEngine {
               </div>
             </div>
             <div class="si-photo-scrim" aria-hidden="true"></div>
+            <div class="si-eyewitness-overlay" data-el="eyewitnessOverlay" aria-live="polite">
+              <div class="si-eyewitness-card">
+                <span class="si-eyewitness-mark" aria-hidden="true">&ldquo;</span>
+                <p class="si-eyewitness-quote" data-el="eyewitnessQuote"></p>
+                <span class="si-eyewitness-attrib" data-el="eyewitnessAttrib"></span>
+              </div>
+            </div>
             <div class="si-photo-location-pill" data-el="photoLocationPill" role="status" aria-live="polite"></div>
           </div>
 
@@ -695,6 +710,9 @@ export class StepIntoEngine {
       wipeBox: this.root.querySelector('[data-el="wipeBox"]'),
       wipeAfterImg: this.root.querySelector('[data-el="wipeAfterImg"]'),
       wipeBeforeImg: this.root.querySelector('[data-el="wipeBeforeImg"]'),
+      eyewitnessOverlay: this.root.querySelector('[data-el="eyewitnessOverlay"]'),
+      eyewitnessQuote: this.root.querySelector('[data-el="eyewitnessQuote"]'),
+      eyewitnessAttrib: this.root.querySelector('[data-el="eyewitnessAttrib"]'),
       wipeLabelLeft: this.root.querySelector('[data-el="wipeLabelLeft"]'),
       wipeLabelRight: this.root.querySelector('[data-el="wipeLabelRight"]'),
       wipeDivider: this.root.querySelector('[data-el="wipeDivider"]'),
@@ -757,32 +775,108 @@ export class StepIntoEngine {
     box.style.height = `${Math.floor(h)}px`;
   }
 
-  renderPhotoCallouts(callouts) {
+  renderPhotoCallouts(callouts, highlights = null) {
     const box = this._els.photoCalloutsBox;
     if (!box) return;
-    if (!Array.isArray(callouts) || !callouts.length) {
+    const hasLegacy = Array.isArray(callouts) && callouts.length > 0;
+    const hasSketches = Array.isArray(highlights) && highlights.length > 0;
+    if (!hasLegacy && !hasSketches) {
       box.innerHTML = '';
-      box.classList.remove('is-visible');
+      box.classList.remove('is-visible', 'is-drawn', 'is-settled');
       return;
     }
     const toneSet = new Set(['gold', 'red', 'sky']);
-    box.innerHTML = callouts
-      .filter((c) => c && Number.isFinite(Number(c.x)) && Number.isFinite(Number(c.y)))
-      .map((c) => {
-        const x = Number(c.x);
-        const y = Number(c.y);
-        const tone = toneSet.has(String(c.tone || '').toLowerCase()) ? String(c.tone).toLowerCase() : 'gold';
-        const hasBox = c.box && Number(c.box.w) > 0 && Number(c.box.h) > 0;
-        const alignCls = x > 68 ? ' is-align-left' : x < 24 ? ' is-align-right' : '';
-        const boxHtml = hasBox
-          ? `<span class="si-photo-callout-rect is-tone-${tone}" style="left:${Number(c.box.x ?? x)}%;top:${Number(c.box.y ?? y)}%;width:${Number(c.box.w)}%;height:${Number(c.box.h)}%;"></span>`
-          : '';
-        const labelHtml = c.label ? `<span class="si-photo-callout-label">${esc(c.label)}</span>` : '';
-        return `${boxHtml}<span class="si-photo-callout is-tone-${tone}${alignCls}" style="left:${x}%;top:${y}%;"><span class="si-photo-callout-dot"></span>${labelHtml}</span>`;
-      })
-      .join('');
+    let html = '';
+
+    if (hasSketches) {
+      const shapes = [];
+      const labels = [];
+      for (const h of highlights) {
+        if (!h) continue;
+        const tone = toneSet.has(String(h.tone || '').toLowerCase()) ? String(h.tone).toLowerCase() : 'gold';
+        const shape = String(h.shape || 'polygon').toLowerCase();
+        let geomHtml = '';
+        let cx = 50;
+        let cy = 50;
+        if (shape === 'polygon' && h.points) {
+          geomHtml = `<polygon class="si-sketch-shape is-tone-${tone}" pathLength="100" points="${esc(String(h.points))}" />`;
+          const pts = String(h.points).trim().split(/\s+/).map((pair) => pair.split(',').map(Number)).filter((p) => p.length === 2 && Number.isFinite(p[0]) && Number.isFinite(p[1]));
+          if (pts.length) {
+            cx = pts.reduce((a, p) => a + p[0], 0) / pts.length;
+            cy = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+          }
+        } else if (shape === 'path' && h.d) {
+          geomHtml = `<path class="si-sketch-shape si-sketch-open is-tone-${tone}" pathLength="100" d="${esc(String(h.d))}" />`;
+          if (Array.isArray(h.anchor) && h.anchor.length === 2) {
+            cx = Number(h.anchor[0]);
+            cy = Number(h.anchor[1]);
+          }
+        } else if (shape === 'rect') {
+          const rx = Number(h.x ?? 0);
+          const ry = Number(h.y ?? 0);
+          const rw = Number(h.w ?? 10);
+          const rh = Number(h.h ?? 10);
+          geomHtml = `<rect class="si-sketch-shape is-tone-${tone}" pathLength="100" x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="1.2" />`;
+          cx = rx + rw / 2;
+          cy = ry + rh / 2;
+        } else if (shape === 'ellipse') {
+          const ecx = Number(h.cx ?? 50);
+          const ecy = Number(h.cy ?? 50);
+          const erx = Number(h.rx ?? 6);
+          const ery = Number(h.ry ?? 6);
+          geomHtml = `<ellipse class="si-sketch-shape is-tone-${tone}" pathLength="100" cx="${ecx}" cy="${ecy}" rx="${erx}" ry="${ery}" />`;
+          cx = ecx;
+          cy = ecy;
+        }
+        if (!geomHtml) continue;
+        shapes.push(geomHtml);
+        if (h.label) {
+          const lx = Array.isArray(h.labelPos) ? Number(h.labelPos[0]) : cx;
+          const ly = Array.isArray(h.labelPos) ? Number(h.labelPos[1]) : Math.max(8, cy - 10);
+          const ax = Array.isArray(h.anchor) ? Number(h.anchor[0]) : cx;
+          const ay = Array.isArray(h.anchor) ? Number(h.anchor[1]) : cy;
+          shapes.push(`<line class="si-sketch-leader is-tone-${tone}" x1="${ax}" y1="${ay}" x2="${lx}" y2="${ly}" />`);
+          labels.push(`<span class="si-sketch-label is-tone-${tone}" style="left:${lx}%;top:${ly}%;">${esc(h.label)}</span>`);
+        }
+      }
+      html += `<svg class="si-sketch-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${shapes.join('')}</svg>${labels.join('')}`;
+    }
+
+    if (hasLegacy) {
+      html += callouts
+        .filter((c) => c && Number.isFinite(Number(c.x)) && Number.isFinite(Number(c.y)))
+        .map((c) => {
+          const x = Number(c.x);
+          const y = Number(c.y);
+          const tone = toneSet.has(String(c.tone || '').toLowerCase()) ? String(c.tone).toLowerCase() : 'gold';
+          const hasBox = c.box && Number(c.box.w) > 0 && Number(c.box.h) > 0;
+          const alignCls = x > 68 ? ' is-align-left' : x < 24 ? ' is-align-right' : '';
+          const boxHtml = hasBox
+            ? `<span class="si-photo-callout-rect is-tone-${tone}" style="left:${Number(c.box.x ?? x)}%;top:${Number(c.box.y ?? y)}%;width:${Number(c.box.w)}%;height:${Number(c.box.h)}%;"></span>`
+            : '';
+          const labelHtml = c.label ? `<span class="si-photo-callout-label">${esc(c.label)}</span>` : '';
+          return `${boxHtml}<span class="si-photo-callout is-tone-${tone}${alignCls}" style="left:${x}%;top:${y}%;"><span class="si-photo-callout-dot"></span>${labelHtml}</span>`;
+        })
+        .join('');
+    }
+
+    box.classList.remove('is-drawn', 'is-settled');
+    box.innerHTML = html;
     this.fitCalloutBox();
+    void box.offsetWidth;
     box.classList.add('is-visible');
+    if (hasSketches) {
+      requestAnimationFrame(() => {
+        box.classList.add('is-drawn');
+      });
+      if (highlights.some((h) => h && h.brief !== false)) {
+        this._later(() => {
+          if (box.classList.contains('is-visible') && box.querySelector('.si-sketch-svg')) {
+            box.classList.add('is-settled');
+          }
+        }, 2100);
+      }
+    }
   }
 
   setEraStamp(stampText) {
@@ -866,8 +960,19 @@ export class StepIntoEngine {
       if (!src || this._preloadedUrls.has(src)) return;
       this._preloadedUrls.add(src);
       const img = new Image();
+      img.decoding = 'async';
       img.src = src;
+      if (typeof img.decode === 'function') {
+        img.decode().catch(() => {});
+      }
     };
+    const mapCfg = this.data.mapConfig || {};
+    for (const key of ['regionImage', 'locatorImage', 'modernLocatorImage']) {
+      if (mapCfg[key]) preloadUrl(mapCfg[key]);
+    }
+    for (const layer of mapCfg.mapLayers || []) {
+      if (layer?.src) preloadUrl(layer.src);
+    }
     for (const p of photos) preloadUrl(p?.src);
     for (const beat of stand.audio?.beats || []) {
       for (const cue of beat?.visualCues || []) {
@@ -878,6 +983,11 @@ export class StepIntoEngine {
             ...(Array.isArray(cue.photoIds) ? cue.photoIds : []),
           ].filter(Boolean);
           for (const id of ids) {
+            const match = photos.find((p) => p.id === id);
+            if (match?.src) preloadUrl(match.src);
+          }
+        } else if (cue?.view === 'wipe') {
+          for (const id of [cue.beforePhotoId, cue.afterPhotoId].filter(Boolean)) {
             const match = photos.find((p) => p.id === id);
             if (match?.src) preloadUrl(match.src);
           }
@@ -982,6 +1092,8 @@ export class StepIntoEngine {
       };
       wipeBox.addEventListener('pointerdown', (e) => {
         if (!this.state.wipeActive) return;
+        this._stopAutoWipeAnim();
+        this._autoWipePausedByUser = true;
         this._wipeDragging = true;
         try {
           wipeBox.setPointerCapture(e.pointerId);
@@ -1213,9 +1325,11 @@ export class StepIntoEngine {
       this._els.wipeBeforeImg.src = before.src;
     }
     if (this._els.wipeLabelLeft) {
+      this._els.wipeLabelLeft.style.display = '';
       this._els.wipeLabelLeft.textContent = before.eraLabel || before.label || 'Then';
     }
     if (this._els.wipeLabelRight) {
+      this._els.wipeLabelRight.style.display = '';
       this._els.wipeLabelRight.textContent = after.eraLabel || after.label || 'Today';
     }
 
@@ -1244,11 +1358,141 @@ export class StepIntoEngine {
     this.updateCaptionsAndControls();
   }
 
+  _stopAutoWipeAnim() {
+    if (this._wipeDelayTimer) {
+      clearTimeout(this._wipeDelayTimer);
+      this._wipeDelayTimer = null;
+    }
+    if (this._wipeRafId !== null && typeof cancelAnimationFrame === 'function') {
+      cancelAnimationFrame(this._wipeRafId);
+    }
+    this._wipeRafId = null;
+  }
+
+  _waitImgDecoded(img) {
+    if (!img) return Promise.resolve();
+    if (typeof img.decode === 'function') return img.decode().catch(() => {});
+    if (img.complete && img.naturalWidth > 0) return Promise.resolve();
+    return new Promise((res) => {
+      img.addEventListener('load', res, { once: true });
+      img.addEventListener('error', res, { once: true });
+    });
+  }
+
+  showAutoWipe(
+    stand,
+    {
+      beforePhotoId,
+      afterPhotoId,
+      beforeLabel = '',
+      afterLabel = '',
+      fromPct = 88,
+      toPct = 12,
+      sweepSec = 3.8,
+      startDelayMs = 450,
+      hideLabels = false,
+    } = {},
+  ) {
+    const photos = this.getStandPhotos(stand);
+    const before = photos.find((p) => p.id === beforePhotoId);
+    const after = photos.find((p) => p.id === afterPhotoId);
+    if (!before || !after || !this._els.wipeStage) {
+      this.showPhoto(stand, afterPhotoId || beforePhotoId);
+      return;
+    }
+
+    this._stopAutoWipeAnim();
+    this._autoWipePausedByUser = false;
+    this.renderPhotoCallouts(null);
+    this.state.userBrowsingMap = false;
+    this.state.wipeActive = true;
+    this.state.autoWipeActive = true;
+    this.state.wipePair = [before, after];
+    this.state.activePhotoId = after.id;
+    this.root.classList.add('is-wiping');
+
+    const reqId = ++this._photoReqId;
+    const decodeOffscreen = (src) => {
+      const tmp = new Image();
+      tmp.decoding = 'async';
+      tmp.src = src;
+      return this._waitImgDecoded(tmp);
+    };
+
+    Promise.all([
+      decodeOffscreen(before.src),
+      decodeOffscreen(after.src),
+    ]).then(() => {
+      if (reqId !== this._photoReqId || !this.state.wipeActive) return;
+      if (this._els.wipeBackdrop) this._els.wipeBackdrop.src = after.src;
+      if (this._els.wipeAfterImg) {
+        this._els.wipeAfterImg.alt = after.alt || after.label || '';
+        this._els.wipeAfterImg.src = after.src;
+      }
+      if (this._els.wipeBeforeImg) {
+        this._els.wipeBeforeImg.alt = before.alt || before.label || '';
+        this._els.wipeBeforeImg.src = before.src;
+      }
+      if (this._els.wipeLabelLeft) {
+        this._els.wipeLabelLeft.style.display = hideLabels ? 'none' : '';
+        this._els.wipeLabelLeft.textContent = beforeLabel || before.eraLabel || before.label || 'Then';
+      }
+      if (this._els.wipeLabelRight) {
+        this._els.wipeLabelRight.style.display = hideLabels ? 'none' : '';
+        this._els.wipeLabelRight.textContent = afterLabel || after.eraLabel || after.label || 'Today';
+      }
+
+      const uniqueCredits = [...new Set([before.credit, after.credit].filter(Boolean))];
+      if (this._els.credit) this._els.credit.textContent = uniqueCredits.join(' / ');
+      this.updatePhotoLocationPill(null);
+      this.setWipePct(fromPct);
+      this.setActiveLayer('photo');
+      this._els.wipeStage.classList.add('is-active');
+      this._els.wipeStage.setAttribute('aria-hidden', 'false');
+      this._els.radarStamp?.classList.remove('is-visible');
+      this._els.credit?.classList.toggle('is-visible', Boolean(uniqueCredits.length));
+      if (this._els.wipeAfterImg && !this._els.wipeAfterImg.complete) {
+        this._els.wipeAfterImg.addEventListener('load', () => {
+          if (this.state.wipeActive) this.fitWipeBox();
+        }, { once: true });
+      }
+      this.fitWipeBox();
+      this.updateEraButtons();
+
+      const easeInOutCubic = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
+      const startMs = Math.max(0, Number(startDelayMs) || 0);
+      const durMs = Math.max(600, (Number(sweepSec) || 3.8) * 1000);
+      this._wipeDelayTimer = setTimeout(() => {
+        this._wipeDelayTimer = null;
+        if (reqId !== this._photoReqId || !this.state.wipeActive || this._autoWipePausedByUser) return;
+        const t0 = performance.now();
+        const tick = (now) => {
+          if (reqId !== this._photoReqId || !this.state.wipeActive || this._autoWipePausedByUser) {
+            this._wipeRafId = null;
+            return;
+          }
+          const raw = Math.min(1, (now - t0) / durMs);
+          const val = Number(fromPct) + (Number(toPct) - Number(fromPct)) * easeInOutCubic(raw);
+          this.setWipePct(val);
+          if (raw < 1) {
+            this._wipeRafId = requestAnimationFrame(tick);
+          } else {
+            this._wipeRafId = null;
+          }
+        };
+        this._wipeRafId = requestAnimationFrame(tick);
+      }, startMs);
+    });
+  }
+
   exitWipeMode() {
+    this._stopAutoWipeAnim();
     if (!this.state.wipeActive && !this._els.wipeStage?.classList.contains('is-active')) return;
     this.state.wipeActive = false;
+    this.state.autoWipeActive = false;
     this.state.wipePair = null;
     this._wipeDragging = false;
+    this._autoWipePausedByUser = false;
     this.root.classList.remove('is-wiping');
     this._els.wipeStage?.classList.remove('is-active');
     this._els.wipeStage?.setAttribute('aria-hidden', 'true');
@@ -1295,7 +1539,8 @@ export class StepIntoEngine {
     }
   }
 
-  showRegionLayer({ fromScale = 1, zoomTo = 1.9, durSec = 6.5, anchorX = null, anchorY = null, targetPin = null, routeFrom = null } = {}) {
+  showRegionLayer({ fromScale = 1, zoomTo = 1.9, durSec = 6.5, anchorX = null, anchorY = null, targetPin = null, routeFrom = null, isInitialJump = false } = {}) {
+    const alreadyRegion = this.state.activeView === 'region';
     this.setActiveLayer('region');
     const c = this._els.regionCanvas;
     if (!c) return;
@@ -1303,8 +1548,11 @@ export class StepIntoEngine {
     const ax = anchorX ?? Number(mapCfg.regionAnchorX ?? mapCfg.regionYpresX ?? 50);
     const ay = anchorY ?? Number(mapCfg.regionAnchorY ?? mapCfg.regionYpresY ?? 35);
     c.style.transformOrigin = `${ax}% ${ay}%`;
-    c.style.transition = 'none';
-    c.style.transform = `scale(${Number(fromScale) || 1})`;
+    if (!alreadyRegion || isInitialJump) {
+      c.style.transition = 'none';
+      c.style.transform = `scale(${Number(fromScale) || 1})`;
+      void c.offsetWidth;
+    }
 
     const routeEl = this._els.regionRoute;
     const targetRing = this._els.regionTargetRing;
@@ -1469,7 +1717,7 @@ export class StepIntoEngine {
     this.updateEraButtons();
   }
 
-  showPhoto(stand, photoId, { camera = null, durSec = 8, fadeDurSec = null, transition = null, callouts = null } = {}) {
+  showPhoto(stand, photoId, { camera = null, durSec = 8, fadeDurSec = null, transition = null, callouts = null, highlights = null } = {}) {
     const photos = this.getStandPhotos(stand);
     const photo = photos.find((p) => p.id === photoId) || photos[0];
     if (!photo) {
@@ -1513,7 +1761,7 @@ export class StepIntoEngine {
       }
       this.updatePhotoLocationPill(photo);
       this.setActiveLayer('photo');
-      this.renderPhotoCallouts(callouts);
+      this.renderPhotoCallouts(callouts, highlights);
       this.updateEraButtons();
       return;
     }
@@ -1552,33 +1800,15 @@ export class StepIntoEngine {
         ? this.computePhotoTransform(camera.from[0], camera.from[1], camera.from[2])
         : 'scale(1) translate3d(0%, 0%, 0)';
       fgImg.src = photo.src;
+      void fgImg.offsetWidth;
     }
 
-    const waitImg = (img) => {
-      if (!img) return Promise.resolve();
-      if (img.complete && img.naturalWidth > 0) return Promise.resolve();
-      if (typeof img.decode === 'function') return img.decode().catch(() => {});
-      return new Promise((res) => {
-        img.addEventListener('load', res, { once: true });
-        img.addEventListener('error', res, { once: true });
-      });
-    };
-
-    const readyPromise = Promise.all([waitImg(fgImg), waitImg(bgImg)]);
+    const readyPromise = Promise.all([this._waitImgDecoded(fgImg), this._waitImgDecoded(bgImg)]);
 
     readyPromise.then(() => {
       if (reqId !== this._photoReqId) return;
       if (fgImg && fgImg.naturalWidth > 0 && fgImg.naturalHeight > 0) {
         this._activePhotoNaturalAspect = fgImg.naturalWidth / fgImg.naturalHeight;
-      }
-      if (fgImg && hasCamMove) {
-        void fgImg.offsetWidth;
-        const [tx, ty, ts] = camera.to;
-        requestAnimationFrame(() => {
-          if (reqId !== this._photoReqId) return;
-          fgImg.style.transition = `transform ${Math.max(0.6, Number(camera.durSec) || durSec)}s ease-in-out`;
-          fgImg.style.transform = this.computePhotoTransform(tx, ty, ts);
-        });
       }
 
       const photoLayerEl = this._els.photoLayer;
@@ -1627,8 +1857,19 @@ export class StepIntoEngine {
       }
       this.updatePhotoLocationPill(photo);
       this.setActiveLayer('photo');
-      this.renderPhotoCallouts(callouts);
+      this.renderPhotoCallouts(callouts, highlights);
       this.updateEraButtons();
+
+      if (fgImg && hasCamMove) {
+        const [tx, ty, ts] = camera.to;
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            if (reqId !== this._photoReqId) return;
+            fgImg.style.transition = `transform ${Math.max(0.6, Number(camera.durSec) || durSec)}s ease-in-out`;
+            fgImg.style.transform = this.computePhotoTransform(tx, ty, ts);
+          });
+        });
+      }
     });
   }
 
@@ -1768,6 +2009,41 @@ export class StepIntoEngine {
   }
 
   _syncCaptionText(beat, timeSec = null) {
+    const isEyewitnessFull =
+      beat && (beat.eyewitnessStyle === 'full_screen' || (beat.speakerRole === 'eyewitness' && beat.eyewitnessAttribution));
+    this.state.eyewitnessActive = Boolean(isEyewitnessFull);
+    this._els.photoLayer?.classList.toggle('is-eyewitness-active', Boolean(isEyewitnessFull));
+    this._els.eyewitnessOverlay?.classList.toggle('is-visible', Boolean(isEyewitnessFull));
+
+    if (isEyewitnessFull && this._els.eyewitnessQuote) {
+      const fullQuote = String(beat.eyewitnessQuote || beat.text || '').trim();
+      let displayText = fullQuote;
+      if (Array.isArray(beat.captionChunks) && beat.captionChunks.length) {
+        const targetSec =
+          timeSec !== null && Number.isFinite(Number(timeSec))
+            ? Number(timeSec)
+            : 0;
+        const started = beat.captionChunks.filter((c) => targetSec + 0.08 >= Number(c.startSec));
+        if (started.length) {
+          displayText = started.map((c) => c.text).join(' ');
+        } else {
+          displayText = beat.captionChunks[0].text;
+        }
+      }
+      const attrib = String(beat.eyewitnessAttribution || beat.speakerBadge || '').trim();
+      const eKey = `${attrib}::${displayText}`;
+      if (this._lastEyewitnessKey !== eKey) {
+        this._lastEyewitnessKey = eKey;
+        this._els.eyewitnessQuote.textContent = displayText;
+        if (this._els.eyewitnessAttrib) {
+          this._els.eyewitnessAttrib.textContent = attrib ? `— ${attrib}` : '';
+        }
+      }
+      if (this._els.captions) this._els.captions.classList.add('is-hidden');
+      return;
+    }
+
+    this._lastEyewitnessKey = '';
     if (!this._els.captions) return;
     const text = this._resolveCaptionText(beat, timeSec);
     const badgeKey = beat?.speakerBadge || '';
@@ -1816,7 +2092,7 @@ export class StepIntoEngine {
         this._audio && Number.isFinite(this._audio.currentTime) && this.state.playing ? this._audio.currentTime : null;
       this._syncCaptionText(beat, audioTime);
       const hasText = Boolean(this._resolveCaptionText(beat, audioTime));
-      this._els.captions.classList.toggle('is-hidden', !this.state.ccEnabled || !hasText);
+      this._els.captions.classList.toggle('is-hidden', Boolean(this.state.eyewitnessActive) || !this.state.ccEnabled || !hasText);
     }
 
     if (this._els.ccBtn) {
@@ -1862,6 +2138,9 @@ export class StepIntoEngine {
   executeCue(stand, cue, { beatDurSec = 10, isInitialJump = false, beat = null } = {}) {
     if (!cue) return;
     const activeBeat = beat || stand?.audio?.beats?.[this.state.beatIdx] || null;
+    if (cue.view !== 'wipe' && this.state.autoWipeActive) {
+      this.exitWipeMode();
+    }
     this.setEraStamp(cue.eraStamp !== undefined ? cue.eraStamp : activeBeat?.eraStamp || '');
     if (cue.view === 'region') {
       this.renderPhotoCallouts(null);
@@ -1873,6 +2152,7 @@ export class StepIntoEngine {
         anchorY: cue.anchorY ?? null,
         targetPin: cue.targetPin || null,
         routeFrom: cue.routeFrom || null,
+        isInitialJump,
       });
     } else if (cue.view === 'map') {
       this.renderPhotoCallouts(null);
@@ -1901,6 +2181,18 @@ export class StepIntoEngine {
         rightLabel: cue.rightLabel || '',
         photoIds: cue.photoIds || null,
       });
+    } else if (cue.view === 'wipe') {
+      this.showAutoWipe(stand, {
+        beforePhotoId: cue.beforePhotoId || null,
+        afterPhotoId: cue.afterPhotoId || null,
+        beforeLabel: cue.beforeLabel || '',
+        afterLabel: cue.afterLabel || '',
+        fromPct: cue.fromPct ?? 88,
+        toPct: cue.toPct ?? 12,
+        sweepSec: cue.sweepSec ?? Math.max(2.6, Math.min(4.8, beatDurSec * 0.72)),
+        startDelayMs: cue.startDelayMs ?? 350,
+        hideLabels: Boolean(cue.hideLabels),
+      });
     } else if (cue.view === 'photo') {
       this.showPhoto(stand, cue.photoId, {
         camera: isInitialJump && !cue.camera ? null : cue.camera || null,
@@ -1908,6 +2200,7 @@ export class StepIntoEngine {
         fadeDurSec: cue.fadeDurSec || null,
         transition: cue.transition || null,
         callouts: cue.callouts || null,
+        highlights: cue.highlights || null,
       });
     }
   }
@@ -1937,6 +2230,7 @@ export class StepIntoEngine {
 
     this.preloadStandPhotos(safeIdx);
     this.preloadStandPhotos(safeIdx + 1);
+    this.preloadStandPhotos(safeIdx + 2);
 
     const beat = beats[this.state.beatIdx];
     const cues = this.getBeatCues(stand, beat);

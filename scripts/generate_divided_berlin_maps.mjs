@@ -503,6 +503,37 @@ async function renderPlate(browser, { w = WIDTH, h = HEIGHT, style, center, zoom
         lblUsZone: p(10.85, 48.85),
         lblFrZone: p(7.05, 49.82),
         lblNL: p(5.55, 52.45),
+        // Extra v4 ghost-station / rail-corridor projections
+        ghostData: {
+          u6West1: mapArr([[13.369, 52.543], [13.374, 52.536], [13.3775, 52.532]]),
+          u6East:  mapArr([[13.3775, 52.532], [13.3826, 52.5305], [13.3877, 52.5250], [13.3870, 52.5202], [13.3894, 52.5147], [13.3894, 52.5122], [13.3905, 52.5074]]),
+          u6West2: mapArr([[13.3905, 52.5074], [13.3906, 52.5048], [13.3910, 52.4980]]),
+          u8West1: mapArr([[13.3892, 52.5488], [13.3932, 52.5425], [13.3964, 52.5378]]),
+          u8East:  mapArr([[13.3964, 52.5378], [13.4012, 52.5299], [13.4050, 52.5256], [13.4133, 52.5219], [13.4193, 52.5153], [13.4158, 52.5105], [13.4109, 52.5065]]),
+          u8West2: mapArr([[13.4109, 52.5065], [13.4109, 52.5038], [13.4138, 52.4988]]),
+          sbahnW1: mapArr([[13.3892, 52.5488], [13.3792, 52.5450], [13.3802, 52.5348]]),
+          sbahnE:  mapArr([[13.3802, 52.5348], [13.3877, 52.5319], [13.3930, 52.5250], [13.3870, 52.5202], [13.3822, 52.5162], [13.3762, 52.5096], [13.3795, 52.5066]]),
+          sbahnW2: mapArr([[13.3795, 52.5066], [13.3818, 52.5034], [13.3765, 52.4962]]),
+          stNordbahnhof: p(13.3877, 52.5319),
+          stOranien: p(13.3877, 52.5250),
+          stFriedr: p(13.3870, 52.5202),
+          stFranz: p(13.3894, 52.5147),
+          stStadtmitte: p(13.3894, 52.5112),
+          stPotsdamer: p(13.3762, 52.5096),
+          stRosenthal: p(13.4012, 52.5299),
+          stAlex: p(13.4133, 52.5219),
+          stJannowitz: p(13.4193, 52.5153),
+          stBernauer: p(13.3964, 52.5378),
+          stKoch: p(13.3905, 52.5046),
+          stMoritz: p(13.4109, 52.5030),
+          stAnhalter: p(13.3818, 52.5024),
+          stGesund: p(13.3892, 52.5488),
+          lblEastB: p(13.428, 52.530),
+          lblWestNW: p(13.356, 52.534),
+          lblWestSW: p(13.356, 52.503),
+          lblSpreeG: p(13.362, 52.522),
+          scale1km: scalePx(1, 52.522),
+        },
         lblBE: p(4.55, 50.62),
         lblFR: p(3.85, 49.05),
         lblPL: p(18.1, 52.2),
@@ -683,6 +714,338 @@ async function run() {
         `,
       });
       console.log('✓ berlin_germany_reunited_today.png');
+      return;
+    }
+
+    if (process.argv.includes('--v4-plates')) {
+      const haloL = '.haloL { paint-order: stroke; stroke: rgba(255,255,255,0.93); stroke-width: 4px; stroke-linejoin: round; }';
+      const v4Shadow = `<filter id="v4Shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="rgba(15,23,42,0.45)"/></filter>`;
+
+      // V4-1: Germany 4 Occupation Zones (1945) — ZERO air corridors, ZERO 1949 labels
+      console.log('Rendering V4 Plate 1: 4 Occupation Zones (July 1945)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_germany_4zones_1945.png'),
+        buildOverlay: (d) => `
+          <style>${haloL}</style>
+          <defs>
+            ${v4Shadow}
+            <clipPath id="v4DeClip1">${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}"/>`).join('')}</clipPath>
+          </defs>
+          <g clip-path="url(#v4DeClip1)">
+            <path d="${ptsToPath(d.bri, true)}" fill="rgba(14,116,144,0.28)" stroke="#0e7490" stroke-width="1.6"/>
+            <path d="${ptsToPath(d.fr, true)}" fill="rgba(99,102,241,0.27)" stroke="#4338ca" stroke-width="1.6"/>
+            <path d="${ptsToPath(d.us, true)}" fill="rgba(217,119,6,0.26)" stroke="#b45309" stroke-width="1.6"/>
+            <path d="${ptsToPath(d.sov, true)}" fill="rgba(220,38,38,0.28)" stroke="#991b1b" stroke-width="1.8"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#991b1b" stroke-width="2.6" stroke-dasharray="7 4"/>
+          </g>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="none" stroke="#1e293b" stroke-width="2"/>`).join('')}
+
+          <text x="${d.lblNL.x}" y="${d.lblNL.y}" text-anchor="middle" fill="#475569" font-size="11" font-weight="700" letter-spacing="1.2" class="haloL">NETHERLANDS</text>
+          <text x="${d.lblBE.x}" y="${d.lblBE.y}" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="700" letter-spacing="1" class="haloL">BELGIUM</text>
+          <text x="${d.lblFR.x}" y="${d.lblFR.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.3" class="haloL">FRANCE</text>
+          <text x="${d.lblPL.x}" y="${d.lblPL.y}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">POLAND</text>
+          <text x="${d.lblCS.x}" y="${d.lblCS.y}" text-anchor="middle" fill="#475569" font-size="11" font-weight="700" letter-spacing="1.1" class="haloL">CZECHOSLOVAKIA</text>
+
+          <text x="${d.lblBriZone.x}" y="${d.lblBriZone.y}" text-anchor="middle" fill="#0e4f68" font-size="14" font-weight="800" letter-spacing="1.1" class="haloL">BRITISH</text>
+          <text x="${d.lblBriZone.x}" y="${d.lblBriZone.y + 15}" text-anchor="middle" fill="#0e4f68" font-size="10.5" font-weight="700" class="haloL">Zone</text>
+          <text x="${d.lblFrZone.x}" y="${d.lblFrZone.y}" text-anchor="middle" fill="#3730a3" font-size="13" font-weight="800" letter-spacing="1.0" class="haloL">FRENCH</text>
+          <text x="${d.lblFrZone.x}" y="${d.lblFrZone.y + 14}" text-anchor="middle" fill="#3730a3" font-size="10" font-weight="700" class="haloL">Zone</text>
+          <text x="${d.lblUsZone.x}" y="${d.lblUsZone.y}" text-anchor="middle" fill="#92400e" font-size="14" font-weight="800" letter-spacing="1.1" class="haloL">AMERICAN</text>
+          <text x="${d.lblUsZone.x}" y="${d.lblUsZone.y + 15}" text-anchor="middle" fill="#92400e" font-size="10.5" font-weight="700" class="haloL">Zone</text>
+          <text x="${d.lblSovZone.x + 2}" y="${d.lblSovZone.y + 24}" text-anchor="middle" fill="#7f1d1d" font-size="14.5" font-weight="800" letter-spacing="1.2" class="haloL">SOVIET ZONE</text>
+          <text x="${d.lblSovZone.x + 2}" y="${d.lblSovZone.y + 39}" text-anchor="middle" fill="#7f1d1d" font-size="9.5" font-weight="700" class="haloL">Ruled by Moscow</text>
+
+          <line x1="${d.helmstedt.x + 4}" y1="${d.berlin.y}" x2="${d.berlin.x - 14}" y2="${d.berlin.y}" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="3 3"/>
+          <rect x="${((d.helmstedt.x + d.berlin.x) / 2 - 48).toFixed(0)}" y="${d.berlin.y + 10}" width="96" height="19" rx="9" fill="#0f172a"/>
+          <text x="${((d.helmstedt.x + d.berlin.x) / 2).toFixed(0)}" y="${d.berlin.y + 23}" text-anchor="middle" fill="#fde68a" font-size="9.2" font-weight="800">160 km inside</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="13" fill="rgba(245,200,92,0.34)" stroke="#b45309" stroke-width="2.4"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="5" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+          <g transform="translate(${d.berlin.x + 17}, ${d.berlin.y - 12})" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="166" height="24" rx="12" fill="#0f172a" stroke="#f5c85c" stroke-width="1.5"/>
+            <text x="83" y="16" text-anchor="middle" fill="#fde68a" font-size="9.8" font-weight="800" letter-spacing="0.6">BERLIN · 4 SECTORS</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="340" height="44" rx="10" fill="rgba(15,23,42,0.9)" stroke="rgba(245,200,92,0.55)" stroke-width="1.2"/>
+            <text x="14" y="19" fill="#fde68a" font-size="10.5" font-weight="800" letter-spacing="1.1">OCCUPIED GERMANY · JULY 1945</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">4 Zones + Berlin split 4 ways inside Soviet Zone (No Wall)</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_germany_4zones_1945.png');
+
+      // V4-2: June 1948 Blockade (land & canal routes cut at Helmstedt — ZERO air corridors yet!)
+      console.log('Rendering V4 Plate 2: Stalin Blockade (24 June 1948)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_blockade_1948.png'),
+        buildOverlay: (d) => `
+          <style>${haloL}</style>
+          <defs>
+            ${v4Shadow}
+            <clipPath id="v4DeClip2">${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}"/>`).join('')}</clipPath>
+          </defs>
+          <g clip-path="url(#v4DeClip2)">
+            <path d="${ptsToPath(d.bri, true)}" fill="rgba(14,116,144,0.20)"/>
+            <path d="${ptsToPath(d.fr, true)}" fill="rgba(99,102,241,0.18)"/>
+            <path d="${ptsToPath(d.us, true)}" fill="rgba(217,119,6,0.18)"/>
+            <path d="${ptsToPath(d.sov, true)}" fill="rgba(185,28,28,0.34)" stroke="#991b1b" stroke-width="1.8"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#b91c1c" stroke-width="3.6"/>
+          </g>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="none" stroke="#1e293b" stroke-width="2"/>`).join('')}
+
+          <!-- Cut road/rail/canal supply routes (solid west, faded red/cut east) -->
+          <line x1="${d.hamburg.x}" y1="${d.hamburg.y}" x2="${d.helmstedt.x - 10}" y2="${d.helmstedt.y - 44}" stroke="#334155" stroke-width="3.2"/>
+          <line x1="${d.hanover.x}" y1="${d.hanover.y}" x2="${d.helmstedt.x - 6}" y2="${d.helmstedt.y}" stroke="#334155" stroke-width="3.8"/>
+          <line x1="${d.frankfurt.x}" y1="${d.frankfurt.y}" x2="${d.helmstedt.x - 42}" y2="${d.helmstedt.y + 84}" stroke="#334155" stroke-width="3.2"/>
+          <line x1="${d.helmstedt.x}" y1="${d.helmstedt.y}" x2="${d.berlin.x - 12}" y2="${d.berlin.y}" stroke="#dc2626" stroke-width="2.6" stroke-dasharray="5 5"/>
+
+          <!-- Red blockade X bars -->
+          ${[
+            [d.helmstedt.x - 10, d.helmstedt.y - 44, 'RAIL'],
+            [d.helmstedt.x - 4, d.helmstedt.y, 'ROAD'],
+            [d.helmstedt.x - 42, d.helmstedt.y + 84, 'CANAL'],
+          ].map(([bx, by, lbl]) => `
+            <g transform="translate(${bx.toFixed(1)}, ${by.toFixed(1)})" filter="url(#v4Shadow)">
+              <circle cx="0" cy="0" r="11" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+              <path d="M -4.5 -4.5 L 4.5 4.5 M 4.5 -4.5 L -4.5 4.5" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+              <text x="-16" y="4" text-anchor="end" fill="#7f1d1d" font-size="9" font-weight="800" class="haloL">${lbl} CUT</text>
+            </g>
+          `).join('')}
+
+          <text x="${d.lblSovZone.x + 2}" y="${d.lblSovZone.y + 24}" text-anchor="middle" fill="#7f1d1d" font-size="14" font-weight="800" letter-spacing="1.2" class="haloL">SOVIET ZONE</text>
+          <text x="${d.lblPL.x + 36}" y="${d.lblPL.y + 38}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">POLAND</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="16" fill="rgba(220,38,38,0.22)" stroke="#b91c1c" stroke-width="2.8"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="5" fill="#dc2626" stroke="#ffffff" stroke-width="1.8"/>
+          <g transform="translate(${d.berlin.x + 19}, ${d.berlin.y - 16})" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="184" height="32" rx="10" fill="#7f1d1d" stroke="#fca5a5" stroke-width="1.5"/>
+            <text x="92" y="14" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">WEST BERLIN CUT OFF</text>
+            <text x="92" y="26" text-anchor="middle" fill="#fecaca" font-size="8.6" font-weight="700">2.2M · ~36 days of food left</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="356" height="44" rx="10" fill="rgba(15,23,42,0.92)" stroke="rgba(239,68,68,0.75)" stroke-width="1.3"/>
+            <text x="14" y="19" fill="#fca5a5" font-size="10.5" font-weight="800" letter-spacing="1.1">24 JUNE 1948 · STALIN&apos;S BLOCKADE</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">All roads, railways &amp; canals into West Berlin sealed</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_blockade_1948.png');
+
+      // V4-3: Airlift Corridors (26 June 1948) — same Germany camera, ZERO 1949 label
+      console.log('Rendering V4 Plate 3: 3 Allied Air Corridors (1948–49)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_airlift_corridors_1948.png'),
+        buildOverlay: (d) => `
+          <style>${haloL}</style>
+          <defs>
+            ${v4Shadow}
+            <clipPath id="v4DeClip3">${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}"/>`).join('')}</clipPath>
+          </defs>
+          <g clip-path="url(#v4DeClip3)">
+            <path d="${ptsToPath(d.bri, true)}" fill="rgba(14,116,144,0.20)"/>
+            <path d="${ptsToPath(d.fr, true)}" fill="rgba(99,102,241,0.18)"/>
+            <path d="${ptsToPath(d.us, true)}" fill="rgba(217,119,6,0.18)"/>
+            <path d="${ptsToPath(d.sov, true)}" fill="rgba(185,28,28,0.30)" stroke="#991b1b" stroke-width="1.6"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#991b1b" stroke-width="2.8" stroke-dasharray="6 4"/>
+          </g>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="none" stroke="#1e293b" stroke-width="2"/>`).join('')}
+
+          ${[
+            [d.hamburg, d.tegel, 'Northern (Hamburg)', -12],
+            [d.hanover, d.gatow, 'Central (Hanover)', 16],
+            [d.frankfurt, d.tempelhof, 'Southern (Frankfurt)', 16],
+          ].map(([a, b, lbl, dy]) => `
+            <line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="rgba(245,200,92,0.52)" stroke-width="18" stroke-linecap="round"/>
+            <line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="#92400e" stroke-width="2.3" stroke-dasharray="7 4"/>
+            <circle cx="${a.x}" cy="${a.y}" r="5" fill="#0f172a" stroke="#f5c85c" stroke-width="2.2"/>
+            <text x="${((a.x + b.x) / 2).toFixed(0)}" y="${((a.y + b.y) / 2 + dy).toFixed(0)}" text-anchor="middle" fill="#78350f" font-size="9.6" font-weight="800" class="haloL">${lbl}</text>
+          `).join('')}
+
+          <text x="${d.lblSovZone.x + 2}" y="${d.lblSovZone.y + 24}" text-anchor="middle" fill="#7f1d1d" font-size="13.5" font-weight="800" letter-spacing="1.2" class="haloL">SOVIET ZONE</text>
+          <text x="${d.lblPL.x}" y="${d.lblPL.y}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">POLAND</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="14" fill="rgba(245,200,92,0.38)" stroke="#b45309" stroke-width="2.4"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="5" fill="#d97706" stroke="#ffffff" stroke-width="1.8"/>
+          <g transform="translate(${d.berlin.x + 17}, ${d.berlin.y - 16})" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="174" height="32" rx="10" fill="#0f172a" stroke="#f5c85c" stroke-width="1.5"/>
+            <text x="87" y="14" text-anchor="middle" fill="#fde68a" font-size="9.8" font-weight="800">WEST BERLIN AIRBRIDGE</text>
+            <text x="87" y="26" text-anchor="middle" fill="#e2e8f0" font-size="8.6" font-weight="600">Tempelhof · Gatow · Tegel</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="356" height="44" rx="10" fill="rgba(15,23,42,0.92)" stroke="rgba(245,200,92,0.65)" stroke-width="1.3"/>
+            <text x="14" y="19" fill="#fde68a" font-size="10.5" font-weight="800" letter-spacing="1.1">26 JUNE 1948 · THE ALLIED AIRLIFT</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">3 × 32 km air corridors · 277,000 flights · 2.3M tonnes</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_airlift_corridors_1948.png');
+
+      // V4-4: Divided Germany (1961–1989) — exact pixel-match to berlin_germany_reunited_today.png for Epilogue wipe!
+      console.log('Rendering V4 Plate 4: Divided Germany (1961–1989)...');
+      await renderPlate(browser, {
+        style: makeRegionStyle(baseStyle),
+        center: DE_CENTER,
+        zoom: DE_ZOOM,
+        bg: '#d8e3ee',
+        outPath: path.join(OUT_DIR, 'berlin_germany_divided_1961.png'),
+        buildOverlay: (d) => `
+          <style>${haloL}</style>
+          <defs>
+            ${v4Shadow}
+            <clipPath id="v4DeClip4">${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}"/>`).join('')}</clipPath>
+          </defs>
+          <g clip-path="url(#v4DeClip4)">
+            <path d="${ptsToPath(d.bri, true)}" fill="rgba(30,64,175,0.20)"/>
+            <path d="${ptsToPath(d.fr, true)}" fill="rgba(30,64,175,0.20)"/>
+            <path d="${ptsToPath(d.us, true)}" fill="rgba(30,64,175,0.20)"/>
+            <path d="${ptsToPath(d.sov, true)}" fill="rgba(185,28,28,0.32)"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#b91c1c" stroke-width="4"/>
+            <path d="${ptsToPath(d.igb)}" fill="none" stroke="#ffffff" stroke-width="1.1" stroke-dasharray="5 5"/>
+          </g>
+          ${d.deRings.map((ring) => `<path d="${ptsToPath(ring, true)}" fill="none" stroke="#1e293b" stroke-width="2"/>`).join('')}
+
+          <text x="${d.lblNL.x}" y="${d.lblNL.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.2" class="haloL">NETHERLANDS</text>
+          <text x="${d.lblBE.x}" y="${d.lblBE.y}" text-anchor="middle" fill="#475569" font-size="11" font-weight="700" letter-spacing="1" class="haloL">BELGIUM</text>
+          <text x="${d.lblFR.x}" y="${d.lblFR.y}" text-anchor="middle" fill="#475569" font-size="12" font-weight="700" letter-spacing="1.4" class="haloL">FRANCE</text>
+          <text x="${d.lblPL.x}" y="${d.lblPL.y}" text-anchor="middle" fill="#475569" font-size="12.5" font-weight="700" letter-spacing="1.5" class="haloL">POLAND</text>
+          <text x="${d.lblCS.x}" y="${d.lblCS.y}" text-anchor="middle" fill="#475569" font-size="11.5" font-weight="700" letter-spacing="1.1" class="haloL">CZECHOSLOVAKIA</text>
+
+          <text x="${d.lblBriZone.x + 14}" y="${d.lblBriZone.y + 42}" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="800" letter-spacing="1.8" class="haloL">WEST GERMANY</text>
+          <text x="${d.lblBriZone.x + 14}" y="${d.lblBriZone.y + 60}" text-anchor="middle" fill="#1e40af" font-size="11" font-weight="700" class="haloL">(FRG · Democracy)</text>
+          <text x="${d.lblSovZone.x - 4}" y="${d.lblSovZone.y - 10}" text-anchor="middle" fill="#7f1d1d" font-size="15.5" font-weight="800" letter-spacing="1.5" class="haloL">EAST GERMANY</text>
+          <text x="${d.lblSovZone.x - 4}" y="${d.lblSovZone.y + 8}" text-anchor="middle" fill="#991b1b" font-size="10.5" font-weight="700" class="haloL">(GDR · Communist)</text>
+
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="14" fill="rgba(30,64,175,0.28)" stroke="#dc2626" stroke-width="3.2"/>
+          <circle cx="${d.berlin.x}" cy="${d.berlin.y}" r="4.8" fill="#1e40af" stroke="#ffffff" stroke-width="1.6"/>
+          <g transform="translate(${d.berlin.x + 17}, ${d.berlin.y - 12})" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="166" height="24" rx="12" fill="#0f172a" stroke="#f87171" stroke-width="1.6"/>
+            <text x="83" y="16" text-anchor="middle" fill="#fecaca" font-size="9.6" font-weight="800" letter-spacing="0.6">BERLIN · 155 KM WALL</text>
+          </g>
+
+          <g transform="translate(20, 20)" filter="url(#v4Shadow)">
+            <rect x="0" y="0" width="320" height="44" rx="10" fill="rgba(15,23,42,0.92)" stroke="rgba(239,68,68,0.65)" stroke-width="1.2"/>
+            <text x="14" y="19" fill="#fca5a5" font-size="10.5" font-weight="800" letter-spacing="1.1">DIVIDED GERMANY · 1961–1989</text>
+            <text x="14" y="34" fill="#e2e8f0" font-size="10" font-weight="600">Two states, fortified border &amp; walled West Berlin</text>
+          </g>
+          ${svgChrome({ scalePx: d.scale100km, scaleLabel: '100 km', dark: false })}
+        `,
+      });
+      console.log('✓ berlin_germany_divided_1961.png');
+
+      // V4-5: Real Central Berlin Ghost Stations Map (U6, U8 & Nord-Süd S-Bahn beneath East Berlin!)
+      console.log('Rendering V4 Plate 5: Real Berlin Ghost Stations Map (U6 / U8 / S-Bahn)...');
+      await renderPlate(browser, {
+        style: makeDarkBerlinStyle(baseStyle, { sectors: false }),
+        center: [13.394, 52.523],
+        zoom: 12.15,
+        outPath: path.join(OUT_DIR, 'berlin_ghost_stations_map.png'),
+        buildOverlay: (d) => {
+          const g = d.ghostData;
+          const wallLine = ptsToPath(d.innerWall);
+          return `
+            <style>.haloG { paint-order: stroke; stroke: #07101f; stroke-width: 4.5px; stroke-linejoin: round; }</style>
+            <defs>
+              <filter id="gGlow" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="3.5" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- East Berlin subtle tint -->
+            <path d="${wallLine} L ${WIDTH + 40} ${HEIGHT + 40} L ${WIDTH + 40} -40 Z" fill="rgba(185,28,28,0.22)" stroke="none"/>
+            <!-- Berlin Wall surface border -->
+            <path d="${wallLine}" fill="none" stroke="rgba(248,113,113,0.45)" stroke-width="9" filter="url(#gGlow)"/>
+            <path d="${wallLine}" fill="none" stroke="#ef4444" stroke-width="3.2"/>
+            <path d="${wallLine}" fill="none" stroke="#fef2f2" stroke-width="1" stroke-dasharray="4 4"/>
+
+            <!-- Real U6 (blue), U8 (cyan), Nord-Süd S-Bahn (gold): solid in West, dashed underground in East -->
+            <path d="${ptsToPath(g.u6West1)}" fill="none" stroke="#3b82f6" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="${ptsToPath(g.u6East)}" fill="none" stroke="#60a5fa" stroke-width="4.2" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.92"/>
+            <path d="${ptsToPath(g.u6West2)}" fill="none" stroke="#3b82f6" stroke-width="4.2" stroke-linecap="round"/>
+
+            <path d="${ptsToPath(g.u8West1)}" fill="none" stroke="#06b6d4" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="${ptsToPath(g.u8East)}" fill="none" stroke="#22d3ee" stroke-width="4.2" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.92"/>
+            <path d="${ptsToPath(g.u8West2)}" fill="none" stroke="#06b6d4" stroke-width="4.2" stroke-linecap="round"/>
+
+            <path d="${ptsToPath(g.sbahnW1)}" fill="none" stroke="#eab308" stroke-width="4.2" stroke-linecap="round"/>
+            <path d="${ptsToPath(g.sbahnE)}" fill="none" stroke="#fde047" stroke-width="4.2" stroke-dasharray="7 6" stroke-linecap="round" opacity="0.92"/>
+            <path d="${ptsToPath(g.sbahnW2)}" fill="none" stroke="#eab308" stroke-width="4.2" stroke-linecap="round"/>
+
+            <!-- Open West Berlin stations (solid white dot) -->
+            ${[
+              [g.stGesund, 'Gesundbrunnen', 10, -6, 'start'],
+              [g.stKoch, 'Kochstraße', 10, 4, 'start'],
+              [g.stMoritz, 'Moritzplatz', 10, 4, 'start'],
+              [g.stAnhalter, 'Anhalter Bhf.', 10, 4, 'start'],
+            ].map(([pt, lbl, dx, dy, anc]) => `
+              <circle cx="${pt.x}" cy="${pt.y}" r="5.5" fill="#10b981" stroke="#ffffff" stroke-width="1.8"/>
+              <text x="${pt.x + dx}" y="${pt.y + dy}" text-anchor="${anc}" fill="#a7f3d0" font-size="9.5" font-weight="700" class="haloG">${lbl}</text>
+            `).join('')}
+
+            <!-- Sealed Ghost Stations inside East Berlin (hollow red-ring dark dot) -->
+            ${[
+              [g.stNordbahnhof, 'Nordbahnhof', 12, -2, 'start'],
+              [g.stBernauer, 'Bernauer Str.', 12, 4, 'start'],
+              [g.stRosenthal, 'Rosenthaler Pl.', 12, 4, 'start'],
+              [g.stAlex, 'Alexanderplatz', 12, 4, 'start'],
+              [g.stJannowitz, 'Jannowitzbrücke', 12, 4, 'start'],
+              [g.stOranien, 'Oranienburger Tor', -12, 3, 'end'],
+              [g.stFranz, 'Französische Str.', 12, 4, 'start'],
+              [g.stStadtmitte, 'STADTMITTE', 12, 4, 'start'],
+              [g.stPotsdamer, 'POTSDAMER PLATZ', -12, 4, 'end'],
+            ].map(([pt, lbl, dx, dy, anc]) => {
+              const big = lbl === 'STADTMITTE' || lbl === 'POTSDAMER PLATZ';
+              return `
+                <circle cx="${pt.x}" cy="${pt.y}" r="${big ? 7.2 : 5.6}" fill="#0f172a" stroke="#f87171" stroke-width="${big ? 2.6 : 2.2}"/>
+                <text x="${pt.x + dx}" y="${pt.y + dy}" text-anchor="${anc}" fill="${big ? '#fde68a' : '#fecaca'}" font-size="${big ? 11.2 : 9.4}" font-weight="800" class="haloG">${lbl}</text>
+              `;
+            }).join('')}
+
+            <!-- Friedrichstraße (Border Crossing exception!) -->
+            <circle cx="${g.stFriedr.x}" cy="${g.stFriedr.y}" r="6.8" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+            <text x="${g.stFriedr.x + 12}" y="${g.stFriedr.y + 4}" text-anchor="start" fill="#fef3c7" font-size="9.8" font-weight="800" class="haloG">Friedrichstraße (Crossing)</text>
+
+            <!-- Geography labels -->
+            <text x="${d.ghostData.lblEastB.x + 120}" y="${d.ghostData.lblEastB.y - 36}" text-anchor="middle" fill="#fca5a5" font-size="14" font-weight="800" letter-spacing="2.2" class="haloG">EAST BERLIN</text>
+            <text x="${d.ghostData.lblEastB.x + 120}" y="${d.ghostData.lblEastB.y - 20}" text-anchor="middle" fill="#fecaca" font-size="9.6" font-weight="700" class="haloG">Stations Sealed Above Ground</text>
+            <text x="${d.ghostData.lblWestSW.x - 160}" y="${d.ghostData.lblWestSW.y + 8}" text-anchor="middle" fill="#cbd5e1" font-size="14" font-weight="800" letter-spacing="2.2" class="haloG">WEST BERLIN</text>
+            <text x="${d.ghostData.lblWestSW.x - 160}" y="${d.ghostData.lblWestSW.y + 24}" text-anchor="middle" fill="#94a3b8" font-size="9.4" font-weight="700" class="haloG">Trains Run Non-Stop Below East</text>
+            <text x="${d.ghostData.lblSpreeG.x - 65}" y="${d.ghostData.lblSpreeG.y + 8}" text-anchor="end" fill="#7dd3fc" font-size="9.5" font-weight="700" class="haloG">River Spree</text>
+
+            <!-- Title & Legend Card -->
+            <g transform="translate(20, 20)">
+              <rect x="0" y="0" width="356" height="96" rx="12" fill="rgba(7,16,31,0.92)" stroke="rgba(245,200,92,0.55)" stroke-width="1.2"/>
+              <text x="16" y="22" fill="#fde68a" font-size="10.5" font-weight="800" letter-spacing="1">GEISTERBAHNHÖFE · GHOST STATIONS (1961–1989)</text>
+              <text x="16" y="38" fill="#cbd5e1" font-size="9.4" font-weight="600">West Berlin trains running non-stop beneath East Berlin</text>
+              <line x1="16" y1="54" x2="40" y2="54" stroke="#60a5fa" stroke-width="3.6" stroke-dasharray="5 3"/><text x="48" y="57" fill="#bfdbfe" font-size="9.2" font-weight="700">U6</text>
+              <line x1="78" y1="54" x2="102" y2="54" stroke="#22d3ee" stroke-width="3.6" stroke-dasharray="5 3"/><text x="110" y="57" fill="#a5f3fc" font-size="9.2" font-weight="700">U8</text>
+              <line x1="140" y1="54" x2="164" y2="54" stroke="#fde047" stroke-width="3.6" stroke-dasharray="5 3"/><text x="172" y="57" fill="#fef08a" font-size="9.2" font-weight="700">Nord-Süd S-Bahn</text>
+              <circle cx="22" cy="76" r="4.8" fill="#0f172a" stroke="#f87171" stroke-width="2"/><text x="34" y="79" fill="#fecaca" font-size="9.1" font-weight="700">Sealed Ghost Station</text>
+              <circle cx="158" cy="76" r="4.8" fill="#10b981" stroke="#ffffff" stroke-width="1.5"/><text x="170" y="79" fill="#a7f3d0" font-size="9.1" font-weight="700">Open (West)</text>
+              <line x1="242" y1="76" x2="262" y2="76" stroke="#ef4444" stroke-width="3"/><text x="270" y="79" fill="#fca5a5" font-size="9.1" font-weight="700">Berlin Wall</text>
+            </g>
+            ${svgChrome({ scalePx: d.ghostData.scale1km, scaleLabel: '1 km', dark: true })}
+          `;
+        },
+      });
+      console.log('✓ berlin_ghost_stations_map.png');
       return;
     }
 

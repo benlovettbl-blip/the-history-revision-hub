@@ -2090,3 +2090,225 @@
     padding: 3px 8px;
   }
 }
+
+/* ============================================================================
+   v4.0 Broadcast Archive Documentary:
+   - Editorial chalk sketched-outline highlights (1 pulse, then subtle settle)
+   - Full-screen serif eyewitness quote overlay
+   ============================================================================ */
+
+.si-root img {
+  min-height: 0;
+}
+
+.si-root img::before,
+.si-root img::after {
+  content: none !important;
+  display: none !important;
+}
+
+.si-sketch-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+@keyframes siSketchPulse {
+  0%   { fill-opacity: 0; }
+  35%  { fill-opacity: 0.24; }
+  100% { fill-opacity: 0.06; }
+}
+
+.si-sketch-shape {
+  fill: rgba(245, 200, 92, 1);
+  fill-opacity: 0;
+  stroke: #fde68a;
+  stroke-width: 2.8px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 2400;
+  stroke-dashoffset: 2400;
+  filter: drop-shadow(0 0 3px rgba(9, 14, 26, 0.95)) drop-shadow(0 0 8px rgba(253, 230, 138, 0.58));
+  transition: stroke-dashoffset 0.58s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+}
+
+.si-sketch-shape.si-sketch-open {
+  fill: none !important;
+  stroke-width: 3.4px;
+}
+
+.si-sketch-shape.is-tone-red {
+  fill: #ef4444;
+  stroke: #fca5a5;
+  filter: drop-shadow(0 0 3px rgba(9, 14, 26, 0.95)) drop-shadow(0 0 8px rgba(248, 113, 113, 0.62));
+}
+
+.si-sketch-shape.is-tone-sky {
+  fill: #38bdf8;
+  stroke: #bae6fd;
+  filter: drop-shadow(0 0 3px rgba(9, 14, 26, 0.95)) drop-shadow(0 0 8px rgba(56, 189, 248, 0.62));
+}
+
+.si-photo-callouts-box.is-drawn .si-sketch-shape {
+  stroke-dashoffset: 0;
+  animation: siSketchPulse 1.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.si-sketch-leader {
+  stroke: rgba(253, 230, 138, 0.85);
+  stroke-width: 1.8px;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 5 4;
+  opacity: 0;
+  transition: opacity 0.45s ease 0.25s;
+}
+
+.si-sketch-leader.is-tone-red { stroke: rgba(252, 165, 165, 0.88); }
+.si-sketch-leader.is-tone-sky { stroke: rgba(186, 230, 253, 0.88); }
+
+.si-photo-callouts-box.is-drawn .si-sketch-leader {
+  opacity: 0.9;
+}
+
+.si-sketch-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(9, 14, 26, 0.92);
+  border: 1.5px solid rgba(253, 230, 138, 0.85);
+  color: #fef3c7;
+  font-family: var(--si-font-sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.68);
+  opacity: 0;
+  transition: opacity 0.4s ease 0.18s;
+}
+
+.si-sketch-label.is-tone-red {
+  border-color: rgba(248, 113, 113, 0.9);
+  color: #fecaca;
+}
+
+.si-sketch-label.is-tone-sky {
+  border-color: rgba(56, 189, 248, 0.9);
+  color: #bae6fd;
+}
+
+.si-photo-callouts-box.is-drawn .si-sketch-label {
+  opacity: 1;
+}
+
+.si-photo-callouts-box.is-settled .si-sketch-shape,
+.si-photo-callouts-box.is-settled .si-sketch-leader {
+  opacity: 0.54;
+}
+
+.si-photo-callouts-box.is-settled .si-sketch-label {
+  opacity: 0.78;
+}
+
+/* Full-screen documentary eyewitness typography */
+.si-layer-photo.is-eyewitness-active .si-photo-buf.is-active .si-photo-img {
+  filter: brightness(0.32) contrast(1.06) saturate(0.75);
+  transition: filter 0.65s ease;
+}
+
+.si-eyewitness-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 84px clamp(20px, 8vw, 120px) 136px;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(ellipse at center, rgba(7, 11, 20, 0.56) 0%, rgba(7, 11, 20, 0.82) 100%);
+  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.si-eyewitness-overlay.is-visible {
+  opacity: 1;
+}
+
+.si-eyewitness-card {
+  max-width: 880px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.si-eyewitness-mark {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(3rem, 6vw, 4.6rem);
+  line-height: 0.6;
+  color: var(--si-gold-bright);
+  opacity: 0.9;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+}
+
+.si-eyewitness-quote {
+  margin: 0;
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.3rem, 2.85vw, 2.25rem);
+  line-height: 1.38;
+  color: #f8fafc;
+  text-shadow: 0 6px 28px rgba(0, 0, 0, 0.88);
+}
+
+.si-eyewitness-attrib {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(245, 200, 92, 0.55);
+  background: rgba(9, 14, 26, 0.72);
+  font-family: var(--si-font-sans);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #fde68a;
+}
+
+@media (max-width: 768px) {
+  .si-sketch-label {
+    font-size: 0.6rem;
+    padding: 3px 8px;
+  }
+
+  .si-eyewitness-overlay {
+    padding: 76px 18px 136px;
+  }
+
+  .si-eyewitness-quote {
+    font-size: clamp(1.12rem, 5vw, 1.45rem);
+    line-height: 1.36;
+  }
+
+  .si-eyewitness-attrib {
+    font-size: 0.62rem;
+    letter-spacing: 0.06em;
+    padding: 4px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .si-sketch-shape {
+    stroke-dashoffset: 0 !important;
+    animation: none !important;
+    fill-opacity: 0.1;
+  }
+}

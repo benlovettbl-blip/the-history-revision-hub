@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "3.0",
+  "schemaVersion": "4.0",
   "placeId": "divided_berlin",
   "slug": "divided_berlin",
   "route": "/step-into/divided_berlin/",
@@ -215,6 +215,22 @@
           "src": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
           "alt": "Berliners helping one another climb onto the top of the Berlin Wall in November 1989",
           "credit": "Wikimedia Commons · Mauerfall 1989 Collection (CC BY-SA)"
+        },
+        {
+          "id": "germany_4zones_1945",
+          "label": "Occupied Germany (July 1945)",
+          "src": "/images/step_into/divided_berlin/berlin_germany_4zones_1945.png",
+          "alt": "Map of Occupied Germany in July 1945 showing the British, French, American, and Soviet occupation zones with Berlin 160 kilometres deep inside the Soviet Zone",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
+        },
+        {
+          "id": "berlin_sectors_1945_plate",
+          "label": "Four-Sector Berlin (1945–1961)",
+          "src": "/images/step_into/divided_berlin/berlin_sectors_1945.png",
+          "alt": "Map of Berlin split into French, British, American, and Soviet occupation sectors with an open border and no wall",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
         }
       ],
       "audio": {
@@ -231,22 +247,24 @@
                 "view": "region",
                 "eraStamp": "MAY 1945",
                 "fromScale": 1,
-                "zoomTo": 1.18,
-                "durSec": 5
+                "zoomTo": 1.24,
+                "durSec": 8.5,
+                "anchorX": 54,
+                "anchorY": 36
               },
               {
                 "triggerPhrase": "World War Two ended",
                 "view": "region",
                 "eraStamp": "MAY 1945 · ZERO HOUR",
-                "fromScale": 1.06,
-                "zoomTo": 1.24,
-                "durSec": 4.5,
+                "zoomTo": 1.38,
+                "durSec": 4,
+                "anchorX": 54,
+                "anchorY": 36,
                 "atSec": 4.56,
                 "atPct": 23.1
               },
               {
                 "triggerPhrase": "its capital, Berlin, in ruins",
-                "atPct": 41.3,
                 "view": "photo",
                 "photoId": "reichstag_1945",
                 "transition": "fast",
@@ -263,11 +281,11 @@
                     1.1
                   ]
                 },
-                "atSec": 8.16
+                "atSec": 8.16,
+                "atPct": 41.3
               },
               {
                 "triggerPhrase": "To stop Germany ever",
-                "atPct": 56.0,
                 "view": "photo",
                 "photoId": "gate_reichstag_1945",
                 "transition": "fast",
@@ -284,11 +302,11 @@
                     1.14
                   ]
                 },
-                "atSec": 11.06
+                "atSec": 11.06,
+                "atPct": 56.0
               },
               {
                 "triggerPhrase": "four victorious Allies",
-                "atPct": 68.5,
                 "view": "photo",
                 "photoId": "potsdam_1945",
                 "transition": "fast",
@@ -296,36 +314,58 @@
                 "camera": {
                   "from": [
                     50,
-                    48,
+                    50,
                     1
                   ],
                   "to": [
                     50,
-                    46,
-                    1.04
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 26,
-                    "y": 46,
+                    "shape": "ellipse",
+                    "cx": 26,
+                    "cy": 46,
+                    "rx": 6,
+                    "ry": 12,
+                    "tone": "sky",
                     "label": "Attlee (UK)",
-                    "tone": "sky"
+                    "labelPos": [
+                      26,
+                      28
+                    ]
                   },
                   {
-                    "x": 52,
-                    "y": 42,
+                    "shape": "ellipse",
+                    "cx": 52,
+                    "cy": 42,
+                    "rx": 6,
+                    "ry": 12,
+                    "tone": "gold",
                     "label": "Truman (US)",
-                    "tone": "gold"
+                    "labelPos": [
+                      52,
+                      24
+                    ]
                   },
                   {
-                    "x": 79,
-                    "y": 44,
+                    "shape": "ellipse",
+                    "cx": 79,
+                    "cy": 44,
+                    "rx": 6,
+                    "ry": 12,
+                    "tone": "red",
                     "label": "Stalin (USSR)",
-                    "tone": "red"
+                    "labelPos": [
+                      79,
+                      26
+                    ]
                   }
                 ],
-                "atSec": 13.54
+                "atSec": 13.54,
+                "atPct": 68.5
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s00_b1.mp3?v=8546798d",
@@ -362,37 +402,64 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "svg",
-                "sceneId": "berlin_russian_doll",
-                "step": 1,
-                "eraStamp": "JULY 1945"
+                "view": "photo",
+                "photoId": "germany_4zones_1945",
+                "transition": "dissolve",
+                "eraStamp": "JULY 1945",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
               },
               {
-                "triggerPhrase": "four occupation zones",
-                "atPct": 27.8,
-                "view": "svg",
-                "sceneId": "berlin_russian_doll",
-                "step": 2,
-                "eraStamp": "JULY 1945",
-                "atSec": 4.84
-              },
-              {
-                "triggerPhrase": "All three were Western democracies",
-                "atPct": 63.9,
-                "view": "svg",
-                "sceneId": "berlin_russian_doll",
-                "step": 2,
-                "eraStamp": "JULY 1945",
-                "atSec": 11.14
+                "triggerPhrase": "British in the north-west",
+                "view": "photo",
+                "photoId": "germany_4zones_1945",
+                "eraStamp": "WESTERN ZONES",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    42,
+                    54,
+                    1.24
+                  ],
+                  "durSec": 5.5
+                },
+                "atSec": 6.74,
+                "atPct": 38.6
               },
               {
                 "triggerPhrase": "In the east sat",
-                "atPct": 76.9,
-                "view": "svg",
-                "sceneId": "berlin_russian_doll",
-                "step": 3,
-                "eraStamp": "JULY 1945",
-                "atSec": 13.42
+                "view": "photo",
+                "photoId": "germany_4zones_1945",
+                "eraStamp": "SOVIET ZONE",
+                "camera": {
+                  "from": [
+                    42,
+                    54,
+                    1.24
+                  ],
+                  "to": [
+                    58,
+                    38,
+                    1.28
+                  ],
+                  "durSec": 3.5
+                },
+                "atSec": 13.42,
+                "atPct": 76.9
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s00_b2.mp3?v=446b7ce7",
@@ -429,63 +496,73 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "svg",
-                "sceneId": "berlin_russian_doll",
-                "step": 4,
-                "eraStamp": "JULY 1945"
+                "view": "photo",
+                "photoId": "germany_4zones_1945",
+                "eraStamp": "160 KM INSIDE",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "highlights": [
+                  {
+                    "shape": "ellipse",
+                    "cx": 58.6,
+                    "cy": 35,
+                    "rx": 2.2,
+                    "ry": 5.0,
+                    "tone": "gold"
+                  }
+                ]
               },
               {
                 "triggerPhrase": "split Berlin the exact same way",
-                "atPct": 38.7,
-                "view": "svg",
-                "sceneId": "berlin_russian_doll",
-                "step": 5,
-                "eraStamp": "JULY 1945",
-                "atSec": 7.44
-              },
-              {
-                "triggerPhrase": "French, British, American",
-                "atPct": 51.4,
-                "view": "map",
-                "mapStyle": "sectors_1945",
-                "hidePins": true,
-                "eraStamp": "1945–1948",
-                "mapFocus": {
-                  "x": 50,
-                  "y": 50,
-                  "zoom": 1.04
+                "view": "photo",
+                "photoId": "berlin_sectors_1945_plate",
+                "transition": "dissolve",
+                "eraStamp": "1945–1961 · 4 SECTORS",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
                 },
-                "travelLabel": "Four-Sector Berlin · Open City (No Wall)",
-                "atSec": 9.88
+                "atSec": 7.44,
+                "atPct": 38.7
               },
               {
                 "triggerPhrase": "there was no wall",
-                "atPct": 70.5,
                 "view": "photo",
                 "photoId": "open_1955_preview",
                 "transition": "fast",
-                "eraStamp": "1945–1955",
+                "eraStamp": "NO WALL · OPEN CITY",
                 "camera": {
                   "from": [
-                    46,
+                    48,
                     52,
                     1
                   ],
                   "to": [
-                    56,
+                    54,
                     48,
                     1.08
                   ]
                 },
-                "callouts": [
-                  {
-                    "x": 40,
-                    "y": 60,
-                    "label": "Open Wooden Sector Sign",
-                    "tone": "gold"
-                  }
-                ],
-                "atSec": 13.56
+                "atSec": 13.56,
+                "atPct": 70.5
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s00_b3.mp3?v=092ffa8d",
@@ -522,39 +599,54 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "map",
-                "mapStyle": "sectors_1948",
-                "hidePins": false,
-                "eraStamp": "1945–1948",
-                "mapFocus": {
-                  "x": 50,
-                  "y": 50,
-                  "zoom": 1
-                },
-                "travelLabel": "6 Real Berlin Places · Open City Before 1961"
-              },
-              {
-                "triggerPhrase": "six real Berlin places",
-                "atPct": 43.6,
-                "view": "split",
-                "leftPhotoId": "preview_1948",
-                "rightPhotoId": "preview_1961",
-                "leftLabel": "1948 · Airlift",
-                "rightLabel": "1961 · Tank Standoff",
-                "eraStamp": "1948–1961",
-                "atSec": 6.1
-              },
-              {
-                "triggerPhrase": "finally break free",
-                "atPct": 84.7,
                 "view": "photo",
-                "photoId": "preview_1989",
+                "photoId": "preview_1948",
                 "transition": "fast",
-                "eraStamp": "NOV 1989",
+                "eraStamp": "1948–49 · AIRLIFT",
                 "camera": {
                   "from": [
                     50,
                     50,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    46,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "triggerPhrase": "six real Berlin places",
+                "view": "photo",
+                "photoId": "preview_1961",
+                "transition": "fast",
+                "eraStamp": "1961 · THE WALL",
+                "camera": {
+                  "from": [
+                    48,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    52,
+                    48,
+                    1.08
+                  ]
+                },
+                "atSec": 6.1,
+                "atPct": 43.6
+              },
+              {
+                "triggerPhrase": "finally break free",
+                "view": "photo",
+                "photoId": "preview_1989",
+                "transition": "fast",
+                "eraStamp": "NOV 1989 · FREEDOM",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
                     1
                   ],
                   "to": [
@@ -563,7 +655,8 @@
                     1.08
                   ]
                 },
-                "atSec": 11.86
+                "atSec": 11.86,
+                "atPct": 84.7
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s00_b4.mp3?v=4681a17c",
@@ -690,6 +783,22 @@
           "src": "/images/gcse_cold_war/kt1/cw_l3_b2_gdr_founding_pieck_grotewohl_1949.jpg",
           "alt": "Wilhelm Pieck and Otto Grotewohl applauding at the founding of the German Democratic Republic (East Germany) in October 1949",
           "credit": "Bundesarchiv · CC BY-SA 3.0 de"
+        },
+        {
+          "id": "blockade_1948_map",
+          "label": "Stalin Blockade Map (24 June 1948)",
+          "src": "/images/step_into/divided_berlin/berlin_blockade_1948.png",
+          "alt": "Map of Germany on 24 June 1948 showing all roads, railways, and canals into West Berlin sealed by the Soviet blockade",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
+        },
+        {
+          "id": "airlift_1948_map",
+          "label": "Allied Airlift Corridors (26 June 1948)",
+          "src": "/images/step_into/divided_berlin/berlin_airlift_corridors_1948.png",
+          "alt": "Map of Germany on 26 June 1948 showing the three 32-kilometre Allied air corridors from Hamburg, Hanover, and Frankfurt into West Berlin",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
         }
       ],
       "audio": {
@@ -730,7 +839,6 @@
               },
               {
                 "triggerPhrase": "launching a new currency",
-                "atPct": 46.3,
                 "view": "photo",
                 "photoId": "deutschmark_1948",
                 "transition": "fast",
@@ -747,11 +855,11 @@
                     1.08
                   ]
                 },
-                "atSec": 10.92
+                "atSec": 10.92,
+                "atPct": 46.3
               },
               {
                 "triggerPhrase": "Stalin saw this as a threat",
-                "atPct": 58.1,
                 "view": "photo",
                 "photoId": "stalin_potsdam",
                 "transition": "cut",
@@ -768,32 +876,36 @@
                     1.75
                   ]
                 },
-                "atSec": 13.7
+                "atSec": 13.7,
+                "atPct": 58.1
               },
               {
                 "triggerPhrase": "On 24 June",
-                "atPct": 71.4,
-                "view": "svg",
-                "sceneId": "berlin_blockade_airlift",
-                "step": 1,
-                "eraStamp": "JUNE 1948",
-                "atSec": 16.84
-              },
-              {
-                "triggerPhrase": "cut off every road",
-                "atPct": 81.4,
-                "view": "svg",
-                "sceneId": "berlin_blockade_airlift",
-                "step": 2,
+                "view": "photo",
+                "photoId": "blockade_1948_map",
+                "transition": "dissolve",
                 "eraStamp": "24 JUNE 1948",
-                "atSec": 19.2
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 16.84,
+                "atPct": 71.4
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s01_b1.mp3?v=f8ef07a0",
             "durationSec": 23.58,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 3.68,
                 "text": "Our story begins at Tempelhof Airport, inside the American Sector."
               },
@@ -823,40 +935,68 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "svg",
-                "sceneId": "berlin_blockade_airlift",
-                "step": 2,
-                "eraStamp": "24 JUNE 1948"
+                "view": "photo",
+                "photoId": "blockade_1948_map",
+                "eraStamp": "24 JUNE 1948 · SEALED",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                }
               },
               {
                 "triggerPhrase": "Shooting their way",
-                "view": "map",
-                "mapStyle": "sectors_1948",
-                "eraStamp": "JUNE 1948 · LAND CUT OFF",
-                "mapFocus": {
-                  "x": 52,
-                  "y": 58,
-                  "zoom": 1.18
+                "view": "photo",
+                "photoId": "blockade_1948_map",
+                "eraStamp": "36 DAYS OF FOOD LEFT",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    52,
+                    40,
+                    1.18
+                  ]
                 },
-                "travelLabel": "2.2M West Berliners Cut Off · Risk of War",
                 "atSec": 4.64,
                 "atPct": 27.3
               },
               {
                 "triggerPhrase": "chose the sky",
-                "atPct": 57.7,
-                "view": "svg",
-                "sceneId": "berlin_blockade_airlift",
-                "step": 3,
-                "eraStamp": "26 JUNE 1948",
-                "atSec": 9.8
+                "view": "photo",
+                "photoId": "airlift_1948_map",
+                "transition": "dissolve",
+                "eraStamp": "26 JUNE 1948 · AIRLIFT",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "atSec": 9.8,
+                "atPct": 57.7
               },
               {
                 "triggerPhrase": "agreed thirty-two-kilometre",
-                "atPct": 74.4,
                 "view": "photo",
                 "photoId": "airlift_map",
-                "transition": "dissolve",
+                "transition": "fast",
                 "eraStamp": "1948–1949",
                 "camera": {
                   "from": [
@@ -867,14 +1007,14 @@
                   "to": [
                     50,
                     50,
-                    1.03
+                    1.04
                   ]
                 },
-                "atSec": 12.64
+                "atSec": 12.64,
+                "atPct": 74.4
               },
               {
                 "triggerPhrase": "across the Soviet Zone",
-                "atPct": 87.1,
                 "view": "photo",
                 "photoId": "runway_grader_1948",
                 "transition": "fast",
@@ -891,14 +1031,15 @@
                     1.1
                   ]
                 },
-                "atSec": 14.8
+                "atSec": 14.8,
+                "atPct": 87.1
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s01_b2.mp3?v=a350cf96",
             "durationSec": 16.99,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.12,
                 "text": "Two point two million West Berliners had roughly thirty-six days of food left."
               },
@@ -928,60 +1069,70 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "svg",
-                "sceneId": "berlin_blockade_airlift",
-                "step": 4,
-                "eraStamp": "1948–1949"
-              },
-              {
-                "triggerPhrase": "coal, food, and medicine",
-                "atPct": 31.5,
                 "view": "photo",
                 "photoId": "unloading_sacks_1949",
                 "transition": "fast",
-                "eraStamp": "1948–1949",
+                "eraStamp": "1948–1949 · AIRBRIDGE",
                 "camera": {
                   "from": [
                     48,
-                    44,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    46,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "triggerPhrase": "coal, food, and medicine",
+                "view": "photo",
+                "photoId": "unloading_sacks_1949",
+                "eraStamp": "2.3M TONNES DELIVERED",
+                "camera": {
+                  "from": [
+                    56,
+                    46,
                     1.08
                   ],
                   "to": [
-                    52,
+                    46,
                     44,
-                    1.12
+                    1.16
                   ]
                 },
-                "atSec": 6.66
+                "atSec": 6.66,
+                "atPct": 31.5
               },
               {
                 "triggerPhrase": "every ninety seconds",
-                "atPct": 62.2,
                 "view": "photo",
-                "photoId": "runway_grader_1948",
-                "transition": "cut",
-                "eraStamp": "1948",
+                "photoId": "airlift_1948_map",
+                "transition": "fast",
+                "eraStamp": "1 PLANE / 90 SECONDS",
                 "camera": {
                   "from": [
-                    72,
-                    34,
-                    1.25
+                    50,
+                    50,
+                    1
                   ],
                   "to": [
-                    82,
-                    30,
-                    1.45
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "atSec": 13.12
+                "atSec": 13.12,
+                "atPct": 62.2
               },
               {
                 "triggerPhrase": "Pilot Gail Halvorsen",
-                "atPct": 73.7,
                 "view": "photo",
                 "photoId": "candy_bomber",
                 "transition": "fast",
-                "eraStamp": "1948",
+                "eraStamp": "OPERATION LITTLE VITTLES",
                 "camera": {
                   "from": [
                     50,
@@ -994,28 +1145,29 @@
                     1.08
                   ]
                 },
-                "atSec": 15.56
+                "atSec": 15.56,
+                "atPct": 73.7
               },
               {
                 "triggerPhrase": "to watching children",
-                "atPct": 82.9,
                 "view": "photo",
                 "photoId": "c54_children",
                 "transition": "fast",
-                "eraStamp": "1948",
+                "eraStamp": "1948 · TEMPELHOF",
                 "camera": {
                   "from": [
-                    50,
-                    62,
+                    48,
+                    52,
                     1
                   ],
                   "to": [
-                    50,
-                    36,
-                    1.1
+                    54,
+                    46,
+                    1.08
                   ]
                 },
-                "atSec": 17.5
+                "atSec": 17.5,
+                "atPct": 82.9
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s01_b3.mp3?v=9add3dee",
@@ -1073,7 +1225,7 @@
                 "triggerPhrase": "West Germany and communist",
                 "view": "photo",
                 "photoId": "gdr_founding_1949",
-                "eraStamp": "MAY–OCT 1949 · TWO GERMANIES",
+                "eraStamp": "MAY–OCT 1949 · SPLIT",
                 "camera": {
                   "from": [
                     56,
@@ -1091,52 +1243,25 @@
               },
               {
                 "triggerPhrase": "exact curving apron",
-                "atPct": 51.7,
-                "view": "photo",
-                "photoId": "1948_aerial",
-                "transition": "fast",
-                "eraStamp": "1948–1949",
-                "camera": {
-                  "from": [
-                    50,
-                    50,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    50,
-                    1
-                  ]
-                },
-                "atSec": 8.7
-              },
-              {
-                "triggerPhrase": "fade from 1948 to today",
-                "atPct": 60.6,
-                "view": "photo",
-                "photoId": "today",
-                "fadeDurSec": 2.6,
-                "eraStamp": "TODAY",
-                "camera": {
-                  "from": [
-                    50,
-                    50,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    50,
-                    1
-                  ]
-                },
-                "atSec": 10.2
+                "view": "wipe",
+                "beforePhotoId": "1948_aerial",
+                "afterPhotoId": "today",
+                "beforeLabel": "1948–49 · AIRLIFT",
+                "afterLabel": "TODAY · PUBLIC PARK",
+                "fromPct": 86,
+                "toPct": 14,
+                "sweepSec": 4.2,
+                "startDelayMs": 400,
+                "eraStamp": "1948 ↔ TODAY",
+                "atSec": 8.7,
+                "atPct": 51.7
               },
               {
                 "triggerPhrase": "largest public parks",
-                "atPct": 89.0,
                 "view": "photo",
                 "photoId": "today",
-                "eraStamp": "TODAY",
+                "transition": "fast",
+                "eraStamp": "TODAY · PUBLIC PARK",
                 "camera": {
                   "from": [
                     50,
@@ -1149,7 +1274,8 @@
                     1.06
                   ]
                 },
-                "atSec": 14.98
+                "atSec": 14.98,
+                "atPct": 89.0
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s01_b4.mp3?v=4e845d1d",
@@ -1273,7 +1399,7 @@
           "eraLabel": "Death Strip",
           "inEraSwitch": false,
           "provenanceTier": "comparison",
-          "locationNote": "Berlin Wall Border Strip · Aug 1977 (Full Death Strip Anatomy)",
+          "locationNote": "Berlin Wall Death Strip · August 1977",
           "src": "/images/step_into/divided_berlin/bernauer_death_strip_1977.jpg",
           "alt": "August 1977 photograph showing the concrete outer Wall, guard patrol track, watchtower, signal fence, and white anti-vehicle hedgehogs inside the Death Strip",
           "credit": "George Garrigues · Wikimedia Commons (CC BY-SA 3.0)"
@@ -1304,6 +1430,26 @@
           "src": "/images/step_into/divided_berlin/bernauer_cobbles_plaque.jpg",
           "alt": "Double row of granite cobblestones and bronze plaque reading BERLINER MAUER 1961–1989 set into the road at Bernauer Straße and Strelitzer Straße",
           "credit": "Orderinchaos · Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "id": "bernauer_1989_aligned",
+          "label": "1989 · Ackerstraße & Watchtower",
+          "src": "/images/step_into/divided_berlin/bernauer_1989_aligned.jpg",
+          "alt": "Black-and-white 1989 photograph of the Berlin Wall at Bernauer Straße and Ackerstraße showing the white gable apartment building on the left and the concrete guard watchtower on the right",
+          "credit": "Gerd Danigel / Wikimedia Commons (CC BY-SA 4.0)",
+          "eraLabel": "1989 · Wall & Tower",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.2
+        },
+        {
+          "id": "bernauer_today_aligned",
+          "label": "Today · Berlin Wall Memorial",
+          "src": "/images/step_into/divided_berlin/bernauer_today_aligned.jpg",
+          "alt": "Modern colour photograph from the same Bernauer Straße and Ackerstraße viewpoint showing the white gable apartment building with a 1961 mural on the left, trees, and the preserved concrete watchtower on the right",
+          "credit": "Adam Jones / Wikimedia Commons (CC BY-SA 3.0)",
+          "eraLabel": "Today · Memorial",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.2
         }
       ],
       "audio": {
@@ -1345,7 +1491,7 @@
               },
               {
                 "triggerPhrase": "while West Berlin boomed",
-                "atPct": 38.0,
+                "atPct": 38,
                 "view": "photo",
                 "photoId": "kudamm_1950s",
                 "transition": "fast",
@@ -1411,7 +1557,7 @@
             "durationSec": 21.45,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.62,
                 "text": "Move seven kilometres north to Bernauer Straße. Through the 1950s,"
               },
@@ -1557,60 +1703,57 @@
                 "eraStamp": "AUG 1961",
                 "camera": {
                   "from": [
-                    48,
+                    50,
                     50,
                     1
                   ],
                   "to": [
-                    48,
-                    48,
-                    1.04
+                    50,
+                    50,
+                    1
                   ]
-                },
-                "callouts": [
-                  {
-                    "x": 18,
-                    "y": 44,
-                    "label": "EAST · Front Doors",
-                    "tone": "red"
-                  },
-                  {
-                    "x": 74,
-                    "y": 76,
-                    "label": "WEST · French Footpath",
-                    "tone": "sky"
-                  }
-                ]
+                }
               },
               {
                 "triggerPhrase": "Front doors stood in East Berlin",
                 "view": "photo",
                 "photoId": "open_1955",
-                "eraStamp": "AUG 1961 · BORDER PAVEMENT",
+                "eraStamp": "BORDER PAVEMENT",
                 "camera": {
                   "from": [
-                    48,
-                    48,
-                    1.04
+                    50,
+                    50,
+                    1
                   ],
                   "to": [
-                    36,
-                    46,
-                    1.2
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 18,
-                    "y": 44,
-                    "label": "EAST · Front Doors",
-                    "tone": "red"
+                    "shape": "rect",
+                    "x": 1,
+                    "y": 38,
+                    "w": 22,
+                    "h": 28,
+                    "tone": "red",
+                    "label": "East · Front Doors",
+                    "labelPos": [
+                      14,
+                      28
+                    ]
                   },
                   {
-                    "x": 74,
-                    "y": 76,
-                    "label": "WEST · French Footpath",
-                    "tone": "sky"
+                    "shape": "polygon",
+                    "points": "58,68 100,66 100,98 52,98",
+                    "tone": "sky",
+                    "label": "West · French Footpath",
+                    "labelPos": [
+                      76,
+                      86
+                    ]
                   }
                 ],
                 "atSec": 4.18,
@@ -1618,7 +1761,6 @@
               },
               {
                 "triggerPhrase": "desperate residents",
-                "atPct": 66.6,
                 "view": "photo",
                 "photoId": "bernauer_wall_blocked",
                 "transition": "fast",
@@ -1635,14 +1777,15 @@
                     1.08
                   ]
                 },
-                "atSec": 10.6
+                "atSec": 10.6,
+                "atPct": 66.6
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s02_b3.mp3?v=f1c9e7cb",
             "durationSec": 15.91,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 3.56,
                 "text": "On Bernauer Straße, the border sliced literally down the pavement."
               },
@@ -1672,82 +1815,66 @@
                 "view": "photo",
                 "photoId": "bricked_facade",
                 "transition": "cut",
-                "eraStamp": "BERNAUER BORDER FAÇADE",
+                "eraStamp": "EYEWITNESS · AUG 1961",
                 "camera": {
                   "from": [
-                    48,
+                    50,
                     50,
                     1
                   ],
                   "to": [
-                    62,
-                    62,
-                    1.18
+                    50,
+                    50,
+                    1
                   ]
-                },
-                "callouts": [
-                  {
-                    "x": 62,
-                    "y": 68,
-                    "label": "Bricked-Up Window",
-                    "tone": "red"
-                  }
-                ]
+                }
               },
               {
                 "triggerPhrase": "workmen in there knocking out",
                 "view": "photo",
                 "photoId": "bricked_facade",
-                "eraStamp": "BERNAUER BORDER FAÇADE",
+                "eraStamp": "EYEWITNESS · AUG 1961",
                 "camera": {
                   "from": [
                     50,
-                    52,
-                    1.04
+                    50,
+                    1
                   ],
                   "to": [
-                    64,
-                    68,
-                    1.26
+                    56,
+                    56,
+                    1.08
                   ]
                 },
-                "callouts": [
-                  {
-                    "x": 62,
-                    "y": 68,
-                    "label": "Bricked-Up Ground Floor",
-                    "tone": "red"
-                  }
-                ],
                 "atSec": 4.22,
                 "atPct": 29.8
               },
               {
                 "triggerPhrase": "apartment houses became part",
-                "atPct": 76.4,
                 "view": "photo",
                 "photoId": "bricked_facade",
-                "eraStamp": "BERNAUER BORDER FAÇADE",
+                "eraStamp": "EYEWITNESS · AUG 1961",
                 "camera": {
                   "from": [
-                    62,
-                    62,
-                    1.18
+                    56,
+                    56,
+                    1.08
                   ],
                   "to": [
-                    46,
-                    36,
-                    1.12
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "atSec": 10.82
+                "atSec": 10.82,
+                "atPct": 76.4
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s02_b4.mp3?v=68244481",
             "durationSec": 14.17,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.34,
                 "text": "The most dramatic moments were what happened in the Bernauer Strasse —"
               },
@@ -1761,7 +1888,10 @@
                 "endSec": 14.17,
                 "text": "Suddenly the apartment houses became part of the wall."
               }
-            ]
+            ],
+            "eyewitnessStyle": "full_screen",
+            "eyewitnessQuote": "The most dramatic moments were what happened in the Bernauer Strasse — workmen in there knocking out all the windows and bricking them up. Suddenly the apartment houses became part of the wall.",
+            "eyewitnessAttribution": "Eyewitness Account · Bernauer Straße, August 1961"
           },
           {
             "speaker": "coGuide",
@@ -1803,7 +1933,7 @@
                   "to": [
                     50,
                     56,
-                    1.2
+                    1.18
                   ]
                 },
                 "atSec": 4.12,
@@ -1811,29 +1941,10 @@
               },
               {
                 "triggerPhrase": "lethal Death Strip",
-                "atPct": 48.1,
-                "view": "svg",
-                "sceneId": "berlin_death_strip",
-                "step": 1,
-                "eraStamp": "1961–1989",
-                "atSec": 9.78
-              },
-              {
-                "triggerPhrase": "patrol track, watchtower",
-                "atPct": 65.0,
-                "view": "svg",
-                "sceneId": "berlin_death_strip",
-                "step": 3,
-                "eraStamp": "1961–1989",
-                "atSec": 13.2
-              },
-              {
-                "triggerPhrase": "anti-vehicle obstacles",
-                "atPct": 74.4,
                 "view": "photo",
                 "photoId": "death_strip_1977",
                 "transition": "fast",
-                "eraStamp": "AUG 1977",
+                "eraStamp": "1977 · DEATH STRIP",
                 "camera": {
                   "from": [
                     50,
@@ -1843,32 +1954,156 @@
                   "to": [
                     50,
                     50,
-                    1.04
+                    1
                   ]
                 },
-                "callouts": [
+                "atSec": 9.78,
+                "atPct": 48.1
+              },
+              {
+                "triggerPhrase": "inner wall",
+                "view": "photo",
+                "photoId": "death_strip_1977",
+                "eraStamp": "1 · INNER WALL",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "highlights": [
                   {
-                    "x": 58,
-                    "y": 54,
-                    "label": "Watchtower",
-                    "tone": "gold"
-                  },
-                  {
-                    "x": 36,
-                    "y": 80,
-                    "label": "Steel Hedgehogs",
-                    "tone": "red"
+                    "shape": "polygon",
+                    "points": "46,42 100,43 100,51 46,47",
+                    "tone": "gold",
+                    "label": "Outer Concrete Wall",
+                    "labelPos": [
+                      76,
+                      36
+                    ]
                   }
                 ],
-                "atSec": 15.12
+                "atSec": 11.38,
+                "atPct": 56
+              },
+              {
+                "triggerPhrase": "alarm fence",
+                "view": "photo",
+                "photoId": "death_strip_1977",
+                "eraStamp": "2 · ALARM FENCE",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "highlights": [
+                  {
+                    "shape": "polygon",
+                    "points": "18,52 50,58 50,68 18,62",
+                    "tone": "red",
+                    "label": "Alarm Signal Fence",
+                    "labelPos": [
+                      30,
+                      44
+                    ]
+                  }
+                ],
+                "atSec": 12.22,
+                "atPct": 60.1
+              },
+              {
+                "triggerPhrase": "patrol track",
+                "view": "photo",
+                "photoId": "death_strip_1977",
+                "eraStamp": "3 · WATCHTOWER & PATROL",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "highlights": [
+                  {
+                    "shape": "polygon",
+                    "points": "15,74 52,66 52,71 17,80",
+                    "tone": "sky",
+                    "label": "Patrol Track",
+                    "labelPos": [
+                      26,
+                      63
+                    ]
+                  },
+                  {
+                    "shape": "polygon",
+                    "points": "52,42 67,42 67,44 66,44 66,68 53,68 53,44 52,44",
+                    "tone": "gold",
+                    "label": "Guard Watchtower",
+                    "labelPos": [
+                      60,
+                      32
+                    ]
+                  }
+                ],
+                "atSec": 13.2,
+                "atPct": 65
+              },
+              {
+                "triggerPhrase": "anti-vehicle obstacles",
+                "view": "photo",
+                "photoId": "death_strip_1977",
+                "eraStamp": "4 · STEEL HEDGEHOGS",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
+                  ]
+                },
+                "highlights": [
+                  {
+                    "shape": "polygon",
+                    "points": "0,80 100,63 100,72 0,94",
+                    "tone": "red",
+                    "label": "Anti-Vehicle Hedgehogs",
+                    "labelPos": [
+                      56,
+                      86
+                    ]
+                  }
+                ],
+                "atSec": 15.12,
+                "atPct": 74.4
               },
               {
                 "triggerPhrase": "trapping even a church",
-                "atPct": 86.9,
                 "view": "photo",
                 "photoId": "aerial_church",
                 "transition": "fast",
-                "eraStamp": "CA. 1970",
+                "eraStamp": "CHURCH OF RECONCILIATION",
                 "camera": {
                   "from": [
                     50,
@@ -1876,27 +2111,32 @@
                     1
                   ],
                   "to": [
-                    44,
-                    44,
-                    1.1
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 42,
-                    "y": 46,
-                    "label": "Church of Reconciliation",
-                    "tone": "gold"
+                    "shape": "polygon",
+                    "points": "40,26 48,26 49,52 36,50",
+                    "tone": "gold",
+                    "label": "Trapped Between Walls",
+                    "labelPos": [
+                      44,
+                      18
+                    ]
                   }
                 ],
-                "atSec": 17.66
+                "atSec": 17.66,
+                "atPct": 86.9
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s02_b5.mp3?v=0c553369",
             "durationSec": 20.32,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 7.22,
                 "text": "So rescuers dug underground. In 1964, Tunnel 57 carried fifty-seven East Berliners beneath this street."
               },
@@ -1917,31 +2157,24 @@
             "label": "6. Look Down: The Double Cobblestone Line",
             "eraStamp": "TODAY",
             "text": "Today, quiet steel posts mark where concrete once stood. Look down at the road: Berlin inlaid a double row of cobblestones reading Berliner Mauer 1961 to 1989 — a scar we will follow to the end.",
-            "ttsText": "Today, quiet steel posts mark where concrete once stood. Look down at the road: Berlin inlaid a double row of cobblestones reading Ber-lee-ner Mow-er 1961 to 1989 — a scar we will follow to the end.",
+            "ttsText": "Today, quiet steel posts mark where concrete once stood. Look down at the road: Berlin inlaid a double row of cobblestones reading Ber-lee-ner Mao-er 1961 to 1989 — a scar we will follow to the end.",
             "voiceKey": "rev_male_northern_gb",
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "photo",
-                "photoId": "memorial_today",
-                "transition": "dissolve",
-                "eraStamp": "TODAY",
-                "camera": {
-                  "from": [
-                    50,
-                    50,
-                    1
-                  ],
-                  "to": [
-                    56,
-                    48,
-                    1.06
-                  ]
-                }
+                "view": "wipe",
+                "beforePhotoId": "bernauer_1989_aligned",
+                "afterPhotoId": "bernauer_today_aligned",
+                "beforeLabel": "1989 · DEATH STRIP",
+                "afterLabel": "TODAY · MEMORIAL",
+                "fromPct": 86,
+                "toPct": 14,
+                "sweepSec": 3.6,
+                "startDelayMs": 300,
+                "eraStamp": "1989 ↔ TODAY"
               },
               {
                 "triggerPhrase": "Look down at the road",
-                "atPct": 28.3,
                 "view": "photo",
                 "photoId": "cobbles",
                 "transition": "fast",
@@ -1958,7 +2191,8 @@
                     1.08
                   ]
                 },
-                "atSec": 4.12
+                "atSec": 4.2,
+                "atPct": 28.2
               },
               {
                 "triggerPhrase": "reading Berliner Mauer",
@@ -1977,26 +2211,26 @@
                     1.24
                   ]
                 },
-                "atSec": 7.74,
-                "atPct": 53.2
+                "atSec": 7.72,
+                "atPct": 51.8
               }
             ],
-            "audioSrc": "/audio/step_into/divided_berlin/s02_b6.mp3?v=b19cd18b",
-            "durationSec": 14.55,
+            "audioSrc": "/audio/step_into/divided_berlin/s02_b6.mp3?v=2ac2ab00",
+            "durationSec": 14.89,
             "captionChunks": [
               {
-                "startSec": 0.0,
-                "endSec": 3.64,
+                "startSec": 0,
+                "endSec": 3.7,
                 "text": "Today, quiet steel posts mark where concrete once stood."
               },
               {
-                "startSec": 4.24,
-                "endSec": 10.62,
+                "startSec": 4.32,
+                "endSec": 10.56,
                 "text": "Look down at the road: Berlin inlaid a double row of cobblestones reading Berliner Mauer 1961"
               },
               {
-                "startSec": 10.62,
-                "endSec": 14.55,
+                "startSec": 10.56,
+                "endSec": 14.89,
                 "text": "to 1989 — a scar we will follow to the end."
               }
             ]
@@ -2025,7 +2259,7 @@
           "id": "1961_tanks",
           "label": "27 Oct 1961",
           "eraLabel": "Oct 1961",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
           "src": "/images/step_into/divided_berlin/charlie_1961_tanks.jpg",
           "alt": "US Army M48 Patton tanks facing Soviet T-55 tanks across Friedrichstraße at Checkpoint Charlie on 27 October 1961 beside the US Army Checkpoint booth and four-language sector sign",
           "credit": "U.S. Army Signal Corps / NARA · Public Domain"
@@ -2034,7 +2268,7 @@
           "id": "today",
           "label": "Today",
           "eraLabel": "Today",
-          "inEraSwitch": true,
+          "inEraSwitch": false,
           "src": "/images/step_into/divided_berlin/charlie_today.jpg",
           "alt": "Modern Friedrichstraße at Checkpoint Charlie showing the replica white US Army guardhouse, corner building, and memorial portrait installation",
           "credit": "Wikimedia Commons · CC BY-SA 2.0"
@@ -2063,6 +2297,26 @@
           "src": "/images/step_into/divided_berlin/charlie_1989_night.jpg",
           "alt": "Berliners strolling freely past the Checkpoint Charlie American Sector sign on 10 November 1989",
           "credit": "Klaus Oberst · Bundesarchiv Bild 183-1989-1110-018 (CC BY-SA 3.0 de)"
+        },
+        {
+          "id": "charlie_1961_aligned",
+          "label": "Oct 1961 · Tank Standoff",
+          "src": "/images/step_into/divided_berlin/charlie_1961_aligned.jpg",
+          "alt": "Cropped October 1961 view north down Friedrichstraße at Checkpoint Charlie showing the white US Army booth, US M48 tanks, and Soviet T-55 tanks facing each other",
+          "credit": "US Army Signal Corps / NARA (Public Domain)",
+          "eraLabel": "Oct 1961",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.2
+        },
+        {
+          "id": "charlie_today_aligned",
+          "label": "Today · Friedrichstraße",
+          "src": "/images/step_into/divided_berlin/charlie_today_aligned.jpg",
+          "alt": "Modern photograph looking north down the same Friedrichstraße axis at Checkpoint Charlie with the replica guard booth and four-language sector sign",
+          "credit": "Maksym Kozlenko / Wikimedia Commons (CC BY-SA 4.0)",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "alignedFadeSec": 2.2
         }
       ],
       "audio": {
@@ -2090,7 +2344,6 @@
               },
               {
                 "triggerPhrase": "Allied Checkpoint Charlie",
-                "atPct": 17.1,
                 "view": "photo",
                 "photoId": "1961_tanks",
                 "transition": "fast",
@@ -2102,83 +2355,90 @@
                     1
                   ],
                   "to": [
-                    46,
-                    52,
-                    1.06
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 41,
-                    "y": 54,
-                    "label": "US Army Checkpoint Booth",
-                    "tone": "gold"
+                    "shape": "rect",
+                    "x": 31,
+                    "y": 37,
+                    "w": 15,
+                    "h": 21,
+                    "tone": "gold",
+                    "label": "US Army Booth",
+                    "labelPos": [
+                      38,
+                      28
+                    ]
+                  },
+                  {
+                    "shape": "rect",
+                    "x": 78,
+                    "y": 26,
+                    "w": 14,
+                    "h": 16,
+                    "tone": "sky",
+                    "label": "Sector Sign",
+                    "labelPos": [
+                      84,
+                      18
+                    ]
                   }
                 ],
-                "atSec": 3.0
+                "atSec": 3,
+                "atPct": 17.1
               },
               {
                 "triggerPhrase": "In October 1961",
                 "view": "photo",
-                "photoId": "1961_tanks",
-                "eraStamp": "OCT 1961 · STANDOFF",
+                "photoId": "guards_standdown_1961",
+                "transition": "fast",
+                "eraStamp": "OCT 1961 · TENSION",
                 "camera": {
                   "from": [
                     46,
-                    52,
-                    1.06
+                    50,
+                    1
                   ],
                   "to": [
-                    54,
-                    48,
-                    1.18
+                    56,
+                    46,
+                    1.08
                   ]
                 },
-                "callouts": [
-                  {
-                    "x": 41,
-                    "y": 54,
-                    "label": "US Army Checkpoint Booth",
-                    "tone": "gold"
-                  }
-                ],
                 "atSec": 8.22,
                 "atPct": 46.8
               },
               {
                 "triggerPhrase": "American diplomat's papers",
-                "atPct": 68.8,
                 "view": "photo",
                 "photoId": "1961_tanks",
-                "eraStamp": "OCT 1961",
+                "transition": "fast",
+                "eraStamp": "OCT 1961 · FRIEDRICHSTR.",
                 "camera": {
                   "from": [
-                    72,
+                    70,
                     42,
-                    1.18
+                    1.16
                   ],
                   "to": [
-                    80,
-                    38,
-                    1.32
+                    82,
+                    36,
+                    1.28
                   ]
                 },
-                "callouts": [
-                  {
-                    "x": 85,
-                    "y": 36,
-                    "label": "4-Language Sector Sign",
-                    "tone": "sky"
-                  }
-                ],
-                "atSec": 12.08
+                "atSec": 12.08,
+                "atPct": 68.8
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s03_b1.mp3?v=235351cc",
             "durationSec": 17.56,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.72,
                 "text": "Three kilometres south stands Friedrichstraße — Allied Checkpoint Charlie,"
               },
@@ -2211,7 +2471,6 @@
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "1961_tanks",
-                "transition": "cut",
                 "eraStamp": "27 OCT 1961",
                 "camera": {
                   "from": [
@@ -2220,130 +2479,137 @@
                     1
                   ],
                   "to": [
-                    36,
-                    56,
-                    1.12
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 20,
-                    "y": 64,
-                    "label": "US M48 Patton Tanks",
-                    "tone": "sky"
+                    "shape": "polygon",
+                    "points": "0,44 26,44 30,86 0,88",
+                    "tone": "gold",
+                    "label": "US M48 Tanks",
+                    "labelPos": [
+                      16,
+                      36
+                    ]
+                  },
+                  {
+                    "shape": "polygon",
+                    "points": "46,38 70,38 72,62 46,62",
+                    "tone": "gold",
+                    "label": "100 m Apart",
+                    "labelPos": [
+                      60,
+                      28
+                    ]
                   }
                 ]
               },
               {
-                "triggerPhrase": "facing Soviet T-55 tanks",
-                "atPct": 26.5,
+                "triggerPhrase": "Soviet T-55 tanks",
                 "view": "photo",
                 "photoId": "1961_tanks",
-                "eraStamp": "27 OCT 1961",
-                "camera": {
-                  "from": [
-                    48,
-                    36,
-                    1.25
-                  ],
-                  "to": [
-                    48,
-                    28,
-                    1.48
-                  ]
-                },
-                "callouts": [
-                  {
-                    "x": 50,
-                    "y": 26,
-                    "label": "Soviet T-55 · ~100 m Away",
-                    "tone": "red"
-                  }
-                ],
-                "atSec": 5.76
-              },
-              {
-                "triggerPhrase": "For sixteen hours",
-                "atPct": 48.2,
-                "view": "photo",
-                "photoId": "1961_tanks",
-                "eraStamp": "27 OCT 1961",
+                "eraStamp": "100 METRES APART",
                 "camera": {
                   "from": [
                     50,
-                    48,
-                    1.04
+                    50,
+                    1
                   ],
                   "to": [
                     50,
-                    48,
+                    50,
                     1
                   ]
                 },
-                "atSec": 10.46
+                "highlights": [
+                  {
+                    "shape": "rect",
+                    "x": 29,
+                    "y": 20,
+                    "w": 30,
+                    "h": 16,
+                    "tone": "red",
+                    "label": "Soviet T-55 Tanks",
+                    "labelPos": [
+                      44,
+                      12
+                    ]
+                  }
+                ],
+                "atSec": 6.4,
+                "atPct": 29.5
               },
               {
-                "triggerPhrase": "President Kennedy",
-                "atPct": 74,
+                "triggerPhrase": "engines roared",
+                "view": "photo",
+                "photoId": "1961_tanks",
+                "eraStamp": "16 HOURS · ENGINES ROARING",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    44,
+                    1.12
+                  ]
+                },
+                "atSec": 11.64,
+                "atPct": 53.6
+              },
+              {
+                "triggerPhrase": "secret talks between President Kennedy",
                 "view": "photo",
                 "photoId": "jfk_khrushchev",
                 "transition": "fast",
-                "eraStamp": "JUNE–OCT 1961",
+                "eraStamp": "VIENNA · 1961",
                 "camera": {
                   "from": [
+                    46,
                     50,
-                    48,
                     1
                   ],
                   "to": [
-                    50,
+                    54,
                     46,
                     1.06
                   ]
                 },
-                "callouts": [
-                  {
-                    "x": 28,
-                    "y": 30,
-                    "label": "Khrushchev",
-                    "tone": "red"
-                  },
-                  {
-                    "x": 70,
-                    "y": 30,
-                    "label": "Kennedy",
-                    "tone": "sky"
-                  }
-                ],
-                "atSec": 16.08
+                "atSec": 14.82,
+                "atPct": 68.2
               },
               {
                 "triggerPhrase": "pulled both sides back",
-                "atPct": 84.4,
                 "view": "photo",
                 "photoId": "guards_standdown_1961",
                 "transition": "fast",
-                "eraStamp": "30 OCT 1961",
+                "eraStamp": "28 OCT 1961 · STAND DOWN",
                 "camera": {
                   "from": [
-                    50,
-                    44,
+                    52,
+                    46,
                     1.08
                   ],
                   "to": [
-                    50,
-                    42,
-                    1.12
+                    48,
+                    52,
+                    1.02
                   ]
                 },
-                "atSec": 18.34
+                "atSec": 18.34,
+                "atPct": 84.4
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s03_b2.mp3?v=07bc9fa4",
             "durationSec": 21.72,
             "captionChunks": [
               {
-                "startSec": 0,
+                "startSec": 0.0,
                 "endSec": 7.58,
                 "text": "On 27 October 1961, American M48 tanks rolled up to the white line facing Soviet T-55"
               },
@@ -2378,78 +2644,64 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "photo",
-                "photoId": "today",
-                "transition": "dissolve",
-                "eraStamp": "TODAY",
-                "camera": {
-                  "from": [
-                    50,
-                    50,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    48,
-                    1.06
-                  ]
-                }
+                "view": "wipe",
+                "beforePhotoId": "charlie_1961_aligned",
+                "afterPhotoId": "charlie_today_aligned",
+                "beforeLabel": "OCT 1961 · TANKS",
+                "afterLabel": "TODAY · FRIEDRICHSTR.",
+                "fromPct": 84,
+                "toPct": 16,
+                "sweepSec": 4,
+                "startDelayMs": 350,
+                "eraStamp": "1961 ↔ TODAY"
               },
               {
                 "triggerPhrase": "10 November 1989",
-                "atPct": 47.5,
                 "view": "photo",
                 "photoId": "1989_night",
                 "transition": "fast",
                 "eraStamp": "10 NOV 1989",
                 "camera": {
                   "from": [
-                    46,
-                    52,
+                    50,
+                    50,
                     1
                   ],
                   "to": [
-                    46,
-                    48,
-                    1.06
+                    56,
+                    44,
+                    1.08
                   ]
                 },
-                "atSec": 7.62
+                "atSec": 7.62,
+                "atPct": 47.5
               },
               {
-                "triggerPhrase": "straight past that very sign",
-                "atPct": 86.4,
+                "triggerPhrase": "ordinary Berliners strolled",
                 "view": "photo",
                 "photoId": "1989_night",
-                "eraStamp": "10 NOV 1989",
+                "eraStamp": "10 NOV 1989 · OPEN SIGN",
                 "camera": {
                   "from": [
-                    30,
-                    36,
-                    1.18
+                    56,
+                    44,
+                    1.08
                   ],
                   "to": [
-                    24,
-                    34,
-                    1.24
+                    48,
+                    48,
+                    1.14
                   ]
                 },
-                "callouts": [
-                  {
-                    "x": 16,
-                    "y": 32,
-                    "label": "American Sector Sign",
-                    "tone": "gold"
-                  }
-                ],
-                "atSec": 13.86
+                "atSec": 12.28,
+                "atPct": 76.6
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s03_b3.mp3?v=a7f607ad",
             "durationSec": 16.04,
             "captionChunks": [
               {
-                "startSec": 0,
+                "startSec": 0.0,
                 "endSec": 4.08,
                 "text": "Today, cafés and visitors fill the junction around a replica guard booth."
               },
@@ -2541,6 +2793,21 @@
           "src": "/images/step_into/divided_berlin/wall_cobbles_chausseestrasse.jpg",
           "alt": "Double row of granite cobblestones set flush across a modern Berlin pavement marking the vanished path of the Berlin Wall",
           "credit": "Sarah Stierch · Wikimedia Commons (CC BY 4.0)"
+        },
+        {
+          "id": "ghost_stations_map",
+          "label": "Ghost Stations Map (U6, U8 & S-Bahn)",
+          "src": "/images/step_into/divided_berlin/berlin_ghost_stations_map.png",
+          "alt": "Detailed dark map of Central Berlin showing West Berlin U6, U8, and Nord-Süd S-Bahn rail lines running non-stop underground beneath East Berlin past sealed ghost stations including Nordbahnhof, Stadtmitte, and Potsdamer Platz",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
+        },
+        {
+          "id": "potsdamer_1973_sign",
+          "label": "1973 · Potsdamer Platz Sign & Wall",
+          "src": "/images/step_into/divided_berlin/potsdamer_1973_sign.jpg",
+          "alt": "Black-and-white 1973 photograph of the Potsdamer Platz and Potsdamer Straße street signs standing directly in front of the concrete Berlin Wall",
+          "credit": "Willy Pragher / Landesarchiv Baden-Württemberg (CC BY 3.0)"
         }
       ],
       "audio": {
@@ -2557,24 +2824,65 @@
                 "view": "map",
                 "mapStyle": "wall_1961",
                 "routeFromPrev": true,
-                "eraStamp": "1961–1989",
+                "eraStamp": "POTSDAMER PLATZ",
                 "mapFocus": {
-                  "x": 47,
-                  "y": 53,
-                  "zoom": 1.9
+                  "x": 46,
+                  "y": 52,
+                  "zoom": 1.72
                 },
-                "travelLabel": "Walking West · Checkpoint Charlie → Potsdamer Platz (1 km)"
+                "travelLabel": "1 km West · Where Three Sectors Met"
               },
               {
                 "triggerPhrase": "In the 1930s",
-                "atPct": 33.4,
                 "view": "photo",
                 "photoId": "1932",
                 "transition": "fast",
-                "eraStamp": "1933",
+                "eraStamp": "1932 · BUSIEST SQUARE",
                 "camera": {
                   "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.06
+                  ]
+                },
+                "atSec": 7.14,
+                "atPct": 33.4
+              },
+              {
+                "triggerPhrase": "After wartime bombing",
+                "view": "photo",
+                "photoId": "1945_ruins",
+                "transition": "fast",
+                "eraStamp": "JULY 1945",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1.06
+                  ],
+                  "to": [
+                    50,
                     44,
+                    1.12
+                  ]
+                },
+                "atSec": 13.32,
+                "atPct": 62.3
+              },
+              {
+                "triggerPhrase": "bulldozed the square",
+                "view": "photo",
+                "photoId": "1965_waste",
+                "transition": "fast",
+                "eraStamp": "1965 · WASTELAND",
+                "camera": {
+                  "from": [
+                    46,
                     52,
                     1
                   ],
@@ -2584,49 +2892,8 @@
                     1.08
                   ]
                 },
-                "atSec": 7.14
-              },
-              {
-                "triggerPhrase": "After wartime bombing",
-                "atPct": 62.3,
-                "view": "photo",
-                "photoId": "1945_ruins",
-                "transition": "fast",
-                "eraStamp": "JULY 1945",
-                "camera": {
-                  "from": [
-                    48,
-                    44,
-                    1.08
-                  ],
-                  "to": [
-                    54,
-                    42,
-                    1.12
-                  ]
-                },
-                "atSec": 13.32
-              },
-              {
-                "triggerPhrase": "bulldozed the square",
-                "atPct": 79.4,
-                "view": "photo",
-                "photoId": "1965_waste",
-                "transition": "fast",
-                "eraStamp": "JULY 1965",
-                "camera": {
-                  "from": [
-                    50,
-                    52,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    48,
-                    1.08
-                  ]
-                },
-                "atSec": 16.98
+                "atSec": 16.98,
+                "atPct": 79.4
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s04_b1.mp3?v=09df9a15",
@@ -2669,66 +2936,81 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "svg",
-                "sceneId": "berlin_ghost_stations",
-                "step": 1,
-                "eraStamp": "1961–1989"
-              },
-              {
-                "triggerPhrase": "straight beneath East Berlin",
-                "atPct": 22,
-                "view": "svg",
-                "sceneId": "berlin_ghost_stations",
-                "step": 2,
-                "eraStamp": "1961–1989",
-                "atSec": 4.34
-              },
-              {
-                "triggerPhrase": "ghost stations",
-                "atPct": 57.5,
-                "view": "svg",
-                "sceneId": "berlin_ghost_stations",
-                "step": 3,
-                "eraStamp": "1961–1989",
-                "atSec": 11.32
-              },
-              {
-                "triggerPhrase": "sealed behind steel plates",
-                "atPct": 62.9,
                 "view": "photo",
-                "photoId": "ghost_station",
-                "transition": "fast",
-                "eraStamp": "NOV 1989",
+                "photoId": "ghost_stations_map",
+                "transition": "dissolve",
+                "eraStamp": "1961–1989 · UNDERGROUND",
                 "camera": {
                   "from": [
                     50,
-                    56,
+                    50,
                     1
                   ],
                   "to": [
                     50,
-                    46,
-                    1.08
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "triggerPhrase": "Potsdamer Platz and nearby Stadtmitte",
+                "view": "photo",
+                "photoId": "ghost_stations_map",
+                "eraStamp": "SEALED STATIONS",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 56,
-                    "y": 60,
-                    "label": "Welded Steel Plate",
+                    "shape": "ellipse",
+                    "cx": 41.4,
+                    "cy": 73.6,
+                    "rx": 2.1,
+                    "ry": 4.7,
+                    "tone": "gold"
+                  },
+                  {
+                    "shape": "ellipse",
+                    "cx": 47.8,
+                    "cy": 70.7,
+                    "rx": 2.1,
+                    "ry": 4.7,
                     "tone": "red"
                   }
                 ],
-                "atSec": 12.4
+                "atSec": 7.34,
+                "atPct": 37.3
               },
               {
-                "triggerPhrase": "armed guards in the dark",
-                "atPct": 86.6,
-                "view": "svg",
-                "sceneId": "berlin_ghost_stations",
-                "step": 4,
-                "eraStamp": "1961–1989",
-                "atSec": 17.06
+                "triggerPhrase": "sealed behind steel plates",
+                "view": "photo",
+                "photoId": "ghost_station",
+                "transition": "fast",
+                "eraStamp": "STADTMITTE · 1989",
+                "camera": {
+                  "from": [
+                    50,
+                    54,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    44,
+                    1.1
+                  ]
+                },
+                "atSec": 12.4,
+                "atPct": 62.9
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s04_b2.mp3?v=ab18582f",
@@ -2768,7 +3050,7 @@
                 "view": "photo",
                 "photoId": "today",
                 "transition": "dissolve",
-                "eraStamp": "TODAY",
+                "eraStamp": "TODAY · REBUILT SKYLINE",
                 "camera": {
                   "from": [
                     50,
@@ -2785,18 +3067,19 @@
               {
                 "triggerPhrase": "turning Potsdamer Platz",
                 "view": "photo",
-                "photoId": "today",
-                "eraStamp": "TODAY · REBUILT SKYLINE",
+                "photoId": "potsdamer_1973_sign",
+                "transition": "fast",
+                "eraStamp": "1973 · BEFORE",
                 "camera": {
                   "from": [
                     50,
-                    42,
-                    1.08
+                    50,
+                    1
                   ],
                   "to": [
-                    64,
-                    48,
-                    1.14
+                    50,
+                    46,
+                    1.06
                   ]
                 },
                 "atSec": 4.34,
@@ -2804,11 +3087,10 @@
               },
               {
                 "triggerPhrase": "double cobblestone line",
-                "atPct": 65.1,
                 "view": "photo",
                 "photoId": "cobbles",
                 "transition": "fast",
-                "eraStamp": "TODAY",
+                "eraStamp": "TODAY · VANISHED BORDER",
                 "camera": {
                   "from": [
                     46,
@@ -2821,14 +3103,15 @@
                     1.06
                   ]
                 },
-                "atSec": 11.26
+                "atSec": 11.26,
+                "atPct": 65.1
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s04_b3.mp3?v=0d58d59b",
             "durationSec": 17.3,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.04,
                 "text": "After reunification, glass towers shot up out of empty border sand —"
               },
@@ -2972,7 +3255,7 @@
               },
               {
                 "triggerPhrase": "peaceful protesters",
-                "atPct": 37.0,
+                "atPct": 37,
                 "view": "photo",
                 "photoId": "leipzig_1989",
                 "transition": "fast",
@@ -3037,7 +3320,7 @@
             "durationSec": 20.5,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 3.48,
                 "text": "By autumn 1989, the Cold War was unravelling."
               },
@@ -3075,72 +3358,107 @@
                 "camera": {
                   "from": [
                     50,
-                    48,
+                    50,
                     1
                   ],
                   "to": [
-                    74,
-                    34,
-                    1.24
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 79,
-                    "y": 28,
+                    "shape": "ellipse",
+                    "cx": 79,
+                    "cy": 36,
+                    "rx": 9,
+                    "ry": 22,
+                    "tone": "gold",
                     "label": "Günter Schabowski",
-                    "tone": "gold"
+                    "labelPos": [
+                      62,
+                      22
+                    ]
                   }
                 ]
               },
               {
-                "triggerPhrase": "East German spokesman",
+                "triggerPhrase": "On live television",
                 "view": "photo",
                 "photoId": "schabowski_1989",
-                "eraStamp": "9 NOV 1989 · LIVE TV",
+                "eraStamp": "9 NOV 1989 · 18:57 LIVE TV",
                 "camera": {
                   "from": [
-                    52,
-                    46,
-                    1.06
+                    50,
+                    50,
+                    1
                   ],
                   "to": [
-                    74,
-                    34,
-                    1.24
+                    50,
+                    50,
+                    1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 79,
-                    "y": 28,
-                    "label": "Günter Schabowski",
-                    "tone": "gold"
+                    "shape": "rect",
+                    "x": 64,
+                    "y": 58,
+                    "w": 28,
+                    "h": 24,
+                    "tone": "sky",
+                    "label": "Misread Travel Notes",
+                    "labelPos": [
+                      50,
+                      70
+                    ]
                   }
                 ],
-                "atSec": 6.24,
-                "atPct": 32.1
+                "atSec": 3.0,
+                "atPct": 15.4
               },
               {
-                "triggerPhrase": "Thousands rushed straight",
-                "atPct": 69.7,
+                "triggerPhrase": "stumbled over his notes",
                 "view": "photo",
                 "photoId": "1989_crowds",
                 "transition": "fast",
-                "eraStamp": "9 NOV 1989 · 22:30",
+                "eraStamp": "9 NOV 1989 · CROWDS",
                 "camera": {
                   "from": [
-                    44,
+                    48,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    46,
+                    1.08
+                  ]
+                },
+                "atSec": 8.36,
+                "atPct": 43.0
+              },
+              {
+                "triggerPhrase": "Thousands rushed straight",
+                "view": "photo",
+                "photoId": "test_the_west_1989",
+                "transition": "fast",
+                "eraStamp": "9–10 NOV 1989",
+                "camera": {
+                  "from": [
+                    46,
                     52,
                     1
                   ],
                   "to": [
                     58,
-                    48,
-                    1.06
+                    46,
+                    1.08
                   ]
                 },
-                "atSec": 13.56
+                "atSec": 13.56,
+                "atPct": 69.7
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s05_b2.mp3?v=4df6ffb3",
@@ -3180,28 +3498,19 @@
                 "atPct": 0,
                 "view": "photo",
                 "photoId": "1989_crowds",
-                "transition": "cut",
-                "eraStamp": "9 NOV 1989 · 23:30",
+                "eraStamp": "23:29 · GATE OPENS",
                 "camera": {
                   "from": [
-                    30,
-                    56,
-                    1.15
+                    50,
+                    50,
+                    1
                   ],
                   "to": [
-                    18,
-                    54,
-                    1.28
+                    50,
+                    50,
+                    1
                   ]
-                },
-                "callouts": [
-                  {
-                    "x": 16,
-                    "y": 46,
-                    "label": "Opened Gate & Watchtower",
-                    "tone": "gold"
-                  }
-                ]
+                }
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s05_b3.mp3?v=e05051cf",
@@ -3212,7 +3521,10 @@
                 "endSec": 3.31,
                 "text": "That's why I gave my people the order: Open the barrier!"
               }
-            ]
+            ],
+            "eyewitnessStyle": "full_screen",
+            "eyewitnessQuote": "That's why I gave my people the order: Open the barrier!",
+            "eyewitnessAttribution": "Harald Jäger · Border Commander, Bornholmer Straße, 9 Nov 1989"
           },
           {
             "speaker": "coGuide",
@@ -3301,12 +3613,12 @@
             "durationSec": 19.8,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.62,
                 "text": "Cheering East Berliners poured over the bridge in small East German Trabant cars —"
               },
               {
-                "startSec": 5.0,
+                "startSec": 5,
                 "endSec": 8.84,
                 "text": "photographed right here the very next morning, 10 November 1989."
               },
@@ -3429,6 +3741,14 @@
           "src": "/images/step_into/divided_berlin/berlin_germany_reunited_today.png",
           "alt": "Map of reunited Germany with no Inner German Border and Berlin restored as the capital",
           "credit": "HistoryStep Cartography · © OpenMapTiles © OpenStreetMap contributors"
+        },
+        {
+          "id": "divided_germany_1961",
+          "label": "Divided Germany (1961–1989)",
+          "src": "/images/step_into/divided_berlin/berlin_germany_divided_1961.png",
+          "alt": "Map of Divided Germany from 1961 to 1989 showing West Germany (FRG), East Germany (GDR), the Inner German Border, and walled West Berlin",
+          "credit": "HistoryStep Cartography · OpenMapTiles / OpenStreetMap (ODbL 1.0)",
+          "fit": "contain"
         }
       ],
       "audio": {
@@ -3554,7 +3874,7 @@
                 "view": "photo",
                 "photoId": "1978_aligned",
                 "transition": "dissolve",
-                "eraStamp": "FEB 1978",
+                "eraStamp": "FEB 1978 · SEALED",
                 "camera": {
                   "from": [
                     50,
@@ -3585,12 +3905,19 @@
                     1
                   ]
                 },
-                "callouts": [
+                "highlights": [
                   {
-                    "x": 50,
-                    "y": 22,
-                    "label": "Same 6 Columns · Sealed Behind Wall",
-                    "tone": "gold"
+                    "shape": "rect",
+                    "x": 18,
+                    "y": 36,
+                    "w": 64,
+                    "h": 48,
+                    "tone": "gold",
+                    "label": "Same 6 Columns Locked",
+                    "labelPos": [
+                      50,
+                      26
+                    ]
                   }
                 ],
                 "atSec": 4.88,
@@ -3598,78 +3925,45 @@
               },
               {
                 "triggerPhrase": "joyful crowds climbed",
-                "atPct": 50.2,
-                "view": "photo",
-                "photoId": "mauerfall_1989",
-                "transition": "fast",
-                "eraStamp": "NOV 1989",
-                "camera": {
-                  "from": [
-                    50,
-                    52,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    44,
-                    1.08
-                  ]
-                },
-                "atSec": 9.88
+                "view": "wipe",
+                "beforePhotoId": "1978_aligned",
+                "afterPhotoId": "1989_aligned",
+                "beforeLabel": "FEB 1978 · SEALED",
+                "afterLabel": "DEC 1989 · OPENING",
+                "fromPct": 88,
+                "toPct": 12,
+                "sweepSec": 2.2,
+                "startDelayMs": 120,
+                "eraStamp": "1978 ↔ 1989",
+                "atSec": 9.88,
+                "atPct": 50.2
               },
               {
                 "triggerPhrase": "as cranes hoisted",
-                "atPct": 62.1,
-                "view": "photo",
-                "photoId": "1989_aligned",
-                "fadeDurSec": 2.2,
-                "eraStamp": "DEC 1989",
-                "camera": {
-                  "from": [
-                    50,
-                    50,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    50,
-                    1
-                  ]
-                },
-                "atSec": 12.22
-              },
-              {
-                "triggerPhrase": "reunited in 1990",
-                "atPct": 77.4,
-                "view": "photo",
-                "photoId": "today_aligned",
-                "fadeDurSec": 2.4,
-                "eraStamp": "TODAY",
-                "camera": {
-                  "from": [
-                    50,
-                    50,
-                    1
-                  ],
-                  "to": [
-                    50,
-                    50,
-                    1
-                  ]
-                },
-                "atSec": 15.22
+                "view": "wipe",
+                "beforePhotoId": "1989_aligned",
+                "afterPhotoId": "today_aligned",
+                "beforeLabel": "DEC 1989 · CRANES",
+                "afterLabel": "TODAY · OPEN ARCH",
+                "fromPct": 88,
+                "toPct": 12,
+                "sweepSec": 3.4,
+                "startDelayMs": 150,
+                "eraStamp": "1989 ↔ TODAY",
+                "atSec": 12.22,
+                "atPct": 62.1
               }
             ],
             "audioSrc": "/audio/step_into/divided_berlin/s06_b2.mp3?v=b7790296",
             "durationSec": 19.67,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.12,
                 "text": "Now watch these exact same six columns stay locked across decades."
               },
               {
-                "startSec": 5.0,
+                "startSec": 5,
                 "endSec": 7.82,
                 "text": "In winter 1978, the Wall blocked the arch completely."
               },
@@ -3733,7 +4027,7 @@
               },
               {
                 "triggerPhrase": "double line of cobblestones",
-                "atPct": 54.0,
+                "atPct": 54,
                 "view": "photo",
                 "photoId": "cobbles_final",
                 "transition": "fast",
@@ -3777,7 +4071,7 @@
             "durationSec": 18.21,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 2.6,
                 "text": "Today, Pariser Platz glows calmly at dusk —"
               },
@@ -3810,56 +4104,44 @@
             "visualCues": [
               {
                 "atPct": 0,
-                "view": "svg",
-                "sceneId": "berlin_1989_reunification",
-                "step": 1,
-                "eraStamp": "1961–1989"
-              },
-              {
-                "triggerPhrase": "border vanish",
-                "atPct": 11.2,
-                "view": "svg",
-                "sceneId": "berlin_1989_reunification",
-                "step": 2,
-                "eraStamp": "9 NOV 1989",
-                "atSec": 2.66
-              },
-              {
-                "triggerPhrase": "one reunited Germany",
-                "atPct": 16.5,
-                "view": "svg",
-                "sceneId": "berlin_1989_reunification",
-                "step": 3,
-                "eraStamp": "3 OCT 1990",
-                "atSec": 3.9
+                "view": "wipe",
+                "beforePhotoId": "divided_germany_1961",
+                "afterPhotoId": "reunited_map",
+                "beforeLabel": "1961–1989 · DIVIDED",
+                "afterLabel": "3 OCT 1990 · REUNITED",
+                "fromPct": 86,
+                "toPct": 12,
+                "sweepSec": 4,
+                "startDelayMs": 350,
+                "hideLabels": true,
+                "eraStamp": "1961–89 ↔ 1990"
               },
               {
                 "triggerPhrase": "Six real places",
-                "atPct": 26.7,
                 "view": "photo",
                 "photoId": "reunited_map",
                 "transition": "dissolve",
-                "eraStamp": "TODAY",
+                "eraStamp": "TODAY · REUNITED",
                 "camera": {
                   "from": [
                     50,
-                    48,
-                    1.06
+                    50,
+                    1
                   ],
                   "to": [
                     50,
                     50,
-                    1
+                    1.04
                   ]
                 },
-                "atSec": 6.32
+                "atSec": 6.32,
+                "atPct": 26.7
               },
               {
                 "triggerPhrase": "leave one lasting question",
-                "atPct": 59.5,
                 "view": "photo",
                 "photoId": "today_aligned",
-                "fadeDurSec": 2.4,
+                "fadeDurSec": 2.2,
                 "eraStamp": "TODAY",
                 "camera": {
                   "from": [
@@ -3870,10 +4152,11 @@
                   "to": [
                     50,
                     48,
-                    1.06
+                    1.05
                   ]
                 },
-                "atSec": 14.1
+                "atSec": 14.1,
+                "atPct": 59.5
               },
               {
                 "triggerPhrase": "fall peacefully in one night",
@@ -3884,7 +4167,7 @@
                   "from": [
                     50,
                     48,
-                    1.06
+                    1.05
                   ],
                   "to": [
                     50,
@@ -3900,7 +4183,7 @@
             "durationSec": 23.68,
             "captionChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.82,
                 "text": "Pull back one last time — and watch the Cold War border vanish into one reunited"
               },
@@ -3929,5 +4212,6 @@
         ]
       }
     }
-  ]
+  ],
+  "subtitle": "Tempelhof to Brandenburg Gate — Broadcast Archive Documentary"
 }

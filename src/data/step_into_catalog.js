@@ -288,7 +288,7 @@ export const STEP_INTO_CATALOG = [
       label: 'Edexcel GCSE Cold War (1941–91)',
     },
     dataUrl: '/data/step_into/divided_berlin.json',
-    featureBadges: ['6 Berlin Sites', 'Animated Diagrams', '3-Era Gate Wipe', 'Eyewitness Voices'],
+    featureBadges: ['6 Berlin Sites', '4 Live Time-Wipes', 'Sketched Photo Highlights', 'Eyewitness Quotes'],
     examTags: ['Edexcel Cold War', 'AQA Cold War', 'Edexcel IGCSE', 'CIE 20c Core', 'KS3 Cold War'],
     linkedUnits: ['gcse_cold_war', 'aqa_cold_war', 'igcse_edexcel_cold_war', 'cie_20c_core', 'cold_war'],
     unitLabel: 'Step Into: Divided Berlin',

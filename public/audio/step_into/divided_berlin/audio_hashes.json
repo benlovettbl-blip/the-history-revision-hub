@@ -191,11 +191,11 @@
       "updatedAt": "2026-12-20T22:35:40.364Z"
     },
     "s02_b6": {
-      "hash": "b19cd18b9b0afeb5",
-      "bytes": 58700,
+      "hash": "2ac2ab0057c53ce3",
+      "bytes": 60044,
       "voiceKey": "rev_male_northern_gb",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-20T22:35:41.813Z"
+      "updatedAt": "2026-12-21T00:46:02.803Z"
     }
   }
 }
