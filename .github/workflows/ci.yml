@@ -26,10 +26,12 @@ jobs:
       - name: Institutional Neutrality & Sanitization Gate
         run: node scripts/verify_sanitization.cjs
 
-      - name: Staff Auth & Rankings Security Gate
+      - name: Staff Auth, Privacy, Attribution & Rankings Security Gate
         run: |
           node scripts/audit_staff_security_gate.mjs
           node scripts/test_school_config_api.mjs
+          node scripts/audit_privacy_compliance.cjs
+          node scripts/audit_historian_attribution.cjs
 
       - name: Visual Integrity, Provenance & Zero-AI Gate
         run: |
@@ -38,11 +40,15 @@ jobs:
           node scripts/lint_source_fidelity.cjs
           node scripts/audit_infographics.cjs
 
-      - name: Stage Answerability, Do Now & Retrieval Companion Gate
+      - name: Stage Answerability, Do Now, Mocks, Timelines, Literary, Museum & Retrieval Gate
         run: |
           node scripts/audit_narrative_question_answerability.cjs --strict
           node scripts/audit_donow_grounding.cjs
           node scripts/audit_all_retrieval_companions.cjs
+          node scripts/audit_mock_calibration_and_hygiene.cjs
+          node scripts/audit_literary_companions.cjs
+          node scripts/audit_museum_v2.cjs
+          node scripts/verify_living_timelines.cjs --all
 
       - name: Production Vite Build, Cloudflare Edge Limits & SEO Parity Gate
         run: |

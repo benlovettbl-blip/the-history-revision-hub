@@ -607,8 +607,10 @@ console.log(`AI / Synthetic Artifacts Detected: ${aiArtifactViolations}`);
 console.log(`Commercial IP / Rights Violations: ${commercialRightsViolations}`);
 console.log('----------------------------------------------------------------------\n');
 
-// Generate Master Visual Audit Gallery
-generateGalleryHTML(galleryItems);
+// Generate Master Visual Audit Gallery only when explicitly requested
+if (process.argv.includes('--write-gallery')) {
+  generateGalleryHTML(galleryItems);
+}
 
 if (
   fileMissingViolations > 0 ||

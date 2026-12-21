@@ -449,6 +449,97 @@ async function runSuite() {
       }
       await page.close();
     }
+
+    // 6. KS1 Unit & Step Into: 1666 London (Safeguarding + Zero Errors)
+    {
+      const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
+      await page.goto(`${origin}/ks1-great-fire-of-london/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForFunction(() => (document.body.innerText || '').length > 150, { timeout: 15000 });
+      const ks1Check = await page.evaluate(() => {
+        const text = (document.getElementById('main-content')?.innerText || document.body.innerText || '').toLowerCase();
+        return { hasAtrocityLeak: /\b(shoah|auschwitz|treblinka|holocaust)\b/.test(text) };
+      });
+      await page.goto(`${origin}/step-into/london_1666/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForFunction(() => (document.body.innerText || '').length > 100, { timeout: 15000 });
+      const si1666Check = await page.evaluate(() => {
+        const text = (document.body.innerText || '').toLowerCase();
+        return {
+          hasAtrocityLeak: /\b(shoah|auschwitz|treblinka|holocaust)\b/.test(text),
+          hasContent: text.includes('1666') || text.includes('london'),
+        };
+      });
+
+      if (pageErrors.length) fail('KS1 & Step Into: 1666 London', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('KS1 & Step Into: 1666 London', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (ks1Check.hasAtrocityLeak || si1666Check.hasAtrocityLeak) fail('KS1 & Step Into: 1666 London', 'Detected KS3/GCSE atrocity leak in KS1 surface');
+      else if (!si1666Check.hasContent) fail('KS1 & Step Into: 1666 London', 'Step Into 1666 London did not render expected content');
+      else pass('KS1 & Step Into: 1666 London', '0 atrocity leaks, 0 errors, content rendered');
+      await page.close();
+    }
+
+    // 7. KS3 Unit (Desktop + 390px Mobile Overflow)
+    {
+      const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
+      await page.goto(`${origin}/interwar-dictatorships-second-world-war-1919-1945/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForFunction(() => (document.body.innerText || '').length > 200, { timeout: 15000 });
+      await page.setViewport({ width: 390, height: 844, isMobile: true, hasTouch: true });
+      await new Promise((r) => setTimeout(r, 200));
+      const ks3Mobile = await page.evaluate(() => ({
+        scrollWidth: document.documentElement.scrollWidth,
+        innerWidth: window.innerWidth,
+        hasContent: (document.getElementById('main-content')?.innerText || '').length > 100,
+      }));
+
+      if (pageErrors.length) fail('KS3 Unit (Desktop + Mobile 390px)', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('KS3 Unit (Desktop + Mobile 390px)', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (!ks3Mobile.hasContent) fail('KS3 Unit (Desktop + Mobile 390px)', 'Main content did not render');
+      else if (ks3Mobile.scrollWidth > ks3Mobile.innerWidth + 4) {
+        fail('KS3 Unit (Desktop + Mobile 390px)', `Horizontal overflow: scrollWidth=${ks3Mobile.scrollWidth} > innerWidth=${ks3Mobile.innerWidth}`);
+      } else pass('KS3 Unit (Desktop + Mobile 390px)', `0px overflow (${ks3Mobile.scrollWidth}/${ks3Mobile.innerWidth}px), 0 errors`);
+      await page.close();
+    }
+
+    // 8. Step Into Divided Berlin v4.1 & The Library
+    {
+      const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
+      await page.goto(`${origin}/step-into/divided_berlin/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForFunction(() => (document.body.innerText || '').length > 100, { timeout: 15000 });
+      const berlinOk = await page.evaluate(() => /berlin/i.test(document.body.innerText || ''));
+
+      await page.goto(`${origin}/library/`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForFunction(() => (document.body.innerText || '').length > 150, { timeout: 15000 });
+      const libraryOk = await page.evaluate(() => /library/i.test(document.body.innerText || ''));
+
+      if (pageErrors.length) fail('Step Into Berlin & /library/', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('Step Into Berlin & /library/', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (!berlinOk || !libraryOk) fail('Step Into Berlin & /library/', `Render check failed (berlin=${berlinOk}, library=${libraryOk})`);
+      else pass('Step Into Berlin & /library/', 'Both routes rendered cleanly, 0 errors');
+      await page.close();
+    }
+
+    // 9. Master Rights Register JSON Viewer
+    {
+      const { page, pageErrors, failedLocal } = await createMonitoredPage({ width: 1280, height: 800 });
+      await page.goto(`${origin}/master_rights_register.html`, { waitUntil: 'networkidle2', timeout: 30000 });
+      await page.waitForFunction(
+        () => document.querySelectorAll('#rows-body tr').length > 50,
+        { timeout: 15000 },
+      );
+      const beforeCount = await page.evaluate(() => document.querySelectorAll('#rows-body tr').length);
+      await page.type('#q-input', 'Imperial War');
+      await new Promise((r) => setTimeout(r, 250));
+      const searchCheck = await page.evaluate(() => ({
+        filteredText: document.getElementById('stat-filtered')?.textContent || '',
+        rowCount: document.querySelectorAll('#rows-body tr').length,
+      }));
+
+      if (pageErrors.length) fail('Master Rights Register Viewer', `Uncaught JS errors: ${pageErrors.join(' | ')}`);
+      else if (failedLocal.length) fail('Master Rights Register Viewer', `Failed local assets: ${failedLocal.slice(0, 5).join(', ')}`);
+      else if (beforeCount <= 50 || searchCheck.rowCount === 0) {
+        fail('Master Rights Register Viewer', `Pagination/search check failed (before=${beforeCount}, after=${searchCheck.rowCount})`);
+      } else pass('Master Rights Register Viewer', `Loaded JSON (${beforeCount} rows p.1), search "Imperial War" -> ${searchCheck.filteredText} matches, 0 errors`);
+      await page.close();
+    }
   } finally {
     if (browser) await browser.close();
     server.close();
