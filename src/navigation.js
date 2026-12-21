@@ -3561,8 +3561,41 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   const catalogEntry = getUnitCatalogEntry(unitId);
 
-  // Unit Cinema & Visual Overviews (opens single-home Course Cinema drawer)
+  // Rapid Maps (35s 2-Pass Revision — strictly scoped to units with a Rapid Map manifest)
   const isKs2UnitNav = isKs2UnitIdentifier(unitId, unitData);
+  const navUnitRapidMaps = document.getElementById('nav-unit-rapid-maps');
+  const hasRapidMapsUnit = Boolean(
+    !isKs1UnitNav &&
+      !isKs2UnitNav &&
+      typeof window !== 'undefined' &&
+      typeof window.hasRapidMapUnit === 'function' &&
+      window.hasRapidMapUnit(unitId),
+  );
+  if (navUnitRapidMaps) {
+    navUnitRapidMaps.style.display = hasRapidMapsUnit ? 'flex' : 'none';
+    if (hasRapidMapsUnit) {
+      const openRapidMaps = (e) => {
+        if (e) e.stopPropagation();
+        if (window.innerWidth < 933) {
+          document.getElementById('app-sidebar')?.classList.remove('mobile-open');
+          document.querySelector('.sidebar-overlay')?.classList.remove('active');
+        }
+        window.openRapidMapModal?.(unitId, null, { autoNext: true });
+      };
+      navUnitRapidMaps.onclick = openRapidMaps;
+      navUnitRapidMaps.onkeydown = (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openRapidMaps(e);
+        }
+      };
+    } else {
+      navUnitRapidMaps.onclick = null;
+      navUnitRapidMaps.onkeydown = null;
+    }
+  }
+
+  // Unit Cinema & Visual Overviews (promoted into STUDY PATH on GCSE/KS3; stays inside Explore More on KS2)
   const manifestInfos =
     typeof window !== 'undefined' &&
     window.__INFOGRAPHICS_MANIFEST__ &&
@@ -3577,10 +3610,24 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       manifestInfos.length > 0,
   );
   if (navUnitInfographics) {
+    const unitWorkspaceEl = document.getElementById('sidebar-unit-workspace');
+    const reviseCtaEl = document.getElementById('sidebar-gcse-revise-cta');
+    const exploreContentEl = document.getElementById('sidebar-unit-explore-content');
+    if (!isKs1UnitNav && !isKs2UnitNav && unitWorkspaceEl && reviseCtaEl) {
+      if (navUnitInfographics.parentElement !== unitWorkspaceEl || navUnitInfographics.nextElementSibling !== reviseCtaEl) {
+        unitWorkspaceEl.insertBefore(navUnitInfographics, reviseCtaEl);
+      }
+      navUnitInfographics.innerHTML =
+        '<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>Quick Stories</span><span class="unit-lesson-count-pill" style="margin-left:auto;" aria-hidden="true">2m</span>';
+    } else {
+      if (exploreContentEl && navUnitInfographics.parentElement !== exploreContentEl) {
+        exploreContentEl.insertBefore(navUnitInfographics, exploreContentEl.firstChild);
+      }
+      navUnitInfographics.innerHTML =
+        `<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>${isKs2UnitNav ? 'Storytime Cinema' : 'Quick Stories'}</span>`;
+    }
     navUnitInfographics.style.display = hasCatalogInfographics ? 'flex' : 'none';
     delete navUnitInfographics.dataset.action;
-    navUnitInfographics.innerHTML =
-      `<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>${isKs2UnitNav ? 'Storytime Cinema' : 'Quick Stories'}</span>`;
     if (!hasCatalogInfographics && typeof window !== 'undefined' && !window.__INFOGRAPHICS_MANIFEST__ && typeof window.getInfographicsManifest === 'function') {
       window.getInfographicsManifest().then((m) => {
         const list = Array.isArray(m?.[unitId]) ? m[unitId].filter((it) => it && (it.image || it.interactiveUrl)) : [];

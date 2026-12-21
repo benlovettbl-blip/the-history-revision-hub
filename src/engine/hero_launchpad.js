@@ -715,6 +715,14 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       (cfg.stage === 'gcse' ||
         (Array.isArray(unitData?.mock_exams) && unitData.mock_exams.length > 0)),
   );
+  const hasRapidMap = Boolean(
+    !isKs1 &&
+      !isKs2 &&
+      typeof window !== 'undefined' &&
+      typeof window.hasRapidMapUnit === 'function' &&
+      window.hasRapidMapUnit(unitId),
+  );
+  const rapidMapCount = Array.isArray(unitData?.lessons) ? unitData.lessons.length : 16;
 
   // Mobile Pupil Zero-PDF Quick Study Bar (Hidden on Desktop >= 933px & Staff Mode via CSS)
   const mobileLessonCount = Array.isArray(unitData?.lessons) ? unitData.lessons.length : 0;
@@ -789,6 +797,14 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 </button>`
               : ''
         }
+        ${
+          hasRapidMap
+            ? `<button type="button" class="hh-mus-pill" style="border-color: rgba(52, 211, 153, 0.65); background: rgba(6, 78, 59, 0.35);" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })">
+                <i class="fa-solid fa-bolt" style="color:#34d399;"></i>
+                <span>Rapid Maps</span>
+              </button>`
+            : ''
+        }
         <button type="button" class="hh-mus-pill" onclick="window.switchView && window.switchView('interactive', '${unitId}', false, { mode: 'mcq' })">
           <i class="fa-solid fa-bolt" style="color:#fbbf24;"></i>
           <span>Quiz</span>
@@ -822,14 +838,6 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
               ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
                   <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
                   <span>Quick Stories</span>
-                </button>`
-              : ''
-          }
-          ${
-            typeof window !== 'undefined' && window.hasRapidMapUnit && window.hasRapidMapUnit(unitId)
-              ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true });">
-                  <i class="fa-solid fa-bolt" style="color:#34d399;"></i>
-                  <span>Rapid Maps (16)</span>
                 </button>`
               : ''
           }
@@ -905,6 +913,15 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
 
           <!-- Right: Single-Home On-Demand Resource Drawers (Unique Unit Actions Only) -->
           <div style="display: flex; align-items: center; gap: 7px; flex-wrap: wrap;">
+            ${
+              hasRapidMap
+                ? `
+              <button type="button" id="unit-bar-btn-rapid-map" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(5, 150, 105, 0.18)); color: #ecfdf5; border: 1px solid rgba(52, 211, 153, 0.72); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open 35-second 2-Pass Rapid Maps (facts + judgement + Hide &amp; Blurt)">
+                <i class="fa-solid fa-bolt" style="color: #34d399;"></i>
+                <span>Rapid Maps (${rapidMapCount})</span>
+              </button>`
+                : ''
+            }
             ${
               storyItems.length > 0
                 ? `

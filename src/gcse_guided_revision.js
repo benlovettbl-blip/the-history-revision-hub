@@ -357,6 +357,12 @@ export async function launchGuidedRevisionSession(
         typeof window !== 'undefined' &&
         typeof window.getLessonInfographicCount === 'function' &&
         window.getLessonInfographicCount(unitId, plan.lessonId) > 0;
+      const hasRapidMap = Boolean(
+        typeof window !== 'undefined' &&
+          typeof window.hasRapidMapUnit === 'function' &&
+          window.hasRapidMapUnit(unitId) &&
+          plan.lessonId,
+      );
 
       bodyHtml = `
         <div class="grf-card">
@@ -366,11 +372,25 @@ export async function launchGuidedRevisionSession(
               <h2 class="grf-card-title">${escapeHtml(plan.lessonCode)}: ${escapeHtml(plan.cleanTitle)}</h2>
             </div>
             ${
-              hasStory
-                ? `<button type="button" class="grf-story-btn" data-grf-action="open-story">
-                    <i class="fa-solid fa-film"></i>
-                    <span>Open Narrated Quick Story</span>
-                  </button>`
+              hasRapidMap || hasStory
+                ? `<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                    ${
+                      hasRapidMap
+                        ? `<button type="button" class="grf-story-btn" data-grf-action="open-rapid-map" style="background:rgba(16,185,129,0.14);border-color:#10b981;color:#065f46;">
+                            <i class="fa-solid fa-bolt" style="color:#059669;"></i>
+                            <span>35s Rapid Map</span>
+                          </button>`
+                        : ''
+                    }
+                    ${
+                      hasStory
+                        ? `<button type="button" class="grf-story-btn" data-grf-action="open-story">
+                            <i class="fa-solid fa-film"></i>
+                            <span>Open Narrated Quick Story</span>
+                          </button>`
+                        : ''
+                    }
+                  </div>`
                 : ''
             }
           </div>
@@ -728,6 +748,11 @@ export async function launchGuidedRevisionSession(
 
     if (action === 'open-story') {
       window.openLessonInfographicModal?.(plan.lessonId, unitId);
+      return;
+    }
+
+    if (action === 'open-rapid-map') {
+      window.openRapidMapModal?.(unitId, plan.lessonId, { autoNext: false });
       return;
     }
 

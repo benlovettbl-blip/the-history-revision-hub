@@ -20270,9 +20270,11 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-learn { order: 10; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-lessons { order: 11; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-lessons-tree { order: 12; }
-#sidebar-unit-workspace.is-gcse-workspace #sidebar-gcse-revise-cta { order: 13; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-interactive { order: 14; }
-#sidebar-unit-workspace.is-gcse-workspace #nav-mock-exams { order: 15; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-rapid-maps { order: 13; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-infographics { order: 14; }
+#sidebar-unit-workspace.is-gcse-workspace #sidebar-gcse-revise-cta { order: 15; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-interactive { order: 16; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-mock-exams { order: 17; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-revise { display: none !important; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-play { display: none !important; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-explore { display: none !important; }

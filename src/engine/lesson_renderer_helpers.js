@@ -4705,6 +4705,28 @@ export function renderLessonLaunchpad({
     });
   }
 
+  // 4b. Rapid Map Tab (35-second 2-Pass revision modal, scoped to units with a Rapid Map manifest)
+  const hasRapidMap = Boolean(
+    effectiveUnitId &&
+      lesson?.id &&
+      typeof window !== 'undefined' &&
+      typeof window.hasRapidMapUnit === 'function' &&
+      window.hasRapidMapUnit(effectiveUnitId),
+  );
+  if (hasRapidMap) {
+    const safeUnitIdJs = String(effectiveUnitId).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    const safeLessonIdJs = String(lesson.id).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
+    tabs.push({
+      key: 'rapid_map',
+      label: 'Rapid Map (35s)',
+      mobileLabel: 'Rapid Map',
+      icon: 'fa-solid fa-bolt',
+      iconStyle: 'color: #10b981;',
+      externalAction: `window.openRapidMapModal && window.openRapidMapModal('${safeUnitIdJs}', '${safeLessonIdJs}');`,
+      tooltip: 'Open 35-second 2-Pass Rapid Map (facts + judgement + Hide & Blurt)',
+    });
+  }
+
   // Note: Mind Map & Timeline live in the left sidebar and Resources menu to keep the lesson bar calm.
   if (effectiveUnitId) {
     // 5. Unit Era Atlas (opens bespoke or shared multi-era historical atlas synced to this lesson)
@@ -4746,7 +4768,7 @@ export function renderLessonLaunchpad({
     ? renderVocabLaunchpadPanelHTML(lesson, effectiveUnitId, htmlVocabInner)
     : '';
 
-  const primaryKeys = new Set(['donow', 'vocab', 'video', 'infographic']);
+  const primaryKeys = new Set(['donow', 'vocab', 'video', 'infographic', 'rapid_map']);
   const primaryTabs = tabs.filter((t) => primaryKeys.has(t.key));
   const overviewTabs = tabs.filter((t) => !primaryKeys.has(t.key));
 
