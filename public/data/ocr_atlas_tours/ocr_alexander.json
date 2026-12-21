@@ -1,0 +1,528 @@
+{
+  "unitId": "ocr_alexander",
+  "version": 1,
+  "title": "Alexander the Great: Guided Campaign Tour (356–323 BC)",
+  "subtitle": "Four Classical documentary chapters grounded in Arrian, Plutarch, Diodorus, and contemporary Near Eastern & numismatic evidence",
+  "voices": {
+    "classical_historian_female": {
+      "label": "Lead Classical Historian",
+      "role": "Narrator"
+    },
+    "classical_literary_reader": {
+      "label": "Ancient Greek Source",
+      "role": "Witness"
+    },
+    "classical_epigraphic_reader": {
+      "label": "Babylonian Scribe",
+      "role": "Inscription"
+    }
+  },
+  "chapters": [
+    {
+      "id": "KT1",
+      "title": "The Boy King Crosses to Asia",
+      "years": "356–334 BC",
+      "color": "#d97706",
+      "beats": [
+        {
+          "id": "kt1_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "In 356 BC, Macedonia sat on the rough northern edge of the Greek world. Our biography of Alexander’s youth comes four centuries later from Plutarch — a moral writer searching childhood anecdotes for clues to the conqueror to come. After young Alexander tamed Bucephalas, Plutarch has Philip weep and declare:",
+          "camera": {
+            "lat": 40.6,
+            "lng": 22.8,
+            "w": 135
+          },
+          "highlightSite": "Pella & Mieza",
+          "routeProgress": {
+            "KT1": 0.14
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Macedonia & the Royal Court at Pella",
+            "locus": "Key Topic 1 • 356–334 BC",
+            "note": "Plutarch of Chaeronea (c. AD 46–120) explicitly writes moral biography (‘Lives, not Histories’) over 400 years after Alexander’s death."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt1_b1.mp3",
+          "durationSec": 24.71,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Pella & Plutarch’s Lens"
+        },
+        {
+          "id": "kt1_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "text": "My boy, seek out a kingdom equal to yourself, for Macedonia does not have room for you.",
+          "camera": {
+            "lat": 40.76,
+            "lng": 22.52,
+            "w": 112
+          },
+          "highlightSite": "Pella & Mieza",
+          "routeProgress": {
+            "KT1": 0.24
+          },
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/alex_azara_herm.jpg",
+            "title": "The Azara Herm (after Lysippos)",
+            "locus": "Plutarch, Life of Alexander 6",
+            "quote": "My boy, seek out a kingdom equal to yourself, for Macedonia does not have room for you.",
+            "speaker": "Philip II, reported by Plutarch",
+            "credit": "Musée du Louvre, Paris (Roman copy of 4th-century BC portrait)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt1_b2.mp3",
+          "durationSec": 7.96,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Witness: Plutarch 6"
+        },
+        {
+          "id": "kt1_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Two years after Chaeronea, Philip was murdered in the theatre at Aegae. Our sources split immediately. Diodorus Siculus blames a humiliated bodyguard acting alone; Plutarch records dark whispers pointing straight at Olympias and Alexander.",
+          "camera": {
+            "lat": 39.8,
+            "lng": 22.7,
+            "w": 142
+          },
+          "highlightSite": "Aegae (Vergina)",
+          "routeProgress": {
+            "KT1": 0.48
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alex_vergina_larnax.jpg",
+            "title": "Royal Golden Larnax from Tomb II",
+            "locus": "Diodorus 16.91–94 vs Plutarch 9–10",
+            "note": "Embossed with the sixteen-rayed Macedonian star at Vergina (ancient Aegae), where Philip II was assassinated in October 336 BC.",
+            "credit": "Museum of the Royal Tombs, Aegae (Vergina)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt1_b3.mp3",
+          "durationSec": 19.1,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Murder at Aegae"
+        },
+        {
+          "id": "kt1_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Razing rebellious Thebes and leaving veteran Antipater to hold Europe, the twenty-one-year-old king crossed the Hellespont in spring 334 BC. At Troy, Arrian records him honouring Achilles’ tomb — framing a war of debt and ambition as a second Iliad.",
+          "camera": {
+            "lat": 39.6,
+            "lng": 24.8,
+            "w": 168
+          },
+          "highlightSite": "Hellespont & Troy",
+          "routeProgress": {
+            "KT1": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Crossing into Asia (Spring 334 BC)",
+            "locus": "Arrian, Campaigns of Alexander 1.11–12",
+            "note": "Arrian (c. AD 86–160) grounded his military narrative in eyewitness companions Ptolemy I and Aristobulus."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt1_b4.mp3",
+          "durationSec": 22.07,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Hellespont & Troy"
+        }
+      ]
+    },
+    {
+      "id": "KT2",
+      "title": "Toppling the Great King",
+      "years": "334–330 BC",
+      "color": "#dc2626",
+      "beats": [
+        {
+          "id": "kt2_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Victory at the Granicus and the theatre of the Gordian Knot opened Anatolia. At Issus in November 333 BC, Alexander first met Darius the Third face to face — immortalised in the Pompeii Mosaic and the so-called Alexander Sarcophagus, carved not for Alexander, but for Sidon’s grateful client king.",
+          "camera": {
+            "lat": 38.4,
+            "lng": 32,
+            "w": 235
+          },
+          "highlightSite": "Battle of Issus",
+          "routeProgress": {
+            "KT2": 0.34
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alexander_cover_mosaic.jpg",
+            "title": "Alexander Mosaic (House of the Faun, Pompeii)",
+            "locus": "OCR Prescribed Artefacts • Issus (Nov 333 BC)",
+            "note": "Examiner trap: the Alexander Sarcophagus (Sidon) was carved for King Abdalonymus, never Alexander’s own burial.",
+            "credit": "Museo Archeologico Nazionale, Naples (c. 100 BC copy)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt2_b1.mp3",
+          "durationSec": 25.89,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Granicus, Gordium & Issus"
+        },
+        {
+          "id": "kt2_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "A brutal seven-month mole broke island Tyre. In Egypt, Alexander founded Alexandria and crossed the Libyan Desert to Siwah, where priests hailed him son of Zeus Ammon — the ram’s horn later struck onto Lysimachus’ silver coins.",
+          "camera": {
+            "lat": 31.3,
+            "lng": 30.8,
+            "w": 230
+          },
+          "highlightSite": "Oracle of Siwah Oasis",
+          "routeProgress": {
+            "KT2": 0.62
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alexander_lysimachus_tetradrachm.jpg",
+            "title": "Silver Tetradrachm of King Lysimachus",
+            "locus": "BM 1919,0820.1 • Arrian 2.24 (Tyre)",
+            "note": "Minted c. 305–281 BC showing the curling ram’s horn of Zeus Ammon — never confuse with the Egyptian god Ptah.",
+            "credit": "British Museum, London"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt2_b2.mp3",
+          "durationSec": 19.62,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Tyre, Alexandria & Siwah"
+        },
+        {
+          "id": "kt2_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "On the first of October 331 BC, Gaugamela broke Persian power. Greek authors claim Darius panicked first — yet a contemporary clay tablet written in Babylon weeks later offers a sharper Near Eastern witness:",
+          "camera": {
+            "lat": 35.4,
+            "lng": 42.2,
+            "w": 210
+          },
+          "highlightSite": "Battle of Gaugamela",
+          "routeProgress": {
+            "KT2": 0.82
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Battle of Gaugamela (1 October 331 BC)",
+            "locus": "Plutarch 31–33 • Arrian 3.9–15 • BM 36761",
+            "note": "Comparing late Greek prose against a contemporary Babylonian clay chronicle exposes how accounts diverge on Darius’ flight."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt2_b3.mp3",
+          "durationSec": 18.04,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Gaugamela: Two Worlds"
+        },
+        {
+          "id": "kt2_b4",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Babylonian Scribe",
+          "text": "Opposite each other they fought, and a heavy defeat of the troops of the king he inflicted. The king — his troops deserted him.",
+          "camera": {
+            "lat": 34.8,
+            "lng": 43.8,
+            "w": 192
+          },
+          "highlightSite": "Battle of Gaugamela",
+          "routeProgress": {
+            "KT2": 0.88
+          },
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/alex_babylon_diary_gaugamela.jpg",
+            "title": "Babylonian Astronomical Diary Tablet",
+            "locus": "BM 36761 • Contemporary Cuneiform Record (331 BC)",
+            "quote": "Opposite each other they fought, and a heavy defeat of the troops of the king he inflicted. The king — his troops deserted him.",
+            "speaker": "Temple astronomer-scribe, Babylon",
+            "credit": "British Museum, London (BM 36761)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt2_b4.mp3",
+          "durationSec": 11.67,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Witness: Babylonian Diary"
+        },
+        {
+          "id": "kt2_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Forcing the snowy Persian Gates, Alexander burned Persepolis — calculated Greek revenge in Arrian, a drunken banquet led by Thais in Plutarch.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 49.4,
+            "w": 225
+          },
+          "highlightSite": "Persepolis",
+          "routeProgress": {
+            "KT2": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
+            "title": "Apadana Staircase Relief, Persepolis",
+            "locus": "Arrian 3.18 vs Plutarch 38",
+            "note": "Parmenio warned Alexander that burning the royal palace meant destroying his own property — a turning point in campaign aims.",
+            "credit": "Persepolis Terrace, Fars Province"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt2_b5.mp3",
+          "durationSec": 12.29,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Persian Gates & Persepolis"
+        }
+      ]
+    },
+    {
+      "id": "KT3",
+      "title": "Beyond the Edge of the World",
+      "years": "330–325 BC",
+      "color": "#4f46e5",
+      "beats": [
+        {
+          "id": "kt3_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Once Bessus murdered Darius beyond the Caspian Gates, Alexander’s war changed shape. He was no longer avenging Greece; he was claiming Asia. Crossing the icy Hindu Kush into Bactria and Sogdiana, victories grew costlier — and his inner circle began to fracture.",
+          "camera": {
+            "lat": 35.2,
+            "lng": 58.2,
+            "w": 300
+          },
+          "highlightSite": "Hecatompylus & Caspian Gates",
+          "routeProgress": {
+            "KT3": 0.42
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "From Revenge to Claiming Asia",
+            "locus": "Key Topic 3 • 330–327 BC",
+            "note": "Draping his royal cloak over Darius’ corpse, Alexander recast himself as rightful successor avenging regicide."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt3_b1.mp3",
+          "durationSec": 21.76,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Pursuit Past Caspian Gates"
+        },
+        {
+          "id": "kt3_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Parmenio was assassinated at Ecbatana. At Maracanda in 328 BC, drunk and stung by taunts defending Philip, Alexander speared Cleitus the Black — the man who had saved his life at the Granicus. Months later at Bactra, demanding Persian proskynesis destroyed his campaign historian Callisthenes.",
+          "camera": {
+            "lat": 37.8,
+            "lng": 65.5,
+            "w": 220
+          },
+          "highlightSite": "Maracanda (Samarkand)",
+          "routeProgress": {
+            "KT3": 0.6
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
+            "title": "Hellenistic Relief from Ai-Khanoum, Bactria",
+            "locus": "Plutarch 50–51 • Arrian 4.8–12",
+            "note": "Greek foundation cities along the Oxus anchored Alexander’s eastern frontier while court disputes over Persian customs tore companions apart.",
+            "credit": "National Museum of Afghanistan (Oxus Valley)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt3_b2.mp3",
+          "durationSec": 24.95,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Cleitus & Proskynesis"
+        },
+        {
+          "id": "kt3_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Pushing into India, legend claimed even Heracles had failed at the birdless Rock of Aornus. Arrian, drawing on eyewitness Ptolemy, pauses with dry Roman scepticism:",
+          "camera": {
+            "lat": 34.4,
+            "lng": 71.8,
+            "w": 195
+          },
+          "highlightSite": "Rock of Aornus",
+          "routeProgress": {
+            "KT3": 0.72
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt3_b3.mp3",
+          "durationSec": 14.76,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Approach to Aornus Rock"
+        },
+        {
+          "id": "kt3_b4",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "text": "Personally, I think Heracles’ name was dragged in simply to exaggerate the difficulty of the capture.",
+          "camera": {
+            "lat": 34.6,
+            "lng": 72.6,
+            "w": 175
+          },
+          "highlightSite": "Rock of Aornus",
+          "routeProgress": {
+            "KT3": 0.76
+          },
+          "plate": {
+            "kind": "witness",
+            "title": "Source Scepticism at Aornus Rock",
+            "locus": "Arrian, Campaigns of Alexander 4.28",
+            "quote": "Personally, I think Heracles’ name was dragged in simply to exaggerate the difficulty of the capture.",
+            "speaker": "Arrian of Nicomedia (c. AD 86–160)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt3_b4.mp3",
+          "durationSec": 7.26,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Witness: Arrian 4.28"
+        },
+        {
+          "id": "kt3_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Alexander took the rock, defeated King Porus’ war elephants at the Hydaspes — imagery Ptolemy later minted onto his own coins — until seventy days of monsoon rain broke his veterans at the River Hyphasis.",
+          "camera": {
+            "lat": 31.8,
+            "lng": 73.2,
+            "w": 215
+          },
+          "highlightSite": "River Hydaspes",
+          "routeProgress": {
+            "KT3": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alex_ptolemy_elephant_obv.jpg",
+            "title": "Silver Tetradrachm of Ptolemy I",
+            "locus": "BM 1987,0649.508 • Hydaspes (May 326 BC)",
+            "note": "Posthumous elephant-scalp headdress celebrating Alexander’s Indian campaign and legitimising Ptolemy’s rule in Egypt.",
+            "credit": "British Museum, London (c. 319–305 BC)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt3_b5.mp3",
+          "durationSec": 17.07,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Hydaspes & Hyphasis Mutiny"
+        }
+      ]
+    },
+    {
+      "id": "KT4",
+      "title": "The Deadly Return & Babylon",
+      "years": "325–323 BC",
+      "color": "#0d9488",
+      "beats": [
+        {
+          "id": "kt4_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "Retreat proved deadlier than battle. Fighting south down the Indus, Alexander sent Nearchus’ fleet along the coast while marching his army through the scorching Gedrosian Desert — losing thousands to thirst and flash floods.",
+          "camera": {
+            "lat": 26.5,
+            "lng": 62.5,
+            "w": 270
+          },
+          "highlightSite": "Gedrosian Desert",
+          "routeProgress": {
+            "KT4": 0.45,
+            "KT4_SEA": 0.55
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alex_makran_gedrosia.jpg",
+            "title": "Makran Badlands (Ancient Gedrosia)",
+            "locus": "Key Topic 4 • Autumn 325 BC",
+            "note": "Arid ridges along the coastal route where supply failure and sudden desert flash floods devastated camp followers and veterans.",
+            "credit": "Balochistan Coastal Landscape"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt4_b1.mp3",
+          "durationSec": 17.64,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Gedrosian Desert & Fleet"
+        },
+        {
+          "id": "kt4_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "At Susa in spring 324 BC, Arrian records mass weddings fusing Macedonian officers with Persian noblewomen. Months later at Opis, veterans furious at Asian troops jeered:",
+          "camera": {
+            "lat": 32.5,
+            "lng": 47.4,
+            "w": 200
+          },
+          "highlightSite": "Susa",
+          "routeProgress": {
+            "KT4": 0.78,
+            "KT4_SEA": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_susa_guards_louvre.jpg",
+            "title": "Glazed-Brick Royal Guard, Susa",
+            "locus": "Arrian 7.4 • Susa Weddings (Spring 324 BC)",
+            "note": "Alongside royal marriages and 10,000 veteran wedding gifts, 30,000 Asian epigoni trained in Macedonian sarissa warfare sparked resentment.",
+            "credit": "Musée du Louvre, Paris"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt4_b2.mp3",
+          "durationSec": 18.18,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Susa Mass Marriages"
+        },
+        {
+          "id": "kt4_b3",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "text": "Discharge us all, and go on campaign with your father Ammon!",
+          "camera": {
+            "lat": 33.18,
+            "lng": 44.7,
+            "w": 175
+          },
+          "highlightSite": "Opis on the Tigris",
+          "routeProgress": {
+            "KT4": 0.86,
+            "KT4_SEA": 1
+          },
+          "plate": {
+            "kind": "witness",
+            "title": "The Mutiny at Opis",
+            "locus": "Arrian, Campaigns of Alexander 7.8 (Summer 324 BC)",
+            "quote": "Discharge us all, and go on campaign with your father Ammon!",
+            "speaker": "Macedonian veterans, mocking Zeus Ammon"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt4_b3.mp3",
+          "durationSec": 5.59,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Witness: Opis Mutiny"
+        },
+        {
+          "id": "kt4_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "text": "That autumn at Ecbatana, Alexander’s closest companion Hephaestion died of fever; Alexander mourned like Achilles for Patroclus. By June 323 BC, back in Babylon, Alexander himself was dying at thirty-two. Both Arrian and Plutarch quote the Royal Journals describing a twelve-day fever — yet Plutarch preserves dark rumours of Antipater’s poison. Even in death, the real Alexander survives only through the clash of his witnesses.",
+          "camera": {
+            "lat": 33.4,
+            "lng": 46.2,
+            "w": 205
+          },
+          "highlightSite": "Babylon",
+          "routeProgress": {
+            "KT4": 1,
+            "KT4_SEA": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/alex_azara_herm.jpg",
+            "title": "Death in Babylon (10–11 June 323 BC)",
+            "locus": "Arrian 7.14, 7.24–30 • Plutarch 73–77",
+            "note": "Reigned 12 years and 8 months. Competing explanations balance fever recorded in the Royal Journals against poison rumours targeting Antipater’s family.",
+            "credit": "Musée du Louvre, Paris"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt4_b4.mp3",
+          "durationSec": 35.76,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "label": "Ecbatana & Babylon"
+        }
+      ]
+    }
+  ]
+}

@@ -7,8 +7,21 @@
  * zero modern border clutter, zero external CDN or tile-server pings.
  */
 
+import { resolveAudioUrl } from './engine/assets.js';
+
 let landDataPromise = null;
 let activeAtlasCleanup = null;
+const tourDataCache = new Map();
+
+function loadOcrAtlasTour(unitId) {
+  if (!unitId) return Promise.resolve(null);
+  if (tourDataCache.has(unitId)) return tourDataCache.get(unitId);
+  const p = fetch(`/data/ocr_atlas_tours/${encodeURIComponent(unitId)}.json`)
+    .then((res) => (res.ok ? res.json() : null))
+    .catch(() => null);
+  tourDataCache.set(unitId, p);
+  return p;
+}
 
 function escHtml(str) {
   return String(str || '')
@@ -1320,6 +1333,252 @@ function injectAtlasStyles() {
     }
     .ocr-atlas-close-btn:hover { background: rgba(255, 255, 255, 0.25); }
     .ocr-atlas-close-btn:focus-visible { outline: 2px solid #ffffff; outline-offset: 2px; }
+    .ocr-atlas-tour-launch-btn {
+      flex: none;
+      background: linear-gradient(135deg, #b45309 0%, #92400e 100%);
+      border: 1.5px solid #fbbf24;
+      color: #fffbeb;
+      padding: 6px 13px;
+      border-radius: 8px;
+      font-weight: 800;
+      font-size: 0.8rem;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+      transition: filter 0.14s ease, transform 0.14s ease;
+    }
+    .ocr-atlas-tour-launch-btn:hover { filter: brightness(1.08); }
+    .ocr-atlas-tour-launch-btn:focus-visible { outline: 2px solid #fde68a; outline-offset: 2px; }
+    .ocr-atlas-tour-launch-btn[hidden] { display: none; }
+    .ocr-atlas-shell.is-tour-active .ocr-atlas-tour-launch-btn { display: none; }
+    .ocr-atlas-shell.is-tour-active .ocr-atlas-toolbar { display: none; }
+    .ocr-atlas-shell.is-tour-active .ocr-atlas-site-pane {
+      background: #0f172a;
+      border-left: 1.5px solid #334155;
+      color: #f1f5f9;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .ocr-tour-plate {
+      background: linear-gradient(180deg, #162033 0%, #0b1220 100%);
+      border: 1px solid rgba(251, 191, 36, 0.34);
+      border-top: 3px solid #d97706;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      flex-shrink: 0;
+    }
+    .ocr-tour-plate.is-witness {
+      border-top-color: #fbbf24;
+    }
+    .ocr-tour-plate-img-wrap {
+      background: #020617;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px;
+      max-height: 195px;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+    .ocr-tour-plate-img-wrap img {
+      max-width: 100%;
+      max-height: 179px;
+      object-fit: contain;
+      display: block;
+      border-radius: 4px;
+    }
+    .ocr-tour-plate-body {
+      padding: 12px 14px;
+    }
+    .ocr-tour-plate-eyebrow {
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #fbbf24;
+      margin-bottom: 3px;
+    }
+    .ocr-tour-plate-title {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: #f8fafc;
+      line-height: 1.25;
+      margin: 0 0 2px 0;
+    }
+    .ocr-tour-plate-locus {
+      font-size: 0.69rem;
+      color: #94a3b8;
+      margin-bottom: 7px;
+      font-weight: 600;
+    }
+    .ocr-tour-plate-quote {
+      margin: 0 0 6px 0;
+      padding: 7px 0 7px 11px;
+      border-left: 2.5px solid #fbbf24;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #fef3c7;
+    }
+    .ocr-tour-plate-speaker {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #cbd5e1;
+      margin-bottom: 4px;
+    }
+    .ocr-tour-plate-note {
+      font-size: 0.77rem;
+      line-height: 1.45;
+      color: #cbd5e1;
+    }
+    .ocr-tour-plate-credit {
+      margin-top: 6px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+      font-size: 0.64rem;
+      color: #94a3b8;
+    }
+    .ocr-tour-beat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      min-height: 0;
+    }
+    .ocr-tour-beat-btn {
+      width: 100%;
+      text-align: left;
+      background: rgba(30, 41, 59, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 8px;
+      padding: 7px 10px;
+      color: #cbd5e1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .ocr-tour-beat-btn:hover { background: rgba(51, 65, 85, 0.82); color: #f8fafc; }
+    .ocr-tour-beat-btn.is-active {
+      background: rgba(180, 83, 9, 0.26);
+      border-color: #fbbf24;
+      color: #fef3c7;
+      font-weight: 700;
+    }
+    .ocr-tour-dock {
+      flex-shrink: 0;
+      background: #0b1220;
+      color: #f1f5f9;
+      border-top: 1px solid rgba(251, 191, 36, 0.35);
+      display: flex;
+      flex-direction: column;
+    }
+    .ocr-tour-dock[hidden] { display: none; }
+    .ocr-tour-caption-strip {
+      padding: 7px 16px;
+      background: #070c16;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: #f1f5f9;
+      min-height: 36px;
+    }
+    .ocr-tour-caption-strip[hidden] { display: none; }
+    .ocr-tour-speaker-badge {
+      flex: none;
+      font-size: 0.64rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(251, 191, 36, 0.16);
+      color: #fbbf24;
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      white-space: nowrap;
+    }
+    .ocr-tour-speaker-badge.is-literary {
+      background: rgba(253, 230, 138, 0.15);
+      color: #fde68a;
+      border-color: rgba(253, 230, 138, 0.45);
+    }
+    .ocr-tour-speaker-badge.is-epigraphic {
+      background: rgba(125, 211, 252, 0.16);
+      color: #7dd3fc;
+      border-color: rgba(125, 211, 252, 0.45);
+    }
+    .ocr-tour-progress-track {
+      height: 3px;
+      background: rgba(148, 163, 184, 0.22);
+      width: 100%;
+      overflow: hidden;
+    }
+    .ocr-tour-progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #d97706, #fbbf24);
+      transition: width 0.18s linear;
+    }
+    .ocr-tour-controls {
+      padding: 8px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .ocr-tour-group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: nowrap;
+    }
+    .ocr-tour-ch-btn,
+    .ocr-tour-ctrl-btn {
+      background: #1e293b;
+      border: 1px solid #334155;
+      color: #e2e8f0;
+      border-radius: 6px;
+      padding: 5px 9px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .ocr-tour-ch-btn:hover,
+    .ocr-tour-ctrl-btn:hover { background: #334155; }
+    .ocr-tour-ch-btn.is-active {
+      background: var(--ch-col, #d97706);
+      border-color: var(--ch-col, #d97706);
+      color: #ffffff;
+    }
+    .ocr-tour-ctrl-btn.is-primary {
+      background: #d97706;
+      border-color: #fbbf24;
+      color: #ffffff;
+      padding: 5px 13px;
+    }
+    .ocr-tour-ctrl-btn.is-active {
+      background: rgba(251, 191, 36, 0.22);
+      border-color: #fbbf24;
+      color: #fde68a;
+    }
+    .ocr-tour-meta {
+      font-size: 0.71rem;
+      color: #94a3b8;
+      font-weight: 600;
+      white-space: nowrap;
+    }
     .ocr-atlas-toolbar {
       background: #f8fafc;
       border-bottom: 1.5px solid #e2e8f0;
@@ -1630,6 +1889,20 @@ function injectAtlasStyles() {
       .ocr-atlas-site-pane.has-popup {
         padding-bottom: 168px;
       }
+      .ocr-atlas-shell.is-tour-active .ocr-atlas-body-grid {
+        grid-template-rows: minmax(215px, 40%) minmax(0, 1fr);
+      }
+      .ocr-atlas-shell.is-tour-active .ocr-atlas-site-pane {
+        border-left: none;
+        border-top: 1.5px solid #334155;
+        padding: 8px 10px 12px;
+      }
+      .ocr-tour-plate-img-wrap { max-height: 120px; }
+      .ocr-tour-plate-img-wrap img { max-height: 104px; }
+      .ocr-tour-plate-body { padding: 9px 11px; }
+      .ocr-tour-caption-strip { padding: 6px 10px; font-size: 0.71rem; flex-wrap: wrap; gap: 4px; max-height: 68px; overflow-y: auto; }
+      .ocr-tour-controls { padding: 6px 8px; gap: 6px; }
+      .ocr-tour-meta { display: none; }
     }
     @media (max-width: 560px) {
       .ocr-atlas-eyebrow { display: none; }
@@ -1675,7 +1948,10 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
           <h1 id="ocr-atlas-title" class="ocr-atlas-title">${escHtml(cfg.title)}</h1>
           <div class="ocr-atlas-subtitle">${escHtml(cfg.subtitle || '')}</div>
         </div>
-        <button type="button" id="ocr-atlas-close" class="ocr-atlas-close-btn" aria-label="Close atlas">✕ Close</button>
+        <div style="display:flex;align-items:center;gap:8px;flex:none;">
+          <button type="button" id="ocr-atlas-tour-launch" class="ocr-atlas-tour-launch-btn" hidden aria-label="Play Guided Campaign Tour">▶ Guided Tour</button>
+          <button type="button" id="ocr-atlas-close" class="ocr-atlas-close-btn" aria-label="Close atlas">✕ Close</button>
+        </div>
       </div>
 
       <div class="ocr-atlas-toolbar">
@@ -1699,6 +1975,25 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         </div>
         <div id="ocr-atlas-site-list" class="ocr-atlas-site-pane"></div>
         <div id="ocr-atlas-popup-slot" class="ocr-atlas-popup-slot"></div>
+      </div>
+
+      <div id="ocr-tour-dock" class="ocr-tour-dock" hidden>
+        <div id="ocr-tour-caption-strip" class="ocr-tour-caption-strip"></div>
+        <div class="ocr-tour-progress-track"><div id="ocr-tour-progress-fill" class="ocr-tour-progress-fill"></div></div>
+        <div class="ocr-tour-controls">
+          <div class="ocr-tour-group" id="ocr-tour-chapter-bar"></div>
+          <div class="ocr-tour-group">
+            <button type="button" id="ocr-tour-prev" class="ocr-tour-ctrl-btn" title="Previous beat" aria-label="Previous beat">⏮</button>
+            <button type="button" id="ocr-tour-play" class="ocr-tour-ctrl-btn is-primary" title="Play or pause narration" aria-label="Play or pause">▶ Play</button>
+            <button type="button" id="ocr-tour-next" class="ocr-tour-ctrl-btn" title="Next beat" aria-label="Next beat">⏭</button>
+            <button type="button" id="ocr-tour-cc" class="ocr-tour-ctrl-btn is-active" title="Toggle captions" aria-pressed="true">CC</button>
+            <button type="button" id="ocr-tour-full" class="ocr-tour-ctrl-btn is-active" title="Auto-advance across all chapters" aria-pressed="true">Full</button>
+          </div>
+          <div class="ocr-tour-group">
+            <span id="ocr-tour-meta" class="ocr-tour-meta">Beat 1 / 1</span>
+            <button type="button" id="ocr-tour-exit" class="ocr-tour-ctrl-btn" aria-label="Exit guided tour">✕ Exit</button>
+          </div>
+        </div>
       </div>
     </div>
   `;
@@ -2300,38 +2595,87 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       relayoutLabels();
     };
 
-    const drawRouteChevrons = (routesG, coords, color, isSea) => {
+    const drawRouteChevrons = (routesG, coords, color, isSea, routeKey = '') => {
+      const segLens = [];
+      let totalLen = 0;
+      for (let i = 0; i < coords.length - 1; i++) {
+        const [x1, y1] = project(coords[i][0], coords[i][1]);
+        const [x2, y2] = project(coords[i + 1][0], coords[i + 1][1]);
+        const l = Math.hypot(x2 - x1, y2 - y1);
+        segLens.push(l);
+        totalLen += l;
+      }
+      let accum = 0;
       for (let i = 0; i < coords.length - 1; i++) {
         const [x1, y1] = project(coords[i][0], coords[i][1]);
         const [x2, y2] = project(coords[i + 1][0], coords[i + 1][1]);
         const dx = x2 - x1;
         const dy = y2 - y1;
-        const len = Math.hypot(dx, dy);
-        if (len < 22) continue;
-        const ux = dx / len;
-        const uy = dy / len;
-        const count = Math.max(1, Math.min(3, Math.floor(len / 58)));
-        for (let k = 1; k <= count; k++) {
-          const t = k / (count + 1);
-          const mx = x1 + dx * t;
-          const my = y1 + dy * t;
-          const size = isSea ? 3.2 : 3.6;
-          const px = -uy;
-          const py = ux;
-          const tipX = mx + ux * size * 1.15;
-          const tipY = my + uy * size * 1.15;
-          const lX = mx - ux * size * 0.7 + px * size * 0.75;
-          const lY = my - uy * size * 0.7 + py * size * 0.75;
-          const rX = mx - ux * size * 0.7 - px * size * 0.75;
-          const rY = my - uy * size * 0.7 - py * size * 0.75;
-          const tri = document.createElementNS(SVG_NS, 'polygon');
-          tri.setAttribute('points', `${tipX.toFixed(1)},${tipY.toFixed(1)} ${lX.toFixed(1)},${lY.toFixed(1)} ${rX.toFixed(1)},${rY.toFixed(1)}`);
-          tri.setAttribute('fill', color);
-          tri.setAttribute('fill-opacity', isSea ? '0.82' : '0.92');
-          tri.style.pointerEvents = 'none';
-          routesG.appendChild(tri);
+        const len = segLens[i];
+        if (len >= 22) {
+          const ux = dx / len;
+          const uy = dy / len;
+          const count = Math.max(1, Math.min(3, Math.floor(len / 58)));
+          for (let k = 1; k <= count; k++) {
+            const t = k / (count + 1);
+            const mx = x1 + dx * t;
+            const my = y1 + dy * t;
+            const size = isSea ? 3.2 : 3.6;
+            const px = -uy;
+            const py = ux;
+            const tipX = mx + ux * size * 1.15;
+            const tipY = my + uy * size * 1.15;
+            const lX = mx - ux * size * 0.7 + px * size * 0.75;
+            const lY = my - uy * size * 0.7 + py * size * 0.75;
+            const rX = mx - ux * size * 0.7 - px * size * 0.75;
+            const rY = my - uy * size * 0.7 - py * size * 0.75;
+            const tri = document.createElementNS(SVG_NS, 'polygon');
+            tri.setAttribute('points', `${tipX.toFixed(1)},${tipY.toFixed(1)} ${lX.toFixed(1)},${lY.toFixed(1)} ${rX.toFixed(1)},${rY.toFixed(1)}`);
+            tri.setAttribute('fill', color);
+            tri.setAttribute('fill-opacity', isSea ? '0.82' : '0.92');
+            if (routeKey) {
+              tri.setAttribute('data-route-chevron', routeKey);
+              tri.setAttribute('data-route-frac', (totalLen > 0 ? (accum + len * t) / totalLen : 1).toFixed(4));
+            }
+            tri.style.pointerEvents = 'none';
+            routesG.appendChild(tri);
+          }
+        }
+        accum += len;
+      }
+    };
+
+    const sliceProjectedPolyline = (coords, frac) => {
+      if (!coords || coords.length < 2 || frac <= 0) return '';
+      const pts = coords.map(([lat, lng]) => project(lat, lng));
+      if (frac >= 0.999) {
+        return pts.map(([x, y], i) => `${i === 0 ? 'M' : 'L'}${x.toFixed(1)} ${y.toFixed(1)}`).join(' ');
+      }
+      const segLens = [];
+      let total = 0;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const l = Math.hypot(pts[i + 1][0] - pts[i][0], pts[i + 1][1] - pts[i][1]);
+        segLens.push(l);
+        total += l;
+      }
+      const target = total * frac;
+      let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+      let accum = 0;
+      for (let i = 0; i < pts.length - 1; i++) {
+        const l = segLens[i];
+        if (accum + l <= target) {
+          d += ` L${pts[i + 1][0].toFixed(1)} ${pts[i + 1][1].toFixed(1)}`;
+          accum += l;
+        } else {
+          const rem = Math.max(0, target - accum);
+          const t = l > 0 ? rem / l : 0;
+          const ex = pts[i][0] + (pts[i + 1][0] - pts[i][0]) * t;
+          const ey = pts[i][1] + (pts[i + 1][1] - pts[i][1]) * t;
+          d += ` L${ex.toFixed(1)} ${ey.toFixed(1)}`;
+          break;
         }
       }
+      return d;
     };
 
     const renderEra = (eraId) => {
@@ -2349,6 +2693,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       currentRoutes = (cfg.routes || []).filter((r) => eraId === 'all' || r.era === eraId);
       currentRoutes.forEach((r) => {
         const isSea = r.style === 'sea';
+        const routeKey = isSea ? `${r.era}_SEA` : r.era;
         const d = r.coords
           .map(([lat, lng], i) => {
             const [x, y] = project(lat, lng);
@@ -2358,6 +2703,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         const col = r.color || '#9a3412';
         const p = document.createElementNS(SVG_NS, 'path');
         p.setAttribute('d', d);
+        p.setAttribute('data-route-key', routeKey);
         p.setAttribute('fill', 'none');
         p.setAttribute('stroke', col);
         p.setAttribute('stroke-width', isSea ? '2.1' : '2.6');
@@ -2370,7 +2716,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         t.textContent = r.label;
         p.appendChild(t);
         routesG.appendChild(p);
-        drawRouteChevrons(routesG, r.coords, col, isSea);
+        drawRouteChevrons(routesG, r.coords, col, isSea, routeKey);
       });
 
       currentSites = (cfg.sites || []).filter((s) => siteVisibleInEra(s, eraId));
@@ -2472,6 +2818,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
 
     const onPointerDown = (e) => {
       if (e.target.closest('button, .ocr-atlas-popup, .ocr-atlas-zoom-controls')) return;
+      if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
       activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (activePointers.size === 2) {
         dragging = false;
@@ -2538,7 +2885,432 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     mapEl.querySelector('#ocr-atlas-zoom-out')?.addEventListener('click', () => zoomAround(1.3));
     mapEl.querySelector('#ocr-atlas-zoom-reset')?.addEventListener('click', () => fitSites(currentSites, currentRoutes));
 
+    // Guided Classical Documentary Tour Controller (lazy-loaded only when unit has a tour JSON)
+    const shellEl = modal.querySelector('.ocr-atlas-shell');
+    const tourLaunchBtn = modal.querySelector('#ocr-atlas-tour-launch');
+    const tourDockEl = modal.querySelector('#ocr-tour-dock');
+    const tourCapEl = modal.querySelector('#ocr-tour-caption-strip');
+    const tourProgEl = modal.querySelector('#ocr-tour-progress-fill');
+    const tourChBar = modal.querySelector('#ocr-tour-chapter-bar');
+    const tourPlayBtn = modal.querySelector('#ocr-tour-play');
+    const tourPrevBtn = modal.querySelector('#ocr-tour-prev');
+    const tourNextBtn = modal.querySelector('#ocr-tour-next');
+    const tourCcBtn = modal.querySelector('#ocr-tour-cc');
+    const tourFullBtn = modal.querySelector('#ocr-tour-full');
+    const tourMetaEl = modal.querySelector('#ocr-tour-meta');
+    const tourExitBtn = modal.querySelector('#ocr-tour-exit');
+
+    let tourData = null;
+    let tourActive = false;
+    let tourChIdx = 0;
+    let tourBeatIdx = 0;
+    let tourPlaying = false;
+    let tourShowCC = true;
+    let tourContinuous = true;
+    let tourRafCamera = 0;
+    let tourRafRoute = 0;
+    let tourAdvanceTimer = 0;
+    let tourAudio = null;
+    let tourPrevProgress = {};
+    let tourAutoplayNotice = false;
+
+    const cancelTourTimers = () => {
+      if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
+      if (tourRafRoute) { cancelAnimationFrame(tourRafRoute); tourRafRoute = 0; }
+      if (tourAdvanceTimer) { clearTimeout(tourAdvanceTimer); tourAdvanceTimer = 0; }
+    };
+
+    const stopTourAudio = () => {
+      if (tourAudio) {
+        try {
+          tourAudio.pause();
+          tourAudio.removeAttribute('src');
+          tourAudio.load();
+        } catch (_) {}
+      }
+      if (tourProgEl) tourProgEl.style.width = '0%';
+    };
+
+    const animateCameraTo = (targetCam, durationMs = 1050) => {
+      if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
+      if (!targetCam) return;
+      const [cx, cy] = project(targetCam.lat, targetCam.lng);
+      const w = targetCam.w || 220;
+      const h = w * (MAP_VB_H / MAP_VB_W);
+      const endVB = clampViewBox({ x: cx - w / 2, y: cy - h / 2, w, h });
+      const startVB = { ...viewBox };
+      const t0 = performance.now();
+      const step = (now) => {
+        if (!modal.isConnected || !tourActive) return;
+        const raw = Math.min(1, (now - t0) / durationMs);
+        const ease = raw < 0.5 ? 4 * raw * raw * raw : 1 - Math.pow(-2 * raw + 2, 3) / 2;
+        viewBox = {
+          x: startVB.x + (endVB.x - startVB.x) * ease,
+          y: startVB.y + (endVB.y - startVB.y) * ease,
+          w: startVB.w + (endVB.w - startVB.w) * ease,
+          h: startVB.h + (endVB.h - startVB.h) * ease,
+        };
+        applyViewBox(raw >= 1);
+        if (raw < 1) tourRafCamera = requestAnimationFrame(step);
+        else tourRafCamera = 0;
+      };
+      tourRafCamera = requestAnimationFrame(step);
+    };
+
+    const applyTourRoutes = (activeChapterId, beat, animMs = 1400) => {
+      if (tourRafRoute) { cancelAnimationFrame(tourRafRoute); tourRafRoute = 0; }
+      const chOrder = (tourData?.chapters || []).map((c) => c.id);
+      const activeOrderIdx = chOrder.indexOf(activeChapterId);
+      const paths = [...svg.querySelectorAll('#ocr-atlas-routes path[data-route-key]')];
+      const chevs = [...svg.querySelectorAll('#ocr-atlas-routes polygon[data-route-chevron]')];
+      const animated = [];
+
+      paths.forEach((p) => {
+        const key = p.getAttribute('data-route-key') || '';
+        const baseEra = key.replace(/_SEA$/, '');
+        const eraOrderIdx = chOrder.indexOf(baseEra);
+        if (eraOrderIdx < 0) return;
+        const routeObj = currentRoutes.find((r) => (r.style === 'sea' ? `${r.era}_SEA` : r.era) === key);
+        const coords = routeObj?.coords || [];
+
+        if (eraOrderIdx < activeOrderIdx) {
+          p.style.display = '';
+          p.setAttribute('d', sliceProjectedPolyline(coords, 1));
+          p.setAttribute('stroke-opacity', '0.32');
+          p.setAttribute('stroke-width', key.endsWith('_SEA') ? '1.8' : '2.2');
+          p.setAttribute('stroke-dasharray', key.endsWith('_SEA') ? '3 4' : '7 5');
+          p.removeAttribute('stroke-dashoffset');
+        } else if (eraOrderIdx > activeOrderIdx) {
+          p.style.display = 'none';
+        } else {
+          p.style.display = '';
+          const endFrac = Math.max(0.05, Math.min(1, Number(beat.routeProgress?.[key] ?? 1)));
+          const startFrac = Math.max(0, Math.min(endFrac, Number(tourPrevProgress[key] ?? 0)));
+          p.setAttribute('stroke-opacity', key.endsWith('_SEA') ? '0.88' : '0.96');
+          p.setAttribute('stroke-width', key.endsWith('_SEA') ? '2.4' : '3.2');
+          if (key.endsWith('_SEA')) {
+            p.setAttribute('stroke-dasharray', '4 4');
+          } else {
+            p.removeAttribute('stroke-dasharray');
+          }
+          p.removeAttribute('stroke-dashoffset');
+          p.setAttribute('d', sliceProjectedPolyline(coords, startFrac));
+          animated.push({ p, key, coords, startFrac, endFrac });
+        }
+      });
+
+      const updateChevrons = (activeFracs) => {
+        chevs.forEach((c) => {
+          const key = c.getAttribute('data-route-chevron') || '';
+          const frac = Number(c.getAttribute('data-route-frac') ?? 0);
+          const baseEra = key.replace(/_SEA$/, '');
+          const eraOrderIdx = chOrder.indexOf(baseEra);
+          if (eraOrderIdx < activeOrderIdx) {
+            c.style.display = '';
+            c.setAttribute('fill-opacity', '0.28');
+          } else if (eraOrderIdx === activeOrderIdx) {
+            const curFrac = activeFracs[key] ?? Number(beat.routeProgress?.[key] ?? 1);
+            if (frac <= curFrac + 0.01) {
+              c.style.display = '';
+              c.setAttribute('fill-opacity', '0.92');
+            } else {
+              c.style.display = 'none';
+            }
+          } else {
+            c.style.display = 'none';
+          }
+        });
+      };
+
+      const startFracs = Object.fromEntries(animated.map((a) => [a.key, a.startFrac]));
+      updateChevrons(startFracs);
+
+      if (animated.length > 0 && animMs > 0) {
+        const t0 = performance.now();
+        const step = (now) => {
+          if (!modal.isConnected || !tourActive) return;
+          const raw = Math.min(1, (now - t0) / animMs);
+          const ease = 1 - Math.pow(1 - raw, 3);
+          const curFracs = {};
+          for (const item of animated) {
+            const frac = item.startFrac + (item.endFrac - item.startFrac) * ease;
+            curFracs[item.key] = frac;
+            item.p.setAttribute('d', sliceProjectedPolyline(item.coords, frac));
+          }
+          updateChevrons(curFracs);
+          if (raw < 1) tourRafRoute = requestAnimationFrame(step);
+          else tourRafRoute = 0;
+        };
+        tourRafRoute = requestAnimationFrame(step);
+      } else {
+        const endFracs = Object.fromEntries(animated.map((a) => [a.key, a.endFrac]));
+        updateChevrons(endFracs);
+      }
+
+      if (beat.routeProgress) {
+        tourPrevProgress = { ...tourPrevProgress, ...beat.routeProgress };
+      }
+    };
+
+    const speakerBadgeClass = (voiceKey) => {
+      if (voiceKey === 'classical_literary_reader') return 'is-literary';
+      if (voiceKey === 'classical_epigraphic_reader') return 'is-epigraphic';
+      return '';
+    };
+
+    const updateTourPlayUI = () => {
+      if (tourPlayBtn) tourPlayBtn.textContent = tourPlaying ? '⏸ Pause' : '▶ Play';
+      if (tourCcBtn) {
+        tourCcBtn.classList.toggle('is-active', tourShowCC);
+        tourCcBtn.setAttribute('aria-pressed', tourShowCC ? 'true' : 'false');
+      }
+      if (tourFullBtn) {
+        tourFullBtn.classList.toggle('is-active', tourContinuous);
+        tourFullBtn.setAttribute('aria-pressed', tourContinuous ? 'true' : 'false');
+      }
+      if (tourCapEl) tourCapEl.hidden = !tourShowCC;
+    };
+
+    const renderTourBeat = (chIdx, beatIdx, autoPlay = true) => {
+      if (!tourData || !tourData.chapters?.length) return;
+      cancelTourTimers();
+      tourChIdx = Math.max(0, Math.min(tourData.chapters.length - 1, chIdx));
+      const ch = tourData.chapters[tourChIdx];
+      tourBeatIdx = Math.max(0, Math.min(ch.beats.length - 1, beatIdx));
+      const beat = ch.beats[tourBeatIdx];
+
+      // Reset route baseline when starting a new chapter fresh
+      if (tourBeatIdx === 0) {
+        tourPrevProgress = {};
+      }
+
+      // Show full campaign routes/sites silently so prior chapters stay softly visible
+      if (currentEra !== 'all') {
+        renderEra('all');
+      } else if (popupSlot) {
+        popupSlot.innerHTML = '';
+      }
+
+      // Update chapter pills
+      if (tourChBar) {
+        tourChBar.innerHTML = tourData.chapters
+          .map(
+            (c, i) => `
+          <button type="button" class="ocr-tour-ch-btn${i === tourChIdx ? ' is-active' : ''}" data-tour-ch="${i}" style="--ch-col:${escHtml(c.color || '#d97706')};">
+            ${escHtml(c.id)}
+          </button>`,
+          )
+          .join('');
+        tourChBar.querySelectorAll('[data-tour-ch]').forEach((b) => {
+          b.addEventListener('click', () => {
+            tourPrevProgress = {};
+            renderTourBeat(Number(b.getAttribute('data-tour-ch')), 0, true);
+          });
+        });
+      }
+
+      // Highlight active site pin & dim others softly
+      const targetIdx = currentSites.findIndex((s) => s.name === beat.highlightSite);
+      activeSiteIdx = targetIdx;
+      svg.querySelectorAll('#ocr-atlas-markers .ocr-atlas-site-dot').forEach((el, i) => {
+        el.style.opacity = i === targetIdx ? '1' : '0.45';
+      });
+      if (targetIdx >= 0) highlightActivePin(targetIdx);
+
+      // Update right-hand archival Witness / Artefact Plate + chapter beat index
+      if (listEl) {
+        const plate = beat.plate || {};
+        const isWitness = plate.kind === 'witness';
+        const imgHtml = plate.image
+          ? `<div class="ocr-tour-plate-img-wrap"><img src="${escHtml(plate.image)}" alt="${escHtml(plate.title || beat.highlightSite)}" loading="eager"/></div>`
+          : '';
+        const quoteHtml = plate.quote
+          ? `<blockquote class="ocr-tour-plate-quote">“${escHtml(plate.quote)}”</blockquote>`
+          : '';
+        const spkHtml = plate.speaker ? `<div class="ocr-tour-plate-speaker">— ${escHtml(plate.speaker)}</div>` : '';
+        const noteHtml = plate.note ? `<div class="ocr-tour-plate-note">${escHtml(plate.note)}</div>` : '';
+        const credHtml = plate.credit ? `<div class="ocr-tour-plate-credit">${escHtml(plate.credit)}</div>` : '';
+
+        listEl.innerHTML = `
+          <div style="font-size:0.68rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#fbbf24;display:flex;align-items:center;justify-content:space-between;gap:8px;">
+            <span>${escHtml(ch.id)}: ${escHtml(ch.title)}</span>
+            <span style="color:#94a3b8;">${escHtml(ch.years)}</span>
+          </div>
+          <div class="ocr-tour-plate${isWitness ? ' is-witness' : ''}">
+            ${imgHtml}
+            <div class="ocr-tour-plate-body">
+              <div class="ocr-tour-plate-eyebrow">${isWitness ? 'Ancient Witness' : 'Archival Plate'}</div>
+              <h2 class="ocr-tour-plate-title">${escHtml(plate.title || beat.highlightSite || ch.title)}</h2>
+              ${plate.locus ? `<div class="ocr-tour-plate-locus">${escHtml(plate.locus)}</div>` : ''}
+              ${quoteHtml}${spkHtml}${noteHtml}${credHtml}
+            </div>
+          </div>
+          <div class="ocr-tour-beat-list">
+            ${ch.beats
+              .map(
+                (bt, bi) => `
+              <button type="button" class="ocr-tour-beat-btn${bi === tourBeatIdx ? ' is-active' : ''}" data-tour-beat="${bi}">
+                <span>${bi + 1}. ${escHtml(bt.label || bt.highlightSite || bt.plate?.title || bt.id)}</span>
+                <span style="font-size:0.66rem;opacity:0.8;">${bt.durationSec ? `${Math.round(bt.durationSec)}s` : ''}</span>
+              </button>`,
+              )
+              .join('')}
+          </div>
+        `;
+        listEl.querySelectorAll('[data-tour-beat]').forEach((b) => {
+          b.addEventListener('click', () => renderTourBeat(tourChIdx, Number(b.getAttribute('data-tour-beat')), true));
+        });
+      }
+
+      // Update caption strip & beat counter
+      if (tourCapEl) {
+        const notice = tourAutoplayNotice ? ' <span style="color:#fbbf24;font-weight:700;">(Click ▶ Play to hear narration)</span>' : '';
+        tourCapEl.innerHTML = `<span class="ocr-tour-speaker-badge ${speakerBadgeClass(beat.voiceKey)}">${escHtml(beat.speakerLabel || 'Historian')}</span><span>${escHtml(beat.text)}${notice}</span>`;
+      }
+      if (tourMetaEl) {
+        const totalBeats = tourData.chapters.reduce((s, c) => s + c.beats.length, 0);
+        const flatIdx = tourData.chapters.slice(0, tourChIdx).reduce((s, c) => s + c.beats.length, 0) + tourBeatIdx + 1;
+        tourMetaEl.textContent = `${ch.id} • Beat ${flatIdx} / ${totalBeats}`;
+      }
+
+      // Animate camera & route drawing
+      animateCameraTo(beat.camera, 1050);
+      const routeAnimMs = Math.min(Math.max(1200, (beat.durationSec || 6) * 650), 3200);
+      applyTourRoutes(ch.id, beat, routeAnimMs);
+
+      // Load & play audio
+      stopTourAudio();
+      tourAutoplayNotice = false;
+      if (autoPlay && beat.audioSrc) {
+        if (!tourAudio) {
+          tourAudio = new Audio();
+          tourAudio.preload = 'auto';
+          tourAudio.addEventListener('timeupdate', () => {
+            if (!tourProgEl || !tourAudio.duration) return;
+            tourProgEl.style.width = `${Math.min(100, (tourAudio.currentTime / tourAudio.duration) * 100).toFixed(1)}%`;
+          });
+          tourAudio.addEventListener('ended', () => {
+            if (tourProgEl) tourProgEl.style.width = '100%';
+            if (!tourActive || !tourPlaying) return;
+            tourAdvanceTimer = setTimeout(() => {
+              advanceTourBeat(1, true);
+            }, 550);
+          });
+        }
+        tourAudio.src = resolveAudioUrl(beat.audioSrc);
+        tourPlaying = true;
+        updateTourPlayUI();
+        tourAudio.play().catch(() => {
+          tourPlaying = false;
+          tourAutoplayNotice = true;
+          updateTourPlayUI();
+          if (tourCapEl) {
+            tourCapEl.innerHTML = `<span class="ocr-tour-speaker-badge ${speakerBadgeClass(beat.voiceKey)}">${escHtml(beat.speakerLabel || 'Historian')}</span><span>${escHtml(beat.text)} <strong style="color:#fbbf24;">(Click ▶ Play to hear narration)</strong></span>`;
+          }
+        });
+      } else {
+        tourPlaying = false;
+        updateTourPlayUI();
+      }
+    };
+
+    const advanceTourBeat = (delta, fromAutoEnd = false) => {
+      if (!tourData) return;
+      const ch = tourData.chapters[tourChIdx];
+      const nextBeat = tourBeatIdx + delta;
+      if (nextBeat >= 0 && nextBeat < ch.beats.length) {
+        renderTourBeat(tourChIdx, nextBeat, true);
+      } else if (delta > 0 && nextBeat >= ch.beats.length) {
+        if (fromAutoEnd && !tourContinuous) {
+          tourPlaying = false;
+          updateTourPlayUI();
+          return;
+        }
+        if (tourChIdx + 1 < tourData.chapters.length) {
+          renderTourBeat(tourChIdx + 1, 0, true);
+        } else {
+          tourPlaying = false;
+          updateTourPlayUI();
+        }
+      } else if (delta < 0 && nextBeat < 0 && tourChIdx > 0) {
+        const prevCh = tourData.chapters[tourChIdx - 1];
+        renderTourBeat(tourChIdx - 1, prevCh.beats.length - 1, true);
+      }
+    };
+
+    const exitTourMode = (restoreEra = true) => {
+      if (!tourActive) return;
+      tourActive = false;
+      tourPlaying = false;
+      cancelTourTimers();
+      stopTourAudio();
+      shellEl?.classList.remove('is-tour-active');
+      if (tourDockEl) tourDockEl.hidden = true;
+      if (restoreEra) {
+        const chId = tourData?.chapters?.[tourChIdx]?.id || startEra;
+        modal.querySelectorAll('.ocr-atlas-era-btn').forEach((b) => {
+          b.setAttribute('aria-pressed', b.getAttribute('data-era') === chId ? 'true' : 'false');
+        });
+        renderEra(chId);
+      }
+    };
+
+    const enterTourMode = (startChapterId = '') => {
+      if (!tourData || !tourData.chapters?.length) return;
+      tourActive = true;
+      tourPrevProgress = {};
+      const chIdx = Math.max(0, tourData.chapters.findIndex((c) => c.id === (startChapterId || currentEra)));
+      shellEl?.classList.add('is-tour-active');
+      if (tourDockEl) tourDockEl.hidden = false;
+      renderTourBeat(chIdx, 0, true);
+    };
+
+    tourLaunchBtn?.addEventListener('click', () => enterTourMode(currentEra === 'all' ? '' : currentEra));
+    tourExitBtn?.addEventListener('click', () => exitTourMode(true));
+    tourPrevBtn?.addEventListener('click', () => advanceTourBeat(-1, false));
+    tourNextBtn?.addEventListener('click', () => advanceTourBeat(1, false));
+    tourPlayBtn?.addEventListener('click', () => {
+      if (!tourActive) return;
+      if (tourPlaying) {
+        tourPlaying = false;
+        cancelTourTimers();
+        tourAudio?.pause();
+        updateTourPlayUI();
+      } else {
+        tourPlaying = true;
+        tourAutoplayNotice = false;
+        updateTourPlayUI();
+        if (tourAudio && tourAudio.src) {
+          tourAudio.play().catch(() => {
+            tourPlaying = false;
+            updateTourPlayUI();
+          });
+        } else {
+          renderTourBeat(tourChIdx, tourBeatIdx, true);
+        }
+      }
+    });
+    tourCcBtn?.addEventListener('click', () => {
+      tourShowCC = !tourShowCC;
+      updateTourPlayUI();
+    });
+    tourFullBtn?.addEventListener('click', () => {
+      tourContinuous = !tourContinuous;
+      updateTourPlayUI();
+    });
+
+    // Expose tiny dev/QA hook on the dialog element without polluting global window
+    modal.__ocrAtlasTour = { enter: enterTourMode, goTo: renderTourBeat, exit: exitTourMode };
+
+    loadOcrAtlasTour(unitId).then((t) => {
+      if (!modal.isConnected || !t?.chapters?.length) return;
+      tourData = t;
+      if (tourLaunchBtn) tourLaunchBtn.hidden = false;
+    });
+
     windowCleanup = () => {
+      cancelTourTimers();
+      stopTourAudio();
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('pointerup', onPointerUp);
       window.removeEventListener('pointercancel', onPointerUp);

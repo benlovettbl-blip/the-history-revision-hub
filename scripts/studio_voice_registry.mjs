@@ -358,6 +358,42 @@ export const HISTORYSTEP_REVISION_VOICES = {
   },
 };
 
+export const CLASSICAL_SCHOLAR_VOICES = {
+  classical_historian_female: {
+    key: 'classical_historian_female',
+    display_name: 'HistoryStep Classics — Lead Historian (British Female)',
+    label: 'Lead Classical Historian',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'A poised, authoritative British female Classics professor and BBC Radio 4 documentary presenter in her late 40s with a warm, educated Standard British accent — analytical, unhurried, deeply curious, crisp on Greek and Persian historical names, with calm museum-lecture gravitas and zero theatrical exaggeration.',
+    style:
+      'poised, warm, authoritative late-40s British Classics lecturer delivering a calm BBC Radio 4 documentary',
+  },
+  classical_literary_reader: {
+    key: 'classical_literary_reader',
+    display_name: 'HistoryStep Classics — Ancient Literary Reader (British Baritone)',
+    label: 'Ancient Literary Source',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A dignified, resonant British male voice actor in his 50s with a rich, measured baritone and crisp broadcast diction — zero theatrical caricature — reading translated passages from ancient Greek historians such as Arrian, Plutarch, and Diodorus with understated literary weight and clarity.',
+    style:
+      'dignified, measured 50s British baritone reading translated ancient Greek historical prose with quiet clarity',
+  },
+  classical_epigraphic_reader: {
+    key: 'classical_epigraphic_reader',
+    display_name: 'HistoryStep Classics — Near Eastern Epigraphic Reader',
+    label: 'Babylonian Cuneiform Chronicle',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A calm, austere, unhurried British-educated scholar in his early 40s with a dry, precise, quietly resonant voice — crisp consonants and measured documentary stillness — reading translated ancient Near Eastern cuneiform chronicles and stone inscriptions.',
+    style:
+      'calm, austere, measured scholar reading translated ancient Babylonian cuneiform chronicles with quiet precision',
+  },
+};
+
 export const ALL_STUDIO_VOICES = {
   ...HOUSE_VOICES,
   ...WW1_CHARACTER_VOICES,
@@ -368,6 +404,7 @@ export const ALL_STUDIO_VOICES = {
   ...KS1_STORYTELLER_VOICES,
   ...KS2_STORYTELLER_VOICES,
   ...HISTORYSTEP_REVISION_VOICES,
+  ...CLASSICAL_SCHOLAR_VOICES,
 };
 
 /**
