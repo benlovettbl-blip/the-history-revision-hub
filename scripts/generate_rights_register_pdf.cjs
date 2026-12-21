@@ -1350,11 +1350,517 @@ async function renderPdfToFile(page, targetPath) {
   throw lastErr;
 }
 
-async function renderRegister() {
-  console.log('🚀 Generating Master Rights & Provenance Register HTML...');
-  const html = buildHtml();
+function escapeHtml(str) {
+  return String(str == null ? '' : str)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function buildWebRegisterData() {
+  const units = Object.values(db.units || {}).map((u) => {
+    const sources = (u.sources || []).map((s) => {
+      const repoName = s.repository || '';
+      const rawUrl = s.source_url || '';
+      const resolvedUrl =
+        rawUrl && /^https?:\/\//i.test(rawUrl) ? rawUrl : resolveRepo(repoName).url;
+      return {
+        t: s.artifact_title || s.title || '',
+        d: s.date || '',
+        c: s.creator || '',
+        a: repoName,
+        id: s.accession_id || '',
+        r: s.rights_status || '',
+        u: resolvedUrl,
+        l: s.lesson_title || '',
+        s: s.source_id || '',
+        ok: s.commercial_use_permitted !== false,
+      };
+    });
+    return {
+      unit_id: u.unit_id,
+      title: u.unit_title || u.unit_id,
+      period: u.period || '',
+      level: u.key_stage || u.exam_board || '',
+      board: u.exam_board || '',
+      count: sources.length,
+      sources,
+    };
+  });
+
+  const totalSources = units.reduce((acc, u) => acc + u.count, 0);
+  return {
+    platform: 'HistoryStep',
+    title: 'Master Rights Register',
+    generatedAt: new Date().toISOString().slice(0, 10),
+    totalUnits: units.length,
+    totalSources,
+    pdfUrl: 'https://media.historystep.co.uk/pdfs/master_provenance_copyright_register.pdf',
+    units,
+  };
+}
+
+function buildWebRegisterHtml(meta) {
+  return `<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Master Rights Register — ${escapeHtml(meta.platform)}</title>
+  <meta name="description" content="Searchable Master Rights Register and archival provenance directory for ${escapeHtml(meta.platform)} (${meta.totalSources.toLocaleString('en-GB')} documented historical assets across ${meta.totalUnits} units).">
+  <link rel="stylesheet" href="/fonts/editorial-fonts.css">
+  <link rel="stylesheet" href="/fonts/app-fonts.css">
+  <style>
+    :root {
+      --ink: #0f172a;
+      --muted: #475569;
+      --navy: #1e3a8a;
+      --navy-deep: #0f2557;
+      --gold: #b45309;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --line: #cbd5e1;
+      --line-soft: #e2e8f0;
+      --ok-bg: #d1fae5;
+      --ok-ink: #065f46;
+      --warn-bg: #fef3c7;
+      --warn-ink: #92400e;
+      --link: #0369a1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.45;
+      font-size: 14px;
+    }
+    .wrap { max-width: 1280px; margin: 0 auto; padding: 24px 18px 48px; }
+    .masthead {
+      background: var(--navy-deep);
+      color: #ffffff;
+      border-bottom: 4px solid var(--gold);
+      border-radius: 10px;
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 18px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fcd34d;
+      margin-bottom: 4px;
+    }
+    .masthead h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+    .masthead p { color: #cbd5e1; font-size: 0.9rem; max-width: 720px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary { background: #ffffff; color: var(--navy-deep); }
+    .btn-secondary { background: rgba(255,255,255,0.12); color: #ffffff; border-color: rgba(255,255,255,0.3); }
+    .btn-page { background: var(--card); color: var(--ink); border-color: var(--line); padding: 6px 12px; font-size: 0.82rem; }
+    .btn-page:disabled { opacity: 0.45; cursor: not-allowed; }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--line-soft);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+    .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); font-weight: 700; }
+    .stat-val { font-size: 1.35rem; font-weight: 800; color: var(--navy); margin-top: 2px; }
+    .controls {
+      background: var(--card);
+      border: 1px solid var(--line-soft);
+      border-radius: 8px;
+      padding: 14px;
+      display: grid;
+      grid-template-columns: minmax(220px, 2fr) minmax(190px, 1.2fr) minmax(190px, 1.2fr) auto;
+      gap: 10px;
+      align-items: end;
+      margin-bottom: 14px;
+    }
+    .field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .field input, .field select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      font: inherit;
+      background: #fff;
+      color: var(--ink);
+    }
+    .table-card {
+      background: var(--card);
+      border: 1px solid var(--line-soft);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .table-scroll { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+    thead th {
+      background: #f1f5f9;
+      color: #1e293b;
+      text-align: left;
+      padding: 10px 12px;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--line);
+      white-space: nowrap;
+    }
+    tbody td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--line-soft);
+      vertical-align: top;
+    }
+    tbody tr:nth-child(even) td { background: #fafcff; }
+    .src-title { font-weight: 600; color: var(--ink); margin-bottom: 2px; }
+    .src-sub { font-size: 0.78rem; color: var(--muted); }
+    .badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 0.73rem;
+      font-weight: 600;
+      background: var(--ok-bg);
+      color: var(--ok-ink);
+    }
+    .badge-warn { background: var(--warn-bg); color: var(--warn-ink); }
+    a.ext { color: var(--link); text-decoration: none; font-weight: 600; }
+    a.ext:hover { text-decoration: underline; }
+    .pager {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 14px;
+      background: #f8fafc;
+      border-top: 1px solid var(--line-soft);
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .pager-btns { display: flex; align-items: center; gap: 8px; }
+    .status { padding: 36px 20px; text-align: center; color: var(--muted); }
+    .footer {
+      margin-top: 20px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .footer a { color: var(--link); }
+    @media (max-width: 820px) {
+      .controls { grid-template-columns: 1fr; }
+      .masthead h1 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div>
+        <div class="eyebrow">${escapeHtml(meta.platform)} &middot; Provenance &amp; Licensing</div>
+        <h1>Master Rights Register</h1>
+        <p>Searchable archive of verified visual sources, primary records, holding repositories, accession identifiers, and rights statuses across every published unit.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="${escapeHtml(meta.pdfUrl)}" target="_blank" rel="noopener">Printable Master PDF</a>
+        <a class="btn btn-secondary" href="/copyright">Copyright Policy</a>
+        <a class="btn btn-secondary" href="/">Back to Hub</a>
+      </div>
+    </header>
+
+    <section class="stats" aria-label="Register summary">
+      <div class="stat"><div class="stat-label">Documented Assets</div><div class="stat-val" id="stat-total">${meta.totalSources.toLocaleString('en-GB')}</div></div>
+      <div class="stat"><div class="stat-label">Registered Units</div><div class="stat-val" id="stat-units">${meta.totalUnits.toLocaleString('en-GB')}</div></div>
+      <div class="stat"><div class="stat-label">Matching Results</div><div class="stat-val" id="stat-filtered">&mdash;</div></div>
+      <div class="stat"><div class="stat-label">Last Updated</div><div class="stat-val" id="stat-date">${escapeHtml(meta.generatedAt)}</div></div>
+    </section>
+
+    <section class="controls" aria-label="Filter sources">
+      <div class="field">
+        <label for="q-input">Search title, archive, creator, accession, or lesson</label>
+        <input id="q-input" type="search" placeholder="e.g. Imperial War Museums, Bayeux, 1945, CC BY..." autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="unit-select">Unit</label>
+        <select id="unit-select"><option value="">All units</option></select>
+      </div>
+      <div class="field">
+        <label for="rights-select">Rights Tier</label>
+        <select id="rights-select"><option value="">All rights tiers</option></select>
+      </div>
+      <div class="field">
+        <button id="btn-reset" class="btn btn-page" type="button">Reset</button>
+      </div>
+    </section>
+
+    <main class="table-card">
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Source / Title</th>
+              <th>Unit &amp; Lesson</th>
+              <th>Date / Creator</th>
+              <th>Repository &amp; Accession</th>
+              <th>Rights Status</th>
+              <th>Record</th>
+            </tr>
+          </thead>
+          <tbody id="rows-body">
+            <tr><td colspan="7" class="status">Loading Master Rights Register data&hellip;</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <div id="pager-info">Preparing register&hellip;</div>
+        <div class="pager-btns">
+          <button id="btn-prev" class="btn btn-page" type="button" disabled>Previous</button>
+          <span id="pager-page">Page 1 of 1</span>
+          <button id="btn-next" class="btn btn-page" type="button" disabled>Next</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div>${escapeHtml(meta.platform)} &middot; Independent commercial educational resource. Rights queries or takedown requests: <a href="mailto:contact@historystep.co.uk">contact@historystep.co.uk</a></div>
+      <div><a href="/privacy">Privacy</a> &middot; <a href="/terms">Terms</a> &middot; <a href="/copyright">Copyright</a></div>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    const PAGE_SIZE = 100;
+    const rowsBody = document.getElementById('rows-body');
+    const qInput = document.getElementById('q-input');
+    const unitSelect = document.getElementById('unit-select');
+    const rightsSelect = document.getElementById('rights-select');
+    const resetBtn = document.getElementById('btn-reset');
+    const prevBtn = document.getElementById('btn-prev');
+    const nextBtn = document.getElementById('btn-next');
+    const pagerInfo = document.getElementById('pager-info');
+    const pagerPage = document.getElementById('pager-page');
+    const statTotal = document.getElementById('stat-total');
+    const statUnits = document.getElementById('stat-units');
+    const statFiltered = document.getElementById('stat-filtered');
+    const statDate = document.getElementById('stat-date');
+
+    let allRows = [];
+    let filtered = [];
+    let currentPage = 1;
+
+    function esc(v) {
+      return String(v == null ? '' : v)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function rightsBucket(status) {
+      const s = String(status || '').toLowerCase();
+      if (s.includes('public domain') || s.includes('crown copyright')) return 'Public Domain / Crown Copyright';
+      if (s.includes('open government') || s.includes('ogl')) return 'Open Government Licence';
+      if (s.includes('cc by-sa')) return 'Creative Commons BY-SA';
+      if (s.includes('cc by') || s.includes('cc0') || s.includes('creative commons')) return 'Creative Commons (CC0 / BY)';
+      if (s.includes('30(1za)') || s.includes('fair dealing') || s.includes('criticism')) return 'Quotation / Fair Dealing (CDPA s.30)';
+      return 'Other / Verified Archive';
+    }
+
+    function render() {
+      const total = filtered.length;
+      const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+      if (currentPage > totalPages) currentPage = totalPages;
+      if (currentPage < 1) currentPage = 1;
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const slice = filtered.slice(start, start + PAGE_SIZE);
+
+      statFiltered.textContent = total.toLocaleString('en-GB');
+      pagerPage.textContent = 'Page ' + currentPage + ' of ' + totalPages;
+      prevBtn.disabled = currentPage <= 1;
+      nextBtn.disabled = currentPage >= totalPages;
+
+      if (total === 0) {
+        rowsBody.innerHTML = '<tr><td colspan="7" class="status">No matching sources found. Try clearing a filter.</td></tr>';
+        pagerInfo.textContent = 'Showing 0 of 0 entries';
+        return;
+      }
+
+      pagerInfo.textContent = 'Showing ' + (start + 1).toLocaleString('en-GB') + '–' + Math.min(start + PAGE_SIZE, total).toLocaleString('en-GB') + ' of ' + total.toLocaleString('en-GB') + ' entries';
+
+      rowsBody.innerHTML = slice.map(function (r, idx) {
+        const safeUrl = /^https?:\/\//i.test(r.u) ? r.u : '';
+        const badgeCls = r.ok ? 'badge' : 'badge badge-warn';
+        return '<tr>'
+          + '<td>' + (start + idx + 1) + '</td>'
+          + '<td><div class="src-title">' + esc(r.t || 'Untitled source') + '</div>' + (r.s ? '<div class="src-sub">' + esc(r.s) + '</div>' : '') + '</td>'
+          + '<td><div class="src-title">' + esc(r.unitTitle) + '</div><div class="src-sub">' + esc(r.l) + '</div></td>'
+          + '<td><div>' + esc(r.d || 'n.d.') + '</div><div class="src-sub">' + esc(r.c || 'Unknown / Archive') + '</div></td>'
+          + '<td><div>' + esc(r.a || 'Verified Archive') + '</div>' + (r.id ? '<div class="src-sub">' + esc(r.id) + '</div>' : '') + '</td>'
+          + '<td><span class="' + badgeCls + '">' + esc(r.r || 'Verified') + '</span></td>'
+          + '<td>' + (safeUrl ? '<a class="ext" href="' + esc(safeUrl) + '" target="_blank" rel="noopener">Archive &nearr;</a>' : '&mdash;') + '</td>'
+          + '</tr>';
+      }).join('');
+    }
+
+    function applyFilters() {
+      const q = qInput.value.trim().toLowerCase();
+      const unitId = unitSelect.value;
+      const bucket = rightsSelect.value;
+      filtered = allRows.filter(function (r) {
+        if (unitId && r.unitId !== unitId) return false;
+        if (bucket && r.bucket !== bucket) return false;
+        if (q && r.search.indexOf(q) === -1) return false;
+        return true;
+      });
+      currentPage = 1;
+      render();
+    }
+
+    let timer = null;
+    qInput.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(applyFilters, 120);
+    });
+    unitSelect.addEventListener('change', applyFilters);
+    rightsSelect.addEventListener('change', applyFilters);
+    resetBtn.addEventListener('click', function () {
+      qInput.value = '';
+      unitSelect.value = '';
+      rightsSelect.value = '';
+      applyFilters();
+    });
+    prevBtn.addEventListener('click', function () {
+      if (currentPage > 1) { currentPage--; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    });
+    nextBtn.addEventListener('click', function () {
+      const maxP = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+      if (currentPage < maxP) { currentPage++; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+    });
+
+    fetch('/data/master_rights_register.json')
+      .then(function (res) {
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.json();
+      })
+      .then(function (data) {
+        const units = Array.isArray(data.units) ? data.units : [];
+        statTotal.textContent = Number(data.totalSources || 0).toLocaleString('en-GB');
+        statUnits.textContent = Number(data.totalUnits || units.length).toLocaleString('en-GB');
+        if (data.generatedAt) statDate.textContent = data.generatedAt;
+
+        const bucketCounts = {};
+        const sortedUnits = units.slice().sort(function (a, b) {
+          return String(a.title).localeCompare(String(b.title));
+        });
+        sortedUnits.forEach(function (u) {
+          const opt = document.createElement('option');
+          opt.value = u.unit_id;
+          opt.textContent = u.title + ' (' + u.count + ')';
+          unitSelect.appendChild(opt);
+          (u.sources || []).forEach(function (s) {
+            const b = rightsBucket(s.r);
+            bucketCounts[b] = (bucketCounts[b] || 0) + 1;
+            allRows.push({
+              unitId: u.unit_id,
+              unitTitle: u.title,
+              t: s.t, d: s.d, c: s.c, a: s.a, id: s.id, r: s.r, u: s.u, l: s.l, s: s.s, ok: s.ok,
+              bucket: b,
+              search: [u.title, u.unit_id, s.t, s.d, s.c, s.a, s.id, s.r, s.l, s.s].join(' ').toLowerCase(),
+            });
+          });
+        });
+
+        Object.keys(bucketCounts).sort().forEach(function (b) {
+          const opt = document.createElement('option');
+          opt.value = b;
+          opt.textContent = b + ' (' + bucketCounts[b] + ')';
+          rightsSelect.appendChild(opt);
+        });
+
+        const params = new URLSearchParams(window.location.search);
+        const paramUnit = params.get('unit');
+        if (paramUnit) unitSelect.value = paramUnit;
+        applyFilters();
+      })
+      .catch(function (err) {
+        rowsBody.innerHTML = '<tr><td colspan="7" class="status">Could not load Master Rights Register data (' + esc(err.message) + '). You can still open the Printable Master PDF above.</td></tr>';
+        pagerInfo.textContent = 'Unavailable';
+      });
+  })();
+  </script>
+</body>
+</html>
+`;
+}
+
+function writeWebRegister() {
+  const webJsonPath = path.join(__dirname, '..', 'public', 'data', 'master_rights_register.json');
+  fs.mkdirSync(path.dirname(webJsonPath), { recursive: true });
+  const data = buildWebRegisterData();
+  fs.writeFileSync(webJsonPath, JSON.stringify(data), 'utf8');
+  const html = buildWebRegisterHtml(data);
   fs.writeFileSync(outHtmlPath, html, 'utf8');
-  console.log(`✅ Saved Register HTML to: ${outHtmlPath}`);
+  const jsonMB = (fs.statSync(webJsonPath).size / 1048576).toFixed(2);
+  const htmlKB = (fs.statSync(outHtmlPath).size / 1024).toFixed(1);
+  console.log(`✅ Saved lightweight web viewer (${htmlKB} KB): ${outHtmlPath}`);
+  console.log(`✅ Saved structured JSON (${jsonMB} MiB, ${data.totalSources} sources / ${data.totalUnits} units): ${webJsonPath}`);
+  return data;
+}
+
+async function renderRegister() {
+  console.log('🚀 Generating Master Rights & Provenance Register (web viewer + JSON)...');
+  writeWebRegister();
+
+  if (process.argv.includes('--web-only')) {
+    console.log('🏁 --web-only complete (skipped Puppeteer PDF compilation).');
+    return;
+  }
+
+  const html = buildHtml();
 
   const unitEqArg = process.argv.find((a) => a.startsWith('--unit='));
   const unitFlagIdx = process.argv.indexOf('--unit');
