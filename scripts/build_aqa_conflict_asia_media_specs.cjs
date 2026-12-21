@@ -259,6 +259,11 @@ function buildUnitOvertureSpec() {
 // 3. SOURCE TOURS SPEC ($0.00 audioPending: true)
 // ---------------------------------------------------------------------------
 function buildSourceToursSpec() {
+  if (!process.argv.includes('--allow-legacy-tour-template')) {
+    throw new Error(
+      'Refusing to overwrite Eyes-First bespoke tours in data/source_tours_specs/aqa_conflict_asia.json with legacy programmatic templates. Edit the spec JSON directly.'
+    );
+  }
   const tours = [];
   unit.lessons.forEach((l, idx) => {
     const lNum = idx + 1;

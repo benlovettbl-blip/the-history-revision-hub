@@ -117,6 +117,11 @@ function syncMasterRightsDb() {
 // 2. SOURCE TOURS SPEC ($0.00 audioPending: true)
 // ---------------------------------------------------------------------------
 function buildSourceToursSpec() {
+  if (!process.argv.includes('--allow-legacy-tour-template')) {
+    throw new Error(
+      'Refusing to overwrite Eyes-First bespoke tours in data/source_tours_specs/aqa_migration_empires.json with legacy programmatic templates. Edit the spec JSON directly.'
+    );
+  }
   const tours = [];
   unit.lessons.forEach((l, idx) => {
     const nPad = String(l.lesson_num).padStart(2, '0');

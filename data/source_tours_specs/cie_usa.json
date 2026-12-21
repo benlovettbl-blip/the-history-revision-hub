@@ -355,31 +355,31 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CRITTENDEN COUNTY, ARKANSAS, 1936",
       "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
       "credit": "Sharecropper mother and children in Arkansas (1936) • Farm Security Administration / Library of Congress (Public Domain)",
-      "styleSuffix": "speaking quietly with sober respect for rural hardship",
+      "styleSuffix": "speaking quietly with sober historical empathy",
       "beats": [
         {
           "id": "b1",
-          "label": "1. Gripping the Cabin Frame",
-          "scale": 2.05,
+          "label": "1. Hardship in the Rural South",
           "originX": 36,
           "originY": 28,
-          "text": "Look at the young sharecropper mother standing inside her unpainted pine cabin in Crittenden County, Arkansas. Her right hand grips her cotton dress while her left braces against the doorframe."
+          "scale": 2,
+          "text": "Look at the worn expression of this young Arkansas sharecropper mother bracing her arm against an unpainted pine doorframe — a stark emblem of southern rural families left far behind by the roaring twenties."
         },
         {
           "id": "b2",
-          "label": "2. Barefoot on Split Timber",
+          "label": "2. No Electricity, No Safety Net",
+          "originX": 60,
+          "originY": 60,
           "scale": 2.05,
-          "originX": 56,
-          "originY": 58,
-          "text": "Look down at the three young girls peering around her skirts, standing barefoot on rough floorboards beside a metal pail and frayed straw broom."
+          "text": "Shift down to her three barefoot children peering from the dim doorway beside a dented tin pail and frayed straw broom. While cities bought radios and Model T cars, millions of rural homes lacked even running water."
         },
         {
           "id": "b3",
-          "label": "3. Shut Out of Relief",
-          "scale": 1.9,
+          "label": "3. Trapped by Falling Farm Prices",
           "originX": 50,
           "originY": 50,
-          "text": "Federal photographers captured poverty that Alphabet Agencies failed to reach. Because farm labourers and domestic workers were excluded from Social Security, thousands of southern tenants faced eviction when the AAA paid landowners to cut crops."
+          "scale": 1.06,
+          "text": "Pull back to connect the image to the 1920s farm crisis. Overproduction and collapsing cotton and wheat prices trapped Black and white tenant farmers in permanent debt long before the Wall Street Crash struck."
         }
       ]
     },
