@@ -378,7 +378,7 @@ export async function launchGuidedRevisionSession(
                       hasRapidMap
                         ? `<button type="button" class="grf-story-btn" data-grf-action="open-rapid-map" style="background:rgba(16,185,129,0.14);border-color:#10b981;color:#065f46;">
                             <i class="fa-solid fa-bolt" style="color:#059669;"></i>
-                            <span>35s Rapid Map</span>
+                            <span>35s Recap</span>
                           </button>`
                         : ''
                     }
@@ -386,7 +386,7 @@ export async function launchGuidedRevisionSession(
                       hasStory
                         ? `<button type="button" class="grf-story-btn" data-grf-action="open-story">
                             <i class="fa-solid fa-film"></i>
-                            <span>Open Narrated Quick Story</span>
+                            <span>Open 2-Min Story</span>
                           </button>`
                         : ''
                     }

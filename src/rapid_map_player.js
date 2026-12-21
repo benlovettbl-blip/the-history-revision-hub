@@ -503,21 +503,21 @@ function ensureModal() {
   modalEl.id = 'hh-rapid-map-modal';
   modalEl.setAttribute('role', 'dialog');
   modalEl.setAttribute('aria-modal', 'true');
-  modalEl.setAttribute('aria-label', 'HistoryStep 2-Pass Rapid Map Player');
+  modalEl.setAttribute('aria-label', 'HistoryStep 35-Second Recap Player');
   modalEl.innerHTML = `
     <header class="hrm-header">
       <div class="hrm-head-left">
-        <span class="hrm-badge"><i class="fa-solid fa-bolt"></i> Rapid Map</span>
-        <select class="hrm-select" id="hrm-lesson-select" aria-label="Choose lesson Rapid Map"></select>
+        <span class="hrm-badge"><i class="fa-solid fa-bolt"></i> 35s Recap</span>
+        <select class="hrm-select" id="hrm-lesson-select" aria-label="Choose lesson 35s recap"></select>
       </div>
       <div class="hrm-head-right">
         <button type="button" class="hrm-hbtn autonext-on" id="hrm-btn-autonext" title="Auto-play next lesson in unit">
           <i class="fa-solid fa-forward-step"></i> <span class="hrm-desktop-lbl">Auto-Next: ON</span>
         </button>
-        <button type="button" class="hrm-hbtn quickstory" id="hrm-btn-quickstory" title="Switch to Full Quick Story with museum plates">
-          <i class="fa-solid fa-film"></i> <span class="hrm-desktop-lbl">Quick Story</span>
+        <button type="button" class="hrm-hbtn quickstory" id="hrm-btn-quickstory" title="Switch to 2-Min Story with museum plates">
+          <i class="fa-solid fa-film"></i> <span class="hrm-desktop-lbl">2-Min Story</span>
         </button>
-        <button type="button" class="hrm-hbtn close" id="hrm-btn-close" aria-label="Close Rapid Map">
+        <button type="button" class="hrm-hbtn close" id="hrm-btn-close" aria-label="Close 35s Recap">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
@@ -703,7 +703,7 @@ function renderCaption() {
     bar.textContent = 'Blurt mode active — recall the facts AND judgement for each box, then tap to check.';
   } else {
     bar.classList.remove('blurt-hidden');
-    bar.textContent = activeState.lastSpoken || 'Press Play to start the 2-Pass Rapid Map.';
+    bar.textContent = activeState.lastSpoken || 'Press Play to start the 35-second recap.';
   }
 }
 
@@ -775,7 +775,7 @@ function renderLesson(idx, autoplay = false) {
   const selectEl = modalEl.querySelector('#hrm-lesson-select');
   selectEl.value = String(activeState.lessonIdx);
 
-  modalEl.querySelector('#hrm-eyebrow').textContent = `⚡ ${lesson.kt} • 2-PASS RAPID MAP • ${lesson.lensLabel}`;
+  modalEl.querySelector('#hrm-eyebrow').textContent = `⚡ ${lesson.kt} • 35-SECOND RECAP • ${lesson.lensLabel}`;
   modalEl.querySelector('#hrm-question').textContent = lesson.hookQuestion;
   modalEl.querySelector('#hrm-vbadge').textContent = lesson.judgement.badge;
   modalEl.querySelector('#hrm-vhead').textContent = lesson.judgement.headline;

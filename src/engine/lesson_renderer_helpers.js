@@ -4695,17 +4695,18 @@ export function renderLessonLaunchpad({
   );
   if (hasInfographic) {
     const hasInteractive = lessonInfographics && lessonInfographics.some((m) => m.interactiveUrl);
+    const isKs2Tab = String(effectiveUnitId || '').toLowerCase().startsWith('ks2');
     tabs.push({
       key: 'infographic',
-      label: 'Quick Story',
-      mobileLabel: 'Quick Story',
+      label: isKs2Tab ? 'Quick Story' : '2-Min Story',
+      mobileLabel: isKs2Tab ? 'Quick Story' : '2-Min Story',
       icon: hasInteractive
         ? 'fa-solid fa-wand-magic-sparkles icon-infographic'
         : 'fa-solid fa-image icon-infographic',
     });
   }
 
-  // 4b. Rapid Map Tab (35-second 2-Pass revision modal, scoped to units with a Rapid Map manifest)
+  // 4b. 35s Recap Tab (35-second 2-Pass revision modal, scoped to units with a Rapid Map manifest)
   const hasRapidMap = Boolean(
     effectiveUnitId &&
       lesson?.id &&
@@ -4718,12 +4719,12 @@ export function renderLessonLaunchpad({
     const safeLessonIdJs = String(lesson.id).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
     tabs.push({
       key: 'rapid_map',
-      label: 'Rapid Map (35s)',
-      mobileLabel: 'Rapid Map',
+      label: '35s Recap',
+      mobileLabel: '35s Recap',
       icon: 'fa-solid fa-bolt',
       iconStyle: 'color: #10b981;',
       externalAction: `window.openRapidMapModal && window.openRapidMapModal('${safeUnitIdJs}', '${safeLessonIdJs}');`,
-      tooltip: 'Open 35-second 2-Pass Rapid Map (facts + judgement + Hide & Blurt)',
+      tooltip: 'Open 35-second recap (3 key points + verdict + Hide & Blurt)',
     });
   }
 
@@ -4747,8 +4748,8 @@ export function renderLessonLaunchpad({
         .replace(/"/g, '&quot;');
       tabs.push({
         key: 'era_atlas',
-        label: 'Map',
-        mobileLabel: 'Map',
+        label: 'Atlas',
+        mobileLabel: 'Atlas',
         icon: 'fa-solid fa-map-location-dot',
         iconStyle: 'color: #38bdf8;',
         externalAction: `window.openLessonEraAtlas && window.openLessonEraAtlas('${effectiveUnitId}', ${resolvedLessonIndex}, '${safeTitleJs}');`,

@@ -3618,13 +3618,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
         unitWorkspaceEl.insertBefore(navUnitInfographics, reviseCtaEl);
       }
       navUnitInfographics.innerHTML =
-        '<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>Quick Stories</span><span class="unit-lesson-count-pill" style="margin-left:auto;" aria-hidden="true">2m</span>';
+        '<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>2-Min Stories</span>';
     } else {
       if (exploreContentEl && navUnitInfographics.parentElement !== exploreContentEl) {
         exploreContentEl.insertBefore(navUnitInfographics, exploreContentEl.firstChild);
       }
       navUnitInfographics.innerHTML =
-        `<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>${isKs2UnitNav ? 'Storytime Cinema' : 'Quick Stories'}</span>`;
+        `<i class="fa-solid fa-film" style="color: #fbbf24;"></i><span>${isKs2UnitNav ? 'Storytime Cinema' : '2-Min Stories'}</span>`;
     }
     navUnitInfographics.style.display = hasCatalogInfographics ? 'flex' : 'none';
     delete navUnitInfographics.dataset.action;

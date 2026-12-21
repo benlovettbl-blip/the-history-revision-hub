@@ -793,7 +793,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             : hasInfographics
               ? `<button type="button" class="hh-mus-pill" onclick="if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
                   <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
-                  <span>${isKs2 ? 'Storytime Cinema' : 'Quick Stories'}</span>
+                  <span>${isKs2 ? 'Storytime Cinema' : '2-Min Stories'}</span>
                 </button>`
               : ''
         }
@@ -801,7 +801,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           hasRapidMap
             ? `<button type="button" class="hh-mus-pill" style="border-color: rgba(52, 211, 153, 0.65); background: rgba(6, 78, 59, 0.35);" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })">
                 <i class="fa-solid fa-bolt" style="color:#34d399;"></i>
-                <span>Rapid Maps</span>
+                <span>35s Recaps</span>
               </button>`
             : ''
         }
@@ -837,7 +837,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             hasExamHub && hasInfographics
               ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();if(window.openHistoryStepPlaylist && window.__hhPlaylistItems?.['${unitId}']?.length){window.openHistoryStepPlaylist({ unitId: '${unitId}', items: window.__hhPlaylistItems['${unitId}'], startIndex: ${mobileResumeIdx}, autoplay: true });}else if(window.openLessonInfographicModal){window.openLessonInfographicModal('${mobileFirstStoryLessonId}', '${unitId}');}">
                   <i class="fa-solid fa-film" style="color:#fbbf24;"></i>
-                  <span>Quick Stories</span>
+                  <span>2-Min Stories</span>
                 </button>`
               : ''
           }
@@ -916,9 +916,9 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             ${
               hasRapidMap
                 ? `
-              <button type="button" id="unit-bar-btn-rapid-map" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(5, 150, 105, 0.18)); color: #ecfdf5; border: 1px solid rgba(52, 211, 153, 0.72); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open 35-second 2-Pass Rapid Maps (facts + judgement + Hide &amp; Blurt)">
+              <button type="button" id="unit-bar-btn-rapid-map" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(5, 150, 105, 0.18)); color: #ecfdf5; border: 1px solid rgba(52, 211, 153, 0.72); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open 35-second recaps (3 key points + verdict + Hide &amp; Blurt)">
                 <i class="fa-solid fa-bolt" style="color: #34d399;"></i>
-                <span>Rapid Maps (${rapidMapCount})</span>
+                <span>35s Recaps (${rapidMapCount})</span>
               </button>`
                 : ''
             }
@@ -927,7 +927,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                 ? `
               <button type="button" id="unit-bar-btn-infographics" onclick="window.toggleUnitResourceDrawer('infographics')" style="background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(234, 88, 12, 0.18)); color: #fef3c7; border: 1px solid rgba(251, 191, 36, 0.65); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;">
                 <i class="fa-solid fa-film" style="color: #fbbf24;"></i>
-                <span>${isKs2 ? 'Storytime Cinema' : 'Quick Stories'} (${storyItems.length})</span>
+                <span>${isKs2 ? 'Storytime Cinema' : '2-Min Stories'} (${storyItems.length})</span>
                 <i class="fa-solid fa-chevron-down" style="font-size: 0.65rem; opacity: 0.8;"></i>
               </button>`
                 : ''
@@ -985,7 +985,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
                     ? `
               <button type="button" onclick="window.openUnitEraAtlasModal && window.openUnitEraAtlasModal('${unitId}', { lessonIndex: 0 })" style="background: #0c4a6e; color: #e0f2fe; border: 1px solid #38bdf8; border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open Interactive Unit Maps (M)">
                 <i class="fa-solid fa-map-location-dot" style="color: #38bdf8;"></i>
-                <span>Map</span>
+                <span>Atlas</span>
               </button>`
                     : ''
             }
@@ -1021,7 +1021,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
         <div id="unit-drawer-panel-infographics" style="display: none;">
           <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
             <span style="font-size: 0.78rem; font-weight: 800; color: #0f172a; text-transform: uppercase; letter-spacing: 0.04em;">
-              <i class="fa-solid fa-film" style="color: #d97706; margin-right: 6px;"></i>${playlistHtml ? (isKs2 ? 'Storytime Cinema Playlist' : 'Quick Stories Playlist') : 'Quick Stories &amp; Visual Overviews'}
+              <i class="fa-solid fa-film" style="color: #d97706; margin-right: 6px;"></i>${playlistHtml ? (isKs2 ? 'Storytime Cinema Playlist' : '2-Min Stories Playlist') : '2-Min Stories &amp; Visual Overviews'}
             </span>
             <button type="button" onclick="window.toggleUnitResourceDrawer('')" style="background: transparent; border: none; color: #64748b; font-size: 0.78rem; font-weight: 700; cursor: pointer;"><i class="fa-solid fa-xmark"></i> Close</button>
           </div>

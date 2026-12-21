@@ -1177,11 +1177,11 @@ function ensureModalElement() {
         <div style="min-width: 0; flex: 1; overflow: hidden;">
           <div style="display: flex; align-items: center; gap: 6px; flex-wrap: nowrap; white-space: nowrap; margin-bottom: 2px; overflow: hidden;">
             <span id="infographic-badge-topic" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; background: rgba(2, 132, 199, 0.2); border: 1px solid rgba(56, 189, 248, 0.35); padding: 1.5px 6px; border-radius: 4px; text-transform: uppercase; letter-spacing: 0.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;">Topic</span>
-            <span id="infographic-badge-type" style="font-size: 0.66rem; font-weight: 600; color: #94a3b8; background: #1e293b; padding: 1.5px 6px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; border: 1px solid #334155;">Quick Story</span>
+            <span id="infographic-badge-type" style="font-size: 0.66rem; font-weight: 600; color: #94a3b8; background: #1e293b; padding: 1.5px 6px; border-radius: 4px; white-space: nowrap; flex-shrink: 0; border: 1px solid #334155;">2-Min Story</span>
             <span id="infographic-counter" style="font-size: 0.68rem; color: #cbd5e1; font-weight: 700; white-space: nowrap; flex-shrink: 0;">1/1</span>
           </div>
           <h3 id="infographic-title" style="margin: 0; font-size: 0.88rem; font-weight: 700; color: #ffffff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-family: 'Lora', serif; line-height: 1.25;" title="">
-            Quick Story
+            2-Min Story
           </h3>
         </div>
       </div>
@@ -1204,9 +1204,9 @@ function ensureModalElement() {
           <i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>
         </button>
 
-        <!-- 1-Tap Rapid Map Switcher (enabled strictly on units with Rapid Map manifests) -->
-        <button type="button" id="infographic-btn-rapid-map" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.22); color: #ecfdf5; border: 1px solid #34d399; border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Switch to 2-Pass Rapid Map (Facts + Box-by-Box Judgement)">
-          <i class="fa-solid fa-bolt" style="color: #34d399;"></i> <span>Rapid Map</span>
+        <!-- 1-Tap 35s Recap Switcher (enabled strictly on units with Rapid Map manifests) -->
+        <button type="button" id="infographic-btn-rapid-map" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.22); color: #ecfdf5; border: 1px solid #34d399; border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Switch to 35-Second Recap (3 Key Points + Verdict)">
+          <i class="fa-solid fa-bolt" style="color: #34d399;"></i> <span>35s Recap</span>
         </button>
 
         <!-- 1-Card-at-a-Time Story View <-> Full Sheet Toggle (Desktop & Mobile) -->
