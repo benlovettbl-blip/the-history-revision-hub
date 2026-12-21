@@ -1,7 +1,7 @@
 # Gemini TTS API Backlog & Audio Memory Bank
 
 > **Purpose:** Persistent queue of Studio TTS audio synthesis jobs deferred while Gemini AI Studio monthly billing/credit cap (`HTTP 429`) is reached.
-> **How to Execute When Credit Resets:** When the user says *"We have more TTS credit"* or *"What TTS work is pending?"*, read this table, run every `⬜ PENDING` command in order, run `npm run sync:audio:r2` to delta-upload new `.mp3` files to Cloudflare R2 (`media.historyrevisionhub.co.uk`), verify the output, and mark each completed row `✅ DONE` with the date.
+> **How to Execute When Credit Resets:** When the user says *"We have more TTS credit"* or *"What TTS work is pending?"*, read this table, run every `⬜ PENDING` command in order, run `npm run sync:audio:r2` to delta-upload new `.mp3` files to Cloudflare R2 (`media.historystep.co.uk`), verify the output, and mark each completed row `✅ DONE` with the date.
 
 ---
 
