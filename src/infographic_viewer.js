@@ -1204,6 +1204,11 @@ function ensureModalElement() {
           <i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>
         </button>
 
+        <!-- 1-Tap Rapid Map Switcher (enabled strictly on units with Rapid Map manifests) -->
+        <button type="button" id="infographic-btn-rapid-map" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.22); color: #ecfdf5; border: 1px solid #34d399; border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Switch to 2-Pass Rapid Map (Facts + Box-by-Box Judgement)">
+          <i class="fa-solid fa-bolt" style="color: #34d399;"></i> <span>Rapid Map</span>
+        </button>
+
         <!-- 1-Card-at-a-Time Story View <-> Full Sheet Toggle (Desktop & Mobile) -->
         <button type="button" id="infographic-btn-mobile-story-toggle" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: #0284c7; color: #ffffff; border: 1px solid #38bdf8; border-radius: 6px; font-size: 0.74rem; font-weight: 700; cursor: pointer; white-space: nowrap;" title="Toggle 1-Card-at-a-Time View vs Full Sheet View">
           <i class="fa-solid fa-layer-group"></i> <span>1 Card View</span>
@@ -2265,6 +2270,23 @@ function renderCurrentItem() {
   const btnAutoNext = modal.querySelector('#infographic-btn-autonext');
   if (btnAutoNext) {
     btnAutoNext.style.display = playlistHostState.active && currentList.length > 1 ? 'inline-flex' : 'none';
+  }
+
+  const btnRapidMap = modal.querySelector('#infographic-btn-rapid-map');
+  if (btnRapidMap) {
+    const unitForRm = currentItem?.unit || playlistHostState.unitId || '';
+    const hasRm = Boolean(typeof window !== 'undefined' && window.hasRapidMapUnit && window.hasRapidMapUnit(unitForRm));
+    btnRapidMap.style.display = hasRm ? 'inline-flex' : 'none';
+    if (!btnRapidMap.dataset.rmBound) {
+      btnRapidMap.dataset.rmBound = '1';
+      btnRapidMap.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const u = currentItem?.unit || playlistHostState.unitId || '';
+        const lId = currentItem?.lessonId || null;
+        closeInfographicModal();
+        if (window.openRapidMapModal) window.openRapidMapModal(u, lId);
+      });
+    }
   }
 
   function setViewMode(mode) {

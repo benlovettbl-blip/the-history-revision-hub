@@ -1,0 +1,734 @@
+{
+  "schemaVersion": "v3-rapid-map-2pass",
+  "unitId": "weimar_nazi_germany",
+  "unitTitle": "Weimar & Nazi Germany, 1918–39",
+  "boards": [
+    "Edexcel 1HI0 Paper 3 (31)",
+    "AQA 8145 Paper 1A/B",
+    "OCR",
+    "iGCSE"
+  ],
+  "designNotes": "Board-agnostic 2-Pass Rapid Maps (Facts -> Box-by-Box Judgement). Pure British Studio voices (Orus 1.06x Pass 1, Kore 1.04x Pass 2), zero background music, tactile micro-clicks, bread-and-butter AO1 Fact Chips, and zero mark tariffs, paper numbers, or paragraph counts inside scripts or cards.",
+  "lessons": [
+    {
+      "id": "lesson_1_1",
+      "kt": "KT 1.1",
+      "title": "The Origins of the Republic, 1918–1919",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Was Weimar Weak From Birth?",
+      "hookSpoken": "Why was the Weimar Republic weak from birth?",
+      "nodes": [
+        {
+          "tag": "NOVEMBER 1918",
+          "headline": "Defeat & 'November Criminals'",
+          "chips": ["Kaiser abdicated", "11 Nov 1918 Armistice", "Stab-in-the-back myth"],
+          "color": "#38BDF8",
+          "spoken": "First, defeat and the November 1918 Armistice branded Weimar's leaders as traitors before they began.",
+          "judgementLine": "Poisoned public trust from day one",
+          "judgementSpoken": "Defeat tainted Weimar's leaders as traitors from the very first day."
+        },
+        {
+          "tag": "VOTING SYSTEM",
+          "headline": "Proportional Representation",
+          "chips": ["Many small parties", "Weak coalitions", "Hard to pass laws"],
+          "color": "#F59E0B",
+          "spoken": "Second, proportional representation split the Reichstag into rival groups, creating weak coalition governments.",
+          "judgementLine": "Slowed rule — didn't cause crisis alone",
+          "judgementSpoken": "Weak coalitions slowed government, yet moderate parties still held seats."
+        },
+        {
+          "tag": "EMERGENCY RULE",
+          "headline": "Article 48 Presidential Power",
+          "chips": ["Rule by decree", "Bypassed Reichstag", "Open to abuse"],
+          "color": "#FB7185",
+          "spoken": "Third, Article 48 let the President bypass democracy and rule by emergency decree.",
+          "judgementLine": "Dangerous loophole used later in crises",
+          "judgementSpoken": "Article 48 only became fatal when leaders later abused it."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Defeat Poisoned Legitimacy First",
+        "sub": "Flawed rules weakened Weimar — defeat tainted it",
+        "introSpoken": "Verdict: defeat poisoned legitimacy first — here's why."
+      }
+    },
+    {
+      "id": "lesson_1_2",
+      "kt": "KT 1.2",
+      "title": "Early Challenges to the Republic, 1919–1923",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Weimar Nearly Collapse (1919–23)?",
+      "hookSpoken": "Why did Weimar nearly collapse by 1923?",
+      "nodes": [
+        {
+          "tag": "JUNE 1919",
+          "headline": "Treaty of Versailles ('Diktat')",
+          "chips": ["War guilt clause", "£6.6bn reparations", "Lost 13% of land"],
+          "color": "#38BDF8",
+          "spoken": "First, the Treaty of Versailles forced Germany to accept blame, lost land, and six point six billion pounds.",
+          "judgementLine": "Sparked anger — didn't topple Weimar alone",
+          "judgementSpoken": "Versailles fuelled deep resentment, but Weimar still survived 1919."
+        },
+        {
+          "tag": "1919–1920",
+          "headline": "Left & Right Armed Uprisings",
+          "chips": ["1919 Spartacists", "1920 Kapp Putsch", "350+ murders"],
+          "color": "#F59E0B",
+          "spoken": "Second, communists led the Spartacist rising while nationalists launched the Kapp Putsch and deadly assassinations.",
+          "judgementLine": "Shook confidence — both coups were crushed",
+          "judgementSpoken": "Both armed coups failed once workers and soldiers refused support."
+        },
+        {
+          "tag": "1923 CRISIS",
+          "headline": "Ruhr Occupation & Hyperinflation",
+          "chips": ["French troops in Ruhr", "Worthless marks", "Savings wiped out"],
+          "color": "#FB7185",
+          "spoken": "Third, sixty thousand troops occupied the Ruhr, and printing money wiped out middle-class savings.",
+          "judgementLine": "Wiped savings — broke middle-class trust",
+          "judgementSpoken": "Hyperinflation hit every household and shattered middle-class faith in Weimar."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "1923 Hyperinflation Broke Trust",
+        "sub": "Versailles lit anger — economic ruin hit homes",
+        "introSpoken": "Verdict: 1923 hyperinflation broke trust — here's why."
+      }
+    },
+    {
+      "id": "lesson_1_3",
+      "kt": "KT 1.3",
+      "title": "The Recovery of the Republic, 1924–1929",
+      "lens": "change_continuity",
+      "lensLabel": "2 GAINS + 1 LIMIT",
+      "hookQuestion": "Did Stresemann Truly Rescue Weimar?",
+      "hookSpoken": "Did Stresemann truly rescue Weimar between 1924 and 1929?",
+      "nodes": [
+        {
+          "tag": "1923–1924",
+          "headline": "Rentenmark & Dawes Plan Loans",
+          "chips": ["New stable currency", "US bank loans", "Industry restarted"],
+          "color": "#38BDF8",
+          "spoken": "First, the Rentenmark ended hyperinflation while the 1924 Dawes Plan brought American loans to rebuild industry.",
+          "judgementLine": "Stopped panic — restarted German factories",
+          "judgementSpoken": "New money and loans quickly pulled Weimar out of crisis."
+        },
+        {
+          "tag": "1925–1929",
+          "headline": "Locarno, League & Young Plan",
+          "chips": ["1925 Locarno Pact", "1926 League entry", "Bill cut to £2bn"],
+          "color": "#F59E0B",
+          "spoken": "Second, Locarno, the League of Nations, and the Young Plan restored Germany's standing abroad.",
+          "judgementLine": "Genuine respect won back abroad",
+          "judgementSpoken": "Diplomacy delivered real, lasting gains in Germany's global standing."
+        },
+        {
+          "tag": "HIDDEN FLAW",
+          "headline": "Reliance on Short-Term US Loans",
+          "chips": ["Paid back fast", "Risk of crash", "Fragile boom"],
+          "color": "#FB7185",
+          "spoken": "Third, recovery depended on short-term American loans that could vanish overnight in a slump.",
+          "judgementLine": "Borrowed time — exposed Germany to 1929",
+          "judgementSpoken": "Short-term foreign cash left the entire boom dangerously fragile."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • HOW FAR?",
+        "winningNodeIndex": 2,
+        "headline": "Real Diplomacy, Borrowed Stability",
+        "sub": "Foreign trust held — economy rested on US cash",
+        "introSpoken": "Verdict: stability was mostly borrowed — here's why."
+      }
+    },
+    {
+      "id": "lesson_1_4",
+      "kt": "KT 1.4",
+      "title": "Changes in Society, 1924–1929",
+      "lens": "change_continuity",
+      "lensLabel": "2 SHIFTS + 1 LIMIT",
+      "hookQuestion": "Was Weimar's 'Golden Age' Real?",
+      "hookSpoken": "Was Weimar's 1920s golden age actually real?",
+      "nodes": [
+        {
+          "tag": "LIVING STANDARDS",
+          "headline": "Better Wages & Welfare Support",
+          "chips": ["Wages up 25%", "1927 welfare law", "8-hour day"],
+          "color": "#38BDF8",
+          "spoken": "First, hourly wages rose twenty-five percent, and the 1927 law built unemployment insurance for workers.",
+          "judgementLine": "Real gains for city factory workers",
+          "judgementSpoken": "Industrial workers enjoyed genuinely higher pay and stronger welfare."
+        },
+        {
+          "tag": "MODERN CULTURE",
+          "headline": "'New Woman', Bauhaus & Cinema",
+          "chips": ["Women could vote", "Modern Berlin art", "Hit silent films"],
+          "color": "#F59E0B",
+          "spoken": "Second, women voted in strength while Bauhaus design, modern art, and Berlin cinema stunned Europe.",
+          "judgementLine": "Bold freedom thrived in big cities",
+          "judgementSpoken": "City life transformed rapidly in art, film, and women's freedom."
+        },
+        {
+          "tag": "BACKLASH",
+          "headline": "Struggling Farmers & Backlash",
+          "chips": ["Rural poverty", "Traditional values", "Anger at cities"],
+          "color": "#FB7185",
+          "spoken": "Third, struggling farmers felt left behind, and conservatives condemned bold city culture as moral decay.",
+          "judgementLine": "Deepened rural anger against Weimar",
+          "judgementSpoken": "Traditional Germans hated city change and pushed back hard."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • HOW FAR?",
+        "winningNodeIndex": 2,
+        "headline": "Real City Change, Deeper Division",
+        "sub": "Cities thrived while rural resentment grew",
+        "introSpoken": "Verdict: change was real, yet divisive — here's why."
+      }
+    },
+    {
+      "id": "lesson_2_1",
+      "kt": "KT 2.1",
+      "title": "The Early Development of the Nazi Party, 1919–1922",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "How Did Hitler Reshape the Early Nazis?",
+      "hookSpoken": "How did Hitler reshape the early Nazi Party?",
+      "nodes": [
+        {
+          "tag": "FEBRUARY 1920",
+          "headline": "25-Point Programme & Swastika",
+          "chips": ["Anti-Versailles", "Anti-Jewish point", "Party newspaper"],
+          "color": "#38BDF8",
+          "spoken": "First, the twenty-five point programme and bold swastika banner gave the small party an unmistakable identity.",
+          "judgementLine": "Set bold slogans — couldn't grow alone",
+          "judgementSpoken": "The programme gave clear slogans, yet ideas alone lacked organisation."
+        },
+        {
+          "tag": "JULY 1921",
+          "headline": "Ousted Drexler as Sole Leader",
+          "chips": ["Threatened to quit", "Won full control", "Grew to 3,000 members"],
+          "color": "#F59E0B",
+          "spoken": "Second, Hitler threatened to quit in July 1921, forcing Drexler out to win sole party control.",
+          "judgementLine": "Locked total control & drove party growth",
+          "judgementSpoken": "Winning total leadership let Hitler turn a tiny club into a real movement."
+        },
+        {
+          "tag": "AUGUST 1921",
+          "headline": "SA Brownshirts Built Force",
+          "chips": ["Led by Ernst Röhm", "Protected rallies", "Beat up rivals"],
+          "color": "#FB7185",
+          "spoken": "Third, Röhm's SA stormtroopers guarded beer halls and smashed rival meetings across Munich.",
+          "judgementLine": "Protected rallies — relied on Hitler's lead",
+          "judgementSpoken": "The SA brought street muscle, answering directly to Hitler's direction."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "1921 Takeover Built the Machine",
+        "sub": "Programme gave slogans — control drove growth",
+        "introSpoken": "Verdict: the 1921 takeover mattered most — here's why."
+      }
+    },
+    {
+      "id": "lesson_2_2",
+      "kt": "KT 2.2",
+      "title": "The Munich Putsch and the Lean Years, 1923–1929",
+      "lens": "consequence",
+      "lensLabel": "3 IMPACTS + VERDICT",
+      "hookQuestion": "How Did a Failed Coup Help Hitler?",
+      "hookSpoken": "How did the failed 1923 Munich Putsch help Hitler?",
+      "nodes": [
+        {
+          "tag": "FEBRUARY 1924",
+          "headline": "Treason Trial Won National Fame",
+          "chips": ["Headline news", "Soft judges", "9 months in prison"],
+          "color": "#38BDF8",
+          "spoken": "First, sympathetic judges let Hitler turn his treason trial into a national stage, then jailed him for nine months.",
+          "judgementLine": "Turned a local rebel into national news",
+          "judgementSpoken": "The trial spread Hitler's name nationwide, though fame didn't win votes."
+        },
+        {
+          "tag": "1925–1926",
+          "headline": "Mein Kampf & Party Re-Launch",
+          "chips": ["Wrote Mein Kampf", "1926 Bamberg meeting", "Hitler back on top"],
+          "color": "#F59E0B",
+          "spoken": "Second, Mein Kampf laid out Nazi goals, and the 1926 Bamberg meeting crushed internal rivals.",
+          "judgementLine": "Fixed goals & silenced party rivals",
+          "judgementSpoken": "Mein Kampf and Bamberg united the party behind one clear message."
+        },
+        {
+          "tag": "LEGAL PATH",
+          "headline": "Votes Replaced Armed Coups",
+          "chips": ["Local party branches", "Aimed at elections", "12 seats in 1928"],
+          "color": "#FB7185",
+          "spoken": "Third, Hitler built national party branches to win votes legally, even though 1928 brought just twelve seats.",
+          "judgementLine": "Built election machine ready for 1929",
+          "judgementSpoken": "Switching to legal elections built the network ready to explode in 1929."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY IMPACT",
+        "winningNodeIndex": 2,
+        "headline": "Failed by Force, Smarter in Strategy",
+        "sub": "Built the party network waiting for crisis",
+        "introSpoken": "Verdict: the legal strategy mattered most — here's why."
+      }
+    },
+    {
+      "id": "lesson_2_3",
+      "kt": "KT 2.3",
+      "title": "The Growth of Nazi Support, 1929–1932",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Nazi Votes Explode (1929–32)?",
+      "hookSpoken": "Why did Nazi votes explode between 1929 and 1932?",
+      "nodes": [
+        {
+          "tag": "OCTOBER 1929",
+          "headline": "Wall Street Crash & Mass Jobless",
+          "chips": ["US loans pulled", "6 million unemployed", "Benefit cuts"],
+          "color": "#38BDF8",
+          "spoken": "First, the Wall Street Crash left six million unemployed while Chancellor Brüning slashed wages and benefits.",
+          "judgementLine": "Created desperation Nazis had lacked",
+          "judgementSpoken": "Mass unemployment drove millions away from Weimar's moderate parties."
+        },
+        {
+          "tag": "POLARISATION",
+          "headline": "Fear of Communism & SA Order",
+          "chips": ["KPD votes rose", "Middle class scared", "SA looked strong"],
+          "color": "#F59E0B",
+          "spoken": "Second, rising Communist votes terrified business owners and farmers, pushing them toward uniformed SA order.",
+          "judgementLine": "Scared elites & middle classes rightward",
+          "judgementSpoken": "Communist fear pushed nervous voters toward the Nazis, after crisis hit."
+        },
+        {
+          "tag": "CAMPAIGNS",
+          "headline": "Goebbels' Tailored Propaganda",
+          "chips": ["'Work and Bread'", "107 seats (1930)", "230 seats (July '32)"],
+          "color": "#FB7185",
+          "spoken": "Third, Goebbels aimed tailored promises at every class, lifting Nazis to two hundred and thirty seats.",
+          "judgementLine": "Amplified despair — couldn't create it",
+          "judgementSpoken": "Propaganda had flopped in 1928; it only worked once Depression hit."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Depression Opened the Floodgates",
+        "sub": "Propaganda amplified crisis — it didn't make it",
+        "introSpoken": "Verdict: the Depression drove the surge — here's why."
+      }
+    },
+    {
+      "id": "lesson_2_4",
+      "kt": "KT 2.4",
+      "title": "Hitler’s Appointment as Chancellor, 1932–1933",
+      "lens": "causation",
+      "lensLabel": "3 CAUSES + VERDICT",
+      "hookQuestion": "Why Did Hitler Become Chancellor in 1933?",
+      "hookSpoken": "Why did Hitler become Chancellor in January 1933?",
+      "nodes": [
+        {
+          "tag": "VOTER LEVERAGE",
+          "headline": "Largest Party Despite Nov 1932 Dip",
+          "chips": ["230 → 196 seats", "Lost 2M votes", "Still largest party"],
+          "color": "#38BDF8",
+          "spoken": "First, even after losing thirty-four seats in November 1932, the Nazis were still the largest party.",
+          "judgementLine": "Gave leverage — couldn't win power alone",
+          "judgementSpoken": "Votes gave Hitler leverage, but couldn't win power alone."
+        },
+        {
+          "tag": "DEADLOCK",
+          "headline": "Schleicher's Failed Gamble",
+          "chips": ["Dec 1932", "No Reichstag majority", "Ruled by Article 48"],
+          "color": "#F59E0B",
+          "spoken": "Second, General von Schleicher had no majority in parliament and could not pass laws.",
+          "judgementLine": "Blocked rivals — Hindenburg still refused",
+          "judgementSpoken": "Deadlock blocked rivals, yet Hindenburg still refused him."
+        },
+        {
+          "tag": "BACKSTAIRS DEAL",
+          "headline": "Papen & Hindenburg's Deal",
+          "chips": ["Papen = Vice-Chancellor", "Only 3 Nazi ministers", "30 Jan 1933"],
+          "color": "#FB7185",
+          "spoken": "Third, von Papen convinced Hindenburg that conservatives could control Hitler with only three Nazi ministers.",
+          "judgementLine": "Only Papen persuaded Hindenburg to appoint him",
+          "judgementSpoken": "Only Papen's deal persuaded Hindenburg to finally appoint Hitler."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Papen's Deal Proved Decisive",
+        "sub": "How all 3 factors weighed to produce the outcome",
+        "introSpoken": "Verdict: Papen's deal proved decisive — here's why."
+      }
+    },
+    {
+      "id": "lesson_3_1",
+      "kt": "KT 3.1",
+      "title": "The Creation of a Dictatorship, 1933–1934",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + VERDICT",
+      "hookQuestion": "How Did Hitler Become Dictator (1933–34)?",
+      "hookSpoken": "How did Hitler turn Chancellor into dictator by 1934?",
+      "nodes": [
+        {
+          "tag": "FEBRUARY 1933",
+          "headline": "Reichstag Fire & Emergency Decree",
+          "chips": ["27 Feb 1933", "4,000 arrested", "Free speech ended"],
+          "color": "#38BDF8",
+          "spoken": "First, the Reichstag Fire gave Hitler Hindenburg's emergency decree to end free speech and jail opponents.",
+          "judgementLine": "Gave pretext — still needed Hindenburg",
+          "judgementSpoken": "The Fire gave emergency cover, yet relied on Hindenburg's signature."
+        },
+        {
+          "tag": "MARCH 1933",
+          "headline": "Enabling Act Passed (444–94)",
+          "chips": ["4-year power", "Laws without MPs", "Rivals banned"],
+          "color": "#F59E0B",
+          "spoken": "Second, the Enabling Act let Hitler pass laws without parliament, destroying Weimar democracy legally.",
+          "judgementLine": "Ended parliament — Hitler ruled alone",
+          "judgementSpoken": "The Enabling Act killed democracy by letting Hitler make laws alone."
+        },
+        {
+          "tag": "SUMMER 1934",
+          "headline": "Night of the Long Knives & Oath",
+          "chips": ["Röhm killed (Jun '34)", "Hindenburg died", "Army oath to Hitler"],
+          "color": "#FB7185",
+          "spoken": "Third, the Night of the Long Knives crushed Röhm's SA before the army swore a personal oath.",
+          "judgementLine": "Sealed total loyalty of army & party",
+          "judgementSpoken": "The purge removed remaining rivals and locked in army loyalty."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 1,
+        "headline": "Enabling Act Was the Legal Hinge",
+        "sub": "Fire gave pretext — Act killed parliament",
+        "introSpoken": "Verdict: the Enabling Act was the hinge — here's why."
+      }
+    },
+    {
+      "id": "lesson_3_2",
+      "kt": "KT 3.2",
+      "title": "The Police State and Religion, 1933–1939",
+      "lens": "causation",
+      "lensLabel": "3 PILLARS + VERDICT",
+      "hookQuestion": "How Did the Police State Enforce Fear?",
+      "hookSpoken": "How did the Nazi police state enforce total fear?",
+      "nodes": [
+        {
+          "tag": "TERROR APPARATUS",
+          "headline": "SS, Gestapo & Prison Camps",
+          "chips": ["Himmler ran SS", "~30k Gestapo", "Dachau camp (1933)"],
+          "color": "#38BDF8",
+          "spoken": "First, Himmler's SS ran camps while thirty thousand Gestapo agents policed nearly seventy million Germans.",
+          "judgementLine": "Camps + informers made fear feel total",
+          "judgementSpoken": "Camps and ordinary informers made a tiny police force feel everywhere."
+        },
+        {
+          "tag": "JUSTICE CONTROL",
+          "headline": "Nazi Judges & People's Court",
+          "chips": ["No fair trials", "Nazi judges", "Death penalties"],
+          "color": "#F59E0B",
+          "spoken": "Second, judges swore loyalty to Hitler, and the People's Court handed down harsh political sentences.",
+          "judgementLine": "Backed arrests with guaranteed verdicts",
+          "judgementSpoken": "Rigged courts ensured critics had zero chance of fair defence."
+        },
+        {
+          "tag": "CHURCH PRESSURE",
+          "headline": "Concordat & Reich Church",
+          "chips": ["1933 Catholic pact", "Protestant split", "Bishops silenced"],
+          "color": "#FB7185",
+          "spoken": "Third, Hitler signed the 1933 Concordat and pushed Protestants into a pro-Nazi Reich Church.",
+          "judgementLine": "Curbed churches — some clergy resisted",
+          "judgementSpoken": "Churches bent under pressure, though brave priests still spoke out."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Terror & Informers Anchored Control",
+        "sub": "Ordinary tips made tiny Gestapo seem everywhere",
+        "introSpoken": "Verdict: SS terror and informers drove fear — here's why."
+      }
+    },
+    {
+      "id": "lesson_3_3",
+      "kt": "KT 3.3",
+      "title": "Controlling and Influencing Attitudes, 1933–1939",
+      "lens": "causation",
+      "lensLabel": "3 TOOLS + VERDICT",
+      "hookQuestion": "How Did Goebbels Shape Nazi Minds?",
+      "hookSpoken": "How did Goebbels control German attitudes?",
+      "nodes": [
+        {
+          "tag": "CENSORSHIP",
+          "headline": "Chamber of Culture & Press Ban",
+          "chips": ["Books burned (1933)", "News controlled", "Films checked"],
+          "color": "#38BDF8",
+          "spoken": "First, the Reich Chamber of Culture censored newspapers, films, books, and music to silence doubt.",
+          "judgementLine": "Blocked rival ideas — didn't win hearts",
+          "judgementSpoken": "Censorship blocked opposition, but couldn't build real enthusiasm alone."
+        },
+        {
+          "tag": "MASS MEDIA",
+          "headline": "People's Radios & Huge Rallies",
+          "chips": ["Cheap radios", "Nuremberg rallies", "Constant slogans"],
+          "color": "#F59E0B",
+          "spoken": "Second, cheap People's Radios brought Hitler into homes while vast Nuremberg rallies built awe.",
+          "judgementLine": "Repeated Nazi message into every home",
+          "judgementSpoken": "Radios and rallies reached millions directly, echoing pride and hope."
+        },
+        {
+          "tag": "IMAGE & ART",
+          "headline": "1936 Olympics & Art Controls",
+          "chips": ["Global showcase", "Signs taken down", "Modern art banned"],
+          "color": "#FB7185",
+          "spoken": "Third, Goebbels banned modern art as degenerate while using the 1936 Olympics to impress the world.",
+          "judgementLine": "Polished Nazi image abroad for a month",
+          "judgementSpoken": "The Olympics boosted pride briefly, hiding harsh reality behind slogans."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 1,
+        "headline": "Radio & Rallies Reached Every Home",
+        "sub": "Worked best when backing pride & existing fears",
+        "introSpoken": "Verdict: radio and rallies hit hardest — here's why."
+      }
+    },
+    {
+      "id": "lesson_3_4",
+      "kt": "KT 3.4",
+      "title": "Opposition, Resistance and Conformity, 1933–1939",
+      "lens": "change_continuity",
+      "lensLabel": "2 POCKETS + 1 LIMIT",
+      "hookQuestion": "Why Was Nazi Opposition So Limited?",
+      "hookSpoken": "Why was opposition inside Nazi Germany so limited?",
+      "nodes": [
+        {
+          "tag": "CHURCH & YOUTH",
+          "headline": "Pastors & Rebel Youth Groups",
+          "chips": ["Martin Niemöller", "Edelweiss Pirates", "Swing Youth"],
+          "color": "#38BDF8",
+          "spoken": "First, pastors like Niemöller criticised interference, while Pirates and Swing Youth dodged strict Nazi rules.",
+          "judgementLine": "Brave defiance — too small to spread",
+          "judgementSpoken": "Pastors and teens showed courage, but stayed small and separate."
+        },
+        {
+          "tag": "WORKERS",
+          "headline": "Banned Left-Wing Groups",
+          "chips": ["Secret leaflets", "Slowed work", "Worked in hiding"],
+          "color": "#F59E0B",
+          "spoken": "Second, banned socialist and communist groups printed secret leaflets and slowed work in factories.",
+          "judgementLine": "Kept critique alive — lacked mass power",
+          "judgementSpoken": "Underground workers couldn't unite once unions and parties were crushed."
+        },
+        {
+          "tag": "CONFORMITY",
+          "headline": "Fear Plus Early Successes",
+          "chips": ["Fear of camps", "New jobs", "Divided critics"],
+          "color": "#FB7185",
+          "spoken": "Third, fear of camps mixed with genuine support for new jobs and restored national pride.",
+          "judgementLine": "Terror + jobs kept most Germans quiet",
+          "judgementSpoken": "Combining camp terror with new jobs stopped opposition ever uniting."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 2,
+        "headline": "Terror & Early Pride Kept Order",
+        "sub": "Small brave stands couldn't unite against regime",
+        "introSpoken": "Verdict: fear plus conformity blocked revolt — here's why."
+      }
+    },
+    {
+      "id": "lesson_4_1",
+      "kt": "KT 4.1",
+      "title": "Nazi Policies Towards Women, 1933–1939",
+      "lens": "change_continuity",
+      "lensLabel": "2 POLICIES + 1 SHIFT",
+      "hookQuestion": "Did Nazi Policies for Women Succeed?",
+      "hookSpoken": "Did Nazi policies towards women actually succeed?",
+      "nodes": [
+        {
+          "tag": "DOMESTIC IDEAL",
+          "headline": "Marriage Loans & Mother's Cross",
+          "chips": ["Leave work for home", "4/6/8 child medals", "Kinder, Küche, Kirche"],
+          "color": "#38BDF8",
+          "spoken": "First, marriage loans and the Mother's Cross rewarded Aryan couples for leaving work and raising large families.",
+          "judgementLine": "Lifted births briefly in the mid-1930s",
+          "judgementSpoken": "Cash loans and medals did push birth rates up briefly."
+        },
+        {
+          "tag": "RACIAL CONTROL",
+          "headline": "Birth Rules & Forced Surgery",
+          "chips": ["1933 health law", "Forced sterilisation", "Pure Aryan focus"],
+          "color": "#F59E0B",
+          "spoken": "Second, racial policy promoted selected births while forcing surgery on women deemed unfit to have children.",
+          "judgementLine": "Applied ruthlessly along racial lines",
+          "judgementSpoken": "Nazi motherhood only rewarded women who fit strict racial rules."
+        },
+        {
+          "tag": "1936–37 REVERSAL",
+          "headline": "War Plans Pulled Women to Work",
+          "chips": ["Worker shortage", "Loan rules changed", "Back in factories"],
+          "color": "#FB7185",
+          "spoken": "Third, rapid rearmament under the Four-Year Plan forced Nazis to pull women back into factories.",
+          "judgementLine": "War preparation broke the home ideal",
+          "judgementSpoken": "Labour shortages forced Nazis to reverse their own domestic ideal."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • HOW FAR?",
+        "winningNodeIndex": 2,
+        "headline": "War Needs Broke the Home Ideal",
+        "sub": "Births edged up briefly — policy reversed fast",
+        "introSpoken": "Verdict: war needs forced a U-turn — here's why."
+      }
+    },
+    {
+      "id": "lesson_4_2",
+      "kt": "KT 4.2",
+      "title": "Nazi Policies Towards the Young, 1933–1939",
+      "lens": "causation",
+      "lensLabel": "3 METHODS + VERDICT",
+      "hookQuestion": "How Did Nazis Indoctrinate Youth?",
+      "hookSpoken": "How did the Nazis indoctrinate German youth?",
+      "nodes": [
+        {
+          "tag": "YOUTH GROUPS",
+          "headline": "Hitler Youth & BDM (Age 10–18)",
+          "chips": ["Boys: war drill", "Girls: motherhood", "Compulsory 1936"],
+          "color": "#38BDF8",
+          "spoken": "First, Hitler Youth trained boys for war while the League of German Maidens prepared girls for motherhood.",
+          "judgementLine": "Shaped free time — boredom grew by 1939",
+          "judgementSpoken": "Compulsory youth groups gripped free time deepest, despite growing boredom."
+        },
+        {
+          "tag": "CLASSROOMS",
+          "headline": "Nazi Teachers & Rewritten Books",
+          "chips": ["Critics sacked", "Race lessons", "Double PE hours"],
+          "color": "#F59E0B",
+          "spoken": "Second, officials sacked independent teachers and rewrote every school subject around race, obedience, and sport.",
+          "judgementLine": "Controlled daily minds inside class",
+          "judgementSpoken": "Schools reinforced Nazi ideas daily, though youth clubs felt bigger."
+        },
+        {
+          "tag": "FUTURE LEADERS",
+          "headline": "Special Nazi Boarding Schools",
+          "chips": ["Strict fitness", "Daily ideology", "Future party bosses"],
+          "color": "#FB7185",
+          "spoken": "Third, elite boarding schools trained the most loyal teenagers to become future Nazi leaders.",
+          "judgementLine": "Touched only a tiny loyal elite",
+          "judgementSpoken": "Boarding academies trained future bosses, not most ordinary German teens."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • KEY FACTOR",
+        "winningNodeIndex": 0,
+        "headline": "Compulsory Youth Held Deepest Grip",
+        "sub": "Controlled free time — though boredom grew",
+        "introSpoken": "Verdict: youth groups gripped deepest — here's why."
+      }
+    },
+    {
+      "id": "lesson_4_3",
+      "kt": "KT 4.3",
+      "title": "Employment and Living Standards, 1933–1939",
+      "lens": "change_continuity",
+      "lensLabel": "1 GAIN + 2 LIMITS",
+      "hookQuestion": "Did Workers' Lives Truly Improve?",
+      "hookSpoken": "Did German workers' lives truly improve under the Nazis?",
+      "nodes": [
+        {
+          "tag": "JOB DROP",
+          "headline": "6M → Under 300k Official Jobless",
+          "chips": ["Autobahns built", "Labour Service", "1935 conscription"],
+          "color": "#38BDF8",
+          "spoken": "First, public works, Autobahns, and 1935 conscription cut official unemployment from six million below three hundred thousand.",
+          "judgementLine": "Real relief from 1932 mass poverty",
+          "judgementSpoken": "Returning to work gave huge relief compared with 1932 desperation."
+        },
+        {
+          "tag": "HIDDEN COST",
+          "headline": "Hidden Jobless & Banned Unions",
+          "chips": ["Women & Jews hidden", "Unions banned (1933)", "Pay frozen by DAF"],
+          "color": "#F59E0B",
+          "spoken": "Second, statistics hid Jews and women forced from work, while the Labour Front crushed independent unions.",
+          "judgementLine": "Workers lost bargaining power & rights",
+          "judgementSpoken": "Numbers looked brighter only by hiding victims and banning unions."
+        },
+        {
+          "tag": "LIVING STANDARDS",
+          "headline": "Holiday Perks vs Longer Hours",
+          "chips": ["Strength Through Joy", "Hours went up", "Higher food prices"],
+          "color": "#FB7185",
+          "spoken": "Third, Strength Through Joy offered cheap trips, yet working hours rose and everyday goods grew scarce.",
+          "judgementLine": "Guns over butter squeezed family budgets",
+          "judgementSpoken": "Rearmament raised hours and food prices, stalling everyday living standards."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • HOW FAR?",
+        "winningNodeIndex": 2,
+        "headline": "Jobs Returned, Freedom Did Not",
+        "sub": "Ended 1932 ruin under 'guns over butter'",
+        "introSpoken": "Verdict: daily standards barely rose — here's why."
+      }
+    },
+    {
+      "id": "lesson_4_4",
+      "kt": "KT 4.4",
+      "title": "The Persecution of Minorities, 1933–1939",
+      "lens": "narrative",
+      "lensLabel": "3 STEPS + VERDICT",
+      "hookQuestion": "How Did Persecution Escalate (1933–39)?",
+      "hookSpoken": "How did Nazi persecution escalate between 1933 and 1939?",
+      "nodes": [
+        {
+          "tag": "1933 EXCLUSION",
+          "headline": "Boycott, Job Bans & Sterilisation",
+          "chips": ["Apr 1933 boycott", "Fired from jobs", "Disabled targeted"],
+          "color": "#38BDF8",
+          "spoken": "First, 1933 brought shop boycotts, sacked Jewish workers, and forced sterilisation of disabled citizens.",
+          "judgementLine": "Excluded targets from jobs & public life",
+          "judgementSpoken": "Early laws isolated minorities from work and everyday German society."
+        },
+        {
+          "tag": "SEPTEMBER 1935",
+          "headline": "Nuremberg Race Laws",
+          "chips": ["Lost citizenship", "No voting rights", "Marriage banned"],
+          "color": "#F59E0B",
+          "spoken": "Second, the 1935 Nuremberg Laws stripped German Jews of citizenship and wrote racial separation into law.",
+          "judgementLine": "Turned prejudice into permanent race law",
+          "judgementSpoken": "Nuremberg stripped rights permanently, turning Jews into legal outsiders."
+        },
+        {
+          "tag": "NOVEMBER 1938",
+          "headline": "Kristallnacht State Violence",
+          "chips": ["1,000+ synagogues", "30,000 arrested", "1bn mark fine"],
+          "color": "#FB7185",
+          "spoken": "Third, Kristallnacht burned over a thousand synagogues, jailed thirty thousand Jewish men, and forced mass flight.",
+          "judgementLine": "Grim turn from laws to open state terror",
+          "judgementSpoken": "Kristallnacht crossed from legal exclusion into open, nationwide state violence."
+        }
+      ],
+      "judgement": {
+        "badge": "VERDICT • TURNING POINT",
+        "winningNodeIndex": 2,
+        "headline": "Kristallnacht Turned Law to Violence",
+        "sub": "Deliberate escalation across 1933 → 1935 → 1938",
+        "introSpoken": "Verdict: Kristallnacht was the grim turn — here's why."
+      }
+    }
+  ]
+}

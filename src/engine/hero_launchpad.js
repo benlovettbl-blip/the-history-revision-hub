@@ -826,6 +826,14 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
               : ''
           }
           ${
+            typeof window !== 'undefined' && window.hasRapidMapUnit && window.hasRapidMapUnit(unitId)
+              ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true });">
+                  <i class="fa-solid fa-bolt" style="color:#34d399;"></i>
+                  <span>Rapid Maps (16)</span>
+                </button>`
+              : ''
+          }
+          ${
             hasAnyCloze
               ? `<button type="button" class="hh-mus-more-item" onclick="document.getElementById('hh-mus-more-popover-${unitId}')?.hidePopover?.();window.switchView && window.switchView('interactive', '${unitId}', false, { mode: 'cloze' })">
                   <i class="fa-solid fa-puzzle-piece" style="color:#38bdf8;"></i>

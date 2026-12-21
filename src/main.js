@@ -51,6 +51,7 @@ import './mobile_revision_tools.css';
 import './mobile_media_touch.css';
 import './engine/device_privacy_portability.css';
 import { initDevicePrivacyPortability } from './engine/device_privacy_portability.js';
+import './rapid_map_player.js';
 initShareUtilsGlobals();
 
 // Silent one-time cleanup of retired Callsign, PIN, Rankings & online-chess localStorage keys

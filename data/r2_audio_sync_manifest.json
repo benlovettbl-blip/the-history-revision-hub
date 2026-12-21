@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-21T13:26:14.069Z",
+  "updatedAt": "2026-12-21T16:15:54.998Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -272372,6 +272372,118 @@
       "bytes": 5996,
       "mtimeMs": 1797814523340,
       "uploadedAt": "2026-12-21T00:55:52.916Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_3.mp3": {
+      "sha256": "53fc7af97b72eb560a15060d0806035c941a5a4559e2f43a29ee636ba582ed63",
+      "md5": "0504027f3e422ae255da9d1c6850509c",
+      "bytes": 567980,
+      "mtimeMs": 1797868165689,
+      "uploadedAt": "2026-12-21T16:15:54.692Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_4.mp3": {
+      "sha256": "b5252cf915f9ddab26934f7fe73d7faab93c00f82f777a75a07e54549302bb90",
+      "md5": "8303de154bb0234157935ee037c7e191",
+      "bytes": 546092,
+      "mtimeMs": 1797868735022,
+      "uploadedAt": "2026-12-21T16:15:54.719Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_2.mp3": {
+      "sha256": "2df5980d3a8fbae4fdf010d390a976a641a79655b1353a2b4e37bf117914c5b3",
+      "md5": "3deead283ca7108ffee0b8dc7607f984",
+      "bytes": 586028,
+      "mtimeMs": 1797868963853,
+      "uploadedAt": "2026-12-21T16:15:54.728Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_2.mp3": {
+      "sha256": "9dd415f99d9a69dcbeba75d61635e68f1a6dfb20c416f61240ed6d49e0985abe",
+      "md5": "c314864160497b151f8aaaed07df9a3b",
+      "bytes": 611756,
+      "mtimeMs": 1797868044902,
+      "uploadedAt": "2026-12-21T16:15:54.729Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_3.mp3": {
+      "sha256": "24de155c7c24d243b31680a9e2b00f1ac7f4fc782f1043f41abc63e53b09e029",
+      "md5": "f55cbb424e825e5d6792a3626057a520",
+      "bytes": 614060,
+      "mtimeMs": 1797869521688,
+      "uploadedAt": "2026-12-21T16:15:54.729Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_3.mp3": {
+      "sha256": "b002c724ed0bdfb27c8248237ceb5559c5e6d59ae8f62838c83aabb301ad7bf9",
+      "md5": "218146bd6a9a9db43f91127bf3df4451",
+      "bytes": 566060,
+      "mtimeMs": 1797869078113,
+      "uploadedAt": "2026-12-21T16:15:54.741Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_1.mp3": {
+      "sha256": "59d02a5e886d102c2fb07576aae6eee23b3d86d938c8c4e286eed895b4fd5d1e",
+      "md5": "949fdde9121e6d1dd9d8a4574ddedd2a",
+      "bytes": 571820,
+      "mtimeMs": 1797867928026,
+      "uploadedAt": "2026-12-21T16:15:54.760Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_1.mp3": {
+      "sha256": "1a963c4e1567cd543687ef779fa8ccb887dc9dc53ff1086fc392d983a9646238",
+      "md5": "4fc61aa4133937fe26253a4a404c9318",
+      "bytes": 598700,
+      "mtimeMs": 1797868412436,
+      "uploadedAt": "2026-12-21T16:15:54.762Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_2.mp3": {
+      "sha256": "0a1ed046506748c0d2ba9dcb9058f99fae0038d8ddbcf9dfa4a5a4192c54b484",
+      "md5": "37908c83a4a8b935bb0d936eef90091b",
+      "bytes": 585644,
+      "mtimeMs": 1797869408019,
+      "uploadedAt": "2026-12-21T16:15:54.790Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_1.mp3": {
+      "sha256": "ee55cdca2d16fb1e882de9a91f068a094ef6d4d278019d404649a23a3a53bd36",
+      "md5": "6a18cbcb05c36061c0bb6c3261cf6a11",
+      "bytes": 556460,
+      "mtimeMs": 1797869296511,
+      "uploadedAt": "2026-12-21T16:15:54.792Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_4.mp3": {
+      "sha256": "485443ce76669268df7120dff44828b026db2db93e151ea47ee661c21a0a728b",
+      "md5": "0faa5bf90f86172ca560a341166431a4",
+      "bytes": 589868,
+      "mtimeMs": 1797868277249,
+      "uploadedAt": "2026-12-21T16:15:54.797Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_1.mp3": {
+      "sha256": "8e953e4daff6a3e44e121feda50721a89b86654d449e578c92c0d6272f3557c8",
+      "md5": "af6f1e4c9016bb7a8cbde20d2bf2a288",
+      "bytes": 570284,
+      "mtimeMs": 1797868844579,
+      "uploadedAt": "2026-12-21T16:15:54.822Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_3.mp3": {
+      "sha256": "b8e8717dd7e4c7d65c7125ebb2c28031cffedee9ffa75110e3d49f7841ac1491",
+      "md5": "f25c754013e809121c2b6b56cc9ada73",
+      "bytes": 627500,
+      "mtimeMs": 1797868679624,
+      "uploadedAt": "2026-12-21T16:15:54.842Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_4.mp3": {
+      "sha256": "cb9d6dead445ee0ea7712200c44160def7b36f28d3cc3cbacb823217784183ad",
+      "md5": "a96a784da5c0916d841e7ad490e77c1b",
+      "bytes": 587180,
+      "mtimeMs": 1797869186738,
+      "uploadedAt": "2026-12-21T16:15:54.843Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_2.mp3": {
+      "sha256": "6326369ebd9ab08475c25f07198496ee80a476df964b2716f379a282e9d232e6",
+      "md5": "910d7b3d4b2c77e50bdbf36858161c23",
+      "bytes": 625580,
+      "mtimeMs": 1797868551268,
+      "uploadedAt": "2026-12-21T16:15:54.863Z"
+    },
+    "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_4.mp3": {
+      "sha256": "b64362bc62808b45b8fe042a1212e1d49f24c91519a052bba02a05a390af2631",
+      "md5": "1e86a0bf765e20f566ac9ceb9e63f9a5",
+      "bytes": 662828,
+      "mtimeMs": 1797869636954,
+      "uploadedAt": "2026-12-21T16:15:54.997Z"
     }
   }
 }
