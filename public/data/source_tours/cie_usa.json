@@ -374,7 +374,7 @@
     "cieu_l01_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:36)",
+      "ctaLabel": "Enter the Scene (0:47)",
       "matchSourceIds": [
         "cieu_l01_banner",
         "l01_b3_wall_street_1920s",
@@ -384,43 +384,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.1",
       "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
       "audio": "/audio/source_tours/cieu_l01_banner.mp3",
-      "audioHash": "e4a212f1fbd353cd",
+      "audioHash": "621020bdd97aac76",
       "credit": "",
-      "durationSec": 36.2,
+      "durationSec": 46.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Open-Air Curb",
+          "label": "1. Chalked Above the Door",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Listen to the noise rising from this crowded 1920 Wall Street scene, where curb brokers traded shares in the open street beneath Manhattan’s rising stone towers."
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 8,
+          "subtitle": "Read the rough white chalk lettering above the dark doorway: Crowd in Wall Street. Below it, young clerks and brokers in flat caps and fedoras pack shoulder to shoulder in the heart of New York finance."
         },
         {
           "id": "b2",
-          "label": "2. Roaring Confidence",
-          "startSec": 12.3,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "America emerged from the First World War rich in raw materials, flush with Allied loan repayments, and free from bombed cities or ruined factories."
+          "label": "2. Faces of the Boom",
+          "startSec": 17.5,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Scan the grinning faces squeezed round the centre—office boys, messengers, and a fur-collared woman caught in the crush. After 1918, Allied war loans and untouched factories left America flush with capital."
         },
         {
           "id": "b3",
-          "label": "3. Beneath the Boom",
-          "startSec": 23.6,
-          "scale": 1.15,
+          "label": "3. Credit and Confidence",
+          "startSec": 32.5,
+          "scale": 1.35,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "While Republican presidents slashed taxes and stepped back from regulating business, ordinary shoppers discovered easy credit. What powered this extraordinary decade of rapid economic growth?"
+          "originY": 62,
+          "subtitle": "Pull back across the dense sea of suits. Republican tax cuts, high tariffs, and easy hire-purchase credit convinced millions that prosperity would climb forever—until speculation outran real wages."
         }
       ]
     },
     "cieu_l01_plate_1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:32)",
+      "ctaLabel": "Explore This Source (0:43)",
       "matchSourceIds": [
         "cieu_l01_plate_1",
         "l01_ex_stock_ticker_1920s",
@@ -434,43 +434,43 @@
       "eyebrow": "ARCHIVAL PLATE • KT 1.1",
       "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
       "audio": "/audio/source_tours/cieu_l01_plate_1.mp3",
-      "audioHash": "ba078706eb8b3de6",
+      "audioHash": "7d3698638989aacc",
       "credit": "Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain).",
-      "durationSec": 31.6,
+      "durationSec": 43.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Financial Hub",
+          "label": "1. Corner of Wall and William",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look up the shadowed canyon of Wall Street in 1921, anchored by the classical stone facade of the Bank of New York."
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 80,
+          "subtitle": "Read the white cursive inscription at the bottom right: Bank of New York Building, 48 Wall Street, corner of William Street, 1921. Here stood the stone heartbeat of American banking."
         },
         {
           "id": "b2",
-          "label": "2. War Boost",
-          "startSec": 11,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Wartime Allied loans and booming exports transformed New York into the financial capital of the world, flooding banks with investment capital."
+          "label": "2. Old Stone, Rising Towers",
+          "startSec": 15,
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 22,
+          "subtitle": "Look up past the ornate arched mansard roof to the gleaming white skyscrapers soaring behind it. In the 1920s, Wall Street replaced London as the financial capital of the world."
         },
         {
           "id": "b3",
-          "label": "3. Rising Fragility",
-          "startSec": 21.4,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Yet beneath soaring share prices and bustling trading floors hid deep weaknesses inside American farming and traditional export industries."
+          "label": "3. Capital Feeding the Boom",
+          "startSec": 30,
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 58,
+          "subtitle": "Step back down to the sunlit street corner. Easy bank loans and rising share prices fuelled factories and consumer spending—while quietly inflating a speculative bubble."
         }
       ]
     },
     "cieu_l01_b2": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:35)",
+      "ctaLabel": "Explore This Source (0:45)",
       "matchSourceIds": [
         "cieu_l01_b2",
         "ki_herbert_hoover",
@@ -480,36 +480,36 @@
       "eyebrow": "VISUAL STAGE 2 • KT 1.1",
       "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
       "audio": "/audio/source_tours/cieu_l01_b2.mp3",
-      "audioHash": "887b33011b434d38",
+      "audioHash": "4d6f9a28b07e8b18",
       "credit": "Herbert Hoover, Commerce Secretary through the 1920s and later President, championed business-led growth (Public Domain).",
-      "durationSec": 34.6,
+      "durationSec": 44.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Commerce Secretary",
+          "label": "1. Architect of 1920s Commerce",
           "startSec": 0,
-          "scale": 1.45,
+          "scale": 2,
           "originX": 46,
-          "originY": 42,
-          "subtitle": "Meet Herbert Hoover—an engineer praised worldwide for organising wartime relief before serving as Commerce Secretary throughout the booming twenties."
+          "originY": 34,
+          "subtitle": "Look closely at Herbert Hoover’s brisk, businesslike stare. As Secretary of Commerce throughout the 1920s, he championed Republican policies of low taxes, protective tariffs, and minimal federal interference."
         },
         {
           "id": "b2",
-          "label": "2. Business-Led Growth",
-          "startSec": 10.1,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Like Coolidge and Harding, Hoover championed laissez-faire policies and high tariffs, trusting private business rather than federal rules to spread prosperity."
+          "label": "2. Backing Private Enterprise",
+          "startSec": 14.6,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 72,
+          "subtitle": "Notice his formal rounded wing collar and dark executive coat. Hoover worked closely with industrialists to standardise parts and expand exports, convinced thriving corporations lifted every American home."
         },
         {
           "id": "b3",
-          "label": "3. The Coming Test",
-          "startSec": 21.2,
-          "scale": 1.15,
+          "label": "3. Triumph Before the Storm",
+          "startSec": 29.3,
+          "scale": 1.35,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "In prosperous years his faith in rugged individualism sounded unbeatable. Ask how sharply that philosophy would be tested once the crash arrived in 1929."
+          "originY": 50,
+          "subtitle": "Pull back across the portrait. In 1928 he promised a chicken in every pot and a car in every garage—a boast that haunted him within a single year."
         }
       ]
     },
@@ -562,7 +562,7 @@
     "cieu_l02_src_e": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:41)",
       "matchSourceIds": [
         "cieu_l02_src_e",
         "l01_cameo_model_t_advert",
@@ -572,43 +572,43 @@
       "eyebrow": "SOURCE B • KT 1.2",
       "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
       "audio": "/audio/source_tours/cieu_l02_src_e.mp3",
-      "audioHash": "31a1cc6f35bf9231",
-      "credit": "Illustrated magazine advertisement promoting mass-market consumer technology, 1920 (Public Domain).",
-      "durationSec": 34.2,
+      "audioHash": "c0af74392e85a557",
+      "credit": "Moving Picture Age magazine advertisement showing a Ford Model T powering a portable cinema projector (June 1920) • Public Domain",
+      "durationSec": 41.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Mass Advertising",
+          "label": "1. Parked Outside the Hall",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Study this bold 1920 magazine advertisement designed to place cutting-edge technology straight inside ordinary American homes and driveways."
+          "scale": 2.05,
+          "originX": 24,
+          "originY": 76,
+          "subtitle": "Look down to the left, where a boxy Ford Model T sits parked on a quiet village lane at dusk. A bright white power cable snakes straight out of its bonnet and through the darkened meeting-hall window."
         },
         {
           "id": "b2",
-          "label": "2. Selling the Future",
-          "startSec": 10.2,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Henry Ford’s moving assembly line slashed Model T prices and cut build times to ninety-three minutes, turning luxury goods into everyday essentials."
+          "label": "2. Car-Powered Cinema",
+          "startSec": 16,
+          "scale": 2,
+          "originX": 78,
+          "originY": 32,
+          "subtitle": "Follow that cable up onto the wooden table inside, where a portable projector beams the words Motion Pictures onto a hanging white screen for rows of rural neighbours."
         },
         {
           "id": "b3",
-          "label": "3. Changing Daily Life",
-          "startSec": 22.7,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Advertising and hire-purchase credit convinced millions to buy today and pay tomorrow—reshaping shopping, travel, and family debt across America."
+          "label": "3. Selling A New Wonder",
+          "startSec": 28.1,
+          "scale": 1.85,
+          "originX": 70,
+          "originY": 88,
+          "subtitle": "Read the bold slogan at the bottom: A New Wonder! Mass-produced cars, electricity, and national magazine advertising did not merely sell machines—they promised small-town America a brand-new modern life."
         }
       ]
     },
     "cieu_l02_b1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:36)",
+      "ctaLabel": "Explore This Source (0:44)",
       "matchSourceIds": [
         "cieu_l02_b1",
         "ki_henry_ford",
@@ -618,43 +618,43 @@
       "eyebrow": "VISUAL STAGE 1 • KT 1.2",
       "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
       "audio": "/audio/source_tours/cieu_l02_b1.mp3",
-      "audioHash": "fb666dbb85b7fe1c",
+      "audioHash": "b39e42bfb107b92c",
       "credit": "Henry Ford, c. 1919—founder of the Ford Motor Company and pioneer of mass-market motoring (Public Domain).",
-      "durationSec": 36,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
-          "label": "1. The Industrialist",
+          "label": "1. Silver Hair, Sharp Eyes",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look closely at Henry Ford around 1919—the sharp-eyed engineer whose River Rouge factory system rewrote industrial work across the twentieth century."
+          "scale": 2,
+          "originX": 48,
+          "originY": 30,
+          "subtitle": "Look into the cool, unblinking gaze of Henry Ford. Starting as a Michigan farm boy obsessed with clockwork, he built the factory system that defined twentieth-century mass production."
         },
         {
           "id": "b2",
-          "label": "2. Moving Assembly Line",
-          "startSec": 11,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Standardised black Model T cars rolled off moving lines while five-dollar daily wages helped turn his own factory workers into car buyers."
+          "label": "2. Wing Collar & Carnation",
+          "startSec": 12.9,
+          "scale": 2,
+          "originX": 62,
+          "originY": 72,
+          "subtitle": "Notice his crisp rounded wing collar, patterned silk tie, and fresh carnation tucked into his lapel. By standardising every bolt on the Model T, Ford slashed its price from eight hundred fifty dollars to under three hundred."
         },
         {
           "id": "b3",
-          "label": "3. Wages & Control",
-          "startSec": 22.6,
-          "scale": 1.15,
+          "label": "3. Five Dollars a Day",
+          "startSec": 30,
+          "scale": 1.35,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Yet high pay came alongside strict shop-floor discipline and anti-union rules. Weigh Ford’s miracle of cheap goods against the repetitive strain of the line."
+          "originY": 50,
+          "subtitle": "Pull back across the portrait. Paying workers five dollars a day turned his own assembly hands into customers—and triggered huge demand for steel, rubber, glass, petrol, and paved highways."
         }
       ]
     },
     "cieu_l03_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:35)",
+      "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "cieu_l03_banner",
         "l01_src_d_textile_mill_workers",
@@ -664,43 +664,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.3",
       "image": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg",
       "audio": "/audio/source_tours/cieu_l03_banner.mp3",
-      "audioHash": "71f8e2436af9f15e",
+      "audioHash": "542e6d2268f3e6a5",
       "credit": "",
-      "durationSec": 35,
+      "durationSec": 41.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Outside the Mill",
+          "label": "1. Aprons Against the Wind",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look into the faces gathered outside this brick cotton mill—young and old workers whose long hours never delivered the glossy wealth promised on city billboards."
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "Look at the four girls and young women hurrying across this rutted dirt road in long skirts and heavy aprons, coats pulled tight against the wind. Even the smallest child on the left wears a headscarf for shift work."
         },
         {
           "id": "b2",
-          "label": "2. Forgotten Sectors",
-          "startSec": 12.1,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Even during the roaring twenties, overproduction crashed farm prices while coal miners, textile hands, and Black sharecroppers faced shrinking wages and deepening debt."
+          "label": "2. Company Mill Houses",
+          "startSec": 16.4,
+          "scale": 1.9,
+          "originX": 24,
+          "originY": 24,
+          "subtitle": "Glance behind them to the weathered timber porch and bare company houses clustered beside the mill. Southern textile towns paid rock-bottom wages while synthetic fabrics like rayon undercut traditional cotton."
         },
         {
           "id": "b3",
-          "label": "3. Uneven Prosperity",
-          "startSec": 23.2,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Electric radios transformed wealthy suburbs, yet half of rural families still lacked running water. Who was really left behind by the American boom?"
+          "label": "3. Outside the Roaring Twenties",
+          "startSec": 28.9,
+          "scale": 1.35,
+          "originX": 54,
+          "originY": 44,
+          "subtitle": "Pull back across the muddy track. Long before the Wall Street Crash, cotton mill hands, coal miners, and struggling farmers were already locked out of 1920s consumer prosperity."
         }
       ]
     },
     "cieu_l03_src_c": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:33)",
+      "ctaLabel": "Explore This Source (0:45)",
       "matchSourceIds": [
         "cieu_l03_src_c",
         "l02_src_e_rural_farm_woman",
@@ -710,36 +710,36 @@
       "eyebrow": "SOURCE C • KT 1.3",
       "image": "/images/aqa_america_opportunity/l02_src_e_rural_farm_woman.jpg",
       "audio": "/audio/source_tours/cieu_l03_src_c.mp3",
-      "audioHash": "16bf0746c4979ebf",
+      "audioHash": "db078ae3560d41cf",
       "credit": "Archival photograph of an African American woman washing laundry by hand in a zinc tub by oil lamp (Public Domain, FSA/OWI).",
-      "durationSec": 33.2,
+      "durationSec": 44.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Laundry by Hand",
+          "label": "1. Two Glass Oil Lamps",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Notice the dim oil lamp glowing beside this zinc washtub as an African American woman scrubs laundry entirely by hand inside a cramped kitchen."
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Look up to the scalloped paper-lined wooden shelf above her head. Two glass kerosene oil lamps sit beside medicine bottles—silent proof that modern electric power had not reached this rural home."
         },
         {
           "id": "b2",
-          "label": "2. No Electric Boom",
-          "startSec": 12.6,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "While glossy advertisements sold electric washing machines to suburban households, millions of poor and rural families lacked even basic indoor wiring."
+          "label": "2. Over the Galvanised Tub",
+          "startSec": 14.7,
+          "scale": 2,
+          "originX": 48,
+          "originY": 74,
+          "subtitle": "Drop down to the African American woman bent deep over a ridged metal washtub. While city adverts boasted of electric washing machines and vacuum cleaners, rural laundry still meant back-breaking hand labour."
         },
         {
           "id": "b3",
-          "label": "3. Unequal America",
-          "startSec": 23.6,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Set this quiet domestic chore beside jazz-age city photographs to judge how unevenly prosperity reached different Americans."
+          "label": "3. Calendars on Bare Walls",
+          "startSec": 29.8,
+          "scale": 1.5,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Notice the two November wall calendars pinned directly to the unfinished plaster behind her. Photographs like this expose how sharply race, region, and poverty divided women’s lives in interwar America."
         }
       ]
     },
@@ -792,7 +792,7 @@
     "cieu_l04_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:36)",
+      "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "cieu_l04_banner",
         "l02_b1_jazz_singer_cinema_1927",
@@ -802,43 +802,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.1",
       "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
       "audio": "/audio/source_tours/cieu_l04_banner.mp3",
-      "audioHash": "3741be0e86683747",
+      "audioHash": "69142ed6085c7dfa",
       "credit": "",
-      "durationSec": 35.7,
+      "durationSec": 44.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. The First Talkie",
+          "label": "1. Warner Bros. Triumph",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Step beneath the blazing colours of this 1927 lobby card for The Jazz Singer—the sensation that finally brought synchronised speech and music into American cinemas."
+          "scale": 2,
+          "originX": 58,
+          "originY": 12,
+          "subtitle": "Read the proud banner across the top: Warner Bros. Supreme Triumph, Al Jolson. When The Jazz Singer opened in October 1927, synchronised speech and song stunned cinema audiences overnight."
         },
         {
           "id": "b2",
-          "label": "2. Mass Entertainment",
-          "startSec": 13.3,
-          "scale": 1.65,
-          "originX": 56,
+          "label": "2. Arms Open to the Crowd",
+          "startSec": 14.7,
+          "scale": 1.95,
+          "originX": 22,
           "originY": 50,
-          "subtitle": "Cheap cars, national radio networks, jazz clubs, and Hollywood films knitted young Americans into one shared, fast-moving popular culture."
+          "subtitle": "Look inside the left oval framed with dancing musical notes. Jolson spreads his arms wide mid-song, delivering the famous ad-libbed promise that audiences had not heard anything yet."
         },
         {
           "id": "b3",
-          "label": "3. Shifting Norms",
-          "startSec": 23.4,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Shorter skirts, new office jobs, and bold flapper fashions challenged older small-town values. How far did the roaring twenties genuinely liberate women?"
+          "label": "3. Chorus Line & Modern Style",
+          "startSec": 28.8,
+          "scale": 1.85,
+          "originX": 70,
+          "originY": 54,
+          "subtitle": "Shift right to the brightly tinted stage still: short-haired dancers in knee-baring costumes flank Jolson in his straw hat, capturing the jazz-age glamour that thrilled young cinema-goers and alarmed traditionalists."
         }
       ]
     },
     "cieu_l04_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:29)",
+      "ctaLabel": "Explore This Source (0:42)",
       "matchSourceIds": [
         "cieu_l04_src_a",
         "l02_ex_charleston_dancers_1920s",
@@ -850,43 +850,43 @@
       "eyebrow": "SOURCE C • KT 2.1",
       "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
       "audio": "/audio/source_tours/cieu_l04_src_a.mp3",
-      "audioHash": "2c7c8f9da32d02e3",
+      "audioHash": "dba53963752cbbb0",
       "credit": "Archival photograph of two young women performing the Charleston dance near the US Capitol, 1920s (Public Domain).",
-      "durationSec": 29.1,
+      "durationSec": 42.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Dancing at the Capitol",
+          "label": "1. Dancing on the Ledge",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Catch the cheeky energy of two young women kicking through the Charleston right outside the classical dome of the United States Capitol."
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 34,
+          "subtitle": "Look high on the stone balustrade, where two young women with bobbed hair, short skirts, and strapped heels balance mid-kick through the Charleston. Their clothes alone defied every pre-war rule of respectability."
         },
         {
           "id": "b2",
-          "label": "2. Youth & Rebellion",
-          "startSec": 10.6,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Shorter hemlines, bobbed hair, and lively urban dances stunned traditionalists who feared modern nightlife was eroding family morality."
+          "label": "2. The Capitol Behind Them",
+          "startSec": 13.7,
+          "scale": 2,
+          "originX": 74,
+          "originY": 26,
+          "subtitle": "Check the pale dome rising directly behind their elbows: the United States Capitol in Washington. Performing a wild jazz dance right in front of Congress turned youth culture into a public statement."
         },
         {
           "id": "b3",
-          "label": "3. Limits of Change",
-          "startSec": 19.2,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Yet dramatic city fashions never reached every household. Ask how deeply changing attitudes stretched beyond young, white, urban women."
+          "label": "3. Watching From Below",
+          "startSec": 27.5,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 64,
+          "subtitle": "Drop down to the grinning man in the dark suit and fedora clapping from the pavement below. Yet while urban flappers grabbed headlines, millions of rural and working-class women still faced narrow choices."
         }
       ]
     },
     "cieu_l04_b1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:35)",
+      "ctaLabel": "Explore This Source (0:45)",
       "matchSourceIds": [
         "cieu_l04_b1",
         "l02_cameo_radio_listeners_1920s",
@@ -896,36 +896,36 @@
       "eyebrow": "VISUAL STAGE 1 • KT 2.1",
       "image": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
       "audio": "/audio/source_tours/cieu_l04_b1.mp3",
-      "audioHash": "cf6c6b748f66cf7f",
+      "audioHash": "f9d07699e09f82ed",
       "credit": "Home radio listening, 1922—millions tuned into jazz, sport, and news across the country (Public Domain).",
-      "durationSec": 34.7,
+      "durationSec": 44.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Tuning In",
+          "label": "1. The Goose-Neck Horn",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Picture families huddled round glowing radio valves in 1922 as live jazz, baseball commentary, and breaking news spilled directly into front rooms."
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 22,
+          "subtitle": "Start with the tall curved brass horn rising above the dark tabletop receiver. Before sleek wooden cabinets arrived, families listened through megaphone-like loudspeakers or clamped heavy headphones over their ears."
         },
         {
           "id": "b2",
-          "label": "2. One National Voice",
-          "startSec": 11.9,
-          "scale": 1.65,
+          "label": "2. Tuning the Bakelite Dials",
+          "startSec": 13.9,
+          "scale": 2.05,
           "originX": 56,
-          "originY": 50,
-          "subtitle": "By 1929 over ten million households owned a set, turning distant sporting stars, politicians, and advertisers into familiar evening guests."
+          "originY": 46,
+          "subtitle": "Look down to her fingers turning the black tuning knobs beside a tangle of aerial wires and spare headphones. Between 1920 and 1929, radio ownership exploded from sixty thousand sets to over ten million."
         },
         {
           "id": "b3",
-          "label": "3. Cultural Glue",
-          "startSec": 22.7,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Mass radio didn’t just entertain—it created nationwide consumer tastes and prepared millions to listen when Roosevelt spoke later during the Depression."
+          "label": "3. Jazz in the Parlour",
+          "startSec": 29.6,
+          "scale": 1.4,
+          "originX": 44,
+          "originY": 48,
+          "subtitle": "Pull back to the smiling flapper perched on the arm of her leather chair. Live jazz bands, baseball games, and national adverts now poured straight into ordinary living rooms every evening."
         }
       ]
     },
@@ -978,7 +978,7 @@
     "cieu_l05_src_a": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:41)",
       "matchSourceIds": [
         "cieu_l05_src_a",
         "l03_cameo_moonshine_still_seized",
@@ -990,43 +990,43 @@
       "eyebrow": "SOURCE D • KT 2.2",
       "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
       "audio": "/audio/source_tours/cieu_l05_src_a.mp3",
-      "audioHash": "ed12d26b9be3d013",
+      "audioHash": "12e93a316409c0da",
       "credit": "Archival photograph of an illegal moonshine still confiscated by Internal Revenue officers, 1921 (Public Domain).",
-      "durationSec": 33.8,
+      "durationSec": 40.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Copper Boiler",
+          "label": "1. The Copper Pot Still",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Inspect the tangled copper coils of this confiscated moonshine still, seized by federal revenue agents in 1921 just after Prohibition began."
+          "scale": 2.05,
+          "originX": 73,
+          "originY": 56,
+          "subtitle": "Start on the right with the dented copper boiler balanced on a skinny iron tripod over a gas ring. Anyone with sheet metal, corn mash, and sugar could cook illicit liquor in a cellar or barn."
         },
         {
           "id": "b2",
-          "label": "2. Underground Trade",
-          "startSec": 10.5,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Banning alcohol never erased demand; instead it drove drinking into secret speakeasies and handed fortunes to bootleggers willing to bribe police."
+          "label": "2. Coils and White Crock",
+          "startSec": 14.6,
+          "scale": 2.1,
+          "originX": 42,
+          "originY": 64,
+          "subtitle": "Follow the long curved pipe down into the stacked copper cooling coils dripping raw moonshine into a plain white stoneware jug—homemade spirit strong enough to blind or poison unlucky drinkers."
         },
         {
           "id": "b3",
-          "label": "3. Why the Ban Failed",
-          "startSec": 21.1,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Too few poorly paid agents tried to police vast borders and millions of drinkers. Notice how quickly ordinary citizens grew comfortable breaking the law."
+          "label": "3. The Revenue Agent’s Vial",
+          "startSec": 26.8,
+          "scale": 1.95,
+          "originX": 25,
+          "originY": 44,
+          "subtitle": "Look left to the bow-tied Treasury official holding a small glass sample beneath a bare hanging bulb. With only a few thousand federal agents policing an entire continent, Prohibition proved impossible to enforce."
         }
       ]
     },
     "cieu_l05_b1": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:29)",
+      "ctaLabel": "Explore This Source (0:39)",
       "matchSourceIds": [
         "cieu_l05_b1",
         "l03_src_a_temperance_cartoon",
@@ -1036,36 +1036,36 @@
       "eyebrow": "VISUAL STAGE 1 • KT 2.2",
       "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
       "audio": "/audio/source_tours/cieu_l05_b1.mp3",
-      "audioHash": "e40aadbcb1d93be1",
-      "credit": "Anti-Saloon League campaign material—powerful temperance groups pressed Congress for a nationwide ban (Public Domain).",
-      "durationSec": 29.3,
+      "audioHash": "3e91bd6e9308fef0",
+      "credit": "Anti-Saloon League of America Five-Year National Prohibition Campaign Subscription Card (c.1915–1919) • Public Domain",
+      "durationSec": 38.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Moral Crusade",
+          "label": "1. National Prohibition Pledge",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Study the stark black-and-white message of this Anti-Saloon League campaign print attacking drink as the destroyer of working families."
+          "scale": 2,
+          "originX": 50,
+          "originY": 14,
+          "subtitle": "Read the bold blue and red print at the top of this worn card: The Anti-Saloon League of America, Campaign for National Prohibition, headquartered in Westerville, Ohio, and Washington."
         },
         {
           "id": "b2",
-          "label": "2. Political Clout",
-          "startSec": 9.2,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Years of organised lobbying by temperance groups persuaded Congress to pass the Eighteenth Amendment and the Volstead Act in 1919."
+          "label": "2. Thirty-Three Cents to $100",
+          "startSec": 12.9,
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Scan the red donation column down the left edge, running from one hundred dollars a month all the way down to thirty-three cents—collecting small regular pledges for five solid years."
         },
         {
           "id": "b3",
-          "label": "3. Unintended Backlash",
-          "startSec": 18.9,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Reformers promised safer streets and fuller savings books—yet within months they watched national prohibition fuel gangster empires across major cities."
+          "label": "3. The Church Line Below",
+          "startSec": 26.2,
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 82,
+          "subtitle": "Notice the bottom fill-in line asking for the donor’s Church alongside Name and Address. Disciplined Protestant fundraising like this drove the Eighteenth Amendment straight into the Constitution."
         }
       ]
     },
@@ -1118,7 +1118,7 @@
     "cieu_l06_src_a": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:53)",
       "matchSourceIds": [
         "cieu_l06_src_a",
         "ki_sacco_vanzetti",
@@ -1128,43 +1128,43 @@
       "eyebrow": "SOURCE A • KT 2.3",
       "image": "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
       "audio": "/audio/source_tours/cieu_l06_src_a.mp3",
-      "audioHash": "ad72599c3a49f5a6",
+      "audioHash": "1a56cfd15fda4adb",
       "credit": "Archival photograph of Italian immigrant workers Bartolomeo Vanzetti and Nicola Sacco handcuffed in Dedham, Massachusetts, 1923 (Public Domain).",
-      "durationSec": 34.1,
+      "durationSec": 53.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Handcuffed Pair",
+          "label": "1. Vanzetti & Sacco in Court",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Pause on Bartolomeo Vanzetti and Nicola Sacco, two Italian immigrant workers chained together outside Dedham courthouse in Massachusetts in 1923."
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 26,
+          "subtitle": "Look first at Bartolomeo Vanzetti on the left, with his heavy drooping moustache and dark wool overcoat, then across to his companion Nicola Sacco in the neat plaid bow tie. Both were Italian immigrants and self-declared anarchists."
         },
         {
           "id": "b2",
-          "label": "2. Red Scare Panic",
-          "startSec": 11.1,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Convicted of robbery and murder amid fierce post-war antiradical panic, both men faced a judge who openly mocked their anarchist beliefs."
+          "label": "2. Chained Wrist to Wrist",
+          "startSec": 18.4,
+          "scale": 2.15,
+          "originX": 54,
+          "originY": 88,
+          "subtitle": "Drop straight down between their knees to the steel handcuffs linking Vanzetti’s left wrist directly to Sacco’s right. Arrested in 1920 for a Massachusetts factory robbery and murder, they sat on trial at the height of the Red Scare."
         },
         {
           "id": "b3",
-          "label": "3. Divided Justice",
-          "startSec": 22.8,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Despite worldwide protests and doubtful ballistics, both were executed in 1927—exposing how deeply fear of immigrants poisoned American justice."
+          "label": "3. Justice or Prejudice?",
+          "startSec": 37.8,
+          "scale": 1.4,
+          "originX": 56,
+          "originY": 46,
+          "subtitle": "Pull back across both composed faces. Despite shaky eyewitnesses, an openly biased judge, and worldwide protests, both men were executed in 1927—exposing how fiercely fear of radicals warped American justice."
         }
       ]
     },
     "cieu_l06_b1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:42)",
       "matchSourceIds": [
         "cieu_l06_b1",
         "l04_b1_red_scare_cartoon_1919",
@@ -1174,36 +1174,36 @@
       "eyebrow": "VISUAL STAGE 1 • KT 2.3",
       "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
       "audio": "/audio/source_tours/cieu_l06_b1.mp3",
-      "audioHash": "0e405bb8ff541b8d",
+      "audioHash": "5fb79a2c11d1a5f2",
       "credit": "1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain).",
-      "durationSec": 34.2,
+      "durationSec": 42.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Loaded Stereotype",
+          "label": "1. Bomb and Dagger in Hand",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Notice the crude visual threat packed into this 1919 Red Scare cartoon, portraying European immigrants as shadowy bombers menacing American liberty."
+          "scale": 2.1,
+          "originX": 28,
+          "originY": 62,
+          "subtitle": "Zoom straight onto the crouching masked figure on the left, his shoulder explicitly labelled European Anarchist. He grips a long dagger in one hand and a round smoking bomb with a lit fuse in the other."
         },
         {
           "id": "b2",
-          "label": "2. Post-War Fear",
-          "startSec": 12.1,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Following the Russian Revolution and a wave of post-war strikes, newspapers fanned terror that radical newcomers were plotting violent overthrow."
+          "label": "2. Liberty’s Raised Torch",
+          "startSec": 15.6,
+          "scale": 2,
+          "originX": 66,
+          "originY": 36,
+          "subtitle": "Look right to the Statue of Liberty holding her torch high—the classic symbol of welcome for migrants crossing the Atlantic, drawn here right above the sneaking threat."
         },
         {
           "id": "b3",
-          "label": "3. Rights Under Pressure",
-          "startSec": 23.7,
-          "scale": 1.15,
+          "label": "3. Bitterly Twisted Slogan",
+          "startSec": 27.2,
+          "scale": 1.85,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Attorney General Palmer exploited that panic to arrest thousands without warrants—fuelling tighter immigration quotas across the 1920s."
+          "originY": 94,
+          "subtitle": "Read the sarcastic caption beneath the border: Come Unto Me, Ye Opprest! Published in 1919 after the Russian Revolution and US bombings, cartoons like this fuelled the Palmer Raids and harsh quota laws."
         }
       ]
     },
@@ -1256,7 +1256,7 @@
     "cieu_l07_src_e": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:32)",
+      "ctaLabel": "Explore This Source (0:50)",
       "matchSourceIds": [
         "cieu_l07_src_e",
         "ki_herbert_hoover",
@@ -1266,43 +1266,43 @@
       "eyebrow": "SOURCE C • KT 3.1",
       "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
       "audio": "/audio/source_tours/cieu_l07_src_e.mp3",
-      "audioHash": "d00d2e792ed025df",
+      "audioHash": "b01c1369c163a762",
       "credit": "Official portrait of President Herbert Hoover, who entered office in March 1929 months before the crash (Public Domain).",
-      "durationSec": 31.8,
+      "durationSec": 49.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. March 1929",
+          "label": "1. The Great Humanitarian",
           "startSec": 0,
-          "scale": 1.45,
+          "scale": 1.95,
           "originX": 46,
-          "originY": 42,
-          "subtitle": "Look closely at President Herbert Hoover, photographed after entering the White House in March 1929 on a promise to banish poverty forever."
+          "originY": 36,
+          "subtitle": "Study Herbert Hoover’s steady, serious expression. Before entering the White House in March 1929, this self-made mining engineer won international fame organising wartime food relief across Europe and steering 1920s business growth."
         },
         {
           "id": "b2",
-          "label": "2. Prosperity Promise",
-          "startSec": 10.7,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Only seven months later, the Wall Street Crash wiped out billions in paper wealth and punctured a decade of unchecked share speculation."
+          "label": "2. Stiff Collar, Firm Creed",
+          "startSec": 17.7,
+          "scale": 2,
+          "originX": 50,
+          "originY": 74,
+          "subtitle": "Notice his formal rounded wing collar and conservative dark jacket. Hoover sincerely believed rugged individualism, balanced budgets, and voluntary charity—not federal handouts—had built American prosperity."
         },
         {
           "id": "b3",
-          "label": "3. Sudden Reversal",
-          "startSec": 21.4,
-          "scale": 1.15,
+          "label": "3. Overtaken by the Crash",
+          "startSec": 31.5,
+          "scale": 1.35,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Ask whether Hoover was unlucky to inherit deep structural flaws—or dangerously slow to act once banks and factories began falling."
+          "originY": 48,
+          "subtitle": "Step back across the portrait. When the stock market collapsed seven months into his presidency, Hoover’s cautious faith in self-help looked cold and out of touch to millions losing homes and savings."
         }
       ]
     },
     "cieu_l07_b1": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:31)",
+      "ctaLabel": "Explore This Source (0:45)",
       "matchSourceIds": [
         "cieu_l07_b1",
         "l01_ex_stock_ticker_1920s",
@@ -1312,36 +1312,36 @@
       "eyebrow": "VISUAL STAGE 1 • KT 3.1",
       "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
       "audio": "/audio/source_tours/cieu_l07_b1.mp3",
-      "audioHash": "2bb621acffed0ef1",
+      "audioHash": "a4ca223c107d3697",
       "credit": "Wall Street financial district, 1921—beneath soaring share trades hid deep weaknesses in farming and exports (Public Domain).",
-      "durationSec": 31.4,
+      "durationSec": 45,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Busy Trading Canyon",
+          "label": "1. Stone Facade of Wall Street",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
+          "scale": 2.05,
+          "originX": 52,
           "originY": 42,
-          "subtitle": "Peer down Wall Street’s soaring stone corridor—where frantic share trading masked dangerous weaknesses quietly building across the real economy."
+          "subtitle": "Look up the solid arched stone storeys of 48 Wall Street. Behind calm classical windows like these, American banks poured billions into call loans that let speculators buy shares with only ten percent cash."
         },
         {
           "id": "b2",
-          "label": "2. Hidden Cracks",
-          "startSec": 10.1,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "By 1929 factories were churning out more cars and appliances than indebted workers could afford, while farmers watched crop prices sink."
+          "label": "2. Towers Above Fragile Credit",
+          "startSec": 16.4,
+          "scale": 2,
+          "originX": 72,
+          "originY": 18,
+          "subtitle": "Tilt upward to the towering skyscrapers crowding the skyline. By 1929 factories were churning out more cars and radios than debt-laden families could afford, while European tariffs choked farm exports."
         },
         {
           "id": "b3",
-          "label": "3. Market Reckoning",
-          "startSec": 21.2,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "When confidence snapped in October 1929, margin loans forced panicked selling that dragged the entire banking system downward."
+          "label": "3. When Confidence Cracked",
+          "startSec": 30.8,
+          "scale": 1.4,
+          "originX": 56,
+          "originY": 76,
+          "subtitle": "Drop down to the quiet intersection below. Once share prices wobbled in October 1929, panicked margin calls rippled straight out of these marble corridors into bank failures nationwide."
         }
       ]
     },
@@ -1394,7 +1394,7 @@
     "cieu_l08_src_d": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:35)",
+      "ctaLabel": "Explore This Source (0:43)",
       "matchSourceIds": [
         "cieu_l08_src_d",
         "l01_ex_midwest_farm_1920s",
@@ -1404,36 +1404,36 @@
       "eyebrow": "SOURCE D • KT 3.2",
       "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
       "audio": "/audio/source_tours/cieu_l08_src_d.mp3",
-      "audioHash": "392cb9060c5281aa",
-      "credit": "FSA archival photograph showing Oklahoma Dust Bowl refugees camping beside packed belongings in California, 1935 (Public Domain).",
-      "durationSec": 35,
+      "audioHash": "ae7bb4be2aab67eb",
+      "credit": "Oklahoma Dust Bowl migrant family beside a loaded Ford Model T touring car, San Fernando, California (June 1935) • Library of Congress / FSA (Public Domain)",
+      "durationSec": 42.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Packed Belongings",
+          "label": "1. The Scotch Soap Crate",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Scan the worn tents and lashed-down luggage of this 1935 refugee camp in San Fernando, California, after families fled ruined Great Plains farms."
+          "scale": 2.05,
+          "originX": 21,
+          "originY": 56,
+          "subtitle": "Start on the front left mudguard, where a wooden Scotch Soap crate and cloth bundle sit lashed beside a man in a pale sun hat. Every inch of this ageing Model T has become a moving home."
         },
         {
           "id": "b2",
-          "label": "2. Black Blizzards",
-          "startSec": 12.5,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Years of over-ploughing stripped protective prairie grass just as drought struck, sending choking black dust storms across Oklahoma and Texas."
+          "label": "2. Children Inside the Car",
+          "startSec": 14.6,
+          "scale": 2,
+          "originX": 70,
+          "originY": 45,
+          "subtitle": "Look into the shadowed back seat: a small child in a striped knit cap leans over the door while a mother cradles a baby beside her, fleeing ruined Oklahoma farms after years of drought and dust storms."
         },
         {
           "id": "b3",
-          "label": "3. Westward Exile",
-          "startSec": 23.4,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Nearly two million homeless migrants took to Route 66 chasing low-paid fruit-picking work—only to meet hostility in overcrowded Californian camps."
+          "label": "3. Life on the Running Board",
+          "startSec": 29.2,
+          "scale": 1.85,
+          "originX": 54,
+          "originY": 78,
+          "subtitle": "Drop down to the battered suitcase, camp stove, and oil can wedged along the running board. Photographs like this carried the human cost of the Dust Bowl straight to voters across America."
         }
       ]
     },
@@ -1486,7 +1486,7 @@
     "cieu_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:31)",
+      "ctaLabel": "Enter the Scene (0:45)",
       "matchSourceIds": [
         "cieu_l09_banner",
         "l05_ex_fdr_campaign_1932",
@@ -1496,43 +1496,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.3",
       "image": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg",
       "audio": "/audio/source_tours/cieu_l09_banner.mp3",
-      "audioHash": "5a05973349f97682",
+      "audioHash": "88b1f8c12fd062d8",
       "credit": "",
-      "durationSec": 30.6,
+      "durationSec": 45.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Campaign Trail",
+          "label": "1. Megaphones on the Rear Car",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
+          "scale": 2.1,
+          "originX": 60,
           "originY": 42,
-          "subtitle": "Picture the roar greeting Franklin Roosevelt from the rear platform of his 1932 campaign train as crowds pressed around the Raleigh depot."
+          "subtitle": "Zoom straight onto the back platform of the dark railway carriage, crowned by two wide horn loudspeakers. Franklin Roosevelt grips the brass rail beneath the awning, hiding the leg braces worn since polio."
         },
         {
           "id": "b2",
-          "label": "2. Anger at Hoover",
-          "startSec": 10.8,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Millions blamed President Hoover after voluntary charity collapsed and troops drove protesting Bonus Army veterans out of Washington with tear gas."
+          "label": "2. Overalls and Fedoras",
+          "startSec": 15,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 76,
+          "subtitle": "Drop down into the packed crowd standing on bare dirt: notice the farmer in denim overalls in the left foreground beside clerks in fedoras and cloth caps, all straining to hear every word."
         },
         {
           "id": "b3",
-          "label": "3. Promise of Change",
-          "startSec": 21.1,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Roosevelt promised bold action and a New Deal for the forgotten man—sweeping forty-two states in a decisive landslide."
+          "label": "3. Promising a New Deal",
+          "startSec": 30,
+          "scale": 1.35,
+          "originX": 54,
+          "originY": 56,
+          "subtitle": "Pull back across the sea of upturned faces at Raleigh depot. While Hoover looked defeated, Roosevelt’s whirlwind whistle-stop train tour won forty-two states in November 1932 on the promise of bold action."
         }
       ]
     },
     "cieu_l09_src_e": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:46)",
       "matchSourceIds": [
         "cieu_l09_src_e",
         "l05_b2_bank_run_depression",
@@ -1542,43 +1542,43 @@
       "eyebrow": "SOURCE C • KT 3.3",
       "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
       "audio": "/audio/source_tours/cieu_l09_src_e.mp3",
-      "audioHash": "9babd33e4b6b68e6",
+      "audioHash": "c38d63a9f7667e8a",
       "credit": "Archival photograph of crowds outside the American Union Bank during the bank-failure crisis (Public Domain).",
-      "durationSec": 33.5,
+      "durationSec": 46.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Locked Doors",
+          "label": "1. Four Percent on Thrift",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Watch the anxious crowd spilling across the pavement outside New York’s closed American Union Bank during the crushing bank-failure wave of 1930."
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 22,
+          "subtitle": "Read the grand dark sign jutting over West 37th Street in New York: Safe Deposit Vaults, American Union Bank, Four Percent Paid on Thrift Accounts. Ordinary savers had trusted those solid brass letters with everything they owned."
         },
         {
           "id": "b2",
-          "label": "2. Panic in the Street",
-          "startSec": 11.8,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "With no federal deposit insurance guarding ordinary accounts, a single rumour triggered panicked queues that drained healthy and weak banks alike."
+          "label": "2. Queues Wrapping the Corner",
+          "startSec": 17,
+          "scale": 2,
+          "originX": 30,
+          "originY": 62,
+          "subtitle": "Follow the dense line of worried depositors in summer suits, straw boaters, and cloche hats spilling off the kerb and down the side street as rumours spread that the bank’s cash was gone."
         },
         {
           "id": "b3",
-          "label": "3. Erased Savings",
-          "startSec": 23.1,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Over five thousand banks collapsed by 1933—wiping out family life savings overnight and terrifying customers into hoarding cash."
+          "label": "3. Five Thousand Banks Fail",
+          "startSec": 32.1,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 56,
+          "subtitle": "Look right toward the dark recessed entrance beneath the arched window. Without deposit insurance, once a bank locked its doors, families lost their entire life savings overnight—deepening the Depression."
         }
       ]
     },
     "cieu_l09_b1": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:33)",
+      "ctaLabel": "Explore This Source (0:43)",
       "matchSourceIds": [
         "cieu_l09_b1",
         "ki_herbert_hoover",
@@ -1588,36 +1588,36 @@
       "eyebrow": "VISUAL STAGE 1 • KT 3.3",
       "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
       "audio": "/audio/source_tours/cieu_l09_b1.mp3",
-      "audioHash": "75e6ca142c50cb3a",
+      "audioHash": "a130dc8c6a58a765",
       "credit": "President Herbert Hoover—his belief in rugged individualism kept federal aid away from starving families (Public Domain).",
-      "durationSec": 33.5,
+      "durationSec": 43.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Rugged Individualism",
+          "label": "1. Burdened by Crisis",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Study President Hoover’s determined gaze—a leader convinced that direct federal handouts would weaken American self-reliance and moral character."
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 38,
+          "subtitle": "Meet Herbert Hoover’s guarded expression as unemployment surged past twelve million. Convinced direct federal handouts would sap American self-reliance, he urged local charities and town halls to carry the load."
         },
         {
           "id": "b2",
-          "label": "2. Voluntary Charity",
-          "startSec": 10.2,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "He urged charities, mayors, and employers to shoulder unemployment relief locally while backing cautious loans to struggling banks and railways."
+          "label": "2. Too Little, Too Late",
+          "startSec": 13.9,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 74,
+          "subtitle": "Drop to his stiff white collar and dark waistcoat. Even when Hoover finally launched the Reconstruction Finance Corporation in 1932 to lend to banks and railways, hungry families saw money going to business rather than bread."
         },
         {
           "id": "b3",
-          "label": "3. Breaking Point",
-          "startSec": 21.5,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "As soup-kitchen lines stretched round city blocks and Hoovervilles multiplied, voters concluded local goodwill could never defeat a national collapse."
+          "label": "3. Hoovervilles & Rejection",
+          "startSec": 30.7,
+          "scale": 1.38,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Step back across the frame. After federal troops dispersed the Bonus Army in Washington, voters named shantytowns Hoovervilles and swept him from office in November 1932."
         }
       ]
     },
@@ -1670,7 +1670,7 @@
     "cieu_l10_src_c": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:30)",
+      "ctaLabel": "Explore This Source (0:46)",
       "matchSourceIds": [
         "cieu_l10_src_c",
         "l06_cameo_nra_blue_eagle",
@@ -1680,43 +1680,43 @@
       "eyebrow": "SOURCE D • KT 4.1",
       "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
       "audio": "/audio/source_tours/cieu_l10_src_c.mp3",
-      "audioHash": "e2044ec070b3aca3",
-      "credit": "Stamped National Recovery Administration emblem reading “NRA MEMBER / U.S. / WE DO OUR PART” (Public Domain).",
-      "durationSec": 30.1,
+      "audioHash": "c2278ec55092995c",
+      "credit": "National Recovery Administration Blue Eagle emblem stamped on a cotton flour sack (1933) • Public Domain",
+      "durationSec": 46.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Blue Eagle Badge",
+          "label": "1. Gearwheel & Lightning Bolts",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Spot the stamped Blue Eagle emblem printed straight onto everyday cotton flour sacks with the stirring slogan: We Do Our Part."
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 46,
+          "subtitle": "Look closely at what the stamped Blue Eagle grips in its talons: an industrial cogwheel in one claw and jagged bolts of electric energy in the other—symbols of factories and power springing back to life."
         },
         {
           "id": "b2",
-          "label": "2. Doing Our Part",
-          "startSec": 10,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Roosevelt’s National Recovery Administration urged firms to set fair minimum wages, shorten working hours, and curb cut-throat price wars."
+          "label": "2. We Do Our Part",
+          "startSec": 15.5,
+          "scale": 2,
+          "originX": 20,
+          "originY": 58,
+          "subtitle": "Read the bold blue ink pressed straight onto coarse cotton flour sacking: We Do Our Part. Firms earned this National Recovery Administration badge by signing codes for minimum wages, shorter hours, and no child labour."
         },
         {
           "id": "b3",
-          "label": "3. Limits of Persuasion",
-          "startSec": 19,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Consumers boycotted shops without the eagle badge—yet big business pushed back hard before the Supreme Court struck the NRA down in 1935."
+          "label": "3. Patriotic Pressure & Limits",
+          "startSec": 31.1,
+          "scale": 1.45,
+          "originX": 66,
+          "originY": 42,
+          "subtitle": "Shift to the NRA Member stamp above the wing. Two million employers displayed the Blue Eagle to attract patriotic shoppers—yet many cut corners once the Supreme Court struck the agency down in 1935."
         }
       ]
     },
     "cieu_l10_b1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:36)",
+      "ctaLabel": "Explore This Source (0:49)",
       "matchSourceIds": [
         "cieu_l10_b1",
         "l06_b1_fdr_fireside_chat",
@@ -1726,36 +1726,36 @@
       "eyebrow": "VISUAL STAGE 1 • KT 4.1",
       "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
       "audio": "/audio/source_tours/cieu_l10_b1.mp3",
-      "audioHash": "abb0e58157592f1a",
+      "audioHash": "14b398f2c29f0ede",
       "credit": "President Franklin D. Roosevelt—his calm radio fireside chats rebuilt public trust in America’s banking system (Public Domain).",
-      "durationSec": 36.5,
+      "durationSec": 49,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Straight to the Home",
+          "label": "1. Steady Reassuring Gaze",
           "startSec": 0,
-          "scale": 1.45,
+          "scale": 1.95,
           "originX": 46,
-          "originY": 42,
-          "subtitle": "Imagine Franklin Roosevelt leaning calmly toward a cluster of radio microphones in March 1933, speaking directly into millions of anxious living rooms."
+          "originY": 36,
+          "subtitle": "Look directly into Franklin Roosevelt’s calm, confident eyes against this stark dark backdrop. When he took office in March 1933, banking panic had shut financial doors across America."
         },
         {
           "id": "b2",
-          "label": "2. Emergency Banking Act",
-          "startSec": 12.5,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "His very first fireside chat explained the Emergency Banking Act in plain everyday English—urging families to keep savings safely in reopened banks."
+          "label": "2. A Warm Half-Smile",
+          "startSec": 14.7,
+          "scale": 2,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Notice the composed half-smile around his mouth. In his very first Fireside Chat on national radio, Roosevelt explained the Emergency Banking Act in plain everyday English—like a neighbour talking beside the hearth."
         },
         {
           "id": "b3",
-          "label": "3. Rebuilding Trust",
-          "startSec": 25,
-          "scale": 1.15,
+          "label": "3. Restoring Public Trust",
+          "startSec": 31.5,
+          "scale": 1.35,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Confidence returned almost overnight: deposits exceeded withdrawals within a week, showing how presidential communication helped rescue the banking system."
+          "originY": 66,
+          "subtitle": "Pull back across his crisp white collar and dark suit. The next morning, millions queued to put savings back into reopened banks—proving communication was a vital weapon of the First New Deal."
         }
       ]
     },
@@ -1808,7 +1808,7 @@
     "cieu_l11_plate_1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:45)",
       "matchSourceIds": [
         "cieu_l11_plate_1",
         "l06_src_e_social_security_poster",
@@ -1822,43 +1822,43 @@
       "eyebrow": "ARCHIVAL PLATE • KT 4.2",
       "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
       "audio": "/audio/source_tours/cieu_l11_plate_1.mp3",
-      "audioHash": "e09376fec1578800",
+      "audioHash": "38079a4f1c1af475",
       "credit": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
-      "durationSec": 34.2,
+      "durationSec": 45.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Signing into Law",
+          "label": "1. Pen Over the Inkwell",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look at the crowded White House table as President Roosevelt signs the 1935 Social Security Act beside Labour Secretary Frances Perkins—the first woman in a US Cabinet."
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 68,
+          "subtitle": "Look down to the polished desk in August 1935: dressed in a pale summer suit, President Roosevelt lowers his pen beside a heavy glass inkwell to sign the landmark Social Security Act into law."
         },
         {
           "id": "b2",
-          "label": "2. Federal Safety Net",
-          "startSec": 12.9,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "For the first time in American history, the federal government created old-age pensions and unemployment insurance funded by payroll contributions."
+          "label": "2. Frances Perkins Looks On",
+          "startSec": 15.5,
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 38,
+          "subtitle": "Shift just behind his left shoulder to the woman in the dark hat and pearl necklace: Labor Secretary Frances Perkins, the first woman in a United States Cabinet and the driving architect behind federal pensions."
         },
         {
           "id": "b3",
-          "label": "3. Fierce Opposition",
-          "startSec": 22.5,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Business critics blasted the Second New Deal as reckless socialism, while many Black domestic and farm workers were initially shut out of coverage."
+          "label": "3. A Safety Net With Gaps",
+          "startSec": 31.5,
+          "scale": 1.4,
+          "originX": 56,
+          "originY": 52,
+          "subtitle": "Pull back across the lawmakers and waiting broadcast microphone. Social Security created America’s first federal old-age pensions and unemployment insurance—though farm labourers and domestic servants were initially left out."
         }
       ]
     },
     "cieu_l11_b2": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:33)",
+      "ctaLabel": "Explore This Source (0:46)",
       "matchSourceIds": [
         "cieu_l11_b2",
         "l07_cameo_flint_sit_down_strike",
@@ -1868,36 +1868,36 @@
       "eyebrow": "VISUAL STAGE 2 • KT 4.2",
       "image": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",
       "audio": "/audio/source_tours/cieu_l11_b2.mp3",
-      "audioHash": "e7e21673a55738b0",
+      "audioHash": "a9f8d498f52b3616",
       "credit": "Sit-down strikers occupying the Fisher Body plant in Flint, Michigan, 1937—testing new Wagner Act union rights (Public Domain).",
-      "durationSec": 32.5,
+      "durationSec": 46,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Inside the Factory",
+          "label": "1. Lounging on Car Seats",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look inside the occupied Fisher Body car plant in Flint, Michigan, where sit-down strikers camped on car seats in 1937 to block replacement workers."
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Look at what these General Motors workers are sitting on: unfinished padded car bench seats hauled onto a wooden platform perched atop steel oil drums inside the occupied Fisher Body plant in Flint, Michigan."
         },
         {
           "id": "b2",
-          "label": "2. Wagner Act Rights",
-          "startSec": 12.3,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Backed by the new Wagner Act protecting trade union rights, autoworkers defied giant General Motors for forty-four tense winter days."
+          "label": "2. Armband Five & Discipline",
+          "startSec": 14.8,
+          "scale": 2.1,
+          "originX": 32,
+          "originY": 42,
+          "subtitle": "Spot the white number-five armband on the striker beside the man reading a letter. During their forty-four-day sit-down strike in early 1937, union stewards kept strict discipline, forbidding drinking or damage to machinery."
         },
         {
           "id": "b3",
-          "label": "3. Turning Point",
-          "startSec": 22.6,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "When GM finally recognised their union, millions of industrial workers across America won stronger bargaining power—and higher expectations."
+          "label": "3. Occupying the Factory Floor",
+          "startSec": 29.2,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 22,
+          "subtitle": "Glance up past the factory warning sign hanging across the tall steel windows. By refusing to leave the assembly floor, strikers blocked strike-breakers and forced General Motors to recognise the United Auto Workers under the Wagner Act."
         }
       ]
     },
@@ -2000,7 +2000,7 @@
     "cieu_l12_b2": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:34)",
+      "ctaLabel": "Explore This Source (0:44)",
       "matchSourceIds": [
         "cieu_l12_b2",
         "l07_b1_nya_black_youths",
@@ -2010,36 +2010,36 @@
       "eyebrow": "VISUAL STAGE 2 • KT 4.3",
       "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
       "audio": "/audio/source_tours/cieu_l12_b2.mp3",
-      "audioHash": "b9e4238a04a9d8e0",
+      "audioHash": "0d39d1e672a80b1c",
       "credit": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider only as rearmament replaced 1930s limits (Public Domain).",
-      "durationSec": 34.5,
+      "durationSec": 44.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Heavy Industry",
+          "label": "1. Welding Visor Flipped Up",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Study the focused concentration of this African American woman welder working on heavy steel as American factories surged toward wartime production."
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 32,
+          "subtitle": "Look straight at the dark steel welding shield tilted back above her warm, proud smile. Trained through federal youth and wartime industrial programmes, she broke into skilled metalwork once reserved for white men."
         },
         {
           "id": "b2",
-          "label": "2. New Doors Open",
-          "startSec": 10.9,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Even after years of New Deal agencies, millions stayed unemployed in 1939—until massive rearmament and Lend-Lease orders ignited full factory hiring."
+          "label": "2. Heavy Leather Gauntlets",
+          "startSec": 16,
+          "scale": 2,
+          "originX": 64,
+          "originY": 78,
+          "subtitle": "Drop down to the thick fireproof leather gauntlets folded over the timber railing beside her denim jacket—proof of real heavy shipyard and factory craft rather than domestic service."
         },
         {
           "id": "b3",
-          "label": "3. Beyond the New Deal",
-          "startSec": 21.8,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "World War II opened skilled industrial wages to women and Black workers alike, finishing the economic recovery the New Deal had only begun."
+          "label": "3. Progress and Persistent Barriers",
+          "startSec": 29.6,
+          "scale": 1.35,
+          "originX": 56,
+          "originY": 54,
+          "subtitle": "Step back across the portrait. While New Deal agencies and wartime mobilisation opened new skilled jobs for women and African Americans, segregation, unequal pay, and racial exclusion still survived."
         }
       ]
     }

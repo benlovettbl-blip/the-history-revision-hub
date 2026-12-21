@@ -77,7 +77,7 @@ const META = {
       { index: 5, num: 'KT3', title: 'Crash & Depression (1929–33)' },
       { index: 8, num: 'KT4–5', title: 'New Deal & Opposition (1933–41)' },
     ],
-    existingTourFiles: ['cie_usa.json', 'aqa_america_opportunity.json', 'usa.json'],
+    existingTourFiles: ['aqa_america_opportunity.json', 'usa.json', 'cie_usa.json'],
     overtureLessons: [0, 2, 5, 7, 9, 11],
   },
   igcse_edexcel_medicine: {
@@ -117,7 +117,7 @@ const META = {
       { index: 5, num: 'KT3', title: 'Somme, Gallipoli & Sea (1915–17)' },
       { index: 9, num: 'KT4–5', title: '1917–18 & Armistice' },
     ],
-    existingTourFiles: ['cie_ww1.json', 'aqa_conflict_ww1.json', 'great_war.json'],
+    existingTourFiles: ['aqa_conflict_ww1.json', 'great_war.json', 'great_war_part2.json', 'cie_ww1.json'],
     overtureLessons: [0, 2, 5, 7, 9, 11],
   },
 };
@@ -415,24 +415,9 @@ const buildBannerTour = (l, idx) => {
       })),
     };
   }
-  const ss = splitSentences(l.prologue || l.enquiry, 26);
-  return {
-    id: `${M.prefix}_l${String(lNum).padStart(2, '0')}_banner`,
-    mode: 'banner_intro',
-    voiceKey,
-    ctaLabel: 'Enter the Scene',
-    matchSourceIds,
-    title: cleanBoard(l.title.replace(/^KT\s*\d+\.\d+:\s*/, '')),
-    eyebrow: `LESSON SCENE SETTER • ${l.prefix} • ${M.period}`,
-    image: img,
-    credit: mkCredit(img, l.banner?.caption),
-    styleSuffix: 'speaking with calm British documentary clarity and vivid narrative poise',
-    beats: [
-      { id: 'b1', label: '1. Setting the Scene', scale: 1.15, originX: 50, originY: 45, text: cleanBoard(ss[0] || l.title) },
-      { id: 'b2', label: '2. Inside the Frame', scale: 1.25, originX: 50, originY: 42, text: cleanBoard(ss[1] || stripHtml(l.banner?.caption || l.enquiry)) },
-      { id: 'b3', label: '3. The Big Enquiry', scale: 1.05, originX: 50, originY: 50, text: cleanBoard(l.enquiry) },
-    ],
-  };
+  throw new Error(
+    `[${UNIT_ID}] Missing Eyes-First bespoke banner tour for ${l.id} (${img}). Programmatic template fallbacks are permanently banned — inspect the image via read_file and author bespoke beats in data/source_tours_specs/${UNIT_ID}.json.`,
+  );
 };
 
 unit.lessons.forEach((l, idx) => {
@@ -441,15 +426,14 @@ unit.lessons.forEach((l, idx) => {
   for (const s of l.sources || []) {
     if (!s.image || !existsPublic(s.image) || srcToursThisLesson >= 2) continue;
     const reused = reusedToursByImg.get(s.image);
+    if (!reused) {
+      throw new Error(
+        `[${UNIT_ID}] Missing Eyes-First bespoke source tour for ${s.id} (${s.image}). Programmatic template fallbacks are permanently banned — inspect the image via read_file and author bespoke beats.`,
+      );
+    }
     const voiceKey = tours.length % 2 === 0 ? 'male_historian' : 'female_historian';
     const lNum = idx + 1;
-    const beats = reused
-      ? reused.beats.slice(0, 3).map((b, bi) => ({ id: `b${bi + 1}`, label: cleanBoard(b.label || `Beat ${bi + 1}`), scale: b.scale || 1.3, originX: b.originX ?? 50, originY: b.originY ?? 45, text: cleanBoard(b.text) }))
-      : [
-          { id: 'b1', label: '1. Examine the Record', scale: 1.15, originX: 50, originY: 45, text: cleanBoard(stripHtml(s.provenance || s.title)) },
-          { id: 'b2', label: '2. Historical Context', scale: 1.25, originX: 50, originY: 42, text: cleanBoard(stripHtml(s.context || s.caption || s.title)) },
-          { id: 'b3', label: '3. What Historians Infer', scale: 1.05, originX: 50, originY: 50, text: cleanBoard(stripHtml(s.model_answer || s.question)) },
-        ];
+    const beats = reused.beats.slice(0, 3).map((b, bi) => ({ id: `b${bi + 1}`, label: cleanBoard(b.label || `Beat ${bi + 1}`), scale: b.scale || 1.3, originX: b.originX ?? 50, originY: b.originY ?? 45, text: cleanBoard(b.text) }));
     tours.push({
       id: `${M.prefix}_l${String(lNum).padStart(2, '0')}_src_${s.letter.toLowerCase()}`,
       mode: 'source_zoom',

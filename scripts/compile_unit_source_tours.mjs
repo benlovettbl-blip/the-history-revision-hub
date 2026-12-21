@@ -70,6 +70,17 @@ const EVERGREEN_MUTABLE_PATTERNS = [
   /\bAdapted composite reflecting\b/i,
 ];
 
+const CRAFT_TEMPLATE_LABEL_RE =
+  /^(?:1\.\s*Look Closely|2\.\s*Notice the Detail|3\.\s*Big Picture|1\.\s*Setting the Scene|2\.\s*Inside the Frame|3\.\s*The Big Enquiry|1\.\s*Examine the Record|2\.\s*Historical Context|3\.\s*What Historians Infer|1\.\s*Provenance & Frame|3\.\s*Source Utility Check|1\.\s*Observe the Evidence|3\.\s*Provenance Verdict|1\.\s*Inside the Moment|2\.\s*Why It Mattered)$/i;
+
+const DUMMY_COORD_SIGS = new Set([
+  '46,42,1.45|56,50,1.65|50,45,1.15',
+  '50,45,1.15|50,42,1.25|50,50,1.05',
+  '48,42,1.42|54,48,1.62|50,45,1.15',
+  '35,38,1.9|62,56,1.95|50,50,1.12',
+  '35,38,1.9|64,55,1.7|50,50,1.08',
+]);
+
 function validateTourSpec(unitId, t) {
   const isWrittenNote = t.mode === 'written_utility_note';
   if (!t.id || (!isWrittenNote && !t.image) || !Array.isArray(t.beats) || t.beats.length < (isWrittenNote ? 1 : 2)) {
@@ -331,6 +342,20 @@ async function compileSingleUnit(unitId, apiKey, maleId, femaleId, onlySet = nul
           );
         }
         console.warn(`   ⚠️  [${unitId}] ${tour.id}: legacy cached tour matches ${pat} (re-write when upgrading unit)`);
+      }
+    }
+    if (!isCached && tour.mode !== 'written_utility_note') {
+      const badLabels = (tour.beats || []).filter((b) => CRAFT_TEMPLATE_LABEL_RE.test(String(b.label || '').trim()));
+      if (badLabels.length > 0) {
+        throw new Error(
+          `[${unitId}] ${tour.id}: Pre-TTS Craft Gate blocked generic template label(s): ${badLabels.map((b) => `"${b.label}"`).join(', ')}`,
+        );
+      }
+      const coordSig = (tour.beats || []).map((b) => `${b.originX},${b.originY},${b.scale}`).join('|');
+      if (DUMMY_COORD_SIGS.has(coordSig)) {
+        throw new Error(
+          `[${unitId}] ${tour.id}: Pre-TTS Craft Gate blocked hard-coded dummy pan/zoom coordinates (${coordSig}) — inspect image via read_file and calibrate real coordinates first`,
+        );
       }
     }
     if (isCached) {

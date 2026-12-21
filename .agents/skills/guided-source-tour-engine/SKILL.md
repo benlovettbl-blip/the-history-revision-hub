@@ -65,6 +65,10 @@ Every unit stores its tour metadata in a lazy-loaded JSON sidecar (`public/data/
    - On live contested conflicts like *Conflict in the Middle East (1945–95)*, maintain **strict unit-wide symmetry**: give equal dignity, human specificity, and voice to both Israeli/Jewish and Palestinian/Arab historical experiences. Frame Banner/Cameo hooks around competing hopes, fears, or great-power exclusions rather than partisan blame; apply `"tone": "solemn"` symmetrically to civilian suffering on either side; and stay strictly inside the exam period (`1945–1995`).
 7. **Zero Commercial / Sanitization Violations:**
    - 100% commercially cleared imagery (`Public Domain`, `CC0`, `CC BY`, `CC BY-SA`, `OGL v3.0`), registered in `scripts/master_rights_database.json` + recompiled via `node scripts/generate_rights_register_pdf.cjs`. Zero school identifiers.
+8. **Zero Programmatic Templates, Zero Dummy Coordinates & Mandatory Ears-First Spot-Check (A-Level / New-Unit Law):**
+   - **Hard Ban on Programmatic Narration Fallbacks:** Build scripts may automate IDs, credits, and wiring, **never** spoken narration or pan/zoom coordinates. Generic chapter labels (`Look Closely`, `Notice the Detail`, `Big Picture`, `Setting the Scene`, `Examine the Record`, `Provenance & Frame`, `Observe the Evidence`), copy-paste boilerplate closers, and dummy coordinate triplets (`46,42,1.45 → 56,50,1.65 → 50,45,1.15` or `50,45 → 50,42 → 50,50`) are hard-blocked inside `scripts/compile_unit_source_tours.mjs` (pre-TTS) and `scripts/audit_all_source_tours.mjs`.
+   - **Verified Bespoke Reuse Only:** When a new board shares archival imagery with an existing unit, only reuse from a verified Eyes-First bespoke unit (never place an unaudited sibling ahead of mature bespoke units).
+   - **Mandatory Ears-First Verification:** After compiling MP3s, listen to at least **2–3 newly generated MP3s** per unit (`read_file` on the `.mp3`) alongside the images they describe to verify natural British broadcast phrasing, exact visual match, and zero spoken metadata before syncing to R2 or marking a unit live.
 
 ---
 
@@ -88,7 +92,8 @@ Two-Voice Broadcast Stories power **The Gallery** and surface inside matched cur
 ## 5. Verification Checklist Per Batch
 
 1. Run `node scripts/inspect_unit_tour_candidates.mjs <unit_id>` and Eyes-First inspect every target image with `read_file`.
-2. Compile MP3s via `node scripts/compile_unit_source_tours.mjs <unit_id>` (or `compile_gallery_dialogue_tours.mjs` for Two-Voice Gallery stories; SHA-256 hash cache skips unchanged clips at `$0.00`).
-3. Sync new MP3s to Cloudflare R2 via `npm run sync:audio:r2`.
-4. Ensure `<unit_id>` is in `UNITS_WITH_SOURCE_TOURS` in `src/engine/source_tour_engine.js` (and `UNITS_WITH_OVERTURES` if adding an overture).
-5. Run `node scripts/audit_all_source_tours.mjs` (`0` errors), `node scripts/verify_sanitization.cjs` (`0` issues), and `npm run build` (`< 20,000` files in `dist/` until R2 migration, `0` files `> 25 MiB`, `0` chunks `> 500 kB`).
+2. Compile MP3s via `node scripts/compile_unit_source_tours.mjs <unit_id>` (or `compile_gallery_dialogue_tours.mjs` for Two-Voice Gallery stories; SHA-256 hash cache skips unchanged clips at `$0.00`; pre-TTS Craft & Hygiene Gates block templates, dummy coords, and truncations before any TTS spend).
+3. **Ears-First Spot-Check:** Open and listen to at least 2–3 newly compiled `.mp3` files via `read_file` against their images to verify visual accuracy and broadcast pacing.
+4. Sync new MP3s to Cloudflare R2 via `npm run sync:audio:r2`.
+5. Ensure `<unit_id>` is in `UNITS_WITH_SOURCE_TOURS` in `src/engine/source_tour_engine.js` (and `UNITS_WITH_OVERTURES` if adding an overture).
+6. Run `node scripts/audit_all_source_tours.mjs <unit_id>` (`0` errors, strict Evergreen + Craft Gates ON), `node scripts/verify_sanitization.cjs` (`0` issues), and `npm run build` (`< 20,000` files in `dist/` until R2 migration, `0` files `> 25 MiB`, `0` chunks `> 500 kB`).

@@ -57,27 +57,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official Victorian royal portrait of Queen Victoria (c. 1859, after Winterhalter)."
+          "label": "1. Royal Crown & Approval",
+          "scale": 2,
+          "originX": 48,
+          "originY": 22,
+          "text": "Look up to Queen Victoria’s small diamond crown in this 1856 state portrait, painted just three years after she asked physician John Snow to administer chloroform during the birth of Prince Leopold."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Dr John Snow administered small, carefully measured doses of chloroform on a folded handkerchief to Queen Victoria in 1853 and again in 1857."
+          "label": "2. Silencing Moral Objections",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 58,
+          "text": "Shift to her crimson velvet shawl and diamond cameo brooch. Critics had warned that easing pain in childbirth defied God’s will—yet Victoria praised the new anaesthetic as blessed beyond measure."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Turning Point for Surgery",
+          "scale": 1.4,
           "originX": 50,
           "originY": 50,
-          "text": "As head of the Church of England and moral role model for Victorian Britain, Queen Victoria’s endorsement of John Snow’s chloroform during Prince Leopold’s birth silenced religious objections and convinced respectable mothers and doctors that anaesthetics were safe."
+          "text": "Pull back across the oval canvas. Overnight, royal patronage transformed chloroform from a risky curiosity into accepted hospital practice across Britain."
         }
       ],
       "watchQuestion": "How reliably does Source A capture medical change during barriers to progress, miasma, and chloroform?"
@@ -301,27 +301,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Contemporary map published in Paris by F. Gigault d’Olincourt in 1831 as cholera reached Britain."
+          "label": "1. Tracking the March of Cholera",
+          "scale": 2,
+          "originX": 78,
+          "originY": 20,
+          "text": "Read the crisp French title top right: Map showing the march of cholera morbus from India into Europe, 1831—drawn in real time as governments watched a terrifying new epidemic race westward."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera."
+          "label": "2. Red Lines Out of Bengal",
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 56,
+          "text": "Follow the fine red lines branching outward from Calcutta and the Bay of Bengal across shipping lanes and overland trade caravans into Persia, the Caspian Sea, and Moscow."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "This 1831 Paris map shows European observers watching helplessly as cholera marched relentlessly along shipping and trade routes from India across Russia towards Britain, explaining the nationwide panic when an unknown fast-killing disease arrived."
+          "label": "3. Reaching Britain’s Doorstep",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 24,
+          "text": "Trace the red frontier pushing into Baltic ports and northern Europe. Before anyone understood waterborne germs, cholera arrived in Sunderland in late 1831—forcing Victorian Britain to confront filthy slums and sewage."
         }
       ],
       "watchQuestion": "How reliably does Source B capture medical change during John Snow and the 1848 Public Health Act?"
@@ -423,27 +423,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Robert Koch’s address \"Die Aetiologie der Tuberkulose\" delivered to the Physiological Society of Berlin, 24 March 1882, paired with stained Mycobacterium tuberculosis microscopy."
+          "label": "1. Crimson Rods Under Glass",
+          "scale": 2.1,
+          "originX": 40,
+          "originY": 32,
+          "text": "Look closely at the slender bright crimson rods scattered across this pale blue microscope slide—the tiny bacteria responsible for tuberculosis, once completely invisible to nineteenth-century doctors."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
+          "label": "2. Koch’s Staining Breakthrough",
+          "scale": 2.05,
+          "originX": 64,
           "originY": 42,
-          "text": "Robert Koch, Address to the Berlin Physiological Society (24 March 1882). Tuberculosis was the greatest killer in nineteenth-century industrial Europe, responsible for one in every seven deaths, previously blamed on inherited constitutional weakness or poor foul air. Koch's lecture was met with stunned silence followed by a standing ovation from leading physicians."
+          "text": "Notice how chemical dye locks tightly onto the curved bacilli while leaving surrounding tissue pale blue. In 1882 Robert Koch’s industrial staining method let scientists spot and photograph specific disease microbes for the first time."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. One Germ, One Disease",
+          "scale": 1.4,
           "originX": 50,
           "originY": 50,
-          "text": "Isolating Mycobacterium tuberculosis and comma-shaped Vibrio cholerae finally ended British resistance to Germ Theory, vindicated John Snow’s 1854 waterborne thesis, and inspired vaccine hunters and Paul Ehrlich to target specific disease bacteria—even though curing TB inside human lungs still awaited 20th-century antibiotics."
+          "text": "Pull back across the slide. Proving that distinct microbes caused distinct illnesses demolished ancient miasma theory and opened the door to targeted vaccines and cures."
         }
       ],
       "watchQuestion": "How reliably does Source E capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?"
@@ -504,27 +504,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Comparison of James Young Simpson’s Account of a New Anaesthetic Agent (Edinburgh, Nov 1847) and Principal Medical Officer Dr John Hall’s caution to British Army surgeons in the Crimea (1854)."
+          "label": "1. Simpson Wakes on the Floor",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 48,
+          "text": "Start on the left, where Edinburgh professor James Simpson kneels groggily beside a toppled chair, pressing a hand to his forehead after testing vapour from a small glass bottle at his dining table in November 1847."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "James Young Simpson’s Edinburgh Dining-Room Chloroform Experiment (4 November 1847). Dissatisfied with ether because it irritated patients’ lungs, Edinburgh obstetrician James Young Simpson tested dozens of volatile liquids on himself and his assistants until inhaling chloroform on 4 November 1847 knocked all three men unconscious under the dining table."
+          "label": "2. Sprawled Beneath the Table",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 72,
+          "text": "Drop straight under the mahogany table: one colleague lies flat on his back with both legs propped against a table leg beside shattered glass, while a third doctor slumps fast asleep across the tabletop to the right."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Fast Relief, Deadly Risk",
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "text": "Early handkerchief dosing caused sudden cardiac deaths (Hannah Greener, 1848), while traditional military surgeons like Hall believed a patient’s screams proved their heart remained stimulated under shock. John Snow’s regulated vapour inhaler solved dosage safety, Simpson answered biblical objections, and Queen Victoria praising \"blessed chloroform\" during Prince Leopold’s birth (1853) made anaesthesia socially respectable."
+          "originY": 52,
+          "text": "Pull back across the chaotic parlour. Chloroform knocked patients out far faster than ether without choking fumes—yet measuring the safe dose remained dangerously hard, as Hannah Greener’s tragic death soon proved."
         }
       ],
       "watchQuestion": "How reliably does Source B capture medical change during Joseph Lister and carbolic acid antiseptics?"
@@ -626,27 +626,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Nineteenth-century scientific bacteriological plate showing stained cholera bacilli discovered by Robert Koch in 1883."
+          "label": "1. Infected Intestine Plate",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 38,
+          "text": "Study the detailed nineteenth-century colour lithograph showing the internal lining of a cholera victim’s bowel—part of the clinical evidence doctors gathered during devastating European outbreaks."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
+          "label": "2. Pink Swarms of Comma Bacilli",
+          "scale": 2.15,
           "originX": 50,
-          "originY": 42,
-          "text": "Koch’s 1883 discovery of the cholera microbe in Egypt and India finally gave scientific proof confirming Dr John Snow’s 1854 Broad Street pump theory."
+          "originY": 80,
+          "text": "Drop straight down to the pink-stained microscope inset below, packed with clusters of comma-shaped microbes isolated by Robert Koch in Egypt and Calcutta in 1883."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "This scientific plate depended on vastly improved high-magnification Victorian microscopes and Robert Koch’s chemical dye-staining technique, which made tiny transparent comma-shaped cholera bacteria clearly visible and reproducible in printed textbooks."
+          "label": "3. Vindicated Thirty Years On",
+          "scale": 1.85,
+          "originX": 52,
+          "originY": 91,
+          "text": "Read the Latin caption: Bacilli Kochii, Cholera Asiatica. Identifying the exact waterborne germ finally gave laboratory proof to the clean-water case John Snow had argued back in 1854."
         }
       ],
       "watchQuestion": "How reliably does Source A capture medical change during vaccines, Paul Ehrlich, and magic bullets?"
@@ -667,27 +667,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884)."
+          "label": "1. Pure Growth in a Glass Tube",
+          "scale": 2,
+          "originX": 18,
+          "originY": 54,
+          "text": "Look down the cotton-plugged glass test tube on the left, where pale waxy colonies of tuberculosis bacteria grow cleanly across a sloped bed of solid blood-serum jelly."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim."
+          "label": "2. Dish and Magnified Cords",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 22,
+          "text": "Shift right to the shallow culture dish above and the swirling dark braided cords magnified below—showing how Koch’s solid-medium technique isolated one microbe completely free from rival germs."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Tuberculosis (\"consumption\") killed one in seven Europeans and had long been blamed on bad air or heredity; by growing pure TB bacteria on solid culture and reproducing the disease systematically, Koch gave undeniable proof that specific microbes caused human disease."
+          "label": "3. Koch’s Postulates in Action",
+          "scale": 1.85,
+          "originX": 64,
+          "originY": 78,
+          "text": "Follow the crisp S-curved bacilli at the bottom right. Growing pure cultures let bacteriologists test germs systematically, turning late-nineteenth-century medicine into a disciplined laboratory science."
         }
       ],
       "watchQuestion": "How reliably does Source B capture medical change during vaccines, Paul Ehrlich, and magic bullets?"
@@ -789,27 +789,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Engraving published in the Illustrated London News, 15 April 1865."
+          "label": "1. Turning the Royal Wheel",
+          "scale": 2.1,
+          "originX": 66,
+          "originY": 62,
+          "text": "Zoom straight onto the Prince of Wales in top hat and frock coat on 4 April 1865, leaning forward to turn the brass starting wheel inside Joseph Bazalgette’s brand-new Crossness Sewage Pumping Station."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Crossness housed four giant coal-fired beam engines decorated with ornate Victorian ironwork, nicknamed \"the Cathedral on the Marsh.\""
+          "label": "2. Cathedral of Cast Iron",
+          "scale": 2,
+          "originX": 86,
+          "originY": 36,
+          "text": "Look right to the lavishly scrolled Victorian iron columns and arches, while engineers cheer from atop the giant steam cylinder on the left—treating public sanitation as a triumph of civic engineering."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Seeing the Prince of Wales and grand crowds celebrate a sewage pumping station proves Victorian attitudes had flipped completely from 1854 laissez-faire hostility to fierce civic pride in monumental public engineering."
+          "label": "3. Flushing Cholera Out of London",
+          "scale": 1.4,
+          "originX": 46,
+          "originY": 56,
+          "text": "Pull back across the waving top hats. Triggered by the Great Stink of 1858, Bazalgette’s eighty-three miles of brick intercepting sewers pumped waste miles downstream—ending epidemic cholera in London forever."
         }
       ],
       "watchQuestion": "How reliably does Source B capture medical change during the 1875 Public Health Act and slum clearance?"
@@ -911,27 +911,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Archival news photograph of the Jarrow March from County Durham to London, October 1936."
+          "label": "1. Walking South for Work",
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 50,
+          "text": "Look into the determined faces of these unemployed Tyneside shipbuilders striding arm-to-arm in October 1936, wearing flat caps, worn waistcoats, and small white Jarrow Crusade badges pinned to their lapels."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Memories of the 1930s Means Test and unpaid doctors’ bills convinced millions of voters in 1945 to embrace the Beveridge Report wholeheartedly."
+          "label": "2. Paddy Leading the Column",
+          "scale": 2.15,
+          "originX": 36,
+          "originY": 72,
+          "text": "Notice the black dog Paddy trotting on a lead in front of the marchers. Two hundred men walked nearly three hundred miles from Jarrow to Westminster carrying a petition after Palmer’s shipyard closed."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Long-term mass unemployment during the 1930s Depression exhausted the 1911 Act’s short-term sickness and unemployment benefits, forcing jobless families onto the humiliating household Means Test. Because 1911 insurance also excluded wives and children from free doctors, the Jarrow March exposed how urgently Britain needed universal welfare."
+          "label": "3. Poverty and Public Health",
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 54,
+          "text": "Pull back along the wet road. High infant mortality, rickets, and tuberculosis in distressed towns like Jarrow exposed the limits of 1911 National Insurance—and built demand for a universal health service."
         }
       ],
       "watchQuestion": "How reliably does Source C capture medical change during the Liberal social reforms (1906–14)?"
@@ -992,27 +992,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q 33441)."
+          "label": "1. Hanging Antiseptic Reservoirs",
+          "scale": 2.1,
+          "originX": 30,
+          "originY": 30,
+          "text": "Look up to the glass antiseptic flasks and long rubber tubing suspended from overhead wooden rails—allowing surgeons inside a First World War Casualty Clearing Station to irrigate deep shrapnel wounds continuously."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916). Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front."
+          "label": "2. Operating Tables in Rows",
+          "scale": 2,
+          "originX": 58,
+          "originY": 74,
+          "text": "Drop down to the clean white-draped operating tables and metal sterilising boxes arranged beneath bright side windows. Positioned just behind artillery range, these huts performed urgent surgery within hours of injury."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Wartime Surgical Speed",
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "text": "The whitewashed timber walls, bright overhead electric lamps, parallel operating tables, and suspended antiseptic reservoirs show how forward CCS huts were purpose-built for rapid sterile debridement close to the front. However, because it was photographed completely empty between casualty surges, it hides the overcrowding, blood, and 18-hour surgical shifts of a Somme offensive."
+          "originY": 52,
+          "text": "Pull back across the whitewashed hut. Industrial carnage forced rapid breakthroughs in blood storage, wound debridement, mobile X-rays, and plastic surgery that transformed civilian hospitals after 1918."
         }
       ],
       "watchQuestion": "How reliably does Source A capture medical change during WWI X-rays and the Thomas splint?"
@@ -1236,27 +1236,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Study this bold 1944 American wartime factory poster urging workers to speed up production because penicillin saves soldiers’ lives."
+          "label": "1. The New Life-Saving Drug",
+          "scale": 2,
+          "originX": 46,
+          "originY": 14,
+          "text": "Read the bold wartime headline across the top: Penicillin, the new life-saving drug, saves soldiers’ lives! By 1944, Allied factories were racing to turn Howard Florey and Ernst Chain’s fragile mould into mass-produced medicine."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "US Office of War Information / industrial factory poster, \"Penicillin—The New Life-Saving Drug—Saves Soldiers’ Lives!\" (1944, National Library of Medicine). Once Howard Florey’s Oxford team crossed to Peoria, Illinois in 1941, US government funding and pharmaceutical mass-fermentation turned penicillin from a scarce lab curiosity into an industrial asset ready for D-Day."
+          "label": "2. Smiling Back to Health",
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 46,
+          "text": "Focus on the smiling wounded soldier propped against crisp hospital pillows with a red book in hand. Before penicillin, a single infected shell splinter could trigger fatal septicaemia or force amputation."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "After Pearl Harbor (Dec 1941), the US War Production Board gave 21 pharmaceutical giants (Pfizer, Merck, Squibb) interest-free loans while Peoria researchers swapped shallow bedpans for 25,000-gallon aerated corn-steep liquor tanks and a high-yield Penicillium chrysogenum strain found on a mouldy cantaloupe—multiplying output thousands-fold to save 12–15% of Allied wounded."
+          "label": "3. Factory Urgency Before D-Day",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 80,
+          "text": "Drop to the crimson banner below: Men who might have died will live if you give this job everything you’ve got! Backed by American deep-tank fermentation and wartime funding, penicillin saved tens of thousands after D-Day."
         }
       ],
       "watchQuestion": "How reliably does Source D capture medical change during penicillin and WWII mass production?"
@@ -1317,27 +1317,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
+          "label": "1. Royal Crest & Bold Title",
+          "scale": 2,
           "originX": 50,
-          "originY": 45,
-          "text": "Official British Ministry of Health leaflet distributed to every household across Britain ahead of the NHS launch on 5 July 1948 (Crown Copyright / Public Information Leaflet)."
+          "originY": 28,
+          "text": "Look down from the Royal Coat of Arms to the plain, historic title delivered through every letterbox in Britain in spring 1948: The New National Health Service."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
+          "label": "2. Beginning on 5th July",
+          "scale": 2.1,
           "originX": 50,
-          "originY": 42,
-          "text": "Sent to every home in Britain ahead of 5 July 1948, this Ministry of Health leaflet explained universal tax-funded access following the wartime Emergency Medical Service."
+          "originY": 70,
+          "text": "Read the bold opening lines: Your new National Health Service begins on 5th July. Everyone—rich or poor, man, woman or child—can use all medical, dental, and nursing care with no insurance qualifications."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Not Charity, But Citizenship",
+          "scale": 2.05,
           "originX": 50,
-          "originY": 50,
-          "text": "This 1948 government leaflet explicitly promises \"everyone—rich or poor, man, woman or child\" free medical, dental, and nursing care funded through general taxation rather than \"charity\" or insurance stamps, directly ending the 1911 National Insurance system that had excluded uninsured wives, children, and the elderly."
+          "originY": 84,
+          "text": "Pause on the closing promise: it is not a charity; you are all paying for it as taxpayers, and it will relieve your money worries in time of illness. Aneurin Bevan’s vision ended fear of doctors’ bills overnight."
         }
       ],
       "watchQuestion": "How reliably does Source C capture medical change during immunisation campaigns and the 1948 NHS?"

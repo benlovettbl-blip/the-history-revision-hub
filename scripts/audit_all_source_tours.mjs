@@ -17,6 +17,7 @@ import { fileURLToPath } from 'node:url';
 import { loadUnitData, resolveHeroImage } from './inspect_unit_tour_candidates.mjs';
 import { getIconicLessonVisuals } from '../src/data/iconic_lesson_visuals.js';
 import { UNITS_WITH_SOURCE_TOURS } from '../src/engine/source_tour_engine.js';
+import { findBeatTextHygieneIssues } from './lib/pre_tts_text_hygiene_gate.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -38,6 +39,17 @@ const MUTABLE_EVERGREEN_PATTERNS = [
   { key: 'slotRef', label: 'Lesson/Enquiry/Stage N', rx: /\b(?:Lesson|Enquiry|Stage)\s+\d+\b/i },
   { key: 'metaLeak', label: 'PD/Composite metadata', rx: /\(Public Domain[^)]*\)|\bAdapted composite reflecting\b/i },
 ];
+
+const CRAFT_TEMPLATE_LABEL_RE =
+  /^(?:1\.\s*Look Closely|2\.\s*Notice the Detail|3\.\s*Big Picture|1\.\s*Setting the Scene|2\.\s*Inside the Frame|3\.\s*The Big Enquiry|1\.\s*Examine the Record|2\.\s*Historical Context|3\.\s*What Historians Infer|1\.\s*Provenance & Frame|3\.\s*Source Utility Check|1\.\s*Observe the Evidence|3\.\s*Provenance Verdict|1\.\s*Inside the Moment|2\.\s*Why It Mattered)$/i;
+
+const DUMMY_COORD_SIGS = new Set([
+  '46,42,1.45|56,50,1.65|50,45,1.15',
+  '50,45,1.15|50,42,1.25|50,50,1.05',
+  '48,42,1.42|54,48,1.62|50,45,1.15',
+  '35,38,1.9|62,56,1.95|50,50,1.12',
+  '35,38,1.9|64,55,1.7|50,50,1.08',
+]);
 
 function matchesTour(tours, imgUrl = '', srcId = '') {
   const nUrl = String(imgUrl || '').toLowerCase();
@@ -77,6 +89,7 @@ function matchesTour(tours, imgUrl = '', srcId = '') {
 async function main() {
   const rawArgs = process.argv.slice(2);
   const strictEvergreen = !rawArgs.includes('--allow-legacy-evergreen');
+  const strictCraft = !rawArgs.includes('--allow-legacy-craft');
   const cliUnits = rawArgs.filter((a) => !a.startsWith('--'));
   const allUnits = fs
     .readdirSync(path.join(ROOT, 'public', 'units'), { withFileTypes: true })
@@ -91,6 +104,8 @@ async function main() {
   let totalFemale = 0;
   const evergreenCounts = { sourceLetter: 0, ktRef: 0, slotRef: 0, metaLeak: 0 };
   let evergreenToursFlagged = 0;
+  const craftCounts = { templateLabels: 0, dummyCoords: 0, hygiene: 0, duplicateBoilerplate: 0 };
+  const subtitleTourOwners = new Map();
 
   for (const u of targetUnits) {
     if (u.startsWith('ks1_')) {
@@ -175,6 +190,45 @@ async function main() {
             `❌ [${u}:${tid}] Non-evergreen spoken ref (${matchedMut.map((p) => p.label).join(', ')}): "${allText.slice(0, 120)}"`,
           );
           totalErrors++;
+        }
+      }
+
+      if (t.mode !== 'archived_cameo' && t.mode !== 'unit_cover_intro' && t.mode !== 'written_utility_note') {
+        const beats = t.beats || [];
+        const badLabels = beats.filter((b) => CRAFT_TEMPLATE_LABEL_RE.test(String(b.label || '').trim()));
+        if (badLabels.length > 0) {
+          craftCounts.templateLabels++;
+          if (strictCraft) {
+            console.error(
+              `❌ [${u}:${tid}] Generic template chapter label(s): ${badLabels.map((b) => `"${b.label}"`).join(', ')}`,
+            );
+            totalErrors++;
+          }
+        }
+        const coordSig = beats.map((b) => `${b.originX},${b.originY},${b.scale}`).join('|');
+        if (DUMMY_COORD_SIGS.has(coordSig)) {
+          craftCounts.dummyCoords++;
+          if (strictCraft) {
+            console.error(
+              `❌ [${u}:${tid}] Hard-coded dummy pan/zoom coordinates (${coordSig}) — requires Eyes-First calibration`,
+            );
+            totalErrors++;
+          }
+        }
+        for (const b of beats) {
+          const hygieneIssues = findBeatTextHygieneIssues(b, { checkCaption: false });
+          if (hygieneIssues.length > 0) {
+            craftCounts.hygiene++;
+            if (strictCraft) {
+              console.error(`❌ [${u}:${tid}:${b.id}] Text hygiene issue: ${hygieneIssues.join('; ')}`);
+              totalErrors++;
+            }
+          }
+          const sub = String(b.subtitle || '').trim();
+          if (sub.length >= 40) {
+            if (!subtitleTourOwners.has(sub)) subtitleTourOwners.set(sub, new Set());
+            subtitleTourOwners.get(sub).add(`${u}:${tid}`);
+          }
         }
       }
     }
@@ -267,11 +321,27 @@ async function main() {
     );
   }
 
+  for (const [sub, owners] of subtitleTourOwners.entries()) {
+    // Allow cross-board reuse of the exact same bespoke tour image, but flag copy-paste boilerplate repeated across >= 4 distinct tours
+    if (owners.size >= 4) {
+      craftCounts.duplicateBoilerplate++;
+      if (strictCraft) {
+        console.error(
+          `❌ Duplicate boilerplate beat repeated ${owners.size}x (${Array.from(owners).slice(0, 4).join(', ')}...): "${sub.slice(0, 110)}"`,
+        );
+        totalErrors++;
+      }
+    }
+  }
+
   console.log(`\n================ SOURCE TOURS AUDIT SUMMARY ================`);
   console.log(`Units inspected: ${targetUnits.length}`);
   console.log(`Total tours:     ${totalTours} (Male: ${totalMale}, Female: ${totalFemale})`);
   console.log(
     `Evergreen flags: ${evergreenToursFlagged} legacy tours (Source A–E: ${evergreenCounts.sourceLetter}, KT X.Y: ${evergreenCounts.ktRef}, Lesson/Stage N: ${evergreenCounts.slotRef}, PD/Composite: ${evergreenCounts.metaLeak})${strictEvergreen ? ' [STRICT]' : ' [INFO]'}`
+  );
+  console.log(
+    `Craft flags:     labels=${craftCounts.templateLabels}, dummyCoords=${craftCounts.dummyCoords}, hygiene=${craftCounts.hygiene}, dupBoilerplate=${craftCounts.duplicateBoilerplate}${strictCraft ? ' [STRICT]' : ' [INFO]'}`
   );
   console.log(`Total errors:    ${totalErrors}`);
   console.log(`============================================================`);

@@ -396,6 +396,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.1 • 1914–FEBRUARY 1917",
       "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
       "audio": "/audio/source_tours/cier_l01_banner.mp3",
+      "audioHash": "963091ba5cbf0909",
       "credit": "Jones, Stinton, Barricades erected along snowy Petrograd streets during the revolutionary crisis of early 1917 (Public Domain). • https://archive.org/details/russiainrevolut00jone (Public domain (Commercial Use Permitted))",
       "durationSec": 42.8,
       "beats": [
@@ -431,7 +432,7 @@
     "cier_l01_b1": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Portrait Clue (0:31)",
+      "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
         "cier_l01_b1",
         "ki_nicholas_ii"
@@ -440,42 +441,43 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.1 • 1914–FEBRUARY 1917",
       "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
       "audio": "/audio/source_tours/cier_l01_b1.mp3",
+      "audioHash": "812b1ae84053c576",
       "credit": "Earnest Lipgart (1847-1932), Tsar Nicholas II (1868–1918), last Emperor of Russia whose assumption of front-line military command linked Romanov autocracy to defeat • cgfa.acropolisinc.com , [1] http://anahnu.ucoz.ru/photo/2 ( direct link ) Gamma-Rapho on Getty Images. (Public domain (Commercial Use Permitted))",
-      "durationSec": 30.9,
+      "durationSec": 45.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Autocrat in Palace Gold",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Meet Tsar Nicholas II, autocratic ruler of the Russian Empire who insisted on governing without genuine parliamentary checks."
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Study the heavy gold epaulettes, pale blue silk sash, and imperial stars across Tsar Nicholas the Second’s tunic—painted inside the sunlit marble halls of the Winter Palace."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 9.5,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "In August 1915, wearing military dress at Mogilev headquarters, Nicholas dismissed his generals’ warnings and made himself army commander-in-chief."
+          "label": "2. White Gloves & Court Distance",
+          "startSec": 13.3,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 74,
+          "subtitle": "Drop down to his crisp white dress gloves and fur busby tucked calmly beneath his arm. Raised to defend divine autocracy, Nicholas viewed every constitutional reform as a betrayal of his sacred oath."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 19.6,
-          "scale": 1.35,
-          "originX": 50,
+          "label": "3. Isolation Before 1917",
+          "startSec": 29.7,
+          "scale": 1.4,
+          "originX": 48,
           "originY": 46,
-          "subtitle": "That fateful choice meant every military collapse, rifle shortage, and hungry winter queue fell squarely on the Tsar’s own shoulders."
+          "subtitle": "Pull back across the tall marble columns. When he took personal command of Russia’s collapsing army in August 1915, every military defeat and Petrograd bread queue fell directly on his shoulders."
         }
       ]
     },
     "cier_l01_b2": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:31)",
+      "ctaLabel": "Portrait Clue (0:45)",
       "matchSourceIds": [
         "cier_l01_b2",
         "l13_b2_dekulakisation_1930"
@@ -484,35 +486,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.1 • 1928 – 1934",
       "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
       "audio": "/audio/source_tours/cier_l01_b2.mp3",
+      "audioHash": "fba388dcd5100847",
       "credit": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation • http://infodon.org.ua/postal/633 (Public domain (Commercial Use Permitted))",
-      "durationSec": 31.4,
+      "durationSec": 45.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Peasant Families on Muddy Tracks",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Look closely at this displaced Ukrainian peasant family evicted beside meagre household bundles during 1930 dekulakisation."
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Look closely at the rough sheepskin coats, fur hats, and meagre cloth bundles carried across freezing mud—a stark reminder of how fragile rural Russian peasant life remained across the early twentieth century."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 9.5,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Notice children perched beside sacks and wooden crates—labelled class enemies simply for owning modest horses or resisting collective farms."
+          "label": "2. Eighty Percent on the Land",
+          "startSec": 15.8,
+          "scale": 2,
+          "originX": 54,
+          "originY": 36,
+          "subtitle": "Scan the bundled children picking their way through icy meltwater. Under Tsarist rule, four out of five subjects were impoverished peasants burdened by redemption payments, small plots, and recurring harvest failure."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 20.7,
-          "scale": 1.35,
+          "label": "3. The Land Question Unresolved",
+          "startSec": 31.1,
+          "scale": 1.4,
           "originX": 50,
-          "originY": 46,
-          "subtitle": "Stalin’s campaign shattered traditional village agriculture and triggered the devastating 1932–33 famine across Soviet Ukraine and Kazakhstan."
+          "originY": 54,
+          "subtitle": "Pull back across the wintry ground. Rural hunger for land fuelled rebellions in 1905 and 1917—and returned with terrible force when Stalin seized peasant farms after 1929."
         }
       ]
     },
@@ -532,42 +535,43 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 1.1 • 1914–FEBRUARY 1917",
       "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
       "audio": "/audio/source_tours/cier_l02_banner.mp3",
+      "audioHash": "bd2703c9d3132486",
       "credit": "Imperial State Duma Admission Ticket (Original Entry Pass #39) • http://www.visualrian.ru/storage/PreviewWM/1136/41/113641.jpg (Public domain (Commercial Use Permitted))",
-      "durationSec": 39.2,
+      "durationSec": 43.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. Entry Pass Thirty-Nine",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Imperial State Duma Admission Ticket (Original Entry Pass #39). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 28,
+          "subtitle": "Read the bold black Russian print across this yellowing card: Ticket Number Thirty-Nine for admission to the State Duma, marked Right Staircase in the corner."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 14.4,
-          "scale": 1.95,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "Created after 1905 to calm unrest, the State Duma had limited power; by November 1916 deputies like Milyukov openly attacked palace corruption."
+          "label": "2. Inked in June 1906",
+          "startSec": 12.7,
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 54,
+          "subtitle": "Zoom onto the looping brown ink date—12 June 1906—during the brief First Duma promised after the 1905 Revolution, when liberals hoped Russia might become a parliamentary monarchy."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
-          "startSec": 26.2,
-          "scale": 1.12,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "label": "3. The Imperial Eagle Seal",
+          "startSec": 26.3,
+          "scale": 2,
+          "originX": 24,
+          "originY": 74,
+          "subtitle": "Check the faint circular double-headed eagle stamp at bottom left. Because the Fundamental Laws kept veto power and ministers firmly under the Tsar, even elected deputies could be dissolved whenever they challenged him."
         }
       ]
     },
     "cier_l02_b2": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:29)",
+      "ctaLabel": "Portrait Clue (0:38)",
       "matchSourceIds": [
         "cier_l02_b2",
         "ki_trotsky",
@@ -597,35 +601,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 2.2 • 1918 – 1921",
       "image": "/images/russia_soviet_union/ki_trotsky.jpg",
       "audio": "/audio/source_tours/cier_l02_b2.mp3",
+      "audioHash": "e04b33b5036bad08",
       "credit": "Leon Trotsky (1879–1940), War Commissar who forged the five-million-strong victorious Red Army during 1918–20 • Transferred from ru.wikipedia to Commons. (Public domain (Commercial Use Permitted))",
-      "durationSec": 29.4,
+      "durationSec": 37.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Arm Raised in Command",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Look closely at Leon Trotsky, War Commissar pictured during the desperate years when he forged the Red Army out of chaos."
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 30,
+          "subtitle": "Look straight at Leon Trotsky in the centre, right arm thrust high above his peaked military cap and belted trench coat as he rallies Red Army troops during the Russian Civil War."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 10,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Wearing plain service cap and heavy trench coat aboard his armoured headquarters train, Trotsky enforced iron discipline across 5 million troops."
+          "label": "2. Listening Ranks Around Him",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 78,
+          "originY": 36,
+          "subtitle": "Scan the tight semi-circle of young recruits in belted tunics and boots pressing in to listen. Travelling thousands of miles in his armoured command train, Trotsky turned raw militia into a five-million-strong army."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 20.1,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "By pairing former tsarist officers with vigilant political commissars, he out-fought divided White generals across internal railway lines."
+          "label": "3. Discipline and Ex-Tsarist Officers",
+          "startSec": 27.2,
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 52,
+          "subtitle": "Pull back across the muddy parade ground. Restoring conscription, political commissars, and former Tsarist officers—backed by harsh discipline—won the Civil War for the Bolsheviks."
         }
       ]
     },
@@ -642,6 +647,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.2 • 23 FEB–3 MAR 1917",
       "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
       "audio": "/audio/source_tours/cier_l03_banner.mp3",
+      "audioHash": "8178e55a2e444934",
       "credit": "Women textile workers and supporting crowds marching through Petrograd during International Women’s Day, February 1917 (Public Domain). • Museum of Political History of Russia (Public domain (Commercial Use Permitted))",
       "durationSec": 44.7,
       "beats": [
@@ -677,7 +683,7 @@
     "cier_l03_b2": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:31)",
+      "ctaLabel": "Portrait Clue (0:43)",
       "matchSourceIds": [
         "cier_l03_b2",
         "ki_rasputin",
@@ -687,35 +693,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.2 • 23 FEB–3 MAR 1917",
       "image": "/images/russia_soviet_union/ki_rasputin.jpg",
       "audio": "/audio/source_tours/cier_l03_b2.mp3",
+      "audioHash": "1be52fc82cf36165",
       "credit": "Grigory Rasputin (1869–1916), royal confidant whose scandal tarnished Tsarism on the eve of the February 1917 Revolution • [1] [2] [3] (Public domain (Commercial Use Permitted))",
-      "durationSec": 30.7,
+      "durationSec": 43.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Piercing Deep-Set Eyes",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Here stands Grigory Rasputin, the Siberian faith-healer whose bizarre influence inside Tsarina Alexandra’s wartime court shocked Petrograd society."
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Look straight into Grigori Rasputin’s hooded, unblinking stare beneath straggling dark hair. Invited to court because his prayers seemed to soothe Tsarevich Alexei’s haemophilia, he became indispensable to the Tsarina."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 9.1,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Notice the intense gaze and dark peasant tunic that fed wild rumours of palace corruption while Nicholas stayed away at the front."
+          "label": "2. Fingers Tugging His Beard",
+          "startSec": 15.5,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 82,
+          "subtitle": "Drop down to his rough hand twisting the tangled tip of his peasant beard over a plain wool coat—an earthy figure wholly alien to Petrograd’s aristocratic salons."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 20.3,
-          "scale": 1.35,
+          "label": "3. Rumour Stronger Than Reality",
+          "startSec": 29.4,
+          "scale": 1.4,
           "originX": 50,
-          "originY": 46,
-          "subtitle": "Even after Russian nobles murdered Rasputin in December 1916, irreparable damage to the Romanov monarchy had already been done."
+          "originY": 48,
+          "subtitle": "Step back across the portrait. Even after aristocrats murdered him in December 1916, the damage he inflicted on the Tsar’s wartime credibility could never be undone."
         }
       ]
     },
@@ -733,35 +740,36 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 1.2 • 23 FEB–3 MAR 1917",
       "image": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
       "audio": "/audio/source_tours/cier_l03_b3.mp3",
+      "audioHash": "5027472eb6a6fdbd",
       "credit": "Jones, Stinton, Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917) • https://archive.org/details/russiainrevolut00jone (Public domain (Commercial Use Permitted))",
-      "durationSec": 40.9,
+      "durationSec": 39.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. Rifles on the Mudguards",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2.15,
+          "originX": 53,
+          "originY": 66,
+          "subtitle": "Zoom straight onto the open motor car in the centre: mutinous Petrograd garrison soldiers perch right across both front mudguards with rifles aimed forward, surrounded by armed comrades in fur caps."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 15.8,
+          "label": "2. Outside the Tauride Palace",
+          "startSec": 13.7,
           "scale": 1.95,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "On 27 February 1917, regiments such as the Volynsky and Preobrazhensky joined workers in capturing police stations, arsenals, and vehicles."
+          "originX": 40,
+          "originY": 36,
+          "subtitle": "Look up to the snow-covered neoclassical portico behind them: the Tauride Palace, where both the Provisional Government and the rival Petrograd Soviet set up headquarters in March 1917."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
-          "startSec": 27.2,
-          "scale": 1.12,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "label": "3. Dual Power’s Real Muscle",
+          "startSec": 26,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 56,
+          "subtitle": "Pull back across the armed crowd. Through Soviet Order Number One, garrison troops pledged to obey government orders only when approved by the Soviet—stripping ministers of reliable military force."
         }
       ]
     },
@@ -778,6 +786,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.3 • MAR–SEP 1917",
       "image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
       "audio": "/audio/source_tours/cier_l04_banner.mp3",
+      "audioHash": "fbb7a70f8700a8db",
       "credit": "Ministers of the Provisional Government led by Alexander Kerensky, which struggled to govern Russia alongside the Petrograd Soviet in 1917 (Public Domain). • Scanned copy of photoimage published in book The Birth of the Russian Democracy, N. Y. City, 1918 (Public domain (Commercial Use Permitted))",
       "durationSec": 45.4,
       "beats": [
@@ -813,7 +822,7 @@
     "cier_l04_b2": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Portrait Clue (0:34)",
+      "ctaLabel": "Portrait Clue (0:44)",
       "matchSourceIds": [
         "cier_l04_b2",
         "ki_kerensky",
@@ -823,35 +832,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.3 • MAR–SEP 1917",
       "image": "/images/russia_soviet_union/ki_kerensky.jpg",
       "audio": "/audio/source_tours/cier_l04_b2.mp3",
+      "audioHash": "5aaf3c0e736f8af7",
       "credit": "Karl Bulla, Alexander Kerensky (1881–1970), War Minister and Prime Minister of the 1917 Provisional Government • https://shoes-web.ru/kerenskogo/2/kartinka_68/ (Public domain (Commercial Use Permitted))",
-      "durationSec": 34,
+      "durationSec": 44.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Tense Revolutionary Lawyer",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Study Alexander Kerensky, socialist lawyer who bridged both the unelected Provisional Government cabinet and the Petrograd Soviet in spring 1917."
+          "scale": 2.05,
+          "originX": 44,
+          "originY": 26,
+          "subtitle": "Study Alexander Kerensky’s pale, taut expression against the darkened room. A brilliant Socialist Revolutionary orator, he sat uniquely inside both the Provisional Government and the Petrograd Soviet."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 11.5,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Wearing plain wartime tunic rather than royal braid, Kerensky rallied front-line battalions with fiery speeches before the June Offensive."
+          "label": "2. High-Collared Tunic & Clasped Hands",
+          "startSec": 13.7,
+          "scale": 1.95,
+          "originX": 36,
+          "originY": 74,
+          "subtitle": "Drop down to his stark black revolutionary tunic and tightly clasped hands beside stacked reference books. As Prime Minister from July 1917, he tried to hold a fracturing nation together through sheer rhetoric."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 22.4,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "Yet by continuing an exhausting war and delaying peasant land reform, Kerensky squandered his popularity within seven turbulent months."
+          "label": "3. Trapped by the War",
+          "startSec": 30.4,
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Pull back across the shadowy study. Refusing to end the First World War or grant immediate land redistribution fatally bled Kerensky’s support straight toward the Bolsheviks."
         }
       ]
     },
@@ -867,6 +877,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.4 • APR–OCT 1917",
       "image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
       "audio": "/audio/source_tours/cier_l04_b4.mp3",
+      "audioHash": "0e50647ddbd865c1",
       "credit": "Viktor Bulla, Crowds diving for cover under machine-gun fire on Nevsky Prospekt during the July Days crisis in Petrograd, July 1917 (Public Domain). • Originally: David King Collection/Tate Gallery/Scala Archives TG07452 Internet: \"From Tsar to U.S.S.R.: Russia's Chaotic Year of Revolution\". Figes, Orlando. Na (Public domain (Commercial Use Permitted))",
       "durationSec": 43.9,
       "beats": [
@@ -902,7 +913,7 @@
     "cier_l05_b2": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Portrait Clue (0:33)",
+      "ctaLabel": "Portrait Clue (0:49)",
       "matchSourceIds": [
         "cier_l05_b2",
         "ki_dzerzhinsky",
@@ -912,35 +923,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 2.1 • OCT 1917 – MAR 1918",
       "image": "/images/russia_soviet_union/ki_dzerzhinsky.jpg",
       "audio": "/audio/source_tours/cier_l05_b2.mp3",
+      "audioHash": "71b3e456145213d7",
       "credit": "Felix Dzerzhinsky (1877–1926), founder of the Bolshevik Cheka political police from December 1917 • This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project . The German Federal Archiv (CC BY-SA 3.0 de (Commercial Use Permitted))",
-      "durationSec": 33,
+      "durationSec": 49.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Iron Felix in Stark Profile",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "This is Felix Dzerzhinsky, Polish-born revolutionary chosen by Lenin in December 1917 to direct the new Cheka political police."
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 38,
+          "subtitle": "Study the gaunt cheekbones, pointed goatee, and heavy-lidded gaze of Polish revolutionary Felix Dzerzhinsky emerging from pitch darkness—nicknamed Iron Felix for his fanatical devotion to Bolshevik survival."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 11,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "His austere military collar marks the shift from revolutionary idealism to armed state security after Bolshevik electoral disappointment."
+          "label": "2. Creator of the Cheka",
+          "startSec": 15.9,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 66,
+          "subtitle": "Notice his austere buttoned dark tunic collar with zero medals or ornament. Appointed in December 1917 to lead the Cheka secret police, Dzerzhinsky treated state terror as an emergency weapon."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 21.3,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "Operating beyond regular law courts, Dzerzhinsky’s Cheka silenced opposition presses, arrested Kadets, and laid the template for Soviet terror."
+          "label": "3. Blueprint of the Police State",
+          "startSec": 33.6,
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 48,
+          "subtitle": "Step back across the shadow-framed portrait. Operating outside ordinary courts with arrest, hostage-taking, and execution powers, Dzerzhinsky’s Cheka laid the institutional foundation for Stalin’s NKVD."
         }
       ]
     },
@@ -956,6 +968,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.1 • OCT 1917 – MAR 1918",
       "image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
       "audio": "/audio/source_tours/cier_l05_b3.mp3",
+      "audioHash": "6540e7ea6d3d72ff",
       "credit": "Armed Red Guards standing outside the Tauride Palace in Petrograd, January 1918, before closing the Constituent Assembly (Public Domain). • Ross, Edward Alsworth: The Russian Bolshevik revolution (1921) https://archive.org/details/russianbolshevik00rossuoft (Public domain (Commercial Use Permitted))",
       "durationSec": 43.2,
       "beats": [
@@ -1006,35 +1019,36 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 1.4 • APR–OCT 1917",
       "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
       "audio": "/audio/source_tours/cier_l05_src_a.mp3",
+      "audioHash": "8f6af0b3e9820485",
       "credit": "Izvestia, Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917) • Отраслевой портал «Архивы России» (Public domain (Commercial Use Permitted))",
-      "durationSec": 44.3,
+      "durationSec": 46,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. Izvestia, 28 October 1917",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "Read the masthead across this fragile newsprint sheet: Izvestia of the Central Executive Committee and Petrograd Soviet, Saturday 28 October 1917—sold on the streets for fifteen kopecks."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 18,
-          "scale": 1.95,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme."
+          "label": "2. The Decree on Land",
+          "startSec": 14.4,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 41,
+          "subtitle": "Drop straight to the giant banner headline: Decree on Land. Abolishing noble and church estates without compensation, Lenin adopted the Socialist Revolutionaries’ peasant programme overnight to secure rural support."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
-          "startSec": 31.1,
-          "scale": 1.12,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "label": "3. Signed by Lenin Himself",
+          "startSec": 29.9,
+          "scale": 2.1,
+          "originX": 84,
+          "originY": 92,
+          "subtitle": "Look down to the bottom right column: signed Chairman of the Council of People’s Commissars, Vladimir Ulyanov-Lenin. Ruling by rapid sovereign decrees let the Bolsheviks reshape Russia within days."
         }
       ]
     },
@@ -1051,6 +1065,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.2 • 1918 – 1921",
       "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
       "audio": "/audio/source_tours/cier_l06_banner.mp3",
+      "audioHash": "46801397979a853e",
       "credit": "Red Army troops marching through Kharkov in 1920 during the Russian Civil War (Public Domain). • book (источник: Сергей Александрович Морозов. Творческая фотография. М.:Изд-во «Планета», 3-е изд., 1989, ISBN 5-85250-029-1 ) (Public domain (Commercial Use Permitted))",
       "durationSec": 40.2,
       "beats": [
@@ -1098,6 +1113,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.3 • 1918 – 1922",
       "image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
       "audio": "/audio/source_tours/cier_l06_b4.mp3",
+      "audioHash": "f3d15195912144e4",
       "credit": "Red Army troops advancing across the frozen Gulf of Finland to crush the Kronstadt naval mutiny, March 1921 (Public Domain). • https://www.marxists.org/history/ussr/events/kronstadt/index.htm (Public domain (Commercial Use Permitted))",
       "durationSec": 46,
       "beats": [
@@ -1142,6 +1158,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.4 • 1921 – 1924",
       "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
       "audio": "/audio/source_tours/cier_l06_b5.mp3",
+      "audioHash": "f7184b23dcf098db",
       "credit": "РГАЭ, Soviet 1920 GOELRO electrification map showing power-station expansion alongside the New Economic Policy recovery (Public Domain). • https://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
       "durationSec": 42.6,
       "beats": [
@@ -1187,6 +1204,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.1 • 1924 – 1929",
       "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
       "audio": "/audio/source_tours/cier_l07_banner.mp3",
+      "audioHash": "0e7c35d9566818c4",
       "credit": "The documentary was produced by Searching for the Truth, but the actual images produced in 1924 or before that date., Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924 (Public Domain). • Secret Life of Lenin documentary published by Searching for the Truth (Public domain (Commercial Use Permitted))",
       "durationSec": 43.1,
       "beats": [
@@ -1222,7 +1240,7 @@
     "cier_l07_b1": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:33)",
+      "ctaLabel": "Portrait Clue (0:44)",
       "matchSourceIds": [
         "cier_l07_b1",
         "ki_lenin",
@@ -1232,42 +1250,43 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.4 • APR–OCT 1917",
       "image": "/images/russia_soviet_union/ki_lenin.jpg",
       "audio": "/audio/source_tours/cier_l07_b1.mp3",
+      "audioHash": "bfe942eb526302cd",
       "credit": "Vladimir Lenin (1870–1924), Bolshevik leader whose April Theses drove the October 1917 seizure of power • [1] , date attested from http://www.marxists.org/archive/lenin/photo/1920/015.htm (Public domain (Commercial Use Permitted))",
-      "durationSec": 33,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Narrowed, Relentless Focus",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
+          "scale": 2.05,
+          "originX": 50,
           "originY": 34,
-          "subtitle": "Meet Vladimir Lenin, leader of the Bolshevik Party, photographed shortly before steering the October 1917 seizure of power."
+          "subtitle": "Look straight into Vladimir Lenin’s sharp, narrowed gaze. Returning to Petrograd in April 1917 in a sealed German train, he shocked even his own party by demanding immediate revolution."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 9.7,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Behind the calm suit and clipped beard lay relentless ideological discipline expressed in his April Theses demand for no support to Kerensky."
+          "label": "2. Red Flag on a Dark Suit",
+          "startSec": 14.6,
+          "scale": 2.1,
+          "originX": 64,
+          "originY": 84,
+          "subtitle": "Spot the small red enamel flag badge pinned to his sober dark suit lapel. Dressing like a disciplined European intellectual, Lenin paired Marxist theory with ruthless political pragmatism."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 21.5,
-          "scale": 1.35,
+          "label": "3. Peace, Bread and Land",
+          "startSec": 28.7,
+          "scale": 1.38,
           "originX": 50,
-          "originY": 46,
-          "subtitle": "By promising Peace, Bread and Land, Lenin outflanked moderate socialists and turned an urban party minority into rulers of Russia."
+          "originY": 50,
+          "subtitle": "Pull back across the portrait. By boiling complex crises down to three concrete promises—Peace, Bread, and Land—Lenin won decisive backing in the Petrograd and Moscow Soviets by autumn 1917."
         }
       ]
     },
     "cier_l07_b2": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Portrait Clue (0:31)",
+      "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
         "cier_l07_b2",
         "ki_stalin"
@@ -1276,42 +1295,43 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 3.4 • 1931 – 1941",
       "image": "/images/russia_soviet_union/ki_stalin.jpg",
       "audio": "/audio/source_tours/cier_l07_b2.mp3",
+      "audioHash": "0a790b68358f9223",
       "credit": "Andreev, Nikolai Andreevich (1873-1932), Joseph Stalin (1878–1953), General Secretary and totalitarian dictator of the USSR by 1929 • Scanned from ISBN 0814754430 (Public domain (Commercial Use Permitted))",
-      "durationSec": 31.1,
+      "durationSec": 46.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Drawn in May 1922",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Study Joseph Stalin by the mid-1930s, styled across classrooms and cinema reels as the infallible Father of Peoples."
+          "scale": 2.05,
+          "originX": 66,
+          "originY": 92,
+          "subtitle": "Read the flowing pencil autograph I. Stalin and tiny date 1 May 1922 at the bottom—signed less than a month after he became General Secretary of the Communist Party."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 9.4,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Behind the calm marshal tunic and attentive gaze stood the General Secretary who used party patronage to defeat every 1924 rival."
+          "label": "2. Cool, Underestimated Gaze",
+          "startSec": 15.6,
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 40,
+          "subtitle": "Study his thick brushed-back hair, heavy moustache, and calm sideways stare. While rivals like Trotsky dismissed him as a dull grey blur shuffling paperwork, Stalin quietly mastered every appointment file."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 20.4,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "By controlling textbooks, youth leagues, and Short Course history, Stalin remade Soviet memory itself around his own sole leadership."
+          "label": "3. Power Through Patronage",
+          "startSec": 31.6,
+          "scale": 1.38,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Pull back across the charcoal portrait. By packing local party branches and congresses with loyal appointees, the quiet administrator outmanoeuvred every glittering orator in the Politburo."
         }
       ]
     },
     "cier_l08_b1": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:31)",
+      "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
         "cier_l08_b1",
         "ki_kirov",
@@ -1322,41 +1342,43 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 3.3 • 1929 – 1941",
       "image": "/images/russia_soviet_union/ki_kirov.jpg",
       "audio": "/audio/source_tours/cier_l08_b1.mp3",
+      "audioHash": "c8dccb42698d545d",
       "credit": "Archival Contributor, Sergei Kirov (1886–1934), popular Leningrad Communist leader whose murder opened the Great Purges • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
-      "durationSec": 30.6,
+      "durationSec": 46.4,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Popular Leningrad Boss",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Meet Sergei Kirov, energetic Leningrad Party boss whose warm charisma drew wider applause than Stalin at the 1934 Seventeenth Congress."
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 36,
+          "subtitle": "Focus on Sergei Kirov standing hands-on-hips in a white embroidered shirt and riding boots—the charismatic Leningrad party leader who drew louder applause than Stalin at the 1934 Party Congress."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 10.9,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Kirov supported easing five-year-plan hardships, making him an unintended rival symbol to impatient Moscow hardliners."
+          "label": "2. Strolling Beside Stalin",
+          "startSec": 15,
+          "scale": 2,
+          "originX": 76,
+          "originY": 32,
+          "subtitle": "Shift right to Joseph Stalin turning attentively toward him in a pale summer tunic, with Stalin’s young daughter Svetlana walking in front—an appearance of relaxed friendship masking deep suspicion."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 19,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "When a gunman assassinated Kirov in December 1934, Stalin seized his funeral as the pretext for sweeping anti-terrorist purge decrees."
+          "label": "3. Murder That Sparked the Terror",
+          "startSec": 30.1,
+          "scale": 1.4,
+          "originX": 54,
+          "originY": 50,
+          "subtitle": "Pull back across the sunlit path. When Kirov was shot dead inside Leningrad’s Smolny Institute in December 1934, Stalin seized the assassination as his pretext to launch the Great Purges."
         }
       ]
     },
     "cier_l08_b2": {
       "mode": "source_tour",
       "voice": "British Female Historian",
+      "tone": "solemn",
       "matchSourceIds": [
         "cier_l08_b2",
         "l10_b2_moscow_show_trials_1936"
@@ -1368,42 +1390,43 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 3.2 • 1934 – 1939",
       "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
       "audio": "/audio/source_tours/cier_l08_b2.mp3",
+      "audioHash": "5a089a5d88218335",
       "credit": "NKVD, NKVD Troika Execution Order Stamped “Execute” (1937) • Архів Управл. СБУ по Харків. обл. Слідша справа № 013938, С. 118 (Archives of the Security Service of Ukraine) (Public domain (Commercial Use Permitted))",
-      "durationSec": 35.3,
+      "durationSec": 51.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. Troika Protocol, November 1937",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: NKVD Troika Execution Order Stamped “Execute” (1937). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 18,
+          "subtitle": "Read the cold typed heading at the top of this archival sheet: Extract from Protocol Number 2.23 of the Special NKVD Troika for Kharkiv Region, dated 8 November 1937."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 13.5,
-          "scale": 1.95,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "Stalin and Molotov personally signed hundreds of elite execution lists containing tens of thousands of names."
+          "label": "2. One Word: To Be Shot",
+          "startSec": 16.1,
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 48,
+          "subtitle": "Look across the right-hand verdict column to the bold spaced Russian word: Rasstrelyat—To be shot—ordering the death and property confiscation of sixty-three-year-old Ukrainian folk musician Ivan Kuchuhura-Kucherenko."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
-          "startSec": 22.2,
-          "scale": 1.12,
-          "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "label": "3. Industrialised Paper Terror",
+          "startSec": 31.2,
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 68,
+          "subtitle": "Drop to the looping ink signature of the Troika secretary below. While dramatic Moscow show trials condemned famous Bolsheviks in public, quiet three-man NKVD tribunals sentenced hundreds of thousands of ordinary citizens without defence lawyers."
         }
       ]
     },
     "cier_l08_b4": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:32)",
+      "ctaLabel": "Portrait Clue (0:44)",
       "matchSourceIds": [
         "cier_l08_b4",
         "ki_yezhov"
@@ -1412,35 +1435,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 3.2 • 1934 – 1939",
       "image": "/images/russia_soviet_union/ki_yezhov.jpg",
       "audio": "/audio/source_tours/cier_l08_b4.mp3",
+      "audioHash": "f2be5a83068ed49a",
       "credit": "Nikolai Yezhov (1895–1940), NKVD chief during the 1936–38 Great Terror before being purged and erased himself • Scanned from ISBN 9780805052947 , page 158 (Public domain (Commercial Use Permitted))",
-      "durationSec": 31.8,
+      "durationSec": 44,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Whispering in Stalin’s Ear",
           "startSec": 0,
-          "scale": 1.85,
+          "scale": 2.05,
           "originX": 48,
-          "originY": 34,
-          "subtitle": "Here stands NKVD chief Nikolai Yezhov during the height of the 1936–38 Great Terror known across Russia as the Yezhovschina."
+          "originY": 26,
+          "subtitle": "Look closely at how intimately NKVD chief Nikolai Yezhov leans across on the left to murmur directly into Stalin’s face—a chilling snapshot of power during the height of the Great Terror."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 9.7,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Notice the official state insignia on a small man whose secret police enforced arrest quotas, midnight knockings, and lethal Gulag sentences."
+          "label": "2. Architect of the Yezhovshchina",
+          "startSec": 14,
+          "scale": 1.95,
+          "originX": 38,
+          "originY": 64,
+          "subtitle": "Follow Yezhov’s dark belted tunic and rigid posture. Between 1937 and 1938, his secret police enforced arrest and execution quotas across every Soviet republic, sending hundreds of thousands to firing squads and the Gulag."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 19.9,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "Once Stalin blamed Yezhov for purges going too far, the feared police chief was arrested, shot in 1940, and airbrushed from state photos."
+          "label": "3. Scapegoat of the Terror",
+          "startSec": 29.3,
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 48,
+          "subtitle": "Pull back across both men. Once Stalin decided the purge had gone too far, he blamed Yezhov for excesses, replaced him with Lavrentiy Beria, and had Yezhov secretly shot in 1940."
         }
       ]
     },
@@ -1457,6 +1481,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.3 • 1929 – 1941",
       "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
       "audio": "/audio/source_tours/cier_l09_banner.mp3",
+      "audioHash": "959defbe86d13dda",
       "credit": "Главархив Москвы, Soviet women marching through Moscow in an orchestrated 1930s May Day parade glorifying state progress (Public Domain). • https://www.mos.ru/news/item/106063073/ (CC BY 4.0 (Commercial Use Permitted))",
       "durationSec": 50.4,
       "beats": [
@@ -1505,6 +1530,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.4 • 1931 – 1941",
       "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
       "audio": "/audio/source_tours/cier_l09_b3.mp3",
+      "audioHash": "0224c18d72ba94f8",
       "credit": "Eleazar Langman, A young pupil in Kazakhstan writing Stalin’s name on a classroom chalkboard in 1934 as schools blended mass literacy with political devotion (Public Domain). • http://club.foto.ru/guide/event.php?event_id=2886 , http://www.mamm-mdf.ru/exhibitions/eleazar-langman/ (Public domain (Commercial Use Permitted))",
       "durationSec": 47.9,
       "beats": [
@@ -1551,35 +1577,36 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 3.3 • 1929 – 1941",
       "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
       "audio": "/audio/source_tours/cier_l09_b5.mp3",
+      "audioHash": "05b5d1e9667d3e4c",
       "credit": "Archival Contributor, Planned Architectural Model of the Palace of Soviets (1930s) • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
-      "durationSec": 37.5,
+      "durationSec": 44.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. A Colossal Footprint",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Planned Architectural Model of the Palace of Soviets (1930s). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 50,
+          "subtitle": "Look straight down onto this overhead architectural model of Moscow’s planned Palace of the Soviets, casting a jagged black shadow across a vast cleared plaza."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 14.2,
+          "label": "2. Built Over Demolished Stone",
+          "startSec": 12.3,
           "scale": 1.95,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision."
+          "originX": 52,
+          "originY": 76,
+          "subtitle": "Follow the dark curve of the Moskva River directly beneath the site. To clear space for this skyscraper topped by a hundred-metre statue of Lenin, Stalin dynamited Moscow’s Cathedral of Christ the Saviour in 1931."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
-          "startSec": 24.7,
-          "scale": 1.12,
+          "label": "3. Ambition Halted by War",
+          "startSec": 29.6,
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "originY": 48,
+          "subtitle": "Pull back across the surrounding city blocks. Flooded foundations and the 1941 Nazi invasion halted construction forever—leaving a concrete pit that later became Moscow’s giant open-air swimming pool."
         }
       ]
     },
@@ -1597,6 +1624,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.1 • 1928 – 1934",
       "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
       "audio": "/audio/source_tours/cier_l10_b1.mp3",
+      "audioHash": "6acf64054872c254",
       "credit": "Vladimir Krikhatsky, Vladimir Krikhatsky’s 1930s painting The First Tractor—depicting state propaganda’s promise of rural mechanisation while peasants lost private farms (Public Domain). • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
       "durationSec": 44.7,
       "beats": [
@@ -1632,7 +1660,8 @@
     "cier_l10_b2": {
       "mode": "cameo_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Portrait Clue (0:34)",
+      "tone": "solemn",
+      "ctaLabel": "Portrait Clue (0:48)",
       "matchSourceIds": [
         "cier_l10_b2",
         "l13_b2_dekulakisation_1930"
@@ -1641,35 +1670,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.1 • 1928 – 1934",
       "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
       "audio": "/audio/source_tours/cier_l10_b2.mp3",
+      "audioHash": "81d91c400bb159ea",
       "credit": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation • http://infodon.org.ua/postal/633 (Public domain (Commercial Use Permitted))",
-      "durationSec": 33.5,
+      "durationSec": 48.2,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Bundles Over Freezing Slush",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Look closely at this displaced Ukrainian peasant family evicted beside meagre household bundles during 1930 dekulakisation."
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 46,
+          "subtitle": "Look closely at the bearded peasant father in a dark fur cap stepping carefully across ice-crusted mud in 1930, carrying everything left to his family inside a single rough cloth sack."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 10.1,
-          "scale": 1.9,
+          "label": "2. Children Wading Through Ice",
+          "startSec": 16,
+          "scale": 2,
           "originX": 50,
-          "originY": 54,
-          "subtitle": "Notice children perched beside sacks and wooden crates—labelled class enemies simply for owning modest horses or resisting collective farms."
+          "originY": 36,
+          "subtitle": "Shift across to his bundled children trudging ankle-deep through freezing meltwater while a woman carries loose wooden boards on the right. Labelled kulaks—supposedly rich peasants—millions were stripped of land and homes."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 22.1,
-          "scale": 1.35,
-          "originX": 50,
-          "originY": 46,
-          "subtitle": "Stalin’s campaign shattered traditional village agriculture and triggered the devastating 1932–33 famine across Soviet Ukraine and Kazakhstan."
+          "label": "3. Exile to Siberia and the North",
+          "startSec": 32,
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 54,
+          "subtitle": "Pull back across the flooded tracks. Dekulakisation removed the most experienced farmers in the USSR, deporting nearly two million people to harsh special settlements to break rural resistance to collectivisation."
         }
       ]
     },
@@ -1687,36 +1717,36 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.3 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
       "audio": "/audio/source_tours/cier_l10_b3.mp3",
-      "audioHash": "986c7755f16e60d5",
+      "audioHash": "a13955caa39263a0",
       "credit": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s) • http://s226.photobucket.com/user/CorporateLie/media/1692029E.jpeg.html (Public domain (Commercial Use Permitted))",
-      "durationSec": 39.6,
+      "durationSec": 42.9,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. Sign Above the Log Door",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Read the painted Russian signboard nailed directly above the doorway of this rough log A-frame shelter: Children’s Barracks—built hurriedly on a frozen Five-Year Plan construction site."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 15.6,
-          "scale": 1.95,
-          "originX": 62,
+          "label": "2. Bundled Families in Snow",
+          "startSec": 13.1,
+          "scale": 2,
+          "originX": 52,
           "originY": 56,
-          "subtitle": "Compare the ornate urban worker palaces of the 1930s against these snowy exile barracks—both existed simultaneously inside Stalin’s USSR."
+          "subtitle": "Scan the long line of children and parents wrapped in padded coats, fur caps, and wool shawls standing across bare snow outside the turf-covered timber roof."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
+          "label": "3. Housing Lagging Behind Steel",
           "startSec": 26.1,
-          "scale": 1.12,
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "originY": 54,
+          "subtitle": "Pull back across the wintry hillside. Because Soviet planners poured funding into blast furnaces and dams first, millions of migrant workers and their families endured freezing mud huts and overcrowded wooden barracks."
         }
       ]
     },
@@ -1735,35 +1765,36 @@
       "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.2 • 1928 – 1941",
       "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
       "audio": "/audio/source_tours/cier_l11_banner.mp3",
+      "audioHash": "8760de9756618af0",
       "credit": "РГАЭ, Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s) • http://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
-      "durationSec": 38.3,
+      "durationSec": 47.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Provenance & Frame",
+          "label": "1. Giant Riveted Steel Spiral",
           "startSec": 0,
-          "scale": 1.9,
-          "originX": 35,
-          "originY": 38,
-          "subtitle": "Examine this contemporary record closely: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s). Focus first on who produced it and what visual details stand out immediately."
+          "scale": 2,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "Look down into the colossal snail-shell casing of a hydroelectric turbine being bolted together in 1933—captioned below simply as Installation of a Huge Turbine."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "startSec": 13.8,
-          "scale": 1.95,
-          "originX": 62,
-          "originY": 56,
-          "subtitle": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works."
+          "label": "2. Workers Dwarfed by Industry",
+          "startSec": 12.1,
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 20,
+          "subtitle": "Spot the tiny figures perched along the curved riveted rim and crouched inside the steel mouth at lower right. Mega-projects like the Dnieper Dam and Magnitogorsk turned an agricultural country into an industrial giant."
         },
         {
           "id": "b3",
-          "label": "3. Source Utility Check",
-          "startSec": 24.9,
-          "scale": 1.12,
+          "label": "3. Heavy Industry First",
+          "startSec": 29.2,
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "subtitle": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+          "originY": 54,
+          "subtitle": "Pull back across the timber scaffolding. Stalin warned the USSR had ten years to catch up with Western industry or be crushed—pouring labour and resources into steel, coal, and electricity at vast human cost."
         }
       ]
     },
@@ -1780,6 +1811,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
       "audio": "/audio/source_tours/cier_l11_b2.mp3",
+      "audioHash": "186402ffb26bef1b",
       "credit": "Archival Contributor, Workers pouring concrete along the colossal Dnieproges hydroelectric dam under construction, 1932—showpiece of Stalin’s First Five-Year Plan (Public Domain). • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
       "durationSec": 46.6,
       "beats": [
@@ -1824,6 +1856,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 2.4 • 1921 – 1924",
       "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
       "audio": "/audio/source_tours/cier_l11_b4.mp3",
+      "audioHash": "b59013db08b994ef",
       "credit": "РГАЭ, Soviet 1920 GOELRO electrification map showing power-station expansion alongside the New Economic Policy recovery (Public Domain). • https://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
       "durationSec": 43.2,
       "beats": [
@@ -1859,7 +1892,7 @@
     "cier_l12_banner": {
       "mode": "cameo_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Portrait Clue (0:31)",
+      "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
         "cier_l12_banner",
         "l15_b2_moscow_metro_station_1935",
@@ -1869,35 +1902,36 @@
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.3 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
       "audio": "/audio/source_tours/cier_l12_banner.mp3",
+      "audioHash": "c3c077a25e8550fe",
       "credit": "Moscow’s ornate Kievskaya Metro station opened in the 1930s alongside cramped communal living • gallery.world-traveller.org . First uploaded by Worldtraveller . (CC BY-SA 3.0 (Commercial Use Permitted))",
-      "durationSec": 31.2,
+      "durationSec": 45.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Identity & Role",
+          "label": "1. Crystal Chandeliers Underground",
           "startSec": 0,
-          "scale": 1.85,
-          "originX": 48,
-          "originY": 34,
-          "subtitle": "Step down inside Moscow’s ornate 1935 Metro palaces, gleaming with chandeliers and marble pillars built for ordinary commuters."
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 16,
+          "subtitle": "Look straight up beneath the gleaming white vaulted ceiling lined with glowing bronze-and-crystal chandeliers—not a royal ballroom, but an everyday platform of the Moscow Metro opened in 1935."
         },
         {
           "id": "b2",
-          "label": "2. Visual Details",
-          "startSec": 10,
-          "scale": 1.9,
-          "originX": 50,
-          "originY": 54,
-          "subtitle": "Stalinist planners poured immense pride into showcase stations, hospitals, and factory clubs to prove socialism’s modern brilliance."
+          "label": "2. Revolutionary Mosaic Frames",
+          "startSec": 14.7,
+          "scale": 2.1,
+          "originX": 90,
+          "originY": 28,
+          "subtitle": "Shift right to the ornate stucco border framing bright revolutionary mosaics along the arched wall. Stalin insisted underground stations serve as Palaces for the People—living proof of socialist progress."
         },
         {
           "id": "b3",
-          "label": "3. Historical Impact",
-          "startSec": 19.4,
-          "scale": 1.35,
+          "label": "3. Grandeur Beside Scarcity",
+          "startSec": 29.9,
+          "scale": 1.4,
           "originX": 50,
-          "originY": 46,
-          "subtitle": "Yet climb back up the escalators and urban families squeezed into one-room communal kitchens while rural peasants lacked passports altogether."
+          "originY": 56,
+          "subtitle": "Pull back across the rushing commuters and polished marble benches. While families crowded into shared communal apartments above ground, magnificent public spaces like the Metro projected pride and permanence."
         }
       ]
     },
@@ -1916,6 +1950,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
       "audio": "/audio/source_tours/cier_l12_b1.mp3",
+      "audioHash": "a7511182f858a35c",
       "credit": "Archival Contributor, Everyday urban Moscow life along the Moskva River beneath the elite House on the Embankment, 1930s—sharp inequality separated senior officials from overcrowded flats (Public Domain). • LJ community ru_sovarch [1] (Public domain (Commercial Use Permitted))",
       "durationSec": 51.7,
       "beats": [
@@ -1960,6 +1995,7 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.4 • 1928 – 1941",
       "image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
       "audio": "/audio/source_tours/cier_l12_b3.mp3",
+      "audioHash": "719fcd3f27e52f74",
       "credit": "Ivan Shagin, Stalin meeting famous female agricultural Stakhanovites Maria Demchenko and Pasha Angelina, 1935—women filled factory and farm roles yet remained rare at the top of politics (Public Domain). • RIA Novosti archive, image #377427, http://visualrian.ru/ru/site/gallery/#377427 6x9 film / 6х9 негатив (CC BY-SA 3.0 (Commercial Use Permitted))",
       "durationSec": 49.3,
       "beats": [

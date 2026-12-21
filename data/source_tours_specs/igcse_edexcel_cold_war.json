@@ -57,27 +57,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Top Secret Tripartite Agreement, Yalta Conference, 11 February 1945 (Franklin D. Roosevelt Presidential Library / NARA)."
+          "label": "1. Stamped Top Secret",
+          "scale": 2.15,
+          "originX": 14,
+          "originY": 12,
+          "text": "Look up to the underlined warning typed at the top left: Top Secret Agreement. Signed behind closed doors at Yalta in February 1945, this text committed the USSR to join the Pacific war against Japan within three months of Germany’s defeat."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Secret Yalta protocol signed on 11 February 1945 before the USA knew whether the Manhattan Project atomic bomb would work."
+          "label": "2. Stalin’s Price in Asia",
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 62,
+          "text": "Scan clauses two and three down the left page: in return for Red Army help, Roosevelt and Churchill promised Stalin southern Sakhalin, Port Arthur, Manchurian railway rights, and the Kuril Islands—without consulting China first."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "The 'TOP SECRET' stamp and the promise to obtain Chiang Kai-shek's 'concurrence' only afterwards show that Roosevelt and Churchill prioritised securing Soviet entry against Japan within two to three months of Germany's surrender above Chinese sovereignty or open diplomacy. Because the United States had not yet tested the atomic bomb in February 1945, Allied leaders treated Red Army help in the Pacific as urgent enough to guarantee Soviet gains—including Port Arthur, southern Sakhalin, and the Kuril Islands—in advance."
+          "label": "3. Three Signatures Below",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 84,
+          "text": "Drop to the handwritten date, 11 February 1945, beside the signatures of Stalin, Roosevelt, and Churchill. Before America tested its atomic bomb, wartime necessity forced rivals into uneasy private bargains."
         }
       ],
       "watchQuestion": "How reliably does Source A reflect motives on both sides?"
@@ -179,27 +179,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Archival press photograph of central Berlin following the May 1945 German surrender."
+          "label": "1. Scarred Brandenburg Gate",
+          "scale": 2,
+          "originX": 28,
+          "originY": 50,
+          "text": "Start on the left with the bullet-pocked columns of the Brandenburg Gate, crowned by its shattered bronze chariot. By May 1945, Allied bombing and Soviet street fighting had reduced Hitler’s capital to rubble."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive."
+          "label": "2. Gutted Reichstag Shell",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 46,
+          "text": "Pan right to the hollow stone ribs of the Reichstag, its burned glass dome open to the sky. Dividing defeated Germany and Berlin into four occupation zones left two rival systems face to face across these ruins."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "The gutted Reichstag and empty rubble-strewn streets show an economy in total collapse, meaning each occupying power faced millions of hungry civilians without working industry or food supplies. This devastation explains why Stalin urgently demanded massive industrial reparations from Germany to rebuild the USSR, while Truman feared stripping Germany bare would trigger starvation and spread communism."
+          "label": "3. One Lone Figure Below",
+          "scale": 1.85,
+          "originX": 66,
+          "originY": 86,
+          "text": "Spot the tiny figure crossing the empty roadway beneath the blackened colonnade. Rebuilding versus stripping reparations from this ruined city quickly became the first flashpoint of the Cold War."
         }
       ],
       "watchQuestion": "How reliably does Source A reflect motives on both sides?"
@@ -220,27 +220,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official typed treaty signed by Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Yalta, 11 February 1945."
+          "label": "1. Bargaining Without China",
+          "scale": 2,
+          "originX": 72,
+          "originY": 36,
+          "text": "Read the paragraph halfway down the right page: Roosevelt promised to obtain Chiang Kai-shek’s concurrence only afterwards, on advice from Marshal Stalin. Great-power security overrides smaller allies."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "At Yalta, Roosevelt prioritised bringing the Red Army into the Pacific War to save American lives, leading him to tolerate vague language over Eastern Europe."
+          "label": "2. Unquestionably Fulfilled",
+          "scale": 2.05,
+          "originX": 72,
+          "originY": 56,
+          "text": "Trace the blunt guarantee just below: the Heads of the three Great Powers agreed these Soviet claims would be unquestionably fulfilled after Japan’s defeat—showing how much Washington still needed Soviet troops in February 1945."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Eager to bring the Red Army into the war against Japan after Germany’s defeat, Roosevelt and Churchill signed away Sakhalin, the Kuril islands, and Manchurian railway rights without even consulting China’s Chiang Kai-shek first. Keeping the agreement \"TOP SECRET\" underlines how transactional wartime cooperation had become, relying on private horse-trading rather than open Allied consensus."
+          "label": "3. Before the Atomic Shift",
+          "scale": 1.9,
+          "originX": 78,
+          "originY": 86,
+          "text": "Look down to Roosevelt’s shaky signature between Stalin and Churchill. Within five months Roosevelt was dead, Truman held the atomic bomb at Potsdam, and wartime compromise gave way to open mistrust."
         }
       ],
       "watchQuestion": "How reliably does Source B reflect motives on both sides?"
@@ -301,27 +301,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official Soviet state propaganda poster (Iskusstvo, 1946) bearing the Russian slogan: \"Long live our teacher, our father, our leader Comrade Stalin!\""
+          "label": "1. Smiling Marshal Uniform",
+          "scale": 2,
+          "originX": 52,
+          "originY": 34,
+          "text": "Study the warm, soft-focused smile painted across Joseph Stalin’s silver-haired portrait. Official Soviet art turned a ruthless dictator into a calm, grandfatherly protector after victory in 1945."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Moscow applied this exact \"single-list\" model across Eastern Europe between 1946 and 1948, confusing Western statesmen who had expected multi-party Yalta elections."
+          "label": "2. The Gold Star Medal",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 68,
+          "text": "Drop to the single Gold Star medal pinned to his pale grey Marshal’s tunic—reminding every voter that Stalin had led the Red Army from Stalingrad all the way to Berlin."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Teacher, Father, Leader",
+          "scale": 1.95,
           "originX": 50,
-          "originY": 50,
-          "text": "Presenting Stalin in full Marshal’s uniform as a wise, protective \"father\" encouraged citizens to equate loyalty to the Soviet state with personal gratitude and unity. That personality cult left no legitimate space for rival political parties, reinforcing Moscow’s single-list control over Eastern Europe between 1946 and 1948."
+          "originY": 86,
+          "text": "Read the bright red banner beneath him: Long live our teacher, our father, our leader Comrade Stalin! As Moscow tightened one-party rule across Eastern Europe, propaganda demanded total loyalty."
         }
       ],
       "watchQuestion": "How reliably does Source B reflect motives on both sides?"
@@ -504,27 +504,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official White House photograph by Abbie Rowe of President Harry S. Truman signing the Presidential Proclamation putting the North Atlantic Treaty into effect, Oval Office, Washington, D.C., 24 August 1949."
+          "label": "1. Truman Signs the Treaty",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 62,
+          "text": "Zoom straight onto President Harry Truman seated behind the wide wooden desk in August 1949, putting his pen to America’s ratification of the North Atlantic Treaty."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
+          "label": "2. Diplomats Behind the Chair",
+          "scale": 1.95,
+          "originX": 56,
           "originY": 42,
-          "text": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign."
+          "text": "Look at Secretary of State Dean Acheson and senior lawmakers crowding tightly behind Truman’s shoulders. Triggered by the Berlin Blockade and the Prague coup, twelve Western nations bound themselves to collective defence."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. End of Isolationism",
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "text": "Signing the proclamation bringing NATO into force at the Oval Office desk alongside Secretary of State Dean Acheson, US defence chief Louis Johnson, and Allied diplomats sealed America’s entry into a permanent peacetime European military alliance. Shocked by the 1948 Prague coup and the Berlin Blockade, Washington abandoned its historic isolationism and committed US military power to Western Europe’s defence."
+          "originY": 54,
+          "text": "Pull back across the tall White House curtains and flags. For the first time in peacetime history, the United States pledged that an armed attack on Western Europe would be treated as an attack on America itself."
         }
       ],
       "watchQuestion": "How reliably does Source B reflect motives on both sides?"
@@ -748,27 +748,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Manifesto adopted by students of the Building Industry Technological University in Budapest on the eve of the uprising, 22 October 1956."
+          "label": "1. The Jagged Cut-Out Hole",
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 32,
+          "text": "Look straight up at the Hungarian tricolour hanging over this wet Budapest street in October 1956: demonstrators have hacked a jagged round hole right through the centre, tearing out the hated Communist coat of arms."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Distributed across Budapest on 22 October 1956, inspiring over 200,000 demonstrators to march the next afternoon."
+          "label": "2. A Second Flag Below",
+          "scale": 2,
+          "originX": 38,
+          "originY": 50,
+          "text": "Drop down to the second perforated flag fluttering just beneath it above neighbourhood tailor and shoemaker signs. Across Hungary, ordinary citizens reclaimed national identity while demanding free elections and Soviet withdrawal."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Unlike Polish reformers who kept Communist Party monopoly and stayed loyal to the Red Army, Budapest students demanded multi-party secret-ballot elections, complete press freedom, and the total withdrawal of all Soviet troops—threatening to remove Hungary from the Communist bloc entirely."
+          "label": "3. Calm Before Soviet Tanks",
+          "scale": 1.5,
+          "originX": 44,
+          "originY": 78,
+          "text": "Pull down to the pedestrians in heavy coats pausing beside a parked saloon car. Days later, after Imre Nagy announced Hungary would leave the Warsaw Pact, two hundred thousand Soviet troops crushed the uprising."
         }
       ],
       "watchQuestion": "How reliably does Source B reflect motives on both sides?"
@@ -911,27 +911,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "White House / German Federal Press Office photograph, West Berlin, 26 June 1963 (John F. Kennedy Presidential Library / Bundesarchiv)."
+          "label": "1. Ticker Tape Overhead",
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 20,
+          "text": "Look up into the swirling storm of paper ribbons raining across West Berlin’s avenues on 26 June 1963. Two years after East Germany built the Berlin Wall, hundreds of thousands poured onto the streets to greet President John Kennedy."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Photographed during Kennedy’s eight-hour visit to West Berlin on 26 June 1963, where over one million Berliners lined the streets."
+          "label": "2. White-Clad Outriders",
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 68,
+          "text": "Follow the white-uniformed West Berlin police motorcycles parting the avenue ahead of Kennedy’s open black limousine, carrying West German leaders beside him in a vivid show of Western unity."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Vast cheering West Berlin crowds welcoming Kennedy alongside his \"Ich bin ein Berliner\" speech contrasted free, thriving capitalist West Berlin against Communist East Germany, which had been forced to build a concrete wall to stop its own citizens escaping."
+          "label": "3. Ich bin ein Berliner",
+          "scale": 1.85,
+          "originX": 78,
+          "originY": 68,
+          "text": "Shift right to the cheering Berliners leaning over the kerbs with miniature flags and cameras. Hours later Kennedy declared Ich bin ein Berliner—reassuring West Berliners that America would never abandon their island city."
         }
       ],
       "watchQuestion": "How reliably does Source E reflect motives on both sides?"
@@ -992,27 +992,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Library of Congress / U.S. News & World Report Magazine Photograph Collection (Warren K. Leffler, April 1959, Public Domain)."
+          "label": "1. Guerrilla Fatigues in Public",
+          "scale": 2,
+          "originX": 48,
+          "originY": 24,
+          "text": "Study the young, bearded Fidel Castro in 1959, wearing an unzipped olive military field jacket instead of a diplomat’s suit—signalling to the world that his Cuban revolution broke completely with the old Batista regime."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Photographed in April 1959 when President Eisenhower snubbed Castro by playing golf rather than meeting him at the White House."
+          "label": "2. Wall of Five Microphones",
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 72,
+          "text": "Drop down to the tight row of five metal broadcast microphones pressed right against his chest. Within months of taking power, Castro nationalised American-owned sugar plantations and oil refineries just ninety miles off Florida."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Three months after overthrowing Batista, Castro travelled to Washington seeking normal trade and economic independence rather than Soviet communism; it was Eisenhower’s refusal to meet him, followed by the 1960 US sugar ban, embargo, and 1961 Bay of Pigs invasion, that drove Castro into Khrushchev’s arms."
+          "label": "3. Turning Toward Moscow",
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 46,
+          "text": "Pull back across the crowded press room. When Washington answered with trade embargoes and the failed 1961 Bay of Pigs invasion, Castro openly embraced Nikita Khrushchev—setting the stage for nuclear missiles in Cuba."
         }
       ],
       "watchQuestion": "How reliably does Source A reflect motives on both sides?"
@@ -1033,27 +1033,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official United States Navy photograph, Atlantic Quarantine Zone, October 1962 (US Naval History and Heritage Command / National Archives, Public Domain)."
+          "label": "1. Skimming the Mastheads",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 44,
+          "text": "Look at the dark United States Navy Neptune patrol aircraft stamped LG on its tall tail, roaring just metres above the masts of a Soviet merchant ship in the Atlantic during October 1962."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Photographed in late October 1962 as US Navy warships and patrol aircraft monitored Soviet merchant vessels approaching Cuba."
+          "label": "2. Canvas-Covered Deck Cargo",
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 70,
+          "text": "Drop straight down onto the freighter’s open decks lined with long shrouded crates and military equipment. Naval quarantine flights photographed every Soviet vessel approaching Cuba to enforce Kennedy’s blockade."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Enforcing a 500-mile naval quarantine stopped further Soviet missiles reaching Cuba without killing Soviet soldiers on the island, giving Khrushchev breathing space to turn his ships back on 24 October and negotiate peacefully rather than retaliating with nuclear weapons."
+          "label": "3. Eyeball to Eyeball",
+          "scale": 1.45,
+          "originX": 66,
+          "originY": 72,
+          "text": "Look toward the ship’s bow marked Okhotsk cutting white foam through open sea. For thirteen days, a single misfired shot between ships and patrol planes like these risked triggering full nuclear war."
         }
       ],
       "watchQuestion": "How reliably does Source B reflect motives on both sides?"
@@ -1155,27 +1155,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official Romanian press photograph from Republic Square, Bucharest, 21 August 1968."
+          "label": "1. Speaking From the Balcony",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 64,
+          "text": "Focus on the central figure leaning toward two white microphones on this Bucharest balcony on 21 August 1968: Romanian leader Nicolae Ceaușescu publicly condemning the Warsaw Pact invasion of Czechoslovakia."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow."
+          "label": "2. A Hundred Thousand Below",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 32,
+          "text": "Lift your eyes across Palace Square packed wall to wall with cheering citizens holding banners aloft. Unlike the other Eastern Bloc regimes, Romania refused to send tanks to crush Alexander Dubček’s Prague Spring."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Addressing over 100,000 citizens on the very morning of the Prague invasion, communist Romania’s ruler publicly condemned Warsaw Pact intervention, proving that Moscow could no longer command automatic loyalty inside its own alliance. Yet historians must remember that Ceaușescu was himself a ruthless dictator who used anti-Soviet nationalism mainly to bolster his personal power at home."
+          "label": "3. Cracks in the Eastern Bloc",
+          "scale": 1.4,
+          "originX": 52,
+          "originY": 48,
+          "text": "Pull back across the crowded balcony and classical square. While the Brezhnev Doctrine restored Soviet grip over Prague, Ceaușescu’s defiance proved Moscow’s alliance was far less unified than Western leaders assumed."
         }
       ],
       "watchQuestion": "How reliably does Source E reflect motives on both sides?"
@@ -1196,27 +1196,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Setting the Scene",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "As the 1960s closed, Washington and Moscow still stood locked in fear with vast weapons aimed at every city."
+          "label": "1. Signing the Test Ban",
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 54,
+          "text": "Look straight to the polished wooden table in the White House Treaty Room on 7 October 1963: President John Kennedy bends over the open leather volume to sign the Limited Nuclear Test Ban Treaty."
         },
         {
           "id": "b2",
-          "label": "2. Inside the Frame",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Tired of constant crises yet slow to trust, rival leaders wondered whether bitter foes could finally set safer limits."
+          "label": "2. Row of Ceremonial Pens",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 61,
+          "text": "Notice the neat rack of fountain pens standing beside twin microphones—each pen handed afterward to lawmakers and diplomats who helped ban nuclear explosions in the atmosphere, underwater, and in outer space."
         },
         {
           "id": "b3",
-          "label": "3. The Big Enquiry",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "How did the Hotline, Test Ban Treaty, and Non-Proliferation Treaty lower nuclear risk after Cuba?"
+          "label": "3. Stepping Back From the Brink",
+          "scale": 1.45,
+          "originX": 66,
+          "originY": 44,
+          "text": "Pull back across Vice President Lyndon Johnson on the right and the watching senators. Shaken by how close Cuba came to catastrophe, Washington and Moscow built the Hotline and took their first real step toward Détente."
         }
       ]
     },
@@ -1236,27 +1236,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Archival portrait of Soviet dissident writer Aleksandr Solzhenitsyn, banned in the USSR despite winning the 1970 Nobel Prize in Literature."
+          "label": "1. Face of a Camp Survivor",
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 36,
+          "text": "Study the weathered, intent gaze of Russian novelist Alexander Solzhenitsyn—arrested in 1945 for criticising Stalin in a private letter and sentenced to eight years inside Soviet labour camps."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Fearing arrest if he flew to Stockholm to collect his 1970 Nobel Prize, Solzhenitsyn stayed inside the USSR where KGB surveillance dogged every step."
+          "label": "2. Open Collar, Unbowed Voice",
+          "scale": 2,
+          "originX": 48,
+          "originY": 78,
+          "text": "Notice his plain open-necked white cotton shirt and raised hand mid-argument. Winning the 1970 Nobel Prize in Literature made Solzhenitsyn an international symbol of Soviet dissidents exposing censorship and the Gulag."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
-          "originX": 50,
-          "originY": 50,
-          "text": "Solzhenitsyn’s smuggled samizdat novels exposed the cruelty of Soviet prison camps to international readers, turning the outspoken writer into a global symbol of resistance to censorship. Arresting him outright risked sabotaging Moscow’s diplomatic thaw with the West, yet letting him travel to Stockholm or publish freely threatened Communist Party control at home."
+          "label": "3. The Human Rights Dilemma",
+          "scale": 1.4,
+          "originX": 48,
+          "originY": 52,
+          "text": "Pull back against the rough stone wall. Even as Détente eased nuclear tensions between superpowers, critics warned that warm summit handshakes risked ignoring dissidents silenced behind the Iron Curtain."
         }
       ],
       "watchQuestion": "How reliably does Source B reflect motives on both sides?"
@@ -1277,27 +1277,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972."
+          "label": "1. Nixon Pointing Across the Desk",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 54,
+          "text": "Zoom onto President Richard Nixon in his wood-panelled Camp David study in 1972, jabbing a finger across open briefing folders as he hammers out strategy for summit diplomacy with Moscow and Beijing."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks."
+          "label": "2. Kissinger’s Quiet Diplomacy",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 54,
+          "text": "Shift left to bespectacled National Security Advisor Henry Kissinger studying papers beside the American flag. Working through secret back-channels, Nixon and Kissinger used triangular diplomacy with China to press the USSR into arms talks."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Road to SALT One",
+          "scale": 1.4,
           "originX": 50,
-          "originY": 50,
-          "text": "This White House photograph reflects Nixon and Kissinger’s secret, centralised \"realist\" style—bypassing moral speeches to strike hard-headed balance-of-power bargains with both Mao in Beijing and Brezhnev in Moscow."
+          "originY": 52,
+          "text": "Pull back across the quiet table. That private planning culminated in May 1972, when Nixon became the first sitting US President to visit Moscow and signed the landmark SALT One nuclear arms agreement."
         }
       ],
       "watchQuestion": "How reliably does Source C reflect motives on both sides?"
@@ -1358,27 +1358,27 @@
       "beats": [
         {
           "id": "b1",
-          "label": "1. Examine the Record",
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "text": "Official White House presidential portrait of Richard M. Nixon, c. 1971 (Richard Nixon Presidential Library / NARA, Public Domain)."
+          "label": "1. Intense Pragmatist",
+          "scale": 2,
+          "originX": 48,
+          "originY": 36,
+          "text": "Look into the steady, calculating gaze of President Richard Nixon. A fierce anti-communist since the 1950s, Nixon surprised the world by arguing that realpolitik—not ideology—should guide Cold War survival."
         },
         {
           "id": "b2",
-          "label": "2. Historical Context",
-          "scale": 1.25,
-          "originX": 50,
-          "originY": 42,
-          "text": "Photographed during Nixon’s first term as he and Henry Kissinger prepared historic summits in Beijing and Moscow."
+          "label": "2. Stars, Stripes & Lapel Pin",
+          "scale": 2.05,
+          "originX": 64,
+          "originY": 82,
+          "text": "Drop down to the tiny American flag pinned cleanly to his navy lapel. With the Vietnam War draining billions and public patience running dry, Nixon sought arms limits and trade deals to manage rivalry safely."
         },
         {
           "id": "b3",
-          "label": "3. What Historians Infer",
-          "scale": 1.05,
+          "label": "3. Architect of Détente",
+          "scale": 1.38,
           "originX": 50,
-          "originY": 50,
-          "text": "Because Nixon had impeccable anti-communist credentials, conservative critics could rarely accuse him of being \"soft\" on communism when he used triangular diplomacy with China and SALT 1 with Moscow to ease Vietnam War pressures and curb defence costs."
+          "originY": 48,
+          "text": "Step back across his official portrait. By visiting both Beijing and Moscow in 1972 and signing SALT One, Nixon proved even Washington’s toughest Cold Warrior could negotiate directly with Brezhnev."
         }
       ],
       "watchQuestion": "How reliably does Source A reflect motives on both sides?"

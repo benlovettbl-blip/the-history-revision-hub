@@ -454,7 +454,7 @@
     "ed4ww_l02_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:37)",
+      "ctaLabel": "Enter the Scene (0:38)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_2_banner"
       ],
@@ -462,36 +462,36 @@
       "eyebrow": "LESSON SCENE SETTER • KT 1.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
       "audio": "/audio/source_tours/ed4ww_l02_banner.mp3",
-      "audioHash": "d544d07f20fd1cb7",
+      "audioHash": "ae39532bf2ba9827",
       "credit": "The First Battle Squadron of Dreadnoughts, 1910 (1910) • Wikimedia Commons Maritime Collection",
-      "durationSec": 36.8,
+      "durationSec": 37.7,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Iron Line Ahead",
+          "label": "1. Grey Iron Giants",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Count the towering tripod masts of Britain’s First Battle Squadron ploughing through rough seas in 1910, flags snapping in the salt wind."
+          "scale": 2,
+          "originX": 28,
+          "originY": 44,
+          "subtitle": "Steaming line-ahead through smoky golden North Sea mist march towering tripod masts and twelve-inch gun turrets of Britain’s revolutionary all-big-gun Dreadnoughts."
         },
         {
           "id": "b2",
-          "label": "2. Dreadnought Rivalry",
-          "startSec": 11.7,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "When Britain launched HMS Dreadnought in 1906, older warships looked obsolete overnight—sparking a costly naval arms race with Kaiser Wilhelm’s expanding fleet."
+          "label": "2. Tiny Sailboat Below",
+          "startSec": 12.3,
+          "scale": 2,
+          "originX": 78,
+          "originY": 72,
+          "subtitle": "In the sunlit foreground a tiny brown-sailed fishing boat bobs beneath smoke plumes—dwarfed instantly by industrial steel warships."
         },
         {
           "id": "b3",
-          "label": "3. Road to 1914",
-          "startSec": 23.4,
-          "scale": 1.15,
+          "label": "3. Why Britain Took Fright",
+          "startSec": 22.9,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Competing shipyards didn’t just consume tax money; they poisoned trust between London and Berlin. How fiercely did imperial naval rivalry push Europe toward war?"
+          "originY": 50,
+          "subtitle": "With an army minuscule beside Germany’s, Britain guarded food lanes solely by sea supremacy—so why did Wilhelm II’s North Sea fleet spark total alarm?"
         }
       ]
     },
@@ -766,7 +766,7 @@
     "ed4ww_l05_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:33)",
+      "ctaLabel": "Enter the Scene (0:35)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_5_banner"
       ],
@@ -774,43 +774,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 3.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l05_banner.mp3",
-      "audioHash": "f2bb7b2632608844",
+      "audioHash": "74e19bcaff2ccb6f",
       "credit": "bataille de la Marne, retrait des allemands ou première bataille de l'Aisne. septembre 1914 (1914) • Wikimedia Commons",
-      "durationSec": 33.2,
+      "durationSec": 34.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Retreat from the Marne",
+          "label": "1. Paris Edge Under Threat",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Study this French wartime view of retreating German columns struggling north from the Marne in September 1914."
+          "scale": 2,
+          "originX": 18,
+          "originY": 54,
+          "subtitle": "Trace the far left corner right beside PARIS—showing French Sixth Army (VI) and British troops (A) halting General von Kluck’s sweeping First Army wheel."
         },
         {
           "id": "b2",
-          "label": "2. Schlieffen Gamble",
-          "startSec": 7.8,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Germany’s Schlieffen Plan gambled on sweeping through Belgium to crush France in six weeks before Russia could mobilise—yet Belgian resistance and fierce counterattacks wrecked the timetable."
+          "label": "2. Bold Retreat Dashed Arrow",
+          "startSec": 11.2,
+          "scale": 2,
+          "originX": 46,
+          "originY": 40,
+          "subtitle": "Follow heavy broken retreat lines pushing northward across Epernay and Reims by 10 Septembre—forcing exhausted German divisions back onto high Aisne ridges."
         },
         {
           "id": "b3",
-          "label": "3. Birth of Stalemate",
-          "startSec": 19.7,
-          "scale": 1.15,
+          "label": "3. Six-Week Mirage Ends",
+          "startSec": 21.5,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Both sides dug defensive trenches from the Swiss border to the North Sea. How did a plan built for lightning victory trap Europe in four years of stalemate?"
+          "originY": 50,
+          "subtitle": "Germany planned to crush France inside six weeks before racing east—so how did failures from Liège to the Marne lock armies into four muddy years of trenches?"
         }
       ]
     },
     "ed4ww_l05_src_a": {
       "mode": "source_zoom",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:30)",
+      "ctaLabel": "Guided Source Tour (0:35)",
       "watchQuestion": "How did images like Source A help Britain recruit volunteers after August 1914?",
       "matchSourceIds": [
         "igcse_edexcel_ww1_l5_src_a"
@@ -819,36 +819,36 @@
       "eyebrow": "SOURCE A • KT 3.1",
       "image": "/images/aqa_conflict_ww1/l05_src_b_louvain_ruins_1914.jpg",
       "audio": "/audio/source_tours/ed4ww_l05_src_a.mp3",
-      "audioHash": "f4e93216293a4973",
+      "audioHash": "89b522ac140fd355",
       "credit": "Gutted Interior Ruins of the Catholic University Library of Louvain After the August 1914 Fire (August–September 1914) • Library of Congress / Wikimedia Commons",
-      "durationSec": 30,
+      "durationSec": 35.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Burned Arches",
+          "label": "1. Scorched Arches & Rubble",
           "startSec": 0,
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "subtitle": "Step inside the gutted stone arches of Leuven University Library in Belgium, burned in August 1914 during Germany’s opening advance."
+          "scale": 2,
+          "originX": 42,
+          "originY": 44,
+          "subtitle": "Peer inside soot-blackened stone arches stripped bare to open sky—warped metal roof beams sagging awkwardly over jagged hills of ash and masonry."
         },
         {
           "id": "b2",
-          "label": "2. Cultural Destruction",
-          "startSec": 9.9,
-          "scale": 1.62,
-          "originX": 54,
-          "originY": 48,
-          "subtitle": "Over two hundred and thirty thousand ancient books and irreplaceable manuscripts vanished into ash overnight alongside civilian casualties."
+          "label": "2. Three Hundred Thousand Ashes",
+          "startSec": 12.5,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 70,
+          "subtitle": "Somewhere beneath fallen stone pillars vanished priceless medieval books and manuscripts torched during German reprisals in August 1914."
         },
         {
           "id": "b3",
-          "label": "3. Propaganda Shock",
-          "startSec": 18.9,
-          "scale": 1.15,
+          "label": "3. Timetable Panic Turns Brutal",
+          "startSec": 22.8,
+          "scale": 1.12,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Allied newspapers flashed photographs like this across Britain and neutral America, turning the invasion of Belgium into a fierce moral crusade."
+          "originY": 50,
+          "subtitle": "Furious over Belgian delays to Schlieffen’s fragile schedule, German troops burned Louvain—handing Allied newspapers powerful proof of brutality across neutral America."
         }
       ]
     },
@@ -900,7 +900,7 @@
     "ed4ww_l06_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:34)",
+      "ctaLabel": "Enter the Scene (0:36)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_6_banner"
       ],
@@ -908,43 +908,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
       "audio": "/audio/source_tours/ed4ww_l06_banner.mp3",
-      "audioHash": "d71193f075b8dfe7",
+      "audioHash": "9f0edb06ff71df8c",
       "credit": "Vertical Aerial Reconnaissance Photograph of Opposing British and German Multi-Tier Trench Systems at Loos–Hulluch (22 July 1917) • Imperial War Museums / Wikimedia Commons",
-      "durationSec": 34.4,
+      "durationSec": 36.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Aerial Reconnaissance",
+          "label": "1. Scarred Chalk Trenches",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look straight down from a reconnaissance aircraft over Loos in 1917—opposing trench lines carved like white scars across shell-pocked chalk."
+          "scale": 2,
+          "originX": 64,
+          "originY": 54,
+          "subtitle": "Look vertically straight down on pale chalk zigzag lines: crisp square-cut German firebays on the right facing shell-pocked no man’s land across the centre."
         },
         {
           "id": "b2",
-          "label": "2. Zig-Zag Defence",
-          "startSec": 11,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Layered zig-zag earthworks, barbed wire, machine-gun nests, and concrete pillboxes turned every metre of no-man’s-land into a deadly kill zone."
+          "label": "2. Multi-Row Depth Lines",
+          "startSec": 12.6,
+          "scale": 2,
+          "originX": 22,
+          "originY": 38,
+          "subtitle": "To the left criss-cross British communication veins threading rear support trenches toward front sap craters smeared white by constant mortar fire."
         },
         {
           "id": "b3",
-          "label": "3. Deadly Deadlock",
-          "startSec": 22.1,
-          "scale": 1.15,
+          "label": "3. Why Breakthrough Looked Impossible",
+          "startSec": 23.6,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Even huge artillery barrages warned defenders exactly where to reinforce. Why did defence beat attack so consistently on the Western Front?"
+          "originY": 50,
+          "subtitle": "Every line you see backed another barbed-wire belt behind it—so why did machine guns, poison gas, and mud turn heroism into industrial attrition?"
         }
       ]
     },
     "ed4ww_l07_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:33)",
+      "ctaLabel": "Enter the Scene (0:34)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_7_banner"
       ],
@@ -952,43 +952,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
       "audio": "/audio/source_tours/ed4ww_l07_banner.mp3",
-      "audioHash": "e69447b45bd162cb",
+      "audioHash": "7c34a7592b12723c",
       "credit": "British Supporting Troops Advancing Under Shellfire at the Battle of Ginchy, Somme (9 September 1916) (9 September 1916) • Imperial War Museums, London",
-      "durationSec": 32.7,
+      "durationSec": 33.8,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Under Shellfire",
+          "label": "1. Distant Tiny Silhouettes",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Follow the thin line of British troops advancing through smoke and shell-ploughed earth near Ginchy on the Somme in September 1916."
+          "scale": 2,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Along the bare ridge horizon moves a thin broken line of tiny soldier silhouettes stepping straight toward drifting white German shell smoke."
         },
         {
           "id": "b2",
-          "label": "2. Year of Attrition",
-          "startSec": 10.7,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Verdun, the Somme, and Passchendaele replaced hopes of decisive breakthrough with grinding battles of attrition measured in exhaustion and shells."
+          "label": "2. Sheltering Inside Craters",
+          "startSec": 11,
+          "scale": 2,
+          "originX": 46,
+          "originY": 80,
+          "subtitle": "Wait down inside the mud-rimmed crater in the foreground: one helmeted soldier in heavy pack crouches ready to climb up behind the next wave."
         },
         {
           "id": "b3",
-          "label": "3. Staggering Toll",
-          "startSec": 20.8,
-          "scale": 1.15,
+          "label": "3. Butchers or Grim Necessity?",
+          "startSec": 23.1,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Over a million men fell on the Somme alone for tiny strips of shattered ground. How costly did industrial warfare truly become?"
+          "originY": 50,
+          "subtitle": "From Verdun’s meat-grinder to the Somme’s 57,470 first-day casualties and Passchendaele’s swamp—were generals callous butchers or grinding Germany down fatally?"
         }
       ]
     },
     "ed4ww_l07_src_b": {
       "mode": "source_zoom",
       "voice": "British Male Historian",
-      "ctaLabel": "Guided Source Tour (0:45)",
+      "ctaLabel": "Guided Source Tour (0:38)",
       "watchQuestion": "Should Haig have called off Passchendaele once heavy autumn rain began?",
       "matchSourceIds": [
         "igcse_edexcel_ww1_l7_src_d"
@@ -997,36 +997,36 @@
       "eyebrow": "SOURCE D • KT 4.2",
       "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
       "audio": "/audio/source_tours/ed4ww_l07_src_b.mp3",
-      "audioHash": "5e2e24cae12c0e3e",
+      "audioHash": "d846159448bb6a14",
       "credit": "IWM caption : \"THE THIRD BATTLE OF YPRES. Battle of Poelcappelle: Manhandling an 18-pounder field gun through the mud near Langemarck, 16 October 1917.\"\n\nComment : The Battle of Poelcappelle was fought on 9th October. If (1917-10-16) • Wikimedia Commons",
-      "durationSec": 44.7,
+      "durationSec": 37.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Look Closely",
+          "label": "1. Wheel Sunk Past Axle",
           "startSec": 0,
-          "scale": 1.42,
-          "originX": 48,
-          "originY": 42,
-          "subtitle": "Count the silhouettes straining against this single eighteen-pounder field gun near Chateau Wood in autumn 1917. Over twenty British artillerymen in muddy greatcoats are needed just to drag one cannon forward."
+          "scale": 2,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Watch over twenty straining mud-caked gunners pushing wooden wheels and rope traces trying to drag one sunken eighteen-pounder inch by inch through liquid clay."
         },
         {
           "id": "b2",
-          "label": "2. The Mud Trap",
-          "startSec": 14.1,
-          "scale": 1.55,
-          "originX": 54,
-          "originY": 78,
-          "subtitle": "Drop your eyes to those splintered wooden duckboards tossed across liquid clay. Weeks of heavy shellfire had smashed Flanders drainage ditches before the heaviest rains in thirty years turned the battlefield into a swamp."
+          "label": "2. Shattered Duckboards Below",
+          "startSec": 13.6,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 82,
+          "subtitle": "Across the bottom ditch tilt splintered wooden duckboard slats—one misstep off timber planks could swallow pack mules and exhausted men whole."
         },
         {
           "id": "b3",
-          "label": "3. Beyond the Frame",
-          "startSec": 29.5,
-          "scale": 1.04,
+          "label": "3. Shelling Broke Flanders Drains",
+          "startSec": 25.5,
+          "scale": 1.12,
           "originX": 50,
           "originY": 50,
-          "subtitle": "This official wartime photograph captured exhaustion and teamwork—not the dead hidden beneath the mud. Ask what a state photographer chose to show, and how that shapes our view of attrition in 1917."
+          "subtitle": "Months of preparatory British bombardment shattered Belgian drainage pipes before autumn downpours arrived—turning Third Ypres into infantry warfare’s bitterest bog."
         }
       ]
     },
@@ -1078,7 +1078,7 @@
     "ed4ww_l08_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:32)",
+      "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_8_banner"
       ],
@@ -1086,43 +1086,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
       "audio": "/audio/source_tours/ed4ww_l08_banner.mp3",
-      "audioHash": "4e2a68f8a0aff33f",
+      "audioHash": "9c9b515b8cb1a764",
       "credit": "HMS 'Maenad' at the Battle of Jutland, 31 May-1 June 1916\nSigned in red by the artist, lower right, 'J. Feteridge' and inscribed 'MAENAD' on the stern of the ship lower left. This (unframed) oil painting is executed on t (circa 1916 ?) • Wikimedia Commons",
-      "durationSec": 31.6,
+      "durationSec": 42,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Clash of Steel",
+          "label": "1. Stern of HMS Maenad",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Catch the violent spray and rolling gunsmoke surrounding HMS Maenad during the massive Battle of Jutland in late May 1916."
+          "scale": 2.15,
+          "originX": 16,
+          "originY": 84,
+          "subtitle": "Start in the bottom left corner on the ochre stern deck of British destroyer HMS Maenad, churning white wake through dark water while tiny figures cling around her aft gun."
         },
         {
           "id": "b2",
-          "label": "2. Jutland, May 1916",
-          "startSec": 9.4,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Two hundred and fifty steel warships clashed in the North Sea, costing Britain heavier ship losses before the German fleet slipped home."
+          "label": "2. Shell-Splashes in the Dark",
+          "startSec": 13.3,
+          "scale": 1.95,
+          "originX": 48,
+          "originY": 64,
+          "subtitle": "Follow the four ghostly white columns of water erupting across the pitch-black North Sea—near-misses from heavy German naval shells during the clash off Jutland in May 1916."
         },
         {
           "id": "b3",
-          "label": "3. Control of the Sea",
-          "startSec": 19.7,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Yet Britain kept its iron blockade firmly locked across German ports. Ask why strategic sea control mattered far more than a single naval score."
+          "label": "3. Silhouettes on the Horizon",
+          "startSec": 25.3,
+          "scale": 2,
+          "originX": 74,
+          "originY": 18,
+          "subtitle": "Lift your eyes into the smoky mist at upper right, where the huge dark outlines of enemy battleships loom. Britain lost more ships at Jutland, yet Germany’s High Seas Fleet never broke the Royal Navy blockade."
         }
       ]
     },
     "ed4ww_l09_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:31)",
+      "ctaLabel": "Enter the Scene (0:42)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_9_banner"
       ],
@@ -1130,43 +1130,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.1 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l09_banner.mp3",
-      "audioHash": "baa74ef2b0092c97",
+      "audioHash": "a3c002788f564d97",
       "credit": "Crowds packing Berlin streets in November 1918 rallying behind a new civilian government ending the war (Public Domain).",
-      "durationSec": 31,
+      "durationSec": 42.5,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Packed Boulevards",
+          "label": "1. Against Terror Placard",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look across these vast crowds surging down Berlin’s grand avenue in November 1918 as imperial rule collapsed after four years of total war."
+          "scale": 2.15,
+          "originX": 22,
+          "originY": 28,
+          "subtitle": "Read the bold oval placard mounted above the lorry cab on the left: For the Ebert-Scheidemann Government, against terror! By November 1918, Kaiser Wilhelm’s empire had collapsed into street politics."
         },
         {
           "id": "b2",
-          "label": "2. Monarchy Falls",
-          "startSec": 11.4,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Sparked by mutinous sailors at Kiel, nationwide revolution swept through Munich, Hamburg, and the capital within a single extraordinary week."
+          "label": "2. Brass Band on the Truck",
+          "startSec": 14.4,
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 36,
+          "subtitle": "Look right beside the sign into the open truck bed: gleaming trombones and tubas poke above the crowd as musicians rally Berliners behind the new provisional republic."
         },
         {
           "id": "b3",
-          "label": "3. New Republic",
-          "startSec": 21.4,
-          "scale": 1.15,
-          "originX": 50,
-          "originY": 45,
-          "subtitle": "Civilian leaders hastily proclaimed a republic and signed the Armistice—inheriting bitter defeat, hunger, and a deeply divided nation."
+          "label": "3. Soldiers & Civilians Together",
+          "startSec": 27.4,
+          "scale": 1.45,
+          "originX": 56,
+          "originY": 72,
+          "subtitle": "Sweep across the dense sea of peaked military caps mixed with civilian bowler hats. Years of naval blockade, Turnip Winter hunger, and military defeat had finally shattered Germany’s home front."
         }
       ]
     },
     "ed4ww_l10_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:33)",
+      "ctaLabel": "Enter the Scene (0:37)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_10_banner"
       ],
@@ -1174,36 +1174,36 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.2 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l10_banner.mp3",
-      "audioHash": "d19a6d41436ee5e4",
+      "audioHash": "99d65cb258f589a8",
       "credit": "30th Infantry Division Commanding General E. M. Lewis and Staff Montbrehain, France 20 October 1918 (1936) • Wikimedia Commons",
-      "durationSec": 33,
+      "durationSec": 37.3,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Fresh Allies",
+          "label": "1. Fresh Leather & Uniforms",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Study this October 1918 Signal Corps portrait of Major General Lewis and his American staff officers standing together in liberated France."
+          "scale": 2,
+          "originX": 52,
+          "originY": 44,
+          "subtitle": "Standing tall along brick steps in crisp Sam Browne leather belts and overseas caps pose American 30th Division officers just weeks before the Armistice."
         },
         {
           "id": "b2",
-          "label": "2. Crossing the Atlantic",
-          "startSec": 11.3,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "For nearly three years President Wilson kept the United States neutral—until unrestricted U-boat attacks and the intercepted Zimmermann Telegram forced Congress’s hand."
+          "label": "2. Signal Corps Stamp Left",
+          "startSec": 12.2,
+          "scale": 2,
+          "originX": 18,
+          "originY": 80,
+          "subtitle": "Note the U.S. Signal Corps crossed-flags stamp and neatly printed roster naming Montbrehain—showing fresh American divisions punching straight into broken Hindenburg defences."
         },
         {
           "id": "b3",
-          "label": "3. Tipping the Balance",
-          "startSec": 23.2,
-          "scale": 1.15,
+          "label": "3. Russia Out, America In",
+          "startSec": 23.4,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Fresh American troops, industrial factories, and loans finally tipped the balance of exhaustion decisively toward the Allies."
+          "originY": 50,
+          "subtitle": "When Lenin pulled shattered Russia out of the war in March 1918, how did fresh US dollars, steel, and two million Doughboys tip victory decisively West?"
         }
       ]
     },
@@ -1255,7 +1255,7 @@
     "ed4ww_l11_banner": {
       "mode": "banner_intro",
       "voice": "British Male Historian",
-      "ctaLabel": "Enter the Scene (0:33)",
+      "ctaLabel": "Enter the Scene (0:41)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_11_banner"
       ],
@@ -1263,43 +1263,43 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.3 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l11_banner.mp3",
-      "audioHash": "8770c08e47d58f76",
+      "audioHash": "d21bf7204a38d1e6",
       "credit": "A message-carrying pigeon being released from a port-hole in the side of a British tank, near Albert, France. It's a Mark V tank of the 10th Battalion, Tank Corps attached to the III Corps during the Battle of Amiens. (1918-08-09) • Wikimedia Commons",
-      "durationSec": 33.1,
+      "durationSec": 41.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Message in Flight",
+          "label": "1. Hand Through Riveted Hull",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Focus on that single hand reaching out from the riveted steel flank of a British tank near Amiens to release a white carrier pigeon."
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 38,
+          "subtitle": "Freeze on that extraordinary junction of centuries: one bare human wrist pushes out a sliding steel porthole releasing a fragile white carrier pigeon into battle."
         },
         {
           "id": "b2",
-          "label": "2. Combined-Arms Shock",
-          "startSec": 11.6,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "After Germany’s huge March 1918 Spring Offensive stalled without enough food or reserves, Allied tanks, planes, and artillery struck back together."
+          "label": "2. Machine-Gun Sponson Beyond",
+          "startSec": 14,
+          "scale": 2,
+          "originX": 64,
+          "originY": 32,
+          "subtitle": "Thick bolted armour plates and an angled sponson barrel announce Britain’s improved Mark V fighting tank advancing across dry August Picardy farmland."
         },
         {
           "id": "b3",
-          "label": "3. Hundred Days",
-          "startSec": 21.7,
-          "scale": 1.15,
+          "label": "3. How Combined Arms Broke Deadlock",
+          "startSec": 26.4,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Advance after advance shattered German morale across the Hundred Days. How did the war swing so swiftly from near-defeat to total victory?"
+          "originY": 50,
+          "subtitle": "On 8 August 1918—Ludendorff’s Black Day—over five hundred tanks teamed cleanly with spotter aircraft and rolling artillery. How did Allies shatter Germany inside three months?"
         }
       ]
     },
     "ed4ww_l12_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "ctaLabel": "Enter the Scene (0:34)",
+      "ctaLabel": "Enter the Scene (0:43)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_12_banner"
       ],
@@ -1307,36 +1307,36 @@
       "eyebrow": "LESSON SCENE SETTER • KT 5.4 • 1905–1918",
       "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l12_banner.mp3",
-      "audioHash": "349cd6a8a5be36ab",
+      "audioHash": "85c49399e1fddf79",
       "credit": "Mutiny of German Sailors at Kiel (November 1918) • German Federal Archives (Bundesarchiv), Koblenz",
-      "durationSec": 33.9,
+      "durationSec": 42.6,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Mutiny at Kiel",
+          "label": "1. Chalk Revolution Slates",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Watch armed German sailors filling the wide streets of Kiel in November 1918—refusing orders to sail out for one last hopeless sea battle."
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 76,
+          "subtitle": "Read the bold white chalk boards gripped proudly at deck level: Soldaten Rat—Soldiers’ Council—and Long live the Socialist Republic."
         },
         {
           "id": "b2",
-          "label": "2. Spread of Revolution",
-          "startSec": 12.5,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "Within days workers’ and soldiers’ councils seized cities across Germany, forcing Kaiser Wilhelm II to abdicate on 9 November."
+          "label": "2. Armbands Over Naval Guns",
+          "startSec": 11.7,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 44,
+          "subtitle": "Notice white armbands tied cleanly round dark sailor sleeves beneath an empty battleship cannon turret—sailors who mutinied rather than fight a suicidal final sortie."
         },
         {
           "id": "b3",
-          "label": "3. November Armistice",
-          "startSec": 22.8,
-          "scale": 1.15,
+          "label": "3. Who Truly Forced Surrender?",
+          "startSec": 26.5,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "With armies crumbling and civilians starving at home, Germany’s new civilian leaders signed the Armistice on 11 November 1918."
+          "originY": 50,
+          "subtitle": "Within days revolt swept Berlin, the Kaiser fled into Dutch exile, and guns stopped on 11 November 1918—did battlefield defeat, hunger, or revolution decide surrender?"
         }
       ]
     },
@@ -1508,7 +1508,7 @@
     "ed4ww_l09_plate_1": {
       "mode": "source_tour",
       "voice": "British Male Historian",
-      "ctaLabel": "Explore This Source (0:31)",
+      "ctaLabel": "Explore This Source (0:22)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_9_plate_1"
       ],
@@ -1519,43 +1519,34 @@
       "eyebrow": "ARCHIVAL PLATE • KT 3.2",
       "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
       "audio": "/audio/source_tours/ed4ww_l09_plate_1.mp3",
-      "audioHash": "c8ae33dbecd40bed",
+      "audioHash": "1cf854e3a0370563",
       "credit": "Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain).",
-      "durationSec": 31,
+      "durationSec": 22.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Imperial Promises",
+          "label": "1. Sharp Gaze & Tunic",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look closely at Kaiser Wilhelm II—whose confident 1914 promise that troops would be home before the leaves fell haunted his empire."
+          "scale": 2,
+          "originX": 48,
+          "originY": 38,
+          "subtitle": "Look at the fierce upturned moustache, high military collar, and Prussian Pour le Mérite cross beneath a restless gaze."
         },
         {
           "id": "b2",
-          "label": "2. Hunger in the Cities",
-          "startSec": 10.6,
-          "scale": 1.65,
-          "originX": 56,
-          "originY": 50,
-          "subtitle": "As the Allied blockade choked imports of grain, fat, and nitrate fertiliser, civilian malnutrition weakened industrial output and triggered bitter strikes."
-        },
-        {
-          "id": "b3",
-          "label": "3. Hollow Authority",
-          "startSec": 21.2,
-          "scale": 1.15,
+          "label": "2. Bismarck Dropped, Entente Forged",
+          "startSec": 9.9,
+          "scale": 1.9,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "By 1918 the gap between military victory propaganda and empty kitchen tables fatally cracked support for the monarchy."
+          "originY": 68,
+          "subtitle": "When Wilhelm II sacked cautious Chancellor Bismarck in 1890 and dropped Russia’s treaty, he accidentally drove isolated France straight into Russia’s arms."
         }
       ]
     },
     "ed4ww_l11_plate_1": {
       "mode": "source_tour",
       "voice": "British Female Historian",
-      "ctaLabel": "Explore This Source (0:35)",
+      "ctaLabel": "Explore This Source (0:37)",
       "matchSourceIds": [
         "igcse_edexcel_ww1_lesson_11_plate_1"
       ],
@@ -1566,36 +1557,36 @@
       "eyebrow": "ARCHIVAL PLATE • KT 4.2",
       "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
       "audio": "/audio/source_tours/ed4ww_l11_plate_1.mp3",
-      "audioHash": "56d2e24770aa1e64",
+      "audioHash": "625d9f9245b76f29",
       "credit": "German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain).",
-      "durationSec": 34.8,
+      "durationSec": 37.1,
       "beats": [
         {
           "id": "b1",
-          "label": "1. Elite Infiltrators",
+          "label": "1. Twin Canvas Grenade Bags",
           "startSec": 0,
-          "scale": 1.45,
-          "originX": 46,
-          "originY": 42,
-          "subtitle": "Look closely at the steel helmet, gas mask, and satchel of grenades strapped across this German stormtrooper advancing in spring 1918."
+          "scale": 2,
+          "originX": 22,
+          "originY": 54,
+          "subtitle": "Look down the left soldier’s wool greatcoat chest—slung tightly with twin heavy canvas pouches stuffed with stick grenades ready for rapid trench assaults."
         },
         {
           "id": "b2",
-          "label": "2. Russia Exits",
-          "startSec": 11.5,
-          "scale": 1.65,
+          "label": "2. Short Carbine & Steel Helm",
+          "startSec": 12.3,
+          "scale": 2,
           "originX": 56,
-          "originY": 50,
-          "subtitle": "Russia’s exit freed half a million battle-hardened German troops, letting Ludendorff launch swift infiltration raids aimed at splitting British and French lines."
+          "originY": 54,
+          "subtitle": "Seen from behind under flared steel Stahlhelm rims, his teammate carries short Mauser rifle, spare stick grenades, water canteen, and canvas breadbag."
         },
         {
           "id": "b3",
-          "label": "3. Final Gamble",
-          "startSec": 23.6,
-          "scale": 1.15,
+          "label": "3. Why Fast Surprise Nearly Worked",
+          "startSec": 24.1,
+          "scale": 1.1,
           "originX": 50,
-          "originY": 45,
-          "subtitle": "Stormtroopers smashed deep into Allied territory—yet exhausted, hungry soldiers outran their own supply carts and stalled short of Paris."
+          "originY": 50,
+          "subtitle": "Dropping stiff linear waves for fast stormtrooper infiltration under fog on 21 March 1918, how did General Ludendorff smash forty miles deep—then stall?"
         }
       ]
     }
