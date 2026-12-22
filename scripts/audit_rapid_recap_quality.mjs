@@ -1,0 +1,360 @@
+#!/usr/bin/env node
+/**
+ * scripts/audit_rapid_recap_quality.mjs
+ *
+ * Automated Quality, Neutrality & Anti-Boilerplate Gate for the HistoryStep
+ * 1-Min Revision Trio (`data/rapid_recap/<unitId>.json` + optional/required
+ * 1-to-1 print card-back sidecar `data/rapid_recap/card_backs_<unitId>.json`).
+ *
+ * Usage:
+ *   node scripts/audit_rapid_recap_quality.mjs --all --require-backs
+ *   node scripts/audit_rapid_recap_quality.mjs --unit=edexcel_medicine
+ *   node scripts/audit_rapid_recap_quality.mjs --unit=edexcel_medicine --allow-missing-backs
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const RECAP_DIR = path.join(ROOT, 'data', 'rapid_recap');
+
+const BANNED_META_RE = /\b(Edexcel|AQA|OCR|iGCSE|IGCSE|Paper\s*[123]|4-mark|8-mark|12-mark|16-mark|Pass\s*1|Pass\s*2|Chip:)\b/i;
+
+const US_SPELLING_RE = /\b(organiz\w*|mobiliz\w*|stabiliz\w*|steriliz\w*|neutraliz\w*|centraliz\w*|terroriz\w*|demilitariz\w*|nationaliz\w*|recogniz\w*|emphasiz\w*|realiz\w*|industrializ\w*|radicaliz\w*|militariz\w*|coloniz\w*|moderniz\w*|color\w*|favor\w*|honors?\b|honored\b|honoring\b|labor\w*|neighbor\w*|program\b|center\b|defense\b)\b/i;
+
+const BOILERPLATE_RE = /\b(played a (key|crucial|major|vital) role|this was important because|changed society forever|had a huge impact|was very important|in conclusion|overall this shows|helped to change history)\b/i;
+
+const VALID_IZE_ALLOWLIST = /^(size|sized|sizes|sizing|prize|prized|prizes|seize|seized|seizes|seizing|capsize|capsized|citizen|citizens|citizenry|horizon|horizons)$/i;
+
+function parseArgs(argv) {
+  const out = { units: [], all: false, requireBacks: false, allowMissingBacks: false };
+  for (const a of argv.slice(2)) {
+    if (a === '--all') out.all = true;
+    else if (a === '--require-backs') out.requireBacks = true;
+    else if (a === '--allow-missing-backs') out.allowMissingBacks = true;
+    else if (a.startsWith('--unit=')) out.units.push(a.slice('--unit='.length).trim());
+  }
+  return out;
+}
+
+function discoverUnits() {
+  if (!fs.existsSync(RECAP_DIR)) return [];
+  return fs.readdirSync(RECAP_DIR)
+    .filter((f) => f.endsWith('.json') && !f.startsWith('card_backs_'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .sort();
+}
+
+function wordCount(str = '') {
+  return String(str).trim().split(/\s+/).filter(Boolean).length;
+}
+
+function checkTextQuality(text, label, errors, warnings) {
+  const s = String(text || '');
+  if (!s.trim()) return;
+  const banned = s.match(BANNED_META_RE);
+  if (banned) errors.push(`${label} BANNED TERM (${banned[0]}): ${s}`);
+  const us = s.match(US_SPELLING_RE);
+  if (us) errors.push(`${label} US SPELLING (${us[0]}): ${s}`);
+  const bp = s.match(BOILERPLATE_RE);
+  if (bp) errors.push(`${label} BOILERPLATE (${bp[0]}): ${s}`);
+  const izeHits = s.match(/\b[a-z]{4,}(ize|ized|izes|izing|ization|izations)\b/gi);
+  if (izeHits) {
+    const suspect = izeHits.filter((w) => !VALID_IZE_ALLOWLIST.test(w));
+    if (suspect.length) warnings.push(`${label} check -ize spelling: ${suspect.join(', ')}`);
+  }
+}
+
+function auditUnit(unitId, opts) {
+  const recapPath = path.join(RECAP_DIR, `${unitId}.json`);
+  const backsPath = path.join(RECAP_DIR, `card_backs_${unitId}.json`);
+  const errors = [];
+  const warnings = [];
+
+  if (!fs.existsSync(recapPath)) {
+    return { unitId, errors: [`Missing main recap file: ${recapPath}`], warnings, stats: null };
+  }
+
+  const data = JSON.parse(fs.readFileSync(recapPath, 'utf8'));
+  const allowedSchemas = new Set(['v3-rapid-map-2pass', 'v4-rapid-map-2pass']);
+  if (!allowedSchemas.has(data.schemaVersion)) {
+    errors.push(`${unitId}: schemaVersion must be "v3-rapid-map-2pass" or "v4-rapid-map-2pass", got ${JSON.stringify(data.schemaVersion)}`);
+  }
+  const lessons = data.lessons;
+  if (!Array.isArray(lessons) || lessons.length === 0) {
+    errors.push(`${unitId}: lessons must be a non-empty array`);
+    return { unitId, errors, warnings, stats: null };
+  }
+
+  const seenIds = new Set();
+  const lessonMap = new Map();
+  let maxHook = 0;
+  let maxChip = 0;
+  let maxJLine = 0;
+
+  for (const lesson of lessons) {
+    const lid = String(lesson.id || '').trim();
+    const ctx = `${unitId}:${lid || '<no-id>'}`;
+    if (!lid) {
+      errors.push(`${ctx}: missing lesson.id`);
+      continue;
+    }
+    if (seenIds.has(lid)) {
+      errors.push(`${ctx}: duplicate lesson.id`);
+      continue;
+    }
+    seenIds.add(lid);
+    lessonMap.set(lid, lesson);
+
+    for (const req of ['kt', 'title', 'lens', 'lensLabel', 'hookQuestion', 'hookSpoken']) {
+      if (!String(lesson[req] || '').trim()) {
+        errors.push(`${ctx}: missing required field "${req}"`);
+      }
+    }
+
+    const hookLen = String(lesson.hookQuestion || '').length;
+    if (hookLen > maxHook) maxHook = hookLen;
+    if (hookLen > 52) errors.push(`${ctx}: hookQuestion length ${hookLen} > 52 ("${lesson.hookQuestion}")`);
+
+    checkTextQuality(lesson.title, `${ctx}.title`, errors, warnings);
+    checkTextQuality(lesson.lensLabel, `${ctx}.lensLabel`, errors, warnings);
+    checkTextQuality(lesson.hookQuestion, `${ctx}.hookQuestion`, errors, warnings);
+    checkTextQuality(lesson.hookSpoken, `${ctx}.hookSpoken`, errors, warnings);
+
+    const nodes = lesson.nodes;
+    if (!Array.isArray(nodes) || nodes.length !== 3) {
+      errors.push(`${ctx}: nodes must have exact length 3`);
+    } else {
+      for (let c = 0; c < 3; c++) {
+        const n = nodes[c] || {};
+        const nCtx = `${ctx}.nodes[${c}]`;
+        for (const nReq of ['tag', 'headline', 'spoken', 'judgementLine', 'judgementSpoken']) {
+          if (!String(n[nReq] || '').trim()) {
+            errors.push(`${nCtx}: missing required field "${nReq}"`);
+          }
+        }
+        const jlLen = String(n.judgementLine || '').length;
+        if (jlLen > maxJLine) maxJLine = jlLen;
+        if (jlLen > 48) errors.push(`${nCtx}: judgementLine length ${jlLen} > 48 ("${n.judgementLine}")`);
+
+        checkTextQuality(n.tag, `${nCtx}.tag`, errors, warnings);
+        checkTextQuality(n.headline, `${nCtx}.headline`, errors, warnings);
+        checkTextQuality(n.spoken, `${nCtx}.spoken`, errors, warnings);
+        checkTextQuality(n.judgementLine, `${nCtx}.judgementLine`, errors, warnings);
+        checkTextQuality(n.judgementSpoken, `${nCtx}.judgementSpoken`, errors, warnings);
+
+        if (!Array.isArray(n.chips) || n.chips.length !== 3) {
+          errors.push(`${nCtx}: chips must have exact length 3`);
+        } else {
+          for (let k = 0; k < 3; k++) {
+            const chip = String(n.chips[k] || '');
+            if (!chip.trim()) errors.push(`${nCtx}.chips[${k}]: empty chip`);
+            if (chip.length > maxChip) maxChip = chip.length;
+            if (chip.length > 24) errors.push(`${nCtx}.chips[${k}]: length ${chip.length} > 24 ("${chip}")`);
+            checkTextQuality(chip, `${nCtx}.chips[${k}]`, errors, warnings);
+          }
+        }
+
+        if (n.boost !== undefined) {
+          if (!Array.isArray(n.boost) || n.boost.length !== 3) {
+            errors.push(`${nCtx}: boost must have exact length 3 when present`);
+          } else {
+            for (let k = 0; k < 3; k++) {
+              const b = String(n.boost[k] || '');
+              if (!b.trim()) errors.push(`${nCtx}.boost[${k}]: empty boost chip`);
+              if (b.length > 28) errors.push(`${nCtx}.boost[${k}]: length ${b.length} > 28 ("${b}")`);
+              checkTextQuality(b, `${nCtx}.boost[${k}]`, errors, warnings);
+            }
+          }
+        }
+
+        if (n.boostDetails !== undefined) {
+          if (!Array.isArray(n.boostDetails) || n.boostDetails.length !== 3) {
+            errors.push(`${nCtx}: boostDetails must have exact length 3 when present`);
+          } else {
+            for (let k = 0; k < 3; k++) {
+              const bd = n.boostDetails[k] || {};
+              for (const f of ['title', 'detail', 'link']) {
+                if (!String(bd[f] || '').trim()) {
+                  errors.push(`${nCtx}.boostDetails[${k}].${f}: empty`);
+                } else {
+                  checkTextQuality(bd[f], `${nCtx}.boostDetails[${k}].${f}`, errors, warnings);
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+
+    const j = lesson.judgement;
+    if (!j || typeof j !== 'object') {
+      errors.push(`${ctx}: missing judgement object`);
+    } else {
+      for (const jReq of ['badge', 'headline', 'sub', 'introSpoken']) {
+        if (!String(j[jReq] || '').trim()) errors.push(`${ctx}.judgement: missing "${jReq}"`);
+      }
+      if (!Number.isInteger(j.winningNodeIndex) || j.winningNodeIndex < 0 || j.winningNodeIndex > 2) {
+        errors.push(`${ctx}.judgement.winningNodeIndex must be integer 0..2, got ${JSON.stringify(j.winningNodeIndex)}`);
+      }
+      checkTextQuality(j.badge, `${ctx}.judgement.badge`, errors, warnings);
+      checkTextQuality(j.headline, `${ctx}.judgement.headline`, errors, warnings);
+      checkTextQuality(j.sub, `${ctx}.judgement.sub`, errors, warnings);
+      checkTextQuality(j.introSpoken, `${ctx}.judgement.introSpoken`, errors, warnings);
+      if (j.counter !== undefined) {
+        const counter = String(j.counter || '').replace(/^\s*or\s+argue[,:]?\s+/i, '').trim();
+        if (!counter) errors.push(`${ctx}.judgement.counter: empty after trimming prefix`);
+        checkTextQuality(counter, `${ctx}.judgement.counter`, errors, warnings);
+      }
+    }
+  }
+
+  let cardBacksCount = 0;
+  let detailMin = Infinity;
+  let detailMax = 0;
+  let linkMin = Infinity;
+  let linkMax = 0;
+
+  if (!fs.existsSync(backsPath)) {
+    if (opts.requireBacks && !opts.allowMissingBacks) {
+      errors.push(`${unitId}: missing required 1-to-1 card backs sidecar (${backsPath})`);
+    }
+  } else {
+    const cb = JSON.parse(fs.readFileSync(backsPath, 'utf8'));
+    const cbLessons = cb.lessons || cb;
+    for (const [lid, lesson] of lessonMap.entries()) {
+      const ctx = `${unitId}:backs:${lid}`;
+      const back = cbLessons[lid];
+      if (!back) {
+        errors.push(`${ctx}: MISSING in sidecar`);
+        continue;
+      }
+      const cols = Array.isArray(back) ? back : (back.columns || back.cols || back.nodes);
+      if (!Array.isArray(cols) || cols.length !== 3) {
+        errors.push(`${ctx}: expected 3 columns`);
+        continue;
+      }
+      const seenDetails = new Set();
+      for (let c = 0; c < 3; c++) {
+        const node = lesson.nodes?.[c];
+        const items = Array.isArray(cols[c]) ? cols[c] : (cols[c]?.items || cols[c]?.chips || cols[c]?.points);
+        if (!Array.isArray(items) || items.length !== 3) {
+          errors.push(`${ctx}[${c}]: expected 3 items`);
+          continue;
+        }
+        for (let k = 0; k < 3; k++) {
+          cardBacksCount++;
+          const it = items[k] || {};
+          const iCtx = `${ctx}[${c}][${k}]`;
+          const expectedTitle = node?.chips?.[k];
+          if (it.title !== expectedTitle) {
+            errors.push(`${iCtx}: title mismatch got ${JSON.stringify(it.title)} vs expected ${JSON.stringify(expectedTitle)}`);
+          }
+          const detail = String(it.detail || '');
+          const link = String(it.link || '');
+          if (/<[^>]+>/.test(detail) || /<[^>]+>/.test(link)) {
+            errors.push(`${iCtx}: contains HTML tag`);
+          }
+          const strippedForSingle = detail.replace(/\*\*[^*]+\*\*/g, '');
+          if (strippedForSingle.includes('*')) {
+            errors.push(`${iCtx}: stray or unbalanced * in detail: ${detail}`);
+          }
+          if (link.includes('*') || /^\s*→/.test(link)) {
+            errors.push(`${iCtx}: invalid * or leading arrow in link: ${link}`);
+          }
+          const boldMatches = [...detail.matchAll(/\*\*([^*]+)\*\*/g)];
+          if (boldMatches.length < 1 || boldMatches.length > 2) {
+            errors.push(`${iCtx}: bold span count=${boldMatches.length} (expected 1-2): ${detail}`);
+          }
+          for (const m of boldMatches) {
+            const bw = wordCount(m[1]);
+            if (bw > 4) warnings.push(`${iCtx}: bold span > 4 words (${bw}): "${m[1]}"`);
+          }
+          const plainDetail = detail.replace(/\*\*/g, '').trim();
+          const normDetail = plainDetail.toLowerCase();
+          if (seenDetails.has(normDetail)) {
+            errors.push(`${iCtx}: duplicate detail inside lesson`);
+          }
+          seenDetails.add(normDetail);
+
+          const dw = wordCount(plainDetail);
+          const lw = wordCount(link);
+          if (dw < detailMin) detailMin = dw;
+          if (dw > detailMax) detailMax = dw;
+          if (lw < linkMin) linkMin = lw;
+          if (lw > linkMax) linkMax = lw;
+
+          if (dw < 16 || dw > 26) {
+            errors.push(`${iCtx}: detail words=${dw} (hard gate 16-26): ${plainDetail}`);
+          } else if (dw < 18 || dw > 24) {
+            warnings.push(`${iCtx}: detail words=${dw} (target 18-24)`);
+          }
+          if (lw < 8 || lw > 15) {
+            errors.push(`${iCtx}: link words=${lw} (hard gate 8-15): ${link}`);
+          } else if (lw < 9 || lw > 13) {
+            warnings.push(`${iCtx}: link words=${lw} (target 9-13)`);
+          }
+
+          checkTextQuality(plainDetail, `${iCtx}.detail`, errors, warnings);
+          checkTextQuality(link, `${iCtx}.link`, errors, warnings);
+        }
+      }
+    }
+    const extraKeys = Object.keys(cbLessons).filter((k) => !seenIds.has(k));
+    if (extraKeys.length) {
+      errors.push(`${unitId}:backs: extra keys not in recap JSON: ${extraKeys.join(', ')}`);
+    }
+  }
+
+  return {
+    unitId,
+    errors,
+    warnings,
+    stats: {
+      lessons: lessons.length,
+      cardBacks: cardBacksCount,
+      maxHook,
+      maxChip,
+      maxJLine,
+      detailRange: cardBacksCount ? `${detailMin}..${detailMax}` : 'n/a',
+      linkRange: cardBacksCount ? `${linkMin}..${linkMax}` : 'n/a',
+    },
+  };
+}
+
+function main() {
+  const opts = parseArgs(process.argv);
+  const units = opts.all ? discoverUnits() : opts.units;
+  if (!units.length) {
+    console.error('Usage: node scripts/audit_rapid_recap_quality.mjs --all | --unit=<unitId> [--require-backs] [--allow-missing-backs]');
+    process.exit(1);
+  }
+
+  let totalErrors = 0;
+  let totalWarnings = 0;
+  for (const unitId of units) {
+    const res = auditUnit(unitId, opts);
+    totalErrors += res.errors.length;
+    totalWarnings += res.warnings.length;
+    const s = res.stats;
+    if (s) {
+      console.log(
+        `[${unitId}] lessons=${s.lessons} cardBacks=${s.cardBacks} maxHook=${s.maxHook}/52 maxChip=${s.maxChip}/24 maxJLine=${s.maxJLine}/48 detailWords=${s.detailRange} linkWords=${s.linkRange} errors=${res.errors.length} warnings=${res.warnings.length}`
+      );
+    } else {
+      console.log(`[${unitId}] errors=${res.errors.length} warnings=${res.warnings.length}`);
+    }
+    for (const e of res.errors) console.log(`  ERR: ${e}`);
+    for (const w of res.warnings) console.log(`  WARN: ${w}`);
+  }
+
+  if (totalErrors > 0) {
+    console.error(`\nFAILED: ${totalErrors} error(s), ${totalWarnings} warning(s).`);
+    process.exit(1);
+  }
+  console.log(`\nPASSED: ${units.length} unit(s), 0 errors, ${totalWarnings} warning(s).`);
+}
+
+main();
