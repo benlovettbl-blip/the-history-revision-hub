@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 23,
-  "totalDurationSec": 890.8,
+  "totalDurationSec": 890.7,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -2806,8 +2806,8 @@
       "lensLabel": "3 GROUPS + VERDICT",
       "hookQuestion": "How Were Non-Jewish Minorities Targeted?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_4b.mp3",
-      "totalAudioDuration": 47.04,
-      "avgWpm": 142.9,
+      "totalAudioDuration": 46.96,
+      "avgWpm": 143.1,
       "nodes": [
         {
           "tag": "SLAVS & ROMA",
@@ -2827,16 +2827,16 @@
         },
         {
           "tag": "GAY MEN",
-          "headline": "Paragraph 175 & ‘Asocials’ Jailed",
+          "headline": "1935 Law Against Gay Men",
           "chips": [
-            "Paragraph 175 tough",
+            "Harsh 1935 law",
             "~50,000 men jailed",
             "Sent to prison camps"
           ],
           "color": "#F59E0B",
           "judgementLine": "Crushed lives seen as ‘unproductive’",
           "boost": [
-            "1935 law broadened scope",
+            "Paragraph 175 (1935)",
             "100k arrested (1933–45)",
             "Pink triangle camp badge"
           ]
@@ -2883,41 +2883,41 @@
         {
           "stageIdx": 2,
           "start": 10.82,
-          "dur": 8.22,
-          "voiceEnd": 8.08,
-          "spoken": "Second, tougher Paragraph 175 laws led to around fifty thousand gay men convicted, with thousands sent to brutal prison camps."
+          "dur": 8.14,
+          "voiceEnd": 8,
+          "spoken": "Second, a harsh 1935 anti-gay law led to around fifty thousand men convicted, with thousands sent to brutal prison camps."
         },
         {
           "stageIdx": 3,
-          "start": 19.04,
+          "start": 18.96,
           "dur": 8.98,
           "voiceEnd": 8.74,
           "spoken": "Third, the 1933 Health Law forced sterilisation on over three hundred and fifty thousand disabled people, before 1939 T4 killings began."
         },
         {
           "stageIdx": 4,
-          "start": 28.02,
+          "start": 27.94,
           "dur": 5.53,
           "voiceEnd": 5.39,
           "spoken": "Verdict: the 1939 T4 killings crossed the darkest line — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 33.55,
+          "start": 33.47,
           "dur": 4.66,
           "voiceEnd": 4.52,
           "spoken": "Roma families faced strict bans years before wartime mass deportations."
         },
         {
           "stageIdx": 6,
-          "start": 38.21,
+          "start": 38.13,
           "dur": 4.5,
           "voiceEnd": 4.36,
           "spoken": "Men accused of blocking birth-rate goals faced prison, torture, and camps."
         },
         {
           "stageIdx": 7,
-          "start": 42.71,
+          "start": 42.63,
           "dur": 4.325,
           "voiceEnd": 4.185,
           "spoken": "Disabled citizens were the first group systematically killed by Nazi doctors."
