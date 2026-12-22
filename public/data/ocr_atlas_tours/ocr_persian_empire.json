@@ -1,0 +1,1359 @@
+{
+  "unitId": "ocr_persian_empire",
+  "version": 2,
+  "title": "The Persian Empire: Guided Campaign Tour (559–465 BC)",
+  "subtitle": "Four Classical documentary chapters balancing Herodotus and Aeschylus against Babylonian chronicles, Egyptian stelae, and Achaemenid royal stone",
+  "voices": {
+    "classical_historian_female": {
+      "label": "Lead Classical Historian",
+      "role": "Narrator"
+    },
+    "classical_literary_reader": {
+      "label": "Ancient Greek Source",
+      "role": "Witness"
+    },
+    "classical_epigraphic_reader": {
+      "label": "Royal & Temple Inscription",
+      "role": "Inscription"
+    }
+  },
+  "chapters": [
+    {
+      "id": "KT1",
+      "title": "Cyrus the Great — Founder of Empire",
+      "years": "559–530 BC",
+      "color": "#d97706",
+      "beats": [
+        {
+          "id": "kt1_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Anshan, Ecbatana & Lydia",
+          "text": "In 559 BC, Cyrus ruled the modest kingdom of Anshan. The Nabonidus Chronicle confirms Astyages’ own army mutinied at Ecbatana, handing Media to Cyrus. Marching west into Lydia, King Croesus asked Delphi whether to strike — receiving the famous double-edged reply:",
+          "camera": {
+            "lat": 31.8,
+            "lng": 50.8,
+            "w": 240
+          },
+          "highlightSite": "Anshan (Persis)",
+          "routeProgress": {
+            "KT1": 0.02
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "at Ecbatana",
+              "highlightSite": "Ecbatana",
+              "camera": {
+                "lat": 34.8,
+                "lng": 48,
+                "w": 230
+              },
+              "routeProgress": {
+                "KT1": 0.094
+              },
+              "atSec": 10.42,
+              "atPct": 45.3
+            },
+            {
+              "triggerPhrase": "into Lydia",
+              "highlightSite": "Sardis (Lydia)",
+              "camera": {
+                "lat": 38.6,
+                "lng": 31.5,
+                "w": 245
+              },
+              "routeProgress": {
+                "KT1": 0.398
+              },
+              "atSec": 15.06,
+              "atPct": 65.5
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "title": "Rise of Cyrus of Anshan (559–546 BC)",
+            "locus": "Key Topic 1 • Nabonidus Chronicle II.1–4",
+            "note": "Contemporary Babylonian clay confirms Median troops betrayed Astyages at Ecbatana before Cyrus swept across Anatolia to capture Sardis."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt1_b1.mp3",
+          "durationSec": 23,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 5.4,
+              "text": "In 559 BC, Cyrus ruled the modest kingdom of Anshan."
+            },
+            {
+              "startSec": 6.38,
+              "endSec": 13.12,
+              "text": "The Nabonidus Chronicle confirms Astyages’ own army mutinied at Ecbatana, handing Media to Cyrus."
+            },
+            {
+              "startSec": 14.44,
+              "endSec": 19.06,
+              "text": "Marching west into Lydia, King Croesus asked Delphi whether to strike —"
+            },
+            {
+              "startSec": 20.04,
+              "endSec": 23,
+              "text": "receiving the famous double-edged reply:"
+            }
+          ]
+        },
+        {
+          "id": "kt1_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "label": "Witness: Herodotus 1.53",
+          "text": "If Croesus makes war on the Persians, he will destroy a great empire.",
+          "camera": {
+            "lat": 38.49,
+            "lng": 28.04,
+            "w": 185
+          },
+          "highlightSite": "Sardis (Lydia)",
+          "routeProgress": {
+            "KT1": 0.398
+          },
+          "discussionPrompt": "Herodotus tells Croesus’ downfall as a warning about overconfidence and fate. How might that Greek storytelling lens distort what really drove Persian conquest?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_croesus_pyre_louvre.jpg",
+            "title": "Croesus on the Pyre (Amphora by Myson)",
+            "locus": "Herodotus, Histories 1.53 • Louvre G 197",
+            "quote": "If Croesus makes war on the Persians, he will destroy a great empire.",
+            "speaker": "Oracle of Delphi, reported by Herodotus",
+            "note": "Painted in Athens c. 500–490 BC, barely half a century after Sardis fell — depicting Croesus pouring a libation atop the flames.",
+            "credit": "Musée du Louvre, Paris (G 197)",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 3,
+                "text": "If Croesus makes war on the Persians,"
+              },
+              {
+                "startSec": 3.66,
+                "endSec": 6.66,
+                "text": "he will destroy a great empire."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt1_b2.mp3",
+          "durationSec": 6.66,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.66,
+              "text": "If Croesus makes war on the Persians, he will destroy a great empire."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Opis & the Fall of Babylon",
+          "text": "After crushing resistance at Opis on the Tigris in October 539 BC, Cyrus turned on Babylon. Herodotus imagines engineers diverting the Euphrates — yet the contemporary Nabonidus Chronicle records troops taking Babylon without battle, echoing Cyrus’ own baked-clay foundation cylinder:",
+          "camera": {
+            "lat": 33.4,
+            "lng": 44.8,
+            "w": 195
+          },
+          "highlightSite": "Opis on the Tigris",
+          "routeProgress": {
+            "KT1": 0.643
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "taking Babylon",
+              "highlightSite": "Babylon",
+              "camera": {
+                "lat": 32.6,
+                "lng": 44.6,
+                "w": 185
+              },
+              "routeProgress": {
+                "KT1": 0.654
+              },
+              "atSec": 17.06,
+              "atPct": 71.3
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_nabonidus_chronicle_bm.jpg",
+            "title": "The Nabonidus Chronicle",
+            "locus": "BM 35382 • Herodotus 1.191 vs Babylonian Clay",
+            "note": "Written in Babylon itself, the chronicle records Sippar and Babylon falling without fighting — challenging Herodotus’ dramatic river-diversion siege.",
+            "credit": "British Museum, London (BM 35382)"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt1_b3.mp3",
+          "durationSec": 23.91,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 9,
+              "text": "After crushing resistance at Opis on the Tigris in October 539 BC, Cyrus turned on Babylon."
+            },
+            {
+              "startSec": 9,
+              "endSec": 18.9,
+              "text": "Herodotus imagines engineers diverting the Euphrates — yet the contemporary Nabonidus Chronicle records troops taking Babylon without battle,"
+            },
+            {
+              "startSec": 18.9,
+              "endSec": 23.91,
+              "text": "echoing Cyrus’ own baked-clay foundation cylinder:"
+            }
+          ]
+        },
+        {
+          "id": "kt1_b4",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Royal & Temple Inscription",
+          "label": "Inscription: Cyrus Cylinder",
+          "text": "Marduk searched all countries for a righteous ruler and pronounced the name of Cyrus, king of Anshan — entering Babylon without battle.",
+          "camera": {
+            "lat": 32.54,
+            "lng": 44.42,
+            "w": 170
+          },
+          "highlightSite": "Babylon",
+          "routeProgress": {
+            "KT1": 0.654
+          },
+          "discussionPrompt": "Why would a conqueror buried beneath Babylon’s walls credit Babylon’s own god Marduk — and should historians treat the Cyrus Cylinder as ‘human rights’ or shrewd propaganda?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
+            "title": "The Cyrus Cylinder (Foundation Deposit)",
+            "locus": "BM 90920 • Babylon (539 BC)",
+            "quote": "Marduk searched all countries for a righteous ruler and pronounced the name of Cyrus, king of Anshan — entering Babylon without battle.",
+            "speaker": "Akkadian cuneiform royal proclamation of Cyrus II",
+            "credit": "British Museum, London (BM 90920)",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 5.38,
+                "text": "Marduk searched all countries for a righteous ruler and"
+              },
+              {
+                "startSec": 5.38,
+                "endSec": 9.24,
+                "text": "pronounced the name of Cyrus, king of Anshan —"
+              },
+              {
+                "startSec": 9.62,
+                "endSec": 13.14,
+                "text": "entering Babylon without battle."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt1_b4.mp3",
+          "durationSec": 13.14,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 7.1,
+              "text": "Marduk searched all countries for a righteous ruler and pronounced the name of Cyrus,"
+            },
+            {
+              "startSec": 8.04,
+              "endSec": 13.14,
+              "text": "king of Anshan — entering Babylon without battle."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Pasargadae & the Steppe",
+          "text": "Cyrus built his limestone tomb amid irrigated gardens at Pasargadae, yet accounts of his death in 530 BC collide sharply. Xenophon imagines a peaceful deathbed; Herodotus sends Cyrus onto the Massagetae steppe, defeated by Queen Tomyris:",
+          "camera": {
+            "lat": 30.8,
+            "lng": 53,
+            "w": 240
+          },
+          "highlightSite": "Pasargadae",
+          "routeProgress": {
+            "KT1": 0.78
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "Massagetae steppe",
+              "highlightSite": "Massagetae Steppe Frontier",
+              "camera": {
+                "lat": 38.8,
+                "lng": 58.6,
+                "w": 270
+              },
+              "routeProgress": {
+                "KT1": 1
+              },
+              "atSec": 18.04,
+              "atPct": 80.7
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+            "title": "Tomb of Cyrus at Pasargadae",
+            "locus": "Arrian 6.29 • Herodotus 1.214 vs Xenophon 8.7",
+            "note": "Six limestone steps rising above the plain of Pasargadae — later visited and ordered repaired by Alexander the Great in 324 BC.",
+            "credit": "Pasargadae World Heritage Site, Fars Province"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt1_b5.mp3",
+          "durationSec": 22.34,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 5.52,
+              "text": "Cyrus built his limestone tomb amid irrigated gardens at Pasargadae,"
+            },
+            {
+              "startSec": 6.04,
+              "endSec": 11.42,
+              "text": "yet accounts of his death in 530 BC collide sharply."
+            },
+            {
+              "startSec": 12.56,
+              "endSec": 22.34,
+              "text": "Xenophon imagines a peaceful deathbed; Herodotus sends Cyrus onto the Massagetae steppe, defeated by Queen Tomyris:"
+            }
+          ]
+        },
+        {
+          "id": "kt1_b6",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "label": "Witness: Herodotus 1.214",
+          "text": "I warned you I would quench your thirst for blood — and now I give you your fill!",
+          "camera": {
+            "lat": 41.5,
+            "lng": 61,
+            "w": 240
+          },
+          "highlightSite": "Massagetae Steppe Frontier",
+          "routeProgress": {
+            "KT1": 1
+          },
+          "discussionPrompt": "Compare Herodotus’ bloody defeat under Queen Tomyris with Xenophon’s idealised peaceful death. Why does the historian’s purpose shape which ending survives?",
+          "plate": {
+            "kind": "witness",
+            "title": "Queen Tomyris’ Vengeance (530 BC)",
+            "locus": "Herodotus, Histories 1.214",
+            "quote": "I warned you I would quench your thirst for blood — and now I give you your fill!",
+            "speaker": "Queen Tomyris of the Massagetae, reported by Herodotus",
+            "note": "Herodotus admits many stories circulated about Cyrus’ end — calling this version the most persuasive.",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 3.14,
+                "text": "I warned you I would quench your thirst for"
+              },
+              {
+                "startSec": 3.14,
+                "endSec": 7.55,
+                "text": "blood — and now I give you your fill!"
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt1_b6.mp3",
+          "durationSec": 7.55,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 3.44,
+              "text": "I warned you I would quench your thirst for blood —"
+            },
+            {
+              "startSec": 4.08,
+              "endSec": 7.55,
+              "text": "and now I give you your fill!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT2",
+      "title": "Cambyses II — Pharaoh or Mad Tyrant?",
+      "years": "530–522 BC",
+      "color": "#2563eb",
+      "beats": [
+        {
+          "id": "kt2_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Sinai Crossing & Pelusium",
+          "text": "In 525 BC, Cambyses crossed Sinai with Arabian camel water-trains, broke Egypt at Pelusium, and marched past Memphis toward the Siwah Oasis. Herodotus paints him as a mad tyrant who mocked Egyptian religion and stabbed the sacred Apis bull — yet stone carved in Egypt tells the opposite story:",
+          "camera": {
+            "lat": 31.1,
+            "lng": 32.5,
+            "w": 215
+          },
+          "highlightSite": "Pelusium & Sinai Crossing",
+          "routeProgress": {
+            "KT2": 0.333
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "past Memphis",
+              "highlightSite": "Memphis & Serapeum of Saqqara",
+              "camera": {
+                "lat": 30.1,
+                "lng": 31.1,
+                "w": 195
+              },
+              "routeProgress": {
+                "KT2": 0.399
+              },
+              "atSec": 9.54,
+              "atPct": 37.7
+            },
+            {
+              "triggerPhrase": "Siwah Oasis",
+              "highlightSite": "Siwah Oasis (Oracle of Amun)",
+              "camera": {
+                "lat": 29.6,
+                "lng": 27.9,
+                "w": 225
+              },
+              "routeProgress": {
+                "KT2": 0.521
+              },
+              "atSec": 11.38,
+              "atPct": 45
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "title": "Conquest of Egypt (525 BC)",
+            "locus": "Key Topic 2 • Herodotus 3.4–15, 3.27–29",
+            "note": "Cambyses added Egypt to Persia’s empire using Phoenician fleets and desert logistics — yet Greek writers hostile to Persia branded him insane."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt2_b1.mp3",
+          "durationSec": 25.29,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 9.1,
+              "text": "In 525 BC, Cambyses crossed Sinai with Arabian camel water-trains, broke Egypt at Pelusium,"
+            },
+            {
+              "startSec": 9.1,
+              "endSec": 13.3,
+              "text": "and marched past Memphis toward the Siwah Oasis."
+            },
+            {
+              "startSec": 13.3,
+              "endSec": 20.4,
+              "text": "Herodotus paints him as a mad tyrant who mocked Egyptian religion and stabbed the sacred Apis bull —"
+            },
+            {
+              "startSec": 20.4,
+              "endSec": 25.29,
+              "text": "yet stone carved in Egypt tells the opposite story:"
+            }
+          ]
+        },
+        {
+          "id": "kt2_b2",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Royal & Temple Inscription",
+          "label": "Inscription: Apis Epitaph Stele",
+          "text": "Year six, under the Majesty of Cambyses, King of Upper and Lower Egypt: the sacred god Apis was conducted in peace to his burial.",
+          "camera": {
+            "lat": 29.85,
+            "lng": 31.25,
+            "w": 180
+          },
+          "highlightSite": "Memphis & Serapeum of Saqqara",
+          "routeProgress": {
+            "KT2": 0.399
+          },
+          "discussionPrompt": "This Serapeum epitaph dates to 524 BC — decades before Herodotus wrote. Does it completely disprove Herodotus’ story of Cambyses stabbing the Apis bull?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_apis_stele_cambyses_louvre.jpg",
+            "title": "Sacred Apis Bull & Serapeum Stele",
+            "locus": "Louvre IM 4133 • Saqqara (524 BC)",
+            "quote": "Year six, under the Majesty of Cambyses, King of Upper and Lower Egypt: the sacred god Apis was conducted in peace to his burial.",
+            "speaker": "Egyptian Serapeum Apis Epitaph Stele",
+            "credit": "Musée du Louvre, Paris (IM 4133)",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 3.94,
+                "text": "Year six, under the Majesty of Cambyses,"
+              },
+              {
+                "startSec": 4.72,
+                "endSec": 6.76,
+                "text": "King of Upper and Lower Egypt:"
+              },
+              {
+                "startSec": 7.94,
+                "endSec": 10.28,
+                "text": "the sacred god Apis was conducted"
+              },
+              {
+                "startSec": 10.28,
+                "endSec": 12.68,
+                "text": "in peace to his burial."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt2_b2.mp3",
+          "durationSec": 12.68,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.76,
+              "text": "Year six, under the Majesty of Cambyses, King of Upper and Lower Egypt:"
+            },
+            {
+              "startSec": 7.94,
+              "endSec": 12.68,
+              "text": "the sacred god Apis was conducted in peace to his burial."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Udjahorresnet at Sais",
+          "text": "At Sais, Egyptian admiral and chief physician Udjahorresnet collaborated closely with the Persian king. His green basalt statue preserves an insider eyewitness record of how Cambyses actually governed Egypt’s temples:",
+          "camera": {
+            "lat": 30.96,
+            "lng": 30.77,
+            "w": 185
+          },
+          "highlightSite": "Sais (Temple of Neith)",
+          "routeProgress": {
+            "KT2": 0.37
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Collaborating Elite at Sais",
+            "locus": "Vatican Museum Inv. 22690 • c. 519 BC",
+            "note": "Udjahorresnet drafted Cambyses’ full Egyptian pharaonic title (‘Offspring of Ra’) and guided Persian religious patronage inside the Delta."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt2_b3.mp3",
+          "durationSec": 17.99,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 7.8,
+              "text": "At Sais, Egyptian admiral and chief physician Udjahorresnet collaborated closely with the Persian king."
+            },
+            {
+              "startSec": 8.8,
+              "endSec": 17.99,
+              "text": "His green basalt statue preserves an insider eyewitness record of how Cambyses actually governed Egypt’s temples:"
+            }
+          ]
+        },
+        {
+          "id": "kt2_b4",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Royal & Temple Inscription",
+          "label": "Inscription: Udjahorresnet",
+          "text": "He commanded that all foreigners be expelled from the Temple of Neith, and purified the shrine just as earlier kings had done.",
+          "camera": {
+            "lat": 30.96,
+            "lng": 30.77,
+            "w": 170
+          },
+          "highlightSite": "Sais (Temple of Neith)",
+          "routeProgress": {
+            "KT2": 0.37
+          },
+          "discussionPrompt": "Udjahorresnet served both Egyptian pharaohs and Persian kings. What bias might shape his autobiography — and how does it compare with Herodotus’ angry priests?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_udjahorresnet_vatican.jpg",
+            "title": "Statue of Udjahorresnet (Green Basalt)",
+            "locus": "Vatican Museum Inv. 22690 • Sais",
+            "quote": "He commanded that all foreigners be expelled from the Temple of Neith, and purified the shrine just as earlier kings had done.",
+            "speaker": "Udjahorresnet, Chief Physician & Director of the Palace",
+            "credit": "Vatican Museums, Rome (Inv. 22690)",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 4.56,
+                "text": "He commanded that all foreigners be expelled from the"
+              },
+              {
+                "startSec": 4.56,
+                "endSec": 9.7,
+                "text": "Temple of Neith, and purified the shrine just as"
+              },
+              {
+                "startSec": 9.7,
+                "endSec": 11.73,
+                "text": "earlier kings had done."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt2_b4.mp3",
+          "durationSec": 11.73,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 5.74,
+              "text": "He commanded that all foreigners be expelled from the Temple of Neith,"
+            },
+            {
+              "startSec": 6.66,
+              "endSec": 11.73,
+              "text": "and purified the shrine just as earlier kings had done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT3",
+      "title": "Darius I — Usurper, Organiser & Marathon",
+      "years": "522–486 BC",
+      "color": "#7c3aed",
+      "beats": [
+        {
+          "id": "kt3_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Coup & the Rock of Bisitun",
+          "text": "When Cambyses died in 522 BC, civil war convulsed the empire. Darius seized the throne, claiming he had overthrown an impostor — Gaumata the Magus — not Cyrus’ true son Bardiya. High on the cliff at Bisitun, he carved his trilingual victory into living rock:",
+          "camera": {
+            "lat": 34.39,
+            "lng": 47.43,
+            "w": 225
+          },
+          "highlightSite": "Bisitun Rock",
+          "routeProgress": {
+            "KT3": 0.245
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "The Succession Crisis of 522 BC",
+            "locus": "Key Topic 3 • DB §10–20 vs Herodotus 3.61–79",
+            "note": "Many modern historians suspect Darius invented the ‘false Bardiya’ story to justify murdering Cyrus’ legitimate son."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt3_b1.mp3",
+          "durationSec": 24.68,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.28,
+              "text": "When Cambyses died in 522 BC, civil war convulsed the empire."
+            },
+            {
+              "startSec": 7.46,
+              "endSec": 13.58,
+              "text": "Darius seized the throne, claiming he had overthrown an impostor — Gaumata the Magus —"
+            },
+            {
+              "startSec": 14.04,
+              "endSec": 19.44,
+              "text": "not Cyrus’ true son Bardiya. High on the cliff at Bisitun,"
+            },
+            {
+              "startSec": 19.9,
+              "endSec": 24.68,
+              "text": "he carved his trilingual victory into living rock:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b2",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Royal & Temple Inscription",
+          "label": "Inscription: Bisitun Relief",
+          "text": "King Darius proclaims: by the favour of Ahuramazda I am king. In one single year I fought nineteen battles and captured nine rebel kings.",
+          "camera": {
+            "lat": 34.39,
+            "lng": 47.43,
+            "w": 195
+          },
+          "highlightSite": "Bisitun Rock",
+          "routeProgress": {
+            "KT3": 0.245
+          },
+          "discussionPrompt": "Darius carved Bisitun 100 metres up a cliff in three languages and sent copies across the empire. What makes this both a vital source and extreme royal propaganda?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
+            "title": "Behistun / Bisitun Cliff Relief (DB §52)",
+            "locus": "Kermanshah Province, Iran (c. 520 BC)",
+            "quote": "King Darius proclaims: by the favour of Ahuramazda I am king. In one single year I fought nineteen battles and captured nine rebel kings.",
+            "speaker": "Old Persian, Elamite & Babylonian royal inscription of Darius I",
+            "credit": "UNESCO World Heritage Site, Bisitun",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 6.06,
+                "text": "King Darius proclaims: by the favour of Ahuramazda I"
+              },
+              {
+                "startSec": 6.06,
+                "endSec": 10.82,
+                "text": "am king. In one single year I fought nineteen"
+              },
+              {
+                "startSec": 10.82,
+                "endSec": 14.88,
+                "text": "battles and captured nine rebel kings."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt3_b2.mp3",
+          "durationSec": 14.88,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.6,
+              "text": "King Darius proclaims: by the favour of Ahuramazda I am king."
+            },
+            {
+              "startSec": 7.86,
+              "endSec": 14.88,
+              "text": "In one single year I fought nineteen battles and captured nine rebel kings."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Persepolis, Darics & Royal Road",
+          "text": "Securing borders from the Indus to the Danube, Darius rebuilt empire from Susa and Persepolis. He struck standard Gold Daric coins, dug a Red Sea canal, and linked twenty satrapies along the Royal Road west to Sardis.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 51,
+            "w": 245
+          },
+          "highlightSite": "Susa & Persepolis",
+          "routeProgress": {
+            "KT3": 0.245
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "to Sardis",
+              "highlightSite": "Sardis (Lydia)",
+              "camera": {
+                "lat": 37.8,
+                "lng": 33,
+                "w": 265
+              },
+              "routeProgress": {
+                "KT3": 0.853
+              },
+              "atSec": 16.78,
+              "atPct": 92.9
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+            "title": "Achaemenid Gold Daric Coin",
+            "locus": "Imperial Standard Currency (c. 515–486 BC)",
+            "note": "Showing the Great King as royal archer, high-purity Darics financed satrap armies, mercenaries, and tribute across three continents.",
+            "credit": "Classical Achaemenid Mint"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt3_b3.mp3",
+          "durationSec": 18.07,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 7.44,
+              "text": "Securing borders from the Indus to the Danube, Darius rebuilt empire from Susa and Persepolis."
+            },
+            {
+              "startSec": 8.04,
+              "endSec": 12.52,
+              "text": "He struck standard Gold Daric coins, dug a Red Sea canal,"
+            },
+            {
+              "startSec": 13.26,
+              "endSec": 18.07,
+              "text": "and linked twenty satrapies along the Royal Road west to Sardis."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Ionian Revolt & Marathon",
+          "text": "When Athens aided Ionian rebels burning Sardis in 498 BC, Darius crushed Miletus and sent a naval strike across the Aegean. In 490 BC, Athenian hoplites stood outnumbered on the plain of Marathon — and Herodotus captures their shock tactic:",
+          "camera": {
+            "lat": 38.49,
+            "lng": 28.04,
+            "w": 195
+          },
+          "highlightSite": "Sardis (Lydia)",
+          "routeProgress": {
+            "KT3": 0.853
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "crushed Miletus",
+              "highlightSite": "Miletus (Ionia)",
+              "camera": {
+                "lat": 37.53,
+                "lng": 27.28,
+                "w": 185
+              },
+              "routeProgress": {
+                "KT3": 0.897
+              },
+              "atSec": 6.58,
+              "atPct": 30.8
+            },
+            {
+              "triggerPhrase": "of Marathon",
+              "highlightSite": "Marathon",
+              "camera": {
+                "lat": 38.15,
+                "lng": 24.4,
+                "w": 180
+              },
+              "routeProgress": {
+                "KT3": 1
+              },
+              "atSec": 16.52,
+              "atPct": 77.3
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
+            "title": "Greek Hoplite & Persian Warrior Kylix",
+            "locus": "Attic Red-Figure Cup (c. 480 BC)",
+            "note": "Heavy bronze hoplite shields and thrusting spears clashed at close range against lighter Persian wicker shields and composite bows.",
+            "credit": "National Museums Scotland / Attic Collection"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt3_b4.mp3",
+          "durationSec": 21.37,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 5.74,
+              "text": "When Athens aided Ionian rebels burning Sardis in 498 BC,"
+            },
+            {
+              "startSec": 6.36,
+              "endSec": 10.8,
+              "text": "Darius crushed Miletus and sent a naval strike across the Aegean."
+            },
+            {
+              "startSec": 11.52,
+              "endSec": 17.1,
+              "text": "In 490 BC, Athenian hoplites stood outnumbered on the plain of Marathon —"
+            },
+            {
+              "startSec": 17.92,
+              "endSec": 21.37,
+              "text": "and Herodotus captures their shock tactic:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b5",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "label": "Witness: Herodotus 6.112",
+          "text": "They were the first Greeks we know of to charge the enemy at a run, and the first to endure the sight of Persian dress.",
+          "camera": {
+            "lat": 38.15,
+            "lng": 23.97,
+            "w": 165
+          },
+          "highlightSite": "Marathon",
+          "routeProgress": {
+            "KT3": 1
+          },
+          "discussionPrompt": "Herodotus claims Athenians charged at a full run wearing heavy bronze armour. Why might later Athenian memory exaggerate Marathon’s miracle — and what still rings true?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_corinthian_bronze_helmet.jpg",
+            "title": "Greek Bronze Corinthian Helmet",
+            "locus": "Herodotus, Histories 6.112 (490 BC)",
+            "quote": "They were the first Greeks we know of to charge the enemy at a run, and the first to endure the sight of Persian dress.",
+            "speaker": "Herodotus of Halicarnassus, describing Marathon",
+            "credit": "Archaeological Museum Collection (Corinthian Type)",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 2.92,
+                "text": "They were the first Greeks we know of to"
+              },
+              {
+                "startSec": 2.92,
+                "endSec": 4.78,
+                "text": "charge the enemy at a run,"
+              },
+              {
+                "startSec": 5.64,
+                "endSec": 7.46,
+                "text": "and the first to endure"
+              },
+              {
+                "startSec": 7.46,
+                "endSec": 10.07,
+                "text": "the sight of Persian dress."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt3_b5.mp3",
+          "durationSec": 10.07,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 4.78,
+              "text": "They were the first Greeks we know of to charge the enemy at a run,"
+            },
+            {
+              "startSec": 5.64,
+              "endSec": 10.07,
+              "text": "and the first to endure the sight of Persian dress."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b6",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Unfinished Vengeance",
+          "text": "Marathon barely grazed Persian borders, yet shattered the myth of Persian invincibility. Darius died in 486 BC preparing a vast return — handing both empire and vengeance to his son Xerxes.",
+          "camera": {
+            "lat": 37.8,
+            "lng": 28,
+            "w": 240
+          },
+          "highlightSite": "Marathon",
+          "routeProgress": {
+            "KT3": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Transition from Darius I to Xerxes I",
+            "locus": "Herodotus 7.1–3 • 490–486 BC",
+            "note": "An Egyptian revolt delayed Persia’s counter-invasion by four years, giving Athens time to expand its silver-funded trireme fleet."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt3_b6.mp3",
+          "durationSec": 16.55,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.3,
+              "text": "Marathon barely grazed Persian borders, yet shattered the myth of Persian invincibility."
+            },
+            {
+              "startSec": 7.3,
+              "endSec": 11.82,
+              "text": "Darius died in 486 BC preparing a vast return —"
+            },
+            {
+              "startSec": 12.4,
+              "endSec": 16.55,
+              "text": "handing both empire and vengeance to his son Xerxes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT4",
+      "title": "Xerxes I — Bridges, Salamis & Persepolis",
+      "years": "486–465 BC",
+      "color": "#dc2626",
+      "beats": [
+        {
+          "id": "kt4_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Hellespont & Mount Athos",
+          "text": "After crushing revolts in Egypt and Babylon, Xerxes launched the largest invasion Europe had seen. In 480 BC he bridged the Hellespont and cut a canal across Mount Athos — feats Herodotus cast as royal arrogance against the gods.",
+          "camera": {
+            "lat": 38.8,
+            "lng": 27.6,
+            "w": 195
+          },
+          "highlightSite": "Sardis (Lydia)",
+          "routeProgress": {
+            "KT4": 0.05
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "the Hellespont",
+              "highlightSite": "Hellespont Bridges",
+              "camera": {
+                "lat": 40,
+                "lng": 26.2,
+                "w": 175
+              },
+              "routeProgress": {
+                "KT4": 0.295
+              },
+              "atSec": 10.02,
+              "atPct": 55.8
+            },
+            {
+              "triggerPhrase": "Mount Athos",
+              "highlightSite": "Mount Athos Canal",
+              "camera": {
+                "lat": 40.1,
+                "lng": 24.4,
+                "w": 175
+              },
+              "routeProgress": {
+                "KT4": 0.529
+              },
+              "atSec": 12.42,
+              "atPct": 69.1
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_xerxes_relief_persepolis.jpg",
+            "title": "Relief of Xerxes I, Persepolis",
+            "locus": "Key Topic 4 • Herodotus 7.22–24, 7.35–36",
+            "note": "Herodotus claims Xerxes whipped the stormy Hellespont; Persian records instead emphasize royal engineering, logistics, and obedience.",
+            "credit": "Persepolis Terrace, Fars Province"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt4_b1.mp3",
+          "durationSec": 17.97,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.78,
+              "text": "After crushing revolts in Egypt and Babylon, Xerxes launched the largest invasion Europe had seen."
+            },
+            {
+              "startSec": 7.58,
+              "endSec": 13.32,
+              "text": "In 480 BC he bridged the Hellespont and cut a canal across Mount Athos —"
+            },
+            {
+              "startSec": 13.8,
+              "endSec": 17.97,
+              "text": "feats Herodotus cast as royal arrogance against the gods."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Thermopylae & Burning Athens",
+          "text": "At Thermopylae, Spartans held Xerxes’ Immortals for three bloody days until betrayal turned the pass. Sweeping south, Xerxes burned the empty Athenian Acropolis — then rowed into the narrow trap of Salamis, immortalised eight years later by Athenian veteran Aeschylus:",
+          "camera": {
+            "lat": 38.8,
+            "lng": 22.8,
+            "w": 175
+          },
+          "highlightSite": "Thermopylae & Artemisium",
+          "routeProgress": {
+            "KT4": 0.758
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "Athenian Acropolis",
+              "highlightSite": "Athens & Straits of Salamis",
+              "camera": {
+                "lat": 38.05,
+                "lng": 23.5,
+                "w": 165
+              },
+              "routeProgress": {
+                "KT4": 0.951
+              },
+              "atSec": 11.54,
+              "atPct": 54.8
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+            "title": "Excavated Arrowheads from Thermopylae",
+            "locus": "Herodotus 7.211–226 • 8.51–54 (480 BC)",
+            "note": "Hundreds of bronze Persian arrowheads and spearheads unearthed at Kolonos Hill corroborate the desperate final stand of August 480 BC.",
+            "credit": "National Archaeological Museum, Athens"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt4_b2.mp3",
+          "durationSec": 21.04,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 7.68,
+              "text": "At Thermopylae, Spartans held Xerxes’ Immortals for three bloody days until betrayal turned the pass."
+            },
+            {
+              "startSec": 8.92,
+              "endSec": 12.66,
+              "text": "Sweeping south, Xerxes burned the empty Athenian Acropolis —"
+            },
+            {
+              "startSec": 13.46,
+              "endSec": 21.04,
+              "text": "then rowed into the narrow trap of Salamis, immortalised eight years later by Athenian veteran Aeschylus:"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b3",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Greek Source",
+          "label": "Witness: Aeschylus, The Persians",
+          "text": "Onward, sons of the Greeks! Set free your fatherland, set free your children, your wives, and the shrines of your ancestral gods — now the contest is for everything!",
+          "camera": {
+            "lat": 37.95,
+            "lng": 23.56,
+            "w": 155
+          },
+          "highlightSite": "Athens & Straits of Salamis",
+          "routeProgress": {
+            "KT4": 0.951
+          },
+          "discussionPrompt": "Aeschylus fought at Salamis and staged The Persians in Athens in 472 BC. What makes his play uniquely valuable — and why must we still read it cautiously?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_lenormant_trireme_relief.jpg",
+            "title": "Athenian Lenormant Trireme Relief",
+            "locus": "Aeschylus, The Persians 402–405 (472 BC)",
+            "quote": "Onward, sons of the Greeks! Set free your fatherland, set free your children, your wives, and the shrines of your ancestral gods — now the contest is for everything!",
+            "speaker": "Aeschylus, eyewitness playwright of Salamis",
+            "credit": "Acropolis Museum, Athens",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 1.82,
+                "text": "Onward, sons of the Greeks!"
+              },
+              {
+                "startSec": 2.82,
+                "endSec": 6.26,
+                "text": "Set free your fatherland, set free your children,"
+              },
+              {
+                "startSec": 6.88,
+                "endSec": 9.96,
+                "text": "your wives, and the shrines of your ancestral gods"
+              },
+              {
+                "startSec": 11.04,
+                "endSec": 14.27,
+                "text": "— now the contest is for everything!"
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt4_b3.mp3",
+          "durationSec": 14.27,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 7.28,
+              "text": "Onward, sons of the Greeks! Set free your fatherland, set free your children, your wives,"
+            },
+            {
+              "startSec": 8.04,
+              "endSec": 14.27,
+              "text": "and the shrines of your ancestral gods — now the contest is for everything!"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Plataea & River Eurymedon",
+          "text": "Defeat at Plataea in 479 BC and later at the River Eurymedon forced Persia out of mainland Greece. Yet Xerxes had never lost his core empire — and back in Persepolis he spoke as unshaken master of the world:",
+          "camera": {
+            "lat": 38.2,
+            "lng": 24.4,
+            "w": 195
+          },
+          "highlightSite": "Plataea",
+          "routeProgress": {
+            "KT4": 1
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "River Eurymedon",
+              "highlightSite": "River Eurymedon",
+              "camera": {
+                "lat": 37.1,
+                "lng": 30.8,
+                "w": 225
+              },
+              "routeProgress": {
+                "KT4": 1
+              },
+              "atSec": 4.98,
+              "atPct": 26
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "title": "After Salamis: Greece vs Persian Heartland",
+            "locus": "Plutarch, Cimon 12–13 • 479–c. 466 BC",
+            "note": "To Greek citizens, 480–479 BC was an existential miracle; from Susa and Persepolis, Greece was a stubborn western borderland."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt4_b4.mp3",
+          "durationSec": 19.14,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 8.8,
+              "text": "Defeat at Plataea in 479 BC and later at the River Eurymedon forced Persia out of mainland Greece."
+            },
+            {
+              "startSec": 8.8,
+              "endSec": 13.3,
+              "text": "Yet Xerxes had never lost his core empire —"
+            },
+            {
+              "startSec": 13.3,
+              "endSec": 19.14,
+              "text": "and back in Persepolis he spoke as unshaken master of the world:"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b5",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Royal & Temple Inscription",
+          "label": "Inscription: Gate of All Nations",
+          "text": "I am Xerxes, the Great King, King of Kings, King of countries containing all kinds of men — by the favour of Ahuramazda I built this Gate of All Nations.",
+          "camera": {
+            "lat": 29.93,
+            "lng": 52.89,
+            "w": 215
+          },
+          "highlightSite": "Susa & Persepolis",
+          "routeProgress": {
+            "KT4": 1
+          },
+          "discussionPrompt": "Greek authors portray Xerxes after Salamis as broken and humiliated. How does the Gate of All Nations inscription at Persepolis force us to revise that verdict?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/persia_xerxes_gate_all_nations.jpg",
+            "title": "Gate of All Nations, Persepolis (XPa)",
+            "locus": "Trilingual Royal Inscription (c. 479–465 BC)",
+            "quote": "I am Xerxes, the Great King, King of Kings, King of countries containing all kinds of men — by the favour of Ahuramazda I built this Gate of All Nations.",
+            "speaker": "Xerxes I, engraved at Persepolis",
+            "credit": "Persepolis World Heritage Site, Fars Province",
+            "quoteChunks": [
+              {
+                "startSec": 0,
+                "endSec": 5.3,
+                "text": "I am Xerxes, the Great King, King of Kings,"
+              },
+              {
+                "startSec": 6.3,
+                "endSec": 10.02,
+                "text": "King of countries containing all kinds of men —"
+              },
+              {
+                "startSec": 10.86,
+                "endSec": 14.48,
+                "text": "by the favour of Ahuramazda I built"
+              },
+              {
+                "startSec": 14.48,
+                "endSec": 17.21,
+                "text": "this Gate of All Nations."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt4_b5.mp3",
+          "durationSec": 17.21,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 5.3,
+              "text": "I am Xerxes, the Great King, King of Kings,"
+            },
+            {
+              "startSec": 6.3,
+              "endSec": 10.02,
+              "text": "King of countries containing all kinds of men —"
+            },
+            {
+              "startSec": 10.86,
+              "endSec": 17.21,
+              "text": "by the favour of Ahuramazda I built this Gate of All Nations."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b6",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Two Empires in the Sources",
+          "text": "Xerxes ruled fifteen more years until his assassination in 465 BC. Between Athenian drama and Persian stone, the Achaemenid Empire comes into focus only when both voices are weighed side by side.",
+          "camera": {
+            "lat": 32.5,
+            "lng": 44.5,
+            "w": 310
+          },
+          "highlightSite": "Susa & Persepolis",
+          "routeProgress": {
+            "KT4": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Weighing Greek Prose Against Persian Stone",
+            "locus": "OCR J198/01 Period Study • 559–465 BC",
+            "note": "Strong AO3 answers systematically set Herodotus and Aeschylus against contemporary Babylonian clay, Egyptian stelae, and Achaemenid inscriptions."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_persian_empire/kt4_b6.mp3",
+          "durationSec": 17.98,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0,
+              "endSec": 6.8,
+              "text": "Xerxes ruled fifteen more years until his assassination in 465 BC."
+            },
+            {
+              "startSec": 6.8,
+              "endSec": 11.4,
+              "text": "Between Athenian drama and Persian stone,"
+            },
+            {
+              "startSec": 11.4,
+              "endSec": 17.98,
+              "text": "the Achaemenid Empire comes into focus only when both voices are weighed side by side."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

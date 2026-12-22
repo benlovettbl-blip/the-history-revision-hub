@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-22T11:41:38.068Z",
+  "updatedAt": "2026-12-22T11:48:36.181Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -272799,6 +272799,160 @@
       "bytes": 123692,
       "mtimeMs": 1797899520268,
       "uploadedAt": "2026-12-22T01:31:14.446Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt1_b4.mp3": {
+      "sha256": "4042157fb8f12259a3257e11546889a86bbf7ca1f62996018d8b59aa766fdd6b",
+      "md5": "cdb945dd2dde050baf2902f6771e77c4",
+      "bytes": 105645,
+      "mtimeMs": 1797939971135,
+      "uploadedAt": "2026-12-22T11:48:35.967Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt2_b4.mp3": {
+      "sha256": "5e901c7d8167a7e916f6d2d1650a7fc3e60c90f02175eb991d55eeee9c835e4c",
+      "md5": "450c63d23440e9d73f51f096ca8be447",
+      "bytes": 94317,
+      "mtimeMs": 1797939972529,
+      "uploadedAt": "2026-12-22T11:48:35.978Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt3_b3.mp3": {
+      "sha256": "4572a761bbab6acecabeb3232dba3c39ce4ade5c8a96509981170657b67872a6",
+      "md5": "052f24c6666597e880f20e75e04f92ba",
+      "bytes": 145197,
+      "mtimeMs": 1797939745926,
+      "uploadedAt": "2026-12-22T11:48:35.995Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt1_b5.mp3": {
+      "sha256": "4f7648f177ae04ee6322cda744e8a6fddbb74f8e3d8387277c2ad4288b4963bf",
+      "md5": "dbff172f98c2578dbf31257f9b71d49c",
+      "bytes": 179181,
+      "mtimeMs": 1797939741399,
+      "uploadedAt": "2026-12-22T11:48:36.002Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt2_b2.mp3": {
+      "sha256": "5ff362ec9715e04893e4c6f2b7d3880b25ad5587b4a6036e0e4fff244eb9e230",
+      "md5": "983a61df6d4d9e3d04469c55418dfa1b",
+      "bytes": 101997,
+      "mtimeMs": 1797939971869,
+      "uploadedAt": "2026-12-22T11:48:36.018Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt3_b1.mp3": {
+      "sha256": "70fbdd5b10ce9a43a9ee2e0c99a8c82f862389e36d6408b9e2582b742e4f8cd6",
+      "md5": "1f236ccc9590928e42ff2278e09496b3",
+      "bytes": 197997,
+      "mtimeMs": 1797939744865,
+      "uploadedAt": "2026-12-22T11:48:36.022Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt3_b2.mp3": {
+      "sha256": "f7e84a89b9a400f6a7a4ccfba4be9fb946aaff08806299f6e19d49073e6e9f09",
+      "md5": "d3103507a7bd592245c673a75ccbaaea",
+      "bytes": 119661,
+      "mtimeMs": 1797939973325,
+      "uploadedAt": "2026-12-22T11:48:36.026Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt2_b3.mp3": {
+      "sha256": "500c925f687c3a384d926e46f2124b2f712840befa912b8542ef94f5010a538e",
+      "md5": "cb622cd20984a966cc3f338957490790",
+      "bytes": 144429,
+      "mtimeMs": 1797939743636,
+      "uploadedAt": "2026-12-22T11:48:36.031Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt3_b5.mp3": {
+      "sha256": "3ce5b65add8f72f86e317b82d581888eed5edc2fc9ab8692ab93ee76325a7957",
+      "md5": "0e99e34420724b4bcb74f9e6add1c22e",
+      "bytes": 81069,
+      "mtimeMs": 1797939856839,
+      "uploadedAt": "2026-12-22T11:48:36.031Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt1_b6.mp3": {
+      "sha256": "37329ee6bfee85ca0025a62d9066206e798e1f1039d813ee6f552532a6e7c829",
+      "md5": "b588315335907a5d72b6b793df9b59ef",
+      "bytes": 60909,
+      "mtimeMs": 1797939856047,
+      "uploadedAt": "2026-12-22T11:48:36.042Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt1_b3.mp3": {
+      "sha256": "2d826c73a174da5ecbdb6b0f10dc45710c02b4c2818f3491ddcd85994d214070",
+      "md5": "ef13b8c33bac16917230d284fbcd173f",
+      "bytes": 191853,
+      "mtimeMs": 1797939740301,
+      "uploadedAt": "2026-12-22T11:48:36.046Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt2_b1.mp3": {
+      "sha256": "3eabae3e016713986bf8beb6d3b6fb0a0f8004a44df365d4cbbae86eb2462f03",
+      "md5": "2da11fc37f0b06642ed1cbe599b1dcbe",
+      "bytes": 202797,
+      "mtimeMs": 1797939742679,
+      "uploadedAt": "2026-12-22T11:48:36.047Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt1_b1.mp3": {
+      "sha256": "ab6b1adbf3b04fbcce6c0d378f9b860468e3f62a395eac0a22ee7ac141e27ffc",
+      "md5": "151a56aa4781c28654b5b1912415cd76",
+      "bytes": 184557,
+      "mtimeMs": 1797939738997,
+      "uploadedAt": "2026-12-22T11:48:36.069Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt1_b2.mp3": {
+      "sha256": "0349109ef760a4905cbb2cbd6a17ad840ec9313bee409383be7240d0b7d231df",
+      "md5": "82446a533f1a9d689f7140125869b3b4",
+      "bytes": 53805,
+      "mtimeMs": 1797939854819,
+      "uploadedAt": "2026-12-22T11:48:36.078Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt4_b2.mp3": {
+      "sha256": "7d4705d69f1c52debcd58af054ef64a62f510738013cf65f81ffbe7063b5600e",
+      "md5": "918d06ca229833c16fb9912ee07f6601",
+      "bytes": 168813,
+      "mtimeMs": 1797939750147,
+      "uploadedAt": "2026-12-22T11:48:36.120Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt3_b4.mp3": {
+      "sha256": "99988d40010e3ba02ea75a7a66822b0f2381805cd625269b60d4893894314296",
+      "md5": "542ad527a680db0412bcf2364559fd21",
+      "bytes": 171501,
+      "mtimeMs": 1797939747044,
+      "uploadedAt": "2026-12-22T11:48:36.129Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt4_b3.mp3": {
+      "sha256": "f4350307b86980636452d1e4d6608f951604f83dfdeb739808d19284cc60cbb0",
+      "md5": "ed2b8e2bf9604801b3440c3243700f9d",
+      "bytes": 114669,
+      "mtimeMs": 1797939857854,
+      "uploadedAt": "2026-12-22T11:48:36.130Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt4_b4.mp3": {
+      "sha256": "65823f964b4119b55ad77f6802256aab77d28dba61f4f0d514143496e7ed2bfb",
+      "md5": "5787d12c8e0166a5ccc72773484d82ed",
+      "bytes": 153645,
+      "mtimeMs": 1797939751230,
+      "uploadedAt": "2026-12-22T11:48:36.137Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt4_b1.mp3": {
+      "sha256": "f3cdd3786f0a7777720a9c8ef34e7a47ee05e39376cbb925ab1cedc5ce46774b",
+      "md5": "3949ea4707830679322a6b954329ba53",
+      "bytes": 144237,
+      "mtimeMs": 1797939748928,
+      "uploadedAt": "2026-12-22T11:48:36.141Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt4_b5.mp3": {
+      "sha256": "d2172c3f8e5e2375c5a28989dd16809dd217f2d2dd474e72a9ae94793a4636be",
+      "md5": "7c38c88a9ec6a50e9df50d4e47b396c7",
+      "bytes": 138285,
+      "mtimeMs": 1797939974311,
+      "uploadedAt": "2026-12-22T11:48:36.157Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt4_b6.mp3": {
+      "sha256": "05dede5e89b285fabae0767ec26100f14f50cd2c161030f3cfcc65766085cc21",
+      "md5": "b99139646abf97449a563f3c32bf66f0",
+      "bytes": 144429,
+      "mtimeMs": 1797939752368,
+      "uploadedAt": "2026-12-22T11:48:36.159Z"
+    },
+    "audio/ocr_atlas_tours/ocr_persian_empire/kt3_b6.mp3": {
+      "sha256": "c4de9a2b8e380d902ab6ca2e98c4e059d2a8417a7c53338b2389a0db344398f1",
+      "md5": "ca4196e9aac478b1992791113e128dc5",
+      "bytes": 132909,
+      "mtimeMs": 1797939747941,
+      "uploadedAt": "2026-12-22T11:48:36.180Z"
     }
   }
 }
