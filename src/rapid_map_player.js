@@ -602,6 +602,74 @@ function injectStylesOnce() {
       color: #94a3b8;
       line-height: 1.4;
     }
+    .hrm-side { display: contents; }
+    .hrm-side-caption { display: none; }
+    @media (min-width: 1080px) {
+      .hrm-scroll { padding: 6px 24px; align-items: flex-start; }
+      .hrm-stage {
+        max-width: min(1320px, calc(100vw - 48px));
+        margin: auto 0;
+        padding: 10px 16px;
+        display: grid;
+        grid-template-columns: minmax(0, 1.55fr) minmax(320px, 1fr);
+        grid-template-rows: auto 1fr;
+        gap: 8px 16px;
+        align-items: start;
+      }
+      .hrm-root { grid-column: 1 / -1; padding: 7px 14px; }
+      .hrm-root-eyebrow { font-size: 0.72rem; }
+      .hrm-root-title { font-size: 1.46rem; }
+      .hrm-spine { grid-column: 1; gap: 7px; padding-left: 38px; }
+      .hrm-spine::before { left: 15px; width: 3.5px; }
+      .hrm-node { padding: 8px 13px; }
+      .hrm-node::before { left: -38px; width: 28px; height: 28px; font-size: 0.84rem; }
+      .hrm-node-tag { font-size: 0.72rem; }
+      .hrm-node-head { font-size: 1.13rem; margin-top: 2px; }
+      .hrm-chips { gap: 6px; margin-top: 5px; }
+      .hrm-chip { font-size: 0.79rem; padding: 2px 10px; }
+      .hrm-jbar { font-size: 0.82rem; padding: 5px 10px; margin-top: 5px; }
+      .hrm-jrole { font-size: 0.69rem; }
+      .hrm-boost-row { margin-top: 5px; padding-top: 4px; }
+      .hrm-side { grid-column: 2; display: flex; flex-direction: column; gap: 10px; }
+      .hrm-verdict { padding: 15px 17px; border-radius: 15px; }
+      .hrm-vbadge { font-size: 0.7rem; padding: 3px 11px; margin-bottom: 6px; }
+      .hrm-vhead { font-size: 1.38rem; line-height: 1.2; }
+      .hrm-vsub { font-size: 0.92rem; margin-top: 5px; line-height: 1.36; }
+      .hrm-boost-counter { font-size: 0.82rem; margin-top: 8px; padding-top: 7px; }
+      .hrm-side-caption {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 126px;
+        min-height: 126px;
+        max-height: 126px;
+        overflow: hidden;
+        background: #0b1220;
+        border: 1.5px solid #24324d;
+        border-radius: 14px;
+        padding: 12px 15px;
+      }
+      .hrm-side-cap-lbl {
+        font-size: 0.65rem;
+        font-weight: 800;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: #94a3b8;
+        margin-bottom: 5px;
+      }
+      .hrm-side-cap-txt {
+        font-size: 1rem;
+        line-height: 1.36;
+        color: #f1f5f9;
+        font-weight: 600;
+      }
+      .hrm-side-caption.blurt-hidden .hrm-side-cap-txt {
+        color: #fcc934;
+        font-weight: 700;
+      }
+      .hrm-dock-inner { max-width: min(1320px, calc(100vw - 48px)); }
+      .hrm-caption { display: none; }
+    }
     @media (max-width: 600px) {
       .hrm-header { padding: calc(5px + env(safe-area-inset-top, 0px)) 8px 5px; gap: 4px; }
       .hrm-badge { font-size: 0.64rem; padding: 3px 6px; }
@@ -688,12 +756,18 @@ function ensureModal() {
           <div class="hrm-root-title" id="hrm-question"></div>
         </div>
         <div class="hrm-spine" id="hrm-nodes"></div>
-        <div class="hrm-verdict" id="hrm-verdict">
-          <div class="hrm-vbadge" id="hrm-vbadge"></div>
-          <div class="hrm-vhead hrm-mask" id="hrm-vhead"></div>
-          <div class="hrm-vsub hrm-mask" id="hrm-vsub"></div>
-          <div class="hrm-boost-counter hrm-mask" id="hrm-boost-counter"></div>
-          <div class="hrm-blurt-hint">Tap to reveal overall verdict</div>
+        <div class="hrm-side" id="hrm-side">
+          <div class="hrm-verdict" id="hrm-verdict">
+            <div class="hrm-vbadge" id="hrm-vbadge"></div>
+            <div class="hrm-vhead hrm-mask" id="hrm-vhead"></div>
+            <div class="hrm-vsub hrm-mask" id="hrm-vsub"></div>
+            <div class="hrm-boost-counter hrm-mask" id="hrm-boost-counter"></div>
+            <div class="hrm-blurt-hint">Tap to reveal overall verdict</div>
+          </div>
+          <div class="hrm-side-caption" id="hrm-side-caption">
+            <div class="hrm-side-cap-lbl"><i class="fa-solid fa-volume-high"></i> Spoken Recap</div>
+            <div class="hrm-side-cap-txt" id="hrm-side-cap-txt"></div>
+          </div>
         </div>
       </div>
     </div>
@@ -952,13 +1026,17 @@ function applyKtFilter(keepCurrent = false) {
 
 function renderCaption() {
   const bar = modalEl?.querySelector('#hrm-caption');
-  if (!bar) return;
-  if (activeState.blurtOn) {
-    bar.classList.add('blurt-hidden');
-    bar.textContent = 'Blurt mode active — recall the facts AND judgement for each box, then tap to check.';
-  } else {
-    bar.classList.remove('blurt-hidden');
-    bar.textContent = activeState.lastSpoken || 'Press Play to start the 1-minute recap.';
+  const sideBar = modalEl?.querySelector('#hrm-side-caption');
+  const sideTxt = modalEl?.querySelector('#hrm-side-cap-txt');
+  const blurtMsg = 'Blurt mode active — recall the facts AND judgement for each box, then tap to check.';
+  const normalMsg = activeState.lastSpoken || 'Press Play to start the 1-minute recap.';
+  if (bar) {
+    bar.classList.toggle('blurt-hidden', activeState.blurtOn);
+    bar.textContent = activeState.blurtOn ? blurtMsg : normalMsg;
+  }
+  if (sideBar && sideTxt) {
+    sideBar.classList.toggle('blurt-hidden', activeState.blurtOn);
+    sideTxt.textContent = activeState.blurtOn ? blurtMsg : normalMsg;
   }
 }
 
