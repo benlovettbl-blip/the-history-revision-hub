@@ -13,12 +13,16 @@
  *      absence in KT3 Lebanon 1982, and terms hidden only in `teacher_notes` or `quiz` DO NOT PASS).
  *   3. MIND-MAP & SPEC-TREE CO-LOCK (`--include-mindmap`): When a Mind Map exists in
  *      `data/mindmaps/<unit_id>.json`, verifies Key-Topic-level specification word coverage across its nodes too.
+ *   4. RAPID RECAP & QUICK STORY CO-LOCK (`--include-recaps`, `--include-quick-stories`):
+ *      Verifies verbatim Key-Topic-level specification coverage across `data/rapid_recap/<unit_id>.json`
+ *      (Core fields only) and `data/quick_story_cinema/<unit_id>.json` (excluding `quickCheck`).
  *
  * Usage:
  *   node scripts/audit_gcse_spec_word_lock.cjs
  *   node scripts/audit_gcse_spec_word_lock.cjs --strict
  *   node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict
  *   node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-mindmap
+ *   node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-recaps --include-quick-stories
  */
 
 const fs = require('fs');
@@ -34,6 +38,8 @@ const SHORT_SPEC_TERMS = new Set([
 const args = process.argv.slice(2);
 const isStrict = args.includes('--strict');
 const includeMindmap = args.includes('--include-mindmap') || args.includes('--all-surfaces');
+const includeRecaps = args.includes('--include-recaps');
+const includeQuickStories = args.includes('--include-quick-stories');
 const includeAllSurfaces = args.includes('--all-surfaces');
 const filterUnitId = args.find((a) => !a.startsWith('-')) || null;
 
@@ -176,6 +182,86 @@ function extractMindMapKtText(mindmapJson) {
   return ktMap;
 }
 
+function extractRapidRecapKtMaps(unitId, unitLessons) {
+  const recapPath = path.join(ROOT, 'data', 'rapid_recap', `${unitId}.json`);
+  if (!fs.existsSync(recapPath)) return { hasRecaps: false, ktRecapCoreMap: new Map(), ktRecapLessons: new Map() };
+  const rr = JSON.parse(fs.readFileSync(recapPath, 'utf8'));
+  const lessonKt = {};
+  (unitLessons || []).forEach((l, idx) => {
+    lessonKt[l.id] = getLessonKtNumber(l, idx, unitId);
+  });
+  const ktRecapCoreMap = new Map();
+  const ktRecapLessons = new Map();
+  for (const l of rr.lessons || []) {
+    const m = String(l.kt || '').match(/KT\s*(\d+)/i);
+    const ktNum = m ? parseInt(m[1], 10) : lessonKt[l.lessonId || l.id];
+    const core = [
+      l.title || '',
+      l.hookQuestion || '',
+      l.hookSpoken || '',
+      ...(l.nodes || []).flatMap((n) => [
+        n.tag || '',
+        n.headline || '',
+        ...(n.chips || []),
+        n.spoken || '',
+        n.judgementLine || '',
+        n.judgementSpoken || '',
+      ]),
+      l.judgement?.headline || '',
+      l.judgement?.sub || '',
+      l.judgement?.introSpoken || '',
+    ].join(' ');
+    const normCore = normalizeTextForMatch(core);
+    if (ktNum) {
+      ktRecapCoreMap.set(ktNum, `${ktRecapCoreMap.get(ktNum) || ''} ${normCore}`.trim());
+      if (!ktRecapLessons.has(ktNum)) ktRecapLessons.set(ktNum, []);
+      ktRecapLessons.get(ktNum).push({ id: l.id, norm: normCore });
+    }
+  }
+  return { hasRecaps: true, ktRecapCoreMap, ktRecapLessons };
+}
+
+function extractQuickStoryKtMap(unitId, unitLessons) {
+  const qsPath = path.join(ROOT, 'data', 'quick_story_cinema', `${unitId}.json`);
+  if (!fs.existsSync(qsPath)) return { hasQuickStories: false, ktQuickStoryMap: new Map(), ktQuickStoryLessons: new Map() };
+  const qs = JSON.parse(fs.readFileSync(qsPath, 'utf8'));
+  const lessonKt = {};
+  (unitLessons || []).forEach((l, idx) => {
+    lessonKt[l.id] = getLessonKtNumber(l, idx, unitId);
+  });
+  const ktQuickStoryMap = new Map();
+  const ktQuickStoryLessons = new Map();
+  const qsLessons = Array.isArray(qs.lessons)
+    ? qs.lessons
+    : Object.entries(qs.lessons || {}).map(([k, v]) => ({ id: k, ...v }));
+  for (const l of qsLessons) {
+    const m = String(l.kt || l.key_topic || l.title || l.cover?.badge || '').match(/KT\s*(\d+)/i);
+    const idm = String(l.lessonId || l.id || '').match(/^lesson_(\d+)_/i);
+    const ktNum = m ? parseInt(m[1], 10) : (idm ? parseInt(idm[1], 10) : lessonKt[l.lessonId || l.id]);
+    const txt = [
+      l.title || '',
+      l.hookQuestion || '',
+      l.cover?.title || '',
+      l.cover?.subtitle || '',
+      ...(l.beats || []).flatMap((b) => [
+        b.text || '',
+        b.title || '',
+        b.caption || '',
+        b.subtitle || '',
+        b.label || '',
+      ]),
+      JSON.stringify(l.graphics || []),
+    ].join(' ');
+    const normTxt = normalizeTextForMatch(txt);
+    if (ktNum) {
+      ktQuickStoryMap.set(ktNum, `${ktQuickStoryMap.get(ktNum) || ''} ${normTxt}`.trim());
+      if (!ktQuickStoryLessons.has(ktNum)) ktQuickStoryLessons.set(ktNum, []);
+      ktQuickStoryLessons.get(ktNum).push({ id: l.lessonId || l.id, norm: normTxt });
+    }
+  }
+  return { hasQuickStories: true, ktQuickStoryMap, ktQuickStoryLessons };
+}
+
 function main() {
   if (!fs.existsSync(REGISTRY_PATH)) {
     console.error(`❌ Missing specification registry at ${REGISTRY_PATH}`);
@@ -229,6 +315,9 @@ function main() {
   let grandNarrativeGaps = 0;
   let grandSheetGaps = 0;
   let grandMindmapGaps = 0;
+  let grandRecapGaps = 0;
+  let grandQuickStoryGaps = 0;
+  let grandTrapAlerts = 0;
 
   for (const [unitId, cfg] of targetEntries) {
     const specPath = path.join(ROOT, 'public', 'data', 'specifications', cfg.specFile);
@@ -277,9 +366,18 @@ function main() {
       ? extractMindMapKtText(JSON.parse(fs.readFileSync(mindmapPath, 'utf8')))
       : new Map();
 
+    const { hasRecaps, ktRecapCoreMap, ktRecapLessons } = includeRecaps
+      ? extractRapidRecapKtMaps(unitId, lessons)
+      : { hasRecaps: false, ktRecapCoreMap: new Map(), ktRecapLessons: new Map() };
+    const { hasQuickStories, ktQuickStoryMap, ktQuickStoryLessons } = includeQuickStories
+      ? extractQuickStoryKtMap(unitId, lessons)
+      : { hasQuickStories: false, ktQuickStoryMap: new Map(), ktQuickStoryLessons: new Map() };
+
     const narrativeGaps = [];
     const sheetGaps = [];
     const mindmapGaps = [];
+    const recapGaps = [];
+    const quickStoryGaps = [];
     let checkedClauses = 0;
 
     (specJson.sections || []).forEach((sec, sIdx) => {
@@ -287,6 +385,8 @@ function main() {
       const targetProse = ktProseMap.get(ktNum) || fullUnitProse;
       const targetSheet = ktSheetMap.get(ktNum) || fullUnitSheets;
       const targetMindmap = ktMindmapMap.get(ktNum) || '';
+      const targetRecap = ktRecapCoreMap.get(ktNum) || '';
+      const targetQuickStory = ktQuickStoryMap.get(ktNum) || '';
 
       (sec.topics || []).forEach((top, tIdx) => {
         const topicNumber = top.number || tIdx + 1;
@@ -347,6 +447,30 @@ function main() {
                 });
               }
             }
+
+            if (includeRecaps && hasRecaps) {
+              const missingRc = words.filter((w) => !wordMatchesProse(w, targetRecap));
+              if (missingRc.length > 0) {
+                recapGaps.push({
+                  ktNum,
+                  topic: top.title,
+                  clause: cl,
+                  missingWords: missingRc,
+                });
+              }
+            }
+
+            if (includeQuickStories && hasQuickStories) {
+              const missingQs = words.filter((w) => !wordMatchesProse(w, targetQuickStory));
+              if (missingQs.length > 0) {
+                quickStoryGaps.push({
+                  ktNum,
+                  topic: top.title,
+                  clause: cl,
+                  missingWords: missingQs,
+                });
+              }
+            }
           });
         });
       });
@@ -355,6 +479,8 @@ function main() {
     grandNarrativeGaps += narrativeGaps.length;
     grandSheetGaps += sheetGaps.length;
     grandMindmapGaps += mindmapGaps.length;
+    grandRecapGaps += recapGaps.length;
+    grandQuickStoryGaps += quickStoryGaps.length;
 
     // Cross-surface synonym & Spec-Tree parity checks (`--all-surfaces`)
     const surfaceAlerts = [];
@@ -427,17 +553,57 @@ function main() {
       });
     }
 
+    const unitTrapsForMedia = CANONICAL_SPEC_SYNONYM_TRAPS.filter((t) => t.unit === unitId);
+    if (includeRecaps && hasRecaps) {
+      for (const trap of unitTrapsForMedia) {
+        const synNorm = normalizeTextForMatch(trap.synonym);
+        const canNorm = normalizeTextForMatch(trap.canonical);
+        const synRegex = new RegExp(`\\b${synNorm.replace(/\s+/g, '\\s+')}\\b`, 'i');
+        const ktNorm = ktRecapCoreMap.get(trap.kt) || '';
+        const list = ktRecapLessons.get(trap.kt) || [];
+        for (const item of list) {
+          if (synRegex.test(item.norm) && !ktNorm.includes(canNorm)) {
+            surfaceAlerts.push(
+              `[RapidRecap  · KT${trap.kt} · ${item.id}] uses "${trap.synonym}" without canonical spec phrase "${trap.canonical}"`,
+            );
+            grandTrapAlerts++;
+          }
+        }
+      }
+    }
+    if (includeQuickStories && hasQuickStories) {
+      for (const trap of unitTrapsForMedia) {
+        const synNorm = normalizeTextForMatch(trap.synonym);
+        const canNorm = normalizeTextForMatch(trap.canonical);
+        const synRegex = new RegExp(`\\b${synNorm.replace(/\s+/g, '\\s+')}\\b`, 'i');
+        const ktNorm = ktQuickStoryMap.get(trap.kt) || '';
+        const list = ktQuickStoryLessons.get(trap.kt) || [];
+        for (const item of list) {
+          if (synRegex.test(item.norm) && !ktNorm.includes(canNorm)) {
+            surfaceAlerts.push(
+              `[QuickStory  · KT${trap.kt} · ${item.id}] uses "${trap.synonym}" without canonical spec phrase "${trap.canonical}"`,
+            );
+            grandTrapAlerts++;
+          }
+        }
+      }
+    }
+
     const statusIcon =
       narrativeGaps.length === 0 &&
       sheetGaps.length === 0 &&
       mindmapGaps.length === 0 &&
+      recapGaps.length === 0 &&
+      quickStoryGaps.length === 0 &&
       surfaceAlerts.length === 0
         ? '✅'
         : '⚠️';
     console.log(
       `\n${statusIcon} ${unitId} [${cfg.code}] — Spec clauses: ${checkedClauses} | KT Narrative gaps: ${narrativeGaps.length} | KT Infographic gaps: ${sheetGaps.length}` +
         (includeMindmap && hasMindmap ? ` | KT Mind-Map gaps: ${mindmapGaps.length}` : '') +
-        (includeAllSurfaces ? ` | Cross-surface alerts: ${surfaceAlerts.length}` : ''),
+        (includeRecaps && hasRecaps ? ` | KT Rapid-Recap gaps: ${recapGaps.length}` : '') +
+        (includeQuickStories && hasQuickStories ? ` | KT Quick-Story gaps: ${quickStoryGaps.length}` : '') +
+        (includeAllSurfaces || surfaceAlerts.length > 0 ? ` | Cross-surface alerts: ${surfaceAlerts.length}` : ''),
     );
 
     narrativeGaps.forEach((g) => {
@@ -455,6 +621,16 @@ function main() {
         `   [MindMap     · KT${g.ktNum} · ${g.topic}] "${g.clause}" -> missing verbatim: ${g.missingWords.join(', ')}`,
       );
     });
+    recapGaps.forEach((g) => {
+      console.log(
+        `   [RapidRecap  · KT${g.ktNum} · ${g.topic}] "${g.clause}" -> missing verbatim: ${g.missingWords.join(', ')}`,
+      );
+    });
+    quickStoryGaps.forEach((g) => {
+      console.log(
+        `   [QuickStory  · KT${g.ktNum} · ${g.topic}] "${g.clause}" -> missing verbatim: ${g.missingWords.join(', ')}`,
+      );
+    });
     surfaceAlerts.forEach((a) => {
       console.log(`   ${a}`);
     });
@@ -464,17 +640,28 @@ function main() {
     `\n======================================================================\n` +
       `📊 SPECIFICATION WORD-LOCK SUMMARY: ${grandNarrativeGaps} Narrative KT gaps | ${grandSheetGaps} Infographic KT gaps` +
       (includeMindmap ? ` | ${grandMindmapGaps} Mind-Map KT gaps` : '') +
+      (includeRecaps ? ` | ${grandRecapGaps} Rapid-Recap KT gaps` : '') +
+      (includeQuickStories ? ` | ${grandQuickStoryGaps} Quick-Story KT gaps` : '') +
+      (grandTrapAlerts ? ` | ${grandTrapAlerts} Synonym-trap alerts` : '') +
       `\n======================================================================`,
   );
 
   if (
     isStrict &&
-    (grandNarrativeGaps > 0 || grandSheetGaps > 0 || (includeMindmap && grandMindmapGaps > 0))
+    (grandNarrativeGaps > 0 ||
+      grandSheetGaps > 0 ||
+      (includeMindmap && grandMindmapGaps > 0) ||
+      (includeRecaps && grandRecapGaps > 0) ||
+      (includeQuickStories && grandQuickStoryGaps > 0) ||
+      grandTrapAlerts > 0)
   ) {
     console.error(
       `❌ FAILED: Strict Specification Word-Lock Gate rejected ${grandNarrativeGaps} narrative gap(s), ${grandSheetGaps} infographic gap(s)` +
-        (includeMindmap ? `, and ${grandMindmapGaps} mind-map gap(s)` : '') +
-        `. Every substantive specification phrase must appear verbatim inside its Key Topic's student prose AND Interactive Infographic!`,
+        (includeMindmap ? `, ${grandMindmapGaps} mind-map gap(s)` : '') +
+        (includeRecaps ? `, ${grandRecapGaps} rapid-recap gap(s)` : '') +
+        (includeQuickStories ? `, ${grandQuickStoryGaps} quick-story gap(s)` : '') +
+        (grandTrapAlerts ? `, ${grandTrapAlerts} synonym-trap alert(s)` : '') +
+        `. Every substantive specification phrase must appear verbatim inside its Key Topic's target surfaces!`,
     );
     process.exit(1);
   }

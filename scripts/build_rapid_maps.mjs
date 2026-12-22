@@ -56,10 +56,11 @@ const FINAL_HOLD_SEC = 1.80;
 const XFADE_SEC = 0.14;
 
 function parseArgs(argv) {
-  const out = { unit: 'weimar_nazi_germany', lesson: '', all: false, tts: 'gcp_chirp3', skipVideo: false };
+  const out = { unit: 'weimar_nazi_germany', lesson: '', all: false, tts: 'gcp_chirp3', skipVideo: false, skipSpecGate: false };
   for (const a of argv.slice(2)) {
     if (a === '--all') out.all = true;
     else if (a === '--skip-video') out.skipVideo = true;
+    else if (a === '--skip-spec-gate') out.skipSpecGate = true;
     else {
       const m = a.match(/^--([^=]+)=(.*)$/);
       if (m) out[m[1]] = m[2];
@@ -1031,6 +1032,14 @@ async function main() {
 
   if (!targets.length) {
     throw new Error('Specify --all or --lesson=<lessonId>.');
+  }
+
+  if (!args.skipSpecGate) {
+    execFileSync(
+      process.execPath,
+      [path.join(__dirname, 'audit_gcse_spec_word_lock.cjs'), unitData.unitId, '--strict', '--include-recaps'],
+      { cwd: ROOT, stdio: 'inherit' }
+    );
   }
 
   // Load existing public manifest so single-lesson rebuilds preserve other lessons
