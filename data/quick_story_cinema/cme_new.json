@@ -302,10 +302,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Secret Borders",
           "sourceMeta": "The National Archives, Kew • 16 May 1916",
-          "midSourceTag": "Source A: McMahon's Letter to Sharif Hussein of ",
-          "midSourceMeta": "Letter from Sir Henry McMahon, British High Commissioner in Egypt, to Sharif Hussein of Mecca, 24 October 1915 (English typescript copy, UK government record; public domain, via Wikimedia Commons). • 1945–1995",
+          "midSourceTag": "McMahon–Hussein Letter",
+          "midSourceMeta": "UK Government Record / Wikimedia Commons • 24 October 1915",
           "isPullBack": false,
-          "ttsText": "In May 1916, Britain and France struck the secret Sykes Pee-koh Agreement. They split Ottoman Arab lands like Iraq, Syria, and Transjordan into colonial zones. <short pause> When Russia leaked the deal in 1917, Arab leaders felt betrayed."
+          "ttsText": "In May 1916, Britain and France struck the secret Sykes Pee-koh Agreement. They split Ottoman Arab lands like Iraq, Syria, and Transjordan into colonial zones. <short pause> When Russia leaked the deal in 1917, Arab leaders felt betrayed.",
+          "midCaption": "English typescript copy of Sir Henry McMahon’s letter to Sharif Hussein of Mecca, 24 October 1915."
         },
         {
           "id": "b3",
@@ -331,9 +332,10 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "The Balfour Letter",
           "sourceMeta": "British Library, London • 2 November 1917",
-          "midSourceTag": "General Allenby Enters Jerusalem (December 1917)",
-          "midSourceMeta": "Israel State Archives / UNRWA Archives / National Archives (UK) • 1917",
-          "isPullBack": false
+          "midSourceTag": "Allenby in Jerusalem",
+          "midSourceMeta": "UK National Archives / Wikimedia Commons • December 1917",
+          "isPullBack": false,
+          "midCaption": "General Edmund Allenby entering Jerusalem on foot, December 1917."
         },
         {
           "id": "b4",
@@ -358,10 +360,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Mandate Pressures",
           "sourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Curriculum Cartography / Diagram)",
-          "midSourceTag": "Winston Churchill, Gertrude Bell, T. E. Lawrence",
-          "midSourceMeta": "Gertrude Bell Archive, Newcastle University (via Wikimedia Commons) • 20 March 1921",
+          "midSourceTag": "Cairo Conference 1921",
+          "midSourceMeta": "Gertrude Bell Archive, Newcastle University • 20 March 1921",
           "isPullBack": false,
-          "ttsText": "From 1922, Britain ran Mandate Palestine for the League of Nations. <short pause> Absentee land sales pushed Arab tenant farmers off their land, sparking Jaffa and Jerusalem riots. Meanwhile, refugees fleeing Nazi Germany lifted the Jewish share towards thirty percent."
+          "ttsText": "From 1922, Britain ran Mandate Palestine for the League of Nations. <short pause> Absentee land sales pushed Arab tenant farmers off their land, sparking Jaffa and Jerusalem riots. Meanwhile, refugees fleeing Nazi Germany lifted the Jewish share towards thirty percent.",
+          "midCaption": "Winston Churchill, Gertrude Bell, T. E. Lawrence, and British officials at the 1921 Cairo Conference."
         },
         {
           "id": "b5",
@@ -789,9 +792,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Insurgency & Arrests",
           "sourceMeta": "Wikimedia Commons / Public Domain Archive • 1946",
-          "midSourceTag": "British Army Medical Unit at Bergen-Belsen Conce",
-          "midSourceMeta": "Imperial War Museum (IWM), London (Accession No. BU 5481 / BU 6600) • 1945",
-          "isPullBack": false
+          "midSourceTag": "Bergen-Belsen Liberation",
+          "midSourceMeta": "Imperial War Museum (BU 5481 / BU 6600) • 15 April 1945",
+          "isPullBack": false,
+          "midCaption": "British Army medical unit at Bergen-Belsen concentration camp after liberation, April 1945."
         },
         {
           "id": "b3",
@@ -816,10 +820,11 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "King David Hotel",
           "sourceMeta": "Library of Congress (Matson Photo Service) • 22 July 1946",
-          "midSourceTag": "Barbed-wire fortified British security zone know",
-          "midSourceMeta": "To the Promised Land by Uri Dan. Doubleday, 1988. p.114 (File:1948 Jerusalem Bevingrad Princess Mary Ave.jpg) • 1947–1948",
+          "midSourceTag": "Bevingrad Security Zone",
+          "midSourceMeta": "Wikimedia Commons • 1947–1948",
           "isPullBack": false,
-          "ttsText": "On the twenty-second of July 1946, Me-nah-khem Bay-gin’s Eer-goon bombed British headquarters inside Jerusalem’s King David Hotel, killing ninety-one people. <short pause> Shocked by civilian deaths, David Ben-Goo-ree-on ended Ha-ga-nah’s pact with Eer-goon. Meanwhile, British staff retreated behind barbed-wire Bev-in-grads."
+          "ttsText": "On the twenty-second of July 1946, Me-nah-khem Bay-gin’s Eer-goon bombed British headquarters inside Jerusalem’s King David Hotel, killing ninety-one people. <short pause> Shocked by civilian deaths, David Ben-Goo-ree-on ended Ha-ga-nah’s pact with Eer-goon. Meanwhile, British staff retreated behind barbed-wire Bev-in-grads.",
+          "midCaption": "Barbed-wire fortified British “Bevingrad” security zone in central Jerusalem."
         },
         {
           "id": "b4",
@@ -844,10 +849,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "The Sergeants Affair",
           "sourceMeta": "The National Archives (UK, KV 3/447) • 1947",
-          "midSourceTag": "British Mandate Soldiers Searching a Jewish Pass",
-          "midSourceMeta": "Palmach Archive / PikiWiki Israel Historical Collection • 1947",
+          "midSourceTag": "British Bus Checkpoint",
+          "midSourceMeta": "Palmach Archive / PikiWiki Israel • 1947",
           "isPullBack": false,
-          "ttsText": "Violence turned grim in July 1947. After Britain hanged three rebels, Eer-goon fighters hanged two kidnapped British sergeants. <short pause> Back home on bread rationing, angry British voters rioted and demanded troops leave Palestine at once."
+          "ttsText": "Violence turned grim in July 1947. After Britain hanged three rebels, Eer-goon fighters hanged two kidnapped British sergeants. <short pause> Back home on bread rationing, angry British voters rioted and demanded troops leave Palestine at once.",
+          "midCaption": "British Mandate soldiers searching a Jewish passenger bus on the road to Jerusalem, 1947."
         },
         {
           "id": "b5",
@@ -895,9 +901,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "UN Resolution 181",
           "sourceMeta": "National Photo Collection of Israel (Government Press Office) • 8 July 1947",
-          "midSourceTag": "Comparative Analysis of UN Partition Boundaries",
-          "midSourceMeta": "The National Archives, Kew • 1946–1947",
-          "isPullBack": false
+          "midSourceTag": "UN Partition Map 1947",
+          "midSourceMeta": "United Nations / Wikimedia Commons • 1947",
+          "isPullBack": false,
+          "midCaption": "Map comparing the proposed boundaries of the 1947 UN Partition Plan for Palestine."
         },
         {
           "id": "b7",
@@ -1276,9 +1283,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Truce & Czech Arms",
           "sourceMeta": "National Library of Israel (997008872618205171) • Summer 1948",
-          "midSourceTag": "Source B: An Israeli Avia S-199 Fighter Supplied",
-          "midSourceMeta": "Israeli Air Force photograph, June 1948 (public domain in Israel; via Wikimedia Commons). • 1945–1995",
-          "isPullBack": false
+          "midSourceTag": "Israeli Avia S-199",
+          "midSourceMeta": "Israeli Air Force / Wikimedia Commons • June 1948",
+          "isPullBack": false,
+          "midCaption": "An Israeli Avia S-199 fighter aircraft supplied from Czechoslovakia, June 1948."
         },
         {
           "id": "b3",
@@ -1304,9 +1312,10 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "The Nakba",
           "sourceMeta": "Fred Csasznik / Wikimedia Commons • Autumn 1948",
-          "midSourceTag": "Displaced Palestinian Families in Khan Yunis Cam",
-          "midSourceMeta": "United Nations Relief and Works Agency (UNRWA) Archives • 1948–1949",
-          "isPullBack": false
+          "midSourceTag": "Khan Yunis Refugees",
+          "midSourceMeta": "UNRWA Archives • 1948–1949",
+          "isPullBack": false,
+          "midCaption": "Displaced Palestinian families in Khan Yunis refugee camp, 1948–1949."
         },
         {
           "id": "b4",
@@ -1332,9 +1341,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "The 1949 Green Line",
           "sourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Curriculum Cartography / Diagram)",
-          "midSourceTag": "Source D: Jordan's Arab Legion on the Walls of J",
-          "midSourceMeta": "Photograph, Jerusalem, 1948, published in Sir John Bagot Glubb ('Glubb Pasha'), A Soldier with the Arabs (public domain; via Wikimedia Commons). • 1945–1995",
-          "isPullBack": false
+          "midSourceTag": "Arab Legion in Jerusalem",
+          "midSourceMeta": "Sir John Bagot Glubb / Wikimedia Commons • 1948",
+          "isPullBack": false,
+          "midCaption": "Jordan’s Arab Legion stationed on the walls of Jerusalem’s Old City, 1948."
         },
         {
           "id": "b5",
@@ -1381,10 +1391,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Transit Camps & Borders",
           "sourceMeta": "National Photo Collection of Israel (GPO, D561-095) • 1950",
-          "midSourceTag": "Israeli Tracked Tractor Towing an Armoured Suppl",
-          "midSourceMeta": "Palmach Archive / PikiWiki Israel Historical Collection • June 1948",
+          "midSourceTag": "Burma Road Convoy",
+          "midSourceMeta": "Palmach Archive / PikiWiki Israel • June 1948",
           "isPullBack": false,
-          "ttsText": "Jewish newcomers lived in austere tent camps while building towns under strict rationing. <short pause> Yet across sealed Green Line borders, Arab states refused peace treaties, and Egypt shut the Suez Canal to Israeli ships."
+          "ttsText": "Jewish newcomers lived in austere tent camps while building towns under strict rationing. <short pause> Yet across sealed Green Line borders, Arab states refused peace treaties, and Egypt shut the Suez Canal to Israeli ships.",
+          "midCaption": "Israeli tracked tractor towing an armoured supply truck along the Burma Road to besieged Jerusalem."
         },
         {
           "id": "b7",
@@ -1771,9 +1782,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Czech Arms & China",
           "sourceMeta": "US National Archives (DF-ST-85-03638) • c. 1955–1956",
-          "midSourceTag": "Egyptian Leader Gamal Abdel Nasser and Indian Pr",
-          "midSourceMeta": "Nehru Memorial Museum and Library, New Delhi (via Wikimedia Commons) • April 1955",
-          "isPullBack": false
+          "midSourceTag": "Bandung Conference 1955",
+          "midSourceMeta": "Nehru Memorial Museum and Library • April 1955",
+          "isPullBack": false,
+          "midCaption": "Egyptian leader Gamal Abdel Nasser and Indian Prime Minister Jawaharlal Nehru at the 1955 Bandung Conference."
         },
         {
           "id": "b3",
@@ -1799,9 +1811,10 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Secret Sèvres Plot",
           "sourceMeta": "The National Archives, Kew • 1956",
-          "midSourceTag": "Israeli Infantry Digging Defensive Foxholes and ",
-          "midSourceMeta": "Israel Defense Forces and Defense Establishment Archives (IDFA) • 31 October 1956",
-          "isPullBack": false
+          "midSourceTag": "Sinai Trenches 1956",
+          "midSourceMeta": "Israel Defense Forces Archives (IDFA) • 31 October 1956",
+          "isPullBack": false,
+          "midCaption": "Israeli infantry digging defensive foxholes in Sinai during the Suez-Sinai War, October 1956."
         },
         {
           "id": "b4",
@@ -1827,9 +1840,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Washington’s Ultimatum",
           "sourceMeta": "Imperial War Museum, London (Royal Navy Collection) • November 1956",
-          "midSourceTag": "British 3rd Parachute Battalion and Royal Marine",
-          "midSourceMeta": "Imperial War Museums (IWM), London • November 1956",
-          "isPullBack": false
+          "midSourceTag": "Port Said Landings",
+          "midSourceMeta": "Imperial War Museums, London • November 1956",
+          "isPullBack": false,
+          "midCaption": "British paratroopers and Royal Marines linking up with armour in Port Said during Operation Musketeer."
         },
         {
           "id": "b5",
@@ -1876,10 +1890,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Pan-Arab Peak",
           "sourceMeta": "Dar el-Kutub (Egyptian National Library and Archives), Cairo / Al-Ahram • 22 May 1967",
-          "midSourceTag": "Egyptian President Gamal Abdel Nasser Cheered by",
-          "midSourceMeta": "Wikimedia Commons / Egyptian Press Archive • 1 August 1956",
+          "midSourceTag": "Nasser Cheered in Cairo",
+          "midSourceMeta": "Egyptian Press Archive / Wikimedia Commons • 1 August 1956",
           "isPullBack": false,
-          "ttsText": "Defeat in Sinai brought huge political triumph in Cairo by 1957. <short pause> Hailed across Arab capitals, Naas-er joined Egypt and Syria into the United Arab Republic in 1958. By contrast, British Middle East power lay broken."
+          "ttsText": "Defeat in Sinai brought huge political triumph in Cairo by 1957. <short pause> Hailed across Arab capitals, Naas-er joined Egypt and Syria into the United Arab Republic in 1958. By contrast, British Middle East power lay broken.",
+          "midCaption": "President Nasser cheered by crowds in Cairo after nationalising the Suez Canal Company, August 1956."
         },
         {
           "id": "b7",
@@ -2265,10 +2280,11 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Water War on Galilee",
           "sourceMeta": "National Photo Collection of Israel, Government Press Office (GPO) • c. 1958–1964",
-          "midSourceTag": "Archival Photograph of the Disputed Banyas Sprin",
-          "midSourceMeta": "Israel State Archives / GPO National Photo Collection • 1967",
+          "midSourceTag": "Banias Headwaters",
+          "midSourceMeta": "Israel State Archives / GPO • 1967",
           "isPullBack": false,
-          "ttsText": "Later in 1964, Israel pumped Sea of Galilee water south via its National Water Carrier to Negev farms. <short pause> Angry Arab neighbours tried diverting Jordan headwaters. Israeli tanks and jets shelled Syrian sites until digging stopped."
+          "ttsText": "Later in 1964, Israel pumped Sea of Galilee water south via its National Water Carrier to Negev farms. <short pause> Angry Arab neighbours tried diverting Jordan headwaters. Israeli tanks and jets shelled Syrian sites until digging stopped.",
+          "midCaption": "The disputed Banias spring headwaters along the northern border, 1967."
         },
         {
           "id": "b3",
@@ -2293,10 +2309,11 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "Fatah & Golan Gunfire",
           "sourceMeta": "Wikimedia Commons Historical Palestine Liberation Organization Archive • 1965",
-          "midSourceTag": "Israeli farmer ploughing fields at Kibbutz Tel K",
-          "midSourceMeta": "Shimshon Greenfeld via the PikiWiki - Israel free image collection project (File:110319 kibbutz tel katzir - the neighbors beyond the tel PikiWiki Israel.jpg) • 1950s–1960s",
+          "midSourceTag": "Kibbutz Tel Katzir",
+          "midSourceMeta": "Shimshon Greenfeld / PikiWiki Israel • c. 1950s–1960s",
           "isPullBack": false,
-          "ttsText": "Refusing to wait for Arab armies, Yah-ser A-ra-fat’s Fa-tah planted border mines in 1965. <short pause> After Syria’s 1966 coup, radical Damascus leaders armed raiders while Golan guns shelled Israeli farming ki-boot-seem below."
+          "ttsText": "Refusing to wait for Arab armies, Yah-ser A-ra-fat’s Fa-tah planted border mines in 1965. <short pause> After Syria’s 1966 coup, radical Damascus leaders armed raiders while Golan guns shelled Israeli farming ki-boot-seem below.",
+          "midCaption": "Israeli farmer ploughing fields at Kibbutz Tel Katzir beneath the Syrian Golan Heights."
         },
         {
           "id": "b4",
@@ -2344,9 +2361,10 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "Air Battle Over Damascus",
           "sourceMeta": "National Library of Israel (IPPA) • 1970",
-          "midSourceTag": "Kibbutz Ein Gev harbour on the eastern shore of ",
-          "midSourceMeta": "The Ten-Year Anniversary Book of the Israeli Department of Public Works (File:Maats Ein Gev Pier.jpg) • c. 1960s",
-          "isPullBack": false
+          "midSourceTag": "Kibbutz Ein Gev Harbour",
+          "midSourceMeta": "Israeli Dept. of Public Works / Wikimedia Commons • c. 1960s",
+          "isPullBack": false,
+          "midCaption": "Kibbutz Ein Gev harbour on the Sea of Galilee beneath the Golan Heights."
         },
         {
           "id": "b6",
@@ -2769,10 +2787,11 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "Pacts & Unity Cabinet",
           "sourceMeta": "Wikimedia Commons / LBJ Presidential Library • May 1967",
-          "midSourceTag": "Israeli Prime Minister Levi Eshkol seated with I",
-          "midSourceMeta": "This image is available from National Library of Israel under the digital ID: 997009327046005171 (File:Levi Eshkol (997009327046005171).jpg) • 1966–1967",
+          "midSourceTag": "Levi Eshkol & Commanders",
+          "midSourceMeta": "National Library of Israel • 1966–1967",
           "isPullBack": false,
-          "ttsText": "Jordan’s King Hoo-sayn signed a Cairo defence pact on the thirtieth of May as Iraqi troops moved west. <short pause> Washington failed to reopen Tee-rahn by sea. Israel formed a unity cabinet, named Mo-sheh Die-ahn Defence Chief, and chose pre-emptive war."
+          "ttsText": "Jordan’s King Hoo-sayn signed a Cairo defence pact on the thirtieth of May as Iraqi troops moved west. <short pause> Washington failed to reopen Tee-rahn by sea. Israel formed a unity cabinet, named Mo-sheh Die-ahn Defence Chief, and chose pre-emptive war.",
+          "midCaption": "Israeli Prime Minister Levi Eshkol seated with senior IDF commanders."
         },
         {
           "id": "b4",
@@ -2797,10 +2816,11 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Sinai Armoured Sweep",
           "sourceMeta": "National Photo Collection of Israel, Government Press Office (GPO) • 5 June 1967",
-          "midSourceTag": "Sinai Blitzkrieg (5–8 June 1967)",
-          "midSourceMeta": "British Library, London • 1967",
+          "midSourceTag": "Sinai Campaign Map",
+          "midSourceMeta": "U.S. Military Academy Atlas / Wikimedia Commons • June 1967",
           "isPullBack": false,
-          "ttsText": "With full air supremacy won by noon, Generals Tal and Sharon broke Egyptian Sinai lines in four days. <short pause> Marshal Amer ordered a hasty retreat. Jammed desert passes turned into wrecked columns as Israeli tanks reached Suez."
+          "ttsText": "With full air supremacy won by noon, Generals Tal and Sharon broke Egyptian Sinai lines in four days. <short pause> Marshal Amer ordered a hasty retreat. Jammed desert passes turned into wrecked columns as Israeli tanks reached Suez.",
+          "midCaption": "USMA Atlas map charting Israeli penetrations across Sinai, 5–6 June 1967."
         },
         {
           "id": "b5",
@@ -2848,9 +2868,10 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Storming the Golan",
           "sourceMeta": "Israel National Photo Collection / Wikimedia Commons • June 1967",
-          "midSourceTag": "Interactive GCSE Reference Map: The June 1967 Si",
-          "midSourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Historical Map: 5–10 June 1967)",
-          "isPullBack": false
+          "midSourceTag": "Six-Day War Atlas",
+          "midSourceMeta": "HistoryStep Original Cartography • 2026 (1967 Campaign)",
+          "isPullBack": false,
+          "midCaption": "Reference map showing the June 1967 Six-Day War and resulting occupied territories."
         },
         {
           "id": "b7",
@@ -3228,10 +3249,11 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Khartoum’s Three Noes",
           "sourceMeta": "Bibliotheca Alexandrina / Wikimedia Commons • 1 September 1967",
-          "midSourceTag": "Palestinian Refugees Crossing the Destroyed Alle",
-          "midSourceMeta": "Wikimedia Commons / UNRWA Archival Collection • June 1967",
+          "midSourceTag": "Allenby Bridge Crossing",
+          "midSourceMeta": "UNRWA Archival Collection / Wikimedia Commons • June 1967",
           "isPullBack": false,
-          "ttsText": "Arab leaders met at Khartoum in September 1967 while Syria boycotted talks. <short pause> Gulf oil states lifted boycotts to fund Egyptian and Jordanian armies. Together, leaders proclaimed the Three Noes: no peace, no recognition, and no talks with Israel."
+          "ttsText": "Arab leaders met at Khartoum in September 1967 while Syria boycotted talks. <short pause> Gulf oil states lifted boycotts to fund Egyptian and Jordanian armies. Together, leaders proclaimed the Three Noes: no peace, no recognition, and no talks with Israel.",
+          "midCaption": "Palestinian refugees crossing the destroyed Allenby Bridge over the Jordan River, June 1967."
         },
         {
           "id": "b3",
@@ -3257,9 +3279,10 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "UN Resolution 242",
           "sourceMeta": "United Nations Dag Hammarskjöld Library, New York • 22 November 1967",
-          "midSourceTag": "Israeli Foreign Minister Abba Eban seated behind",
-          "midSourceMeta": "http://proxy.handle.net/10648/ab1c8d98-d0b4-102d-bcf8-003048976d84 (File:De Israëlische minister van Buitenlandse Zaken Abba Eban, Bestanddeelnr 920-4193.jpg) • 1967",
-          "isPullBack": false
+          "midSourceTag": "Abba Eban at the UN",
+          "midSourceMeta": "Dutch National Archives / Wikimedia Commons • 1967",
+          "isPullBack": false,
+          "midCaption": "Israeli Foreign Minister Abba Eban at the United Nations Security Council, 1967."
         },
         {
           "id": "b4",
@@ -3284,10 +3307,11 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Settlements Take Root",
           "sourceMeta": "National Library of Israel (997009452619305171) • Late 1967",
-          "midSourceTag": "Official Strategic Cartographic Map of the Allon",
-          "midSourceMeta": "Israel State Archives, Jerusalem / IDF Archives • 26 July 1967",
+          "midSourceTag": "The Allon Plan Map",
+          "midSourceMeta": "Israel State Archives / IDF Archives • 26 July 1967",
           "isPullBack": false,
-          "ttsText": "While talks stalled, Yee-gal Ah-lon urged Jordan Valley guard farms across the West Bank. <short pause> Soon religious nationalists in Goosh Em-oo-neem built hilltop towns too. Me-nah-khem Bay-gin’s Lee-kood backed them fully after winning power in 1977."
+          "ttsText": "While talks stalled, Yee-gal Ah-lon urged Jordan Valley guard farms across the West Bank. <short pause> Soon religious nationalists in Goosh Em-oo-neem built hilltop towns too. Me-nah-khem Bay-gin’s Lee-kood backed them fully after winning power in 1977.",
+          "midCaption": "Official strategic map of the 1967 Allon Plan for the West Bank and Jordan Valley."
         },
         {
           "id": "b5",
@@ -3715,7 +3739,7 @@
           "voice": "Close Eye",
           "graphicIdx": 2,
           "image": "/images/cme_king_hussein_black_september_1970.png",
-          "caption": "King Hussein speaking to reporters during September 1970’s crackdown.",
+          "caption": "King Hussein meeting Jordanian military commanders during September 1970’s crackdown.",
           "scale": 1.15,
           "driftScale": 1.14,
           "originX": 50,
@@ -3727,15 +3751,16 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Armed PLO groups soon ran checkpoints across Amman like a state within Jordan. <short pause> King Hussein struck back on 16 September 1970. Jordan’s Bedouin army crushed the militias, beat back Syrian tanks, and forced the PLO out to Lebanon by 1971.",
-          "ttsText": "Armed P-L-O groups soon ran checkpoints across Amman like a state within Jordan. <short pause> King Hoo-sayn struck back on the sixteenth of September 1970. Jordan’s Bedouin army crushed the militias, beat back Syrian tanks, and forced the P-L-O out to Lebanon by 1971.",
+          "ttsText": "Armed P-L-O groups soon ran checkpoints across Ah-mahn like a state within Jordan. <short pause> King Hoo-sayn struck back on the sixteenth of September 1970. Jordan’s Bedouin army crushed the militias, beat back Syrian tanks, and forced the P-L-O out to Lebanon by 1971.",
           "speaker": "Presenter A",
           "voiceKey": "rev_female_scottish_gb",
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "Black September Civil War",
           "sourceMeta": "Wikimedia Commons • 17 September 1970",
-          "midSourceTag": "A Palestinian girl carrying a toddler through th",
-          "midSourceMeta": "UNRWA: United Nations Relief and Works Agency for Palestine Refugees in the Near East (File:A girl carrying a toddler walks amid the ruins of Amman New refugee camp after the fighting of September 1970.jpg) • Autumn 1970",
-          "isPullBack": false
+          "midSourceTag": "Amman Camp Ruins",
+          "midSourceMeta": "UNRWA Archives • Autumn 1970",
+          "isPullBack": false,
+          "midCaption": "A Palestinian girl carrying a toddler through the rubble of Amman New refugee camp after Black September, autumn 1970."
         },
         {
           "id": "b4",
@@ -3760,11 +3785,12 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Terror at the Olympics",
           "sourceMeta": "High Contrast / Wikimedia Commons (CC BY 3.0 DE) • June 2012",
-          "midSourceTag": "Athletes and Concrete Residential Terraces Insid",
+          "midSourceTag": "Munich Olympic Village",
           "midSourceMeta": "Fortepan Photographic Archive • August–September 1972",
           "isPullBack": false,
           "credit": "High Contrast, 31 Connollystraße Memorial Plaque (CC BY 3.0 DE)",
-          "ttsText": "Seeking revenge on the fifth of September 1972, covert Black September gunmen broke into Munich’s Olympic Village. <short pause> West German police barred Israeli help at Fyoor-sten-felt-brook airbase. Their bungled ambush ended with all eleven Israeli athletes and coaches murdered."
+          "ttsText": "Seeking revenge on the fifth of September 1972, covert Black September gunmen broke into Munich’s Olympic Village. <short pause> West German police barred Israeli help at Fyoor-sten-felt-brook airbase. Their bungled ambush ended with all eleven Israeli athletes and coaches murdered.",
+          "midCaption": "Athletes and visitors beside concrete residential terraces inside the Munich Olympic Village, 1972."
         },
         {
           "id": "b5",
@@ -3790,9 +3816,10 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "Wrath of God",
           "sourceMeta": "National Library of Israel (IPPA) • 16 October 1972",
-          "midSourceTag": "Mourners and Israeli officials gathered at the s",
-          "midSourceMeta": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office ( link ), under the digital ID D148-061 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information. (File:Flickr - Government Press Office (GPO) - Memorial Service for the Munich Massacre (4).jpg) • September 1972",
-          "isPullBack": false
+          "midSourceTag": "Munich Memorial Service",
+          "midSourceMeta": "Israel Government Press Office (D148-061) • September 1972",
+          "isPullBack": false,
+          "midCaption": "Mourners and Israeli officials gathered at the state memorial service for the eleven murdered Munich athletes."
         },
         {
           "id": "b6",
@@ -3814,7 +3841,7 @@
           "sourceTag": "Moved to Lebanon",
           "sourceMeta": "The History Revision Hub Original IP (Natural Earth Public Domain GIS Base) • 2026 (Cartographic Vector Publication)",
           "isPullBack": false,
-          "ttsText": "Trace the Palestinian shift north from Amman to Beirut. <short pause> Driven out of Jordan by 1971, A-ra-fat’s fighters rebuilt their base inside weak Lebanon, sparking another decade of deadly cross-border raids."
+          "ttsText": "Trace the Palestinian shift north from Ah-mahn to Beirut. <short pause> Driven out of Jordan by 1971, A-ra-fat’s fighters rebuilt their base inside weak Lebanon, sparking another decade of deadly cross-border raids."
         },
         {
           "id": "b7",
@@ -3858,7 +3885,7 @@
           "sourceTag": "Three Tactical Shifts",
           "sourceMeta": "Wikimedia Commons (CC0 1.0 Public Domain Dedication) • 1970",
           "isPullBack": false,
-          "ttsText": "Set King Hoo-sayn’s talks beside Amman’s ruined camp and Munich’s Olympic memorial plaque. <short pause> Ka-rah-meh built guerrilla pride, Dawson’s Field sparked civil war, and Munich forced headlines onto world screens at brutal human cost."
+          "ttsText": "Set King Hoo-sayn’s talks beside Ah-mahn’s ruined camp and Munich’s Olympic memorial plaque. <short pause> Ka-rah-meh built guerrilla pride, Dawson’s Field sparked civil war, and Munich forced headlines onto world screens at brutal human cost."
         },
         {
           "id": "b8",
@@ -4201,9 +4228,10 @@
           "style": "relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)",
           "sourceTag": "Attrition to Secret War",
           "sourceMeta": "Egyptian Press Archive / Wikimedia Commons • 1971",
-          "midSourceTag": "President Sadat Reviewing Battle Plans in Center",
-          "midSourceMeta": "Egyptian State Information Service & Al-Ahram Archive, Cairo • 6 October 1973",
-          "isPullBack": false
+          "midSourceTag": "Center 10 Operations Room",
+          "midSourceMeta": "Egyptian State Information Service / Al-Ahram • 6 October 1973",
+          "isPullBack": false,
+          "midCaption": "President Anwar Sadat reviewing battle plans in Egypt’s Center 10 operations room, 6 October 1973."
         },
         {
           "id": "b3",
@@ -4229,9 +4257,10 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "Airlift & Counter-Attack",
           "sourceMeta": "United States Air Force / Wikimedia Commons • c. 1982 (depicting USAF MAC C-5A Galaxy fleet used in Oct 1973 Operation Nickel Grass)",
-          "midSourceTag": "Israeli Armor Crossing the Deversoir Pontoon Bri",
+          "midSourceTag": "Deversoir Crossing",
           "midSourceMeta": "IDF Archives, Tel Aviv • October 1973",
-          "isPullBack": false
+          "isPullBack": false,
+          "midCaption": "Israeli armour crossing the Deversoir pontoon bridge over the Suez Canal, October 1973."
         },
         {
           "id": "b4",
@@ -4279,9 +4308,10 @@
           "style": "warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction",
           "sourceTag": "UN 338 & Kilometre 101",
           "sourceMeta": "Egyptian Armed Forces Archive • November 1973",
-          "midSourceTag": "Henry Kissinger Conferring with Golda Meir and R",
-          "midSourceMeta": "Richard Nixon Presidential Library & National Archives (NARA) • 1 November 1973",
-          "isPullBack": false
+          "midSourceTag": "Kissinger, Meir & Nixon",
+          "midSourceMeta": "Richard Nixon Presidential Library (NARA) • 1 November 1973",
+          "isPullBack": false,
+          "midCaption": "Henry Kissinger conferring with Israeli Prime Minister Golda Meir and President Richard Nixon, November 1973."
         },
         {
           "id": "b6",
@@ -4685,9 +4715,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Shuttle Diplomacy",
           "sourceMeta": "Richard Nixon Presidential Library & National Archives (NARA) • 1 November 1973",
-          "midSourceTag": "Motorists Queuing at a Closed Shell Station with",
-          "midSourceMeta": "US National Archives and Records Administration (NARA) / Wikimedia Commons • December 1973",
-          "isPullBack": false
+          "midSourceTag": "1973 Oil Crisis Queue",
+          "midSourceMeta": "U.S. National Archives (NARA) • December 1973",
+          "isPullBack": false,
+          "midCaption": "Motorists queuing at a closed US petrol station displaying “Temporarily Out of Gas”, December 1973."
         },
         {
           "id": "b3",
@@ -4712,11 +4743,12 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Sadat at the Knesset",
           "sourceMeta": "White House Photo Office / U.S. National Archives (NARA 181133) • 7 September 1978",
-          "midSourceTag": "Begin's return visit: Menachem Begin, Moshe Daya",
-          "midSourceMeta": "Dan Hadani, Dan Hadani Collection, National Library of Israel, via Wikimedia Commons • 1945–1995",
+          "midSourceTag": "Begin & Sadat, Ismailia",
+          "midSourceMeta": "Dan Hadani Collection, National Library of Israel • December 1977",
           "isPullBack": false,
           "credit": "White House Photo Office / U.S. National Archives, NARA 181133 (PD-USGov-POTUS)",
-          "ttsText": "Shaken by deadly January 1977 bread riots, Sa-dat stunned the world by flying straight to Jerusalem that November. <short pause> Speaking to Israel’s Kness-et directly, he offered peace for Sinai. Bay-gin visited Iss-may-lee-a next, yet settlements stalled direct talks."
+          "ttsText": "Shaken by deadly January 1977 bread riots, Sa-dat stunned the world by flying straight to Jerusalem that November. <short pause> Speaking to Israel’s Kness-et directly, he offered peace for Sinai. Bay-gin visited Iss-may-lee-a next, yet settlements stalled direct talks.",
+          "midCaption": "Menachem Begin, Moshe Dayan, Anwar Sadat, and Hosni Mubarak at Ismailia, Egypt, December 1977."
         },
         {
           "id": "b4",
@@ -4741,10 +4773,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Thirteen Days at Camp David",
           "sourceMeta": "Jimmy Carter Presidential Library & Museum / US National Archives (NARA) • 7 September 1978",
-          "midSourceTag": "Anwar Sadat, Jimmy Carter, Menachem Begin, and M",
-          "midSourceMeta": "Jimmy Carter Presidential Library and Museum (NARA) • 10 September 1978",
+          "midSourceTag": "Camp David Leaders",
+          "midSourceMeta": "Jimmy Carter Presidential Library (NARA) • 10 September 1978",
           "isPullBack": false,
-          "ttsText": "To rescue talks in September 1978, President Jimmy Carter invited Bay-gin and Sa-dat to Camp David for thirteen secluded days. <short pause> Carrying drafts between cabins himself, Carter sealed two Accords—though Palestinian statehood stayed stuck behind vague self-rule promises."
+          "ttsText": "To rescue talks in September 1978, President Jimmy Carter invited Bay-gin and Sa-dat to Camp David for thirteen secluded days. <short pause> Carrying drafts between cabins himself, Carter sealed two Accords—though Palestinian statehood stayed stuck behind vague self-rule promises.",
+          "midCaption": "Anwar Sadat, Jimmy Carter, Menachem Begin, and Moshe Dayan visiting Gettysburg during the Camp David Summit."
         },
         {
           "id": "b5",
@@ -4769,10 +4802,11 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Return of the Sinai",
           "sourceMeta": "U.S. National Archives and Records Administration (NARA), College Park / Perry-Castañeda Library Map Collection • March 1979",
-          "midSourceTag": "Anwar Sadat, Jimmy Carter, and Menachem Begin cl",
-          "midSourceMeta": "Jimmy Carter Presidential Library / U.S. National Archives (NARA) • 17 September 1978",
+          "midSourceTag": "Camp David Signing",
+          "midSourceMeta": "Jimmy Carter Presidential Library (NARA) • 17 September 1978",
           "isPullBack": false,
-          "ttsText": "Signed on the twenty-sixth of March 1979, the Washington Peace Treaty returned all of Sinai in three stages by April 1982. <short pause> Israel even cleared its Ya-meet town in return for embassies and open shipping through Tee-rahn and Suez."
+          "ttsText": "Signed on the twenty-sixth of March 1979, the Washington Peace Treaty returned all of Sinai in three stages by April 1982. <short pause> Israel even cleared its Ya-meet town in return for embassies and open shipping through Tee-rahn and Suez.",
+          "midCaption": "Anwar Sadat, Jimmy Carter, and Menachem Begin clasping hands at the Camp David Accords signing, 17 September 1978."
         },
         {
           "id": "b6",
@@ -5177,9 +5211,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Fatahland & Civil War",
           "sourceMeta": "United Nations Photo Library, New York • 13 November 1974",
-          "midSourceTag": "Uniformed Palestinian Fatah Fedayeen Militants o",
-          "midSourceMeta": "Palestinian Museum Digital Archive / Wikimedia Commons • 1 January 1979",
-          "isPullBack": false
+          "midSourceTag": "Fedayeen in South Lebanon",
+          "midSourceMeta": "Palestinian Museum Digital Archive • 1979",
+          "isPullBack": false,
+          "midCaption": "Uniformed Palestinian Fatah fedayeen fighters on parade in south Lebanon, 1979."
         },
         {
           "id": "b3",
@@ -5204,10 +5239,11 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Shelters & 1982 Invasion",
           "sourceMeta": "National Library of Israel — Dan Hadani Archive (FL45837348) • 23 July 1981",
-          "midSourceTag": "Source A: IDF Troops and Armoured Carrier Beside",
-          "midSourceMeta": "National Library of Israel (Dan Hadani Archive) / Wikimedia Commons • March 1978",
+          "midSourceTag": "Operation Litani 1978",
+          "midSourceMeta": "Dan Hadani Archive, National Library of Israel • March 1978",
           "isPullBack": false,
-          "ttsText": "Kat-yoo-sha rockets still drove northern Israeli families into concrete shelters. <short pause> After gunmen shot Israel’s London envoy in June 1982, Ariel Sharon acted fast. His tanks crossed Yoo-ni-fil lines under Operation Peace for Galilee."
+          "ttsText": "Kat-yoo-sha rockets still drove northern Israeli families into concrete shelters. <short pause> After gunmen shot Israel’s London envoy in June 1982, Ariel Sharon acted fast. His tanks crossed Yoo-ni-fil lines under Operation Peace for Galilee.",
+          "midCaption": "Israeli troops and an armoured carrier beside Lebanese civilians during Operation Litani, March 1978."
         },
         {
           "id": "b4",
@@ -5232,10 +5268,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Siege of Beirut",
           "sourceMeta": "Israel Government Press Office (GPO) Photographic Archive, Jerusalem • July 1982",
-          "midSourceTag": "Interactive GCSE Reference Map: The 1978 & 1982 ",
-          "midSourceMeta": "The History Revision Hub Original Curriculum Cartography • 2026 (Historical Map: 1978–1985)",
+          "midSourceTag": "Lebanon Invasions Atlas",
+          "midSourceMeta": "HistoryStep Original Cartography • 2026 (1978–1985)",
           "isPullBack": false,
-          "ttsText": "For two summer months, Israeli shells cut power and water across surrounded West Beirut. <short pause> Thousands of Lebanese civilians died under heavy bombing. U-S envoy Philip Habib then arranged a guarded sea exit sending A-ra-fat and P-L-O fighters to Tunis."
+          "ttsText": "For two summer months, Israeli shells cut power and water across surrounded West Beirut. <short pause> Thousands of Lebanese civilians died under heavy bombing. U-S envoy Philip Habib then arranged a guarded sea exit sending A-ra-fat and P-L-O fighters to Tunis.",
+          "midCaption": "Reference map comparing the 1978 and 1982 Israeli invasions of Lebanon."
         },
         {
           "id": "b5",
@@ -5260,10 +5297,11 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Sabra, Shatila & Kahan",
           "sourceMeta": "UNRWA Photo Archive / Wikimedia Commons (VRTS #2025060410006591) • 1982",
-          "midSourceTag": "Official Cover of the Kahan Commission Inquiry R",
+          "midSourceTag": "Kahan Commission Report",
           "midSourceMeta": "State of Israel / Wikimedia Commons • February 1983",
           "isPullBack": false,
-          "ttsText": "In September 1982, Israeli troops sealed Sab-rah and Sha-tee-la camps. Lebanese Fa-lanj militias then killed eight hundred to three thousand five hundred unarmed civilians. <short pause> World outrage and huge Tel Aviv protests pushed Israel’s Ka-han Inquiry to force Sharon out in February 1983."
+          "ttsText": "In September 1982, Israeli troops sealed Sab-rah and Sha-tee-la camps. Lebanese Fa-lanj militias then killed eight hundred to three thousand five hundred unarmed civilians. <short pause> World outrage and huge Tel Aviv protests pushed Israel’s Ka-han Inquiry to force Sharon out in February 1983.",
+          "midCaption": "Cover of the official Kahan Commission inquiry report into Sabra and Shatila, February 1983."
         },
         {
           "id": "b6",
@@ -5288,10 +5326,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Security Zone & Hezbollah",
           "sourceMeta": "US National Archives at College Park (NARA) • 10 December 1983",
-          "midSourceTag": "A Palestinian mother cries while holding her tod",
-          "midSourceMeta": "UNRWA Photo Archive / Wikimedia Commons (VRTS #2025060410006591) • June 1982",
+          "midSourceTag": "El Buss Camp, Tyre",
+          "midSourceMeta": "UNRWA Photo Archive • June 1982",
           "isPullBack": false,
-          "ttsText": "Foreign troops faced deadly bombs and left by 1984 as Lebanon’s peace deal failed. <short pause> Israel pulled back into a southern security zone in January 1985. Yet long occupation bred a tougher Iran-backed Shia foe: Hez-bol-lah."
+          "ttsText": "Foreign troops faced deadly bombs and left by 1984 as Lebanon’s peace deal failed. <short pause> Israel pulled back into a southern security zone in January 1985. Yet long occupation bred a tougher Iran-backed Shia foe: Hez-bol-lah.",
+          "midCaption": "A Palestinian mother holding her toddler beside destroyed homes in El Buss refugee camp, Tyre, June 1982."
         },
         {
           "id": "b7",
@@ -5701,9 +5740,10 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Iron Fist & TV Shock",
           "sourceMeta": "Israel Defense Forces Archive / Wikimedia Commons • May 1988",
-          "midSourceTag": "Israeli Military Police Escorting a Deported Pal",
-          "midSourceMeta": "Israel Defense Forces Archive / Wikimedia Commons • 1988",
-          "isPullBack": false
+          "midSourceTag": "First Intifada Deportation",
+          "midSourceMeta": "Israel Defense Forces Archive • 1988",
+          "isPullBack": false,
+          "midCaption": "Israeli military police escorting a deported Palestinian organiser past a helicopter, 1988."
         },
         {
           "id": "b4",
@@ -5773,9 +5813,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Hopes & Obstacles",
           "sourceMeta": "Ronald Reagan Presidential Library / Wikimedia Commons • 8 December 1988",
-          "midSourceTag": "Makeshift roadblock and checkpoint in Jabalia re",
-          "midSourceMeta": "Own work (File:Jabalya1988roadblock.jpg) • 1988",
-          "isPullBack": false
+          "midSourceTag": "Jabalia Roadblock 1988",
+          "midSourceMeta": "Wikimedia Commons • 1988",
+          "isPullBack": false,
+          "midCaption": "Makeshift roadblock inside Jabalia refugee camp in Gaza during the First Intifada, 1988."
         },
         {
           "id": "b7",
@@ -6156,10 +6197,11 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Malta to Madrid",
           "sourceMeta": "George H. W. Bush Presidential Library / US National Archives (NARA) • 2 December 1989",
-          "midSourceTag": "The Madrid Peace Conference (October 1991)",
-          "midSourceMeta": "Israel State Archives / UNRWA Archives / National Archives (UK) • 1991",
+          "midSourceTag": "Madrid Conference 1991",
+          "midSourceMeta": "Israel State Archives / Wikimedia Commons • October 1991",
           "isPullBack": false,
-          "ttsText": "With unmatched clout after the 1991 Gulf War, President Bush called the October 1991 Madrid Conference. <short pause> Israeli, Arab, and Palestinian teams met face to face for the first time, though Prime Minister Sha-meer refused land deals."
+          "ttsText": "With unmatched clout after the 1991 Gulf War, President Bush called the October 1991 Madrid Conference. <short pause> Israeli, Arab, and Palestinian teams met face to face for the first time, though Prime Minister Sha-meer refused land deals.",
+          "midCaption": "Delegates gathered at the Madrid Peace Conference, October 1991."
         },
         {
           "id": "b3",
@@ -6185,9 +6227,10 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Secret Oslo Channel",
           "sourceMeta": "White House Photograph Office / NARA (WHPO-P07295) • 13 September 1993",
-          "midSourceTag": "View from behind the signing table overlooking 3",
-          "midSourceMeta": "William J. Clinton Presidential Library / U.S. National Archives (NARA) • 13 September 1993",
-          "isPullBack": false
+          "midSourceTag": "White House South Lawn",
+          "midSourceMeta": "Clinton Presidential Library (NARA) • 13 September 1993",
+          "isPullBack": false,
+          "midCaption": "View behind the signing table overlooking guests and press at the Oslo I ceremony, 13 September 1993."
         },
         {
           "id": "b4",
@@ -6235,9 +6278,10 @@
           "style": "lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy",
           "sourceTag": "Jordan & Oslo II",
           "sourceMeta": "National Library of Israel (990040377410205171) • 26 October 1994",
-          "midSourceTag": "The Oslo II Cartographic Division of the West Ba",
+          "midSourceTag": "Oslo II Areas Map",
           "midSourceMeta": "UN OCHA-oPt Archives, Jerusalem • 1995",
-          "isPullBack": false
+          "isPullBack": false,
+          "midCaption": "Map showing the Oslo II division of the West Bank into Areas A, B, and C, 1995."
         },
         {
           "id": "b6",
@@ -6263,9 +6307,10 @@
           "style": "warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth",
           "sourceTag": "Assassination in Tel Aviv",
           "sourceMeta": "National Library of Israel — Dan Hadani Archive (IPPA) • 4 November 1995",
-          "midSourceTag": "Israeli teenagers lighting memorial candles in T",
-          "midSourceMeta": "This is available from National Photo Collection of Israel, Photography dept. Government Press Office ( link ), under the digital ID D99-020 . This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing for more information. (File:Flickr - Government Press Office (GPO) - TEENAGERS LIGHTING MEMORIAL CANDLES AFTER HEARING OF THE ASSASSINATION OF P.M. YITZHAK RABIN.jpg) • November 1995",
-          "isPullBack": false
+          "midSourceTag": "Rabin Memorial Candles",
+          "midSourceMeta": "Israel Government Press Office (D99-020) • November 1995",
+          "isPullBack": false,
+          "midCaption": "Israeli teenagers lighting memorial candles in Tel Aviv after Prime Minister Rabin’s assassination, November 1995."
         },
         {
           "id": "b7",

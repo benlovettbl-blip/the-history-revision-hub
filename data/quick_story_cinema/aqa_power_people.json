@@ -234,7 +234,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "King John took the throne in 1199 under deep suspicion. Within five years, Philip II of France seized Normandy, Anjou, and Maine in 1204. <short pause> Nicknamed Softsword, John demanded 11 scutage taxes in 16 years. Worse still, he starved rival William de Braose’s family in dungeons.",
-          "ttsText": "King John took the throne in 1199 under deep suspicion. Within five years, Philip the Second of France seized Normandy, Anjou, and Maine in 1204. <short pause> Nicknamed Softsword, John demanded 11 skyoo-tij taxes in 16 years. Worse still, he starved rival William de Brooz’s family in dungeons."
+          "ttsText": "King John took the throne in 1199 under deep suspicion. Within five years, Philip the Second of France seized Normandy, Anjou, and Maine in 1204. <short pause> Nicknamed Softsword, John demanded 11 skyoo-tij taxes in 16 years. Worse still, he starved rival William de Brooz’s family in dungeons.",
+          "midCaption": "Illuminated miniature depicting the murder of Thomas Becket in Canterbury Cathedral, c. 1250.",
+          "midSourceTag": "Becket Miniature",
+          "midSourceMeta": "British Library, London • c. 1250"
         },
         {
           "id": "b3",
@@ -733,7 +736,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "William Marshal reissued Magna Carta within weeks to win rebels back. Royalists then routed French troops at Lincoln and Dover in 1217 alongside a Charter of the Forest. <short pause> In 1225, adult Henry III confirmed 37 clauses freely for tax consent.",
-          "ttsText": "William Marshal reissued Magna Karta within weeks to win rebels back. Royalists then routed French troops at Lincoln and Dover in 1217 alongside a Charter of the Forest. <short pause> In 1225, adult Henry the Third confirmed 37 clauses freely for tax consent."
+          "ttsText": "William Marshal reissued Magna Karta within weeks to win rebels back. Royalists then routed French troops at Lincoln and Dover in 1217 alongside a Charter of the Forest. <short pause> In 1225, adult Henry the Third confirmed 37 clauses freely for tax consent.",
+          "midCaption": "Medieval illumination of the 1189 coronation of King Richard I from the Chroniques de Saint-Denis.",
+          "midSourceTag": "Richard I Coronation",
+          "midSourceMeta": "Bibliothèque municipale de Toulouse • 14th century"
         },
         {
           "id": "b6",
@@ -1968,7 +1974,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Economic fears deepened religious outrage. Bad harvests in 1535 raised bread prices just as Cromwell taxed peacetime incomes and banned holy days. <short pause> Tenants dreaded harsher new landlords, while noble Percys and Nevilles resented Cromwell’s inheritance tax laws and low birth.",
-          "ttsText": "Economic fears deepened religious outrage. Bad harvests in 1535 raised bread prices just as Cromwell taxed peacetime incomes and banned holy days. <short pause> Tenants dreaded harsher new landlords, while noble Percys and Nevilles resented Cromwell’s inheritance tax laws and low birth."
+          "ttsText": "Economic fears deepened religious outrage. Bad harvests in 1535 raised bread prices just as Cromwell taxed peacetime incomes and banned holy days. <short pause> Tenants dreaded harsher new landlords, while noble Percys and Nevilles resented Cromwell’s inheritance tax laws and low birth.",
+          "midCaption": "Ruins of Cistercian Jervaulx Abbey in North Yorkshire, forfeited after the Pilgrimage of Grace in 1537.",
+          "midSourceTag": "Jervaulx Abbey Ruins",
+          "midSourceMeta": "Wikimedia Commons • 12th–16th century (photo 2011)"
         },
         {
           "id": "b3",
@@ -2032,7 +2041,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Instructed privately to buy winter time, Norfolk invited Aske to write down northern grievances. Rebels framed 24 Pontefract Articles demanding abbeys stay open and a York Parliament. <short pause> On 6 December, Norfolk promised pardon and inquiry. Trusting Aske tore off his badge and sent 30,000 home.",
-          "ttsText": "Instructed privately to buy winter time, Norfolk invited Ahsk to write down northern grievances. Rebels framed 24 Pon-te-frakt Articles demanding abbeys stay open and a York Parliament. <short pause> On the sixth of December, Norfolk promised pardon and inquiry. Trusting Ahsk tore off his badge and sent thirty thousand home."
+          "ttsText": "Instructed privately to buy winter time, Norfolk invited Ahsk to write down northern grievances. Rebels framed 24 Pon-te-frakt Articles demanding abbeys stay open and a York Parliament. <short pause> On the sixth of December, Norfolk promised pardon and inquiry. Trusting Ahsk tore off his badge and sent thirty thousand home.",
+          "midCaption": "Twin towers of the west front of Beverley Minster, East Riding of Yorkshire.",
+          "midSourceTag": "Beverley Minster",
+          "midSourceMeta": "Geograph / Wikimedia Commons • Medieval (photo 2008)"
         },
         {
           "id": "b6",
@@ -2489,7 +2501,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "On 14 June 1645, red-coats met Charles’s Cavaliers at Naseby. While Prince Rupert’s horse chased baggage loot, Cromwell’s disciplined cavalry smashed the royal infantry. <short pause> Captured letters proved Charles sought Catholic foreign troops, killing moderate sympathy. By May 1646, Charles surrendered to Scots.",
-          "ttsText": "On the fourteenth of June 1645, red-coats met Charles’s Cavaliers at Nayz-bee. While Prince Rupert’s horse chased baggage loot, Cromwell’s disciplined cavalry smashed the royal infantry. <short pause> Captured letters proved Charles sought Catholic foreign troops, killing moderate sympathy. By May 1646, Charles surrendered to Scots."
+          "ttsText": "On the fourteenth of June 1645, red-coats met Charles’s Cavaliers at Nayz-bee. While Prince Rupert’s horse chased baggage loot, Cromwell’s disciplined cavalry smashed the royal infantry. <short pause> Captured letters proved Charles sought Catholic foreign troops, killing moderate sympathy. By May 1646, Charles surrendered to Scots.",
+          "midCaption": "Monument marking the site of the Battle of Naseby (1645), Northamptonshire.",
+          "midSourceTag": "Naseby Monument",
+          "midSourceMeta": "Wikimedia Commons • Photo 1983"
         },
         {
           "id": "b7",
@@ -2837,7 +2852,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Even bolder movements followed. In April 1649, Gerrard Winstanley led Diggers onto St George’s Hill in Surrey, farming shared common land without landlords. <short pause> Quakers led by George Fox invited women to preach. Fearing anarchy, Cromwell shot three Leveller mutineers at Burford while landlords burnt Digger huts.",
-          "ttsText": "Even bolder movements followed. In April 1649, Gerrard Win-stan-lee led Diggers onto St George’s Hill in Surrey, farming shared common land without landlords. <short pause> Quakers led by George Fox invited women to preach. Fearing anarchy, Cromwell shot three Leveller mutineers at Burford while landlords burnt Digger huts."
+          "ttsText": "Even bolder movements followed. In April 1649, Gerrard Win-stan-lee led Diggers onto St George’s Hill in Surrey, farming shared common land without landlords. <short pause> Quakers led by George Fox invited women to preach. Fearing anarchy, Cromwell shot three Leveller mutineers at Burford while landlords burnt Digger huts.",
+          "midCaption": "Title page of A Manifestation from John Lilburne and fellow Levellers, April 1649.",
+          "midSourceTag": "Leveller Manifestation",
+          "midSourceMeta": "Wikimedia Commons • April 1649"
         },
         {
           "id": "b3",
@@ -2922,7 +2940,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Cromwell allowed Protestant worship and welcomed Jewish families back after 350 years of exile. Yet unpopular Major-Generals closed playhouses and banned Christmas. <short pause> Once Cromwell died in 1658, MPs restored Charles II in 1660, digging up regicides to hang and restoring royal bishops.",
-          "ttsText": "Cromwell allowed Protestant worship and welcomed Jewish families back after 350 years of exile. Yet unpopular Major-Generals closed playhouses and banned Christmas. <short pause> Once Cromwell died in 1658, M Ps restored Charles the Second in 1660, digging up regicides to hang and restoring royal bishops."
+          "ttsText": "Cromwell allowed Protestant worship and welcomed Jewish families back after 350 years of exile. Yet unpopular Major-Generals closed playhouses and banned Christmas. <short pause> Once Cromwell died in 1658, M Ps restored Charles the Second in 1660, digging up regicides to hang and restoring royal bishops.",
+          "midCaption": "Silver shilling struck during the Commonwealth of England, 1653.",
+          "midSourceTag": "Commonwealth Shilling",
+          "midSourceMeta": "Portable Antiquities Scheme / British Museum • 1653"
         },
         {
           "id": "b7",
@@ -3274,7 +3295,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Colonial boycotts forced Britain to end stamp duties in 1766. Yet London kept the right to tax anyway. <short pause> New import duties soon poisoned peace. In March 1770, panicked troops shot five locals in Boston, killing Crispus Attucks.",
-          "ttsText": "Colonial boycotts forced Britain to end stamp duties in 1766. Yet London kept the right to tax anyway. <short pause> New import duties soon poisoned peace. In March 1770, panicked troops shot five locals in Boston, killing Kris-pus At-ucks."
+          "ttsText": "Colonial boycotts forced Britain to end stamp duties in 1766. Yet London kept the right to tax anyway. <short pause> New import duties soon poisoned peace. In March 1770, panicked troops shot five locals in Boston, killing Kris-pus At-ucks.",
+          "midCaption": "Creamware teapot celebrating the repeal of the Stamp Act, c. 1766.",
+          "midSourceTag": "Stamp Act Teapot",
+          "midSourceMeta": "Peabody Essex Museum, Salem • c. 1766"
         },
         {
           "id": "b3",
@@ -3738,7 +3762,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Everything shifted in 1830 when Whig leader Earl Grey backed reform. Thomas Attwood’s Birmingham union linked factory bosses with ordinary workers. <short pause> When Tory lords blocked the bill in October 1831, fury swept towns. Rioters torched Nottingham Castle and Bristol, leaving 12 dead.",
-          "ttsText": "Everything shifted in 1830 when Whig leader Earl Grey backed reform. Thomas Attwood’s Birmingham union linked factory bosses with ordinary workers. <short pause> When Tory lords blocked the bill in October 1831, fury swept towns. Rioters torched Nottingham Castle and Bristol, leaving 12 dead."
+          "ttsText": "Everything shifted in 1830 when Whig leader Earl Grey backed reform. Thomas Attwood’s Birmingham union linked factory bosses with ordinary workers. <short pause> When Tory lords blocked the bill in October 1831, fury swept towns. Rioters torched Nottingham Castle and Bristol, leaving 12 dead.",
+          "midCaption": "George Cruikshank’s satirical print on the 1819 Peterloo Massacre in Manchester.",
+          "midSourceTag": "Cruikshank Peterloo Print",
+          "midSourceMeta": "The British Museum, London • 1819"
         },
         {
           "id": "b4",
@@ -3781,7 +3808,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Yet workers who risked jail felt deeply betrayed. The £10 property test widened voters from 400,000 to only 650,000 middle-class men. <short pause> That left barely 18 percent of men with votes. Worse, adding the word male barred women outright.",
-          "ttsText": "Yet workers who risked jail felt deeply betrayed. The ten pounds property test widened voters from four hundred thousand to only six hundred and fifty thousand middle-class men. <short pause> That left barely 18 percent of men with votes. Worse, adding the word male barred women outright."
+          "ttsText": "Yet workers who risked jail felt deeply betrayed. The ten pounds property test widened voters from four hundred thousand to only six hundred and fifty thousand middle-class men. <short pause> That left barely 18 percent of men with votes. Worse, adding the word male barred women outright.",
+          "midCaption": "Sheffield Typographical Society broadside celebrating the 1832 Reform Act.",
+          "midSourceTag": "1832 Reform Broadside",
+          "midSourceMeta": "Wikimedia Commons • 1832"
         },
         {
           "id": "b6",
@@ -4603,7 +4633,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Campaigners shared shocking proof people could not forget. Thomas Clarkson showed real leg-irons and the cramped Brookes ship plan. <short pause> In 1831, Mary Prince published her cruel life as an enslaved woman. Quaker Elizabeth Heyrick pushed bold boycotts.",
-          "ttsText": "Campaigners shared shocking proof people could not forget. Thomas Clarkson showed real leg-irons and the cramped Brookes ship plan. <short pause> In 1831, Mary Prince published her cruel life as an enslaved woman. Quaker Elizabeth Hey-rik pushed bold boycotts."
+          "ttsText": "Campaigners shared shocking proof people could not forget. Thomas Clarkson showed real leg-irons and the cramped Brookes ship plan. <short pause> In 1831, Mary Prince published her cruel life as an enslaved woman. Quaker Elizabeth Hey-rik pushed bold boycotts.",
+          "midCaption": "Josiah Wedgwood anti-slavery cameo medallion reading “Am I Not a Man and a Brother?”, c. 1786–87.",
+          "midSourceTag": "Wedgwood Medallion",
+          "midSourceMeta": "Museum of Fine Arts, Boston (96.779) • c. 1786–87"
         },
         {
           "id": "b3",
@@ -4625,7 +4658,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Rich Manchester mill bosses copied those methods in 1838. Richard Cobden and John Bright formed the Anti-Corn Law League to cut bread taxes. <short pause> Trains spread their speakers far. When 1845 famine hit Ireland, Tory Sir Robert Peel scrapped Corn Laws in 1846.",
-          "ttsText": "Rich Manchester mill bosses copied those methods in 1838. Richard Cobden and John Bright formed the Anti-Corn Law League to cut bread taxes. <short pause> Trains spread their speakers far. When 1845 famine hit Ireland, Tory Sir Robert Peel scrapped Corn Laws in 1846."
+          "ttsText": "Rich Manchester mill bosses copied those methods in 1838. Richard Cobden and John Bright formed the Anti-Corn Law League to cut bread taxes. <short pause> Trains spread their speakers far. When 1845 famine hit Ireland, Tory Sir Robert Peel scrapped Corn Laws in 1846.",
+          "midCaption": "Title page of The History of Mary Prince, A West Indian Slave, published in 1831.",
+          "midSourceTag": "Mary Prince Title Page",
+          "midSourceMeta": "Wikimedia Commons • 1831"
         },
         {
           "id": "b4",
@@ -5047,7 +5083,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Days later, Dorset farm wages fell from nine shillings a week to seven. Preacher George Loveless and five Tolpuddle workers formed a lodge. <short pause> Arrested for swearing oaths under an old 1797 naval law, all six got seven years’ exile in Australia.",
-          "ttsText": "Days later, Dorset farm wages fell from nine shillings a week to seven. Preacher George Loveless and five Tol-pudd-uhl workers formed a lodge. <short pause> Arrested for swearing oaths under an old 1797 naval law, all six got seven years’ exile in Australia."
+          "ttsText": "Days later, Dorset farm wages fell from nine shillings a week to seven. Preacher George Loveless and five Tol-pudd-uhl workers formed a lodge. <short pause> Arrested for swearing oaths under an old 1797 naval law, all six got seven years’ exile in Australia.",
+          "midCaption": "The Martyrs’ Tree sycamore on the village green at Tolpuddle, Dorset, where farm labourers met in 1833–34.",
+          "midSourceTag": "Tolpuddle Martyrs’ Tree",
+          "midSourceMeta": "Geograph / Wikimedia Commons • Photo 2009"
         },
         {
           "id": "b3",
@@ -5111,7 +5150,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "High craft dues locked millions of poor workers out. In July 1888, 1,400 young women struck at Bow’s Bryant & May match plant. <short pause> Sarah Chapman and Annie Besant exposed rotten phossy jaw illness and harsh pay fines. Matchgirls won total victory in two weeks.",
-          "ttsText": "High craft dues locked millions of poor workers out. In July 1888, fourteen hundred young women struck at Bow’s Bryant & May match plant. <short pause> Sarah Chapman and Annie Besant exposed rotten phossy jaw illness and harsh pay fines. Matchgirls won total victory in two weeks."
+          "ttsText": "High craft dues locked millions of poor workers out. In July 1888, fourteen hundred young women struck at Bow’s Bryant & May match plant. <short pause> Sarah Chapman and Annie Besant exposed rotten phossy jaw illness and harsh pay fines. Matchgirls won total victory in two weeks.",
+          "midCaption": "Bryant & May Matchgirls strike register and fund book, July 1888.",
+          "midSourceTag": "Matchgirls Strike Register",
+          "midSourceMeta": "Wikimedia Commons • July 1888"
         },
         {
           "id": "b6",
@@ -5512,7 +5554,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Impatient with polite failure, Emmeline Pankhurst and daughters Christabel and Sylvia founded the militant WSPU in 1903 under Deeds, not words. <short pause> Mill workers Annie Kenney and Hannah Mitchell heckled cabinet ministers loudly. After bills failed in 1912, Suffragettes smashed London shopfronts, cut telegraph lines, and burnt empty houses.",
-          "ttsText": "Impatient with polite failure, Emmeline Pank-hurst and daughters Christabel and Sylvia founded the militant W S P U in 1903 under Deeds, not words. <short pause> Mill workers Annie Kenney and Hannah Mitchell heckled cabinet ministers loudly. After bills failed in 1912, Suff-ra-jets smashed London shopfronts, cut telegraph lines, and burnt empty houses."
+          "ttsText": "Impatient with polite failure, Emmeline Pank-hurst and daughters Christabel and Sylvia founded the militant W S P U in 1903 under Deeds, not words. <short pause> Mill workers Annie Kenney and Hannah Mitchell heckled cabinet ministers loudly. After bills failed in 1912, Suff-ra-jets smashed London shopfronts, cut telegraph lines, and burnt empty houses.",
+          "midCaption": "Kensington Women’s Social and Political Union campaign shop, c. 1910.",
+          "midSourceTag": "WSPU Campaign Shop",
+          "midSourceMeta": "Wikimedia Commons • c. 1910"
         },
         {
           "id": "b4",
@@ -5534,7 +5579,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "State repression turned ugly fast. On Black Friday in November 1910, police battered marching women outside Westminster for six hours. <short pause> Inside Holloway Prison, Marion Wallace Dunlop staged hunger strikes for political status. Doctors forced rubber tubes down throats, sparking public horror at cruel force-feeding.",
-          "ttsText": "State repression turned ugly fast. On Black Friday in November 1910, police battered marching women outside Westminster for six hours. <short pause> Inside Holloway Prison, Marion Wallace Dunlop staged hunger strikes for political status. Doctors forced rubber tubes down throats, sparking public horror at cruel force-feeding."
+          "ttsText": "State repression turned ugly fast. On Black Friday in November 1910, police battered marching women outside Westminster for six hours. <short pause> Inside Holloway Prison, Marion Wallace Dunlop staged hunger strikes for political status. Doctors forced rubber tubes down throats, sparking public horror at cruel force-feeding.",
+          "midCaption": "Punch cartoon by Arthur Wallis Mills, “The Suffragette That Knew Jiu-Jitsu”, 6 July 1910.",
+          "midSourceTag": "Punch Jiu-Jitsu Cartoon",
+          "midSourceMeta": "Punch Archive / British Library • 6 July 1910"
         },
         {
           "id": "b5",
@@ -5556,7 +5604,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Avoiding prison martyrs, Asquith passed the 1913 Cat and Mouse Act, freeing starving women until healthy before rearrest. Meanwhile Sylvia Pankhurst organised East London working mothers peacefully. <short pause> In June 1913, Emily Wilding Davison stepped before the King’s horse at Epsom and died.",
-          "ttsText": "Avoiding prison martyrs, Asquith passed the 1913 Cat and Mouse Act, freeing starving women until healthy before rearrest. Meanwhile Sylvia Pank-hurst organised East London working mothers peacefully. <short pause> In June 1913, Emily Wilding Davison stepped before the King’s horse at Epsom and died."
+          "ttsText": "Avoiding prison martyrs, Asquith passed the 1913 Cat and Mouse Act, freeing starving women until healthy before rearrest. Meanwhile Sylvia Pank-hurst organised East London working mothers peacefully. <short pause> In June 1913, Emily Wilding Davison stepped before the King’s horse at Epsom and died.",
+          "midCaption": "WSPU political poster attacking the Liberal government’s 1913 Cat and Mouse Act.",
+          "midSourceTag": "Cat and Mouse Poster",
+          "midSourceMeta": "Schlesinger Library / LSE Library • 1913–14"
         },
         {
           "id": "b6",
@@ -6399,7 +6450,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Churchill’s British Gazette and BBC broadcasts attacked strikers while dwarfing Ellen Wilkinson’s British Worker. Miners starved six months alone before losing. <short pause> Baldwin’s 1927 Trade Disputes Act banned sympathy strikes and cut Labour funds until Attlee repealed it in 1946.",
-          "ttsText": "Churchill’s British Gazette and B B C broadcasts attacked strikers while dwarfing Ellen Wilkinson’s British Worker. Miners starved six months alone before losing. <short pause> Baldwin’s 1927 Trade Disputes Act banned sympathy strikes and cut Labour funds until Attlee repealed it in 1946."
+          "ttsText": "Churchill’s British Gazette and B B C broadcasts attacked strikers while dwarfing Ellen Wilkinson’s British Worker. Miners starved six months alone before losing. <short pause> Baldwin’s 1927 Trade Disputes Act banned sympathy strikes and cut Labour funds until Attlee repealed it in 1946.",
+          "midCaption": "London, Midland and Scottish Railway medallion issued to strike-breaking volunteers, May 1926.",
+          "midSourceTag": "1926 Strike Medallion",
+          "midSourceMeta": "Wikimedia Commons • May 1926"
         },
         {
           "id": "b4",
@@ -6821,7 +6875,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Grassroots pressure forced change. In 1963, Bristol’s bus firm banned Black and Asian crews despite driver shortages. <short pause> Paul Stephenson, Roy Hackett, Guy Bailey, and Learie Constantine led a 60-day boycott. Ending that bar pushed 1965, 1968, and 1976 Race Relations Acts.",
-          "ttsText": "Grassroots pressure forced change. In 1963, Bristol’s bus firm banned Black and Asian crews despite driver shortages. <short pause> Paul Stephenson, Roy Hackett, Guy Bailey, and Leer-ee Kon-stan-teen led a 60-day boycott. Ending that bar pushed 1965, 1968, and 1976 Race Relations Acts."
+          "ttsText": "Grassroots pressure forced change. In 1963, Bristol’s bus firm banned Black and Asian crews despite driver shortages. <short pause> Paul Stephenson, Roy Hackett, Guy Bailey, and Leer-ee Kon-stan-teen led a 60-day boycott. Ending that bar pushed 1965, 1968, and 1976 Race Relations Acts.",
+          "midCaption": "Masquerader in bright carnival wings celebrating at Notting Hill Carnival, August 2016.",
+          "midSourceTag": "Notting Hill Carnival",
+          "midSourceMeta": "Wikimedia Commons • 28 August 2016"
         },
         {
           "id": "b3",
@@ -6864,7 +6921,10 @@
           "pauseBeforeSec": 0.08,
           "pauseAfterSec": 0.16,
           "text": "Defending themselves boldly, all nine Mangrove activists won acquittal in 1971. The judge even named police racial hatred for the first time. <short pause> Nearby, Olive Morris formed the Brixton Black Women’s Group in 1973, fighting police raids and housing evictions.",
-          "ttsText": "Defending themselves boldly, all nine Mangrove activists won acquittal in 1971. The judge even named police racial hatred for the first time. <short pause> Nearby, Olive Morris formed the Brik-stun Black Women’s Group in 1973, fighting police raids and housing evictions."
+          "ttsText": "Defending themselves boldly, all nine Mangrove activists won acquittal in 1971. The judge even named police racial hatred for the first time. <short pause> Nearby, Olive Morris formed the Brik-stun Black Women’s Group in 1973, fighting police raids and housing evictions.",
+          "midCaption": "Archival flyer campaigning in support of the Mangrove Nine, 1970.",
+          "midSourceTag": "Mangrove Nine Flyer",
+          "midSourceMeta": "Wikimedia Commons • c. 1970"
         },
         {
           "id": "b5",

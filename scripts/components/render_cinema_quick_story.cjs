@@ -995,6 +995,10 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       .edexcel-source-card { max-height: none; }
       .edexcel-photo-stage { height: min(36vh, 260px); }
       .story-shell { padding: 8px 10px 10px; gap: 7px; }
+      .story-topbar { flex-wrap: wrap; gap: 5px; }
+      .tb-group { gap: 5px; }
+      .brand-step-pill { font-size: 10px; padding: 4px 9px; }
+      .tb-btn { font-size: 11px; padding: 4px 9px; }
       .tb-title, .now-chapter-pill { display: none; }
       .vertical-split-workspace {
         grid-template-columns: minmax(0, 1fr);
@@ -1782,7 +1786,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
           const mainPart = meta.slice(0, licMatch.index);
           photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span><span class="ps-lic"></span>';
           photoSourceMeta.firstChild.textContent = mainPart;
-          photoSourceMeta.lastChild.textContent = '· ' + licMatch[1];
+          photoSourceMeta.lastChild.textContent = ' · ' + licMatch[1];
         } else {
           photoSourceMeta.innerHTML = '<span class="ps-meta-txt"></span>';
           photoSourceMeta.firstChild.textContent = meta;
@@ -1983,27 +1987,44 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       map.set(0, 0);
       let prevT = 0;
 
-      const sortedParts = partEls
-        .map((el) => ({ part: Number(el.dataset.part || 0), el }))
-        .filter((x) => x.part >= 1)
-        .sort((a, b) => a.part - b.part);
+      const partGroups = new Map();
+      for (const el of partEls) {
+        const part = Number(el.dataset.part || 0);
+        if (part < 1) continue;
+        if (!partGroups.has(part)) partGroups.set(part, []);
+        partGroups.get(part).push(el);
+      }
+
+      const sortedParts = Array.from(partGroups.entries())
+        .sort((a, b) => a[0] - b[0])
+        .map(([part, els]) => {
+          const primary = els.find((el) => !el.classList.contains('sg-connector')) || els[0];
+          return { part, el: primary };
+        });
 
       for (const { part, el } of sortedParts) {
-        if (map.has(part)) continue;
-        const headingEl = el.querySelector('.k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
+        const headingEl = el.querySelector('.sg-title, .sg-strip-title, .sg-action-title, .sg-tri-title, .big-num, .k-title, .k-main, .strip-title, .va-title, .vcard-title, strong, h3, h4');
         const headTokens = headingEl ? _extractTokens(headingEl.textContent) : [];
-        let frac = _findEarliestTokenFrac(subLower, headTokens);
-        if (frac < 0) {
-          const fullTokens = _extractTokens(el.textContent);
-          frac = _findEarliestTokenFrac(subLower, fullTokens);
+        const fullTokens = _extractTokens(el.textContent);
+        const headFrac = _findEarliestTokenFrac(subLower, headTokens);
+        const fullFrac = _findEarliestTokenFrac(subLower, fullTokens);
+        let frac = headFrac;
+        if (frac < 0 || (!is3Part && !isLastBeat && headFrac > 0.45 && fullFrac >= 0 && fullFrac < headFrac)) {
+          frac = fullFrac;
         }
         if (frac < 0) {
           if (isLastBeat) frac = part === 1 ? 0.22 : 0.50;
           else if (is3Part) frac = part === 1 ? 0.34 : 0.64;
-          else frac = Math.min(0.48, midFrac);
+          else frac = Math.min(0.42, midFrac);
         }
-        const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
-        const finalFrac = Math.min(0.86, Math.max(minGap, frac));
+        let finalFrac;
+        if (!is3Part && !isLastBeat && part === 1) {
+          finalFrac = Math.max(0.16, Math.min(0.48, frac));
+        } else {
+          const minGap = prevT > 0 ? prevT + 0.12 : 0.10;
+          const maxCap = is3Part && !isLastBeat ? (part === 1 ? 0.48 : 0.72) : 0.86;
+          finalFrac = Math.min(maxCap, Math.max(minGap, frac));
+        }
         map.set(part, finalFrac);
         prevT = finalFrac;
       }

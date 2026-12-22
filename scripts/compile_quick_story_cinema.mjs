@@ -485,7 +485,7 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map(), versionTag = 
   }
 }
 
-async function compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals = false) {
+async function compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals = false, force = false) {
   const specPath = path.join(ROOT, 'data', 'quick_story_cinema', `${unitId}.json`);
   if (!fs.existsSync(specPath)) {
     throw new Error(`Cinema spec not found: ${specPath}`);
@@ -511,13 +511,18 @@ async function compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals = f
     const outMp3Disk = path.join(ROOT, 'public', 'audio', 'visual_sheets', unitId, `l${numStr}_cinema.mp3`);
     const lessonBeatSig = lesson.beats.map((b) => beatHashKey(b)).join(',');
     const prevCompiledLesson = prevCompiled?.lessons?.find((l) => l.lessonId === lesson.lessonId);
+    const hasFreshMp3 =
+      fs.existsSync(outMp3Disk) &&
+      fs.statSync(outMp3Disk).size > 8000 &&
+      Number(prevCompiledLesson?.durationSec || 0) > 0 &&
+      Math.abs(getDurationSec(outMp3Disk) - Number(prevCompiledLesson.durationSec)) <= 1.2;
     const canReuseLessonAudio =
+      !force &&
       prevUnitHashes[lesson.lessonId] === lessonBeatSig &&
       prevCompiledLesson &&
       Array.isArray(prevCompiledLesson.beats) &&
       prevCompiledLesson.beats.length === lesson.beats.length &&
-      fs.existsSync(outMp3Disk) &&
-      fs.statSync(outMp3Disk).size > 8000;
+      hasFreshMp3;
     if (canReuseLessonAudio) continue;
 
     lesson.beats.forEach((b, idx) => {
@@ -573,13 +578,18 @@ async function compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals = f
     nextUnitHashes[lesson.lessonId] = lessonBeatSig;
 
     const prevCompiledLesson = prevCompiled?.lessons?.find((l) => l.lessonId === lesson.lessonId);
+    const hasFreshMp3 =
+      fs.existsSync(outMp3Disk) &&
+      fs.statSync(outMp3Disk).size > 8000 &&
+      Number(prevCompiledLesson?.durationSec || 0) > 0 &&
+      Math.abs(getDurationSec(outMp3Disk) - Number(prevCompiledLesson.durationSec)) <= 1.2;
     if (
+      !force &&
       prevUnitHashes[lesson.lessonId] === lessonBeatSig &&
       prevCompiledLesson &&
       Array.isArray(prevCompiledLesson.beats) &&
       prevCompiledLesson.beats.length === lesson.beats.length &&
-      fs.existsSync(outMp3Disk) &&
-      fs.statSync(outMp3Disk).size > 8000
+      hasFreshMp3
     ) {
       // Carry over non-audio metadata updates (graphics, quickCheck, cover, takeaway) with cached beat timings
       const mergedBeats = lesson.beats.map((b, idx) => {
@@ -646,9 +656,10 @@ async function main() {
   const noR2 = args.includes('--no-r2');
   const dryRun = args.includes('--dry-run');
   const strictVisuals = args.includes('--strict-visuals');
+  const force = args.includes('--force');
   const unitIds = args.filter((a) => !a.startsWith('-'));
   if (!unitIds.length) {
-    console.error('Usage: node scripts/compile_quick_story_cinema.mjs <unit_id> [unit_id_2 ...] [--no-r2] [--dry-run] [--strict-visuals]');
+    console.error('Usage: node scripts/compile_quick_story_cinema.mjs <unit_id> [unit_id_2 ...] [--no-r2] [--dry-run] [--strict-visuals] [--force]');
     process.exit(1);
   }
 
@@ -661,7 +672,7 @@ async function main() {
 
   let totalRebuilt = 0;
   for (const unitId of unitIds) {
-    totalRebuilt += await compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals);
+    totalRebuilt += await compileUnit(unitId, apiKey, voiceIdMap, dryRun, strictVisuals, force);
   }
 
   if (!dryRun && !noR2 && totalRebuilt > 0) {
