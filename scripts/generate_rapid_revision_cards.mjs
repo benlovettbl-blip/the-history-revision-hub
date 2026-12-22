@@ -75,6 +75,10 @@ function esc(s) {
     .replace(/"/g, '&quot;');
 }
 
+function renderDetailWithBold(str) {
+  return esc(str).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+}
+
 function cleanCounter(raw = '') {
   return String(raw || '')
     .replace(/^or argue[,:]?\s+/i, '')
@@ -165,7 +169,7 @@ function renderCover({ data, meta, coverUri, totalPages, ktSummary }) {
       <div class="cv-top">
         <div class="cv-eyebrow">GCSE HISTORY &middot; 1-MIN REVISION CARDS</div>
         <h1 class="cv-title">${esc(data.unitTitle)}</h1>
-        <div class="cv-sub">Front: 3 core facts, verdict &amp; counter-argument. Back: all 9 Going Deeper details &amp; exam links.</div>
+        <div class="cv-sub">Front: 3 core facts, verdict &amp; counter-argument. Back: all 9 points explained with key specifics &amp; links.</div>
       </div>
 
       <figure class="cv-plate">
@@ -246,7 +250,7 @@ function renderGuideIndex({ data, meta, totalPages }) {
         <div class="how-num">2</div>
         <div>
           <b>Box 2: Every 3 Days</b>
-          <p>Cards you can recall cleanly once. Now add 1–2 Going Deeper details from the Back to boost precision.</p>
+          <p>Cards you can recall cleanly once. Flip to check the bolded dates, names, and &rarr; links on the Back.</p>
         </div>
       </div>
       <div class="how-card">
@@ -342,23 +346,25 @@ function renderCardFront({ meta, lesson }) {
 
     <footer class="cf-foot">
       ${brandSpan()}
-      <span>Flip for 9 Going Deeper details &amp; links &#8635; &middot; historystep.co.uk</span>
+      <span>Flip to check each point explained &#8635; &middot; historystep.co.uk</span>
     </footer>
   </article>`;
 }
 
-function renderCardBack({ meta, lesson }) {
+function renderCardBack({ meta, lesson, backCols }) {
   const lessonId = lesson.lessonId || lesson.id;
   const winIdx = Number(lesson.judgement?.winningNodeIndex ?? 0);
+  const usingSidecar = Array.isArray(backCols);
   const cols = lesson.nodes
     .map((n, i) => {
       const isWin = i === winIdx;
-      const items = (n.boostDetails || [])
+      const sourceItems = usingSidecar ? (backCols[i] || []) : (n.boostDetails || []);
+      const items = sourceItems
         .map(
           (b) => `
         <div class="cb-item">
           <div class="cb-item-t">${esc(b.title)}</div>
-          <p class="cb-item-d">${esc(b.detail)}</p>
+          <p class="cb-item-d">${renderDetailWithBold(b.detail)}</p>
           <p class="cb-item-l">&rarr; ${esc(b.link)}</p>
         </div>`,
         )
@@ -379,9 +385,9 @@ function renderCardBack({ meta, lesson }) {
     <header class="cb-header">
       <div class="cb-h-left">
         <span class="cf-kt">${esc(lesson.kt)}</span>
-        <h2 class="cb-q">Going Deeper: ${esc(lesson.hookQuestion)}</h2>
+        <h2 class="cb-q">${usingSidecar ? 'Explained' : 'Going Deeper'}: ${esc(lesson.hookQuestion)}</h2>
       </div>
-      <span class="cb-side-lbl">BACK &middot; 9 DETAILS &amp; EXAM LINKS</span>
+      <span class="cb-side-lbl">${usingSidecar ? 'BACK &middot; THE 9 POINTS EXPLAINED' : 'BACK &middot; 9 DETAILS &amp; EXAM LINKS'}</span>
     </header>
 
     <div class="cb-body">
@@ -389,7 +395,7 @@ function renderCardBack({ meta, lesson }) {
 
       <footer class="cf-foot">
         ${brandSpan()}
-        <span>Card ${esc(lesson.kt)} &middot; Flip for Core Facts &amp; Verdict &#8635; &middot; historystep.co.uk</span>
+        <span>Card ${esc(lesson.kt)} &middot; ${usingSidecar ? 'Flip to test yourself from the Front' : 'Flip for Core Facts &amp; Verdict'} &#8635; &middot; historystep.co.uk</span>
       </footer>
     </div>
   </article>`;
@@ -436,10 +442,10 @@ function renderBonusFront({ meta }) {
       </div>
       <div class="cf-col is-win">
         <div class="cf-col-top"><span class="cf-num">3</span><span class="cf-tag">STRETCH</span><span class="cf-win-pill">★ TOP PRECISION</span></div>
-        <h3 class="cf-head">Flip &amp; Add Depth</h3>
+        <h3 class="cf-head">Flip &amp; Check Depth</h3>
         <ul class="cf-chips">
-          <li>Pick 2 details on Back</li>
-          <li>Check every <b>&rarr;</b> link line</li>
+          <li>Check every bold fact</li>
+          <li>Read every &rarr; link line</li>
           <li>Fix gaps before moving on</li>
         </ul>
         <div class="cf-jbar"><span class="cf-jrole">AIM →</span><span>Specific evidence in answers</span></div>
@@ -495,7 +501,7 @@ function renderBonusBack({ meta }) {
   </article>`;
 }
 
-function buildHtml({ data, meta, coverUri }) {
+function buildHtml({ data, meta, coverUri, sidecarLessons }) {
   const ktSummary = buildKtSummary(data.lessons, meta.ktNames);
   const pairs = [];
   for (let i = 0; i < data.lessons.length; i += 2) {
@@ -510,10 +516,12 @@ function buildHtml({ data, meta, coverUri }) {
   pairs.forEach(([a, b], pIdx) => {
     const frontPageNo = 3 + pIdx * 2;
     const backPageNo = frontPageNo + 1;
+    const aKey = a.id || a.lessonId;
+    const bKey = b ? (b.id || b.lessonId) : null;
     const topFront = renderCardFront({ meta, lesson: a });
     const botFront = b ? renderCardFront({ meta, lesson: b }) : renderBonusFront({ meta });
-    const topBack = renderCardBack({ meta, lesson: a });
-    const botBack = b ? renderCardBack({ meta, lesson: b }) : renderBonusBack({ meta });
+    const topBack = renderCardBack({ meta, lesson: a, backCols: sidecarLessons?.[aKey] });
+    const botBack = b ? renderCardBack({ meta, lesson: b, backCols: sidecarLessons?.[bKey] }) : renderBonusBack({ meta });
 
     pages.push(`
     <section class="page card-sheet" data-page="${frontPageNo}" data-kind="card-front-sheet">
@@ -1068,6 +1076,7 @@ function buildHtml({ data, meta, coverUri }) {
     .cb-col.is-win .cb-item { border-color: #a7f3d0; }
     .cb-item-t { font-weight: 800; color: #0f172a; line-height: 1.14; }
     .cb-item-d { font-weight: 400; color: #1e293b; }
+    .cb-item-d strong { font-weight: 800; color: #0f172a; }
     .cb-item-l {
       background: #fffbeb;
       border-left: 2pt solid #b45309;
@@ -1084,37 +1093,37 @@ function buildHtml({ data, meta, coverUri }) {
       color: #065f46;
     }
 
-    /* 6-step adaptive fit ladder: largest crisp text with 0px overflow */
-    .card-back[data-fit="0"] .cb-item-t { font-size: 7.7pt; }
-    .card-back[data-fit="0"] .cb-item-d { font-size: 7.25pt; line-height: 1.23; }
-    .card-back[data-fit="0"] .cb-item-l { font-size: 6.8pt; line-height: 1.19; }
+    /* 6-step adaptive fit ladder: roomy 8.0pt down to 6.35pt with 0px overflow */
+    .card-back[data-fit="0"] .cb-item-t { font-size: 8.3pt; }
+    .card-back[data-fit="0"] .cb-item-d { font-size: 8.0pt; line-height: 1.27; }
+    .card-back[data-fit="0"] .cb-item-l { font-size: 7.3pt; line-height: 1.22; }
 
-    .card-back[data-fit="1"] .cb-item-t { font-size: 7.4pt; }
-    .card-back[data-fit="1"] .cb-item-d { font-size: 6.95pt; line-height: 1.2; }
-    .card-back[data-fit="1"] .cb-item-l { font-size: 6.55pt; line-height: 1.17; padding: 0.55mm 1.2mm; }
-    .card-back[data-fit="1"] .cb-item { padding: 1.1mm 1.6mm; }
+    .card-back[data-fit="1"] .cb-item-t { font-size: 7.9pt; }
+    .card-back[data-fit="1"] .cb-item-d { font-size: 7.6pt; line-height: 1.24; }
+    .card-back[data-fit="1"] .cb-item-l { font-size: 7.0pt; line-height: 1.2; padding: 0.55mm 1.2mm; }
+    .card-back[data-fit="1"] .cb-item { padding: 1.15mm 1.65mm; }
 
-    .card-back[data-fit="2"] .cb-item-t { font-size: 7.1pt; }
-    .card-back[data-fit="2"] .cb-item-d { font-size: 6.65pt; line-height: 1.18; }
-    .card-back[data-fit="2"] .cb-item-l { font-size: 6.3pt; line-height: 1.15; padding: 0.5mm 1.1mm; }
+    .card-back[data-fit="2"] .cb-item-t { font-size: 7.55pt; }
+    .card-back[data-fit="2"] .cb-item-d { font-size: 7.25pt; line-height: 1.21; }
+    .card-back[data-fit="2"] .cb-item-l { font-size: 6.7pt; line-height: 1.18; padding: 0.5mm 1.1mm; }
     .card-back[data-fit="2"] .cb-items { padding: 1.1mm; gap: 1mm; }
     .card-back[data-fit="2"] .cb-item { padding: 1mm 1.5mm; gap: 0.35mm; }
 
-    .card-back[data-fit="3"] .cb-item-t { font-size: 6.8pt; }
-    .card-back[data-fit="3"] .cb-item-d { font-size: 6.4pt; line-height: 1.16; }
-    .card-back[data-fit="3"] .cb-item-l { font-size: 6.05pt; line-height: 1.14; padding: 0.45mm 1mm; margin-top: 0.4mm; }
+    .card-back[data-fit="3"] .cb-item-t { font-size: 7.2pt; }
+    .card-back[data-fit="3"] .cb-item-d { font-size: 6.95pt; line-height: 1.19; }
+    .card-back[data-fit="3"] .cb-item-l { font-size: 6.45pt; line-height: 1.16; padding: 0.45mm 1mm; margin-top: 0.4mm; }
     .card-back[data-fit="3"] .cb-items { padding: 1mm; gap: 0.9mm; }
     .card-back[data-fit="3"] .cb-item { padding: 0.9mm 1.4mm; gap: 0.3mm; }
 
-    .card-back[data-fit="4"] .cb-item-t { font-size: 6.55pt; }
-    .card-back[data-fit="4"] .cb-item-d { font-size: 6.2pt; line-height: 1.14; }
-    .card-back[data-fit="4"] .cb-item-l { font-size: 5.85pt; line-height: 1.12; padding: 0.4mm 0.9mm; margin-top: 0.3mm; }
+    .card-back[data-fit="4"] .cb-item-t { font-size: 6.85pt; }
+    .card-back[data-fit="4"] .cb-item-d { font-size: 6.65pt; line-height: 1.16; }
+    .card-back[data-fit="4"] .cb-item-l { font-size: 6.2pt; line-height: 1.14; padding: 0.4mm 0.9mm; margin-top: 0.3mm; }
     .card-back[data-fit="4"] .cb-items { padding: 0.9mm; gap: 0.8mm; }
     .card-back[data-fit="4"] .cb-item { padding: 0.8mm 1.3mm; gap: 0.25mm; }
 
-    .card-back[data-fit="5"] .cb-item-t { font-size: 6.25pt; }
-    .card-back[data-fit="5"] .cb-item-d { font-size: 5.95pt; line-height: 1.12; }
-    .card-back[data-fit="5"] .cb-item-l { font-size: 5.65pt; line-height: 1.1; padding: 0.35mm 0.85mm; margin-top: 0.25mm; }
+    .card-back[data-fit="5"] .cb-item-t { font-size: 6.5pt; }
+    .card-back[data-fit="5"] .cb-item-d { font-size: 6.35pt; line-height: 1.14; }
+    .card-back[data-fit="5"] .cb-item-l { font-size: 5.95pt; line-height: 1.12; padding: 0.35mm 0.85mm; margin-top: 0.25mm; }
     .card-back[data-fit="5"] .cb-items { padding: 0.8mm; gap: 0.7mm; }
     .card-back[data-fit="5"] .cb-item { padding: 0.7mm 1.2mm; gap: 0.2mm; }
 
@@ -1145,6 +1154,30 @@ async function compileUnit(browser, unitId, previewDir) {
   if (!meta) throw new Error(`Unknown unitId: ${unitId}`);
   const dataPath = path.join(ROOT, 'data', 'rapid_recap', `${unitId}.json`);
   const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+  const sidecarPath = path.join(ROOT, 'data', 'rapid_recap', `card_backs_${unitId}.json`);
+  let sidecarLessons = null;
+  if (fs.existsSync(sidecarPath)) {
+    const sidecar = JSON.parse(fs.readFileSync(sidecarPath, 'utf8'));
+    sidecarLessons = sidecar.lessons || {};
+    for (const l of data.lessons) {
+      const key = l.id || l.lessonId;
+      const cols = sidecarLessons[key];
+      if (!Array.isArray(cols) || cols.length !== 3) {
+        throw new Error(`${unitId} sidecar missing 3 columns for ${l.kt} (${key})`);
+      }
+      l.nodes.forEach((n, ci) => {
+        if (!Array.isArray(cols[ci]) || cols[ci].length !== n.chips.length) {
+          throw new Error(`${unitId} sidecar item count mismatch on ${l.kt} col ${ci + 1}`);
+        }
+        n.chips.forEach((chip, ki) => {
+          if (cols[ci][ki].title !== chip) {
+            throw new Error(`${unitId} sidecar 1-to-1 title mismatch on ${l.kt} col ${ci + 1} item ${ki + 1}: "${cols[ci][ki].title}" !== "${chip}"`);
+          }
+        });
+      });
+    }
+    console.log(`[${unitId}] Loaded 1-to-1 card backs sidecar (${Object.keys(sidecarLessons).length} lessons verified verbatim).`);
+  }
   const coverUri = await imageDataUri(meta.coverImage);
 
   const pairCount = Math.ceil(data.lessons.length / 2);
@@ -1153,7 +1186,7 @@ async function compileUnit(browser, unitId, previewDir) {
     throw new Error(`${unitId}: expected ${meta.expectedPages} pages, computed ${expectedTotal}`);
   }
 
-  const html = buildHtml({ data, meta, coverUri });
+  const html = buildHtml({ data, meta, coverUri, sidecarLessons });
   const tmpHtml = path.join(ROOT, 'temp_backups', `${unitId}_1min_revision_cards.html`);
   fs.mkdirSync(path.dirname(tmpHtml), { recursive: true });
   fs.writeFileSync(tmpHtml, html, 'utf8');
@@ -1252,6 +1285,7 @@ async function compileUnit(browser, unitId, previewDir) {
       { label: '3 CAUSES + VERDICT', re: /3 causes \+ verdict/i },
     ];
     const bannedHits = bannedPatterns.filter((p) => p.re.test(bodyText)).map((p) => p.label);
+    const strayAsteriskCount = (bodyText.match(/\*/g) || []).length;
 
     return {
       totalPages: pages.length,
@@ -1262,6 +1296,7 @@ async function compileUnit(browser, unitId, previewDir) {
       minCoverPt,
       minCoverSample,
       bannedHits,
+      strayAsteriskCount,
     };
   });
 
@@ -1315,6 +1350,7 @@ async function compileUnit(browser, unitId, previewDir) {
   if (audit.h1Pt < 22) problems.push(`Cover h1 too small: ${audit.h1Pt}pt`);
   if (audit.minCoverPt < 7.5) problems.push(`Cover text < 7.5pt: ${audit.minCoverPt}pt ("${audit.minCoverSample}")`);
   if (audit.bannedHits.length) problems.push(`Banned copy hits: ${audit.bannedHits.join(', ')}`);
+  if (audit.strayAsteriskCount > 0) problems.push(`Stray '*' characters in rendered PDF text: ${audit.strayAsteriskCount}`);
   if (pdfPages !== expectedTotal || pdfPages % 2 !== 0) {
     problems.push(`pdf-lib check failed: ${pdfPages} (expected ${expectedTotal}, %2===0)`);
   }
