@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-22T11:48:36.181Z",
+  "updatedAt": "2026-12-22T12:15:19.051Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -272953,6 +272953,300 @@
       "bytes": 132909,
       "mtimeMs": 1797939747941,
       "uploadedAt": "2026-12-22T11:48:36.180Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt1_b3.mp3": {
+      "sha256": "45ab8112ecdee4e5132d0c10e2e3d51f5fcd377d8f5660d0a4515604a777ea20",
+      "md5": "604faf2d0d619f5e89d616c2b949995a",
+      "bytes": 218925,
+      "mtimeMs": 1797940861224,
+      "uploadedAt": "2026-12-22T12:15:18.578Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt3_b3.mp3": {
+      "sha256": "d417e3a02dca30b8820da3e8a2b1ea157784b6684b4d2e2205f5bedbe1a1041c",
+      "md5": "304e04333f958da1b8bedc2554fa9c10",
+      "bytes": 188397,
+      "mtimeMs": 1797940869506,
+      "uploadedAt": "2026-12-22T12:15:18.584Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt2_b1.mp3": {
+      "sha256": "89102400968cf756debefdcfc772773617bd0b74fcf1f8c82c92942a78b32cdb",
+      "md5": "b72543995560ad6f8f2d8e4f13f796f6",
+      "bytes": 182637,
+      "mtimeMs": 1797940863477,
+      "uploadedAt": "2026-12-22T12:15:18.589Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt2_b4.mp3": {
+      "sha256": "c503e65743355525721bb7556aff7ce1fa6281cef409c6bdd12ee49a828bdbfc",
+      "md5": "d5ccc7bc0505a260579cdd996c14c0a2",
+      "bytes": 196269,
+      "mtimeMs": 1797940865936,
+      "uploadedAt": "2026-12-22T12:15:18.593Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt3_b1.mp3": {
+      "sha256": "b0662c96e32d82897b255e38b170fc746b36c04bd4da838102e2745c623cc1fa",
+      "md5": "d666b065e8d29d8ab9a29f806aa55cf3",
+      "bytes": 176109,
+      "mtimeMs": 1797940868287,
+      "uploadedAt": "2026-12-22T12:15:18.597Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt1_b5.mp3": {
+      "sha256": "624af364d95c90f5bf39a995f8d8cf4af3635a2d1da04a270114f5f8849114f8",
+      "md5": "af32d82802ebbb5460b8e7d90b9c710d",
+      "bytes": 186669,
+      "mtimeMs": 1797940862366,
+      "uploadedAt": "2026-12-22T12:15:18.600Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt2_b2.mp3": {
+      "sha256": "a495c8216e58c7ab2eba72ed8f21ecbcb706f258b74199d929e78467e4730061",
+      "md5": "b5ee08a71ebc257abfbdb322d29d0263",
+      "bytes": 212781,
+      "mtimeMs": 1797940864762,
+      "uploadedAt": "2026-12-22T12:15:18.609Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt1_b2.mp3": {
+      "sha256": "cd5336c8288efc03454de8cf7810b59b2e9554a48432de489e247141b769bcef",
+      "md5": "01073d40652b99643972c318d6d875b9",
+      "bytes": 89325,
+      "mtimeMs": 1797941012607,
+      "uploadedAt": "2026-12-22T12:15:18.622Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt1_b4.mp3": {
+      "sha256": "1534e43fb663b7815483197a305841df892e76f27fbc33e37c9da58e968d3f6c",
+      "md5": "f27761d9ad10d196c66230c129835d86",
+      "bytes": 109293,
+      "mtimeMs": 1797941013341,
+      "uploadedAt": "2026-12-22T12:15:18.628Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt2_b3.mp3": {
+      "sha256": "1cc642912da572c152b28b638773bad1d87cf7e41ce49e7d0f5348ecfbc45914",
+      "md5": "46758acec6812fec900c246453b6ce64",
+      "bytes": 85485,
+      "mtimeMs": 1797941013955,
+      "uploadedAt": "2026-12-22T12:15:18.649Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt4_b1.mp3": {
+      "sha256": "a95b6da254559e8614564dd36eccc8194641a05c79c969fbcad29ad450ff087a",
+      "md5": "915138d0919241dd32cd8d5985dacddf",
+      "bytes": 178605,
+      "mtimeMs": 1797940871707,
+      "uploadedAt": "2026-12-22T12:15:18.653Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt3_b4.mp3": {
+      "sha256": "6580e0906637adb7fb421284f8122e966581f2a39c5ad8e628d8b98bd5d717cd",
+      "md5": "5894de3a420a794b52ab7a386ca23013",
+      "bytes": 179949,
+      "mtimeMs": 1797940870618,
+      "uploadedAt": "2026-12-22T12:15:18.672Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt2_b5.mp3": {
+      "sha256": "e98c09e7f94385f731036cd2fb48397e02af978a53a6f868d58dbe7c2dd19e44",
+      "md5": "f2b26129a467cd6e057f133c6397a835",
+      "bytes": 209133,
+      "mtimeMs": 1797940867203,
+      "uploadedAt": "2026-12-22T12:15:18.678Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt3_b2.mp3": {
+      "sha256": "039c9f0e08afad0b1299d988e86f5f650af2ebf107c4270328960ef08f0089f5",
+      "md5": "56ce8ad13cfb86cf9c704fc4bf13cd6a",
+      "bytes": 151533,
+      "mtimeMs": 1797941014931,
+      "uploadedAt": "2026-12-22T12:15:18.690Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt1_b1.mp3": {
+      "sha256": "bdfc256e4f2a2a25968ac57ad2f57b2f596b3db40ab91d4ca46411073ad7c819",
+      "md5": "433334340a4e5296f1c71e3e21e208c8",
+      "bytes": 210477,
+      "mtimeMs": 1797940859270,
+      "uploadedAt": "2026-12-22T12:15:18.695Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt3_b5.mp3": {
+      "sha256": "d328c5824f68a3ca0f98811face20ed98cae41369abfe4f2a203065167d3a51b",
+      "md5": "b0bce11a5d1dd0c978443df2ceee971d",
+      "bytes": 88749,
+      "mtimeMs": 1797941128838,
+      "uploadedAt": "2026-12-22T12:15:18.714Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt4_b3.mp3": {
+      "sha256": "875842b3a766aa1ffabbb8fda7d09f2e97e9a03e96a7425b4731fe4243ff661d",
+      "md5": "52ee0c76e397ebc756d646af6e5e6783",
+      "bytes": 142317,
+      "mtimeMs": 1797941015860,
+      "uploadedAt": "2026-12-22T12:15:18.728Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt4_b5.mp3": {
+      "sha256": "eacdf87154fe64c33d252fc78308ffc3871e563175489e0e5fc5137d8047784f",
+      "md5": "04a23841bc5021ab3361dc1cb34a85c8",
+      "bytes": 124077,
+      "mtimeMs": 1797941016808,
+      "uploadedAt": "2026-12-22T12:15:18.747Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b2.mp3": {
+      "sha256": "742694591082e3a32b99b0c429b31c32b8a25df8fa30063d34c2754d7b7bcb0b",
+      "md5": "8d6befa57f4bccfccd29bd2245864358",
+      "bytes": 82029,
+      "mtimeMs": 1797941008493,
+      "uploadedAt": "2026-12-22T12:15:18.757Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt4_b6.mp3": {
+      "sha256": "6f20637aa1f4ee7281c2a0779ab12d85b19f4b7f8400a6562ec9004c7d2d4d57",
+      "md5": "208249adfd0e5d503b63594db0c82f60",
+      "bytes": 81837,
+      "mtimeMs": 1797941129519,
+      "uploadedAt": "2026-12-22T12:15:18.768Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b3.mp3": {
+      "sha256": "76d6b912bb9589b3eb6afb807b20d523c2b955f210ed29fb777f25fcf9cfd850",
+      "md5": "a5437ce4200b22178191b8a7cfb60abf",
+      "bytes": 177453,
+      "mtimeMs": 1797940861013,
+      "uploadedAt": "2026-12-22T12:15:18.794Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt4_b4.mp3": {
+      "sha256": "0ae30b491190a7d14fc29b2847acd797e7dbf7f5152c1e3ad956f1efb04729cb",
+      "md5": "1e84e84714b174dd20616bb5f7bc1aa1",
+      "bytes": 181293,
+      "mtimeMs": 1797940874141,
+      "uploadedAt": "2026-12-22T12:15:18.801Z"
+    },
+    "audio/ocr_atlas_tours/ocr_cleopatra/kt4_b2.mp3": {
+      "sha256": "730fe7589ec9ba37647de10aa8e02830536a7cd3116f381ade6d09d22d5202cb",
+      "md5": "7fec896f0bbcd369ed7927c0bdad8982",
+      "bytes": 200877,
+      "mtimeMs": 1797940872905,
+      "uploadedAt": "2026-12-22T12:15:18.816Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b5.mp3": {
+      "sha256": "d1315f2523f32672ff9abebe9fd55ed05d4bd427c7cf61206c1d971a3d424614",
+      "md5": "30ac35ca982c0a457a9233dc853c7984",
+      "bytes": 202797,
+      "mtimeMs": 1797940862243,
+      "uploadedAt": "2026-12-22T12:15:18.821Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b1.mp3": {
+      "sha256": "85221eedfd1dd9d8b4d25d3113e607d06b5a3e15948be52e45706e5622055afd",
+      "md5": "7221d898b8c34dd2a392af4b95436cb5",
+      "bytes": 198189,
+      "mtimeMs": 1797940863423,
+      "uploadedAt": "2026-12-22T12:15:18.832Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b1.mp3": {
+      "sha256": "d87a618a863514f1461d34972ecbe1e68fd21119f673112df11b1dfa2efb7b7e",
+      "md5": "c7ca012af189fe23afa9bba69469c38d",
+      "bytes": 198957,
+      "mtimeMs": 1797940859632,
+      "uploadedAt": "2026-12-22T12:15:18.837Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b4.mp3": {
+      "sha256": "4530b4cbf6965286a5073ecb96dd2d8829a4e5676c711ecbcbf9e61693186250",
+      "md5": "9d8fac925df5738e9bd5fe05430f1d2a",
+      "bytes": 70509,
+      "mtimeMs": 1797941009704,
+      "uploadedAt": "2026-12-22T12:15:18.843Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b3.mp3": {
+      "sha256": "00db676fa9b04a2a68b203bd8f5a323c46f23e8b7046c6744740ffe6b808c1e5",
+      "md5": "2e1db5138ea91160d4325a3feb0d2ef4",
+      "bytes": 127533,
+      "mtimeMs": 1797941134524,
+      "uploadedAt": "2026-12-22T12:15:18.844Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b5.mp3": {
+      "sha256": "f302ad282c8a2ce1023966bf2a517a39712d2695d5bf7a09dd1144c95ff09b3c",
+      "md5": "59dd84c017310bcf9e64e039346d284c",
+      "bytes": 193965,
+      "mtimeMs": 1797940867113,
+      "uploadedAt": "2026-12-22T12:15:18.847Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b4.mp3": {
+      "sha256": "9db25c81bdd0744e54255d60762e8fb7b882ad80c477ba6802a1e7f399e9a3f6",
+      "md5": "01146e80559f1b596c8739983e141a4f",
+      "bytes": 192621,
+      "mtimeMs": 1797940865899,
+      "uploadedAt": "2026-12-22T12:15:18.848Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b2.mp3": {
+      "sha256": "8ccdf6492426b440bd074848f9e8351fc93b35462803a937cd90db7ed383cdd3",
+      "md5": "143706e41bf771ce782f6be7f41819d9",
+      "bytes": 92973,
+      "mtimeMs": 1797941010401,
+      "uploadedAt": "2026-12-22T12:15:18.860Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b2.mp3": {
+      "sha256": "17128072cb02997b0a2c20d22b1ff801c5f9d5204f099a2c7a7b840d4da82818",
+      "md5": "ffb3b5f1f77a582b13398e4d63588950",
+      "bytes": 217773,
+      "mtimeMs": 1797940864742,
+      "uploadedAt": "2026-12-22T12:15:18.881Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b1.mp3": {
+      "sha256": "6c10d6b1ec487dc528773ed3bcfddb12e5aeb16643604cd70be2b7767c4d5b54",
+      "md5": "2dd9befc6ff5fafb8d0dcd46ba462514",
+      "bytes": 230445,
+      "mtimeMs": 1797940868541,
+      "uploadedAt": "2026-12-22T12:15:18.895Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b3.mp3": {
+      "sha256": "9ad2646314b4c1b9d512c33a56e55066b1aca89e2a66b9940931e3f6300c8bbf",
+      "md5": "d15c26d36509bc14c8ec0099870c0497",
+      "bytes": 217389,
+      "mtimeMs": 1797940869842,
+      "uploadedAt": "2026-12-22T12:15:18.913Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b5.mp3": {
+      "sha256": "ae47e36f7309d9cd93847268986015a81e4780ec18d5bcb08f610220ddac9301",
+      "md5": "3c98650084fdaab6f41f794622d447ba",
+      "bytes": 225261,
+      "mtimeMs": 1797940871141,
+      "uploadedAt": "2026-12-22T12:15:18.922Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b2.mp3": {
+      "sha256": "35447888ff98582b31a448c45a59092cb3e246a0e1014c12e48de6d116d202ce",
+      "md5": "3155a91c17a1fdf93ba48af8303a71d6",
+      "bytes": 84333,
+      "mtimeMs": 1797941011612,
+      "uploadedAt": "2026-12-22T12:15:18.946Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b4.mp3": {
+      "sha256": "d253684a1f1eba62e0a6a19472c73da31aff64b5bb780fd863869a527b9f4134",
+      "md5": "a96260d959877bb2bbd342fe3addb5eb",
+      "bytes": 90093,
+      "mtimeMs": 1797941011010,
+      "uploadedAt": "2026-12-22T12:15:18.948Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b6.mp3": {
+      "sha256": "d0b720de1c6b867860943d1afc6e264720b7488f75442da51c074dc66ae0ce7b",
+      "md5": "2315b9ad69416369cdfa64cae8afb350",
+      "bytes": 55341,
+      "mtimeMs": 1797941134990,
+      "uploadedAt": "2026-12-22T12:15:18.972Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b4.mp3": {
+      "sha256": "0d956474dc616fb167bb87dd6c31843ebe970b908496dc6edde9cc43ac62847d",
+      "md5": "03da43dd8d6867d0c49742be3e9d921d",
+      "bytes": 88557,
+      "mtimeMs": 1797941135612,
+      "uploadedAt": "2026-12-22T12:15:18.983Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b1.mp3": {
+      "sha256": "d1952bf585a00fe1663585b96aff0cafa247f13ad7ed054299c771a51caceaa0",
+      "md5": "f03dbb23ddd3b6119bd8e73624e47181",
+      "bytes": 215661,
+      "mtimeMs": 1797940872416,
+      "uploadedAt": "2026-12-22T12:15:18.983Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b3.mp3": {
+      "sha256": "14511194e35274f43ffd86ef74d68266b0daf873e548368780a969be53713d42",
+      "md5": "aabbd18bd925a5ec35b106dbe0f42c9a",
+      "bytes": 223725,
+      "mtimeMs": 1797940873831,
+      "uploadedAt": "2026-12-22T12:15:19.002Z"
+    },
+    "audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b5.mp3": {
+      "sha256": "c3082aabfe875b27c1ba6cbdbbf42b49f5e66c680d067e86dfdbfa52b7b5e138",
+      "md5": "fabf335112015cfaac111877dc8ce2d5",
+      "bytes": 261741,
+      "mtimeMs": 1797940875472,
+      "uploadedAt": "2026-12-22T12:15:19.050Z"
     }
   }
 }

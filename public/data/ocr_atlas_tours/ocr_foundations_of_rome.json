@@ -1,0 +1,1318 @@
+{
+  "unitId": "ocr_foundations_of_rome",
+  "version": 2,
+  "title": "Foundations of Rome: Guided Campaign Tour (753–440 BC)",
+  "subtitle": "Four Classical documentary chapters testing Livy and Dionysius against Villanovan urns, Etruscan tomb frescoes, archaic bronze, and stone inscriptions",
+  "voices": {
+    "classical_historian_female": {
+      "label": "Lead Classical Historian",
+      "role": "Narrator"
+    },
+    "classical_literary_reader": {
+      "label": "Ancient Roman & Greek Source",
+      "role": "Witness"
+    },
+    "classical_epigraphic_reader": {
+      "label": "Archaic Bronze & Stone",
+      "role": "Inscription"
+    }
+  },
+  "chapters": [
+    {
+      "id": "KT1",
+      "title": "Legendary Kings & Archaeological Rome",
+      "years": "753–616 BC",
+      "color": "#ea580c",
+      "beats": [
+        {
+          "id": "kt1_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Alba Longa & Palatine Huts",
+          "text": "Roman tradition traced the city’s twin founders, Romulus and Remus, from Alba Longa to the Tiber bank. Yet archaeology beneath the Palatine Hill reveals modest 8th-century BC Iron Age hut post-holes rather than a marble capital. Even Livy began his monumental history with a candid warning:",
+          "camera": {
+            "lat": 41.78,
+            "lng": 12.6,
+            "w": 36
+          },
+          "highlightSite": "Alba Longa",
+          "routeProgress": {
+            "KT1": 0.04
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "Palatine Hill",
+              "highlightSite": "Palatine Hill (Romulean Huts)",
+              "camera": {
+                "lat": 41.88,
+                "lng": 12.5,
+                "w": 28
+              },
+              "routeProgress": {
+                "KT1": 0.261
+              },
+              "atSec": 11.08,
+              "atPct": 44.7
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/q09_rome_ostia_romulus_altar.jpg",
+            "title": "Marble Altar of Mars & Venus from Ostia",
+            "locus": "Key Topic 1 • Palazzo Massimo, Rome (AD 124)",
+            "note": "Sculpted over eight centuries after Rome’s traditional foundation, showing the she-wolf nursing the twins beneath the Tiber god and shepherds.",
+            "credit": "Museo Nazionale Romano, Palazzo Massimo"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b1.mp3",
+          "durationSec": 24.81,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 5.52,
+              "text": "Roman tradition traced the city’s twin founders, Romulus and Remus,"
+            },
+            {
+              "startSec": 5.86,
+              "endSec": 14.6,
+              "text": "from Alba Longa to the Tiber bank. Yet archaeology beneath the Palatine Hill reveals modest 8th-century"
+            },
+            {
+              "startSec": 14.6,
+              "endSec": 19.0,
+              "text": "BC Iron Age hut post-holes rather than a marble capital."
+            },
+            {
+              "startSec": 20.4,
+              "endSec": 24.81,
+              "text": "Even Livy began his monumental history with a candid warning:"
+            }
+          ]
+        },
+        {
+          "id": "kt1_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Livy Preface 6",
+          "text": "Events before the city was founded have come down to us more like poetic tales than trustworthy historical records.",
+          "camera": {
+            "lat": 41.89,
+            "lng": 12.49,
+            "w": 26
+          },
+          "highlightSite": "Palatine Hill (Romulean Huts)",
+          "routeProgress": {
+            "KT1": 0.261
+          },
+          "discussionPrompt": "Livy admits early stories resemble poetic tales rather than firm proof. Why did he still include them at the start of Rome’s history?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg",
+            "title": "Villanovan Bronze Hut Urn (8th Century BC)",
+            "locus": "Livy, Preface 6 • Iron Age Latium & Etruria",
+            "quote": "Events before the city was founded have come down to us more like poetic tales than trustworthy historical records.",
+            "speaker": "Titus Livius (Livy), c. 27 BC",
+            "note": "Bronze cinerary urn modelled on the thatched timber huts excavated on Rome’s Palatine Hill — silent material evidence beside later literary myth.",
+            "credit": "Villa Giulia / Etruscan Archaeological Collection",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 4.32,
+                "text": "Events before the city was founded have come down"
+              },
+              {
+                "startSec": 4.32,
+                "endSec": 6.08,
+                "text": "to us more like poetic"
+              },
+              {
+                "startSec": 6.08,
+                "endSec": 10.18,
+                "text": "tales than trustworthy historical records."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b2.mp3",
+          "durationSec": 10.18,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.08,
+              "text": "Events before the city was founded have come down to us more like poetic"
+            },
+            {
+              "startSec": 6.08,
+              "endSec": 10.18,
+              "text": "tales than trustworthy historical records."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Sabines, Vesta & Ostia",
+          "text": "Tradition paired Romulus’ Palatine community with Sabines on the Quirinal Hill. Numa Pompilius established the sacred hearth of Vesta and the Regia in the Forum. Tullus Hostilius later crushed Alba Longa, before Ancus Marcius pushed down the Tiber to claim the salt-pans of Ostia.",
+          "camera": {
+            "lat": 41.9,
+            "lng": 12.49,
+            "w": 28
+          },
+          "highlightSite": "Quirinal Hill & Sabine Settlements",
+          "routeProgress": {
+            "KT1": 0.283
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "hearth of Vesta",
+              "highlightSite": "Temple of Vesta & Regia (Forum)",
+              "camera": {
+                "lat": 41.89,
+                "lng": 12.49,
+                "w": 24
+              },
+              "routeProgress": {
+                "KT1": 0.31
+              },
+              "atSec": 9.08,
+              "atPct": 41.0
+            },
+            {
+              "triggerPhrase": "of Ostia",
+              "highlightSite": "Ostia & Tiber Mouth Salt-Pans",
+              "camera": {
+                "lat": 41.82,
+                "lng": 12.4,
+                "w": 36
+              },
+              "routeProgress": {
+                "KT1": 1
+              },
+              "atSec": 20.84,
+              "atPct": 94.2
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/rome_sabine_denarius.jpg",
+            "title": "Silver Denarius of L. Titurius Sabinus (89 BC)",
+            "locus": "Key Topic 1 • Republican Coinage (RRC 344/1)",
+            "note": "Mint-magistrate from Sabine ancestry depicting King Titus Tatius on the obverse and the legendary seizure of the Sabine women on the reverse.",
+            "credit": "Roman Republican Coinage, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b3.mp3",
+          "durationSec": 22.12,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 5.92,
+              "text": "Tradition paired Romulus’ Palatine community with Sabines on the Quirinal Hill."
+            },
+            {
+              "startSec": 6.88,
+              "endSec": 12.02,
+              "text": "Numa Pompilius established the sacred hearth of Vesta and the Regia in the Forum."
+            },
+            {
+              "startSec": 13.0,
+              "endSec": 19.84,
+              "text": "Tullus Hostilius later crushed Alba Longa, before Ancus Marcius pushed down the Tiber to"
+            },
+            {
+              "startSec": 19.84,
+              "endSec": 22.12,
+              "text": "claim the salt-pans of Ostia."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b4",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Dionysius 1.5",
+          "text": "I promise to prove that the founders of Rome were in truth Greeks, drawn from no mean or insignificant nations.",
+          "camera": {
+            "lat": 41.85,
+            "lng": 12.45,
+            "w": 34
+          },
+          "highlightSite": "Temple of Vesta & Regia (Forum)",
+          "routeProgress": {
+            "KT1": 1
+          },
+          "discussionPrompt": "Dionysius was a Greek scholar writing under Augustus. How does his purpose differ from Livy’s patriotic Roman narrative?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/q09_rome_ostia_romulus_altar.jpg",
+            "title": "Competing Origin Stories: Trojan, Latin & Greek",
+            "locus": "Dionysius of Halicarnassus, Roman Antiquities 1.5",
+            "quote": "I promise to prove that the founders of Rome were in truth Greeks, drawn from no mean or insignificant nations.",
+            "speaker": "Dionysius of Halicarnassus, c. 7 BC",
+            "note": "Writing for Greek readers uneasy under Roman rule, Dionysius recast Rome’s founders as honourable Greeks rather than wandering outcasts.",
+            "credit": "Museo Nazionale Romano, Palazzo Massimo",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 2.86,
+                "text": "I promise to prove that the founders of Rome"
+              },
+              {
+                "startSec": 2.86,
+                "endSec": 4.34,
+                "text": "were in truth Greeks,"
+              },
+              {
+                "startSec": 5.12,
+                "endSec": 8.75,
+                "text": "drawn from no mean or insignificant nations."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b4.mp3",
+          "durationSec": 8.75,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 4.34,
+              "text": "I promise to prove that the founders of Rome were in truth Greeks,"
+            },
+            {
+              "startSec": 5.12,
+              "endSec": 8.75,
+              "text": "drawn from no mean or insignificant nations."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "The 500-Year Source Gap",
+          "text": "Both Livy and Dionysius wrote more than five centuries after the events they described, long after Rome had conquered the Mediterranean. To separate legend from early fact, historians must turn north of the Tiber — where Etruscan wealth, engineering, and tomb paintings transformed a cluster of villages into a city.",
+          "camera": {
+            "lat": 42.08,
+            "lng": 12.18,
+            "w": 50
+          },
+          "highlightSite": "Ostia & Tiber Mouth Salt-Pans",
+          "routeProgress": {
+            "KT1": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "From Hut Villages to Urban Centre",
+            "locus": "Transition • 7th to 6th Century BC",
+            "note": "No contemporary Roman literary accounts survive from the regal period; later writers reconstructed kings from religious rituals, monuments, and oral family traditions."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt1_b5.mp3",
+          "durationSec": 25.27,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 5.66,
+              "text": "Both Livy and Dionysius wrote more than five centuries after the events they described,"
+            },
+            {
+              "startSec": 6.56,
+              "endSec": 13.2,
+              "text": "long after Rome had conquered the Mediterranean. To separate legend from early fact,"
+            },
+            {
+              "startSec": 13.74,
+              "endSec": 18.98,
+              "text": "historians must turn north of the Tiber — where Etruscan wealth, engineering,"
+            },
+            {
+              "startSec": 19.64,
+              "endSec": 25.27,
+              "text": "and tomb paintings transformed a cluster of villages into a city."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT2",
+      "title": "The Etruscan Kings & Urban Transformation",
+      "years": "616–509 BC",
+      "color": "#b91c1c",
+      "beats": [
+        {
+          "id": "kt2_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Tarquinii & the Cloaca Maxima",
+          "text": "In 616 BC, tradition records an ambitious newcomer from Tarquinii in Etruria seizing Rome’s throne as Tarquinius Priscus. Etruscan-trained builders drained the marshy Forum valley through the Cloaca Maxima sewer, laid out the Circus Maximus, and brought monumental tiled roofs and luxury trade into early Rome.",
+          "camera": {
+            "lat": 42.16,
+            "lng": 11.95,
+            "w": 46
+          },
+          "highlightSite": "Tarquinii & Vulci (François Tomb)",
+          "routeProgress": {
+            "KT2": 0.146
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "Cloaca Maxima",
+              "highlightSite": "Cloaca Maxima & Circus Maximus",
+              "camera": {
+                "lat": 41.92,
+                "lng": 12.46,
+                "w": 30
+              },
+              "routeProgress": {
+                "KT2": 0.636
+              },
+              "atSec": 15.4,
+              "atPct": 62.3
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/rome_etruscan_spouses.jpg",
+            "title": "Terracotta Sarcophagus of the Spouses (c. 520 BC)",
+            "locus": "Key Topic 2 • Cerveteri (Caere), Villa Giulia",
+            "note": "Etruscan elite banqueting sculpture from Rome’s coastal neighbour Caere, showcasing the artistic sophistication that reshaped 6th-century BC Latium.",
+            "credit": "Museo Nazionale Etrusco di Villa Giulia, Rome"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b1.mp3",
+          "durationSec": 24.71,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.96,
+              "text": "In 616 BC, tradition records an ambitious newcomer from Tarquinii in Etruria seizing Rome’s throne as"
+            },
+            {
+              "startSec": 8.96,
+              "endSec": 16.72,
+              "text": "Tarquinius Priscus. Etruscan-trained builders drained the marshy Forum valley through the Cloaca Maxima sewer,"
+            },
+            {
+              "startSec": 17.42,
+              "endSec": 24.71,
+              "text": "laid out the Circus Maximus, and brought monumental tiled roofs and luxury trade into early Rome."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Servius Tullius & Vulci",
+          "text": "Servius Tullius reshaped Rome’s military and politics with the wealth-based census, the Centuriate Assembly, the Aventine Temple of Diana, and new tufa ramparts. Yet while Livy depicts Servius as a loyal Roman palace slave, a 4th-century BC tomb fresco from Vulci — echoed by Emperor Claudius — tells a rival Etruscan story:",
+          "camera": {
+            "lat": 41.92,
+            "lng": 12.5,
+            "w": 30
+          },
+          "highlightSite": "Servian Walls & Aventine Temple of Diana",
+          "routeProgress": {
+            "KT2": 0.648
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "from Vulci",
+              "highlightSite": "Tarquinii & Vulci (François Tomb)",
+              "camera": {
+                "lat": 42.18,
+                "lng": 11.98,
+                "w": 46
+              },
+              "routeProgress": {
+                "KT2": 0.648
+              },
+              "atSec": 20.68,
+              "atPct": 76.2
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
+            "title": "François Tomb Fresco at Vulci (4th Century BC)",
+            "locus": "Key Topic 2 • Etruscan Visual Counter-Narrative",
+            "note": "Painted scene showing the Etruscan warrior Macstrna (Mastarna) freeing Caelius Vibenna — preserving a memory absent from Livy’s Roman account.",
+            "credit": "Villa Albani / François Tomb Reproduction"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b2.mp3",
+          "durationSec": 27.15,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 7.86,
+              "text": "Servius Tullius reshaped Rome’s military and politics with the wealth-based census, the Centuriate Assembly,"
+            },
+            {
+              "startSec": 8.58,
+              "endSec": 12.38,
+              "text": "the Aventine Temple of Diana, and new tufa ramparts."
+            },
+            {
+              "startSec": 13.1,
+              "endSec": 17.46,
+              "text": "Yet while Livy depicts Servius as a loyal Roman palace slave,"
+            },
+            {
+              "startSec": 18.22,
+              "endSec": 23.78,
+              "text": "a 4th-century BC tomb fresco from Vulci — echoed by Emperor Claudius —"
+            },
+            {
+              "startSec": 24.06,
+              "endSec": 27.15,
+              "text": "tells a rival Etruscan story:"
+            }
+          ]
+        },
+        {
+          "id": "kt2_b3",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Archaic Bronze & Stone",
+          "label": "Inscription: Lyon Tablet (AD 48)",
+          "text": "According to Etruscan authors, Servius Tullius was Mastarna, loyal companion of Caelius Vibenna, who occupied the Caelian Hill and became king of Rome.",
+          "camera": {
+            "lat": 42.2,
+            "lng": 11.88,
+            "w": 42
+          },
+          "highlightSite": "Tarquinii & Vulci (François Tomb)",
+          "routeProgress": {
+            "KT2": 0.648
+          },
+          "discussionPrompt": "Emperor Claudius knew Etruscan histories that are now lost to us. How does comparing his bronze speech with the François Tomb challenge Livy’s account of Servius Tullius?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
+            "title": "Speech of Emperor Claudius — Lyon Bronze Tablet",
+            "locus": "ILS 212 (AD 48) • Corroborated by Vulci Fresco",
+            "quote": "According to Etruscan authors, Servius Tullius was Mastarna, loyal companion of Caelius Vibenna, who occupied the Caelian Hill and became king of Rome.",
+            "speaker": "Emperor Claudius, Senate Speech on Bronze",
+            "note": "Claudius’ speech preserved in Gaul corroborates the François Tomb scene, suggesting Etruscan warlords seized Rome through armed mobility rather than quiet palace inheritance.",
+            "credit": "Musée Gallo-Romain, Lyon (Inscription Text) / Vulci Fresco",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 6.28,
+                "text": "According to Etruscan authors, Servius Tullius was Mastarna,"
+              },
+              {
+                "startSec": 7.38,
+                "endSec": 9.98,
+                "text": "loyal companion of Caelius Vibenna,"
+              },
+              {
+                "startSec": 10.82,
+                "endSec": 12.78,
+                "text": "who occupied the Caelian Hill"
+              },
+              {
+                "startSec": 12.78,
+                "endSec": 15.87,
+                "text": "and became king of Rome."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b3.mp3",
+          "durationSec": 15.87,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 9.98,
+              "text": "According to Etruscan authors, Servius Tullius was Mastarna, loyal companion of Caelius Vibenna,"
+            },
+            {
+              "startSec": 10.82,
+              "endSec": 15.87,
+              "text": "who occupied the Caelian Hill and became king of Rome."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Superbus, Jupiter & Pyrgi",
+          "text": "Tarquinius Superbus seized the throne without Senate consent. Using war spoils and forced labour, he raised the colossal Temple of Jupiter Optimus Maximus on the Capitoline. To the east he captured Gabii, while coastal Pyrgi’s bilingual gold tablets reveal Etruscan rulers forging alliances with Carthage.",
+          "camera": {
+            "lat": 41.9,
+            "lng": 12.48,
+            "w": 28
+          },
+          "highlightSite": "Temple of Jupiter Optimus Maximus",
+          "routeProgress": {
+            "KT2": 0.648
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "coastal Pyrgi",
+              "highlightSite": "Gabii & Pyrgi Sanctuary",
+              "camera": {
+                "lat": 42.02,
+                "lng": 12.18,
+                "w": 40
+              },
+              "routeProgress": {
+                "KT2": 1
+              },
+              "atSec": 16.7,
+              "atPct": 69.5
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+            "title": "Pyrgi Gold Tablets (c. 500 BC)",
+            "locus": "Key Topic 2 • Etruscan–Phoenician Bilingual, Villa Giulia",
+            "note": "Three inscribed gold leaves dedicating a temple to Uni-Astarte by Thefarie Velianas — contemporary evidence of central Italy’s international maritime ties.",
+            "credit": "Museo Nazionale Etrusco di Villa Giulia, Rome"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b4.mp3",
+          "durationSec": 24.02,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 4.26,
+              "text": "Tarquinius Superbus seized the throne without Senate consent."
+            },
+            {
+              "startSec": 5.28,
+              "endSec": 12.68,
+              "text": "Using war spoils and forced labour, he raised the colossal Temple of Jupiter Optimus Maximus on"
+            },
+            {
+              "startSec": 12.68,
+              "endSec": 16.06,
+              "text": "the Capitoline. To the east he captured Gabii,"
+            },
+            {
+              "startSec": 16.72,
+              "endSec": 24.02,
+              "text": "while coastal Pyrgi’s bilingual gold tablets reveal Etruscan rulers forging alliances with Carthage."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Tinderbox of 509 BC",
+          "text": "Grand temples could not hide growing resentment. Roman tradition portrayed Superbus as a tyrant who executed senators, bypassed consultation, and exhausted plebeian builders on public works. By 509 BC, a single royal crime away from Rome was enough to shatter the monarchy.",
+          "camera": {
+            "lat": 41.88,
+            "lng": 12.48,
+            "w": 32
+          },
+          "highlightSite": "Temple of Jupiter Optimus Maximus",
+          "routeProgress": {
+            "KT2": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Power Without Consent",
+            "locus": "Eve of the Republic • c. 510–509 BC",
+            "note": "Later Republican authors framed the last king as a Greek-style tyrant, explaining why Romans came to despise the very word ‘rex’ (king)."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt2_b5.mp3",
+          "durationSec": 24.17,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.7,
+              "text": "Grand temples could not hide growing resentment. Roman tradition portrayed Superbus as a tyrant who executed"
+            },
+            {
+              "startSec": 8.7,
+              "endSec": 15.38,
+              "text": "senators, bypassed consultation, and exhausted plebeian builders on public works."
+            },
+            {
+              "startSec": 16.38,
+              "endSec": 24.17,
+              "text": "By 509 BC, a single royal crime away from Rome was enough to shatter the monarchy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT3",
+      "title": "Birth & Defence of the Republic",
+      "years": "509–494 BC",
+      "color": "#2563eb",
+      "beats": [
+        {
+          "id": "kt3_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Collatia & the 509 BC Oath",
+          "text": "While the Roman army besieged Ardea, Sextus Tarquinius assaulted the noblewoman Lucretia at Collatia. Her sacrifice galvanised Lucius Junius Brutus to rouse Rome, expel the Tarquins, and establish two annually elected consuls. At Silva Arsia, Brutus and Arruns Tarquinius fell fighting face to face — yet the vow lived on:",
+          "camera": {
+            "lat": 41.68,
+            "lng": 12.55,
+            "w": 34
+          },
+          "highlightSite": "Collatia & Ardea",
+          "routeProgress": {
+            "KT3": 0.45
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "Silva Arsia",
+              "highlightSite": "Silva Arsia & Janiculum Hill",
+              "camera": {
+                "lat": 41.88,
+                "lng": 12.46,
+                "w": 30
+              },
+              "routeProgress": {
+                "KT3": 0.703
+              },
+              "atSec": 20.6,
+              "atPct": 71.7
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+            "title": "The ‘Capitoline Brutus’ Bronze Head",
+            "locus": "Key Topic 3 • Musei Capitolini, Rome",
+            "note": "Austere bearded bronze portrait traditionally linked by later generations to Lucius Junius Brutus, legendary founder of the Roman Republic.",
+            "credit": "Musei Capitolini, Palazzo dei Conservatori"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b1.mp3",
+          "durationSec": 28.74,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.0,
+              "text": "While the Roman army besieged Ardea, Sextus Tarquinius assaulted the noblewoman Lucretia at Collatia."
+            },
+            {
+              "startSec": 8.74,
+              "endSec": 15.96,
+              "text": "Her sacrifice galvanised Lucius Junius Brutus to rouse Rome, expel the Tarquins,"
+            },
+            {
+              "startSec": 16.54,
+              "endSec": 21.8,
+              "text": "and establish two annually elected consuls. At Silva Arsia,"
+            },
+            {
+              "startSec": 22.12,
+              "endSec": 28.74,
+              "text": "Brutus and Arruns Tarquinius fell fighting face to face — yet the vow lived on:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Livy 1.59",
+          "text": "By this blood I swear before the gods that I will drive out Lucius Tarquinius Superbus, and suffer no man to be king in Rome again.",
+          "camera": {
+            "lat": 41.89,
+            "lng": 12.47,
+            "w": 28
+          },
+          "highlightSite": "Silva Arsia & Janiculum Hill",
+          "routeProgress": {
+            "KT3": 0.703
+          },
+          "discussionPrompt": "Livy turns Brutus’ oath into a moral founding charter against monarchy. How reliable is a dramatic speech composed 500 years after 509 BC?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+            "title": "Brutus’ Oath Against Monarchy (509 BC)",
+            "locus": "Livy, History of Rome 1.59",
+            "quote": "By this blood I swear before the gods that I will drive out Lucius Tarquinius Superbus, and suffer no man to be king in Rome again.",
+            "speaker": "Lucius Junius Brutus, reported by Livy",
+            "note": "No bronze text of Brutus’ oath survives; Livy writes with Augustan-era hindsight to define Republican liberty around hatred of kingship.",
+            "credit": "Musei Capitolini, Palazzo dei Conservatori",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 3.36,
+                "text": "By this blood I swear before the gods that"
+              },
+              {
+                "startSec": 3.36,
+                "endSec": 7.08,
+                "text": "I will drive out Lucius Tarquinius Superbus,"
+              },
+              {
+                "startSec": 7.84,
+                "endSec": 9.5,
+                "text": "and suffer no man to"
+              },
+              {
+                "startSec": 9.5,
+                "endSec": 11.56,
+                "text": "be king in Rome again."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b2.mp3",
+          "durationSec": 11.56,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 7.08,
+              "text": "By this blood I swear before the gods that I will drive out Lucius Tarquinius Superbus,"
+            },
+            {
+              "startSec": 7.84,
+              "endSec": 11.56,
+              "text": "and suffer no man to be king in Rome again."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Lars Porsena at Clusium",
+          "text": "The expelled Tarquins turned to Lars Porsena, the powerful Etruscan king of Clusium. Marching south to the Janiculum Hill, Porsena besieged Rome. Livy turns the crisis into celebrated heroism — Horatius holding the bridge, Scaevola’s defiance, Cloelia swimming the Tiber. Yet Tacitus preserves a starkly different memory:",
+          "camera": {
+            "lat": 42.65,
+            "lng": 12.15,
+            "w": 52
+          },
+          "highlightSite": "Clusium",
+          "routeProgress": {
+            "KT3": 0.12
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "Janiculum Hill",
+              "highlightSite": "Silva Arsia & Janiculum Hill",
+              "camera": {
+                "lat": 42.15,
+                "lng": 12.3,
+                "w": 44
+              },
+              "routeProgress": {
+                "KT3": 0.703
+              },
+              "atSec": 8.7,
+              "atPct": 32.1
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "title": "Two Versions of the Siege of 508 BC",
+            "locus": "Key Topic 3 • Livy 2.9–13 vs Tacitus, Histories 3.72",
+            "note": "While Augustan authors emphasised defiant Roman bravery forcing Porsena to withdraw, imperial-era records quietly admit a humiliating capitulation."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b3.mp3",
+          "durationSec": 27.11,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.7,
+              "text": "The expelled Tarquins turned to Lars Porsena, the powerful Etruscan king of Clusium."
+            },
+            {
+              "startSec": 7.44,
+              "endSec": 11.8,
+              "text": "Marching south to the Janiculum Hill, Porsena besieged Rome."
+            },
+            {
+              "startSec": 12.88,
+              "endSec": 19.8,
+              "text": "Livy turns the crisis into celebrated heroism — Horatius holding the bridge, Scaevola’s defiance,"
+            },
+            {
+              "startSec": 20.86,
+              "endSec": 27.11,
+              "text": "Cloelia swimming the Tiber. Yet Tacitus preserves a starkly different memory:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b4",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Tacitus 3.72",
+          "text": "The Capitol stood unbroken even when the city was surrendered to Lars Porsena — a truth later patriotic legends tried to disguise.",
+          "camera": {
+            "lat": 41.89,
+            "lng": 12.46,
+            "w": 28
+          },
+          "highlightSite": "Silva Arsia & Janiculum Hill",
+          "routeProgress": {
+            "KT3": 0.703
+          },
+          "discussionPrompt": "Why do historians treat Tacitus’ casual remark as stronger evidence of humiliation than Livy’s famous heroic set-pieces?",
+          "plate": {
+            "kind": "witness",
+            "title": "Rome’s Surrender to Porsena",
+            "locus": "Tacitus, Histories 3.72 (c. AD 105)",
+            "quote": "The Capitol stood unbroken even when the city was surrendered to Lars Porsena — a truth later patriotic legends tried to disguise.",
+            "speaker": "Cornelius Tacitus, Histories",
+            "note": "Dropped in passing while describing the Capitol’s survival during AD 69, Tacitus’ detail cuts straight through centuries of patriotic Roman myth-making.",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 4.3,
+                "text": "The Capitol stood unbroken even when the city was"
+              },
+              {
+                "startSec": 4.3,
+                "endSec": 6.12,
+                "text": "surrendered to Lars Porsena —"
+              },
+              {
+                "startSec": 6.92,
+                "endSec": 11.19,
+                "text": "a truth later patriotic legends tried to disguise."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b4.mp3",
+          "durationSec": 11.19,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.12,
+              "text": "The Capitol stood unbroken even when the city was surrendered to Lars Porsena —"
+            },
+            {
+              "startSec": 6.92,
+              "endSec": 11.19,
+              "text": "a truth later patriotic legends tried to disguise."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Lake Regillus & Satricum",
+          "text": "Around 496 BC, Roman forces defeated the Latin League and exiled Tarquins at Lake Regillus, securing the infant Republic against royal restoration. Yet south at Satricum, an extraordinary limestone inscription reminds us that early Republican power still depended on private aristocratic war-bands rather than neat state armies alone:",
+          "camera": {
+            "lat": 41.82,
+            "lng": 12.66,
+            "w": 34
+          },
+          "highlightSite": "Lake Regillus",
+          "routeProgress": {
+            "KT3": 0.814
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "at Satricum",
+              "highlightSite": "Satricum (Lapis Satricanus)",
+              "camera": {
+                "lat": 41.66,
+                "lng": 12.72,
+                "w": 36
+              },
+              "routeProgress": {
+                "KT3": 1
+              },
+              "atSec": 13.74,
+              "atPct": 48.9
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+            "title": "The Lapis Satricanus (c. 500 BC)",
+            "locus": "Key Topic 3 • Temple of Mater Matuta, Satricum",
+            "note": "Archaic Latin limestone block reused in a temple foundation — direct contemporary evidence from the exact generation of the first consuls.",
+            "credit": "Satricum Archaeological Excavation, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b5.mp3",
+          "durationSec": 28.08,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.22,
+              "text": "Around 496 BC, Roman forces defeated the Latin League and exiled Tarquins at Lake Regillus,"
+            },
+            {
+              "startSec": 8.66,
+              "endSec": 14.54,
+              "text": "securing the infant Republic against royal restoration. Yet south at Satricum,"
+            },
+            {
+              "startSec": 15.02,
+              "endSec": 23.72,
+              "text": "an extraordinary limestone inscription reminds us that early Republican power still depended on private aristocratic war-bands"
+            },
+            {
+              "startSec": 23.72,
+              "endSec": 28.08,
+              "text": "rather than neat state armies alone:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b6",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Archaic Bronze & Stone",
+          "label": "Inscription: Lapis Satricanus",
+          "text": "The companions of Publius Valerius dedicated this stone to Mars.",
+          "camera": {
+            "lat": 41.52,
+            "lng": 12.78,
+            "w": 30
+          },
+          "highlightSite": "Satricum (Lapis Satricanus)",
+          "routeProgress": {
+            "KT3": 1
+          },
+          "discussionPrompt": "The Latin word ‘suodales’ means armed sworn companions. Does this stone support or complicate Livy’s picture of Publius Valerius Publicola as a law-abiding Republican consul?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+            "title": "Archaic Dedication to Mars (c. 500 BC)",
+            "locus": "CIL I² 2832a • POPLIOSIO VALESIOSIO SVODALES MAMARTEI",
+            "quote": "The companions of Publius Valerius dedicated this stone to Mars.",
+            "speaker": "Inscribed Stone at Satricum, c. 500 BC",
+            "note": "Contemporary epigraphy suggests aristocratic leaders still commanded loyal armed followings across Latium well into the first decade of the Republic.",
+            "credit": "Satricum Archaeological Excavation, Public Domain",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 3.22,
+                "text": "The companions of Publius Valerius"
+              },
+              {
+                "startSec": 3.22,
+                "endSec": 6.86,
+                "text": "dedicated this stone to Mars."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt3_b6.mp3",
+          "durationSec": 6.86,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.86,
+              "text": "The companions of Publius Valerius dedicated this stone to Mars."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT4",
+      "title": "The Struggle of the Orders",
+      "years": "494–440 BC",
+      "color": "#059669",
+      "beats": [
+        {
+          "id": "kt4_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Algidus & Mons Sacer (494 BC)",
+          "text": "Victory brought crisis inside Rome. Patrician families monopolised consulships, priesthoods, and unwritten law, while crushing debt-bondage trapped small farmers serving on the Mount Algidus frontier. In 494 BC, plebeian soldiers went on strike, marching out to Mons Sacer — where Menenius Agrippa offered a famous fable:",
+          "camera": {
+            "lat": 41.78,
+            "lng": 12.7,
+            "w": 36
+          },
+          "highlightSite": "Mount Algidus (Aequi & Volsci Frontier)",
+          "routeProgress": {
+            "KT4": 0.96
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "to Mons Sacer",
+              "highlightSite": "Mons Sacer (Sacred Mount)",
+              "camera": {
+                "lat": 41.93,
+                "lng": 12.52,
+                "w": 28
+              },
+              "routeProgress": {
+                "KT4": 0.25
+              },
+              "atSec": 21.7,
+              "atPct": 80.7
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "title": "The First Secession of the Plebs (494 BC)",
+            "locus": "Key Topic 4 • Livy 2.32–33",
+            "note": "Rome’s hoplite army depended on plebeian citizen-soldiers — giving ordinary Romans extraordinary leverage whenever enemies threatened Latium."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b1.mp3",
+          "durationSec": 26.88,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 9.04,
+              "text": "Victory brought crisis inside Rome. Patrician families monopolised consulships, priesthoods, and unwritten law,"
+            },
+            {
+              "startSec": 9.52,
+              "endSec": 15.18,
+              "text": "while crushing debt-bondage trapped small farmers serving on the Mount Algidus frontier."
+            },
+            {
+              "startSec": 16.44,
+              "endSec": 22.9,
+              "text": "In 494 BC, plebeian soldiers went on strike, marching out to Mons Sacer —"
+            },
+            {
+              "startSec": 23.38,
+              "endSec": 26.88,
+              "text": "where Menenius Agrippa offered a famous fable:"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Livy 2.32",
+          "text": "When the limbs refused to feed the belly, the whole body wasted away — patricians and plebeians alike perish when divided.",
+          "camera": {
+            "lat": 41.94,
+            "lng": 12.53,
+            "w": 26
+          },
+          "highlightSite": "Mons Sacer (Sacred Mount)",
+          "routeProgress": {
+            "KT4": 0.25
+          },
+          "discussionPrompt": "Menenius compares the Senate to a belly feeding the whole city. Would a debt-ridden plebeian farmer have found that argument convincing — or manipulative?",
+          "plate": {
+            "kind": "witness",
+            "title": "Fable of the Belly and the Limbs",
+            "locus": "Livy, History of Rome 2.32",
+            "quote": "When the limbs refused to feed the belly, the whole body wasted away — patricians and plebeians alike perish when divided.",
+            "speaker": "Menenius Agrippa, reported by Livy",
+            "note": "Livy frames internal class conflict as a harmony problem solved by sensible persuasion, even though plebeians only returned after winning binding constitutional protection.",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 2.72,
+                "text": "When the limbs refused to feed the belly,"
+              },
+              {
+                "startSec": 3.44,
+                "endSec": 5.34,
+                "text": "the whole body wasted away —"
+              },
+              {
+                "startSec": 6.38,
+                "endSec": 10.47,
+                "text": "patricians and plebeians alike perish when divided."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b2.mp3",
+          "durationSec": 10.47,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 5.34,
+              "text": "When the limbs refused to feed the belly, the whole body wasted away —"
+            },
+            {
+              "startSec": 6.38,
+              "endSec": 10.47,
+              "text": "patricians and plebeians alike perish when divided."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Tribunes & Twelve Tables",
+          "text": "The settlement created sacrosanct Tribunes of the Plebs with the power to shield citizens and block unfair decrees. After Volero Publilius strengthened the Tribal Assembly in 471 BC, plebeians demanded written law. In 451–450 BC, bronze tablets were finally posted in the Comitium — Rome’s Twelve Tables:",
+          "camera": {
+            "lat": 41.91,
+            "lng": 12.5,
+            "w": 26
+          },
+          "highlightSite": "Mons Sacer (Sacred Mount)",
+          "routeProgress": {
+            "KT4": 0.25
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "in the Comitium",
+              "highlightSite": "Comitium & Rostra (Twelve Tables)",
+              "camera": {
+                "lat": 41.89,
+                "lng": 12.48,
+                "w": 22
+              },
+              "routeProgress": {
+                "KT4": 0.04
+              },
+              "atSec": 23.94,
+              "atPct": 85.8
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/q09_rome_bronze_law_tablet_naples.jpg",
+            "title": "Archaic Italic–Roman Bronze Law Tablet",
+            "locus": "Key Topic 4 • Museo Archeologico Nazionale, Naples",
+            "note": "Illustrative bronze legal inscription showing how early Italian communities displayed binding civic statutes publicly for citizens to consult.",
+            "credit": "Archival Drawing of Bronze Law Tablet, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b3.mp3",
+          "durationSec": 27.89,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 7.66,
+              "text": "The settlement created sacrosanct Tribunes of the Plebs with the power to shield citizens and block"
+            },
+            {
+              "startSec": 7.66,
+              "endSec": 17.98,
+              "text": "unfair decrees. After Volero Publilius strengthened the Tribal Assembly in 471 BC, plebeians demanded written law."
+            },
+            {
+              "startSec": 19.02,
+              "endSec": 27.89,
+              "text": "In 451–450 BC, bronze tablets were finally posted in the Comitium — Rome’s Twelve Tables:"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b4",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Archaic Bronze & Stone",
+          "label": "Inscription: Twelve Tables I",
+          "text": "If a plaintiff summons a defendant to court, he must go. If he refuses, call a witness and seize him.",
+          "camera": {
+            "lat": 41.89,
+            "lng": 12.48,
+            "w": 22
+          },
+          "highlightSite": "Comitium & Rostra (Twelve Tables)",
+          "routeProgress": {
+            "KT4": 0.04
+          },
+          "discussionPrompt": "The Twelve Tables were harsh on debtors and barred patrician–plebeian marriage. Why did plebeians still view writing them down as a major political victory?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/q09_rome_bronze_law_tablet_naples.jpg",
+            "title": "The Twelve Tables — Table I (451–450 BC)",
+            "locus": "Codified Law Displayed in the Roman Forum",
+            "quote": "If a plaintiff summons a defendant to court, he must go. If he refuses, call a witness and seize him.",
+            "speaker": "Decemviri Legibus Scribundis, 451–450 BC",
+            "note": "Though the original bronze burned in the 390 BC Gallic sack, later Roman jurists memorised and quoted the clauses word for word.",
+            "credit": "Archival Drawing of Bronze Law Tablet, Public Domain",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 3.7,
+                "text": "If a plaintiff summons a defendant to court,"
+              },
+              {
+                "startSec": 4.42,
+                "endSec": 7.32,
+                "text": "he must go. If he refuses,"
+              },
+              {
+                "startSec": 8.14,
+                "endSec": 10.99,
+                "text": "call a witness and seize him."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b4.mp3",
+          "durationSec": 10.99,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 5.26,
+              "text": "If a plaintiff summons a defendant to court, he must go."
+            },
+            {
+              "startSec": 6.14,
+              "endSec": 10.99,
+              "text": "If he refuses, call a witness and seize him."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "A Resilient Republic (440 BC)",
+          "text": "A second secession in 449 BC toppled Appius Claudius’ oppressive Second Decemvirate. The Valerio-Horatian Laws safeguarded the Tribunes and right of appeal, and the 445 BC Lex Canuleia lifted the marriage ban. By 440 BC, Rome had turned fierce internal tension into civic strength — forged from legend, stone, and hard-won compromise.",
+          "camera": {
+            "lat": 41.84,
+            "lng": 12.6,
+            "w": 42
+          },
+          "highlightSite": "Comitium & Rostra (Twelve Tables)",
+          "routeProgress": {
+            "KT4": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Foundations Laid (753–440 BC)",
+            "locus": "OCR J198/02 Synthesis • Kings, Warlords & Written Law",
+            "note": "Comparing Livy and Dionysius against the François Tomb, Pyrgi tablets, Lapis Satricanus, and Twelve Tables turns civic myth into evidence-based history."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_foundations_of_rome/kt4_b5.mp3",
+          "durationSec": 32.66,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 7.64,
+              "text": "A second secession in 449 BC toppled Appius Claudius’ oppressive Second Decemvirate."
+            },
+            {
+              "startSec": 8.26,
+              "endSec": 13.68,
+              "text": "The Valerio-Horatian Laws safeguarded the Tribunes and right of appeal,"
+            },
+            {
+              "startSec": 14.44,
+              "endSec": 19.82,
+              "text": "and the 445 BC Lex Canuleia lifted the marriage ban."
+            },
+            {
+              "startSec": 19.82,
+              "endSec": 29.02,
+              "text": "By 440 BC, Rome had turned fierce internal tension into civic strength — forged from legend,"
+            },
+            {
+              "startSec": 29.58,
+              "endSec": 32.66,
+              "text": "stone, and hard-won compromise."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

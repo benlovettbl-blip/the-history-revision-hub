@@ -1,0 +1,1354 @@
+{
+  "unitId": "ocr_cleopatra",
+  "version": 2,
+  "title": "Cleopatra: Guided Campaign Tour (69–30 BC)",
+  "subtitle": "Four Classical documentary chapters testing hostile Augustan poets and Roman biographers against Ptolemaic coins, temple stone, and contemporary letters",
+  "voices": {
+    "classical_historian_female": {
+      "label": "Lead Classical Historian",
+      "role": "Narrator"
+    },
+    "classical_literary_reader": {
+      "label": "Ancient Roman & Greek Source",
+      "role": "Witness"
+    },
+    "classical_epigraphic_reader": {
+      "label": "Coinage & Temple Inscription",
+      "role": "Inscription"
+    }
+  },
+  "chapters": [
+    {
+      "id": "KT1",
+      "title": "Cleopatra, Ptolemy XIII & Julius Caesar",
+      "years": "69–47 BC",
+      "color": "#d97706",
+      "beats": [
+        {
+          "id": "kt1_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Alexandria & Pelusium (55–48 BC)",
+          "text": "Born in 69 BC to Ptolemy XII Auletes — a debtor-king restored by Roman troops at Pelusium in 55 BC — Cleopatra inherited a kingdom already dependent on Rome. Exiled by her brother Ptolemy XIII in 48 BC, she watched civil war engulf Egypt as Pompey was murdered and Julius Caesar entered Alexandria.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 30.8,
+            "w": 175
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT1": 0.02
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "at Pelusium",
+              "highlightSite": "Pelusium",
+              "camera": {
+                "lat": 31.1,
+                "lng": 32,
+                "w": 165
+              },
+              "routeProgress": {
+                "KT1": 0.226
+              },
+              "atSec": 6.86,
+              "atPct": 26.2
+            },
+            {
+              "triggerPhrase": "entered Alexandria",
+              "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+              "camera": {
+                "lat": 31.1,
+                "lng": 30.2,
+                "w": 165
+              },
+              "routeProgress": {
+                "KT1": 0.452
+              },
+              "atSec": 24.44,
+              "atPct": 93.2
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleopatra_cover_berlin_bust.jpg",
+            "title": "Marble Portrait Bust of Cleopatra VII",
+            "locus": "Key Topic 1 • Altes Museum, Berlin (c. 40–30 BC)",
+            "note": "Wearing the broad royal diadem of Macedonian-Greek monarchs — presenting a ruler shaped by Hellenistic politics rather than Roman caricature.",
+            "credit": "Staatliche Museen zu Berlin, Altes Museum"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt1_b1.mp3",
+          "durationSec": 26.23,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 4.22,
+              "text": "Born in 69 BC to Ptolemy XII Auletes —"
+            },
+            {
+              "startSec": 4.5,
+              "endSec": 9.32,
+              "text": "a debtor-king restored by Roman troops at Pelusium in 55 BC —"
+            },
+            {
+              "startSec": 9.78,
+              "endSec": 13.6,
+              "text": "Cleopatra inherited a kingdom already dependent on Rome."
+            },
+            {
+              "startSec": 14.62,
+              "endSec": 18.46,
+              "text": "Exiled by her brother Ptolemy XIII in 48 BC,"
+            },
+            {
+              "startSec": 18.94,
+              "endSec": 26.23,
+              "text": "she watched civil war engulf Egypt as Pompey was murdered and Julius Caesar entered Alexandria."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Plutarch Caesar 49",
+          "text": "She stretched herself full length inside a linen bed-sack, tied with a leather thong, and was carried straight through the palace gates to Caesar.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 29.92,
+            "w": 150
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT1": 0.452
+          },
+          "discussionPrompt": "Plutarch wrote over 150 years after 48 BC and admired bold theatrical moments. Does this bed-sack anecdote reveal genuine political daring, literary drama, or both?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
+            "title": "Tusculum Portrait of Julius Caesar",
+            "locus": "Plutarch, Life of Caesar 49 • Turin Museum",
+            "quote": "She stretched herself full length inside a linen bed-sack, tied with a leather thong, and was carried straight through the palace gates to Caesar.",
+            "speaker": "Plutarch, Life of Caesar",
+            "note": "The Tusculum head is widely accepted as the sole surviving marble portrait sculpted during Julius Caesar’s lifetime (c. 50–44 BC).",
+            "credit": "Museo di Antichità, Turin",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 4.38,
+                "text": "She stretched herself full length inside a linen bed-sack,"
+              },
+              {
+                "startSec": 4.74,
+                "endSec": 6.46,
+                "text": "tied with a leather thong,"
+              },
+              {
+                "startSec": 7.2,
+                "endSec": 8.78,
+                "text": "and was carried straight through"
+              },
+              {
+                "startSec": 8.78,
+                "endSec": 11.1,
+                "text": "the palace gates to Caesar."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt1_b2.mp3",
+          "durationSec": 11.1,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.46,
+              "text": "She stretched herself full length inside a linen bed-sack, tied with a leather thong,"
+            },
+            {
+              "startSec": 7.2,
+              "endSec": 11.1,
+              "text": "and was carried straight through the palace gates to Caesar."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Alexandrian War & Memphis",
+          "text": "Winning Caesar’s backing through political intelligence rather than mere beauty, Cleopatra survived the brutal Alexandrian War as Ptolemy XIII drowned and Arsinoe IV was captured. Before leaving Egypt, Caesar and Cleopatra cruised south past Memphis, cementing native priestly loyalty and welcoming the birth of Ptolemy XV Caesarion.",
+          "camera": {
+            "lat": 30.8,
+            "lng": 30.4,
+            "w": 165
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT1": 0.452
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "past Memphis",
+              "highlightSite": "Memphis & Hermonthis (Armant)",
+              "camera": {
+                "lat": 29.8,
+                "lng": 31.3,
+                "w": 170
+              },
+              "routeProgress": {
+                "KT1": 0.622
+              },
+              "atSec": 18.3,
+              "atPct": 67.0
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+            "title": "Silver Portrait Coin of Cleopatra VII (Ascalon)",
+            "locus": "Key Topic 1 • Contemporary Ptolemaic–Levantine Coinage",
+            "note": "Unflattering hooked-nose realism shows Cleopatra projected royal authority, dynasty, and legitimacy rather than conventional Greek glamour.",
+            "credit": "Museum Coinage Collection, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt1_b3.mp3",
+          "durationSec": 27.3,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 4.84,
+              "text": "Winning Caesar’s backing through political intelligence rather than mere beauty,"
+            },
+            {
+              "startSec": 5.44,
+              "endSec": 13.76,
+              "text": "Cleopatra survived the brutal Alexandrian War as Ptolemy XIII drowned and Arsinoe IV was captured."
+            },
+            {
+              "startSec": 14.72,
+              "endSec": 19.6,
+              "text": "Before leaving Egypt, Caesar and Cleopatra cruised south past Memphis,"
+            },
+            {
+              "startSec": 20.18,
+              "endSec": 27.3,
+              "text": "cementing native priestly loyalty and welcoming the birth of Ptolemy XV Caesarion."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b4",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Plutarch Antony 27",
+          "text": "Turning her tongue easily, like an instrument of many strings, she was the first Ptolemy to learn native Egyptian and spoke to eastern kings without an interpreter.",
+          "camera": {
+            "lat": 29.85,
+            "lng": 31.25,
+            "w": 160
+          },
+          "highlightSite": "Memphis & Hermonthis (Armant)",
+          "routeProgress": {
+            "KT1": 0.622
+          },
+          "discussionPrompt": "Even hostile Roman tradition admitted Cleopatra spoke multiple languages. How does this evidence undermine later propaganda portraying her purely as a seductive outsider?",
+          "plate": {
+            "kind": "witness",
+            "title": "Scholar, Linguist & Diplomat",
+            "locus": "Plutarch, Life of Antony 27",
+            "quote": "Turning her tongue easily, like an instrument of many strings, she was the first Ptolemy to learn native Egyptian and spoke to eastern kings without an interpreter.",
+            "speaker": "Plutarch, Life of Antony",
+            "note": "After nearly three centuries of Greek-speaking Ptolemaic rule, Cleopatra’s fluency in Egyptian unlocked direct rapport with powerful native temple priesthoods.",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 2.06,
+                "text": "Turning her tongue easily,"
+              },
+              {
+                "startSec": 3.06,
+                "endSec": 4.78,
+                "text": "like an instrument of many strings,"
+              },
+              {
+                "startSec": 5.8,
+                "endSec": 9.02,
+                "text": "she was the first Ptolemy to learn native Egyptian"
+              },
+              {
+                "startSec": 9.02,
+                "endSec": 13.59,
+                "text": "and spoke to eastern kings without an interpreter."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt1_b4.mp3",
+          "durationSec": 13.59,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 4.78,
+              "text": "Turning her tongue easily, like an instrument of many strings,"
+            },
+            {
+              "startSec": 5.8,
+              "endSec": 10.74,
+              "text": "she was the first Ptolemy to learn native Egyptian and spoke to"
+            },
+            {
+              "startSec": 10.74,
+              "endSec": 13.59,
+              "text": "eastern kings without an interpreter."
+            }
+          ]
+        },
+        {
+          "id": "kt1_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Dendera Temple Relief",
+          "text": "Far upriver at the Temple of Hathor at Dendera, towering sandstone reliefs carved Cleopatra as the living goddess Isis beside her son, Pharaoh Caesarion. By uniting Greek monarchy with ancient Egyptian theology, she built a legitimacy designed to survive whatever faction ruled Rome.",
+          "camera": {
+            "lat": 26.8,
+            "lng": 32.3,
+            "w": 175
+          },
+          "highlightSite": "Temple of Hathor at Dendera",
+          "routeProgress": {
+            "KT1": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+            "title": "Cleopatra VII & Caesarion Relief at Dendera",
+            "locus": "Key Topic 1 • Temple of Hathor, Upper Egypt",
+            "note": "Contemporary temple masonry showing Cleopatra and Ptolemy XV Caesarion making offerings to Egyptian gods as legitimate co-rulers.",
+            "credit": "Dendera Temple Complex, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt1_b5.mp3",
+          "durationSec": 23.27,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 3.4,
+              "text": "Far upriver at the Temple of Hathor at Dendera,"
+            },
+            {
+              "startSec": 4.48,
+              "endSec": 12.42,
+              "text": "towering sandstone reliefs carved Cleopatra as the living goddess Isis beside her son, Pharaoh Caesarion."
+            },
+            {
+              "startSec": 13.32,
+              "endSec": 17.46,
+              "text": "By uniting Greek monarchy with ancient Egyptian theology,"
+            },
+            {
+              "startSec": 18.1,
+              "endSec": 23.27,
+              "text": "she built a legitimacy designed to survive whatever faction ruled Rome."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT2",
+      "title": "Queen as Isis & Guest in Caesar’s Rome",
+      "years": "47–44 BC",
+      "color": "#dc2626",
+      "beats": [
+        {
+          "id": "kt2_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Cyprus to Caesar’s Rome",
+          "text": "Sailing from Alexandria past restored Cyprus — where bronze coins depicted her as Isis cradling infant Caesarion — Cleopatra crossed the Mediterranean to Julius Caesar’s Rome. It was an extraordinary gamble: an active eastern monarch living right across the Tiber from the suspicious Roman Senate.",
+          "camera": {
+            "lat": 33.4,
+            "lng": 31,
+            "w": 200
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT2_SEA": 0.02
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "restored Cyprus",
+              "highlightSite": "Cyprus (Paphos & Salamis)",
+              "camera": {
+                "lat": 34.8,
+                "lng": 31.5,
+                "w": 195
+              },
+              "routeProgress": {
+                "KT2_SEA": 0.098
+              },
+              "atSec": 2.1,
+              "atPct": 9.2
+            },
+            {
+              "triggerPhrase": "Caesar’s Rome",
+              "highlightSite": "Rome (Horti Caesaris & Forum Iulium)",
+              "camera": {
+                "lat": 39.2,
+                "lng": 18.2,
+                "w": 240
+              },
+              "routeProgress": {
+                "KT2_SEA": 0.558
+              },
+              "atSec": 12.04,
+              "atPct": 52.9
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_cyprus_coin_obv.jpg",
+            "title": "Bronze Coin of Cleopatra VII as Isis with Caesarion",
+            "locus": "Key Topic 2 • Cyprus Mint (c. 47–44 BC)",
+            "note": "Restored to Egypt by Caesar, Cyprus minted bronze coins celebrating dynastic continuity through the goddess Isis nursing her royal heir.",
+            "credit": "Numismatic Collection, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt2_b1.mp3",
+          "durationSec": 22.77,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.14,
+              "text": "Sailing from Alexandria past restored Cyprus — where bronze coins depicted her as Isis cradling infant"
+            },
+            {
+              "startSec": 8.14,
+              "endSec": 13.08,
+              "text": "Caesarion — Cleopatra crossed the Mediterranean to Julius Caesar’s Rome."
+            },
+            {
+              "startSec": 14.18,
+              "endSec": 20.04,
+              "text": "It was an extraordinary gamble: an active eastern monarch living right across the Tiber"
+            },
+            {
+              "startSec": 20.04,
+              "endSec": 22.77,
+              "text": "from the suspicious Roman Senate."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Horti Caesaris & the Senate",
+          "text": "Hosted at Caesar’s Horti Caesaris villa while her gilded statue stood beside Venus Genetrix in the Forum Iulium, Cleopatra deeply alarmed republican senators who feared Caesar wanted eastern kingship. Unlike later poets, Cicero leaves us a priceless eyewitness verdict written directly in June 44 BC:",
+          "camera": {
+            "lat": 41.89,
+            "lng": 12.48,
+            "w": 150
+          },
+          "highlightSite": "Rome (Horti Caesaris & Forum Iulium)",
+          "routeProgress": {
+            "KT2_SEA": 0.558
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_cicero_bust.jpg",
+            "title": "Marble Bust of Marcus Tullius Cicero",
+            "locus": "Key Topic 2 • Musei Capitolini, Rome",
+            "note": "Former consul and tireless defender of the traditional Republic, who observed Cleopatra’s Roman entourage first-hand before and after Caesar’s murder.",
+            "credit": "Musei Capitolini, Rome"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt2_b2.mp3",
+          "durationSec": 26.54,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 7.7,
+              "text": "Hosted at Caesar’s Horti Caesaris villa while her gilded statue stood beside Venus Genetrix in the"
+            },
+            {
+              "startSec": 7.7,
+              "endSec": 16.02,
+              "text": "Forum Iulium, Cleopatra deeply alarmed republican senators who feared Caesar wanted eastern kingship."
+            },
+            {
+              "startSec": 17.02,
+              "endSec": 26.54,
+              "text": "Unlike later poets, Cicero leaves us a priceless eyewitness verdict written directly in June 44 BC:"
+            }
+          ]
+        },
+        {
+          "id": "kt2_b3",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Cicero Att. 15.15",
+          "text": "I detest the Queen. Her arrogance when she was across the Tiber at Caesar’s gardens I cannot recall without intense pain.",
+          "camera": {
+            "lat": 41.89,
+            "lng": 12.48,
+            "w": 145
+          },
+          "highlightSite": "Rome (Horti Caesaris & Forum Iulium)",
+          "routeProgress": {
+            "KT2_SEA": 0.558
+          },
+          "discussionPrompt": "Cicero wrote privately to a close friend three months after Caesar’s murder. Why does that personal context make his letter unusually revealing — yet still biased?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/cleo_cicero_bust.jpg",
+            "title": "Private Letter to Atticus (June 44 BC)",
+            "locus": "Cicero, Ad Atticum 15.15 • Contemporary Eyewitness",
+            "quote": "I detest the Queen. Her arrogance when she was across the Tiber at Caesar’s gardens I cannot recall without intense pain.",
+            "speaker": "Marcus Tullius Cicero, June 44 BC",
+            "note": "Zero Augustan hindsight here: Cicero’s fury targets Cleopatra’s regal pride and Caesar’s autocratic court while Cleopatra’s promised books still went undelivered.",
+            "credit": "Musei Capitolini, Rome",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 2.04,
+                "text": "I detest the Queen."
+              },
+              {
+                "startSec": 3.24,
+                "endSec": 7.3,
+                "text": "Her arrogance when she was across the Tiber at Caesar’s gardens"
+              },
+              {
+                "startSec": 7.3,
+                "endSec": 10.61,
+                "text": "I cannot recall without intense pain."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt2_b3.mp3",
+          "durationSec": 10.61,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 2.04,
+              "text": "I detest the Queen."
+            },
+            {
+              "startSec": 3.24,
+              "endSec": 7.3,
+              "text": "Her arrogance when she was across the Tiber at Caesar’s gardens"
+            },
+            {
+              "startSec": 7.3,
+              "endSec": 10.61,
+              "text": "I cannot recall without intense pain."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Ides of March & Escape",
+          "text": "On the Ides of March, 44 BC, Brutus and Cassius assassinated Julius Caesar — a blow commemorated on Brutus’ famous dagger-and-cap gold coin. When Caesar’s will named young Octavian rather than Caesarion as heir, Rome became fatal territory, and Cleopatra swiftly sailed back home to Alexandria.",
+          "camera": {
+            "lat": 37.8,
+            "lng": 20.5,
+            "w": 240
+          },
+          "highlightSite": "Rome (Horti Caesaris & Forum Iulium)",
+          "routeProgress": {
+            "KT2_SEA": 0.558
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "to Alexandria",
+              "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+              "camera": {
+                "lat": 33.8,
+                "lng": 25.5,
+                "w": 225
+              },
+              "routeProgress": {
+                "KT2_SEA": 1
+              },
+              "atSec": 22.98,
+              "atPct": 93.9
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_eid_mar_coin.jpg",
+            "title": "EID MAR Gold Coin of Brutus (43–42 BC)",
+            "locus": "Key Topic 2 • Contemporary Civil War Propaganda (RRC 508/3)",
+            "note": "Paired daggers framing the liberty cap beneath ‘EID MAR’ (Ides of March) — stark evidence of the senatorial backlash that ended Cleopatra’s stay in Rome.",
+            "credit": "Roman Republican Coinage, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt2_b4.mp3",
+          "durationSec": 24.46,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.56,
+              "text": "On the Ides of March, 44 BC, Brutus and Cassius assassinated Julius Caesar —"
+            },
+            {
+              "startSec": 7.06,
+              "endSec": 11.64,
+              "text": "a blow commemorated on Brutus’ famous dagger-and-cap gold coin."
+            },
+            {
+              "startSec": 12.58,
+              "endSec": 19.86,
+              "text": "When Caesar’s will named young Octavian rather than Caesarion as heir, Rome became fatal territory,"
+            },
+            {
+              "startSec": 20.52,
+              "endSec": 24.46,
+              "text": "and Cleopatra swiftly sailed back home to Alexandria."
+            }
+          ]
+        },
+        {
+          "id": "kt2_b5",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Waiting for Rome’s Next Master",
+          "text": "Back in Alexandria, Cleopatra secured her dynastic grip: her brother-husband Ptolemy XIV soon died, and infant Caesarion was elevated as co-ruler. With famine gripping Egypt and Roman rivals tearing the Mediterranean apart, the Queen prepared to deal with whoever emerged master of the East.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 29.92,
+            "w": 160
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT2_SEA": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "Securing the Ptolemaic Throne (44–42 BC)",
+            "locus": "Key Topic 2 • Between Caesar and Mark Antony",
+            "note": "By staying cautious during the Philippi civil war, Cleopatra preserved Egypt’s wealth and fleet for the decisive alliance ahead."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt2_b5.mp3",
+          "durationSec": 26.07,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.88,
+              "text": "Back in Alexandria, Cleopatra secured her dynastic grip: her brother-husband Ptolemy XIV soon died,"
+            },
+            {
+              "startSec": 9.56,
+              "endSec": 18.54,
+              "text": "and infant Caesarion was elevated as co-ruler. With famine gripping Egypt and Roman rivals tearing the"
+            },
+            {
+              "startSec": 18.54,
+              "endSec": 26.07,
+              "text": "Mediterranean apart, the Queen prepared to deal with whoever emerged master of the East."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT3",
+      "title": "Mark Antony & the Eastern Empire",
+      "years": "44–32 BC",
+      "color": "#7c3aed",
+      "beats": [
+        {
+          "id": "kt3_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Summons to Tarsus (41 BC)",
+          "text": "After Philippi, Mark Antony took command of the Roman East and summoned Cleopatra to Tarsus in 41 BC to answer charges of aiding Caesar’s assassins. Rather than obey as a humble client queen, Cleopatra turned the River Cydnus into pure political theatre:",
+          "camera": {
+            "lat": 34.4,
+            "lng": 32.8,
+            "w": 210
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT3": 0.04
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "to Tarsus",
+              "highlightSite": "Tarsus (River Cydnus)",
+              "camera": {
+                "lat": 36.2,
+                "lng": 34.2,
+                "w": 185
+              },
+              "routeProgress": {
+                "KT3": 0.226
+              },
+              "atSec": 6.1,
+              "atPct": 27.8
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
+            "title": "Marble Bust of Mark Antony",
+            "locus": "Key Topic 3 • Vatican Museums, Rome",
+            "note": "Battle-hardened general of the Second Triumvirate who needed Egyptian grain, timber, and silver to fund his ambitious Parthian campaign.",
+            "credit": "Vatican Museums, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b1.mp3",
+          "durationSec": 21.95,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 7.28,
+              "text": "After Philippi, Mark Antony took command of the Roman East and summoned Cleopatra to Tarsus in"
+            },
+            {
+              "startSec": 7.28,
+              "endSec": 11.8,
+              "text": "41 BC to answer charges of aiding Caesar’s assassins."
+            },
+            {
+              "startSec": 13.14,
+              "endSec": 15.82,
+              "text": "Rather than obey as a humble client queen,"
+            },
+            {
+              "startSec": 16.64,
+              "endSec": 21.95,
+              "text": "Cleopatra turned the River Cydnus into pure political theatre:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b2",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Plutarch Antony 26",
+          "text": "She sailed up the Cydnus in a barge with a gilded stern, purple sails outspread, and silver oars moving in time to flutes and lyres, dressed as Aphrodite come to feast with Dionysus.",
+          "camera": {
+            "lat": 36.92,
+            "lng": 34.89,
+            "w": 160
+          },
+          "highlightSite": "Tarsus (River Cydnus)",
+          "routeProgress": {
+            "KT3": 0.226
+          },
+          "discussionPrompt": "Plutarch presents Tarsus as a glittering spectacle that captivated Antony. What hard strategic and financial advantages made Cleopatra equally essential to Antony’s eastern plans?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
+            "title": "The Golden Barge on the River Cydnus (41 BC)",
+            "locus": "Plutarch, Life of Antony 26",
+            "quote": "She sailed up the Cydnus in a barge with a gilded stern, purple sails outspread, and silver oars moving in time to flutes and lyres, dressed as Aphrodite come to feast with Dionysus.",
+            "speaker": "Plutarch, Life of Antony",
+            "note": "By staging herself as Aphrodite meeting Dionysus, Cleopatra signalled equal divine partnership rather than Roman submission.",
+            "credit": "Vatican Museums, Public Domain",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 3.26,
+                "text": "She sailed up the Cydnus in a barge with"
+              },
+              {
+                "startSec": 3.26,
+                "endSec": 6.72,
+                "text": "a gilded stern, purple sails outspread,"
+              },
+              {
+                "startSec": 7.72,
+                "endSec": 11.64,
+                "text": "and silver oars moving in time to flutes and"
+              },
+              {
+                "startSec": 11.64,
+                "endSec": 18.88,
+                "text": "lyres, dressed as Aphrodite come to feast with Dionysus."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b2.mp3",
+          "durationSec": 18.88,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.72,
+              "text": "She sailed up the Cydnus in a barge with a gilded stern, purple sails outspread,"
+            },
+            {
+              "startSec": 7.72,
+              "endSec": 12.22,
+              "text": "and silver oars moving in time to flutes and lyres,"
+            },
+            {
+              "startSec": 13.12,
+              "endSec": 18.88,
+              "text": "dressed as Aphrodite come to feast with Dionysus."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b3",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Brundisium, Antioch & Armenia",
+          "text": "Though Antony reconciled with Octavian at Brundisium and Tarentum by marrying Octavia, his disastrous Parthian invasion drove him back east to Cleopatra at Antioch. Egyptian silver, grain, and Cilician ship-timber funded his 34 BC conquest of Artaxata in Armenia.",
+          "camera": {
+            "lat": 39.2,
+            "lng": 24.5,
+            "w": 265
+          },
+          "highlightSite": "Brundisium & Tarentum",
+          "routeProgress": {
+            "KT3": 0.226
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "at Antioch",
+              "highlightSite": "Antioch & Coele-Syria / Jericho",
+              "camera": {
+                "lat": 36.2,
+                "lng": 36,
+                "w": 195
+              },
+              "routeProgress": {
+                "KT3": 0.267
+              },
+              "atSec": 11.46,
+              "atPct": 48.8
+            },
+            {
+              "triggerPhrase": "of Artaxata",
+              "highlightSite": "Artaxata (Armenia)",
+              "camera": {
+                "lat": 38.6,
+                "lng": 41.2,
+                "w": 225
+              },
+              "routeProgress": {
+                "KT3": 0.52
+              },
+              "atSec": 20.22,
+              "atPct": 86.1
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "title": "Rebuilding the Eastern Frontier (40–34 BC)",
+            "locus": "Key Topic 3 • Treaties vs Eastern Reality",
+            "note": "Antony’s grants of Phoenician ports, Jericho balsam groves, and Cilician timber restored Egypt’s former Ptolemaic economic footprint."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b3.mp3",
+          "durationSec": 23.47,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.38,
+              "text": "Though Antony reconciled with Octavian at Brundisium and Tarentum by marrying Octavia,"
+            },
+            {
+              "startSec": 7.12,
+              "endSec": 12.36,
+              "text": "his disastrous Parthian invasion drove him back east to Cleopatra at Antioch."
+            },
+            {
+              "startSec": 13.64,
+              "endSec": 23.47,
+              "text": "Egyptian silver, grain, and Cilician ship-timber funded his 34 BC conquest of Artaxata in Armenia."
+            }
+          ]
+        },
+        {
+          "id": "kt3_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Donations of Alexandria (34 BC)",
+          "text": "Instead of holding his Armenian triumph in Rome, Antony celebrated in Alexandria. During the 34 BC Donations, he awarded eastern client kingdoms to Cleopatra’s children and issued joint silver coins — handing Octavian explosive proof that Antony was giving away Roman provinces:",
+          "camera": {
+            "lat": 33.4,
+            "lng": 33.5,
+            "w": 220
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT3": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
+            "title": "Silver Tetradrachm of Antony & Cleopatra (Antioch)",
+            "locus": "Key Topic 3 • Contemporary Joint Coinage (c. 36–34 BC)",
+            "note": "Placing Cleopatra’s draped bust and royal titles on the reverse of a Roman imperator’s coin projected equal partnership — and scandalised Rome.",
+            "credit": "Numismatic Collection, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b4.mp3",
+          "durationSec": 22.43,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 5.8,
+              "text": "Instead of holding his Armenian triumph in Rome, Antony celebrated in Alexandria."
+            },
+            {
+              "startSec": 7.02,
+              "endSec": 14.86,
+              "text": "During the 34 BC Donations, he awarded eastern client kingdoms to Cleopatra’s children and issued joint"
+            },
+            {
+              "startSec": 14.86,
+              "endSec": 22.43,
+              "text": "silver coins — handing Octavian explosive proof that Antony was giving away Roman provinces:"
+            }
+          ]
+        },
+        {
+          "id": "kt3_b5",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Coinage & Temple Inscription",
+          "label": "Inscription: 32 BC Denarius",
+          "text": "For Mark Antony, Armenia Conquered. For Cleopatra, Queen of Kings and of her sons who are kings.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 29.92,
+            "w": 175
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT3": 1
+          },
+          "discussionPrompt": "This silver denarius is genuine contemporary evidence, not Octavian’s gossip. Why did minting ‘Queen of Kings’ in Latin hand Octavian such a potent propaganda weapon?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
+            "title": "ANTONI ARMENIA DEVICTA Silver Denarius (32 BC)",
+            "locus": "Prescribed Coinage • RRC 543/1",
+            "quote": "For Mark Antony, Armenia Conquered. For Cleopatra, Queen of Kings and of her sons who are kings.",
+            "speaker": "Joint Silver Denarius, 32 BC",
+            "note": "Unlike hostile poetry written after Actium, this coin shows Antony and Cleopatra deliberately broadcasting joint dynastic claims in the heart of Rome’s own currency.",
+            "credit": "Numismatic Collection, Public Domain",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 3.52,
+                "text": "For Mark Antony, Armenia Conquered."
+              },
+              {
+                "startSec": 4.6,
+                "endSec": 7.9,
+                "text": "For Cleopatra, Queen of Kings"
+              },
+              {
+                "startSec": 7.9,
+                "endSec": 11.02,
+                "text": "and of her sons who are kings."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b5.mp3",
+          "durationSec": 11.02,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 3.52,
+              "text": "For Mark Antony, Armenia Conquered."
+            },
+            {
+              "startSec": 4.6,
+              "endSec": 11.02,
+              "text": "For Cleopatra, Queen of Kings and of her sons who are kings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "KT4",
+      "title": "Propaganda War, Actium & Fall of Egypt",
+      "years": "32–30 BC",
+      "color": "#0284c7",
+      "beats": [
+        {
+          "id": "kt4_b1",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "War Declared & Blockade",
+          "text": "Seizing Antony’s alleged will from the Vestal Virgins, Octavian declared war not on a fellow Roman but on a foreign queen. As Antony and Cleopatra gathered fleets at Ephesus, Samos, and Athens, Octavian’s admiral Agrippa captured Methone, cutting Egyptian grain before bottling them inside the Gulf of Actium.",
+          "camera": {
+            "lat": 38,
+            "lng": 24.8,
+            "w": 215
+          },
+          "highlightSite": "Ephesus, Samos & Athens",
+          "routeProgress": {
+            "KT4_SEA": 0.05
+          },
+          "mapCues": [
+            {
+              "triggerPhrase": "captured Methone",
+              "highlightSite": "Methone (Peloponnese)",
+              "camera": {
+                "lat": 37.3,
+                "lng": 22,
+                "w": 195
+              },
+              "routeProgress": {
+                "KT4_SEA": 0.26
+              },
+              "atSec": 16.34,
+              "atPct": 73.4
+            },
+            {
+              "triggerPhrase": "Gulf of Actium",
+              "highlightSite": "Gulf of Actium",
+              "camera": {
+                "lat": 38.4,
+                "lng": 21,
+                "w": 190
+              },
+              "routeProgress": {
+                "KT4_SEA": 0.381
+              },
+              "atSec": 20.96,
+              "atPct": 94.2
+            }
+          ],
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+            "title": "Praeneste Marble Warship Relief (c. 30 BC)",
+            "locus": "Key Topic 4 • Vatican Museums, Rome",
+            "note": "Roman bireme bearing a crocodile emblem at its prow — sculpted shortly after Actium to commemorate Agrippa’s naval victory over Egypt.",
+            "credit": "Vatican Museums, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b1.mp3",
+          "durationSec": 22.26,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 3.54,
+              "text": "Seizing Antony’s alleged will from the Vestal Virgins,"
+            },
+            {
+              "startSec": 4.32,
+              "endSec": 8.46,
+              "text": "Octavian declared war not on a fellow Roman but on a foreign queen."
+            },
+            {
+              "startSec": 9.58,
+              "endSec": 17.44,
+              "text": "As Antony and Cleopatra gathered fleets at Ephesus, Samos, and Athens, Octavian’s admiral Agrippa captured Methone,"
+            },
+            {
+              "startSec": 17.8,
+              "endSec": 22.26,
+              "text": "cutting Egyptian grain before bottling them inside the Gulf of Actium."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b2",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Breakout at Actium (31 BC)",
+          "text": "On 2 September 31 BC, Cleopatra’s sixty Egyptian ships hoisted their sails and punched through Agrippa’s blockade carrying the royal war chest, with Antony following closely behind. What looked like a desperate tactical breakout was instantly transformed by Augustan poets into a cosmic clash between Rome and the East:",
+          "camera": {
+            "lat": 38.95,
+            "lng": 20.77,
+            "w": 165
+          },
+          "highlightSite": "Gulf of Actium",
+          "routeProgress": {
+            "KT4_SEA": 0.381
+          },
+          "plate": {
+            "kind": "artefact",
+            "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
+            "title": "Tactical Escape vs Epic Propaganda",
+            "locus": "2 September 31 BC • Ambracian Gulf",
+            "note": "Modern historians note Cleopatra carried sails and treasure into battle — suggesting a pre-planned breakout rather than sudden cowardice.",
+            "credit": "Vatican Museums, Public Domain"
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b2.mp3",
+          "durationSec": 25.05,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.98,
+              "text": "On 2 September 31 BC, Cleopatra’s sixty Egyptian ships hoisted their sails and punched through Agrippa’s"
+            },
+            {
+              "startSec": 8.98,
+              "endSec": 13.74,
+              "text": "blockade carrying the royal war chest, with Antony following closely behind."
+            },
+            {
+              "startSec": 14.58,
+              "endSec": 21.98,
+              "text": "What looked like a desperate tactical breakout was instantly transformed by Augustan poets into a cosmic"
+            },
+            {
+              "startSec": 21.98,
+              "endSec": 25.05,
+              "text": "clash between Rome and the East:"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b3",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Virgil Aeneid 8",
+          "text": "Monstrous gods of every form and barking Anubis wield weapons against Neptune, Venus, and Minerva — while Apollo of Actium draws his bow from above, and the terrified Queen spreads sails to the winds.",
+          "camera": {
+            "lat": 38.6,
+            "lng": 21,
+            "w": 180
+          },
+          "highlightSite": "Gulf of Actium",
+          "routeProgress": {
+            "KT4_SEA": 0.381
+          },
+          "discussionPrompt": "Virgil omits Mark Antony’s name almost completely and turns the battle into gods versus monsters. Why was that framing so useful to Augustus?",
+          "plate": {
+            "kind": "witness",
+            "title": "The Shield of Aeneas — Actium",
+            "locus": "Virgil, Aeneid 8.698–706 (c. 29–19 BC)",
+            "quote": "Monstrous gods of every form and barking Anubis wield weapons against Neptune, Venus, and Minerva — while Apollo of Actium draws his bow from above, and the terrified Queen spreads sails to the winds.",
+            "speaker": "Virgil, Augustan Epic Poet",
+            "note": "By erasing civil war between Romans and turning Egyptians into monsters, Virgil recast Octavian’s power-grab as a sacred defence of Italy.",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 5.34,
+                "text": "Monstrous gods of every form and barking Anubis wield"
+              },
+              {
+                "startSec": 5.34,
+                "endSec": 8.64,
+                "text": "weapons against Neptune, Venus, and Minerva —"
+              },
+              {
+                "startSec": 9.74,
+                "endSec": 13.1,
+                "text": "while Apollo of Actium draws his bow from above,"
+              },
+              {
+                "startSec": 13.86,
+                "endSec": 17.73,
+                "text": "and the terrified Queen spreads sails to the winds."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b3.mp3",
+          "durationSec": 17.73,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 8.64,
+              "text": "Monstrous gods of every form and barking Anubis wield weapons against Neptune, Venus, and Minerva —"
+            },
+            {
+              "startSec": 9.74,
+              "endSec": 13.1,
+              "text": "while Apollo of Actium draws his bow from above,"
+            },
+            {
+              "startSec": 13.86,
+              "endSec": 17.73,
+              "text": "and the terrified Queen spreads sails to the winds."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b4",
+          "voiceKey": "classical_historian_female",
+          "speakerLabel": "Lead Classical Historian",
+          "label": "Death at Alexandria (30 BC)",
+          "text": "Pursued back to Alexandria in August 30 BC, Antony fell on his sword after a false report that Cleopatra was dead. Refusing to walk in chains through Octavian’s Roman triumph, Cleopatra chose death inside her mausoleum — stirring reluctant admiration even in hostile Roman poet Horace:",
+          "camera": {
+            "lat": 33.8,
+            "lng": 25.8,
+            "w": 240
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT4_SEA": 1
+          },
+          "plate": {
+            "kind": "artefact",
+            "title": "End of the Ptolemaic Dynasty (August 30 BC)",
+            "locus": "Key Topic 4 • Alexandria’s Royal Mausoleum",
+            "note": "Whether by cobra venom or poisoned pin remains debated in ancient sources; what is certain is that Cleopatra denied Octavian his living trophy."
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b4.mp3",
+          "durationSec": 22.6,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 3.44,
+              "text": "Pursued back to Alexandria in August 30 BC,"
+            },
+            {
+              "startSec": 4.14,
+              "endSec": 8.72,
+              "text": "Antony fell on his sword after a false report that Cleopatra was dead."
+            },
+            {
+              "startSec": 9.6,
+              "endSec": 17.06,
+              "text": "Refusing to walk in chains through Octavian’s Roman triumph, Cleopatra chose death inside her mausoleum —"
+            },
+            {
+              "startSec": 17.42,
+              "endSec": 22.6,
+              "text": "stirring reluctant admiration even in hostile Roman poet Horace:"
+            }
+          ]
+        },
+        {
+          "id": "kt4_b5",
+          "voiceKey": "classical_literary_reader",
+          "speakerLabel": "Ancient Roman & Greek Source",
+          "label": "Witness: Horace Odes 1.37",
+          "text": "Now is the time to drink — while a crazed Queen plotted ruin for the Capitol! Yet she showed no womanly dread of the sword, scorning in proud spirit to be led in a haughty triumph.",
+          "camera": {
+            "lat": 31.2,
+            "lng": 29.92,
+            "w": 165
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT4_SEA": 1
+          },
+          "discussionPrompt": "Horace opens by insulting Cleopatra as a crazed queen, yet finishes praising her noble courage. Why does his tone shift so sharply within one short poem?",
+          "plate": {
+            "kind": "witness",
+            "title": "Celebration & Reluctant Admiration",
+            "locus": "Horace, Odes 1.37 (c. 30–23 BC)",
+            "quote": "Now is the time to drink — while a crazed Queen plotted ruin for the Capitol! Yet she showed no womanly dread of the sword, scorning in proud spirit to be led in a haughty triumph.",
+            "speaker": "Quintus Horatius Flaccus (Horace)",
+            "note": "Even inside victory propaganda celebrating Actium, Roman poets could not deny the dignity of a queen who chose death over humiliation.",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 1.8,
+                "text": "Now is the time to drink —"
+              },
+              {
+                "startSec": 2.76,
+                "endSec": 6.18,
+                "text": "while a crazed Queen plotted ruin for the Capitol!"
+              },
+              {
+                "startSec": 7.48,
+                "endSec": 10.22,
+                "text": "Yet she showed no womanly dread of the sword,"
+              },
+              {
+                "startSec": 11.08,
+                "endSec": 13.22,
+                "text": "scorning in proud spirit to be"
+              },
+              {
+                "startSec": 13.22,
+                "endSec": 15.45,
+                "text": "led in a haughty triumph."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b5.mp3",
+          "durationSec": 15.45,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 6.18,
+              "text": "Now is the time to drink — while a crazed Queen plotted ruin for the Capitol!"
+            },
+            {
+              "startSec": 7.48,
+              "endSec": 10.22,
+              "text": "Yet she showed no womanly dread of the sword,"
+            },
+            {
+              "startSec": 11.08,
+              "endSec": 15.45,
+              "text": "scorning in proud spirit to be led in a haughty triumph."
+            }
+          ]
+        },
+        {
+          "id": "kt4_b6",
+          "voiceKey": "classical_epigraphic_reader",
+          "speakerLabel": "Coinage & Temple Inscription",
+          "label": "Inscription: AEGYPTO CAPTA",
+          "text": "Caesar, Son of the Deified, Consul for the Sixth Time — Aegypto Capta: Egypt Captured.",
+          "camera": {
+            "lat": 31.5,
+            "lng": 29,
+            "w": 210
+          },
+          "highlightSite": "Alexandria (Royal Quarter & Pharos)",
+          "routeProgress": {
+            "KT4_SEA": 1
+          },
+          "discussionPrompt": "Octavian reduced three hundred years of Ptolemaic empire to a captured crocodile and two Latin words. What does this coin reveal about how history’s winners rewrite memory?",
+          "plate": {
+            "kind": "witness",
+            "image": "/images/ocr_ancient/cleo_aegypto_capta_denarius.jpg",
+            "title": "AEGYPTO CAPTA Silver Denarius (28 BC)",
+            "locus": "RIC I² Augustus 275a • British Museum",
+            "quote": "Caesar, Son of the Deified, Consul for the Sixth Time — Aegypto Capta: Egypt Captured.",
+            "speaker": "Imperial Coin of Octavian, 28 BC",
+            "note": "Egypt became Octavian’s personal imperial province, feeding Rome’s grain supply and bankrolling the dawn of the Roman Empire.",
+            "credit": "Numismatic Collection, Public Domain",
+            "quoteChunks": [
+              {
+                "startSec": 0.0,
+                "endSec": 2.7,
+                "text": "Caesar, Son of the Deified,"
+              },
+              {
+                "startSec": 3.56,
+                "endSec": 5.3,
+                "text": "Consul for the Sixth Time"
+              },
+              {
+                "startSec": 6.42,
+                "endSec": 10.17,
+                "text": "— Aegypto Capta: Egypt Captured."
+              }
+            ]
+          },
+          "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b6.mp3",
+          "durationSec": 10.17,
+          "ttsEngine": "gemini-3.8-flash-tts",
+          "captionChunks": [
+            {
+              "startSec": 0.0,
+              "endSec": 10.17,
+              "text": "Caesar, Son of the Deified, Consul for the Sixth Time — Aegypto Capta: Egypt Captured."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -2354,7 +2354,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       const maxW = Math.min(MAP_VB_W, mapContentRight - mapContentLeft);
       const maxH = Math.min(MAP_VB_H, mapContentBottom - mapContentTop);
       const safeMaxW = Math.min(maxW, maxH * aspect);
-      const w = Math.max(55, Math.min(safeMaxW, vb.w));
+      const w = Math.max(18, Math.min(safeMaxW, vb.w));
       const h = w / aspect;
       const minX = mapContentLeft;
       const maxX = Math.max(minX, mapContentRight - w);
@@ -2393,7 +2393,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
 
     const applyAmbientLabelScale = () => {
       const z = viewBox.w / MAP_VB_W;
-      const scaleFactor = Math.max(0.22, Math.min(1.05, Math.pow(z, 0.72)));
+      const scaleFactor = Math.max(0.06, Math.min(1.05, Math.pow(z, 0.72)));
       svg.querySelectorAll('.ocr-sea-label').forEach((el) => {
         const base = Number(el.dataset.baseSize || 8);
         const maxW = Number(el.dataset.maxW || 0);
@@ -2406,7 +2406,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       });
       svg.querySelectorAll('.ocr-phys-label, .ocr-river-label').forEach((el) => {
         const base = Number(el.dataset.baseSize || 4.5);
-        el.setAttribute('font-size', (base * Math.max(0.24, Math.min(1.0, Math.pow(z, 0.68)))).toFixed(2));
+        el.setAttribute('font-size', (base * Math.max(0.07, Math.min(1.0, Math.pow(z, 0.68)))).toFixed(2));
       });
     };
 
@@ -2419,11 +2419,13 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       lastLayoutW = viewBox.w;
 
       const z = viewBox.w / MAP_VB_W;
-      const pinR = Math.max(1.8, Math.min(6.4, 7.6 * Math.pow(z, 0.78)));
-      const fontSize = Math.max(2.6, Math.min(9.2, 10.6 * Math.pow(z, 0.76)));
-      const haloW = Math.max(0.65, Math.min(2.4, fontSize * 0.28));
-      const padX = pinR + Math.max(1.4, fontSize * 0.26);
+      const pinR = Math.max(0.22, Math.min(6.4, Math.min(7.6 * Math.pow(z, 0.78), viewBox.w * 0.0115)));
+      const fontSize = Math.max(0.32, Math.min(9.2, Math.min(10.6 * Math.pow(z, 0.76), viewBox.w * 0.0165)));
+      const haloW = Math.max(0.08, Math.min(2.4, fontSize * 0.28));
+      const padX = pinR + Math.max(0.18, fontSize * 0.26);
       const labelH = fontSize * 1.24;
+      const overlapPadPin = Math.max(0.12, fontSize * 0.2);
+      const overlapPadLabel = Math.max(0.12, fontSize * 0.25);
 
       // Update pin radii to match current zoom smoothly
       svg.querySelectorAll('.ocr-atlas-site-dot').forEach((el) => {
@@ -2453,7 +2455,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       // Register ALL pin bounding boxes FIRST so no label can ever collide with ANY dot
       const occupied = currentSites.map((s) => {
         const [x, y] = project(s.lat, s.lng);
-        const boxPad = pinR + Math.max(1.0, z * 1.8);
+        const boxPad = pinR + Math.max(0.15, z * 1.8);
         return { x: x - boxPad, y: y - boxPad, w: boxPad * 2, h: boxPad * 2 };
       });
 
@@ -2490,11 +2492,12 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         return { x: bx, y: by, w: estW, h: labelH, tx: ax, ty: textY, align: a.align, ax, ay };
       };
 
+      const vbPad = Math.max(0.25, Math.min(2, viewBox.w * 0.008));
       const vbBounds = {
-        left: viewBox.x + 2,
-        right: viewBox.x + viewBox.w - 2,
-        top: viewBox.y + 2,
-        bottom: viewBox.y + viewBox.h - 2,
+        left: viewBox.x + vbPad,
+        right: viewBox.x + viewBox.w - vbPad,
+        top: viewBox.y + vbPad,
+        bottom: viewBox.y + viewBox.h - vbPad,
       };
 
       const placed = [];
@@ -2511,8 +2514,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         for (const a of nearAnchors) {
           const box = makeBox(sx, sy, estW, a, 1.0);
           if (box.x < vbBounds.left || box.x + box.w > vbBounds.right || box.y < vbBounds.top || box.y + box.h > vbBounds.bottom) continue;
-          const hitsOtherPin = occupied.some((o, oi) => oi !== idx && boxesOverlap(box, o, 0.8));
-          if (!hitsOtherPin && !placed.some((p) => boxesOverlap(box, p, 1.1))) {
+          const hitsOtherPin = occupied.some((o, oi) => oi !== idx && boxesOverlap(box, o, overlapPadPin));
+          if (!hitsOtherPin && !placed.some((p) => boxesOverlap(box, p, overlapPadLabel))) {
             chosen = box;
             break;
           }
@@ -2524,8 +2527,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
             for (const a of nearAnchors) {
               const box = makeBox(sx, sy, estW, a, mult);
               if (box.x < vbBounds.left || box.x + box.w > vbBounds.right || box.y < vbBounds.top || box.y + box.h > vbBounds.bottom) continue;
-              const hitsOtherPin = occupied.some((o, oi) => oi !== idx && boxesOverlap(box, o, 0.8));
-              if (!hitsOtherPin && !placed.some((p) => boxesOverlap(box, p, 1.1))) {
+              const hitsOtherPin = occupied.some((o, oi) => oi !== idx && boxesOverlap(box, o, overlapPadPin));
+              if (!hitsOtherPin && !placed.some((p) => boxesOverlap(box, p, overlapPadLabel))) {
                 chosen = box;
                 usedLeader = true;
                 break;
@@ -2544,7 +2547,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         placed.push(chosen);
 
         if (usedLeader) {
-          const lx = chosen.align === 'start' ? chosen.x - 1.5 : chosen.align === 'end' ? chosen.x + chosen.w + 1.5 : chosen.x + chosen.w / 2;
+          const leaderGap = Math.max(0.2, fontSize * 0.35);
+          const lx = chosen.align === 'start' ? chosen.x - leaderGap : chosen.align === 'end' ? chosen.x + chosen.w + leaderGap : chosen.x + chosen.w / 2;
           const ly = chosen.y + chosen.h * 0.55;
           const line = document.createElementNS(SVG_NS, 'line');
           line.setAttribute('x1', sx.toFixed(1));
@@ -2624,7 +2628,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     const zoomAround = (factor, anchorSvgX, anchorSvgY) => {
       const cx = anchorSvgX ?? viewBox.x + viewBox.w / 2;
       const cy = anchorSvgY ?? viewBox.y + viewBox.h / 2;
-      const nextW = Math.max(55, Math.min(MAP_VB_W, viewBox.w * factor));
+      const nextW = Math.max(18, Math.min(MAP_VB_W, viewBox.w * factor));
       const nextH = nextW * (MAP_VB_H / MAP_VB_W);
       const rx = (cx - viewBox.x) / viewBox.w;
       const ry = (cy - viewBox.y) / viewBox.h;
@@ -2947,7 +2951,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         const pts = [...activePointers.values()];
         const dist = Math.max(1, Math.hypot(pts[1].x - pts[0].x, pts[1].y - pts[0].y));
         const factor = pinchStartDist / dist;
-        const nextW = Math.max(55, Math.min(MAP_VB_W, pinchStartVB.w * factor));
+        const nextW = Math.max(18, Math.min(MAP_VB_W, pinchStartVB.w * factor));
         const nextH = nextW * (MAP_VB_H / MAP_VB_W);
         const rx = (pinchMidSvg[0] - pinchStartVB.x) / pinchStartVB.w;
         const ry = (pinchMidSvg[1] - pinchStartVB.y) / pinchStartVB.h;
