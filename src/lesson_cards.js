@@ -2024,7 +2024,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                       return '';
                     })()}
                     ${typeof window !== 'undefined' && window.hasRapidMapUnit && window.hasRapidMapUnit(currentUnitId)
-                      ? `<button type="button" class="btn-card-rapid-map-pill" onclick="event.stopPropagation(); if(window.openRapidMapModal){window.openRapidMapModal('${currentUnitId}', '${lesson.id || index}');}" title="Open 35-Second Recap (3 Key Points + Verdict)" style="padding: 2px 6px; font-size: 0.66rem; font-weight: 700; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; border-radius: 4px; display: inline-flex; align-items: center; gap: 3px; cursor: pointer;"><i class="fa-solid fa-bolt" style="font-size: 0.63rem; color: #059669;"></i> <span>35s Recap</span></button>`
+                      ? `<button type="button" class="btn-card-rapid-map-pill" onclick="event.stopPropagation(); if(window.openRapidMapModal){window.openRapidMapModal('${currentUnitId}', '${lesson.id || index}');}" title="Open 1-Min Recap (3 Key Points + Verdict)" style="padding: 2px 6px; font-size: 0.66rem; font-weight: 700; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; border-radius: 4px; display: inline-flex; align-items: center; gap: 3px; cursor: pointer;"><i class="fa-solid fa-bolt" style="font-size: 0.63rem; color: #059669;"></i> <span>1-Min Recap</span></button>`
                       : ''}
                     </span>
                   </div>
@@ -2105,7 +2105,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
                     return '';
                   })()}
                   ${typeof window !== 'undefined' && window.hasRapidMapUnit && window.hasRapidMapUnit(currentUnitId)
-                    ? `<button type="button" class="btn-card-rapid-map-pill" onclick="event.stopPropagation(); if(window.openRapidMapModal){window.openRapidMapModal('${currentUnitId}', '${lesson.id || index}');}" title="Open 35-Second Recap (3 Key Points + Verdict)" style="padding: 2px 6px; font-size: 0.66rem; font-weight: 700; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; border-radius: 4px; display: inline-flex; align-items: center; gap: 3px; cursor: pointer;"><i class="fa-solid fa-bolt" style="font-size: 0.63rem; color: #059669;"></i> <span>35s Recap</span></button>`
+                    ? `<button type="button" class="btn-card-rapid-map-pill" onclick="event.stopPropagation(); if(window.openRapidMapModal){window.openRapidMapModal('${currentUnitId}', '${lesson.id || index}');}" title="Open 1-Min Recap (3 Key Points + Verdict)" style="padding: 2px 6px; font-size: 0.66rem; font-weight: 700; background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; border-radius: 4px; display: inline-flex; align-items: center; gap: 3px; cursor: pointer;"><i class="fa-solid fa-bolt" style="font-size: 0.63rem; color: #059669;"></i> <span>1-Min Recap</span></button>`
                     : ''}
                   </span>
                 </div>

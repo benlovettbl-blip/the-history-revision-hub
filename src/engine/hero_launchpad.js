@@ -729,7 +729,11 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
       typeof window.hasRapidMapUnit === 'function' &&
       window.hasRapidMapUnit(unitId),
   );
-  const rapidMapCount = Array.isArray(unitData?.lessons) ? unitData.lessons.length : 16;
+  const fallbackRapidCount = Array.isArray(unitData?.lessons) ? unitData.lessons.length : 16;
+  const rapidMapCount =
+    typeof window !== 'undefined' && typeof window.getRapidMapCount === 'function'
+      ? window.getRapidMapCount(unitId, fallbackRapidCount)
+      : fallbackRapidCount;
 
   // Mobile Pupil Zero-PDF Quick Study Bar (Hidden on Desktop >= 933px & Staff Mode via CSS)
   const mobileLessonCount = Array.isArray(unitData?.lessons) ? unitData.lessons.length : 0;
@@ -808,7 +812,7 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           hasRapidMap
             ? `<button type="button" class="hh-mus-pill" style="border-color: rgba(52, 211, 153, 0.65); background: rgba(6, 78, 59, 0.35);" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })">
                 <i class="fa-solid fa-bolt" style="color:#34d399;"></i>
-                <span>35s Recaps</span>
+                <span>1-Min Recaps</span>
               </button>`
             : ''
         }
@@ -951,9 +955,9 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
             ${
               hasRapidMap
                 ? `
-              <button type="button" id="unit-bar-btn-rapid-map" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(5, 150, 105, 0.18)); color: #ecfdf5; border: 1px solid rgba(52, 211, 153, 0.72); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open 35-second recaps (3 key points + verdict + Hide &amp; Blurt)">
+              <button type="button" id="unit-bar-btn-rapid-map" onclick="window.openRapidMapModal && window.openRapidMapModal('${unitId}', null, { autoNext: true })" style="background: linear-gradient(135deg, rgba(16, 185, 129, 0.24), rgba(5, 150, 105, 0.18)); color: #ecfdf5; border: 1px solid rgba(52, 211, 153, 0.72); border-radius: 7px; padding: 6px 12px; font-size: 0.78rem; font-weight: 800; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;" title="Open 1-minute recaps (3 key points + verdict + Hide &amp; Blurt)">
                 <i class="fa-solid fa-bolt" style="color: #34d399;"></i>
-                <span>35s Recaps (${rapidMapCount})</span>
+                <span>1-Min Recaps (${rapidMapCount})</span>
               </button>`
                 : ''
             }

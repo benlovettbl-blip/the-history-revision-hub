@@ -1204,9 +1204,9 @@ function ensureModalElement() {
           <i class="fa-solid fa-brain" style="color: #34d399;"></i> <span>Test Me</span>
         </button>
 
-        <!-- 1-Tap 35s Recap Switcher (enabled strictly on units with Rapid Map manifests) -->
-        <button type="button" id="infographic-btn-rapid-map" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.22); color: #ecfdf5; border: 1px solid #34d399; border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Switch to 35-Second Recap (3 Key Points + Verdict)">
-          <i class="fa-solid fa-bolt" style="color: #34d399;"></i> <span>35s Recap</span>
+        <!-- 1-Tap 1-Min Recap Switcher (enabled strictly on units with Rapid Map manifests) -->
+        <button type="button" id="infographic-btn-rapid-map" style="display: none; align-items: center; gap: 5px; padding: 4px 10px; background: rgba(16, 185, 129, 0.22); color: #ecfdf5; border: 1px solid #34d399; border-radius: 6px; font-size: 0.74rem; font-weight: 800; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;" title="Switch to 1-Min Recap (3 Key Points + Verdict)">
+          <i class="fa-solid fa-bolt" style="color: #34d399;"></i> <span>1-Min Recap</span>
         </button>
 
         <!-- 1-Card-at-a-Time Story View <-> Full Sheet Toggle (Desktop & Mobile) -->

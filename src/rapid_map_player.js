@@ -12,6 +12,23 @@
 import { resolveAudioUrl } from './engine/assets.js';
 
 export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new']);
+export const RAPID_MAP_COUNTS = {
+  weimar_nazi_germany: 23,
+  cme_new: 16,
+};
+
+export function getRapidMapCount(unitId, fallback = 16) {
+  const key = String(unitId || '').trim();
+  if (key && Object.prototype.hasOwnProperty.call(RAPID_MAP_COUNTS, key)) {
+    return RAPID_MAP_COUNTS[key];
+  }
+  return fallback;
+}
+
+function extractKtGroup(kt = '') {
+  const m = String(kt || '').trim().match(/^(KT\s*\d+)/i);
+  return m ? m[1].replace(/\s+/g, ' ').toUpperCase() : '';
+}
 
 function getLensFooterLabels(lens) {
   switch (String(lens || '').toLowerCase()) {
@@ -31,10 +48,14 @@ let activeState = {
   unitId: '',
   unitData: null,
   lessonIdx: 0,
+  ktFilter: 'ALL',
+  filteredIndices: [],
   autoNext: true,
   blurtOn: false,
+  boostOn: false,
   speed: 1.0,
   lastSpoken: '',
+  lastScrolledStage: -1,
 };
 
 let modalEl = null;
@@ -84,7 +105,7 @@ function injectStylesOnce() {
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding: calc(8px + env(safe-area-inset-top, 0px)) 14px 8px;
+      padding: calc(6px + env(safe-area-inset-top, 0px)) 14px 6px;
       background: rgba(7, 13, 25, 0.96);
       border-bottom: 1px solid #1e293b;
       flex-shrink: 0;
@@ -165,7 +186,7 @@ function injectStylesOnce() {
     .hrm-scroll {
       flex: 1 1 auto;
       overflow-y: auto;
-      padding: 10px 14px 12px;
+      padding: 6px 14px;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -176,17 +197,17 @@ function injectStylesOnce() {
       background: linear-gradient(180deg, rgba(17, 28, 51, 0.96), rgba(11, 18, 32, 0.98));
       border: 1px solid #24324d;
       border-radius: 18px;
-      padding: 12px 14px;
+      padding: 9px 12px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
     .hrm-dock {
       flex-shrink: 0;
       background: rgba(7, 13, 25, 0.98);
       border-top: 1px solid #1e293b;
-      padding: 8px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+      padding: 6px 14px calc(7px + env(safe-area-inset-bottom, 0px));
       display: flex;
       justify-content: center;
     }
@@ -195,12 +216,12 @@ function injectStylesOnce() {
       max-width: 780px;
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 5px;
     }
     .hrm-root {
       border: 2.5px solid #fcc934;
       border-radius: 12px;
-      padding: 9px 14px;
+      padding: 6px 12px;
       background: linear-gradient(135deg, #162447, #0f172a);
       text-align: center;
       cursor: pointer;
@@ -223,7 +244,7 @@ function injectStylesOnce() {
       position: relative;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6px;
       padding-left: 32px;
     }
     .hrm-spine::before {
@@ -241,7 +262,7 @@ function injectStylesOnce() {
       border-radius: 13px;
       border: 2px solid #24324d;
       background: #0d1628;
-      padding: 8px 12px;
+      padding: 6px 11px;
       cursor: pointer;
       transition: opacity 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
       opacity: 0.36;
@@ -286,11 +307,42 @@ function injectStylesOnce() {
       box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.30);
     }
     .hrm-node.winner::before { background: #34d399; color: #052e16; }
+    .hrm-kt-bar {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 14px;
+      background: rgba(9, 16, 30, 0.94);
+      border-bottom: 1px solid #1e293b;
+      overflow-x: auto;
+      flex-shrink: 0;
+    }
+    .hrm-kt-bar.visible { display: flex; }
+    .hrm-kt-pill {
+      appearance: none;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #cbd5e1;
+      border-radius: 999px;
+      padding: 3px 11px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .hrm-kt-pill.active {
+      background: #10b981;
+      border-color: #34d399;
+      color: #052e16;
+    }
     .hrm-node-top {
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 6px;
+      min-height: 20px;
     }
     .hrm-node-tag {
       font-size: 0.66rem;
@@ -301,7 +353,11 @@ function injectStylesOnce() {
     }
     .hrm-node.winner .hrm-node-tag { color: #34d399; }
     .hrm-win-pill {
-      display: none;
+      display: inline-flex;
+      align-items: center;
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
       background: #10b981;
       color: #052e16;
       font-size: 0.6rem;
@@ -310,8 +366,9 @@ function injectStylesOnce() {
       text-transform: uppercase;
       padding: 2px 8px;
       border-radius: 999px;
+      transition: opacity 0.18s ease;
     }
-    .hrm-node.winner .hrm-win-pill { display: inline-block; }
+    .hrm-node.winner .hrm-win-pill { visibility: visible; opacity: 1; }
     .hrm-node-head {
       font-size: clamp(0.96rem, 2.8vw, 1.12rem);
       font-weight: 800;
@@ -334,7 +391,7 @@ function injectStylesOnce() {
       padding: 2px 9px;
       transition: opacity 0.18s ease, border-color 0.18s ease;
     }
-    .hrm-chip.hidden { opacity: 0.16; }
+    .hrm-chip.chip-dim { opacity: 0.16; }
     .hrm-chip.pop { border-color: #ffffff; background: #17284a; }
     .hrm-node.winner .hrm-chip { border-color: rgba(52, 211, 153, 0.85); }
     .hrm-jbar {
@@ -345,10 +402,25 @@ function injectStylesOnce() {
       border: 1.2px dashed #1e293b;
       background: rgba(8, 14, 26, 0.65);
       color: #64748b;
+      display: grid;
+      align-items: center;
+      line-height: 1.32;
+    }
+    .hrm-jbar > span { grid-area: 1 / 1; }
+    .hrm-jbar-ph {
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      font-size: 0.7rem;
+      visibility: visible;
+      opacity: 1;
+    }
+    .hrm-jbar-real {
       display: flex;
       align-items: baseline;
       gap: 6px;
-      line-height: 1.32;
+      font-weight: 700;
+      visibility: hidden;
+      opacity: 0;
     }
     .hrm-jbar.stamped {
       border-style: solid;
@@ -357,6 +429,8 @@ function injectStylesOnce() {
       color: #f8fafc;
       font-weight: 700;
     }
+    .hrm-jbar.stamped .hrm-jbar-ph { visibility: hidden; opacity: 0; }
+    .hrm-jbar.stamped .hrm-jbar-real { visibility: visible; opacity: 1; }
     .hrm-node.winner .hrm-jbar.stamped {
       border-color: #34d399;
       background: #052e16;
@@ -372,11 +446,50 @@ function injectStylesOnce() {
       flex-shrink: 0;
     }
     .hrm-node.winner .hrm-jrole { color: #34d399; }
+    .hrm-boost-row {
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      margin-top: 6px;
+      padding-top: 5px;
+      border-top: 1px dashed rgba(129, 140, 248, 0.45);
+    }
+    .hrm-stage.boost-on .hrm-boost-row { display: flex; }
+    .hrm-boost-lbl {
+      font-size: 0.62rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      color: #c7d2fe;
+      text-transform: uppercase;
+      margin-right: 2px;
+      white-space: nowrap;
+    }
+    .hrm-boost-chip {
+      font-size: 0.68rem;
+      font-weight: 700;
+      color: #e0e7ff;
+      background: rgba(49, 46, 129, 0.45);
+      border: 1px solid rgba(129, 140, 248, 0.6);
+      border-radius: 999px;
+      padding: 1.5px 8px;
+    }
+    .hrm-boost-counter {
+      display: none;
+      margin-top: 6px;
+      padding-top: 5px;
+      border-top: 1px dashed rgba(167, 243, 208, 0.45);
+      font-size: 0.74rem;
+      color: #e0e7ff;
+      line-height: 1.32;
+    }
+    .hrm-stage.boost-on .hrm-boost-counter { display: block; }
+    .hrm-boost-counter strong { color: #c7d2fe; text-transform: uppercase; font-size: 0.65rem; letter-spacing: 0.05em; }
     .hrm-verdict {
       border-radius: 13px;
       border: 2.5px solid #26493e;
       background: #062b22;
-      padding: 9px 13px;
+      padding: 7px 12px;
       cursor: pointer;
       opacity: 0.36;
       transition: opacity 0.22s ease, border-color 0.2s ease;
@@ -411,16 +524,19 @@ function injectStylesOnce() {
     }
     .hrm-blurt .hrm-mask { filter: blur(8px); user-select: none; }
     .hrm-blurt.peek .hrm-mask { filter: none; }
-    .hrm-blurt-hint { display: none; font-size: 0.68rem; color: #fcc934; font-weight: 700; margin-top: 4px; }
-    .hrm-blurt:not(.peek) .hrm-blurt-hint { display: block; }
+    .hrm-blurt-hint { display: none; font-size: 0.68rem; color: #fcc934; font-weight: 700; margin-top: 4px; min-height: 15px; }
+    .hrm-blurt .hrm-blurt-hint { display: block; visibility: visible; opacity: 1; }
+    .hrm-blurt.peek .hrm-blurt-hint { display: block; visibility: hidden; opacity: 0; }
     .hrm-caption {
-      min-height: 40px;
+      height: 42px;
+      min-height: 42px;
+      overflow: hidden;
       background: #0b1220;
       border: 1px solid #24324d;
       border-radius: 10px;
-      padding: 6px 11px;
-      font-size: 0.84rem;
-      line-height: 1.32;
+      padding: 5px 11px;
+      font-size: 0.81rem;
+      line-height: 1.24;
       color: #e2e8f0;
       display: flex;
       align-items: center;
@@ -455,6 +571,9 @@ function injectStylesOnce() {
       gap: 6px;
     }
     .hrm-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       font-family: inherit;
       font-size: 0.8rem;
       font-weight: 800;
@@ -462,12 +581,13 @@ function injectStylesOnce() {
       border: 1px solid #2c3e5e;
       background: #162238;
       color: #f8fafc;
-      padding: 8px 11px;
+      padding: 7px 10px;
       cursor: pointer;
       white-space: nowrap;
     }
     .hrm-btn.play { background: #fcc934; color: #0b1220; border-color: #fcc934; }
     .hrm-btn.blurt-on { background: #064e3b; border-color: #34d399; color: #ecfdf5; }
+    .hrm-btn.boost-on { background: #312e81; border-color: #818cf8; color: #e0e7ff; }
     .hrm-btn.spd { padding: 6px 8px; font-size: 0.74rem; }
     .hrm-btn.spd.sel { background: #2563eb; border-color: #60a5fa; }
     .hrm-time {
@@ -483,16 +603,41 @@ function injectStylesOnce() {
       line-height: 1.4;
     }
     @media (max-width: 600px) {
-      .hrm-scroll { padding: 8px 10px 10px; }
-      .hrm-stage { padding: 10px; }
-      .hrm-dock { padding: 7px 10px calc(9px + env(safe-area-inset-bottom, 0px)); }
-      .hrm-spine { padding-left: 28px; }
-      .hrm-node::before { left: -28px; width: 22px; height: 22px; font-size: 0.7rem; }
-      .hrm-jbar { font-size: 0.73rem; padding: 5px 8px; }
+      .hrm-header { padding: calc(5px + env(safe-area-inset-top, 0px)) 8px 5px; gap: 4px; }
+      .hrm-badge { font-size: 0.64rem; padding: 3px 6px; }
+      .hrm-select { height: 30px; font-size: 14px; }
+      .hrm-hbtn { height: 28px; padding: 0 7px; font-size: 0.69rem; }
+      .hrm-kt-bar { padding: 3px 8px; gap: 5px; }
+      .hrm-kt-pill { padding: 2px 9px; font-size: 0.67rem; }
+      .hrm-scroll { padding: 5px 8px; }
+      .hrm-stage { padding: 6px 8px; gap: 5px; border-radius: 14px; }
+      .hrm-root { padding: 5px 8px; border-width: 2px; }
+      .hrm-root-eyebrow { font-size: 0.56rem; margin-bottom: 1px; }
+      .hrm-root-title { font-size: 0.94rem; line-height: 1.12; }
+      .hrm-spine { padding-left: 25px; gap: 5px; }
+      .hrm-spine::before { left: 10px; }
+      .hrm-node { padding: 5px 8px; border-radius: 11px; }
+      .hrm-node::before { left: -25px; width: 19px; height: 19px; font-size: 0.64rem; }
+      .hrm-node-top { min-height: 16px; }
+      .hrm-node-head { font-size: 0.88rem; margin-top: 1px; }
+      .hrm-chips { gap: 3px 4px; margin-top: 3px; }
+      .hrm-chip { font-size: 0.65rem; padding: 1px 6px; }
+      .hrm-jbar { font-size: 0.68rem; padding: 3px 6px; margin-top: 3px; line-height: 1.24; }
+      .hrm-verdict { padding: 6px 9px; border-radius: 11px; border-width: 2px; }
+      .hrm-vbadge { font-size: 0.56rem; padding: 1.5px 7px; margin-bottom: 2px; }
+      .hrm-vhead { font-size: 0.92rem; }
+      .hrm-vsub { font-size: 0.7rem; margin-top: 1px; }
+      .hrm-dock { padding: 5px 8px calc(6px + env(safe-area-inset-bottom, 0px)); }
+      .hrm-dock-inner { gap: 4px; }
+      .hrm-caption { height: 46px; min-height: 46px; font-size: 0.74rem; line-height: 1.2; padding: 4px 7px; }
       .hrm-head-left { flex-basis: 100%; }
       .hrm-head-right { width: 100%; justify-content: flex-end; }
       .hrm-select { max-width: none; }
-      .hrm-btn { padding: 7px 9px; font-size: 0.76rem; }
+      .hrm-controls { gap: 4px; }
+      .hrm-grp { gap: 4px; }
+      .hrm-btn { padding: 5px 7px; font-size: 0.71rem; gap: 4px; }
+      .hrm-btn.spd { padding: 4px 6px; font-size: 0.67rem; }
+      .hrm-time { font-size: 0.7rem; margin-left: 4px; }
       .hrm-foot { display: none; }
     }
   `;
@@ -516,28 +661,29 @@ function ensureModal() {
   modalEl.id = 'hh-rapid-map-modal';
   modalEl.setAttribute('role', 'dialog');
   modalEl.setAttribute('aria-modal', 'true');
-  modalEl.setAttribute('aria-label', 'HistoryStep 35-Second Recap Player');
+  modalEl.setAttribute('aria-label', 'HistoryStep 1-Min Recap Player');
   modalEl.innerHTML = `
     <header class="hrm-header">
       <div class="hrm-head-left">
-        <span class="hrm-badge"><i class="fa-solid fa-bolt"></i> 35s Recap</span>
-        <select class="hrm-select" id="hrm-lesson-select" aria-label="Choose lesson 35s recap"></select>
+        <span class="hrm-badge"><i class="fa-solid fa-bolt"></i> 1-Min Recap</span>
+        <select class="hrm-select" id="hrm-lesson-select" aria-label="Choose lesson 1-Min recap"></select>
       </div>
       <div class="hrm-head-right">
-        <button type="button" class="hrm-hbtn autonext-on" id="hrm-btn-autonext" title="Auto-play next lesson in unit">
+        <button type="button" class="hrm-hbtn autonext-on" id="hrm-btn-autonext" title="Auto-play next recap in list">
           <i class="fa-solid fa-forward-step"></i> <span class="hrm-desktop-lbl">Auto-Next: ON</span>
         </button>
         <button type="button" class="hrm-hbtn quickstory" id="hrm-btn-quickstory" title="Switch to 2-Min Story with museum plates">
           <i class="fa-solid fa-film"></i> <span class="hrm-desktop-lbl">2-Min Story</span>
         </button>
-        <button type="button" class="hrm-hbtn close" id="hrm-btn-close" aria-label="Close 35s Recap">
+        <button type="button" class="hrm-hbtn close" id="hrm-btn-close" aria-label="Close 1-Min Recap">
           <i class="fa-solid fa-xmark"></i>
         </button>
       </div>
     </header>
+    <div class="hrm-kt-bar" id="hrm-kt-bar" role="tablist" aria-label="Filter by Key Topic"></div>
     <div class="hrm-scroll">
-      <div class="hrm-stage">
-        <div class="hrm-root" id="hrm-root" title="Tap to restart lesson">
+      <div class="hrm-stage" id="hrm-stage">
+        <div class="hrm-root" id="hrm-root" title="Tap to restart recap">
           <div class="hrm-root-eyebrow" id="hrm-eyebrow"></div>
           <div class="hrm-root-title" id="hrm-question"></div>
         </div>
@@ -546,6 +692,7 @@ function ensureModal() {
           <div class="hrm-vbadge" id="hrm-vbadge"></div>
           <div class="hrm-vhead hrm-mask" id="hrm-vhead"></div>
           <div class="hrm-vsub hrm-mask" id="hrm-vsub"></div>
+          <div class="hrm-boost-counter hrm-mask" id="hrm-boost-counter"></div>
           <div class="hrm-blurt-hint">Tap to reveal overall verdict</div>
         </div>
       </div>
@@ -556,18 +703,19 @@ function ensureModal() {
         <div class="hrm-track" id="hrm-track"><div class="hrm-fill" id="hrm-fill"></div></div>
         <div class="hrm-controls">
           <div class="hrm-grp">
-            <button type="button" class="hrm-btn" id="hrm-prev" title="Previous lesson"><i class="fa-solid fa-chevron-left"></i></button>
+            <button type="button" class="hrm-btn" id="hrm-prev" title="Previous recap"><i class="fa-solid fa-chevron-left"></i></button>
             <button type="button" class="hrm-btn play" id="hrm-play"><i class="fa-solid fa-play"></i> Play</button>
-            <button type="button" class="hrm-btn" id="hrm-next" title="Next lesson"><i class="fa-solid fa-chevron-right"></i></button>
+            <button type="button" class="hrm-btn" id="hrm-next" title="Next recap"><i class="fa-solid fa-chevron-right"></i></button>
             <button type="button" class="hrm-btn" id="hrm-replay" title="Replay from start"><i class="fa-solid fa-rotate-left"></i></button>
             <button type="button" class="hrm-btn" id="hrm-blurt"><i class="fa-solid fa-brain"></i> Hide &amp; Blurt</button>
-            <span class="hrm-time" id="hrm-time">0:00 / 0:00</span>
+            <button type="button" class="hrm-btn" id="hrm-boost" style="display: none;" title="Show Grade 8–9 named specifics and alternative argument"><i class="fa-solid fa-graduation-cap"></i> Grade 8–9</button>
           </div>
           <div class="hrm-grp" id="hrm-speeds">
             <button type="button" class="hrm-btn spd" data-spd="0.9">0.9×</button>
             <button type="button" class="hrm-btn spd sel" data-spd="1.0">1.0×</button>
             <button type="button" class="hrm-btn spd" data-spd="1.15">1.15×</button>
             <button type="button" class="hrm-btn spd" data-spd="1.25">1.25×</button>
+            <span class="hrm-time" id="hrm-time">0:00 / 0:00</span>
           </div>
         </div>
         <div class="hrm-foot" id="hrm-foot"></div>
@@ -593,7 +741,7 @@ function ensureModal() {
     const uId = activeState.unitId;
     closeRapidMapModal();
     if (lesson && typeof window.openLessonInfographicModal === 'function') {
-      window.openLessonInfographicModal(lesson.id, uId, { initialMode: 'interactive' });
+      window.openLessonInfographicModal(lesson.lessonId || lesson.id, uId, { initialMode: 'interactive' });
     }
   });
   modalEl.querySelector('#hrm-root').addEventListener('click', () => {
@@ -632,11 +780,14 @@ function ensureModal() {
     audioEl.play().catch(() => {});
   });
   modalEl.querySelector('#hrm-prev').addEventListener('click', () => {
-    if (activeState.lessonIdx > 0) renderLesson(activeState.lessonIdx - 1, true);
+    const list = activeState.filteredIndices;
+    const pos = list.indexOf(activeState.lessonIdx);
+    if (pos > 0) renderLesson(list[pos - 1], true);
   });
   modalEl.querySelector('#hrm-next').addEventListener('click', () => {
-    const len = activeState.unitData?.lessons?.length || 0;
-    if (activeState.lessonIdx + 1 < len) renderLesson(activeState.lessonIdx + 1, true);
+    const list = activeState.filteredIndices;
+    const pos = list.indexOf(activeState.lessonIdx);
+    if (pos >= 0 && pos + 1 < list.length) renderLesson(list[pos + 1], true);
   });
   modalEl.querySelector('#hrm-blurt').addEventListener('click', () => {
     activeState.blurtOn = !activeState.blurtOn;
@@ -650,6 +801,10 @@ function ensureModal() {
       el.classList.remove('peek');
     });
     renderCaption();
+  });
+  modalEl.querySelector('#hrm-boost').addEventListener('click', () => {
+    activeState.boostOn = !activeState.boostOn;
+    updateBoostUi();
   });
   modalEl.querySelector('#hrm-track').addEventListener('click', (e) => {
     const lesson = getCurrentLesson();
@@ -678,9 +833,10 @@ function ensureModal() {
   });
   audioEl.addEventListener('timeupdate', () => syncVisuals(audioEl.currentTime));
   audioEl.addEventListener('ended', () => {
-    const len = activeState.unitData?.lessons?.length || 0;
-    if (activeState.autoNext && activeState.lessonIdx + 1 < len) {
-      renderLesson(activeState.lessonIdx + 1, true);
+    const list = activeState.filteredIndices;
+    const pos = list.indexOf(activeState.lessonIdx);
+    if (activeState.autoNext && pos >= 0 && pos + 1 < list.length) {
+      renderLesson(list[pos + 1], true);
     } else {
       const lesson = getCurrentLesson();
       if (lesson?.beats?.length) syncVisuals(lesson.beats[lesson.beats.length - 1].start);
@@ -708,6 +864,92 @@ function updateAutoNextBtn() {
   if (lbl) lbl.textContent = activeState.autoNext ? 'Auto-Next: ON' : 'Auto-Next: OFF';
 }
 
+function updateBoostUi() {
+  const stage = modalEl?.querySelector('#hrm-stage');
+  const btn = modalEl?.querySelector('#hrm-boost');
+  if (!btn || !stage) return;
+  const lesson = getCurrentLesson();
+  const hasBoost = Boolean(
+    lesson &&
+      ((Array.isArray(lesson.nodes) && lesson.nodes.some((n) => Array.isArray(n.boost) && n.boost.length > 0)) ||
+        Boolean(lesson.judgement?.counter)),
+  );
+  btn.style.display = hasBoost ? 'inline-flex' : 'none';
+  const show = hasBoost && activeState.boostOn;
+  btn.classList.toggle('boost-on', show);
+  stage.classList.toggle('boost-on', show);
+}
+
+function buildKtFilterBar() {
+  const bar = modalEl?.querySelector('#hrm-kt-bar');
+  const lessons = activeState.unitData?.lessons || [];
+  if (!bar) return;
+  const groups = [];
+  const counts = new Map();
+  lessons.forEach((l) => {
+    const g = extractKtGroup(l.kt);
+    if (!g) return;
+    if (!counts.has(g)) {
+      groups.push(g);
+      counts.set(g, 0);
+    }
+    counts.set(g, counts.get(g) + 1);
+  });
+  if (groups.length < 2) {
+    bar.classList.remove('visible');
+    bar.innerHTML = '';
+    return;
+  }
+  bar.classList.add('visible');
+  const pills = [{ key: 'ALL', label: `All (${lessons.length})` }].concat(
+    groups.map((g) => ({ key: g, label: `${g} (${counts.get(g)})` })),
+  );
+  bar.innerHTML = pills
+    .map(
+      (p) =>
+        `<button type="button" role="tab" aria-selected="${activeState.ktFilter === p.key}" class="hrm-kt-pill${
+          activeState.ktFilter === p.key ? ' active' : ''
+        }" data-kt="${escHtml(p.key)}">${escHtml(p.label)}</button>`,
+    )
+    .join('');
+  bar.querySelectorAll('.hrm-kt-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.kt || 'ALL';
+      if (next === activeState.ktFilter) return;
+      activeState.ktFilter = next;
+      applyKtFilter(false);
+    });
+  });
+}
+
+function applyKtFilter(keepCurrent = false) {
+  const lessons = activeState.unitData?.lessons || [];
+  activeState.filteredIndices = lessons
+    .map((l, idx) => ({ l, idx }))
+    .filter(({ l }) => activeState.ktFilter === 'ALL' || extractKtGroup(l.kt) === activeState.ktFilter)
+    .map(({ idx }) => idx);
+  if (!activeState.filteredIndices.length) {
+    activeState.filteredIndices = lessons.map((_, idx) => idx);
+  }
+  const sel = modalEl.querySelector('#hrm-lesson-select');
+  sel.innerHTML = activeState.filteredIndices
+    .map((idx) => {
+      const l = lessons[idx];
+      return `<option value="${idx}">${escHtml(l.kt)} — ${escHtml(l.hookQuestion)}</option>`;
+    })
+    .join('');
+  modalEl.querySelectorAll('#hrm-kt-bar .hrm-kt-pill').forEach((btn) => {
+    const isAct = (btn.dataset.kt || 'ALL') === activeState.ktFilter;
+    btn.classList.toggle('active', isAct);
+    btn.setAttribute('aria-selected', String(isAct));
+  });
+  const targetIdx =
+    keepCurrent && activeState.filteredIndices.includes(activeState.lessonIdx)
+      ? activeState.lessonIdx
+      : activeState.filteredIndices[0];
+  renderLesson(targetIdx, false);
+}
+
 function renderCaption() {
   const bar = modalEl?.querySelector('#hrm-caption');
   if (!bar) return;
@@ -716,7 +958,7 @@ function renderCaption() {
     bar.textContent = 'Blurt mode active — recall the facts AND judgement for each box, then tap to check.';
   } else {
     bar.classList.remove('blurt-hidden');
-    bar.textContent = activeState.lastSpoken || 'Press Play to start the 35-second recap.';
+    bar.textContent = activeState.lastSpoken || 'Press Play to start the 1-minute recap.';
   }
 }
 
@@ -754,48 +996,71 @@ function syncVisuals(t) {
       visCount = 0;
     }
     chipEls.forEach((ce, ci) => {
-      ce.classList.toggle('hidden', ci >= visCount);
+      ce.classList.toggle('chip-dim', ci >= visCount);
       ce.classList.toggle('pop', isP1 && ci === visCount - 1);
     });
 
     const jbar = el.querySelector('[data-jbar]');
     if (jbar) {
-      if (isStamped && lesson.nodes[idx]?.judgementLine) {
-        jbar.classList.add('stamped');
-        const lensLabels = getLensFooterLabels(lesson.lens);
-        const role = idx === winIdx ? lensLabels.winTag : lensLabels.normalTag;
-        jbar.innerHTML = `<span class="hrm-jrole">${role}</span><span>${escHtml(lesson.nodes[idx].judgementLine)}</span>`;
-      } else {
-        jbar.classList.remove('stamped');
-        jbar.textContent = 'JUDGEMENT PASS NEXT';
-      }
+      jbar.classList.toggle('stamped', Boolean(isStamped && lesson.nodes[idx]?.judgementLine));
     }
   });
 
-  modalEl.querySelector('#hrm-verdict')?.classList.toggle('active', activeIdx >= 4);
+  const vCard = modalEl.querySelector('#hrm-verdict');
+  vCard?.classList.toggle('active', activeIdx >= 4);
   if (beats[activeIdx]?.spoken) activeState.lastSpoken = beats[activeIdx].spoken;
   renderCaption();
 
   modalEl.querySelector('#hrm-fill').style.width = `${Math.min(100, (t / total) * 100)}%`;
   modalEl.querySelector('#hrm-time').textContent = `${fmtSec(t)} / ${fmtSec(total)}`;
+
+  // Smoothly reveal the Verdict box on Beat 4 ONLY during active playback on small viewports
+  if (activeIdx !== activeState.lastScrolledStage) {
+    const prevStage = activeState.lastScrolledStage;
+    activeState.lastScrolledStage = activeIdx;
+    if (activeIdx === 4 && prevStage >= 0 && !audioEl.paused && vCard) {
+      const scroller = modalEl.querySelector('.hrm-scroll');
+      if (scroller) {
+        const sRect = scroller.getBoundingClientRect();
+        const vRect = vCard.getBoundingClientRect();
+        if (vRect.bottom > sRect.bottom + 2) {
+          vCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      }
+    }
+  }
 }
 
 function renderLesson(idx, autoplay = false) {
   const unitData = activeState.unitData;
   if (!unitData?.lessons?.length) return;
   activeState.lessonIdx = Math.max(0, Math.min(unitData.lessons.length - 1, idx));
+  activeState.lastScrolledStage = -1;
   const lesson = unitData.lessons[activeState.lessonIdx];
+  const winIdx = typeof lesson.judgement?.winningNodeIndex === 'number' ? lesson.judgement.winningNodeIndex : -1;
 
   const selectEl = modalEl.querySelector('#hrm-lesson-select');
   selectEl.value = String(activeState.lessonIdx);
 
-  modalEl.querySelector('#hrm-eyebrow').textContent = `⚡ ${lesson.kt} • 35-SECOND RECAP • ${lesson.lensLabel}`;
+  const list = activeState.filteredIndices.length
+    ? activeState.filteredIndices
+    : unitData.lessons.map((_, i) => i);
+  const pos = list.indexOf(activeState.lessonIdx);
+
+  modalEl.querySelector('#hrm-eyebrow').textContent = `⚡ ${lesson.kt} • 1-MIN RECAP • ${lesson.lensLabel}`;
   modalEl.querySelector('#hrm-question').textContent = lesson.hookQuestion;
   modalEl.querySelector('#hrm-vbadge').textContent = lesson.judgement.badge;
   modalEl.querySelector('#hrm-vhead').textContent = lesson.judgement.headline;
   modalEl.querySelector('#hrm-vsub').textContent = lesson.judgement.sub;
-  modalEl.querySelector('#hrm-prev').disabled = activeState.lessonIdx === 0;
-  modalEl.querySelector('#hrm-next').disabled = activeState.lessonIdx >= unitData.lessons.length - 1;
+  const counterEl = modalEl.querySelector('#hrm-boost-counter');
+  if (counterEl) {
+    const cleanCounter = String(lesson.judgement.counter || '').replace(/^\s*or\s+argue\s*:?\s*/i, '').trim();
+    counterEl.innerHTML = cleanCounter
+      ? `<strong><i class="fa-solid fa-graduation-cap"></i> Or argue:</strong> ${escHtml(cleanCounter)}`
+      : '';
+  }
+  modalEl.querySelector('#hrm-prev').disabled = pos <= 0;
+  modalEl.querySelector('#hrm-next').disabled = pos < 0 || pos >= list.length - 1;
 
   const nodesHost = modalEl.querySelector('#hrm-nodes');
   nodesHost.innerHTML = '';
@@ -806,11 +1071,19 @@ function renderLesson(idx, autoplay = false) {
     el.dataset.num = String(nIdx + 1);
     el.style.setProperty('--nc', n.color);
     const chipsHtml = (n.chips || []).map((c) => `<span class="hrm-chip">${escHtml(c)}</span>`).join('');
+    const roleTag = nIdx === winIdx ? lensLabels.winTag : lensLabels.normalTag;
+    const boostItems = Array.isArray(n.boost) ? n.boost.filter(Boolean) : [];
+    const boostHtml = boostItems.length
+      ? `<div class="hrm-boost-row hrm-mask"><span class="hrm-boost-lbl"><i class="fa-solid fa-graduation-cap"></i> Grade 8–9:</span>${boostItems
+          .map((b) => `<span class="hrm-boost-chip">${escHtml(b)}</span>`)
+          .join('')}</div>`
+      : '';
     el.innerHTML = `
       <div class="hrm-node-top"><span class="hrm-node-tag">${escHtml(n.tag)}</span><span class="hrm-win-pill">${escHtml(lensLabels.winPill)}</span></div>
       <div class="hrm-node-head hrm-mask">${escHtml(n.headline)}</div>
       <div class="hrm-chips hrm-mask">${chipsHtml}</div>
-      <div class="hrm-jbar hrm-mask" data-jbar="1">JUDGEMENT PASS NEXT</div>
+      <div class="hrm-jbar hrm-mask" data-jbar="1"><span class="hrm-jbar-ph">JUDGEMENT PASS NEXT</span><span class="hrm-jbar-real"><span class="hrm-jrole">${escHtml(roleTag)}</span><span>${escHtml(n.judgementLine || '')}</span></span></div>
+      ${boostHtml}
       <div class="hrm-blurt-hint">Tap to reveal facts &amp; judgement</div>
     `;
     el.addEventListener('click', () => {
@@ -831,15 +1104,19 @@ function renderLesson(idx, autoplay = false) {
   const vCard = modalEl.querySelector('#hrm-verdict');
   vCard.classList.toggle('hrm-blurt', activeState.blurtOn);
   vCard.classList.remove('peek');
+  updateBoostUi();
 
   const mins = Math.max(1, Math.round((unitData.totalDurationSec || 560) / 60));
   modalEl.querySelector('#hrm-foot').innerHTML =
-    `Zero cookies · Pure British Studio voice (no music) · ${unitData.lessonCount} lessons (~${mins} mins total)`;
+    `Zero cookies · Pure British Studio voice (no music) · ${unitData.lessonCount} recaps (~${mins} mins total)`;
 
   audioEl.pause();
   audioEl.src = resolveAudioUrl(lesson.audioPath);
   audioEl.playbackRate = activeState.speed;
   if ('preservesPitch' in audioEl) audioEl.preservesPitch = true;
+
+  const scroller = modalEl.querySelector('.hrm-scroll');
+  if (scroller) scroller.scrollTop = 0;
 
   if (autoplay) {
     syncVisuals(0);
@@ -856,13 +1133,19 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
   const modal = ensureModal();
   activeState.unitId = unitId;
   activeState.autoNext = options.autoNext !== false;
+  activeState.ktFilter = 'ALL';
   updateAutoNextBtn();
   modal.classList.add('open');
   document.body.style.overflow = 'hidden';
 
   const unitData = await loadUnitManifest(unitId);
   activeState.unitData = unitData;
+  if (unitData?.lessonCount) {
+    RAPID_MAP_COUNTS[unitId] = unitData.lessonCount;
+  }
 
+  buildKtFilterBar();
+  activeState.filteredIndices = unitData.lessons.map((_, idx) => idx);
   const sel = modal.querySelector('#hrm-lesson-select');
   sel.innerHTML = unitData.lessons
     .map((l, i) => `<option value="${i}">${escHtml(l.kt)} — ${escHtml(l.hookQuestion)}</option>`)
@@ -870,7 +1153,8 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
 
   let startIdx = 0;
   if (lessonId) {
-    const found = unitData.lessons.findIndex((l) => l.id === lessonId);
+    let found = unitData.lessons.findIndex((l) => (l.lessonId || l.id) === lessonId);
+    if (found < 0) found = unitData.lessons.findIndex((l) => l.id === lessonId);
     if (found >= 0) startIdx = found;
   }
   renderLesson(startIdx, Boolean(options.autoplay));
@@ -887,5 +1171,6 @@ export function closeRapidMapModal() {
 
 if (typeof window !== 'undefined') {
   window.hasRapidMapUnit = hasRapidMapUnit;
+  window.getRapidMapCount = getRapidMapCount;
   window.openRapidMapModal = openRapidMapModal;
 }

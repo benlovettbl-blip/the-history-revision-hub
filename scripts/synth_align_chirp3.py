@@ -364,12 +364,15 @@ def main() -> None:
         out_wav = Path(item["outWav"])
         out_json = Path(item["outJson"])
         out_meta = Path(str(out_json).replace(".json", ".meta.json"))
+        tts_text = item.get("ttsText") or item["text"]
         if out_wav.exists() and out_json.exists() and out_meta.exists():
             try:
                 meta = json.loads(out_meta.read_text(encoding="utf-8"))
+                cached_tts = meta.get("ttsText", meta.get("text"))
                 if (
                     meta.get("engine") == "gcp_chirp3_ctc"
                     and meta.get("text") == item["text"]
+                    and cached_tts == tts_text
                     and meta.get("voice") == item["voice"]
                     and abs(float(meta.get("rate", 0)) - float(item["rate"])) < 1e-4
                 ):
@@ -395,7 +398,8 @@ def main() -> None:
         raw24 = str(out_wav).replace(".wav", ".24k.wav")
         raw16 = str(out_wav).replace(".wav", ".16k.wav")
 
-        synth_gcp_linear16(token, project_id, item["text"], item["voice"], float(item["rate"]), raw24)
+        tts_text = item.get("ttsText") or item["text"]
+        synth_gcp_linear16(token, project_id, tts_text, item["voice"], float(item["rate"]), raw24)
 
         subprocess.run(
             ["ffmpeg", "-y", "-loglevel", "error", "-i", raw24, "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(out_wav)],
@@ -432,6 +436,7 @@ def main() -> None:
         meta_obj = {
             "engine": "gcp_chirp3_ctc",
             "text": item["text"],
+            "ttsText": tts_text,
             "voice": item["voice"],
             "rate": float(item["rate"]),
             "ctcText": getattr(res, "text", ""),

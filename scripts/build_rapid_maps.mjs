@@ -148,14 +148,33 @@ function synthEdgeWithWordBoundaries(text, outWav, outJson) {
   return JSON.parse(fs.readFileSync(outJson, 'utf8'));
 }
 
+function applyTtsPronunciations(text = '') {
+  return String(text || '')
+    .replace(/\bResolution\s+242\b/gi, 'Resolution two four two')
+    .replace(/\bBecause\s+242\b/gi, 'Because two four two')
+    .replace(/\bResolution\s+181\b/gi, 'Resolution one eight one')
+    .replace(/\bResolution\s+338\b/gi, 'Resolution three three eight')
+    .replace(/\bOslo\s+I\b/g, 'Oslo One')
+    .replace(/\bOslo\s+II\b/g, 'Oslo Two')
+    .replace(/\bSinai\s+I\b/g, 'Sinai One')
+    .replace(/\bSinai\s+II\b/g, 'Sinai Two')
+    .replace(/\bSèvres\b/gi, 'Sev-ruh')
+    .replace(/\bMenachem\s+Begin\b/gi, 'Menachem Bay-gin')
+    .replace(/\bBegin's\b/g, "Bay-gin's")
+    .replace(/\bBegin\b/g, 'Bay-gin')
+    .replace(/\b1,500\b/g, 'fifteen hundred');
+}
+
 function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
   const items = rawBeats.map((rb) => {
+    const ttsText = rb.ttsSpoken || applyTtsPronunciations(rb.spoken);
     const metaPath = path.join(cacheDir, `${rb.id}.words.meta.json`);
     let effectiveRate = rb.rate;
     if (fs.existsSync(metaPath) && fs.existsSync(path.join(cacheDir, `${rb.id}.raw.wav`))) {
       try {
         const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
-        if (meta.engine === 'gcp_chirp3_ctc' && meta.text === rb.spoken && meta.voice === rb.voice && typeof meta.rate === 'number') {
+        const cachedTts = meta.ttsText !== undefined ? meta.ttsText : meta.text;
+        if (meta.engine === 'gcp_chirp3_ctc' && meta.text === rb.spoken && cachedTts === ttsText && meta.voice === rb.voice && typeof meta.rate === 'number') {
           effectiveRate = meta.rate;
         }
       } catch { /* ignore */ }
@@ -163,6 +182,7 @@ function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
     return {
       id: rb.id,
       text: rb.spoken,
+      ttsText,
       voice: rb.voice,
       rate: effectiveRate,
       outWav: path.join(cacheDir, `${rb.id}.raw.wav`),
@@ -177,7 +197,8 @@ function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
     if (!fs.existsSync(it.outWav) || !fs.existsSync(it.outJson) || !fs.existsSync(mp)) return true;
     try {
       const m = JSON.parse(fs.readFileSync(mp, 'utf8'));
-      return !(m.engine === 'gcp_chirp3_ctc' && m.text === it.text && m.voice === it.voice && Math.abs(m.rate - it.rate) < 1e-4);
+      const cachedTts = m.ttsText !== undefined ? m.ttsText : m.text;
+      return !(m.engine === 'gcp_chirp3_ctc' && m.text === it.text && cachedTts === it.ttsText && m.voice === it.voice && Math.abs(m.rate - it.rate) < 1e-4);
     } catch { return true; }
   });
 
@@ -768,15 +789,16 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
 
   console.log(`\n━━━ [${lesson.kt}] ${lesson.id}: "${lesson.hookQuestion}" ━━━`);
 
+  // Also check `ttsSpoken` per beat if supplied in dataset JSON
   const rawBeats = [
-    { id: 'b0_hook', spoken: lesson.hookSpoken, sfx: 'tick', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b1_node1', spoken: lesson.nodes[0].spoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b2_node2', spoken: lesson.nodes[1].spoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b3_node3', spoken: lesson.nodes[2].spoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: PRE_VERDICT_PAD_SEC },
-    { id: 'b4_verdict_intro', spoken: lesson.judgement.introSpoken, sfx: 'chime', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b5_judge1', spoken: lesson.nodes[0].judgementSpoken, sfx: 'click', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b6_judge2', spoken: lesson.nodes[1].judgementSpoken, sfx: 'click', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
-    { id: 'b7_judge3', spoken: lesson.nodes[2].judgementSpoken, sfx: 'chime', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: 0.14 },
+    { id: 'b0_hook', spoken: lesson.hookSpoken, ttsSpoken: lesson.hookTtsSpoken, sfx: 'tick', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
+    { id: 'b1_node1', spoken: lesson.nodes[0].spoken, ttsSpoken: lesson.nodes[0].ttsSpoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
+    { id: 'b2_node2', spoken: lesson.nodes[1].spoken, ttsSpoken: lesson.nodes[1].ttsSpoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: BETWEEN_BEAT_PAD_SEC },
+    { id: 'b3_node3', spoken: lesson.nodes[2].spoken, ttsSpoken: lesson.nodes[2].ttsSpoken, sfx: 'click', voice: CHIRP3_FACTS_VOICE, rate: CHIRP3_FACTS_RATE, pad: PRE_VERDICT_PAD_SEC },
+    { id: 'b4_verdict_intro', spoken: lesson.judgement.introSpoken, ttsSpoken: lesson.judgement.introTtsSpoken, sfx: 'chime', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
+    { id: 'b5_judge1', spoken: lesson.nodes[0].judgementSpoken, ttsSpoken: lesson.nodes[0].judgementTtsSpoken, sfx: 'click', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
+    { id: 'b6_judge2', spoken: lesson.nodes[1].judgementSpoken, ttsSpoken: lesson.nodes[1].judgementTtsSpoken, sfx: 'click', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: BETWEEN_BEAT_PAD_SEC },
+    { id: 'b7_judge3', spoken: lesson.nodes[2].judgementSpoken, ttsSpoken: lesson.nodes[2].judgementTtsSpoken, sfx: 'chime', voice: CHIRP3_VERDICT_VOICE, rate: CHIRP3_VERDICT_RATE, pad: 0.14 },
   ];
 
   if (ttsEngine === 'gcp_chirp3') {
@@ -956,6 +978,7 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
   // Return compact web-app manifest entry (zero word bloat!)
   return {
     id: lesson.id,
+    ...(lesson.lessonId ? { lessonId: lesson.lessonId } : {}),
     kt: lesson.kt,
     title: lesson.title,
     lens: lesson.lens,
@@ -970,12 +993,14 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
       chips: n.chips,
       color: n.color,
       judgementLine: n.judgementLine,
+      ...(Array.isArray(n.boost) && n.boost.length ? { boost: n.boost } : {}),
     })),
     judgement: {
       badge: lesson.judgement.badge,
       winningNodeIndex: lesson.judgement.winningNodeIndex,
       headline: lesson.judgement.headline,
       sub: lesson.judgement.sub,
+      ...(lesson.judgement.counter ? { counter: lesson.judgement.counter } : {}),
     },
     beats: timeline.map((b) => ({
       stageIdx: b.stageIdx,

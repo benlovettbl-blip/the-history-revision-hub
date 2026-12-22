@@ -4711,7 +4711,7 @@ export function renderLessonLaunchpad({
     });
   }
 
-  // 4b. 35s Recap Tab (35-second 2-Pass revision modal, scoped to units with a Rapid Map manifest)
+  // 4b. 1-Min Recap Tab (1-minute 2-Pass revision modal, scoped to units with a Rapid Map manifest)
   const hasRapidMap = Boolean(
     effectiveUnitId &&
       lesson?.id &&
@@ -4724,12 +4724,12 @@ export function renderLessonLaunchpad({
     const safeLessonIdJs = String(lesson.id).replace(/\\/g, '\\\\').replace(/'/g, "\\'");
     tabs.push({
       key: 'rapid_map',
-      label: '35s Recap',
-      mobileLabel: '35s Recap',
+      label: '1-Min Recap',
+      mobileLabel: '1-Min Recap',
       icon: 'fa-solid fa-bolt',
       iconStyle: 'color: #10b981;',
       externalAction: `window.openRapidMapModal && window.openRapidMapModal('${safeUnitIdJs}', '${safeLessonIdJs}');`,
-      tooltip: 'Open 35-second recap (3 key points + verdict + Hide & Blurt)',
+      tooltip: 'Open 1-minute recap (3 key points + verdict + Hide & Blurt)',
     });
   }
 

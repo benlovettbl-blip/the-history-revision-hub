@@ -378,7 +378,7 @@ export async function launchGuidedRevisionSession(
                       hasRapidMap
                         ? `<button type="button" class="grf-story-btn" data-grf-action="open-rapid-map" style="background:rgba(16,185,129,0.14);border-color:#10b981;color:#065f46;">
                             <i class="fa-solid fa-bolt" style="color:#059669;"></i>
-                            <span>35s Recap</span>
+                            <span>1-Min Recap</span>
                           </button>`
                         : ''
                     }

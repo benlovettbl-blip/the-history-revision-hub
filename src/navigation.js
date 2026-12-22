@@ -3561,7 +3561,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   const catalogEntry = getUnitCatalogEntry(unitId);
 
-  // Rapid Maps (35s 2-Pass Revision — strictly scoped to units with a Rapid Map manifest)
+  // Rapid Maps (1-Min 2-Pass Revision — strictly scoped to units with a Rapid Map manifest)
   const isKs2UnitNav = isKs2UnitIdentifier(unitId, unitData);
   const navUnitRapidMaps = document.getElementById('nav-unit-rapid-maps');
   const hasRapidMapsUnit = Boolean(
