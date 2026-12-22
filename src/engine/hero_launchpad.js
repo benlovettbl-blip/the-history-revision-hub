@@ -407,6 +407,16 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
           staffActive,
         )
       : '',
+    cfg.rapidRevisionPack && cfg.rapidRevisionPack.pdfUrl && isVerifiedPdf(cfg.rapidRevisionPack.pdfUrl)
+      ? renderBookletCard(
+          unitId,
+          'rapidRevisionPack',
+          { ...cfg.rapidRevisionPack, optionalBadge: '1-MIN REVISION PACK' },
+          '#059669',
+          'background:#ecfdf5;color:#047857;border:1px solid #a7f3d0;',
+          staffActive,
+        )
+      : '',
     isKs2OrKs3
       ? renderBookletCard(
           unitId,

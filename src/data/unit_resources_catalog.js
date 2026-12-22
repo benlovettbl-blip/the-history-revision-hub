@@ -6082,6 +6082,16 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Middle_East_Guided_Quick_Story_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
+    rapidRevisionPack: {
+      title: 'Conflict in the Middle East 1-Min Revision Pack (20p)',
+      label: '1-Min Revision Pack',
+      pages: '20 Pages',
+      desc: 'Saddle-stitch A3/A4 pupil revision pack covering all 16 1-Min Recaps with Key Facts & Why It Mattered blurt sheets, Verdict & Going Deeper unpackers, progress tracker, and per-page audio QR codes.',
+      htmlUrl: '/pdfs/cme_new_1min_revision_pack.pdf',
+      pdfUrl: '/pdfs/cme_new_1min_revision_pack.pdf',
+      downloadName: 'GCSE_Middle_East_1Min_Revision_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
     revisionGuide: {
       title: 'Conflict in the Middle East Condensed Revision Guide',
       label: 'Condensed Revision Guide',
@@ -6399,6 +6409,16 @@ export const UNIT_RESOURCES_CATALOG = {
       htmlUrl: '/pdfs/weimar_nazi_germany/Weimar_Nazi_Germany_Guided_Quick_Story_Pack.pdf',
       pdfUrl: '/pdfs/weimar_nazi_germany/Weimar_Nazi_Germany_Guided_Quick_Story_Pack.pdf',
       downloadName: 'GCSE_Weimar_Germany_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    rapidRevisionPack: {
+      title: 'Weimar & Nazi Germany 1-Min Revision Pack (28p)',
+      label: '1-Min Revision Pack',
+      pages: '28 Pages',
+      desc: 'Saddle-stitch A3/A4 pupil revision pack covering all 23 1-Min Recaps with Key Facts & Why It Mattered blurt sheets, Verdict & Going Deeper unpackers, progress tracker, and per-page audio QR codes.',
+      htmlUrl: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
+      pdfUrl: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
+      downloadName: 'GCSE_Weimar_Germany_1Min_Revision_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
     schemeOfWork: {

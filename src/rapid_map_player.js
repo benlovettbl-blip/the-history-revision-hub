@@ -13,12 +13,16 @@
  *   - Zero external CDNs, zero Google Fonts, zero YouTube iframes, zero cookies
  */
 
-import { resolveAudioUrl } from './engine/assets.js';
+import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
 export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
+};
+export const RAPID_REVISION_PACK_PDFS = {
+  weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
+  cme_new: '/pdfs/cme_new_1min_revision_pack.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {
@@ -349,6 +353,17 @@ function injectStylesOnce() {
       background: var(--hrm-quickstory-bg);
       border-color: var(--hrm-quickstory-border);
       color: var(--hrm-quickstory-ink);
+    }
+    .hrm-hbtn.hrm-print-pack {
+      background: var(--hrm-btn-bg);
+      border-color: var(--hrm-btn-border);
+      color: var(--hrm-btn-ink);
+    }
+    @media (max-width: 760px) {
+      .hrm-hbtn.hrm-print-pack { display: none !important; }
+    }
+    body.hh-mobile-pupil-mode:not(.staff-mode-active) #hh-rapid-map-modal .hrm-print-pack {
+      display: none !important;
     }
     .hrm-hbtn.close {
       background: var(--hrm-close-bg);
@@ -1635,6 +1650,9 @@ function ensureModal() {
         <select class="hrm-select" id="hrm-lesson-select" aria-label="Choose lesson 1-Min recap"></select>
       </div>
       <div class="hrm-head-right">
+        <a class="hrm-hbtn hrm-print-pack" id="hrm-btn-print-pack" target="_blank" rel="noopener" style="display:none;text-decoration:none;" title="Open printable 1-Min Revision Pack PDF">
+          <i class="fa-solid fa-print"></i> <span class="hrm-desktop-lbl">Print Pack</span>
+        </a>
         <button type="button" class="hrm-hbtn" id="hrm-btn-theme" aria-pressed="false" title="Switch to calm Slate Dark mode">
           <i class="fa-solid fa-moon"></i> <span>Dark</span>
         </button>
@@ -2371,6 +2389,17 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
   activeState.unitId = unitId;
   activeState.autoNext = options.autoNext !== false;
   activeState.ktFilter = 'ALL';
+  const printPackBtn = modal.querySelector('#hrm-btn-print-pack');
+  if (printPackBtn) {
+    const packPath = RAPID_REVISION_PACK_PDFS[unitId];
+    if (packPath) {
+      printPackBtn.setAttribute('href', resolvePdfUrl(packPath));
+      printPackBtn.style.display = 'inline-flex';
+    } else {
+      printPackBtn.removeAttribute('href');
+      printPackBtn.style.display = 'none';
+    }
+  }
   updateAutoNextBtn();
   updateThemeUi();
   modal.classList.add('open');

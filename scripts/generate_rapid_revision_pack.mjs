@@ -1,0 +1,1566 @@
+#!/usr/bin/env node
+/**
+ * scripts/generate_rapid_revision_pack.mjs
+ *
+ * HISTORYSTEP — Reusable 1-Min Revision Pack PDF Compiler.
+ * Compiles board-neutral, saddle-stitch A3/A4 pupil booklets directly from
+ * `data/rapid_recap/<unit>.json` (Single Source of Truth).
+ *
+ * Usage:
+ *   node scripts/generate_rapid_revision_pack.mjs --all
+ *   node scripts/generate_rapid_revision_pack.mjs --unit=weimar_nazi_germany
+ *   node scripts/generate_rapid_revision_pack.mjs --all --preview=<dir>
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+
+const require = createRequire(import.meta.url);
+const puppeteer = require('puppeteer');
+const QRCode = require('qrcode');
+const sharp = require('sharp');
+const { PDFDocument } = require('pdf-lib');
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+const CHROME_PATH = 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe';
+
+const UNIT_PACK_META = {
+  weimar_nazi_germany: {
+    slug: 'weimar-nazi-germany',
+    shortTitle: 'Weimar & Nazi Germany',
+    coverImage: '/images/weimar_assembly_1919.jpg',
+    coverCaption: 'The German National Assembly opens in Weimar, February 1919',
+    accentHex: '#1e293b',
+    expectedPages: 28,
+    ktNames: {
+      'KT 1': 'The Weimar Republic, 1918–29',
+      'KT 2': 'Hitler’s Rise to Power, 1919–33',
+      'KT 3': 'Nazi Control & Dictatorship, 1933–39',
+      'KT 4': 'Life in Nazi Germany, 1933–39',
+    },
+  },
+  cme_new: {
+    slug: 'conflict-in-the-middle-east',
+    shortTitle: 'Conflict in the Middle East',
+    coverImage: '/images/cme_cover.jpg',
+    coverCaption: 'Menachem Begin, Jimmy Carter and Anwar Sadat at Camp David, 1978',
+    accentHex: '#1b365d',
+    expectedPages: 20,
+    ktNames: {
+      'KT 1': 'Birth of the State of Israel, 1945–63',
+      'KT 2': 'The Escalating Conflict, 1963–73',
+      'KT 3': 'Attempts at a Solution, 1974–95',
+    },
+  },
+};
+
+function parseArgs(argv) {
+  const out = { units: [], all: false, preview: null };
+  for (const a of argv) {
+    if (a === '--all') out.all = true;
+    else if (a.startsWith('--unit=')) out.units.push(a.slice('--unit='.length).trim());
+    else if (a.startsWith('--preview=')) out.preview = a.slice('--preview='.length).trim();
+  }
+  return out;
+}
+
+function esc(s) {
+  return String(s ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function extractKtGroup(kt = '') {
+  const m = String(kt || '').trim().match(/^(KT\s*\d+)/i);
+  return m ? m[1].replace(/\s+/g, ' ').toUpperCase() : 'KT 1';
+}
+
+function lensPrompts(lens = '') {
+  switch (String(lens || '').toLowerCase()) {
+    case 'consequence':
+      return {
+        pick: 'Biggest impact',
+        counter: 'How could someone argue a different impact mattered more?',
+      };
+    case 'narrative':
+      return {
+        pick: 'Key turning point',
+        counter: 'How could someone argue a different step was the real turning point?',
+      };
+    case 'importance':
+      return {
+        pick: 'Biggest shift',
+        counter: 'How could someone defend a different reason it mattered?',
+      };
+    case 'change_continuity':
+      return {
+        pick: 'Strongest judgement',
+        counter: 'How could someone argue the opposite side of this debate?',
+      };
+    default:
+      return {
+        pick: 'Strongest factor',
+        counter: 'How could someone defend a different factor?',
+      };
+  }
+}
+
+function qrSvg(url) {
+  const qr = QRCode.create(url, { margin: 0, errorCorrectionLevel: 'M' });
+  const size = qr.modules.size;
+  const data = qr.modules.data;
+  let d = '';
+  for (let r = 0; r < size; r++) {
+    for (let c = 0; c < size; c++) {
+      if (data[r * size + c]) d += `M${c},${r}h1v1h-1z`;
+    }
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -1 ${size + 2} ${size + 2}" shape-rendering="crispEdges" preserveAspectRatio="xMidYMid meet"><rect x="-1" y="-1" width="${size + 2}" height="${size + 2}" fill="#ffffff"/><path fill="#000000" d="${d}"/></svg>`;
+}
+
+async function imageDataUri(relUrl) {
+  const abs = path.join(ROOT, 'public', String(relUrl || '').replace(/^\/+/, ''));
+  if (!fs.existsSync(abs)) throw new Error(`Cover image missing: ${abs}`);
+  const { data } = await sharp(abs)
+    .rotate()
+    .resize({ width: 1600, height: 1200, fit: 'inside', withoutEnlargement: true })
+    .jpeg({ quality: 85, mozjpeg: true })
+    .toBuffer({ resolveWithObject: true });
+  return `data:image/jpeg;base64,${data.toString('base64')}`;
+}
+
+function brandSpan() {
+  return '<span data-department-name="The History Department"><span class="school-brand-target">The History Department</span></span>';
+}
+
+function buildKtSummary(lessons, ktNames) {
+  const counts = new Map();
+  for (const l of lessons) {
+    const g = extractKtGroup(l.kt);
+    counts.set(g, (counts.get(g) || 0) + 1);
+  }
+  return [...counts.entries()].map(([id, count]) => ({
+    id,
+    name: ktNames[id] || id,
+    count,
+  }));
+}
+
+function renderCover({ data, meta, coverUri, totalPages, ktSummary }) {
+  const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
+  const ktCards = ktSummary
+    .map(
+      (k) => `
+      <div class="cv-kt">
+        <div class="cv-kt-id">${esc(k.id)}</div>
+        <div class="cv-kt-name">${esc(k.name)}</div>
+        <div class="cv-kt-cnt">${k.count} ${k.count === 1 ? 'sheet' : 'sheets'}</div>
+      </div>`,
+    )
+    .join('');
+
+  return `
+  <section class="page recto cover" data-page="1" data-kind="cover" style="--cv-accent:${esc(meta.accentHex)};">
+    <header class="cv-mast">
+      <div class="cv-mast-in">
+        <span class="cv-brand">HISTORYSTEP</span>
+        <span class="cv-series">1-MIN REVISION PACK</span>
+      </div>
+    </header>
+    <div class="cv-body">
+      <div class="cv-top">
+        <div class="cv-eyebrow">GCSE HISTORY &middot; 1-MIN REVISION PACK</div>
+        <h1 class="cv-title">${esc(data.unitTitle)}</h1>
+        <div class="cv-sub">Recall blurt sheets, Key Facts &amp; Why It Mattered, Verdict unpackers and audio QR codes.</div>
+      </div>
+
+      <figure class="cv-plate">
+        <div class="cv-frame">
+          <img src="${coverUri}" alt="${esc(meta.coverCaption)}">
+        </div>
+        <figcaption>${esc(meta.coverCaption)}</figcaption>
+      </figure>
+
+      <div class="cv-kts-wrap">
+        <div class="cv-kts-lbl">Inside This Pack</div>
+        <div class="cv-kts" style="grid-template-columns:repeat(${ktSummary.length === 4 ? 2 : 3}, 1fr);">${ktCards}</div>
+      </div>
+
+      <div class="cv-stats">
+        <div class="cv-stat"><b>${data.lessons.length}</b><span>Revision Sheets</span></div>
+        <div class="cv-stat"><b>${totalPages} Pages</b><span>A3 Saddle-Stitch</span></div>
+        <div class="cv-stat"><b>QR Audio</b><span>On Every Sheet</span></div>
+      </div>
+
+      <div class="cv-name">
+        <div class="cv-field cv-wide"><span>Name</span><span class="cv-line"></span></div>
+        <div class="cv-field"><span>Class</span><span class="cv-line"></span></div>
+        <div class="cv-field"><span>Teacher</span><span class="cv-line"></span></div>
+      </div>
+    </div>
+    <footer class="cv-foot">
+      <div class="cv-qr">${qrSvg(hubUrl)}</div>
+      <div class="cv-foot-txt">
+        <div class="cv-issued">Issued by ${brandSpan()}</div>
+        <div class="cv-url">Scan for all ${data.lessons.length} audio 1-Min Recaps &amp; Hide &amp; Blurt mode &middot; historystep.co.uk</div>
+      </div>
+      <div class="cv-ed">A4 / A3 Edition</div>
+    </footer>
+  </section>`;
+}
+
+function renderInsideTracker({ data, meta, totalPages }) {
+  const n = data.lessons.length;
+  const compact = n > 18;
+  const rows = data.lessons
+    .map((l, i) => {
+      const sheetPage = i + 3;
+      return `
+      <tr>
+        <td class="tr-kt">${esc(l.kt)}</td>
+        <td class="tr-q">${esc(l.hookQuestion)}</td>
+        <td class="tr-pg">p.${sheetPage}</td>
+        <td class="tr-chk"><span class="sq"></span></td>
+        <td class="tr-chk"><span class="sq"></span></td>
+        <td class="tr-chk"><span class="sq"></span></td>
+      </tr>`;
+    })
+    .join('');
+
+  return `
+  <section class="page verso tracker${compact ? ' is-compact' : ''}" data-page="2" data-kind="tracker">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; How To Use &amp; Progress Tracker</div>
+      <div class="mini-right">${esc(meta.shortTitle)}</div>
+    </header>
+
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="how-num">1</div>
+        <div>
+          <b>Blurt from memory</b>
+          <p>Turn <i>Hide &amp; Blurt</i> ON (or pause the audio). Jot 3 core facts and explain why each factor mattered before checking.</p>
+        </div>
+      </div>
+      <div class="how-card">
+        <div class="how-num">2</div>
+        <div>
+          <b>Green-pen check</b>
+          <p>Scan the sheet QR code to open the exact 1-Min Recap. Reveal each side, tick what you remembered, and fix gaps in green.</p>
+        </div>
+      </div>
+      <div class="how-card">
+        <div class="how-num">3</div>
+        <div>
+          <b>Verdict &amp; 2 clues</b>
+          <p>Choose your strongest verdict, write one <i>Or argue</i> line, then unpack 2 Going Deeper clues on screen.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="honesty-bar">
+      <span><span class="pen-dot dot-blk"></span><b>Blue / black pen:</b> from memory</span>
+      <span><span class="pen-dot dot-wht"></span><b>Green pen:</b> checked &amp; corrected</span>
+      <span class="honesty-note">Honest gaps fixed in green beat copied notes every time.</span>
+    </div>
+
+    <div class="tr-wrap">
+      <div class="sec-h">Contents &amp; Progress Tracker <span>${n} Revision Sheets &middot; Pages 3–${n + 2}</span></div>
+      <table class="tr-table">
+        <thead>
+          <tr>
+            <th>Topic</th>
+            <th class="th-q">Revision Question</th>
+            <th>Page</th>
+            <th>Blurt</th>
+            <th>Checked</th>
+            <th>2 Clues</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>
+
+    <footer class="footer">
+      ${brandSpan()}
+      <span>1-Min Revision Pack &middot; historystep.co.uk &middot; Page 2 of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderSheet({ data, meta, lesson, index, totalPages }) {
+  const pageNo = index + 3;
+  const side = pageNo % 2 === 1 ? 'recto' : 'verso';
+  const lessonId = lesson.lessonId || lesson.id;
+  const qrUrl = `https://historystep.co.uk/${meta.slug}/?recap=${encodeURIComponent(lessonId)}`;
+  const lp = lensPrompts(lesson.lens);
+
+  const rowsHtml = lesson.nodes
+    .map(
+      (n, i) => `
+    <section class="row">
+      <div class="row-head">
+        <span class="num">${i + 1}</span>
+        <span class="tag">${esc(n.tag)}</span>
+        <h2 class="row-title">${esc(n.headline)}</h2>
+      </div>
+      <div class="row-grid">
+        <div class="col-left">
+          <div class="col-lbl">KEY FACTS</div>
+          <div class="line"><span class="ln-num">1.</span></div>
+          <div class="line"><span class="ln-num">2.</span></div>
+          <div class="line"><span class="ln-num">3.</span></div>
+        </div>
+        <div class="col-right">
+          <div class="col-lbl">WHY IT MATTERED</div>
+          <div class="line"></div>
+          <div class="line"></div>
+          <div class="line"></div>
+        </div>
+      </div>
+    </section>`,
+    )
+    .join('');
+
+  return `
+  <section class="page ${side} sheet" data-page="${pageNo}" data-kind="sheet" data-lesson="${esc(lessonId)}">
+    <header class="top-bar">
+      <div class="brand">
+        HistoryStep &middot; 1-Min Revision Sheet
+        <span class="kt-pill">${esc(lesson.kt)}</span>
+      </div>
+      <div class="meta-fields">
+        Name:<span class="blank-line" style="width:32mm"></span>
+        Date:<span class="blank-line" style="width:18mm"></span>
+      </div>
+    </header>
+
+    <section class="enquiry">
+      <div class="eq-left">
+        <div class="eq-kicker">${esc(data.unitTitle)}</div>
+        <h1 class="eq-title">${esc(lesson.hookQuestion)}</h1>
+        <div class="routine-line">1. Jot 3 facts &middot; 2. Explain why each mattered &middot; 3. Pick your verdict &amp; unpack 2 clues</div>
+      </div>
+      <div class="eq-qr-box">
+        <div class="eq-qr">${qrSvg(qrUrl)}</div>
+        <div class="eq-qr-lbl">1-MIN AUDIO</div>
+      </div>
+    </section>
+
+    <div class="rows">${rowsHtml}</div>
+
+    <section class="bottom-grid">
+      <div class="panel">
+        <div class="panel-title">MY VERDICT</div>
+        <div class="prompt">
+          ${esc(lp.pick)}:
+          <span class="verdict-picks">
+            <span class="chk"><span class="box"></span>1</span>
+            <span class="chk"><span class="box"></span>2</span>
+            <span class="chk"><span class="box"></span>3</span>
+          </span>
+          &mdash; Why?
+        </div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="prompt" style="margin-top:2.8mm;"><b>Or argue:</b> ${esc(lp.counter)}</div>
+        <div class="line"></div>
+        <div class="line"></div>
+        <div class="line"></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">GOING DEEPER &mdash; PICK 2 TO UNPACK</div>
+        <div class="prompt">Pick 2 Going Deeper clues on screen. Note what happened and why it links to the question.</div>
+        <div class="clue-tag-line" style="margin-top:1.4mm;">Clue 1:</div>
+        <div class="line"></div>
+        <div class="line"><span class="ln-num">&rarr;</span></div>
+        <div class="clue-tag-line" style="margin-top:2.2mm;">Clue 2:</div>
+        <div class="line"></div>
+        <div class="line"><span class="ln-num">&rarr;</span></div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      ${brandSpan()}
+      <span>1-Min Recap ${esc(lesson.kt)} &middot; historystep.co.uk &middot; Page ${pageNo}</span>
+    </footer>
+  </section>`;
+}
+
+function renderRetestPage({ meta, pageNo, totalPages }) {
+  const side = pageNo % 2 === 1 ? 'recto' : 'verso';
+  const rows = Array.from(
+    { length: 26 },
+    () => `
+    <tr>
+      <td class="rt-col-a"></td>
+      <td class="rt-col-b"></td>
+    </tr>`,
+  ).join('');
+
+  return `
+  <section class="page ${side} pad-page" data-page="${pageNo}" data-kind="retest">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; My Re-Test List</div>
+      <div class="mini-right">${esc(meta.shortTitle)}</div>
+    </header>
+    <div class="pad-intro">
+      <h1>Tricky Dates, Names &amp; Spellings</h1>
+      <p>Whenever a green-pen check catches a gap, copy it here. Cover the right column and test yourself again 3 days later.</p>
+    </div>
+    <table class="rt-table">
+      <thead>
+        <tr>
+          <th class="rt-col-a">Date / Name / Key Term</th>
+          <th class="rt-col-b">What happened &amp; why it matters</th>
+        </tr>
+      </thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <footer class="footer">
+      ${brandSpan()}
+      <span>Re-Test List &middot; historystep.co.uk &middot; Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRetest }) {
+  const side = pageNo % 2 === 1 ? 'recto' : 'verso';
+  const boxes = ktSummary
+    .map(
+      (k) => `
+    <div class="bp-box">
+      <div class="bp-head">
+        <span class="kt-pill" style="margin-left:0;">${esc(k.id)}</span>
+        <span class="bp-name">${esc(k.name)}</span>
+      </div>
+      <div class="bp-prompt">Biggest turning point &amp; 3 must-remember facts:</div>
+      <div class="line"></div><div class="line"></div><div class="line"></div>
+    </div>`,
+    )
+    .join('');
+
+  const bottomBox = includeRetest
+    ? `
+    <div class="bp-box bp-retest">
+      <div class="bp-head">
+        <span class="bp-name">My Re-Test List: Tricky Dates, Names &amp; Key Terms</span>
+      </div>
+      <table class="rt-table rt-mini">
+        <thead>
+          <tr>
+            <th class="rt-col-a">Date / Name / Key Term</th>
+            <th class="rt-col-b">What happened &amp; why it matters</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${Array.from({ length: 8 }, () => '<tr><td class="rt-col-a"></td><td class="rt-col-b"></td></tr>').join('')}
+        </tbody>
+      </table>
+    </div>`
+    : `
+    <div class="bp-box bp-thread">
+      <div class="bp-head">
+        <span class="bp-name">Big Thread Across the Whole Unit</span>
+      </div>
+      <div class="bp-prompt">How do these ${ktSummary.length} Key Topics link together from start to finish?</div>
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>`;
+
+  return `
+  <section class="page ${side} pad-page" data-page="${pageNo}" data-kind="big-picture">
+    <header class="mini-bar">
+      <div class="brand">HistoryStep &middot; Whole-Unit Big Picture${includeRetest ? ' &amp; Re-Test List' : ''}</div>
+      <div class="mini-right">${esc(meta.shortTitle)}</div>
+    </header>
+    <div class="pad-intro">
+      <h1>${includeRetest ? 'Connecting the Key Topics &amp; Fixing Gaps' : 'Connecting the Key Topics'}</h1>
+      <p>Use this page after finishing the unit to tie each Key Topic into one clear story before timed practice.</p>
+    </div>
+    <div class="bp-grid">${boxes}${bottomBox}</div>
+    <footer class="footer">
+      ${brandSpan()}
+      <span>Big Picture &middot; historystep.co.uk &middot; Page ${pageNo} of ${totalPages}</span>
+    </footer>
+  </section>`;
+}
+
+function renderBackCover({ data, meta, totalPages }) {
+  const hubUrl = `https://historystep.co.uk/${meta.slug}/?recap=1`;
+  const steps = [
+    ['Day 1', 'Blurt & green-pen check'],
+    ['Day 3', 'Re-test every gap you missed'],
+    ['Day 7', 'Cover sheets & test out loud'],
+    ['Pre-Exam', 'Mix sheets across Key Topics'],
+  ];
+
+  return `
+  <section class="page verso back-cover" data-page="${totalPages}" data-kind="back">
+    <div class="bk-body">
+      <div class="bk-hero">
+        <div class="bk-eyebrow">GCSE HISTORY &middot; 1-MIN REVISION PACK</div>
+        <h2 class="bk-title">${esc(data.unitTitle)}</h2>
+        <p class="bk-lead">This pack turns all <b>${data.lessons.length} 1-Min Recaps</b> into calm, repeatable recall sheets. Keep facts crisp, explain why each factor mattered, and revisit weak sheets little and often.</p>
+      </div>
+
+      <div class="bk-section">
+        <div class="sec-h">Making 1-Min Recall Stick</div>
+        <div class="bk-days">
+          ${steps.map(([d, s]) => `<div class="bk-day"><b>${esc(d)}</b><span>${esc(s)}</span></div>`).join('')}
+        </div>
+      </div>
+
+      <div class="bk-section bk-bridge">
+        <h3>From 1-Min Recall to Full Exam Answers</h3>
+        <p>Knowing the 3 core facts frees your working memory for explanation and judgement. Once a sheet feels secure, pair it with the <b>2-Min Story</b>, your class textbook, and timed exam questions.</p>
+      </div>
+
+      <div class="bk-section bk-print">
+        <h3>Quick Self-Check Routine</h3>
+        <p>Before moving to the next Key Topic, cover one sheet with your hand and ask: <b>Can I name all 3 facts? Can I explain why my verdict beats the other two? Can I drop in one Going Deeper clue?</b></p>
+      </div>
+
+      <div class="bk-section bk-print">
+        <h3>Printing This Pack</h3>
+        <p><b>School booklet (best):</b> Print on A3, duplex, flip on short edge, fold and centre-staple into a crisp ${totalPages}-page booklet.<br><b>Loose sheets:</b> Print single pages on A4 at 100% scale (no fit-to-page needed) for revision folders or lesson starters.</p>
+      </div>
+    </div>
+
+    <footer class="bk-foot">
+      <div class="bk-qr">${qrSvg(hubUrl)}</div>
+      <div class="bk-foot-txt">
+        <div class="bk-brand">HISTORYSTEP</div>
+        <div class="bk-meta">${esc(data.unitTitle)} &middot; ${data.lessons.length} Sheets &middot; ${totalPages} Pages</div>
+        <div class="bk-meta">Issued by ${brandSpan()} &middot; Scan to launch all 1-Min Recaps &amp; Hide &amp; Blurt &middot; historystep.co.uk</div>
+      </div>
+    </footer>
+  </section>`;
+}
+
+function buildHtml({ data, meta, coverUri }) {
+  const ktSummary = buildKtSummary(data.lessons, meta.ktNames);
+  const n = data.lessons.length;
+  const padCount = (4 - ((n + 3) % 4)) % 4;
+  const totalPages = n + 3 + padCount;
+
+  const pages = [];
+  pages.push(renderCover({ data, meta, coverUri, totalPages, ktSummary }));
+  pages.push(renderInsideTracker({ data, meta, totalPages }));
+  data.lessons.forEach((lesson, index) => {
+    pages.push(renderSheet({ data, meta, lesson, index, totalPages }));
+  });
+
+  if (padCount === 1) {
+    pages.push(renderBigPicturePage({ meta, ktSummary, pageNo: n + 3, totalPages, includeRetest: true }));
+  } else if (padCount === 2) {
+    pages.push(renderRetestPage({ meta, pageNo: n + 3, totalPages }));
+    pages.push(renderBigPicturePage({ meta, ktSummary, pageNo: n + 4, totalPages, includeRetest: false }));
+  } else if (padCount === 3) {
+    pages.push(renderRetestPage({ meta, pageNo: n + 3, totalPages }));
+    pages.push(renderBigPicturePage({ meta, ktSummary, pageNo: n + 4, totalPages, includeRetest: false }));
+    pages.push(renderRetestPage({ meta, pageNo: n + 5, totalPages }));
+  }
+
+  pages.push(renderBackCover({ data, meta, totalPages }));
+
+  const css = `
+    @font-face {
+      font-family: 'Lora';
+      src: url('file:///c:/Projects/the-history-revision-hub/public/fonts/lora-normal-latin-_JOuMwr7Iw.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'Lora';
+      src: url('file:///c:/Projects/the-history-revision-hub/public/fonts/lora-italic-latin-OuMw_LIftL.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: italic;
+    }
+    @font-face {
+      font-family: 'Inter';
+      src: url('file:///c:/Projects/the-history-revision-hub/public/fonts/inter-normal-latin-50SjIa1ZL7.woff2') format('woff2');
+      font-weight: 400 800;
+      font-style: normal;
+    }
+
+    @page { size: 210mm 297mm; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 210mm;
+      background: #ffffff;
+      color: #000000;
+      font-family: 'Inter', -apple-system, Helvetica, Arial, sans-serif;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      background: #ffffff;
+      color: #000000;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      page-break-after: always;
+      break-after: page;
+    }
+    .page:last-child {
+      page-break-after: auto;
+      break-after: auto;
+    }
+    /* Single-layer mirrored saddle-stitch margins: 10.5mm spine, 7.5mm outer */
+    .page.recto { padding: 7mm 7.5mm 6.5mm 10.5mm; }
+    .page.verso { padding: 7mm 10.5mm 6.5mm 7.5mm; }
+    .page.cover { padding: 0; }
+
+    /* ---------- Front Cover (Museum-Grade, >= 7.5pt everywhere) ---------- */
+    .cv-mast {
+      background: var(--cv-accent);
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+    .cv-mast-in {
+      padding: 5.2mm 8.5mm 5.2mm 11mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      font-size: 9pt;
+    }
+    .cv-series {
+      font-size: 8pt;
+      letter-spacing: 0.1em;
+      opacity: 0.92;
+    }
+    .cv-body {
+      flex: 1;
+      padding: 9mm 8.5mm 6mm 11mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 4.5mm;
+    }
+    .cv-eyebrow {
+      font-size: 8pt;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: var(--cv-accent);
+      text-transform: uppercase;
+      margin-bottom: 2.2mm;
+    }
+    .cv-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 29pt;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #0f172a;
+      letter-spacing: -0.01em;
+    }
+    .cv-sub {
+      font-size: 10pt;
+      line-height: 1.42;
+      color: #334155;
+      margin-top: 2.6mm;
+      max-width: 170mm;
+    }
+    .cv-plate {
+      border: 1pt solid #cbd5e1;
+      background: #f8fafc;
+      padding: 3.2mm;
+      border-radius: 2mm;
+    }
+    .cv-frame {
+      height: 104mm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      border: 0.5pt solid #e2e8f0;
+      overflow: hidden;
+    }
+    .cv-frame img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+    .cv-plate figcaption {
+      font-family: 'Lora', Georgia, serif;
+      font-style: italic;
+      font-size: 8.2pt;
+      color: #334155;
+      text-align: center;
+      margin-top: 2.2mm;
+    }
+    .cv-kts-lbl {
+      font-size: 7.8pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--cv-accent);
+      margin-bottom: 2mm;
+    }
+    .cv-kts {
+      display: grid;
+      gap: 2.5mm;
+    }
+    .cv-kt {
+      border: 0.9pt solid #0f172a;
+      border-radius: 1.8mm;
+      padding: 2.4mm 3mm;
+      background: #ffffff;
+    }
+    .cv-kt-id {
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--cv-accent);
+      text-transform: uppercase;
+    }
+    .cv-kt-name {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.24;
+      margin: 0.8mm 0;
+    }
+    .cv-kt-cnt {
+      font-size: 7.6pt;
+      font-weight: 600;
+      color: #475569;
+    }
+    .cv-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border: 1.1pt solid #0f172a;
+      border-radius: 1.8mm;
+      overflow: hidden;
+    }
+    .cv-stat {
+      padding: 2.8mm 3mm;
+      text-align: center;
+      border-right: 0.8pt solid #cbd5e1;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6mm;
+    }
+    .cv-stat:last-child { border-right: none; }
+    .cv-stat b {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 12pt;
+      color: var(--cv-accent);
+    }
+    .cv-stat span {
+      font-size: 7.6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #334155;
+    }
+    .cv-name {
+      display: grid;
+      grid-template-columns: 1.4fr 0.8fr 1fr;
+      gap: 5mm;
+      padding-top: 1.5mm;
+    }
+    .cv-field {
+      display: flex;
+      align-items: flex-end;
+      gap: 2mm;
+      font-size: 8.6pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .cv-line {
+      flex: 1;
+      border-bottom: 0.9pt solid #0f172a;
+      height: 4.5mm;
+    }
+    .cv-foot {
+      border-top: 1.6pt solid var(--cv-accent);
+      background: #f8fafc;
+      padding: 3.8mm 8.5mm 4.2mm 11mm;
+      display: flex;
+      align-items: center;
+      gap: 4mm;
+      flex-shrink: 0;
+    }
+    .cv-qr {
+      width: 16mm;
+      height: 16mm;
+      border: 0.8pt solid #0f172a;
+      padding: 0.8mm;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+    .cv-qr svg { width: 100%; height: 100%; display: block; }
+    .cv-foot-txt { flex: 1; }
+    .cv-issued {
+      font-size: 8.4pt;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .cv-url {
+      font-size: 7.6pt;
+      color: #334155;
+      margin-top: 0.8mm;
+    }
+    .cv-ed {
+      font-size: 7.6pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 0.9pt solid #0f172a;
+      padding: 1.3mm 2.6mm;
+      border-radius: 1.2mm;
+      white-space: nowrap;
+    }
+
+    /* ---------- Shared Interior Monochrome Chrome ---------- */
+    .mini-bar, .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1.5pt solid #000000;
+      padding-bottom: 2.1mm;
+      gap: 5mm;
+      flex-shrink: 0;
+    }
+    .brand {
+      font-size: 7.4pt;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      white-space: nowrap;
+    }
+    .mini-right {
+      font-size: 7.6pt;
+      font-weight: 700;
+    }
+    .kt-pill {
+      display: inline-block;
+      border: 1pt solid #000000;
+      padding: 0.5mm 2.1mm;
+      border-radius: 1.8mm;
+      font-size: 7.2pt;
+      font-weight: 800;
+      margin-left: 2mm;
+      letter-spacing: 0.04em;
+    }
+    .meta-fields {
+      font-size: 7.8pt;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .blank-line {
+      display: inline-block;
+      border-bottom: 0.7pt solid #000000;
+      height: 3.2mm;
+      vertical-align: bottom;
+      margin: 0 1mm;
+    }
+    .footer {
+      border-top: 0.7pt solid #000000;
+      padding-top: 1.6mm;
+      display: flex;
+      justify-content: space-between;
+      font-size: 6.9pt;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+    .sec-h {
+      font-size: 8.2pt;
+      font-weight: 800;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      border-bottom: 1.2pt solid #000000;
+      padding-bottom: 1.3mm;
+      margin-bottom: 2mm;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .sec-h span {
+      font-size: 7.2pt;
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    /* ---------- Inside Cover / Tracker ---------- */
+    .tracker { gap: 3.5mm; }
+    .how-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3mm;
+    }
+    .how-card {
+      border: 1pt solid #000000;
+      border-radius: 2mm;
+      padding: 2.8mm 3mm;
+      display: flex;
+      gap: 2.4mm;
+      align-items: flex-start;
+    }
+    .how-num {
+      width: 5.8mm;
+      height: 5.8mm;
+      border: 1.2pt solid #000000;
+      border-radius: 999px;
+      font-size: 8.5pt;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .how-card b { display: block; font-size: 8.1pt; margin-bottom: 0.8mm; }
+    .how-card p { font-size: 7.4pt; line-height: 1.32; }
+    .honesty-bar {
+      border: 0.9pt dashed #000000;
+      border-radius: 1.8mm;
+      padding: 2mm 3.4mm;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2mm 5mm;
+      font-size: 7.5pt;
+    }
+    .honesty-note { margin-left: auto; font-style: italic; font-weight: 600; }
+    .pen-dot {
+      display: inline-block;
+      width: 2.8mm;
+      height: 2.8mm;
+      border-radius: 999px;
+      border: 0.9pt solid #000000;
+      vertical-align: -0.4mm;
+      margin-right: 1.2mm;
+    }
+    .dot-blk { background: #000000; }
+    .dot-wht { background: #ffffff; }
+    .tr-wrap { flex: 1; display: flex; flex-direction: column; }
+    .tr-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8.2pt;
+      flex: 1;
+    }
+    .tracker.is-compact .tr-table { font-size: 7.7pt; }
+    .tr-table th {
+      border-bottom: 1.1pt solid #000000;
+      padding: 1.8mm 1.6mm;
+      font-size: 6.9pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      text-align: center;
+    }
+    .tr-table th.th-q { text-align: left; }
+    .tr-table td {
+      border-bottom: 0.6pt solid #000000;
+      padding: 2.8mm 1.6mm;
+      vertical-align: middle;
+    }
+    .tracker.is-compact .tr-table td { padding: 1.9mm 1.5mm; }
+    .tr-kt { font-weight: 800; white-space: nowrap; width: 17mm; }
+    .tr-q { font-family: 'Lora', Georgia, serif; font-weight: 600; }
+    .tr-pg { text-align: center; font-weight: 700; width: 13mm; white-space: nowrap; }
+    .tr-chk { text-align: center; width: 13mm; }
+    .sq {
+      display: inline-block;
+      width: 3.6mm;
+      height: 3.6mm;
+      border: 0.9pt solid #000000;
+      vertical-align: middle;
+    }
+
+    /* ---------- 1-Min Revision Sheet (User-Approved Design) ---------- */
+    .sheet { gap: 2.4mm; }
+    .enquiry {
+      border: 1.4pt solid #000000;
+      border-left-width: 4pt;
+      border-radius: 2mm;
+      padding: 2.2mm 3mm 2.2mm 3.8mm;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4mm;
+      flex-shrink: 0;
+    }
+    .eq-left {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.2mm;
+    }
+    .eq-kicker {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .eq-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 15.2pt;
+      font-weight: 700;
+      line-height: 1.14;
+    }
+    .routine-line {
+      border-top: 0.7pt dashed #000000;
+      padding-top: 1.3mm;
+      font-size: 7.3pt;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+    .eq-qr-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.7mm;
+      padding-left: 3.2mm;
+      border-left: 0.7pt dashed #000000;
+      flex-shrink: 0;
+    }
+    .eq-qr {
+      width: 14.5mm;
+      height: 14.5mm;
+      border: 0.8pt solid #000000;
+      padding: 0.5mm;
+      background: #ffffff;
+    }
+    .eq-qr svg { width: 100%; height: 100%; display: block; }
+    .eq-qr-lbl {
+      font-size: 5.8pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .rows {
+      display: flex;
+      flex-direction: column;
+      gap: 3.4mm;
+      flex: 1;
+    }
+    .row {
+      border: 1pt solid #000000;
+      border-radius: 2.2mm;
+      padding: 3mm 3.6mm 3.6mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.2mm;
+      flex: 1;
+    }
+    .row-head {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      border-bottom: 0.7pt solid #000000;
+      padding-bottom: 1.2mm;
+    }
+    .num {
+      width: 5.8mm;
+      height: 5.8mm;
+      border-radius: 999px;
+      border: 1.2pt solid #000000;
+      font-size: 8.5pt;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .tag {
+      font-size: 6.7pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 0.7pt solid #000000;
+      border-radius: 1.2mm;
+      padding: 0.5mm 1.8mm;
+      white-space: nowrap;
+    }
+    .row-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11.4pt;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .row-grid {
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      gap: 4mm;
+      align-items: stretch;
+      flex: 1;
+    }
+    .col-left, .col-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .col-right {
+      border-left: 0.8pt dashed #000000;
+      padding-left: 3.8mm;
+    }
+    .col-lbl {
+      font-size: 6.8pt;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 1.1mm;
+    }
+    .line {
+      height: 8.5mm;
+      border-bottom: 0.6pt solid #000000;
+      display: flex;
+      align-items: flex-end;
+      padding-bottom: 0.9mm;
+    }
+    .ln-num {
+      font-size: 7.4pt;
+      font-weight: 700;
+      width: 4.2mm;
+    }
+    .chk {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.1mm;
+      font-weight: 600;
+    }
+    .box {
+      width: 2.8mm;
+      height: 2.8mm;
+      border: 0.8pt solid #000000;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.06fr 0.94fr;
+      gap: 3.6mm;
+      align-items: stretch;
+      flex-shrink: 0;
+    }
+    .panel {
+      border: 1.2pt solid #000000;
+      border-radius: 2.2mm;
+      padding: 2.8mm 3.5mm 3.2mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .panel-title {
+      font-size: 7.4pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border-bottom: 0.7pt solid #000000;
+      padding-bottom: 1.2mm;
+      margin-bottom: 1.2mm;
+    }
+    .prompt {
+      font-size: 7.3pt;
+      font-weight: 600;
+      line-height: 1.28;
+      margin-top: 1mm;
+    }
+    .verdict-picks {
+      display: inline-flex;
+      gap: 2.4mm;
+      margin-left: 1.4mm;
+      vertical-align: middle;
+    }
+    .clue-tag-line {
+      height: 8.5mm;
+      border-bottom: 0.6pt solid #000000;
+      display: flex;
+      align-items: flex-end;
+      font-size: 7.1pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding-bottom: 0.9mm;
+      gap: 1.5mm;
+    }
+
+    /* ---------- Saddle-Stitch Pad Pages (Re-Test & Big Picture) ---------- */
+    .pad-page { gap: 3.2mm; }
+    .pad-intro h1 {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 16.5pt;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+    .pad-intro p {
+      font-size: 8.2pt;
+      line-height: 1.35;
+      margin-top: 1.2mm;
+    }
+    .rt-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1pt solid #000000;
+      flex: 1;
+    }
+    .rt-table th {
+      border-bottom: 1.1pt solid #000000;
+      border-right: 0.8pt dashed #000000;
+      padding: 2mm 2.8mm;
+      font-size: 7.2pt;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-align: left;
+    }
+    .rt-table th:last-child { border-right: none; }
+    .rt-table td {
+      height: 8.5mm;
+      border-bottom: 0.6pt solid #000000;
+      border-right: 0.8pt dashed #000000;
+      padding: 0 2.8mm;
+    }
+    .rt-table td:last-child { border-right: none; }
+    .rt-col-a { width: 34%; }
+    .rt-col-b { width: 66%; }
+    .rt-mini { border-width: 0.8pt; margin-top: 1.5mm; }
+    .rt-mini td { height: 8.5mm; }
+    .bp-grid {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 2.8mm;
+    }
+    .bp-box {
+      border: 1pt solid #000000;
+      border-radius: 2mm;
+      padding: 2.4mm 3.4mm 2.8mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+    }
+    .bp-head {
+      display: flex;
+      align-items: center;
+      gap: 2.5mm;
+      border-bottom: 0.7pt solid #000000;
+      padding-bottom: 1.2mm;
+      margin-bottom: 1mm;
+    }
+    .bp-name {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11pt;
+      font-weight: 700;
+    }
+    .bp-prompt {
+      font-size: 7.5pt;
+      font-weight: 700;
+      margin-bottom: 0.5mm;
+    }
+    .bp-retest { flex: 1.55; }
+    .bp-thread { flex: 0.92; border-width: 1.3pt; }
+
+    /* ---------- Back Cover (100% Monochrome) ---------- */
+    .back-cover { gap: 4mm; }
+    .bk-body {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 9mm;
+      padding: 10mm 2mm 6mm;
+    }
+    .bk-hero {
+      border-bottom: 1.4pt solid #000000;
+      padding-bottom: 5mm;
+    }
+    .bk-eyebrow {
+      font-size: 7.8pt;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 2mm;
+    }
+    .bk-title {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 22pt;
+      font-weight: 700;
+      line-height: 1.14;
+      margin-bottom: 3mm;
+    }
+    .bk-lead {
+      font-size: 9.8pt;
+      line-height: 1.48;
+      max-width: 165mm;
+    }
+    .bk-days {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 3mm;
+    }
+    .bk-day {
+      border: 1pt solid #000000;
+      border-radius: 1.8mm;
+      padding: 3.6mm 3mm;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 1.4mm;
+    }
+    .bk-day b {
+      font-family: 'Lora', Georgia, serif;
+      font-size: 11.5pt;
+    }
+    .bk-day span {
+      font-size: 7.9pt;
+      line-height: 1.3;
+    }
+    .bk-bridge, .bk-print {
+      border: 1pt solid #000000;
+      border-radius: 2mm;
+      padding: 4.5mm 5mm;
+    }
+    .bk-bridge { border-left-width: 4pt; }
+    .bk-bridge h3, .bk-print h3 {
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 1.8mm;
+    }
+    .bk-bridge p, .bk-print p {
+      font-size: 9.1pt;
+      line-height: 1.46;
+    }
+    .bk-foot {
+      border-top: 1.5pt solid #000000;
+      padding-top: 3.6mm;
+      display: flex;
+      align-items: center;
+      gap: 4mm;
+      flex-shrink: 0;
+    }
+    .bk-qr {
+      width: 18mm;
+      height: 18mm;
+      border: 0.9pt solid #000000;
+      padding: 0.8mm;
+      flex-shrink: 0;
+    }
+    .bk-qr svg { width: 100%; height: 100%; display: block; }
+    .bk-brand {
+      font-size: 9pt;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      margin-bottom: 1mm;
+    }
+    .bk-meta {
+      font-size: 7.8pt;
+      line-height: 1.38;
+    }
+  `;
+
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HistoryStep — ${esc(data.unitTitle)} 1-Min Revision Pack</title>
+<style>${css}</style>
+</head>
+<body>${pages.join('\n')}</body>
+</html>`;
+}
+
+async function compileUnit(browser, unitId, previewDir) {
+  const meta = UNIT_PACK_META[unitId];
+  if (!meta) throw new Error(`Unknown unitId: ${unitId}`);
+  const dataPath = path.join(ROOT, 'data', 'rapid_recap', `${unitId}.json`);
+  const data = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
+  const coverUri = await imageDataUri(meta.coverImage);
+
+  const n = data.lessons.length;
+  const padCount = (4 - ((n + 3) % 4)) % 4;
+  const expectedTotal = n + 3 + padCount;
+  if (meta.expectedPages && expectedTotal !== meta.expectedPages) {
+    throw new Error(`${unitId}: expected ${meta.expectedPages} pages, computed ${expectedTotal}`);
+  }
+
+  const html = buildHtml({ data, meta, coverUri });
+  const tmpHtml = path.join(ROOT, 'temp_backups', `${unitId}_1min_revision_pack.html`);
+  fs.mkdirSync(path.dirname(tmpHtml), { recursive: true });
+  fs.writeFileSync(tmpHtml, html, 'utf8');
+
+  const page = await browser.newPage();
+  await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+  await page.goto(`file:///${tmpHtml.replace(/\\/g, '/')}`, { waitUntil: 'networkidle0' });
+  await page.evaluate(() => document.fonts.ready);
+
+  const audit = await page.evaluate(() => {
+    const pages = Array.from(document.querySelectorAll('.page'));
+    const overflows = [];
+    const badLines = [];
+    for (const pg of pages) {
+      const pNo = pg.getAttribute('data-page');
+      const kind = pg.getAttribute('data-kind');
+      const ov = Math.max(0, pg.scrollHeight - pg.clientHeight);
+      if (ov > 0) overflows.push({ page: pNo, kind, scrollH: pg.scrollHeight, clientH: pg.clientHeight, ov });
+      if (kind === 'sheet') {
+        const line = pg.querySelector('.row .line');
+        if (line) {
+          const mm = Number(((line.getBoundingClientRect().height * 25.4) / 96).toFixed(2));
+          if (mm < 8.4 || mm > 8.6) badLines.push({ page: pNo, mm });
+        }
+      }
+    }
+
+    const cover = document.querySelector('.page.cover');
+    const coverH1 = cover.querySelector('h1');
+    const h1Pt = coverH1 ? Number(((parseFloat(getComputedStyle(coverH1).fontSize) * 72) / 96).toFixed(2)) : 0;
+    let minCoverPt = 999;
+    let minCoverSample = '';
+    const walker = document.createTreeWalker(cover, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (!node.nodeValue || !node.nodeValue.trim()) continue;
+      const el = node.parentElement;
+      if (!el) continue;
+      const pt = Number(((parseFloat(getComputedStyle(el).fontSize) * 72) / 96).toFixed(2));
+      if (pt < minCoverPt) {
+        minCoverPt = pt;
+        minCoverSample = node.nodeValue.trim().slice(0, 32);
+      }
+    }
+
+    const bodyText = document.body.innerText || '';
+    const bannedPatterns = [
+      { label: 'Pass 1', re: /\bpass\s*1\b/i },
+      { label: 'Pass 2', re: /\bpass\s*2\b/i },
+      { label: 'Chip:', re: /\bchip:/i },
+      { label: 'Commercial Independent Edition', re: /commercial independent edition/i },
+      { label: 'Edexcel', re: /\bedexcel\b/i },
+      { label: 'AQA', re: /\baqa\b/i },
+      { label: 'OCR', re: /\bocr\b/i },
+      { label: 'iGCSE', re: /\bigcse\b/i },
+      { label: 'Paper 2/3', re: /\bpaper\s*[23]\b/i },
+      { label: '8/16-mark', re: /\b(?:8|16)-mark\b/i },
+      { label: '3 CAUSES + VERDICT', re: /3 causes \+ verdict/i },
+    ];
+    const bannedHits = bannedPatterns.filter((p) => p.re.test(bodyText)).map((p) => p.label);
+
+    return {
+      totalPages: pages.length,
+      overflows,
+      badLines,
+      h1Pt,
+      minCoverPt,
+      minCoverSample,
+      bannedHits,
+    };
+  });
+
+  console.log(`[${unitId}] AUDIT:`, JSON.stringify(audit));
+
+  const problems = [];
+  if (audit.totalPages !== expectedTotal) problems.push(`Page count mismatch: ${audit.totalPages} !== ${expectedTotal}`);
+  if (audit.overflows.length) problems.push(`Overflows: ${JSON.stringify(audit.overflows)}`);
+  if (audit.badLines.length) problems.push(`Bad line pitches: ${JSON.stringify(audit.badLines)}`);
+  if (audit.h1Pt < 22) problems.push(`Cover h1 too small: ${audit.h1Pt}pt`);
+  if (audit.minCoverPt < 7.5) problems.push(`Cover text < 7.5pt: ${audit.minCoverPt}pt ("${audit.minCoverSample}")`);
+  if (audit.bannedHits.length) problems.push(`Banned copy hits: ${audit.bannedHits.join(', ')}`);
+
+  if (previewDir) {
+    fs.mkdirSync(previewDir, { recursive: true });
+    let longestIdx = 0;
+    let longestLen = 0;
+    data.lessons.forEach((l, i) => {
+      const score = l.hookQuestion.length + Math.max(...l.nodes.map((nd) => nd.headline.length));
+      if (score > longestLen) {
+        longestLen = score;
+        longestIdx = i;
+      }
+    });
+    const wantedPages = new Set([1, 2, 3, longestIdx + 3, expectedTotal]);
+    for (let p = n + 3; p < expectedTotal; p++) wantedPages.add(p);
+
+    for (const pNo of [...wantedPages].sort((a, b) => a - b)) {
+      const el = await page.$(`.page[data-page="${pNo}"]`);
+      if (!el) continue;
+      const outPng = path.join(previewDir, `${unitId}_p${String(pNo).padStart(2, '0')}.png`);
+      await el.screenshot({ path: outPng });
+      console.log(`  preview -> ${outPng}`);
+    }
+  }
+
+  const outPdf = path.join(ROOT, 'public', 'pdfs', `${unitId}_1min_revision_pack.pdf`);
+  fs.mkdirSync(path.dirname(outPdf), { recursive: true });
+  await page.pdf({
+    path: outPdf,
+    format: 'A4',
+    printBackground: true,
+    preferCSSPageSize: true,
+  });
+  await page.close();
+
+  const pdfBytes = fs.readFileSync(outPdf);
+  const pdfDoc = await PDFDocument.load(pdfBytes);
+  const pdfPages = pdfDoc.getPageCount();
+  console.log(`[${unitId}] PDF verified: ${outPdf} (${pdfPages} pages, ${(pdfBytes.length / 1024).toFixed(1)} KB)`);
+  if (pdfPages !== expectedTotal || pdfPages % 4 !== 0) {
+    problems.push(`pdf-lib page count check failed: ${pdfPages} (expected ${expectedTotal}, %4===0)`);
+  }
+
+  if (problems.length) {
+    throw new Error(`[${unitId}] HARD GATE FAILED:\n- ${problems.join('\n- ')}`);
+  }
+}
+
+async function main() {
+  const args = parseArgs(process.argv.slice(2));
+  const units = args.all ? Object.keys(UNIT_PACK_META) : args.units;
+  if (!units.length) {
+    console.error('Usage: node scripts/generate_rapid_revision_pack.mjs --all | --unit=<id> [--preview=<dir>]');
+    process.exit(1);
+  }
+  const browser = await puppeteer.launch({
+    headless: true,
+    executablePath: CHROME_PATH,
+    args: ['--no-sandbox', '--disable-setuid-sandbox'],
+  });
+  try {
+    for (const u of units) {
+      await compileUnit(browser, u, args.preview);
+    }
+    console.log('✅ All 1-Min Revision Packs passed every gate.');
+  } finally {
+    await browser.close();
+  }
+}
+
+main().catch((err) => {
+  console.error('❌', err.message || err);
+  process.exit(1);
+});

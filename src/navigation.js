@@ -112,6 +112,8 @@ export async function jumpToKeyIndividual(...args) {
   return mod.jumpToKeyIndividual(...args);
 }
 
+let lastConsumedRecapKey = '';
+
 const DEFAULT_DOCUMENT_TITLE =
   'HistoryStep | UK KS2, KS3 & GCSE History Revision';
 const DEFAULT_META_DESCRIPTION =
@@ -3592,6 +3594,21 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     } else {
       navUnitRapidMaps.onclick = null;
       navUnitRapidMaps.onkeydown = null;
+    }
+  }
+
+  // QR Deep-Link support: /<unit-slug>/?recap=1 or ?recap=<lessonId>
+  if (hasRapidMapsUnit && typeof window !== 'undefined') {
+    const recapParam = new URLSearchParams(window.location.search || '').get('recap');
+    if (recapParam) {
+      const key = `${unitId}::${recapParam}`;
+      if (lastConsumedRecapKey !== key) {
+        lastConsumedRecapKey = key;
+        const targetLessonId = recapParam === '1' || recapParam === 'true' ? null : recapParam;
+        setTimeout(() => {
+          window.openRapidMapModal?.(unitId, targetLessonId, { autoplay: false, autoNext: true });
+        }, 120);
+      }
     }
   }
 
