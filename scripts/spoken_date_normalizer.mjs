@@ -148,3 +148,93 @@ export function expandBritishDatesForSpeech(input) {
 
   return s;
 }
+
+const ONES_WORDS = [
+  '',
+  'one',
+  'two',
+  'three',
+  'four',
+  'five',
+  'six',
+  'seven',
+  'eight',
+  'nine',
+  'ten',
+  'eleven',
+  'twelve',
+  'thirteen',
+  'fourteen',
+  'fifteen',
+  'sixteen',
+  'seventeen',
+  'eighteen',
+  'nineteen',
+];
+
+const TENS_WORDS = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty', 'seventy', 'eighty', 'ninety'];
+
+function twoDigitWord(n) {
+  if (n < 20) return ONES_WORDS[n];
+  const t = Math.floor(n / 10);
+  const o = n % 10;
+  return o === 0 ? TENS_WORDS[t] : `${TENS_WORDS[t]}-${ONES_WORDS[o]}`;
+}
+
+function formatAncientYearNumber(raw) {
+  const n = Number(raw);
+  if (!Number.isFinite(n) || n <= 0) return String(raw);
+  if (n < 100) return twoDigitWord(n);
+  if (n < 1000) {
+    const h = Math.floor(n / 100);
+    const rem = n % 100;
+    const hw = ONES_WORDS[h];
+    if (rem === 0) return `${hw} hundred`;
+    if (rem < 10) return `${hw} oh-${ONES_WORDS[rem]}`;
+    return `${hw} ${twoDigitWord(rem)}`;
+  }
+  if (n < 10000) {
+    const hi = Math.floor(n / 100);
+    const rem = n % 100;
+    const hiw = twoDigitWord(hi);
+    if (rem === 0) return `${hiw} hundred`;
+    if (rem < 10) return `${hiw} oh-${ONES_WORDS[rem]}`;
+    return `${hiw} ${twoDigitWord(rem)}`;
+  }
+  return String(raw);
+}
+
+/**
+ * British Broadcast Ancient Year Normalizer (`expandAncientYearsForSpeech`)
+ *
+ * Converts historical BC/BCE/AD years (`356 BC`, `1 October 331 BC`, `356–323 BC`,
+ * `305 BC`, `300 BC`, `AD 46–120`) into natural BBC Classics spoken form
+ * (`three fifty-six BC`, `three thirty-one BC`, `three fifty-six to three twenty-three BC`)
+ * strictly inside the TTS speech layer — leaving printed captions untouched.
+ */
+export function expandAncientYearsForSpeech(input) {
+  let s = String(input || '');
+  if (!s) return s;
+
+  // 1. Year ranges before BC/BCE: "356–323 BC" / "334-330 BCE"
+  s = s.replace(/\b(\d{1,4})\s*[–-]\s*(\d{1,4})\s*(BCE|BC)\b/g, (_, y1, y2, era) => {
+    return `${formatAncientYearNumber(y1)} to ${formatAncientYearNumber(y2)} ${era}`;
+  });
+
+  // 2. Single years before BC/BCE: "356 BC", "305 BC", "300 BC", "44 BC"
+  s = s.replace(/\b(\d{1,4})\s*(BCE|BC)\b/g, (_, y, era) => {
+    return `${formatAncientYearNumber(y)} ${era}`;
+  });
+
+  // 3. AD/CE year ranges: "AD 46–120" / "c. AD 46–120"
+  s = s.replace(/\b(AD|CE)\s+(\d{1,4})\s*[–-]\s*(\d{1,4})\b/g, (_, era, y1, y2) => {
+    return `${era} ${formatAncientYearNumber(y1)} to ${formatAncientYearNumber(y2)}`;
+  });
+
+  // 4. Single AD/CE years: "AD 46", "AD 120"
+  s = s.replace(/\b(AD|CE)\s+(\d{1,4})\b/g, (_, era, y) => {
+    return `${era} ${formatAncientYearNumber(y)}`;
+  });
+
+  return s;
+}

@@ -1425,6 +1425,20 @@ function injectAtlasStyles() {
       line-height: 1.5;
       color: #fef3c7;
     }
+    .ocr-tour-qphrase {
+      transition: opacity 0.24s ease, color 0.24s ease, text-shadow 0.24s ease;
+    }
+    .ocr-tour-plate-quote.is-karaoke .ocr-tour-qphrase {
+      opacity: 0.44;
+    }
+    .ocr-tour-plate-quote.is-karaoke .ocr-tour-qphrase.is-spoken {
+      opacity: 0.84;
+    }
+    .ocr-tour-plate-quote.is-karaoke .ocr-tour-qphrase.is-current {
+      opacity: 1;
+      color: #fffbeb;
+      text-shadow: 0 0 12px rgba(251, 191, 36, 0.28);
+    }
     .ocr-tour-plate-speaker {
       font-size: 0.68rem;
       font-weight: 700;
@@ -1518,10 +1532,16 @@ function injectAtlasStyles() {
       border-color: rgba(125, 211, 252, 0.45);
     }
     .ocr-tour-progress-track {
-      height: 3px;
+      height: 5px;
       background: rgba(148, 163, 184, 0.22);
       width: 100%;
       overflow: hidden;
+      cursor: pointer;
+      transition: height 0.12s ease, background 0.12s ease;
+    }
+    .ocr-tour-progress-track:hover {
+      height: 7px;
+      background: rgba(148, 163, 184, 0.34);
     }
     .ocr-tour-progress-fill {
       height: 100%;
@@ -2890,6 +2910,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     const tourLaunchBtn = modal.querySelector('#ocr-atlas-tour-launch');
     const tourDockEl = modal.querySelector('#ocr-tour-dock');
     const tourCapEl = modal.querySelector('#ocr-tour-caption-strip');
+    const tourProgTrackEl = modal.querySelector('.ocr-tour-progress-track');
     const tourProgEl = modal.querySelector('#ocr-tour-progress-fill');
     const tourChBar = modal.querySelector('#ocr-tour-chapter-bar');
     const tourPlayBtn = modal.querySelector('#ocr-tour-play');
@@ -2909,14 +2930,19 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     let tourContinuous = true;
     let tourRafCamera = 0;
     let tourRafRoute = 0;
+    let tourRafSync = 0;
     let tourAdvanceTimer = 0;
     let tourAudio = null;
     let tourPrevProgress = {};
     let tourAutoplayNotice = false;
+    let tourFiredCues = new Set();
+    let tourActiveCaptionIdx = -1;
+    let tourActiveQuoteIdx = -1;
 
     const cancelTourTimers = () => {
       if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
       if (tourRafRoute) { cancelAnimationFrame(tourRafRoute); tourRafRoute = 0; }
+      if (tourRafSync) { cancelAnimationFrame(tourRafSync); tourRafSync = 0; }
       if (tourAdvanceTimer) { clearTimeout(tourAdvanceTimer); tourAdvanceTimer = 0; }
     };
 
@@ -3058,6 +3084,20 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       return '';
     };
 
+    const highlightActiveSiteByName = (siteName) => {
+      const targetIdx = currentSites.findIndex((s) => s.name === siteName);
+      activeSiteIdx = targetIdx;
+      svg.querySelectorAll('#ocr-atlas-markers .ocr-atlas-site-dot').forEach((el, i) => {
+        el.style.opacity = i === targetIdx ? '1' : '0.45';
+      });
+      if (targetIdx >= 0) highlightActivePin(targetIdx);
+    };
+
+    const setTourCaptionHtml = (beat, textStr, suffixHtml = '') => {
+      if (!tourCapEl) return;
+      tourCapEl.innerHTML = `<span class="ocr-tour-speaker-badge ${speakerBadgeClass(beat.voiceKey)}">${escHtml(beat.speakerLabel || 'Historian')}</span><span>${escHtml(textStr)}${suffixHtml}</span>`;
+    };
+
     const updateTourPlayUI = () => {
       if (tourPlayBtn) tourPlayBtn.textContent = tourPlaying ? '⏸ Pause' : '▶ Play';
       if (tourCcBtn) {
@@ -3071,9 +3111,89 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       if (tourCapEl) tourCapEl.hidden = !tourShowCC;
     };
 
+    const syncTourPlaybackAt = (sec, isLivePlay = true) => {
+      if (!tourActive || !tourData?.chapters?.[tourChIdx]) return;
+      const ch = tourData.chapters[tourChIdx];
+      const beat = ch.beats[tourBeatIdx];
+      if (!beat) return;
+      const dur = (tourAudio && Number.isFinite(tourAudio.duration) && tourAudio.duration > 0)
+        ? tourAudio.duration
+        : (Number(beat.durationSec) || 0);
+
+      if (tourProgEl && dur > 0) {
+        tourProgEl.style.width = `${Math.min(100, Math.max(0, (sec / dur) * 100)).toFixed(2)}%`;
+      }
+
+      // 1. Fire word-locked mid-beat mapCues[] (camera pan + pin pulse + route draw)
+      if (Array.isArray(beat.mapCues) && beat.mapCues.length > 0) {
+        beat.mapCues.forEach((cue, idx) => {
+          const atSec = Number(cue.atSec ?? Infinity);
+          if (sec >= atSec && !tourFiredCues.has(idx)) {
+            tourFiredCues.add(idx);
+            if (cue.highlightSite) highlightActiveSiteByName(cue.highlightSite);
+            if (cue.camera) animateCameraTo(cue.camera, 900);
+            if (cue.routeProgress) applyTourRoutes(ch.id, { routeProgress: cue.routeProgress }, 1100);
+          }
+        });
+      }
+
+      // 2. Swap crisp single-chunk caption text
+      const chunks = Array.isArray(beat.captionChunks) ? beat.captionChunks : [];
+      if (chunks.length > 0 && tourCapEl) {
+        let cIdx = chunks.findIndex((c) => sec >= c.startSec && sec < c.endSec);
+        if (cIdx < 0) cIdx = sec >= chunks[chunks.length - 1].startSec ? chunks.length - 1 : 0;
+        if (cIdx !== tourActiveCaptionIdx) {
+          tourActiveCaptionIdx = cIdx;
+          const notice = tourAutoplayNotice ? ' <strong style="color:#fbbf24;">(Click ▶ Play to hear narration)</strong>' : '';
+          setTourCaptionHtml(beat, chunks[cIdx].text, notice);
+        }
+      }
+
+      // 3. Phrase-by-phrase Witness quote illumination
+      const qChunks = Array.isArray(beat.plate?.quoteChunks) ? beat.plate.quoteChunks : [];
+      const quoteEl = listEl?.querySelector('.ocr-tour-plate-quote');
+      if (quoteEl && qChunks.length > 0) {
+        quoteEl.classList.toggle('is-karaoke', isLivePlay);
+        if (!isLivePlay) {
+          quoteEl.querySelectorAll('.ocr-tour-qphrase').forEach((sp) => {
+            sp.classList.remove('is-current', 'is-spoken');
+          });
+          tourActiveQuoteIdx = -1;
+        } else {
+          let qIdx = qChunks.findIndex((q) => sec >= q.startSec && sec < q.endSec);
+          if (qIdx < 0) qIdx = sec >= qChunks[qChunks.length - 1].startSec ? qChunks.length - 1 : 0;
+          if (qIdx !== tourActiveQuoteIdx) {
+            tourActiveQuoteIdx = qIdx;
+            quoteEl.querySelectorAll('.ocr-tour-qphrase').forEach((sp, i) => {
+              sp.classList.toggle('is-current', i === qIdx);
+              sp.classList.toggle('is-spoken', i < qIdx);
+            });
+          }
+        }
+      }
+    };
+
+    const startTourSyncLoop = () => {
+      if (tourRafSync) { cancelAnimationFrame(tourRafSync); tourRafSync = 0; }
+      const tick = () => {
+        if (!modal.isConnected || !tourActive || !tourPlaying) {
+          tourRafSync = 0;
+          return;
+        }
+        if (tourAudio && !tourAudio.paused) {
+          syncTourPlaybackAt(tourAudio.currentTime || 0, true);
+        }
+        tourRafSync = requestAnimationFrame(tick);
+      };
+      tourRafSync = requestAnimationFrame(tick);
+    };
+
     const renderTourBeat = (chIdx, beatIdx, autoPlay = true) => {
       if (!tourData || !tourData.chapters?.length) return;
       cancelTourTimers();
+      tourFiredCues = new Set();
+      tourActiveCaptionIdx = -1;
+      tourActiveQuoteIdx = -1;
       tourChIdx = Math.max(0, Math.min(tourData.chapters.length - 1, chIdx));
       const ch = tourData.chapters[tourChIdx];
       tourBeatIdx = Math.max(0, Math.min(ch.beats.length - 1, beatIdx));
@@ -3110,12 +3230,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       }
 
       // Highlight active site pin & dim others softly
-      const targetIdx = currentSites.findIndex((s) => s.name === beat.highlightSite);
-      activeSiteIdx = targetIdx;
-      svg.querySelectorAll('#ocr-atlas-markers .ocr-atlas-site-dot').forEach((el, i) => {
-        el.style.opacity = i === targetIdx ? '1' : '0.45';
-      });
-      if (targetIdx >= 0) highlightActivePin(targetIdx);
+      highlightActiveSiteByName(beat.highlightSite);
 
       // Update right-hand archival Witness / Artefact Plate + chapter beat index
       if (listEl) {
@@ -3124,8 +3239,12 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         const imgHtml = plate.image
           ? `<div class="ocr-tour-plate-img-wrap"><img src="${escHtml(plate.image)}" alt="${escHtml(plate.title || beat.highlightSite)}" loading="eager"/></div>`
           : '';
+        const qChunks = Array.isArray(plate.quoteChunks) ? plate.quoteChunks : [];
+        const quoteInner = qChunks.length > 0
+          ? qChunks.map((q, qi) => `<span class="ocr-tour-qphrase" data-q-idx="${qi}">${escHtml(q.text)}</span>`).join(' ')
+          : escHtml(plate.quote || '');
         const quoteHtml = plate.quote
-          ? `<blockquote class="ocr-tour-plate-quote">“${escHtml(plate.quote)}”</blockquote>`
+          ? `<blockquote class="ocr-tour-plate-quote">“${quoteInner}”</blockquote>`
           : '';
         const spkHtml = plate.speaker ? `<div class="ocr-tour-plate-speaker">— ${escHtml(plate.speaker)}</div>` : '';
         const noteHtml = plate.note ? `<div class="ocr-tour-plate-note">${escHtml(plate.note)}</div>` : '';
@@ -3162,10 +3281,14 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         });
       }
 
-      // Update caption strip & beat counter
+      // Update caption strip (single-chunk when Whisper captionChunks exist) & beat counter
+      const initialCap = Array.isArray(beat.captionChunks) && beat.captionChunks.length > 0
+        ? beat.captionChunks[0].text
+        : beat.text;
       if (tourCapEl) {
+        tourActiveCaptionIdx = 0;
         const notice = tourAutoplayNotice ? ' <span style="color:#fbbf24;font-weight:700;">(Click ▶ Play to hear narration)</span>' : '';
-        tourCapEl.innerHTML = `<span class="ocr-tour-speaker-badge ${speakerBadgeClass(beat.voiceKey)}">${escHtml(beat.speakerLabel || 'Historian')}</span><span>${escHtml(beat.text)}${notice}</span>`;
+        setTourCaptionHtml(beat, initialCap, notice);
       }
       if (tourMetaEl) {
         const totalBeats = tourData.chapters.reduce((s, c) => s + c.beats.length, 0);
@@ -3186,8 +3309,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
           tourAudio = new Audio();
           tourAudio.preload = 'auto';
           tourAudio.addEventListener('timeupdate', () => {
-            if (!tourProgEl || !tourAudio.duration) return;
-            tourProgEl.style.width = `${Math.min(100, (tourAudio.currentTime / tourAudio.duration) * 100).toFixed(1)}%`;
+            if (!tourActive || !tourAudio.duration) return;
+            syncTourPlaybackAt(tourAudio.currentTime || 0, !tourAudio.paused);
           });
           tourAudio.addEventListener('ended', () => {
             if (tourProgEl) tourProgEl.style.width = '100%';
@@ -3200,17 +3323,20 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         tourAudio.src = resolveAudioUrl(beat.audioSrc);
         tourPlaying = true;
         updateTourPlayUI();
-        tourAudio.play().catch(() => {
+        syncTourPlaybackAt(0, true);
+        tourAudio.play().then(() => {
+          if (tourActive && tourPlaying) startTourSyncLoop();
+        }).catch(() => {
           tourPlaying = false;
           tourAutoplayNotice = true;
           updateTourPlayUI();
-          if (tourCapEl) {
-            tourCapEl.innerHTML = `<span class="ocr-tour-speaker-badge ${speakerBadgeClass(beat.voiceKey)}">${escHtml(beat.speakerLabel || 'Historian')}</span><span>${escHtml(beat.text)} <strong style="color:#fbbf24;">(Click ▶ Play to hear narration)</strong></span>`;
-          }
+          syncTourPlaybackAt(0, false);
+          setTourCaptionHtml(beat, initialCap, ' <strong style="color:#fbbf24;">(Click ▶ Play to hear narration)</strong>');
         });
       } else {
         tourPlaying = false;
         updateTourPlayUI();
+        syncTourPlaybackAt(0, false);
       }
     };
 
@@ -3265,11 +3391,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       renderTourBeat(chIdx, 0, true);
     };
 
-    tourLaunchBtn?.addEventListener('click', () => enterTourMode(currentEra === 'all' ? '' : currentEra));
-    tourExitBtn?.addEventListener('click', () => exitTourMode(true));
-    tourPrevBtn?.addEventListener('click', () => advanceTourBeat(-1, false));
-    tourNextBtn?.addEventListener('click', () => advanceTourBeat(1, false));
-    tourPlayBtn?.addEventListener('click', () => {
+    const toggleTourPlay = () => {
       if (!tourActive) return;
       if (tourPlaying) {
         tourPlaying = false;
@@ -3281,7 +3403,9 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         tourAutoplayNotice = false;
         updateTourPlayUI();
         if (tourAudio && tourAudio.src) {
-          tourAudio.play().catch(() => {
+          tourAudio.play().then(() => {
+            if (tourActive && tourPlaying) startTourSyncLoop();
+          }).catch(() => {
             tourPlaying = false;
             updateTourPlayUI();
           });
@@ -3289,7 +3413,13 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
           renderTourBeat(tourChIdx, tourBeatIdx, true);
         }
       }
-    });
+    };
+
+    tourLaunchBtn?.addEventListener('click', () => enterTourMode(currentEra === 'all' ? '' : currentEra));
+    tourExitBtn?.addEventListener('click', () => exitTourMode(true));
+    tourPrevBtn?.addEventListener('click', () => advanceTourBeat(-1, false));
+    tourNextBtn?.addEventListener('click', () => advanceTourBeat(1, false));
+    tourPlayBtn?.addEventListener('click', toggleTourPlay);
     tourCcBtn?.addEventListener('click', () => {
       tourShowCC = !tourShowCC;
       updateTourPlayUI();
@@ -3299,8 +3429,50 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       updateTourPlayUI();
     });
 
+    // Clickable progress-bar scrubbing within the active beat
+    tourProgTrackEl?.addEventListener('click', (e) => {
+      if (!tourActive || !tourAudio || !Number.isFinite(tourAudio.duration) || tourAudio.duration <= 0) return;
+      const rect = tourProgTrackEl.getBoundingClientRect();
+      if (!rect.width) return;
+      const ratio = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+      const newSec = ratio * tourAudio.duration;
+      tourFiredCues = new Set();
+      tourActiveCaptionIdx = -1;
+      tourActiveQuoteIdx = -1;
+      tourAudio.currentTime = newSec;
+      syncTourPlaybackAt(newSec, true);
+    });
+
+    // Keyboard shortcuts while Guided Tour is active
+    const onTourKeydown = (e) => {
+      if (!tourActive || !modal.isConnected) return;
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) return;
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        advanceTourBeat(-1, false);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        advanceTourBeat(1, false);
+      } else if ((e.key === ' ' || e.code === 'Space') && tag !== 'button' && tag !== 'a') {
+        e.preventDefault();
+        toggleTourPlay();
+      }
+    };
+    window.addEventListener('keydown', onTourKeydown);
+
     // Expose tiny dev/QA hook on the dialog element without polluting global window
-    modal.__ocrAtlasTour = { enter: enterTourMode, goTo: renderTourBeat, exit: exitTourMode };
+    modal.__ocrAtlasTour = {
+      enter: enterTourMode,
+      goTo: renderTourBeat,
+      exit: exitTourMode,
+      simulateTime: (sec) => {
+        tourFiredCues = new Set();
+        tourActiveCaptionIdx = -1;
+        tourActiveQuoteIdx = -1;
+        syncTourPlaybackAt(Number(sec) || 0, true);
+      },
+    };
 
     loadOcrAtlasTour(unitId).then((t) => {
       if (!modal.isConnected || !t?.chapters?.length) return;
@@ -3311,6 +3483,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     windowCleanup = () => {
       cancelTourTimers();
       stopTourAudio();
+      window.removeEventListener('keydown', onTourKeydown);
       window.removeEventListener('pointermove', onPointerMove);
       window.removeEventListener('pointerup', onPointerUp);
       window.removeEventListener('pointercancel', onPointerUp);

@@ -23,10 +23,11 @@ import {
   resolveGeminiApiKey,
   ensureHouseVoiceId,
 } from './studio_voice_registry.mjs';
-import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
+import { expandBritishDatesForSpeech, expandAncientYearsForSpeech } from './spoken_date_normalizer.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
+const MASTERING_VERSION = 'v2-ebur128-64k';
 
 function sha256(str) {
   return crypto.createHash('sha256').update(String(str || ''), 'utf8').digest('hex').slice(0, 16);
@@ -37,6 +38,7 @@ function cleanSpeechText(raw) {
   if (!s) return '';
   s = s.replace(/\s*—\s*/g, ', ');
   s = expandBritishDatesForSpeech(s);
+  s = expandAncientYearsForSpeech(s);
   s = s.replace(/\s+/g, ' ').trim();
   return s;
 }
@@ -76,7 +78,7 @@ function encodeWavToMp3(rawBuf, outMp3Path) {
         '-i',
         tmpWav,
         '-af',
-        'apad=pad_dur=0.25',
+        'highpass=f=80,lowpass=f=11000,afftdn=nf=-28,acompressor=threshold=-22dB:ratio=2.2:attack=15:release=180:makeup=1,loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur=0.25',
         '-codec:a',
         'libmp3lame',
         '-ar',
@@ -84,7 +86,7 @@ function encodeWavToMp3(rawBuf, outMp3Path) {
         '-ac',
         '1',
         '-b:a',
-        '36k',
+        '64k',
         outMp3Path,
       ],
       { stdio: 'ignore' },
@@ -228,6 +230,7 @@ async function main() {
   fs.mkdirSync(audioDir, { recursive: true });
 
   const jobsByVoice = new Map();
+  const validBeatIds = new Set();
   let reused = 0;
 
   for (const ch of data.chapters || []) {
@@ -236,9 +239,10 @@ async function main() {
       const persona = ALL_STUDIO_VOICES[voiceKey];
       if (!persona) throw new Error(`Unknown voiceKey "${voiceKey}" on beat ${beat.id}`);
       const clipId = beat.id;
+      validBeatIds.add(clipId);
       const outMp3Path = path.join(audioDir, `${clipId}.mp3`);
       const publicSrc = `/audio/ocr_atlas_tours/${unitId}/${clipId}.mp3`;
-      const hash = sha256(`${voiceKey}|${cleanSpeechText(beat.text)}|${persona.style}`);
+      const hash = sha256(`${MASTERING_VERSION}|${voiceKey}|${cleanSpeechText(beat.text)}|${persona.style}`);
 
       if (!force && hashes[clipId] === hash && fs.existsSync(outMp3Path)) {
         const dur = probeDurationSec(outMp3Path);
@@ -284,6 +288,21 @@ async function main() {
       }
     }
   }
+
+  // Prune stale MP3s and hash entries whose beat IDs were removed
+  let pruned = 0;
+  for (const entry of fs.readdirSync(audioDir)) {
+    if (!entry.endsWith('.mp3')) continue;
+    const id = entry.slice(0, -4);
+    if (!validBeatIds.has(id)) {
+      fs.unlinkSync(path.join(audioDir, entry));
+      pruned++;
+    }
+  }
+  for (const k of Object.keys(hashes)) {
+    if (!validBeatIds.has(k)) delete hashes[k];
+  }
+  if (pruned > 0) console.log(`🧹 Pruned ${pruned} stale MP3 file(s).`);
 
   fs.mkdirSync(path.dirname(hashPath), { recursive: true });
   fs.writeFileSync(hashPath, JSON.stringify(hashes, null, 2) + '\n', 'utf8');
