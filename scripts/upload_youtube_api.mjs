@@ -743,6 +743,7 @@ const V4_UNIT_PLAYLISTS = {
   crime_punishment: 'GCSE History (Edexcel 1HI0): Crime & Punishment in Britain c1000–Present',
   aqa_america_opportunity: 'AQA GCSE History (8145): America 1920–1973 Opportunity & Inequality',
   medieval_world_connected: 'The Gallery: Two-Voice Masterpiece Stories | GCSE & KS3 History',
+  cme_new: 'GCSE & iGCSE History: Conflict in the Middle East (1945–1995)',
 };
 
 async function handleUploadV4Shorts(flags) {
@@ -936,6 +937,16 @@ const RAPID_MAP_HASHTAGS = {
   edexcel_medicine: '#GCSEHistory #MedicineThroughTime #EdexcelHistory #AQAHistory #HistoryRevision',
   aqa_elizabethan_england: '#GCSEHistory #ElizabethanEngland #EdexcelHistory #AQAHistory #HistoryRevision',
   gcse_cold_war: '#GCSEHistory #ColdWar #EdexcelHistory #AQAHistory #HistoryRevision',
+  cme_new: '#GCSEHistory #iGCSEHistory #MiddleEastHistory #EdexcelHistory #HistoryRevision',
+};
+
+const RAPID_MAP_UNIT_FUNNELS = {
+  cme_new: {
+    unitUrl: 'https://historystep.co.uk/conflict-in-the-middle-east/',
+    filmUrl: 'https://youtu.be/5v6O2MzhT3k',
+    filmLabel: 'Watch the complete 32-minute chaptered film (1915–1995)',
+    boardsLine: 'Pearson Edexcel GCSE (1HI0/P5), Edexcel iGCSE (4HI1) & Cambridge IGCSE (0470)',
+  },
 };
 
 async function handleUploadRapidMaps(flags) {
@@ -989,9 +1000,10 @@ async function handleUploadRapidMaps(flags) {
   }
 
   const hashtags = RAPID_MAP_HASHTAGS[unitId] || '#GCSEHistory #HistoryRevision #EdexcelHistory #AQAHistory';
-  const boardsLine = (Array.isArray(data.boards) && data.boards.length > 0)
-    ? data.boards.join(', ')
-    : 'GCSE History';
+  const funnel = RAPID_MAP_UNIT_FUNNELS[unitId] || null;
+  const boardsLine = funnel?.boardsLine
+    || ((Array.isArray(data.boards) && data.boards.length > 0) ? data.boards.join(', ') : 'GCSE History');
+  const unitUrl = funnel?.unitUrl || 'https://historystep.co.uk';
   const playlist = V4_UNIT_PLAYLISTS[unitId] || null;
 
   const jobs = requestedLessons.map((lessonId, idx) => {
@@ -1008,8 +1020,9 @@ async function handleUploadRapidMaps(flags) {
     }
     const description = [
       `2-Pass GCSE Rapid Map: 3 key factors + box-by-box judgement on ${lesson.title}.`,
+      ...(funnel?.filmUrl ? ['', `🎬 ${funnel.filmLabel}: ${funnel.filmUrl}`] : []),
       '',
-      'Play the free interactive Rapid Map (with Hide & Blurt + quizzes, zero cookies): https://historystep.co.uk',
+      `Play the free interactive Rapid Map (with Hide & Blurt + quizzes, zero cookies): ${unitUrl}`,
       '',
       `Board-aligned revision for ${boardsLine}. Independent educational publisher — not affiliated with or endorsed by Pearson Edexcel, AQA, OCR, or Cambridge.`,
       '',
