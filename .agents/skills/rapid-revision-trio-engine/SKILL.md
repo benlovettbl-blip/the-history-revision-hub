@@ -45,7 +45,7 @@ Keep every card board-neutral while matching the thinking pupils actually need o
 | **Paper 3 — Modern Depth** | Weimar, USA | `causation`, `change_continuity` | `Role →` / `★ Decisive →` | Weigh competing causes & evaluate depth of change / strength vs limits. |
 | **Paper 2 — Period Study** | Middle East, Superpower, American West | `narrative`, `consequence`, `importance` | `Link →` / `★ Turning Point →` · `Impact →` / `★ Key Impact →` · `Shift →` / `★ Biggest Shift →` | Sequence turning points, separate short/long consequences, weigh significance. |
 | **Paper 2 — British Depth** | Early Elizabethan England | `causation`, `change_continuity`, `importance` | Match lens above | Key factors, limits of control, religious/political/social shifts. |
-| **Paper 1B — Thematic Study** (`c1250–present`) | Medicine KT 1–4 | `change_continuity` (`CHANGE VS CONTINUITY + VERDICT`), `causation` (`3 FACTORS + VERDICT`) | `Change →` / `★ Biggest Shift →` · `Role →` / `★ Decisive →` | Contrast genuine breakthroughs against stubborn limits/continuity; anchor factors in *Individuals & Institutions*, *Science & Technology*, and *Attitudes in Society*. Weave cross-period epidemic/era comparisons (*Black Death 1348 → Great Plague 1665 → Cholera 1854*) into `→` links and `counter` lines. |
+| **Paper 1B — Thematic Study** (`c1250–present`) | Medicine KT 1–4 | `change_continuity` (`CHANGE VS CONTINUITY + VERDICT`), `causation` (`3 FACTORS + VERDICT`) | `Change →` / `★ Biggest Shift →` (change win) or `★ Continuity →` / `★ Main Continuity` (continuity win) · `Role →` / `★ Decisive →` | Contrast genuine breakthroughs against stubborn limits/continuity; anchor factors in *Individuals & Institutions*, *Science & Technology*, and *Attitudes in Society*. Weave cross-period epidemic/era comparisons (*Black Death 1348 → Great Plague 1665 → Cholera 1854*) into `→` links and `counter` lines. |
 | **Paper 1A — Historic Environment** (`1914–18`) | Medicine KT 5 Western Front | `features` (`3 KEY FEATURES + BIGGEST CHALLENGE` or `3 BREAKTHROUGHS + BIGGEST IMPACT`) | `Feature →` / `★ Biggest Challenge →` (or `Impact →` / `★ Key Impact →`) | **Do NOT force artificial essay causation.** Prioritise exact trench/medical features, own knowledge for source utility, and exact national/local source types (*RAMC War Diaries*, *Admission & Discharge Registers*, *CCS records*, *The Lancet / BMJ*, *personal diaries*). Include **1 dedicated `KT 5.7` Sources & Follow-Up Enquiries card** so Section A Topic 2 reaches 100% verbatim spec coverage cleanly. |
 
 ---
@@ -155,13 +155,17 @@ Never author 20+ lessons in one mega-pass. Follow these 5 waves in order:
    - `src/rapid_map_player.js`
    - `scripts/generate_rapid_revision_pack.mjs`
    - `scripts/generate_rapid_revision_cards.mjs`
-4. Author **1 pilot lesson** (both Recap + 1-to-1 Card Back), run `node scripts/audit_rapid_recap_quality.mjs --unit=<unitId>`, compile its audio (`--lesson=<pilotId> --tts=gcp_chirp3 --skip-spec-gate`), listen to the MP3 end-to-end via `read_file`, visually inspect `frame_verdict.png`, Pack Sheet PNG, and A5 Card Front + Back PNGs via `read_file`.
+4. Author **1 pilot lesson per distinct lens** (including a continuity-winning `change_continuity` card if the unit has one, plus Recap + 1-to-1 Card Back), run `node scripts/audit_rapid_recap_quality.mjs --unit=<unitId>`, compile its audio (`--lesson=<pilotId> --tts=gcp_chirp3 --skip-spec-gate`), listen to the MP3 end-to-end via `read_file`, visually inspect `frame_verdict.png`, Pack Sheet PNG, and A5 Card Front + Back PNGs via `read_file`.
 5. **STOP and show the user the pilot previews & full lesson/lens map** for sign-off before authoring the remaining lessons.
 
 ### Wave 1 — Parallel KT Authoring Subagents
 - Split remaining lessons into focused batches of **`5–6` lessons per Key Topic**.
 - Use parallel `research` subagents grounded strictly in `data/<unitId>.json` and the spec JSON (one batch per KT for Recap + `boostDetails`, one batch per KT for 1-to-1 Card Backs).
 - Merge cleanly into `data/rapid_recap/<unitId>.json` and `data/rapid_recap/card_backs_<unitId>.json`.
+
+### Wave 1.5 — Mandatory Human-Logic & Misconception Audit (Strictly BEFORE Paid TTS!)
+- Dump the compact table `Q → 3 Nodes → [Winner] → Verdict → Counter` for EVERY card in the unit.
+- Manually verify: (1) every Verdict directly answers its Hook Question (no mismatch or opposite-pole winner), (2) every chip is a concrete AO1 fact (never raw spec-verb scaffolding like `"Prevent its spread"`), (3) zero subject misconceptions (e.g., sulphonamides ≠ antibiotics), and (4) gap-closer cards without a matching story in `data/<unitId>.json` set `hasQuickStory: false` (or a valid `lessonId`).
 
 ### Wave 2 — Zero-Error Automated Gates (Before Paid TTS)
 ```powershell
@@ -192,6 +196,6 @@ Both MUST exit `0` with `0` errors before spending TTS credits.
 2. Sync to Cloudflare R2 & verify HTTP `200`:
    - `node scripts/sync_audio_to_r2.mjs --prefix=rapid_recap`
    - `node scripts/sync_pdfs_to_r2.mjs`
-3. Rebuild frontend cleanly (`Remove-Item -Recurse -Force dist -ErrorAction SilentlyContinue; npm run build`) and run Puppeteer visual QA (Chrome `C:\Program Files\Google\Chrome\Application\chrome.exe`) across desktop (`1280×800`), mobile (`390×844`), `Hide & Blurt` (`Cued` + `Full Blank`, `maxDelta=0px`), `?recap=<id>` QR deep-link, plus neighbour checks (`weimar_nazi_germany` + `ks2_ancient_egypt`).
+3. Rebuild frontend cleanly (`Remove-Item -Recurse -Force dist -ErrorAction SilentlyContinue; npm run build`) and run Puppeteer visual QA (Chrome `C:\Program Files\Google\Chrome\Application\chrome.exe`) across desktop (`1280×800`), mobile (`390×844`), `Hide & Blurt` (`Cued` + `Full Blank`, `maxDelta=0px`), `?recap=<id>` QR deep-link, `2-Min Story` visibility/target check on gap-closer cards (`hasQuickStory: false`), plus neighbour checks (`weimar_nazi_germany` + `ks2_ancient_egypt`).
 4. Run `npm run audit:security` + `node scripts/verify_sanitization.cjs` (`0` issues).
 5. **Commit ONLY your scoped files** via `git commit --only -m "..." -- <exact files>` (NEVER bare `git commit`) and push ONCE (`git push origin main`).

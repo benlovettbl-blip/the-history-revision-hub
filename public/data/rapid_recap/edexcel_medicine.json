@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 27,
-  "totalDurationSec": 1436.5,
+  "totalDurationSec": 1437.8,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -801,7 +801,7 @@
           "tag": "PREVENTION ATTEMPTS",
           "headline": "Quarantine & Street Orders",
           "chips": [
-            "Prevent its spread",
+            "Town house lockdowns",
             "Edward III dung ban",
             "East Smithfield pits"
           ],
@@ -834,7 +834,7 @@
       "judgement": {
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 0,
-        "headline": "Wrong Theory Beat Every Action",
+        "headline": "Unseen Spread Beat Blind Medicine",
         "sub": "Rats and coughing outpaced blind medieval prevention",
         "counter": "Similar miasma fires and house lockdowns returned in the 1665 Great Plague; only Snow's 1854 Cholera study finally challenged bad-air thinking."
       },
@@ -1431,10 +1431,10 @@
     {
       "id": "lesson_2_4",
       "kt": "KT 2.4",
-      "title": "Case Study: William Harvey & Blood Circulation (1628)",
+      "title": "Case Study: Harvey's Discovery & Blood Circulation (1628)",
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
-      "hookQuestion": "Why Did Harvey's Discovery Meet Resistance?",
+      "hookQuestion": "How Did Harvey Prove Blood Circulation?",
       "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_4.mp3",
       "totalAudioDuration": 51.51,
       "avgWpm": 159.6,
@@ -1788,10 +1788,10 @@
       "title": "Pasteur's Germ Theory & Koch's Microbes (c.1861–83)",
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
-      "hookQuestion": "Why Did Doctors Resist Germ Theory Until 1882?",
+      "hookQuestion": "How Did Pasteur & Koch Prove Germ Theory?",
       "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 52.14,
-      "avgWpm": 149.6,
+      "totalAudioDuration": 53.37,
+      "avgWpm": 146.2,
       "nodes": [
         {
           "tag": "OLD BELIEFS & DOUBT",
@@ -1904,55 +1904,55 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.993,
-          "voiceEnd": 4.862,
-          "spoken": "Why did it take over two decades for British doctors to accept Louis Pasteur's Germ Theory?"
+          "dur": 6.22,
+          "voiceEnd": 6.08,
+          "spoken": "Why did British doctors resist Pasteur's Germ Theory until Robert Koch proved human microbes in 1882?"
         },
         {
           "stageIdx": 1,
-          "start": 4.993,
+          "start": 6.22,
           "dur": 9.67,
           "voiceEnd": 9.53,
           "spoken": "First, most British doctors backed spontaneous generation and miasma, dismissing Louis Pasteur as a French chemist studying sour wine rather than human illness."
         },
         {
           "stageIdx": 2,
-          "start": 14.663,
+          "start": 15.89,
           "dur": 7.83,
           "voiceEnd": 7.69,
           "spoken": "Second, in 1861 Pasteur heated sour beetroot drink and used curved swan-neck flasks to prove airborne germs caused decay."
         },
         {
           "stageIdx": 3,
-          "start": 22.493,
+          "start": 23.72,
           "dur": 9.703,
           "voiceEnd": 9.455,
           "spoken": "Third, Robert Koch stained specific microbes on solid agar jelly, isolating anthrax in 1876, tuberculosis in 1882, and cholera in 1883."
         },
         {
           "stageIdx": 4,
-          "start": 32.196,
+          "start": 33.423,
           "dur": 4.722,
           "voiceEnd": 4.582,
           "spoken": "Verdict: Koch's microbe proof finally silenced doubters — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 36.918,
+          "start": 38.145,
           "dur": 4.893,
           "voiceEnd": 4.753,
           "spoken": "Senior physicians protected old bad-air beliefs for over a decade rather than admit error."
         },
         {
           "stageIdx": 6,
-          "start": 41.811,
+          "start": 43.038,
           "dur": 4.961,
           "voiceEnd": 4.821,
           "spoken": "Pasteur's Germ Theory shattered decay myths yet still lacked proof inside human bodies."
         },
         {
           "stageIdx": 7,
-          "start": 46.772,
+          "start": 47.999,
           "dur": 5.369,
           "voiceEnd": 5.229,
           "spoken": "Microscope photos of deadly human microbes finally forced British doctors to accept Germ Theory."
@@ -3137,7 +3137,7 @@
         "winningNodeIndex": 1,
         "headline": "The NHS Made Modern Care Universal",
         "sub": "Drugs cured microbes — the NHS put them in reach",
-        "counter": "Magic bullets like Salvarsan 606 and antibiotics such as sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
+        "counter": "Synthetic magic bullets like Salvarsan 606 and sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
       },
       "beats": [
         {
@@ -4616,6 +4616,7 @@
     },
     {
       "id": "lesson_5_7",
+      "hasQuickStory": false,
       "kt": "KT 5.7",
       "title": "Archival Sources & Follow-Up Enquiries (1914–18)",
       "lens": "features",

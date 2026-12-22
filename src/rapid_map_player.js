@@ -52,7 +52,7 @@ function toTitleCaseLens(label = '') {
     .replace(/\s*\+\s*/g, ' + ');
 }
 
-function getLensFooterLabels(lens) {
+function getLensFooterLabels(lens, lesson = null) {
   switch (String(lens || '').toLowerCase()) {
     case 'narrative':
       return { normalTag: 'Link →', winTag: '★ Turning Point →', winPill: '★ Turning Point' };
@@ -61,6 +61,9 @@ function getLensFooterLabels(lens) {
     case 'importance':
       return { normalTag: 'Shift →', winTag: '★ Biggest Shift →', winPill: '★ Biggest Shift' };
     case 'change_continuity':
+      if (/\bcontinuity\b/i.test(String(lesson?.judgement?.headline || ''))) {
+        return { normalTag: 'Change →', winTag: '★ Continuity →', winPill: '★ Main Continuity' };
+      }
       return { normalTag: 'Change →', winTag: '★ Biggest Shift →', winPill: '★ Biggest Shift' };
     case 'features':
       return { normalTag: 'Feature →', winTag: '★ Biggest Challenge →', winPill: '★ Biggest Challenge' };
@@ -2222,6 +2225,8 @@ function renderLesson(idx, autoplay = false) {
 
   modalEl.querySelector('#hrm-prev').disabled = pos <= 0;
   modalEl.querySelector('#hrm-next').disabled = pos < 0 || pos >= list.length - 1;
+  const qsBtn = modalEl.querySelector('#hrm-btn-quickstory');
+  if (qsBtn) qsBtn.style.display = lesson.hasQuickStory === false ? 'none' : '';
 
   // Render 3 zero-gap 2-column cards: Left = Pass 1 Facts, Right = Pass 2 Judgement + tappable Going Deeper
   const isBlurt = activeState.blurtMode !== 'off';
@@ -2230,7 +2235,7 @@ function renderLesson(idx, autoplay = false) {
   modalEl.classList.remove('verdict-revealed');
   const nodesHost = modalEl.querySelector('#hrm-nodes');
   nodesHost.innerHTML = '';
-  const lensLabels = getLensFooterLabels(lesson.lens);
+  const lensLabels = getLensFooterLabels(lesson.lens, lesson);
   lesson.nodes.forEach((n, nIdx) => {
     const deeperItems = (n.boost || []).filter(Boolean);
     const deeperDetails = Array.isArray(n.boostDetails) ? n.boostDetails : [];

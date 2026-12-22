@@ -552,7 +552,7 @@ function buildFactChipsSvg(chips, xStart, yTop, maxRowW, accentHex, visibleCount
   }).join('');
 }
 
-function getLensFooterLabels(lens) {
+function getLensFooterLabels(lens, lesson = null) {
   switch (String(lens || '').toLowerCase()) {
     case 'narrative':
       return {
@@ -582,6 +582,16 @@ function getLensFooterLabels(lens) {
         winPillW: 186,
       };
     case 'change_continuity':
+      if (/\bcontinuity\b/i.test(String(lesson?.judgement?.headline || ''))) {
+        return {
+          normalTag: 'CHANGE →',
+          normalOffset: 112,
+          winTag: '★ CONTINUITY →',
+          winOffset: 178,
+          winPill: '★ MAIN CONTINUITY',
+          winPillW: 204,
+        };
+      }
       return {
         normalTag: 'CHANGE →',
         normalOffset: 112,
@@ -612,7 +622,7 @@ function getLensFooterLabels(lens) {
 }
 
 function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
-  const lensLabels = getLensFooterLabels(lesson.lens);
+  const lensLabels = getLensFooterLabels(lesson.lens, lesson);
   const cardX = 68, cardW = 812, rootY = 338, rootH = 100;
   const qRaw = String(lesson.hookQuestion || '');
   const qLines = qRaw.length > 28 ? wrapLines(qRaw, 28, 2) : [qRaw];
@@ -1034,6 +1044,7 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
   return {
     id: lesson.id,
     ...(lesson.lessonId ? { lessonId: lesson.lessonId } : {}),
+    ...(lesson.hasQuickStory === false ? { hasQuickStory: false } : {}),
     kt: lesson.kt,
     title: lesson.title,
     lens: lesson.lens,

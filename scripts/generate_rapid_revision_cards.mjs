@@ -106,7 +106,7 @@ function extractKtGroup(kt = '') {
   return m ? m[1].replace(/\s+/g, ' ').toUpperCase() : 'KT 1';
 }
 
-function getLensLabels(lens = '') {
+function getLensLabels(lens = '', lesson = null) {
   switch (String(lens || '').toLowerCase()) {
     case 'narrative':
       return { normalTag: 'LINK →', winTag: '★ TURNING POINT →', winPill: '★ TURNING POINT' };
@@ -115,6 +115,9 @@ function getLensLabels(lens = '') {
     case 'importance':
       return { normalTag: 'SHIFT →', winTag: '★ BIGGEST SHIFT →', winPill: '★ BIGGEST SHIFT' };
     case 'change_continuity':
+      if (/\bcontinuity\b/i.test(String(lesson?.judgement?.headline || ''))) {
+        return { normalTag: 'CHANGE →', winTag: '★ CONTINUITY →', winPill: '★ MAIN CONTINUITY' };
+      }
       return { normalTag: 'CHANGE →', winTag: '★ BIGGEST SHIFT →', winPill: '★ BIGGEST SHIFT' };
     case 'features':
       return { normalTag: 'FEATURE →', winTag: '★ BIGGEST CHALLENGE →', winPill: '★ BIGGEST CHALLENGE' };
@@ -310,7 +313,7 @@ function renderCardFront({ meta, lesson }) {
   const lessonId = lesson.lessonId || lesson.id;
   const qrUrl = `https://historystep.co.uk/${meta.slug}/?recap=${encodeURIComponent(lessonId)}`;
   const winIdx = Number(lesson.judgement?.winningNodeIndex ?? 0);
-  const labels = getLensLabels(lesson.lens);
+  const labels = getLensLabels(lesson.lens, lesson);
 
   const cols = lesson.nodes
     .map((n, i) => {

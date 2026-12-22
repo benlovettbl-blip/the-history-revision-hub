@@ -589,7 +589,7 @@
           "tag": "PREVENTION ATTEMPTS",
           "headline": "Quarantine & Street Orders",
           "chips": [
-            "Prevent its spread",
+            "Town house lockdowns",
             "Edward III dung ban",
             "East Smithfield pits"
           ],
@@ -624,7 +624,7 @@
       "judgement": {
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 0,
-        "headline": "Wrong Theory Beat Every Action",
+        "headline": "Unseen Spread Beat Blind Medicine",
         "sub": "Rats and coughing outpaced blind medieval prevention",
         "introSpoken": "Verdict: rapid unseen spread overwhelmed blind medieval responses — here's why.",
         "counter": "Similar miasma fires and house lockdowns returned in the 1665 Great Plague; only Snow's 1854 Cholera study finally challenged bad-air thinking."
@@ -1005,10 +1005,10 @@
     {
       "id": "lesson_2_4",
       "kt": "KT 2.4",
-      "title": "Case Study: William Harvey & Blood Circulation (1628)",
+      "title": "Case Study: Harvey's Discovery & Blood Circulation (1628)",
       "lens": "change_continuity",
       "lensLabel": "CHANGE VS CONTINUITY + VERDICT",
-      "hookQuestion": "Why Did Harvey's Discovery Meet Resistance?",
+      "hookQuestion": "How Did Harvey Prove Blood Circulation?",
       "hookSpoken": "How did William Harvey prove the circulation of the blood, and why did doctors resist it for decades?",
       "nodes": [
         {
@@ -1256,8 +1256,8 @@
       "title": "Pasteur's Germ Theory & Koch's Microbes (c.1861–83)",
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
-      "hookQuestion": "Why Did Doctors Resist Germ Theory Until 1882?",
-      "hookSpoken": "Why did it take over two decades for British doctors to accept Louis Pasteur's Germ Theory?",
+      "hookQuestion": "How Did Pasteur & Koch Prove Germ Theory?",
+      "hookSpoken": "Why did British doctors resist Pasteur's Germ Theory until Robert Koch proved human microbes in 1882?",
       "nodes": [
         {
           "tag": "OLD BELIEFS & DOUBT",
@@ -2239,7 +2239,7 @@
         "headline": "The NHS Made Modern Care Universal",
         "sub": "Drugs cured microbes — the NHS put them in reach",
         "introSpoken": "Verdict: creating the free NHS turned scientific breakthroughs into everyday care — here's why.",
-        "counter": "Magic bullets like Salvarsan 606 and antibiotics such as sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
+        "counter": "Synthetic magic bullets like Salvarsan 606 and sulphonamides were the real scientific break, freeing hospitals from centuries of herbal guesswork."
       }
     },
     {
@@ -3356,7 +3356,8 @@
         "sub": "Good sources exist — picking the right one is key",
         "introSpoken": "Verdict: evaluating limits and selecting the right archival source poses the biggest challenge.",
         "counter": "Even flawless enquiry questions stall when historians rely on censored national newspapers or one dramatic personal diary without cross-checking local army statistics and hospital registers."
-      }
+      },
+      "hasQuickStory": false
     }
   ]
 }

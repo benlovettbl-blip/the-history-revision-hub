@@ -26,6 +26,10 @@ const US_SPELLING_RE = /\b(organiz\w*|mobiliz\w*|stabiliz\w*|steriliz\w*|neutral
 
 const BOILERPLATE_RE = /\b(played a (key|crucial|major|vital) role|this was important because|changed society forever|had a huge impact|was very important|in conclusion|overall this shows|helped to change history)\b/i;
 
+const SPEC_PHRASE_CHIP_RE = /^(prevent its spread|approaches to |ideas about |causes of |case study|responses to |development of )/i;
+
+const MISCONCEPTION_RE = /\b(antibiotics?\s+(?:such as|like|including)\s+sulphonamide|sulphonamides?\s+(?:were|was|are)\s+(?:the first\s+)?antibiotics?)\b/i;
+
 const VALID_IZE_ALLOWLIST = /^(size|sized|sizes|sizing|prize|prized|prizes|seize|seized|seizes|seizing|capsize|capsized|citizen|citizens|citizenry|horizon|horizons)$/i;
 
 function parseArgs(argv) {
@@ -60,6 +64,8 @@ function checkTextQuality(text, label, errors, warnings) {
   if (us) errors.push(`${label} US SPELLING (${us[0]}): ${s}`);
   const bp = s.match(BOILERPLATE_RE);
   if (bp) errors.push(`${label} BOILERPLATE (${bp[0]}): ${s}`);
+  const mc = s.match(MISCONCEPTION_RE);
+  if (mc) errors.push(`${label} MISCONCEPTION (${mc[0]}): ${s}`);
   const izeHits = s.match(/\b[a-z]{4,}(ize|ized|izes|izing|ization|izations)\b/gi);
   if (izeHits) {
     const suspect = izeHits.filter((w) => !VALID_IZE_ALLOWLIST.test(w));
@@ -88,6 +94,16 @@ function auditUnit(unitId, opts) {
     return { unitId, errors, warnings, stats: null };
   }
 
+  let unitLessonIds = null;
+  const unitDataPath = path.join(ROOT, 'data', `${unitId}.json`);
+  if (fs.existsSync(unitDataPath)) {
+    try {
+      const unitJson = JSON.parse(fs.readFileSync(unitDataPath, 'utf8'));
+      const rawLessons = Array.isArray(unitJson.lessons) ? unitJson.lessons : Object.values(unitJson.lessons || {});
+      unitLessonIds = new Set(rawLessons.map((ul) => String(ul?.id || '').trim()).filter(Boolean));
+    } catch { /* ignore unreadable unit file */ }
+  }
+
   const seenIds = new Set();
   const lessonMap = new Map();
   let maxHook = 0;
@@ -111,6 +127,13 @@ function auditUnit(unitId, opts) {
     for (const req of ['kt', 'title', 'lens', 'lensLabel', 'hookQuestion', 'hookSpoken']) {
       if (!String(lesson[req] || '').trim()) {
         errors.push(`${ctx}: missing required field "${req}"`);
+      }
+    }
+
+    if (unitLessonIds) {
+      const storyTarget = String(lesson.lessonId || lid).trim();
+      if (!unitLessonIds.has(storyTarget) && lesson.hasQuickStory !== false) {
+        errors.push(`${ctx}: gap-closer id "${storyTarget}" not found in data/${unitId}.json — set hasQuickStory: false or map lessonId to a valid lesson`);
       }
     }
 
@@ -153,6 +176,9 @@ function auditUnit(unitId, opts) {
             if (!chip.trim()) errors.push(`${nCtx}.chips[${k}]: empty chip`);
             if (chip.length > maxChip) maxChip = chip.length;
             if (chip.length > 24) errors.push(`${nCtx}.chips[${k}]: length ${chip.length} > 24 ("${chip}")`);
+            if (SPEC_PHRASE_CHIP_RE.test(chip.trim())) {
+              errors.push(`${nCtx}.chips[${k}]: raw spec-phrase chip banned ("${chip}") — move spec wording to spoken and use a concrete AO1 fact`);
+            }
             checkTextQuality(chip, `${nCtx}.chips[${k}]`, errors, warnings);
           }
         }
