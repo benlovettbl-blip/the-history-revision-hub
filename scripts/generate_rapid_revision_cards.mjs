@@ -55,12 +55,28 @@ const UNIT_CARD_META = {
       'KT 3': 'Attempts at a Solution, 1974–95',
     },
   },
+  edexcel_medicine: {
+    slug: 'medicine-through-time',
+    shortTitle: 'Medicine Through Time',
+    coverImage: '/images/med_banner_kt3_3_scutari_ward.jpg',
+    coverCaption: 'One of the Wards of the Hospital at Scutari, lithograph by William Simpson, 1856',
+    accentHex: '#1e3a5f',
+    expectedPages: 30,
+    ktNames: {
+      'KT 1': 'Medieval Medicine, c1250–c1500',
+      'KT 2': 'Medical Renaissance, c1500–c1700',
+      'KT 3': '18th & 19th Century, c1700–c1900',
+      'KT 4': 'Modern Medicine, c1900–present',
+      'KT 5': 'The Western Front, 1914–18',
+    },
+  },
 };
 
 function parseArgs(argv) {
-  const out = { units: [], all: false, preview: null };
+  const out = { units: [], all: false, preview: null, pilot: false };
   for (const a of argv) {
     if (a === '--all') out.all = true;
+    else if (a === '--pilot') out.pilot = true;
     else if (a.startsWith('--unit=')) out.units.push(a.slice('--unit='.length).trim());
     else if (a.startsWith('--preview=')) out.preview = a.slice('--preview='.length).trim();
   }
@@ -98,6 +114,10 @@ function getLensLabels(lens = '') {
       return { normalTag: 'IMPACT →', winTag: '★ KEY IMPACT →', winPill: '★ KEY IMPACT' };
     case 'importance':
       return { normalTag: 'SHIFT →', winTag: '★ BIGGEST SHIFT →', winPill: '★ BIGGEST SHIFT' };
+    case 'change_continuity':
+      return { normalTag: 'CHANGE →', winTag: '★ BIGGEST SHIFT →', winPill: '★ BIGGEST SHIFT' };
+    case 'features':
+      return { normalTag: 'FEATURE →', winTag: '★ BIGGEST CHALLENGE →', winPill: '★ BIGGEST CHALLENGE' };
     default:
       return { normalTag: 'ROLE →', winTag: '★ DECISIVE →', winPill: '★ DECISIVE' };
   }
@@ -181,7 +201,7 @@ function renderCover({ data, meta, coverUri, totalPages, ktSummary }) {
 
       <div class="cv-kts-wrap">
         <div class="cv-kts-lbl">Inside This Deck</div>
-        <div class="cv-kts" style="grid-template-columns:repeat(${ktSummary.length === 4 ? 2 : 3}, 1fr);">${ktCards}</div>
+        <div class="cv-kts${ktSummary.length === 5 ? ' is-five' : ''}" style="grid-template-columns:repeat(${ktSummary.length === 4 ? 2 : ktSummary.length === 5 ? 6 : 3}, 1fr);">${ktCards}</div>
       </div>
 
       <div class="cv-stats">
@@ -651,6 +671,8 @@ function buildHtml({ data, meta, coverUri, sidecarLessons }) {
       margin-bottom: 2mm;
     }
     .cv-kts { display: grid; gap: 2.5mm; }
+    .cv-kts.is-five .cv-kt:nth-child(-n+3) { grid-column: span 2; }
+    .cv-kts.is-five .cv-kt:nth-child(n+4) { grid-column: span 3; }
     .cv-kt { border: 0.9pt solid #0f172a; border-radius: 1.8mm; padding: 2.4mm 3mm; background: #ffffff; }
     .cv-kt-id { font-size: 7.6pt; font-weight: 800; letter-spacing: 0.06em; color: var(--cv-accent); text-transform: uppercase; }
     .cv-kt-name { font-family: 'Lora', Georgia, serif; font-size: 9.2pt; font-weight: 700; color: #0f172a; line-height: 1.24; margin: 0.8mm 0; }
@@ -1149,7 +1171,7 @@ function buildHtml({ data, meta, coverUri, sidecarLessons }) {
 </html>`;
 }
 
-async function compileUnit(browser, unitId, previewDir) {
+async function compileUnit(browser, unitId, previewDir, isPilot = false) {
   const meta = UNIT_CARD_META[unitId];
   if (!meta) throw new Error(`Unknown unitId: ${unitId}`);
   const dataPath = path.join(ROOT, 'data', 'rapid_recap', `${unitId}.json`);
@@ -1182,7 +1204,7 @@ async function compileUnit(browser, unitId, previewDir) {
 
   const pairCount = Math.ceil(data.lessons.length / 2);
   const expectedTotal = 2 + pairCount * 2;
-  if (meta.expectedPages && expectedTotal !== meta.expectedPages) {
+  if (!isPilot && meta.expectedPages && expectedTotal !== meta.expectedPages) {
     throw new Error(`${unitId}: expected ${meta.expectedPages} pages, computed ${expectedTotal}`);
   }
 
@@ -1280,8 +1302,8 @@ async function compileUnit(browser, unitId, previewDir) {
       { label: 'AQA', re: /\baqa\b/i },
       { label: 'OCR', re: /\bocr\b/i },
       { label: 'iGCSE', re: /\bigcse\b/i },
-      { label: 'Paper 2/3', re: /\bpaper\s*[23]\b/i },
-      { label: '8/16-mark', re: /\b(?:8|16)-mark\b/i },
+      { label: 'Paper 1/2/3', re: /\bpaper\s*[123]\b/i },
+      { label: '4/8/12/16-mark', re: /\b(?:4|8|12|16)-mark\b/i },
       { label: '3 CAUSES + VERDICT', re: /3 causes \+ verdict/i },
     ];
     const bannedHits = bannedPatterns.filter((p) => p.re.test(bodyText)).map((p) => p.label);
@@ -1328,7 +1350,9 @@ async function compileUnit(browser, unitId, previewDir) {
     }
   }
 
-  const outPdf = path.join(ROOT, 'public', 'pdfs', `${unitId}_1min_revision_cards.pdf`);
+  const outPdf = isPilot
+    ? path.join(ROOT, 'temp_backups', `${unitId}_pilot_1min_revision_cards.pdf`)
+    : path.join(ROOT, 'public', 'pdfs', `${unitId}_1min_revision_cards.pdf`);
   fs.mkdirSync(path.dirname(outPdf), { recursive: true });
   await page.pdf({
     path: outPdf,
@@ -1373,7 +1397,7 @@ async function main() {
   });
   try {
     for (const u of units) {
-      await compileUnit(browser, u, args.preview);
+      await compileUnit(browser, u, args.preview, args.pilot);
     }
     console.log('✅ All Double-Sided A5 Revision Card Decks (v2) passed every gate.');
   } finally {

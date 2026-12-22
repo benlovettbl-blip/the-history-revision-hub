@@ -55,12 +55,28 @@ const UNIT_PACK_META = {
       'KT 3': 'Attempts at a Solution, 1974–95',
     },
   },
+  edexcel_medicine: {
+    slug: 'medicine-through-time',
+    shortTitle: 'Medicine Through Time',
+    coverImage: '/images/med_banner_kt3_3_scutari_ward.jpg',
+    coverCaption: 'One of the Wards of the Hospital at Scutari, lithograph by William Simpson, 1856',
+    accentHex: '#1e3a5f',
+    expectedPages: 32,
+    ktNames: {
+      'KT 1': 'Medieval Medicine, c1250–c1500',
+      'KT 2': 'Medical Renaissance, c1500–c1700',
+      'KT 3': '18th & 19th Century, c1700–c1900',
+      'KT 4': 'Modern Medicine, c1900–present',
+      'KT 5': 'The Western Front, 1914–18',
+    },
+  },
 };
 
 function parseArgs(argv) {
-  const out = { units: [], all: false, preview: null };
+  const out = { units: [], all: false, preview: null, pilot: false };
   for (const a of argv) {
     if (a === '--all') out.all = true;
+    else if (a === '--pilot') out.pilot = true;
     else if (a.startsWith('--unit=')) out.units.push(a.slice('--unit='.length).trim());
     else if (a.startsWith('--preview=')) out.preview = a.slice('--preview='.length).trim();
   }
@@ -101,6 +117,11 @@ function lensPrompts(lens = '') {
       return {
         pick: 'Strongest judgement',
         counter: 'How could someone argue the opposite side of this debate?',
+      };
+    case 'features':
+      return {
+        pick: 'Biggest challenge',
+        counter: 'How could someone argue a different feature mattered more?',
       };
     default:
       return {
@@ -188,7 +209,7 @@ function renderCover({ data, meta, coverUri, totalPages, ktSummary }) {
 
       <div class="cv-kts-wrap">
         <div class="cv-kts-lbl">Inside This Pack</div>
-        <div class="cv-kts" style="grid-template-columns:repeat(${ktSummary.length === 4 ? 2 : 3}, 1fr);">${ktCards}</div>
+        <div class="cv-kts${ktSummary.length === 5 ? ' is-five' : ''}" style="grid-template-columns:repeat(${ktSummary.length === 4 ? 2 : ktSummary.length === 5 ? 6 : 3}, 1fr);">${ktCards}</div>
       </div>
 
       <div class="cv-stats">
@@ -433,6 +454,8 @@ function renderRetestPage({ meta, pageNo, totalPages }) {
 
 function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRetest }) {
   const side = pageNo % 2 === 1 ? 'recto' : 'verso';
+  const isFiveKt = ktSummary.length >= 5;
+  const lineCount = isFiveKt ? 2 : 3;
   const boxes = ktSummary
     .map(
       (k) => `
@@ -442,7 +465,7 @@ function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRete
         <span class="bp-name">${esc(k.name)}</span>
       </div>
       <div class="bp-prompt">Biggest turning point &amp; 3 must-remember facts:</div>
-      <div class="line"></div><div class="line"></div><div class="line"></div>
+      ${'<div class="line"></div>'.repeat(lineCount)}
     </div>`,
     )
     .join('');
@@ -486,7 +509,7 @@ function renderBigPicturePage({ meta, ktSummary, pageNo, totalPages, includeRete
       <h1>${includeRetest ? 'Connecting the Key Topics &amp; Fixing Gaps' : 'Connecting the Key Topics'}</h1>
       <p>Use this page after finishing the unit to tie each Key Topic into one clear story before timed practice.</p>
     </div>
-    <div class="bp-grid">${boxes}${bottomBox}</div>
+    <div class="bp-grid${isFiveKt ? ' is-five-kt' : ''}">${boxes}${bottomBox}</div>
     <footer class="footer">
       ${brandSpan()}
       <span>Big Picture &middot; historystep.co.uk &middot; Page ${pageNo} of ${totalPages}</span>
@@ -719,6 +742,8 @@ function buildHtml({ data, meta, coverUri }) {
       display: grid;
       gap: 2.5mm;
     }
+    .cv-kts.is-five .cv-kt:nth-child(-n+3) { grid-column: span 2; }
+    .cv-kts.is-five .cv-kt:nth-child(n+4) { grid-column: span 3; }
     .cv-kt {
       border: 0.9pt solid #0f172a;
       border-radius: 1.8mm;
@@ -1281,6 +1306,9 @@ function buildHtml({ data, meta, coverUri }) {
       font-weight: 700;
       margin-bottom: 0.5mm;
     }
+    .bp-grid.is-five-kt { gap: 2.2mm; }
+    .bp-grid.is-five-kt .bp-box { padding: 2mm 3.2mm 2.2mm; }
+    .bp-grid.is-five-kt .bp-head { padding-bottom: 1mm; margin-bottom: 0.8mm; }
     .bp-retest { flex: 1.55; }
     .bp-thread { flex: 0.92; border-width: 1.3pt; }
 
@@ -1395,7 +1423,7 @@ function buildHtml({ data, meta, coverUri }) {
 </html>`;
 }
 
-async function compileUnit(browser, unitId, previewDir) {
+async function compileUnit(browser, unitId, previewDir, isPilot = false) {
   const meta = UNIT_PACK_META[unitId];
   if (!meta) throw new Error(`Unknown unitId: ${unitId}`);
   const dataPath = path.join(ROOT, 'data', 'rapid_recap', `${unitId}.json`);
@@ -1405,7 +1433,7 @@ async function compileUnit(browser, unitId, previewDir) {
   const n = data.lessons.length;
   const padCount = (4 - ((n + 3) % 4)) % 4;
   const expectedTotal = n + 3 + padCount;
-  if (meta.expectedPages && expectedTotal !== meta.expectedPages) {
+  if (!isPilot && meta.expectedPages && expectedTotal !== meta.expectedPages) {
     throw new Error(`${unitId}: expected ${meta.expectedPages} pages, computed ${expectedTotal}`);
   }
 
@@ -1465,8 +1493,8 @@ async function compileUnit(browser, unitId, previewDir) {
       { label: 'AQA', re: /\baqa\b/i },
       { label: 'OCR', re: /\bocr\b/i },
       { label: 'iGCSE', re: /\bigcse\b/i },
-      { label: 'Paper 2/3', re: /\bpaper\s*[23]\b/i },
-      { label: '8/16-mark', re: /\b(?:8|16)-mark\b/i },
+      { label: 'Paper 1/2/3', re: /\bpaper\s*[123]\b/i },
+      { label: '4/8/12/16-mark', re: /\b(?:4|8|12|16)-mark\b/i },
       { label: '3 CAUSES + VERDICT', re: /3 causes \+ verdict/i },
     ];
     const bannedHits = bannedPatterns.filter((p) => p.re.test(bodyText)).map((p) => p.label);
@@ -1515,7 +1543,9 @@ async function compileUnit(browser, unitId, previewDir) {
     }
   }
 
-  const outPdf = path.join(ROOT, 'public', 'pdfs', `${unitId}_1min_revision_pack.pdf`);
+  const outPdf = isPilot
+    ? path.join(ROOT, 'temp_backups', `${unitId}_pilot_1min_revision_pack.pdf`)
+    : path.join(ROOT, 'public', 'pdfs', `${unitId}_1min_revision_pack.pdf`);
   fs.mkdirSync(path.dirname(outPdf), { recursive: true });
   await page.pdf({
     path: outPdf,
@@ -1552,7 +1582,7 @@ async function main() {
   });
   try {
     for (const u of units) {
-      await compileUnit(browser, u, args.preview);
+      await compileUnit(browser, u, args.preview, args.pilot);
     }
     console.log('✅ All 1-Min Revision Packs passed every gate.');
   } finally {

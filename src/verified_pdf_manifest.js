@@ -730,6 +730,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/edexcel_medicine/edexcel_medicine_lesson_26_workbook.pdf",
   "/pdfs/edexcel_medicine/edexcel_medicine_mastery_pack_FULL.pdf",
   "/pdfs/edexcel_medicine/edexcel_medicine_source_bibliography.pdf",
+  "/pdfs/edexcel_medicine_1min_revision_cards.pdf",
+  "/pdfs/edexcel_medicine_1min_revision_pack.pdf",
   "/pdfs/edexcel_medicine_mastery_pack_FULL.pdf",
   "/pdfs/edexcel_medicine_mastery_pack_renaissance.pdf",
   "/pdfs/edexcel_medicine_pupil_workbook_18th_19th.pdf",

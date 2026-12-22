@@ -15,18 +15,21 @@
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
+  edexcel_medicine: 27,
 };
 export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
   cme_new: '/pdfs/cme_new_1min_revision_pack.pdf',
+  edexcel_medicine: '/pdfs/edexcel_medicine_1min_revision_pack.pdf',
 };
 export const RAPID_REVISION_CARDS_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
   cme_new: '/pdfs/cme_new_1min_revision_cards.pdf',
+  edexcel_medicine: '/pdfs/edexcel_medicine_1min_revision_cards.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {
@@ -57,6 +60,10 @@ function getLensFooterLabels(lens) {
       return { normalTag: 'Impact →', winTag: '★ Key Impact →', winPill: '★ Key Impact' };
     case 'importance':
       return { normalTag: 'Shift →', winTag: '★ Biggest Shift →', winPill: '★ Biggest Shift' };
+    case 'change_continuity':
+      return { normalTag: 'Change →', winTag: '★ Biggest Shift →', winPill: '★ Biggest Shift' };
+    case 'features':
+      return { normalTag: 'Feature →', winTag: '★ Biggest Challenge →', winPill: '★ Biggest Challenge' };
     default:
       return { normalTag: 'Role →', winTag: '★ Decisive →', winPill: '★ Decisive' };
   }

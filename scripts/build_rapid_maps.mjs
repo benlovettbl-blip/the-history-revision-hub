@@ -163,7 +163,43 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bMenachem\s+Begin\b/gi, 'Menachem Bay-gin')
     .replace(/\bBegin's\b/g, "Bay-gin's")
     .replace(/\bBegin\b/g, 'Bay-gin')
-    .replace(/\b1,500\b/g, 'fifteen hundred');
+    .replace(/\b1,500\b/g, 'fifteen hundred')
+    // Paper 1 Medicine & Western Front pronunciations (avoid 2-letter 'Ee-'/'-ee'/'Ca-' syllables Chirp 3 spells out!)
+    .replace(/\bCambrai\b/g, 'Kam-bray')
+    .replace(/\bArras\b/g, 'Arr-us')
+    .replace(/\bSalvarsan\s+606\b/gi, 'Salvarsan six oh six')
+    .replace(/\bCarrel[–-]Dakin\b/gi, 'Carrel Daykin')
+    .replace(/\bdebridement\b/gi, 'de-breed-munt')
+    .replace(/\bRAMC\b/g, 'R A M C')
+    .replace(/\bFANY\b/g, 'F A N Y')
+    .replace(/\bCCS\b/g, 'C C S')
+    .replace(/\bRAP\b/g, 'R A P')
+    .replace(/\bADS\b/g, 'A D S')
+    .replace(/\bBMJ\b/g, 'B M J')
+    .replace(/\bNHS\b/g, 'N H S')
+    .replace(/\bSydenham's\b/g, 'Sid-en-um’s')
+    .replace(/\bSydenham\b/g, 'Sid-en-um')
+    .replace(/\bKoch's\b/g, 'Kock’s')
+    .replace(/\bKoch\b/g, 'Kock')
+    .replace(/\bGalen's\b/g, 'Gay-len’s')
+    .replace(/\bGalen\b/g, 'Gay-len')
+    .replace(/\bGillies\b/g, 'Gil-eez')
+    .replace(/\bBazalgette's\b/g, 'Baz-al-jet’s')
+    .replace(/\bBazalgette\b/g, 'Baz-al-jet')
+    .replace(/\bRous[–-]Turner\b/gi, 'Roose-Turner')
+    .replace(/\blaissez[–-]faire\b/gi, 'less-ay fair')
+    .replace(/\bQAIMNS\b/g, 'Q A I M N S')
+    .replace(/\bNYDN\b/g, 'N Y D N')
+    .replace(/\bBRCA1\/2\b/g, 'B R C A one and two')
+    .replace(/\bPET-CT\b/g, 'pet C T')
+    .replace(/\bPH\b/g, 'P H')
+    .replace(/\bCT\b/g, 'C T')
+    .replace(/\bMRI\b/g, 'M R I')
+    .replace(/\bDNA\b/g, 'D N A')
+    .replace(/\bRöntgen's\b/g, 'Roentgen’s')
+    .replace(/\bRöntgen\b/g, 'Roentgen')
+    .replace(/\bMalpighi\b/g, 'Mal-pee-gee')
+    .replace(/\bCraiglockhart\b/g, 'Craig-lock-art');
 }
 
 function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
@@ -544,6 +580,24 @@ function getLensFooterLabels(lens) {
         winOffset: 196,
         winPill: '★ BIGGEST SHIFT',
         winPillW: 186,
+      };
+    case 'change_continuity':
+      return {
+        normalTag: 'CHANGE →',
+        normalOffset: 112,
+        winTag: '★ BIGGEST SHIFT →',
+        winOffset: 196,
+        winPill: '★ BIGGEST SHIFT',
+        winPillW: 186,
+      };
+    case 'features':
+      return {
+        normalTag: 'FEATURE →',
+        normalOffset: 118,
+        winTag: '★ BIGGEST CHALLENGE →',
+        winOffset: 238,
+        winPill: '★ BIGGEST CHALLENGE',
+        winPillW: 222,
       };
     default:
       return {
