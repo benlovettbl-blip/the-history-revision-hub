@@ -126,6 +126,19 @@ function getLensLabels(lens = '', lesson = null) {
   }
 }
 
+function resolveCardFooterTag(lens = '', lesson = null, node = null, isWin = false) {
+  const labels = getLensLabels(lens, lesson);
+  if (isWin) return labels.winTag;
+  if (String(lens || '').toLowerCase() === 'change_continuity') {
+    const tag = String(node?.tag || '');
+    if (/\bcontinuity\b/i.test(tag)) return 'CONTINUITY →';
+    if (/\bbefore\b/i.test(tag)) return 'BEFORE →';
+    if (/\b(limits?|backlash|resistance|errors?|strain)\b/i.test(tag)) return 'LIMIT →';
+    return 'CHANGE →';
+  }
+  return labels.normalTag;
+}
+
 function qrSvg(url) {
   const qr = QRCode.create(url, { margin: 0, errorCorrectionLevel: 'M' });
   const size = qr.modules.size;
@@ -330,7 +343,7 @@ function renderCardFront({ meta, lesson }) {
           ${(n.chips || []).map((c) => `<li>${esc(c)}</li>`).join('')}
         </ul>
         <div class="cf-jbar">
-          <span class="cf-jrole">${esc(isWin ? labels.winTag : labels.normalTag)}</span>
+          <span class="cf-jrole">${esc(resolveCardFooterTag(lesson.lens, lesson, n, isWin))}</span>
           <span>${esc(n.judgementLine || '')}</span>
         </div>
       </div>`;

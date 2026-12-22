@@ -164,8 +164,12 @@ Never author 20+ lessons in one mega-pass. Follow these 5 waves in order:
 - Merge cleanly into `data/rapid_recap/<unitId>.json` and `data/rapid_recap/card_backs_<unitId>.json`.
 
 ### Wave 1.5 — Mandatory Human-Logic & Misconception Audit (Strictly BEFORE Paid TTS!)
-- Dump the compact table `Q → 3 Nodes → [Winner] → Verdict → Counter` for EVERY card in the unit.
-- Manually verify: (1) every Verdict directly answers its Hook Question (no mismatch or opposite-pole winner), (2) every chip is a concrete AO1 fact (never raw spec-verb scaffolding like `"Prevent its spread"`), (3) zero subject misconceptions (e.g., sulphonamides ≠ antibiotics), and (4) gap-closer cards without a matching story in `data/<unitId>.json` set `hasQuickStory: false` (or a valid `lessonId`).
+- Dump the compact table `Q → Spoken Q → 3 Nodes (Tag + Rendered Footer) → [Winner] → Verdict → Counter` for EVERY card in the unit.
+- Manually verify:
+  1. **Co-Edit Lock (`hookQuestion` ↔ `hookSpoken`):** Whenever `hookQuestion` changes, ALWAYS update `hookSpoken` in the same edit and re-render `b0_hook` so the voice never asks a different question from the heading.
+  2. **Per-Node `change_continuity` Footers:** Non-winning boxes use node-aware labels (`CONTINUITY →`, `BEFORE →`, `LIMIT →`, `CHANGE →`) — never blanket `CHANGE →`.
+  3. **Concrete AO1 Facts & Zero Ambiguous Shorthand:** Every chip is a concrete AO1 fact (never raw spec-verb scaffolding like `"Prevent its spread"`). Ban `Mon YY` (`Nov 17` → `(1917)`), informal text-speak (`gov't`, `Qs`), clipped verbs (`30-sec amputate`), and `"everyday"` as an adverb.
+  4. **Zero Subject Misconceptions & Gap-Closers:** Catch misconceptions (e.g., sulphonamides ≠ antibiotics), and confirm gap-closer cards without a matching story in `data/<unitId>.json` set `hasQuickStory: false` (or a valid `lessonId`).
 
 ### Wave 2 — Zero-Error Automated Gates (Before Paid TTS)
 ```powershell
@@ -198,4 +202,5 @@ Both MUST exit `0` with `0` errors before spending TTS credits.
    - `node scripts/sync_pdfs_to_r2.mjs`
 3. Rebuild frontend cleanly (`Remove-Item -Recurse -Force dist -ErrorAction SilentlyContinue; npm run build`) and run Puppeteer visual QA (Chrome `C:\Program Files\Google\Chrome\Application\chrome.exe`) across desktop (`1280×800`), mobile (`390×844`), `Hide & Blurt` (`Cued` + `Full Blank`, `maxDelta=0px`), `?recap=<id>` QR deep-link, `2-Min Story` visibility/target check on gap-closer cards (`hasQuickStory: false`), plus neighbour checks (`weimar_nazi_germany` + `ks2_ancient_egypt`).
 4. Run `npm run audit:security` + `node scripts/verify_sanitization.cjs` (`0` issues).
-5. **Commit ONLY your scoped files** via `git commit --only -m "..." -- <exact files>` (NEVER bare `git commit`) and push ONCE (`git push origin main`).
+5. **Mandatory Final Pupil Walkthrough:** Before closing any build or polish pass, inspect every card's `Q`, `Spoken Q`, `3 Box Tags & Rendered Footers`, `Winner Pill`, `Verdict`, `Counter`, and `Card Backs` as a 15-year-old revising from them.
+6. **Commit ONLY your scoped files** via `git commit --only -m "..." -- <exact files>` (NEVER bare `git commit`) and push ONCE (`git push origin main`).

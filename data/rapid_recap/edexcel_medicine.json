@@ -252,7 +252,7 @@
       "judgement": {
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 0,
-        "headline": "Humours Seemed Proven Everyday",
+        "headline": "Humours Seemed Proven Every Day",
         "sub": "Visible fluids and Galen's errors held medieval trust",
         "introSpoken": "Verdict: Galen's Four Humours seemed visibly proven at every sickbed — here's why.",
         "counter": "Miasma theory lasted equally long because foul street cesspits and rotting waste made bad air feel unmistakably deadly until 1854."
@@ -1257,7 +1257,7 @@
       "lens": "causation",
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "How Did Pasteur & Koch Prove Germ Theory?",
-      "hookSpoken": "Why did British doctors resist Pasteur's Germ Theory until Robert Koch proved human microbes in 1882?",
+      "hookSpoken": "How did Louis Pasteur's Germ Theory and Robert Koch's microbes finally prove how disease spread by 1882?",
       "nodes": [
         {
           "tag": "OLD BELIEFS & DOUBT",
@@ -1635,7 +1635,7 @@
           "tag": "BEATING PAIN",
           "headline": "Anaesthetics: Ether & Chloroform",
           "chips": [
-            "Liston: 30-sec amputate",
+            "Liston: 30s amputation",
             "Ether in Dec 1846",
             "Chloroform in Nov 1847"
           ],
@@ -2744,7 +2744,7 @@
       "title": "Battlefield Trauma: Shrapnel, Infection & Gas (1914–18)",
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
-      "hookQuestion": "Why Were Western Front Wounds So Deadly?",
+      "hookQuestion": "How Did Western Front Wounds Turn Deadly?",
       "hookSpoken": "How did wounds from rifles and explosives, shrapnel, and manured soil create terrifying new forms of trauma and infection?",
       "nodes": [
         {
@@ -3169,7 +3169,7 @@
           "boost": [
             "Universal Type O donors",
             "Sawdust-lined iceboxes",
-            "Battle of Cambrai Nov 17"
+            "Battle of Cambrai (1917)"
           ],
           "boostDetails": [
             {
@@ -3248,7 +3248,7 @@
           "headline": "Army, Press & Medical Papers",
           "chips": [
             "Army: RAMC War Diaries",
-            "Press & gov't reports",
+            "Press & state reports",
             "Lancet & BMJ articles"
           ],
           "color": "#38BDF8",
@@ -3318,7 +3318,7 @@
           "headline": "Utility & Follow-Up Questions",
           "chips": [
             "Strengths & limitations",
-            "Targeted follow-up Qs",
+            "Follow-up questions",
             "Pick archival sources"
           ],
           "color": "#FB7185",

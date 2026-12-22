@@ -621,6 +621,19 @@ function getLensFooterLabels(lens, lesson = null) {
   }
 }
 
+function resolveShortFooterTag(lens, lesson, node, isWin) {
+  const labels = getLensFooterLabels(lens, lesson);
+  if (isWin) return { tag: labels.winTag, offset: labels.winOffset };
+  if (String(lens || '').toLowerCase() === 'change_continuity') {
+    const tag = String(node?.tag || '');
+    if (/\bcontinuity\b/i.test(tag)) return { tag: 'CONTINUITY →', offset: 162 };
+    if (/\bbefore\b/i.test(tag)) return { tag: 'BEFORE →', offset: 112 };
+    if (/\b(limits?|backlash|resistance|errors?|strain)\b/i.test(tag)) return { tag: 'LIMIT →', offset: 98 };
+    return { tag: 'CHANGE →', offset: 112 };
+  }
+  return { tag: labels.normalTag, offset: labels.normalOffset };
+}
+
 function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
   const lensLabels = getLensFooterLabels(lesson.lens, lesson);
   const cardX = 68, cardW = 812, rootY = 338, rootH = 100;
@@ -697,9 +710,10 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
         const isWinBox = idx === winIdx;
         const barFill = isWinBox ? '#052E16' : '#1B263B';
         const barStroke = isWinBox ? '#34D399' : '#F59E0B';
-        const roleTag = isWinBox ? lensLabels.winTag : lensLabels.normalTag;
+        const resolved = resolveShortFooterTag(lesson.lens, lesson, n, isWinBox);
+        const roleTag = resolved.tag;
         const roleColor = isWinBox ? '#34D399' : '#FBBF24';
-        const lineX = isWinBox ? bx + lensLabels.winOffset : bx + lensLabels.normalOffset;
+        const lineX = bx + resolved.offset;
         const availW = bx + bw - lineX - 14;
         const jFont = fitFontSize(n.judgementLine, availW, 19, 14, 0.52);
         footerBarSvg = `

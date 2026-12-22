@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 27,
-  "totalDurationSec": 1437.8,
+  "totalDurationSec": 1437.6,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -303,7 +303,7 @@
       "judgement": {
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 0,
-        "headline": "Humours Seemed Proven Everyday",
+        "headline": "Humours Seemed Proven Every Day",
         "sub": "Visible fluids and Galen's errors held medieval trust",
         "counter": "Miasma theory lasted equally long because foul street cesspits and rotting waste made bad air feel unmistakably deadly until 1854."
       },
@@ -1790,8 +1790,8 @@
       "lensLabel": "3 FACTORS + VERDICT",
       "hookQuestion": "How Did Pasteur & Koch Prove Germ Theory?",
       "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_3_1.mp3",
-      "totalAudioDuration": 53.37,
-      "avgWpm": 146.2,
+      "totalAudioDuration": 53.22,
+      "avgWpm": 147.7,
       "nodes": [
         {
           "tag": "OLD BELIEFS & DOUBT",
@@ -1904,55 +1904,55 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 6.22,
-          "voiceEnd": 6.08,
-          "spoken": "Why did British doctors resist Pasteur's Germ Theory until Robert Koch proved human microbes in 1882?"
+          "dur": 6.07,
+          "voiceEnd": 5.93,
+          "spoken": "How did Louis Pasteur's Germ Theory and Robert Koch's microbes finally prove how disease spread by 1882?"
         },
         {
           "stageIdx": 1,
-          "start": 6.22,
+          "start": 6.07,
           "dur": 9.67,
           "voiceEnd": 9.53,
           "spoken": "First, most British doctors backed spontaneous generation and miasma, dismissing Louis Pasteur as a French chemist studying sour wine rather than human illness."
         },
         {
           "stageIdx": 2,
-          "start": 15.89,
+          "start": 15.74,
           "dur": 7.83,
           "voiceEnd": 7.69,
           "spoken": "Second, in 1861 Pasteur heated sour beetroot drink and used curved swan-neck flasks to prove airborne germs caused decay."
         },
         {
           "stageIdx": 3,
-          "start": 23.72,
+          "start": 23.57,
           "dur": 9.703,
           "voiceEnd": 9.455,
           "spoken": "Third, Robert Koch stained specific microbes on solid agar jelly, isolating anthrax in 1876, tuberculosis in 1882, and cholera in 1883."
         },
         {
           "stageIdx": 4,
-          "start": 33.423,
+          "start": 33.273,
           "dur": 4.722,
           "voiceEnd": 4.582,
           "spoken": "Verdict: Koch's microbe proof finally silenced doubters — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 38.145,
+          "start": 37.995,
           "dur": 4.893,
           "voiceEnd": 4.753,
           "spoken": "Senior physicians protected old bad-air beliefs for over a decade rather than admit error."
         },
         {
           "stageIdx": 6,
-          "start": 43.038,
+          "start": 42.888,
           "dur": 4.961,
           "voiceEnd": 4.821,
           "spoken": "Pasteur's Germ Theory shattered decay myths yet still lacked proof inside human bodies."
         },
         {
           "stageIdx": 7,
-          "start": 47.999,
+          "start": 47.849,
           "dur": 5.369,
           "voiceEnd": 5.229,
           "spoken": "Microscope photos of deadly human microbes finally forced British doctors to accept Germ Theory."
@@ -2328,7 +2328,7 @@
           "tag": "BEATING PAIN",
           "headline": "Anaesthetics: Ether & Chloroform",
           "chips": [
-            "Liston: 30-sec amputate",
+            "Liston: 30s amputation",
             "Ether in Dec 1846",
             "Chloroform in Nov 1847"
           ],
@@ -3912,7 +3912,7 @@
       "title": "Battlefield Trauma: Shrapnel, Infection & Gas (1914–18)",
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
-      "hookQuestion": "Why Were Western Front Wounds So Deadly?",
+      "hookQuestion": "How Did Western Front Wounds Turn Deadly?",
       "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_3.mp3",
       "totalAudioDuration": 54.09,
       "avgWpm": 154.2,
@@ -4494,7 +4494,7 @@
           "boost": [
             "Universal Type O donors",
             "Sawdust-lined iceboxes",
-            "Battle of Cambrai Nov 17"
+            "Battle of Cambrai (1917)"
           ],
           "boostDetails": [
             {
@@ -4631,7 +4631,7 @@
           "headline": "Army, Press & Medical Papers",
           "chips": [
             "Army: RAMC War Diaries",
-            "Press & gov't reports",
+            "Press & state reports",
             "Lancet & BMJ articles"
           ],
           "color": "#38BDF8",
@@ -4697,7 +4697,7 @@
           "headline": "Utility & Follow-Up Questions",
           "chips": [
             "Strengths & limitations",
-            "Targeted follow-up Qs",
+            "Follow-up questions",
             "Pick archival sources"
           ],
           "color": "#FB7185",

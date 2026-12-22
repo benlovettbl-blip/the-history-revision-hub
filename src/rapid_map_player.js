@@ -72,6 +72,19 @@ function getLensFooterLabels(lens, lesson = null) {
   }
 }
 
+function resolveNodeFooterTag(lens, lesson, node, isWin) {
+  const labels = getLensFooterLabels(lens, lesson);
+  if (isWin) return labels.winTag;
+  if (String(lens || '').toLowerCase() === 'change_continuity') {
+    const tag = String(node?.tag || '');
+    if (/\bcontinuity\b/i.test(tag)) return 'Continuity →';
+    if (/\bbefore\b/i.test(tag)) return 'Before →';
+    if (/\b(limits?|backlash|resistance|errors?|strain)\b/i.test(tag)) return 'Limit →';
+    return 'Change →';
+  }
+  return labels.normalTag;
+}
+
 function readSessionTheme() {
   try {
     const saved = window.sessionStorage?.getItem('hrm_theme');
@@ -2244,7 +2257,7 @@ function renderLesson(idx, autoplay = false) {
     el.className = `hrm-node${isBlurt ? ' hrm-blurt' : ''}${deeperItems.length ? '' : ' no-deeper'}`;
     el.dataset.num = String(nIdx + 1);
     const chipsHtml = (n.chips || []).map((c) => `<span class="hrm-chip">${escHtml(c)}</span>`).join('');
-    const roleTag = nIdx === winIdx ? lensLabels.winTag : lensLabels.normalTag;
+    const roleTag = resolveNodeFooterTag(lesson.lens, lesson, n, nIdx === winIdx);
     const deeperChipsHtml = deeperItems
       .map((b, bIdx) => {
         const det = deeperDetails[bIdx];

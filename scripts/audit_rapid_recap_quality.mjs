@@ -30,7 +30,22 @@ const SPEC_PHRASE_CHIP_RE = /^(prevent its spread|approaches to |ideas about |ca
 
 const MISCONCEPTION_RE = /\b(antibiotics?\s+(?:such as|like|including)\s+sulphonamide|sulphonamides?\s+(?:were|was|are)\s+(?:the first\s+)?antibiotics?)\b/i;
 
+const AMBIGUOUS_MONTH_YEAR_RE = /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\s+(?:0?[1-9]|[12]\d|3[01])\b/;
+
+const NEGATIVE_POLARITY_RE = /\b(resist\w*|oppos\w*|fail\w*|stall\w*|delay\w*|block\w*)\b/i;
+
+const INFORMAL_SHORTHAND_RE = /\b(gov't|Qs)\b/;
+
+const GRAMMAR_SLIP_RE = /\bproven everyday\b/i;
+
 const VALID_IZE_ALLOWLIST = /^(size|sized|sizes|sizing|prize|prized|prizes|seize|seized|seizes|seizing|capsize|capsized|citizen|citizens|citizenry|horizon|horizons)$/i;
+
+function getQuestionFamily(text = '') {
+  const first = String(text || '').trim().split(/\s+/)[0]?.replace(/[^a-z]/gi, '').toLowerCase() || '';
+  if (first === 'why') return 'why';
+  if (first === 'how' || first === 'what') return 'how_what';
+  return 'other';
+}
 
 function parseArgs(argv) {
   const out = { units: [], all: false, requireBacks: false, allowMissingBacks: false };
@@ -66,6 +81,12 @@ function checkTextQuality(text, label, errors, warnings) {
   if (bp) errors.push(`${label} BOILERPLATE (${bp[0]}): ${s}`);
   const mc = s.match(MISCONCEPTION_RE);
   if (mc) errors.push(`${label} MISCONCEPTION (${mc[0]}): ${s}`);
+  const my = s.match(AMBIGUOUS_MONTH_YEAR_RE);
+  if (my) errors.push(`${label} AMBIGUOUS MONTH-YY (${my[0]}): use 4-digit year e.g. ${my[0].split(/\s+/)[0]} 19${my[0].split(/\s+/)[1]} or (19${my[0].split(/\s+/)[1]}) — "${s}"`);
+  const sh = s.match(INFORMAL_SHORTHAND_RE);
+  if (sh) errors.push(`${label} INFORMAL SHORTHAND (${sh[0]}): "${s}"`);
+  const gs = s.match(GRAMMAR_SLIP_RE);
+  if (gs) errors.push(`${label} GRAMMAR SLIP (${gs[0]}): use "Every Day" — "${s}"`);
   const izeHits = s.match(/\b[a-z]{4,}(ize|ized|izes|izing|ization|izations)\b/gi);
   if (izeHits) {
     const suspect = izeHits.filter((w) => !VALID_IZE_ALLOWLIST.test(w));
@@ -145,6 +166,18 @@ function auditUnit(unitId, opts) {
     checkTextQuality(lesson.lensLabel, `${ctx}.lensLabel`, errors, warnings);
     checkTextQuality(lesson.hookQuestion, `${ctx}.hookQuestion`, errors, warnings);
     checkTextQuality(lesson.hookSpoken, `${ctx}.hookSpoken`, errors, warnings);
+
+    const qFam = getQuestionFamily(lesson.hookQuestion);
+    const sFam = getQuestionFamily(lesson.hookSpoken);
+    if ((qFam === 'why' && sFam === 'how_what') || (qFam === 'how_what' && sFam === 'why')) {
+      const qNeg = NEGATIVE_POLARITY_RE.test(String(lesson.hookQuestion || ''));
+      const sNeg = NEGATIVE_POLARITY_RE.test(String(lesson.hookSpoken || ''));
+      if (qNeg !== sNeg) {
+        errors.push(`${ctx}: hookQuestion/hookSpoken interrogative & polarity mismatch ("${lesson.hookQuestion}" vs "${lesson.hookSpoken}")`);
+      } else {
+        warnings.push(`${ctx}: hookQuestion/hookSpoken interrogative style differs ("${lesson.hookQuestion}" vs "${lesson.hookSpoken}")`);
+      }
+    }
 
     const nodes = lesson.nodes;
     if (!Array.isArray(nodes) || nodes.length !== 3) {
