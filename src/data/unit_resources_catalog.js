@@ -12,6 +12,7 @@
 
 const PRINT_SPEC_A3 = 'Print Room: A3 Landscape • 2-Up Booklet • Flip Short Edge • Saddle-Stitch';
 const PRINT_SPEC_A4 = 'Print Room: A4 Portrait • Double-Sided (Flip Long Edge) • Corner Staple';
+const PRINT_SPEC_A5_CARDS = 'Print Room: A4 160gsm Card • Double-Sided (Flip Long Edge) • 1 Horizontal Cut = A5 Cards';
 
 export const STORAGE_TEACHER_VIEW = 'hh_teacher_view_v1';
 
@@ -6092,6 +6093,16 @@ export const UNIT_RESOURCES_CATALOG = {
       downloadName: 'GCSE_Middle_East_1Min_Revision_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
     },
+    rapidRevisionCards: {
+      title: 'Conflict in the Middle East 1-Min Revision Cards (18p)',
+      label: '1-Min Revision Cards',
+      pages: '18 Pages',
+      desc: '16 double-sided A5 print-and-cut cards (1 horizontal cut on A4 card). Front: 3 core facts, verdict & counter-argument with QR audio. Back: all 9 Going Deeper details & links.',
+      htmlUrl: '/pdfs/cme_new_1min_revision_cards.pdf',
+      pdfUrl: '/pdfs/cme_new_1min_revision_cards.pdf',
+      downloadName: 'GCSE_Middle_East_1Min_Revision_Cards.pdf',
+      printSpec: PRINT_SPEC_A5_CARDS,
+    },
     revisionGuide: {
       title: 'Conflict in the Middle East Condensed Revision Guide',
       label: 'Condensed Revision Guide',
@@ -6420,6 +6431,16 @@ export const UNIT_RESOURCES_CATALOG = {
       pdfUrl: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
       downloadName: 'GCSE_Weimar_Germany_1Min_Revision_Pack.pdf',
       printSpec: PRINT_SPEC_A3,
+    },
+    rapidRevisionCards: {
+      title: 'Weimar & Nazi Germany 1-Min Revision Cards (26p)',
+      label: '1-Min Revision Cards',
+      pages: '26 Pages',
+      desc: '23 double-sided A5 print-and-cut cards plus 1 Bonus Self-Test Card (1 horizontal cut on A4 card). Front: 3 core facts, verdict & counter-argument with QR audio. Back: all 9 Going Deeper details & links.',
+      htmlUrl: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
+      pdfUrl: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
+      downloadName: 'GCSE_Weimar_Germany_1Min_Revision_Cards.pdf',
+      printSpec: PRINT_SPEC_A5_CARDS,
     },
     schemeOfWork: {
       title: 'Walk-In GCSE Teacher Guide & 16-Lesson Scheme of Work',

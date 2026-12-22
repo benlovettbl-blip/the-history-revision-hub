@@ -24,6 +24,10 @@ export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
   cme_new: '/pdfs/cme_new_1min_revision_pack.pdf',
 };
+export const RAPID_REVISION_CARDS_PDFS = {
+  weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
+  cme_new: '/pdfs/cme_new_1min_revision_cards.pdf',
+};
 
 export function getRapidMapCount(unitId, fallback = 16) {
   const key = String(unitId || '').trim();
@@ -359,7 +363,7 @@ function injectStylesOnce() {
       border-color: var(--hrm-btn-border);
       color: var(--hrm-btn-ink);
     }
-    @media (max-width: 760px) {
+    @media (max-width: 860px) {
       .hrm-hbtn.hrm-print-pack { display: none !important; }
     }
     body.hh-mobile-pupil-mode:not(.staff-mode-active) #hh-rapid-map-modal .hrm-print-pack {
@@ -1653,6 +1657,9 @@ function ensureModal() {
         <a class="hrm-hbtn hrm-print-pack" id="hrm-btn-print-pack" target="_blank" rel="noopener" style="display:none;text-decoration:none;" title="Open printable 1-Min Revision Pack PDF">
           <i class="fa-solid fa-print"></i> <span class="hrm-desktop-lbl">Print Pack</span>
         </a>
+        <a class="hrm-hbtn hrm-print-pack" id="hrm-btn-print-cards" target="_blank" rel="noopener" style="display:none;text-decoration:none;" title="Open double-sided A5 Revision Cards PDF">
+          <i class="fa-solid fa-layer-group"></i> <span class="hrm-desktop-lbl">Cards</span>
+        </a>
         <button type="button" class="hrm-hbtn" id="hrm-btn-theme" aria-pressed="false" title="Switch to calm Slate Dark mode">
           <i class="fa-solid fa-moon"></i> <span>Dark</span>
         </button>
@@ -2398,6 +2405,17 @@ export async function openRapidMapModal(unitId, lessonId = null, options = {}) {
     } else {
       printPackBtn.removeAttribute('href');
       printPackBtn.style.display = 'none';
+    }
+  }
+  const printCardsBtn = modal.querySelector('#hrm-btn-print-cards');
+  if (printCardsBtn) {
+    const cardsPath = RAPID_REVISION_CARDS_PDFS[unitId];
+    if (cardsPath) {
+      printCardsBtn.setAttribute('href', resolvePdfUrl(cardsPath));
+      printCardsBtn.style.display = 'inline-flex';
+    } else {
+      printCardsBtn.removeAttribute('href');
+      printCardsBtn.style.display = 'none';
     }
   }
   updateAutoNextBtn();
