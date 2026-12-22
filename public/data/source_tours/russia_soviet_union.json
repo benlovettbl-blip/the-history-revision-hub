@@ -3066,7 +3066,7 @@
       "audio": "/audio/source_tours/rsu_l15_src_c.mp3",
       "audioHash": "378000ce906b8b29",
       "credit": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s) • http://s226.photobucket.com/user/CorporateLie/media/1692029E.jpeg.html (Public domain (Commercial Use Permitted))",
-      "durationSec": 41.5,
+      "durationSec": 44.8,
       "beats": [
         {
           "id": "b1",
@@ -3080,7 +3080,7 @@
         {
           "id": "b2",
           "label": "2. Bundled Families in Snow",
-          "startSec": 12.6,
+          "startSec": 13.7,
           "scale": 2,
           "originX": 52,
           "originY": 56,
@@ -3089,7 +3089,7 @@
         {
           "id": "b3",
           "label": "3. Housing Lagging Behind Steel",
-          "startSec": 25.3,
+          "startSec": 27.3,
           "scale": 1.4,
           "originX": 50,
           "originY": 54,

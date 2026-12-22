@@ -507,7 +507,7 @@
       "audio": "/audio/source_tours/aqaca_l02_src_a.mp3",
       "audioHash": "75030fb2cff0c0de",
       "credit": "Official US Army Signal Corps photograph during defence of the Pusan Perimeter, August 1950.",
-      "durationSec": 37.6,
+      "durationSec": 36.6,
       "beats": [
         {
           "id": "b1",
@@ -521,7 +521,7 @@
         {
           "id": "b2",
           "label": "2. Exposed to the High Ground",
-          "startSec": 12.3,
+          "startSec": 12,
           "scale": 1.9,
           "originX": 24,
           "originY": 44,
@@ -530,7 +530,7 @@
         {
           "id": "b3",
           "label": "3. Holding the Pusan Perimeter",
-          "startSec": 24.2,
+          "startSec": 23.5,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -687,7 +687,7 @@
       "audio": "/audio/source_tours/aqaca_l04_src_a.mp3",
       "audioHash": "c45c88aa72ca2287",
       "credit": "Authenticated Panmunjom truce text signed by Kim Il Sung, Peng Dehuai and Mark W. Clark, 27 July 1953.",
-      "durationSec": 42.3,
+      "durationSec": 43.3,
       "beats": [
         {
           "id": "b1",
@@ -701,7 +701,7 @@
         {
           "id": "b2",
           "label": "2. Three Rival Signatures",
-          "startSec": 14,
+          "startSec": 14.4,
           "scale": 2.1,
           "originX": 48,
           "originY": 88,
@@ -710,7 +710,7 @@
         {
           "id": "b3",
           "label": "3. An Armistice Without Peace",
-          "startSec": 28.8,
+          "startSec": 29.6,
           "scale": 1.08,
           "originX": 50,
           "originY": 54,
@@ -777,7 +777,7 @@
       "audio": "/audio/source_tours/aqaca_l05_src_a.mp3",
       "audioHash": "669143ebecb48adc",
       "credit": "Archival Vietnamese photograph captured on 7 May 1954 at Dien Bien Phu.",
-      "durationSec": 45.1,
+      "durationSec": 47.8,
       "beats": [
         {
           "id": "b1",
@@ -791,7 +791,7 @@
         {
           "id": "b2",
           "label": "2. Shattered Earthworks Below",
-          "startSec": 15.4,
+          "startSec": 16.4,
           "scale": 1.9,
           "originX": 50,
           "originY": 74,
@@ -800,7 +800,7 @@
         {
           "id": "b3",
           "label": "3. End of French Indochina",
-          "startSec": 30.4,
+          "startSec": 32.2,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -957,7 +957,7 @@
       "audio": "/audio/source_tours/aqaca_l07_src_a.mp3",
       "audioHash": "fa25e4bcddbafcfc",
       "credit": "Official US Air Force photograph of B-52 bombing operations over Indochina.",
-      "durationSec": 42,
+      "durationSec": 45.8,
       "beats": [
         {
           "id": "b1",
@@ -971,7 +971,7 @@
         {
           "id": "b2",
           "label": "2. A Cascade of Iron Bombs",
-          "startSec": 13.4,
+          "startSec": 14.6,
           "scale": 2.05,
           "originX": 66,
           "originY": 64,
@@ -980,7 +980,7 @@
         {
           "id": "b3",
           "label": "3. Limits of Air Power",
-          "startSec": 25.4,
+          "startSec": 27.7,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1047,7 +1047,7 @@
       "audio": "/audio/source_tours/aqaca_l08_src_c.mp3",
       "audioHash": "5dd88ec18714862e",
       "credit": "Taken by US Army photographer Sgt Ronald Haeberle on 16 March 1968; entered as evidence in 1969.",
-      "durationSec": 48.7,
+      "durationSec": 47.6,
       "beats": [
         {
           "id": "b1",
@@ -1061,7 +1061,7 @@
         {
           "id": "b2",
           "label": "2. A Village Household Erased",
-          "startSec": 16.2,
+          "startSec": 15.8,
           "scale": 1.9,
           "originX": 72,
           "originY": 74,
@@ -1070,7 +1070,7 @@
         {
           "id": "b3",
           "label": "3. Shockwaves Back Home",
-          "startSec": 30.9,
+          "startSec": 30.2,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1137,7 +1137,7 @@
       "audio": "/audio/source_tours/aqaca_l09_src_b.mp3",
       "audioHash": "51c761f806005328",
       "credit": "Official White House photo during Nixon’s visit to China, February 1972.",
-      "durationSec": 43.8,
+      "durationSec": 44.5,
       "beats": [
         {
           "id": "b1",
@@ -1151,7 +1151,7 @@
         {
           "id": "b2",
           "label": "2. The Historic Handshake",
-          "startSec": 14.7,
+          "startSec": 14.9,
           "scale": 1.95,
           "originX": 46,
           "originY": 78,
@@ -1160,7 +1160,7 @@
         {
           "id": "b3",
           "label": "3. Triangular Diplomacy",
-          "startSec": 28.9,
+          "startSec": 29.4,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1227,7 +1227,7 @@
       "audio": "/audio/source_tours/aqaca_l10_src_a.mp3",
       "audioHash": "8f26c37f97cb1b43",
       "credit": "Library of Congress photo of officials drawing draft lottery capsules in Washington, 1 December 1969.",
-      "durationSec": 43.3,
+      "durationSec": 44.1,
       "beats": [
         {
           "id": "b1",
@@ -1241,7 +1241,7 @@
         {
           "id": "b2",
           "label": "2. Officials Watching the Draw",
-          "startSec": 15.1,
+          "startSec": 15.4,
           "scale": 1.9,
           "originX": 22,
           "originY": 38,
@@ -1250,7 +1250,7 @@
         {
           "id": "b3",
           "label": "3. Anger on the Home Front",
-          "startSec": 28.9,
+          "startSec": 29.4,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1317,7 +1317,7 @@
       "audio": "/audio/source_tours/aqaca_l11_src_a.mp3",
       "audioHash": "1ca2d278a9cfbac2",
       "credit": "NARA photo of US Secretary of State William Rogers signing the Paris Accords, 27 January 1973.",
-      "durationSec": 45.6,
+      "durationSec": 48.3,
       "beats": [
         {
           "id": "b1",
@@ -1331,7 +1331,7 @@
         {
           "id": "b2",
           "label": "2. Diplomatic Theatre",
-          "startSec": 15,
+          "startSec": 15.9,
           "scale": 1.95,
           "originX": 30,
           "originY": 66,
@@ -1340,7 +1340,7 @@
         {
           "id": "b3",
           "label": "3. Peace Without Stability",
-          "startSec": 29.5,
+          "startSec": 31.2,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1407,7 +1407,7 @@
       "audio": "/audio/source_tours/aqaca_l12_src_a.mp3",
       "audioHash": "df60ed04c0655805",
       "credit": "Official USAF photo of Operation Rolling Thunder strikes over North Vietnam, c. 1966.",
-      "durationSec": 39.3,
+      "durationSec": 42,
       "beats": [
         {
           "id": "b1",
@@ -1421,7 +1421,7 @@
         {
           "id": "b2",
           "label": "2. Diagonal Sticks of Bombs",
-          "startSec": 11.9,
+          "startSec": 12.8,
           "scale": 2.05,
           "originX": 52,
           "originY": 42,
@@ -1430,7 +1430,7 @@
         {
           "id": "b3",
           "label": "3. Escalation by Air",
-          "startSec": 23.4,
+          "startSec": 25.1,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,

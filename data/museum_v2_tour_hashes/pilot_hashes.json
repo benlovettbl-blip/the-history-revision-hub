@@ -2,7 +2,7 @@
   "ks2benin_02": {
     "hash": "56dcb8a58f2d1604",
     "engine": "gemini_studio",
-    "durationSec": 44.77,
+    "durationSec": 44.79,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
@@ -79,7 +79,7 @@
   "sbe_02": {
     "hash": "66841f1791152934",
     "engine": "gemini_studio",
-    "durationSec": 51.57,
+    "durationSec": 51.59,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
@@ -149,7 +149,7 @@
   "uscr_04": {
     "hash": "aa0ba03147741d3f",
     "engine": "gemini_studio",
-    "durationSec": 72.21,
+    "durationSec": 72.23,
     "backdropStyle": "parchment_paper",
     "beatHashes": {
       "b1": {
@@ -226,7 +226,7 @@
   "shoah_06": {
     "hash": "46518f4002d64217",
     "engine": "gemini_studio",
-    "durationSec": 60.17,
+    "durationSec": 60.19,
     "backdropStyle": "solemn_dark",
     "beatHashes": {
       "b1": {
@@ -296,7 +296,7 @@
   "ks2ww2_01": {
     "hash": "9b837be9b2e93de9",
     "engine": "gemini_studio",
-    "durationSec": 53.43,
+    "durationSec": 57.51,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -321,7 +321,7 @@
         "id": "b1",
         "label": "Don’t Leave Home Without It",
         "startSec": 0,
-        "endSec": 8.37,
+        "endSec": 9.28,
         "scale": 2.1,
         "originX": 38,
         "originY": 47,
@@ -331,8 +331,8 @@
       {
         "id": "b2",
         "label": "Sixty-Five Thousand Knockers",
-        "startSec": 9.12,
-        "endSec": 28.34,
+        "startSec": 10.03,
+        "endSec": 30.12,
         "scale": 2,
         "originX": 57,
         "originY": 54,
@@ -342,8 +342,8 @@
       {
         "id": "b3",
         "label": "Inside Your Coat Pocket",
-        "startSec": 29.09,
-        "endSec": 41.08,
+        "startSec": 30.87,
+        "endSec": 43.56,
         "scale": 1.9,
         "originX": 74,
         "originY": 72,
@@ -353,8 +353,8 @@
       {
         "id": "b4",
         "label": "A Surprising Post-War Second Life",
-        "startSec": 41.83,
-        "endSec": 52.93,
+        "startSec": 44.31,
+        "endSec": 56.99,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -366,7 +366,7 @@
   "ks2ww2_02": {
     "hash": "598b6fd91f2a83b8",
     "engine": "gemini_studio",
-    "durationSec": 44.68,
+    "durationSec": 44.7,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -436,7 +436,7 @@
   "ks2ww2_03": {
     "hash": "712b1127b3e047df",
     "engine": "gemini_studio",
-    "durationSec": 38.66,
+    "durationSec": 39.33,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -461,7 +461,7 @@
         "id": "b1",
         "label": "Why Call It a “Stirrup”?",
         "startSec": 0,
-        "endSec": 14.64,
+        "endSec": 14.9,
         "scale": 2.25,
         "originX": 39,
         "originY": 82,
@@ -471,8 +471,8 @@
       {
         "id": "b2",
         "label": "Everyday Clothes on the Shop Floor",
-        "startSec": 15.39,
-        "endSec": 28.19,
+        "startSec": 15.65,
+        "endSec": 28.73,
         "scale": 2.1,
         "originX": 72,
         "originY": 54,
@@ -482,8 +482,8 @@
       {
         "id": "b3",
         "label": "Across a Smoky Attic",
-        "startSec": 28.94,
-        "endSec": 38.16,
+        "startSec": 29.48,
+        "endSec": 38.81,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -495,7 +495,7 @@
   "ks2ww2_04": {
     "hash": "ac22611db5d0a20e",
     "engine": "gemini_studio",
-    "durationSec": 44.56,
+    "durationSec": 44.58,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -572,7 +572,7 @@
   "ks2ww2_05": {
     "hash": "521a1c2b96c371a7",
     "engine": "gemini_studio",
-    "durationSec": 43.49,
+    "durationSec": 43.51,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -649,7 +649,7 @@
   "ks2ww2_06": {
     "hash": "a3faea4299b4958e",
     "engine": "gemini_studio",
-    "durationSec": 44,
+    "durationSec": 47.18,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -674,7 +674,7 @@
         "id": "b1",
         "label": "Sea, Land & Sky",
         "startSec": 0,
-        "endSec": 10.76,
+        "endSec": 11.98,
         "scale": 2,
         "originX": 50,
         "originY": 18,
@@ -684,8 +684,8 @@
       {
         "id": "b2",
         "label": "Clipped to a Collar",
-        "startSec": 11.51,
-        "endSec": 20.67,
+        "startSec": 12.73,
+        "endSec": 21.8,
         "scale": 2.15,
         "originX": 50,
         "originY": 54,
@@ -695,8 +695,8 @@
       {
         "id": "b3",
         "label": "We Also Serve",
-        "startSec": 21.42,
-        "endSec": 34.42,
+        "startSec": 22.55,
+        "endSec": 36.23,
         "scale": 2.2,
         "originX": 50,
         "originY": 75,
@@ -706,8 +706,8 @@
       {
         "id": "b4",
         "label": "Beyond the Medal",
-        "startSec": 35.17,
-        "endSec": 43.5,
+        "startSec": 36.98,
+        "endSec": 46.66,
         "scale": 1,
         "originX": 50,
         "originY": 50,

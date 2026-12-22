@@ -72,3 +72,6 @@ public/audio/visual_sheets/**/*.mp3
 public/audio/source_tours/**/*.mp3
 public/audio/museum_tours/**/*.mp3
 data/museum_v2_tour_hashes/*/*.mp3
+public/audio/people/**/*.mp3
+public/audio/quiz/**/*.mp3
+public/audio/vocab/**/*.mp3

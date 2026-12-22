@@ -675,7 +675,7 @@
       "audio": "/audio/source_tours/aqame_l04_src_a.mp3",
       "audioHash": "eb6a332c0b9a2205",
       "credit": "Chronicle of Enguerrand de Monstrelet / St Alban’s Chronicle tradition (Public Domain).",
-      "durationSec": 41.4,
+      "durationSec": 40.2,
       "beats": [
         {
           "id": "b1",
@@ -689,7 +689,7 @@
         {
           "id": "b2",
           "label": "2. Armoured Knights Clashing",
-          "startSec": 12.7,
+          "startSec": 12.4,
           "scale": 1.95,
           "originX": 54,
           "originY": 48,
@@ -698,7 +698,7 @@
         {
           "id": "b3",
           "label": "3. Forging English Identity",
-          "startSec": 25.4,
+          "startSec": 24.7,
           "scale": 1.06,
           "originX": 50,
           "originY": 50,
@@ -1305,7 +1305,7 @@
       "audio": "/audio/source_tours/aqame_l11_src_a.mp3",
       "audioHash": "907ed7e26f44da8e",
       "credit": "McClure’s Magazine / Graphic Advert, 1899 (Public Domain).",
-      "durationSec": 47.4,
+      "durationSec": 47.3,
       "beats": [
         {
           "id": "b1",
@@ -1328,7 +1328,7 @@
         {
           "id": "b3",
           "label": "3. Selling the Civilising Mission",
-          "startSec": 32.5,
+          "startSec": 32.4,
           "scale": 1.5,
           "originX": 50,
           "originY": 82,
