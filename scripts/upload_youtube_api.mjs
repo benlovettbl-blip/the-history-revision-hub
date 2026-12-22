@@ -1272,13 +1272,19 @@ async function main() {
 
   if (flags['add-to-playlist']) {
     const videoId = flags['add-to-playlist'];
-    const playlistId = positional[0];
-    if (!videoId || typeof videoId !== 'string' || !playlistId) {
-      throw new Error('Usage: node scripts/upload_youtube_api.mjs --add-to-playlist <videoId> <playlistId>');
+    const playlistTitle = typeof flags['playlist-title'] === 'string' ? flags['playlist-title'].trim() : '';
+    let playlistId = positional[0] || '';
+    if (!videoId || typeof videoId !== 'string' || (!playlistId && !playlistTitle)) {
+      throw new Error('Usage: node scripts/upload_youtube_api.mjs --add-to-playlist <videoId> (<playlistId> | --playlist-title "<Title>")');
     }
     const token = await getAccessToken();
+    if (!playlistId && playlistTitle) {
+      const existingPlaylists = await listPlaylists(token);
+      const playlistCache = new Map(existingPlaylists.map((p) => [p.snippet.title, p.id]));
+      playlistId = await ensurePlaylist(token, playlistTitle, playlistCache);
+    }
     await addVideoToPlaylist(token, playlistId, videoId);
-    console.log(`✅ Added https://youtu.be/${videoId} to playlist ${playlistId}`);
+    console.log(`✅ Added https://youtu.be/${videoId} to playlist ${playlistId}${playlistTitle ? ` ("${playlistTitle}")` : ''}`);
     return;
   }
 
@@ -1377,14 +1383,19 @@ async function main() {
     }
 
     let playlistId = meta.playlistId || null;
-    if (!playlistId && meta.playlistTitle) {
-      const existingPlaylists = await listPlaylists(token);
-      const playlistCache = new Map(existingPlaylists.map((p) => [p.snippet.title, p.id]));
-      playlistId = await ensurePlaylist(token, meta.playlistTitle, playlistCache);
-    }
-    if (playlistId) {
-      await addVideoToPlaylist(token, playlistId, uploaded.id);
-      console.log(`📂 Added ${uploaded.id} to playlist ${playlistId}`);
+    if (privacy === 'unlisted' || privacy === 'private') {
+      console.log(`⏭️  Skipping playlist add while privacy=${privacy}; add to playlist when publishing.`);
+      playlistId = null;
+    } else {
+      if (!playlistId && meta.playlistTitle) {
+        const existingPlaylists = await listPlaylists(token);
+        const playlistCache = new Map(existingPlaylists.map((p) => [p.snippet.title, p.id]));
+        playlistId = await ensurePlaylist(token, meta.playlistTitle, playlistCache);
+      }
+      if (playlistId) {
+        await addVideoToPlaylist(token, playlistId, uploaded.id);
+        console.log(`📂 Added ${uploaded.id} to playlist ${playlistId}`);
+      }
     }
 
     const receipt = {

@@ -104,6 +104,53 @@ const YT_PD_IMAGE_OVERRIDES = {
     '/images/eee/kt1/cameo_l4_mary_stuart_clouet_miniature.jpg',
   '/images/eee/museum/museum_02_mary_stuart_silver_casket.jpg':
     '/images/eee/kt2/fotheringhay_trial_diagram_1586.jpg',
+  // Conflict in the Middle East (cme_new) — YouTube-only PD / CC BY 4.0 / Hub Original SVG swaps
+  '/images/cme_plate_king_david_etzel_1946.jpg':
+    '/images/cme_new/kt1/cme_l1_banner_jerusalem_king_david_ymca.jpg',
+  '/images/cme_new/cinema/cme_l3_suez_canal_convoy_1957.jpg':
+    '/images/cme_new/kt1/cme_l3_banner_suez_canal_transit.jpg',
+  '/images/upgraded/gcse-cw-cme/cme_l3_sinai_campaign_trenches_1956.jpg':
+    '/assets/cme_suez_crisis.jpg',
+  '/images/cme_samu_raid_halftracks_1966.jpg':
+    '/images/cme_new/kt2/cme_l4_cameo_eshkol_rabin_1964_67.jpg',
+  '/images/cme_new/cinema/cme_l5_golan_tanks_1967.jpg':
+    '/images/cme_plate_tel_katzir_golan_border.jpg',
+  '/images/cme_six_day_war_sinai_armour_1967.jpg':
+    '/images/upgraded/gcse-cw-cme/cme_l5_tal_armoured_division_sinai_1967.jpg',
+  '/images/cme_bar_lev_line_fortifications_1970.jpg':
+    '/images/cme_bar_lev_sam_cross_section.svg',
+  '/units/cme_new/assets/cme_bar_lev_line_fortifications_1970.jpg':
+    '/images/cme_bar_lev_sam_cross_section.svg',
+  '/images/cme_plate_amman_camp_black_september_1970.jpg':
+    '/units/cme_new/assets/cairo_ceasefire_nasser_arafat_hussein_1970.jpg',
+  '/images/upgraded/gcse-cw-cme/cme_l7_munich_olympic_village_1972.jpg':
+    '/images/cme_munich_1972_memorial_plaque.jpg',
+  '/images/cme_plate_munich_memorial_service_1972.jpg':
+    '/images/cme_golda_meir_knesset_oct_1972.jpg',
+  '/images/cme_yom_kippur_1973_map.png':
+    '/images/cme_gcse_map_1973_yom_kippur_war.svg',
+  '/units/cme_new/assets/cme_idf_coastal_advance_1982.jpg':
+    '/images/cme_unifil_lebanon_map.jpg',
+  '/images/cme_new/kt3/cme_l10_banner_ein_el_hilweh_children_1982.jpg':
+    '/images/cme_new/cinema/cme_l10_kahan_report_1983.jpg',
+  '/images/cme_new/kt3/cme_l10_iconic_el_buss_mother_1982.jpg':
+    '/images/cme_gcse_map_1982_lebanon_invasion.svg',
+  '/images/cme_new/cinema/cme_l11_idf_intifada_patrol_1988.jpg':
+    '/units/cme_new/assets/cme_intifada_gaza_dec1987_sharir.jpg',
+  '/images/cme_new/cinema/cme_l11_intifada_strikes_1988.jpg':
+    '/images/cme_new/kt3/cme_l11_banner_gaza_barricade_dec_1987.jpg',
+  '/images/cme_hamas_ahmed_yassin_gaza_1990.jpg':
+    '/images/cme_new/kt2/cme_l7_cameo_king_hussein_amman.jpg',
+  '/images/cme_new/cinema/cme_l11_un_geneva_hall_1988.jpg':
+    '/images/cme_arafat_strasbourg_1988.jpg',
+  '/images/cme_plate_jabalia_intifada_roadblock_1988.jpg':
+    '/images/cme_plate_reagan_shultz_diplomacy_1988.jpg',
+  '/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg':
+    '/images/cme_new/kt3/cme_parallel_jerusalem_prayer_feb1994.jpg',
+  '/images/cme_nobel_peace_prize_oslo_1994.jpg':
+    '/images/cme_new/kt3/cme_l11_cameo_oslo_ii_leaders_white_house_1995.jpg',
+  '/images/cme_plate_rabin_memorial_candles_1995.jpg':
+    '/units/cme_new/assets/cme_rabin_oslo2_sep1995_hadani.jpg',
 };
 
 const KT_VIDEO_CONFIG = {
@@ -225,6 +272,61 @@ const KT_VIDEO_CONFIG = {
     playlistId: 'PLUlz1lmf9bMw',
     shortsFunnel: [],
     tags: ['Early Elizabethan England', 'Elizabeth I', 'Religious Settlement 1559', 'Puritans', 'Mary Queen of Scots', 'Key Topic 1', 'Edexcel GCSE History', 'AQA GCSE History'],
+  },
+  'cme_new:all': {
+    ktTitle: 'Conflict in the Middle East, 1945–1995',
+    dateRange: '1945–1995',
+    preserveAppTitles: true,
+    thumbImage: '/images/cme_oslo_handshake_1993.jpg',
+    thumbObjectPosition: '56% 18%',
+    thumbPhotoWidth: '58%',
+    thumbPhotoLeft: '-3%',
+    thumbScrim: 'linear-gradient(90deg,rgba(5,8,17,0.04) 0%,rgba(5,8,17,0.08) 44%,rgba(5,8,17,0.92) 55%,#050811 63%)',
+    thumbRightWidth: '530px',
+    thumbRightOffset: '40px',
+    thumbBadge: 'COMPLETE UNIT • 1945–1995',
+    thumbHeadline: 'CONFLICT IN<br><span>THE MIDDLE</span><br>EAST',
+    thumbSubPill: 'ALL 13 LESSONS • 32 MINS',
+    thumbFooter: 'HISTORYSTEP • GCSE &amp; iGCSE',
+    seoTitle: 'Conflict in the Middle East (1945–1995) | Complete GCSE & iGCSE History Revision (Edexcel & CIE)',
+    playlistId: null,
+    shortsFunnel: [],
+    customDescriptionPrefix: [
+      '👉 FREE Interactive Revision Hub (Zero Login): https://historystep.co.uk/conflict-in-the-middle-east/',
+      'Interactive 60-second Quick Checks, 1-Min Recaps, flashcards, timelines, printable workbooks & Grade 9 exam practice for every chapter in this film.',
+      '🗝️ Try our free classroom History Escape Rooms: https://historystep.co.uk/escape-rooms/',
+      '',
+      'Complete 32-minute museum-grade revision film covering every turning point from the 1915–1939 British Mandate to the 1993–1995 Oslo Accords.',
+      '',
+      '📚 EXAM BOARDS COVERED:',
+      '• Pearson Edexcel GCSE History (1HI0/P5): Conflict in the Middle East, 1945–95 (Complete Unit)',
+      '• Pearson Edexcel International GCSE (4HI1): The Middle East: conflict, crisis and change, 1917–2012 (Core 1917–1995 arc)',
+      '• Cambridge IGCSE History (0470 / 0977): Depth Study G — Israelis and Palestinians since 1945 (1945–1995 arc)',
+    ].join('\n'),
+    customDescriptionFooter: [
+      'Independent educational publisher — not affiliated with or endorsed by Pearson Edexcel or Cambridge International.',
+    ].join('\n'),
+    endcardBadge: 'HistoryStep • Complete Unit Revision',
+    endcardHeadline: 'Conflict in the Middle East (1945–1995)',
+    endcardSub: 'Free Interactive Quick Checks, 1-Min Recaps, Printable Workbooks &amp; Grade 9 Exam Practice (Zero Login)',
+    endcardCta: 'historystep.co.uk/conflict-in-the-middle-east',
+    tags: [
+      'Conflict in the Middle East',
+      'Edexcel GCSE History',
+      '1HI0 P5',
+      'Edexcel iGCSE History',
+      '4HI1 Middle East',
+      'Cambridge IGCSE History',
+      '0470 Israelis and Palestinians',
+      'Suez Crisis 1956',
+      'Six Day War 1967',
+      'Yom Kippur War 1973',
+      'Camp David Accords',
+      'First Intifada',
+      'Oslo Accords 1993',
+      'HistoryStep',
+      'GCSE Revision 2027',
+    ],
   },
 };
 
@@ -418,6 +520,152 @@ const YT_BEAT_CAPTION_OVERRIDES = {
     sourceMeta: 'State Paper Diagram · Public Domain',
     caption: 'Elizabethan state diagram of Mary Stuart’s later trial, illustrating why keeping a Catholic rival in England posed lasting danger.',
   },
+  // Conflict in the Middle East (cme_new) — YouTube-only PD / CC BY 4.0 / Hub Original SVG caption alignments
+  'cme_new:1:b5:main': {
+    sourceTag: 'King David Hotel District · Jerusalem',
+    sourceMeta: 'Library of Congress (Matson) · Public Domain',
+    caption: 'Aerial panorama of the King David Hotel and YMCA tower in Jerusalem during the British Mandate era.',
+  },
+  'cme_new:3:b0:main': {
+    sourceTag: 'The Vital Canal · Suez Transit',
+    sourceMeta: 'Archival Photograph · CC BY 4.0',
+    caption: 'Merchant cargo ship Jalagouri and pilot launch transiting the Suez Canal.',
+  },
+  'cme_new:3:b1:main': {
+    sourceTag: 'Pilots & Sovereignty · Suez Canal',
+    sourceMeta: 'Archival Photograph · CC BY 4.0',
+    caption: 'Close view of the pilot launch leading freighter traffic through the Suez Canal waterway.',
+  },
+  'cme_new:3:b3:mid': {
+    sourceTag: 'Port Said Air Strikes · Nov 1956',
+    sourceMeta: 'Crown Copyright Expired · Public Domain',
+    caption: 'Aerial reconnaissance photograph of burning oil storage tanks at Port Said with Allied ships offshore, November 1956.',
+  },
+  'cme_new:3:b8:main': {
+    sourceTag: 'Changing Guard · Suez Canal',
+    sourceMeta: 'Archival Photograph · CC BY 4.0',
+    caption: 'International freighter traffic moving through the Suez Canal under Egyptian sovereignty.',
+  },
+  'cme_new:3:b9:main': {
+    sourceTag: 'Fragile Calm · Suez Waterway',
+    sourceMeta: 'Archival Photograph · CC BY 4.0',
+    caption: 'Canal shipping linking the 1957 settlement to the countdown toward the 1967 war.',
+  },
+  'cme_new:4:b4:main': {
+    sourceTag: 'Israeli Security Leadership · 1964–67',
+    sourceMeta: 'Israel State Archive · Public Domain',
+    caption: 'Prime Minister Levi Eshkol conferring with IDF Chief of Staff Yitzhak Rabin before the 1967 crisis.',
+  },
+  'cme_new:5:b6:main': {
+    sourceTag: 'Golan Heights Frontier · Northern Border',
+    sourceMeta: 'Historical Archive · Public Domain',
+    caption: 'Agricultural valley directly beneath the towering Golan Heights ridge along Israel’s northern frontier.',
+  },
+  'cme_new:5:b7:main': {
+    sourceTag: 'Six Days Across Three Fronts · 1967',
+    sourceMeta: 'Israel State Archive · Public Domain',
+    caption: 'Israeli armoured units and infantry advancing across the Sinai desert during the June 1967 Six-Day War.',
+  },
+  'cme_new:6:b6:main': {
+    sourceTag: 'Bar-Lev Line & SAM Defences',
+    sourceMeta: 'HistoryStep Original Diagram',
+    caption: 'Tactical cross-section of Egypt’s SAM belt and the fortified Bar-Lev sand ramparts along the Suez Canal.',
+  },
+  'cme_new:6:b7:main': {
+    sourceTag: 'Words vs Concrete · 1967–70',
+    sourceMeta: 'HistoryStep Original Diagram',
+    caption: 'Engineering diagram illustrating the fortified Suez defences built after diplomatic stalemate followed Resolution 242.',
+  },
+  'cme_new:7:b3:mid': {
+    sourceTag: 'Cairo Ceasefire Talks · Sept 1970',
+    sourceMeta: 'Egyptian Archive · Public Domain',
+    caption: 'President Nasser brokering a ceasefire in Cairo between Yasser Arafat and King Hussein of Jordan during Black September.',
+  },
+  'cme_new:7:b4:mid': {
+    sourceTag: 'Munich Memorial Plaque · 1972',
+    sourceMeta: 'Munich Connollystrasse · CC BY 3.0',
+    caption: 'Marble memorial plaque at 31 Connollystrasse commemorating the eleven Israeli athletes murdered at Munich, 1972.',
+  },
+  'cme_new:7:b5:mid': {
+    sourceTag: 'Golda Meir at the Knesset · Oct 1972',
+    sourceMeta: 'National Library of Israel · CC BY 4.0',
+    caption: 'Israeli Prime Minister Golda Meir addressing the Knesset in Jerusalem in October 1972 following the Munich attack.',
+  },
+  'cme_new:8:b6:main': {
+    sourceTag: 'Yom Kippur War · Oct 1973 Map',
+    sourceMeta: 'HistoryStep Original GIS Map',
+    caption: 'Cartographic map of Egyptian and Syrian advances and Israeli counter-crossings during the October 1973 war.',
+  },
+  'cme_new:10:b0:main': {
+    sourceTag: 'Southern Lebanon Checkpoint · UNIFIL',
+    sourceMeta: 'UN / US Federal Archive · Public Domain',
+    caption: 'UNIFIL peacekeeping checkpoint gate (Post 7-15) controlling movement across the Southern Lebanon buffer zone.',
+  },
+  'cme_new:10:b1:main': {
+    sourceTag: 'Lebanon Buffer Zone · Post 7-15',
+    sourceMeta: 'UN / US Federal Archive · Public Domain',
+    caption: 'Close view of soldiers and civilians passing through the UNIFIL checkpoint barrier in Southern Lebanon.',
+  },
+  'cme_new:10:b5:main': {
+    sourceTag: 'Kahan Commission Report · Feb 1983',
+    sourceMeta: 'State of Israel · Public Domain',
+    caption: 'Official cover of the Kahan Commission Inquiry Report investigating the Sabra and Shatila massacre.',
+  },
+  'cme_new:10:b6:mid': {
+    sourceTag: '1982 Lebanon Invasion · Map',
+    sourceMeta: 'HistoryStep Original GIS Map',
+    caption: 'Map tracing the 1982 Israeli advance north to Beirut and the subsequent withdrawal to the southern security zone.',
+  },
+  'cme_new:10:b8:main': {
+    sourceTag: 'Counting Lebanon’s Costs · 1982–85',
+    sourceMeta: 'UN / US Federal Archive · Public Domain',
+    caption: 'Southern Lebanon checkpoint marking the limits of military intervention and the fragile buffer zone left behind.',
+  },
+  'cme_new:10:b9:main': {
+    sourceTag: 'Spark in Gaza Ahead · 1985–87',
+    sourceMeta: 'UN / US Federal Archive · Public Domain',
+    caption: 'With the PLO expelled from Beirut, political struggle shifted sharply back inside Gaza and the West Bank.',
+  },
+  'cme_new:11:b3:main': {
+    sourceTag: 'First Intifada · Gaza, Dec 1987',
+    sourceMeta: 'National Library of Israel · CC BY 4.0',
+    caption: 'Israeli soldiers facing Palestinian demonstrators raising a flag behind coiled barbed wire in Gaza, December 1987.',
+  },
+  'cme_new:11:b3:mid': {
+    sourceTag: 'Gaza Street Barricades · Dec 1987',
+    sourceMeta: 'National Library of Israel · CC BY 4.0',
+    caption: 'Shuttered shopfronts, stones, oil-drum barricades, and burning tyre smoke during the First Intifada in Gaza.',
+  },
+  'cme_new:11:b4:main': {
+    sourceTag: 'King Hussein of Jordan · Disengagement',
+    sourceMeta: 'Royal Hashemite Archive · Public Domain',
+    caption: 'King Hussein of Jordan addressing reporters; in July 1988 he severed Jordan’s legal claims to the West Bank.',
+  },
+  'cme_new:11:b5:main': {
+    sourceTag: 'Yasser Arafat · Europe, 1988',
+    sourceMeta: 'European Parliament · Reuse Licensed',
+    caption: 'PLO Chairman Yasser Arafat during his 1988 diplomatic outreach in Europe, the same year as his Geneva UN speech.',
+  },
+  'cme_new:11:b6:mid': {
+    sourceTag: 'US Diplomatic Talks · 1988',
+    sourceMeta: 'US Federal Archive (NARA) · Public Domain',
+    caption: 'US President Ronald Reagan conferring with Secretary of State George Shultz on Middle East diplomatic shifts.',
+  },
+  'cme_new:11:b7:main': {
+    sourceTag: 'Jerusalem Prayers · Feb 1994',
+    sourceMeta: 'National Library of Israel · CC BY 4.0',
+    caption: 'Palestinian worshippers gathered across Haram al-Sharif beside the golden Dome of the Rock in Jerusalem.',
+  },
+  'cme_new:12:b4:main': {
+    sourceTag: 'Oslo II Leaders · White House, 1995',
+    sourceMeta: 'Clinton Library (NARA) · Public Domain',
+    caption: 'Rabin, Mubarak, King Hussein, Clinton, and Arafat preparing for the Oslo II signing ceremony at the White House.',
+  },
+  'cme_new:12:b6:mid': {
+    sourceTag: 'Yitzhak & Leah Rabin · Sept 1995',
+    sourceMeta: 'National Library of Israel · CC BY 4.0',
+    caption: 'Prime Minister Yitzhak Rabin and Leah Rabin travelling to Washington to sign the Oslo II interim accord.',
+  },
 };
 
 const MIME = {
@@ -538,7 +786,7 @@ function getRightsStatus(byFile, imgUrl) {
   if (!rec) return { registered: false, isBySa: false, label: 'UNREGISTERED' };
   const raw = JSON.stringify(rec);
   const label = String(rec.rights_status || rec.rights_tier || rec.license || rec.licence || rec.copyright_status || 'Registered');
-  const isBySa = /BY-SA/i.test(raw);
+  const isBySa = /BY-SA|Share-?Alike/i.test(raw);
   return { registered: true, isBySa, label };
 }
 
@@ -590,7 +838,10 @@ function validateYouTubeImageCompliance(selectedLessons, byFile) {
   return { totalUnique: seen.size, swaps, failures };
 }
 
-function selectKeyTopicLessons(unitDoc, cinemaLessons, ktNum, explicitNums) {
+function selectKeyTopicLessons(unitDoc, cinemaLessons, ktNum, explicitNums, isWholeUnit = false) {
+  if (isWholeUnit) {
+    return [...cinemaLessons];
+  }
   if (explicitNums && explicitNums.length) {
     return explicitNums.map((num) => {
       const cl = cinemaLessons.find((x) => Number(x.num) === num) || cinemaLessons[num - 1];
@@ -701,6 +952,7 @@ async function renderLessonSegment({
   baseUrl,
   unitId,
   ktNum,
+  isWholeUnit = false,
   partIdx,
   totalParts,
   cinemaLesson,
@@ -789,10 +1041,14 @@ async function renderLessonSegment({
   });
 
   await frame.evaluate(
-    async ({ ktNum: k, partIdx: p, totalParts: tp }) => {
+    async ({ ktNum: k, isWholeUnit: wu, partIdx: p, totalParts: tp }) => {
       document.body.dataset.view = 'story';
       const stepPill = document.querySelector('.brand-step-pill');
-      if (stepPill) stepPill.textContent = `HistoryStep • Key Topic ${k} • Part ${p} of ${tp}`;
+      if (stepPill) {
+        stepPill.textContent = wu
+          ? `HistoryStep • Complete Unit • Chapter ${p} of ${tp}`
+          : `HistoryStep • Key Topic ${k} • Part ${p} of ${tp}`;
+      }
 
       // Strip redundant parenthetical date suffix when title already contains a year
       const tbTitle = document.querySelector('.tb-title');
@@ -871,7 +1127,7 @@ async function renderLessonSegment({
         )
       );
     },
-    { ktNum, partIdx, totalParts }
+    { ktNum, isWholeUnit, partIdx, totalParts }
   );
   await new Promise((r) => setTimeout(r, 200));
 
@@ -1009,18 +1265,21 @@ async function renderHtmlCardPng({ browser, html, width, height, outPath, isJpg 
   await page.close();
 }
 
-function makeBumperHtml({ ktNum, partIdx, totalParts, title, dates }) {
+function makeBumperHtml({ ktNum, isWholeUnit = false, partIdx, totalParts, title, dates }) {
+  const pillText = isWholeUnit
+    ? `Complete Unit • Chapter ${partIdx} of ${totalParts}`
+    : `Key Topic ${ktNum} • Part ${partIdx} of ${totalParts}`;
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&family=Lora:wght@700&display=swap');
   *{box-sizing:border-box;margin:0;padding:0;}
   body{width:1920px;height:1080px;background:radial-gradient(circle at 24% 18%,#132246 0%,#050811 72%);color:#f8fafc;font-family:'Inter',system-ui,sans-serif;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:96px;}
   .pill{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,#f59e0b,#ea580c);color:#050811;font-size:28px;font-weight:900;letter-spacing:0.08em;text-transform:uppercase;padding:12px 30px;border-radius:999px;margin-bottom:44px;}
-  .title{font-family:'Lora',Georgia,serif;font-size:74px;line-height:1.14;font-weight:700;color:#ffffff;max-width:1420px;margin-bottom:28px;}
+  .title{font-family:'Lora',Georgia,serif;font-size:66px;line-height:1.16;font-weight:700;color:#ffffff;max-width:1480px;margin-bottom:28px;}
   .dates{font-size:32px;font-weight:800;color:#7dd3fc;letter-spacing:0.04em;margin-bottom:44px;}
   .bar{width:180px;height:7px;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#fbbf24);margin-bottom:36px;}
   .brand{font-size:24px;font-weight:800;color:#94a3b8;letter-spacing:0.14em;text-transform:uppercase;}
   </style></head><body>
-    <div class="pill">Key Topic ${ktNum} • Part ${partIdx} of ${totalParts}</div>
+    <div class="pill">${escHtml(pillText)}</div>
     <div class="title">${escHtml(title)}</div>
     ${dates ? `<div class="dates">${escHtml(dates)}</div>` : ''}
     <div class="bar"></div>
@@ -1028,7 +1287,10 @@ function makeBumperHtml({ ktNum, partIdx, totalParts, title, dates }) {
   </body></html>`;
 }
 
-function makeEndcardHtml({ ktNum, ktTitle }) {
+function makeEndcardHtml({ ktNum, ktTitle, badgeText, subText, ctaText }) {
+  const badge = badgeText || `HistoryStep • Key Topic ${ktNum} Complete`;
+  const sub = subText || 'Free Interactive Quick Checks, Printable Workbooks &amp; Grade 9 Exam Practice';
+  const cta = ctaText || 'historystep.co.uk';
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@600;800;900&family=Lora:wght@700&display=swap');
   *{box-sizing:border-box;margin:0;padding:0;}
@@ -1040,25 +1302,26 @@ function makeEndcardHtml({ ktNum, ktTitle }) {
   .endscreen-zone{margin-top:auto;width:100%;display:flex;justify-content:center;align-items:flex-end;padding-bottom:18px;}
   .mid-note{font-size:24px;font-weight:700;color:#7dd3fc;letter-spacing:0.04em;}
   </style></head><body>
-    <div class="badge">HistoryStep • Key Topic ${ktNum} Complete</div>
+    <div class="badge">${escHtml(badge)}</div>
     <div class="headline">${escHtml(ktTitle)}</div>
-    <div class="sub">Free Interactive Quick Checks, Printable Workbooks &amp; Grade 9 Exam Practice</div>
-    <div class="cta">historystep.co.uk</div>
+    <div class="sub">${sub}</div>
+    <div class="cta">${escHtml(cta)}</div>
     <div class="endscreen-zone">
       <div class="mid-note">@historystep</div>
     </div>
   </body></html>`;
 }
 
-function makeThumbnailHtml({ ktNum, dateRange, headline, subPill, footerText = 'HISTORYSTEP • EDEXCEL &amp; AQA', imgDataUrl }) {
+function makeThumbnailHtml({ ktNum, badgeText, dateRange, headline, subPill, footerText = 'HISTORYSTEP • EDEXCEL &amp; AQA', objectPosition = '52% 24%', photoWidth = '62%', photoLeft = '0', scrim = 'linear-gradient(90deg,rgba(5,8,17,0.06) 0%,rgba(5,8,17,0.24) 40%,rgba(5,8,17,0.95) 58%,#050811 72%)', rightWidth = '610px', rightOffset = '54px', imgDataUrl }) {
+  const pill = badgeText || `KEY TOPIC ${ktNum} • ${escHtml(dateRange)}`;
   return `<!doctype html><html><head><meta charset="utf-8"><style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&display=swap');
   *{box-sizing:border-box;margin:0;padding:0;}
   body{width:1280px;height:720px;background:#050811;font-family:'Inter',Arial,sans-serif;position:relative;overflow:hidden;}
-  .photo{position:absolute;left:0;top:0;width:62%;height:100%;object-fit:cover;object-position:52% 24%;filter:contrast(1.16) brightness(0.95);}
-  .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,8,17,0.08) 0%,rgba(5,8,17,0.35) 36%,rgba(5,8,17,0.96) 56%,#050811 72%);}
+  .photo{position:absolute;left:${escHtml(photoLeft)};top:0;width:${escHtml(photoWidth)};height:100%;object-fit:cover;object-position:${escHtml(objectPosition)};filter:contrast(1.14) brightness(0.97);}
+  .scrim{position:absolute;inset:0;background:${scrim};}
   .border-frame{position:absolute;inset:0;border:8px solid #f59e0b;pointer-events:none;}
-  .right{position:absolute;right:54px;top:52px;bottom:48px;width:610px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;}
+  .right{position:absolute;right:${escHtml(rightOffset)};top:52px;bottom:48px;width:${escHtml(rightWidth)};display:flex;flex-direction:column;justify-content:center;align-items:flex-start;}
   .kt-pill{background:#f59e0b;color:#050811;font-size:28px;font-weight:900;letter-spacing:0.06em;text-transform:uppercase;padding:10px 24px;border-radius:12px;margin-bottom:24px;}
   .h1{font-size:112px;line-height:0.95;font-weight:900;color:#ffffff;letter-spacing:-0.03em;text-transform:uppercase;text-shadow:0 6px 24px rgba(0,0,0,0.9);margin-bottom:28px;}
   .h1 span{color:#fbbf24;}
@@ -1069,7 +1332,7 @@ function makeThumbnailHtml({ ktNum, dateRange, headline, subPill, footerText = '
     <div class="scrim"></div>
     <div class="border-frame"></div>
     <div class="right">
-      <div class="kt-pill">KEY TOPIC ${ktNum} • ${escHtml(dateRange)}</div>
+      <div class="kt-pill">${pill}</div>
       <div class="h1">${headline}</div>
       <div class="sub">${escHtml(subPill)}</div>
       <div class="foot">${footerText}</div>
@@ -1198,7 +1461,8 @@ async function runPool(items, concurrency, workerFn) {
 async function main() {
   const { flags, positional } = parseCliArgs(process.argv.slice(2));
   const unitId = positional[0] || 'weimar_nazi_germany';
-  const ktNum = Number(flags.kt || 2);
+  const isWholeUnit = Boolean(flags.all);
+  const ktNum = isWholeUnit ? 0 : Number(flags.kt || 2);
   const fps = Math.max(2, Math.min(24, Number(flags.fps || 24)));
   const concurrency = Math.max(1, Math.min(4, Number(flags.concurrency || 2)));
   const testClipSpec = flags['test-clip'] ? String(flags['test-clip']).trim() : null;
@@ -1208,7 +1472,7 @@ async function main() {
     ? String(flags.lessons)
         .split(',')
         .map((s) => parseInt(s.trim(), 10))
-        .filter((n) => Number.isFinite(n) && n >= 1)
+        .filter((n) => Number.isFinite(n) && n >= 0)
     : null;
 
   execFileSync('ffmpeg', ['-version'], { stdio: 'ignore' });
@@ -1231,13 +1495,15 @@ async function main() {
 
   const cinemaDoc = JSON.parse(fs.readFileSync(cinemaPath, 'utf8'));
   const unitDoc = fs.existsSync(unitPath) ? JSON.parse(fs.readFileSync(unitPath, 'utf8')) : { lessons: [] };
-  const selected = selectKeyTopicLessons(unitDoc, cinemaDoc.lessons || [], ktNum, explicitNums);
+  const unitLessons = Array.isArray(unitDoc.lessons) ? unitDoc.lessons : [];
+  const selected = selectKeyTopicLessons(unitDoc, cinemaDoc.lessons || [], ktNum, explicitNums, isWholeUnit);
 
   // Step 1: Strict CC BY-SA & registration pre-flight gate
   const rightsByFile = buildRightsIndex();
   const audit = validateYouTubeImageCompliance(selected, rightsByFile);
 
-  console.log(`\n🛡️  YouTube Rights Gate — ${unitId} KT${ktNum} (${selected.length} lessons, ${audit.totalUnique} unique images)`);
+  const scopeLabel = isWholeUnit ? `${unitId} COMPLETE UNIT` : `${unitId} KT${ktNum}`;
+  console.log(`\n🛡️  YouTube Rights Gate — ${scopeLabel} (${selected.length} lessons, ${audit.totalUnique} unique images)`);
   for (const sw of audit.swaps) {
     console.log(`   🔁 PD Swap (Step ${sw.lessonNum}): ${sw.from} [${sw.fromLic}] -> ${sw.to} [${sw.toLic}]`);
   }
@@ -1248,12 +1514,15 @@ async function main() {
   }
   console.log('   ✅ 0 CC BY-SA / 0 Unregistered images remaining.');
 
-  const ktCfg = KT_VIDEO_CONFIG[`${unitId}:${ktNum}`] || null;
-  const ktRawTitle = ktCfg?.ktTitle || seo.keyTopics?.[String(ktNum)] || `Key Topic ${ktNum}`;
-  const ktSlug = safeFileSlug(ktRawTitle.replace(/,?\s*c?\.?\d{4}.*$/, ''), 30);
+  const ktKey = isWholeUnit ? `${unitId}:all` : `${unitId}:${ktNum}`;
+  const ktCfg = KT_VIDEO_CONFIG[ktKey] || null;
+  const ktRawTitle = ktCfg?.ktTitle || (isWholeUnit ? (unitDoc.title || seo.titleSuffix) : seo.keyTopics?.[String(ktNum)] || `Key Topic ${ktNum}`);
+  const ktSlug = safeFileSlug(ktRawTitle.replace(/,?\s*c?\.?\d{4}.*$/, ''), 32);
   const ktDates = ktCfg?.dateRange || extractDateBadge(ktRawTitle) || 'Revision';
   const shortDates = ktDates.replace(/[–-]/g, '-').replace(/c\./gi, '').replace(/-(\d{2})(\d{2})/, '-$2');
-  const folderName = `CINEMA_V3_KT${ktNum}_${ktSlug}_${shortDates}`;
+  const folderName = isWholeUnit
+    ? `CINEMA_V3_COMPLETE_${ktSlug}_${shortDates}`
+    : `CINEMA_V3_KT${ktNum}_${ktSlug}_${shortDates}`;
   const outDir = path.join(ROOT, 'exports', 'youtube', unitId, folderName);
   fs.mkdirSync(outDir, { recursive: true });
 
@@ -1266,8 +1535,15 @@ async function main() {
     if (!fs.existsSync(mp3Path)) throw new Error(`Missing MP3: ${mp3Path}`);
     const dur = getAudioDurationSec(mp3Path);
     if (idx > 0) cursor += BUMPER_SEC;
-    const ul = (unitDoc.lessons || [])[num - 1] || {};
-    const title = stripKtTitlePrefix(ul.title || cl.shortTitle || `Part ${idx + 1}`);
+    const allIdx = (cinemaDoc.lessons || []).indexOf(cl);
+    const ul =
+      unitLessons.find((u) => u && u.id === cl.lessonId) ||
+      (allIdx >= 0 ? unitLessons[allIdx] : null) ||
+      unitLessons[idx] ||
+      unitLessons[num - 1] ||
+      {};
+    const rawTitle = cl.title || ul.title || cl.shortTitle || `Part ${idx + 1}`;
+    const title = ktCfg?.preserveAppTitles ? String(rawTitle).trim() : stripKtTitlePrefix(ul.title || cl.shortTitle || `Part ${idx + 1}`);
     const partInfo = {
       partIdx: idx + 1,
       num,
@@ -1287,7 +1563,8 @@ async function main() {
   console.log(`⏱️  Expected Duration: ${fmtChapterTime(expectedTotal)} (${expectedTotal.toFixed(2)}s across ${dryParts.length} parts + ${dryParts.length - 1} bumpers + ${OUTRO_SEC}s endcard)`);
   console.log('📖 Chapters:');
   dryParts.forEach((p) => {
-    console.log(`   ${fmtChapterTime(p.startOffsetSec)} Part ${p.partIdx}: ${p.title} (${p.durSec.toFixed(1)}s)`);
+    const chLabel = ktCfg?.preserveAppTitles ? p.title : `Part ${p.partIdx}: ${p.title}`;
+    console.log(`   ${fmtChapterTime(p.startOffsetSec)} ${chLabel} (${p.durSec.toFixed(1)}s)`);
   });
 
   if (dryRun) {
@@ -1296,7 +1573,20 @@ async function main() {
   }
 
   if (!fs.existsSync(BRAND_OUTRO_WAV)) {
-    throw new Error(`Missing brand sonic outro asset: ${BRAND_OUTRO_WAV}`);
+    fs.mkdirSync(path.dirname(BRAND_OUTRO_WAV), { recursive: true });
+    console.log(`🎵 Synthesizing gentle 8.5s warm resolve outro -> ${BRAND_OUTRO_WAV}`);
+    execFileSync(
+      'ffmpeg',
+      [
+        '-y',
+        '-loglevel', 'error',
+        '-f', 'lavfi',
+        '-i', `aevalsrc=0.18*sin(2*PI*146.83*t)+0.13*sin(2*PI*220*t)+0.10*sin(2*PI*293.66*t)+0.07*sin(2*PI*369.99*t):s=48000:d=${OUTRO_SEC.toFixed(1)}`,
+        '-af', `lowpass=f=1400,afade=t=in:st=0:d=1.0,afade=t=out:st=${(OUTRO_SEC - 2.8).toFixed(2)}:d=2.8,aformat=sample_fmts=s16:sample_rates=48000:channel_layouts=stereo`,
+        BRAND_OUTRO_WAV,
+      ],
+      { stdio: 'inherit' }
+    );
   }
 
   const thumbPath = path.join(outDir, `${folderName}_thumb.jpg`);
@@ -1331,10 +1621,17 @@ async function main() {
       outPath: thumbPath,
       html: makeThumbnailHtml({
         ktNum,
+        badgeText: ktCfg?.thumbBadge || null,
         dateRange: ktDates,
         headline: thumbHeadline,
-        subPill: `COMPLETE ${Math.round(expectedTotal / 60)}-MIN GCSE REVISION`,
+        subPill: ktCfg?.thumbSubPill || `COMPLETE ${Math.round(expectedTotal / 60)}-MIN GCSE REVISION`,
         footerText: ktCfg?.thumbFooter || 'HISTORYSTEP • EDEXCEL &amp; AQA',
+        objectPosition: ktCfg?.thumbObjectPosition || '52% 24%',
+        photoWidth: ktCfg?.thumbPhotoWidth || '62%',
+        photoLeft: ktCfg?.thumbPhotoLeft || '0',
+        scrim: ktCfg?.thumbScrim || undefined,
+        rightWidth: ktCfg?.thumbRightWidth || '610px',
+        rightOffset: ktCfg?.thumbRightOffset || '54px',
         imgDataUrl: `data:${imgMime};base64,${imgB64}`,
       }),
     });
@@ -1356,6 +1653,7 @@ async function main() {
         baseUrl,
         unitId,
         ktNum,
+        isWholeUnit,
         partIdx: 1,
         totalParts: dryParts.length,
         cinemaLesson: cl,
@@ -1383,6 +1681,7 @@ async function main() {
         baseUrl,
         unitId,
         ktNum,
+        isWholeUnit,
         partIdx: p.partIdx,
         totalParts: dryParts.length,
         cinemaLesson: p.lesson,
@@ -1408,10 +1707,11 @@ async function main() {
           outPath: bumperPng,
           html: makeBumperHtml({
             ktNum,
+            isWholeUnit,
             partIdx: p.partIdx,
             totalParts: dryParts.length,
-            title: p.title.replace(/,?\s*\d{4}(?:\s*[–-]\s*\d{4})?$/, ''),
-            dates: p.dates,
+            title: ktCfg?.preserveAppTitles ? p.title : p.title.replace(/,?\s*\d{4}(?:\s*[–-]\s*\d{4})?$/, ''),
+            dates: ktCfg?.preserveAppTitles ? '' : p.dates,
           }),
         });
         const actualBumperDur = encodeStaticPngSegment(bumperPng, BUMPER_SEC, bumperMkv);
@@ -1433,7 +1733,13 @@ async function main() {
       width: 1920,
       height: 1080,
       outPath: endcardPng,
-      html: makeEndcardHtml({ ktNum, ktTitle: ktRawTitle }),
+      html: makeEndcardHtml({
+        ktNum,
+        ktTitle: ktCfg?.endcardHeadline || ktRawTitle,
+        badgeText: ktCfg?.endcardBadge || null,
+        subText: ktCfg?.endcardSub || null,
+        ctaText: ktCfg?.endcardCta || null,
+      }),
     });
     const actualOutroDur = encodeStaticPngSegment(endcardPng, OUTRO_SEC, endcardMkv, BRAND_OUTRO_WAV);
     segmentPaths.push(endcardMkv);
@@ -1482,55 +1788,78 @@ async function main() {
     // Write UPLOAD_METADATA.json & UPLOAD_GUIDE.md
     const chaptersText = actualPartsMeta
       .map((p) => `${fmtChapterTime(p.startOffsetSec)} ${p.title}`)
-      .concat(`${fmtChapterTime(actualCursor)} Free Practice & Workbooks (historystep.co.uk)`)
+      .concat(
+        isWholeUnit
+          ? []
+          : `${fmtChapterTime(actualCursor)} Free Practice & Workbooks (historystep.co.uk)`
+      )
       .join('\n');
 
     const seoTitle =
       ktCfg?.seoTitle || `${ktRawTitle} | Complete GCSE Key Topic ${ktNum} Revision — ${seo.titleSuffix}`;
 
-    const description = [
-      `Complete ${Math.round(actualTotal / 60)}-minute GCSE revision walkthrough of ${ktRawTitle}, covering every key turning point for ${seo.examCodes}.`,
-      '',
-      `👉 Practise interactive Quick Checks, printable workbooks, and Grade 9 exam stems free at: ${seo.unitUrl || 'https://historystep.co.uk/'}`,
-      '',
-      '⏱️ CHAPTERS:',
-      chaptersText,
-      '',
-      '🏛️ ARCHIVAL PROVENANCE:',
-      'All historical photographs, paintings, manuscripts, cartoons, and printed sources are verified Public Domain / CC0 / CC BY holdings.',
-      '',
-      seo.hashtags,
-    ].join('\n');
+    const description = ktCfg?.customDescriptionPrefix
+      ? [
+          ktCfg.customDescriptionPrefix,
+          '',
+          '⏱️ CHAPTERS:',
+          chaptersText,
+          '',
+          '🏛️ ARCHIVAL PROVENANCE:',
+          'All historical photographs, paintings, manuscripts, maps, and printed sources are verified Public Domain / CC0 / CC BY / Hub Original holdings.',
+          ...(ktCfg.customDescriptionFooter ? ['', ktCfg.customDescriptionFooter] : []),
+          '',
+          seo.hashtags,
+        ].join('\n')
+      : [
+          `Complete ${Math.round(actualTotal / 60)}-minute GCSE revision walkthrough of ${ktRawTitle}, covering every key turning point for ${seo.examCodes}.`,
+          '',
+          `👉 Practise interactive Quick Checks, printable workbooks, and Grade 9 exam stems free at: ${seo.unitUrl || 'https://historystep.co.uk/'}`,
+          '',
+          '⏱️ CHAPTERS:',
+          chaptersText,
+          '',
+          '🏛️ ARCHIVAL PROVENANCE:',
+          'All historical photographs, paintings, manuscripts, cartoons, and printed sources are verified Public Domain / CC0 / CC BY holdings.',
+          '',
+          seo.hashtags,
+        ].join('\n');
 
     const shortsFunnel = ktCfg?.shortsFunnel || [];
 
     const metadata = {
       unitId,
-      ktNum,
+      ktNum: isWholeUnit ? 'ALL' : ktNum,
       ktTitle: ktRawTitle,
       folderName,
       mp4Path: finalMp4,
       srtPath,
       thumbPath,
       durationSec: Number(actualTotal.toFixed(2)),
-      playlistId: ktCfg?.playlistId || null,
-      playlistTitle: seo.playlist,
+      playlistId: isWholeUnit ? null : ktCfg?.playlistId || null,
+      playlistTitle: isWholeUnit ? null : seo.playlist,
       seoTitle,
       description,
-      tags: [
-        'GCSE History',
-        ...(ktCfg?.tags || [ktRawTitle, `Key Topic ${ktNum}`]),
-        'HistoryStep',
-        'GCSE Revision 2027',
-      ],
+      tags: isWholeUnit
+        ? [...(ktCfg?.tags || ['GCSE History', ktRawTitle, 'HistoryStep'])]
+        : [
+            'GCSE History',
+            ...(ktCfg?.tags || [ktRawTitle, `Key Topic ${ktNum}`]),
+            'HistoryStep',
+            'GCSE Revision 2027',
+          ],
       pdSwapsApplied: audit.swaps,
       shortsFunnelReadyToLink: shortsFunnel,
     };
 
+    const pinnedCommentSection = isWholeUnit
+      ? `\n## Ready-to-Pin Comment (When Published)\n\`\`\`text\n📌 FREE interactive revision for every single chapter in this film (zero login): ${seo.unitUrl || 'https://historystep.co.uk/'}\nIncludes 60-second Quick Checks, 1-Min Recaps, flashcards, timelines, printable workbooks & Grade 9 exam practice.\n\nWhich chapter are you revising first? Drop your exam board (Edexcel 1HI0, Edexcel iGCSE 4HI1, or Cambridge 0470) below!\n\`\`\`\n`
+      : '';
+
     fs.writeFileSync(path.join(outDir, 'UPLOAD_METADATA.json'), JSON.stringify(metadata, null, 2) + '\n', 'utf8');
     fs.writeFileSync(
       path.join(outDir, 'UPLOAD_GUIDE.md'),
-      `# YouTube Upload Guide — ${folderName}\n\n- **Title:** ${seoTitle}\n- **Playlist:** ${seo.playlist} (\`${metadata.playlistId || 'TBD'}\`)\n- **MP4:** \`${finalMp4}\`\n- **SRT:** \`${srtPath}\`\n- **Thumbnail:** \`${thumbPath}\`\n- **YouTube Rights Gate:** Passed (**${audit.totalUnique}** unique images, **0** \`CC BY-SA\`, **${audit.swaps.length}** PD swaps applied in-memory)\n\n## Description\n\`\`\`text\n${description}\n\`\`\`\n\n## Shorts Funnel Ready to Link (Related Video)\n${shortsFunnel.map((s) => `- \`${s.videoId}\` — ${s.title}`).join('\n') || '- None mapped'}\n`,
+      `# YouTube Upload Guide — ${folderName}\n\n- **Title:** ${seoTitle}\n- **Playlist:** ${isWholeUnit ? 'Hold until approved Public' : `${seo.playlist} (\`${metadata.playlistId || 'TBD'}\`)`}\n- **MP4:** \`${finalMp4}\`\n- **SRT:** \`${srtPath}\`\n- **Thumbnail:** \`${thumbPath}\`\n- **YouTube Rights Gate:** Passed (**${audit.totalUnique}** unique images, **0** \`CC BY-SA\`, **${audit.swaps.length}** PD swaps applied in-memory)\n\n## Description\n\`\`\`text\n${description}\n\`\`\`\n${pinnedCommentSection}\n## Shorts Funnel Ready to Link (Related Video)\n${shortsFunnel.map((s) => `- \`${s.videoId}\` — ${s.title}`).join('\n') || '- None mapped'}\n`,
       'utf8'
     );
 
