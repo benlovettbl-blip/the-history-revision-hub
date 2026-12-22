@@ -1148,6 +1148,274 @@ export const OCR_ATLAS_CONFIGS = {
   },
 };
 
+// Dedicated 100% offline urban topography plan for Foundations of Rome (4.0 km × 2.7 km = 200 SVG units/km)
+const ROME_CITY_PLAN = {
+  vbW: 800,
+  vbH: 540,
+  unitsPerKm: 200,
+  sites: {
+    'Palatine Hill (Romulean Huts)': {
+      x: 394,
+      y: 324,
+      lx: 410,
+      ly: 336,
+      align: 'start',
+      short: 'Palatine Hill (Huts)',
+      cam: { x: 405, y: 300, w: 520 },
+    },
+    'Quirinal Hill & Sabine Settlements': {
+      x: 494,
+      y: 132,
+      lx: 510,
+      ly: 136,
+      align: 'start',
+      short: 'Quirinal Hill (Sabines)',
+      cam: { x: 470, y: 195, w: 540 },
+    },
+    'Temple of Vesta & Regia (Forum)': {
+      x: 438,
+      y: 268,
+      lx: 454,
+      ly: 274,
+      align: 'start',
+      short: 'Temple of Vesta & Regia',
+      cam: { x: 420, y: 270, w: 500 },
+    },
+    'Cloaca Maxima & Circus Maximus': {
+      x: 376,
+      y: 386,
+      lx: 392,
+      ly: 379,
+      align: 'start',
+      short: 'Circus Maximus',
+      cam: { x: 405, y: 348, w: 540 },
+    },
+    'Servian Walls & Aventine Temple of Diana': {
+      x: 364,
+      y: 456,
+      lx: 382,
+      ly: 460,
+      align: 'start',
+      short: 'Aventine Temple of Diana',
+      cam: { x: 440, y: 340, w: 660 },
+    },
+    'Temple of Jupiter Optimus Maximus': {
+      x: 326,
+      y: 250,
+      lx: 312,
+      ly: 244,
+      align: 'end',
+      short: 'Temple of Jupiter',
+      cam: { x: 375, y: 265, w: 520 },
+    },
+    'Silva Arsia & Janiculum Hill': {
+      x: 130,
+      y: 286,
+      lx: 130,
+      ly: 264,
+      align: 'middle',
+      short: 'Janiculum Hill',
+      cam: { x: 280, y: 285, w: 560 },
+    },
+    'Comitium & Rostra (Twelve Tables)': {
+      x: 382,
+      y: 240,
+      lx: 396,
+      ly: 222,
+      align: 'start',
+      short: 'Comitium & Twelve Tables',
+      cam: { x: 405, y: 270, w: 560 },
+    },
+  },
+  hills: [
+    {
+      name: 'JANICULUM',
+      outer: 'M 72,188 C 118,176 156,214 166,274 C 174,334 162,388 124,412 C 84,418 58,368 56,296 C 54,234 54,198 72,188 Z',
+      inner: 'M 94,218 C 122,216 142,248 144,294 C 146,340 132,374 108,378 C 86,374 78,334 78,292 C 78,250 82,222 94,218 Z',
+      lx: 108,
+      ly: 342,
+      rot: -90,
+    },
+    {
+      name: 'CAPITOLINE',
+      outer: 'M 304,200 C 334,190 364,204 366,232 C 368,262 350,278 320,276 C 296,272 288,248 292,224 C 294,210 298,204 304,200 Z',
+      inner: 'M 314,214 C 334,210 350,220 350,238 C 350,256 338,264 320,262 C 306,258 304,242 306,226 Z',
+      lx: 328,
+      ly: 214,
+      rot: 0,
+    },
+    {
+      name: 'PALATINE',
+      outer: 'M 362,286 C 402,272 456,282 470,314 C 482,344 462,374 416,372 C 374,370 348,348 348,318 C 348,302 354,292 362,286 Z',
+      inner: 'M 378,300 C 406,292 444,298 452,320 C 458,340 442,358 412,356 C 384,354 368,338 370,318 Z',
+      lx: 422,
+      ly: 306,
+      rot: 0,
+    },
+    {
+      name: 'QUIRINAL',
+      outer: 'M 426,104 C 470,84 544,90 562,124 C 574,152 544,182 486,184 C 436,184 402,162 406,134 C 408,118 416,110 426,104 Z',
+      inner: 'M 444,118 C 476,106 528,110 538,132 C 544,150 520,168 480,168 C 446,166 426,152 430,134 Z',
+      lx: 484,
+      ly: 162,
+      rot: -6,
+    },
+    {
+      name: 'VIMINAL',
+      outer: 'M 526,174 C 562,162 612,174 618,200 C 622,224 590,238 548,236 C 514,232 500,214 506,194 C 510,182 518,178 526,174 Z',
+      inner: 'M 538,186 C 564,178 598,186 600,202 C 602,216 580,224 550,222 C 528,220 520,208 524,196 Z',
+      lx: 562,
+      ly: 204,
+      rot: -4,
+    },
+    {
+      name: 'ESQUILINE',
+      outer: 'M 556,246 C 608,236 664,252 670,288 C 676,324 646,348 592,344 C 546,340 524,316 526,282 C 528,262 540,252 556,246 Z',
+      inner: 'M 572,262 C 608,256 646,268 648,292 C 650,316 628,330 590,326 C 560,324 548,306 550,284 Z',
+      lx: 604,
+      ly: 294,
+      rot: 0,
+    },
+    {
+      name: 'CAELIAN',
+      outer: 'M 518,358 C 566,346 624,358 630,388 C 634,420 598,438 548,434 C 504,430 484,408 490,382 C 494,368 504,362 518,358 Z',
+      inner: 'M 534,372 C 566,366 606,374 608,392 C 610,410 584,420 550,418 C 522,414 510,400 514,384 Z',
+      lx: 564,
+      ly: 412,
+      rot: 0,
+    },
+    {
+      name: 'AVENTINE',
+      outer: 'M 304,420 C 344,406 402,414 422,444 C 436,472 414,494 364,496 C 316,496 286,476 286,448 C 286,434 294,426 304,420 Z',
+      inner: 'M 320,434 C 350,424 392,430 402,450 C 408,468 390,480 358,480 C 326,480 306,466 308,448 Z',
+      lx: 356,
+      ly: 434,
+      rot: 0,
+    },
+  ],
+};
+
+function buildRomeCityPlanSvg(unitCfg, eraColorMap) {
+  const { vbW, vbH, hills, sites } = ROME_CITY_PLAN;
+  const hillsHtml = hills
+    .map(
+      (h) => `
+      <g class="ocr-city-hill">
+        <path d="${h.outer}" fill="#e6d6b5" stroke="#bfa577" stroke-width="1.2" vector-effect="non-scaling-stroke"/>
+        <path d="${h.inner}" fill="#dbc69e" stroke="#b59766" stroke-width="0.9" stroke-dasharray="3 2" vector-effect="non-scaling-stroke"/>
+        <text x="${h.lx}" y="${h.ly}" text-anchor="middle" font-family="Georgia, 'Lora', serif" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#7c633b" fill-opacity="0.78"${h.rot ? ` transform="rotate(${h.rot} ${h.lx} ${h.ly})"` : ''} style="pointer-events:none;">${escHtml(h.name)}</text>
+      </g>`,
+    )
+    .join('');
+
+  const pinsHtml = (unitCfg.sites || [])
+    .map((s) => {
+      const pos = sites[s.name];
+      if (!pos) return '';
+      const col = eraColorMap[s.era] || '#9a3412';
+      const isBattle = s.type === 'battle';
+      const r = 7;
+      let shapeHtml;
+      if (isBattle) {
+        const d = r * 1.18;
+        shapeHtml = `<polygon class="ocr-city-pin-shape" points="${pos.x},${(pos.y - d).toFixed(1)} ${(pos.x + d).toFixed(1)},${pos.y} ${pos.x},${(pos.y + d).toFixed(1)} ${(pos.x - d).toFixed(1)},${pos.y}" fill="${col}" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+      } else {
+        shapeHtml = `<circle class="ocr-city-pin-shape" cx="${pos.x}" cy="${pos.y}" r="${r}" fill="${col}" stroke="#fff" stroke-width="2" vector-effect="non-scaling-stroke"/>`;
+      }
+      return `
+        <g class="ocr-city-site-g" data-city-site="${escHtml(s.name)}" style="cursor:pointer;">
+          <title>${escHtml(s.name)} (${escHtml(s.date)})</title>
+          ${shapeHtml}
+          <text class="ocr-city-site-label" data-city-label="${escHtml(s.name)}" x="${pos.lx}" y="${pos.ly}" text-anchor="${pos.align}" font-family="Inter, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b" stroke="rgba(255,255,255,0.95)" stroke-width="3.4" paint-order="stroke" style="pointer-events:none;">${escHtml(pos.short)}</text>
+        </g>`;
+    })
+    .join('');
+
+  return `
+    <svg id="ocr-atlas-city-svg" class="ocr-atlas-city-svg" viewBox="0 0 ${vbW} ${vbH}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Plan of Early Rome showing the Seven Hills, Tiber River, Forum Romanum, Cloaca Maxima, Circus Maximus, and Servian Walls">
+      <defs>
+        <pattern id="ocr-city-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+          <line x1="0" y1="0" x2="0" y2="8" stroke="#c8b48c" stroke-opacity="0.22" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <!-- Parchment ground -->
+      <rect x="0" y="0" width="${vbW}" height="${vbH}" fill="#f1e8d4"/>
+      <rect x="0" y="0" width="${vbW}" height="${vbH}" fill="url(#ocr-city-hatch)"/>
+
+      <!-- Ancient approach roads -->
+      <g fill="none" stroke="#c5ad80" stroke-width="2" stroke-dasharray="6 4" stroke-opacity="0.65" vector-effect="non-scaling-stroke">
+        <path d="M 38,32 C 120,76 220,120 318,176"/>
+        <path d="M 465,86 C 535,54 615,34 738,16"/>
+        <path d="M 276,368 C 204,424 128,476 38,522"/>
+        <path d="M 556,436 C 632,468 696,496 764,522"/>
+      </g>
+
+      <!-- Tiber River S-bend (accurate west-central channel) -->
+      <path d="M 248,-10 C 260,52 212,102 188,154 C 166,204 226,226 266,274 C 296,310 286,358 242,406 C 204,448 184,492 174,552" fill="none" stroke="#8fb7cf" stroke-width="46" stroke-linecap="round" stroke-opacity="0.45"/>
+      <path d="M 248,-10 C 260,52 212,102 188,154 C 166,204 226,226 266,274 C 296,310 286,358 242,406 C 204,448 184,492 174,552" fill="none" stroke="#b9d8ea" stroke-width="38" stroke-linecap="round"/>
+      <path d="M 248,-10 C 260,52 212,102 188,154 C 166,204 226,226 266,274 C 296,310 286,358 242,406 C 204,448 184,492 174,552" fill="none" stroke="#d5e9f5" stroke-width="18" stroke-linecap="round" stroke-opacity="0.65"/>
+
+      <!-- Tiber Island (Insula Tiberina) -->
+      <ellipse cx="268" cy="296" rx="7" ry="18" transform="rotate(-14 268 296)" fill="#eadbc0" stroke="#9e8458" stroke-width="1.1"/>
+      <text x="242" y="294" text-anchor="end" font-family="Inter, sans-serif" font-style="italic" font-size="9.2" font-weight="600" fill="#4f748d">Tiber Island</text>
+
+      <!-- Pons Sublicius (early timber bridge across Tiber) -->
+      <g stroke="#7c5032" stroke-width="2.4" vector-effect="non-scaling-stroke">
+        <line x1="256" y1="340" x2="294" y2="344"/>
+        <line x1="256" y1="346" x2="294" y2="350"/>
+      </g>
+      <text x="248" y="352" text-anchor="end" font-family="Inter, sans-serif" font-style="italic" font-size="8.8" font-weight="600" fill="#6b442a">Pons Sublicius</text>
+
+      <!-- River & open-field labels -->
+      <text x="200" y="138" text-anchor="middle" font-family="Georgia, 'Lora', serif" font-style="italic" font-size="11.5" font-weight="600" fill="#3f6a86" transform="rotate(-64 200 138)">Tiber River</text>
+      <text x="202" y="458" text-anchor="middle" font-family="Georgia, 'Lora', serif" font-style="italic" font-size="10.5" font-weight="600" fill="#3f6a86" transform="rotate(-52 202 458)">Tiber</text>
+      <text x="314" y="128" text-anchor="middle" font-family="Georgia, 'Lora', serif" font-style="italic" font-size="10" font-weight="600" letter-spacing="0.8" fill="#8b734a" fill-opacity="0.72">Campus Martius</text>
+
+      <!-- Seven Hills + Janiculum topographic contours -->
+      <g id="ocr-city-hills">${hillsHtml}</g>
+
+      <!-- Forum Romanum civic valley -->
+      <g id="ocr-city-forum">
+        <polygon points="366,232 452,226 456,282 372,286" fill="#f7f0df" stroke="#b9a072" stroke-width="1.1" stroke-dasharray="2.5 2"/>
+        <text x="412" y="246" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.4" font-weight="800" letter-spacing="1.0" fill="#8b6f40" stroke="rgba(247,240,223,0.92)" stroke-width="2.6" paint-order="stroke">FORUM</text>
+        <text x="412" y="255" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.4" font-weight="800" letter-spacing="1.0" fill="#8b6f40" stroke="rgba(247,240,223,0.92)" stroke-width="2.6" paint-order="stroke">ROMANUM</text>
+      </g>
+
+      <!-- KT2+ Etruscan Urban Transformations (softly ghosted in KT1, vivid from KT2+) -->
+      <g id="ocr-city-kt2-overlays" data-city-era="KT2" style="transition:opacity 0.45s ease;">
+        <!-- Servian Walls (6th century BC tufa circuit) -->
+        <path d="M 294,196 L 340,164 L 408,108 L 466,82 L 548,88 L 622,126 L 672,188 L 688,266 L 680,336 L 642,404 L 584,442 L 496,456 L 444,484 L 378,504 L 302,482 L 274,432 L 276,368"
+          fill="none" stroke="#b45309" stroke-width="3.6" stroke-dasharray="9 3.5" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+        <text x="646" y="138" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="800" fill="#9a3412" stroke="rgba(255,255,255,0.9)" stroke-width="2.5" paint-order="stroke" transform="rotate(30 646 138)">Servian Walls (6th c. BC)</text>
+
+        <!-- Cloaca Maxima drainage channel -->
+        <path d="M 456,232 L 422,266 L 374,286 L 336,304 L 292,316"
+          fill="none" stroke="#0369a1" stroke-width="2.8" stroke-dasharray="5 3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+        <text x="330" y="324" text-anchor="end" font-family="Inter, sans-serif" font-style="italic" font-size="8.8" font-weight="700" fill="#075985" stroke="rgba(255,255,255,0.92)" stroke-width="2.5" paint-order="stroke">Cloaca Maxima</text>
+
+        <!-- Circus Maximus valley arena -->
+        <g transform="rotate(14 422 406)">
+          <rect x="352" y="390" width="142" height="32" rx="16" fill="#e9d8b5" stroke="#9a3412" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <line x1="376" y1="406" x2="470" y2="406" stroke="#b45309" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="423" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="7.4" font-weight="800" letter-spacing="0.9" fill="#7c2d12">CIRCUS MAXIMUS</text>
+        </g>
+      </g>
+
+      <!-- Directional edge waypoints linking to the Latium & Etruria regional map -->
+      <g font-family="Inter, sans-serif" font-size="9.5" font-weight="700" fill="#64748b" fill-opacity="0.9" style="pointer-events:none;">
+        <text x="82" y="28">↖ Clusium &amp; Tarquinii</text>
+        <text x="784" y="68" text-anchor="end">↗ Mons Sacer (5 km)</text>
+        <text x="16" y="528">↙ Ostia (25 km)</text>
+        <text x="784" y="528" text-anchor="end">↘ Alba Longa &amp; Algidus</text>
+      </g>
+
+      <!-- Layer for tour pulse ring + interactive urban pins -->
+      <g id="ocr-city-pulse-layer"></g>
+      <g id="ocr-city-markers">${pinsHtml}</g>
+    </svg>
+  `;
+}
+
 function getEffectiveSiteDetails(site, eraId) {
   if (eraId && eraId !== 'all' && site.eraDetails && site.eraDetails[eraId]) {
     const ed = site.eraDetails[eraId];
@@ -1943,6 +2211,60 @@ function injectAtlasStyles() {
     }
     .ocr-atlas-site-card:hover { background: #f8fafc; border-color: #cbd5e1; }
     .ocr-atlas-site-card.is-active { background: #fff7ed; border-color: #fdba74; }
+    .ocr-atlas-city-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      background: #f1e8d4;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.36s ease;
+      z-index: 2;
+      display: block;
+    }
+    .ocr-atlas-canvas.is-city-scale .ocr-atlas-city-svg {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .ocr-atlas-scale-switcher {
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 12;
+      display: inline-flex;
+      gap: 2px;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(6px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.26);
+    }
+    .ocr-atlas-scale-btn {
+      border: none;
+      background: transparent;
+      color: #e2e8f0;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+    .ocr-atlas-scale-btn:hover { color: #ffffff; background: rgba(255, 255, 255, 0.12); }
+    .ocr-atlas-scale-btn[aria-pressed="true"] {
+      background: #ea580c;
+      color: #ffffff;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ocr-atlas-city-svg,
+      #ocr-city-kt2-overlays { transition: none !important; }
+    }
     @media (max-width: 1180px) {
       .ocr-atlas-hint { display: none; }
     }
@@ -2013,6 +2335,8 @@ function injectAtlasStyles() {
       .ocr-atlas-eyebrow { display: none; }
       .ocr-attrib-full { display: none; }
       .ocr-attrib-short { display: inline; }
+      .ocr-atlas-scale-switcher { top: 8px; padding: 2px; }
+      .ocr-atlas-scale-btn { font-size: 0.63rem; padding: 3px 7px; }
     }
   `;
   document.head.appendChild(atlasStyle);
@@ -2288,6 +2612,14 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     }
 
     mapEl.innerHTML = `
+      ${
+        unitId === 'ocr_foundations_of_rome'
+          ? `<div class="ocr-atlas-scale-switcher" id="ocr-atlas-scale-toggle" role="group" aria-label="Map scale">
+               <button type="button" class="ocr-atlas-scale-btn" data-map-scale="regional" aria-pressed="true">🗺 Latium &amp; Etruria</button>
+               <button type="button" class="ocr-atlas-scale-btn" data-map-scale="city" aria-pressed="false">🏛 City of Rome</button>
+             </div>`
+          : ''
+      }
       <div class="ocr-atlas-zoom-controls" role="group" aria-label="Map zoom controls">
         <button type="button" id="ocr-atlas-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
         <button type="button" id="ocr-atlas-zoom-out" title="Zoom out" aria-label="Zoom out">−</button>
@@ -2342,6 +2674,180 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     `;
     mapEl.insertBefore(svg, mapEl.firstChild);
 
+    // Mount dedicated 100% offline City of Rome (Seven Hills & Forum) vector layer for Foundations of Rome
+    const hasCityPlan = unitId === 'ocr_foundations_of_rome';
+    let citySvg = null;
+    let mapScale = 'regional';
+    let cityViewBox = { x: 0, y: 0, w: ROME_CITY_PLAN.vbW, h: ROME_CITY_PLAN.vbH };
+    let cityRafCamera = 0;
+
+    if (hasCityPlan) {
+      mapEl.insertAdjacentHTML('beforeend', buildRomeCityPlanSvg(cfg, eraColorMap));
+      citySvg = mapEl.querySelector('#ocr-atlas-city-svg');
+    }
+
+    const clampCityViewBox = (vb) => {
+      const aspect = ROME_CITY_PLAN.vbW / ROME_CITY_PLAN.vbH;
+      const w = Math.max(260, Math.min(ROME_CITY_PLAN.vbW, vb.w));
+      const h = w / aspect;
+      const maxX = Math.max(0, ROME_CITY_PLAN.vbW - w);
+      const maxY = Math.max(0, ROME_CITY_PLAN.vbH - h);
+      return {
+        x: Math.max(0, Math.min(maxX, vb.x)),
+        y: Math.max(0, Math.min(maxY, vb.y)),
+        w,
+        h,
+      };
+    };
+
+    const updateCityScaleBar = () => {
+      if (!citySvg) return;
+      const barEl = mapEl.querySelector('#ocr-atlas-scale-bar');
+      const lblEl = mapEl.querySelector('#ocr-atlas-scale-label');
+      if (!barEl || !lblEl) return;
+      const rect = citySvg.getBoundingClientRect();
+      if (!rect.width) return;
+      const pxPerSvg = rect.width / cityViewBox.w;
+      const rawM = (cityViewBox.w * 0.16) / ROME_CITY_PLAN.unitsPerKm * 1000;
+      const niceM = rawM >= 750 ? 1000 : rawM >= 350 ? 500 : 250;
+      const barSvgW = (niceM / 1000) * ROME_CITY_PLAN.unitsPerKm;
+      barEl.style.width = `${Math.max(36, Math.min(115, Math.round(barSvgW * pxPerSvg)))}px`;
+      lblEl.textContent = niceM === 1000 ? '1 km / 0.6 mi' : niceM === 500 ? '500 m / 0.3 mi' : '250 m / 0.15 mi';
+    };
+
+    const applyCityViewBox = () => {
+      if (!citySvg) return;
+      cityViewBox = clampCityViewBox(cityViewBox);
+      citySvg.setAttribute(
+        'viewBox',
+        `${cityViewBox.x.toFixed(1)} ${cityViewBox.y.toFixed(1)} ${cityViewBox.w.toFixed(1)} ${cityViewBox.h.toFixed(1)}`,
+      );
+      if (mapScale === 'city') updateCityScaleBar();
+    };
+
+    const updateCityEraOverlays = (eraId) => {
+      if (!citySvg) return;
+      const kt2 = citySvg.querySelector('#ocr-city-kt2-overlays');
+      if (kt2) {
+        kt2.style.opacity = eraId === 'KT1' ? '0.15' : '0.94';
+      }
+    };
+
+    const animateCityCameraTo = (targetCam, durationMs = 950) => {
+      if (!citySvg) return;
+      if (cityRafCamera) { cancelAnimationFrame(cityRafCamera); cityRafCamera = 0; }
+      const cam = targetCam || { x: ROME_CITY_PLAN.vbW / 2, y: ROME_CITY_PLAN.vbH / 2, w: ROME_CITY_PLAN.vbW };
+      const w = Math.max(260, Math.min(ROME_CITY_PLAN.vbW, cam.w || ROME_CITY_PLAN.vbW));
+      const h = w * (ROME_CITY_PLAN.vbH / ROME_CITY_PLAN.vbW);
+      const endVB = clampCityViewBox({ x: cam.x - w / 2, y: cam.y - h / 2, w, h });
+      const startVB = { ...cityViewBox };
+      const t0 = performance.now();
+      const step = (now) => {
+        if (!modal.isConnected) return;
+        const raw = Math.min(1, (now - t0) / durationMs);
+        const ease = raw < 0.5 ? 4 * raw * raw * raw : 1 - Math.pow(-2 * raw + 2, 3) / 2;
+        cityViewBox = {
+          x: startVB.x + (endVB.x - startVB.x) * ease,
+          y: startVB.y + (endVB.y - startVB.y) * ease,
+          w: startVB.w + (endVB.w - startVB.w) * ease,
+          h: startVB.h + (endVB.h - startVB.h) * ease,
+        };
+        applyCityViewBox();
+        if (raw < 1) cityRafCamera = requestAnimationFrame(step);
+        else cityRafCamera = 0;
+      };
+      cityRafCamera = requestAnimationFrame(step);
+    };
+
+    const resetCityPins = () => {
+      if (!citySvg) return;
+      const pulseLayer = citySvg.querySelector('#ocr-city-pulse-layer');
+      if (pulseLayer) pulseLayer.innerHTML = '';
+      citySvg.querySelectorAll('.ocr-city-site-g').forEach((g) => {
+        g.style.opacity = '1';
+      });
+      citySvg.querySelectorAll('.ocr-city-site-label').forEach((lbl) => {
+        lbl.setAttribute('fill', '#1e293b');
+        lbl.setAttribute('font-weight', '700');
+      });
+    };
+
+    const highlightCityPin = (siteName) => {
+      if (!citySvg) return;
+      const pos = ROME_CITY_PLAN.sites[siteName];
+      const pulseLayer = citySvg.querySelector('#ocr-city-pulse-layer');
+      if (pulseLayer) pulseLayer.innerHTML = '';
+      citySvg.querySelectorAll('.ocr-city-site-g').forEach((g) => {
+        const name = g.getAttribute('data-city-site');
+        g.style.opacity = name === siteName ? '1' : '0.52';
+      });
+      citySvg.querySelectorAll('.ocr-city-site-label').forEach((lbl) => {
+        const isHit = lbl.getAttribute('data-city-label') === siteName;
+        lbl.setAttribute('fill', isHit ? '#7c2d12' : '#1e293b');
+        lbl.setAttribute('font-weight', isHit ? '800' : '700');
+      });
+      if (pos && pulseLayer) {
+        const sObj = (cfg.sites || []).find((x) => x.name === siteName);
+        const ring = document.createElementNS(SVG_NS, 'circle');
+        ring.setAttribute('class', 'ocr-atlas-pin-pulse');
+        ring.setAttribute('cx', String(pos.x));
+        ring.setAttribute('cy', String(pos.y));
+        ring.setAttribute('r', '15');
+        ring.setAttribute('stroke', eraColorMap[sObj?.era] || '#9a3412');
+        ring.setAttribute('vector-effect', 'non-scaling-stroke');
+        ring.style.pointerEvents = 'none';
+        pulseLayer.appendChild(ring);
+      }
+    };
+
+    const setMapScale = (nextMode) => {
+      if (!hasCityPlan || !citySvg) return;
+      mapScale = nextMode === 'city' ? 'city' : 'regional';
+      mapEl.classList.toggle('is-city-scale', mapScale === 'city');
+      modal.querySelectorAll('#ocr-atlas-scale-toggle .ocr-atlas-scale-btn').forEach((btn) => {
+        btn.setAttribute('aria-pressed', btn.getAttribute('data-map-scale') === mapScale ? 'true' : 'false');
+      });
+      if (mapScale === 'city') {
+        updateCityScaleBar();
+      } else {
+        if (cityRafCamera) { cancelAnimationFrame(cityRafCamera); cityRafCamera = 0; }
+        updateScaleBar();
+      }
+    };
+
+    if (hasCityPlan && citySvg) {
+      modal.querySelectorAll('#ocr-atlas-scale-toggle .ocr-atlas-scale-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-map-scale') || 'regional';
+          setMapScale(target);
+          if (target === 'city') {
+            animateCityCameraTo({ x: ROME_CITY_PLAN.vbW / 2, y: ROME_CITY_PLAN.vbH / 2, w: ROME_CITY_PLAN.vbW }, 420);
+          }
+        });
+      });
+
+      citySvg.querySelectorAll('.ocr-city-site-g').forEach((g) => {
+        g.addEventListener('click', (ev) => {
+          ev.stopPropagation();
+          const name = g.getAttribute('data-city-site');
+          if (!name) return;
+          let idx = currentSites.findIndex((s) => s.name === name);
+          if (idx < 0 && currentEra !== 'all') {
+            renderEra('all');
+            modal.querySelectorAll('.ocr-atlas-era-btn').forEach((b) => {
+              b.setAttribute('aria-pressed', b.getAttribute('data-era') === 'all' ? 'true' : 'false');
+            });
+            idx = currentSites.findIndex((s) => s.name === name);
+          }
+          if (idx >= 0) {
+            showPopup(currentSites[idx], idx);
+            highlightCityPin(name);
+          }
+        });
+      });
+      updateCityEraOverlays(startEra);
+    }
+
     let viewBox = { x: 0, y: 0, w: MAP_VB_W, h: MAP_VB_H };
     let currentEra = startEra;
     let currentSites = [];
@@ -2369,6 +2875,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     };
 
     const updateScaleBar = () => {
+      if (mapScale === 'city') return;
       const barEl = mapEl.querySelector('#ocr-atlas-scale-bar');
       const lblEl = mapEl.querySelector('#ocr-atlas-scale-label');
       if (!barEl || !lblEl) return;
@@ -2626,6 +3133,17 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     };
 
     const zoomAround = (factor, anchorSvgX, anchorSvgY) => {
+      if (mapScale === 'city' && citySvg) {
+        const cx = anchorSvgX ?? cityViewBox.x + cityViewBox.w / 2;
+        const cy = anchorSvgY ?? cityViewBox.y + cityViewBox.h / 2;
+        const nextW = Math.max(260, Math.min(ROME_CITY_PLAN.vbW, cityViewBox.w * factor));
+        const nextH = nextW * (ROME_CITY_PLAN.vbH / ROME_CITY_PLAN.vbW);
+        const rx = (cx - cityViewBox.x) / cityViewBox.w;
+        const ry = (cy - cityViewBox.y) / cityViewBox.h;
+        cityViewBox = clampCityViewBox({ x: cx - rx * nextW, y: cy - ry * nextH, w: nextW, h: nextH });
+        applyCityViewBox();
+        return;
+      }
       const cx = anchorSvgX ?? viewBox.x + viewBox.w / 2;
       const cy = anchorSvgY ?? viewBox.y + viewBox.h / 2;
       const nextW = Math.max(18, Math.min(MAP_VB_W, viewBox.w * factor));
@@ -2647,6 +3165,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       listEl?.classList.remove('has-popup');
       listEl?.querySelectorAll('[data-site-idx]').forEach((b) => b.classList.remove('is-active'));
       svg.querySelectorAll('.ocr-atlas-pin-pulse').forEach((el) => el.remove());
+      resetCityPins();
       relayoutLabels();
     };
 
@@ -2793,6 +3312,10 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       activeSiteIdx = -1;
       if (popupSlot) popupSlot.innerHTML = '';
       listEl?.classList.remove('has-popup');
+      if (hasCityPlan) {
+        updateCityEraOverlays(eraId);
+        resetCityPins();
+      }
 
       const routesG = svg.querySelector('#ocr-atlas-routes');
       const markersG = svg.querySelector('#ocr-atlas-markers');
@@ -2881,6 +3404,14 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
             const i = Number(btn.getAttribute('data-site-idx'));
             const s = currentSites[i];
             if (!s) return;
+            if (hasCityPlan && ROME_CITY_PLAN.sites[s.name]) {
+              setMapScale('city');
+              showPopup(s, i);
+              highlightCityPin(s.name);
+              animateCityCameraTo(ROME_CITY_PLAN.sites[s.name].cam, 550);
+              return;
+            }
+            if (hasCityPlan) setMapScale('regional');
             const [sx, sy] = project(s.lat, s.lng);
             const focusW = Math.min(viewBox.w, unitId === 'ocr_foundations_of_rome' ? 95 : 270);
             const focusH = focusW * (MAP_VB_H / MAP_VB_W);
@@ -2919,6 +3450,13 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     let pinchMidSvg = null;
 
     const getSvgPoint = (clientX, clientY) => {
+      if (mapScale === 'city' && citySvg) {
+        const rect = citySvg.getBoundingClientRect();
+        return [
+          cityViewBox.x + ((clientX - rect.left) / Math.max(1, rect.width)) * cityViewBox.w,
+          cityViewBox.y + ((clientY - rect.top) / Math.max(1, rect.height)) * cityViewBox.h,
+        ];
+      }
       const rect = svg.getBoundingClientRect();
       return [
         viewBox.x + ((clientX - rect.left) / Math.max(1, rect.width)) * viewBox.w,
@@ -2929,6 +3467,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     const onPointerDown = (e) => {
       if (e.target.closest('button, .ocr-atlas-popup, .ocr-atlas-zoom-controls')) return;
       if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
+      if (cityRafCamera) { cancelAnimationFrame(cityRafCamera); cityRafCamera = 0; }
       activePointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (activePointers.size === 2) {
         dragging = false;
@@ -2939,7 +3478,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       } else if (activePointers.size === 1) {
         dragging = true;
         startClient = { x: e.clientX, y: e.clientY };
-        startVB = { ...viewBox };
+        startVB = mapScale === 'city' && citySvg ? { ...cityViewBox } : { ...viewBox };
         mapEl.classList.add('is-dragging');
       }
     };
@@ -2960,6 +3499,15 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         return;
       }
       if (!dragging || !startClient || !startVB) return;
+      if (mapScale === 'city' && citySvg) {
+        const rect = citySvg.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const dx = ((e.clientX - startClient.x) / rect.width) * startVB.w;
+        const dy = ((e.clientY - startClient.y) / rect.height) * startVB.h;
+        cityViewBox = clampCityViewBox({ ...startVB, x: startVB.x - dx, y: startVB.y - dy });
+        applyCityViewBox();
+        return;
+      }
       const rect = svg.getBoundingClientRect();
       if (!rect.width || !rect.height) return;
       const dx = ((e.clientX - startClient.x) / rect.width) * startVB.w;
@@ -2993,7 +3541,13 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     mapEl.addEventListener('wheel', onWheel, { passive: false });
     mapEl.querySelector('#ocr-atlas-zoom-in')?.addEventListener('click', () => zoomAround(0.76));
     mapEl.querySelector('#ocr-atlas-zoom-out')?.addEventListener('click', () => zoomAround(1.3));
-    mapEl.querySelector('#ocr-atlas-zoom-reset')?.addEventListener('click', () => fitSites(currentSites, currentRoutes));
+    mapEl.querySelector('#ocr-atlas-zoom-reset')?.addEventListener('click', () => {
+      if (mapScale === 'city' && citySvg) {
+        animateCityCameraTo({ x: ROME_CITY_PLAN.vbW / 2, y: ROME_CITY_PLAN.vbH / 2, w: ROME_CITY_PLAN.vbW }, 380);
+      } else {
+        fitSites(currentSites, currentRoutes);
+      }
+    });
 
     // Guided Classical Documentary Tour Controller (lazy-loaded only when unit has a tour JSON)
     const shellEl = modal.querySelector('.ocr-atlas-shell');
@@ -3035,6 +3589,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
 
     const cancelTourTimers = () => {
       if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
+      if (cityRafCamera) { cancelAnimationFrame(cityRafCamera); cityRafCamera = 0; }
       if (tourRafRoute) { cancelAnimationFrame(tourRafRoute); tourRafRoute = 0; }
       if (tourRafSync) { cancelAnimationFrame(tourRafSync); tourRafSync = 0; }
       if (tourAdvanceTimer) { clearTimeout(tourAdvanceTimer); tourAdvanceTimer = 0; }
@@ -3178,13 +3733,27 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       return '';
     };
 
-    const highlightActiveSiteByName = (siteName) => {
+    const highlightActiveSiteByName = (siteName, activeChapterId = '') => {
       const targetIdx = currentSites.findIndex((s) => s.name === siteName);
       activeSiteIdx = targetIdx;
       svg.querySelectorAll('#ocr-atlas-markers .ocr-atlas-site-dot').forEach((el, i) => {
         el.style.opacity = i === targetIdx ? '1' : '0.45';
       });
       if (targetIdx >= 0) highlightActivePin(targetIdx);
+
+      if (hasCityPlan && citySvg) {
+        if (activeChapterId) updateCityEraOverlays(activeChapterId);
+        const citySite = ROME_CITY_PLAN.sites[siteName];
+        if (citySite) {
+          setMapScale('city');
+          highlightCityPin(siteName);
+          const ch = tourData?.chapters?.[tourChIdx];
+          const isFinale = activeChapterId === 'KT4' && ch && tourBeatIdx === ch.beats.length - 1;
+          animateCityCameraTo(isFinale ? { x: ROME_CITY_PLAN.vbW / 2, y: ROME_CITY_PLAN.vbH / 2, w: ROME_CITY_PLAN.vbW } : citySite.cam, 950);
+        } else {
+          setMapScale('regional');
+        }
+      }
     };
 
     const setTourCaptionHtml = (beat, textStr, suffixHtml = '') => {
@@ -3275,7 +3844,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
           const atSec = Number(cue.atSec ?? Infinity);
           if (sec >= atSec && !tourFiredCues.has(idx)) {
             tourFiredCues.add(idx);
-            if (cue.highlightSite) highlightActiveSiteByName(cue.highlightSite);
+            if (cue.highlightSite) highlightActiveSiteByName(cue.highlightSite, ch.id);
             if (cue.camera) animateCameraTo(cue.camera, 900);
             if (cue.routeProgress) applyTourRoutes(ch.id, { routeProgress: cue.routeProgress }, 1100);
           }
@@ -3377,7 +3946,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       }
 
       // Highlight active site pin & dim others softly
-      highlightActiveSiteByName(beat.highlightSite);
+      highlightActiveSiteByName(beat.highlightSite, ch.id);
 
       // Update right-hand archival Witness / Artefact Plate + chapter beat index
       if (listEl) {
@@ -3513,9 +4082,11 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       tourActive = false;
       tourPlaying = false;
       cancelTourTimers();
+      if (cityRafCamera) { cancelAnimationFrame(cityRafCamera); cityRafCamera = 0; }
       stopTourAudio();
       shellEl?.classList.remove('is-tour-active');
       if (tourDockEl) tourDockEl.hidden = true;
+      if (hasCityPlan) resetCityPins();
       if (restoreEra) {
         const chId = tourData?.chapters?.[tourChIdx]?.id || startEra;
         modal.querySelectorAll('.ocr-atlas-era-btn').forEach((b) => {
@@ -3628,6 +4199,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         modal.classList.toggle('is-export-mode', on);
         shellEl?.classList.toggle('is-export-mode', on);
       },
+      getMapScale: () => mapScale,
+      setMapScale,
       simulateTime: (sec) => {
         tourFiredCues = new Set();
         tourActiveCaptionIdx = -1;
@@ -3644,6 +4217,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
 
     windowCleanup = () => {
       cancelTourTimers();
+      if (cityRafCamera) { cancelAnimationFrame(cityRafCamera); cityRafCamera = 0; }
       stopTourAudio();
       window.removeEventListener('keydown', onTourKeydown);
       window.removeEventListener('pointermove', onPointerMove);
