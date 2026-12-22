@@ -79,7 +79,7 @@ let activeState = {
   ktFilter: 'ALL',
   filteredIndices: [],
   autoNext: true,
-  blurtOn: false,
+  blurtMode: 'off', // 'off' | 'cued' | 'blank'
   captionsOn: true,
   theme: 'light',
   speed: 1.0,
@@ -616,15 +616,23 @@ function injectStylesOnce() {
     .hrm-node-head {
       font-size: clamp(0.96rem, 2.6vw, 1.14rem);
       font-weight: 800;
-      margin-top: 2px;
+      margin-top: 0;
       color: var(--hrm-ink);
       line-height: 1.24;
+    }
+    .hrm-head-wrap {
+      position: relative;
+      margin-top: 2px;
+    }
+    .hrm-chips-wrap {
+      position: relative;
+      margin-top: 6px;
     }
     .hrm-chips {
       display: flex;
       flex-wrap: wrap;
       gap: 5px;
-      margin-top: 6px;
+      margin-top: 0;
     }
     .hrm-chip {
       font-size: 0.74rem;
@@ -650,6 +658,7 @@ function injectStylesOnce() {
 
     /* Locked zero-jump Judgement Bar */
     .hrm-jbar {
+      position: relative;
       margin-top: 6px;
       border-radius: 8px;
       padding: 5px 9px;
@@ -1001,29 +1010,190 @@ function injectStylesOnce() {
       line-height: 1.28;
     }
 
-    /* Hide & Blurt (zero layout shift — overlay pill takes 0px flow height!) */
-    .hrm-blurt .hrm-mask { filter: blur(8px); user-select: none; }
-    .hrm-blurt.peek .hrm-mask { filter: none; }
-    .hrm-blurt-hint {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      pointer-events: none;
-      display: none;
-      font-size: 0.7rem;
-      font-weight: 800;
-      color: var(--hrm-ink);
-      background: var(--hrm-card-bg);
-      border: 1.5px solid var(--hrm-border-strong);
-      border-radius: 999px;
-      padding: 4px 12px;
-      box-shadow: 0 2px 10px rgba(12, 35, 64, 0.12);
-      white-space: nowrap;
-      z-index: 2;
+    /* Hide & Blurt — Solid Dashed Reveal Covers (zero blur, zero layout shift, zero winner spoiler) */
+    .hrm-verdict-body {
+      position: relative;
     }
-    .hrm-blurt .hrm-blurt-hint { display: inline-flex; align-items: center; }
-    .hrm-blurt.peek .hrm-blurt-hint { display: none; }
+    .hrm-cover {
+      position: absolute;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border-radius: 9px;
+      border: 1.5px dashed var(--hrm-border-strong);
+      background: var(--hrm-card-muted-bg);
+      color: var(--hrm-ink-2);
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0 10px;
+      text-align: center;
+      cursor: pointer;
+      z-index: 3;
+      user-select: none;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+    }
+    .hrm-cover:hover {
+      border-color: var(--hrm-p1-border);
+      background: var(--hrm-card-bg);
+      color: var(--hrm-p1-ink);
+    }
+    .hrm-cover-head {
+      font-size: 0.7rem;
+      justify-content: flex-start;
+      border-radius: 7px;
+      padding: 0 9px;
+    }
+    .hrm-cover-core {
+      border-radius: 8px;
+      justify-content: flex-start;
+    }
+    .hrm-cover-right {
+      flex-direction: column;
+      gap: 4px;
+      white-space: normal;
+      line-height: 1.28;
+      border-radius: 10px;
+      padding: 8px 14px;
+    }
+    .hrm-cover-right .hrm-cover-sub {
+      font-size: 0.67rem;
+      font-weight: 600;
+      color: var(--hrm-ink-muted);
+    }
+    .hrm-cover-jbar {
+      border-radius: 7px;
+      font-size: 0.66rem;
+      padding: 0 8px;
+    }
+    .hrm-cover-verdict {
+      border-radius: 10px;
+      margin-top: 2px;
+      font-size: 0.78rem;
+    }
+    .hrm-cover-deeper {
+      border-radius: 10px;
+      font-size: 0.7rem;
+    }
+
+    /* Suppress winner emerald styling & badge while Verdict is still hidden */
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-node.winner {
+      background: var(--hrm-card-bg);
+      border-color: var(--hrm-border-strong);
+      box-shadow: var(--hrm-card-shadow);
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-node.winner::before {
+      background: var(--hrm-badge-bg);
+      border-color: var(--hrm-badge-bg);
+      color: var(--hrm-badge-ink);
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-node.winner .hrm-node-tag {
+      color: var(--hrm-ink-muted);
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-win-pill {
+      visibility: hidden !important;
+      opacity: 0 !important;
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-node.winner .hrm-node-right {
+      border-left-color: var(--hrm-border-strong);
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-verdict.active {
+      background: var(--hrm-card-muted-bg);
+      border-color: var(--hrm-border-strong);
+      box-shadow: var(--hrm-card-shadow);
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-node.winner .hrm-jbar.stamped {
+      border-color: var(--hrm-jbar-border);
+      background: var(--hrm-jbar-bg);
+      color: var(--hrm-jbar-ink);
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-node.winner .hrm-chip {
+      border-color: var(--hrm-chip-border);
+      background: var(--hrm-chip-bg);
+    }
+
+    /* Core facts cover (Left half) */
+    .hrm-node.hrm-blurt:not(.peek-core) .hrm-chips {
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .hrm-node.hrm-blurt:not(.peek-core) .hrm-cover-core { display: flex; }
+
+    /* Factor heading stays visible in Cued mode; covered ONLY in Full Blank mode */
+    #hh-rapid-map-modal.hrm-blurt-blank .hrm-node.hrm-blurt:not(.peek-core) .hrm-node-head {
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #hh-rapid-map-modal.hrm-blurt-blank .hrm-node.hrm-blurt:not(.peek-core) .hrm-cover-head {
+      display: flex;
+    }
+
+    /* Right half (Judgement + Going Deeper) — desktop single solid cover */
+    @media (min-width: 1080px) {
+      .hrm-node.hrm-blurt:not(.peek-right) .hrm-jbar,
+      .hrm-node.hrm-blurt:not(.peek-right) .hrm-node-deeper {
+        visibility: hidden;
+        opacity: 0;
+        pointer-events: none;
+      }
+      .hrm-node.hrm-blurt:not(.peek-right) .hrm-cover-right { display: flex; }
+      .hrm-cover-jbar { display: none !important; }
+    }
+    /* Mobile (< 1080px): right wrapper is display:contents, so cover Judgement & Deeper separately */
+    @media (max-width: 1079px) {
+      .hrm-cover-right { display: none !important; }
+      .hrm-node.hrm-blurt:not(.peek-right) .hrm-jbar-ph,
+      .hrm-node.hrm-blurt:not(.peek-right) .hrm-jbar-real {
+        visibility: hidden;
+        opacity: 0;
+        pointer-events: none;
+      }
+      .hrm-node.hrm-blurt:not(.peek-right) .hrm-cover-jbar { display: flex; }
+    }
+
+    /* Verdict & mobile Going Deeper covers */
+    #hrm-verdict.hrm-blurt:not(.peek) .hrm-vhead,
+    #hrm-verdict.hrm-blurt:not(.peek) .hrm-vsub,
+    #hrm-verdict.hrm-blurt:not(.peek) .hrm-counter {
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #hrm-verdict.hrm-blurt:not(.peek) .hrm-cover-verdict { display: flex; }
+
+    #hrm-deeper-mobile.hrm-blurt:not(.peek) .hrm-deeper-list {
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+    }
+    #hrm-deeper-mobile.hrm-blurt:not(.peek) .hrm-cover-deeper { display: flex; }
+
+    .hrm-btn.hrm-blurt-level {
+      border-color: var(--hrm-p2-border);
+      background: var(--hrm-p2-bg);
+      color: var(--hrm-p2-ink);
+    }
+    #hh-rapid-map-modal .hrm-btn.hrm-blurt-level.is-blank {
+      background: var(--hrm-p2-border);
+      border-color: var(--hrm-p2-border);
+      color: #ffffff;
+    }
+    #hh-rapid-map-modal.hrm-dark .hrm-btn.hrm-blurt-level.is-blank {
+      background: #d97706;
+      border-color: #d97706;
+      color: #ffffff;
+    }
+    #hh-rapid-map-modal.hrm-blurt-active:not(.verdict-revealed) .hrm-vbadge {
+      background: var(--hrm-badge-bg);
+      color: var(--hrm-badge-ink);
+    }
 
     /* Bottom Dock */
     .hrm-dock {
@@ -1213,11 +1383,13 @@ function injectStylesOnce() {
         min-width: 0;
       }
       .hrm-node-tag { font-size: 0.7rem; }
-      .hrm-node-head { font-size: 1.14rem; margin-top: 2px; }
-      .hrm-chips { gap: 6px; margin-top: 6px; }
+      .hrm-node-head { font-size: 1.14rem; margin-top: 0; }
+      .hrm-chips-wrap { margin-top: 6px; }
+      .hrm-chips { gap: 6px; margin-top: 0; }
       .hrm-chip { font-size: 0.8rem; padding: 2.5px 10px; }
 
       .hrm-node-right {
+        position: relative;
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -1379,8 +1551,10 @@ function injectStylesOnce() {
       .hrm-node::before { left: -25px; width: 19px; height: 19px; font-size: 0.64rem; }
       .hrm-node-top { min-height: 16px; }
       .hrm-node-tag { font-size: 0.6rem; }
-      .hrm-node-head { font-size: 0.87rem; margin-top: 1px; }
-      .hrm-chips { gap: 3px 4px; margin-top: 3px; }
+      .hrm-node-head { font-size: 0.87rem; margin-top: 0; }
+      .hrm-head-wrap { margin-top: 1px; }
+      .hrm-chips-wrap { margin-top: 3px; }
+      .hrm-chips { gap: 3px 4px; margin-top: 0; }
       .hrm-chip { font-size: 0.64rem; padding: 1px 6px; }
       .hrm-jbar { font-size: 0.67rem; padding: 3px 6px; margin-top: 3px; line-height: 1.24; }
       .hrm-jrole { font-size: 0.6rem; }
@@ -1395,7 +1569,11 @@ function injectStylesOnce() {
       .hrm-dock-inner { gap: 4px; }
       .hrm-caption { height: 46px; min-height: 46px; max-height: 46px; font-size: 0.74rem; line-height: 1.2; padding: 4px 7px; }
       .hrm-controls { gap: 4px; }
-      .hrm-grp { gap: 4px; }
+      .hrm-grp { gap: 3px; flex-wrap: nowrap; }
+      .hrm-mob-hide { display: none; }
+      #hrm-captions-btn .hrm-cap-lbl { display: none; }
+      .hrm-cover-core { justify-content: center; }
+      .hrm-cover-head { justify-content: center; }
       .hrm-btn { padding: 5px 7px; font-size: 0.7rem; gap: 4px; }
       .hrm-btn.spd { padding: 4px 6px; font-size: 0.66rem; }
       .hrm-time { font-size: 0.69rem; margin-left: 3px; }
@@ -1480,19 +1658,21 @@ function ensureModal() {
             <div class="hrm-root-title" id="hrm-question"></div>
           </div>
           <div class="hrm-phase-strip" id="hrm-phase-strip" aria-label="Recap phases">
-            <button type="button" class="hrm-phase-pill is-now-p1" id="hrm-phase-1" title="Jump to Pass 1: 3 Key Facts">1. Key Facts</button>
+            <button type="button" class="hrm-phase-pill is-now-p1" id="hrm-phase-1" title="Jump to 1. Key Facts">1. Key Facts</button>
             <span class="hrm-phase-arrow" aria-hidden="true">→</span>
-            <button type="button" class="hrm-phase-pill" id="hrm-phase-2" title="Jump to Pass 2: Weigh &amp; Verdict">2. Weigh &amp; Verdict</button>
+            <button type="button" class="hrm-phase-pill" id="hrm-phase-2" title="Jump to 2. Weigh &amp; Verdict">2. Weigh &amp; Verdict</button>
           </div>
         </div>
         <div class="hrm-spine" id="hrm-nodes"></div>
         <div class="hrm-bottom-bar" id="hrm-bottom-bar">
           <div class="hrm-verdict" id="hrm-verdict">
             <div class="hrm-vbadge" id="hrm-vbadge"></div>
-            <div class="hrm-vhead hrm-mask" id="hrm-vhead"></div>
-            <div class="hrm-vsub hrm-mask" id="hrm-vsub"></div>
-            <div class="hrm-counter hrm-mask" id="hrm-counter"></div>
-            <div class="hrm-blurt-hint">Tap to reveal overall verdict</div>
+            <div class="hrm-verdict-body">
+              <div class="hrm-vhead" id="hrm-vhead"></div>
+              <div class="hrm-vsub" id="hrm-vsub"></div>
+              <div class="hrm-counter" id="hrm-counter"></div>
+              <div class="hrm-cover hrm-cover-verdict" role="button" tabindex="0"><i class="fa-solid fa-gavel"></i> Which factor wins? Tap to reveal verdict</div>
+            </div>
           </div>
           <div class="hrm-side-caption" id="hrm-side-caption">
             <div class="hrm-side-cap-lbl"><i class="fa-solid fa-volume-high"></i> Spoken Recap</div>
@@ -1504,8 +1684,8 @@ function ensureModal() {
             <span class="hrm-deeper-title"><i class="fa-solid fa-compass"></i> Going Deeper</span>
             <span class="hrm-deeper-sub">Extra detail to read at your own pace</span>
           </div>
-          <div class="hrm-deeper-list hrm-mask" id="hrm-deeper-list"></div>
-          <div class="hrm-blurt-hint">Tap to reveal extra details</div>
+          <div class="hrm-deeper-list" id="hrm-deeper-list"></div>
+          <div class="hrm-cover hrm-cover-deeper" role="button" tabindex="0"><i class="fa-solid fa-plus"></i> Tap to reveal Going Deeper clues</div>
         </div>
       </div>
     </div>
@@ -1514,7 +1694,7 @@ function ensureModal() {
         <div class="hrm-caption" id="hrm-caption"></div>
         <div class="hrm-track" id="hrm-track" title="Click to jump">
           <div class="hrm-fill" id="hrm-fill"></div>
-          <div class="hrm-p2-notch" id="hrm-p2-notch" title="Pass 2: Weigh &amp; Verdict"></div>
+          <div class="hrm-p2-notch" id="hrm-p2-notch" title="Weigh &amp; Verdict"></div>
         </div>
         <div class="hrm-controls">
           <div class="hrm-grp">
@@ -1522,8 +1702,9 @@ function ensureModal() {
             <button type="button" class="hrm-btn play" id="hrm-play"><i class="fa-solid fa-play"></i> Play</button>
             <button type="button" class="hrm-btn" id="hrm-next" title="Next recap"><i class="fa-solid fa-chevron-right"></i></button>
             <button type="button" class="hrm-btn" id="hrm-replay" title="Replay from start"><i class="fa-solid fa-rotate-left"></i></button>
-            <button type="button" class="hrm-btn" id="hrm-blurt"><i class="fa-solid fa-brain"></i> Hide &amp; Blurt</button>
-            <button type="button" class="hrm-btn cap-on" id="hrm-captions-btn" aria-pressed="true" title="Show or hide spoken captions"><i class="fa-solid fa-closed-captioning"></i> Captions</button>
+            <button type="button" class="hrm-btn" id="hrm-blurt"><i class="fa-solid fa-brain"></i> <span><span class="hrm-mob-hide">Hide &amp; </span>Blurt</span></button>
+            <button type="button" class="hrm-btn hrm-blurt-level" id="hrm-blurt-level" style="display:none" title="Toggle between Cued (headings visible) and Full Blank"><i class="fa-solid fa-eye-slash"></i> Full Blank</button>
+            <button type="button" class="hrm-btn cap-on" id="hrm-captions-btn" aria-pressed="true" title="Show or hide spoken captions"><i class="fa-solid fa-closed-captioning"></i> <span class="hrm-cap-lbl">Captions</span></button>
           </div>
           <div class="hrm-grp" id="hrm-speeds">
             <button type="button" class="hrm-btn spd" data-spd="0.9">0.9×</button>
@@ -1601,8 +1782,9 @@ function ensureModal() {
   });
   modalEl.querySelector('#hrm-verdict').addEventListener('click', () => {
     const vCard = modalEl.querySelector('#hrm-verdict');
-    if (activeState.blurtOn && !vCard.classList.contains('peek')) {
+    if (activeState.blurtMode !== 'off' && !vCard.classList.contains('peek')) {
       vCard.classList.add('peek');
+      modalEl.classList.add('verdict-revealed');
       return;
     }
     const lesson = getCurrentLesson();
@@ -1614,7 +1796,7 @@ function ensureModal() {
   });
   modalEl.querySelector('#hrm-deeper-mobile').addEventListener('click', () => {
     const dCard = modalEl.querySelector('#hrm-deeper-mobile');
-    if (activeState.blurtOn && !dCard.classList.contains('peek')) {
+    if (activeState.blurtMode !== 'off' && !dCard.classList.contains('peek')) {
       dCard.classList.add('peek');
     }
   });
@@ -1646,17 +1828,18 @@ function ensureModal() {
     if (pos >= 0 && pos + 1 < list.length) renderLesson(list[pos + 1], true);
   });
   modalEl.querySelector('#hrm-blurt').addEventListener('click', () => {
-    activeState.blurtOn = !activeState.blurtOn;
-    const btn = modalEl.querySelector('#hrm-blurt');
-    btn.classList.toggle('blurt-on', activeState.blurtOn);
-    btn.innerHTML = activeState.blurtOn
-      ? '<i class="fa-solid fa-eye"></i> Reveal All'
-      : '<i class="fa-solid fa-brain"></i> Hide &amp; Blurt';
-    modalEl.querySelectorAll('.hrm-node, #hrm-verdict, #hrm-deeper-mobile').forEach((el) => {
-      el.classList.toggle('hrm-blurt', activeState.blurtOn);
-      el.classList.remove('peek');
-    });
-    renderCaption();
+    if (activeState.blurtMode === 'off') {
+      if (audioEl) audioEl.pause();
+      activeState.blurtMode = 'cued';
+    } else {
+      activeState.blurtMode = 'off';
+    }
+    applyBlurtState();
+  });
+  modalEl.querySelector('#hrm-blurt-level').addEventListener('click', () => {
+    if (activeState.blurtMode === 'off') return;
+    activeState.blurtMode = activeState.blurtMode === 'cued' ? 'blank' : 'cued';
+    applyBlurtState(true);
   });
   modalEl.querySelector('#hrm-captions-btn').addEventListener('click', () => {
     activeState.captionsOn = !activeState.captionsOn;
@@ -1836,15 +2019,51 @@ function applyKtFilter(keepCurrent = false) {
   renderLesson(targetIdx, false);
 }
 
+function applyBlurtState(preserveReveals = false) {
+  if (!modalEl) return;
+  const isOn = activeState.blurtMode !== 'off';
+  const isBlank = activeState.blurtMode === 'blank';
+  modalEl.classList.toggle('hrm-blurt-active', isOn);
+  modalEl.classList.toggle('hrm-blurt-blank', isBlank);
+  if (!isOn) {
+    modalEl.classList.remove('verdict-revealed');
+  } else if (!preserveReveals) {
+    modalEl.classList.remove('verdict-revealed');
+  }
+  const btn = modalEl.querySelector('#hrm-blurt');
+  if (btn) {
+    btn.classList.toggle('blurt-on', isOn);
+    btn.innerHTML = isOn
+      ? '<i class="fa-solid fa-eye"></i> <span>Reveal<span class="hrm-mob-hide"> All</span></span>'
+      : '<i class="fa-solid fa-brain"></i> <span><span class="hrm-mob-hide">Hide &amp; </span>Blurt</span>';
+  }
+  const lvlBtn = modalEl.querySelector('#hrm-blurt-level');
+  if (lvlBtn) {
+    lvlBtn.style.display = isOn ? 'inline-flex' : 'none';
+    lvlBtn.classList.toggle('is-blank', isBlank);
+    lvlBtn.innerHTML = isBlank
+      ? '<i class="fa-solid fa-heading"></i> <span><span class="hrm-mob-hide">Show </span>Headings</span>'
+      : '<i class="fa-solid fa-eye-slash"></i> <span><span class="hrm-mob-hide">Full </span>Blank</span>';
+  }
+  modalEl.querySelectorAll('.hrm-node, #hrm-verdict, #hrm-deeper-mobile').forEach((el) => {
+    el.classList.toggle('hrm-blurt', isOn);
+    if (!preserveReveals || !isOn) {
+      el.classList.remove('peek', 'peek-core', 'peek-right');
+    }
+  });
+  renderCaption();
+}
+
 function renderCaption() {
   const bar = modalEl?.querySelector('#hrm-caption');
   const sideBar = modalEl?.querySelector('#hrm-side-caption');
   const sideTxt = modalEl?.querySelector('#hrm-side-cap-txt');
-  const blurtMsg = 'Blurt mode active — recall the facts AND judgement for each box, then tap to check.';
+  const isBlurt = activeState.blurtMode !== 'off';
+  const blurtMsg = 'Blurt active — recall from memory, or press Play for Listen & Fill, then tap each side to green-pen check.';
   const hiddenMsg = 'Captions hidden — click Captions below to show.';
   const normalMsg = activeState.lastSpoken || 'Press Play to start the 1-minute recap.';
-  const msg = !activeState.captionsOn ? hiddenMsg : activeState.blurtOn ? blurtMsg : normalMsg;
-  const isBlurtStyle = activeState.captionsOn && activeState.blurtOn;
+  const msg = !activeState.captionsOn ? hiddenMsg : isBlurt ? blurtMsg : normalMsg;
+  const isBlurtStyle = activeState.captionsOn && isBlurt;
   if (bar) {
     bar.classList.toggle('blurt-hidden', isBlurtStyle);
     bar.textContent = msg;
@@ -1973,6 +2192,10 @@ function renderLesson(idx, autoplay = false) {
   modalEl.querySelector('#hrm-next').disabled = pos < 0 || pos >= list.length - 1;
 
   // Render 3 zero-gap 2-column cards: Left = Pass 1 Facts, Right = Pass 2 Judgement + tappable Going Deeper
+  const isBlurt = activeState.blurtMode !== 'off';
+  modalEl.classList.toggle('hrm-blurt-active', isBlurt);
+  modalEl.classList.toggle('hrm-blurt-blank', activeState.blurtMode === 'blank');
+  modalEl.classList.remove('verdict-revealed');
   const nodesHost = modalEl.querySelector('#hrm-nodes');
   nodesHost.innerHTML = '';
   const lensLabels = getLensFooterLabels(lesson.lens);
@@ -1981,7 +2204,7 @@ function renderLesson(idx, autoplay = false) {
     const deeperDetails = Array.isArray(n.boostDetails) ? n.boostDetails : [];
     const hasInteractive = deeperItems.some((_, i) => Boolean(deeperDetails[i]?.detail));
     const el = document.createElement('div');
-    el.className = `hrm-node${activeState.blurtOn ? ' hrm-blurt' : ''}${deeperItems.length ? '' : ' no-deeper'}`;
+    el.className = `hrm-node${isBlurt ? ' hrm-blurt' : ''}${deeperItems.length ? '' : ' no-deeper'}`;
     el.dataset.num = String(nIdx + 1);
     const chipsHtml = (n.chips || []).map((c) => `<span class="hrm-chip">${escHtml(c)}</span>`).join('');
     const roleTag = nIdx === winIdx ? lensLabels.winTag : lensLabels.normalTag;
@@ -1996,7 +2219,7 @@ function renderLesson(idx, autoplay = false) {
       .join('');
     const deeperHtml = deeperItems.length
       ? `
-        <div class="hrm-node-deeper hrm-mask">
+        <div class="hrm-node-deeper">
           <div class="hrm-deeper-wing-lbl"><i class="fa-solid fa-compass"></i> Going Deeper${
             nIdx === 0 && hasInteractive ? ' <span class="hrm-deeper-tap-hint">· tap any to unpack</span>' : ''
           }</div>
@@ -2007,20 +2230,47 @@ function renderLesson(idx, autoplay = false) {
     el.innerHTML = `
       <div class="hrm-node-core">
         <div class="hrm-node-top"><span class="hrm-node-tag">${escHtml(n.tag)}</span><span class="hrm-win-pill">${escHtml(lensLabels.winPill)}</span></div>
-        <div class="hrm-node-head hrm-mask">${escHtml(n.headline)}</div>
-        <div class="hrm-chips hrm-mask">${chipsHtml}</div>
+        <div class="hrm-head-wrap">
+          <div class="hrm-node-head">${escHtml(n.headline)}</div>
+          <div class="hrm-cover hrm-cover-head" role="button" tabindex="0"><i class="fa-solid fa-pen"></i> Recall factor heading…</div>
+        </div>
+        <div class="hrm-chips-wrap">
+          <div class="hrm-chips">${chipsHtml}</div>
+          <div class="hrm-cover hrm-cover-core" role="button" tabindex="0"><i class="fa-solid fa-eye"></i> Reveal 3 core facts</div>
+        </div>
       </div>
       <div class="hrm-node-right">
-        <div class="hrm-jbar hrm-mask" data-jbar="1"><span class="hrm-jbar-ph">Pass 2 judgement next</span><span class="hrm-jbar-real"><span class="hrm-jrole">${escHtml(roleTag)}</span><span>${escHtml(n.judgementLine || '')}</span></span></div>
+        <div class="hrm-jbar" data-jbar="1">
+          <span class="hrm-jbar-ph">Judgement next…</span>
+          <span class="hrm-jbar-real"><span class="hrm-jrole">${escHtml(roleTag)}</span><span>${escHtml(n.judgementLine || '')}</span></span>
+          <span class="hrm-cover hrm-cover-jbar" role="button" tabindex="0"><i class="fa-solid fa-scale-balanced"></i> Reveal judgement</span>
+        </div>
         ${deeperHtml}
+        <div class="hrm-cover hrm-cover-right" role="button" tabindex="0">
+          <span><i class="fa-solid fa-scale-balanced"></i> Reveal judgement &amp; Going Deeper</span>
+          <span class="hrm-cover-sub">Tap to check why this factor mattered</span>
+        </div>
       </div>
-      <div class="hrm-blurt-hint">Tap to reveal facts &amp; judgement</div>
     `;
+    const coreZone = el.querySelector('.hrm-node-core');
+    coreZone.addEventListener('click', (e) => {
+      if (activeState.blurtMode !== 'off' && !el.classList.contains('peek-core')) {
+        e.stopPropagation();
+        el.classList.add('peek-core');
+      }
+    });
+    const rightZone = el.querySelector('.hrm-node-right');
+    rightZone.addEventListener('click', (e) => {
+      if (activeState.blurtMode !== 'off' && !el.classList.contains('peek-right')) {
+        e.stopPropagation();
+        el.classList.add('peek-right');
+      }
+    });
     el.querySelectorAll('[data-deeper-idx]').forEach((chipBtn) => {
       chipBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        if (activeState.blurtOn && !el.classList.contains('peek')) {
-          el.classList.add('peek');
+        if (activeState.blurtMode !== 'off' && !el.classList.contains('peek-right')) {
+          el.classList.add('peek-right');
           return;
         }
         const bIdx = parseInt(chipBtn.dataset.deeperIdx, 10);
@@ -2028,8 +2278,9 @@ function renderLesson(idx, autoplay = false) {
       });
     });
     el.addEventListener('click', () => {
-      if (activeState.blurtOn && !el.classList.contains('peek')) {
-        el.classList.add('peek');
+      if (activeState.blurtMode !== 'off') {
+        if (!el.classList.contains('peek-core')) el.classList.add('peek-core');
+        else if (!el.classList.contains('peek-right')) el.classList.add('peek-right');
         return;
       }
       const bt = lesson.beats?.[nIdx + 1];
@@ -2048,7 +2299,7 @@ function renderLesson(idx, autoplay = false) {
   const hasDeeper = lesson.nodes.some((n) => Array.isArray(n.boost) && n.boost.some(Boolean));
   if (deeperCard && deeperList) {
     deeperCard.style.display = hasDeeper ? 'flex' : 'none';
-    deeperCard.classList.toggle('hrm-blurt', activeState.blurtOn);
+    deeperCard.classList.toggle('hrm-blurt', isBlurt);
     deeperCard.classList.remove('peek');
     deeperList.innerHTML = hasDeeper
       ? lesson.nodes
@@ -2076,7 +2327,7 @@ function renderLesson(idx, autoplay = false) {
     deeperList.querySelectorAll('[data-mob-node]').forEach((chipBtn) => {
       chipBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        if (activeState.blurtOn && !deeperCard.classList.contains('peek')) {
+        if (activeState.blurtMode !== 'off' && !deeperCard.classList.contains('peek')) {
           deeperCard.classList.add('peek');
           return;
         }
@@ -2090,7 +2341,7 @@ function renderLesson(idx, autoplay = false) {
   closeDeeperPopover(false);
 
   const vCard = modalEl.querySelector('#hrm-verdict');
-  vCard.classList.toggle('hrm-blurt', activeState.blurtOn);
+  vCard.classList.toggle('hrm-blurt', isBlurt);
   vCard.classList.remove('peek');
 
   const mins = Math.max(1, Math.round((unitData.totalDurationSec || 560) / 60));
