@@ -191,8 +191,168 @@ function makeGcseFourEnquiryKtEdition(unitId, ktId, shortTitle, title, period, e
   };
 }
 
-// Complete 26-Unit Curriculum Registry (All 42 Published Classroom Textbooks)
+function makeKs1SixteenPageStorybook(unitId, shortTitle, title, yearLabel, period, chapterTitles) {
+  return {
+    unitTitle: title,
+    shortTitle,
+    unitCode: `Key Stage 1 • ${yearLabel}`,
+    badgeColor: '#0284c7',
+    lessonPageType: 'ks1_16p_storybook',
+    keyTopics: {
+      MAIN: {
+        id: 'MAIN',
+        title: `${shortTitle} (${period})`,
+        shortTitle,
+        period,
+        htmlUrl: `/units/${unitId}/textbook.html`,
+        pdfUrl: `/pdfs/${unitId}/${unitId}_storybook.pdf`,
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: `${shortTitle} Storybook`, isCover: true },
+          { index: 1, pages: [2, 3], label: 'Timeline & Ch. 1', subtitle: chapterTitles[0] },
+          { index: 2, pages: [4, 5], label: 'Ch. 1–2', subtitle: chapterTitles[1] },
+          { index: 3, pages: [6, 7], label: 'Ch. 2–3', subtitle: chapterTitles[2] },
+          { index: 4, pages: [8, 9], label: 'Ch. 3–4', subtitle: chapterTitles[3] },
+          { index: 5, pages: [10, 11], label: 'Ch. 4–5', subtitle: chapterTitles[4] },
+          { index: 6, pages: [12, 13], label: 'Ch. 5–6', subtitle: chapterTitles[5] },
+          { index: 7, pages: [14, 15], label: 'Talk & Word Bank', subtitle: 'Look & Talk • Picture Word Bank' },
+          { index: 8, pages: [16], label: 'Back Cover', subtitle: 'How Did We Find Out?', isBackCover: true },
+        ],
+      },
+    },
+  };
+}
+
+function makeGcse28PageMasterSpreads(enquiryTitles, specLabel = 'Course Specification & Chronological Spine') {
+  return [
+    { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Master Course Overview & TOC', isCover: true },
+    { index: 1, pages: [2, 3], label: 'Spec & Spine', subtitle: specLabel },
+    ...enquiryTitles.map((subtitle, i) => ({
+      index: 2 + i,
+      pages: [4 + i * 2, 5 + i * 2],
+      label: `Enquiry ${String(i + 1).padStart(2, '0')}`,
+      subtitle,
+    })),
+    { index: 14, pages: [28], label: 'Back Cover', subtitle: '60-Question Master Retrieval Quiz', isBackCover: true },
+  ];
+}
+
+function makeGcse28PageMasterBook(unitId, shortTitle, title, unitCode, badgeColor, period, enquiryTitles, specLabel) {
+  return {
+    unitTitle: title,
+    shortTitle,
+    unitCode,
+    badgeColor,
+    lessonPageType: 'gcse_28p_master',
+    keyTopics: {
+      MAIN: {
+        id: 'MAIN',
+        title: `${shortTitle} (${period})`,
+        shortTitle: `${shortTitle} (28p)`,
+        period,
+        htmlUrl: `/units/${unitId}/textbook.html`,
+        pdfUrl: `/pdfs/${unitId}_textbook.pdf`,
+        spreads: makeGcse28PageMasterSpreads(enquiryTitles, specLabel),
+      },
+    },
+  };
+}
+
+// Complete Curriculum Registry (All Published Classroom Textbooks & Storybooks)
 export const TEXTBOOK_CATALOG = {
+  // =========================================================================
+  // KEY STAGE 1 (6 UNITS)
+  // =========================================================================
+  ks1_toys_homes_seaside: makeKs1SixteenPageStorybook(
+    'ks1_toys_homes_seaside',
+    'Toys, Homes & Seaside Holidays',
+    'Toys, Homes & Seaside Holidays — Year 1',
+    'Year 1',
+    '1900s–Today',
+    [
+      'How Have I Changed?',
+      'Toys From Long Ago',
+      'Wood, Tin & Plastic',
+      'Inside Old Homes',
+      'Seaside Holidays!',
+      'Living-Memory Detective!',
+    ],
+  ),
+  ks1_local_history_doorstep: makeKs1SixteenPageStorybook(
+    'ks1_local_history_doorstep',
+    'History on Our Doorstep',
+    'History on Our Doorstep (Local Clues & Royal Postboxes) — Year 1',
+    'Year 1',
+    '1800s–Today',
+    [
+      'Our Street Long Ago',
+      'Royal Red Postboxes',
+      'Schools Long Ago',
+      'Maps & Stone Dates',
+      'Buses, Boats & Trains',
+      'Our Town’s Story!',
+    ],
+  ),
+  ks1_castles_and_monarchs: makeKs1SixteenPageStorybook(
+    'ks1_castles_and_monarchs',
+    'Castles, Kings & Queens',
+    'Castles, Kings & Queens (1066–Today) — Year 1',
+    'Year 1',
+    '1066–Today',
+    [
+      'Why Build a Castle?',
+      'Moats & Tall Towers',
+      'Inside a Castle Home',
+      'Queens Long Ago',
+      'Monarchs Today!',
+      'Castles & Palaces',
+    ],
+  ),
+  ks1_great_fire_of_london: makeKs1SixteenPageStorybook(
+    'ks1_great_fire_of_london',
+    'The Great Fire of London',
+    'The Great Fire of London (1666) — Year 2',
+    'Year 2',
+    '1666',
+    [
+      'London Long Ago (1666)',
+      'A Spark in Pudding Lane',
+      'Samuel Pepys’s Secret Diary',
+      'Buckets, Hooks & Firebreaks!',
+      'Rebuilding a Brick City',
+      'Remembering 1666',
+    ],
+  ),
+  ks1_nurses_who_changed_history: makeKs1SixteenPageStorybook(
+    'ks1_nurses_who_changed_history',
+    'Nurses & Healers',
+    'Nurses & Healers: Florence Nightingale & Mary Seacole (1854–1860) — Year 2',
+    'Year 2',
+    '1854–1860',
+    [
+      'Old & New Hospitals',
+      'Meet Florence Nightingale',
+      'The Lamp at Scutari',
+      'Meet Mary Seacole',
+      'The British Hotel',
+      'Two Ways to Remember',
+    ],
+  ),
+  ks1_pioneers_flight_exploration: makeKs1SixteenPageStorybook(
+    'ks1_pioneers_flight_exploration',
+    'Pioneers of Flight',
+    'Up, Up & Away! Pioneers of Flight & Exploration (1903–1969) — Year 2',
+    'Year 2',
+    '1903–1969',
+    [
+      'Dreaming of Wings (1783)',
+      'The Wright Brothers',
+      'Twelve Seconds in 1903!',
+      'Bessie Coleman (1921)',
+      'Amelia Earhart (1932)',
+      'Footprints on the Moon!',
+    ],
+  ),
+
   // =========================================================================
   // KEY STAGE 2 (8 UNITS)
   // =========================================================================
@@ -1223,6 +1383,23 @@ export const TEXTBOOK_CATALOG = {
         period: 'c1568–1603',
         htmlUrl: '/units/aqa_elizabethan_england/textbook.html',
         pdfUrl: '/pdfs/aqa_elizabethan_england_textbook.pdf',
+        spreads: makeGcse28PageMasterSpreads(
+          [
+            'Elizabeth I’s Background, Royal Court, Patronage & Key Ministers',
+            'The Privy Council, Parliament & Local Government',
+            'Difficulties of a Female Ruler: Marriage, Suitors & Propaganda',
+            'Factional Rivalry, Essex’s Rebellion (1601) & Late Elizabethan Rule',
+            'A ‘Golden Age’ — Living Standards, Gentry & the Great Rebuilding',
+            'Culture, Pastimes & the Elizabethan Theatre',
+            'Poverty, Attitudes to the Poor & the 1601 Poor Law',
+            'English Sailors: Hawkins, Drake, Raleigh & Global Trade',
+            'Religious Matters: The Middle Way, Jesuits & Catholic Threat',
+            'The Puritan Challenge: Grindal, Whitgift & Limits of Dissent',
+            'Mary, Queen of Scots: Arrival, Plots, Walsingham & Execution',
+            'Conflict with Spain & the Spanish Armada (1585–1588)',
+          ],
+          '8145/2B/C Syllabus Directory & Chronological Spine',
+        ),
       },
       KT1: {
         id: 'KT1',
@@ -1265,6 +1442,23 @@ export const TEXTBOOK_CATALOG = {
         period: 'c1066–c1100',
         htmlUrl: '/units/aqa_norman_england/textbook.html',
         pdfUrl: '/pdfs/aqa_norman_england_textbook.pdf',
+        spreads: makeGcse28PageMasterSpreads(
+          [
+            'Causes of Norman Conquest — Claimants and Claims (1066)',
+            'Military Aspects — Stamford Bridge, Hastings & Tactics (1066)',
+            'Establishing Control — Harrying, Castles & Revolts (1067–1075)',
+            'William’s Government & William II’s Inheritance (1087–c1100)',
+            'Feudalism, Landholding, Lordship & Patronage',
+            'Law, Justice, Forest Laws & the Domesday Book',
+            'Continuity & Change in Rural Villages (c1066–c1100)',
+            'Norman Towns, Trade, Guilds & Social Consequences',
+            'The Anglo-Saxon Church & Archbishop Lanfranc’s Reforms',
+            'Cathedrals, Romanesque Architecture, Wealth & Education',
+            'Crown, Papacy, William II Rufus & Archbishop Anselm',
+            'Norman Monasticism, Cluniac Orders & Monastic Life',
+          ],
+          '8145/2B/A Syllabus Directory & Chronological Spine',
+        ),
       },
       KT1: {
         id: 'KT1',
@@ -2198,6 +2392,105 @@ export const TEXTBOOK_CATALOG = {
       ),
     },
   },
+
+  // =========================================================================
+  // OCR GCSE ANCIENT HISTORY (J198 — 4 UNITS, 28-PAGE MASTER TEXTBOOKS)
+  // =========================================================================
+  ocr_persian_empire: makeGcse28PageMasterBook(
+    'ocr_persian_empire',
+    'The Persian Empire',
+    'The Persian Empire, 559–465 BC',
+    'OCR Ancient History (J198/01 Sec A)',
+    '#92400e',
+    '559–465 BC',
+    [
+      'Rise of Cyrus & Conquest of Lydia (559–c.546 BC)',
+      'Conquest of Babylon & Toleration (539–538 BC)',
+      'Pasargadae & Death of Cyrus (c.546–530 BC)',
+      'Cambyses’ Conquest of Egypt (530–525 BC)',
+      'Cambyses II, Pharaonic Rule & Culture (525–522 BC)',
+      'Cambyses’ Death & Darius’ Overthrow of Bardiya (522 BC)',
+      'Pacification, Royal Palaces & Administration (522–c.500 BC)',
+      'Aegean, India, Scythia & Ionian Revolt (c.518–493 BC)',
+      'Mardonius, Battle of Marathon & Aftermath (493–486 BC)',
+      'Accession of Xerxes, Revolts & Persian Army (486–481 BC)',
+      '480 BC Invasion: Thermopylae & Sack of Athens',
+      'Salamis, Persepolis & Battle of Eurymedon (480–465 BC)',
+    ],
+    'J198/01 Syllabus Directory & Chronological Spine',
+  ),
+
+  ocr_alexander: makeGcse28PageMasterBook(
+    'ocr_alexander',
+    'Alexander the Great',
+    'Alexander the Great, 356–323 BC',
+    'OCR Ancient History (J198/01 Sec D)',
+    '#1d4ed8',
+    '356–323 BC',
+    [
+      'Youth, Olympias, Philip II & Accession (356–336 BC)',
+      'Murder of Philip II & Expedition to Persia (336–334 BC)',
+      'Character, Religious Beliefs & Macedonian Warfare',
+      'Battle of the Granicus & Gordian Knot (334–333 BC)',
+      'Siege of Tyre, Issus & Foundation Cities (333–331 BC)',
+      'Gaugamela, Persian Gates & Persepolis (331–330 BC)',
+      'Darius, Bessus, Parmenio & Murder of Cleitus (330–328 BC)',
+      'Persian Dress, Proskynesis & Callisthenes (330–327 BC)',
+      'Aornus Rock, Indus Campaign & Hyphasis Mutiny (327–325 BC)',
+      'Return Journey, Susa Marriages & Army Relations (325–324 BC)',
+      'Hephaestion’s Death & Royal Grief (324–323 BC)',
+      'Alexander’s Death in Babylon & Competing Views (323 BC)',
+    ],
+    'J198/01 Syllabus Directory & Chronological Spine',
+  ),
+
+  ocr_foundations_of_rome: makeGcse28PageMasterBook(
+    'ocr_foundations_of_rome',
+    'Foundations of Rome',
+    'The Foundations of Rome: From Kingship to Republic, 753–440 BC',
+    'OCR Ancient History (J198/02 Sec A)',
+    '#991b1b',
+    '753–440 BC',
+    [
+      'Aeneas, Romulus & Archaeological Origins (c.1000–753 BC)',
+      'Romulus’ Institutions, Sabines, Senate & Army (753–716 BC)',
+      'Numa Pompilius, Tullus Hostilius & Ancus Marcius (715–616 BC)',
+      'Tarquinius Priscus, Urban Rome & Etruscan Power (616–579 BC)',
+      'Servius Tullius: Omens, Reforms & Army (578–535 BC)',
+      'Tyranny of Tarquinius Superbus & Etruscan Era (534–509 BC)',
+      'Expulsion of Superbus, Consulship & Senate (509 BC)',
+      'Silva Arsia, Lars Porsena & Lake Regillus (509–493 BC)',
+      'Patrician–Plebeian Tensions & Early Evidence (509–494 BC)',
+      'Sicinius, First Secession & Plebeian Leverage (494–491 BC)',
+      'Volero Publilius (471 BC) & Appius Claudius (486–470 BC)',
+      'Decemvirates, Twelve Tables & 440s Reforms (462–440 BC)',
+    ],
+    'J198/02 Syllabus Directory & Chronological Spine',
+  ),
+
+  ocr_cleopatra: makeGcse28PageMasterBook(
+    'ocr_cleopatra',
+    'Cleopatra: Rome & Egypt',
+    'Cleopatra: Rome and Egypt, 69–30 BC',
+    'OCR Ancient History (J198/02 Sec C)',
+    '#7c2d12',
+    '69–30 BC',
+    [
+      'Family, Education, Character & Roman Clientage (69–51 BC)',
+      'Accession, Civil War with Ptolemy XIII & Rivalry (51–48 BC)',
+      'Meeting Caesar, Alexandrian War & Caesarion (48–47 BC)',
+      'Graeco-Egyptian Persona, Isis & Archaeology',
+      'Domestic Rule, Egyptian Subjects & Ambition (47–44 BC)',
+      'Cleopatra’s Visit to Rome & Caesar’s Murder (46–44 BC)',
+      'Mark Antony’s Position & Meeting at Tarsus (44–41 BC)',
+      'Alliance, Eastern Territories & Octavia (40–35 BC)',
+      'Donations of Alexandria & Breakdown with Octavian (34–32 BC)',
+      'Causes of War & Preparations for Actium (32–31 BC)',
+      'Battle of Actium: Roles, Outcome & Views (31 BC)',
+      'Fall of Alexandria, Suicides & Significance (31–30 BC)',
+    ],
+    'J198/02 Syllabus Directory & Chronological Spine',
+  ),
 };
 
 /**
@@ -2227,6 +2520,18 @@ export function getLessonTextbookLocator(unitId, lessonIndex = 0, lesson = null)
       pdfUrl: ktData.pdfUrl,
     };
   };
+
+  if (type === 'ks1_16p_storybook') {
+    const clamped = Math.min(5, idx);
+    const page = 3 + clamped * 2;
+    return buildResult('MAIN', page, page + 1, 1 + clamped, 'Storybook');
+  }
+
+  if (type === 'gcse_28p_master') {
+    const clamped = Math.min(11, idx);
+    const startPage = 4 + clamped * 2;
+    return buildResult('MAIN', startPage, startPage + 1, 2 + clamped, 'Textbook');
+  }
 
   if (type === 'ks2_12p') {
     const page = Math.min(9, idx + 4);
@@ -2491,8 +2796,11 @@ async function loadTextbookData(unitId, ktId) {
     .map((el) => el.textContent)
     .join('\n');
 
-  // Support all 3 page container classes while preserving outer attributes, classes & cover gradients
-  let rawPages = Array.from(doc.querySelectorAll('.textbook-page'));
+  // Support all 4 page container classes while preserving outer attributes, classes & cover gradients
+  let rawPages = Array.from(doc.querySelectorAll('.a4-page'));
+  if (rawPages.length === 0) {
+    rawPages = Array.from(doc.querySelectorAll('.textbook-page'));
+  }
   if (rawPages.length === 0) {
     rawPages = Array.from(doc.querySelectorAll('.tb-page'));
   }
@@ -3278,7 +3586,8 @@ function renderSpreadInIframe(preloadedBundle = null) {
           border-radius: 6px;
         }
 
-        /* Let all 3 textbook page families render with native padding, covers & flexbox */
+        /* Let all 4 textbook page families render with native padding, covers & flexbox */
+        .page-card > .a4-page,
         .page-card > .textbook-page,
         .page-card > .tb-page,
         .page-card > .page {
