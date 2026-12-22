@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 677,
+  "totalDurationSec": 677.8,
   "lessons": [
     {
       "id": "lesson_0",
@@ -656,23 +656,23 @@
       "lensLabel": "3 STEPS + TURNING POINT",
       "hookQuestion": "How Did Water & Raids Lead to 1967?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_4.mp3",
-      "totalAudioDuration": 41.78,
-      "avgWpm": 152.2,
+      "totalAudioDuration": 42.56,
+      "avgWpm": 153.7,
       "nodes": [
         {
           "tag": "1964–1966",
-          "headline": "PLO Formed & Jordan Water Row",
+          "headline": "Cairo Conference & Water Row",
           "chips": [
-            "1964 PLO founded",
-            "Israel Water Carrier",
+            "1964 Cairo Conference",
+            "PLO founded (1964)",
             "Syria canal shelled"
           ],
           "color": "#38BDF8",
           "judgementLine": "Hardened Arab unity & northern tension",
           "boost": [
-            "Cairo Conference (1964)",
+            "Jan 1964 Arab summit",
             "Ahmad Shukeiri led PLO",
-            "Headwater Diversion Plan"
+            "Israel Water Carrier"
           ]
         },
         {
@@ -726,50 +726,50 @@
         {
           "stageIdx": 1,
           "start": 3.943,
-          "dur": 6.93,
-          "voiceEnd": 6.79,
-          "spoken": "First, Arab leaders founded the PLO in 1964, while rival River Jordan water plans sparked heavy border shelling."
+          "dur": 8.18,
+          "voiceEnd": 8.04,
+          "spoken": "First, at the 1964 Cairo Conference, Arab leaders founded the PLO while rival River Jordan water plans sparked heavy border shelling."
         },
         {
           "stageIdx": 2,
-          "start": 10.873,
+          "start": 12.123,
           "dur": 6.766,
           "voiceEnd": 6.626,
           "spoken": "Second, Arafat's Fatah launched sabotage raids, triggering Israel's huge Samu raid that levelled over a hundred homes."
         },
         {
           "stageIdx": 3,
-          "start": 17.64,
+          "start": 18.89,
           "dur": 7.06,
           "voiceEnd": 6.82,
           "spoken": "Third, in April 1967, Israeli jets shot down six Syrian MiGs and roared directly over Damascus."
         },
         {
           "stageIdx": 4,
-          "start": 24.7,
+          "start": 25.95,
           "dur": 4.274,
           "voiceEnd": 4.138,
           "spoken": "Verdict: the April air battle was the turning point — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 28.974,
-          "dur": 4.58,
-          "voiceEnd": 4.44,
+          "start": 30.224,
+          "dur": 4.589,
+          "voiceEnd": 4.449,
           "spoken": "Water clashes gave Syria and Israel a fierce frontline before 1967."
         },
         {
           "stageIdx": 6,
-          "start": 33.554,
-          "dur": 4.077,
-          "voiceEnd": 3.937,
+          "start": 34.813,
+          "dur": 4.009,
+          "voiceEnd": 3.869,
           "spoken": "Samu humiliated King Hussein and pushed Arab states closer to war."
         },
         {
           "stageIdx": 7,
-          "start": 37.631,
-          "dur": 4.145,
-          "voiceEnd": 4.005,
+          "start": 38.822,
+          "dur": 3.737,
+          "voiceEnd": 3.597,
           "spoken": "Defeat above Damascus pushed Syria to demand Egyptian military backing."
         }
       ]

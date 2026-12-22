@@ -272,13 +272,14 @@
       "nodes": [
         {
           "tag": "1964–1966",
-          "headline": "PLO Formed & Jordan Water Row",
-          "chips": ["1964 PLO founded", "Israel Water Carrier", "Syria canal shelled"],
+          "headline": "Cairo Conference & Water Row",
+          "chips": ["1964 Cairo Conference", "PLO founded (1964)", "Syria canal shelled"],
           "color": "#38BDF8",
-          "spoken": "First, Arab leaders founded the PLO in 1964, while rival River Jordan water plans sparked heavy border shelling.",
+          "spoken": "First, at the 1964 Cairo Conference, Arab leaders founded the PLO while rival River Jordan water plans sparked heavy border shelling.",
+          "ttsText": "First, at the 1964 Cairo Conference, Arab leaders founded the P-L-O while rival River Jordan water plans sparked heavy border shelling.",
           "judgementLine": "Hardened Arab unity & northern tension",
           "judgementSpoken": "Water clashes gave Syria and Israel a fierce frontline before 1967.",
-          "boost": ["Cairo Conference (1964)", "Ahmad Shukeiri led PLO", "Headwater Diversion Plan"]
+          "boost": ["Jan 1964 Arab summit", "Ahmad Shukeiri led PLO", "Israel Water Carrier"]
         },
         {
           "tag": "1965–NOV 1966",
