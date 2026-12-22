@@ -191,6 +191,10 @@ function formatAncientYearNumber(raw) {
     const hw = ONES_WORDS[h];
     if (rem === 0) return `${hw} hundred`;
     if (rem < 10) return `${hw} oh-${ONES_WORDS[rem]}`;
+    const t = Math.floor(rem / 10);
+    const o = rem % 10;
+    // Avoid TTS reading repeated digits like "333 BC" as "three-three-three BC"
+    if (h === t && t === o) return `${hw} hundred and ${twoDigitWord(rem)}`;
     return `${hw} ${twoDigitWord(rem)}`;
   }
   if (n < 10000) {

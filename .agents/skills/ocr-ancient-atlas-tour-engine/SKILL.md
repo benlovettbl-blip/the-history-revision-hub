@@ -51,11 +51,14 @@ Pipeline: `.\.venv\Scripts\python.exe scripts/align_ocr_atlas_tour_cues.py <unit
   - Crisp 1–2 line `beat.captionChunks[]` (`8–16` words, preferring sentence/clause breaks) so desktop and mobile caption strips never overflow into walls of text.
   - Witness `plate.quoteChunks[]` (`4–9` words) for phrase-by-phrase illumination during playback (full readability when paused).
 
-## 6. Interactive Playback Contract (`src/ocr_ancient_atlas.js`)
+## 6. Interactive Playback & Teacher Classroom Contract (`src/ocr_ancient_atlas.js`)
 - `requestAnimationFrame`-driven `syncTourPlaybackAt(sec, isLivePlay)` for smooth 60fps mid-beat `mapCues[]`, single-chunk captions, and `.ocr-tour-plate-quote.is-karaoke` highlighting.
 - **Route reveal:** Use `sliceProjectedPolyline()` + `data-route-frac` chevron gating (never `stroke-dashoffset` with `vector-effect="non-scaling-stroke"`).
+- **Subtle plate cross-fade:** `.ocr-tour-plate` animates in with `@keyframes ocr-plate-enter` (`0.28s ease-out`, respecting `prefers-reduced-motion: reduce`).
+- **Teacher "Pause on Witness" (`Witness ⏸`):** Every Witness beat SHOULD define a concise `discussionPrompt` (AO3 source-disagreement focus; never use `"Hinge"` labels). When toggled ON, playback pauses automatically at the end of each Witness beat, displaying the `.ocr-tour-discuss-box` (`Class Discussion • Paused on Witness` + `▶ Continue Tour`).
 - **Controls:** Clickable `.ocr-tour-progress-track` for intra-beat scrubbing; keyboard shortcuts (`Space`, `ArrowLeft`, `ArrowRight`) active only while inside the tour dialog and cleaned up on close.
 - **Unobstructed parchment map:** Dark-slate Witness/Artefact Plate stays docked in the right pane (desktop) or below the map (mobile). Hide `.ocr-atlas-tour-launch-btn` while `.is-tour-active`.
+- **1080p MP4 Export (`scripts/export_ocr_atlas_tour_video.mjs`):** Run `node scripts/export_ocr_atlas_tour_video.mjs <unitId> [--chapter KT1]` to render broadcast-ready `1920×1080` H.264/AAC documentaries into `exports/youtube/` via `setExportMode(true)` (gitignored).
 
 ## 7. Museum Visual Provenance & Eyes-First Gate
 - **Zero AI Images & Zero Modern Tourists:** Every `plate.image` must be commercial-cleared (`PD`, `CC0`, `CC BY/SA`, `OGL v3.0`) under `public/images/ocr_ancient/` and visually inspected via `read_file` before wiring.

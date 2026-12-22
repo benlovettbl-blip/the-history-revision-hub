@@ -1361,6 +1361,49 @@ function injectAtlasStyles() {
       flex-direction: column;
       gap: 10px;
     }
+    .ocr-atlas-shell.is-export-mode {
+      max-width: 100vw;
+      width: 100vw;
+      height: 100vh;
+      border-radius: 0;
+      border: none;
+      box-shadow: none;
+    }
+    dialog.ocr-atlas-dialog.is-export-mode {
+      padding: 0;
+      margin: 0;
+      max-width: 100vw;
+      max-height: 100vh;
+      width: 100vw;
+      height: 100vh;
+    }
+    .ocr-atlas-shell.is-export-mode #ocr-atlas-close,
+    .ocr-atlas-shell.is-export-mode .ocr-atlas-zoom-controls,
+    .ocr-atlas-shell.is-export-mode .ocr-tour-controls {
+      display: none !important;
+    }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-caption-strip {
+      padding: 12px 24px;
+      font-size: 1.08rem;
+      min-height: 52px;
+      justify-content: center;
+    }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-speaker-badge {
+      font-size: 0.78rem;
+      padding: 3px 10px;
+    }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-plate-img-wrap { max-height: 290px; }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-plate-img-wrap img { max-height: 270px; }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-plate-title { font-size: 1.18rem; }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-plate-quote { font-size: 1.04rem; }
+    .ocr-atlas-shell.is-export-mode .ocr-tour-plate-note { font-size: 0.9rem; }
+    .ocr-atlas-shell.is-export-mode .ocr-atlas-body-grid {
+      grid-template-columns: minmax(0, 1.75fr) minmax(420px, 490px);
+    }
+    @keyframes ocr-plate-enter {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
     .ocr-tour-plate {
       background: linear-gradient(180deg, #162033 0%, #0b1220 100%);
       border: 1px solid rgba(251, 191, 36, 0.34);
@@ -1369,7 +1412,45 @@ function injectAtlasStyles() {
       overflow: hidden;
       box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
       flex-shrink: 0;
+      animation: ocr-plate-enter 0.28s ease-out both;
     }
+    @media (prefers-reduced-motion: reduce) {
+      .ocr-tour-plate { animation: none; }
+    }
+    .ocr-tour-discuss-box {
+      margin-top: 10px;
+      padding: 10px 11px;
+      background: rgba(180, 83, 9, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      border-left: 3px solid #fbbf24;
+      border-radius: 8px;
+      animation: ocr-plate-enter 0.24s ease-out both;
+    }
+    .ocr-tour-discuss-eyebrow {
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #fde68a;
+      margin-bottom: 4px;
+    }
+    .ocr-tour-discuss-prompt {
+      font-size: 0.78rem;
+      line-height: 1.44;
+      color: #fef3c7;
+      margin-bottom: 8px;
+    }
+    .ocr-tour-discuss-continue {
+      background: #d97706;
+      border: 1px solid #fbbf24;
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 5px 11px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .ocr-tour-discuss-continue:hover { filter: brightness(1.08); }
     .ocr-tour-plate.is-witness {
       border-top-color: #fbbf24;
     }
@@ -1921,7 +2002,11 @@ function injectAtlasStyles() {
       .ocr-tour-plate-img-wrap img { max-height: 104px; }
       .ocr-tour-plate-body { padding: 9px 11px; }
       .ocr-tour-caption-strip { padding: 6px 10px; font-size: 0.71rem; flex-wrap: wrap; gap: 4px; max-height: 68px; overflow-y: auto; }
-      .ocr-tour-controls { padding: 6px 8px; gap: 6px; }
+      .ocr-tour-controls { padding: 6px 8px; gap: 4px; }
+      .ocr-tour-ch-btn,
+      .ocr-tour-ctrl-btn { padding: 4px 6px; font-size: 0.67rem; }
+      .ocr-tour-ctrl-btn.is-primary { padding: 4px 9px; }
+      .ocr-tour-group { gap: 3px; }
       .ocr-tour-meta { display: none; }
     }
     @media (max-width: 560px) {
@@ -2008,6 +2093,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
             <button type="button" id="ocr-tour-next" class="ocr-tour-ctrl-btn" title="Next beat" aria-label="Next beat">⏭</button>
             <button type="button" id="ocr-tour-cc" class="ocr-tour-ctrl-btn is-active" title="Toggle captions" aria-pressed="true">CC</button>
             <button type="button" id="ocr-tour-full" class="ocr-tour-ctrl-btn is-active" title="Auto-advance across all chapters" aria-pressed="true">Full</button>
+            <button type="button" id="ocr-tour-pause-witness" class="ocr-tour-ctrl-btn" title="Auto-pause after each Ancient Witness for Class Discussion" aria-pressed="false">Witness ⏸</button>
           </div>
           <div class="ocr-tour-group">
             <span id="ocr-tour-meta" class="ocr-tour-meta">Beat 1 / 1</span>
@@ -2918,6 +3004,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     const tourNextBtn = modal.querySelector('#ocr-tour-next');
     const tourCcBtn = modal.querySelector('#ocr-tour-cc');
     const tourFullBtn = modal.querySelector('#ocr-tour-full');
+    const tourPauseWitnessBtn = modal.querySelector('#ocr-tour-pause-witness');
     const tourMetaEl = modal.querySelector('#ocr-tour-meta');
     const tourExitBtn = modal.querySelector('#ocr-tour-exit');
 
@@ -2928,6 +3015,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     let tourPlaying = false;
     let tourShowCC = true;
     let tourContinuous = true;
+    let tourPauseOnWitness = false;
+    let tourPausedForDiscussion = false;
     let tourRafCamera = 0;
     let tourRafRoute = 0;
     let tourRafSync = 0;
@@ -2938,6 +3027,7 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     let tourFiredCues = new Set();
     let tourActiveCaptionIdx = -1;
     let tourActiveQuoteIdx = -1;
+    let tourPlaySeq = 0;
 
     const cancelTourTimers = () => {
       if (tourRafCamera) { cancelAnimationFrame(tourRafCamera); tourRafCamera = 0; }
@@ -3099,7 +3189,11 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     };
 
     const updateTourPlayUI = () => {
-      if (tourPlayBtn) tourPlayBtn.textContent = tourPlaying ? '⏸ Pause' : '▶ Play';
+      if (tourPlayBtn) {
+        tourPlayBtn.textContent = tourPausedForDiscussion
+          ? '▶ Continue'
+          : (tourPlaying ? '⏸ Pause' : '▶ Play');
+      }
       if (tourCcBtn) {
         tourCcBtn.classList.toggle('is-active', tourShowCC);
         tourCcBtn.setAttribute('aria-pressed', tourShowCC ? 'true' : 'false');
@@ -3108,7 +3202,54 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
         tourFullBtn.classList.toggle('is-active', tourContinuous);
         tourFullBtn.setAttribute('aria-pressed', tourContinuous ? 'true' : 'false');
       }
+      if (tourPauseWitnessBtn) {
+        tourPauseWitnessBtn.classList.toggle('is-active', tourPauseOnWitness);
+        tourPauseWitnessBtn.setAttribute('aria-pressed', tourPauseOnWitness ? 'true' : 'false');
+      }
       if (tourCapEl) tourCapEl.hidden = !tourShowCC;
+    };
+
+    const showWitnessDiscussionPause = (beat) => {
+      tourPlaying = false;
+      tourPausedForDiscussion = true;
+      cancelTourTimers();
+      updateTourPlayUI();
+      const bodyEl = listEl?.querySelector('.ocr-tour-plate-body');
+      if (bodyEl && !bodyEl.querySelector('.ocr-tour-discuss-box')) {
+        const promptText =
+          beat.discussionPrompt ||
+          'How does this primary witness compare with the other ancient accounts in this chapter?';
+        const box = document.createElement('div');
+        box.className = 'ocr-tour-discuss-box';
+        box.innerHTML = `
+          <div class="ocr-tour-discuss-eyebrow">Class Discussion • Paused on Witness</div>
+          <div class="ocr-tour-discuss-prompt">${escHtml(promptText)}</div>
+          <button type="button" class="ocr-tour-discuss-continue">▶ Continue Tour</button>
+        `;
+        box.querySelector('.ocr-tour-discuss-continue')?.addEventListener('click', () => {
+          advanceTourBeat(1, false);
+        });
+        bodyEl.appendChild(box);
+        box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      }
+      if (tourCapEl) {
+        setTourCaptionHtml(beat, 'Paused for Class Discussion — press Space or ▶ Continue when ready.', '');
+      }
+    };
+
+    const handleTourBeatEnded = () => {
+      if (tourProgEl) tourProgEl.style.width = '100%';
+      const ch = tourData?.chapters?.[tourChIdx];
+      const beat = ch?.beats?.[tourBeatIdx];
+      if (!tourActive || !beat) return;
+      if (tourPauseOnWitness && beat.plate?.kind === 'witness') {
+        showWitnessDiscussionPause(beat);
+        return;
+      }
+      if (!tourPlaying) return;
+      tourAdvanceTimer = setTimeout(() => {
+        advanceTourBeat(1, true);
+      }, 550);
     };
 
     const syncTourPlaybackAt = (sec, isLivePlay = true) => {
@@ -3191,6 +3332,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     const renderTourBeat = (chIdx, beatIdx, autoPlay = true) => {
       if (!tourData || !tourData.chapters?.length) return;
       cancelTourTimers();
+      tourPausedForDiscussion = false;
+      tourAutoplayNotice = false;
       tourFiredCues = new Set();
       tourActiveCaptionIdx = -1;
       tourActiveQuoteIdx = -1;
@@ -3301,7 +3444,8 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       const routeAnimMs = Math.min(Math.max(1200, (beat.durationSec || 6) * 650), 3200);
       applyTourRoutes(ch.id, beat, routeAnimMs);
 
-      // Load & play audio
+      // Load & play audio (guard async play() promise against stale beat switches)
+      const myPlaySeq = ++tourPlaySeq;
       stopTourAudio();
       tourAutoplayNotice = false;
       if (autoPlay && beat.audioSrc) {
@@ -3312,21 +3456,17 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
             if (!tourActive || !tourAudio.duration) return;
             syncTourPlaybackAt(tourAudio.currentTime || 0, !tourAudio.paused);
           });
-          tourAudio.addEventListener('ended', () => {
-            if (tourProgEl) tourProgEl.style.width = '100%';
-            if (!tourActive || !tourPlaying) return;
-            tourAdvanceTimer = setTimeout(() => {
-              advanceTourBeat(1, true);
-            }, 550);
-          });
+          tourAudio.addEventListener('ended', handleTourBeatEnded);
         }
         tourAudio.src = resolveAudioUrl(beat.audioSrc);
         tourPlaying = true;
         updateTourPlayUI();
         syncTourPlaybackAt(0, true);
         tourAudio.play().then(() => {
+          if (myPlaySeq !== tourPlaySeq) return;
           if (tourActive && tourPlaying) startTourSyncLoop();
         }).catch(() => {
+          if (myPlaySeq !== tourPlaySeq || !tourActive) return;
           tourPlaying = false;
           tourAutoplayNotice = true;
           updateTourPlayUI();
@@ -3393,6 +3533,10 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
 
     const toggleTourPlay = () => {
       if (!tourActive) return;
+      if (tourPausedForDiscussion) {
+        advanceTourBeat(1, false);
+        return;
+      }
       if (tourPlaying) {
         tourPlaying = false;
         cancelTourTimers();
@@ -3428,6 +3572,10 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
       tourContinuous = !tourContinuous;
       updateTourPlayUI();
     });
+    tourPauseWitnessBtn?.addEventListener('click', () => {
+      tourPauseOnWitness = !tourPauseOnWitness;
+      updateTourPlayUI();
+    });
 
     // Clickable progress-bar scrubbing within the active beat
     tourProgTrackEl?.addEventListener('click', (e) => {
@@ -3461,11 +3609,21 @@ export async function openOcrAncientAtlasModal(unitId, initialEra = 'all', focus
     };
     window.addEventListener('keydown', onTourKeydown);
 
-    // Expose tiny dev/QA hook on the dialog element without polluting global window
+    // Expose tiny dev/QA/export hook on the dialog element without polluting global window
     modal.__ocrAtlasTour = {
       enter: enterTourMode,
       goTo: renderTourBeat,
       exit: exitTourMode,
+      setPauseOnWitness: (val) => {
+        tourPauseOnWitness = Boolean(val);
+        updateTourPlayUI();
+      },
+      triggerBeatEnd: handleTourBeatEnded,
+      setExportMode: (val) => {
+        const on = Boolean(val);
+        modal.classList.toggle('is-export-mode', on);
+        shellEl?.classList.toggle('is-export-mode', on);
+      },
       simulateTime: (sec) => {
         tourFiredCues = new Set();
         tourActiveCaptionIdx = -1;

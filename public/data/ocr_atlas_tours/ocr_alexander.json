@@ -116,7 +116,8 @@
               "endSec": 8.14,
               "text": "for Macedonia does not have room for you."
             }
-          ]
+          ],
+          "discussionPrompt": "Plutarch wrote over 400 years after Alexander’s death to reveal moral character. Why might a childhood story like Bucephalas be shaped to foreshadow greatness?"
         },
         {
           "id": "kt1_b3",
@@ -217,7 +218,8 @@
               "endSec": 6.74,
               "text": "Wreathed is the bull; the end is near; the sacrificer is ready."
             }
-          ]
+          ],
+          "discussionPrompt": "Diodorus uses the Delphi oracle to frame Philip’s murder as fate. How does his explanation differ from Plutarch’s hints about Olympias and Alexander?"
         },
         {
           "id": "kt1_b5",
@@ -326,8 +328,8 @@
               "routeProgress": {
                 "KT2": 0.176
               },
-              "atSec": 1.82,
-              "atPct": 9.9
+              "atSec": 2.22,
+              "atPct": 10.8
             },
             {
               "triggerPhrase": "At Issus",
@@ -340,8 +342,8 @@
               "routeProgress": {
                 "KT2": 0.255
               },
-              "atSec": 4.9,
-              "atPct": 26.6
+              "atSec": 5.76,
+              "atPct": 28
             }
           ],
           "plate": {
@@ -353,22 +355,22 @@
             "credit": "Museo Archeologico Nazionale, Naples (c. 100 BC copy)"
           },
           "audioSrc": "/audio/ocr_atlas_tours/ocr_alexander/kt2_b1.mp3",
-          "durationSec": 18.41,
+          "durationSec": 20.6,
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
               "startSec": 0,
-              "endSec": 4.18,
+              "endSec": 4.98,
               "text": "Victory at the Granicus and the Gordian Knot opened Anatolia."
             },
             {
-              "startSec": 5.02,
-              "endSec": 10.86,
+              "startSec": 5.88,
+              "endSec": 12.58,
               "text": "At Issus in November 333 BC, Alexander first faced Darius the Third —"
             },
             {
-              "startSec": 11.4,
-              "endSec": 18.41,
+              "startSec": 13.14,
+              "endSec": 20.6,
               "text": "shown in the Pompeii Mosaic, while Sidon’s Alexander Sarcophagus honoured a grateful client king."
             }
           ]
@@ -549,7 +551,8 @@
               "endSec": 11.7,
               "text": "The king — his troops deserted him."
             }
-          ]
+          ],
+          "discussionPrompt": "Why is this contemporary Babylonian clay tablet (BM 36761) so valuable when testing Arrian and Plutarch’s claim that Darius panicked and fled first?"
         },
         {
           "id": "kt2_b5",
@@ -769,7 +772,8 @@
               "endSec": 3.75,
               "text": "Well then, I go away poorer by a kiss!"
             }
-          ]
+          ],
+          "discussionPrompt": "How do Callisthenes’ resistance and the later Pages’ Plot expose growing tension between traditional Macedonian equality and Persian royal ritual?"
         },
         {
           "id": "kt3_b4",
@@ -851,7 +855,8 @@
               "endSec": 8.14,
               "text": "Personally, I think Heracles’ name was dragged in simply to exaggerate the difficulty of the capture."
             }
-          ]
+          ],
+          "discussionPrompt": "Here Arrian rejects a legend about Heracles — yet he still praises Alexander throughout his work. How reliable is Arrian’s scepticism?"
         },
         {
           "id": "kt3_b6",
@@ -1067,7 +1072,8 @@
               "endSec": 5.12,
               "text": "Discharge us all, and go on campaign with your father Ammon!"
             }
-          ]
+          ],
+          "discussionPrompt": "Why did Macedonian veterans mock Zeus Ammon specifically at Opis, and how did that jeer link back to Alexander’s journey to Siwah Oasis?"
         },
         {
           "id": "kt4_b4",
@@ -1190,7 +1196,8 @@
               "endSec": 15.37,
               "text": "Asked to whom he left his kingdom, he answered: to the strongest."
             }
-          ]
+          ],
+          "discussionPrompt": "Compare the silent farewell in the Royal Journals with the dramatic ‘to the strongest’ story. Why would rival generals after 323 BC want the second quote remembered?"
         },
         {
           "id": "kt4_b6",

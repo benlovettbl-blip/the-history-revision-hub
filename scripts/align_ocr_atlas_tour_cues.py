@@ -289,7 +289,9 @@ def main() -> int:
     parser.add_argument("--model", default="base.en", help="faster-whisper model name (default: base.en)")
     parser.add_argument("--dry-run", action="store_true", help="Print alignment report without modifying JSON")
     parser.add_argument("--overwrite-chunks", action="store_true", help="Generate/overwrite captionChunks[] & quoteChunks[]")
+    parser.add_argument("--beat", default="", help="Optional comma-separated beat IDs to align (leaves other beats untouched)")
     args = parser.parse_args()
+    beat_filter = {x.strip() for x in str(args.beat or "").split(",") if x.strip()}
 
     json_path = ROOT / "public" / "data" / "ocr_atlas_tours" / f"{args.unit_id}.json"
     if not json_path.exists():
@@ -307,6 +309,8 @@ def main() -> int:
     for ch in data.get("chapters", []):
         for beat in ch.get("beats", []):
             beat_id = beat.get("id", "?")
+            if beat_filter and beat_id not in beat_filter:
+                continue
             audio_src = beat.get("audioSrc", "")
             mp3_path = resolve_mp3_path(audio_src)
             if not mp3_path.exists():
