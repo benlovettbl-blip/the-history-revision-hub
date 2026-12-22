@@ -1174,7 +1174,42 @@
           "image_alt": "Armed Palestinian Arab rebels mounted on horseback beneath their national banner during the 1936–1939 Great Arab Revolt",
           "caption": "Armed Palestinian Arab fighters mounted on horseback beneath their national banner in 1938 during the Great Arab Revolt (1936–1939) against British rule and rising Jewish immigration, which pushed London toward the restrictive May 1939 White Paper.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger erupted into a three-year **Arab Revolt** demanding independence and an end to Jewish immigration. **Haj Amin al-Husseini**, the Grand Mufti of Jerusalem, led the Arab Higher Committee at the head of the rising. Rebels called a six-month strike and repeatedly blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel Commission proposed partition, Britain shipped in 20,000 troops to crush the revolt.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With war against Nazi Germany looming in May 1939, London needed calm across Arab lands and secure Gulf oil. Ministers issued the **1939 White Paper** (the **MacDonald White Paper**), capping Jewish immigration at 75,000 over five years and promising statehood within ten. Outraged Zionists condemned the quota as a betrayal of European Jews, turning former allies into armed opponents of British rule.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In 1936, Arab anger erupted into a three-year **Arab Revolt** demanding independence and an end to Jewish immigration. **Haj Amin al-Husseini**, the Grand Mufti of Jerusalem, led the Arab Higher Committee at the head of the rising. Rebels called a six-month strike and repeatedly blew up the **IPC oil pipeline** to Haifa. After the 1937 Peel Commission proposed partition, Britain shipped in 20,000 troops to crush the revolt.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With war against Nazi Germany looming in May 1939, London needed calm across Arab lands and secure Gulf oil. Ministers issued the **1939 White Paper** (the **MacDonald White Paper**), capping Jewish immigration at 75,000 over five years and promising statehood within ten. Outraged Zionists condemned the quota as a betrayal of European Jews, turning former allies into armed opponents of British rule.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Conflicting Wartime Promises",
+            "title": "How Conflicting Promises Sparked Conflict in Palestine",
+            "nodes": [
+              {
+                "date": "1915–1916",
+                "title": "McMahon-Hussein Letters",
+                "detail": "Henry McMahon promised Sharif Hussein Arab independence, yet vague exceptions left Palestine bitterly disputed."
+              },
+              {
+                "date": "May 1916",
+                "title": "Secret Sykes-Picot Deal",
+                "detail": "Britain and France secretly carved Ottoman lands into spheres, placing Palestine under joint Allied rule."
+              },
+              {
+                "date": "November 1917",
+                "title": "The Balfour Declaration",
+                "detail": "Arthur Balfour pledged a Jewish national home in Palestine, where Arabs made up over 90%."
+              },
+              {
+                "date": "1922–1936",
+                "title": "Mandate and Rising Immigration",
+                "detail": "Under the League Mandate, Jewish immigration lifted the Jewish share to nearly 30%, sparking riots."
+              },
+              {
+                "date": "1936–1939",
+                "title": "Arab Revolt and White Paper",
+                "detail": "After crushing the Arab Revolt with 20,000 troops, Britain capped Jewish entry at 75,000."
+              }
+            ],
+            "discussion_prompt": "Which wartime promise did the most damage to Britain's ability to govern Mandatory Palestine peacefully?",
+            "prose_hash": "178d183394ad"
+          }
         }
       ],
       "hide_phase_titles": true,
@@ -2703,6 +2738,36 @@
               "label": "UN Partition Plan (Resolution 181, Nov 1947)"
             },
             "caption": "Drag the divider to compare the single British-ruled Mandate with the UN plan to divide it into a Jewish state, an Arab state and an international zone around Jerusalem. The plan gave about 55% of the land to the Jewish state, when Jews were about a third of the population."
+          },
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "End of the Mandate",
+            "title": "Four Pressures That Forced Britain Out of Palestine",
+            "cards": [
+              {
+                "badge": "Diplomatic Deadlock",
+                "title": "Refugees and Rival Demands",
+                "summary": "President Truman urged admitting 100,000 Holocaust survivors, yet Ernest Bevin kept the 1,500 monthly limit."
+              },
+              {
+                "badge": "Armed Insurgency",
+                "title": "Sabotage and King David Hotel",
+                "summary": "Irgun's July 1946 King David Hotel bombing killed 91 people, driving officials inside fortified Bevingrads."
+              },
+              {
+                "badge": "British Exhaustion",
+                "title": "Sergeants Affair and Debt",
+                "summary": "After two British sergeants were hanged in 1947, debt-ridden, rationed Britain questioned keeping 100,000 troops."
+              },
+              {
+                "badge": "Global Backlash",
+                "title": "SS Exodus and UN Handover",
+                "summary": "Forcing 4,500 Exodus survivors back to Germany wrecked British prestige before UN Resolution 181 passed."
+              }
+            ],
+            "discussion_prompt": "Did Zionist violence or Britain's own post-war exhaustion play the bigger part in ending the Mandate?",
+            "prose_hash": "a2028619fbdd"
           }
         }
       ],
@@ -4477,7 +4542,32 @@
           "image_alt": "Rows of canvas tents at the Beit Lid maabara immigrant transit camp in Israel in 1950",
           "caption": "Canvas tents stretching across the Beit Lid ma’abara (immigrant transit camp) in 1950, where tens of thousands of Holocaust survivors and Mizrahi Jewish refugees lived under strict rationing as the July 1950 Law of Return doubled Israel’s Jewish population.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "1948–49 War Aftermath",
+            "title": "How the 1948–49 War Reshaped the Middle East",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Israeli Survival and the Nakba",
+                "detail": "Czech arms and a unified IDF saved Israel, while around 700,000 Palestinian Arabs became refugees."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Green Line Borders Without Peace",
+                "detail": "The 1949 Rhodes armistices left Israel holding 78% of Palestine, with Jordan annexing the West Bank."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Law of Return and Camps",
+                "detail": "The 1950 Law of Return doubled Israel's population past 1.4 million beside permanent UNRWA camps."
+              }
+            ],
+            "discussion_prompt": "Why did the 1949 Rhodes armistices end open fighting without bringing lasting peace to the region?",
+            "prose_hash": "ffdfb1f5360d"
+          }
         }
       ],
       "quiz": [

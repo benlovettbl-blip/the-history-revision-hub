@@ -3162,7 +3162,37 @@
           "image": "/images/aqa_elizabethan_england/elizabeth_ermine_portrait.jpg",
           "image_alt": "The Ermine Portrait of Queen Elizabeth I wearing black and gold Tudor dress with a white ermine symbolising purity beside a sword of state",
           "caption": "The Ermine Portrait (1585), pairing the royal sword of justice with an ermine emblem to proclaim spotless yet firm female authority (Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Looking across twenty-three years of courtship from 1559 to 1581, Elizabeth’s refusal to marry proved a shrewd defensive shield. She kept Philip II, Archduke Charles of Austria, and the French Anjou match alive whenever danger threatened. This stopped France and Spain forming a united Catholic crusade against England without sacrificing castles or coin.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet her choice carried a real long-term price. Never naming an heir kept Mary, Queen of Scots’s Catholic supporters plotting until 1587, and left courtiers whispering about Scottish King James VI through the tense 1590s. Even so, Elizabeth died peacefully in 1603 after forty-four years on the throne, proving a female ruler could command Europe’s respect alone.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Looking across twenty-three years of courtship from 1559 to 1581, Elizabeth’s refusal to marry proved a shrewd defensive shield. She kept Philip II, Archduke Charles of Austria, and the French Anjou match alive whenever danger threatened. This stopped France and Spain forming a united Catholic crusade against England without sacrificing castles or coin.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet her choice carried a real long-term price. Never naming an heir kept Mary, Queen of Scots’s Catholic supporters plotting until 1587, and left courtiers whispering about Scottish King James VI through the tense 1590s. Even so, Elizabeth died peacefully in 1603 after forty-four years on the throne, proving a female ruler could command Europe’s respect alone.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Elizabeth's Marriage Strategy",
+            "title": "Three Royal Suitors and the Virgin Queen Solution",
+            "cards": [
+              {
+                "badge": "1559 · Catholic King",
+                "title": "Philip II of Spain",
+                "summary": "Stalling Philip bought Spanish peace to pass her Protestant Settlement without angering anti-Spanish English subjects."
+              },
+              {
+                "badge": "1559–75 · Favourite",
+                "title": "Robert Dudley",
+                "summary": "Rumours after Amy Robsart's 1560 death and Cecil's rebellion warnings kept Dudley strictly as favourite."
+              },
+              {
+                "badge": "1578–81 · French Prince",
+                "title": "Francis, Duke of Anjou",
+                "summary": "Courting Catholic Anjou deterred Spain, yet Puritan uproar and John Stubbs's tract ended marriage talks."
+              },
+              {
+                "badge": "1575–1603 · Propaganda",
+                "title": "The Virgin Queen",
+                "summary": "Approved Hilliard and Gheeraerts portraits plus Accession Day tilts turned singleness into sacred Protestant strength."
+              }
+            ],
+            "discussion_prompt": "Did remaining unmarried give Elizabeth stronger diplomatic bargaining power, or leave England dangerously exposed over succession?",
+            "prose_hash": "65592711c3ca"
+          }
         }
       ],
       "workbook_stages": [
@@ -4473,7 +4503,42 @@
           "title": "The Golden Speech & Strength of Late Elizabethan Authority",
           "text": "<p><span class=\"para-ref\">[5.1]</span> Later that same year, Elizabeth answered the <strong>monopolies crisis</strong> with her unforgettable <strong>Golden Speech</strong> on 30 November 1601. Addressing 140 kneeling MPs at Whitehall, sixty-eight-year-old Elizabeth promised immediate cancellation of hated patents. She told them: \"You never had, nor shall have, any that will love you better.\"</p>\n<p><span class=\"para-ref\">[5.2]</span> Debating the strength of <strong>Elizabeth’s authority</strong> at the end of her reign reveals striking resilience. True, 1590s wars, hunger, and Cecil–Essex factional rivalry dulled her glamour while ministers quietly wrote to King James VI of Scotland behind her back. Yet Essex failed completely to win a single London street, Parliament cheered her Golden Speech, and England passed smoothly to James I when she died in March 1603.</p>",
           "prose_hash": "c6bb1c049710",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Later that same year, Elizabeth answered the <strong>monopolies crisis</strong> with her unforgettable <strong>Golden Speech</strong> on 30 November 1601. Addressing 140 kneeling MPs at Whitehall, sixty-eight-year-old Elizabeth promised immediate cancellation of hated patents. She told them: \"You never had, nor shall have, any that will love you better.\"</p>\n<p><span class=\"para-ref\">[5.2]</span> Debating the strength of <strong>Elizabeth’s authority</strong> at the end of her reign reveals striking resilience. True, 1590s wars, hunger, and Cecil–Essex factional rivalry dulled her glamour while ministers quietly wrote to King James VI of Scotland behind her back. Yet Essex failed completely to win a single London street, Parliament cheered her Golden Speech, and England passed smoothly to James I when she died in March 1603.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Later that same year, Elizabeth answered the <strong>monopolies crisis</strong> with her unforgettable <strong>Golden Speech</strong> on 30 November 1601. Addressing 140 kneeling MPs at Whitehall, sixty-eight-year-old Elizabeth promised immediate cancellation of hated patents. She told them: \"You never had, nor shall have, any that will love you better.\"</p>\n<p><span class=\"para-ref\">[5.2]</span> Debating the strength of <strong>Elizabeth’s authority</strong> at the end of her reign reveals striking resilience. True, 1590s wars, hunger, and Cecil–Essex factional rivalry dulled her glamour while ministers quietly wrote to King James VI of Scotland behind her back. Yet Essex failed completely to win a single London street, Parliament cheered her Golden Speech, and England passed smoothly to James I when she died in March 1603.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "1590s Factional Rivalry",
+            "title": "Robert Cecil Versus the Earl of Essex (1591–1601)",
+            "sides": {
+              "a": "Robert Cecil",
+              "b": "Robert Devereux, Earl of Essex"
+            },
+            "rows": [
+              {
+                "criterion": "Court Strengths",
+                "a": "Lord Burghley's organised son mastered daily paperwork and became Secretary of State in 1596.",
+                "b": "Leicester's fiery stepson dazzled crowds after storming Spanish Cadiz in 1596 yet lacked patience."
+              },
+              {
+                "criterion": "Patronage and Trust",
+                "a": "Rewarded loyal allies at court steadily while rivals were away fighting wars overseas.",
+                "b": "Shattered royal trust in 1598 by half-drawing his sword after Elizabeth boxed his ears."
+              },
+              {
+                "criterion": "1599–1600 Turning Point",
+                "a": "Tightened his grip over government posts while Elizabeth stripped Essex's sweet wines monopoly.",
+                "b": "Failed with 16,000 troops in Ireland, struck a private truce, and burst into Elizabeth's bedchamber."
+              },
+              {
+                "criterion": "February 1601 Outcome",
+                "a": "Proclaimed Essex a traitor across London and oversaw England's smooth 1603 handover to James I.",
+                "b": "Led 200 armed men without gaining one London supporter and died on the Tower scaffold."
+              }
+            ],
+            "outcome": "Essex's total collapse and Elizabeth's November 1601 Golden Speech proved late Tudor authority stayed resilient.",
+            "discussion_prompt": "Did Essex's 1601 rebellion expose crumbling Elizabethan power, or prove how firmly the Queen still ruled?",
+            "prose_hash": "b6b5a82b1d7a"
+          }
         }
       ],
       "workbook_stages": [
@@ -14059,7 +14124,42 @@
           "image_alt": "Contemporary pen-and-ink narrative drawing showing Queen Mary of Scots kneeling on the scaffold inside Fotheringhay Hall as officials watch",
           "caption": "Rare contemporary sketch of Mary, Queen of Scots’s execution inside Fotheringhay Castle Great Hall on 8 February 1587, watched by Privy Council witnesses (Public Domain).",
           "content": "<p><span class=\"para-ref\">[5.1]</span> Put on <strong>trial</strong> at <strong>Fotheringhay Castle</strong> in October 1586, Mary denied English courts held power over a foreign queen, yet commissioners found her guilty. Still Elizabeth stalled until signing the warrant on 1 February 1587, which Burghley and William Davison rushed north. On <strong>8 February 1587</strong>, Mary stepped onto Fotheringhay’s scaffold in crimson robes and was beheaded.</p>\n<p><span class=\"para-ref\">[5.2]</span> Learning the news, Elizabeth wept furiously and jailed clerk Davison to prove clean hands abroad. Yet the <strong>impact</strong> helped security at home. Because Mary willed her claim to foreign Philip II rather than Scottish James VI, English Catholics lost any native figurehead. James VI kept peaceful neutrality, while horrified Philip II launched the 1588 Armada.</p>",
-          "pair_bridge": "Elizabeth’s regicide fear vs Mary’s trial defence"
+          "pair_bridge": "Elizabeth’s regicide fear vs Mary’s trial defence",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Nineteen Years of Plots",
+            "title": "From Mary's 1568 Arrival to the Fotheringhay Scaffold",
+            "nodes": [
+              {
+                "date": "May 1568",
+                "title": "Arrival and Custody Dilemma",
+                "detail": "Escaping Scotland, Catholic blood heir Mary arrived in England and was held in Midlands castles."
+              },
+              {
+                "date": "1571–1572",
+                "title": "The Ridolfi Plot",
+                "detail": "Burghley smashed a Spanish invasion plot uniting Mary with Norfolk, whom Elizabeth executed in 1572."
+              },
+              {
+                "date": "1583–1585",
+                "title": "Throckmorton and Bond of Association",
+                "detail": "After French invasion plans and William of Orange's murder, Parliament passed the Bond of Association."
+              },
+              {
+                "date": "July 1586",
+                "title": "Walsingham's Babington Trap",
+                "detail": "Beer-barrel ciphers decoded by Thomas Phelippes caught Mary approving Anthony Babington's assassination plot in writing."
+              },
+              {
+                "date": "February 1587",
+                "title": "Execution at Fotheringhay",
+                "detail": "Mary's beheading removed English Catholics' native figurehead, kept James VI neutral, yet provoked Philip's Armada."
+              }
+            ],
+            "discussion_prompt": "Was Elizabeth wise to keep Mary alive for nineteen years, or should she have acted in 1572?",
+            "prose_hash": "efaaa619f956"
+          }
         }
       ],
       "workbook_stages": [

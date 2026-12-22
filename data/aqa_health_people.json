@@ -7619,7 +7619,33 @@
           "image": "/images/aqa_health_people/l06_b5_foundling_hospital_coram.jpg",
           "image_alt": "Eighteenth-century architectural engraving titled A View of the Foundling Hospital showing Thomas Coram large brick London hospital courtyard",
           "caption": "Eighteenth-century engraving of Thomas Coram’s Foundling Hospital in London (opened 1741), caring for abandoned infants and children (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> When Henry VIII closed monasteries in the 1530s, almost every medieval hospital vanished, leaving five London sites. During the 1700s, wealthy philanthropists and private subscriptions funded new <strong>voluntary hospitals</strong> with doctors curing patients. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740).</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain <strong>Thomas Coram</strong> opened London’s <strong>Foundling Hospital</strong> to rescue abandoned babies with nursing, food, and schooling. Unlike medieval hospices offering prayer alone, voluntary hospitals hired active surgeons and served as wards training students in real clinical illnesses.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> When Henry VIII closed monasteries in the 1530s, almost every medieval hospital vanished, leaving five London sites. During the 1700s, wealthy philanthropists and private subscriptions funded new <strong>voluntary hospitals</strong> with doctors curing patients. London gained Westminster (1720), <strong>Guy’s Hospital</strong> (1724), St George’s (1733), and the London Hospital (1740).</p>\n<p><span class=\"para-ref\">[5.2]</span> In 1741, retired sea captain <strong>Thomas Coram</strong> opened London’s <strong>Foundling Hospital</strong> to rescue abandoned babies with nursing, food, and schooling. Unlike medieval hospices offering prayer alone, voluntary hospitals hired active surgeons and served as wards training students in real clinical illnesses.</p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Medicine 1500 to 1750",
+            "title": "What Changed and Stayed the Same Before 1750?",
+            "shift_nodes": [
+              {
+                "date": "1500–1689",
+                "title": "Trade Remedies and Bedside Sydenham",
+                "detail": "Global trade brought Peruvian cinchona bark for malaria, while Thomas Sydenham pioneered careful bedside observation."
+              },
+              {
+                "date": "1665",
+                "title": "Tougher Plague Policing in London",
+                "detail": "London's Lord Mayor enforced forty-day quarantines, body searchers, weekly mortality bills, and bans on gatherings."
+              },
+              {
+                "date": "1720–1741",
+                "title": "Voluntary and Foundling Hospitals",
+                "detail": "Philanthropists opened Guy's Hospital and Thomas Coram's Foundling Hospital with active surgeons curing real patients."
+              }
+            ],
+            "continuity_anchor": "People still blamed God and miasma, bought risky quack bottles, and practised bleeding and purging.",
+            "discussion_prompt": "Had everyday healthcare improved more by 1750 through new hospital wards or through better medical ideas?",
+            "prose_hash": "30a7f9a0a709"
+          }
         }
       ],
       "workbook_stages": [
@@ -10388,7 +10414,32 @@
           "image": "/images/aqa_health_people/l08_b5_compulsory_vaccination_calf.jpg",
           "image_alt": "1882 Illustrated London News wood engraving showing doctors taking fresh cowpox lymph from a calf to vaccinate infants safely",
           "caption": "Taking fresh cowpox lymph directly from a calf in London (1882) to supply safe, uncontaminated vaccines under British public health law (Wellcome Collection, CC BY 4.0).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Many parents still skipped free clinics, so Parliament passed the <strong>1853 compulsory Vaccination Act</strong>. It legally required every British infant to be vaccinated or face fines. This marked an early crack in Victorian <em>laissez-faire</em>, putting public safety ahead of private liberty and sparking the angry Anti-Vaccination League.</p>\n<p><span class=\"para-ref\">[5.2]</span> Local officials rarely enforced fines until the 1871 Act appointed paid Vaccination Officers. Strict enforcement quickly sent British smallpox deaths tumbling. Jenner’s breakthrough stayed unexplained until Louis Pasteur’s Germ Theory in the 1870s. Eventually, Jenner’s vaccine enabled the World Health Organization to wipe out smallpox worldwide in 1980.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Many parents still skipped free clinics, so Parliament passed the <strong>1853 compulsory Vaccination Act</strong>. It legally required every British infant to be vaccinated or face fines. This marked an early crack in Victorian <em>laissez-faire</em>, putting public safety ahead of private liberty and sparking the angry Anti-Vaccination League.</p>\n<p><span class=\"para-ref\">[5.2]</span> Local officials rarely enforced fines until the 1871 Act appointed paid Vaccination Officers. Strict enforcement quickly sent British smallpox deaths tumbling. Jenner’s breakthrough stayed unexplained until Louis Pasteur’s Germ Theory in the 1870s. Eventually, Jenner’s vaccine enabled the World Health Organization to wipe out smallpox worldwide in 1980.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Smallpox Vaccination Impact",
+            "title": "How Edward Jenner's Vaccine Reshaped Public Health",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Opposition Meets Parliamentary Backing",
+                "detail": "Despite angry inoculators, clergy, and Gillray's cartoon, Parliament granted Jenner £30,000 as London deaths fell."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "From Voluntary Clinics to Compulsion",
+                "detail": "Britain banned variolation in 1840, required infant vaccination in 1853, and hired officers in 1871."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Germ Theory and 1980 Eradication",
+                "detail": "Pasteur's 1870s Germ Theory explained vaccination, helping the World Health Organization eliminate smallpox in 1980."
+              }
+            ],
+            "discussion_prompt": "Why did Parliament need both the 1853 compulsory Act and 1871 Vaccination Officers to defeat smallpox?",
+            "prose_hash": "9e569d555652"
+          }
         }
       ],
       "workbook_stages": [
@@ -11760,7 +11811,42 @@
           "image_alt": "Archival photograph of three uniformed nurses standing beside a metal operating table, white tiled walls, glass cabinets, and a giant steam steriliser in St Bartholomew Hospital Theatre D around 1899",
           "caption": "Nurses in Aseptic Operating Theatre D at St Bartholomew’s Hospital, London (c. 1899)—note the white washable tiles, metal table, and giant steam steriliser at right (Wellcome Collection, CC BY 4.0).",
           "content": "<p><span class=\"para-ref\">[5.1]</span> By the 1880s, Lister’s chemical sprays evolved into <strong>aseptic surgery</strong>, keeping all germs out before cutting began. In 1886, German surgeon Ernst von Bergmann introduced <strong>steam sterilisers</strong> to boil every metal instrument and dressing completely germ-free. In 1889, American surgeon William Halsted ordered thin <strong>rubber gloves</strong> to protect nurse Caroline Hampton’s carbolic-burned hands, setting a global rule.</p>\n<p><span class=\"para-ref\">[5.2]</span> By 1900, stained wooden theatres became spotless white-tiled <strong>aseptic operating theatres</strong> with scrubbed floors, boiled gowns, caps, and gauze masks. Pain and infection beaten, surgeons safely tackled appendices and hearts once 1901 blood groups curbed bleeding. Meanwhile, <strong>Elizabeth Garrett Anderson</strong> (Britain’s first qualified female doctor, 1865) and Florence Nightingale’s trained nurses transformed hospital care.</p>",
-          "pair_bridge": "Britain's first female doctor vs 1864 to 1902 aseptic shift"
+          "pair_bridge": "Britain's first female doctor vs 1864 to 1902 aseptic shift",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Victorian Surgical Revolution",
+            "title": "How Surgeons Overcame Pain, Sepsis, and Dirty Theatres",
+            "nodes": [
+              {
+                "date": "1846–1853",
+                "title": "Ether and Chloroform Beat Pain",
+                "detail": "Liston's ether and Simpson's chloroform ended surgical agony once Snow's inhaler and Queen Victoria reassured critics."
+              },
+              {
+                "date": "1850s–1865",
+                "title": "The Deadly Black Period",
+                "detail": "Unconscious patients let surgeons cut deeper with unwashed hands, making ward blood loss and infection worse."
+              },
+              {
+                "date": "1865–1867",
+                "title": "Lister's Carbolic Acid Antiseptic",
+                "detail": "Applying Pasteur's Germ Theory, Lister's carbolic lint and mist cut Glasgow deaths from 46% to 15%."
+              },
+              {
+                "date": "1867–1878",
+                "title": "Koch's Proof Ends Opposition",
+                "detail": "Doctors hated carbolic spray and doubted invisible germs until Robert Koch proved wound microbes in 1878."
+              },
+              {
+                "date": "1886–1900",
+                "title": "Spotless Aseptic Operating Theatres",
+                "detail": "Bergmann's steam sterilisers and Halsted's rubber gloves kept every germ out before cutting even began."
+              }
+            ],
+            "discussion_prompt": "Why could anaesthetics not make Victorian surgery truly safe until doctors accepted Germ Theory?",
+            "prose_hash": "76da234dbc1e"
+          }
         }
       ],
       "workbook_stages": [
@@ -14527,7 +14613,42 @@
           "image": "/images/aqa_health_people/l11_b5_john_snow_map_1854.jpg",
           "image_alt": "Dr John Snow original 1854 Soho cholera spot map showing thick black bars of deaths clustered densely around the Broad Street water pump",
           "caption": "Dr John Snow’s iconic 1854 Soho spot map plotting cholera deaths in black bars clustered tightly around the contaminated Broad Street water pump (Wellcome Collection, Public Domain).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor <strong>John Snow</strong> doubted miasma and mapped every victim on a <strong>spot map</strong> around Soho’s <strong>Broad Street water pump</strong>. Nearby brewery workers drank free beer instead of pump water and escaped.</p>\n<p><span class=\"para-ref\">[5.2]</span> Snow had the pump handle removed, and deaths dropped fast after digging exposed a cracked cesspit leaking sewage one metre from the well. He also proved Southwark and Vauxhall water customers died fourteen times faster than Lambeth customers. Still unable to show invisible germs under microscopes, officials clung to miasma until Pasteur and Koch.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor <strong>John Snow</strong> doubted miasma and mapped every victim on a <strong>spot map</strong> around Soho’s <strong>Broad Street water pump</strong>. Nearby brewery workers drank free beer instead of pump water and escaped.</p>\n<p><span class=\"para-ref\">[5.2]</span> Snow had the pump handle removed, and deaths dropped fast after digging exposed a cracked cesspit leaking sewage one metre from the well. He also proved Southwark and Vauxhall water customers died fourteen times faster than Lambeth customers. Still unable to show invisible germs under microscopes, officials clung to miasma until Pasteur and Koch.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Victorian Public Health Battle",
+            "title": "Medical Evidence Versus Laissez-Faire Resistance (1831–1854)",
+            "sides": {
+              "a": "Reformers and Medical Proof",
+              "b": "Laissez-Faire and the Dirty Party"
+            },
+            "rows": [
+              {
+                "criterion": "Industrial Slum Reality",
+                "a": "Manchester labourers averaged seventeen years of life while half of city children died before five.",
+                "b": "Builders crammed cheap back-to-back houses beside overflowing toilets and pumps to earn quick mill profits."
+              },
+              {
+                "criterion": "1842 Sanitary Report",
+                "a": "Edwin Chadwick proved dirty slums killed young breadwinners, raising workhouse poor rates for local taxpayers.",
+                "b": "Early Victorian MPs defended laissez-faire, avoiding local sewer rates while only rich property-owners could vote."
+              },
+              {
+                "criterion": "1848 Public Health Act",
+                "a": "After cholera killed 53,000 in 1848, local boards gained powers to build clean water pipes.",
+                "b": "Voluntary rules let Dirty Party landlords resist action outside 182 towns and close Chadwick's Board."
+              },
+              {
+                "criterion": "1854 Cholera Proof",
+                "a": "John Snow's Soho spot map and water figures linked cholera directly to sewage-contaminated drinking water.",
+                "b": "Because Snow could not show invisible germs under microscopes, officials clung stubbornly to miasma theory."
+              }
+            ],
+            "outcome": "Profit motives, property voting, and miasma beliefs stalled national clean-water laws despite overwhelming evidence.",
+            "discussion_prompt": "What did more to delay Victorian slum reform: belief in miasma or refusal to pay higher rates?",
+            "prose_hash": "5ab51c2c2deb"
+          }
         }
       ],
       "workbook_stages": [
@@ -17379,7 +17500,33 @@
           "image_alt": "Coloured scanning electron micrograph showing clusters of MRSA methicillin-resistant Staphylococcus aureus superbug bacteria",
           "caption": "Scanning electron micrograph of MRSA superbug bacteria—which evolved resistance to standard antibiotics through overuse (CDC / Public Domain).",
           "content": "<p><span class=\"para-ref\">[5.1]</span> In his 1945 Nobel speech, Fleming warned of <strong>antibiotic resistance</strong>. Whenever doctors prescribed antibiotics for colds or flu (caused by viruses, not bacteria), or patients stopped pills early, antibiotic overuse bred tough mutated bacteria. By 2000, superbugs like <strong>MRSA</strong> defied penicillin, forcing strict NHS hand-washing and tighter prescribing. Rigorous clinical trials after thalidomide birth defects also protected patients.</p>\n<p><span class=\"para-ref\">[5.2]</span> Meanwhile, many Britons turned towards <strong>alternative treatments</strong> like acupuncture, osteopathy, herbal medicine, and homeopathy. Seeking relief from chronic pain or drug side-effects, millions explored gentle therapies. Scientists warn unproven cures must never replace vital antibiotics, though some NHS clinics now offer acupuncture for pain.</p>",
-          "pair_bridge": "Fleming's 1945 resistance warning vs 1993 BMA complementary guidance"
+          "pair_bridge": "Fleming's 1945 resistance warning vs 1993 BMA complementary guidance",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Modern Drug Revolution",
+            "title": "Breakthroughs and Ongoing Challenges in Modern Medicines",
+            "shift_nodes": [
+              {
+                "date": "1928–1945",
+                "title": "From Chance Mould to Mass Penicillin",
+                "detail": "Oxford chemists and $80 million US wartime loans delivered 2.3 million D-Day doses without patents."
+              },
+              {
+                "date": "1943–1968",
+                "title": "Pharmaceutical Boom and Strict Trials",
+                "detail": "Firms created streptomycin and vaccines, while thalidomide birth defects forced Britain's strict 1968 Medicines Act."
+              },
+              {
+                "date": "2000–Present",
+                "title": "Superbugs and Tighter NHS Controls",
+                "detail": "Antibiotic overuse bred MRSA superbugs as Fleming warned, forcing strict NHS hand-washing and tighter prescribing."
+              }
+            ],
+            "continuity_anchor": "Bacteria keep mutating around new drugs, while millions still seek herbal remedies and gentle therapies.",
+            "discussion_prompt": "Which factor mattered most in turning Fleming's 1928 discovery into a life-saving global industry?",
+            "prose_hash": "544b31fd4335"
+          }
         }
       ],
       "workbook_stages": [
@@ -18760,7 +18907,37 @@
           "image": "/images/aqa_health_people/l14_b5_keyhole_robotic_surgery.jpg",
           "image_alt": "Clinical photograph of a multi-arm surgical robotic keyhole surgery system operating in a modern hospital theatre",
           "caption": "Modern robotic keyhole surgery console allowing surgeons to operate through centimetre-wide openings with microscopic precision (CC BY-SA 3.0).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Modern surgical care achieved feats unimaginable in 1900. After 1950s kidney operations, South African surgeon Christiaan Barnard carried out the first human heart transplant in 1967. Early bodies rejected donor organs until the 1980s drug <strong>cyclosporine</strong> turned heart, kidney, liver, and lung <strong>transplants</strong> into routine NHS surgery.</p>\n<p><span class=\"para-ref\">[5.2]</span> Equally dramatic was minimally invasive <strong>keyhole surgery</strong>. Guided by fibre-optic cameras on video screens, surgeons guide slim tools through centimetre-wide cuts instead of opening whole abdomens. Paired with laser eye care and tremor-free robotic arms, keyhole surgery keeps slashing blood loss and scarring, sending patients home quickly.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Modern surgical care achieved feats unimaginable in 1900. After 1950s kidney operations, South African surgeon Christiaan Barnard carried out the first human heart transplant in 1967. Early bodies rejected donor organs until the 1980s drug <strong>cyclosporine</strong> turned heart, kidney, liver, and lung <strong>transplants</strong> into routine NHS surgery.</p>\n<p><span class=\"para-ref\">[5.2]</span> Equally dramatic was minimally invasive <strong>keyhole surgery</strong>. Guided by fibre-optic cameras on video screens, surgeons guide slim tools through centimetre-wide cuts instead of opening whole abdomens. Paired with laser eye care and tremor-free robotic arms, keyhole surgery keeps slashing blood loss and scarring, sending patients home quickly.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "War and Modern Technology",
+            "title": "Four Pillars of Modern Diagnosis and Surgical Care",
+            "cards": [
+              {
+                "badge": "1914–1945 · Wartime",
+                "title": "Battlefield and Plastic Surgery",
+                "summary": "Mobile X-rays, Thomas splints, Cambrai blood banks, and Gillies and McIndoe's grafts conquered war trauma."
+              },
+              {
+                "badge": "1953–2003 · Genetics",
+                "title": "DNA and the Human Genome",
+                "summary": "Franklin's Photograph 51 helped unlock DNA, enabling the Human Genome Project and BRCA gene screening."
+              },
+              {
+                "badge": "1971–Present · Imaging",
+                "title": "Scanners and Targeted Radiotherapy",
+                "summary": "Hounsfield's CT scanner, MRI, ultrasound, and focused linear accelerators ended blind cutting and aided cancer care."
+              },
+              {
+                "badge": "1967–Present · Precision",
+                "title": "Transplants and Keyhole Surgery",
+                "summary": "Barnard's heart transplant, cyclosporine, fibre-optic cameras, and robotic arms slashed organ rejection, blood loss, and scarring."
+              }
+            ],
+            "discussion_prompt": "Did world war emergencies or peacetime science and engineering contribute more to modern surgical survival?",
+            "prose_hash": "3f09ff1158f1"
+          }
         }
       ],
       "workbook_stages": [
@@ -20081,7 +20258,35 @@
           "image_alt": "Framed 1889 Charles Booth Descriptive Map of London Poverty colour-coding East London streets alongside its social class key",
           "caption": "Charles Booth’s 1889 Descriptive Map of London Poverty with its colour-coded street key—proving 30% of Londoners lived in stark deprivation (CC0).",
           "content": "<p><span class=\"para-ref\">[1.1]</span> By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink. Two careful surveys broke that myth. From 1889 to 1903, shipowner <strong>Charles Booth</strong> colour-coded London maps, proving thirty per cent lived in dire poverty. In 1901, <strong>Seebohm Rowntree</strong> surveyed York, proving twenty-eight per cent lacked basic food through low wages, illness, or age.</p>\n<p><span class=\"para-ref\">[1.2]</span> War then turned poverty into a national alarm. During the <strong>Boer War (1899–1902)</strong> fitness crisis in South Africa, army doctors rejected roughly forty per cent of volunteers as physically unfit from rickets, poor teeth, and hunger. Fearing Britain could not defend its empire against Germany, politicians saw government had to tackle poverty directly.</p>",
-          "pair_bridge": "York household poverty data vs Boer War fitness alarm"
+          "pair_bridge": "York household poverty data vs Boer War fitness alarm",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "stage",
+            "eyebrow": "Poverty and Fitness Evidence",
+            "title": "The Shocking Surveys That Ended Victorian Laissez-Faire",
+            "bars": [
+              {
+                "label": "Boer War Volunteers Rejected (1899–1902)",
+                "value_label": "Roughly 40%",
+                "percent": 40,
+                "detail": "Army doctors rejected roughly forty per cent of volunteers for rickets, poor teeth, and hunger."
+              },
+              {
+                "label": "Charles Booth's London Survey (1889–1903)",
+                "value_label": "30% in Poverty",
+                "percent": 30,
+                "detail": "Colour-coded London maps proved thirty per cent lived in dire poverty despite Victorian wealth."
+              },
+              {
+                "label": "Seebohm Rowntree's York Survey (1901)",
+                "value_label": "28% Lacked Food",
+                "percent": 28,
+                "detail": "Rowntree proved twenty-eight per cent lacked basic food because of low wages, illness, or age."
+              }
+            ],
+            "discussion_prompt": "Did moral sympathy from Booth and Rowntree or fear of German military rivals push politicians to act?",
+            "prose_hash": "664c260ead04"
+          }
         },
         {
           "id": "aqa_health_people_l15_b2",

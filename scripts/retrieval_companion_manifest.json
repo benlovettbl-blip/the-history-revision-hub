@@ -1476,7 +1476,133 @@
       "answerBankLessonsPerPage": 2,
       "minQuestionPt": 10,
       "minAnswerPt": 9.8
+    },
+    "igcse_edexcel_cold_war": {
+      "unit": "igcse_edexcel_cold_war",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "A World Divided: Superpower Relations (1943–1972)",
+      "pdf": "pdfs/igcse_edexcel_cold_war_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/igcse_edexcel_cold_war_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/igcse_edexcel_cold_war/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/igcse_edexcel_cold_war/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 13,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "igcse_edexcel_germany": {
+      "unit": "igcse_edexcel_germany",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Germany: Development of Dictatorship (1918–1945)",
+      "pdf": "pdfs/igcse_edexcel_germany_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/igcse_edexcel_germany_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/igcse_edexcel_germany/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/igcse_edexcel_germany/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 13,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "igcse_edexcel_medicine": {
+      "unit": "igcse_edexcel_medicine",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Changes in Medicine (c. 1848–c. 1948)",
+      "pdf": "pdfs/igcse_edexcel_medicine_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/igcse_edexcel_medicine_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/igcse_edexcel_medicine/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/igcse_edexcel_medicine/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 13,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "igcse_edexcel_usa": {
+      "unit": "igcse_edexcel_usa",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "The USA (1918–1941)",
+      "pdf": "pdfs/igcse_edexcel_usa_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/igcse_edexcel_usa_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/igcse_edexcel_usa/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/igcse_edexcel_usa/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 13,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "igcse_edexcel_ussr": {
+      "unit": "igcse_edexcel_ussr",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Dictatorship & Conflict in the USSR (1924–1953)",
+      "pdf": "pdfs/igcse_edexcel_ussr_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/igcse_edexcel_ussr_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/igcse_edexcel_ussr/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/igcse_edexcel_ussr/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 13,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "igcse_edexcel_ww1": {
+      "unit": "igcse_edexcel_ww1",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "The Origins & Course of the First World War (1905–1918)",
+      "pdf": "pdfs/igcse_edexcel_ww1_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/igcse_edexcel_ww1_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/igcse_edexcel_ww1/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/igcse_edexcel_ww1/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 13,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-19T13:43:13.655Z"
+  "generatedAt": "2026-12-22T13:26:44.415Z"
 }

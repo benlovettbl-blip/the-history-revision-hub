@@ -533,7 +533,37 @@
           "desc": "The most bitter clause was Article 231, known as War Guilt .",
           "connective": "Next, examine how Versailles shook Germany through 1923.",
           "prose_hash": "186ce1030b",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> The most bitter clause was Article 231, known as <strong>War Guilt</strong>. It forced Germany to accept sole blame for starting the war and causing all Allied losses. That legal admission unlocked massive <strong>reparations</strong>, fixed in 1921 at £6.6 billion in cash and goods over decades.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> On 28 June 1919, German ministers signed the treaty inside the Hall of Mirrors—the exact room where Germany had humiliated France in 1871. Denied any chance to negotiate, Germans labelled Versailles a Diktat. As delegates departed Paris, a fragile peace rested on deep resentment.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> The most bitter clause was Article 231, known as <strong>War Guilt</strong>. It forced Germany to accept sole blame for starting the war and causing all Allied losses. That legal admission unlocked massive <strong>reparations</strong>, fixed in 1921 at £6.6 billion in cash and goods over decades.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> On 28 June 1919, German ministers signed the treaty inside the Hall of Mirrors—the exact room where Germany had humiliated France in 1871. Denied any chance to negotiate, Germans labelled Versailles a Diktat. As delegates departed Paris, a fragile peace rested on deep resentment.</p></p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Paris Peace Conference, 1919",
+            "title": "Big Three Aims and the Final Versailles Compromise",
+            "cards": [
+              {
+                "badge": "USA · Idealism",
+                "title": "Woodrow Wilson’s Fourteen Points",
+                "summary": "Wanted self-determination, disarmament, and a League of Nations, trading harsher reparations and mandates to secure his League."
+              },
+              {
+                "badge": "France · Security",
+                "title": "Georges Clemenceau’s Demand for Protection",
+                "summary": "After 1.4 million French deaths, demanded harsh security, winning a fifteen-year Allied occupation and a demilitarised Rhineland."
+              },
+              {
+                "badge": "Britain · Balance",
+                "title": "David Lloyd George’s Middle Path",
+                "summary": "Sought Germany’s navy and colonies for Britain while protecting European trade and stopping German revolution or revenge."
+              },
+              {
+                "badge": "28 June 1919",
+                "title": "Final Versailles Terms and Diktat",
+                "summary": "Stripped 13% of German land, capped the army at 100,000, and imposed Article 231 with £6.6 billion reparations."
+              }
+            ],
+            "discussion_prompt": "Which member of the Big Three had to give up the most to reach agreement at Versailles?",
+            "prose_hash": "a818233b04ff"
+          }
         }
       ],
       "workbook_stages": [
@@ -1832,7 +1862,42 @@
           "desc": "Supporters countered that Versailles could be justified in 1919.",
           "connective": "Next, see how the League of Nations tried to keep this fragile peace.",
           "prose_hash": "a77383805f",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Supporters countered that Versailles could be <strong>justified</strong> in 1919. They pointed to the brutal Treaty of Brest-Litovsk that Germany had forced on Russia in March 1918, seizing a third of Russia’s population and vast farmland. Compared with Germany’s own peace terms, Allied rules looked far milder.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Furthermore, Germany’s factories and farms remained physically intact, whereas France and Belgium lay in ruins. Reparations aimed to repair real Allied damage, and Allied emotions ran raw after ten million deaths. Whether Versailles was truly fair—or tragically flawed—remains one of the sharpest debates of the twentieth century.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Supporters countered that Versailles could be <strong>justified</strong> in 1919. They pointed to the brutal Treaty of Brest-Litovsk that Germany had forced on Russia in March 1918, seizing a third of Russia’s population and vast farmland. Compared with Germany’s own peace terms, Allied rules looked far milder.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Furthermore, Germany’s factories and farms remained physically intact, whereas France and Belgium lay in ruins. Reparations aimed to repair real Allied damage, and Allied emotions ran raw after ten million deaths. Whether Versailles was truly fair—or tragically flawed—remains one of the sharpest debates of the twentieth century.</p></p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Versailles Debate, 1919–1923",
+            "title": "Was Versailles an Unfair Diktat or Justified Peace?",
+            "sides": {
+              "a": "Versailles Was Unfair",
+              "b": "Versailles Was Justified"
+            },
+            "rows": [
+              {
+                "criterion": "War Guilt and Blame",
+                "a": "Critics argued War Guilt blamed Germany alone while ignoring the shared blunders of all European empires in 1914.",
+                "b": "Allied emotions ran raw after ten million war deaths, making strict terms and accountability feel unavoidable in 1919."
+              },
+              {
+                "criterion": "Reparations and Economy",
+                "a": "Keynes warned huge reparations would ruin Europe; default triggered the 1923 Ruhr occupation and 200-billion-mark bread hyperinflation.",
+                "b": "German factories and farms stayed intact while France and Belgium lay in ruins, needing reparations to repair damage."
+              },
+              {
+                "criterion": "Land and Fairness",
+                "a": "Millions of Germans fell under foreign rule without self-determination while losing vital coalfields and overseas colonies.",
+                "b": "Germany’s own 1918 Treaty of Brest-Litovsk seized a third of Russia’s people, making Allied terms look far milder."
+              },
+              {
+                "criterion": "Impact on Germany",
+                "a": "Anger over army cuts and humiliation fuelled the Kapp Putsch, over 350 political murders, and wiped-out middle-class savings.",
+                "b": "Stresemann restored stability by ending passive resistance and launching the Rentenmark, showing Weimar could survive economic shocks."
+              }
+            ],
+            "outcome": "Versailles answered Allied grievances on paper yet bred deep German bitterness that shook Weimar democracy until 1923.",
+            "discussion_prompt": "Does comparing Versailles with the 1918 Treaty of Brest-Litovsk make the Allied peace terms seem fair?",
+            "prose_hash": "44991510cc36"
+          }
         }
       ],
       "workbook_stages": [
@@ -3140,7 +3205,43 @@
           "desc": "Away from dramatic border crises, the League’s humanitarian work achieved lasting success.",
           "connective": "Then the 1929 Great Depression shattered the fragile peace.",
           "prose_hash": "5dd425079a",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Away from dramatic border crises, the League’s <strong>humanitarian work</strong> achieved lasting success. Fridtjof Nansen’s Commission returned over 400,000 prisoners of war home and issued Nansen Passports to stateless <strong>refugees</strong>. Its <strong>health</strong> committee fought typhus, cholera, and leprosy, helping set standards later continued by the World Health Organisation.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> The International Labour Organisation campaigned to improve <strong>working conditions</strong>, curbing child labour and pushing for an eight-hour day, though many states resisted binding rules. Meanwhile, the Slavery Commission freed 200,000 people from <strong>slavery</strong> in Sierra Leone and cracked down on trafficking. Peacekeeping looked uneven, yet humanitarian agencies saved countless lives.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Away from dramatic border crises, the League’s <strong>humanitarian work</strong> achieved lasting success. Fridtjof Nansen’s Commission returned over 400,000 prisoners of war home and issued Nansen Passports to stateless <strong>refugees</strong>. Its <strong>health</strong> committee fought typhus, cholera, and leprosy, helping set standards later continued by the World Health Organisation.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> The International Labour Organisation campaigned to improve <strong>working conditions</strong>, curbing child labour and pushing for an eight-hour day, though many states resisted binding rules. Meanwhile, the Slavery Commission freed 200,000 people from <strong>slavery</strong> in Sierra Leone and cracked down on trafficking. Peacekeeping looked uneven, yet humanitarian agencies saved countless lives.</p></p>",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Geneva Structure, 1920–1929",
+            "title": "Inside the League of Nations Organisation and Work",
+            "left_flow": "Unanimous Votes Required",
+            "right_flow": "No Standing Army",
+            "tiers": [
+              {
+                "rank": "Tier 1",
+                "title": "The Permanent Council",
+                "badge": "Four Great Powers",
+                "role": "Britain, France, Italy, and Japan led decisions, curbing Greece in 1925 yet bending rules over Vilna and Corfu."
+              },
+              {
+                "rank": "Tier 2",
+                "title": "The Assembly",
+                "badge": "Annual Unanimous Vote",
+                "role": "All member nations voted once yearly in Geneva, yet American absence and unanimity rules restricted decisive action."
+              },
+              {
+                "rank": "Tier 3",
+                "title": "Permanent Court and Secretariat",
+                "badge": "Law and Administration",
+                "role": "Handled legal rulings and Geneva administration while peaceful League mediation resolved the Aaland Islands border dispute."
+              },
+              {
+                "rank": "Tier 4",
+                "title": "Humanitarian Commissions",
+                "badge": "Lasting Success",
+                "role": "Nansen returned 400,000 prisoners, the Slavery Commission freed 200,000 people, and health teams fought typhus, cholera, and leprosy."
+              }
+            ],
+            "discussion_prompt": "Why did the League succeed in humanitarian work and the Aaland Islands yet fail over Vilna and Corfu?",
+            "prose_hash": "f687d29e64ae"
+          }
         }
       ],
       "workbook_stages": [
@@ -4449,7 +4550,42 @@
           "desc": "In December 1935, newspapers leaked the secret Hoare-Laval Pact .",
           "connective": "Next, see how Hitler exploited the League’s collapse.",
           "prose_hash": "8b4d9b15ce",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> In December 1935, newspapers leaked the secret <strong>Hoare-Laval Pact</strong>. British and French ministers had offered to hand two-thirds of Abyssinia to Mussolini behind the League’s back to end the war quickly. Furious public outrage forced both ministers to resign, yet the damage was done.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> By May 1936, Italy conquered Addis Ababa. Emperor Haile Selassie warned Geneva that refusing to defend one victim would condemn every other state. Worse, Mussolini signed the Rome-Berlin Axis with Hitler in 1936. Small nations abandoned collective security—and the League never recovered.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> In December 1935, newspapers leaked the secret <strong>Hoare-Laval Pact</strong>. British and French ministers had offered to hand two-thirds of Abyssinia to Mussolini behind the League’s back to end the war quickly. Furious public outrage forced both ministers to resign, yet the damage was done.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> By May 1936, Italy conquered Addis Ababa. Emperor Haile Selassie warned Geneva that refusing to defend one victim would condemn every other state. Worse, Mussolini signed the Rome-Berlin Axis with Hitler in 1936. Small nations abandoned collective security—and the League never recovered.</p></p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Collapse of Collective Security",
+            "title": "How the 1930s Crises Destroyed the League",
+            "nodes": [
+              {
+                "date": "Oct 1929",
+                "title": "Great Depression Hits",
+                "detail": "The Wall Street Crash wrecked trade, making Britain and France resist sanctions while nationalists gained power abroad."
+              },
+              {
+                "date": "Sep 1931–1932",
+                "title": "Manchurian Invasion",
+                "detail": "Japanese troops staged the Mukden Incident, conquered Manchuria, and created Manchukuo while Lord Lytton’s inquiry took one year."
+              },
+              {
+                "date": "Feb 1933",
+                "title": "Japan Quits Geneva",
+                "detail": "After the Assembly voted 42 to 1 behind Lytton’s report, Japan walked out unpunished without facing economic sanctions."
+              },
+              {
+                "date": "Oct 1935",
+                "title": "Abyssinia Invaded",
+                "detail": "Mussolini invaded Abyssinia using poison gas while Britain and France refused oil sanctions or closing the Suez Canal."
+              },
+              {
+                "date": "Dec 1935–1936",
+                "title": "Hoare-Laval and Collapse",
+                "detail": "Leaked Hoare-Laval talks offered Mussolini two-thirds of Abyssinia before Italy conquered Addis Ababa and signed the Rome-Berlin Axis."
+              }
+            ],
+            "discussion_prompt": "Did the Manchurian Crisis or the Abyssinian Crisis do more to destroy faith in the League of Nations?",
+            "prose_hash": "b544d6a06a8f"
+          }
         }
       ],
       "workbook_stages": [
@@ -5757,7 +5893,38 @@
           "desc": "In 1934, Mussolini had stopped Hitler seizing Austria.",
           "connective": "Next, Europe faced the Sudetenland crisis and Appeasement.",
           "prose_hash": "754f9b507a",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> In 1934, Mussolini had stopped Hitler seizing Austria. By March 1938, Italy was Germany’s ally, giving Hitler a free hand. Austrian Nazis rioted inside Vienna, and Hitler bullied Austrian Chancellor Kurt Schuschnigg into resigning before calling off Schuschnigg’s planned independence vote.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> German troops marched into Austria unopposed on 12 March 1938, completing <strong>Anschluss</strong>. A staged April plebiscite under Nazi intimidation returned 99 per cent approval. Britain and France protested verbally yet took no action—leaving Czechoslovakia surrounded on three sides.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> In 1934, Mussolini had stopped Hitler seizing Austria. By March 1938, Italy was Germany’s ally, giving Hitler a free hand. Austrian Nazis rioted inside Vienna, and Hitler bullied Austrian Chancellor Kurt Schuschnigg into resigning before calling off Schuschnigg’s planned independence vote.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> German troops marched into Austria unopposed on 12 March 1938, completing <strong>Anschluss</strong>. A staged April plebiscite under Nazi intimidation returned 99 per cent approval. Britain and France protested verbally yet took no action—leaving Czechoslovakia surrounded on three sides.</p></p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Escalation in Europe, 1933–1938",
+            "title": "How Hitler Dismantled Versailles Step by Step",
+            "shift_nodes": [
+              {
+                "date": "1933–1935",
+                "title": "Rearmament and the Saar",
+                "detail": "Hitler left disarmament talks, won the Saar plebiscite, unveiled the Luftwaffe, and revived conscription for 550,000 troops."
+              },
+              {
+                "date": "Mar 1936",
+                "title": "Rhineland Remilitarised",
+                "detail": "Twenty-two thousand troops marched into the demilitarised Rhineland under retreat orders, yet Britain and France did not intervene."
+              },
+              {
+                "date": "1936–1937",
+                "title": "Spain and Dictator Pacts",
+                "detail": "Luftwaffe planes bombed Guernica in Spain while the Rome-Berlin Axis and Anti-Comintern Pact united Germany, Italy, and Japan."
+              },
+              {
+                "date": "Mar 1938",
+                "title": "Anschluss with Austria",
+                "detail": "With Mussolini now allied, German troops entered Austria unopposed, gaining 99 per cent in a staged vote."
+              }
+            ],
+            "continuity_anchor": "Throughout 1933–1938, Hitler steadily pursued Lebensraum and destroying Versailles while Britain and France avoided armed intervention.",
+            "discussion_prompt": "Was the March 1936 Rhineland gamble Britain and France’s best missed chance to stop Hitler before war?",
+            "prose_hash": "ebcf2278a213"
+          }
         }
       ],
       "workbook_stages": [
@@ -7059,7 +7226,32 @@
           "desc": "Convinced Britain and France would back down once again after Munich, Hitler ordered the invasion of Poland on 1 September 1939.",
           "connective": "After 1945, victory turned Allied partners into Cold War rivals.",
           "prose_hash": "481c7def75",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Convinced Britain and France would back down once again after Munich, Hitler ordered the <strong>invasion of Poland</strong> on 1 September 1939. German tanks and bombers struck without warning, and Soviet troops entered eastern Poland two weeks later.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> This time Hitler miscalculated. Honouring their pledge to Poland—and knowing appeasement was dead—<strong>Britain</strong> and <strong>France</strong> issued ultimata and declared war on Germany on 3 September 1939. Though wider failures mattered, Hitler’s deliberate gamble ignited the Second World War in Europe.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Convinced Britain and France would back down once again after Munich, Hitler ordered the <strong>invasion of Poland</strong> on 1 September 1939. German tanks and bombers struck without warning, and Soviet troops entered eastern Poland two weeks later.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> This time Hitler miscalculated. Honouring their pledge to Poland—and knowing appeasement was dead—<strong>Britain</strong> and <strong>France</strong> issued ultimata and declared war on Germany on 3 September 1939. Though wider failures mattered, Hitler’s deliberate gamble ignited the Second World War in Europe.</p></p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Road to War, 1938–1939",
+            "title": "How Munich and Appeasement Triggered European War",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Sudetenland Handed Over at Munich",
+                "detail": "In September 1938, Munich gave Hitler Czechoslovakia’s mountain forts and Skoda factories while excluding Prague and Moscow."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Prague Seized and Nazi–Soviet Pact",
+                "detail": "Hitler’s March 1939 seizure of Prague ended appeasement, sparked the Polish guarantee, and pushed Stalin into dividing Poland."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Poland Invaded and War Declared",
+                "detail": "Expecting Western retreat again, Hitler invaded Poland on 1 September 1939, bringing British and French war declarations."
+              }
+            ],
+            "discussion_prompt": "Did the Munich Agreement buy Britain essential time to rearm, or make the Nazi–Soviet Pact and war inevitable?",
+            "prose_hash": "47765a829c20"
+          }
         }
       ],
       "workbook_stages": [
@@ -8367,7 +8559,38 @@
           "desc": "By 1948, Europe stood starkly split.",
           "connective": "Next, see how US containment and Berlin pushed Europe to the brink.",
           "prose_hash": "7cf30024a5",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> By 1948, Europe stood starkly split. Behind the Iron Curtain, secret police crushed dissent and Moscow founded Cominform (1947) to discipline foreign communist parties.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Only Marshal Tito’s Yugoslavia resisted Stalin’s orders. Because Yugoslav partisans had freed their own country without relying on the Red Army, Tito steered an independent communist path and was expelled from Cominform in 1948. Everywhere else inside Moscow’s reach, Stalin’s grip held tightly—prompting Washington’s decisive reaction.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> By 1948, Europe stood starkly split. Behind the Iron Curtain, secret police crushed dissent and Moscow founded Cominform (1947) to discipline foreign communist parties.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Only Marshal Tito’s Yugoslavia resisted Stalin’s orders. Because Yugoslav partisans had freed their own country without relying on the Red Army, Tito steered an independent communist path and was expelled from Cominform in 1948. Everywhere else inside Moscow’s reach, Stalin’s grip held tightly—prompting Washington’s decisive reaction.</p></p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Grand Alliance Breakdown, 1943–1948",
+            "title": "From Wartime Conferences to a Divided Europe",
+            "shift_nodes": [
+              {
+                "date": "1943–Feb 1945",
+                "title": "Tehran and Yalta Tensions",
+                "detail": "Allies agreed on four German zones and the United Nations while clashing over Poland and free elections."
+              },
+              {
+                "date": "Jul–Aug 1945",
+                "title": "Potsdam and Atomic Secrecy",
+                "detail": "With Germany defeated, Truman’s secret atomic test and disputes over reparations shattered wartime trust between Washington and Moscow."
+              },
+              {
+                "date": "Feb–Sep 1946",
+                "title": "Telegrams and Iron Curtain",
+                "detail": "Kennan’s and Novikov’s telegrams plus Churchill’s Fulton Iron Curtain speech hardened public hostility across both superpower camps."
+              },
+              {
+                "date": "1945–1948",
+                "title": "Salami Tactics and Satellites",
+                "detail": "Rigged elections, Cominform, and the 1948 Prague coup locked Eastern Europe under Moscow, leaving only Tito’s Yugoslavia independent."
+              }
+            ],
+            "continuity_anchor": "Deep ideological rivalry between American capitalism and Soviet communism never disappeared, resurfacing fiercely once Nazi Germany collapsed.",
+            "discussion_prompt": "Was the breakdown of the Grand Alliance caused more by Truman’s atomic bomb secrecy or Stalin’s control of Eastern Europe?",
+            "prose_hash": "07157ea66ad7"
+          }
         }
       ],
       "workbook_stages": [
@@ -9669,7 +9892,37 @@
           "desc": "Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.",
           "connective": "Next, containment turned hot across Korea, Cuba, and Vietnam.",
           "prose_hash": "39681e6ed0",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Later scholars argued the USA shared heavy blame. Truman’s atomic bomb secrecy, harsh tone, Marshall Plan pressure, and unilateral Deutschmark threatened a recovering USSR that had lost 27 million citizens. Ultimately, both superpowers reacted out of deep fear and misread the other’s moves as aggressive—locking the world into Cold War.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Early Western writers blamed Stalin: rigged elections, satellite states, and the Berlin Blockade looked like relentless communist expansion breaking Yalta’s promises.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Later scholars argued the USA shared heavy blame. Truman’s atomic bomb secrecy, harsh tone, Marshall Plan pressure, and unilateral Deutschmark threatened a recovering USSR that had lost 27 million citizens. Ultimately, both superpowers reacted out of deep fear and misread the other’s moves as aggressive—locking the world into Cold War.</p></p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Cold War Origins, 1947–1949",
+            "title": "Who Started the Cold War: USSR or USA?",
+            "sides": {
+              "a": "Case Against the USSR",
+              "b": "Case Against the USA"
+            },
+            "rows": [
+              {
+                "criterion": "Eastern Europe and Aid",
+                "a": "Rigged elections, satellite states, and banning Marshall aid via Comecon looked like relentless communist expansion breaking Yalta’s promises.",
+                "b": "The Truman Doctrine and $13 billion Marshall Plan looked to Moscow like aggressive dollar imperialism isolating Soviet allies."
+              },
+              {
+                "criterion": "Berlin Crisis, 1948–1949",
+                "a": "Stalin cut roads, railways, canals, and power to starve 2.2 million West Berliners until the 324-day Airlift prevailed.",
+                "b": "Western powers unilaterally merged German zones and introduced the Deutschmark without consulting Moscow, provoking Stalin’s furious blockade."
+              },
+              {
+                "criterion": "Security and Alliances",
+                "a": "Moscow created East Germany in 1949 and founded the Warsaw Pact after West Germany joined NATO in 1955.",
+                "b": "Truman’s atomic secrecy, harsh tone, and forming NATO alarmed a USSR recovering from 27 million war deaths."
+              }
+            ],
+            "outcome": "Both superpowers acted from deep security fears and misread each other’s moves, locking Europe into Cold War.",
+            "discussion_prompt": "Was Stalin’s Berlin Blockade an act of aggressive expansion or a desperate reaction to Western actions in Germany?",
+            "prose_hash": "f5b5a568d973"
+          }
         }
       ],
       "workbook_stages": [
@@ -10977,7 +11230,37 @@
           "desc": "The Cuban Missile Crisis aftermath shook both capitals.",
           "connective": "Next, containment met its hardest failure inside Vietnam.",
           "prose_hash": "71cc6d5cb1",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> The Cuban Missile Crisis <strong>aftermath</strong> shook both capitals. Publicly, Kennedy looked victorious while Khrushchev appeared humiliated—contributing to his removal in 1964—yet Cuba remained communist permanently. Both leaders installed a direct Moscow–Washington hotline and signed the 1963 Limited Test Ban Treaty banning open-air nuclear blasts.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Containment worked partially in Korea (saving the South) and bravely in Cuba (removing missiles without war), though it never rolled back existing communist regimes.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> The Cuban Missile Crisis <strong>aftermath</strong> shook both capitals. Publicly, Kennedy looked victorious while Khrushchev appeared humiliated—contributing to his removal in 1964—yet Cuba remained communist permanently. Both leaders installed a direct Moscow–Washington hotline and signed the 1963 Limited Test Ban Treaty banning open-air nuclear blasts.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Containment worked partially in Korea (saving the South) and bravely in Cuba (removing missiles without war), though it never rolled back existing communist regimes.</p></p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Global Containment, 1950–1963",
+            "title": "How US Containment Worked in Korea and Cuba",
+            "cards": [
+              {
+                "badge": "Korea · 1950",
+                "title": "UN Intervention Under MacArthur",
+                "summary": "After Kim Il Sung crossed the 38th Parallel, Moscow’s UN boycott let Truman lead sixteen nations against invasion."
+              },
+              {
+                "badge": "Korea · 1950–1953",
+                "title": "China Enters and Stalemate",
+                "summary": "MacArthur’s Yalu advance drew 250,000 Chinese troops before Truman fired him and the 1953 armistice saved South Korea."
+              },
+              {
+                "badge": "Cuba · 1959–1961",
+                "title": "Castro and Bay of Pigs",
+                "summary": "Castro toppled Batista and aligned with Moscow before 1,400 CIA-backed exiles suffered crushing defeat within three days."
+              },
+              {
+                "badge": "Cuba · 1962–1963",
+                "title": "Blockade, Deal and Hotline",
+                "summary": "Kennedy’s thirteen-day quarantine removed Soviet missiles via a secret Turkey trade, creating a hotline while Cuba remained communist."
+              }
+            ],
+            "discussion_prompt": "Was US containment more successful in Korea or in Cuba, given that communism survived in both places?",
+            "prose_hash": "ef85ab814b2e"
+          }
         }
       ],
       "workbook_stages": [
@@ -12285,7 +12568,37 @@
           "desc": "President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR.",
           "connective": "Meanwhile, across Eastern Europe, Moscow struggled to keep its own grip.",
           "prose_hash": "26e9b565fe",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR. In January 1973, the Paris Peace Accords sealed the USA’s <strong>withdrawal</strong>.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Two years later, in April 1975, North Vietnamese tanks rolled into Saigon, uniting Vietnam under communism. US failure came from combined causes: unbeatable local determination, effective guerrilla warfare, alienated civilians, relentless media scrutiny, and exhausted political will at home.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> President Richard Nixon introduced Vietnamisation—gradually pulling US troops out while training South Vietnamese forces—backed by heavy bombing and talks with China and the USSR. In January 1973, the Paris Peace Accords sealed the USA’s <strong>withdrawal</strong>.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Two years later, in April 1975, North Vietnamese tanks rolled into Saigon, uniting Vietnam under communism. US failure came from combined causes: unbeatable local determination, effective guerrilla warfare, alienated civilians, relentless media scrutiny, and exhausted political will at home.</p></p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Vietnam War, 1955–1975",
+            "title": "Why US Firepower Failed Against Vietcong Tactics",
+            "sides": {
+              "a": "Vietcong and North Vietnam",
+              "b": "United States Forces"
+            },
+            "rows": [
+              {
+                "criterion": "Battlefield Tactics",
+                "a": "Avoided open battles using ambushes, booby traps, Củ Chi tunnels, and supplies along the Ho Chi Minh Trail.",
+                "b": "Deployed over 500,000 troops with Operation Rolling Thunder bombing, napalm, Agent Orange, Huey helicopters, and search-and-destroy raids."
+              },
+              {
+                "criterion": "Villagers and Support",
+                "a": "Blended seamlessly into rural villages, winning recruits wherever heavy US bombing destroyed farms and killed ordinary civilians.",
+                "b": "Heavy firepower and the 1968 My Lai massacre alienated Vietnamese villagers and shattered moral backing back home."
+              },
+              {
+                "criterion": "Media and Resolve",
+                "a": "Despite heavy Tet Offensive losses across 100 cities, relentless local determination proved American claims of quick victory false.",
+                "b": "Nightly television, $30 billion yearly costs, draft protests, Kent State shootings, and Pentagon Papers destroyed American public support."
+              }
+            ],
+            "outcome": "Nixon’s Vietnamisation and the 1973 Paris Peace Accords preceded North Vietnamese tanks uniting Saigon under communism in 1975.",
+            "discussion_prompt": "Was America defeated in Vietnam mainly by Vietcong guerrilla tactics or by collapsing political support at home?",
+            "prose_hash": "f57dd866d05e"
+          }
         }
       ],
       "workbook_stages": [
@@ -13593,7 +13906,33 @@
           "desc": "A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western.",
           "connective": "Next, Polish workers and Gorbachev finally broke Moscow’s grip.",
           "prose_hash": "8c3762455a",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western refusal to intervene militarily.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Yet sharp differences stood out. Nagy demanded leaving the Warsaw Pact and sparked violent fighting causing 2,500 deaths and his later execution. By contrast, Dubček kept Prague inside the Warsaw Pact, Czechs resisted peacefully, and Dubček survived in minor jobs. Both 1956 and 1968 proved Soviet control rested ultimately on tanks, not popularity.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> A comparison with Czechoslovakia (1968) shows Hungary shared clear roots: economic anger, hatred of censorship, reformist communist leaders, crushing tank invasions, and Western refusal to intervene militarily.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Yet sharp differences stood out. Nagy demanded leaving the Warsaw Pact and sparked violent fighting causing 2,500 deaths and his later execution. By contrast, Dubček kept Prague inside the Warsaw Pact, Czechs resisted peacefully, and Dubček survived in minor jobs. Both 1956 and 1968 proved Soviet control rested ultimately on tanks, not popularity.</p></p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Eastern Bloc Control, 1956–1968",
+            "title": "How Moscow Crushed Challenges Across Eastern Europe",
+            "shift_nodes": [
+              {
+                "date": "Oct–Nov 1956",
+                "title": "Hungarian Uprising Crushed",
+                "detail": "After Imre Nagy announced leaving the Warsaw Pact, 1,000 Soviet tanks crushed Budapest, killing around 2,500 Hungarians."
+              },
+              {
+                "date": "13 Aug 1961",
+                "title": "Berlin Wall Built",
+                "detail": "After 2.7 million East Germans fled west, Khrushchev approved walls and armed guards to seal off Berlin."
+              },
+              {
+                "date": "Aug 1968",
+                "title": "Prague Spring and Brezhnev Doctrine",
+                "detail": "Though Dubček stayed in the Warsaw Pact, 500,000 troops ended peaceful Czech reforms and established the Brezhnev Doctrine."
+              }
+            ],
+            "continuity_anchor": "Across 1956–1968, Soviet control rested on tanks rather than consent, while Western powers consistently refused military intervention.",
+            "discussion_prompt": "Why did Moscow still invade Czechoslovakia in 1968 even though Dubček promised to stay inside the Warsaw Pact?",
+            "prose_hash": "78cac5ed6430"
+          }
         }
       ],
       "workbook_stages": [
@@ -14895,7 +15234,32 @@
           "desc": "Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.",
           "connective": "You have completed Core Content Option B: 1919–1989!",
           "prose_hash": "a9b0b1580a",
-          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Yet deeper forces drove the collapse of Soviet control. Decades of economic rot, Reagan’s expensive arms race and SDI, the draining Afghanistan war, and fearless ordinary people—especially Solidarity’s ten million Polish workers—had already hollowed out the system. Gorbachev opened the door, yet people across Eastern Europe pushed it flat.</p></p>"
+          "content": "<p><p><span class=\"para-ref\">[5.1]</span> Gorbachev played an enormous personal role: without Glasnost, Perestroika, and refusing to send tanks in 1989, regimes would likely have crushed protesters as in 1956 and 1968.</p></p>\n<p><p><span class=\"para-ref\">[5.2]</span> Yet deeper forces drove the collapse of Soviet control. Decades of economic rot, Reagan’s expensive arms race and SDI, the draining Afghanistan war, and fearless ordinary people—especially Solidarity’s ten million Polish workers—had already hollowed out the system. Gorbachev opened the door, yet people across Eastern Europe pushed it flat.</p></p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "End of Soviet Control, 1985–1989",
+            "title": "How Gorbachev’s Reforms Unravelled the Eastern Bloc",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Perestroika and Glasnost Backfire",
+                "detail": "Meant to rescue a stagnant economy drained by Afghanistan and arms spending, Glasnost instead unleashed public anger."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Sinatra Doctrine and Solidarity’s Victory",
+                "detail": "Ending the Brezhnev Doctrine removed Soviet tanks, letting Lech Walesa’s Solidarity win June 1989 elections and lead Poland."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Berlin Wall and Bloc Collapse",
+                "detail": "Crowds breached the Berlin Wall on 9 November 1989 before revolutions ended forty years of Soviet control."
+              }
+            ],
+            "discussion_prompt": "Did Gorbachev bring down Soviet control in Eastern Europe, or did Solidarity and economic rot make collapse unavoidable?",
+            "prose_hash": "bb80f7d07117"
+          }
         }
       ],
       "workbook_stages": [

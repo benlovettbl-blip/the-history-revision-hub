@@ -5121,7 +5121,32 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist **János Kádár** to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the **Warsaw Pact**. Courts jailed roughly 35,000 activists and hanged around 300 before easing harsh controls in later years.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fleeing Soviet tanks, **Imre Nagy** took shelter inside Budapest’s **Yugoslav Embassy**. Despite Kádár’s written promise of safe passage home, Soviet agents dragged Nagy off his bus the moment he stepped outside on 22 November 1956. Secretly tried and hanged in 1958 as \"<em>a lesson to all socialist leaders</em>\", Nagy proved America would not fight behind the Iron Curtain.</p>",
           "image": "/images/gcse_cold_war/kt1/cw_l4_b3_janos_kadar_portrait.jpg",
           "image_alt": "Archival portrait photograph of pro-Soviet Hungarian Communist leader János Kádár",
-          "caption": "János Kádár, installed by Nikita Khrushchev in November 1956 to reimpose one-party Communist control, keep Hungary inside the Warsaw Pact, and oversee the arrest of 35,000 activists and Imre Nagy’s 1958 execution."
+          "caption": "János Kádár, installed by Nikita Khrushchev in November 1956 to reimpose one-party Communist control, keep Hungary inside the Warsaw Pact, and oversee the arrest of 35,000 activists and Imre Nagy’s 1958 execution.",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Hungary 1956 Consequences",
+            "title": "The Cold War Ripples of the Hungarian Uprising",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Operation Whirlwind Crushes Budapest",
+                "detail": "Over 1,000 Soviet tanks killed around 2,500 Hungarians and drove 200,000 refugees across Austrian snow."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Kádár's Clampdown and Nagy's Execution",
+                "detail": "János Kádár restored Warsaw Pact rule, jailing roughly 35,000 activists while Nagy was hanged in 1958."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Suez Split and Iron Curtain Limits",
+                "detail": "Distracted by Suez and fearing nuclear war, America proved it would not fight inside Moscow's bloc."
+              }
+            ],
+            "discussion_prompt": "Did the Suez Crisis or fear of nuclear war matter more in stopping Western intervention in Hungary?",
+            "prose_hash": "dbd51825df22"
+          }
         }
       ],
       "workbook_stages": [

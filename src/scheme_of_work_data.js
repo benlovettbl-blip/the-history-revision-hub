@@ -8364,5 +8364,5996 @@ export const SCHEMES_OF_WORK_DATA = {
         "examFocus": "Edexcel Paper 3: Q1 Inference (4m) • Q2 Causation (12m) • Q3a Source Utility (8m) • Q3b–d Interpretations (4m+4m+16m+4 SPaG)"
       }
     ]
+  },
+  "cme_new": {
+    "unitId": "cme_new",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Conflict in the Middle East (1945–1995)",
+    "subtitle": "Pearson Edexcel GCSE History (Paper 2)",
+    "overarchingEnquiry": "Why has peace proved so elusive in the Middle East?",
+    "textbookPdf": "/pdfs/cme_new_textbook_KT1.pdf",
+    "workbookPdf": "/pdfs/cme_new_pupil_workbook_KT1.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.0: Imperial Promises & The British Mandate, 1915–1939",
+        "enquiryQuestion": "How did conflicting British promises make war in Palestine inevitable?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: McMahon's Letter to Sharif Hussein of Mecca (24 October 1915); Source B: The Sykes-Picot Agreement Map (May 1916); Source C: The Balfour Declaration (2 November 1917); Source D: General Allenby Enters Jerusalem (11 December 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The McMahon-Hussein Correspondence",
+          "The Secret Sykes-Picot Agreement",
+          "The Balfour Declaration",
+          "The British Mandate & Rising Immigration",
+          "The Arab Revolt & The 1939 White Paper"
+        ],
+        "vocabulary": [
+          "Sykes-Picot Agreement",
+          "Mandate",
+          "Balfour Declaration",
+          "Zionism",
+          "Arab Nationalism",
+          "Chokepoint"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.1: The End of the British Mandate, 1945–1947",
+        "enquiryQuestion": "Why did Britain hand Palestine back to the UN in 1947?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Survivors in the Bergen-Belsen Camp Hospital after Liberation (1945); Source B: Jewish Leaders Detained at Latrun after Operation Agatha (June 1946); Source C: The King David Hotel after the Bombing (22 July 1946); Source D: The Sergeants Affair, Netanya (July 1947)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Holocaust Survivors & The 1,500 Monthly Limit",
+          "The Zionist Paramilitary Insurgency",
+          "The King David Hotel Bombing",
+          "The Sergeants Affair & Public Backlash",
+          "The SS Exodus Crisis & Handover to the UN"
+        ],
+        "vocabulary": [
+          "1939 White Paper",
+          "Jewish Agency",
+          "Irgun",
+          "King David Hotel",
+          "Mandate",
+          "UN Resolution 181"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.2: The Creation of Israel & The 1948–49 War",
+        "enquiryQuestion": "How did Israel survive the 1948–49 War, and at what human cost?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: The Arab Invasion of 15 May 1948 — Two Explanations; Source B: An Israeli Avia S-199 Fighter Supplied by Czechoslovakia (June 1948); Source C: Refugees at Khan Yunis Camp, Gaza (1948–49) — Return or Resettlement?; Source D: Jordan's Arab Legion on the Walls of Jerusalem's Old City (1948)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Declaration of the State of Israel & The Pan-Arab Invasion",
+          "The First UN Truce & The Czech Arms Supply",
+          "The Palestinian Refugee Crisis (The Nakba)",
+          "The 1949 Armistice Agreements (The Green Line)",
+          "The Israeli Law of Return & Demographic Surge"
+        ],
+        "vocabulary": [
+          "Declaration of the State of Israel",
+          "First Truce",
+          "Al-Nakba",
+          "Green Line",
+          "UNRWA",
+          "Law of Return"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.3: Nasser and the Suez Crisis, 1955–1957",
+        "enquiryQuestion": "Why did the Suez Crisis happen, and who really won?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: The Gaza Raid (28 February 1955) — Reprisal or Aggression?; Source B: Nasser with Nehru at Bandung (April 1955) and the Czech Arms Announcement (27 September 1955); Source C: Al-Ahram Front Page Announcing the Nationalisation of the Suez Canal Company (27 July 1956); Source D: RAF Reconnaissance Photograph of Port Said (November 1956)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Gaza Raid",
+          "The Czech Arms Deal",
+          "Dam Loans Cancelled & Suez Canal Nationalised",
+          "The Secret Sèvres Plot & Invasion",
+          "US Ultimatum & British Retreat"
+        ],
+        "vocabulary": [
+          "Pan-Arabism",
+          "Czech Arms Deal",
+          "Nationalisation",
+          "Secret Sèvres Agreement",
+          "UNEF",
+          "Straits of Tiran"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Rising Tensions: Water & Border Raids, 1964–1967",
+        "enquiryQuestion": "Why did border tensions spiral towards another war by 1967?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: The PLO Charter and Prime Minister Eshkol on the Threats of 1964; Source B: The Banias Spring, One of the River Jordan's Headwaters; Source C: Relief Map of the Golan Heights Above the Hula Valley; Source D: UN Security Council Resolution 228 on the Samu Raid",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The 1964 Cairo Conference & Founding of the PLO",
+          "The Dispute Over the River Jordan Waterways",
+          "Syrian Support for Fatah Border Raids",
+          "The Israeli Raid on Samu",
+          "The Aerial Battle of 7 April 1967"
+        ],
+        "vocabulary": [
+          "Cairo Conference (1964)",
+          "PLO (Palestine Liberation Organisation)",
+          "Fatah",
+          "National Water Carrier",
+          "Samu Raid (1966)",
+          "7 April 1967 Dogfight"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: The Six-Day War, May–June 1967",
+        "enquiryQuestion": "How did the May 1967 crisis end in a six-day Israeli victory?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Nasser and Eshkol on the Closure of the Straits of Tiran; Source B: The Egyptian–Jordanian Defence Pact and Israel's Fear of Encirclement; Source C: Israeli Armour Advancing Across Sinai, June 1967; Source D: Israeli Commanders Enter Jerusalem's Old City Through Lions' Gate",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Soviet Warning, UNEF Expelled & Tiran Closed",
+          "The Jordan Defence Pact & Unity Cabinet",
+          "Operation Focus: Pre-Emptive Air Supremacy",
+          "Sinai Advance & Capture of East Jerusalem",
+          "Storming the Golan Heights & Six-Day Victory"
+        ],
+        "vocabulary": [
+          "UNEF (UN Emergency Force)",
+          "Straits of Tiran",
+          "Pre-emptive Strike",
+          "Air Supremacy",
+          "West Bank",
+          "Western Wall"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Occupied Territories & UN Resolution 242",
+        "enquiryQuestion": "Why did Israel’s 1967 victory make lasting peace even harder?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: CIA Reference Map of Israel and the Occupied Territories (Post-1978); Source B: The Khartoum Resolution and Israel's Response; Source C: UN Security Council Resolution 242 and Its Competing Readings; Source D: Map of the Allon Plan",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Capture of East Jerusalem",
+          "The Khartoum Summit & The \"Three No’s\"",
+          "UN Resolution 242: \"Land for Peace\"",
+          "The Beginning of Israeli Settlements",
+          "The Bar-Lev Line on the Suez Canal"
+        ],
+        "vocabulary": [
+          "Occupied Territories",
+          "Khartoum Conference",
+          "The Three Noes",
+          "UN Resolution 242",
+          "Land for Peace",
+          "Israeli Settlements"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The PLO, Black September & Munich, 1968–1972",
+        "enquiryQuestion": "Why did Palestinian groups turn to international violence, and did it work?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Yasser Arafat in Battle Fatigues at the Cairo Summit (27 September 1970); Source B: King Hussein of Jordan Meets US President Nixon After Black September (8 December 1970); Source C: Map of Fedayeen Bases and the Syrian Incursion, Jordan (1970); Source D: Palestinian Refugee Children Amid Camp Ruins in Amman After Black September (1970)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Battle of Karameh",
+          "The PFLP Airplane Hijacks at Dawson’s Field",
+          "Black September (Civil War in Jordan)",
+          "The Munich Olympics Massacre",
+          "Israeli Retaliation (Operation Wrath of God)"
+        ],
+        "vocabulary": [
+          "Fedayeen",
+          "Battle of Karameh (1968)",
+          "PFLP",
+          "Dawson's Field (1970)",
+          "Black September (1970)",
+          "Munich Olympics (1972)"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 2.5: The War of Attrition & Yom Kippur War, 1969–1973",
+        "enquiryQuestion": "How did war and oil in 1973 finally break the diplomatic deadlock?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Nasser and the Israeli Army on the War of Attrition; Source B: Sadat's 1971 Peace Initiative and Israel's Reply; Source C: Egyptian Forces Cross the Suez Canal (October 1973); Source D: Israeli Tanks Cross the Canal at Deversoir (October 1973)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The War of Attrition",
+          "Sadat Expels Soviet Advisers",
+          "The Surprise Attack on Yom Kippur",
+          "The US Emergency Airlift & Israeli Counter-Attack",
+          "The Arab Oil Embargo & Ceasefire"
+        ],
+        "vocabulary": [
+          "War of Attrition",
+          "Bar-Lev Line",
+          "Anwar Sadat",
+          "Yom Kippur",
+          "OPEC Oil Embargo",
+          "Shuttle Diplomacy"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.1: Shuttle Diplomacy to Camp David, 1974–1981",
+        "enquiryQuestion": "How did Egypt and Israel make peace—and why did it cost Sadat his life?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Official Portrait of US Secretary of State Henry Kissinger (1970s); Source B: Sadat's Knesset Speech and Begin's Reply (20 November 1977); Source C: Sadat, Carter and Begin at the Signing of the Camp David Accords (17 September 1978); Source D: Sadat, Carter and Begin Join Hands at the Treaty Signing (26 March 1979)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Kissinger’s Shuttle Diplomacy",
+          "Sadat’s Historic Visit to Jerusalem",
+          "The Camp David Summit",
+          "The Egypt-Israel Peace Treaty",
+          "Arab Boycott & The Assassination of Sadat"
+        ],
+        "vocabulary": [
+          "Stagflation",
+          "Shuttle Diplomacy",
+          "Sinai II Agreement",
+          "Likud",
+          "Camp David Accords",
+          "Treaty of Washington"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.2: The PLO in Lebanon & The 1982 Invasion, 1974–1985",
+        "enquiryQuestion": "Did Israel’s 1982 invasion of Lebanon solve its northern security problem or create a deeper crisis?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Yasser Arafat’s Speech to the UN General Assembly (13 November 1974); Source B: Israeli Troops Beside Lebanese Civilians During Operation Litani (March 1978); Source C: Defence Minister Ariel Sharon Overlooking Besieged West Beirut (Summer 1982); Source D: Official Inquiry Into the Sabra and Shatila Massacres (February 1983)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Arafat’s 1974 Speech to the UN",
+          "PLO Activities in Lebanon & Operation Litani",
+          "Operation Peace for Galilee & Siege of Beirut",
+          "The Sabra and Shatila Massacres",
+          "Results of the 1982 Invasion"
+        ],
+        "vocabulary": [
+          "UN Observer Status",
+          "Fatahland",
+          "Operation Litani",
+          "Operation Peace for Galilee",
+          "Sabra and Shatila",
+          "Hezbollah"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.3: The Occupied Territories, First Intifada & 1988 UN Speech, 1987–1993",
+        "enquiryQuestion": "How did a stone-throwing uprising in Gaza and Arafat’s 1988 UN speech transform the search for peace?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Reference Map: Israel and the Occupied Territories (West Bank & Gaza Strip); Source B: Underground UNLU Leaflet Calling for Strikes and Boycotts (January 1988); Source C: Israeli Troops and Palestinian Demonstrators in the Gaza Strip (21 December 1987); Source D: Yasser Arafat’s UN Statement Renouncing Terrorism (December 1988)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Tension in the Israeli Occupied Territories",
+          "Outbreak of the First Palestinian Intifada",
+          "Israel’s Response & Consequences of the Intifada",
+          "Arafat Renounces Terrorism at the UN (1988)",
+          "Significance of Arafat’s 1988 UN Speech"
+        ],
+        "vocabulary": [
+          "Occupied Territories",
+          "Jewish Settlements",
+          "First Palestinian Intifada",
+          "UNLU",
+          "Hamas",
+          "Two-State Solution"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT 3.4: Superpower Shifts, the Oslo Accords & Oslo II, 1989–1995",
+        "enquiryQuestion": "Why did the Oslo Accords bring hope for peace, yet fail to end the conflict?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: The Opening Session of the Madrid Peace Conference (30 October 1991); Source B: Shimon Peres Signs the Agreement Drafted in the Secret Oslo Channel (13 September 1993); Source C: The Rabin–Arafat Handshake on the White House Lawn (13 September 1993); Source D: The Oslo II Map (1995): Rabin and Edward Said on the Oslo Process",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Madrid Peace Conference",
+          "The Secret Oslo Negotiations",
+          "The Oslo I Accord & The White House Handshake",
+          "Israel-Jordan Peace Treaty & Oslo II",
+          "Extremist Violence & The Assassination of Rabin"
+        ],
+        "vocabulary": [
+          "Two-State Solution",
+          "Madrid Conference",
+          "Oslo I Accords",
+          "Oslo II Accords",
+          "Area A, B, C",
+          "Yigal Amir"
+        ]
+      }
+    ]
+  },
+  "edexcel_medicine": {
+    "unitId": "edexcel_medicine",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Medicine in Britain & the Western Front (c. 1250–Present)",
+    "subtitle": "Pearson Edexcel GCSE History (Paper 1)",
+    "overarchingEnquiry": "How has medicine changed from c1250 to the modern day?",
+    "textbookPdf": "/pdfs/edexcel_medicine_textbook_medieval.pdf",
+    "workbookPdf": "/pdfs/edexcel_medicine_pupil_workbook_medieval.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT1.1: Supernatural & Religious Explanations of Disease (c1250–c1500)",
+        "enquiryQuestion": "Why did the medieval Catholic Church hold an unshakeable monopoly over beliefs about the causes of disease?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Pastoral Letter of William Zouche, Archbishop of York, on the Pestilence (July 1348); Source B (Written Extract): The Sarum Rite for the Seclusion of Lepers (c.1300); Source C (Astrological Chart): The Zodiac Man (Homo Signorum), Almanac of Gutun Owain (c.1488–1489); Source D (Material Artefact): Openwork Pewter Pilgrim Badge of St Thomas Becket’s Shrine, Canterbury (c.1350–1400)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT1: c1250–c1500: Medicine in Medieval England",
+        "stages": [
+          "Divine Retribution & Original Sin",
+          "Moral Taint: Leprosy & Lazar Houses",
+          "Astrological Influences & The Zodiac Man",
+          "Spiritual Intercession, Relics & Pilgrimage",
+          "Monastic Scriptoria, Galen & Censorship"
+        ],
+        "vocabulary": [
+          "God's Punishment",
+          "Flagellation",
+          "Astrology",
+          "Miasma",
+          "The Medieval Church"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT1.2: Rational Explanations: Galen, The Four Humours & Miasma (c1250–c1500)",
+        "enquiryQuestion": "Why did ancient ideas like the Four Humours and miasma dominate medieval medicine?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Bartholomew the Englishman, On the Properties of Things (De Proprietatibus Rerum, c.1240); Source B (Illuminated Manuscript): Humoral Qualities of Herbs & Foods, Tacuinum Sanitatis (c.1390); Source C (Written Extract): Galen of Pergamon, Method of Medicine, on the Theory of Opposites (c.1280 translation); Source D (Diagnostic Woodcut): Uroscopy Consultation from Johannes de Ketham’s Fasciculo de medicina (1493/1494)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT1: c1250–c1500: Medicine in Medieval England",
+        "stages": [
+          "Galen’s Rationality & University Training",
+          "The Four Bodily Humours",
+          "Galen’s Theory of Opposites",
+          "The Matula & Diagnostic Uroscopy",
+          "Miasma Theory & Foul Vapours"
+        ],
+        "vocabulary": [
+          "Four Humours",
+          "Theory of Opposites",
+          "Urine Charts",
+          "Miasma",
+          "Galenic Dogma"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT1.3: Approaches to Prevention & Treatment: Rituals, Bleeding & Purging (c1250–c1500)",
+        "enquiryQuestion": "Why did standard medieval medical treatments frequently endanger the lives of the patients they were meant to cure?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Benedict of Peterborough, Miracles of St Thomas Becket (c.1200); Source B (Surgical Woodcut): The Phlebotomy \"Vein Man\" Chart, Fasciculo de medicina (1493/1494); Source C (Surgical Engraving): Early Modern Clyster Syringe & Enema Pipes; Source D (Written Extract): Compendium on the Preparation of Theriac, Guild of Apothecaries (c.1400)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT1: c1250–c1500: Medicine in Medieval England",
+        "stages": [
+          "Religious Rituals, Prayer & Penance",
+          "Humoral Phlebotomy (Bloodletting)",
+          "Purging, Vomiting & Enemas",
+          "Herbal Apothecary Remedies & Theriac",
+          "The Regimen Sanitatis & Clean Air"
+        ],
+        "vocabulary": [
+          "Bloodletting",
+          "Purging",
+          "Regimen Sanitatis",
+          "Theriaca",
+          "Herbal Remedies"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT1.4: Medical Care Providers & Monastic Hospitals: ‘Care Not Cure’ (c1250–c1500)",
+        "enquiryQuestion": "How did social hierarchy and the Catholic Church shape who provided medical care in medieval England?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Geoffrey Chaucer, Description of the \"Doctour of Phisik\", The Canterbury Tales (c.1387); Source B (Civic Record): Ordinance of the Pepperers and Apothecaries of Cheapside, City of London (1316); Source C (Surgical Illumination): Medieval Surgeon Treating a Head Wound, Chirurgia of Roger Frugardi (c.1300); Source D (Written Extract): Statutes of St Bartholomew’s Hospital, London (1123 / 1316 revision)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT1: c1250–c1500: Medicine in Medieval England",
+        "stages": [
+          "University Physicians & High Consultation Fees",
+          "Guild Apothecaries & Spicers",
+          "Barber-Surgeons & Wound Care",
+          "Monastic Hospitals: Care Not Cure",
+          "Women Healers & Household Care"
+        ],
+        "vocabulary": [
+          "Monastic Infirmary",
+          "Barber-Surgeon",
+          "Apothecary",
+          "University-Trained Physician",
+          "Wise Woman"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT1.5: Case Study: Dealing with the Black Death (1348–1349)",
+        "enquiryQuestion": "Why were medieval communities, doctors, and civic authorities completely powerless to stop the Black Death?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Giovanni Boccaccio, The Decameron, Eyewitness Account of Plague in Florence (1348); Source B (Clinical Woodcut): Physician Attending a Bedridden Plague Victim, Fasciculo de medicina (1493/1494); Source C (Historical Miniature): The Flagellants Performing Public Penance at Doornik (1349); Source D (Written Extract): Royal Proclamation of King Edward III to the Mayor of London (April 1349)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT1: c1250–c1500: Medicine in Medieval England",
+        "stages": [
+          "Arrival of the Pestilence at Melcombe Regis",
+          "Buboes & Pneumonic Terror",
+          "Desperate Cures & Bloodletting",
+          "King Edward III’s Cleanliness Order",
+          "Mass Burial Pits & Demographic Collapse"
+        ],
+        "vocabulary": [
+          "Black Death",
+          "Buboes",
+          "Quarantine",
+          "Pomander",
+          "Winchester Cemetery Order"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT2.1: The New Spirit of Enquiry: Humanism, The Printing Press & The Royal Society (c1500–c1700)",
+        "enquiryQuestion": "How did the invention of printing and the scientific method challenge 1,500 years of medical orthodoxy?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Renaissance Printing House with Movable Metal Type, by Jan van der Straet (Stradanus, c.1580); Source B: Desiderius Erasmus, The Praise of Folly, on Humanism and Scholastic Ignorance (1511); Source C: Second Royal Charter Granted to the Royal Society of London by King Charles II (1662); Source D: Henry Oldenburg, Preface to Philosophical Transactions, Volume 1 (March 1665)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT2: c1500–c1700: The Medical Renaissance in England",
+        "stages": [
+          "The Printing Press & Information Revolution",
+          "Renaissance Humanism & Ancient Texts",
+          "Foundation of the Royal Society",
+          "Philosophical Transactions & Peer Review",
+          "Early Microscopes & Animalcules"
+        ],
+        "vocabulary": [
+          "Church Monasteries",
+          "Printing Press",
+          "The Royal Society",
+          "Nullius in Verba",
+          "Philosophical Transactions",
+          "Renaissance Paradox"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT2.2: Thomas Sydenham & The Art of Bedside Observation (1676)",
+        "enquiryQuestion": "How did Thomas Sydenham's focus on direct observation challenge traditional medical practice?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Thomas Sydenham on Treating Malarial \"Agues\" with Peruvian Bark (1676); Source B: Thomas Sydenham on the \"Cool Regimen\" for Smallpox (1676); Source C: Title Page of Thomas Sydenham’s Observationes Medicae (1676; Geneva Edition, 1683); Source D: Thomas Sydenham, Observationes Medicae, on Bedside Observation (1676)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT2: c1500–c1700: The Medical Renaissance in England",
+        "stages": [
+          "Thomas Sydenham & Bedside Observation",
+          "Quinine & Cinchona Bark for Malaria",
+          "Cool Therapy for Smallpox Fevers",
+          "Observationes Medicae & Disease Classification",
+          "Conservative Resistance & Continuing Continuity"
+        ],
+        "vocabulary": [
+          "Clinical Case Notes",
+          "Observationes Medicae (1676)",
+          "Disease Classification",
+          "Cinchona Bark",
+          "Cooling Regime",
+          "Humoural Persistence"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT2.3: Andreas Vesalius & The Anatomical Revolution (1543)",
+        "enquiryQuestion": "Why did Andreas Vesalius succeed in overturning 1,400 years of Galenic anatomical authority?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Woodcut Frontispiece): Title Page of De Humani Corporis Fabrica, Basel (1543); Source B (Written Extract): Andreas Vesalius, Preface to De Humani Corporis Fabrica (1543); Source C (Written Extract): Andreas Vesalius Disproving Pores in the Septum of the Heart (1543); Source D: Two Clashing Views on Galen’s Authority — Andreas Vesalius (1543) and Professor Jacobus Sylvius (1551)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT2: c1500–c1700: The Medical Renaissance in England",
+        "stages": [
+          "Andreas Vesalius & Padua Anatomical Dissections",
+          "Publication of De Humani Corporis Fabrica (1543)",
+          "Key Corrected Errors: Jawbone, Septum & Sternum",
+          "Galenist Backlash & Resignation from Padua",
+          "Long-Term Impact on Surgery & Barber-Surgeon Training"
+        ],
+        "vocabulary": [
+          "De Fabrica (1543)",
+          "Padua Anatomical Theatre",
+          "Cathedra",
+          "Galenic Errors",
+          "Heart Septum",
+          "Empirical Anatomy"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT2.4: William Harvey & The Circulation of the Blood (1628)",
+        "enquiryQuestion": "Why did William Harvey's discovery of blood circulation meet fierce medical resistance?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): William Harvey, De Motu Cordis, Chapter 2–4, on Dissecting Cold-Blooded Reptiles (1628); Source B (Written Extract): William Harvey, De Motu Cordis, Mathematical Proof of Blood Volume (1628); Source C (Copperplate Engraving): Forearm Venous Valve Experiment, De Motu Cordis (1628); Source D: Two Clashing Views on Circulation — John Aubrey on Harvey’s Reception & Dr Jean Riolan’s Galenic Objection (1648)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT2: c1500–c1700: The Medical Renaissance in England",
+        "stages": [
+          "William Harvey & Venous Valves",
+          "The Mechanical Pump & Mathematical Proof",
+          "Publication of De Motu Cordis (1628)",
+          "Opposition from 'Galenists' & Professional Scepticism",
+          "Marcello Malpighi Confirms Capillaries (1661)"
+        ],
+        "vocabulary": [
+          "De Motu Cordis (1628)",
+          "Mechanical Pump",
+          "Vein Valves",
+          "Circulator",
+          "Capillaries",
+          "Blood Volume Calculation"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT2.5: Continuity in Treatment & The Great Plague of London (1665)",
+        "enquiryQuestion": "Why did the Great Plague of 1665 reveal the severe limitations of Renaissance medical progress?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Copperplate Broadside): Nine Scenes of the Great Plague of London by John Dunstall (c.1665–1666); Source B (Written Extract): Royal College of Physicians, Directions for the Prevention and Cure of the Plague (1665); Source C (Written Extract): Orders Conceived and Published by the Lord Mayor and Aldermen of London (July 1665); Source D (Written Extract): Daniel Defoe / Civic Plague Records on the Slaughter of Dogs and Cats & Street Bonfires (Summer 1665)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT2: c1500–c1700: The Medical Renaissance in England",
+        "stages": [
+          "Outbreak in St Giles & Flight of the Wealthy",
+          "Continuity of Supernatural & Humoral Treatments",
+          "Lord Mayor's Orders: Red Crosses & Watchmen",
+          "Culling Animals & Smoking Fires",
+          "Midnight Dead Carts & 100,000 Plague Deaths"
+        ],
+        "vocabulary": [
+          "Bills of Mortality",
+          "Municipal Quarantine",
+          "Searchers of the Dead",
+          "Plague Doctor Beak",
+          "Miasmatic Pomander",
+          "Mass Lime Pits"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT3.1: Ideas on Causes: Pasteur’s Germ Theory & Koch’s Microbe Hunters (c.1861–c.1883)",
+        "enquiryQuestion": "Why did it take over two decades for British doctors to accept Louis Pasteur’s Germ Theory?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Early Victorian Medical Textbook on \"Spontaneous Generation\" & Atmospheric Miasma (c.1852); Source B: Louis Pasteur, Address to the Sorbonne University, Paris (7 April 1864); Source C: Two Clashing Views in Britain — Dr Henry Charlton Bastian (1875) vs Physicist John Tyndall (1876); Source D: Robert Koch’s Solid Culture & Microscopic Plate of Tuberculosis Bacilli (1884)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT3: c1700–c1900: Medicine in 18th- and 19th-Century Britain",
+        "stages": [
+          "Spontaneous Generation & Miasma Orthodoxy",
+          "Louis Pasteur's Swan-Neck Flask Experiments",
+          "British Medical Scepticism & John Tyndall",
+          "Robert Koch & Staining Specific Microbes",
+          "Discovery of Tuberculosis & Cholera Bacteria"
+        ],
+        "vocabulary": [
+          "Spontaneous Generation",
+          "Germ Theory (1861)",
+          "Agar Jelly",
+          "Aniline Dyes",
+          "Koch’s Postulates (1882)"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT3.2: Approaches to Prevention: Edward Jenner & The Smallpox Vaccine (1796–1853)",
+        "enquiryQuestion": "Why did Edward Jenner’s smallpox vaccine face ferocious opposition despite proving scientifically successful?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Lady Mary Wortley Montagu, Letter from Adrianople on Smallpox Inoculation (Variolation, 1 April 1717); Source B: Dr Edward Jenner’s Inquiry (1798) — Case of James Phipps & Hand Plate of Milkmaid Sarah Nelmes; Source C: James Gillray, 'The Cow-Pock—or—the Wonderful Effects of the New Inoculation!' (12 June 1802); Source D: Debate in the House of Commons on Dr Jenner's Petition (2 June 1802)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT3: c1700–c1900: Medicine in 18th- and 19th-Century Britain",
+        "stages": [
+          "Smallpox Variolation & Suttonian Inoculation",
+          "Edward Jenner & The James Phipps Vaccination",
+          "Scepticism from the Royal Society & Caricaturists",
+          "Parliamentary Grants & 1840 Vaccination Act",
+          "Compulsory Vaccination & Global Eradication"
+        ],
+        "vocabulary": [
+          "Inoculation",
+          "Vaccination",
+          "Cowpox",
+          "1853 Compulsory Act",
+          "Anti-Vaccination League"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT3.3: Improvements in Hospital Care: Florence Nightingale & British Nursing Reform (1854–1890s)",
+        "enquiryQuestion": "How did nursing pioneers and sanitary reform transform 19th-century hospital care?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Written Extract): Hospital Physician’s Testimony on Pre-Reform Voluntary Wards & Untrained Nurses (1848); Source B: Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854); Source C: Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858); Source D: Florence Nightingale, 'Notes on Hospitals' (1859)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT3: c1700–c1900: Medicine in 18th- and 19th-Century Britain",
+        "stages": [
+          "Hospital Squalor & The 'Betsy Prig' Reputation",
+          "Nightingale’s British Reform Catalyst (1854–1856)",
+          "Notes on Nursing & Statistical Reforms",
+          "The Pavilion Plan Hospital Design",
+          "St Thomas’ School & British Nursing Reform"
+        ],
+        "vocabulary": [
+          "Hospitalism",
+          "Scutari Barrack Hospital",
+          "Coxcomb (Polar Area Chart)",
+          "Pavilion Hospital Plan",
+          "Nightingale Training School (1860)"
+        ]
+      },
+      {
+        "num": 14,
+        "title": "KT3.4: The Surgical Revolution: Ether (1846), Chloroform & Antisepsis (1846–1890s)",
+        "enquiryQuestion": "How did 19th-century surgeons overcome the twin killers of pain and infection?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Contemporary Medical Account of Pre-Anaesthetic Surgery under Robert Liston (c.1840s); Source B: Two Clashing Views on Chloroform Anaesthesia — Prof. James Young Simpson (1847) vs Dr John Hall (Crimea, 1854); Source C: John Eric Erichsen, Professor of Surgery, on \"Hospitalism\" and Post-Operative Mortality (1874); Source D (Surgical Engraving): Operating Under Joseph Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT3: c1700–c1900: Medicine in 18th- and 19th-Century Britain",
+        "stages": [
+          "Speed Surgery, Shock & Early Inhaled Gases",
+          "James Simpson & The Discovery of Chloroform",
+          "The 'Black Period' of Surgery & High Infection",
+          "Joseph Lister & Carbolic Acid Spray",
+          "From Antiseptic to Aseptic Operating Theatres"
+        ],
+        "vocabulary": [
+          "Chloroform (1847)",
+          "The \"Black Period\" of Surgery",
+          "Antiseptic Surgery",
+          "Aseptic Surgery",
+          "steam steriliser (1881)"
+        ]
+      },
+      {
+        "num": 15,
+        "title": "KT3.5: Public Health & Cholera: John Snow, The Broad Street Pump & The 1875 Public Health Act (1854–1875)",
+        "enquiryQuestion": "Why did the British government abandon its laissez-faire policy to pass the compulsory 1875 Public Health Act?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Edwin Chadwick, Report on the Sanitary Condition of the Labouring Population of Great Britain (1842); Source B: Dr John Snow's Spot Map of the Broad Street Cholera Outbreak (1854); Source C: Two Clashing Conclusions on Cholera (1855) — Dr John Snow’s Water-Company Table vs The General Board of Health; Source D (Political Cartoon): \"Father Thames Introducing His Offspring to the Fair City of London\", Punch (3 July 1858)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT3: c1700–c1900: Medicine in 18th- and 19th-Century Britain",
+        "stages": [
+          "Cholera Epidemics & Laissez-Faire Inaction",
+          "John Snow & The Broad Street Pump Handle",
+          "Southwark vs Lambeth Water Comparison",
+          "The Great Stink & Bazalgette's London Sewers",
+          "The 1875 Public Health Act & End of Laissez-Faire"
+        ],
+        "vocabulary": [
+          "Cholera",
+          "Laissez-faire",
+          "Broad Street Pump (1854)",
+          "The Great Stink (1858)",
+          "1875 Public Health Act"
+        ]
+      },
+      {
+        "num": 16,
+        "title": "KT4.1: Ideas on Causes: Genetics, DNA & The Human Genome Project (c.1953–present)",
+        "enquiryQuestion": "How did unlocking the double helix and mapping the human genome revolutionise our understanding of disease causation?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Gregor Mendel, 'Experiments in Plant Hybridisation' (1866 / translated 1901); Source B: Dr Rosalind Franklin, MRC Laboratory Research Report, King's College London (1952); Source C: Reconstruction of Watson and Crick’s 1953 DNA Double Helix Demonstration Model; Source D: President Bill Clinton and Prime Minister Tony Blair, Joint Declaration on the Human Genome Project (26 June 2000)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT4: c1900–present: Medicine in Modern Britain",
+        "stages": [
+          "Mendel & Early Genetics",
+          "Franklin & Photograph 51",
+          "Watson & Crick’s Model",
+          "Human Genome Project",
+          "Screening & Treatment Gap"
+        ],
+        "vocabulary": [
+          "DNA (Deoxyribonucleic Acid)",
+          "X-ray Crystallography",
+          "Human Genome Project",
+          "Hereditary Disease",
+          "Base Pairing"
+        ]
+      },
+      {
+        "num": 17,
+        "title": "KT4.2: Lifestyle Factors & The Technological Revolution in Diagnosis (c.1900–present)",
+        "enquiryQuestion": "How did the shift toward lifestyle diseases and the rise of diagnostic scanning transform 20th-century medicine?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Wilhelm Conrad Röntgen, 'On a New Kind of Rays', Würzburg (28 December 1895); Source B: Medical Report on the Clinical Introduction of Fibre-Optic Gastrointestinal Endoscopy (1960s); Source C: Clinician Positioning a Patient in Godfrey Hounsfield’s Original EMI CT Brain Scanner (early 1970s); Source D: Annual Report of the Chief Medical Officer on Chronic & Lifestyle Mortality in Britain (1972)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT4: c1900–present: Medicine in Modern Britain",
+        "stages": [
+          "Röntgen & Early X-Rays",
+          "Blood Labs & Endoscopy",
+          "Hounsfield’s CT & MRI",
+          "Epidemiological Shift",
+          "State Lifestyle Campaigns"
+        ],
+        "vocabulary": [
+          "X-ray",
+          "CT Scanner (Computed Tomography)",
+          "MRI (Magnetic Resonance Imaging)",
+          "Endoscope",
+          "Epidemiological Transition"
+        ]
+      },
+      {
+        "num": 18,
+        "title": "KT4.3: The Search for Magic Bullets, High-Tech Treatments & The Birth of the NHS (1909–1948)",
+        "enquiryQuestion": "How did synthetic magic bullets and the foundation of the NHS dismantle medical inequality in Britain?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913); Source B: Gerhard Domagk, \"A Contribution to the Chemotherapy of Bacterial Infections\" (15 February 1935); Source C (Official Leaflet): UK Government Household Information Leaflet, \"The New National Health Service\" (July 1948); Source D: The Battle Over the NHS (1946–1948) — Aneurin Bevan vs The British Medical Association (BMA)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT4: c1900–present: Medicine in Modern Britain",
+        "stages": [
+          "Paul Ehrlich & Salvarsan 606",
+          "Gerhard Domagk & Prontosil (1932)",
+          "Unequal Pre-1948 Care & Wartime Unity",
+          "Aneurin Bevan & The Launch of the NHS (1948)",
+          "High-Tech Care & Financial Pressures"
+        ],
+        "vocabulary": [
+          "Magic Bullet",
+          "Salvarsan 606",
+          "Prontosil",
+          "National Health Service (NHS)",
+          "Emergency Medical Service"
+        ]
+      },
+      {
+        "num": 19,
+        "title": "KT4.4: Case Study 1: The Antibiotic Revolution: Fleming, Florey & Chain and Penicillin (1928–1945)",
+        "enquiryQuestion": "How did an accidental laboratory mould transform into humanity’s first mass-produced antibiotic wonder drug?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Alexander Fleming’s Penicillium Culture Plate & Paper in the British Journal of Experimental Pathology (1928–1929); Source B: Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940); Source C: Howard Florey, Ernst Chain, and Norman Heatley, 'Further Observations on Penicillin', 'The Lancet' (16 August 1941); Source D: Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT4: c1900–present: Medicine in Modern Britain",
+        "stages": [
+          "Alexander Fleming’s Accidental Discovery",
+          "Florey & Chain at Oxford",
+          "Mice Trials & Albert Alexander",
+          "US Government & Mass Production",
+          "D-Day & Superbugs"
+        ],
+        "vocabulary": [
+          "Penicillin",
+          "Antibiotic",
+          "Freeze-Drying",
+          "Deep-Tank Fermentation",
+          "Antibiotic Resistance"
+        ]
+      },
+      {
+        "num": 20,
+        "title": "KT4.5: Case Study 2: Public Health & The Fight Against Lung Cancer (c.1950–present)",
+        "enquiryQuestion": "How have modern science and government action combined to fight lung cancer?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Richard Doll and Austin Bradford Hill, 'Smoking and Carcinoma of the Lung', 'BMJ' (30 September 1950); Source B: NHS Thoracic Diagnostic Pathway — Low-Dose CT, PET-CT & Fibre-Optic Bronchoscopy (c.2015); Source C: Royal College of Surgeons Clinical Briefing on Keyhole VATS Lobectomy & Stereotactic Radiotherapy (c.2016); Source D: Cancer Research UK Briefing on Pharmacogenomics & Immunotherapy in Non-Small-Cell Lung Cancer (c.2018)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT4: c1900–present: Medicine in Modern Britain",
+        "stages": [
+          "The Diagnostic Challenge",
+          "High-Tech Diagnostic Scans",
+          "Keyhole Surgery & CyberKnife",
+          "Targeted Genetic Oncology",
+          "Government Statutory Action"
+        ],
+        "vocabulary": [
+          "Carcinoma",
+          "Epidemiology",
+          "Bronchoscopy",
+          "Immunotherapy",
+          "Plain Packaging"
+        ]
+      },
+      {
+        "num": 21,
+        "title": "KT5.1: The Theatre of War: The British Sector, Trench Geography & Battles (1914–1918)",
+        "enquiryQuestion": "How did the geography of the British sector and trench design shape medical challenges on the Western Front?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Aerial Photograph): Belgian Military Aviation Reconnaissance of Frontline Trench Lines in Flanders near Ypres (3 January 1918); Source B: From the Official War Diary of an RAMC Field Ambulance Officer, Ypres Salient (October 1917); Source C (Photograph): Troops Crossing Chateau Wood on a Duckboard Track, Ypres Salient (29 October 1917); Source D: From an Account by a British Army Medical Officer at the Underground Hospital, Arras (April 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT5: The British Sector of the Western Front, 1914–18",
+        "stages": [
+          "Flanders Mud & The Ypres Salient",
+          "Trench System Organisation & Movement",
+          "The Trench System & Evacuation Bottlenecks",
+          "Arras Underground Hospital (Thompson’s Cave)",
+          "Mass Battles: The Somme & Cambrai"
+        ],
+        "vocabulary": [
+          "Frontline Trench",
+          "Communication Trench",
+          "Reserve Trench",
+          "Ypres Salient",
+          "Thompson’s Cave"
+        ]
+      },
+      {
+        "num": 22,
+        "title": "KT5.2: The Trench Environment: Mud, Vermin & Non-Combat Illnesses (1914–1918)",
+        "enquiryQuestion": "How did the horrific physical environment of the trenches create widespread non-combat medical crises?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Clinical Photograph): Bilateral Trench Foot in a British Soldier (29 November 1916); Source B: From 2nd Battalion Routine Standing Orders on the Prevention of Trench Foot (December 1915); Source C: From a Report by the British War Office Committee on Trench Fever (February 1918); Source D: Report of an RAMC Divisional Sanitary Squad on Latrines & Water Chlorination, Somme Sector (August 1916)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT5: The British Sector of the Western Front, 1914–18",
+        "stages": [
+          "Flanders Mud & Trench Foot",
+          "Preventing Trench Foot: Whale Oil & The Buddy System",
+          "Trench Fever, Body Lice & Delousing Measures",
+          "Sanitation, Dysentery & Water Chlorination",
+          "Shell Shock, NYDN & Psychological Trauma"
+        ],
+        "vocabulary": [
+          "Trench Foot",
+          "Whale Oil",
+          "Trench Fever",
+          "Body Lice",
+          "Chloride of Lime"
+        ]
+      },
+      {
+        "num": 23,
+        "title": "KT5.3: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks & Infection (1914–1918)",
+        "enquiryQuestion": "How did industrialised weaponry and manured soil create terrifying new forms of wound trauma and infection?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Report of an RAMC Consulting Surgeon on High Explosive Shrapnel Trauma in Flanders (1916); Source B: From an RAMC Surgical Report on Wound Infections in Flanders (1916); Source C: From an Account by an RAMC Medical Officer of the First Chlorine Gas Attack at Second Ypres (22 April 1915); Source D: Report of RAMC Consulting Surgeons to the War Office on Steel Helmets and Cranial Wounds (1916)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT5: The British Sector of the Western Front, 1914–18",
+        "stages": [
+          "Artillery Firepower & Jagged Shrapnel Trauma",
+          "Manured Flanders Soil & The Gas Gangrene Crisis",
+          "Chemical Warfare: Chlorine & Phosgene Gases",
+          "Head Trauma & The Brodie Steel Helmet",
+          "Mustard Gas & The Small Box Respirator"
+        ],
+        "vocabulary": [
+          "High-Explosive Shell",
+          "Gas Gangrene",
+          "Tetanus",
+          "Brodie Helmet",
+          "Mustard Gas"
+        ]
+      },
+      {
+        "num": 24,
+        "title": "KT5.4: The Chain of Evacuation: Stretcher Bearers, RAP, Dressing Stations & CCS (1914–1918)",
+        "enquiryQuestion": "How did the Chain of Evacuation move wounded soldiers from frontline trenches to hospitals?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Photograph): Stretcher Bearers Carrying a Wounded Soldier through Mud at the Battle of Passchendaele (1917); Source B: From the Diary of Captain J. C. Dunn, Medical Officer to the 2nd Battalion, Royal Welch Fusiliers (1916); Source C: From an Inspection Report on Advanced Dressing Stations in the Somme Sector (August 1916); Source D: Surgical Sister’s Triage & Operating Theatre Account at No. 10 Casualty Clearing Station, Remy Siding near Poperinghe (August 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT5: The British Sector of the Western Front, 1914–18",
+        "stages": [
+          "Stretcher Bearers & Frontline Retrieval",
+          "Regimental Aid Posts: First Aid Under Fire",
+          "Advanced Dressing Stations & Field Ambulances",
+          "Casualty Clearing Stations & Triage Nursing",
+          "Base Hospitals, Specialist Surgery & Transport"
+        ],
+        "vocabulary": [
+          "Chain of Evacuation",
+          "Regimental Aid Post (RAP)",
+          "Casualty Clearing Station (CCS)",
+          "Triage",
+          "QAIMNS & VAD Nurses"
+        ]
+      },
+      {
+        "num": 25,
+        "title": "KT5.5: Surgical Breakthroughs: The Thomas Splint, Wound Debridement & Mobile X-Rays (1914–1918)",
+        "enquiryQuestion": "How did pioneering surgical techniques and mechanical innovations conquer the crisis of compound fractures and wound sepsis?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A (Photograph): Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916); Source B: From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916); Source C: From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917); Source D: Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\") on the Western Front (1914–1915)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT5: The British Sector of the Western Front, 1914–18",
+        "stages": [
+          "Surgical Wound Debridement & Excision",
+          "The Carrel-Dakin Antiseptic Irrigation Method",
+          "The Thomas Splint & Broken Thigh Bones",
+          "Mobile X-Ray Units at the Frontline",
+          "Diagnostic Limitations of Battlefield Radiography"
+        ],
+        "vocabulary": [
+          "Compound Fracture",
+          "Thomas Splint",
+          "Traction",
+          "Wound Debridement",
+          "Carrel-Dakin Method"
+        ]
+      },
+      {
+        "num": 26,
+        "title": "KT5.6: Lifesaving Innovations: Blood Storage, Brain Surgery & Plastic Reconstruction (1914–1918)",
+        "enquiryQuestion": "How did Western Front casualties drive lifesaving breakthroughs in blood storage and specialist surgery?",
+        "disciplinaryFocus": "Edexcel Paper 1 (Option 11): Q1 Features (4m) • Q2a Source Utility (8m) • Q2b Follow-Up (4m) • Q3 Similarity/Difference (4m) • Q4 Causation (12m) • Q5/6 Judgement (16m+4 SPaG)",
+        "sources": "Source A: Dr. Richard Lewisohn, Clinical Report on the Use of Sodium Citrate in Blood Transfusion (1915); Source B: Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916); Source C: From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917); Source D: From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "KT5: The British Sector of the Western Front, 1914–18",
+        "stages": [
+          "Blood-Loss Shock & Sodium Citrate",
+          "Glucose Refrigeration & Extended Blood Storage",
+          "Oswald Robertson & The Cambrai Blood Depot",
+          "Harvey Cushing: Precision Brain Surgery & Magnets",
+          "Harold Gillies: Plastic Reconstruction & The Tubed Pedicle"
+        ],
+        "vocabulary": [
+          "Sodium Citrate",
+          "Blood Depot",
+          "Harvey Cushing",
+          "Harold Gillies",
+          "Tubed Pedicle"
+        ]
+      }
+    ]
+  },
+  "eee": {
+    "unitId": "eee",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Early Elizabethan England (1558–1588)",
+    "subtitle": "Pearson Edexcel GCSE History (Paper 2)",
+    "overarchingEnquiry": "From religious division to the Armada: How did Elizabeth secure her throne?",
+    "textbookPdf": "/pdfs/eee_textbook_KT1.pdf",
+    "workbookPdf": "/pdfs/eee_pupil_workbook_KT1.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Situation on Elizabeth’s Accession, 1558",
+        "enquiryQuestion": "Why was Elizabeth’s position so insecure at home and abroad in 1558?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Sir William Cecil’s Accession Day Memorandum (17 November 1558); Source B: Queen Elizabeth I Coronation Portrait (1559); Source C: John Knox, 'The First Blast of the Trumpet Against the Monstrous Regiment of Women' (1558); Source D: Royal Commission of the Peace and Parliamentary Subsidy Instructions (1559)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Accession of Elizabeth I",
+          "Features of Elizabethan Government",
+          "Challenges of Gender & Legitimacy",
+          "Parliament & Local Government",
+          "Foreign Threats: France & Scotland"
+        ],
+        "vocabulary": [
+          "Great Chain of Being",
+          "Patronage",
+          "Privy Council",
+          "Queen Regnant",
+          "Legitimacy",
+          "Debasement"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The 'Settlement' of Religion, 1559",
+        "enquiryQuestion": "How did Elizabeth’s 1559 Religious Settlement try to unite a divided country?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Engraving of the House of Lords Passing the 1559 Settlement; Source B: Elizabethan Royal Instrument and Great Seal (Symbolising the 1559 Supremacy); Source C: Title Page of the Elizabethan Book of Common Prayer (1559 Text, 1562 Printing); Source D: Sir William Cecil's Confidential Memorandum on Passing the Uniformity Bill (April 1559)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Religious Divisions in 1558",
+          "The Act of Supremacy",
+          "The Act of Uniformity",
+          "The Royal Injunctions",
+          "Enforcing the Settlement & Church Role"
+        ],
+        "vocabulary": [
+          "Act of Supremacy",
+          "Act of Uniformity",
+          "Royal Injunctions",
+          "Visitations",
+          "Puritan",
+          "Recusant"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Challenge to the Religious Settlement",
+        "enquiryQuestion": "Why did opposition from Puritan zealots and Catholic traditionalists test Elizabeth’s middle way during the 1560s?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Bishop John Jewel on the Crucifix Controversy in the Royal Chapel (February 1560); Source B: Chronicle Account of Archbishop Parker and the Lambeth Vestments Confrontation (March 1566); Source C: Map of Northern Catholic Strongholds and Mary, Queen of Scots’s Captivity Sites (1568–1587); Source D: Father William Allen on Founding the English College at Douai (1568)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Nature of the Puritan Challenge",
+          "The Crucifix & Vestments Controversy",
+          "The Catholic Challenge at Home",
+          "Foreign Threats: France & The Netherlands",
+          "Escalating Tensions: The Genoese Loan"
+        ],
+        "vocabulary": [
+          "Papal Bull",
+          "Excommunication",
+          "Counter-Reformation",
+          "Vestment Controversy",
+          "Crucifix Controversy",
+          "Genoese Loan"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: The Problem of Mary, Queen of Scots, 1568–69",
+        "enquiryQuestion": "Why was Mary, Queen of Scots such a dangerous problem for Elizabeth from 1568?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Mary, Queen of Scots’s Letter to Elizabeth from Carlisle (28 May 1568); Source B: The Deed of Abdication Extorted from Mary at Lochleven Castle (24 July 1567); Source C: The Disputed Casket Letters Produced by Regent Moray at the York Inquiry (December 1568); Source D: Hampton Court Palace, Venue of the 1568–69 Casket Letters Inquiry",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Mary’s Claim to the English Throne",
+          "The Murder of Lord Darnley",
+          "Abdication, Langside & Escape",
+          "The 1568–69 Inquiry & Casket Letters",
+          "Mary’s Imprisonment in England"
+        ],
+        "vocabulary": [
+          "Abdicate",
+          "Divine Right of Kings",
+          "House Arrest",
+          "Casket Letters",
+          "Heir Presumptive",
+          "Lord Darnley"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Plots and Revolts at Home, 1569–1587",
+        "enquiryQuestion": "Why did Catholic rebellions and plots finally persuade Elizabeth to execute Mary in 1587?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Proclamation of the Northern Earls at Durham (November 1569); Source B: Indictment and Trial Record of the Duke of Norfolk (January 1572); Source C: Interrogation of Francis Throckmorton in the Tower of London (1583); Source D: Anthony Babington’s Coded Letter to Mary, Queen of Scots (6 July 1586)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Revolt of the Northern Earls",
+          "Papal Bull & The Ridolfi Plot",
+          "The Throckmorton Plot & Bond of Association",
+          "The Babington Plot & Walsingham’s Spies",
+          "The Execution of Mary, Queen of Scots"
+        ],
+        "vocabulary": [
+          "Revolt of the Northern Earls",
+          "Ridolfi Plot",
+          "Throckmorton Plot",
+          "Babington Plot",
+          "Walsingham's Spy Network",
+          "Bond of Association"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Relations with Spain, 1569–1585",
+        "enquiryQuestion": "Why did rivalry with Spain slide toward open war between 1569 and 1585?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Sir John Hawkins’s Account of the Ambush at San Juan de Ulúa (1568); Source B: Jodocus Hondius's 1595 Map of Drake’s Global Circumnavigation and Raids; Source C: Eyewitness Account of Drake’s Raid on the Silver Ship Cacafuego (March 1579); Source D: The Duke of Parma's Dispatch to King Philip II on the Armada Strategy (January 1588)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Political and Religious Rivalry with Spain",
+          "Commercial Rivalry in the New World",
+          "Drake’s Voyage in the Golden Hind",
+          "Knighting Drake on the Golden Hind",
+          "Collapse of Indirect Diplomacy"
+        ],
+        "vocabulary": [
+          "Spanish Netherlands",
+          "Antwerp",
+          "Sea Beggars",
+          "Privateer",
+          "Circumnavigation",
+          "Golden Hind"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: The Outbreak of War with Spain, 1585–1588",
+        "enquiryQuestion": "How did war in the Netherlands and Drake’s raid on Cadiz trigger the Armada?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Terms of the Anglo-Dutch Treaty of Nonsuch (10 August 1585); Source B: Queen Elizabeth I’s Furious Letter to the Earl of Leicester (10 February 1586); Source C: Duke of Parma’s Secret Warning to King Philip II (January 1588); Source D: William Borough’s Chart of Drake’s Raid on Cadiz Harbour (April 1587)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "The Treaty of Nonsuch",
+          "Dudley and Clashing War Aims",
+          "Setbacks in the Netherlands",
+          "Drake’s Raid on Cadiz",
+          "A Crucial One-Year Delay"
+        ],
+        "vocabulary": [
+          "Treaty of Nonsuch",
+          "Robert Dudley",
+          "Governor-General",
+          "Ostend",
+          "Cadiz",
+          "Singeing the King’s Beard"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Spanish Armada: Strategy, Conflict & Defeat, 1588",
+        "enquiryQuestion": "Why did Philip II’s Spanish Armada fail to conquer England in 1588?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: The Battle of Gravelines and the Fireships (8 August 1588); Source B: Duke of Medina Sidonia's Post-Action Report to King Philip II (1588); Source C: Cartographic Routes and Shipwrecks of the Spanish Armada (1588); Source D: The Armada Portrait of Queen Elizabeth I (1588)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Spanish Invasion Plans & Channel Battles",
+          "Calais Roads & The Fireships",
+          "The Battle of Gravelines",
+          "The Winds & Atlantic Retreat",
+          "Consequences of the English Victory"
+        ],
+        "vocabulary": [
+          "Armada",
+          "Duke of Medina Sidonia",
+          "Galleon",
+          "Fireships",
+          "Battle of Gravelines",
+          "Protestant Wind"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Education and Leisure in Elizabethan England, 1558–1588",
+        "enquiryQuestion": "How did educational expansion and popular theatrical culture reflect both social change and strict Tudor hierarchy?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Contemporary Elizabethan Wooden Hornbook with Alphabet and Lord's Prayer (c. 1570s); Source B: Roger Ascham on Cruelty and the Birch Rod in Tudor Grammar Schools (1570); Source C: Register of Oxford University Studies and Navigational Sciences (1577); Source D: Illustration of Elizabethan Bear-Baiting in London (19th-Century Engraving)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Attitudes to Education & Literacy",
+          "Grammar Schools",
+          "Universities & Noble Education",
+          "Sports and Pastimes by Social Class",
+          "Development of the Theatre"
+        ],
+        "vocabulary": [
+          "Grammar School",
+          "Petty School",
+          "Humanism",
+          "Literacy",
+          "Pastimes",
+          "The Theatre"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: The Problem of the Poor and Vagabondage, 1558–1588",
+        "enquiryQuestion": "Why did poverty rise in Elizabethan England, and how did laws toward the poor change?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Sir William Cecil's Parliamentary Memoranda on Bad Harvests and Soaring Grain Prices (1570s); Source B: Contemporary Complaint on the Evils of Sheep Enclosure and Village Ruin (1560s); Source C: William Harrison on the Three Categories of the Elizabethan Poor (1577); Source D: Contemporary Elizabethan Woodcut of an Armed ‘Upright Man’ (Sturdy Beggar) on the Highway (c. 1570s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Population Growth & Rising Prices",
+          "Changes in Farming: Enclosure & Sheep",
+          "Changing Attitudes to the Poor",
+          "The 1572 Vagabonds Act",
+          "The 1576 Act for Relief of the Poor"
+        ],
+        "vocabulary": [
+          "Enclosure",
+          "Impotent Poor",
+          "Able-Bodied Poor",
+          "Vagabondage",
+          "Poor Rate",
+          "1576 Poor Relief Act"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Exploration and Voyages of Discovery, 1558–1588",
+        "enquiryQuestion": "How did navigational science, galleon engineering, and Drake’s circumnavigation turn England into an oceanic sea power?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Cast-Brass Mariner's Astrolabe for Latitude Navigation (1603); Source B: Augustine Ryther's Sea Chart of the English Channel and Atlantic Approaches; Source C: Contemporary Plate of the Race-Built English Galleon Ark Royal (1587); Source D: Richard Hakluyt on Drake’s Circumnavigation and Global Reach (1589)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "New Navigational Technology",
+          "Improvements in Ship Design",
+          "The Search for New Trade Routes",
+          "Drake’s Circumnavigation",
+          "Significance of Drake’s Voyage"
+        ],
+        "vocabulary": [
+          "Circumnavigation",
+          "Astrolabe",
+          "Quadrant",
+          "Log and Line",
+          "Mercator Projection",
+          "Golden Hind"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Raleigh and the Colonisation of Virginia, 1584–1588",
+        "enquiryQuestion": "Why did Sir Walter Raleigh promote Virginia, and why did both the 1585 and 1587 Roanoke settlements fail?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Option B4): Q4(a) Features (4m) • Q4(b) Causation (12m) • Q4(c) Judgement Essay (16m)",
+        "sources": "Source A: Queen Elizabeth’s Royal Patent to Sir Walter Raleigh (25 March 1584); Source B: John White's Watercolour of an Algonquin Sacred Fire Prayer Ceremony (1585); Source C: The Roanoke Island Colony Map by John White (1585); Source D: John White Watercolour of an Algonquin Chief (Herowan) of Roanoke (1585)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2)",
+        "stages": [
+          "Raleigh’s Patent & Planning",
+          "Recruiting Colonists & Leaders",
+          "The First Roanoke Colony & Disaster",
+          "Conflict & Evacuation",
+          "The ‘Lost Colony’ & Significance"
+        ],
+        "vocabulary": [
+          "Royal Charter",
+          "Virginia",
+          "Roanoke",
+          "Algonquian",
+          "Manteo and Wanchese",
+          "Lost Colony"
+        ]
+      }
+    ]
+  },
+  "gcse_cold_war": {
+    "unitId": "gcse_cold_war",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Superpower Relations & the Cold War (1941–1991)",
+    "subtitle": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+    "overarchingEnquiry": "Why did the wartime Grand Alliance collapse into nuclear confrontation — and why did the Cold War end peacefully by 1991?",
+    "textbookPdf": "/pdfs/gcse_cold_war_textbook_KT1.pdf",
+    "workbookPdf": "/pdfs/gcse_cold_war_pupil_workbook_KT1.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Grand Alliance & Wartime Conferences, 1941–45",
+        "enquiryQuestion": "Why did the wartime Grand Alliance unravel between Tehran (1943) and Potsdam (1945)?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Signed Secret Yalta Agreement on Soviet Entry Against Japan (11 February 1945); Source B: The Big Three at the Yalta Conference, Crimea (February 1945); Source C: The Ruined Brandenburg Gate and Reichstag in Divided Berlin (1945); Source D: President Harry S. Truman’s Potsdam Diary Entry (25 July 1945)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Ideological Rivals in a Marriage of Convenience",
+          "The Tehran Conference & Early Compromises",
+          "The Yalta Conference at the Peak of Unity",
+          "New Leaders & Clashes at Potsdam",
+          "Atomic Diplomacy & The End of Trust"
+        ],
+        "vocabulary": [
+          "Grand Alliance",
+          "Capitalism",
+          "Communism",
+          "Second Front",
+          "Declaration on Liberated Europe",
+          "Reparations"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Telegrams, Satellite States, Truman Doctrine & Marshall Plan, 1946–48",
+        "enquiryQuestion": "How did mutual suspicion in 1946 harden into rival American and Soviet economic blocs by 1948?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: George F. Kennan’s \"Long Telegram\" from Moscow (22 February 1946); Source B: Joseph Stalin Addressing Voters at the Bolshoi Theatre, Moscow (9 February 1946); Source C: Soviet Ambassador Nikolai Novikov’s Telegram from Washington (27 September 1946); Source D: Divided Village on the Inner-German Border, Mödlareuth (July 1949)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "The War of Words: Kennan & Novikov Telegrams",
+          "Churchill’s Iron Curtain & Soviet Satellite States",
+          "The Truman Doctrine & Containment (March 1947)",
+          "The Marshall Plan & Dollar Imperialism",
+          "Stalin’s Counter-Bloc: Cominform & Comecon"
+        ],
+        "vocabulary": [
+          "Containment",
+          "Satellite States",
+          "Truman Doctrine",
+          "Marshall Plan",
+          "Dollar Imperialism",
+          "Cominform",
+          "Comecon"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: The Berlin Crisis (1948–49), NATO, Arms Race & Warsaw Pact",
+        "enquiryQuestion": "How did the 1948–49 Berlin Crisis divide Germany and create rival military alliances?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Reference Map A: Allied Occupation Zones and the Three Berlin Air Corridors (1948–49); Source B: Lieutenant Gail Halvorsen (\"The Candy Bomber\") Preparing Parachutes (1948); Source C: Article 5 of the North Atlantic Treaty Founding NATO (4 April 1949); Source D: US \"Castle Bravo\" Hydrogen Bomb Test at Bikini Atoll (1 March 1954)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Bizonia, Trizonia & The Deutschmark Trigger",
+          "Operation Vittles & The Berlin Airlift",
+          "Formation of NATO & Collective Security (April 1949)",
+          "Two German States: FRG & GDR (1949)",
+          "The Nuclear Arms Race & The Warsaw Pact (1949–55)"
+        ],
+        "vocabulary": [
+          "Bizonia & Trizonia",
+          "Deutschmark",
+          "Berlin Airlift",
+          "FRG & GDR",
+          "NATO",
+          "Warsaw Pact"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: The Hungarian Uprising & International Reaction, 1956",
+        "enquiryQuestion": "Why did Khrushchev crush the 1956 Hungarian Uprising—and why didn’t the West help?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Nikita Khrushchev’s \"Secret Speech\" to the 20th Party Congress (25 February 1956); Source B: Sixteen Points of the Hungarian University Students of Budapest (22 October 1956); Source C: Prime Minister Imre Nagy’s Final Radio Broadcast from Budapest (05:20 am, 4 November 1956); Source D: Wrecked Soviet T-34-85 Tank Outside a Shell-Damaged Budapest Apartment Block (November 1956)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
+          "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
+          "Operation Whirlwind: Khrushchev’s Tank Invasion",
+          "Western Inaction, Suez & Cold War Consequences",
+          "János Kádár’s Repression & Nagy’s Execution"
+        ],
+        "vocabulary": [
+          "De-Stalinisation",
+          "ÁVH",
+          "Imre Nagy",
+          "Operation Whirlwind",
+          "János Kádár",
+          "Suez Crisis"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: The Berlin Crisis, Summit Meetings & Construction of the Berlin Wall, 1958–63",
+        "enquiryQuestion": "Why did the Berlin Crisis end in a concrete wall in August 1961?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Nikita Khrushchev’s Berlin Ultimatum Note to the Western Powers (27 November 1958); Source B: President John F. Kennedy’s Private Reflection After the Vienna Summit (4 June 1961); Source C: West Berlin Mayor Willy Brandt’s Urgent Letter to President Kennedy (16 August 1961); Source D: US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (27 October 1961)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "The East German Refugee Crisis & Brain Drain",
+          "Geneva, Camp David & The U-2 Crisis",
+          "Kennedy & Khrushchev at the Vienna Summit",
+          "Construction of the Berlin Wall & Checkpoint Charlie",
+          "Impact on Superpower Relations & Kennedy in Berlin"
+        ],
+        "vocabulary": [
+          "Brain Drain",
+          "Berlin Ultimatum",
+          "Camp David Summit",
+          "U-2 Incident",
+          "Vienna Summit",
+          "Berlin Wall",
+          "Checkpoint Charlie"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: The Cuban Revolution, Bay of Pigs & The Thirteen Days, 1959–62",
+        "enquiryQuestion": "How did Cuba push the superpowers to the nuclear brink—and then toward safer rules?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Cuban Revolutionary Leader Fidel Castro Speaking in Washington, D.C. (April 1959); Source B: US Navy P-2H Neptune Patrol Aircraft Intercepting a Soviet Freighter During the Quarantine (October 1962); Source C: Declassified USAF U-2 Reconnaissance Photograph of San Cristóbal Missile Site, Cuba (14 October 1962); Source D: Nikita Khrushchev’s First Urgent Letter to President Kennedy (26 October 1962)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "The Cuban Revolution & Castro’s Shift Toward Moscow",
+          "The Bay of Pigs Invasion & Soviet Missiles",
+          "U-2 Discovery & Kennedy’s Naval Quarantine",
+          "The Thirteen Days Climax & Secret Turkey Deal",
+          "The Hotline, Nuclear Treaties & Long-Term Consequences"
+        ],
+        "vocabulary": [
+          "Cuban Revolution",
+          "Bay of Pigs",
+          "ExComm",
+          "Naval Quarantine",
+          "Hotline",
+          "Limited Test Ban Treaty",
+          "Outer Space Treaty"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Opposition in Czechoslovakia & Dubček’s Prague Spring, 1968",
+        "enquiryQuestion": "Why did Dubček’s 1968 ‘Prague Spring’ reforms alarm Moscow so deeply?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: The Czechoslovak Communist Party’s Action Programme (5 April 1968); Source B: Prague Spring Civic Assembly at Mount Říp with President Svoboda and Alexander Dubček (10 May 1968); Source C: Ludvík Vaculík’s \"Two Thousand Words\" Manifesto in Litreární listy (27 June 1968); Source D: Kremlin Transcript of Leonid Brezhnev’s Telephone Call to Alexander Dubček (13 August 1968)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Stalinist Stagnation Under Antonín Novotný",
+          "Alexander Dubček & the Action Programme",
+          "Warsaw Pact Loyalty & Radical Calls for Pluralism",
+          "Alarm in Moscow, East Berlin & Warsaw",
+          "The Warsaw Letter & Summer Diplomatic Pressure"
+        ],
+        "vocabulary": [
+          "Antonín Novotný",
+          "StB",
+          "Alexander Dubček",
+          "Prague Spring",
+          "Action Programme",
+          "Socialism with a human face",
+          "Two Thousand Words"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Soviet Invasion of Czechoslovakia, Brezhnev Doctrine & International Reaction, 1968–70",
+        "enquiryQuestion": "How did the 1968 invasion of Czechoslovakia tighten Soviet control yet split Communism?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Warsaw Pact Tank Column Deployed Beneath Hradčany Castle, Prague (August 1968); Source B: Leonid Brezhnev Proclaiming the \"Brezhnev Doctrine\" in Warsaw (12 November 1968); Source C: Portrait of Alexander Dubček (Prague Spring First Secretary, Photographed c. 1989); Source D: Declarations of the French and Italian Communist Parties Condemning the Invasion (21 August 1968)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "The Warsaw Pact Invasion of August 1968",
+          "Passive Resistance on the Streets of Prague",
+          "The Brezhnev Doctrine & One-Party Rule",
+          "The Moscow Protocol & Gustáv Husák’s Normalisation",
+          "Western Restraint & Splits in World Communism"
+        ],
+        "vocabulary": [
+          "Passive Resistance",
+          "Jan Palach",
+          "Moscow Protocol",
+          "Gustáv Husák",
+          "Normalisation",
+          "Brezhnev Doctrine",
+          "Eurocommunism"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Détente in the 1970s — SALT 1, the Helsinki Accords & SALT 2, 1970–79",
+        "enquiryQuestion": "How genuinely did Détente ease superpower rivalry between 1970 and 1979?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Official White House Portrait of US President Richard Nixon (c. 1971); Source B: Extract from the Anti-Ballistic Missile (ABM) Treaty & Interim Agreement (SALT 1, 26 May 1972); Source C: The Orbital Handshake During the Apollo–Soyuz Test Project (17 July 1975); Source D: Extract from Principle VII & Basket III of the Helsinki Final Act (1 August 1975)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Superpower Pressures Behind Détente",
+          "The Moscow Summit & SALT 1 Agreements",
+          "Symbolic Thaw & Space Cooperation",
+          "The Three Baskets of the Helsinki Accords",
+          "Carter, SALT 2 & Strained Détente"
+        ],
+        "vocabulary": [
+          "Détente",
+          "Mutually Assured Destruction (MAD)",
+          "SALT 1",
+          "Anti-Ballistic Missile (ABM) Treaty",
+          "MIRV",
+          "Apollo–Soyuz Mission",
+          "Helsinki Accords"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Soviet Invasion of Afghanistan, Olympic Boycotts & Reagan’s ‘Second Cold War’, 1979–85",
+        "enquiryQuestion": "Why did superpower relations plunge from Détente into a dangerous ‘Second Cold War’ between 1979 and 1985?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Official White House Portrait of US President Jimmy Carter (1977); Source B: President Jimmy Carter’s State of the Union Address Proclaiming the Carter Doctrine (23 January 1980); Source C: Reference Map of Nations Boycotting the 1980 Moscow Olympic Games; Source D: Extract from President Ronald Reagan’s \"Evil Empire\" Speech (8 March 1983)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Crisis in Kabul & The Soviet Invasion",
+          "The Carter Doctrine & Death of Détente",
+          "Tit-for-Tat Olympic Boycotts",
+          "Ronald Reagan & The Second Cold War",
+          "Star Wars (SDI) & Soviet Economic Strain"
+        ],
+        "vocabulary": [
+          "Mujahideen",
+          "Carter Doctrine",
+          "Operation Cyclone",
+          "Olympic Boycotts",
+          "Second Cold War",
+          "Evil Empire Speech",
+          "Reagan Doctrine"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Gorbachev’s ‘New Thinking’ & The Superpower Summits, 1985–89",
+        "enquiryQuestion": "How did Mikhail Gorbachev’s ‘New Thinking’ and superpower summit diplomacy transform US–Soviet relations between 1985 and 1989?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Joint US–Soviet Statement at the Close of the Geneva Summit (21 November 1985); Source B: President Ronald Reagan Speaking at the Brandenburg Gate, West Berlin (12 June 1987); Source C: Gorbachev and Reagan Signing the INF Treaty at the White House (8 December 1987); Source D: Mikhail Gorbachev’s Address to the United Nations General Assembly (7 December 1988)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "Soviet Crisis & Exhaustion by 1985",
+          "Gorbachev’s Perestroika, Glasnost & Reform",
+          "Geneva, Reykjavik & Early Summit Diplomacy",
+          "The INF Treaty & Disarmament Breakthrough",
+          "Leaving Afghanistan, UN Cuts & The Malta Summit"
+        ],
+        "vocabulary": [
+          "New Thinking",
+          "Perestroika",
+          "Glasnost",
+          "Chernobyl",
+          "Reykjavik Summit",
+          "INF Treaty",
+          "Malta Summit"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: The Collapse of Eastern Europe, Fall of the Berlin Wall & End of the USSR, 1989–91",
+        "enquiryQuestion": "Why did Soviet control in Eastern Europe—and the USSR itself—collapse between 1989 and 1991?",
+        "disciplinaryFocus": "Edexcel Paper 2 (Period Study): Q1 Consequences (8m) • Q2 Analytical Narrative (8m) • Q3 Importance (16m)",
+        "sources": "Source A: Soviet Spokesman Gennady Gerasimov Explaining the \"Sinatra Doctrine\" (25 October 1989); Source B: East and West Berliners Celebrating Atop the Berlin Wall at the Brandenburg Gate (November 1989); Source C: Reference Map of Cold War Alliances and the Warsaw Pact Eastern Bloc Swept by the 1989–91 Collapse; Source D: Boris Yeltsin’s Appeal \"To the Citizens of Russia\" from Atop a Tank in Moscow (19 August 1991)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 2 • Option P4)",
+        "stages": [
+          "The Sinatra Doctrine & Upheaval in Poland and Hungary",
+          "East German Protests & Fall of the Berlin Wall",
+          "Eastern European Revolutions & German Reunification",
+          "Warsaw Pact’s End, Secession & August 1991 Coup",
+          "The CIS, Gorbachev’s Resignation & End of the USSR"
+        ],
+        "vocabulary": [
+          "Sinatra Doctrine",
+          "Solidarity",
+          "Velvet Revolution",
+          "German Reunification",
+          "Gang of Eight",
+          "Boris Yeltsin",
+          "Commonwealth of Independent States"
+        ]
+      }
+    ]
+  },
+  "usa": {
+    "unitId": "usa",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "The USA: Conflict at Home & Abroad (1954–1975)",
+    "subtitle": "Pearson Edexcel GCSE History (Paper 3)",
+    "overarchingEnquiry": "Torn apart by two simultaneous existential struggles, the United States fought a ferocious battle for its own soul at home and abroad. On the domestic front, Black Americans risked their lives against Jim Crow terror, police dogs, and disenfranchisement—advancing from the legal triumph of Brown v. Topeka and MLK's non-violent marches to the fiery radicalism of Malcolm X and Black Power. Simultaneously, deep in the Southeast Asian jungle, over 500,000 conscripted GIs waged a brutal counter-insurgency against resilient Vietcong guerrillas. As napalm, the 1968 Tet Offensive, and the My Lai massacre were beamed into American living rooms, anti-war protests, student strikes, and the Kent State shootings fractured the nation, culminating in painful withdrawal and the fall of Saigon in 1975.",
+    "textbookPdf": "/pdfs/usa_textbook_KT1.pdf",
+    "workbookPdf": "/pdfs/usa_pupil_workbook_KT1.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Segregation & Early Civil Rights, c.1950–1954",
+        "enquiryQuestion": "How did Jim Crow laws enforce segregation—and how did activists begin challenging them?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Mississippi State Code Statute Enforcing Separate Public Facilities (1942, reissued 1952); Source B: Archival Photograph of 'Colored Waiting Room' Sign at a Southern Transit Terminal (c. 1950s); Source C: Sworn Deposition of Amzie Moore, NAACP Field Worker, on Voter Registration Obstacles in Cleveland, Mississippi (1954); Source D: From an Address by Thurgood Marshall, Chief Legal Counsel for the NAACP, to the National Convention (July 1953)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Plessy v. Ferguson Precedent",
+          "Institutionalisation of Jim Crow",
+          "Systematic Voter Disenfranchisement",
+          "Formation of NAACP Legal Defence",
+          "The Double V Campaign & Executive Order 9981"
+        ],
+        "vocabulary": [
+          "Jim Crow Laws",
+          "Plessy v. Ferguson",
+          "NAACP",
+          "CORE",
+          "Disenfranchisement"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Education: Brown v. Topeka & Little Rock, 1954–1957",
+        "enquiryQuestion": "Why did school desegregation force the federal government to send troops into Little Rock?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: From the Unanimous Supreme Court Opinion Delivered by Chief Justice Earl Warren in Brown v. Board of Education (17 May 1954); Source B: Declaration of Constitutional Principles (The Southern Manifesto) Signed by 101 Southern Congressmen (12 March 1956); Source C: Arkansas Governor Orval Faubus Televised Address Announcing the Deployment of the Arkansas National Guard (2 September 1957); Source D: 101st Airborne Division Paratroopers Escorting the Little Rock Nine to Central High School (September 1957)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Brown v. Board Ruling",
+          "Southern Massive Resistance & Brown II",
+          "Faubus Blocks the Little Rock Nine",
+          "Eisenhower Deploys the 101st Airborne",
+          "The Lost Year in Little Rock"
+        ],
+        "vocabulary": [
+          "Brown v. Board of Education",
+          "Earl Warren",
+          "Orval Faubus",
+          "101st Airborne Division",
+          "The Lost Year"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: The Montgomery Bus Boycott, 1955–1956",
+        "enquiryQuestion": "Why did the Montgomery Bus Boycott succeed in ending segregated transport?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Montgomery Police Department Arrest Report for Rosa Parks (1 December 1955); Source B: Mimeographed Boycott Leaflet Authored by Jo Ann Robinson and the Women's Political Council (2 December 1955); Source C: Dr Martin Luther King Jr. Addressing 5,000 Boycott Supporters at Holt Street Baptist Church (5 December 1955); Source D: Oral History Account by Reverend B.J. Simms on Directing the Montgomery Volunteer Carpool Fleet (Recorded 1972)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Arrest of Rosa Parks",
+          "Founding of the MIA & Boycott Launch",
+          "The 381-Day Carpool Operation",
+          "Browder v. Gayle Supreme Court Ruling",
+          "Desegregated Buses Roll in Montgomery"
+        ],
+        "vocabulary": [
+          "Rosa Parks",
+          "Montgomery Improvement Association",
+          "Martin Luther King Jr.",
+          "381 Days",
+          "Browder v. Gayle"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Southern White Resistance & The KKK, 1954–1960",
+        "enquiryQuestion": "How and why did Southern segregationists fight back against integration after 1954?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Archival Photograph of Segregationist Protesters Rallying at the Arkansas State Capitol in Little Rock (1959); Source B: Front-Page Report from the Chicago Defender on the Lynching of Emmett Till (10 September 1955); Source C: From the Closing Arguments of Defence Counsel J.W. Kellum in the Emmett Till Murder Trial in Sumner, Mississippi (September 1955); Source D: Excerpt from the Civil Rights Act of 1957 Passed by the United States Congress (9 September 1957)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Formation of White Citizens' Councils",
+          "The Murder of Emmett Till",
+          "The All-White Jury Acquittal",
+          "Resurgence of KKK Bombing Campaigns",
+          "Passage of the Flawed 1957 Act"
+        ],
+        "vocabulary": [
+          "The Southern Manifesto",
+          "White Citizens' Councils",
+          "Ku Klux Klan",
+          "Dixiecrats",
+          "Civil Rights Act of 1957"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Sit-Ins, Freedom Rides & James Meredith, 1960–1962",
+        "enquiryQuestion": "How did student sit-ins and Freedom Rides force the federal government to act?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Three Black College Students Sitting Calmly at a Segregated Woolworth Lunch Counter in Durham, North Carolina (10 February 1960); Source B: Non-Violent Direct Action Guidelines Issued by the Student Nonviolent Coordinating Committee (SNCC) (October 1960); Source C: Firebombed and Gutted Greyhound Bus Carrying Interracial Freedom Riders Outside Anniston, Alabama (14 May 1961); Source D: Eyewitness Testimony of Freedom Rider Jim Peck on the Mob Assault in Birmingham, Alabama (14 May 1961)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Greensboro Lunch Counter Sit-Ins",
+          "The Founding of SNCC",
+          "The Launch of the Freedom Rides",
+          "The Anniston & Montgomery Ambush",
+          "The ICC Desegregation Order"
+        ],
+        "vocabulary": [
+          "Greensboro Sit-Ins",
+          "SNCC",
+          "Freedom Rides",
+          "Anniston Bus Bombing",
+          "James Meredith"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Birmingham, Selma & Civil Rights Laws, 1963–1965",
+        "enquiryQuestion": "How did protests in Birmingham and Selma lead to the 1964 and 1965 Acts?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: From Dr Martin Luther King Jr.'s 'Letter from Birmingham Jail' Written to Moderate White Clergymen (16 April 1963); Source B: Dr Martin Luther King Jr. Delivering His 'I Have a Dream' Address at the Lincoln Memorial (28 August 1963); Source C: Archival Photograph of President Lyndon B. Johnson Signing the Civil Rights Act of 1964 in the East Room of the White House (2 July 1964); Source D: Alabama State Troopers Confronting Peaceful Marchers at the Edmund Pettus Bridge Moments Before \"Bloody Sunday\" (7 March 1965)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Project C & The Children's Crusade in Birmingham",
+          "The March on Washington for Jobs and Freedom",
+          "Passage of the Civil Rights Act of 1964",
+          "'Bloody Sunday' at Edmund Pettus Bridge in Selma",
+          "Enactment of the Voting Rights Act of 1965"
+        ],
+        "vocabulary": [
+          "Eugene 'Bull' Connor",
+          "Children's Crusade",
+          "March on Washington",
+          "16th Street Baptist Church",
+          "Letter from Birmingham Jail"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Malcolm X, Black Power & The Black Panthers, 1963–1970",
+        "enquiryQuestion": "Why did the Black Power movement challenge Martin Luther King’s non-violent approach?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Front Page of the Nation of Islam Newspaper 'Muhammad Speaks' Featuring Malcolm X (March 1963); Source B: From Malcolm X's Landmark Address 'The Ballot or the Bullet' Delivered in Cleveland, Ohio (3 April 1964); Source C: SNCC Chairman Stokely Carmichael Speaking in Mississippi During the March Against Fear (June 1966); Source D: San José State University Memorial Plaque Commemorating Tommie Smith and John Carlos’s 1968 Olympic Protest",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Malcolm X & The Black Muslims (Nation of Islam)",
+          "The Meredith March & The Cry of 'Black Power'",
+          "Founding of the Black Panther Party in Oakland",
+          "The Mexico City Olympics Black Power Salute",
+          "Black Panther Community Survival Programmes"
+        ],
+        "vocabulary": [
+          "Malcolm X",
+          "The Ballot or the Bullet",
+          "Stokely Carmichael",
+          "Black Power",
+          "Black Panther Party",
+          "1968 Mexico Olympics"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Urban Riots, King’s Assassination & Progress by 1975",
+        "enquiryQuestion": "Why did riots erupt in Northern cities, and how much had changed by 1975?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Statement of Watts Resident Tommy Jacquette on the Causes of the Los Angeles Uprising (August 1965); Source B: From the Summary of the Report of the National Advisory Commission on Civil Disorders (The Kerner Commission) (29 February 1968); Source C: Senator Robert F. Kennedy Announcing the Assassination of Martin Luther King Jr. to a Crowd in Indianapolis (4 April 1968); Source D: Excerpt from the Civil Rights Act of 1968 (The Fair Housing Act) Signed by President Johnson (11 April 1968)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Watts Rebellion in Los Angeles",
+          "Dr King's Chicago Freedom Movement",
+          "The Detroit & Newark Rebellions",
+          "The Kerner Commission Report",
+          "King's Assassination & The 1968 Civil Rights Act"
+        ],
+        "vocabulary": [
+          "Watts Riots",
+          "Long, Hot Summers",
+          "Kerner Commission",
+          "De Facto Segregation",
+          "White Backlash"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: Early US Involvement in Vietnam & Diem, 1954–1963",
+        "enquiryQuestion": "Why did the USA back Ngo Dinh Diem’s unpopular regime in South Vietnam?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: President Dwight D. Eisenhower Press Conference Formulating the 'Domino Theory' in Southeast Asia (7 April 1954); Source B: Map of the Demarcation Line along the 17th Parallel and Infiltration Corridors into South Vietnam (1962); Source C: U.S. Army H-21 Shawnee Helicopter Operating Over South Vietnamese Rice Paddies (1963); Source D: State Department Telegram No. 243 (Cable 243) Sent to US Ambassador Henry Cabot Lodge Jr. in Saigon (24 August 1963)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Dien Bien Phu & The Geneva Partition",
+          "Diem Takes Power & Rejects Elections",
+          "Formation of the Vietcong (NLF)",
+          "Failure of the Strategic Hamlet Program & The Buddhist Crisis",
+          "The Overthrow & Assassination of Diem"
+        ],
+        "vocabulary": [
+          "Geneva Accords",
+          "17th Parallel",
+          "Domino Theory",
+          "Ngo Dinh Diem",
+          "Strategic Hamlets",
+          "Buddhist Crisis",
+          "Diem Coup"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: Escalation Under Johnson & Gulf of Tonkin, 1963–1965",
+        "enquiryQuestion": "How did the 1964 Gulf of Tonkin incident lead to US ground war in Vietnam?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Declassified Flash Precedence Cable from Captain John Herrick of the USS Maddox (4 August 1964); Source B: Official Statement Broadcast by Radio Hanoi Condemning US Fabrications in the Gulf of Tonkin (6 August 1964); Source C: Joint Resolution of Congress: The Gulf of Tonkin Resolution (Public Law 88-408) (7 August 1964); Source D: United States Air Force B-52 Stratofortress Dropping Ordnance During Operation Rolling Thunder (c. 1966)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "ARVN Deterioration & Vietcong Expansion",
+          "The Gulf of Tonkin Incident",
+          "The Gulf of Tonkin Resolution Passes Congress",
+          "Operation Rolling Thunder Bombing Offensive",
+          "First US Ground Combat Troops Land at Da Nang"
+        ],
+        "vocabulary": [
+          "Gulf of Tonkin Incident",
+          "Gulf of Tonkin Resolution",
+          "Pleiku",
+          "Operation Rolling Thunder",
+          "Da Nang Landing",
+          "General William Westmoreland"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Vietcong Guerrilla Tactics vs US Warfare, 1965–1968",
+        "enquiryQuestion": "Why did high-tech American military tactics fail to defeat the Vietcong?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: U.S. Army \"Tunnel Rats\" Preparing Demolition Charges at a Vietcong Tunnel Shaft (1967); Source B: Excerpt from US Military Assistance Command Vietnam (MACV) Field Manual: 'Viet Cong Booby Traps and Mines' (1967); Source C: Vietnamese Porters Pushing Pack-Bicycles Laden with Heavy Supply Crates and Sacks (c. 1967); Source D: Bell UH-1 Iroquois 'Huey' Helicopter Landing Combat Troops of the 1st Cavalry Division in a Jungle Clearing (1966)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Vietcong Asymmetric Guerrilla Tactics",
+          "Underground Tunnels of Cu Chi & Booby Traps",
+          "The Ho Chi Minh Trail Supply Lifeline",
+          "Chemical Defoliation & Napalm Warfare",
+          "Search & Destroy Operations ('Zippo Raids')"
+        ],
+        "vocabulary": [
+          "Guerrilla Warfare",
+          "Cu Chi Tunnels",
+          "Ho Chi Minh Trail",
+          "Search and Destroy",
+          "Agent Orange",
+          "Napalm"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Tet Offensive, Nixon & Vietnamisation, 1968–1971",
+        "enquiryQuestion": "Why did Nixon introduce ‘Vietnamisation’, and why did invading Cambodia backfire?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Editorial Declaration by CBS Evening News Anchor Walter Cronkite Following the Tet Offensive (27 February 1968); Source B: President Richard Nixon Visiting Soldiers of the 1st Infantry Division at Di An, South Vietnam (30 July 1969); Source C: From President Nixon’s Address to the Nation Announcing the Cambodian Incursion (30 April 1970); Source D: South Vietnamese (ARVN) 1st Armored Brigade Column on Route 9 in Laos During Operation Lam Son 719 (1971)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Tet Offensive Surprise Attacks",
+          "Walter Cronkite Verdict & The Credibility Gap",
+          "Johnson's Exit & The Nixon Doctrine",
+          "Nixon Announces 'Vietnamisation' & Secret Incursions",
+          "Phased Troop Withdrawals & Morale Collapse"
+        ],
+        "vocabulary": [
+          "Tet Offensive",
+          "Credibility Gap",
+          "Walter Cronkite",
+          "Nixon Doctrine",
+          "Vietnamisation",
+          "Cambodian Incursion"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Growing Opposition: Media, My Lai & Kent State, 1968–1971",
+        "enquiryQuestion": "Why did public opposition to the Vietnam War surge inside the USA after 1968?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Helicopter Pilot Warrant Officer Hugh Thompson Jr., Who Intervened to Halt the My Lai Killings (March 1968); Source B: US Army Combat Photographer Ronald L. Haeberle's Photograph of Soldiers Burning Dwellings in My Lai (16 March 1968); Source C: Drawing Birthdate Capsules from Glass Urn During the First US Selective Service Draft Lottery (1 December 1969); Source D: Ohio National Guardsmen Dispersing Student Demonstrators with Tear Gas on Kent State Commons (4 May 1970)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Living Room War & Television Media",
+          "The Draft System & Class Inequity",
+          "Exposure of the My Lai Massacre",
+          "The Kent State University Shootings",
+          "Publication of the Pentagon Papers"
+        ],
+        "vocabulary": [
+          "Living Room War",
+          "Military Draft",
+          "My Lai Massacre",
+          "Kent State University",
+          "Pentagon Papers",
+          "Vietnam Veterans Against the War"
+        ]
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Support for the War & The ‘Silent Majority’, 1968–1972",
+        "enquiryQuestion": "Why did millions of Americans continue to support the war in Vietnam?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: President Richard Nixon's Televised 'Silent Majority' Address to the Nation (3 November 1969); Source B: President Richard Nixon Greeting Hard-Hatted Construction Workers (1970, National Archives); Source C: Archival Photograph of Construction Union Hard Hats on the White House Cabinet Table Following the Hard Hat Riots (26 May 1970); Source D: Gallup Opinion Poll Findings on Public Attitudes Toward the Anti-War Movement and the Nixon Administration (May 1970)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Cold War Patriotism & The Red Threat",
+          "Nixon's 'Silent Majority' Address",
+          "The Hard Hat Riots in New York City",
+          "Congressional Hawks & The Fear of Humiliation",
+          "Nixon's 49-State Landslide Re-election"
+        ],
+        "vocabulary": [
+          "Cold War Patriotism",
+          "Silent Majority",
+          "Hard Hat Riots",
+          "Congressional Hawks",
+          "Honour and National Credibility",
+          "1972 Presidential Landslide"
+        ]
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3: The Paris Peace Accords & Fall of Saigon, 1972–1975",
+        "enquiryQuestion": "How did the USA withdraw from Vietnam, and why did Saigon fall so fast?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Formal Signing of the Paris Peace Accords at the Centre International de Conférences (27 January 1973); Source B: Key Articles from the 'Agreement on Ending the War and Restoring Peace in Viet-Nam' (27 January 1973); Source C: Released American Prisoners of War Celebrating Aboard a C-141 Starlifter During Operation Homecoming (12 February 1973); Source D: From General Van Tien Dung's Official Account of the Final Communist 'Ho Chi Minh Campaign' on Saigon (April 1975)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Secret Paris Negotiations (Kissinger & Le Duc Tho)",
+          "Operation Linebacker II (Christmas Bombings)",
+          "Signing of the Paris Peace Accords",
+          "Departure of Final US Combat Troops",
+          "Congress Passes the War Powers Act Over Nixon's Veto"
+        ],
+        "vocabulary": [
+          "Henry Kissinger",
+          "1972 Christmas Bombings",
+          "Paris Peace Accords",
+          "Case-Church Amendment",
+          "Ho Chi Minh Campaign",
+          "Fall of Saigon"
+        ]
+      },
+      {
+        "num": 16,
+        "title": "KT 4.4: Explaining US Failure in Vietnam, 1954–1975",
+        "enquiryQuestion": "Why did the world’s strongest superpower fail to win the Vietnam War?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: US Infantryman Carrying an M60 Machine Gun While Wading Through a Mekong Delta Canal (c. 1968); Source B: Porters Hauling Heavy Supply Crates Up Steep Mountain Ladders Along the Truong Son (Ho Chi Minh Trail); Source C: Excerpt from the War Powers Resolution Passed by Congress Over President Nixon's Veto (7 November 1973); Source D: Official United States Department of Defense Statistical Summary of Human and Economic Costs of the Vietnam War (1975)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The North Vietnamese Spring Offensive",
+          "Operation Frequent Wind & The Fall of Saigon",
+          "Vietnamese Revolutionary Nationalism & Will",
+          "Saigon Corruption & Rural Peasant Alienation",
+          "The Collapse of the American Domestic Home Front"
+        ],
+        "vocabulary": [
+          "Guerrilla Tactics",
+          "Hearts and Minds",
+          "Saigon Regime Corruption",
+          "Domestic Anti-War Opposition",
+          "Soviet and Chinese Aid",
+          "War Powers Act of 1973"
+        ]
+      }
+    ]
+  },
+  "weimar_nazi_germany": {
+    "unitId": "weimar_nazi_germany",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Weimar & Nazi Germany (1918–1939)",
+    "subtitle": "Pearson Edexcel GCSE History (Paper 3)",
+    "overarchingEnquiry": "From Democracy to Dictatorship: How did Hitler destroy the Weimar Republic?",
+    "textbookPdf": "/pdfs/weimar_nazi_germany_textbook_KT1.pdf",
+    "workbookPdf": "/pdfs/weimar_nazi_germany_pupil_workbook_MASTER.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Origins of the Republic, 1918–1919",
+        "enquiryQuestion": "How did defeat in 1918 create the Weimar Republic—and weaken it from birth?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Armed Workers and Soldiers Manning Barricades in Berlin (November 1918); Source B: Proclamation of the Republic by Philipp Scheidemann (9 November 1918); Source C: Chancellor Prince Max von Baden's Proclamation of Kaiser Wilhelm II's Abdication (9 November 1918); Source D: Reich President Friedrich Ebert's Address to the Weimar National Assembly (6 February 1919)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Military Collapse & The Kiel Mutiny",
+          "Abdication of Kaiser Wilhelm II",
+          "Armistice & Ebert-Groener Pact",
+          "The National Assembly at Weimar",
+          "Weimar Constitution Architecture & Flaws"
+        ],
+        "vocabulary": [
+          "Reichstag",
+          "Reichsrat",
+          "Armistice",
+          "Constitution",
+          "Dolchstoßlegende",
+          "November Criminals",
+          "Proportional Representation (PR)"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Early Challenges to the Republic, 1919–1923",
+        "enquiryQuestion": "How did the Weimar Republic survive Versailles, armed revolts, and hyperinflation by 1923?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Revolutionary Soldiers at the Brandenburg Gate during the Spartacist Uprising (January 1919); Source B: The \"Stab in the Back\" (Dolchstoßlegende) Nationalist Poster (1924); Source C: Freikorps Soldiers of Marinebrigade Ehrhardt during the Kapp Putsch in Berlin (March 1920); Source D: Chancellor Joseph Wirth’s Reichstag Speech on the Murder of Foreign Minister Walther Rathenau (25 June 1922)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Spartacist Uprising",
+          "The Treaty of Versailles (The Diktat)",
+          "The Kapp Putsch",
+          "Political Assassinations & Judicial Bias",
+          "Occupation of the Ruhr & Hyperinflation"
+        ],
+        "vocabulary": [
+          "Diktat",
+          "Reparations",
+          "Spartacist League",
+          "Freikorps",
+          "Putsch",
+          "Passive Resistance",
+          "Hyperinflation"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: The Recovery of the Republic, 1924–1929",
+        "enquiryQuestion": "Did Gustav Stresemann truly solve Weimar Germany’s problems between 1924 and 1929?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Chancellor Gustav Stresemann’s Decree on the Introduction of the Rentenmark (15 November 1923); Source B: A $1,000 German External Loan (Dawes Loan) Gold Bond Certificate (October 1924); Source C: Gustav Stresemann's Confidential Letter to the Former Crown Prince Wilhelm (7 September 1925); Source D: Gustav Stresemann’s Keynote Address to the League of Nations Assembly in Geneva (10 September 1926)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Stresemann & The Rentenmark Currency",
+          "The Dawes Plan & American Loans",
+          "The Locarno Treaties",
+          "Entry into the League of Nations",
+          "The Kellogg-Briand Pact & The Young Plan"
+        ],
+        "vocabulary": [
+          "Rentenmark",
+          "Reichsmark",
+          "Dawes Plan (1924)",
+          "Young Plan (1929)",
+          "Locarno Pact (1925)",
+          "League of Nations",
+          "Kellogg-Briand Pact (1928)"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Changes in Society, 1924–1929",
+        "enquiryQuestion": "How far did everyday life and culture improve in Weimar’s ‘Golden Twenties’?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: The Horseshoe Estate (Hufeisensiedlung) in Berlin-Britz Designed by Bruno Taut (1925–1930); Source B: Alice Rühle-Gerstel, \"The New Woman\" (Die neue Frau, 1927); Source C: Walter Gropius, Bauhaus Manifesto and Principles of Modern Functional Design (Dessau, 1926); Source D: Otto Dix, The Skat Players (Card-Playing War Cripples, 1920)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Rising Wages & The 1927 Unemployment Act",
+          "The \"New Woman\" in Politics & Work",
+          "The Bauhaus Movement & Modernist Architecture",
+          "New Objectivity (Neue Sachlichkeit) in Art",
+          "Cultural Backlash & Societal Division"
+        ],
+        "vocabulary": [
+          "Standard of Living",
+          "Unemployment Insurance Act (1927)",
+          "New Woman (Neue Frau)",
+          "Article 109",
+          "Avant-garde",
+          "New Objectivity (Neue Sachlichkeit)",
+          "Bauhaus"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: The Early Development of the Nazi Party, 1919–1922",
+        "enquiryQuestion": "How did Hitler turn a tiny Munich fringe group into the violent Nazi Party?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Anton Drexler, Founding Manifesto of the German Workers’ Party (DAP) (Munich, September 1919); Source B: The 25-Point Programme of the NSDAP (24 February 1920); Source C: Front Page of the Völkischer Beobachter (10 March 1920); Source D: Bavarian State Police Intelligence Report on Adolf Hitler's Speeches (November 1921)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Anton Drexler & The German Workers' Party (DAP)",
+          "The Twenty-Five Point Programme",
+          "Party Rebranding & The Swastika Banner",
+          "Hitler & Absolute Leadership (Führerprinzip)",
+          "Formation of the Sturmabteilung (SA)"
+        ],
+        "vocabulary": [
+          "DAP (German Workers' Party)",
+          "NSDAP (National Socialist German Workers' Party)",
+          "25-Point Programme",
+          "Nationalism",
+          "Socialism",
+          "SA (Sturmabteilung)",
+          "Stosstrupp (Shock Troop)"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: The Munich Putsch and the Lean Years, 1923–1929",
+        "enquiryQuestion": "How did Hitler turn the failed 1923 Munich Putsch into a new path to power?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: State Commissioner Gustav von Kahr’s Official Report on the Bürgerbräukeller Putsch (8 November 1923); Source B: Armed SA Stormtroopers Occupying Marienplatz During the Munich Putsch (9 November 1923); Source C: Hitler's Closing Speech at the Munich Treason Trial (27 March 1924); Source D: Joseph Goebbels, Personal Diary Entry on the Bamberg Conference (15 February 1926)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Bürgerbräukeller Coup & Failed March",
+          "The Munich Treason Trial Platform",
+          "Landsberg Fortress & Mein Kampf",
+          "The Bamberg Conference & The Legal Path to Power",
+          "Electoral Failure in the Golden Twenties"
+        ],
+        "vocabulary": [
+          "The Bavarian Triumvirate",
+          "Treason",
+          "Landsberg Prison",
+          "Mein Kampf ('My Struggle')",
+          "Führerprinzip (The Leadership Principle)",
+          "Gauleiter",
+          "SS (Schutzstaffel)"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: The Growth of Nazi Support, 1929–1932",
+        "enquiryQuestion": "Why did the Great Depression turn the Nazis into Germany’s largest party by 1932?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Report of the Berlin Police President on Mass Unemployment and Evictions (November 1930); Source B: Chancellor Heinrich Brüning's Emergency Decree on Budget Deficits (December 1931); Source C: Melita Maschmann, Account Rendered: Memoir of Middle-Class Youth in Berlin (1931–1932); Source D: Nazi Election Poster: \"Our Last Hope: Hitler\" (1932)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Wall Street Crash & Economic Meltdown",
+          "Mass Unemployment & The \"Hunger Chancellor\"",
+          "The Communist Threat & Polarisation",
+          "Goebbels & Modern Propaganda Campaigns",
+          "The July Reichstag Breakthrough"
+        ],
+        "vocabulary": [
+          "The Wall Street Crash",
+          "KPD (Communist Party of Germany)",
+          "Hermann Müller",
+          "Heinrich Brüning",
+          "Article 48",
+          "Negative Cohesion",
+          "Rotfrontkämpferbund (Red Front Fighters' League)"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: Hitler’s Appointment as Chancellor, 1932–1933",
+        "enquiryQuestion": "Why did Germany’s conservative elites hand Hitler the Chancellorship in January 1933?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Reichstag Election Statistical Return for the General Election of 6 November 1932; Source B: Franz von Papen's Boast to Conservative Associates (Late January 1933); Source C: General Kurt von Schleicher, Chancellor of Germany (December 1932–January 1933); Source D: The First Cabinet of Adolf Hitler (30 January 1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Nazi Setback & Financial Exhaustion",
+          "General von Schleicher’s Failed Chancellor Gamble",
+          "The Secret Schröder Villa Meeting",
+          "The Backstairs Plot & Hindenburg’s Capitulation",
+          "Appointment as Chancellor & Torchlight Parade"
+        ],
+        "vocabulary": [
+          "Paul von Hindenburg",
+          "The Camarilla",
+          "Franz von Papen",
+          "Kurt von Schleicher",
+          "Backstairs Intrigue",
+          "Cabinet"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.1: The Creation of a Dictatorship, 1933–1934",
+        "enquiryQuestion": "How did Hitler destroy Weimar democracy and become absolute dictator in 18 months?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: The Law Against the Establishment of Parties (Gesetz gegen die Neubildung von Parteien) (14 July 1933); Source B: The Reichstag Fire Emergency Decree (28 February 1933); Source C: Otto Wels, SPD Address Opposing the Enabling Act (23 March 1933); Source D: Adolf Hitler, Reichstag Address Justifying the Night of the Long Knives (13 July 1934)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Reichstag Fire",
+          "The Reichstag Fire Decree & Mass Arrests",
+          "The Enabling Act at Kroll Opera House",
+          "The Night of the Long Knives (Jun 1934)",
+          "Death of Hindenburg & The Army Oath (Aug 1934)"
+        ],
+        "vocabulary": [
+          "The Reichstag Fire",
+          "The Enabling Act (1933)",
+          "Gleichschaltung",
+          "Trade Unions",
+          "The Night of the Long Knives (1934)",
+          "Führer"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.2: The Police State and Religion, 1933–1939",
+        "enquiryQuestion": "How did the Nazis use terror and church policy to control German society?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Munich Police President Heinrich Himmler’s Press Statement on Opening Dachau (20 March 1933); Source B: Gestapo Investigation Dossier on a Denunciation in Düsseldorf (1936); Source C: Law Establishing the People's Court (Volksgerichtshof) (24 April 1934); Source D: Pope Pius XI, Papal Encyclical 'Mit Brennender Sorge' (14 March 1937)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The SS & Heinrich Himmler’s Terror Empire",
+          "The Gestapo & Informer Network",
+          "Nazifying the Legal System & People’s Court",
+          "The Catholic Concordat & Papal Resistance",
+          "The Reich Church & The Confessional Resistance"
+        ],
+        "vocabulary": [
+          "SS (Schutzstaffel)",
+          "SD (Sicherheitsdienst)",
+          "Gestapo",
+          "Schutzhaft (Protective Custody)",
+          "The Concordat (1933)",
+          "Reich Church",
+          "Confessional Church"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.3: Controlling and Influencing Attitudes, 1933–1939",
+        "enquiryQuestion": "How did Goebbels use propaganda, censorship, and culture to shape German minds?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Joseph Goebbels, Address on the Establishment of the Propaganda Ministry (15 March 1933); Source B: The Volksempfänger VE 301 Dyn 'People's Receiver' Radio (c. 1938); Source C: William L. Shirer, Berlin Diary on the Nuremberg Party Rally (September 1934); Source D: Foreign Correspondent Report on the Propaganda Facade of the Berlin Olympic Games (August 1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Goebbels & The Reich Chamber of Culture",
+          "Radio (Volksempfänger) & The Daily Press",
+          "Mass Rallies & The Cult of the Führer",
+          "The Berlin Olympic Games Showcase",
+          "Degenerate Art vs Aryan Realism"
+        ],
+        "vocabulary": [
+          "Censorship",
+          "Propaganda",
+          "Ministry of Public Enlightenment and Propaganda",
+          "Volksempfänger (People’s Receiver)",
+          "Reich Chamber of Culture",
+          "Entartete Kunst (Degenerate Art)"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.4: Opposition, Resistance and Conformity, 1933–1939",
+        "enquiryQuestion": "Why did so few Germans openly resist the Nazis—and how did some try?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Camouflaged Anti-Nazi Pamphlet ('Tarnschrift') Disguised as a Reclam Classic (1935); Source B: Sopade (SPD in Exile) Underground Intelligence Report from Central Germany (1937); Source C: Gestapo Situation Report on the Edelweiss Pirates in Cologne (1938); Source D: Secret SD Intelligence Report on the Hamburg 'Swing Youth' (1939)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Reality of Conformity & Everyday Grumbling",
+          "Left-Wing Underground Workers’ Resistance",
+          "The Edelweiss Pirates",
+          "The Swing Youth",
+          "Niemöller, Confessing Church & Pius XI"
+        ],
+        "vocabulary": [
+          "Conformity",
+          "Passive Resistance",
+          "Active Resistance",
+          "Pastor Niemöller",
+          "Edelweiss Pirates",
+          "Swing Youth"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT 4.1: Nazi Policies Towards Women, 1933–1939",
+        "enquiryQuestion": "How successful were Nazi policies aimed at reshaping the lives of German women?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Joseph Goebbels, Keynote Speech at the Opening of the Exhibition ‘The Woman’ (18 March 1933); Source B: The Law for the Encouragement of Marriage (1 June 1933); Source C: Gertrud Scholtz-Klink Addressing the Nazi Women's League (September 1935); Source D: The Law for the Prevention of Hereditarily Diseased Offspring (14 July 1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Kinder, Küche, Kirche & Domestic Ideal",
+          "The Law for the Encouragement of Marriage",
+          "The Mother's Cross & Lebensborn Programme",
+          "Forced Sterilisation & Hereditary Health Law",
+          "Rearmament Demands & The Policy Reversal"
+        ],
+        "vocabulary": [
+          "Kinder, Küche, Kirche",
+          "Law for the Encouragement of Marriage (1933)",
+          "The Mother’s Cross (Mutterkreuz)",
+          "Lebensborn (Spring of Life)",
+          "NS-Frauenschaft (NSF)",
+          "Deutsches Frauenwerk (DFW)",
+          "Gertrud Scholtz-Klink"
+        ]
+      },
+      {
+        "num": 14,
+        "title": "KT 4.2: Nazi Policies Towards the Young, 1933–1939",
+        "enquiryQuestion": "How did the Nazis use schools and youth groups to control the next generation?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Adolf Hitler Addressing 54,000 Boys at the Nuremberg Rally (14 September 1935); Source B: League of German Maidens (BDM) Performing Synchronised Physical Drill at Tübingen (4 July 1937); Source C: The First Decree for the Implementation of the Law on the Hitler Youth (25 March 1939); Source D: Secret Sopade Report on Youth Dissatisfaction and Absenteeism (Autumn 1938)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "The Hitler Youth (Hitlerjugend) for Boys",
+          "The League of German Maidens (BDM)",
+          "Compulsory Youth Membership & Resistance",
+          "Purging Teachers & The Nazi Teachers' League",
+          "Indoctrinating the Curriculum & Elite Schools"
+        ],
+        "vocabulary": [
+          "Indoctrination",
+          "National Socialist Teachers' League (NSLB)",
+          "Bernhard Rust",
+          "Eugenics (Race Studies)",
+          "Hitlerjugend (HJ)",
+          "Bund Deutscher Mädel (BDM)",
+          "Faith and Beauty Society"
+        ]
+      },
+      {
+        "num": 15,
+        "title": "KT 4.3: Employment and Living Standards, 1933–1939",
+        "enquiryQuestion": "Did Nazi economic policies genuinely improve life for ordinary German workers?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: Robert Ley Proclamation on the Dissolution of Trade Unions (2 May 1933); Source B: The Reich Labour Service Law (Reichsarbeitsdienstgesetz) (26 June 1935); Source C: Official Nazi Unemployment Figures Compared with Invisible Unemployment (1933–1939); Source D: Official Emblem of the Strength Through Joy (Kraft durch Freude / KdF) Organisation (1938)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Smashed Unions & The German Labour Front (DAF)",
+          "The Reich Labour Service (RAD) & Public Works",
+          "Conscription & 'Invisible Unemployment'",
+          "Strength Through Joy (KdF) & Beauty of Labour (SdA)",
+          "Four-Year Plan & Guns vs Butter"
+        ],
+        "vocabulary": [
+          "Invisible Unemployment",
+          "Autarky",
+          "Ersatz",
+          "Hermann Goering",
+          "National Labour Service (RAD)",
+          "German Labour Front (DAF)",
+          "Strength Through Joy (KdF)"
+        ]
+      },
+      {
+        "num": 16,
+        "title": "KT 4.4: The Persecution of Minorities, 1933–1939",
+        "enquiryQuestion": "How and why did Nazi persecution of Jews and minorities escalate by 1939?",
+        "disciplinaryFocus": "Edexcel Paper 3 (Modern Depth): Q1 Inference (4m) • Q2 Causation (12m) • Q3(a) Source Utility (8m) • Q3(b–d) Interpretations (4m+4m+16m+4 SPaG)",
+        "sources": "Source A: SA Stormtroopers Enforcing the Nationwide Anti-Jewish Boycott in Berlin (1 April 1933); Source B: Excerpt from an Official Secondary School Biology Textbook on Racial Hygiene (1935); Source C: The Reich Citizenship Law & Law for the Protection of German Blood and Honour (15 September 1935); Source D: Reinhard Heydrich's Secret Instructions for Kristallnacht (10 November 1938, 1:20 AM)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Pearson Edexcel GCSE History (Paper 3)",
+        "stages": [
+          "Aryan Supremacy, April Boycott & 1933 Law",
+          "Slavs, Roma, Homosexuals & Disabled People",
+          "The Nuremberg Laws (Citizenship & Blood Protection)",
+          "Kristallnacht (The Night of Broken Glass)",
+          "Aryanisation, Fines & Forced Emigration"
+        ],
+        "vocabulary": [
+          "Volksgemeinschaft",
+          "Social Darwinism",
+          "Untermenschen",
+          "Asocials",
+          "Anti-Semitism",
+          "Eugenics",
+          "Aryanisation"
+        ]
+      }
+    ]
+  },
+  "cie_20c_core": {
+    "unitId": "cie_20c_core",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "20th Century International Relations (1919–1989)",
+    "subtitle": "Cambridge IGCSE History (0470/0977 • Option B Core)",
+    "overarchingEnquiry": "Why did international peace collapse after 1919, divide the world in the Cold War, and transform Europe by 1989?",
+    "textbookPdf": "/pdfs/cie_20c_core_textbook.pdf",
+    "workbookPdf": "/pdfs/cie_20c_core_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Paris Peace Conference & Terms of Versailles (1919)",
+        "enquiryQuestion": "Why did the Big Three compromise when drawing up the Treaty of Versailles?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Woodrow Wilson’s Fourteen Points (January 1918); Georges Clemenceau at Paris (1919); British Election View (December 1918); The Signing of Peace in the Hall of Mirrors (1919)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT1: Topic 1: Was the Treaty of Versailles fair?",
+        "stages": [
+          "Aims of Woodrow Wilson & Georges Clemenceau",
+          "Lloyd George’s Balancing Act",
+          "Compromises Among the Victors",
+          "Territorial Losses & Military Limits",
+          "War Guilt & Reparations"
+        ],
+        "vocabulary": [
+          "Big Three",
+          "Fourteen Points",
+          "Self-determination",
+          "Compromise",
+          "Demilitarised",
+          "Polish Corridor",
+          "War Guilt"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Impact on Germany to 1923 & Fairness of the Treaty (1919–1923)",
+        "enquiryQuestion": "Could the Treaty of Versailles be justified given its impact on Germany up to 1923?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "German Newspaper Headline (7 May 1919); French Defence of the Ruhr Occupation (January 1923); Hyperinflation Banknotes Used as Toys (1923); John Maynard Keynes, The Economic Consequences of the Peace (1919)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT1: Topic 1: Was the Treaty of Versailles fair?",
+        "stages": [
+          "Political Shock & Uprisings in Germany",
+          "Reparations Default & the Ruhr Crisis",
+          "Hyperinflation & Social Suffering",
+          "Arguments That Versailles Was Unfair",
+          "Arguments That Versailles Was Justified"
+        ],
+        "vocabulary": [
+          "Stab-in-the-back myth",
+          "Kapp Putsch",
+          "Ruhr",
+          "Passive resistance",
+          "Hyperinflation",
+          "Rentenmark",
+          "Brest-Litovsk"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 2.1: League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929)",
+        "enquiryQuestion": "How successful was the League of Nations in peacekeeping and humanitarian work during the 1920s?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Punch Cartoon: \"The Gap in the Bridge\" (December 1919); Article 16 of the League Covenant (1919); British Foreign Secretary on Vilna (1920); Greek Reaction to the Bulgaria Verdict (1925)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT2: Topic 2: To what extent was the League of Nations a success?",
+        "stages": [
+          "Organisation, Membership & Weaknesses",
+          "Vilna & the Aaland Islands",
+          "The Corfu Crisis",
+          "The Bulgarian Crisis",
+          "Humanitarian Work & Commissions"
+        ],
+        "vocabulary": [
+          "Collective security",
+          "Unanimity",
+          "Vilna",
+          "Aaland Islands",
+          "Corfu",
+          "Bulgaria",
+          "Nansen Passport"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.2: The Great Depression, Manchuria & Abyssinia (1929–1936)",
+        "enquiryQuestion": "Why did the League of Nations collapse under the crises of the 1930s?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Extracts from the Lytton Report (October 1932); David Low Cartoon: \"The Doormat\" (1933); British Cabinet Fear of Closing the Suez Canal (1935); Emperor Haile Selassie’s Speech to the League (30 June 1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT2: Topic 2: To what extent was the League of Nations a success?",
+        "stages": [
+          "Impact of the Great Depression",
+          "Causes & Events of the Manchurian Crisis",
+          "Consequences of the Manchurian Crisis",
+          "Mussolini’s Invasion of Abyssinia",
+          "Hoare-Laval Pact & Death of the League"
+        ],
+        "vocabulary": [
+          "Great Depression",
+          "Manchuria",
+          "Mukden Incident",
+          "Lytton Report",
+          "Abyssinia",
+          "Suez Canal",
+          "Hoare-Laval Pact"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 3.1: Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938)",
+        "enquiryQuestion": "Why did Britain and France fail to stop Hitler overturning Versailles between 1933 and 1938?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Hitler’s Mein Kampf on Lebensraum (1925); British Cartoon on Rearmament & the Rhineland (1936); Hitler’s Reflection on the 1936 Rhineland Gamble; Lord Lothian on the Rhineland (1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT3: Topic 3: How far was Hitler’s foreign policy to blame for the outbreak of war in Europe in 1939?",
+        "stages": [
+          "Versailles Legacy, League Failures & Hitler’s Aims",
+          "Rearmament & the Saar Plebiscite",
+          "Remilitarisation of the Rhineland",
+          "Alliances & the Spanish Civil War",
+          "Anschluss with Austria"
+        ],
+        "vocabulary": [
+          "Lebensraum",
+          "Rearmament",
+          "Luftwaffe",
+          "Saar plebiscite",
+          "Remilitarisation",
+          "Anti-Comintern Pact",
+          "Anschluss"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 3.2: Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939)",
+        "enquiryQuestion": "Was appeasement justified, and why did war break out in September 1939?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Churchill’s Speech on the Munich Agreement (5 October 1938); British Chiefs of Staff Warning (September 1938); Berryman Cartoon on Appeasement & Czechoslovakia (1938); Clifford Berryman Cartoon: \"Rendezvous\" / Honeymoon (1939)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT3: Topic 3: How far was Hitler’s foreign policy to blame for the outbreak of war in Europe in 1939?",
+        "stages": [
+          "Appeasement: Arguments For & Against",
+          "The Sudetenland Crisis & Munich Agreement",
+          "Invasion of Czechoslovakia & End of Appeasement",
+          "The Nazi–Soviet Pact",
+          "Invasion of Poland & Declarations of War"
+        ],
+        "vocabulary": [
+          "Appeasement",
+          "Sudetenland",
+          "Munich Agreement",
+          "Prague",
+          "Guarantee to Poland",
+          "Nazi–Soviet Pact",
+          "Two-front war"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 4.1: Wartime Conferences & Soviet Control of Eastern Europe (1945–1948)",
+        "enquiryQuestion": "Why did the US–Soviet alliance collapse as the USSR took control of Eastern Europe?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Truman and Stalin at Potsdam (July 1945); Joseph Stalin’s Reply to Churchill (March 1946); Soviet Poster Promoting the 1946 Bloc Elections; Winston Churchill’s \"Iron Curtain\" Speech (5 March 1946)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT4: Topic 4: Who was to blame for the Cold War?",
+        "stages": [
+          "Ideology & the Tehran and Yalta Conferences",
+          "The Potsdam Conference & Atomic Shadow",
+          "Creating Soviet Satellite States",
+          "The Iron Curtain & Kennan’s Telegram",
+          "Two Europes & Yugoslavia’s Exception"
+        ],
+        "vocabulary": [
+          "Tehran",
+          "Yalta",
+          "Potsdam",
+          "Satellite states",
+          "Salami tactics",
+          "Iron Curtain",
+          "Long Telegram"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 4.2: US Containment, Berlin Blockade & Cold War Blame (1947–1949)",
+        "enquiryQuestion": "Who was more to blame for starting the Cold War: the USA or the USSR?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Truman Doctrine Address to Congress (12 March 1947); Clifford Berryman Cartoon on Greek Aid (1947); Marshall Plan Poster in West Berlin (1949); Vyshinsky’s UN Attack on the Marshall Plan (September 1947)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT4: Topic 4: Who was to blame for the Cold War?",
+        "stages": [
+          "Containment: Truman Doctrine & Marshall Plan",
+          "The Berlin Blockade",
+          "The Berlin Airlift",
+          "Division of Germany, NATO & Warsaw Pact",
+          "Assessing Cold War Responsibility"
+        ],
+        "vocabulary": [
+          "Truman Doctrine",
+          "Containment",
+          "Marshall Plan",
+          "Comecon",
+          "Deutschmark",
+          "Berlin Airlift",
+          "NATO"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 5.1: US Containment in Korea (1950–53) & Cuba (1959–62)",
+        "enquiryQuestion": "How effectively did the USA contain communism in Korea and Cuba?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "MacArthur Landing at Inchon (September 1950); Truman on Dismissing General MacArthur (April 1951); Korean Civilian Refugees (1951); Adlai Stevenson Confronting the USSR at the UN (October 1962)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT5: Topic 5: How effectively did the United States contain the spread of communism?",
+        "stages": [
+          "North Korean Invasion & US/UN Intervention",
+          "MacArthur, China & the Korean Outcome",
+          "Castro’s Revolution & the Bay of Pigs",
+          "Soviet Missiles & Kennedy’s Blockade",
+          "Aftermath of Cuba & Comparing Containment"
+        ],
+        "vocabulary": [
+          "38th Parallel",
+          "UN intervention",
+          "MacArthur",
+          "Castro",
+          "Bay of Pigs",
+          "Quarantine",
+          "Hotline"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 5.2: American Involvement in the Vietnam War (1955–75)",
+        "enquiryQuestion": "Why was the world’s strongest superpower unable to defeat communist forces in Vietnam?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "President Eisenhower’s \"Domino\" Press Conference (7 April 1954); Ho Chi Minh Trail Supply Bicycles; Walter Cronkite Broadcast on Tet (February 1968); Martin Luther King Jr. Opposing the War (April 1967)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT5: Topic 5: How effectively did the United States contain the spread of communism?",
+        "stages": [
+          "The Domino Theory & Escalation",
+          "Guerrilla Warfare vs US Technology",
+          "The Tet Offensive & My Lai Shock",
+          "Growing Opposition in the USA",
+          "Withdrawal, Fall of Saigon & Reasons for Defeat"
+        ],
+        "vocabulary": [
+          "Domino theory",
+          "Guerrilla warfare",
+          "Ho Chi Minh Trail",
+          "Agent Orange",
+          "Tet Offensive",
+          "Draft",
+          "Vietnamisation"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 6.1: Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968)",
+        "enquiryQuestion": "How did the USSR crush challenges to its control in Hungary, Berlin, and Czechoslovakia?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Hungarian Flag With Communist Crest Cut Out (1956); Imre Nagy’s Final Radio Appeal (4 November 1956); Armed East German Kampfgruppen Militia at the Brandenburg Gate (August 1961); Prague Street Protest Against Soviet Tanks (August 1968)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT6: Topic 6: How secure was the USSR’s control over Eastern Europe, 1948–c.1989?",
+        "stages": [
+          "Opposition in Hungary & Imre Nagy",
+          "The Refugee Crisis & Construction of the Berlin Wall",
+          "Alexander Dubček & the Prague Spring",
+          "Warsaw Pact Invasion & Brezhnev Doctrine",
+          "Comparing Hungary (1956) & Czechoslovakia (1968)"
+        ],
+        "vocabulary": [
+          "Imre Nagy",
+          "Refugee crisis",
+          "Berlin Wall",
+          "Alexander Dubček",
+          "Prague Spring",
+          "Warsaw Pact invasion",
+          "Brezhnev Doctrine"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 6.2: Solidarity in Poland & Collapse of Soviet Control (1980–1989)",
+        "enquiryQuestion": "How far was Gorbachev personally responsible for the collapse of Soviet control in Eastern Europe?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Gdańsk Shipyard Workers’ 21 Demands (August 1980); Gennady Gerasimov Explaining the \"Sinatra Doctrine\" (October 1989); Schabowski’s Handwritten Note (9 November 1989); East German Border Opening at Bornholmer Street (November 1989)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic KT6: Topic 6: How secure was the USSR’s control over Eastern Europe, 1948–c.1989?",
+        "stages": [
+          "Solidarity in Poland & Lech Wałęsa",
+          "Gorbachev: Glasnost & Perestroika",
+          "Ending the Brezhnev Doctrine & Solidarity’s Resurgence",
+          "Fall of the Berlin Wall & Collapse of Soviet Control",
+          "Gorbachev’s Role in the 1989 Collapse"
+        ],
+        "vocabulary": [
+          "Solidarity",
+          "Lech Walesa",
+          "Martial law",
+          "Perestroika",
+          "Glasnost",
+          "Sinatra Doctrine",
+          "Velvet Revolution"
+        ]
+      }
+    ]
+  },
+  "cie_germany": {
+    "unitId": "cie_germany",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "Germany (1918–1945)",
+    "subtitle": "Cambridge IGCSE History (0470/0977 • Depth Study B)",
+    "overarchingEnquiry": "How did Germany move from fragile Weimar democracy to Nazi dictatorship, persecution, and total defeat in 1945?",
+    "textbookPdf": "/pdfs/cie_germany_textbook.pdf",
+    "workbookPdf": "/pdfs/cie_germany_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Defeat in 1918, German Revolution & Weimar Constitution",
+        "enquiryQuestion": "Why did the Weimar Republic begin its life facing such deep distrust in 1918–19?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "A Berlin Worker’s Wife on the 1918 Blockade; Imperial Abdication Proclamation (9 November 1918); Stab-in-the-Back Postcard (1919); Marie Juchacz’s Maiden Speech (19 February 1919)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)",
+        "stages": [
+          "War Exhaustion & the Naval Blockade",
+          "The Kiel Mutiny & German Revolution",
+          "Ebert, the Armistice & the Stab-in-the-Back Myth",
+          "Drafting the Weimar Constitution",
+          "Proportional Representation & Coalition Governments"
+        ],
+        "vocabulary": [
+          "Naval blockade",
+          "Kiel Mutiny",
+          "Abdication",
+          "Armistice",
+          "Stab-in-the-back myth",
+          "Reichstag",
+          "Article 48"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923)",
+        "enquiryQuestion": "Why did 1919–1923 become a desperate struggle for the Weimar Republic’s survival?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Berlin Crowds Protesting Versailles (May 1919); SPD & Trade Union General Strike Flyer (March 1920); General Hans von Seeckt on the Kapp Putsch (1920); One-Billion-Mark Reichsbank Note (5 November 1923)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)",
+        "stages": [
+          "Terms & Anger of the Treaty of Versailles",
+          "The Spartacist Uprising & the Freikorps",
+          "The Kapp Putsch & Political Assassinations",
+          "Occupation of the Ruhr & Passive Resistance",
+          "Hyperinflation Wipes Out Savings"
+        ],
+        "vocabulary": [
+          "Diktat",
+          "War guilt",
+          "Reparations",
+          "Spartacist Uprising",
+          "Freikorps",
+          "Kapp Putsch",
+          "Passive resistance"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+        "enquiryQuestion": "How far did Stresemann’s \"Golden Twenties\" truly solve Weimar’s deeper weaknesses?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Metropolis Theatrical Film Poster (1927); A Berlin Woman on Weimar Nightlife & Work (c. 1928); Gustav Stresemann’s \"Dancing on a Volcano\" Warning (1929); A Bavarian Smallholder on Late-1920s Recovery (1928)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)",
+        "stages": [
+          "Stresemann, the Rentenmark & the Dawes Plan",
+          "Locarno, the League & Kellogg-Briand",
+          "Golden Twenties Weimar Culture",
+          "Dependence on Short-Term Foreign Loans",
+          "Political & Rural Fault Lines Beneath the Surface"
+        ],
+        "vocabulary": [
+          "Rentenmark",
+          "Dawes Plan",
+          "Young Plan",
+          "Locarno Pact",
+          "League of Nations",
+          "Kellogg-Briand Pact",
+          "Bauhaus"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+        "enquiryQuestion": "How did a tiny Munich fringe group survive failure to build a national organisation by 1929?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Anton Drexler at His Desk (1920); Front Page of Völkischer Beobachter (10 March 1920); An SPD Trade Unionist Warning About the SA (1922); A Munich Shopkeeper on the Beer Hall Putsch (November 1923)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: Why was Hitler able to dominate Germany by 1934? (1919–1934)",
+        "stages": [
+          "From DAP to NSDAP & the 25-Point Programme",
+          "Formation of the SA (Brownshirts)",
+          "The November 1923 Munich Putsch",
+          "The Trial & Writing Mein Kampf",
+          "Lean Years, Bamberg, the SS & Low 1928 Vote"
+        ],
+        "vocabulary": [
+          "DAP",
+          "NSDAP",
+          "25-Point Programme",
+          "SA",
+          "Munich Putsch",
+          "Mein Kampf",
+          "Bamberg Conference"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Great Depression, Propaganda & Rise to Chancellor (1929–1933)",
+        "enquiryQuestion": "Why did the Great Depression turn Hitler from a fringe leader into Chancellor by 1933?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Unemployed Men Outside Berlin Labour Exchange (May 1932); A Hamburg Dockworker’s Wife on Depression Winter (1931); Nazi Poster: \"Our Last Hope: Hitler\" (1932); British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: Why was Hitler able to dominate Germany by 1934? (1919–1934)",
+        "stages": [
+          "Wall Street Crash & Six Million Unemployed",
+          "Goebbels, Nazi Propaganda & Hitler’s Oratory",
+          "SA Violence & Fear of Communism",
+          "Brüning, von Papen & von Schleicher",
+          "Backstairs Intrigue & Hitler’s Appointment"
+        ],
+        "vocabulary": [
+          "Wall Street Crash",
+          "Joseph Goebbels",
+          "Oratory",
+          "Fear of communism",
+          "Heinrich Brüning",
+          "Franz von Papen",
+          "Kurt von Schleicher"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Consolidation of Dictatorship (1933–1934)",
+        "enquiryQuestion": "How did Hitler turn a fragile cabinet post into total dictatorship in just eighteen months?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Reichstag Fire Emergency Decree (28 February 1933); Marinus van der Lubbe in Custody (September 1933); Otto Wels Defying the Enabling Act (23 March 1933); A Trade Unionist on the May 1933 Raid (May 1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: Why was Hitler able to dominate Germany by 1934? (1919–1934)",
+        "stages": [
+          "The Reichstag Fire, Emergency Decree & March Election",
+          "The Enabling Act Kills Democracy",
+          "Gleichschaltung: Unions, Parties & Local Parliaments",
+          "Night of the Long Knives",
+          "Death of Hindenburg & Oath as Führer"
+        ],
+        "vocabulary": [
+          "Reichstag Fire",
+          "Emergency decree",
+          "Enabling Act",
+          "Gleichschaltung",
+          "Dachau",
+          "Night of the Long Knives",
+          "Ernst Röhm"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: The Police State, Courts & Churches",
+        "enquiryQuestion": "How did terror, biased courts, and church deals crush opposition inside Nazi Germany?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "A Worker on Gestapo Fear & Informers (c. 1936); Roland Freisler & the People’s Court (1943); Pope Pius XI Portrait (1924); Confessing Church \"Red Card\" (19 July 1934)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How effectively did the Nazis control Germany, 1933–45?",
+        "stages": [
+          "Himmler, the SS & the Gestapo",
+          "Block Wardens & Ordinary Informers",
+          "Concentration Camps, People’s Court & Roland Freisler",
+          "The Concordat with the Catholic Church",
+          "Reich Church, Confessional Church & Niemöller"
+        ],
+        "vocabulary": [
+          "Heinrich Himmler",
+          "Gestapo",
+          "Block warden",
+          "Informer",
+          "People’s Court",
+          "Roland Freisler",
+          "Concordat"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Propaganda, Censorship & Persecution of Jews and Minorities",
+        "enquiryQuestion": "How did propaganda and escalating persecution lead from book burnings to the Holocaust?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Volksempfänger VE 301 State Radio (c. 1938); Nuremberg Laws Racial Chart (September 1935); Victor Klemperer’s Diary on Everyday Isolation (1938); Kindertransport Arrival at Harwich (December 1938)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How effectively did the Nazis control Germany, 1933–45?",
+        "stages": [
+          "Goebbels, Rallies, Radio, Press & Book Burnings",
+          "The 1933 Boycott & 1935 Nuremberg Laws",
+          "Kristallnacht (Night of Broken Glass)",
+          "Persecution of Roma, Disabled People & Homosexuals",
+          "The Holocaust (Final Solution)"
+        ],
+        "vocabulary": [
+          "Ministry of Enlightenment and Propaganda",
+          "Book burnings",
+          "Antisemitism",
+          "Nuremberg Laws",
+          "Kristallnacht",
+          "T4 programme",
+          "Wannsee Conference"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Opposition, Non-Conformity & Resistance (1933–1945)",
+        "enquiryQuestion": "Why did opposition inside Nazi Germany range from quiet non-conformity to failed assassination?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Louis Armstrong Jazz Photograph (c. 1938); Bishop Galen’s Sermon Against T4 Killings (August 1941); Bonhoeffer Memorial Sculpture, Hamburg; The Sixth White Rose Leaflet (February 1943)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How effectively did the Nazis control Germany, 1933–45?",
+        "stages": [
+          "Edelweiss Pirates & Swing Youth",
+          "Bishop Galen & Dietrich Bonhoeffer",
+          "Sophie Scholl & the White Rose",
+          "The Kreisau Circle & Military Doubts",
+          "Claus von Stauffenberg & the July 1944 Bomb Plot"
+        ],
+        "vocabulary": [
+          "Edelweiss Pirates",
+          "Swing Youth",
+          "Passive non-conformity",
+          "Bishop Galen",
+          "Dietrich Bonhoeffer",
+          "White Rose",
+          "Kreisau Circle"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Youth, Hitler Youth & Nazi Education",
+        "enquiryQuestion": "How did the Nazis use schools and youth groups to shape a loyal next generation?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Baldur von Schirach Inspecting Youth Rally (1937); A Former Hitler Youth Member Recalling Camps (Post-War); A Mother’s Frustration Over Sunday Parades (1938); Nazi Pedagogical Wallchart on Family & Race (c. 1935)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: What was it like to live in Nazi Germany? (1933–1945)",
+        "stages": [
+          "Hitler Youth (HJ) & League of German Maidens (BDM)",
+          "1939 Compulsion & Growing Tensions",
+          "Curriculum Control: Eugenics, History & Maths",
+          "The Teachers’ League & Adolf Hitler Schools",
+          "Enthusiasm vs. Resentment Among Youth"
+        ],
+        "vocabulary": [
+          "Hitler Youth (HJ)",
+          "League of German Maidens (BDM)",
+          "Indoctrination",
+          "1939 compulsion",
+          "Eugenics",
+          "Teachers’ League",
+          "Adolf Hitler Schools"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Women, Workers & Living Standards (1933–1939)",
+        "enquiryQuestion": "Did ordinary German women and workers genuinely benefit under Nazi rule before 1939?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "NSV Welfare Poster: \"Mother and Child\" (1934); NS-Frauenschaft Meeting in Sigmaringen (c. 1935); Hermann Göring at Nuremberg (September 1937); KdF-Wagen (Volkswagen) Prototype Display (1938)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: What was it like to live in Nazi Germany? (1933–1945)",
+        "stages": [
+          "Women: Kinder, Küche, Kirche & Marriage Loans",
+          "Reducing Unemployment: RAD, Autobahns & Rearmament",
+          "Invisible Unemployment Behind the Figures",
+          "DAF, Strength Through Joy (KdF) & Beauty of Labour",
+          "Wages vs. Prices & Everyday Living Standards"
+        ],
+        "vocabulary": [
+          "Kinder, Küche, Kirche",
+          "Mother’s Cross",
+          "RAD",
+          "Autobahns",
+          "Rearmament",
+          "Invisible unemployment",
+          "German Labour Front (DAF)"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Impact of the Second World War (1939–1945)",
+        "enquiryQuestion": "How did Total War, bombing, and defeat shatter daily life on the German home front?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Joseph Goebbels’s Sportpalast Speech (18 February 1943); German Passport Stamped \"J\" (April 1939); A Polish Forced Labourer’s Testimony (1944); A Berlin Mother on Bombing & Basements (1944)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: What was it like to live in Nazi Germany? (1933–1945)",
+        "stages": [
+          "Rationing, Black Market, Evacuations & Morale",
+          "Albert Speer & Total War Mobilisation",
+          "Women in War Factories & Forced Foreign Labour",
+          "Allied Area Bombing: Hamburg & Dresden",
+          "Final Defeat & Collapse in May 1945"
+        ],
+        "vocabulary": [
+          "Rationing",
+          "Black market",
+          "Evacuations",
+          "Albert Speer",
+          "Total War",
+          "Forced foreign labour",
+          "Area bombing"
+        ]
+      }
+    ]
+  },
+  "cie_russia": {
+    "unitId": "cie_russia",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "Russia (1905–1941)",
+    "subtitle": "Cambridge IGCSE History (0470/0977 • Depth Study C)",
+    "overarchingEnquiry": "How did Russia transform from Tsarist autocracy through 1917 revolution and civil war into Stalin’s totalitarian superpower by 1941?",
+    "textbookPdf": "/pdfs/cie_russia_textbook.pdf",
+    "workbookPdf": "/pdfs/cie_russia_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Tsarist Autocracy, Society & Opposition (1905)",
+        "enquiryQuestion": "Why was Tsarist Russia so difficult to govern and so deeply divided in 1905?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Imperial State Duma Admission Pass (1906); Peasant Petitions on Land and Redemption Taxes (1905); St Petersburg Metalworker’s Account of Shift Life (1904); Jewish Pale of Settlement Complaint Against Russification (1904)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917)",
+        "stages": [
+          "Nicholas II & Tsarist Autocracy",
+          "Peasants & the Countryside",
+          "Industrial Workers & City Hardship",
+          "Middle Classes & Ethnic Minorities",
+          "Liberals, SRs, Mensheviks & Bolsheviks"
+        ],
+        "vocabulary": [
+          "Autocracy",
+          "Okhrana",
+          "Mir",
+          "Russification",
+          "Pogrom",
+          "Social Revolutionaries",
+          "Bolsheviks"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914)",
+        "enquiryQuestion": "How did Tsar Nicholas II survive the 1905 Revolution—and was Russia genuinely stronger by 1914?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Father Gapon’s Workers’ Petition (22 January 1905); The October Manifesto (30 October / 17 October Old Style 1905); Article 4 of the Fundamental Laws (April 1906); Stolypin on Peasant Land Reform (1908)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917)",
+        "stages": [
+          "Russo-Japanese War & Bloody Sunday",
+          "The 1905 Revolution & St Petersburg Soviet",
+          "The October Manifesto & Fundamental Laws",
+          "The Four Dumas & Stolypin’s “Carrot and Stick”",
+          "Lena Goldfields & Russia on the Eve of War"
+        ],
+        "vocabulary": [
+          "Bloody Sunday",
+          "Potemkin mutiny",
+          "St Petersburg Soviet",
+          "October Manifesto",
+          "State Duma",
+          "Fundamental Laws",
+          "Stolypin’s necktie"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: The First World War, Rasputin & the March 1917 Revolution (1914–1917)",
+        "enquiryQuestion": "Why did the First World War destroy three hundred years of Romanov rule in March 1917?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Petrograd Textile Worker’s Account of the Bread March (March 1917); Front-Line Soldier’s Letter on Shell Shortages (1915); “The Russian Ruling House” — Satirical Caricature (1916); Rodzianko’s Urgent Telegram to Nicholas II (March 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917)",
+        "stages": [
+          "Military Defeats & Economic Breakdown",
+          "Nicholas at the Front, Alexandra & Rasputin",
+          "International Women’s Day & City Strikes",
+          "The Petrograd Garrison Mutiny",
+          "The Abdication of Nicholas II"
+        ],
+        "vocabulary": [
+          "Shell shortages",
+          "Transport breakdown",
+          "Inflation",
+          "Tsarina Alexandra",
+          "Grigori Rasputin",
+          "Ministerial leapfrog",
+          "International Women’s Day"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917)",
+        "enquiryQuestion": "Why did the Provisional Government lose support so rapidly between March and October 1917?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Petrograd Soviet Order No. 1 (14 March 1917); Minister Kerensky Inspecting Front-Line Troops (July 1917); Peasant Village Resolution on Land Seizures (Summer 1917); Extracts from Lenin’s April Theses (April 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924)",
+        "stages": [
+          "Dual Power & Order No. 1",
+          "Continuing the War & Delaying Land Reform",
+          "Lenin’s Return & the April Theses",
+          "The July Days Setback",
+          "The Kornilov Affair & Armed Red Guards"
+        ],
+        "vocabulary": [
+          "Dual Power",
+          "Provisional Government",
+          "Order No. 1",
+          "Alexander Kerensky",
+          "April Theses",
+          "July Days",
+          "Kornilov Affair"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918)",
+        "enquiryQuestion": "How did the Bolsheviks seize power in November 1917—and tighten their grip by March 1918?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Trotsky Inspecting Revolutionary Troops (c. 1917); Decree on Land in Izvestia (10 November 1917); Ukrainian Peasant’s Reaction to Brest-Litovsk (Spring 1918); SR Protest Against Closing the Constituent Assembly (January 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924)",
+        "stages": [
+          "Trotsky, the MRC & Seizing Petrograd",
+          "Sovnarkom, Early Decrees & the Cheka",
+          "Closing the Constituent Assembly",
+          "The Treaty of Brest-Litovsk",
+          "Opposition & the Capital Moves to Moscow"
+        ],
+        "vocabulary": [
+          "Military Revolutionary Committee",
+          "Cruiser Aurora",
+          "Sovnarkom",
+          "Decree on Land",
+          "Decree on Peace",
+          "Cheka",
+          "Constituent Assembly"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Russian Civil War, War Communism, Kronstadt & NEP (1918–1924)",
+        "enquiryQuestion": "How did the Reds win the Civil War and replace War Communism with the NEP?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "“Have You Volunteered?” — Red Army Poster (1920); Antisemitic White Army Poster (1919); 1921 Volga Famine Testimony (Nansen Relief Era); Kronstadt Sailors’ Demands (March 1921)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924)",
+        "stages": [
+          "Reds, Whites, Greens & Foreign Intervention",
+          "Trotsky’s Red Army & the Red Terror",
+          "War Communism, Grain Requisitioning & Famine",
+          "The Kronstadt Mutiny",
+          "The New Economic Policy & Birth of the USSR"
+        ],
+        "vocabulary": [
+          "Whites and Greens",
+          "Foreign intervention",
+          "Red Terror",
+          "War Communism",
+          "Grain requisitioning",
+          "Kronstadt mutiny",
+          "New Economic Policy"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929)",
+        "enquiryQuestion": "How did Joseph Stalin outmanoeuvre Leon Trotsky and every rival to rule the USSR by 1929?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Stalin and Lenin at Gorki (September 1922); Extract from Lenin’s Testament (December 1922–January 1923); Young Communist Factory Worker on “Socialism in One Country” (1925); Nikolai Bukharin’s Warning Against Rapid Force (1928)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How did Stalin gain and hold on to power? (1924–1941)",
+        "stages": [
+          "Lenin’s Testament & the Funeral Trick",
+          "Stalin’s Power as General Secretary",
+          "Socialism in One Country vs Permanent Revolution",
+          "Defeating Trotsky, Zinoviev & Kamenev",
+          "Removing Bukharin & Total Politburo Control"
+        ],
+        "vocabulary": [
+          "Lenin’s Testament",
+          "General Secretary",
+          "Lenin Enrolment",
+          "Socialism in One Country",
+          "Permanent Revolution",
+          "Politburo",
+          "United Opposition"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939)",
+        "enquiryQuestion": "Why did Stalin launch the Great Purges, NKVD terror, and the Siberian Gulags?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Bukharin’s Final Plea at the 1938 Show Trial; Stalin & Nikolai Yezhov at the Volga Dam (April 1937); Family Waiting Outside a Leningrad Prison Gate (1937); NKVD Secret Order No. 00447 Arrest Quotas (July 1937)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How did Stalin gain and hold on to power? (1924–1941)",
+        "stages": [
+          "Kirov’s Assassination & the Great Terror Begins",
+          "Moscow Show Trials & Old Bolsheviks",
+          "Purge of the Red Army",
+          "Yezhov, NKVD Arrests & Everyday Suspicion",
+          "Forced Labour Inside the Gulag System"
+        ],
+        "vocabulary": [
+          "Sergei Kirov",
+          "Great Purges",
+          "Moscow Show Trials",
+          "Old Bolsheviks",
+          "Marshal Tukhachevsky",
+          "NKVD",
+          "Nikolai Yezhov"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941)",
+        "enquiryQuestion": "How did Stalin use propaganda, youth groups, and the 1936 Constitution for control?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Stalin and His Daughter Svetlana (1935); “Down with Illiteracy!” Soviet Literacy Poster (1927); Young Pioneer Camp Account at Artek (1931); Anti-Religious Poster by Dmitry Moor (1920s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How did Stalin gain and hold on to power? (1924–1941)",
+        "stages": [
+          "The Cult of Personality & Rewriting History",
+          "Socialist Realism & Censorship",
+          "Schools, Young Pioneers & Komsomol",
+          "Attacking Religion & the Russian Orthodox Church",
+          "The 1936 Soviet Constitution: Myth vs Reality"
+        ],
+        "vocabulary": [
+          "Cult of personality",
+          "Rewriting history",
+          "Socialist Realism",
+          "Glavlit",
+          "Young Pioneers",
+          "Komsomol",
+          "League of the Militant Godless"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934)",
+        "enquiryQuestion": "Why did Stalin force collectivisation on the countryside—and what was its catastrophic human cost?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "“No Place for Priests and Kulaks!” Collectivisation Poster (1930s); Stalin’s “Dizzy with Success” Article (March 1930); Ukrainian Survivor’s Account of Grain Seizures (1932–33); British Journalist Gareth Jones on the Soviet Famine (1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: What was the impact of Stalin’s economic policies? (1928–1941)",
+        "stages": [
+          "Why Stalin Forced Collectivisation",
+          "Dekulakisation & Terror in the Villages",
+          "Kolkhoz Collective Farms & Peasant Resistance",
+          "The Holodomor & Catastrophic Soviet Famine",
+          "Collectivisation’s Economic & Human Legacy"
+        ],
+        "vocabulary": [
+          "Grain crisis",
+          "Collectivisation",
+          "Kolkhoz",
+          "Dekulakisation",
+          "Motor Tractor Stations",
+          "Holodomor",
+          "Law of Spikelets"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941)",
+        "enquiryQuestion": "How successful were Stalin’s Five-Year Plans in turning the USSR into an industrial giant?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Stalin’s “We Are 50–100 Years Behind” Speech (February 1931); American Engineer John Scott at Magnitogorsk (1930s); Alexei Stakhanov Explaining His Mining Method (1935); Official Five-Year Plan Output Figures (1928 vs 1940)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: What was the impact of Stalin’s economic policies? (1928–1941)",
+        "stages": [
+          "Gosplan & the Three Five-Year Plans",
+          "Showpiece Projects: Magnitogorsk & Dnieproges",
+          "Belomor Canal & the Stakhanovite Drive",
+          "Achievements in Output & Defence",
+          "Waste, Shoddy Goods & Human Cost"
+        ],
+        "vocabulary": [
+          "Gosplan",
+          "Heavy industry",
+          "Five-Year Plans",
+          "Magnitogorsk",
+          "Dnieproges dam",
+          "Belomor Canal",
+          "Alexei Stakhanov"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941)",
+        "enquiryQuestion": "Did Stalin’s rule improve or worsen everyday life for workers, peasants, women, and ethnic minorities?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "The Serp i Molot Workers’ Club in Moscow (1930s); Female Factory Workers’ Dormitory, Ural Plant (1935); Soviet Mother’s Reflection on the 1936 Abortion Ban; Hujum Unveiling Ceremony, Uzbekistan (March 1927)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: What was the impact of Stalin’s economic policies? (1928–1941)",
+        "stages": [
+          "Workers’ Housing, Rationing & Moscow Metro Pride",
+          "Internal Passports & Harsh Labour Discipline",
+          "Women: Factory Work & the “Great Retreat”",
+          "Russification & Ethnic Minority Deportations",
+          "From Tsar Nicholas II to Joseph Stalin"
+        ],
+        "vocabulary": [
+          "Kommunalka",
+          "Rationing",
+          "Moscow Metro",
+          "Internal passports",
+          "Great Retreat",
+          "Double shift",
+          "Russification"
+        ]
+      }
+    ]
+  },
+  "cie_usa": {
+    "unitId": "cie_usa",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "The USA (1919–1941)",
+    "subtitle": "Cambridge IGCSE History (0470/0977 • Depth Study D)",
+    "overarchingEnquiry": "How did the United States swing from Roaring Twenties boom and intolerance through the Wall Street Crash and Great Depression to Roosevelt’s New Deal by 1941?",
+    "textbookPdf": "/pdfs/cie_usa_textbook.pdf",
+    "workbookPdf": "/pdfs/cie_usa_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Causes of the 1920s Economic Boom & Republican Policies",
+        "enquiryQuestion": "Why did the American economy boom so rapidly during the 1920s?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Sears, Roebuck Advertising Appeal (1922); President Coolidge’s Speech to Newspaper Editors (1925); Fordney-McCumber Tariff Act Rationale (1922); Rural Wife Receiving the Sears, Roebuck Catalogue (1923)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: How far did the US economy boom in the 1920s? (1919–1929)",
+        "stages": [
+          "War Boost & Rich Raw Materials",
+          "Republican Laissez-Faire & Tariffs",
+          "Rugged Individualism & Big Business Confidence",
+          "Mass Advertising & Mail-Order Catalogues",
+          "Hire Purchase Credit & Consumer Spending"
+        ],
+        "vocabulary": [
+          "Laissez-faire",
+          "Fordney-McCumber tariff",
+          "Rugged individualism",
+          "Mass advertising",
+          "Mail-order catalogues",
+          "Hire purchase credit",
+          "Consumer spending"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Henry Ford, Assembly Line & Mass Production",
+        "enquiryQuestion": "How did Henry Ford’s moving assembly line transform American industry and society?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Henry Ford’s Justification for the Model T (1922); Model T Advertising Campaign (1920); Motor Industry Share of US Raw Materials (1928); Suburban Mother on Owning a Family Model T (1926)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: How far did the US economy boom in the 1920s? (1919–1929)",
+        "stages": [
+          "Henry Ford & the Model T Car",
+          "The Moving Assembly Line",
+          "Spin-Off Boom in Steel, Rubber, Glass & Oil",
+          "Road Building & Growing Suburbs",
+          "Five-Dollar Day vs Strict Anti-Union Control"
+        ],
+        "vocabulary": [
+          "Model T car",
+          "Standardisation",
+          "Moving assembly line",
+          "Spin-off boom",
+          "Road building",
+          "Suburbs",
+          "Five-dollar day"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Farmers, Old Industries & Uneven Prosperity",
+        "enquiryQuestion": "Who missed out on the 1920s American boom—and why did poverty deepen?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Iowa Wheat Farmer’s Letter on Falling Prices (1925); Appalachian Coal Miner’s Account (1925); Rural Farm Woman’s Laundry Chore (Archival Photo); US Income Distribution Summary (1929)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: How far did the US economy boom in the 1920s? (1919–1929)",
+        "stages": [
+          "Overproduction & Falling Crop Prices",
+          "Farm Bankruptcies & Rural Exodus",
+          "Decline of Coal, Textiles & Railways",
+          "Unequal Wealth & Excluded Workers",
+          "Native Americans & Forgotten Communities"
+        ],
+        "vocabulary": [
+          "Overproduction",
+          "Falling crop prices",
+          "European competition",
+          "Farm bankruptcies",
+          "Traditional coal and textiles",
+          "Unequal wealth",
+          "Sharecroppers"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Roaring Twenties, Popular Culture & Changing Roles of Women",
+        "enquiryQuestion": "How far did popular culture and women’s lives change in the 1920s?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "April 1924 Radio Broadcast Listing (Indiana); Silent Movie Theatre Marquee (1920s); Charleston Dancers Outside the US Capitol (1920s); Young Chicago Typist on Flapper Freedom (1925)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How far did US society change in the 1920s? (1919–1929)",
+        "stages": [
+          "The Jazz Age & Radio Revolution",
+          "Hollywood Cinema, Talkies & Sport Heroes",
+          "Women’s Vote, Jobs & Modern Appliances",
+          "Flappers & Defying Old Rules",
+          "Limits of Change: Rural Views & Lower Pay"
+        ],
+        "vocabulary": [
+          "Jazz Age",
+          "Radio",
+          "Talkies",
+          "Babe Ruth",
+          "Nineteenth Amendment",
+          "Flappers",
+          "Modern household appliances"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Prohibition, Speakeasies & Organised Crime",
+        "enquiryQuestion": "Why did Prohibition fail so badly—and how did it fuel organised crime?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Seized Moonshine Still (1921); Chicago Resident’s Letter on Bribery and Speakeasies (1927); Chicago Police Raid on the Krazy Kat Speakeasy (1921); Al Capone Police Mugshot & Record (1930)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How far did US society change in the 1920s? (1919–1929)",
+        "stages": [
+          "Eighteenth Amendment & Volstead Act",
+          "Bootleggers, Speakeasies & Moonshine",
+          "Corrupt Police & Failure of Agents",
+          "Al Capone & Gang Warfare",
+          "Capone Jailed & 1933 Repeal"
+        ],
+        "vocabulary": [
+          "Eighteenth Amendment",
+          "Volstead Act",
+          "Temperance groups",
+          "Bootleggers",
+          "Speakeasies",
+          "Moonshine",
+          "Al Capone"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas",
+        "enquiryQuestion": "Why did racism, fear, and intolerance surge across 1920s America?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Bartolomeo Vanzetti & Nicola Sacco (1923); Vanzetti’s Last Statement Before Execution (1927); Protest Against the 1924 Immigration Quota; Black Migrant’s Letter From Chicago (1922)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How far did US society change in the 1920s? (1919–1929)",
+        "stages": [
+          "Red Scare, Palmer Raids & Sacco and Vanzetti",
+          "Closing the Doors: 1921–24 Immigration Quotas",
+          "Ku Klux Klan Revival",
+          "Jim Crow, Lynching & the Great Migration North",
+          "The Monkey Trial (Scopes 1925)"
+        ],
+        "vocabulary": [
+          "Red Scare",
+          "Palmer Raids",
+          "Sacco and Vanzetti",
+          "Immigration quotas",
+          "Ku Klux Klan",
+          "Jim Crow segregation",
+          "Lynching"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Causes & Events of the Wall Street Crash (October 1929)",
+        "enquiryQuestion": "Why did the booming Wall Street stock market crash so suddenly in October 1929?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Economist Warning Against Overproduction (Spring 1929); New York Secretary’s Diary on Margin Buying (1929); Commerce Secretary & President Herbert Hoover (Archival Portrait); Trading Floor Clerk on Black Tuesday (29 October 1929)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: What were the causes and consequences of the Wall Street Crash? (1929–1933)",
+        "stages": [
+          "Overproduction & Falling Farm Incomes",
+          "Speculation Fever & Buying on the Margin",
+          "Uneven Trade & Global Warning Signs",
+          "Black Thursday & Black Tuesday",
+          "Instant Collapse of Fortunes"
+        ],
+        "vocabulary": [
+          "Overproduction",
+          "Speculation fever",
+          "Buying on the margin",
+          "Inflated share prices",
+          "Black Thursday",
+          "Black Tuesday",
+          "Panic selling"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Human Impact of the Great Depression & Dust Bowl",
+        "enquiryQuestion": "How severely did the Great Depression and Dust Bowl devastate ordinary Americans?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Relief Bureau Survey of Unemployment (Early 1933); Mother in a Chicago Breadline (1932); Black Sharecropper in Mississippi (1933); 1935 Archival Photograph of Dust Bowl Refugees",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: What were the causes and consequences of the Wall Street Crash? (1929–1933)",
+        "stages": [
+          "Bank Collapses & Wiped-Out Savings",
+          "Breadlines, Hoovervilles & Rising Poverty",
+          "Hardship for Black Workers & Women",
+          "Dust Bowl Drought on the Great Plains",
+          "Okie Migration to California"
+        ],
+        "vocabulary": [
+          "Bank collapses",
+          "12 million unemployed",
+          "Breadlines",
+          "Hoovervilles",
+          "Hobos",
+          "Dust Bowl drought",
+          "Great Plains"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: President Hoover’s Response, Bonus Army & 1932 Election",
+        "enquiryQuestion": "Why did President Hoover’s response fail to stop the Depression or save him in 1932?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Hoover’s Defence of Rugged Individualism (1931); Economists’ Open Letter on Smoot-Hawley (May 1930); Crowds Outside the American Union Bank (1930); First World War Veteran at Anacostia Camp (July 1932)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: What were the causes and consequences of the Wall Street Crash? (1929–1933)",
+        "stages": [
+          "Rugged Individualism & Voluntary Relief",
+          "Smoot-Hawley Tariff Backlash",
+          "RFC Loans & the Hoover Dam",
+          "Bonus Army March & MacArthur Crackdown",
+          "FDR’s Landslide Election Victory"
+        ],
+        "vocabulary": [
+          "Voluntary relief",
+          "Too-little-too-late",
+          "Reconstruction Finance Corporation",
+          "Hoover Dam",
+          "Smoot-Hawley tariff",
+          "Bonus Army march",
+          "MacArthur crackdown"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Franklin D. Roosevelt, Hundred Days & First New Deal",
+        "enquiryQuestion": "How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Roosevelt’s First Fireside Chat (12 March 1933); CCC Recruit Writing Home to Ohio (1934); Sharecropper Family on the AAA (1934); NRA Blue Eagle Emblem (1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: How successful was the New Deal? (1933–1941)",
+        "stages": [
+          "Fireside Chats & Emergency Banking Act",
+          "CCC & AAA: Work & Farm Rescue",
+          "NRA Codes & PWA Public Building",
+          "The Tennessee Valley Authority (TVA)",
+          "Relief, Recovery & Reform Aims"
+        ],
+        "vocabulary": [
+          "Fireside chats",
+          "Bank Holiday",
+          "Emergency Banking Act",
+          "CCC",
+          "AAA",
+          "NRA",
+          "PWA"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Second New Deal & Opposition to Roosevelt",
+        "enquiryQuestion": "Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Retired Widow Receiving Early Social Security (1940); Flint Sit-Down Striker on the Wagner Act (1937); American Liberty League Critique (1935); Huey Long’s “Share Our Wealth” Appeal (1935)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: How successful was the New Deal? (1933–1941)",
+        "stages": [
+          "WPA Jobs, Wagner Act & Social Security",
+          "Trade Unions & the Flint Sit-Down Strike",
+          "Opposition from Republicans & Big Business",
+          "Huey Long & Father Coughlin",
+          "Supreme Court & Court-Packing Plan"
+        ],
+        "vocabulary": [
+          "WPA",
+          "Wagner Act",
+          "Social Security Act",
+          "Huey Long",
+          "Father Coughlin",
+          "Schechter case",
+          "Court-packing plan"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: Overall Success & Impact on US Society (1933–1941)",
+        "enquiryQuestion": "How successful was the New Deal before war production ended the Depression in 1941?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "US Unemployment Statistics (1929–1941); Mary McLeod Bethune on Black New Deal Gains (1936); Female Office Worker on Lower NRA Codes (1934); Navajo Council Member on the Indian New Deal (1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: How successful was the New Deal? (1933–1941)",
+        "stages": [
+          "Job Gains vs 1937 Recession & Slow Farms",
+          "Women & African Americans: Mixed Impact",
+          "Native Americans & Industrial Unions",
+          "Lend-Lease & Wartime Factory Orders",
+          "Second World War Ends the Depression"
+        ],
+        "vocabulary": [
+          "1937 recession",
+          "Slow farm recovery",
+          "Indian Reorganization Act",
+          "Industrial unions",
+          "Lend-Lease",
+          "War production",
+          "Second World War"
+        ]
+      }
+    ]
+  },
+  "cie_ww1": {
+    "unitId": "cie_ww1",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "The First World War (1914–1918)",
+    "subtitle": "Cambridge IGCSE History (0470/0977 • Depth Study A)",
+    "overarchingEnquiry": "How did a promised six-week war become four years of global attrition—and why did Germany finally ask for an armistice on 11 November 1918?",
+    "textbookPdf": "/pdfs/cie_ww1_textbook.pdf",
+    "workbookPdf": "/pdfs/cie_ww1_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+        "enquiryQuestion": "Why did the German Schlieffen Plan fail to win a quick victory in 1914?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Ruin of Leuven University Library (August 1914); British Volunteers Enlisting at a Racecourse (1914); Belgian Nurse’s Letter From Liège (August 1914); Helmuth von Moltke’s Message to the Kaiser (September 1914)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Why did the war on the Western Front become stalemated? (1914–1917)",
+        "stages": [
+          "Schlieffen Plan Assumptions",
+          "Belgian Resistance & the BEF",
+          "Russian Rapid Mobilisation",
+          "Battle of the Marne & Retreat to the Aisne",
+          "Race to the Sea & Stalemate"
+        ],
+        "vocabulary": [
+          "Schlieffen Plan",
+          "Two-front war",
+          "Belgian resistance",
+          "BEF",
+          "Mobilisation",
+          "Battle of the Marne",
+          "Race to the Sea"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Trench Warfare, Daily Life & New Weapons (1914–1917)",
+        "enquiryQuestion": "Why did defence beat attack so consistently in Western Front trenches?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Private’s Letter on Rats and Trench Foot (Winter 1915); British War Office Order on Barbed Wire & Machine Guns (1915); Nurse’s Account of Mustard Gas Victims (1917); German Soldier’s Warning on Poison Gas Winds (1915)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Why did the war on the Western Front become stalemated? (1914–1917)",
+        "stages": [
+          "Trench System Design & No-Man’s-Land",
+          "Mud, Rats, Lice & Trench Foot",
+          "Machine Guns, Wire & Heavy Artillery",
+          "Poison Gas & Flamethrowers",
+          "Tanks, Aircraft & Limited Breakthroughs"
+        ],
+        "vocabulary": [
+          "Trench system",
+          "No-man’s-land",
+          "Trench foot",
+          "Machine gun",
+          "Heavy artillery",
+          "Poison gas",
+          "Flamethrower"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+        "enquiryQuestion": "How costly were the great battles of attrition in 1916 and 1917?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "French Soldier’s Account of the Sacred Way at Verdun (1916); Private’s Diary From the First Day on the Somme (1 July 1916); Field Marshal Haig’s Diary Defending the Somme (1916); British Artillerymen Hauling a Gun at Passchendaele (1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Focus 1: Why did the war on the Western Front become stalemated? (1914–1917)",
+        "stages": [
+          "Verdun: Bleeding France White",
+          "The Battle of the Somme: Haig & First Day",
+          "Creeping Barrage, Tanks & Somme Verdict",
+          "Passchendaele: Third Ypres in Flooded Mud",
+          "Price of Attrition & Remembering the Dead"
+        ],
+        "vocabulary": [
+          "Attrition",
+          "Verdun",
+          "Erich von Falkenhayn",
+          "Sir Douglas Haig",
+          "Battle of the Somme",
+          "Creeping barrage",
+          "Passchendaele"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+        "enquiryQuestion": "Why did Russia collapse out of the First World War by March 1918?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Intercepted Radio Signal Warning Before Tannenberg (1914); Russian Peasant Soldier’s Letter on Rifle Shortages (1915); Woman Textile Worker’s Account From Petrograd (March 1917); Lenin’s Appeal for Immediate Peace (November 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How important were the other fronts & global war? (1914–1918)",
+        "stages": [
+          "War of Movement: Tannenberg & Masurian Lakes",
+          "Supply Collapse & the Brusilov Offensive",
+          "Declining Tsarist Morale",
+          "The 1917 Russian Revolution",
+          "Treaty of Brest-Litovsk & Western Consequences"
+        ],
+        "vocabulary": [
+          "War of movement",
+          "Tannenberg",
+          "Masurian Lakes",
+          "Brusilov Offensive",
+          "Supply collapse",
+          "Tsarist morale",
+          "Bolsheviks"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+        "enquiryQuestion": "How did Gallipoli, the Middle East, and imperial troops widen the Great War?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "ANZAC Soldier’s Diary at Anzac Cove (May 1915); Mustafa Kemal’s Famous Order to Ottoman Troops (April 1915); T. E. Lawrence on Guerrilla Raids (1917); African Carrier Corps Porter Account (East Africa, 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How important were the other fronts & global war? (1914–1918)",
+        "stages": [
+          "Dardanelles Failure & Anzac Cove",
+          "Ottoman Defence & Evacuation",
+          "Middle East, Arab Revolt & T. E. Lawrence",
+          "Fighting Across German Colonies",
+          "Indian, African, Canadian, ANZAC & Caribbean Troops"
+        ],
+        "vocabulary": [
+          "Dardanelles",
+          "Gallipoli",
+          "Anzac Cove",
+          "Ottoman defence",
+          "Arab Revolt",
+          "T. E. Lawrence",
+          "German colonies"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+        "enquiryQuestion": "Why did British sea control matter more than winning the Battle of Jutland?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Royal Navy Seaman’s Account of Jutland (June 1916); British Newspaper Headline vs Real Outcome (June 1916); Lusitania Survivor’s Testimony (May 1915); German Admiral’s Argument for U-Boats (January 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Focus 2: How important were the other fronts & global war? (1914–1918)",
+        "stages": [
+          "The British Naval Blockade",
+          "Battle of Jutland: Tactical Draw vs Strategic Control",
+          "German U-Boats & Sinking of the Lusitania",
+          "Unrestricted Submarine Warfare",
+          "The Allied Convoy System"
+        ],
+        "vocabulary": [
+          "British naval blockade",
+          "Battle of Jutland",
+          "Strategic sea control",
+          "German U-boats",
+          "Lusitania",
+          "Unrestricted warfare",
+          "Allied convoy system"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: British Home Front: DORA, Conscription & Women’s Work",
+        "enquiryQuestion": "How deeply did total war reshape daily life on the British Home Front?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "DORA Regulations Notice (1915); London Mother’s Diary on Food Queues (January 1918); Munitionette’s Letter on Yellow TNT Skin (1917); David Lloyd George on the Shell Crisis (1915)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How important were the home fronts? (1914–1918)",
+        "stages": [
+          "DORA Controls, Censorship & Zeppelin Raids",
+          "Food Queues & Compulsory Rationing",
+          "Recruitment, Pals Battalions & 1916 Conscription",
+          "The Shell Crisis & Munitions Factories",
+          "Women in Transport, Farming, Nursing & 1918 Vote"
+        ],
+        "vocabulary": [
+          "DORA",
+          "Censorship",
+          "Zeppelin raids",
+          "Rationing",
+          "Pals battalions",
+          "Conscription",
+          "Shell crisis"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: German Home Front: Blockade, Turnip Winter & Hardship",
+        "enquiryQuestion": "How severely did the Allied blockade break the German Home Front?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "German Weekly Urban Food Rations (1918); Berlin Mother’s Diary During the Turnip Winter (January 1917); German Medical Officer’s Report on Blockade Deaths (1918); Berlin Munitions Striker’s Leaflet (January 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How important were the home fronts? (1914–1918)",
+        "stages": [
+          "Allied Naval Blockade & Severe Civilian Hunger",
+          "The Turnip Winter & Ersatz Food",
+          "Coal Shortages & Rising Civilian Deaths",
+          "Wartime Strikes & Spanish Flu",
+          "Crumbling Trust in Kaiser Wilhelm II"
+        ],
+        "vocabulary": [
+          "Allied naval blockade",
+          "Turnip Winter",
+          "Ersatz food",
+          "Coal shortages",
+          "Civilian deaths",
+          "Wartime strikes",
+          "Spanish flu"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Propaganda, Censorship & Conscientious Objectors",
+        "enquiryQuestion": "How did governments control public opinion and punish war dissent?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Viewer’s Memory of The Battle of the Somme Film (1916); Siegfried Sassoon’s Soldier’s Declaration (July 1917); Wounded Veteran Receiving a White Feather (1915); Quaker Witness Before a Local Tribunal (1916)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Focus 3: How important were the home fronts? (1914–1918)",
+        "stages": [
+          "Posters, Newspapers & Official War Films",
+          "Censoring Battlefield Casualties",
+          "White Feathers & Anti-German Hostility",
+          "Conscientious Objectors & Tribunals",
+          "Prison & Resistance to Military Service"
+        ],
+        "vocabulary": [
+          "Propaganda",
+          "Official war films",
+          "Battlefield casualties",
+          "White feathers",
+          "Anti-German hostility",
+          "Conscientious objectors",
+          "Tribunals"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Entry of the United States (1917)",
+        "enquiryQuestion": "Why did the United States join the First World War in April 1917?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "Allied Loans & Trade Table (1914–1917); Decoded Zimmermann Telegram Extract (January 1917); Woodrow Wilson’s War Message to Congress (2 April 1917); French Soldier Watching US Doughboys Arrive (Spring 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918)",
+        "stages": [
+          "Neutrality, Lusitania Outrage & Trade Ties",
+          "Unrestricted U-Boat Warfare Returns",
+          "The Zimmermann Telegram",
+          "Declaration of War, Loans & Ships",
+          "Fresh American Troops & Allied Morale"
+        ],
+        "vocabulary": [
+          "Neutrality",
+          "Trade ties",
+          "Unrestricted U-boat warfare",
+          "Zimmermann Telegram",
+          "Woodrow Wilson",
+          "Doughboys",
+          "Allied morale"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+        "enquiryQuestion": "How did the war swing from near-German victory to Allied triumph in 1918?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "German Infantryman Looting a Captured British Depot (April 1918); Ludendorff on the “Black Day” at Amiens (8 August 1918); Marshal Ferdinand Foch’s Combined-Arms Order (August 1918); British Tank Crew Log at Amiens (August 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918)",
+        "stages": [
+          "Germany’s Gamble Using Eastern Troops",
+          "Early Breakthroughs & Overstretched Bulges",
+          "Exhausted Supplies & American Reinforcements",
+          "Allied Hundred Days: Tanks, Aircraft & Artillery",
+          "Breaching the Hindenburg Line"
+        ],
+        "vocabulary": [
+          "Spring Offensive",
+          "Stormtroopers",
+          "Operation Michael",
+          "Second Battle of the Marne",
+          "Allied Hundred Days",
+          "Ferdinand Foch",
+          "Hindenburg Line"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 4.3: German Collapse, Kiel Mutiny & November Armistice (1918)",
+        "enquiryQuestion": "Why did Germany finally sign the Armistice on 11 November 1918?",
+        "disciplinaryFocus": "Cambridge IGCSE 0470: Paper 1 Structured (4m/6m/10m) • Paper 2 Source Analysis • Paper 4 Depth Study Essay",
+        "sources": "German Sailor’s Account of the Kiel Mutiny (November 1918); Official Abdication Notice in Berlin Newspaper (9 November 1918); Main Military Terms of the Compiègne Armistice (11 November 1918); Allied Soldier Remembering 11 a.m., 11 November 1918",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918)",
+        "stages": [
+          "Collapse of Bulgaria, Ottomans & Austria-Hungary",
+          "The Kiel Mutiny & Nationwide Revolution",
+          "Abdication of Kaiser Wilhelm II",
+          "Armistice Signed at Compiègne",
+          "Silence, Grief & the End of the First World War"
+        ],
+        "vocabulary": [
+          "Bulgaria & Ottoman collapse",
+          "Austria-Hungary",
+          "Kiel Mutiny",
+          "Nationwide revolution",
+          "Abdication",
+          "Philipp Scheidemann",
+          "Compiègne"
+        ]
+      }
+    ]
+  },
+  "igcse_edexcel_cold_war": {
+    "unitId": "igcse_edexcel_cold_war",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "A World Divided: Superpower Relations (1943–1972)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/01 • Option 6)",
+    "overarchingEnquiry": "How did wartime allies become bitter nuclear rivals before cautiously stepping toward Détente by 1972?",
+    "textbookPdf": "/pdfs/igcse_edexcel_cold_war_textbook.pdf",
+    "workbookPdf": "/pdfs/igcse_edexcel_cold_war_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Ideology & the Tehran Conference (1943)",
+        "enquiryQuestion": "Why did ideological differences strain the Grand Alliance even during the Second World War?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Signed Secret Yalta Agreement on Soviet Entry Against Japan (11 February 1945); The Big Three at the Yalta Conference, Crimea (February 1945); The Ruined Brandenburg Gate and Reichstag in Divided Berlin (1945); President Harry S. Truman’s Potsdam Diary Entry (25 July 1945)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Reasons for the Cold War",
+        "stages": [
+          "Ideological Rivals in a Marriage of Convenience",
+          "The Tehran Conference & Early Compromises",
+          "The Yalta Conference at the Peak of Unity",
+          "New Leaders & Clashes at Potsdam",
+          "Atomic Diplomacy & The End of Trust"
+        ],
+        "vocabulary": [
+          "Grand Alliance",
+          "Capitalism",
+          "Communism",
+          "Second Front",
+          "Declaration on Liberated Europe",
+          "Reparations"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Yalta, Potsdam & Rival Aims of Truman and Stalin (1945)",
+        "enquiryQuestion": "How did Yalta, Potsdam, and leadership changes turn wartime allies into rivals in 1945?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945); Top Secret Yalta Far East Agreement (11 February 1945); Winston Churchill’s Private Warning to Truman on Poland (May 1945); Truman, Stalin and Molotov at Potsdam (July 1945)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Reasons for the Cold War",
+        "stages": [
+          "Ideological Differences & the Grand Alliance",
+          "The Yalta Conference & Allied Agreements",
+          "From Yalta to Potsdam: Changing Faces",
+          "Potsdam Disputes Over Germany & Poland",
+          "Hiroshima, Nagasaki & Atomic Mistrust"
+        ],
+        "vocabulary": [
+          "Capitalism",
+          "Communism",
+          "Grand Alliance",
+          "Yalta Conference",
+          "Potsdam Conference",
+          "Occupation zones",
+          "Reparations"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 2.1: Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49)",
+        "enquiryQuestion": "How did Stalin tighten control over Eastern Europe behind the Iron Curtain?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Joseph Stalin’s Interview in Pravda Replying to Churchill (13 March 1946); Soviet State Poster Glorifying Joseph Stalin (1946); US Embassy Telegram Reporting the Prague Coup (26 February 1948); Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Early developments in the Cold War, 1945–49",
+        "stages": [
+          "Churchill’s Iron Curtain Speech",
+          "Soviet Expansion in Eastern Europe",
+          "The Czechoslovak Coup Completes the Bloc",
+          "Mapping Europe’s Divided Spheres",
+          "Tito’s Yugoslavia: Split With Stalin"
+        ],
+        "vocabulary": [
+          "Iron Curtain",
+          "Satellite states",
+          "Salami tactics",
+          "Buffer zone",
+          "Prague coup",
+          "Titoism",
+          "Coalition"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.2: The Truman Doctrine & Marshall Plan (1947–48)",
+        "enquiryQuestion": "How did US containment through the Truman Doctrine and Marshall Plan deepen Cold War division?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Clifford Berryman Cartoon on Aid to Greece & Turkey (April 1947); Harry S. Truman’s Address to Congress (12 March 1947); George Marshall’s Speech at Harvard University (5 June 1947); Founding Communiqué of Comecon (January 1949)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Early developments in the Cold War, 1945–49",
+        "stages": [
+          "Kennan’s Long Telegram & Britain’s Crisis",
+          "The Truman Doctrine & Global Containment",
+          "The Marshall Plan Rebuilds Western Europe",
+          "Soviet Retaliation: Cominform & Comecon",
+          "Impact on Berlin & Divided Europe"
+        ],
+        "vocabulary": [
+          "Containment",
+          "Truman Doctrine",
+          "Marshall Plan",
+          "Isolationism",
+          "Dollar imperialism",
+          "Cominform",
+          "Comecon"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.3: The Berlin Blockade, Airlift & Formation of NATO (1948–49)",
+        "enquiryQuestion": "Why did Stalin blockade Berlin—and how did the Airlift and NATO reshape Europe?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Soviet Military Announcement Beginning the Berlin Blockade (24 June 1948); President Truman Signing the NATO Proclamation in the Oval Office (24 August 1949); Lieutenant Gail Halvorsen, \"The Candy Bomber\" (1948); Mayor Ernst Reuter’s Speech to 300,000 West Berliners (9 September 1948)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Early developments in the Cold War, 1945–49",
+        "stages": [
+          "Bizonia, the Deutschmark & Stalin’s Blockade",
+          "The Allied Berlin Airlift Defies the Siege",
+          "Why Stalin Could Not Break the Airlift",
+          "Division of Germany Into East & West",
+          "Formation of NATO & Armed Containment"
+        ],
+        "vocabulary": [
+          "Deutschmark",
+          "Berlin Blockade",
+          "Berlin Airlift",
+          "Air corridors",
+          "FRG",
+          "GDR",
+          "NATO"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 3.1: The Nuclear Arms Race, Khrushchev & Peaceful Coexistence",
+        "enquiryQuestion": "How did hydrogen bombs, rockets, and Khrushchev’s peaceful coexistence shape the 1950s?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Nuclear Test Photograph: Operation Upshot-Knothole, Shot Badger (18 April 1953); Preamble & Article 4 of the Warsaw Pact Treaty (14 May 1955); US Titan II ICBM Inside Underground Launch Silo (1960s); Portrait of Cosmonaut Yuri Gagarin in Soviet Air Force Dress Uniform (1961)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The Cold War in the 1950s",
+        "stages": [
+          "Escalation of the Nuclear Arms Race",
+          "Formation of the Warsaw Pact (1955)",
+          "ICBMs, Polaris & Mutually Assured Destruction",
+          "The Space Race: Sputnik & Yuri Gagarin",
+          "Kennedy’s Challenge & the Apollo Programme"
+        ],
+        "vocabulary": [
+          "Arms Race",
+          "Hydrogen bomb",
+          "Warsaw Pact",
+          "ICBM",
+          "Polaris",
+          "MAD",
+          "Sputnik"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.2: The Warsaw Pact & Hungarian Uprising (1955–56)",
+        "enquiryQuestion": "Why did Soviet tanks crush Hungary’s 1956 uprising—and how did the West react?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Nikita Khrushchev’s \"Secret Speech\" to the 20th Party Congress (25 February 1956); Sixteen Points of the Hungarian University Students of Budapest (22 October 1956); Prime Minister Imre Nagy’s Final Radio Broadcast from Budapest (05:20 am, 4 November 1956); Wrecked Soviet T-34-85 Tank Outside a Shell-Damaged Budapest Apartment Block (November 1956)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The Cold War in the 1950s",
+        "stages": [
+          "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
+          "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
+          "Operation Whirlwind: Khrushchev’s Tank Invasion",
+          "Western Inaction, Suez & Cold War Consequences",
+          "János Kádár’s Repression & Nagy’s Execution"
+        ],
+        "vocabulary": [
+          "De-Stalinisation",
+          "ÁVH",
+          "Imre Nagy",
+          "Operation Whirlwind",
+          "János Kádár",
+          "Suez Crisis",
+          "Warsaw Pact"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 4.1: Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61)",
+        "enquiryQuestion": "Why did Khrushchev order the Berlin Wall built in August 1961?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Nikita Khrushchev’s Berlin Ultimatum Note to the Western Powers (27 November 1958); President John F. Kennedy’s Private Reflection After the Vienna Summit (4 June 1961); West Berlin Mayor Willy Brandt’s Urgent Letter to President Kennedy (16 August 1961); US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (27 October 1961)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Three crises: Berlin, Cuba, and Czechoslovakia",
+        "stages": [
+          "The East German Refugee Crisis & Brain Drain",
+          "Geneva, Camp David & The U-2 Crisis",
+          "Kennedy & Khrushchev at the Vienna Summit",
+          "Construction of the Berlin Wall & Checkpoint Charlie",
+          "Impact on Superpower Relations & Kennedy in Berlin"
+        ],
+        "vocabulary": [
+          "Brain Drain",
+          "Berlin Ultimatum",
+          "Camp David Summit",
+          "U-2 Incident",
+          "Vienna Summit",
+          "Berlin Wall",
+          "Checkpoint Charlie"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 4.2: Castro, Bay of Pigs & Cuban Missile Crisis (1959–62)",
+        "enquiryQuestion": "How close did the Cuban Missile Crisis bring nuclear war—and why did peace hold?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Cuban Revolutionary Leader Fidel Castro Speaking in Washington, D.C. (April 1959); US Navy P-2H Neptune Patrol Aircraft Intercepting a Soviet Freighter During the Quarantine (October 1962); Declassified USAF U-2 Reconnaissance Photograph of San Cristóbal Missile Site, Cuba (14 October 1962); Nikita Khrushchev’s First Urgent Letter to President Kennedy (26 October 1962)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Three crises: Berlin, Cuba, and Czechoslovakia",
+        "stages": [
+          "The Cuban Revolution & Castro’s Shift Toward Moscow",
+          "The Bay of Pigs Invasion & Soviet Missiles",
+          "U-2 Discovery & Kennedy’s Naval Quarantine",
+          "The Thirteen Days Climax & Secret Turkey Deal",
+          "The Hotline, Nuclear Treaties & Long-Term Consequences"
+        ],
+        "vocabulary": [
+          "Cuban Revolution",
+          "Bay of Pigs",
+          "ExComm",
+          "Naval Quarantine",
+          "Hotline",
+          "Limited Test Ban Treaty",
+          "Outer Space Treaty"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.3: Prague Spring, Soviet Invasion & Brezhnev Doctrine (1968)",
+        "enquiryQuestion": "Why did the Warsaw Pact crush Czechoslovakia’s Prague Spring—and what changed afterwards?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "The Czechoslovak Communist Party’s Action Programme (5 April 1968); Ludvík Vaculík’s \"Two Thousand Words\" Manifesto (27 June 1968); Unarmed Czech Protesters With National Flag Beside Burning Soviet Vehicle (August 1968); Leonid Brezhnev Explains the \"Brezhnev Doctrine\" in Warsaw (12 November 1968)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Three crises: Berlin, Cuba, and Czechoslovakia",
+        "stages": [
+          "Economic Failure & Rise of Alexander Dubček",
+          "‘Socialism with a Human Face’ & the Prague Spring",
+          "The Warsaw Pact Invasion (August 1968)",
+          "The Brezhnev Doctrine & \"Normalisation\"",
+          "Impact of the Invasion on Global Cold War Relations"
+        ],
+        "vocabulary": [
+          "Alexander Dubček",
+          "Prague Spring",
+          "Socialism with a human face",
+          "Action Programme",
+          "Two Thousand Words",
+          "Warsaw Pact invasion",
+          "Brezhnev Doctrine"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 5.1: The Thaw — Hotline, Test Ban Treaty & Non-Proliferation Treaty (1963–68)",
+        "enquiryQuestion": "How did the Hotline, Test Ban Treaty, and Non-Proliferation Treaty lower nuclear risk after Cuba?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Poet Natalya Gorbanevskaya’s Account of the Red Square Protest (25 August 1968); Soviet Dissident Author Aleksandr Solzhenitsyn (1970 Nobel Prize Laureate); President Nixon and Adviser Henry Kissinger Planning Détente at Camp David (1972); Apollo 8 \"Earthrise\" Photograph From Lunar Orbit (24 December 1968)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The Thaw and moves towards Detente, 1963–72",
+        "stages": [
+          "Hotline, Test Ban Treaty & Early Thaw",
+          "Nuclear Non-Proliferation Treaty (1968)",
+          "Reasons for Détente: Economic Strain, Vietnam & China",
+          "Ostpolitik & the Logic of Superpower Parity",
+          "SALT I & the May 1972 Moscow Summit"
+        ],
+        "vocabulary": [
+          "Détente",
+          "Dissidents",
+          "Samizdat",
+          "Andrei Sakharov",
+          "Nuclear parity",
+          "Ostpolitik",
+          "SALT I"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 5.2: Détente — Nixon’s Visit to China & SALT 1 (1969–72)",
+        "enquiryQuestion": "Why did Nixon visit China and sign SALT 1 with Brezhnev in 1972?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Official White House Portrait of US President Richard Nixon (c. 1971); Extract from the Anti-Ballistic Missile (ABM) Treaty & Interim Agreement (SALT 1, 26 May 1972); Basic Treaty Between West and East Germany (21 December 1972); Shanghai Communiqué (27 February 1972)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The Thaw and moves towards Detente, 1963–72",
+        "stages": [
+          "Superpower Pressures Behind Détente",
+          "The Moscow Summit & SALT 1 Agreements",
+          "Ostpolitik & European Relaxation (1969–72)",
+          "Nixon’s Visit to China (February 1972)",
+          "Limits & Significance of Détente by 1972"
+        ],
+        "vocabulary": [
+          "Détente",
+          "Mutually Assured Destruction (MAD)",
+          "SALT 1",
+          "Anti-Ballistic Missile (ABM) Treaty",
+          "MIRV",
+          "Ostpolitik",
+          "Shanghai Communiqué"
+        ]
+      }
+    ]
+  },
+  "igcse_edexcel_germany": {
+    "unitId": "igcse_edexcel_germany",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "Germany: Development of Dictatorship (1918–1945)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/01 • Option 3)",
+    "overarchingEnquiry": "How did Germany move from fragile Weimar democracy to Nazi dictatorship, persecution, and total defeat in 1945?",
+    "textbookPdf": "/pdfs/igcse_edexcel_germany_textbook.pdf",
+    "workbookPdf": "/pdfs/igcse_edexcel_germany_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Defeat in 1918, German Revolution & Weimar Constitution",
+        "enquiryQuestion": "Why did the Weimar Republic begin its life facing such deep distrust in 1918–19?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "A Berlin Worker’s Wife on the 1918 Blockade; Imperial Abdication Proclamation (9 November 1918); Stab-in-the-Back Postcard (1919); Marie Juchacz’s Maiden Speech (19 February 1919)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The establishment of the Weimar Republic and its early problems",
+        "stages": [
+          "War Exhaustion & the Naval Blockade",
+          "The Kiel Mutiny & German Revolution",
+          "Ebert, the Armistice & the Stab-in-the-Back Myth",
+          "Drafting the Weimar Constitution",
+          "Proportional Representation & Coalition Governments"
+        ],
+        "vocabulary": [
+          "Naval blockade",
+          "Kiel Mutiny",
+          "Abdication",
+          "Armistice",
+          "Stab-in-the-back myth",
+          "Reichstag",
+          "Article 48"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923)",
+        "enquiryQuestion": "Why did 1919–1923 become a desperate struggle for the Weimar Republic’s survival?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Berlin Crowds Protesting Versailles (May 1919); SPD & Trade Union General Strike Flyer (March 1920); General Hans von Seeckt on the Kapp Putsch (1920); One-Billion-Mark Reichsbank Note (5 November 1923)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The establishment of the Weimar Republic and its early problems",
+        "stages": [
+          "Terms & Anger of the Treaty of Versailles",
+          "The Spartacist Uprising & the Freikorps",
+          "The Kapp Putsch & Political Assassinations",
+          "Occupation of the Ruhr & Passive Resistance",
+          "Hyperinflation Wipes Out Savings"
+        ],
+        "vocabulary": [
+          "Diktat",
+          "War guilt",
+          "Reparations",
+          "Spartacist Uprising",
+          "Freikorps",
+          "Kapp Putsch",
+          "Passive resistance"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 2.1: Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+        "enquiryQuestion": "How far did Stresemann’s \"Golden Twenties\" truly solve Weimar’s deeper weaknesses?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Metropolis Theatrical Film Poster (1927); A Berlin Woman on Weimar Nightlife & Work (c. 1928); Gustav Stresemann’s \"Dancing on a Volcano\" Warning (1929); A Bavarian Smallholder on Late-1920s Recovery (1928)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: The recovery of Germany, 1924–29",
+        "stages": [
+          "Stresemann, the Rentenmark & the Dawes Plan",
+          "Locarno, the League & Kellogg-Briand",
+          "Golden Twenties Weimar Culture",
+          "Dependence on Short-Term Foreign Loans",
+          "Political & Rural Fault Lines Beneath the Surface"
+        ],
+        "vocabulary": [
+          "Rentenmark",
+          "Dawes Plan",
+          "Young Plan",
+          "Locarno Pact",
+          "League of Nations",
+          "Kellogg-Briand Pact",
+          "Bauhaus"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 3.1: Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+        "enquiryQuestion": "How did a tiny Munich fringe group survive failure to build a national organisation by 1929?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Anton Drexler at His Desk (1920); Front Page of Völkischer Beobachter (10 March 1920); An SPD Trade Unionist Warning About the SA (1922); A Munich Shopkeeper on the Beer Hall Putsch (November 1923)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The rise of Hitler and the Nazis to January 1933",
+        "stages": [
+          "From DAP to NSDAP & the 25-Point Programme",
+          "Formation of the SA (Brownshirts)",
+          "The November 1923 Munich Putsch",
+          "The Trial & Writing Mein Kampf",
+          "Lean Years, Bamberg, the SS & Low 1928 Vote"
+        ],
+        "vocabulary": [
+          "DAP",
+          "NSDAP",
+          "25-Point Programme",
+          "SA",
+          "Munich Putsch",
+          "Mein Kampf",
+          "Bamberg Conference"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 3.2: Great Depression, Propaganda & Rise to Chancellor (1929–1933)",
+        "enquiryQuestion": "Why did the Great Depression turn Hitler from a fringe leader into Chancellor by 1933?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Unemployed Men Outside Berlin Labour Exchange (May 1932); A Hamburg Dockworker’s Wife on Depression Winter (1931); Nazi Poster: \"Our Last Hope: Hitler\" (1932); British Cartoon: \"The Temporary Triangle\" (Punch, Feb 1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The rise of Hitler and the Nazis to January 1933",
+        "stages": [
+          "Wall Street Crash & Six Million Unemployed",
+          "Goebbels, Nazi Propaganda & Hitler’s Oratory",
+          "SA Violence & Fear of Communism",
+          "Brüning, von Papen & von Schleicher",
+          "Backstairs Intrigue & Hitler’s Appointment"
+        ],
+        "vocabulary": [
+          "Wall Street Crash",
+          "Joseph Goebbels",
+          "Oratory",
+          "Fear of communism",
+          "Heinrich Brüning",
+          "Franz von Papen",
+          "Kurt von Schleicher"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 4.1: Consolidation of Dictatorship (1933–1934)",
+        "enquiryQuestion": "How did Hitler turn a fragile cabinet post into total dictatorship in just eighteen months?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Reichstag Fire Emergency Decree (28 February 1933); Marinus van der Lubbe in Custody (September 1933); Otto Wels Defying the Enabling Act (23 March 1933); A Trade Unionist on the May 1933 Raid (May 1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Nazi Germany, 1933–39",
+        "stages": [
+          "The Reichstag Fire, Emergency Decree & March Election",
+          "The Enabling Act Kills Democracy",
+          "Gleichschaltung: Unions, Parties & Local Parliaments",
+          "Night of the Long Knives",
+          "Death of Hindenburg & Oath as Führer"
+        ],
+        "vocabulary": [
+          "Reichstag Fire",
+          "Emergency decree",
+          "Enabling Act",
+          "Gleichschaltung",
+          "Dachau",
+          "Night of the Long Knives",
+          "Ernst Röhm"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 4.2: The Police State, Courts & Churches",
+        "enquiryQuestion": "How did terror, biased courts, and church deals crush opposition inside Nazi Germany?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "A Worker on Gestapo Fear & Informers (c. 1936); Roland Freisler & the People’s Court (1943); Pope Pius XI Portrait (1924); Confessing Church \"Red Card\" (19 July 1934)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Nazi Germany, 1933–39",
+        "stages": [
+          "Himmler, the SS & the Gestapo",
+          "Block Wardens & Ordinary Informers",
+          "Concentration Camps, People’s Court & Roland Freisler",
+          "The Concordat with the Catholic Church",
+          "Reich Church, Confessional Church & Niemöller"
+        ],
+        "vocabulary": [
+          "Heinrich Himmler",
+          "Gestapo",
+          "Block warden",
+          "Informer",
+          "People’s Court",
+          "Roland Freisler",
+          "Concordat"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 4.3: Propaganda, Censorship & Persecution of Jews and Minorities",
+        "enquiryQuestion": "How did propaganda and escalating persecution lead from book burnings to the Holocaust?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Volksempfänger VE 301 State Radio (c. 1938); Nuremberg Laws Racial Chart (September 1935); Victor Klemperer’s Diary on Everyday Isolation (1938); Kindertransport Arrival at Harwich (December 1938)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Nazi Germany, 1933–39",
+        "stages": [
+          "Goebbels, Rallies, Radio, Press & Book Burnings",
+          "The 1933 Boycott & 1935 Nuremberg Laws",
+          "Kristallnacht (Night of Broken Glass)",
+          "Persecution of Roma, Disabled People & Homosexuals",
+          "The Holocaust (Final Solution)"
+        ],
+        "vocabulary": [
+          "Ministry of Enlightenment and Propaganda",
+          "Book burnings",
+          "Antisemitism",
+          "Nuremberg Laws",
+          "Kristallnacht",
+          "T4 programme",
+          "Wannsee Conference"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 4.4: Youth, Hitler Youth & Nazi Education",
+        "enquiryQuestion": "How did the Nazis use schools and youth groups to shape a loyal next generation?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Baldur von Schirach Inspecting Youth Rally (1937); A Former Hitler Youth Member Recalling Camps (Post-War); A Mother’s Frustration Over Sunday Parades (1938); Nazi Pedagogical Wallchart on Family & Race (c. 1935)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Nazi Germany, 1933–39",
+        "stages": [
+          "Hitler Youth (HJ) & League of German Girls (BDM)",
+          "1939 Compulsion & Growing Tensions",
+          "Curriculum Control: Eugenics, History & Maths",
+          "The Teachers’ League & Adolf Hitler Schools",
+          "Enthusiasm vs. Resentment Among Youth"
+        ],
+        "vocabulary": [
+          "Hitler Youth (HJ)",
+          "League of German Girls (BDM)",
+          "Indoctrination",
+          "1939 compulsion",
+          "Eugenics",
+          "Teachers’ League",
+          "Adolf Hitler Schools"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.5: Women, Workers & Living Standards (1933–1939)",
+        "enquiryQuestion": "Did ordinary German women and workers genuinely benefit under Nazi rule before 1939?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "NSV Welfare Poster: \"Mother and Child\" (1934); NS-Frauenschaft Meeting in Sigmaringen (c. 1935); Hermann Göring at Nuremberg (September 1937); KdF-Wagen (Volkswagen) Prototype Display (1938)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Nazi Germany, 1933–39",
+        "stages": [
+          "Women: Kinder, Küche, Kirche & Marriage Loans",
+          "Reducing Unemployment: RAD, Autobahns & Rearmament",
+          "Invisible Unemployment Behind the Figures",
+          "DAF, Strength Through Joy (KdF) & Beauty of Labour",
+          "Wages vs. Prices & Everyday Living Standards"
+        ],
+        "vocabulary": [
+          "Kinder, Küche, Kirche",
+          "Mother’s Cross",
+          "RAD",
+          "Autobahns",
+          "Rearmament",
+          "Invisible unemployment",
+          "German Labour Front (DAF)"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 5.1: Opposition, Non-Conformity & Resistance (1933–1945)",
+        "enquiryQuestion": "Why did opposition inside Nazi Germany range from quiet non-conformity to failed assassination?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Louis Armstrong Jazz Photograph (c. 1938); Bishop Galen’s Sermon Against T4 Killings (August 1941); Bonhoeffer Memorial Sculpture, Hamburg; The Sixth White Rose Leaflet (February 1943)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: Germany and the occupied territories during the Second World War",
+        "stages": [
+          "Edelweiss Pirates & Swing Youth",
+          "Bishop Galen & Dietrich Bonhoeffer",
+          "Sophie Scholl & the White Rose",
+          "The Kreisau Circle & Military Doubts",
+          "Claus von Stauffenberg & the July 1944 Bomb Plot"
+        ],
+        "vocabulary": [
+          "Edelweiss Pirates",
+          "Swing Youth",
+          "Passive non-conformity",
+          "Bishop Galen",
+          "Dietrich Bonhoeffer",
+          "White Rose",
+          "Kreisau Circle"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 5.2: Impact of the Second World War (1939–1945)",
+        "enquiryQuestion": "How did Total War, bombing, and defeat shatter daily life on the German home front?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Joseph Goebbels’s Sportpalast Speech (18 February 1943); German Passport Stamped \"J\" (April 1939); A Polish Forced Labourer’s Testimony (1944); A Berlin Mother on Bombing & Basements (1944)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: Germany and the occupied territories during the Second World War",
+        "stages": [
+          "Rationing, Black Market, Evacuations & Morale",
+          "Albert Speer & Total War Mobilisation",
+          "Women in War Factories & Forced Foreign Labour",
+          "Allied Area Bombing: Hamburg & Dresden",
+          "Final Defeat & Collapse in May 1945"
+        ],
+        "vocabulary": [
+          "Rationing",
+          "Black market",
+          "Evacuations",
+          "Albert Speer",
+          "Total War",
+          "Forced foreign labour",
+          "Area bombing"
+        ]
+      }
+    ]
+  },
+  "igcse_edexcel_medicine": {
+    "unitId": "igcse_edexcel_medicine",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "Changes in Medicine (c. 1848–c. 1948)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/02 • Option B2)",
+    "overarchingEnquiry": "How did medicine, surgery, and public health transform from miasma and cholera to penicillin and the NHS by 1948?",
+    "textbookPdf": "/pdfs/igcse_edexcel_medicine_textbook.pdf",
+    "workbookPdf": "/pdfs/igcse_edexcel_medicine_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Barriers to Progress, Miasma & Simpson’s Chloroform (1847–1860)",
+        "enquiryQuestion": "Why did miasma, pain, and sepsis hold surgery back before Simpson’s chloroform?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Royal Portrait of Queen Victoria (Franz Xaver Winterhalter); Dr John Hall Opposes Chloroform in the Crimean War (1854); Joseph Lister Reports His First Carbolic Acid Breakthrough in The Lancet (1867); Portrait of Dr Elizabeth Garrett Anderson (Britain’s First Female Doctor, 1865)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Progress in the mid-nineteenth century",
+        "stages": [
+          "Three Surgical Barriers & Early Anaesthetics",
+          "Simpson, Chloroform, Greener & Victoria",
+          "Joseph Lister & Carbolic Acid Antiseptics",
+          "Opposition to Joseph Lister’s Methods",
+          "Aseptic Operating Theatres & Women Doctors"
+        ],
+        "vocabulary": [
+          "Anaesthetics",
+          "Chloroform",
+          "Black Period of Surgery",
+          "Antiseptic surgery",
+          "Carbolic acid",
+          "Aseptic surgery",
+          "Autoclave"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
+        "enquiryQuestion": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Source A (Written Extract): Hospital Physician’s Testimony on Pre-Reform Voluntary Wards & Untrained Nurses (1848); Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854); Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858); Florence Nightingale, 'Notes on Hospitals' (1859)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Progress in the mid-nineteenth century",
+        "stages": [
+          "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850)",
+          "Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)",
+          "Notes on Nursing and Statistical Reform (1859)",
+          "The Pavilion Plan: Revolutionising Hospital Architecture (1860s)",
+          "Professional Nurse Training and Mary Seacole (1860–1890s)"
+        ],
+        "vocabulary": [
+          "Hospitalism",
+          "Scutari Barrack Hospital",
+          "Coxcomb (Polar Area Chart)",
+          "Pavilion Hospital Plan",
+          "Nightingale Training School (1860)"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854)",
+        "enquiryQuestion": "Why did John Snow’s 1854 cholera breakthrough face fierce resistance from officials?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Microscopic Examination of Polluted London Water (Dr Arthur Hassall, 1854); 1831 Contemporary Map Tracing Cholera’s March from India to Europe; Edwin Chadwick’s 1842 Sanitary Report Compares Life Expectancy; The Times Newspaper Attacks Edwin Chadwick’s Board of Health (1 August 1854)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: Progress in the mid-nineteenth century",
+        "stages": [
+          "Overcrowding & Back-to-Back Housing",
+          "Cholera Epidemics & Laissez-Faire Attitudes",
+          "Edwin Chadwick’s 1842 Sanitary Report",
+          "The 1848 Public Health Act & Its Limits",
+          "John Snow & the Broad Street Pump (1854)"
+        ],
+        "vocabulary": [
+          "Back-to-back housing",
+          "Cholera",
+          "Laissez-faire",
+          "Edwin Chadwick",
+          "1848 Public Health Act",
+          "Dirty Party",
+          "John Snow"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology (1861–1883)",
+        "enquiryQuestion": "How did Pasteur’s Germ Theory and Koch’s bacteriology overturn centuries of miasma?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Source A (Written Extract): Early Victorian Medical Textbook on \"Spontaneous Generation\" & Atmospheric Miasma (c.1852); Louis Pasteur, Address to the Sorbonne University, Paris (7 April 1864); Two Clashing Views in Britain — Dr Henry Charlton Bastian (1875) vs Physicist John Tyndall (1876); Robert Koch’s Solid Culture & Microscopic Plate of Tuberculosis Bacilli (1884)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Discovery and development, 1860–75",
+        "stages": [
+          "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s)",
+          "Louis Pasteur and the Germ Theory Breakthrough (1861)",
+          "British Medical Scepticism and John Tyndall (1867–1876)",
+          "Robert Koch: The Father of Modern Bacteriology (1876–1882)",
+          "Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)"
+        ],
+        "vocabulary": [
+          "Spontaneous Generation",
+          "Germ Theory (1861)",
+          "Agar Jelly",
+          "Aniline Dyes",
+          "Koch’s Postulates (1882)"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Joseph Lister, Carbolic Acid & the Surgical Revolution (1846–1890s)",
+        "enquiryQuestion": "Why did Joseph Lister’s carbolic acid antiseptics turn surgery into safer modern care?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Contemporary Medical Account of Pre-Anaesthetic Surgery under Robert Liston (c.1840s); Two Clashing Views on Chloroform Anaesthesia — Prof. James Young Simpson (1847) vs Dr John Hall (Crimea, 1854); John Eric Erichsen, Professor of Surgery, on \"Hospitalism\" and Post-Operative Mortality (1874); Source D (Surgical Engraving): Operating Under Joseph Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Discovery and development, 1860–75",
+        "stages": [
+          "Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846)",
+          "James Simpson and the Discovery of Chloroform (1847)",
+          "The Black Period of Surgery: Sepsis and Gangrene (1847–1865)",
+          "Joseph Lister and the Carbolic Acid Spray (1865–1870s)",
+          "From Antiseptic to Aseptic Surgery (1880s–1890s)"
+        ],
+        "vocabulary": [
+          "Chloroform (1847)",
+          "The \"Black Period\" of Surgery",
+          "Antiseptic Surgery",
+          "Aseptic Surgery",
+          "steam steriliser (1881)"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 3.1: Vaccines, Paul Ehrlich & Magic Bullets (1875–1909)",
+        "enquiryQuestion": "How did new vaccines and Paul Ehrlich’s magic bullets move medicine toward cures?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Microscopic Plate of Robert Koch’s Cholera Bacilli (W. Gummelt, 1897); Robert Koch’s Pure Tuberculosis Culture Plate (1882–1884); Louis Pasteur in His Laboratory Examining a Rabies Flask (Albert Edelfelt, 1885); Dr Henry Bastian Defends Spontaneous Generation in London (1872)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Accelerating change, 1875–1905",
+        "stages": [
+          "Louis Pasteur’s Germ Theory (1861)",
+          "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+          "New Vaccines & Acceptance in Britain",
+          "Paul Ehrlich & the First Magic Bullet",
+          "Why Germ Theory Was a Turning Point — & Its Limits"
+        ],
+        "vocabulary": [
+          "Germ Theory",
+          "Spontaneous generation",
+          "Swan-neck flask",
+          "Robert Koch",
+          "Agar",
+          "Paul Ehrlich",
+          "Magic bullets"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.2: Great Stink, Clean Water & the 1875 Public Health Act (1858–1905)",
+        "enquiryQuestion": "What finally forced Parliament to deliver clean water, sewers, and slum clearance by 1875?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Punch Cartoon: \"Faraday Giving His Card to Father Thames\" (21 July 1855); Opening of Crossness Main Drainage Works by the Prince of Wales (April 1865); Benjamin Disraeli’s \"Sanitas Sanitatum\" Speech in Manchester (3 April 1872); Extracts from the Compulsory Public Health Act (1875)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Accelerating change, 1875–1905",
+        "stages": [
+          "The Great Stink of London (1858)",
+          "Joseph Bazalgette’s London Sewer Network",
+          "Germ Theory & the 1867 Reform Act",
+          "The Compulsory 1875 Public Health Act",
+          "The End of Laissez-Faire & Turning Point"
+        ],
+        "vocabulary": [
+          "Great Stink",
+          "Joseph Bazalgette",
+          "Interceptor sewers",
+          "1867 Reform Act",
+          "1875 Public Health Act",
+          "Medical Officer of Health",
+          "Artisans’ Dwellings Act"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 4.1: Liberal Social Reforms (1906–14) & the Origins of Welfare (1900–1942)",
+        "enquiryQuestion": "Why did the Liberal government introduce school meals, pensions, and health insurance?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Seebohm Rowntree’s Poverty Survey of York (1901); British Soldiers Awaiting Medical Aid During the Boer War (Lance Calkin, 1900); Unemployed Shipbuilders on the Jarrow March to Westminster (October 1936); A Country Host Mother Recalls Wartime Evacuees Arriving in September 1939",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Government action and war, 1905–20",
+        "stages": [
+          "Booth, Rowntree & the Boer War Crisis",
+          "Liberal Reforms: School Meals & Pensions",
+          "The 1911 National Insurance Act & Its Limits",
+          "Impact of the Second World War on Welfare",
+          "The 1942 Beveridge Report & the Five Giants"
+        ],
+        "vocabulary": [
+          "Charles Booth",
+          "Seebohm Rowntree",
+          "Boer War fitness crisis",
+          "Liberal Social Reforms",
+          "Old Age Pensions Act",
+          "1911 National Insurance",
+          "Emergency Medical Service"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 4.2: WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays (1914–1918)",
+        "enquiryQuestion": "How did the Western Front drive rapid breakthroughs in mobile X-rays and the Thomas splint?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Source A (Photograph): Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916); From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916); From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917); Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\") on the Western Front (1914–1915)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Government action and war, 1905–20",
+        "stages": [
+          "Wound Debridement & Surgical Excision (1914–1918)",
+          "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
+          "The Thomas Splint Revolution (Dec 1915–1916)",
+          "Mobile X-Ray Units & Radiology (1914–1918)",
+          "Tactical Limits of Battlefield X-Rays (1914–1918)"
+        ],
+        "vocabulary": [
+          "Compound Fracture",
+          "Thomas Splint",
+          "Traction",
+          "Wound Debridement",
+          "Carrel-Dakin Method"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.3: WWI Blood Transfusions, Brain Surgery & Plastic Surgery (1914–1918)",
+        "enquiryQuestion": "How did blood storage, neurosurgery, and plastic surgery save thousands of soldiers by 1918?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Dr. Richard Lewisohn, Clinical Report on the Use of Sodium Citrate in Blood Transfusion (1915); Dr. Francis Peyton Rous and Dr. Joseph Turner, Research on Preserving Human Blood Cells (1916); From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917); From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Government action and war, 1905–20",
+        "stages": [
+          "Haemorrhagic Shock & Sodium Citrate (1914–1915)",
+          "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+          "Captain Oswald Robertson & The Cambrai Blood Depot (Nov 1917)",
+          "Harvey Cushing & Specialised Brain Surgery (1917–1918)",
+          "Harold Gillies & Plastic Reconstruction (1917–1918)"
+        ],
+        "vocabulary": [
+          "Sodium Citrate",
+          "Blood Depot",
+          "Harvey Cushing",
+          "Harold Gillies",
+          "Tubed Pedicle"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 5.1: Penicillin: Fleming, Florey, Chain & WWII Mass Production (1928–1945)",
+        "enquiryQuestion": "Why did penicillin need Florey, Chain, and Second World War funding to save millions?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Alexander Fleming’s Penicillium Culture Plate & Paper in the British Journal of Experimental Pathology (1928–1929); Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940); Howard Florey, Ernst Chain, and Norman Heatley, 'Further Observations on Penicillin', 'The Lancet' (16 August 1941); Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: Advances in medicine, surgery, and public health, 1920–48",
+        "stages": [
+          "Alexander Fleming’s Accidental Discovery (1928–1929)",
+          "Florey, Chain & The Oxford Team (1938–1940)",
+          "Mice Trials & The Tragic Case of Albert Alexander (1940–1941)",
+          "Peoria & US Industrial Mass Production (1941–1944)",
+          "D-Day Allied Victory & Post-War Penicillin (1944–1948)"
+        ],
+        "vocabulary": [
+          "Penicillin",
+          "Antibiotic",
+          "Freeze-Drying",
+          "Deep-Tank Fermentation",
+          "Antibiotic Resistance"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 5.2: Immunisation Campaigns & Founding of the NHS (1920–1948)",
+        "enquiryQuestion": "How did immunisation drives and Aneurin Bevan’s 1948 NHS reshape British health?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913); Gerhard Domagk, \"A Contribution to the Chemotherapy of Bacterial Infections\" (15 February 1935); Source C (Official Leaflet): UK Government Household Information Leaflet, \"The New National Health Service\" (July 1948); The Battle Over the NHS (1946–1948) — Aneurin Bevan vs The British Medical Association (BMA)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: Advances in medicine, surgery, and public health, 1920–48",
+        "stages": [
+          "Paul Ehrlich & Salvarsan 606 (1906–1909)",
+          "Gerhard Domagk & Prontosil (1932–1935)",
+          "Unequal Access & The Wartime Emergency Medical Service (1911–1945)",
+          "Aneurin Bevan & The Launch of the NHS (1945–1948)",
+          "Immunisation Campaigns & Universal Care by 1948 (1920–1948)"
+        ],
+        "vocabulary": [
+          "Magic Bullet",
+          "Salvarsan 606",
+          "Prontosil",
+          "National Health Service (NHS)",
+          "Emergency Medical Service",
+          "Immunisation",
+          "NHS"
+        ]
+      }
+    ]
+  },
+  "igcse_edexcel_usa": {
+    "unitId": "igcse_edexcel_usa",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "The USA (1918–1941)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/02 • Option A4)",
+    "overarchingEnquiry": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
+    "textbookPdf": "/pdfs/igcse_edexcel_usa_textbook.pdf",
+    "workbookPdf": "/pdfs/igcse_edexcel_usa_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The 1920s Economic Boom, Credit & Republican Policies",
+        "enquiryQuestion": "Why did the United States experience a booming consumer economy during the 1920s?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Sears, Roebuck Advertising Appeal (1922); President Coolidge’s Speech to Newspaper Editors (1925); Fordney-McCumber Tariff Act Rationale (1922); Rural Wife Receiving the Sears, Roebuck Catalogue (1923)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The Roaring Twenties",
+        "stages": [
+          "War Boost & Rich Raw Materials",
+          "Republican Laissez-Faire & Tariffs",
+          "Rugged Individualism & Big Business Confidence",
+          "Mass Advertising & Mail-Order Catalogues",
+          "Hire Purchase Credit & Consumer Spending"
+        ],
+        "vocabulary": [
+          "Laissez-faire",
+          "Fordney-McCumber tariff",
+          "Rugged individualism",
+          "Mass advertising",
+          "Mail-order catalogues",
+          "Hire purchase credit",
+          "Consumer spending"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Henry Ford, Mass Production & the Car Industry",
+        "enquiryQuestion": "How did Henry Ford’s moving assembly line transform American manufacturing and daily life?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Henry Ford’s Justification for the Model T (1922); Model T Advertising Campaign (1920); Motor Industry Share of US Raw Materials (1928); Suburban Mother on Owning a Family Model T (1926)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The Roaring Twenties",
+        "stages": [
+          "Henry Ford & the Model T Car",
+          "The Moving Assembly Line",
+          "Spin-Off Boom in Steel, Rubber, Glass & Oil",
+          "Road Building & Growing Suburbs",
+          "Five-Dollar Day vs Strict Anti-Union Control"
+        ],
+        "vocabulary": [
+          "Model T car",
+          "Standardisation",
+          "Moving assembly line",
+          "Spin-off boom",
+          "Road building",
+          "Suburbs",
+          "Five-dollar day"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Changing Role of Women, Flappers, Jazz & Cinema",
+        "enquiryQuestion": "How far did flappers, jazz, and Hollywood cinema transform women’s lives in the 1920s?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "April 1924 Radio Broadcast Listing (Indiana); Silent Movie Theatre Marquee (1920s); Charleston Dancers Outside the US Capitol (1920s); Young Chicago Typist on Flapper Freedom (1925)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The Roaring Twenties",
+        "stages": [
+          "The Jazz Age & Radio Revolution",
+          "Hollywood Cinema, Talkies & Sport Heroes",
+          "Women’s Vote, Jobs & Modern Appliances",
+          "Flappers & Defying Old Rules",
+          "Limits of Change: Rural Views & Lower Pay"
+        ],
+        "vocabulary": [
+          "Jazz Age",
+          "Radio",
+          "Talkies",
+          "Babe Ruth",
+          "Nineteenth Amendment",
+          "Flappers",
+          "Modern household appliances"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.1: Farmers, Old Industries & Black Americans Left Behind",
+        "enquiryQuestion": "Why did farmers, older industries, and Black Americans miss out on 1920s prosperity?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Iowa Wheat Farmer’s Letter on Falling Prices (1925); Appalachian Coal Miner’s Account (1925); Rural Farm Woman’s Laundry Chore (Archival Photo); US Income Distribution Summary (1929)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Increased social tensions in the 1920s",
+        "stages": [
+          "Overproduction & Falling Crop Prices",
+          "Farm Bankruptcies & Rural Exodus",
+          "Decline of Coal, Textiles & Railways",
+          "Unequal Wealth & Excluded Workers",
+          "Native Americans & Forgotten Communities"
+        ],
+        "vocabulary": [
+          "Overproduction",
+          "Falling crop prices",
+          "European competition",
+          "Farm bankruptcies",
+          "Traditional coal and textiles",
+          "Unequal wealth",
+          "Sharecroppers"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.2: Prohibition, Speakeasies & Organised Crime",
+        "enquiryQuestion": "Why did Prohibition fail to stop drinking and end up fuelling organised crime?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Seized Moonshine Still (1921); Chicago Resident’s Letter on Bribery and Speakeasies (1927); Chicago Police Raid on the Krazy Kat Speakeasy (1921); Al Capone Police Mugshot & Record (1930)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Increased social tensions in the 1920s",
+        "stages": [
+          "Eighteenth Amendment & Volstead Act",
+          "Bootleggers, Speakeasies & Moonshine",
+          "Corrupt Police & Failure of Agents",
+          "Al Capone & Gang Warfare",
+          "Capone Jailed & 1933 Repeal"
+        ],
+        "vocabulary": [
+          "Eighteenth Amendment",
+          "Volstead Act",
+          "Temperance groups",
+          "Bootleggers",
+          "Speakeasies",
+          "Moonshine",
+          "Al Capone"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.3: Red Scare, Ku Klux Klan & Immigration Quotas",
+        "enquiryQuestion": "What caused fierce intolerance toward immigrants, radicals, and Black Americans in the 1920s?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Bartolomeo Vanzetti & Nicola Sacco (1923); Vanzetti’s Last Statement Before Execution (1927); Protest Against the 1924 Immigration Quota; Black Migrant’s Letter From Chicago (1922)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Increased social tensions in the 1920s",
+        "stages": [
+          "Red Scare, Palmer Raids & Sacco and Vanzetti",
+          "Closing the Doors: 1921–24 Immigration Quotas",
+          "Ku Klux Klan Revival",
+          "Jim Crow, Lynching & the Great Migration North",
+          "The Monkey Trial (Scopes 1925)"
+        ],
+        "vocabulary": [
+          "Red Scare",
+          "Palmer Raids",
+          "Sacco and Vanzetti",
+          "Immigration quotas",
+          "Ku Klux Klan",
+          "Jim Crow segregation",
+          "Lynching"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 3.1: Wall Street Crash: Causes & Immediate Effects (1929)",
+        "enquiryQuestion": "What caused the 1929 Wall Street Crash, and why did it wreck banks so fast?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Economist Warning Against Overproduction (Spring 1929); New York Secretary’s Diary on Margin Buying (1929); Commerce Secretary & President Herbert Hoover (Archival Portrait); Trading Floor Clerk on Black Tuesday (29 October 1929)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The USA in Depression, 1929–33",
+        "stages": [
+          "Overproduction & Falling Farm Incomes",
+          "Speculation Fever & Buying on the Margin",
+          "Uneven Trade & Global Warning Signs",
+          "Black Thursday & Black Tuesday",
+          "Instant Collapse of Fortunes"
+        ],
+        "vocabulary": [
+          "Overproduction",
+          "Speculation fever",
+          "Buying on the margin",
+          "Inflated share prices",
+          "Black Thursday",
+          "Black Tuesday",
+          "Panic selling"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 3.2: Unemployment, Hoovervilles & the Dust Bowl",
+        "enquiryQuestion": "How did mass unemployment, Hoovervilles, and the Dust Bowl devastate ordinary Americans?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Relief Bureau Survey of Unemployment (Early 1933); Mother in a Chicago Breadline (1932); Black Sharecropper in Mississippi (1933); 1935 Archival Photograph of Dust Bowl Refugees",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The USA in Depression, 1929–33",
+        "stages": [
+          "Bank Collapses & Wiped-Out Savings",
+          "Breadlines, Hoovervilles & Rising Poverty",
+          "Hardship for Black Workers & Women",
+          "Dust Bowl Drought on the Great Plains",
+          "Okie Migration to California"
+        ],
+        "vocabulary": [
+          "Bank collapses",
+          "12 million unemployed",
+          "Breadlines",
+          "Hoovervilles",
+          "Hobos",
+          "Dust Bowl drought",
+          "Great Plains"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 3.3: Hoover, Bonus Marchers & the 1932 Election",
+        "enquiryQuestion": "Why did Franklin D. Roosevelt defeat Herbert Hoover so decisively in November 1932?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Hoover’s Defence of Rugged Individualism (1931); Economists’ Open Letter on Smoot-Hawley (May 1930); Crowds Outside the American Union Bank (1930); First World War Veteran at Anacostia Camp (July 1932)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The USA in Depression, 1929–33",
+        "stages": [
+          "Rugged Individualism & Voluntary Relief",
+          "Smoot-Hawley Tariff Backlash",
+          "RFC Loans & the Hoover Dam",
+          "Bonus Army March & MacArthur Crackdown",
+          "FDR’s Landslide Election Victory"
+        ],
+        "vocabulary": [
+          "Voluntary relief",
+          "Too-little-too-late",
+          "Reconstruction Finance Corporation",
+          "Hoover Dam",
+          "Smoot-Hawley tariff",
+          "Bonus Army march",
+          "MacArthur crackdown"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 4.1: Hundred Days & First New Deal (AAA, CCC, NRA, TVA)",
+        "enquiryQuestion": "How did Roosevelt’s Hundred Days and alphabet agencies restore hope in 1933–34?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Roosevelt’s First Fireside Chat (12 March 1933); CCC Recruit Writing Home to Ohio (1934); Sharecropper Family on the AAA (1934); NRA Blue Eagle Emblem (1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Roosevelt and the New Deal, 1933–41",
+        "stages": [
+          "Fireside Chats & Emergency Banking Act",
+          "CCC & AAA: Work & Farm Rescue",
+          "NRA Codes & PWA Public Building",
+          "The Tennessee Valley Authority (TVA)",
+          "Relief, Recovery & Reform Aims"
+        ],
+        "vocabulary": [
+          "Fireside chats",
+          "Bank Holiday",
+          "Emergency Banking Act",
+          "CCC",
+          "AAA",
+          "NRA",
+          "PWA"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 4.2: Second New Deal, WPA, Social Security & Recovery (1935–41)",
+        "enquiryQuestion": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "US Unemployment Statistics (1929–1941); Mary McLeod Bethune on Black New Deal Gains (1936); Female Office Worker on Lower NRA Codes (1934); Navajo Council Member on the Indian New Deal (1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Roosevelt and the New Deal, 1933–41",
+        "stages": [
+          "Job Gains vs 1937 Recession & Slow Farms",
+          "Women & African Americans: Mixed Impact",
+          "Native Americans & Industrial Unions",
+          "Lend-Lease & Wartime Factory Orders",
+          "Second World War Ends the Depression"
+        ],
+        "vocabulary": [
+          "1937 recession",
+          "Slow farm recovery",
+          "Indian Reorganization Act",
+          "Industrial unions",
+          "Lend-Lease",
+          "War production",
+          "Second World War"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 5.1: Critics & Limits: Supreme Court, Long, Coughlin & Townsend",
+        "enquiryQuestion": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Retired Widow Receiving Early Social Security (1940); Flint Sit-Down Striker on the Wagner Act (1937); American Liberty League Critique (1935); Huey Long’s “Share Our Wealth” Appeal (1935)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: Opposition to the New Deal",
+        "stages": [
+          "WPA Jobs, Wagner Act & Social Security",
+          "Trade Unions & the Flint Sit-Down Strike",
+          "Opposition from Republicans & Big Business",
+          "Huey Long & Father Coughlin",
+          "Supreme Court & Court-Packing Plan"
+        ],
+        "vocabulary": [
+          "WPA",
+          "Wagner Act",
+          "Social Security Act",
+          "Huey Long",
+          "Father Coughlin",
+          "Schechter case",
+          "Court-packing plan"
+        ]
+      }
+    ]
+  },
+  "igcse_edexcel_ussr": {
+    "unitId": "igcse_edexcel_ussr",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "Dictatorship & Conflict in the USSR (1924–1953)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/01 • Option 5)",
+    "overarchingEnquiry": "How did Stalin transform the Soviet Union through dictatorship, industrialisation, terror, and total war by 1953?",
+    "textbookPdf": "/pdfs/igcse_edexcel_ussr_textbook.pdf",
+    "workbookPdf": "/pdfs/igcse_edexcel_ussr_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Lenin’s Death, Testament & Rival Leaders (1924)",
+        "enquiryQuestion": "Why was the Soviet leadership struggle so bitterly contested after Lenin’s death in 1924?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Stalin and Lenin at Gorki (September 1922); Extract from Lenin’s Testament (December 1922–January 1923); Young Communist Factory Worker on “Socialism in One Country” (1925); Nikolai Bukharin’s Warning Against Rapid Force (1928)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The leadership struggle, 1924–29",
+        "stages": [
+          "Lenin’s Testament & the Funeral Trick",
+          "Stalin’s Power as General Secretary",
+          "Socialism in One Country vs Permanent Revolution",
+          "Defeating Trotsky, Zinoviev & Kamenev",
+          "Removing Bukharin & Total Politburo Control"
+        ],
+        "vocabulary": [
+          "Lenin’s Testament",
+          "General Secretary",
+          "Lenin Enrolment",
+          "Socialism in One Country",
+          "Permanent Revolution",
+          "Politburo",
+          "United Opposition"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Stalin’s Victory Over His Rivals (1924–29)",
+        "enquiryQuestion": "How did Stalin defeat Trotsky, Kamenev, Zinoviev, and Bukharin by 1929?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Vladimir Lenin and Joseph Stalin at Gorki (1922); Extracts from Lenin’s Secret Political Testament (December 1922 – January 1923); Stalin’s Speech Defending “Socialism in One Country” (December 1924); Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The leadership struggle, 1924–29",
+        "stages": [
+          "Lenin’s Death & His Suppressed Testament",
+          "Stalin vs His Rivals: Strengths & Weaknesses",
+          "Isolating Trotsky: Permanent Revolution vs One Country",
+          "Crushing the United Opposition",
+          "Defeating Bukharin & Stalin’s Emergence as Leader"
+        ],
+        "vocabulary": [
+          "struggle for power",
+          "General Secretary",
+          "Lenin’s Testament",
+          "Socialism in One Country",
+          "United Opposition",
+          "emergence",
+          "Troika"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 2.1: Collectivisation, Kulaks, Kolkhoz & the Great Famine",
+        "enquiryQuestion": "Why did forced collectivisation lead to dekulakisation and the Great Famine?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "“No Place for Priests and Kulaks!” Collectivisation Poster (1930s); Stalin’s “Dizzy with Success” Article (March 1930); Ukrainian Survivor’s Account of Grain Seizures (1932–33); British Journalist Gareth Jones on the Soviet Famine (1933)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Five-Year Plans and collectivisation",
+        "stages": [
+          "Why Stalin Forced Collectivisation",
+          "Dekulakisation & Terror in the Villages",
+          "Kolkhoz Collective Farms & Peasant Resistance",
+          "The Holodomor & Catastrophic Soviet Famine",
+          "Collectivisation’s Economic & Human Legacy"
+        ],
+        "vocabulary": [
+          "Grain crisis",
+          "Collectivisation",
+          "Kolkhoz",
+          "Dekulakisation",
+          "Motor Tractor Stations",
+          "Holodomor",
+          "Law of Spikelets"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.2: Gosplan, Five-Year Plans & Stakhanovites (1928–41)",
+        "enquiryQuestion": "How successful were Gosplan’s Five-Year Plans in industrialising the USSR?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Joseph Stalin’s Warning to Factory Managers (February 1931); “Stakhanovites of Socialist Production” Painting by Tikhov (1930s); Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s); American Volunteer John Scott Describing Magnitogorsk Blast Furnaces (1932)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: Five-Year Plans and collectivisation",
+        "stages": [
+          "Reasons for Stalin’s Rapid Industrialisation Drive",
+          "Gosplan & the Three Five-Year Plans",
+          "Spectacular Industrial Successes",
+          "Failures, Botched Quality & Forced Labour",
+          "The Stakhanovite Movement & Piece-Rate Pressure"
+        ],
+        "vocabulary": [
+          "industrialisation",
+          "Gosplan",
+          "Five-Year Plans",
+          "successes and failures",
+          "Stakhanovite Movement",
+          "Magnitogorsk",
+          "Stakhanovites"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 3.1: Kirov Murder, Great Purges, Show Trials, NKVD & Gulags",
+        "enquiryQuestion": "Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Bukharin’s Final Plea at the 1938 Show Trial; Stalin & Nikolai Yezhov at the Volga Dam (April 1937); Family Waiting Outside a Leningrad Prison Gate (1937); NKVD Secret Order No. 00447 Arrest Quotas (July 1937)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Purges, show trials, and cult of Stalin",
+        "stages": [
+          "Kirov’s Assassination & the Great Terror Begins",
+          "Moscow Show Trials & Old Bolsheviks",
+          "Purge of the Red Army",
+          "Yezhov, NKVD Arrests & Everyday Suspicion",
+          "Forced Labour Inside the Gulag System"
+        ],
+        "vocabulary": [
+          "Sergei Kirov",
+          "Great Purges",
+          "Moscow Show Trials",
+          "Old Bolsheviks",
+          "Marshal Tukhachevsky",
+          "NKVD",
+          "Nikolai Yezhov"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 3.2: Cult of Stalin, Censorship & Rewriting History",
+        "enquiryQuestion": "How did the Cult of Stalin, censorship, and rewriting history sustain dictatorship?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Planned Architectural Model of the Palace of Soviets (1930s); Rules of Socialist Realism at the First Congress of Soviet Writers (1934); Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s); Article 125 & Article 126 of the New Constitution of the USSR (1936)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: Purges, show trials, and cult of Stalin",
+        "stages": [
+          "Propaganda, Censorship & Control of the Media",
+          "Official Culture & Socialist Realism",
+          "Control over Religion: Churches, Mosques & Atheism",
+          "The New Constitution of 1936: Paper Democracy",
+          "The Cult of Stalin: Building a Secular God"
+        ],
+        "vocabulary": [
+          "propaganda",
+          "censorship",
+          "official culture",
+          "socialist realism",
+          "religion",
+          "New Constitution of 1936",
+          "Cult of Stalin"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 4.1: Living & Working Conditions: Towns vs Countryside",
+        "enquiryQuestion": "Did daily living and working conditions improve in towns or countryside by 1941?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Soviet Bilingual Identity and Residence Booklet (Post-War Example of the 1932 Passport Regime); Soviet Constructivist Workers’ Club Exterior (1930s); Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s); Resident’s Account of Life Inside a Moscow Kommunalka (Mid-1930s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Life in the Soviet Union, 1924–41",
+        "stages": [
+          "Living Conditions in Booming Soviet Towns",
+          "Working Conditions, Discipline & Internal Passports",
+          "Living & Working Conditions in the Countryside",
+          "Sharp Inequality Among Soviet Social Groups",
+          "Genuine Gains: Metro Palaces, Health & Welfare"
+        ],
+        "vocabulary": [
+          "living",
+          "working conditions",
+          "towns",
+          "countryside",
+          "social groups",
+          "kommunalki",
+          "internal passport"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 4.2: Education, Youth & Rewriting the Past (1924–41)",
+        "enquiryQuestion": "How did Stalin use schools, textbooks, and youth groups to shape a loyal generation?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Joseph Stalin Carrying Daughter Svetlana (1935); Soviet Adult & Youth Literacy Propaganda Poster (Interwar Era); Extracts from Stalin’s Short Course Party History (1938); Moscow Student Nina Lugovskaya’s Secret Diary Entry (Mid-1930s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Life in the Soviet Union, 1924–41",
+        "stages": [
+          "Strict Discipline, Exams & Political Schools",
+          "Pioneers, Komsomol & Pavlik Morozov",
+          "Rewriting History & the 1938 Short Course",
+          "Everyday Conformity, Private Doubts & Survival",
+          "Synthesis: How Stalin’s Dictatorship Held Together"
+        ],
+        "vocabulary": [
+          "Young Pioneers",
+          "Komsomol",
+          "Pavlik Morozov",
+          "Short Course",
+          "rewriting history",
+          "Stalin’s dictatorship"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 4.3: Women, Family Life, Religion & Ethnic Minorities",
+        "enquiryQuestion": "How did Stalin’s policies reshape women’s lives, religious faith, and ethnic minorities?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Extracts from the Decree Protecting Motherhood and Childhood (27 June 1936); Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935); Working Mother’s Complaint Printed in Rabotnitsa Magazine (Late 1930s); Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: Life in the Soviet Union, 1924–41",
+        "stages": [
+          "The “Great Retreat” & 1936 Family Code",
+          "Women’s Employment & the “Double Burden”",
+          "The Political Position of Women",
+          "From National Tolerance to Russification & Purges",
+          "Ethnic Operations & Mass Borderland Deportations"
+        ],
+        "vocabulary": [
+          "family life",
+          "employment",
+          "political position of women",
+          "persecution of ethnic minorities",
+          "Double burden",
+          "Koreans",
+          "Great Retreat"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 5.1: German Invasion & the Great Patriotic War (1941–42)",
+        "enquiryQuestion": "How did the Soviet Union survive the shock of Germany’s June 1941 invasion?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Allied Conference at Tehran (November 1943); Siege of Leningrad Diary (Tanya Savicheva, 1941–42); Factory Evacuation Worker’s Memory (Urals, Autumn 1941); German Soldier’s Letter Outside Moscow (November 1941)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The Second World War and after, 1941–53",
+        "stages": [
+          "From the Nazi–Soviet Pact to Surprise Attack",
+          "Territorial Losses & the Siege of Leningrad",
+          "Evacuating Factories East of the Urals",
+          "Russian Winter & the Defence of Moscow",
+          "Patriotism & the Great Patriotic War"
+        ],
+        "vocabulary": [
+          "Operation Barbarossa",
+          "Nazi–Soviet Pact",
+          "Great Patriotic War",
+          "Siege of Leningrad",
+          "Ural Mountains",
+          "T-34 tank",
+          "Georgy Zhukov"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 5.2: Stalingrad, Total War & Soviet Victory (1942–45)",
+        "enquiryQuestion": "Why did Stalingrad and Soviet total war production turn defeat into victory by 1945?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Soviet Sniper’s Account of Stalingrad (Autumn 1942); Order No. 227 (“Not One Step Back”, 28 July 1942); Ural Tank Factory Woman Welder’s Memoir (1943); Marshal Zhukov on Lend-Lease Trucks (Post-War Reflection)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The Second World War and after, 1941–53",
+        "stages": [
+          "The Battle of Stalingrad",
+          "Total War & Women’s Labour",
+          "Allied Lend-Lease & the Western Front",
+          "Kursk to the Fall of Berlin",
+          "The Human Cost of Victory"
+        ],
+        "vocabulary": [
+          "Stalingrad",
+          "Operation Uranus",
+          "Sixth Army",
+          "Total war",
+          "Lend-Lease aid",
+          "Kursk",
+          "D-Day"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 5.3: Post-War Reconstruction, Control & Stalin’s Death (1945–53)",
+        "enquiryQuestion": "Why did victory in 1945 bring renewed repression rather than freedom before Stalin’s death?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Stalin’s Bolshoi Theatre Election Speech (9 February 1946); US–Soviet Potsdam Tension (July 1945); Repatriated Soldier’s Account (1946); Zhdanov Attack on Anna Akhmatova (August 1946)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The Second World War and after, 1941–53",
+        "stages": [
+          "The Fourth Five-Year Plan & Heavy Recovery",
+          "Superpower Security & the Atomic Bomb",
+          "Returning Prisoners & Gulag Expansion",
+          "Zhdanovshchina & Late Stalin Purges",
+          "The Death of Stalin"
+        ],
+        "vocabulary": [
+          "Fourth Five-Year Plan",
+          "1946–47 famine",
+          "Atomic bomb",
+          "Igor Kurchatov",
+          "Zhdanovshchina",
+          "Leningrad Affair",
+          "Doctors’ Plot"
+        ]
+      }
+    ]
+  },
+  "igcse_edexcel_ww1": {
+    "unitId": "igcse_edexcel_ww1",
+    "yearGroup": "IGCSE (Years 10–11)",
+    "keyStage": "IGCSE",
+    "title": "The Origins & Course of the First World War (1905–1918)",
+    "subtitle": "Pearson Edexcel International GCSE History (4HI1/02 • Option A1)",
+    "overarchingEnquiry": "How did European rivalries ignite the First World War in 1914 and lead to Germany’s defeat by November 1918?",
+    "textbookPdf": "/pdfs/igcse_edexcel_ww1_textbook.pdf",
+    "workbookPdf": "/pdfs/igcse_edexcel_ww1_pupil_workbook.pdf",
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: The Alliance System: Triple Alliance & Triple Entente (1905–14)",
+        "enquiryQuestion": "How did rival European alliances turn regional quarrels into continental danger by 1914?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Jean-Jacques Henner, \"L’Alsace. Elle attend\" (\"Alsace: She Waits\", 1871); Sir Eyre Crowe’s Foreign Office Memorandum on Britain and Germany (1 January 1907); Terms of the Franco-Russian Military Convention (August 1892, ratified 1894); Kaiser Wilhelm II Complains of Encirclement (July 1908)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The alliance system and international rivalry, 1905–14",
+        "stages": [
+          "The Triple Alliance & Franco-Russian Pact",
+          "Ending Splendid Isolation & the Entente Cordiale",
+          "The Anglo-Russian Agreement & Triple Entente",
+          "Fear of Encirclement & Mutual Suspicion",
+          "How Alliances Turned Local Crises Global"
+        ],
+        "vocabulary": [
+          "Alliance System",
+          "Triple Alliance",
+          "Franco-Russian Alliance",
+          "Splendid Isolation",
+          "Entente Cordiale",
+          "Triple Entente",
+          "Encirclement"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Imperial Rivalry & the Anglo-German Naval Race (1905–14)",
+        "enquiryQuestion": "Why did imperial rivalry and Dreadnought battleships poison Anglo-German relations by 1914?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Kaiser Wilhelm II Demands \"A Place in the Sun\" (Hamburg, June 1901); Bismarck Presiding Over the Berlin West Africa Conference (1884); Admiral Tirpitz Defends the German Naval Laws (Memoirs, 1919); British Admiralty Argument for Eight Dreadnoughts (1909)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 1: The alliance system and international rivalry, 1905–14",
+        "stages": [
+          "Kaiser Wilhelm II & Weltpolitik",
+          "Colonial Tensions & Imperial Competition",
+          "Admiral Tirpitz & the German Naval Laws",
+          "HMS Dreadnought & the Anglo-German Naval Race",
+          "European Rearmament on Land & Sea"
+        ],
+        "vocabulary": [
+          "Weltpolitik",
+          "German Naval Laws",
+          "Admiral Tirpitz",
+          "HMS Dreadnought",
+          "Anglo-German naval race",
+          "Rearmament",
+          "Risk Theory"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 2.1: Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13)",
+        "enquiryQuestion": "How did the Moroccan crises, Bosnian annexation, and Balkan Wars raise war tension?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "French Diplomat Watches the 1906 Algeciras Conference; David Lloyd George’s Mansion House Speech (21 July 1911); Serbian Prime Minister Nikola Pašić After the Balkan Wars (1913); Leonard Raven-Hill, \"The Boiling Point\" (Punch, 2 October 1912)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: The growth of tension in Europe, 1905–14",
+        "stages": [
+          "First Moroccan Crisis: Tangier & Algeciras",
+          "Second Moroccan Crisis: The Agadir Gunboat",
+          "The Bosnian Crisis: Austria Annexes Bosnia",
+          "First & Second Balkan Wars",
+          "Impact on International Relations by 1914"
+        ],
+        "vocabulary": [
+          "Moroccan Crises",
+          "Tangier",
+          "Algeciras",
+          "Agadir",
+          "Bosnian Crisis",
+          "Balkan Wars",
+          "Slav nationalism"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 2.2: Sarajevo Assassination & the July Crisis (1914)",
+        "enquiryQuestion": "How did the Sarajevo assassination spiral through the July Crisis into world war?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "The Black Hand Constitution & Oath (Belgrade, 1911); Serbia’s Official Reply to the Austrian Ultimatum (25 July 1914); F. H. Townsend, \"Bravo, Belgium!\" (Punch, 12 August 1914); German Chancellor Bethmann-Hollweg Meets the British Ambassador (4 August 1914)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 2: The growth of tension in Europe, 1905–14",
+        "stages": [
+          "Sarajevo: Assassination of Franz Ferdinand",
+          "The German Blank Cheque & Austrian Ultimatum",
+          "Mobilisation & Germany’s Two-Front Gamble",
+          "The Schlieffen Plan & Neutral Belgium",
+          "Britain’s Entry & Responsibility for War (4 Aug 1914)"
+        ],
+        "vocabulary": [
+          "Black Hand",
+          "Gavrilo Princip",
+          "July Crisis",
+          "Blank Cheque",
+          "Ultimatum",
+          "Mobilisation",
+          "Schlieffen Plan"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 3.1: Schlieffen Plan, Belgian Resistance, Marne & Stalemate (1914)",
+        "enquiryQuestion": "Why did Germany’s Schlieffen Plan fail and lock Europe inside trench stalemate?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Ruin of Leuven University Library (August 1914); British Volunteers Enlisting at a Racecourse (1914); Belgian Nurse’s Letter From Liège (August 1914); Helmuth von Moltke’s Message to the Kaiser (September 1914)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 3: The Schlieffen Plan and outbreak of war",
+        "stages": [
+          "Schlieffen Plan Assumptions",
+          "Belgian Resistance & the BEF",
+          "Russian Rapid Mobilisation",
+          "Battle of the Marne & Retreat to the Aisne",
+          "Race to the Sea & Stalemate"
+        ],
+        "vocabulary": [
+          "Schlieffen Plan",
+          "Two-front war",
+          "Belgian resistance",
+          "BEF",
+          "Mobilisation",
+          "Battle of the Marne",
+          "Race to the Sea"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 4.1: Trench Life, Conditions & Industrial Weapons (1914–17)",
+        "enquiryQuestion": "How did trench design and deadly new weapons shape daily survival on the Western Front?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Private’s Letter on Rats and Trench Foot (Winter 1915); British War Office Order on Barbed Wire & Machine Guns (1915); Nurse’s Account of Mustard Gas Victims (1917); German Soldier’s Warning on Poison Gas Winds (1915)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: The course of the war on land and sea",
+        "stages": [
+          "Trench System Design & No-Man’s-Land",
+          "Mud, Rats, Lice & Trench Foot",
+          "Machine Guns, Wire & Heavy Artillery",
+          "Poison Gas & Flamethrowers",
+          "Tanks, Aircraft & Limited Breakthroughs"
+        ],
+        "vocabulary": [
+          "Trench system",
+          "No-man’s-land",
+          "Trench foot",
+          "Machine gun",
+          "Heavy artillery",
+          "Poison gas",
+          "Flamethrower"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 4.2: Attrition Battles: Verdun, the Somme & Passchendaele (1916–17)",
+        "enquiryQuestion": "Why did Verdun, the Somme, and Passchendaele cost hundreds of thousands for tiny gains?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "French Soldier’s Account of the Sacred Way at Verdun (1916); Private’s Diary From the First Day on the Somme (1 July 1916); Field Marshal Haig’s Diary Defending the Somme (1916); British Artillerymen Hauling a Gun at Passchendaele (1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: The course of the war on land and sea",
+        "stages": [
+          "Verdun: Bleeding France White",
+          "The Battle of the Somme: Haig & First Day",
+          "Creeping Barrage, Tanks & Somme Verdict",
+          "Passchendaele: Third Ypres in Flooded Mud",
+          "Price of Attrition & Remembering the Dead"
+        ],
+        "vocabulary": [
+          "Attrition",
+          "Verdun",
+          "Erich von Falkenhayn",
+          "Sir Douglas Haig",
+          "Battle of the Somme",
+          "Creeping barrage",
+          "Passchendaele"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 4.3: War at Sea: Jutland, U-Boats & the Convoy System (1914–18)",
+        "enquiryQuestion": "How did Jutland, U-boat warfare, and the convoy system decide control of the seas?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Royal Navy Seaman’s Account of Jutland (June 1916); British Newspaper Headline vs Real Outcome (June 1916); Lusitania Survivor’s Testimony (May 1915); German Admiral’s Argument for U-Boats (January 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 4: The course of the war on land and sea",
+        "stages": [
+          "The British Naval Blockade",
+          "Battle of Jutland: Tactical Draw vs Strategic Control",
+          "German U-Boats & Sinking of the Lusitania",
+          "Unrestricted Submarine Warfare",
+          "The Allied Convoy System"
+        ],
+        "vocabulary": [
+          "British naval blockade",
+          "Battle of Jutland",
+          "Strategic sea control",
+          "German U-boats",
+          "Lusitania",
+          "Unrestricted warfare",
+          "Allied convoy system"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 5.1: German Home Front, Blockade & Turnip Winter (1916–18)",
+        "enquiryQuestion": "How severely did the Allied blockade and Turnip Winter weaken Germany’s home front?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "German Weekly Urban Food Rations (1918); Berlin Mother’s Diary During the Turnip Winter (January 1917); German Medical Officer’s Report on Blockade Deaths (1918); Berlin Munitions Striker’s Leaflet (January 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The defeat of Germany",
+        "stages": [
+          "Allied Naval Blockade & Severe Civilian Hunger",
+          "The Turnip Winter & Ersatz Food",
+          "Coal Shortages & Rising Civilian Deaths",
+          "Wartime Strikes & Spanish Flu",
+          "Crumbling Trust in Kaiser Wilhelm II"
+        ],
+        "vocabulary": [
+          "Allied naval blockade",
+          "Turnip Winter",
+          "Ersatz food",
+          "Coal shortages",
+          "Civilian deaths",
+          "Wartime strikes",
+          "Spanish flu"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 5.2: Russian Withdrawal & US Entry into the War (1917–18)",
+        "enquiryQuestion": "Why did US entry outweigh Russia’s withdrawal as a decisive turning point in 1917–18?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "Lenin’s Bolshevik Decree on Peace (8 November 1917); British War Cabinet Memo on US Financial Aid (Spring 1917); Text of the Zimmermann Telegram (16 January 1917); President Woodrow Wilson Asking Congress to Declare War (2 April 1917)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The defeat of Germany",
+        "stages": [
+          "Consequences of the Bolshevik Revolution",
+          "The Harsh Treaty of Brest-Litovsk",
+          "Why the USA Entered the War: U-Boats & Zimmermann",
+          "Impact of US Entry: Finance, Supplies & Manpower",
+          "The Strategic Race Between East and West"
+        ],
+        "vocabulary": [
+          "Bolshevik Revolution",
+          "Treaty of Brest-Litovsk",
+          "Unrestricted submarine warfare",
+          "Zimmermann Telegram",
+          "Woodrow Wilson",
+          "Doughboys",
+          "Allied morale"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 5.3: Spring Offensive & Allied Hundred Days (1918)",
+        "enquiryQuestion": "How did Germany’s Spring Offensive stall before the Hundred Days smashed its lines?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "German Infantryman Looting a Captured British Depot (April 1918); Ludendorff on the “Black Day” at Amiens (8 August 1918); Marshal Ferdinand Foch’s Combined-Arms Order (August 1918); British Tank Crew Log at Amiens (August 1918)",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The defeat of Germany",
+        "stages": [
+          "Germany’s Gamble Using Eastern Troops",
+          "Early Breakthroughs & Overstretched Bulges",
+          "Exhausted Supplies & American Reinforcements",
+          "Allied Hundred Days: Tanks, Aircraft & Artillery",
+          "Breaching the Hindenburg Line"
+        ],
+        "vocabulary": [
+          "Spring Offensive",
+          "Stormtroopers",
+          "Operation Michael",
+          "Second Battle of the Marne",
+          "Allied Hundred Days",
+          "Ferdinand Foch",
+          "Hindenburg Line"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 5.4: Kiel Mutiny, Abdication & Armistice (November 1918)",
+        "enquiryQuestion": "Why did Germany collapse politically and sign the Armistice on 11 November 1918?",
+        "disciplinaryFocus": "Edexcel International GCSE 4HI1: Q(a) Impression / Features (6m) • Q(b) Effects / Explanation (8m) • Q(c) Judgement Essay (16m)",
+        "sources": "German Sailor’s Account of the Kiel Mutiny (November 1918); Official Abdication Notice in Berlin Newspaper (9 November 1918); Main Military Terms of the Compiègne Armistice (11 November 1918); Allied Soldier Remembering 11 a.m., 11 November 1918",
+        "keyFigure": "Historical Actors",
+        "figureRole": "Key Individual",
+        "thematicStrand": "Key Topic 5: The defeat of Germany",
+        "stages": [
+          "Collapse of Bulgaria, Ottomans & Austria-Hungary",
+          "The Kiel Mutiny & Nationwide Revolution",
+          "Abdication of Kaiser Wilhelm II",
+          "Armistice Signed at Compiègne",
+          "Silence, Grief & the End of the First World War"
+        ],
+        "vocabulary": [
+          "Bulgaria & Ottoman collapse",
+          "Austria-Hungary",
+          "Kiel Mutiny",
+          "Nationwide revolution",
+          "Abdication",
+          "Philipp Scheidemann",
+          "Compiègne"
+        ]
+      }
+    ]
   }
 };

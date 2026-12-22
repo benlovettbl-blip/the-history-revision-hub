@@ -550,7 +550,37 @@
           "desc": "Shoppers no longer waited years to save full cash.",
           "connective": "No businessman drove this boom faster than Henry Ford.",
           "prose_hash": "477d867696",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Shoppers no longer waited years to save full cash. <strong>Hire purchase credit</strong> let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.</p>\n<p><span class=\"para-ref\">[5.2]</span> Rising <strong>consumer spending</strong> powered factories to hire more staff, keeping the boom spinning upward. Yet beneath easy loans hid real danger: families piled up debt assuming good wages would last forever.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Shoppers no longer waited years to save full cash. <strong>Hire purchase credit</strong> let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929.</p>\n<p><span class=\"para-ref\">[5.2]</span> Rising <strong>consumer spending</strong> powered factories to hire more staff, keeping the boom spinning upward. Yet beneath easy loans hid real danger: families piled up debt assuming good wages would last forever.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Engines of Prosperity",
+            "title": "Four Pillars of the 1920s Economic Boom",
+            "cards": [
+              {
+                "badge": "1914–1922 · Resources",
+                "title": "War Profits and Raw Materials",
+                "summary": "Wartime sales made New York the top lender while coal, oil, and electric power drove unbombed factories."
+              },
+              {
+                "badge": "1921–1929 · Policy",
+                "title": "Laissez-Faire and Protective Tariffs",
+                "summary": "Presidents Harding, Coolidge, and Hoover cut income taxes and used the 1922 Fordney-McCumber tariff to shield firms."
+              },
+              {
+                "badge": "1920–1929 · Demand",
+                "title": "Advertising and Mail-Order Catalogues",
+                "summary": "Magazine, billboard, and radio adverts created urgent consumer demand while Sears, Roebuck catalogues reached distant rural doorsteps."
+              },
+              {
+                "badge": "1922–1929 · Credit",
+                "title": "Hire Purchase and Rising Spending",
+                "summary": "Hire purchase credit funded nearly three-quarters of cars and radios, boosting hiring while building household debt."
+              }
+            ],
+            "discussion_prompt": "Which single pillar did most to power the 1920s boom, and why did hire purchase also create danger?",
+            "prose_hash": "7adeb06ec174"
+          }
         }
       ],
       "workbook_stages": [
@@ -1859,7 +1889,32 @@
           "desc": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state.",
           "connective": "Yet inside Ford’s own factory walls, high pay came with a harsh catch.",
           "prose_hash": "377525dc88",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Muddy country tracks could not carry millions of cars, forcing huge federally aided <strong>road building</strong> projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts.</p>\n<p><span class=\"para-ref\">[4.2]</span> Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green <strong>suburbs</strong> lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Muddy country tracks could not carry millions of cars, forcing huge federally aided <strong>road building</strong> projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts.</p>\n<p><span class=\"para-ref\">[4.2]</span> Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green <strong>suburbs</strong> lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "stage",
+            "eyebrow": "Assembly Line Impact",
+            "title": "How Henry Ford Reshaped Industry and Daily Life",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Faster Production and Slashed Prices",
+                "detail": "Ford's Highland Park assembly line cut build time to ninety-three minutes, slashing Model T prices under $300."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Spin-Off Boom Across Linked Industries",
+                "detail": "Car demand boosted steel, rubber, glass, and oil until one in five Americans depended on motor wages."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Paved Highways and Commuting Suburbs",
+                "detail": "Federally aided highways linked farms to towns while commuting fuelled green suburbs, house builders, and drive-in diners."
+              }
+            ],
+            "discussion_prompt": "Did Ford's moving assembly line change America more through cheaper cars or through the spin-off jobs and suburbs it created?",
+            "prose_hash": "377525dc880d"
+          }
         },
         {
           "id": "igcse_edexcel_usa_l2_b5",
@@ -3197,7 +3252,42 @@
           "desc": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful.",
           "connective": "Moral panic over jazz and wild nights fed one giant national ban.",
           "prose_hash": "497c2d86bb",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Millions outside big cities held firm <strong>traditional rural views</strong>, condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even in cities, <strong>working women</strong> faced stark <strong>lower wages</strong> than men doing the same job, few top leadership posts, and pressure to quit upon marrying. Political power stayed overwhelmingly male despite the 1920 vote.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Millions outside big cities held firm <strong>traditional rural views</strong>, condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores.</p>\n<p><span class=\"para-ref\">[5.2]</span> Even in cities, <strong>working women</strong> faced stark <strong>lower wages</strong> than men doing the same job, few top leadership posts, and pressure to quit upon marrying. Political power stayed overwhelmingly male despite the 1920 vote.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Freedom Versus Limits",
+            "title": "How Far Women's Lives Changed in the 1920s",
+            "sides": {
+              "a": "Urban Liberation and Flapper Culture",
+              "b": "Rural Traditions and Workplace Barriers"
+            },
+            "rows": [
+              {
+                "criterion": "Work and Wages",
+                "a": "Expanding offices, shops, and telephone exchanges opened millions of paid jobs giving young single women independent wages.",
+                "b": "Working women faced lower wages than men, few leadership posts, and strong pressure to quit upon marrying."
+              },
+              {
+                "criterion": "Home and Chores",
+                "a": "Middle-class households bought electric irons, washers, and vacuum cleaners that cut hours of heavy daily domestic chores.",
+                "b": "Most rural farm wives lacked electricity, running water, or appliances and still worked exhausting dawn-to-dusk household chores."
+              },
+              {
+                "criterion": "Style and Culture",
+                "a": "Wealthier urban flappers wore knee-length dresses and short bobs, drove cars, smoked publicly, and danced to jazz.",
+                "b": "Millions outside big cities held traditional rural views, condemning jazz, short skirts, and late nights as sinful."
+              },
+              {
+                "criterion": "Politics and Marriage",
+                "a": "The 1920 Nineteenth Amendment won women's vote nationwide while easier divorce laws let some leave unhappy marriages.",
+                "b": "Despite winning the vote in 1920, real political power across America stayed overwhelmingly in male hands."
+              }
+            ],
+            "outcome": "Flappers dominated magazines, yet 1920s freedom reached mainly young, white, wealthier city women rather than rural families.",
+            "discussion_prompt": "Why did flappers capture 1920s headlines even though most American women still faced traditional rural or workplace limits?",
+            "prose_hash": "dd3f397c028d"
+          }
         }
       ],
       "workbook_stages": [
@@ -4515,7 +4605,43 @@
           "desc": "Most Native Americans lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier.",
           "connective": "Yet inside booming cities, popular culture roared louder than ever.",
           "prose_hash": "dcb4fc9d33",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Most <strong>Native Americans</strong> lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier. Even after gaining US citizenship in 1924, families lacked schools, clean water, healthcare, and capital to farm.</p>\n<p><span class=\"para-ref\">[5.2]</span> Boarding schools tried to erase Indigenous languages and cultures. While Wall Street celebrated record profits, millions across farms, mines, tenements, and reservations watched the Roaring Twenties pass them by.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Most <strong>Native Americans</strong> lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier. Even after gaining US citizenship in 1924, families lacked schools, clean water, healthcare, and capital to farm.</p>\n<p><span class=\"para-ref\">[5.2]</span> Boarding schools tried to erase Indigenous languages and cultures. While Wall Street celebrated record profits, millions across farms, mines, tenements, and reservations watched the Roaring Twenties pass them by.</p>",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Unequal Prosperity",
+            "title": "Who Shared and Missed the 1920s Boom",
+            "left_flow": "Richest five per cent claimed one-third of all national income",
+            "right_flow": "Two-fifths of families lived near poverty on barely $2,000 yearly",
+            "tiers": [
+              {
+                "rank": "Tier 1",
+                "title": "Wealthy Boom Beneficiaries",
+                "role": "The richest five per cent took one-third of national income while Wall Street celebrated record corporate profits.",
+                "badge": "Richest 5%"
+              },
+              {
+                "rank": "Tier 2",
+                "title": "Declining Old Industries",
+                "role": "Coal miners, New England textile hands, railway workers, and shipbuilders faced shrinking demand, wage cuts, and strikes.",
+                "badge": "Coal, Textiles, Rail"
+              },
+              {
+                "rank": "Tier 3",
+                "title": "Debt-Hit Farmers and Tenants",
+                "role": "Halved crop prices bankrupted over 600,000 farm families and pushed six million rural people toward city jobs.",
+                "badge": "600,000 Bankruptcies"
+              },
+              {
+                "rank": "Tier 4",
+                "title": "Black, Immigrant and Native Communities",
+                "role": "Black sharecroppers, immigrants, and Native Americans on dry reservations faced low pay, discrimination, and scarce basic services.",
+                "badge": "Shut Out"
+              }
+            ],
+            "discussion_prompt": "How does the experience of farmers, old industries, and minority communities challenge the myth of the Roaring Twenties?",
+            "prose_hash": "9ca99421f896"
+          }
         }
       ],
       "workbook_stages": [
@@ -5833,7 +5959,32 @@
           "desc": "Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax.",
           "connective": "Alongside Prohibition burned even darker currents of racism and fear.",
           "prose_hash": "6d9ed6898a",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad.</p>\n<p><span class=\"para-ref\">[5.2]</span> Campaigners argued legalising alcohol would create jobs, raise tax cash, and smash gangsters’ profits. Franklin D. Roosevelt signed the Twenty-First Amendment, achieving <strong>1933 repeal</strong> and ending the failed Noble Experiment.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad.</p>\n<p><span class=\"para-ref\">[5.2]</span> Campaigners argued legalising alcohol would create jobs, raise tax cash, and smash gangsters’ profits. Franklin D. Roosevelt signed the Twenty-First Amendment, achieving <strong>1933 repeal</strong> and ending the failed Noble Experiment.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Noble Experiment Backfires",
+            "title": "How Prohibition Fuelled Crime and Ended in Repeal",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Bootleggers, Speakeasies and Deadly Moonshine",
+                "detail": "After the 1920 Volstead Act, bootleggers smuggled whisky, 30,000 New York speakeasies opened, and moonshine poisoned drinkers."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Bribed Officials and Gangster Empires",
+                "detail": "Few underpaid agents could stop bribed police as Al Capone built a $60 million Chicago empire."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Massacre Disgust and 1933 Repeal",
+                "detail": "The St Valentine's Day Massacre, Capone's 1931 tax conviction, and Depression budgets drove Roosevelt's 1933 repeal."
+              }
+            ],
+            "discussion_prompt": "Was Prohibition doomed mainly by widespread public demand for alcohol or by underfunded, corrupt law enforcement?",
+            "prose_hash": "bada0dc88d13"
+          }
         }
       ],
       "workbook_stages": [
@@ -7151,7 +7302,37 @@
           "desc": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word.",
           "connective": "In October 1929, roaring prosperity crashed into sudden ruin.",
           "prose_hash": "0c68d81b66",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a heated radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous <strong>Monkey Trial</strong> (<strong>Scopes 1925</strong>), teacher John Scopes broke the law to test freedom of teaching, sparking a heated radio-broadcast clash of <strong>traditional religion versus modern science</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Famous lawyer Clarence Darrow humiliated William Jennings Bryan under questioning—yet the jury still fined Scopes $100. The trial exposed America’s deep split between modern cities and conservative rural belief.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Divided 1920s Society",
+            "title": "Four Fronts of 1920s American Intolerance",
+            "cards": [
+              {
+                "badge": "1919–1927 · Radicals",
+                "title": "Red Scare and Sacco and Vanzetti",
+                "summary": "Palmer Raids arrested thousands without warrants in 1919, while Italian anarchists Sacco and Vanzetti faced unfair execution."
+              },
+              {
+                "badge": "1921–1924 · Borders",
+                "title": "Strict Immigration Quota Laws",
+                "summary": "The 1921 and 1924 quotas favoured British, German, and Scandinavian Protestants while blocking Jews, Italians, and Asians."
+              },
+              {
+                "badge": "1919–1929 · Race",
+                "title": "Klan Terror and Jim Crow",
+                "summary": "Klan terror, Jim Crow segregation, and lynching drove over a million Black Americans into the Great Migration."
+              },
+              {
+                "badge": "Jul 1925 · Religion",
+                "title": "The Tennessee Monkey Trial",
+                "summary": "John Scopes was fined $100 for teaching evolution, exposing America's deep split between cities and rural belief."
+              }
+            ],
+            "discussion_prompt": "What common fears linked the Red Scare, immigration quotas, the Ku Klux Klan, and the Monkey Trial in the 1920s?",
+            "prose_hash": "dec26a6ade8a"
+          }
         }
       ],
       "workbook_stages": [
@@ -8469,7 +8650,42 @@
           "desc": "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks.",
           "connective": "Over the next three years, economic pain reached every home.",
           "prose_hash": "1ff94fc49e",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> The <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime savings overnight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, reckless banks had gambled customers’ deposits on the very same falling shares. As frightened families rushed to withdraw cash, American prosperity tumbled straight into the Great Depression.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> The <strong>instant collapse of fortunes</strong> wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime savings overnight.</p>\n<p><span class=\"para-ref\">[5.2]</span> Worse still, reckless banks had gambled customers’ deposits on the very same falling shares. As frightened families rushed to withdraw cash, American prosperity tumbled straight into the Great Depression.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Road to Ruin",
+            "title": "How Boom Weaknesses Triggered the 1929 Crash",
+            "nodes": [
+              {
+                "date": "1925–1928",
+                "title": "Overproduction and Tariff Walls",
+                "detail": "Unsold factory goods piled up in warehouses while falling farm incomes and European tariffs shrank real sales."
+              },
+              {
+                "date": "1927–1929",
+                "title": "Speculation and Margin Loans",
+                "detail": "Speculators inflated share prices by paying ten per cent upfront and borrowing the rest from brokers."
+              },
+              {
+                "date": "Sep 1929",
+                "title": "Dipping Sales and Quiet Selling",
+                "detail": "As car sales dipped, experienced financiers quietly sold shares while ordinary margin buyers ignored every warning."
+              },
+              {
+                "date": "24–29 Oct 1929",
+                "title": "Black Thursday and Black Tuesday",
+                "detail": "Nearly thirteen million shares fell on Black Thursday before sixteen million crashed during Black Tuesday's panic."
+              },
+              {
+                "date": "Nov–Dec 1929",
+                "title": "Bank Runs and Lost Fortunes",
+                "detail": "Thirty billion dollars vanished, ruining margin borrowers and wrecking banks that gambled customers' deposits on shares."
+              }
+            ],
+            "discussion_prompt": "Was the 1929 Crash caused more by long-term overproduction or by reckless buying on the margin?",
+            "prose_hash": "4d4edc09f797"
+          }
         }
       ],
       "workbook_stages": [
@@ -9787,7 +10003,35 @@
           "desc": "Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This Okie migration to California.",
           "connective": "Millions now looked to Washington for help that refused to arrive.",
           "prose_hash": "cd58e6f03b",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children.</p>\n<p><span class=\"para-ref\">[5.2]</span> Flyers promised sunny orchard work, yet overcrowded camps met newcomers with hostility and starvation wages. Instead of easy recovery, migrant families lived in leaky tents chasing brief fruit-picking seasons—captured vividly by photographer Dorothea Lange.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies.” This <strong>Okie migration to California</strong> jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children.</p>\n<p><span class=\"para-ref\">[5.2]</span> Flyers promised sunny orchard work, yet overcrowded camps met newcomers with hostility and starvation wages. Instead of easy recovery, migrant families lived in leaky tents chasing brief fruit-picking seasons—captured vividly by photographer Dorothea Lange.</p>",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "post_stage_5",
+            "eyebrow": "Human Cost Measured",
+            "title": "Scale of Mass Unemployment and Displacement (1929–39)",
+            "bars": [
+              {
+                "label": "Unemployed Workers (Early 1933)",
+                "value_label": "12+ million",
+                "percent": 100,
+                "detail": "Over 5,000 bank collapses wiped out savings and shut factories, leaving one American worker in four jobless."
+              },
+              {
+                "label": "Great Plains Dust Bowl Migrants",
+                "value_label": "Nearly 3 million",
+                "percent": 25,
+                "detail": "Severe 1931 droughts and black blizzards ruined Plains farms, driving Okie families along Route 66 toward California."
+              },
+              {
+                "label": "Homeless Travellers (Hobos)",
+                "value_label": "Roughly 2 million",
+                "percent": 17,
+                "detail": "Lost homes pushed families into Hooverville shanty towns while homeless travellers hopped freight trains hunting seasonal labour."
+              }
+            ],
+            "discussion_prompt": "Why did unemployment and Dust Bowl displacement hit Black workers, women, and Plains farmers even harder than other Americans?",
+            "prose_hash": "87b6f6136696"
+          }
         }
       ],
       "workbook_stages": [
@@ -11105,7 +11349,42 @@
           "desc": "Democrat Franklin D. Roosevelt promised a bold New Deal and won forty-two of forty-eight states.",
           "connective": "On 4 March 1933, a hundred frantic days reshaped Washington forever.",
           "prose_hash": "c5b361cd65",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man in 1932—active federal help, jobs, and real regulation of banks. Warm, confident, and tireless on whistle-stop trains, he radiated hope despite polio leaving him unable to walk unaided.</p>\n<p><span class=\"para-ref\">[5.2]</span> Exhausted voters handed Hoover a crushing defeat. Winning forty-two of forty-eight states, <strong>FDR’s landslide victory</strong> gave Democrats overwhelming majorities across Congress—opening the door to America’s biggest peacetime shift in government power.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man in 1932—active federal help, jobs, and real regulation of banks. Warm, confident, and tireless on whistle-stop trains, he radiated hope despite polio leaving him unable to walk unaided.</p>\n<p><span class=\"para-ref\">[5.2]</span> Exhausted voters handed Hoover a crushing defeat. Winning forty-two of forty-eight states, <strong>FDR’s landslide victory</strong> gave Democrats overwhelming majorities across Congress—opening the door to America’s biggest peacetime shift in government power.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "1932 Election Showdown",
+            "title": "Why Roosevelt Defeated Hoover in November 1932",
+            "sides": {
+              "a": "Herbert Hoover's Record (1929–1932)",
+              "b": "Franklin D. Roosevelt's Promise (1932)"
+            },
+            "rows": [
+              {
+                "criterion": "Role of Government",
+                "a": "Rugged individualism rejected federal handouts, relying on voluntary charity relief that quickly ran out of funds.",
+                "b": "Roosevelt promised a bold New Deal bringing active federal help, jobs, and real regulation of banks."
+              },
+              {
+                "criterion": "Economic Measures",
+                "a": "Smoot-Hawley tariffs triggered trade retaliation, while two billion dollars in RFC loans rescued banks and railroads.",
+                "b": "Instead of waiting for top-down recovery, Roosevelt pledged direct support aimed squarely at the forgotten working man."
+              },
+              {
+                "criterion": "Public Works and Relief",
+                "a": "The Hoover Dam created construction jobs, yet angry voters viewed Hoover's relief as too little, too late.",
+                "b": "Roosevelt campaigned tirelessly on whistle-stop trains, radiating hope despite polio and promising direct federal action for jobs."
+              },
+              {
+                "criterion": "Public Trust",
+                "a": "MacArthur's tanks, cavalry, and tear gas burned the Bonus Army camp, killing two veterans and wrecking trust.",
+                "b": "Warm, confident speeches contrasted sharply with Hoover's slogans, convincing exhausted voters that federal power could restore hope."
+              }
+            ],
+            "outcome": "Roosevelt won forty-two of forty-eight states, gaining Democratic Congress majorities for America's biggest peacetime government shift.",
+            "discussion_prompt": "Did Herbert Hoover lose the 1932 election mainly because of his economic beliefs or because of the Bonus Army crackdown?",
+            "prose_hash": "de987e613889"
+          }
         }
       ],
       "workbook_stages": [
@@ -12403,7 +12682,37 @@
           "desc": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant.",
           "connective": "Every agency targeted three linked New Deal goals.",
           "prose_hash": "1a5f8f1f1c",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Covering seven poverty-stricken states ruined by floods and barren farms, the <strong>Tennessee Valley Authority (TVA)</strong> built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Covering seven poverty-stricken states ruined by floods and barren farms, the <strong>Tennessee Valley Authority (TVA)</strong> built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time.</p>\n<p><span class=\"para-ref\">[4.2]</span> Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Hundred Days Agencies",
+            "title": "How First New Deal Agencies Tackled the Crisis",
+            "cards": [
+              {
+                "badge": "Mar 1933 · Banking",
+                "title": "Emergency Banking and Fireside Chats",
+                "summary": "The Emergency Banking Act reopened sound banks while Sunday fireside chats returned over a billion dollars."
+              },
+              {
+                "badge": "Spring 1933 · Youth and Farms",
+                "title": "CCC Conservation and AAA Farm Rescue",
+                "summary": "The CCC gave three million young men outdoor work while AAA crop cuts doubled farm incomes."
+              },
+              {
+                "badge": "1933–1935 · Industry and Building",
+                "title": "NRA Blue Eagle and PWA Projects",
+                "summary": "NRA codes set fair wages for two million employers while PWA billions built schools, hospitals, and bridges."
+              },
+              {
+                "badge": "May 1933 · Regional Power",
+                "title": "Tennessee Valley Authority (TVA)",
+                "summary": "Twenty-one hydroelectric dams tamed floods across seven states, bringing cheap rural electricity, aluminium plants, and paper factories."
+              }
+            ],
+            "discussion_prompt": "Which First New Deal agency did most to restore public confidence, and why did the AAA spark fierce criticism?",
+            "prose_hash": "1a5f8f1f1c27"
+          }
         },
         {
           "id": "igcse_edexcel_usa_l10_b5",
@@ -13741,7 +14050,38 @@
           "desc": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War .",
           "connective": "America stepped from Depression straight into superpower leadership.",
           "prose_hash": "3757455a1c",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the <strong>Second World War</strong>. Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state.</p>\n<p><span class=\"para-ref\">[5.2]</span> In the end, war finally ended the Depression—not the New Deal alone. Yet Roosevelt’s relief, Social Security pensions, dams, and union laws reshaped America forever, proving government could cushion ordinary families when free markets collapsed.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the <strong>Second World War</strong>. Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state.</p>\n<p><span class=\"para-ref\">[5.2]</span> In the end, war finally ended the Depression—not the New Deal alone. Yet Roosevelt’s relief, Social Security pensions, dams, and union laws reshaped America forever, proving government could cushion ordinary families when free markets collapsed.</p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Recovery and Limits",
+            "title": "From the Second New Deal to Wartime Recovery",
+            "shift_nodes": [
+              {
+                "date": "1935–1937",
+                "title": "Second New Deal Expands Federal Help",
+                "detail": "The WPA hired eight million workers, Social Security began pensions, and Wagner Act protections boosted unions."
+              },
+              {
+                "date": "1937–1939",
+                "title": "Spending Cuts Expose Incomplete Recovery",
+                "detail": "Unemployment dropped to seven million, yet 1937 spending cuts triggered recession while poor sharecroppers stayed trapped."
+              },
+              {
+                "date": "1939–1941",
+                "title": "Lend-Lease and Allied War Orders",
+                "detail": "European war orders and March 1941 Lend-Lease dwarfed New Deal budgets, reopening steel mills and aircraft lines."
+              },
+              {
+                "date": "Dec 1941",
+                "title": "Pearl Harbor Ends Mass Unemployment",
+                "detail": "Pearl Harbor brought total mobilisation, absorbing remaining idle workers into armed forces, shipyards, and bomber plants."
+              }
+            ],
+            "continuity_anchor": "Segregated camps, lower pay for women, excluded domestic workers, and reservation poverty persisted throughout New Deal reforms.",
+            "discussion_prompt": "If the Second World War finally ended unemployment, why do historians still treat the New Deal as a permanent turning point?",
+            "prose_hash": "7e63c059efad"
+          }
         }
       ],
       "workbook_stages": [
@@ -15059,7 +15399,37 @@
           "desc": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped.",
           "connective": "By 1938, Americans began judging how far the whole New Deal had truly succeeded.",
           "prose_hash": "0decaeb5df",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In May 1935’s <strong>Schechter case</strong> (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights. <strong>Supreme Court clashes</strong> soon struck down the AAA too, threatening the entire New Deal.</p>\n<p><span class=\"para-ref\">[5.2]</span> Furious, FDR floated his <strong>failed court-packing plan</strong> in 1937 to add up to six younger judges over age seventy. Congress and voters strongly rejected tampering with the Constitution—yet the frightened Court stopped striking down Social Security and Wagner laws anyway.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In May 1935’s <strong>Schechter case</strong> (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights. <strong>Supreme Court clashes</strong> soon struck down the AAA too, threatening the entire New Deal.</p>\n<p><span class=\"para-ref\">[5.2]</span> Furious, FDR floated his <strong>failed court-packing plan</strong> in 1937 to add up to six younger judges over age seventy. Congress and voters strongly rejected tampering with the Constitution—yet the frightened Court stopped striking down Social Security and Wagner laws anyway.</p>",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Opposition Ranked",
+            "title": "Who Posed the Biggest Threat to Roosevelt?",
+            "left_flow": "Legal authority to declare federal New Deal laws unconstitutional",
+            "right_flow": "1936 landslide and Court shift saved Social Security and Wagner",
+            "tiers": [
+              {
+                "rank": "Tier 1",
+                "title": "The Conservative Supreme Court",
+                "role": "Judges struck down the NRA in May 1935's Schechter case and the AAA for overstepping states' rights.",
+                "badge": "Constitutional Veto"
+              },
+              {
+                "rank": "Tier 2",
+                "title": "Long, Coughlin and Townsend",
+                "role": "Share Our Wealth, fiery radio sermons, and $200 pension campaigns threatened votes, pushing Roosevelt toward Social Security.",
+                "badge": "Mass Challengers"
+              },
+              {
+                "rank": "Tier 3",
+                "title": "Republicans and Big Business",
+                "role": "The American Liberty League attacked taxes, debt, and unions, yet suffered a bigger landslide loss in 1936.",
+                "badge": "Conservative Critics"
+              }
+            ],
+            "discussion_prompt": "Why could conservative judges stop New Deal laws more effectively than wealthy Republicans or radical radio critics?",
+            "prose_hash": "f34ea83b524a"
+          }
         }
       ],
       "workbook_stages": [

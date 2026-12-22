@@ -3174,7 +3174,42 @@ export default {
           "desc": "Blocked on his train at Pskov and abandoned by generals, Nicholas II abdicated on 15 March 1917, ending Romanov autocracy.",
           "connective": "Russia’s revolution now faced a huge question: who would govern in the Tsar’s place?",
           "prose_hash": "03d0b206a0",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Trying to return by train to Petrograd, Nicholas found rebellious railway workers blocking the tracks at Pskov. Senior generals who had stayed loyal in 1905 now telegraphed urging him to step down to save Russia’s war effort. Duma politicians warned that no one left in the empire would fight for the crown.</p>\n<p><span class=\"para-ref\">[5.2]</span> Abandoned by workers, soldiers, liberals, and generals alike, <strong>Nicholas II abdicated</strong> on 15 March 1917 on behalf of himself and his ill son. When his brother Grand Duke Michael also refused the throne, three centuries of Romanov autocracy vanished without a single battle to defend it.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Trying to return by train to Petrograd, Nicholas found rebellious railway workers blocking the tracks at Pskov. Senior generals who had stayed loyal in 1905 now telegraphed urging him to step down to save Russia’s war effort. Duma politicians warned that no one left in the empire would fight for the crown.</p>\n<p><span class=\"para-ref\">[5.2]</span> Abandoned by workers, soldiers, liberals, and generals alike, <strong>Nicholas II abdicated</strong> on 15 March 1917 on behalf of himself and his ill son. When his brother Grand Duke Michael also refused the throne, three centuries of Romanov autocracy vanished without a single battle to defend it.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Fall of Tsarism, 1914–1917",
+            "title": "How War Destroyed Romanov Rule by March 1917",
+            "nodes": [
+              {
+                "date": "1914–1916",
+                "title": "Defeats and Food Crisis",
+                "detail": "Losses at Tannenberg, shell shortages, broken railways, and fierce inflation left Petrograd facing freezing winter bread queues."
+              },
+              {
+                "date": "1915–1916",
+                "title": "Tsar’s Command and Rasputin",
+                "detail": "Taking army command left Nicholas blamed for retreats while Alexandra and Rasputin wrecked government through ministerial leapfrog."
+              },
+              {
+                "date": "8–10 Mar 1917",
+                "title": "Women’s Day City Strikes",
+                "detail": "Textile workers walked out demanding bread and peace; within two days over 200,000 strikers filled Nevsky Prospekt."
+              },
+              {
+                "date": "12 Mar 1917",
+                "title": "Petrograd Garrison Mutiny",
+                "detail": "Refusing orders to shoot neighbours, Volynsky troops mutinied, armed factory workers, and left the Tsar defenceless."
+              },
+              {
+                "date": "15 Mar 1917",
+                "title": "Abdication at Pskov",
+                "detail": "Blocked by railwaymen and abandoned by generals, Nicholas II abdicated and Grand Duke Michael refused the crown."
+              }
+            ],
+            "discussion_prompt": "Which turning point sealed Nicholas II’s fate more decisively: taking command in 1915 or the garrison mutiny in March 1917?",
+            "prose_hash": "11037695dc0b"
+          }
         }
       ],
       "workbook_stages": [
@@ -4482,7 +4517,37 @@ export default {
           "desc": "Surging Bolshevik support and arming Red Guards against Kornilov humiliated Kerensky and won Soviet majorities.",
           "connective": "With guns in their hands and Soviets behind them, Lenin pressed for an immediate takeover.",
           "prose_hash": "ca1fd108c3",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In late August 1917, army commander <strong>General Kornilov</strong> marched troops toward Petrograd aiming to crush the Soviet and restore strict order. Desperate to defend the capital, Kerensky freed jailed Bolsheviks and issued thousands of rifles to factory workers forming the Bolshevik <strong>Red Guards</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Railway workers sabotaged Kornilov’s tracks while Bolshevik agitators persuaded his soldiers to stand down without firing a shot. The <strong>Kornilov Affair</strong> ruined Kerensky (looking weak) and made Bolsheviks saviours of the revolution. By September, <strong>surging</strong> Bolshevik support and the <strong>arming</strong> of Red Guards won majorities in both Petrograd and Moscow Soviets.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In late August 1917, army commander <strong>General Kornilov</strong> marched troops toward Petrograd aiming to crush the Soviet and restore strict order. Desperate to defend the capital, Kerensky freed jailed Bolsheviks and issued thousands of rifles to factory workers forming the Bolshevik <strong>Red Guards</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Railway workers sabotaged Kornilov’s tracks while Bolshevik agitators persuaded his soldiers to stand down without firing a shot. The <strong>Kornilov Affair</strong> ruined Kerensky (looking weak) and made Bolsheviks saviours of the revolution. By September, <strong>surging</strong> Bolshevik support and the <strong>arming</strong> of Red Guards won majorities in both Petrograd and Moscow Soviets.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Dual Power Crisis, 1917",
+            "title": "Why the Provisional Government Lost to the Bolsheviks",
+            "sides": {
+              "a": "Provisional Government",
+              "b": "Petrograd Soviet and Bolsheviks"
+            },
+            "rows": [
+              {
+                "criterion": "Authority and Armed Force",
+                "a": "Unelected former Duma ministers lacked army loyalty and freed political prisoners who immediately organised against them.",
+                "b": "The elected Petrograd Soviet controlled railways and issued Order No. 1, restricting military obedience to Soviet-approved orders."
+              },
+              {
+                "criterion": "War, Land and Bread",
+                "a": "Continued fighting for Allied loans through Kerensky’s disastrous June offensive while delaying peasant land reform until elections.",
+                "b": "Lenin’s April Theses demanded immediate Soviet power with Peace, Bread, and Land, matching workers’ and peasants’ urgent demands."
+              },
+              {
+                "criterion": "July Days to Kornilov",
+                "a": "Brief recovery after crushing July Days collapsed when Kerensky armed Bolsheviks to stop General Kornilov’s August march.",
+                "b": "Freed and armed as Red Guards, Bolsheviks halted Kornilov peacefully and won majorities in Petrograd and Moscow Soviets."
+              }
+            ],
+            "outcome": "By September 1917, Kerensky’s authority lay shattered while armed Bolshevik Red Guards dominated Russia’s two biggest cities.",
+            "discussion_prompt": "Could the Provisional Government have survived 1917 if it had left the war and granted land reform immediately?",
+            "prose_hash": "86b7e8daa6ce"
+          }
         }
       ],
       "workbook_stages": [
@@ -5770,7 +5835,35 @@ export default {
           "desc": "Brest-Litovsk surrendered huge western lands, grain, coal, and people—yet bought Lenin breathing space to survive.",
           "connective": "Fury at both closure of the assembly and Brest-Litovsk sparked civil war.",
           "prose_hash": "1c644cbbf7",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Keeping his peace promise proved agonising. Germany demanded huge territories in exchange for ending the war, and Trotsky stalled talks hoping revolution would break out in Berlin. When German armies resumed advancing unchecked, Lenin forced his furious comrades to sign the <strong>Treaty of Brest-Litovsk</strong> on 3 March 1918.</p>\n<p><span class=\"para-ref\">[4.2]</span> The cost was staggering. Russia surrendered one-third of its people and a quarter of its farmland. It also lost over half its industry, plus coal and iron reserves across Poland, the Baltic lands, and Ukraine. Yet peace let Lenin keep soldiers’ support and defend his fragile revolution at home.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Keeping his peace promise proved agonising. Germany demanded huge territories in exchange for ending the war, and Trotsky stalled talks hoping revolution would break out in Berlin. When German armies resumed advancing unchecked, Lenin forced his furious comrades to sign the <strong>Treaty of Brest-Litovsk</strong> on 3 March 1918.</p>\n<p><span class=\"para-ref\">[4.2]</span> The cost was staggering. Russia surrendered one-third of its people and a quarter of its farmland. It also lost over half its industry, plus coal and iron reserves across Poland, the Baltic lands, and Ukraine. Yet peace let Lenin keep soldiers’ support and defend his fragile revolution at home.</p>",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "stage",
+            "eyebrow": "Treaty of Brest-Litovsk, March 1918",
+            "title": "The Heavy Price Russia Paid for Peace",
+            "bars": [
+              {
+                "label": "Industrial Capacity Surrendered",
+                "value_label": "Over half",
+                "percent": 55,
+                "detail": "Russia lost over half its industry alongside vital coal and iron reserves across Poland, the Baltics, and Ukraine."
+              },
+              {
+                "label": "Population Lost to Germany",
+                "value_label": "One-third",
+                "percent": 33,
+                "detail": "When German armies resumed advancing after Trotsky stalled, Lenin forced comrades to surrender one-third of Russia’s people."
+              },
+              {
+                "label": "Farmland Given Up",
+                "value_label": "One-quarter",
+                "percent": 25,
+                "detail": "Surrendering a quarter of Russia’s farmland proved agonising, yet peace kept soldiers’ backing to defend the fragile revolution."
+              }
+            ],
+            "discussion_prompt": "Was Lenin right to sign such punishing terms at Brest-Litovsk simply to keep Bolshevik rule alive?",
+            "prose_hash": "1c644cbbf7de"
+          }
         },
         {
           "id": "cie_russia_l5_b5",
@@ -9772,7 +9865,43 @@ export default {
           "desc": "Millions endured starvation, arctic cold, and lethal toil digging mines and canals inside Siberia’s Gulag network.",
           "connective": "Terror crushed dissent—while propaganda worked just as fiercely to rewrite minds and history.",
           "prose_hash": "3404fa0172",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Victims sentenced to ten or twenty years vanished into the <strong>Gulag</strong>—a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals and railways with crude picks and wheelbarrows.</p>\n<p><span class=\"para-ref\">[5.2]</span> Starvation rations, rotting clothing, cruel guards, and brutal frostbite turned camps into slow death sentences for immense numbers of innocent prisoners. Yet the Gulag served two grim aims for Stalin: terrorising survivors into silence while supplying expendable forced labour to expand Soviet heavy industry.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Victims sentenced to ten or twenty years vanished into the <strong>Gulag</strong>—a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals and railways with crude picks and wheelbarrows.</p>\n<p><span class=\"para-ref\">[5.2]</span> Starvation rations, rotting clothing, cruel guards, and brutal frostbite turned camps into slow death sentences for immense numbers of innocent prisoners. Yet the Gulag served two grim aims for Stalin: terrorising survivors into silence while supplying expendable forced labour to expand Soviet heavy industry.</p>",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Stalinist Terror, 1934–1939",
+            "title": "How Stalin’s Great Purges Controlled Soviet Society",
+            "left_flow": "Arrest Quotas Pushed Down",
+            "right_flow": "Tortured Confessions Sent Up",
+            "tiers": [
+              {
+                "rank": "Apex",
+                "title": "Joseph Stalin",
+                "badge": "Emergency Laws",
+                "role": "Exploited Sergei Kirov’s 1934 murder to pass emergency laws authorising swift arrests, secret trials, and immediate executions."
+              },
+              {
+                "rank": "Enforcers",
+                "title": "NKVD Under Yezhov and Beria",
+                "badge": "Regional Quotas",
+                "role": "Enforced fixed arrest quotas through midnight knocks and torture, shooting over 700,000 people before Stalin executed Yezhov himself."
+              },
+              {
+                "rank": "Purged Elites",
+                "title": "Old Bolsheviks and Red Army",
+                "badge": "35,000 Officers",
+                "role": "Show Trials wiped out Zinoviev, Kamenev, and Bukharin while purges removed Marshal Tukhachevsky and three of five Marshals."
+              },
+              {
+                "rank": "Mass Victims",
+                "title": "Ordinary Citizens and Gulag Inmates",
+                "badge": "Arctic Camps",
+                "role": "Everyday suspicion poisoned families while immense numbers laboured on starvation rations mining gold and coal across Siberian Gulags."
+              }
+            ],
+            "discussion_prompt": "Did the Great Purges make Stalin’s dictatorship stronger through total obedience, or dangerously weaker before 1941?",
+            "prose_hash": "159dec251ae2"
+          }
         }
       ],
       "workbook_stages": [
@@ -12417,7 +12546,32 @@ export default {
           "desc": "Collectivisation boosted state grain exports and city labour—at the horrific price of millions dead, ruined herds, and lasting low yields.",
           "connective": "Grain squeezed from starving villages paid straight for Stalin’s industrial revolution.",
           "prose_hash": "d69492512c",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control. State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet as agriculture itself, collectivisation was a grim failure. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, meat stayed scarce, and tiny private garden plots provided much of Russia’s vegetables and eggs. Modernisation was bought directly with mass human suffering.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control. State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet as agriculture itself, collectivisation was a grim failure. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, meat stayed scarce, and tiny private garden plots provided much of Russia’s vegetables and eggs. Modernisation was bought directly with mass human suffering.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Soviet Collectivisation, 1929–1941",
+            "title": "Human and Economic Fallout of Forced Collectivisation",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Dekulakisation and Livestock Slaughter",
+                "detail": "OGPU squads deported labelled kulaks to Siberia while resisting peasants slaughtered nearly half of Soviet cattle and horses."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Holodomor and Catastrophic Famine",
+                "detail": "Uncut quotas, seized seed grain, and sealed Ukrainian borders killed roughly four to seven million people in 1932–33."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "State Control Over Weak Farms",
+                "detail": "Over 95 per cent of farmland lay collectivised and procurement doubled, yet grain harvests lagged behind 1913 levels."
+              }
+            ],
+            "discussion_prompt": "Can collectivisation be judged an economic success for industry when it caused millions of deaths and weak harvests?",
+            "prose_hash": "77db0f83eaf7"
+          }
         }
       ],
       "workbook_stages": [

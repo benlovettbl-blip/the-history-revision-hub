@@ -3524,7 +3524,43 @@
           "isReversed": false,
           "image": "/images/aqa_germany/l03_b1_weimar_constitution_1919.jpg",
           "image_alt": "Official Reichsgesetzblatt title page of the August 1919 Constitution of the German Reich printed in traditional blackletter type",
-          "caption": "Official title page of the August 1919 Weimar Constitution (Reichsgesetzblatt), balancing sweeping democratic freedoms with emergency Article 48 powers (Public Domain)."
+          "caption": "Official title page of the August 1919 Weimar Constitution (Reichsgesetzblatt), balancing sweeping democratic freedoms with emergency Article 48 powers (Public Domain).",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "stage",
+            "eyebrow": "Weimar Constitution Structure",
+            "title": "How the 1919 Weimar Constitution Divided Democratic Power",
+            "left_flow": "Emergency decrees flowed down",
+            "right_flow": "Proportional votes sent up",
+            "tiers": [
+              {
+                "rank": "Tier 1",
+                "title": "Elected President",
+                "badge": "Article 48",
+                "role": "Served seven-year terms and could suspend democracy to rule by emergency decree without consulting parliament."
+              },
+              {
+                "rank": "Tier 2",
+                "title": "The Chancellor",
+                "badge": "Fragile Coalitions",
+                "role": "Led daily government yet depended on holding a working majority across divided parties in parliament."
+              },
+              {
+                "rank": "Tier 3",
+                "title": "The Reichstag",
+                "badge": "9 Governments",
+                "role": "Proportional representation admitted tiny extremist parties, forcing fragile coalitions as nine governments fell by 1923."
+              },
+              {
+                "rank": "Tier 4",
+                "title": "German Voters",
+                "badge": "All Adults 20+",
+                "role": "Every man and woman aged twenty and over voted equally with guaranteed free speech rights."
+              }
+            ],
+            "discussion_prompt": "Which constitutional weakness endangered Weimar democracy more: proportional representation or the President's Article 48 powers?",
+            "prose_hash": "f7f3edf97f85"
+          }
         },
         {
           "stage": 2,
@@ -17212,7 +17248,35 @@
           "isReversed": false,
           "image": "/images/aqa_germany/l12_b1_himmler_heydrich_1938.jpg",
           "image_alt": "Archival 1938 photograph of Reichsführer-SS Heinrich Himmler walking alongside Gestapo and SD security chief Reinhard Heydrich in black SS uniforms",
-          "caption": "Reichsführer-SS Heinrich Himmler (left) alongside security chief Reinhard Heydrich in 1938, the twin architects of the Nazi police state (Public Domain)."
+          "caption": "Reichsführer-SS Heinrich Himmler (left) alongside security chief Reinhard Heydrich in 1938, the twin architects of the Nazi police state (Public Domain).",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "stage",
+            "eyebrow": "Nazi Police State Scale",
+            "title": "The True Numbers Behind Himmler's Pre-1939 Police State",
+            "bars": [
+              {
+                "label": "The Black-Uniformed SS",
+                "value_label": "Over 240,000",
+                "percent": 100,
+                "detail": "Himmler's SS expanded into a vast apparatus running SD intelligence, racial terror, and concentration camps."
+              },
+              {
+                "label": "Political Prisoners Jailed (Pre-1939)",
+                "value_label": "Over 225,000",
+                "percent": 94,
+                "detail": "Before 1939, over 225,000 Germans were locked away in camps like Dachau, Buchenwald, and Sachsenhausen."
+              },
+              {
+                "label": "Gestapo Secret Police Officers",
+                "value_label": "Fewer than 30,000",
+                "percent": 13,
+                "detail": "With fewer than 30,000 officers nationwide, Gestapo terror depended heavily on block wardens and informers."
+              }
+            ],
+            "discussion_prompt": "How could a Gestapo force of fewer than 30,000 officers make millions of Germans terrified to speak?",
+            "prose_hash": "4504d6fab651"
+          }
         },
         {
           "stage": 2,

@@ -958,7 +958,43 @@ export default {
             "<p><span class=\"para-ref\">[5.1]</span> Monks saved ancient medical books by hand-copying Latin pages inside **monastic writing rooms**, giving the Church tight control over medical ideas. Church leaders backed the Roman doctor **Claudius Galen** because his books praised one wise Creator. Questioning Galen was treated as **heresy**, a crime against God.</p>",
             "<p><span class=\"para-ref\">[5.2]</span> Across Europe's universities, church leaders crushed fresh testing in favour of repeating old books. Around **1277**, leaders jailed the English friar **Roger Bacon** for urging doctors to test ideas for themselves. Fear of church courts kept scholars from questioning how the body worked.</p>"
           ],
-          "theme_heading": "Monastic Scriptoria, Galen and Church Censorship"
+          "theme_heading": "Monastic Scriptoria, Galen and Church Censorship",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Medieval Church Authority",
+            "title": "How the Church Controlled Medieval Beliefs About Disease",
+            "left_flow": "Church doctrine enforced downward",
+            "right_flow": "Faith and obedience sent upward",
+            "tiers": [
+              {
+                "rank": "Tier 1",
+                "title": "Church Leaders and Monastic Scriptoria",
+                "badge": "Censorship",
+                "role": "Monks hand-copied Galen's approved books while church courts punished questioning as heresy, jailing Roger Bacon."
+              },
+              {
+                "rank": "Tier 2",
+                "title": "University Scholars and Astrologers",
+                "badge": "Old Books",
+                "role": "Teachers repeated Latin texts without testing and used Zodiac Man charts or planetary alignments."
+              },
+              {
+                "rank": "Tier 3",
+                "title": "Parish Priests and Holy Shrines",
+                "badge": "Rituals",
+                "role": "Priests taught original sin, led masses and relic pilgrimages, and banished lepers to Lazar houses."
+              },
+              {
+                "rank": "Tier 4",
+                "title": "Ordinary Medieval Christians",
+                "badge": "Daily Faith",
+                "role": "From castles to mud cottages, sick families tried prayer, fasting, and confession before earthly cures."
+              }
+            ],
+            "discussion_prompt": "Did the Church keep control over medieval medicine mainly through genuine faith or fear of heresy courts?",
+            "prose_hash": "a6354174d43a"
+          }
         }
       ],
       "sources": [
@@ -2789,7 +2825,37 @@ export default {
           "theme": "Miasma Theory and Foul Environmental Vapours",
           "content": "<p><span class=\"para-ref\">[5.1]</span> To explain why whole towns fell ill at once, medieval doctors turned to the **miasma theory**. Taken from ancient Greece, miasma blamed sickness on **bad air** rising from rotting waste, stagnant swamps, and unburied bodies. Poisonous fumes, doctors taught, drifted on the wind to sicken anyone nearby.</p><p><span class=\"para-ref\">[5.2]</span> Crowded medieval towns made these fears worse as open drains, **cesspits**, and rotting butcher scraps filled lanes with foul smells. People believed breathing bad air poisoned the heart and unbalanced body fluids. Town councils cleared street dung and burned **tar barrels** to drive foul smells away.</p>",
           "image": "/images/medieval_court_roll_manuscript.png",
-          "caption": "Medieval Manor & Borough Court Roll (14th-century Latin parchment): Municipal authorities fined householders, tanners, and butchers for dumping dung and offal into streets and streams because foul-smelling organic decay was believed to generate pestilential miasma."
+          "caption": "Medieval Manor & Borough Court Roll (14th-century Latin parchment): Municipal authorities fined householders, tanners, and butchers for dumping dung and offal into streets and streams because foul-smelling organic decay was believed to generate pestilential miasma.",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Medieval Rational Medicine",
+            "title": "Four Pillars of Medieval Rational Medical Thinking",
+            "cards": [
+              {
+                "badge": "Body Fluids",
+                "title": "The Four Humours",
+                "summary": "Doctors blamed sickness on unbalanced blood, phlegm, yellow bile, or black bile shifting with seasons."
+              },
+              {
+                "badge": "Galen's Rules",
+                "title": "Opposites and Animal Errors",
+                "summary": "Galen treated cold phlegm with hot pepper, yet dissecting animals spread over three hundred errors."
+              },
+              {
+                "badge": "Bedside Check",
+                "title": "Uroscopy and the Matula",
+                "summary": "University doctors inspected urine against twenty chart colours and star signs without touching rich patients."
+              },
+              {
+                "badge": "Bad Air",
+                "title": "The Miasma Theory",
+                "summary": "Healers blamed poisonous vapours from cesspits and swamps, prompting councils to burn street tar barrels."
+              }
+            ],
+            "discussion_prompt": "Why did ideas like the Four Humours and miasma seem completely logical to educated medieval doctors?",
+            "prose_hash": "c075d0cd96ce"
+          }
         }
       ],
       "sources": [
@@ -4628,7 +4694,37 @@ export default {
           ],
           "theme_heading": "The Regimen Sanitatis and Preventative Health",
           "image": "/images/med_stage_regimen_bathhouse.jpg",
-          "caption": "Gentle Outdoor Exercise in the Regimen Sanitatis (Tacuinum Sanitatis, late 14th century, Österreichische Nationalbibliothek): Two medieval townsmen stroll conversing beneath fruit trees in clean country air—illustrating physician advice to preserve humoral balance through moderate exercise, fresh air, rest, and cleanliness."
+          "caption": "Gentle Outdoor Exercise in the Regimen Sanitatis (Tacuinum Sanitatis, late 14th century, Österreichische Nationalbibliothek): Two medieval townsmen stroll conversing beneath fruit trees in clean country air—illustrating physician advice to preserve humoral balance through moderate exercise, fresh air, rest, and cleanliness.",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Medieval Cures Compared",
+            "title": "Harsh Humoral Interventions Versus Gentle Medieval Care",
+            "sides": {
+              "a": "Harsh Humoral and Extreme Acts",
+              "b": "Gentle Herbal and Preventative Care"
+            },
+            "rows": [
+              {
+                "criterion": "Treating Fevers",
+                "a": "Opening veins with fleams, leeches, or hot brass cups drained blood and weakened fragile patients.",
+                "b": "Herbal remedies using willow bark and opium genuinely eased mild fevers and everyday bodily pain."
+              },
+              {
+                "criterion": "Clearing the Body",
+                "a": "Fierce vomiting emetics, strong laxatives, and bladder clysters inflicted violent cramps to flush out bile.",
+                "b": "Cottage families brewed gentle mint, sage, chamomile, and honey teas for everyday coughs and cuts."
+              },
+              {
+                "criterion": "Preventing Sickness",
+                "a": "During the 1348 plague, barefoot flagellants whipped their backs in market squares begging God's pardon.",
+                "b": "The Regimen Sanitatis promoted balanced diet, exercise, sleep, calm habits, and fresh air via pomanders."
+              }
+            ],
+            "outcome": "Neither approach killed invisible germs, yet gentle herbs and sensible habits avoided dangerous physical harm.",
+            "discussion_prompt": "Why did medieval patients keep paying for painful bloodletting and purging when gentle herbs felt safer?",
+            "prose_hash": "b6e7daf80a7b"
+          }
         }
       ],
       "sources": [
@@ -8407,7 +8503,32 @@ export default {
           ],
           "act": 5,
           "theme": "Mass Burial Pits & Demographic Collapse",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By winter 1349, London graveyards overflowed so badly that workers dug deep mass pits at East Smithfield, stacking coffins five deep. Between 1348 and 1350, roughly **1.5 to 2 million** people, over a third of England's population,died across town and countryside. Hundreds of lords were left desperate for farm workers.</p><p><span class=\"para-ref\">[5.2]</span> Acute worker shortages let surviving peasants demand higher pay and leave strict manors for richer estates. Parliament's harsh 1351 Statute of Labourers tried freezing wages, sparking anger before the 1381 Peasants' Revolt. Medicine had failed against the plague, yet the loss of life reshaped English society.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Black Death Fallout",
+            "title": "Waves of Impact From the 1348–49 Black Death",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Rapid Spread and Powerless Medicine",
+                "detail": "Plague swept from Melcombe Regis to London, while bloodletting, toads, and indoor quarantines failed completely."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Mass Pits and Royal Clean-Ups",
+                "detail": "Roughly 1.5 to 2 million Britons died, overflowing East Smithfield pits despite Edward III's street orders."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Worker Shortages Reshaped English Society",
+                "detail": "Acute farm labour shortages boosted surviving peasants' pay, sparking the 1351 Statute and 1381 revolt."
+              }
+            ],
+            "discussion_prompt": "Why did early town quarantine rules accidentally worsen Black Death deaths inside medieval English homes?",
+            "prose_hash": "0f7508aa84a2"
+          }
         }
       ],
       "sources": [
@@ -12125,7 +12246,33 @@ export default {
           ],
           "image": "/images/med_stage_rcp_warwick_lane.jpg",
           "caption": "The Royal College of Physicians, Warwick Lane, London (Designed by Robert Hooke & Christopher Wren, c.1674): Behind these classical gates and octagonal lecture dome, conservative Fellows policed London medical licensing and clung to Latin Galenic orthodoxy despite Sydenham's bedside empiricism.",
-          "image_alt": "Seventeenth-century architectural engraving of the courtyard and octagonal dome of the Royal College of Physicians at Warwick Lane, London"
+          "image_alt": "Seventeenth-century architectural engraving of the courtyard and octagonal dome of the Royal College of Physicians at Warwick Lane, London",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Change and Continuity",
+            "title": "How Thomas Sydenham Challenged Traditional Medical Practice",
+            "shift_nodes": [
+              {
+                "date": "Bedside Method",
+                "title": "Observation Replaced Dusty Books",
+                "detail": "Sydenham recorded daily pulse, breathing, and fever case notes instead of trusting Galen or astrology."
+              },
+              {
+                "date": "New Cures",
+                "title": "Cinchona Bark and Cool Therapy",
+                "detail": "Peruvian cinchona bark cured malaria directly, while fresh air and cool barley water aided smallpox."
+              },
+              {
+                "date": "1676 Handbook",
+                "title": "Observationes Medicae Classified Diseases",
+                "detail": "Sydenham grouped illnesses into distinct families, separating measles from scarlet fever for two hundred years."
+              }
+            ],
+            "continuity_anchor": "Universities kept teaching Galen, Sydenham still blamed miasma, and doctors continued bleeding patients another century.",
+            "discussion_prompt": "Why did Thomas Sydenham's clear bedside successes still fail to end bloodletting and purging straight away?",
+            "prose_hash": "073e27e91dd7"
+          }
         }
       ],
       "vocab": [
@@ -15829,7 +15976,37 @@ export default {
           ],
           "image": "/images/med_stage_hooke_microscope.jpg",
           "caption": "Seventeenth-Century Compound Microscope and Illuminator (Engraving, 1665, Royal Society / Wellcome Collection): Improved compound lenses allowed Marcello Malpighi in 1661 to magnify frog lung tissue and observe microscopic capillaries bridging arteries and veins.",
-          "image_alt": "Seventeenth-century copperplate engraving (Figs. 5–6, 1665, The Royal Society / Wellcome Collection) depicting a brass-and-leather compound microscope alongside a spherical water-filled glass condenser and oil lamp for illuminating tiny specimens"
+          "image_alt": "Seventeenth-century copperplate engraving (Figs. 5–6, 1665, The Royal Society / Wellcome Collection) depicting a brass-and-leather compound microscope alongside a spherical water-filled glass condenser and oil lamp for illuminating tiny specimens",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Scientific Proof Chain",
+            "title": "How William Harvey Proved the Circulation of Blood",
+            "nodes": [
+              {
+                "date": "Padua to London",
+                "title": "Valves and Cold-Blooded Dissections",
+                "detail": "Building on Fabricius's vein valves, Harvey dissected live frogs and snakes to watch slow heartbeats."
+              },
+              {
+                "date": "Heart Maths",
+                "title": "Five Hundred Pints an Hour",
+                "detail": "Measuring over five hundred pints pumped hourly shattered Galen's claim that the liver made blood."
+              },
+              {
+                "date": "1628",
+                "title": "De Motu Cordis Published",
+                "detail": "Harvey's living-arm tourniquet experiment proved visually that one-way vein valves sent blood toward the heart."
+              },
+              {
+                "date": "1628–1661",
+                "title": "Resistance Until Malpighi's Lens",
+                "detail": "Critics mocked Harvey as a circulator until Marcello Malpighi's 1661 microscope finally revealed connecting capillaries."
+              }
+            ],
+            "discussion_prompt": "Why did proving blood circulation take nearly fifty years to change university teaching and sickbed practice?",
+            "prose_hash": "0aca3fe51a1b"
+          }
         }
       ],
       "vocab": [
@@ -25192,7 +25369,35 @@ export default {
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Surgery turned a corner in **1865** under Scottish surgeon **Joseph Lister** at Glasgow Royal Infirmary, showing the combined impact of **anaesthetics** and **antiseptics** on surgery. Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne germs rotted open wounds.</p>",
             "<p><span class=\"para-ref\">[4.2]</span> In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's **open broken leg**, healing it cleanly without gangrene. Next, he washed tools in carbolic and sprayed operating air with a **carbolic acid mist**. Within three years, his surgical death rate fell from 46% down to **15%**.</p>"
-          ]
+          ],
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "stage",
+            "eyebrow": "Surgical Death Rates",
+            "title": "How Joseph Lister's Antiseptics Slashed Surgical Mortality",
+            "bars": [
+              {
+                "label": "Black Period of Surgery (1847–1865)",
+                "value_label": "Up to 50%",
+                "percent": 50,
+                "detail": "Unwashed tools and dirty coats carried germs deeper, killing up to half of surgical patients."
+              },
+              {
+                "label": "Lister's Ward Before Carbolic Acid",
+                "value_label": "46% Deaths",
+                "percent": 46,
+                "detail": "Before applying Pasteur's 1861 Germ Theory in Glasgow, nearly half of Lister's surgical patients died."
+              },
+              {
+                "label": "Lister's Ward Within Three Years",
+                "value_label": "15% Deaths",
+                "percent": 15,
+                "detail": "Washing tools and using carbolic lint and mist cut Lister's death rate down to 15%."
+              }
+            ],
+            "discussion_prompt": "Why did solving surgical pain with chloroform temporarily push operating death rates up before Lister acted?",
+            "prose_hash": "3756d3749aa9"
+          }
         },
         {
           "act": 5,
@@ -34609,7 +34814,32 @@ export default {
           ],
           "image": "/images/med_stage_mrsa_superbug_sem.jpg",
           "caption": "Scanning Electron Micrograph of Methicillin-Resistant Staphylococcus aureus (MRSA, 20,000x Magnification): Decades of agricultural and clinical antibiotic overuse selected for mutated 'superbugs' impervious to penicillin-class drugs, forcing strict NHS hospital hygiene and antibiotic stewardship.",
-          "image_alt": "False-colour scanning electron micrograph of clustered Methicillin-resistant Staphylococcus aureus (MRSA) bacteria at 20,000x magnification"
+          "image_alt": "False-colour scanning electron micrograph of clustered Methicillin-resistant Staphylococcus aureus (MRSA) bacteria at 20,000x magnification",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "The Penicillin Revolution",
+            "title": "How Mass-Produced Penicillin Transformed Modern Medicine",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "2.3 Million D-Day Doses",
+                "detail": "Oxford purification and US government fermentation tanks supplied 2.3 million D-Day doses, stopping wound gangrene."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Nobel Prize and NHS Wards",
+                "detail": "After winning the 1945 Nobel Prize, free NHS penicillin wiped out deadly throat and lung infections."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Fleming's Warning and MRSA Superbugs",
+                "detail": "Half-finished courses, needless prescriptions, and farm use bred tougher bacteria like dangerous hospital superbug MRSA."
+              }
+            ],
+            "discussion_prompt": "Would Fleming's 1928 discovery have become a global wonder drug without the Second World War?",
+            "prose_hash": "fc5199cd5348"
+          }
         }
       ],
       "vocab": [
@@ -40336,7 +40566,37 @@ export default {
             "<p><span class=\"para-ref\">[5.2]</span> Despite showing no visible wounds, shaken men endured constant shaking, lost speech, nightmares, and paralysed limbs. Early commanders punished breakdowns harshly as cowardice, yet army attitudes shifted slowly toward **forward rest centres**. Specialist hospitals like **Craiglockhart** in Edinburgh pioneered quiet rest and talking care while mud and lice were tamed.</p>"
           ],
           "image": "/images/med_stage_craiglockhart_ww1.jpg",
-          "caption": "Craiglockhart War Hospital for Neurasthenic Officers, Edinburgh (Opened October 1916): Converted from a Victorian hydropathic hotel, Craiglockhart became Britain’s most famous centre for treating \"Shell Shock\" (NYDN), where psychiatrist Dr W. H. R. Rivers pioneered compassionate \"talking cures\" for officers including Siegfried Sassoon and Wilfred Owen."
+          "caption": "Craiglockhart War Hospital for Neurasthenic Officers, Edinburgh (Opened October 1916): Converted from a Victorian hydropathic hotel, Craiglockhart became Britain’s most famous centre for treating \"Shell Shock\" (NYDN), where psychiatrist Dr W. H. R. Rivers pioneered compassionate \"talking cures\" for officers including Siegfried Sassoon and Wilfred Owen.",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Non-Combat Trench Crises",
+            "title": "Four Trench Illnesses and How the Army Responded",
+            "cards": [
+              {
+                "badge": "20,000+ Winter Cases",
+                "title": "Trench Foot",
+                "summary": "Icy mud caused gangrene until whale oil, dry socks, duckboards, and buddy checks slashed cases."
+              },
+              {
+                "badge": "15% Frontline Troops",
+                "title": "Trench Fever",
+                "summary": "Body lice droppings sidelined troops for eight weeks until 1918 mobile steam baths killed eggs."
+              },
+              {
+                "badge": "Summer Camp Killer",
+                "title": "Dysentery",
+                "summary": "Flies and overflowing latrines spread diarrhoea until chloride of lime pits and water chlorination intervened."
+              },
+              {
+                "badge": "80,000+ Breakdowns",
+                "title": "Shell Shock",
+                "summary": "Relentless shelling caused trauma marked NYDN, shifting gradually from harsh punishments to hospitals like Craiglockhart."
+              }
+            ],
+            "discussion_prompt": "Which army prevention measure made the biggest practical difference to frontline fighting strength by 1918?",
+            "prose_hash": "25b1c3e3262d"
+          }
         }
       ],
       "sources": [
@@ -44475,6 +44735,42 @@ export default {
                 "hinge": "Why did trench warfare—where steel-helmeted soldiers peered above sandbagged parapets—create an unprecedented demand for Harold Gillies’s facial surgery at Sidcup?"
               }
             ]
+          },
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Western Front Evacuation",
+            "title": "How Care Expanded Along the Chain of Evacuation",
+            "left_flow": "Wounded evacuated rearward",
+            "right_flow": "Surgical capacity grew wider",
+            "tiers": [
+              {
+                "rank": "Stage 1",
+                "title": "Regimental Aid Post (RAP)",
+                "badge": "200 Yards Back",
+                "role": "Stretcher bearers delivered wounded to one battalion doctor giving bandages, splints, and morphine under fire."
+              },
+              {
+                "rank": "Stage 2",
+                "title": "Advanced Dressing Stations",
+                "badge": "Half Mile Back",
+                "role": "Mobile Field Ambulances treated shock with hot tea, changed bandages, and injected anti-tetanus serum."
+              },
+              {
+                "rank": "Stage 3",
+                "title": "Casualty Clearing Stations (CCS)",
+                "badge": "Up to 1,000 Men",
+                "role": "RAMC surgeons, QAIMNS nurses, and FANY helpers ran three-way triage and urgent life-saving frontline surgery."
+              },
+              {
+                "rank": "Stage 4",
+                "title": "Coastal Base Hospitals",
+                "badge": "French Coast",
+                "role": "Reached by train or smooth canal barge, coastal wards ran major surgery before hospital ships."
+              }
+            ],
+            "discussion_prompt": "Why did Casualty Clearing Stations become the most decisive stage for saving badly wounded soldiers?",
+            "prose_hash": "3b900ce636df"
           }
         }
       ],
@@ -46432,7 +46728,42 @@ export default {
           ],
           "image": "/images/upgraded/gcse-med-eee/med_l5_5_mobile_xray_tent_hires.jpg",
           "caption": "Wartime Radiological Tent on the Western Front (Service de Santé, 10e Armée, c. 1915–17, Missouri History Museum): Medical officers position a wounded soldier beneath an X-ray screen inside a field tent powered by the mobile radiological lorry parked alongside.",
-          "image_alt": "First World War archival photograph showing French 10th Army medical officers operating a mobile X-ray machine inside a dark canvas tent parked beside a Service de Santé radiological lorry"
+          "image_alt": "First World War archival photograph showing French 10th Army medical officers operating a mobile X-ray machine inside a dark canvas tent parked beside a Service de Santé radiological lorry",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Battlefield Surgery Shifts",
+            "title": "How Wartime Breakthroughs Tackled Western Front Wound Crises",
+            "sides": {
+              "a": "1914 Habits and Tactical Limits",
+              "b": "1915–18 Wartime Surgical Innovations"
+            },
+            "rows": [
+              {
+                "criterion": "Dirty Shrapnel Wounds",
+                "a": "Harsh carbolic burned healthy tissue while early stitching trapped deadly soil germs inside deep pockets.",
+                "b": "Wound debridement cut away dead flesh and cloth, leaving wounds open forty-eight hours before closing."
+              },
+              {
+                "criterion": "Deep Wound Cavities",
+                "a": "Cutting widely beside major blood vessels risked fatal bleeding inside ragged, infected battlefield wounds.",
+                "b": "Carrel-Dakin rubber tubes flushed deep cavities every two hours with mild, tissue-safe bleach solution."
+              },
+              {
+                "criterion": "Broken Thigh Bones",
+                "a": "Bumpy trench carries sliced the thigh artery, killing eighty per cent of cases in 1914–15.",
+                "b": "Robert Jones's rigid Thomas splint steadied broken legs, lifting survival from 20% to 82%."
+              },
+              {
+                "criterion": "Finding Buried Fragments",
+                "a": "Blind metal probes tore vessels, yet X-ray tubes overheated and missed hidden soil or cloth.",
+                "b": "Truck-mounted mobile X-ray units took two angled plates locating metal depth quickly before surgery."
+              }
+            ],
+            "outcome": "New surgical techniques saved thousands of limbs, even where fragile X-rays still missed hidden wool scraps.",
+            "discussion_prompt": "Which single innovation did more to curb battlefield deaths: the Thomas splint or mobile X-rays?",
+            "prose_hash": "5fc28bfd55a6"
+          }
         }
       ],
       "sources": [

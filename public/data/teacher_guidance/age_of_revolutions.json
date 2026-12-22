@@ -1,0 +1,188 @@
+{
+  "unit_id": "age_of_revolutions",
+  "title": "Age of Revolutions & Votes for Women (1789–1928)",
+  "year_group": "KS3 (Year 8 / Year 9)",
+  "overview": "Connects the French Revolution (1789–1794), Haitian abolition (1794), and Napoleon Bonaparte (1799–1815) cleanly to European barricades (1830/1848), Britain’s 1832 “male person” barrier, and the full 1866–1928 Votes for Women campaign without duplicating first_british_empire L6 or industrialisation_and_empire L4–L5.",
+  "safeguarding_and_impartiality": [
+    "Violence & Executions (Enquiries 2, 3, 4, 6): Teach 1793 guillotine justice, Goya’s 1808 Madrid reprisals, 1910–1913 prison force-feeding, and Emily Wilding Davison’s 1913 Derby collision with solemn historical dignity and clear primary evidence.",
+    "Curriculum Non-Duplication: Focus Enquiry 2’s colonial lens on Paris’s 4 Feb 1794 decree alongside first_british_empire L6; skip Tolpuddle/Luddites/Swing/Pontefract in Enquiry 4 to prioritise 1830/1848 barricades, 1832 “male person,” Wollstonecraft 1792, and Female Chartists 1839.",
+    "Multi-Perspective Coverage: Foreground working-class organisers (Paris market women, Annie Kenney, Sylvia Pankhurst, Canary Girls) and colonised/diverse voices (Toussaint Louverture, Jean-Baptiste Belley, Princess Sophia Duleep Singh)."
+  ],
+  "lessons": [
+    {
+      "lesson_number": 1,
+      "id": "l1_fall_of_old_regime",
+      "title": "Enquiry 1: The Fall of the Old Regime (1789)",
+      "enquiry": "Why did France explode into revolution in 1789?",
+      "primer": "Grounds the outbreak of 1789 in two forces working together—top-down bankruptcy plus harvest hunger, and bottom-up agency from Third Estate pamphlets to Paris market women—without spoiling 1793 Terror in Enquiry 1.",
+      "objectives": [
+        {
+          "objective": "Explain how France’s three-estate tax system and American war debt destabilised the monarchy.",
+          "primer": "Connect Block [1.1] and Source A with the Awakening print.",
+          "question": "Why could Louis XVI no longer govern through royal decrees alone by May 1789?"
+        },
+        {
+          "objective": "Trace how Estates-General voting rules led directly to the Tennis Court Oath and Bastille crisis.",
+          "primer": "Use Blocks [1.2]–[1.4] and Source C.",
+          "question": "How did locking deputies out of their Versailles hall accidentally unite commoners?"
+        },
+        {
+          "objective": "Assess the role of Parisian women and rural peasants alongside male lawmakers in 1789.",
+          "primer": "Pair Source D and Source E with Block [1.5].",
+          "question": "Why does the October Women’s March force historians to look beyond Versailles speeches?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 1A covers Do Now recall of Britain and the 1776 American break, shared reading of Blocks [1.1]–[1.5] onto p. 2 Lesson Notes (modelling Example [1.1] on lines 1–3), and Sources A–C. Lesson 1B finishes Sources D–E plus the p. 3 Chronological Causal Web and Awakening etching audio tour QR."
+    },
+    {
+      "lesson_number": 2,
+      "id": "l2_liberty_equality_or_terror",
+      "title": "Enquiry 2: Liberty, Equality and the Terror (1791–1794)",
+      "enquiry": "Why did the French Revolution turn radical and violent?",
+      "primer": "Pairs Enquiry 2 with David’s 1793 Death of Marat and contrasting voices from Olympe de Gouges and Jean-Baptiste Belley/Saint-Domingue without duplicating the full Haiti enquiry from first_british_empire L6.",
+      "objectives": [
+        {
+          "objective": "Explain why Varennes and foreign war ended France’s constitutional monarchy.",
+          "primer": "Cover Blocks [2.1]–[2.2] and the sans-culottes painting.",
+          "question": "Why did war with Austria and Prussia make Paris workers distrust Louis XVI completely?"
+        },
+        {
+          "objective": "Analyse how emergency survival measures escalated into the Reign of Terror.",
+          "primer": "Examine Blocks [2.3]–[2.4] alongside Sources B, C, and E.",
+          "question": "What does David’s painting reveal about how Jacobins used art during the Terror?"
+        },
+        {
+          "objective": "Recognise the contradiction between executing feminist Olympe de Gouges and passing the 4 Feb 1794 Abolition Decree.",
+          "primer": "Pair Block [2.5] with Sources A and E.",
+          "question": "How did Black rebels in Saint-Domingue push Paris lawmakers further than 1789 deputies ever went?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 2A runs spaced recall from Enquiry 1, reads Blocks [2.1]–[2.5] onto p. 4 Lesson Notes, and investigates Sources A–C. Lesson 2B studies Sources D–E and completes the p. 5 Centrepiece Marat Annotation Halo + Guided Studio Audio Tour QR."
+    },
+    {
+      "lesson_number": 3,
+      "id": "l3_napoleon_bonaparte",
+      "title": "Enquiry 3: Napoleon Bonaparte (1799–1815)",
+      "enquiry": "Was Napoleon the heir to the French Revolution or a new European tyrant?",
+      "primer": "Built around the genuine historiographical paradox: Napoleon as consolidator of 1789 civil order vs military autocrat who restored slavery (linking back to Toussaint Louverture) and met Waterloo.",
+      "objectives": [
+        {
+          "objective": "Contrast Napoleon’s 1799 coup and 1804 self-coronation against the 1804 Code Civil.",
+          "primer": "Use Blocks [3.1]–[3.2] and Source B.",
+          "question": "Why could a middle-class Frenchman praise the Code Civil while French wives and Haitians saw tyranny?"
+        },
+        {
+          "objective": "Explain why British naval power, Spanish guerrilla resistance, and the 1812 Moscow retreat broke his empire.",
+          "primer": "Study Blocks [3.3]–[3.5] alongside Sources C, D, E, and the 1812 map.",
+          "question": "What does Goya’s Third of May 1808 add to our judgement of French occupation in Europe?"
+        },
+        {
+          "objective": "Evaluate the lasting post-1815 legacy of Napoleonic law across Europe.",
+          "primer": "Complete the p. 7 Paradox Matrix + Goya bottom source.",
+          "question": "Why could returning kings after 1815 never fully wipe out 1789 ideas?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 3A covers Do Now recall from Enquiry 2, reads Blocks [3.1]–[3.5] onto p. 6 Lesson Notes, and investigates Sources A–C. Lesson 3B analyses Sources D–E and completes the p. 7 1812 Map + Paradox Matrix + Goya Audio Tour."
+    },
+    {
+      "lesson_number": 4,
+      "id": "l4_revolution_abroad_reform_home",
+      "title": "Enquiry 4: Revolution Abroad and Reform at Home (1792–1848)",
+      "enquiry": "Why did revolutions shake Europe (1830 & 1848) while Britain chose gradual reform?",
+      "primer": "Connects 1792–1848 continental revolutions smoothly to British radicalism (skipping Tolpuddle/Luddites/Swing already taught in industrialisation_and_empire) while foregrounding women’s exclusion in 1832.",
+      "objectives": [
+        {
+          "objective": "Compare causes and imagery of Paris 1830/1848 barricades against British Chartist petitions.",
+          "primer": "Use Delacroix, Vernet, and Kilburn Kennington photo.",
+          "question": "What does comparing Delacroix and Vernet with Kilburn’s Kennington photo tell us about why Britain stayed stable?"
+        },
+        {
+          "objective": "Trace women’s early political ideas and active campaigning from Wollstonecraft (1792) to Female Chartists (1839).",
+          "primer": "Pair Sources A, B, and C with Block [4.3].",
+          "question": "Why was the phrase “male person” in 1832 such a decisive turning point for British women?"
+        },
+        {
+          "objective": "Explain why British elites used cautious male compromises in 1832, 1867, and 1884 as safety valves.",
+          "primer": "Review Blocks [4.2] and [4.5].",
+          "question": "If Chartist petitions failed three times in 1839–1848, why did nearly all their male demands eventually become law?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 4A opens with Enquiry 3 recall, reads Blocks [4.1]–[4.5] onto p. 8 Lesson Notes, and investigates Sources A–C. Lesson 4B pairs Sources D–E and completes the p. 9 Delacroix Halo + Guided Studio Audio Tour."
+    },
+    {
+      "lesson_number": 5,
+      "id": "l5_petitions_to_deeds_not_words",
+      "title": "Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)",
+      "enquiry": "Why did the Votes for Women movement split into Suffragists and Suffragettes?",
+      "primer": "Steps decisively above a generic \"Fawcett good / Pankhurst wild\" summary by centring 1866–1897 parliamentary deadlock, working-class organiser Annie Kenney, Indian princess Sophia Duleep Singh, and the 1910 Black Friday turning point.",
+      "objectives": [
+        {
+          "objective": "Contrast NUWSS constitutional methods with WSPU militant tactics after 1903.",
+          "primer": "Review Blocks [5.1]–[5.3] and Sources A, C, and D.",
+          "question": "Why did Annie Kenney choose strangeways prison in 1905 rather than wait patiently with Fawcett?"
+        },
+        {
+          "objective": "Recognise the class and imperial diversity inside the suffrage campaign.",
+          "primer": "Connect Kenney with Sophia Duleep Singh and the 1908 Women’s Sunday map.",
+          "question": "What does Sophia Duleep Singh’s “No vote, no tax!” campaign add to our picture of Edwardian Britain?"
+        },
+        {
+          "objective": "Explain why 1910 marked the final break between peaceful spectacle and militancy.",
+          "primer": "Pair Source E (1908 Women’s Sunday) with Block [5.5] (Black Friday) on the Page 13 Dual-Track Graph.",
+          "question": "How did Asquith shelving the 1910 Conciliation Bill accidentally push women toward property destruction?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 5A covers Enquiry 4 recall, reads Blocks [5.1]–[5.5] onto p. 12 Lesson Notes (straight after the pp. 10–11 Centrefold!), and inspects Sources A–C. Lesson 5B tackles Sources D–E and builds the p. 13 Dual-Track Living Graph + Women’s Sunday QR."
+    },
+    {
+      "lesson_number": 6,
+      "id": "l6_militancy_martyrdom_backlash",
+      "title": "Enquiry 6: Militancy, Martyrdom & Backlash (1909–1914)",
+      "enquiry": "Did Suffragette militancy help or harm the fight for the vote?",
+      "primer": "Treats 1909–1914 militancy with mature evidential subtlety: moving away from cartoonish \"goodies vs baddies\" into 1911 census resistance, prison class disparity (Constance Lytton), Cat and Mouse propaganda, and the open Derby forensic evidence.",
+      "objectives": [
+        {
+          "objective": "Distinguish creative peaceful militancy (1911 Census Boycott) from destructive property attacks (1912–1913).",
+          "primer": "Examine Block [6.1], Edith Garrud Cartoon (Source A), and census schedule.",
+          "question": "Why was “No vote, no census” harder for anti-suffrage MPs to dismiss as mindless crime?"
+        },
+        {
+          "objective": "Analyse prison hunger strikes, class inequality in jails, and the 1913 Cat and Mouse propaganda war.",
+          "primer": "Pair Blocks [6.2]–[6.3], Source B (Lytton), and the 1914 Cat & Mouse Halo poster.",
+          "question": "Why did the government’s 1913 “mercy release” law end up strengthening WSPU posters?"
+        },
+        {
+          "objective": "Weigh forensic evidence from Emily Davison’s 1913 Derby protest against pre-1914 parliamentary backlash.",
+          "primer": "Review Block [6.4]–[6.5], Sources B, D, E, and p. 15 Forensic Clues.",
+          "question": "Does 1912–1914 evidence suggest militancy brought votes closer—or actually delayed Parliament until war intervened?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 6A covers Enquiry 5 recall, reads Blocks [6.1]–[6.5] onto p. 14 Lesson Notes, and investigates Sources A–C. Lesson 6B examines Sources D–E plus the p. 15 Cat and Mouse Poster Halo, Audio Tour, and 1913 Derby Forensic Clues."
+    },
+    {
+      "lesson_number": 7,
+      "id": "l7_war_1918_and_equal_vote",
+      "title": "Enquiry 7: War, 1918 & the Ten-Year Wait (1914–1928)",
+      "enquiry": "Why did women win partial votes in 1918 before gaining equal votes in 1928?",
+      "primer": "Pairs a clear Revisionist lens on 1918 (soldiers’ residency crisis + war work + pre-war campaigning) with a full explanation of why 1918 excluded millions of Canary Girls until 1928.",
+      "objectives": [
+        {
+          "objective": "Weigh Traditional (\"War Reward\") vs Revisionist (soldiers’ rules, unrest fear, pre-war base) explanations for 1918.",
+          "primer": "Connect Blocks [7.1]–[7.2], Source A (Webb), and Source D (Fawcett) on p. 17.",
+          "question": "Why does the age-30 rule in Source C make it hard to say 1918 was purely a \"reward\" to young munitions girls?"
+        },
+        {
+          "objective": "Analyse why 1918 left deep gaps across age and class, championed by Sylvia Pankhurst.",
+          "primer": "Review Block [7.3] and Source B.",
+          "question": "Who benefited from the 1918 Representation of the People Act—and who stayed shut out?"
+        },
+        {
+          "objective": "Trace the ten-year campaign from Nancy Astor (1919) to the Equal Franchise Act (1928).",
+          "primer": "Examine Blocks [7.4]–[7.5] and Source E.",
+          "question": "Looking across 1789–1928 as a whole, did democratic rights expand smoothly—or in hard-fought jumps?"
+        }
+      ],
+      "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson 7A covers Enquiry 6 recall, reads Blocks [7.1]–[7.5] onto p. 16 Lesson Notes, and examines Sources A–C. Lesson 7B completes Sources D–E, the p. 17 Three-Arena Reform Synthesis + 1918 Statute Tour, and prepares pupils for p. 18 Unexpected Museum Finale."
+    }
+  ]
+}

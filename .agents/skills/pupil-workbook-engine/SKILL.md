@@ -34,17 +34,24 @@ Activate this skill whenever creating, modifying, auditing, or compiling any pri
 ---
 
 ## 2. Verso (Left Page): Chronological Inquiry Spine Architectures
-Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[X.5]`), rotating high-cognitive question stems (`What factors led to...`, `In what ways did...`, `What forced...`, `To what extent...`). Two approved Verso templates:
+Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[X.5]`), rotating high-cognitive question stems (`What factors led to...`, `In what ways did...`, `What forced...`, `To what extent...`).
 
-### Template A: Standard 5-Stage Boxed Spine
+> [!IMPORTANT]
+> **ACTIVE STANDARDS FOR ALL NEW UNITS & UPGRADES (All-5-at-Top Open Verso):**
+> - **KS3:** **Template D — Core KS3 Edition v2** (`scripts/components/render_core_ks3_workbook.cjs`)
+> - **GCSE / IGCSE / OCR:** **GCSE All-5-at-Top Open Verso** (`scripts/components/render_gcse_open_verso.cjs`) + v2 Editorial Back Cover (`scripts/components/render_gcse_editorial_back_cover.cjs`)
+>
+> **ARCHIVED / EXISTING UNITS ONLY (DO NOT USE FOR NEW UNITS):** Templates A, B, and C below are preserved solely for reference on legacy/frozen booklets (`medieval_england`, `monarchy_religion_power`, `great_war_part2`) and `the_shoah`'s bespoke 36p Witness Edition.
+
+### Template A: Standard 5-Stage Boxed Spine `[LEGACY — EXISTING UNITS ONLY, DO NOT USE FOR NEW BUILDS]`
 - 5 stage blocks (`flex: 1`) with single-line stage banners (step badge, date, rotated question stem, `paraRef` badge) and 5–6 ruled note-taking lines (`~172mm` width).
 - Left Trigger Column (`26mm`–`44mm`): **Spec-Anchored Triad** drawn strictly from the approved revision guide (zero off-spec niche jargon) enforcing the **Zero-Echo Filter** (never repeat words already in the stage banner) across 3 levers: (1) Concrete Evidence, (2) Causal Friction, (3) Significance/Outcome.
 
-### Template B: Shoah Sandbox Exercise-Book Verso (Streamlined Canvas)
+### Template B: Shoah Sandbox Exercise-Book Verso (Streamlined Canvas) `[LEGACY — EXISTING UNITS ONLY, DO NOT USE FOR NEW BUILDS]`
 - **Top Compact Reference Card:** *5 Core Inquiry Questions • Chronological Roadmap* (Questions 1–5; zero printed trigger-word boxes—triggers remain naturally embedded in lesson prose).
 - **Main Writing Canvas:** Authentic British Exercise Book Canvas (`25` uninterrupted ruled lines at `~8.0mm` pitch) with a clean **`26mm` vertical left margin rule**, placing stage badges (`[1]`–`[5]`) and dates inside the margin every 5th line.
 
-### Template C: Canonical KS3 2-Page Open Cornell Spread (`scripts/components/render_ks3_cornell_spread.cjs` — MANDATORY FOR ALL KS3 ROLLOUTS)
+### Template C: Canonical KS3 2-Page Open Cornell Spread (`scripts/components/render_ks3_cornell_spread.cjs`) `[LEGACY — EXISTING UNITS ONLY, DO NOT USE FOR NEW BUILDS]`
 - **Single Shared Component (Zero Drift):** Every KS3 4-page-per-enquiry workbook (`WBK-02`–`WBK-12`, `WBK-06`) MUST import `renderKs3CornellSpread` + `getKs3CornellSpreadCss` from `scripts/components/render_ks3_cornell_spread.cjs` instead of hand-rolling Cornell HTML.
 - **Strictly Banned Pattern:** NEVER split stages into spaced/interleaved horizontal bands mid-canvas (`STAGE 1` / `STAGE 2` / `STAGE 3` on p. 2, `STAGE 4` / `STAGE 5` on p. 3). Always group ALL 5 stage questions together in ONE top box.
 - **Left Verso (`Page P` — Pure `#000000` Monochrome):** Clean header + bold title + italic Big Enquiry Question + `13mm` top-right Lesson QR (`renderVersoLessonQr`), followed by **ONE solid-black-header `5-STAGE NARRATIVE ROADMAP • PARAGRAPHS [X.1]–[X.5]` box** listing all 5 questions on dotted dividers, and an **uninterrupted borderless Open Cornell Canvas** (no vertical outer box walls; `35mm` left fold margin rule; fixed `8.5mm` rows, `flex: none`).
@@ -52,7 +59,7 @@ Every lesson Verso page pairs 1-to-1 with the 5 `narrative_blocks` (`[X.1]`–`[
 - **Open Write-On Slots & Side-by-Side Dual-Voice Extracts (Zero Box-in-a-Box):** Keep percentage/score blanks (such as Causal Pie `%` slots) as spacious open underlines (`~14mm`) rather than cramped boxes inside boxes; for dual-voice underlining tasks, render two side-by-side primary source cards (`grid-template-columns: 1fr 1fr`) with fuller verbatim extracts and an explicit per-card underlining prompt.
 - **Right Recto (`Page P+1` — Seamless Continuation):** Single-line continuation bar (`← Refer to 5-Stage Roadmap on Facing Page P`), uninterrupted borderless `8.5mm` continuation Cornell rows (`~28` rows), and a compact pure `#000000` **`ESSENTIAL TIER-3 VOCABULARY • TICK EACH TERM USED IN YOUR NOTES`** checkbox bar + 1-line 2-Min Fold Check at the base (zero heavy definition grids or duplicate summary boxes on `P+1`).
 
-### Template D: Core KS3 Edition v2 (Canonical Facing-Spread Standard — `scripts/components/render_core_ks3_workbook.cjs`, `data-core-ks3-engine="v2"`)
+### Template D: Core KS3 Edition v2 (`scripts/components/render_core_ks3_workbook.cjs`, `data-core-ks3-engine="v2"`) `[CANONICAL ACTIVE STANDARD FOR ALL NEW KS3 UNITS & UPGRADES]`
 - **Scalable Architecture (`2N + 4` Pages — Multiples of 4 for 6/8/10 Enquiries, 50% Leaner Print Cost):**
   - `p. 1`: Full-colour dual-perspective archival cover (`object-fit: cover` w/ subject-centred `object-position`, `Core KS3 Edition • Pupil Workbook • [Dates]` badge, uncluttered compartment boxes without underscore clutter, zero bottom contents bar).
   - `pp. 2–(2N+1)`: **`N × 2p` Facing Enquiry Spreads:** **Left Verso (`Lesson Notes`)** pairs `[n.1]–[n.5]` 5-Stage Roadmap + 23–24× `8.5mm` open note lines + Tier-3 Key Words Checklist (worked example with `→` arrows on Enquiry 1 p. 2 lines 1–3 only); **Right Recto (Fluid Content-First Monochrome Task)** sits physically facing Notes with zero page-flipping.

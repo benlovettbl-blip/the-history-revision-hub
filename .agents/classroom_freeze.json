@@ -1,0 +1,30 @@
+{
+  "description": "Classroom-Frozen Units (Actively Being Taught). NEVER rewrite narrative prose, regenerate paid TTS audio, or recompile pupil workbooks/textbooks for any unit listed here until the user explicitly lifts the freeze.",
+  "updated_at": "2026-12-22",
+  "frozen_units": {
+    "medieval_england": {
+      "label": "Medieval England (Year 7 — Battle of Hastings & Medieval Realm)",
+      "stage": "ks3",
+      "year_group": "Year 7",
+      "status": "FROZEN_TEACHING_NOW",
+      "reason": "Actively being taught in class with printed desk copies; keep prose, audio, and PDFs 100% locked until teaching finishes.",
+      "frozen_since": "2026-12-22"
+    },
+    "monarchy_religion_power": {
+      "label": "Monarchy, Religion & Power (Year 8 — Elizabeth & Tudor/Stuart Crown)",
+      "stage": "ks3",
+      "year_group": "Year 8",
+      "status": "FROZEN_TEACHING_NOW",
+      "reason": "Actively being taught in class with printed desk copies; keep prose, audio, and PDFs 100% locked until teaching finishes.",
+      "frozen_since": "2026-12-22"
+    },
+    "great_war_part2": {
+      "label": "The Great War, Part 2 (Year 9 — 1914–1919)",
+      "stage": "ks3",
+      "year_group": "Year 9",
+      "status": "FROZEN_TEACHING_NOW",
+      "reason": "Actively being taught in class with printed desk copies; keep prose, audio, and PDFs 100% locked until teaching finishes.",
+      "frozen_since": "2026-12-22"
+    }
+  }
+}

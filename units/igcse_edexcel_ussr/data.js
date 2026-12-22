@@ -3268,7 +3268,35 @@ export default {
           "desc": "Stalin ruthlessly crushed peasant independence forever.",
           "connective": "Grain squeezed from starving villages paid straight for Stalin’s industrial revolution.",
           "prose_hash": "d69492512c",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control. State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet as agriculture itself, collectivisation was a grim failure. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, meat stayed scarce, and tiny private garden plots provided much of Russia’s vegetables and eggs. Modernisation was bought directly with mass human suffering.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control. State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery—while millions of displaced villagers poured into new factory towns.</p>\n<p><span class=\"para-ref\">[5.2]</span> Yet as agriculture itself, collectivisation was a grim failure. Total grain harvests did not surpass pre-war 1913 levels until the late 1930s, meat stayed scarce, and tiny private garden plots provided much of Russia’s vegetables and eggs. Modernisation was bought directly with mass human suffering.</p>",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "post_stage_5",
+            "eyebrow": "Collectivisation Impact 1929–1939",
+            "title": "State Control Versus Catastrophic Human and Farm Losses",
+            "bars": [
+              {
+                "label": "Soviet Farmland Collectivised (by 1939)",
+                "value_label": "95%+",
+                "percent": 95,
+                "detail": "Stalin crushed peasant independence, doubling state grain procurement over 1928 while funding foreign industrial machinery and factories."
+              },
+              {
+                "label": "Soviet Cattle and Horses Lost (by 1933)",
+                "value_label": "~50%",
+                "percent": 50,
+                "detail": "Resisting kolkhoz seizures alongside women’s protests, peasants slaughtered nearly half of Soviet cattle and horses, crippling ploughing."
+              },
+              {
+                "label": "Kazakhstan’s Population Lost in Famine (1932–33)",
+                "value_label": "33%+",
+                "percent": 34,
+                "detail": "Uncut quotas and sealed Ukrainian borders caused the Holodomor famine, killing roughly four to seven million people overall."
+              }
+            ],
+            "discussion_prompt": "Can collectivisation be called an economic success for Stalin’s cities if it destroyed half of Soviet livestock and killed millions?",
+            "prose_hash": "77db0f83eaf7"
+          }
         }
       ],
       "workbook_stages": [
@@ -5917,7 +5945,43 @@ export default {
           "desc": "Victims sentenced to ten or twenty years vanished into the Gulag —a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma,.",
           "connective": "Terror crushed dissent—while propaganda worked just as fiercely to rewrite minds and history.",
           "prose_hash": "3404fa0172",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Victims sentenced to ten or twenty years vanished into the <strong>Gulag</strong>—a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals and railways with crude picks and wheelbarrows.</p>\n<p><span class=\"para-ref\">[5.2]</span> Starvation rations, rotting clothing, cruel guards, and brutal frostbite turned camps into slow death sentences for immense numbers of innocent prisoners. Yet the Gulag served two grim aims for Stalin: terrorising survivors into silence while supplying expendable forced labour to expand Soviet heavy industry.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Victims sentenced to ten or twenty years vanished into the <strong>Gulag</strong>—a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and the Arctic north. Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals and railways with crude picks and wheelbarrows.</p>\n<p><span class=\"para-ref\">[5.2]</span> Starvation rations, rotting clothing, cruel guards, and brutal frostbite turned camps into slow death sentences for immense numbers of innocent prisoners. Yet the Gulag served two grim aims for Stalin: terrorising survivors into silence while supplying expendable forced labour to expand Soviet heavy industry.</p>",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "The Great Terror 1934–1941",
+            "title": "Architecture of Stalin’s Great Purges and Gulags",
+            "left_flow": "Emergency decrees, arrest quotas and torture",
+            "right_flow": "Forced confessions, silence and slave labour",
+            "tiers": [
+              {
+                "rank": "1",
+                "title": "Joseph Stalin",
+                "badge": "Supreme Dictator",
+                "role": "Exploited Sergei Kirov’s December 1934 murder with emergency laws, eliminating rivals and later scapegoating NKVD chief Yezhov."
+              },
+              {
+                "rank": "2",
+                "title": "Yezhov, Beria and the NKVD",
+                "badge": "Secret Police",
+                "role": "Enforced regional arrest quotas, midnight raids, and torture that drove over 700,000 mass executions during 1937 and 1938."
+              },
+              {
+                "rank": "3",
+                "title": "Old Bolsheviks and Red Army",
+                "badge": "Purged Elites",
+                "role": "Show Trials executed Zinoviev, Kamenev, and Bukharin while army purges removed three Marshals and roughly 35,000 officers."
+              },
+              {
+                "rank": "4",
+                "title": "Ordinary Citizens and Gulag Inmates",
+                "badge": "Mass Victims",
+                "role": "Teachers, engineers, and clerks vanished into freezing Siberian and Arctic Gulags mining coal, gold, and timber under starvation."
+              }
+            ],
+            "discussion_prompt": "Did the Great Purges make Stalin’s dictatorship stronger through total fear, or dangerously weaker by crippling the Red Army?",
+            "prose_hash": "159dec251ae2"
+          }
         }
       ],
       "workbook_stages": [
@@ -12720,7 +12784,37 @@ export default {
           "desc": "Stalin invoked Mother Russia and reopened churches to unite citizens in the Great Patriotic War.",
           "connective": "Still, Hitler prepared one massive southern gamble toward Stalingrad in 1942.",
           "prose_hash": "2290a5569f",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Calling the struggle the <strong>Great Patriotic War</strong>, Stalin appealed to love of <strong>Mother Russia</strong> rather than communist slogans alone. Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox <strong>churches</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Brutal Nazi crimes inside occupied towns hardened partisan resistance fiercely. By early 1942, surviving citizens fought not just for Stalin, but to save their homes, families, and homeland.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Calling the struggle the <strong>Great Patriotic War</strong>, Stalin appealed to love of <strong>Mother Russia</strong> rather than communist slogans alone. Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox <strong>churches</strong>.</p>\n<p><span class=\"para-ref\">[5.2]</span> Brutal Nazi crimes inside occupied towns hardened partisan resistance fiercely. By early 1942, surviving citizens fought not just for Stalin, but to save their homes, families, and homeland.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Barbarossa Crisis 1941–1942",
+            "title": "Four Reasons the USSR Survived Germany’s Invasion",
+            "cards": [
+              {
+                "badge": "Industry",
+                "title": "Evacuating 1,500+ Factories East",
+                "summary": "Workers loaded steelworks onto trains across the Urals near Magnitogorsk, mass-producing T-34 tanks safely beyond German bomber range."
+              },
+              {
+                "badge": "Weather and Delay",
+                "title": "Autumn Mud and Minus-Thirty Frost",
+                "summary": "Hitler’s earlier Kyiv diversion delayed Moscow’s assault until muddy bogs and freezing frost halted coatless German armies."
+              },
+              {
+                "badge": "Command",
+                "title": "Zhukov’s Siberian Counter-Attack",
+                "summary": "Marshal Georgy Zhukov rushed snow-trained Siberian divisions west, permanently driving German armies back from Moscow in December 1941."
+              },
+              {
+                "badge": "Morale",
+                "title": "Patriotism and Partisan Defiance",
+                "summary": "Stalin revived Russian heroes and Orthodox churches, while Nazi atrocities hardened partisan resistance and Leningrad’s 872-day defiance."
+              }
+            ],
+            "discussion_prompt": "Which saved Moscow more decisively in late 1941: relocated Ural factories, severe Russian winter, or Soviet patriotic defiance?",
+            "prose_hash": "139b44411997"
+          }
         }
       ],
       "workbook_stages": [
@@ -14032,7 +14126,42 @@ export default {
           "desc": "Roughly 27 million dead forged fierce pride alongside determination to shield Soviet borders.",
           "connective": "Exhausted survivors hoped victory would bring peace—yet harsh rebuilding awaited.",
           "prose_hash": "f06c97452f",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Soviet triumph came at unimaginable sacrifice. Roughly <strong>27 million soldiers and civilians</strong> lay dead, while over 1,700 towns and 70,000 villages stood reduced to blackened rubble across western Russia, Belarus, and Ukraine.</p>\n<p><span class=\"para-ref\">[5.2]</span> That trauma forged fierce pride in defeating fascism—yet hardened Stalin’s resolve never again to leave western Soviet borders exposed to invasion. Victory simultaneously crowned the USSR a global superpower and scarred an entire generation.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Soviet triumph came at unimaginable sacrifice. Roughly <strong>27 million soldiers and civilians</strong> lay dead, while over 1,700 towns and 70,000 villages stood reduced to blackened rubble across western Russia, Belarus, and Ukraine.</p>\n<p><span class=\"para-ref\">[5.2]</span> That trauma forged fierce pride in defeating fascism—yet hardened Stalin’s resolve never again to leave western Soviet borders exposed to invasion. Victory simultaneously crowned the USSR a global superpower and scarred an entire generation.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Soviet Turnaround 1942–1945",
+            "title": "How Stalingrad and Total War Delivered Victory",
+            "nodes": [
+              {
+                "date": "Nov 1942–Feb 1943",
+                "title": "Operation Uranus Traps Stalingrad",
+                "detail": "Zhukov’s winter pincers encircled Paulus’s Sixth Army along the Volga, costing nearly 300,000 Axis troops before surrender."
+              },
+              {
+                "date": "1942–1944",
+                "title": "Ural Factories Outbuild Germany",
+                "detail": "Women and youths drove relocated factories producing thousands of T-34 tanks, Katyusha rockets, and aircraft under harsh rationing."
+              },
+              {
+                "date": "July 1943",
+                "title": "Tank Victory at Kursk",
+                "detail": "Soviet forces crushed Germany’s final eastern offensive at Kursk, forcing steady Nazi retreat across Ukraine and Belarus."
+              },
+              {
+                "date": "1942–June 1944",
+                "title": "Lend-Lease and Two-Front Pressure",
+                "detail": "Allied Studebaker trucks boosted Soviet mobility while bombing raids and June 1944 D-Day forced crippling two-front warfare."
+              },
+              {
+                "date": "April–May 1945",
+                "title": "Berlin Falls at Terrible Cost",
+                "detail": "Zhukov stormed Berlin for 8 May surrender, creating a global superpower scarred by roughly 27 million Soviet deaths."
+              }
+            ],
+            "discussion_prompt": "How far was Soviet victory by 1945 achieved by Soviet total war output rather than Allied Lend-Lease and D-Day?",
+            "prose_hash": "aad56d052f1f"
+          }
         }
       ],
       "workbook_stages": [
@@ -15344,7 +15473,38 @@ export default {
           "desc": "Stalin died on 5 March 1953, leaving a nuclear superpower shaped by sacrifice and fear.",
           "connective": "A new generation now faced the daunting task of ruling Stalin’s empire.",
           "prose_hash": "63f6e0bdcc",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> On <strong>5 March 1953</strong>, Joseph Stalin died after a severe stroke at his Kuntsevo dacha. Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him.</p>\n<p><span class=\"para-ref\">[5.2]</span> Millions wept openly in Moscow streets, genuinely terrified of an uncertain future. Stalin left behind a nuclear industrial superpower dominating Eastern Europe—built through immense sacrifice, silenced freedom, and millions of lost lives.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> On <strong>5 March 1953</strong>, Joseph Stalin died after a severe stroke at his Kuntsevo dacha. Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him.</p>\n<p><span class=\"para-ref\">[5.2]</span> Millions wept openly in Moscow streets, genuinely terrified of an uncertain future. Stalin left behind a nuclear industrial superpower dominating Eastern Europe—built through immense sacrifice, silenced freedom, and millions of lost lives.</p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Late Stalinism 1945–1953",
+            "title": "Superpower Strength Alongside Renewed Post-War Repression",
+            "shift_nodes": [
+              {
+                "date": "1946–1950",
+                "title": "Fourth Five-Year Plan and Famine",
+                "detail": "Coal and steel beat 1940 output via reparations and Gulags, yet drought and quotas killed over a million."
+              },
+              {
+                "date": "1945–1950",
+                "title": "Repatriated Prisoners Expand Gulags",
+                "detail": "Distrusting wartime captives who saw Western standards, Stalin pushed Siberian forced-labour camp populations above pre-war 1930s levels."
+              },
+              {
+                "date": "1946–1953",
+                "title": "Zhdanovshchina and Late Purges",
+                "detail": "Andrei Zhdanov silenced poets like Anna Akhmatova before the Leningrad Affair executions and the fabricated 1953 Doctors’ Plot."
+              },
+              {
+                "date": "1949–1953",
+                "title": "Nuclear Superpower at Stalin’s Death",
+                "detail": "Kurchatov’s 1949 atomic bomb, satellite states, and China’s 1950 treaty projected strength when Stalin died in March 1953."
+              }
+            ],
+            "continuity_anchor": "Even after 1945 victory, Stalin kept heavy-industry priority, secret-police suspicion, cultural censorship, and Gulag forced labour unbroken until his stroke in 1953.",
+            "discussion_prompt": "Why did defeating Nazi Germany make Stalin intensify internal repression and suspicion instead of rewarding citizens with greater freedom?",
+            "prose_hash": "6d046f281b36"
+          }
         }
       ],
       "workbook_stages": [

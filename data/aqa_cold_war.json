@@ -6412,7 +6412,42 @@
           "image": "/images/aqa_cold_war/l05_b5_panmunjom_armistice_1953.jpg",
           "image_alt": "Page of the 27 July 1953 Korean Armistice Agreement signed by Kim Il-sung, Peng Dehuai, and General Mark W. Clark",
           "caption": "Final signature page of the 27 July 1953 Korean Armistice Agreement signed at Panmunjom by North Korean, Chinese, and UN commanders (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Cold War in Asia",
+            "title": "How China and Korea Globalised the Cold War",
+            "nodes": [
+              {
+                "date": "1949–Feb 1950",
+                "title": "Mao's Victory and Sino-Soviet Treaty",
+                "detail": "Mao proclaimed communist China and signed Stalin's 1950 pact, alarming Washington after Russia's atomic test."
+              },
+              {
+                "date": "June 1950",
+                "title": "Invasion Across the 38th Parallel",
+                "detail": "Backed by Soviet tanks, 100,000 North Korean troops invaded south, pinning defenders inside Pusan."
+              },
+              {
+                "date": "September 1950",
+                "title": "UN Mandate and Inchon Landings",
+                "detail": "With Moscow boycotting the UN Council, Douglas MacArthur's Inchon landings liberated Seoul and pushed north."
+              },
+              {
+                "date": "Oct 1950–1951",
+                "title": "Chinese Entry and MacArthur Sacked",
+                "detail": "When UN forces neared the Yalu River, over 300,000 Chinese soldiers intervened before Truman sacked MacArthur."
+              },
+              {
+                "date": "July 1953",
+                "title": "Armistice and NSC-68 Rearmament",
+                "detail": "After over three million deaths, the 1953 armistice kept Korea divided while Washington tripled defence budgets."
+              }
+            ],
+            "discussion_prompt": "Was Truman right to cross the 38th Parallel in October 1950, or should he have stopped at containment?",
+            "prose_hash": "a7104f566e15"
+          }
         }
       ],
       "workbook_stages": [
@@ -10539,7 +10574,33 @@
           "image": "/images/aqa_cold_war/l08_b5_gary_powers_trial_1960.jpg",
           "image_alt": "Captured CIA U-2 pilot Francis Gary Powers seated in the dock during his August 1960 Moscow show trial",
           "caption": "CIA pilot Francis Gary Powers on trial in Moscow in August 1960 after the U-2 Crisis wrecked the May 1960 Paris Peace Summit (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Khrushchev's Thaw Tested",
+            "title": "Why Khrushchev's 1950s Thaw Ended in Deep Freeze",
+            "shift_nodes": [
+              {
+                "date": "1953–Feb 1956",
+                "title": "Peaceful Coexistence and Secret Speech",
+                "detail": "Khrushchev left Austria, met Eisenhower at Geneva, and attacked Stalin's terror in his Secret Speech."
+              },
+              {
+                "date": "November 1956",
+                "title": "Soviet Tanks Crush Hungarian Neutrality",
+                "detail": "When Imre Nagy left the Warsaw Pact, 200,000 Soviet troops and 4,000 tanks crushed Budapest."
+              },
+              {
+                "date": "May 1960",
+                "title": "U-2 Spy Plane Wrecks Paris",
+                "detail": "Capturing pilot Gary Powers exposed Eisenhower's weather-plane lie, causing Khrushchev to storm out of Paris."
+              }
+            ],
+            "continuity_anchor": "Beneath warm summit talk, secret spying and Moscow's iron grip over Eastern Europe never truly relaxed.",
+            "discussion_prompt": "Did the 1956 Hungarian crackdown or the 1960 U-2 Crisis do more to destroy East–West trust?",
+            "prose_hash": "6da35fa3b813"
+          }
         }
       ],
       "workbook_stages": [
@@ -13388,7 +13449,42 @@
           "image_alt": "President John F. Kennedy signing the Partial Nuclear Test Ban Treaty at the White House surrounded by senators and diplomats in 1963",
           "caption": "President Kennedy signing the Limited Test Ban Treaty in 1963—forbidding above-ground nuclear blasts after October 1962’s nuclear scare (JFK Library / Public Domain).",
           "image_align": "right",
-          "pair_bridge": "Timed US draft letter vs Khrushchev withdrawal offer"
+          "pair_bridge": "Timed US draft letter vs Khrushchev withdrawal offer",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Superpower Nuclear Brink",
+            "title": "Washington Versus Moscow in the Cuban Missile Crisis",
+            "sides": {
+              "a": "Kennedy and Washington",
+              "b": "Khrushchev and Moscow"
+            },
+            "rows": [
+              {
+                "criterion": "1961 Escalation",
+                "a": "Approved 1,400 Cuban exiles in the failed Bay of Pigs landing, leaving Kennedy deeply humiliated.",
+                "b": "Bought Cuban sugar, shipped weapons, and secretly smuggled 42,000 troops and warheads into Cuba."
+              },
+              {
+                "criterion": "Strategic Goals",
+                "a": "Feared medium-range missiles ninety miles from Florida could strike New York or Miami in five minutes.",
+                "b": "Aimed to protect Castro from invasion and offset American Jupiter nuclear missiles based in Turkey."
+              },
+              {
+                "criterion": "Thirteen Days Brink",
+                "a": "Imposed a naval quarantine blockade, put bombers at DEFCON 2, and warned of full retaliation.",
+                "b": "Halted cargo ships before the blockade while officer Vasili Arkhipov blocked firing a nuclear torpedo."
+              },
+              {
+                "criterion": "Final Compromise",
+                "a": "Publicly pledged never to invade Cuba and privately agreed to withdraw ageing missiles from Turkey.",
+                "b": "Publicly dismantled Cuban missile sites, angering Kremlin hardliners yet easing immediate fear of nuclear war."
+              }
+            ],
+            "outcome": "Both capitals installed the 1963 Moscow–Washington Hotline and signed the August 1963 Limited Test Ban Treaty.",
+            "discussion_prompt": "Who emerged as the real winner of October 1962 once the secret Turkey missile deal is included?",
+            "prose_hash": "aa953e2e1c10"
+          }
         }
       ],
       "workbook_stages": [

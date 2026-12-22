@@ -531,7 +531,37 @@ export default {
           "desc": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "4057c7e676",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition to Lister</strong> across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery. Nurses hated soaking heavy piles of bandages, and proud senior surgeons disliked slowing down their fast operating routines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Scientific doubt ran even deeper. Because quiet Lister repeatedly changed his spray tools, rivals called him inconsistent. Above all, throughout the 1860s and 1870s many top doctors still refused to believe Pasteur’s invisible germs killed patients, including James Simpson himself. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Despite publishing dramatic survival numbers in <em>The Lancet</em>, Lister met fierce <strong>opposition to Lister</strong> across Britain. Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery. Nurses hated soaking heavy piles of bandages, and proud senior surgeons disliked slowing down their fast operating routines.</p>\n<p><span class=\"para-ref\">[4.2]</span> Scientific doubt ran even deeper. Because quiet Lister repeatedly changed his spray tools, rivals called him inconsistent. Above all, throughout the 1860s and 1870s many top doctors still refused to believe Pasteur’s invisible germs killed patients, including James Simpson himself. Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "stage",
+            "eyebrow": "Surgical Opposition 1867–1875",
+            "title": "Why British Surgeons Resisted Lister’s Antiseptic Methods",
+            "cards": [
+              {
+                "badge": "Physical Harm",
+                "title": "Harsh Carbolic Acid Side Effects",
+                "summary": "Carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives slippery during delicate operations."
+              },
+              {
+                "badge": "Ward Routine",
+                "title": "Extra Labour and Slower Cutting",
+                "summary": "Nurses hated soaking heavy piles of bandages, while proud senior surgeons resented slowing down their fast operating routines."
+              },
+              {
+                "badge": "Method Doubts",
+                "title": "Repeated Changes to Spray Tools",
+                "summary": "Because quiet Joseph Lister frequently adjusted his carbolic spray equipment, sceptical rivals dismissed his antiseptic system as inconsistent."
+              },
+              {
+                "badge": "Scientific Disbelief",
+                "title": "Rejection of Pasteur’s Germ Theory",
+                "summary": "Leading doctors including James Simpson doubted invisible germs killed patients until Robert Koch proved wound-sepsis microbes in 1878."
+              }
+            ],
+            "discussion_prompt": "Was practical discomfort from carbolic acid or disbelief in Pasteur’s Germ Theory the bigger barrier to adopting Lister’s methods?",
+            "prose_hash": "a4166a2d2059"
+          }
         },
         {
           "id": "igcse_edexcel_medicine_l1_b5",
@@ -3174,7 +3204,42 @@ export default {
           "desc": "In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "1a671b3aa7",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor <strong>John Snow</strong> doubted miasma and mapped every victim on a <strong>spot map</strong> around Soho’s <strong>Broad Street water pump</strong>. Nearby brewery workers drank free beer instead of pump water and escaped.</p>\n<p><span class=\"para-ref\">[5.2]</span> Snow had the pump handle removed, and deaths dropped fast after digging exposed a cracked cesspit leaking sewage one metre from the well. He also proved Southwark and Vauxhall water customers died fourteen times faster than Lambeth customers. Still unable to show invisible germs under microscopes, officials clung to miasma until Pasteur and Koch.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery. Doctor <strong>John Snow</strong> doubted miasma and mapped every victim on a <strong>spot map</strong> around Soho’s <strong>Broad Street water pump</strong>. Nearby brewery workers drank free beer instead of pump water and escaped.</p>\n<p><span class=\"para-ref\">[5.2]</span> Snow had the pump handle removed, and deaths dropped fast after digging exposed a cracked cesspit leaking sewage one metre from the well. He also proved Southwark and Vauxhall water customers died fourteen times faster than Lambeth customers. Still unable to show invisible germs under microscopes, officials clung to miasma until Pasteur and Koch.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Public Health 1842–1854",
+            "title": "Public Health Reformers Versus Laissez-Faire and Miasma",
+            "sides": {
+              "a": "Reformers and Water Evidence",
+              "b": "Laissez-Faire and Miasma Resistance"
+            },
+            "rows": [
+              {
+                "criterion": "Explaining Cholera",
+                "a": "John Snow’s 1854 spot map linked over 500 Soho deaths to a sewage-polluted Broad Street water pump.",
+                "b": "Officials still clung to miasma bad-air beliefs because Snow could not show invisible cholera germs under microscopes."
+              },
+              {
+                "criterion": "Case for State Action",
+                "a": "Edwin Chadwick’s 1842 Report proved filthy slums killed young breadwinners and argued clean sewers would save taxpayers money.",
+                "b": "Early Victorian MPs defended laissez-faire and low taxes while only wealthy property-owners held the vote before 1867."
+              },
+              {
+                "criterion": "Enforcing the 1848 Act",
+                "a": "Liverpool and 181 other towns used Local Boards and Medical Officers to build sewers and clean water pipes.",
+                "b": "Action stayed mostly voluntary, letting the rate-hating Dirty Party block clean-ups and shut Chadwick’s Board down in 1854."
+              },
+              {
+                "criterion": "Testing Water Companies",
+                "a": "Snow proved Southwark and Vauxhall water customers died fourteen times faster than Lambeth customers while brewery workers escaped.",
+                "b": "Private water firms and landlords avoided strict controls, leaving back-to-back slums sharing overflowing toilets beside drinking pumps."
+              }
+            ],
+            "outcome": "Chadwick and Snow exposed deadly slum water, yet compulsory clean-ups waited until Pasteur and Koch later proved germs.",
+            "discussion_prompt": "Why did proving a link between polluted water and cholera in 1854 fail to end government laissez-faire immediately?",
+            "prose_hash": "5ab51c2c2deb"
+          }
         }
       ],
       "workbook_stages": [
@@ -5789,7 +5854,38 @@ export default {
           "desc": "Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "80b2ae72cc",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond <strong>antiseptics</strong> to <strong>aseptic surgery</strong>. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p><p><span class=\"para-ref\">[5.2]</span> Clean tiled rooms boiled steel knives inside <strong>steam sterilisers</strong> at 140°C before every operation. Staff scrubbed hands and wore <strong>rubber gloves</strong>, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery. From the late 1880s, pioneers moved beyond <strong>antiseptics</strong> to <strong>aseptic surgery</strong>. Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began.</p><p><span class=\"para-ref\">[5.2]</span> Clean tiled rooms boiled steel knives inside <strong>steam sterilisers</strong> at 140°C before every operation. Staff scrubbed hands and wore <strong>rubber gloves</strong>, masks, and clean white gowns to block skin germs. Within fifty years, surgery moved from bloody thirty-second amputations to calm, germ-free operations.</p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Surgical Revolution 1846–1890s",
+            "title": "From Thirty-Second Amputations to Germ-Free Theatres",
+            "shift_nodes": [
+              {
+                "date": "c1700–1846",
+                "title": "Raw Speed and Early Ether",
+                "detail": "Robert Liston sawed legs under thirty seconds before 1846 ether dulled pain yet burned throats and risked explosions."
+              },
+              {
+                "date": "1847–1865",
+                "title": "Chloroform and the Black Period",
+                "detail": "Simpson’s 1847 chloroform and Queen Victoria eased pain, yet deeper bare-handed surgery killed up to half of patients."
+              },
+              {
+                "date": "1865–1875",
+                "title": "Lister’s Carbolic Acid Antiseptics",
+                "detail": "Applying Pasteur’s Germ Theory, Joseph Lister healed Jamie Greenlees and cut Glasgow surgical deaths from 46% to 15%."
+              },
+              {
+                "date": "1880s–1890s",
+                "title": "Aseptic Germ-Free Operating Rooms",
+                "detail": "Tiled theatres boiled steel knives at 140°C while staff wore rubber gloves, masks, and white gowns before cutting."
+              }
+            ],
+            "continuity_anchor": "Across fifty years, each surgical breakthrough faced intense medical doubt until practical survival results overcame older Victorian theatre habits.",
+            "discussion_prompt": "Why did James Simpson’s breakthrough against pain accidentally make surgery more deadly before Joseph Lister introduced antiseptics?",
+            "prose_hash": "d6cbfb2b5d48"
+          }
         }
       ],
       "workbook_stages": [
@@ -9657,7 +9753,35 @@ export default {
           "desc": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink.",
           "connective": "New evidence soon pushed reform further.",
           "prose_hash": "664c260ead",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink. Two careful surveys broke that myth. From 1889 to 1903, shipowner <strong>Charles Booth</strong> colour-coded London maps, proving thirty per cent lived in dire poverty. In 1901, <strong>Seebohm Rowntree</strong> surveyed York, proving twenty-eight per cent lacked basic food through low wages, illness, or age.</p>\n<p><span class=\"para-ref\">[1.2]</span> War then turned poverty into a national alarm. During the <strong>Boer War (1899–1902)</strong> fitness crisis in South Africa, army doctors rejected roughly forty per cent of volunteers as physically unfit from rickets, poor teeth, and hunger. Fearing Britain could not defend its empire against Germany, politicians saw government had to tackle poverty directly.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink. Two careful surveys broke that myth. From 1889 to 1903, shipowner <strong>Charles Booth</strong> colour-coded London maps, proving thirty per cent lived in dire poverty. In 1901, <strong>Seebohm Rowntree</strong> surveyed York, proving twenty-eight per cent lacked basic food through low wages, illness, or age.</p>\n<p><span class=\"para-ref\">[1.2]</span> War then turned poverty into a national alarm. During the <strong>Boer War (1899–1902)</strong> fitness crisis in South Africa, army doctors rejected roughly forty per cent of volunteers as physically unfit from rickets, poor teeth, and hunger. Fearing Britain could not defend its empire against Germany, politicians saw government had to tackle poverty directly.</p>",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "stage",
+            "eyebrow": "Poverty Evidence 1889–1902",
+            "title": "Surveys and Army Rejections That Shook Laissez-Faire",
+            "bars": [
+              {
+                "label": "Boer War Volunteers Rejected Unfit (1899–1902)",
+                "value_label": "~40%",
+                "percent": 40,
+                "detail": "Army doctors rejected roughly forty per cent of South Africa volunteers for rickets, poor teeth, and hunger."
+              },
+              {
+                "label": "Charles Booth’s London Poverty Survey (1889–1903)",
+                "value_label": "30%",
+                "percent": 30,
+                "detail": "Shipowner Charles Booth colour-coded London street maps, proving thirty per cent of residents lived in dire poverty."
+              },
+              {
+                "label": "Seebohm Rowntree’s York Survey (1901)",
+                "value_label": "28%",
+                "percent": 28,
+                "detail": "Seebohm Rowntree’s York survey proved twenty-eight per cent lacked basic food through low wages, illness, or old age."
+              }
+            ],
+            "discussion_prompt": "Which alarmed British politicians more by 1906: moral concern over Booth and Rowntree’s poverty figures or Boer War defence fears?",
+            "prose_hash": "664c260ead04"
+          }
         },
         {
           "id": "igcse_edexcel_medicine_l8_b2",
@@ -11045,7 +11169,37 @@ export default {
           "desc": "Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "a78de0d17c",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits. Busy operators had to stop scans repeatedly to cool fragile <strong>glass X-ray tubes</strong> that overheated quickly and risked cracking after several scans. Delicate glass photo plates also shattered when trucks bounced over shell-torn French roads.</p><p><span class=\"para-ref\">[5.2]</span> Long picture wait times slowed work outside crowded operating huts. Worst of all, X-ray beams passed straight through <strong>non-metal items</strong> like soil, wood splinters, and muddy cloth. Surgeons still had to explore every deep wound by hand because hidden wool scraps still bred deadly <strong>gas gangrene</strong>.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits. Busy operators had to stop scans repeatedly to cool fragile <strong>glass X-ray tubes</strong> that overheated quickly and risked cracking after several scans. Delicate glass photo plates also shattered when trucks bounced over shell-torn French roads.</p><p><span class=\"para-ref\">[5.2]</span> Long picture wait times slowed work outside crowded operating huts. Worst of all, X-ray beams passed straight through <strong>non-metal items</strong> like soil, wood splinters, and muddy cloth. Surgeons still had to explore every deep wound by hand because hidden wool scraps still bred deadly <strong>gas gangrene</strong>.</p>",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Western Front Surgery 1914–1918",
+            "title": "Four Battlefield Innovations Against Infection and Shock",
+            "cards": [
+              {
+                "badge": "1914–1918",
+                "title": "Wound Debridement",
+                "summary": "Surgeons cut away dead flesh and muddy cloth under anaesthetic, leaving wounds open forty-eight hours before stitching safely."
+              },
+              {
+                "badge": "1915–1918",
+                "title": "Carrel-Dakin Irrigation",
+                "summary": "Rubber tubes flushed deep wounds every two hours with mild bleach killing soil germs while sparing white cells."
+              },
+              {
+                "badge": "Dec 1915–1916",
+                "title": "The Thomas Splint",
+                "summary": "Robert Jones rolled out the rigid Thomas splint, raising broken thigh survival from 20% to 82% by 1916."
+              },
+              {
+                "badge": "1914–1918",
+                "title": "Mobile X-Rays and Limits",
+                "summary": "Truck X-rays located buried metal fast, yet glass tubes overheated and beams missed cloth and soil causing gangrene."
+              }
+            ],
+            "discussion_prompt": "Why did Flanders mud force Western Front surgeons to rethink clean peacetime hospital habits so rapidly?",
+            "prose_hash": "b24061036558"
+          }
         }
       ],
       "workbook_stages": [
@@ -13626,7 +13780,32 @@ export default {
           "desc": "By June 1944, mass-made penicillin reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "99d7f9b43d",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> By June 1944, mass-made <strong>penicillin</strong> reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections. In 1945, <strong>Fleming, Florey, and Chain</strong> shared the Nobel Prize for turning mould into life-saving medicine.</p>\n<p><span class=\"para-ref\">[5.2]</span> Free on Britain’s new <strong>NHS</strong> from July 1948, penicillin transformed everyday hospital wards by curing throat, chest, and blood infections rapidly. Yet in his 1945 Nobel lecture, Fleming warned doctors wisely that half-finished doses could let tougher germs survive.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> By June 1944, mass-made <strong>penicillin</strong> reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections. In 1945, <strong>Fleming, Florey, and Chain</strong> shared the Nobel Prize for turning mould into life-saving medicine.</p>\n<p><span class=\"para-ref\">[5.2]</span> Free on Britain’s new <strong>NHS</strong> from July 1948, penicillin transformed everyday hospital wards by curing throat, chest, and blood infections rapidly. Yet in his 1945 Nobel lecture, Fleming warned doctors wisely that half-finished doses could let tougher germs survive.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Penicillin Breakthrough 1928–1948",
+            "title": "How Penicillin Moved From Lab Dish to Medicine",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Oxford Purification and First Human Test",
+                "detail": "After Fleming’s 1928 mould find, Florey, Chain, and Heatley cured four mice and briefly rallied policeman Albert Alexander."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "US Wartime Mass Production for D-Day",
+                "detail": "Illinois corn-steep liquid, mouldy melon, and US government fermentation tanks supplied 2.3 million doses by June 1944."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Nobel Prize, NHS Wards and Warning",
+                "detail": "Free NHS penicillin transformed wards from July 1948, though Fleming’s 1945 lecture warned incomplete doses breed tougher germs."
+              }
+            ],
+            "discussion_prompt": "Who deserves the greatest credit for penicillin saving millions of lives: Fleming, the Oxford team, or US wartime funding?",
+            "prose_hash": "7d4317f5d1dc"
+          }
         }
       ],
       "workbook_stages": [
@@ -14900,7 +15079,38 @@ export default {
           "desc": "Alongside Bevan’s hospitals, national immunisation campaigns transformed childhood survival between the 1920s and 1948.",
           "connective": "This advance shaped medicine by 1948.",
           "prose_hash": "9347b5870e",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside Bevan’s hospitals, national <strong>immunisation campaigns</strong> transformed childhood survival between the 1920s and 1948. During the Second World War, government posters urged parents to protect children against deadly <strong>diphtheria</strong>—slashing deaths from over three thousand yearly down to barely hundreds by 1948.</p>\n<p><span class=\"para-ref\">[5.2]</span> Combined with cleaner water, free milk, antibiotics, and the <strong>NHS</strong> opening on 5 July 1948, Britain closed a century of transformation. Care no longer depended on a family’s wages, marking the peak of state intervention since 1848.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Alongside Bevan’s hospitals, national <strong>immunisation campaigns</strong> transformed childhood survival between the 1920s and 1948. During the Second World War, government posters urged parents to protect children against deadly <strong>diphtheria</strong>—slashing deaths from over three thousand yearly down to barely hundreds by 1948.</p>\n<p><span class=\"para-ref\">[5.2]</span> Combined with cleaner water, free milk, antibiotics, and the <strong>NHS</strong> opening on 5 July 1948, Britain closed a century of transformation. Care no longer depended on a family’s wages, marking the peak of state intervention since 1848.</p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Medicines and State Care 1906–1948",
+            "title": "From Early Chemical Cures to the Universal NHS",
+            "shift_nodes": [
+              {
+                "date": "1906–1935",
+                "title": "Salvarsan 606 and Prontosil",
+                "detail": "Ehrlich and Hata’s 1909 Salvarsan 606 cured syphilis before Domagk’s Prontosil and sulphonamide slashed strep and fever deaths."
+              },
+              {
+                "date": "1911–1945",
+                "title": "Unequal Access to Wartime EMS",
+                "detail": "The 1911 Act excluded wives and children until Emergency Medical Service hospitals, evacuation, and Beveridge built universal demand."
+              },
+              {
+                "date": "1945–1948",
+                "title": "Bevan Launches the Free NHS",
+                "detail": "Overcoming 90% BMA doctor opposition via pay compromises, Aneurin Bevan launched the free NHS on 5 July 1948."
+              },
+              {
+                "date": "1920–1948",
+                "title": "National Immunisation Drives",
+                "detail": "Wartime diphtheria posters cut deaths from over 3,000 yearly to barely hundreds alongside polio vaccines and clean water."
+              }
+            ],
+            "continuity_anchor": "Even inside the new tax-funded NHS, Bevan preserved doctors’ independent incentives by letting GPs keep per-patient fees and consultants keep private pay beds.",
+            "discussion_prompt": "Was Aneurin Bevan’s compromise with reluctant doctors a sensible triumph or a flaw in the NHS’s founding principles?",
+            "prose_hash": "1ec2ca392a09"
+          }
         }
       ],
       "workbook_stages": [

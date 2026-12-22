@@ -8612,7 +8612,32 @@
           "desc": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule.",
           "connective": "This turning point reshaped superpower rivalry.",
           "prose_hash": "d54d47a11e",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist <strong>János Kádár</strong> to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the <strong>Warsaw Pact</strong>. Courts jailed roughly 35,000 activists and hanged around 300 before easing harsh controls in later years.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fleeing Soviet tanks, <strong>Imre Nagy</strong> took shelter inside Budapest’s <strong>Yugoslav Embassy</strong>. Despite Kádár’s written promise of safe passage home, Soviet agents dragged Nagy off his bus the moment he stepped outside on 22 November 1956. Secretly tried and hanged in 1958 as \"<em>a lesson to all socialist leaders</em>\", Nagy proved America would not fight behind the Iron Curtain.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist <strong>János Kádár</strong> to restore Kremlin rule. Kádár’s 15-point plan clamped one-party control back on Hungary inside the <strong>Warsaw Pact</strong>. Courts jailed roughly 35,000 activists and hanged around 300 before easing harsh controls in later years.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Fleeing Soviet tanks, <strong>Imre Nagy</strong> took shelter inside Budapest’s <strong>Yugoslav Embassy</strong>. Despite Kádár’s written promise of safe passage home, Soviet agents dragged Nagy off his bus the moment he stepped outside on 22 November 1956. Secretly tried and hanged in 1958 as \"<em>a lesson to all socialist leaders</em>\", Nagy proved America would not fight behind the Iron Curtain.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Hungary Crisis 1956–1958",
+            "title": "How Crushing Hungary’s Uprising Reshaped the Cold War",
+            "bands": [
+              {
+                "horizon": "Immediate Impact",
+                "title": "Operation Whirlwind Crushes Budapest",
+                "detail": "After Nagy left the Warsaw Pact, over 1,000 Soviet tanks killed 2,500 Hungarians and drove 200,000 refugees west."
+              },
+              {
+                "horizon": "Medium-Term Shift",
+                "title": "Kádár’s Repression and Nagy’s Execution",
+                "detail": "János Kádár restored one-party control, jailing roughly 35,000 activists, hanging 300, and secretly executing Imre Nagy in 1958."
+              },
+              {
+                "horizon": "Long-Term Legacy",
+                "title": "Limits of Western Rollback Exposed",
+                "detail": "Distracted by Suez and nuclear fear, America avoided force while Western Communists quit exposing peaceful coexistence as hollow."
+              }
+            ],
+            "discussion_prompt": "Did Imre Nagy’s withdrawal from the Warsaw Pact leave Khrushchev no political choice, or could Moscow have compromised?",
+            "prose_hash": "cb3dc2167fb3"
+          }
         }
       ],
       "workbook_stages": [
