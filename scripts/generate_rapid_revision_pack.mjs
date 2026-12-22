@@ -70,6 +70,19 @@ const UNIT_PACK_META = {
       'KT 5': 'The Western Front, 1914–18',
     },
   },
+  eee: {
+    slug: 'early-elizabethan-england',
+    shortTitle: 'Early Elizabethan England',
+    coverImage: '/images/eee/iconic/elizabeth_i_armada_portrait_woburn_hires.jpg',
+    coverCaption: 'The Armada Portrait of Queen Elizabeth I, c. 1588 (Woburn Abbey version, Royal Museums Greenwich)',
+    accentHex: '#4c1d24',
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': 'Queen, Government & Religion, 1558–\u206069',
+      'KT 2': 'Challenges Home & Abroad, 1569–\u206088',
+      'KT 3': 'Age of Exploration & Society, 1558–\u206088',
+    },
+  },
 };
 
 function parseArgs(argv) {

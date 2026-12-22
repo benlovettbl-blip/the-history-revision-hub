@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-22T20:52:58.401Z",
+  "updatedAt": "2026-12-22T22:35:44.337Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273436,6 +273436,90 @@
       "bytes": 811437,
       "mtimeMs": 1797971892123,
       "uploadedAt": "2026-12-22T18:13:58.929Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_1_2.mp3": {
+      "sha256": "b7d63bde1acfcb4bf93b836bc2cac694ac97ae4b5a55cbb12a37218f8195fb7b",
+      "md5": "a1055e7049e007925294be0059086b95",
+      "bytes": 855213,
+      "mtimeMs": 1797977153294,
+      "uploadedAt": "2026-12-22T22:35:44.115Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_3_4.mp3": {
+      "sha256": "28d84d9a36a67d9acdac5e303fb0042ab6218a41d6e4454a68b49f4cddd5add2",
+      "md5": "bbf1ab51f6bc89274992dcae33638353",
+      "bytes": 904749,
+      "mtimeMs": 1797978856786,
+      "uploadedAt": "2026-12-22T22:35:44.116Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_2_1.mp3": {
+      "sha256": "0a4ce6ab4b46c095bee4cb431a55ea4e50e927adc0d22c86af79a2a619fb1f5e",
+      "md5": "b51a51a9ce598da6f9976c1439965652",
+      "bytes": 855981,
+      "mtimeMs": 1797977653337,
+      "uploadedAt": "2026-12-22T22:35:44.244Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_2_3.mp3": {
+      "sha256": "747de5b2040c7f088f3d4588c6643bd5babac33f1e666775a74714fabc1e0dcc",
+      "md5": "e686cd0d5a99d877cf9d8575c7d60727",
+      "bytes": 837165,
+      "mtimeMs": 1797978055695,
+      "uploadedAt": "2026-12-22T22:35:44.245Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_1_1.mp3": {
+      "sha256": "0c2ee7134801862c4439ba42fc25c20a281c4802545fc99b3d598cb6ebe6420d",
+      "md5": "52c13f7f272dd530fa8742cc4bc4f0ce",
+      "bytes": 885549,
+      "mtimeMs": 1797976894936,
+      "uploadedAt": "2026-12-22T22:35:44.247Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_1_3.mp3": {
+      "sha256": "710ea7ef8d1e4e76f1ea06e36b4df3669318d3efd527fdc425278cbb97602553",
+      "md5": "48bced1af77295e606ce66585b07e0ad",
+      "bytes": 905517,
+      "mtimeMs": 1797977337083,
+      "uploadedAt": "2026-12-22T22:35:44.292Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_3_1.mp3": {
+      "sha256": "de9c30fd522058e6ab42b09aa74d2d2cdc19bd88ef18acc5fefaff11e0c6ba3c",
+      "md5": "de6c0baf25b192b45a3eb0ae5d12e149",
+      "bytes": 910125,
+      "mtimeMs": 1797978275535,
+      "uploadedAt": "2026-12-22T22:35:44.293Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_2_2.mp3": {
+      "sha256": "2f669c5fbcdbaee774922ec5b523b4e59f14308e66cb960252f0c8fc06ba8d2b",
+      "md5": "6f5d6720fe7e2b64d7f5ab76f04cbbc4",
+      "bytes": 886701,
+      "mtimeMs": 1797977830446,
+      "uploadedAt": "2026-12-22T22:35:44.293Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_1_4.mp3": {
+      "sha256": "23188a8a9ecf7a934f58274f099b36621078c78f375acecf91ca56204d2459af",
+      "md5": "4696023c48b487c37f4a60cecd2e2e5a",
+      "bytes": 867117,
+      "mtimeMs": 1797977494776,
+      "uploadedAt": "2026-12-22T22:35:44.294Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_3_3.mp3": {
+      "sha256": "ab9a10a1a7f0cbe146aa01b57227ab71014107a7ed7a38e9effaa1947e3b957f",
+      "md5": "1e9661274827b8b8d8a1051f29b7644d",
+      "bytes": 867117,
+      "mtimeMs": 1797978527074,
+      "uploadedAt": "2026-12-22T22:35:44.295Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_2_4.mp3": {
+      "sha256": "2553e92091cdc3cd9349b218536b1e4e8347966dd78601399cbdb20529b8bcff",
+      "md5": "b52b40a613811bae0a71969b9b3630e5",
+      "bytes": 801837,
+      "mtimeMs": 1797978177321,
+      "uploadedAt": "2026-12-22T22:35:44.320Z"
+    },
+    "audio/rapid_recap/eee/rapid_map_lesson_3_2.mp3": {
+      "sha256": "2dc4bbb50a3a588f157e5af23de3836b2a2d8cad1ee79c13d924a90a2e9ef6fb",
+      "md5": "adb2fd93225f36a464aab50cbcf08ae8",
+      "bytes": 893613,
+      "mtimeMs": 1797978446687,
+      "uploadedAt": "2026-12-22T22:35:44.336Z"
     }
   }
 }

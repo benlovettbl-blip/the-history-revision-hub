@@ -775,6 +775,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/eee/eee_lesson_11_workbook.pdf",
   "/pdfs/eee/eee_lesson_12_workbook.pdf",
   "/pdfs/eee/eee_source_bibliography.pdf",
+  "/pdfs/eee_1min_revision_cards.pdf",
+  "/pdfs/eee_1min_revision_pack.pdf",
   "/pdfs/eee_mastery_pack_FULL.pdf",
   "/pdfs/eee_mastery_pack_KT1.pdf",
   "/pdfs/eee_mastery_pack_KT2.pdf",

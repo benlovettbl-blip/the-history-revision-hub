@@ -1,0 +1,642 @@
+{
+  "unitId": "eee",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1_1": [
+      [
+        {
+          "title": "1536 Succession Act",
+          "detail": "Catholics rejected Henry VIII's marriage to **Anne Boleyn** and cited his **1536 Succession Act**, even though his 1544 law restored Elizabeth.",
+          "link": "Disputed legitimacy gave Catholic powers a lawful excuse to oppose Elizabeth."
+        },
+        {
+          "title": "Female rule doubted",
+          "detail": "Most sixteenth-century men doubted women could command armies; Scottish preacher **John Knox** attacked female monarchy in **print during 1558**.",
+          "link": "Widespread gender prejudice made Elizabeth's young reign appear dangerously fragile."
+        },
+        {
+          "title": "No husband or heir",
+          "detail": "Later hailed as the **Virgin Queen**, Elizabeth refused marriage to guard royal power, yet MPs begged for a **Protestant heir**.",
+          "link": "Without a named successor, Elizabeth's sudden death risked bloody civil war."
+        }
+      ],
+      [
+        {
+          "title": "£300,000 Crown debt",
+          "detail": "Mary I's war with France left a **£300,000 Crown debt**, while ordinary royal income stood at barely **£286,000** each year.",
+          "link": "Empty royal coffers crippled Elizabeth's ability to fund soldiers or forts."
+        },
+        {
+          "title": "14% Antwerp loans",
+          "detail": "Running short of cash, officials borrowed heavily on the **Antwerp Exchange** at steep **14% interest**, straining fragile Tudor finances.",
+          "link": "Steep foreign loans forced reliance on Parliament for unpopular war taxes."
+        },
+        {
+          "title": "19-man Privy Council",
+          "detail": "Lacking a standing army, Elizabeth ruled via a **19-man Privy Council** and used **royal patronage** to balance rival noble factions.",
+          "link": "Patronage bought elite loyalty where the Crown lacked direct military force."
+        }
+      ],
+      [
+        {
+          "title": "Calais lost (Jan 1558)",
+          "detail": "Fighting beside Spain under Mary I, England lost **Calais** in **January 1558**, sacrificing its final mainland port across the Channel.",
+          "link": "Losing Calais wounded pride and exposed southern ports to French raids."
+        },
+        {
+          "title": "French troops in north",
+          "detail": "Under France's **Auld Alliance** with Scotland, Catholic Regent **Mary of Guise** stationed seasoned French troops on England's northern border.",
+          "link": "French garrisons created a dangerous northern front beside domestic religious divisions."
+        },
+        {
+          "title": "Mary wed Dauphin",
+          "detail": "Catholic **Mary, Queen of Scots** wed the French **Dauphin Francis** and quartered England's royal arms to claim Elizabeth's throne.",
+          "link": "Backing a rival claimant made Catholic France Elizabeth's sharpest immediate threat."
+        }
+      ]
+    ],
+    "lesson_1_2": [
+      [
+        {
+          "title": "Act of Supremacy (1559)",
+          "detail": "In **May 1559**, Parliament passed the **Act of Supremacy**, cutting legal ties with Rome and restoring royal control over England's Church.",
+          "link": "Ending papal rule secured Tudor independence without waiting for foreign approval."
+        },
+        {
+          "title": "Supreme Governor title",
+          "detail": "Elizabeth named herself **Supreme Governor** instead of Supreme Head, softening Protestant law to calm **moderate Catholics** and male critics.",
+          "link": "Careful wording reduced resistance from conservatives and critics of female rule."
+        },
+        {
+          "title": "Oath of Supremacy",
+          "detail": "Officials had to swear the **Oath of Supremacy**; every Catholic bishop **except one refused**, letting Elizabeth appoint loyal Protestant bishops.",
+          "link": "Replacing stubborn bishops quietly placed Protestant leaders atop the national Church."
+        }
+      ],
+      [
+        {
+          "title": "Act of Uniformity 1559",
+          "detail": "Passed in **May 1559**, the Act set one English **Book of Common Prayer** blending Protestant and Catholic communion wording together.",
+          "link": "Flexible prayer wording let opposing Christians share the same parish services."
+        },
+        {
+          "title": "1s recusant weekly fine",
+          "detail": "Missing Sunday worship brought a **one shilling** weekly fine paid to the **parish poor**, penalising recusants mildly without harsh persecution.",
+          "link": "Gentle fines encouraged outward attendance without creating angry Catholic martyrs."
+        },
+        {
+          "title": "57 Royal Injunctions",
+          "detail": "In summer 1559, **William Cecil** issued fifty-seven **Royal Injunctions**: banning pilgrimages and candle-lit statues while keeping hymns and white surplices.",
+          "link": "Balanced parish rules softened Protestant reform for cautious country congregations."
+        }
+      ],
+      [
+        {
+          "title": "8,000 priests kept",
+          "detail": "Roughly **8,000 parish priests** swore the Oath while only around **400 resigned**, keeping familiar vicars serving ordinary villages weekly.",
+          "link": "Local continuity kept English parishes calm during sudden national religious change."
+        },
+        {
+          "title": "125 royal visitations",
+          "detail": "During summer and autumn 1559, **125 royal commissioners** led **visitations** enforcing the Oath and checking collection of recusancy fines.",
+          "link": "Active inspections turned written laws into real compliance across distant shires."
+        },
+        {
+          "title": "Church courts policed",
+          "detail": "Beyond Sunday prayers, bishops' **church courts** tried slander, heresy, and Sunday work, while **Book of Homilies** sermons preached obedience.",
+          "link": "Daily parish guidance made the Church essential to Tudor social order."
+        }
+      ]
+    ],
+    "lesson_1_3": [
+      [
+        {
+          "title": "Geneva exiles returned",
+          "detail": "Returning **Protestant exiles** from Calvinist Geneva attacked **crucifixes**, statues, and fine robes, threatening to quit over Elizabeth's chapel crucifix.",
+          "link": "Zealous reformers pushed harder than Elizabeth wanted for uniform parish worship."
+        },
+        {
+          "title": "Vestments dispute 1566",
+          "detail": "Outspoken London and Oxford Puritans mocked white linen **surplices** as popish rags until **Archbishop Parker** enforced his 1566 rulebook.",
+          "link": "Standing firm protected royal authority over worship across stubborn towns."
+        },
+        {
+          "title": "37 London clergy cut",
+          "detail": "Parker summoned 110 London clergy to **Lambeth Palace**; when **37 refused** approved vestments, they lost posts and preaching licences.",
+          "link": "Lacking a rival ruler, most Puritans retreated, limiting their 1560s impact."
+        }
+      ],
+      [
+        {
+          "title": "Church papists complied",
+          "detail": "Many traditionalists became **Church papists**, attending Sunday service to dodge the **shilling fine** while hearing Latin Mass privately at home.",
+          "link": "Outward loyalty kept domestic Catholic opposition quiet in early years."
+        },
+        {
+          "title": "Hidden priest holes",
+          "detail": "After **1562**, the Council of Trent banned Protestant services; devout Catholic gentry built secret **priest holes** inside country houses.",
+          "link": "Private devotion persisted quietly despite official bans on Catholic worship."
+        },
+        {
+          "title": "Northern Catholic lords",
+          "detail": "Powerful **northern Catholic nobility** often ignored recusancy fines, while **Pope Pius V** urged stricter Counter-Reformation loyalty from 1566.",
+          "link": "Regional noble strength turned private belief into lasting political worry."
+        }
+      ],
+      [
+        {
+          "title": "France war (1562–64)",
+          "detail": "Elizabeth sent cash and troops to **French Protestants** in **1562** chasing Calais; defeat in 1564 ended that bid calmly.",
+          "link": "Civil war weakened France, shifting England's main anxiety toward Spanish Flanders."
+        },
+        {
+          "title": "10,000 Spanish troops",
+          "detail": "In **1567**, King Philip II sent the ruthless **Duke of Alba** with 10,000 Spanish veterans to crush Dutch Protestant rebels.",
+          "link": "Stationing Catholic veterans opposite Kent terrified Elizabeth's Privy Council immediately."
+        },
+        {
+          "title": "£85,000 loan seized",
+          "detail": "In **November 1568**, Elizabeth took over **£85,000** in Genoese bullion bound for Alba; furious, Spain shut Antwerp to English cloth.",
+          "link": "Seizing the loan shattered trade and turned allies into rivals."
+        }
+      ]
+    ],
+    "lesson_1_4": [
+      [
+        {
+          "title": "Margaret Tudor line",
+          "detail": "Landing in **Cumbria in May 1568**, twenty-five-year-old **Mary, Queen of Scots** carried direct Tudor blood from Henry VIII's sister Margaret.",
+          "link": "Royal Tudor ancestry gave Mary a serious claim to England's throne."
+        },
+        {
+          "title": "Legitimate to Catholics",
+          "detail": "Catholics rejecting **Anne Boleyn's marriage** viewed Elizabeth as illegitimate and recognised **Mary Stuart** as England's rightful Catholic monarch.",
+          "link": "Religion turned a foreign fugitive into a magnet for treason."
+        },
+        {
+          "title": "Son James born (1566)",
+          "detail": "Mary strengthened her claim by bearing **Prince James VI** in **June 1566**, while unmarried Elizabeth refused to name any successor.",
+          "link": "Having a male heir made Mary attractive to nervous English nobles."
+        }
+      ],
+      [
+        {
+          "title": "Darnley killed (1567)",
+          "detail": "Husband **Lord Darnley** died at **Kirk o' Field (1567)**; Mary married suspect Bothwell, triggering defeat at Langside and Lochleven abdication.",
+          "link": "Scottish scandal drove Mary south, handing Elizabeth an impossible dilemma."
+        },
+        {
+          "title": "Casket Letters shown",
+          "detail": "At **York and Westminster**, Regent Moray presented the **Casket Letters** allegedly linking Mary to murder; lawyers called them rebel forgeries.",
+          "link": "Shaky evidence stained Mary without risking open trial of a queen."
+        },
+        {
+          "title": "No verdict (Jan 1569)",
+          "detail": "In January 1569, William Cecil closed the inquiry with **no verdict**, keeping Protestant lords ruling Scotland and Mary under **house arrest**.",
+          "link": "Indefinite detention avoided immediate war while breeding future English plots."
+        }
+      ],
+      [
+        {
+          "title": "Held under house arrest",
+          "detail": "Confined inside **English castles** under close guard, Mary quickly became a secret magnet for **court plots** against Elizabeth's rule.",
+          "link": "Keeping Mary alive on English soil invited endless conspiracies."
+        },
+        {
+          "title": "Duke of Norfolk match",
+          "detail": "England's senior duke, **Thomas Howard of Norfolk**, exchanged secret notes planning to **marry Mary** and restore northern Catholic favour.",
+          "link": "Linking top nobility to Mary threatened Elizabeth directly inside court."
+        },
+        {
+          "title": "Dudley confessed (1569)",
+          "detail": "When **Robert Dudley** confessed the plot in **September 1569**, Elizabeth jailed Norfolk in the Tower, frightening northern earls into revolt.",
+          "link": "Stopping the marriage plot immediately triggered open rebellion in November."
+        }
+      ]
+    ],
+    "lesson_2_1": [
+      [
+        {
+          "title": "4,600 at Durham Mass",
+          "detail": "In **November 1569**, Catholic earls Northumberland and Westmorland led **4,600 rebels** into Durham Cathedral, tearing up Bibles to hold Latin Mass.",
+          "link": "Open rising proved Mary attracted armed rebellion inside northern England."
+        },
+        {
+          "title": "No Spanish troops came",
+          "detail": "Rebels seized **Hartlepool** hoping Alba's troops would sail, yet **no Spanish ships arrived** and most northern gentry backed Elizabeth.",
+          "link": "Lacking foreign support, the revolt quickly collapsed under royal pressure."
+        },
+        {
+          "title": "450 rebels executed",
+          "detail": "Elizabeth had **450 rebels hanged** and placed the **Council of the North** under strict Puritan control after the earls fled.",
+          "link": "Harsh punishment crushed revolt while leaving Mary alive for future plots."
+        }
+      ],
+      [
+        {
+          "title": "Papal Bull (Feb 1570)",
+          "detail": "Arriving in **February 1570**, Pope Pius V's **Regnans in Excelsis** excommunicated Elizabeth, urging Catholics to disobey their heretic queen.",
+          "link": "Papal commands turned private faith into suspected disloyalty across England."
+        },
+        {
+          "title": "Ridolfi & Throckmorton",
+          "detail": "Both **Ridolfi (1571)** and **Throckmorton (1583)** linked Mary to foreign Catholic invasions; Norfolk was executed in 1572 and envoy Mendoza expelled.",
+          "link": "Repeated foreign-backed plots convinced councillors Mary could never live safely."
+        },
+        {
+          "title": "Walsingham spy network",
+          "detail": "Sir **Francis Walsingham** built paid spy rings across Europe; Cecil's **1584 Bond of Association** pledged death for beneficiaries of treason.",
+          "link": "Tight spy networks and harsh laws trapped Mary legally before 1586."
+        }
+      ],
+      [
+        {
+          "title": "Beer-barrel letters",
+          "detail": "In 1586, Anthony Babington plotted six killers against Elizabeth; double agent **Gilbert Gifford** smuggled Mary's secret mail inside **beer barrels**.",
+          "link": "Secret interception let Walsingham gather proof without alarming Mary."
+        },
+        {
+          "title": "Phelippes cracked code",
+          "detail": "Codebreaker **Thomas Phelippes** cracked Mary's **17 July 1586** letter approving Elizabeth's murder, adding a postscript requesting all six killers' names.",
+          "link": "Written consent gave judges indisputable treason proof against an anointed queen."
+        },
+        {
+          "title": "Beheaded 8 Feb 1587",
+          "detail": "Convicted at **Fotheringhay**, Mary was beheaded on **8 February 1587**, ending home plots yet leaving her English claim to Philip II.",
+          "link": "Execution solved internal danger while pushing Catholic Spain toward invasion."
+        }
+      ]
+    ],
+    "lesson_2_2": [
+      [
+        {
+          "title": "Philip ruled Antwerp",
+          "detail": "Catholic **King Philip II** controlled Europe's richest empire, including **Antwerp**, the busy port handling most English woollen cloth exports.",
+          "link": "Spanish control over Antwerp threatened England's trade and Channel safety."
+        },
+        {
+          "title": "Protestant vs Catholic",
+          "detail": "Elizabeth feared Philip crushing **Dutch Protestant rebels** and stationing Catholic armies opposite Kent, so she sent **quiet cash loans**.",
+          "link": "Opposite faiths turned nearby Flanders into an angry strategic flashpoint."
+        },
+        {
+          "title": "Sea Beggars (1572)",
+          "detail": "When Elizabeth expelled Dutch **Sea Beggars** in **1572** to appease Madrid, raiders seized Dutch ports and sparked wider Protestant rebellion.",
+          "link": "Even cautious English diplomacy inadvertently deepened Spanish fury in Flanders."
+        }
+      ],
+      [
+        {
+          "title": "San Juan de Ulúa 1568",
+          "detail": "Spain barred unlicensed trade; after ambushing Hawkins and Drake at **San Juan de Ulúa** (1568), English captains turned to **privateering**.",
+          "link": "Colonial ambush drove seamen to raid Spanish silver ships directly."
+        },
+        {
+          "title": "Golden Hind £400,000",
+          "detail": "Secretly backed in 1577, Drake raided Spain's Pacific aboard the **Golden Hind**, returning in 1580 with **£400,000** in silver plunder.",
+          "link": "Massive thefts starved Spanish armies of silver needed inside Flanders."
+        },
+        {
+          "title": "Drake knighted (1581)",
+          "detail": "Rejecting Philip's demand to execute him, Elizabeth **knighted Drake** at **Deptford (1581)** aboard his ship, honouring a wanted pirate.",
+          "link": "Publicly rewarding Drake turned trade conflict into personal royal insult."
+        }
+      ],
+      [
+        {
+          "title": "Portugal seized (1580)",
+          "detail": "In **1580**, Philip II seized **Portugal**, gaining Lisbon's deep Atlantic harbour and powerful ocean warships capable of challenging England.",
+          "link": "Added Portuguese warships gave Spain serious capacity to invade England."
+        },
+        {
+          "title": "Orange killed (1584)",
+          "detail": "While Spanish diplomats backed Catholic plots against Elizabeth, Dutch leader **William of Orange** was shot dead in **1584**, weakening rebels.",
+          "link": "Losing Orange ended hopes that rebels could block Spain alone."
+        },
+        {
+          "title": "Antwerp fell (1585)",
+          "detail": "Spain's skilled **Duke of Parma** steadily recaptured rebel cities until **Antwerp fell (1585)**, putting Spain beside southern England's waters.",
+          "link": "Quiet diplomacy had failed; direct English intervention now loomed."
+        }
+      ]
+    ],
+    "lesson_2_3": [
+      [
+        {
+          "title": "Nonsuch (August 1585)",
+          "detail": "In **August 1585**, England signed the **Treaty of Nonsuch** with Dutch Protestant rebels, ending years of indirect loans for good.",
+          "link": "Formally backing rebels crossed Philip II's line into open conflict."
+        },
+        {
+          "title": "7,400 English soldiers",
+          "detail": "Elizabeth pledged money for **7,400 English soldiers** fighting Spanish rule under court favourite **Robert Dudley**, Earl of Leicester, in Flanders.",
+          "link": "Sending royal troops put England directly against Spain on land."
+        },
+        {
+          "title": "Ships seized in Spain",
+          "detail": "Philip II treated **Nonsuch** as declaring war, immediately seizing **English merchant ships** anchored inside Spanish harbours across his realm.",
+          "link": "Years of shadow raiding now became acknowledged military war between empires."
+        }
+      ],
+      [
+        {
+          "title": "Governor-General 1586",
+          "detail": "Early in **1586**, Dudley accepted the Dutch title **Governor-General** without consent, infuriating Elizabeth who still hoped for Spanish peace talks.",
+          "link": "Claiming authority over Spanish territory deepened diplomatic anger on both sides."
+        },
+        {
+          "title": "Troops short of funds",
+          "detail": "Clashing aims left Dudley's **unpaid soldiers** short of food and powder, sparking bitter **Anglo-Dutch rows** before his 1587 resignation.",
+          "link": "Weak support stopped Dudley beating Parma cleanly in open battle."
+        },
+        {
+          "title": "Held port of Ostend",
+          "detail": "Despite battlefield setbacks, English garrisons tied down Parma's armies and kept Spain out of **deep-water Ostend** facing southern England.",
+          "link": "Holding Ostend later denied Philip a vital port for invading England."
+        }
+      ],
+      [
+        {
+          "title": "30 Spanish ships sunk",
+          "detail": "In spring 1587, **Francis Drake** burst into fortified Cadiz harbour, sinking **30 warships** over three days—singeing Philip's beard.",
+          "link": "Striking Spain's home port stunned Philip and proved English daring."
+        },
+        {
+          "title": "Barrel wood destroyed",
+          "detail": "Raiders torched seasoned **barrel wood**, ropes, and stores while seizing American ships, forcing **months of costly** Spanish dockyard replacements.",
+          "link": "Burned oak staves left 1588 Armada ships carrying leaking food casks."
+        },
+        {
+          "title": "Armada delayed 1 year",
+          "detail": "Cadiz could not stop war, yet pushed Spain's **Armada back one year** to **1588**, letting England build ships and forts.",
+          "link": "One extra year let Elizabeth meet Spain's invasion fully prepared."
+        }
+      ]
+    ],
+    "lesson_2_4": [
+      [
+        {
+          "title": "130 ships, 30,000 men",
+          "detail": "In **May 1588**, Philip II launched 130 warships carrying **30,000 men** under Medina Sidonia, sailing to join Parma's 27,000 troops in Flanders.",
+          "link": "Spain's vast fleet planned a Channel escort before marching on London."
+        },
+        {
+          "title": "No deep-water port",
+          "detail": "Parma controlled **no deep-water port** in Flanders, forcing large galleons to wait offshore while shallow **Dutch warships** guarded every coastal exit.",
+          "link": "This fatal flaw left Spain's link-up exposed from the start."
+        },
+        {
+          "title": "Crescent formation",
+          "detail": "Entering late July in a tight **crescent formation**, Spanish ships resisted Lord Howard and Drake cleanly past the **Isle of Wight** to Calais.",
+          "link": "Strong formation kept Spain intact until Calais fireships broke its order."
+        }
+      ],
+      [
+        {
+          "title": "8 Calais fireships",
+          "detail": "On **7 August 1588**, Howard and Drake drifted **eight blazing fireships** towards anchored Spaniards; fearing bombs, crews cut cables and fled east.",
+          "link": "No ship burned, yet lost anchors shattered Spain's defensive crescent formation."
+        },
+        {
+          "title": "Race-built warships",
+          "detail": "At **Gravelines** on 8 August, **John Hawkins's** nimble race-built warships turned sharply, wrecking five Spanish ships and killing over a thousand men.",
+          "link": "Superior manoeuvrability drove Medina Sidonia north away from Parma's waiting army."
+        },
+        {
+          "title": "4-wheeled gun carts",
+          "detail": "English **bronze culverins** sat on **four-wheeled carriages** for fast reloading, outshooting clumsy two-wheeled Spanish carts built for slow boarding battles.",
+          "link": "Rapid broadsides smashed Spanish hulls while keeping English crews safely distant."
+        }
+      ],
+      [
+        {
+          "title": "‘Protestant Wind’",
+          "detail": "Fierce south-west gales dubbed the **‘Protestant Wind’** stopped Spain tacking south, sweeping battered galleons north around **Scotland** without fresh water.",
+          "link": "Weather sealed Spain's retreat after English guns already blocked the Channel."
+        },
+        {
+          "title": "Irish coast wrecks",
+          "detail": "Missing spare anchors and using poor charts, over **twenty-five ships** smashed onto rocky **Irish headlands**; thousands drowned or died ashore.",
+          "link": "Atlantic storms turned an aborted invasion into devastating Spanish maritime disaster."
+        },
+        {
+          "title": "67 ships limped home",
+          "detail": "Out of 130 warships, barely **67 ships** limped back to Spain while Elizabeth reviewed **4,000 militiamen** at Tilbury on 18 August.",
+          "link": "Heavy losses saved Protestant England and cemented Elizabeth's celebrated victory medal."
+        }
+      ]
+    ],
+    "lesson_3_1": [
+      [
+        {
+          "title": "70+ grammar schools",
+          "detail": "Merchants and guilds founded **over seventy** grammar schools during the 1560s and 1570s, teaching boys **Latin and Greek** from six until five.",
+          "link": "Rapid growth opened better careers mainly for middling town boys."
+        },
+        {
+          "title": "Petty & dame schools",
+          "detail": "Using wooden **hornbooks**, young town boys learned basic reading at **petty schools**, while girls attended local dame schools for reading and needlework.",
+          "link": "Early schooling widened literacy slightly without overturning traditional gender roles."
+        },
+        {
+          "title": "Emmanuel College 1584",
+          "detail": "Gifted boys entered **Oxford or Cambridge** around fourteen, including **Emmanuel College (1584)** training Protestant preachers, plus London's Inns of Court.",
+          "link": "New colleges strengthened educated Protestant clergy while excluding women entirely."
+        }
+      ],
+      [
+        {
+          "title": "1572 actor licences",
+          "detail": "Parliament's **1572 law** forced travelling actors to hold a **nobleman's licence**, nudging London troupes toward permanent, respectable playhouses backed by patrons.",
+          "link": "Licensing rules turned wandering entertainers into organised professional theatre companies."
+        },
+        {
+          "title": "The Theatre (1576)",
+          "detail": "In **1576**, **James Burbage** built England's first permanent playhouse, The Theatre, in Shoreditch outside City control, followed by Curtain and Rose.",
+          "link": "Purpose-built stages launched a lasting commercial entertainment industry across London."
+        },
+        {
+          "title": "1p yard groundlings",
+          "detail": "Up to **2,000 spectators** packed open stages: **penny groundlings** stood in the pit while gentry bought covered seats despite Puritan plague warnings.",
+          "link": "Mixed crowds attended plays, yet ticket pricing still reflected Tudor rank."
+        }
+      ],
+      [
+        {
+          "title": "30% men, 10% women",
+          "detail": "By the 1580s, barely **30% of men** and **10% of women** read or wrote, while labourers' children worked fields from age six.",
+          "link": "Widespread illiteracy proves expansion never reached most rural working families."
+        },
+        {
+          "title": "Noble home tutors",
+          "detail": "Wealthy nobles hired **private tutors** at home like **Roger Ascham**, teaching boys fencing and languages while girls learned music and estate management.",
+          "link": "Separate noble schooling kept ruling elites firmly apart from ordinary subjects."
+        },
+        {
+          "title": "Class-divided sports",
+          "detail": "Nobles hunted in **walled deer parks** and played real tennis; poor men played **rough football**, while Southwark bear-baiting drew mixed crowds.",
+          "link": "Sport and pastimes preserved rigid land privileges throughout Elizabeth's whole reign."
+        }
+      ]
+    ],
+    "lesson_3_2": [
+      [
+        {
+          "title": "Pop. rose 3m to 4m",
+          "detail": "Between **1558 and 1588**, England's population grew from **3 to 4 million**, driving bread prices up against capped wages.",
+          "link": "Rapid population growth pushed thousands more families into harsh poverty."
+        },
+        {
+          "title": "Enclosure for sheep",
+          "detail": "With woollen cloth over **80% of exports**, landlords enclosed strip-fields for **sheep farming**, needing barely one tenth the farm workers.",
+          "link": "Lost rural jobs sent displaced villagers searching towns for work."
+        },
+        {
+          "title": "Rack-renting squeezed",
+          "detail": "Greedy landlords used **rack-renting** to hike cottage rents sharply; cloth trade slumps then threw **weavers onto roads** without savings.",
+          "link": "Wider economic shocks fuelled poverty well beyond individual laziness."
+        }
+      ],
+      [
+        {
+          "title": "Idle vs impotent poor",
+          "detail": "Officials sorted sufferers into deserving **impotent poor** (sick, widows, elderly) and fit wanderers condemned harshly as **idle poor** beggars.",
+          "link": "Moral labels shielded local neighbours while hardening anger towards strangers."
+        },
+        {
+          "title": "Whipped & ear burned",
+          "detail": "Parliament's **1572 Vagabonds Act** ordered fit beggars over fourteen whipped publicly and **burned through the ear** with hot iron.",
+          "link": "Brutal punishments showed continuing elite fear of roving vagabondage."
+        },
+        {
+          "title": "Second offence: death",
+          "detail": "Caught begging twice without a licence, offenders risked **prison or execution** as felons; pamphlets stoked **fear of rogues** nationwide.",
+          "link": "Harsh deterrence stayed alive alongside growing plans for parish relief."
+        }
+      ],
+      [
+        {
+          "title": "1572 weekly poor rate",
+          "detail": "Alongside penalties, the **1572 Act** forced JPs to keep **parish poor registers** and collect a compulsory weekly poor rate tax.",
+          "link": "Compulsory taxation turned voluntary charity into lasting legal local duty."
+        },
+        {
+          "title": "1576 raw wool & work",
+          "detail": "Passing the **1576 Poor Relief Act**, parishes stocked **raw wool**, hemp, flax, and iron so willing poor worked for wages.",
+          "link": "Funding work finally admitted honest workers could face genuine unemployment."
+        },
+        {
+          "title": "Houses of Correction",
+          "detail": "Vagrants refusing offered work entered county **Houses of Correction (Bridewells)** for **hard labour** rather than immediately facing the gallows.",
+          "link": "Paired statutes created England's lasting national framework for poor relief."
+        }
+      ]
+    ],
+    "lesson_3_3": [
+      [
+        {
+          "title": "Astrolabe & quadrant",
+          "detail": "Elizabethan pilots sighted the noon sun with brass **astrolabes** and **marine quadrants** to fix latitude, aided by The Art of Navigation (1561).",
+          "link": "Accurate sun measurements made crossing unfamiliar Atlantic waters far safer."
+        },
+        {
+          "title": "Mercator map (1569)",
+          "detail": "Flemish mapmaker **Gerardus Mercator** drew a **1569 flat map** with parallel lines, paired with knotted log-and-line ropes to gauge ship speed.",
+          "link": "Straight compass lines stopped captains drifting wildly during long ocean voyages."
+        },
+        {
+          "title": "Race-built galleons",
+          "detail": "Treasurer **Sir John Hawkins** replaced tall carracks with sleek **race-built galleons**, using lateen sails, roomier holds, and heavy bronze culverins.",
+          "link": "Stronger, faster ships enabled both global voyages and Armada defence."
+        }
+      ],
+      [
+        {
+          "title": "Antwerp market shut",
+          "detail": "Rows with Spain shut England's main **Antwerp cloth market**, pushing merchants to hunt Asian spices, silks, and **northern sea lanes** abroad.",
+          "link": "Lost European sales made global exploration an urgent economic necessity."
+        },
+        {
+          "title": "Joint-stock firms",
+          "detail": "Merchants pooled cash in **joint-stock companies** to share steep voyage costs and split profits safely if storms sank **ocean-going ships**.",
+          "link": "Shared funding enabled far longer expeditions than single merchants risked."
+        },
+        {
+          "title": "Hawkins slave voyages",
+          "detail": "In the 1560s, **John Hawkins** seized **enslaved Africans** in West Africa to sell in Spanish colonies for silver, sugar, and hides.",
+          "link": "These brutal voyages began England's deadly transatlantic slave trade profits."
+        }
+      ],
+      [
+        {
+          "title": "Cacafuego seized (1579)",
+          "detail": "Through the **Strait of Magellan**, Drake sailed the Golden Hind into Spain's Pacific, seizing the rich silver galleon **Cacafuego** in March 1579.",
+          "link": "Drake proved English captains could strike unguarded Spanish empires worldwide."
+        },
+        {
+          "title": "£400k silver plunder",
+          "detail": "Returning to Plymouth in **September 1580**, Drake unloaded **£400,000** in silver after claiming California's Nova Albion and mapping Pacific winds.",
+          "link": "Plunder cleared royal debts and inspired future English American colonies."
+        },
+        {
+          "title": "4,700% backer return",
+          "detail": "Voyage backers earned a **4,700% return**, and Elizabeth publicly **knighted Drake** aboard his ship in 1581, infuriating Catholic King Philip II.",
+          "link": "Huge rewards attracted investors while accelerating war with Habsburg Spain."
+        }
+      ]
+    ],
+    "lesson_3_4": [
+      [
+        {
+          "title": "Raleigh patent (1584)",
+          "detail": "In March 1584, **Sir Walter Raleigh** won a royal patent naming **Virginia**, promising gold, timber, cloth markets, and raiding bases.",
+          "link": "Profit motives pulled focus away from steady long-term farming preparations."
+        },
+        {
+          "title": "108 men, few farmers",
+          "detail": "In **April 1585**, Raleigh sent **108 male colonists**, yet 107 were soldiers and gentlemen lacking farmers, builders, or winter fishermen.",
+          "link": "Missing practical skills left Roanoke unable to feed itself."
+        },
+        {
+          "title": "Grenville vs Lane feud",
+          "detail": "Bitter feuds divided fleet leader **Sir Richard Grenville** from governor **Ralph Lane**, undermining teamwork during the colony's crucial first summer.",
+          "link": "Split leadership wasted precious time needed for planting and alliances."
+        }
+      ],
+      [
+        {
+          "title": "The Tiger spoiled seed",
+          "detail": "Leaving late in April, flagship **The Tiger** hit a sandbar; **flooding seawater** ruined seed corn, salt, and gunpowder stores.",
+          "link": "Spoiled supplies forced starving Englishmen onto fragile Indigenous maize trade."
+        },
+        {
+          "title": "Village burned (1585)",
+          "detail": "In **July 1585**, Grenville burned **Aquascogoc village** over a missing silver cup while unfamiliar English illnesses killed local villagers.",
+          "link": "Violence and sickness shattered goodwill with helpful Secotan neighbours fast."
+        },
+        {
+          "title": "Wingina killed (1586)",
+          "detail": "When drought hit and **Chief Wingina** halted maize sales, Lane killed him on **1 June 1586**; survivors fled with Drake.",
+          "link": "Cutting off local food directly ended Raleigh's first Virginia settlement."
+        }
+      ],
+      [
+        {
+          "title": "115 families sent 1587",
+          "detail": "Choosing families over soldiers, Raleigh named **John White** governor of **115 settlers** (men, women, and children) in May 1587.",
+          "link": "Mixed families offered stronger roots yet still needed reliable resupply."
+        },
+        {
+          "title": "Virginia Dare born",
+          "detail": "On **18 August 1587**, White's daughter bore **Virginia Dare**, the first English child born in the Americas, before White sailed home.",
+          "link": "Early birth symbolised hope just before war cut English lifelines."
+        },
+        {
+          "title": "CROATOAN left (1590)",
+          "detail": "The **1588 Armada** held every relief ship three years; returning in August 1590, White found empty huts carved **CROATOAN**.",
+          "link": "Spanish war stranded settlers, turning Roanoke into the Lost Colony."
+        }
+      ]
+    ]
+  }
+}

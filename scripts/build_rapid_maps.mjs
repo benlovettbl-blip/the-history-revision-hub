@@ -199,7 +199,11 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bRöntgen's\b/g, 'Roentgen’s')
     .replace(/\bRöntgen\b/g, 'Roentgen')
     .replace(/\bMalpighi\b/g, 'Mal-pee-gee')
-    .replace(/\bCraiglockhart\b/g, 'Craig-lock-art');
+    .replace(/\bCraiglockhart\b/g, 'Craig-lock-art')
+    // Paper 2 Early Elizabethan England pronunciations (no 2-letter 'Ee-'/'-ee'/'Ca-' splits)
+    .replace(/\bGravelines\b/g, 'Grav-leen')
+    .replace(/\bCROATOAN\b/g, 'Croatoan')
+    .replace(/\bSecotan\b/g, 'Sek-o-tan');
 }
 
 function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
