@@ -81,6 +81,13 @@ def norm_tokens(text: str) -> list[str]:
     return out
 
 
+TRAILING_STOPWORDS = {
+    "the", "a", "an", "of", "to", "in", "on", "at", "by", "for", "with", "from",
+    "and", "or", "as", "i", "who", "that", "his", "her", "their", "its",
+    "is", "was", "were", "be",
+}
+
+
 def split_script_into_chunks(text: str, min_words: int = 8, max_words: int = 16) -> list[str]:
     """Split clean author prose into crisp 1-2 line documentary chunks."""
     raw = re.sub(r"\s+", " ", str(text or "").strip())
@@ -114,6 +121,14 @@ def split_script_into_chunks(text: str, min_words: int = 8, max_words: int = 16)
         cut = strong_break or soft_break or window_end
         if total - cut < 4 and total - start > min_words + 3:
             cut = max(start + min_words, total - 5)
+
+        min_cut = start + max(3, min_words - 2)
+        while cut < total and cut > min_cut:
+            tail_word = re.sub(r"[^a-z]", "", words[cut - 1].lower())
+            if tail_word in TRAILING_STOPWORDS:
+                cut -= 1
+            else:
+                break
 
         chunks.append(" ".join(words[start:cut]).strip())
         start = cut
@@ -357,6 +372,7 @@ def main() -> int:
 
             # Match mapCues[] triggerPhrases sequentially
             cursor = 0
+            prev_cue_sec = 0.0
             for c_idx, cue in enumerate(beat.get("mapCues", [])):
                 trig = str(cue.get("triggerPhrase") or "").strip()
                 if not trig:
@@ -372,6 +388,9 @@ def main() -> int:
                 cursor = match_idx
                 offset = float(cue.get("triggerOffsetSec", -0.12))
                 at_sec = round(max(0.0, min(duration - 0.1, raw_start + offset)), 2)
+                if duration > 3.0 and (duration - at_sec) < 2.2:
+                    at_sec = round(max(prev_cue_sec + 0.5, duration - 2.3), 2)
+                prev_cue_sec = at_sec
                 at_pct = round((at_sec / duration) * 100.0, 1) if duration > 0 else 0.0
                 print(f"  ✓ mapCue#{c_idx}: {trig!r} -> {cue.get('highlightSite')} @ {at_sec:.2f}s ({at_pct}%) [score={score:.2f}]")
                 if not args.dry_run:

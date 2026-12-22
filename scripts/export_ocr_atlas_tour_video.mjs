@@ -73,9 +73,9 @@ function resolveChromePath() {
 function resolveUnitPageUrl(unitId) {
   const map = {
     ocr_alexander: '/ocr-alexander-the-great/kt1-1-alexander-youth-olympias-philip-bucephalas/',
-    ocr_persian_empire: '/ocr-persian-empire/',
-    ocr_foundations_of_rome: '/ocr-foundations-of-rome/',
-    ocr_cleopatra: '/ocr-cleopatra/',
+    ocr_persian_empire: '/ocr-persian-empire/kt1-1-rise-of-cyrus-conquest-of-lydia/',
+    ocr_foundations_of_rome: '/ocr-foundations-of-rome/kt1-1-aeneas-romulus-archaeological-origins/',
+    ocr_cleopatra: '/ocr-cleopatra/kt1-1-cleopatra-family-education-character-roman-clientage/',
   };
   return map[unitId] || '/';
 }

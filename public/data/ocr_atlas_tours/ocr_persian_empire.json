@@ -478,7 +478,7 @@
           },
           "highlightSite": "Memphis & Serapeum of Saqqara",
           "routeProgress": {
-            "KT2": 0.399
+            "KT2": 0.521
           },
           "discussionPrompt": "This Serapeum epitaph dates to 524 BC — decades before Herodotus wrote. Does it completely disprove Herodotus’ story of Cambyses stabbing the Apis bull?",
           "plate": {
@@ -541,7 +541,7 @@
           },
           "highlightSite": "Sais (Temple of Neith)",
           "routeProgress": {
-            "KT2": 0.37
+            "KT2": 0.521
           },
           "plate": {
             "kind": "artefact",
@@ -578,7 +578,7 @@
           },
           "highlightSite": "Sais (Temple of Neith)",
           "routeProgress": {
-            "KT2": 0.37
+            "KT2": 0.521
           },
           "discussionPrompt": "Udjahorresnet served both Egyptian pharaohs and Persian kings. What bias might shape his autobiography — and how does it compare with Herodotus’ angry priests?",
           "plate": {
@@ -763,8 +763,8 @@
               "routeProgress": {
                 "KT3": 0.853
               },
-              "atSec": 16.78,
-              "atPct": 92.9
+              "atSec": 15.8,
+              "atPct": 87.4
             }
           ],
           "plate": {

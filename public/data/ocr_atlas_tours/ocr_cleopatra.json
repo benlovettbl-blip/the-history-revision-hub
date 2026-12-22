@@ -65,8 +65,8 @@
               "routeProgress": {
                 "KT1": 0.452
               },
-              "atSec": 24.44,
-              "atPct": 93.2
+              "atSec": 23.9,
+              "atPct": 91.1
             }
           ],
           "plate": {
@@ -82,7 +82,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 4.22,
               "text": "Born in 69 BC to Ptolemy XII Auletes —"
             },
@@ -135,7 +135,7 @@
             "credit": "Museo di Antichità, Turin",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 4.38,
                 "text": "She stretched herself full length inside a linen bed-sack,"
               },
@@ -161,7 +161,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 6.46,
               "text": "She stretched herself full length inside a linen bed-sack, tied with a leather thong,"
             },
@@ -200,7 +200,7 @@
                 "KT1": 0.622
               },
               "atSec": 18.3,
-              "atPct": 67.0
+              "atPct": 67
             }
           ],
           "plate": {
@@ -216,7 +216,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 4.84,
               "text": "Winning Caesar’s backing through political intelligence rather than mere beauty,"
             },
@@ -262,7 +262,7 @@
             "note": "After nearly three centuries of Greek-speaking Ptolemaic rule, Cleopatra’s fluency in Egyptian unlocked direct rapport with powerful native temple priesthoods.",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 2.06,
                 "text": "Turning her tongue easily,"
               },
@@ -288,19 +288,19 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 4.78,
               "text": "Turning her tongue easily, like an instrument of many strings,"
             },
             {
               "startSec": 5.8,
               "endSec": 10.74,
-              "text": "she was the first Ptolemy to learn native Egyptian and spoke to"
+              "text": "she was the first Ptolemy to learn native Egyptian and spoke"
             },
             {
               "startSec": 10.74,
               "endSec": 13.59,
-              "text": "eastern kings without an interpreter."
+              "text": "to eastern kings without an interpreter."
             }
           ]
         },
@@ -332,7 +332,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 3.4,
               "text": "Far upriver at the Temple of Hathor at Dendera,"
             },
@@ -419,7 +419,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 8.14,
               "text": "Sailing from Alexandria past restored Cyprus — where bronze coins depicted her as Isis cradling infant"
             },
@@ -457,25 +457,23 @@
           },
           "plate": {
             "kind": "artefact",
-            "image": "/images/ocr_ancient/cleo_cicero_bust.jpg",
             "title": "Marble Bust of Marcus Tullius Cicero",
             "locus": "Key Topic 2 • Musei Capitolini, Rome",
-            "note": "Former consul and tireless defender of the traditional Republic, who observed Cleopatra’s Roman entourage first-hand before and after Caesar’s murder.",
-            "credit": "Musei Capitolini, Rome"
+            "note": "Former consul and tireless defender of the traditional Republic, who observed Cleopatra’s Roman entourage first-hand before and after Caesar’s murder."
           },
           "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt2_b2.mp3",
           "durationSec": 26.54,
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 7.7,
-              "text": "Hosted at Caesar’s Horti Caesaris villa while her gilded statue stood beside Venus Genetrix in the"
+              "text": "Hosted at Caesar’s Horti Caesaris villa while her gilded statue stood beside Venus Genetrix"
             },
             {
               "startSec": 7.7,
               "endSec": 16.02,
-              "text": "Forum Iulium, Cleopatra deeply alarmed republican senators who feared Caesar wanted eastern kingship."
+              "text": "in the Forum Iulium, Cleopatra deeply alarmed republican senators who feared Caesar wanted eastern kingship."
             },
             {
               "startSec": 17.02,
@@ -511,7 +509,7 @@
             "credit": "Musei Capitolini, Rome",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 2.04,
                 "text": "I detest the Queen."
               },
@@ -532,7 +530,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 2.04,
               "text": "I detest the Queen."
             },
@@ -575,8 +573,8 @@
               "routeProgress": {
                 "KT2_SEA": 1
               },
-              "atSec": 22.98,
-              "atPct": 93.9
+              "atSec": 22.1,
+              "atPct": 90.4
             }
           ],
           "plate": {
@@ -592,7 +590,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 6.56,
               "text": "On the Ides of March, 44 BC, Brutus and Cassius assassinated Julius Caesar —"
             },
@@ -639,19 +637,19 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 8.88,
               "text": "Back in Alexandria, Cleopatra secured her dynastic grip: her brother-husband Ptolemy XIV soon died,"
             },
             {
               "startSec": 9.56,
               "endSec": 18.54,
-              "text": "and infant Caesarion was elevated as co-ruler. With famine gripping Egypt and Roman rivals tearing the"
+              "text": "and infant Caesarion was elevated as co-ruler. With famine gripping Egypt and Roman rivals tearing"
             },
             {
               "startSec": 18.54,
               "endSec": 26.07,
-              "text": "Mediterranean apart, the Queen prepared to deal with whoever emerged master of the East."
+              "text": "the Mediterranean apart, the Queen prepared to deal with whoever emerged master of the East."
             }
           ]
         }
@@ -696,25 +694,23 @@
           ],
           "plate": {
             "kind": "artefact",
-            "image": "/images/ocr_ancient/cleo_mark_antony_vatican.jpg",
             "title": "Marble Bust of Mark Antony",
             "locus": "Key Topic 3 • Vatican Museums, Rome",
-            "note": "Battle-hardened general of the Second Triumvirate who needed Egyptian grain, timber, and silver to fund his ambitious Parthian campaign.",
-            "credit": "Vatican Museums, Public Domain"
+            "note": "Battle-hardened general of the Second Triumvirate who needed Egyptian grain, timber, and silver to fund his ambitious Parthian campaign."
           },
           "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b1.mp3",
           "durationSec": 21.95,
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 7.28,
-              "text": "After Philippi, Mark Antony took command of the Roman East and summoned Cleopatra to Tarsus in"
+              "text": "After Philippi, Mark Antony took command of the Roman East and summoned Cleopatra to Tarsus"
             },
             {
               "startSec": 7.28,
               "endSec": 11.8,
-              "text": "41 BC to answer charges of aiding Caesar’s assassins."
+              "text": "in 41 BC to answer charges of aiding Caesar’s assassins."
             },
             {
               "startSec": 13.14,
@@ -755,7 +751,7 @@
             "credit": "Vatican Museums, Public Domain",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 3.26,
                 "text": "She sailed up the Cydnus in a barge with"
               },
@@ -781,7 +777,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 6.72,
               "text": "She sailed up the Cydnus in a barge with a gilded stern, purple sails outspread,"
             },
@@ -853,7 +849,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 6.38,
               "text": "Though Antony reconciled with Octavian at Brundisium and Tarentum by marrying Octavia,"
             },
@@ -886,18 +882,16 @@
           },
           "plate": {
             "kind": "artefact",
-            "image": "/images/ocr_ancient/cleo_antony_cleo_antioch_coin.jpg",
             "title": "Silver Tetradrachm of Antony & Cleopatra (Antioch)",
             "locus": "Key Topic 3 • Contemporary Joint Coinage (c. 36–34 BC)",
-            "note": "Placing Cleopatra’s draped bust and royal titles on the reverse of a Roman imperator’s coin projected equal partnership — and scandalised Rome.",
-            "credit": "Numismatic Collection, Public Domain"
+            "note": "Placing Cleopatra’s draped bust and royal titles on the reverse of a Roman imperator’s coin projected equal partnership — and scandalised Rome."
           },
           "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt3_b4.mp3",
           "durationSec": 22.43,
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 5.8,
               "text": "Instead of holding his Armenian triumph in Rome, Antony celebrated in Alexandria."
             },
@@ -940,7 +934,7 @@
             "credit": "Numismatic Collection, Public Domain",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 3.52,
                 "text": "For Mark Antony, Armenia Conquered."
               },
@@ -961,7 +955,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 3.52,
               "text": "For Mark Antony, Armenia Conquered."
             },
@@ -1021,24 +1015,22 @@
               "routeProgress": {
                 "KT4_SEA": 0.381
               },
-              "atSec": 20.96,
-              "atPct": 94.2
+              "atSec": 19.9,
+              "atPct": 89.4
             }
           ],
           "plate": {
             "kind": "artefact",
-            "image": "/images/ocr_ancient/cleo_praeneste_bireme.jpg",
             "title": "Praeneste Marble Warship Relief (c. 30 BC)",
             "locus": "Key Topic 4 • Vatican Museums, Rome",
-            "note": "Roman bireme bearing a crocodile emblem at its prow — sculpted shortly after Actium to commemorate Agrippa’s naval victory over Egypt.",
-            "credit": "Vatican Museums, Public Domain"
+            "note": "Roman bireme bearing a crocodile emblem at its prow — sculpted shortly after Actium to commemorate Agrippa’s naval victory over Egypt."
           },
           "audioSrc": "/audio/ocr_atlas_tours/ocr_cleopatra/kt4_b1.mp3",
           "durationSec": 22.26,
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 3.54,
               "text": "Seizing Antony’s alleged will from the Vestal Virgins,"
             },
@@ -1087,7 +1079,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 8.98,
               "text": "On 2 September 31 BC, Cleopatra’s sixty Egyptian ships hoisted their sails and punched through Agrippa’s"
             },
@@ -1133,7 +1125,7 @@
             "note": "By erasing civil war between Romans and turning Egyptians into monsters, Virgil recast Octavian’s power-grab as a sacred defence of Italy.",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 5.34,
                 "text": "Monstrous gods of every form and barking Anubis wield"
               },
@@ -1159,7 +1151,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 8.64,
               "text": "Monstrous gods of every form and barking Anubis wield weapons against Neptune, Venus, and Minerva —"
             },
@@ -1201,7 +1193,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 3.44,
               "text": "Pursued back to Alexandria in August 30 BC,"
             },
@@ -1247,7 +1239,7 @@
             "note": "Even inside victory propaganda celebrating Actium, Roman poets could not deny the dignity of a queen who chose death over humiliation.",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 1.8,
                 "text": "Now is the time to drink —"
               },
@@ -1278,7 +1270,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 6.18,
               "text": "Now is the time to drink — while a crazed Queen plotted ruin for the Capitol!"
             },
@@ -1321,7 +1313,7 @@
             "credit": "Numismatic Collection, Public Domain",
             "quoteChunks": [
               {
-                "startSec": 0.0,
+                "startSec": 0,
                 "endSec": 2.7,
                 "text": "Caesar, Son of the Deified,"
               },
@@ -1342,7 +1334,7 @@
           "ttsEngine": "gemini-3.8-flash-tts",
           "captionChunks": [
             {
-              "startSec": 0.0,
+              "startSec": 0,
               "endSec": 10.17,
               "text": "Caesar, Son of the Deified, Consul for the Sixth Time — Aegypto Capta: Egypt Captured."
             }

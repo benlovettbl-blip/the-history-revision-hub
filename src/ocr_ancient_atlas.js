@@ -974,7 +974,7 @@ export const OCR_ATLAS_CONFIGS = {
     ],
     regionLabels: [
       { text: 'ETRURIA', lat: 42.65, lng: 11.45, size: 7.2 },
-      { text: 'SABINUM', lat: 42.32, lng: 12.88, size: 6.4 },
+      { text: 'SABINUM', lat: 42.26, lng: 13.18, size: 6.4 },
       { text: 'LATIUM', lat: 41.68, lng: 12.95, size: 7.0 },
       { text: 'CAMPANIA', lat: 41.15, lng: 14.1, size: 7.4 },
       { text: 'UMBRIA', lat: 43.1, lng: 12.6, size: 6.6 },

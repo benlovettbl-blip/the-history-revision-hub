@@ -64,7 +64,8 @@ Pipeline: `.\.venv\Scripts\python.exe scripts/align_ocr_atlas_tour_cues.py <unit
 - **Zero AI Images & Zero Modern Tourists:** Every `plate.image` must be commercial-cleared (`PD`, `CC0`, `CC BY/SA`, `OGL v3.0`) under `public/images/ocr_ancient/` and visually inspected via `read_file` before wiring.
 - Include authentic museum accession numbers and credits (`BM 36761`, `BM 1919,0820.1`, etc.) in `plate.locus` / `plate.credit`.
 
-## 8. Release Verification Checklist (All 5 Mandatory)
+## 8. Release Verification Checklist (All 6 Mandatory)
+0. **Mandatory Silent Critic Gate (`$0` TTS):** Run `node scripts/audit_ocr_atlas_tours.cjs <unitId>` (or with no arg to verify all 4 units) **before** the first commit/push. Hard-fails on route backtracks (`> 0.005`), late `mapCues` (`< 2.0s` left), dangling caption stop-word splits, consecutive duplicate `plate.image`s, missing `discussionPrompt`/`quoteChunks`, invalid exporter lesson URLs, non-Studio `ttsEngine`, or `"Hinge"` labels. Visually inspect rendered map PNGs specifically for ambient river/region label collisions (e.g. `SABINUM` / `Tiber`).
 1. **Loudness check:** Verify sample clips from all 3 voices via `ffmpeg -i <mp3> -af ebur128 -f null -` (target `-16 LUFS` ± `1.5 LU`, no clipping).
 2. **Ears-First Listening Audit:** Call `read_file` on >= 6 synthesized MP3s across all 3 voices (including short 5–7s Witness clips and year-heavy beats) confirming natural British BC years, balanced loudness, and accurate Greek/Latin/Near Eastern proper nouns.
 3. **Build & Chromium QA:** Run `npm run build`; screenshot desktop (`1440×900`) and mobile (`390×844`) across Witness illumination (`simulateTime()`), mid-beat `mapCue` camera pan + route slice, and single-chunk captions (`0` console errors, `0` broken images, `0` overlap). Inspect every PNG via `read_file`.
