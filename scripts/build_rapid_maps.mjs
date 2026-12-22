@@ -994,6 +994,7 @@ async function compileLesson(unitData, lesson, ttsEngine, skipVideo = false) {
       color: n.color,
       judgementLine: n.judgementLine,
       ...(Array.isArray(n.boost) && n.boost.length ? { boost: n.boost } : {}),
+      ...(Array.isArray(n.boostDetails) && n.boostDetails.length ? { boostDetails: n.boostDetails } : {}),
     })),
     judgement: {
       badge: lesson.judgement.badge,

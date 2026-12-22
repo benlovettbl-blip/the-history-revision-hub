@@ -85,6 +85,7 @@ let activeState = {
   speed: 1.0,
   lastSpoken: '',
   lastScrolledStage: -1,
+  resumeAfterPopover: false,
 };
 
 let modalEl = null;
@@ -162,7 +163,7 @@ function injectStylesOnce() {
       --hrm-jbar-ink: #1e293b;
       --hrm-jbar-role: #92400e;
 
-      /* 3 Semantic Roles ONLY (Caviglioli Colour Restraint) */
+      /* 3 Semantic Roles ONLY (Dual-Coding Colour Restraint) */
       --hrm-p1-border: #1d4ed8;
       --hrm-p1-bg: #eff6ff;
       --hrm-p1-ring: rgba(29, 78, 216, 0.14);
@@ -700,9 +701,161 @@ function injectStylesOnce() {
     }
     .hrm-node.winner .hrm-jrole { color: var(--hrm-win-border); }
 
-    /* Right column wrapper — display:contents below 1080px keeps mobile Verdict above fold */
-    .hrm-side { display: contents; }
+    /* Right wing hidden on mobile; right column wrapper unwraps so Judgement sits below chips */
+    .hrm-node-right { display: contents; }
+    .hrm-node-deeper { display: none; }
+    .hrm-bottom-bar { display: contents; }
     .hrm-side-caption { display: none; }
+
+    /* Tappable Going Deeper Spotlight Pop-Up */
+    .hrm-deeper-modal {
+      display: none;
+      position: absolute;
+      inset: 0;
+      z-index: 25;
+      background: rgba(12, 35, 64, 0.44);
+      backdrop-filter: blur(3px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    #hh-rapid-map-modal.hrm-dark .hrm-deeper-modal {
+      background: rgba(4, 9, 20, 0.68);
+    }
+    .hrm-deeper-modal.open { display: flex; }
+    .hrm-pop-card {
+      width: 100%;
+      max-width: 620px;
+      background: var(--hrm-card-bg);
+      border: 1.5px solid var(--hrm-border-strong);
+      border-radius: 16px;
+      padding: 20px 22px;
+      box-shadow: 0 24px 60px rgba(12, 35, 64, 0.24);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      color: var(--hrm-ink);
+    }
+    .hrm-pop-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .hrm-pop-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--hrm-eyebrow-ink);
+      background: var(--hrm-eyebrow-bg);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .hrm-pop-x {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--hrm-border-strong);
+      background: var(--hrm-card-muted-bg);
+      color: var(--hrm-ink);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+    }
+    .hrm-pop-x:hover { background: var(--hrm-btn-hover); }
+    .hrm-pop-title {
+      font-family: 'Outfit', 'Inter', -apple-system, sans-serif;
+      font-size: clamp(1.25rem, 2.2vw, 1.58rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: var(--hrm-ink);
+    }
+    .hrm-pop-detail {
+      font-size: 1.02rem;
+      line-height: 1.55;
+      color: var(--hrm-ink-2);
+    }
+    .hrm-pop-link {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: var(--hrm-jbar-bg);
+      border-left: 4px solid var(--hrm-jbar-border);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      font-size: 0.93rem;
+      line-height: 1.45;
+      color: var(--hrm-jbar-ink);
+      font-weight: 600;
+    }
+    .hrm-pop-arrow {
+      color: var(--hrm-jbar-role);
+      font-weight: 900;
+      flex-shrink: 0;
+      line-height: 1.45;
+    }
+    .hrm-pop-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 4px;
+    }
+    .hrm-pop-hint {
+      font-size: 0.75rem;
+      color: var(--hrm-ink-muted);
+      font-weight: 600;
+    }
+    .hrm-pop-btn {
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 800;
+      padding: 8px 16px;
+      border-radius: 9px;
+      border: 1px solid var(--hrm-play-bg);
+      background: var(--hrm-play-bg);
+      color: var(--hrm-play-ink);
+      cursor: pointer;
+    }
+    .hrm-pop-btn:hover { opacity: 0.92; }
+    .hrm-deeper-chip.is-interactive,
+    .hrm-deeper-wing-chip.is-interactive {
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: border-color 0.16s ease, background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+    .hrm-deeper-chip.is-interactive:hover,
+    .hrm-deeper-wing-chip.is-interactive:hover {
+      border-color: var(--hrm-p1-border);
+      background: var(--hrm-card-bg);
+      color: var(--hrm-p1-ink);
+      box-shadow: 0 0 0 2px var(--hrm-p1-ring);
+    }
+    .hrm-deeper-chip.is-interactive:focus-visible,
+    .hrm-deeper-wing-chip.is-interactive:focus-visible {
+      outline: 2px solid var(--hrm-p1-border);
+      outline-offset: 2px;
+    }
+    .hrm-deeper-ico {
+      font-size: 0.62em;
+      opacity: 0.68;
+      flex-shrink: 0;
+    }
+    .hrm-deeper-tap-hint {
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0;
+      opacity: 0.88;
+    }
 
     /* Verdict Card */
     .hrm-verdict {
@@ -1010,43 +1163,42 @@ function injectStylesOnce() {
       line-height: 1.35;
     }
 
-    /* Widescreen Desktop & Classroom Projector (>= 1080px) */
+    /* Widescreen Desktop & Classroom Projector (>= 1080px) — Zero-Gap 2-Col Split Cards */
     @media (min-width: 1080px) {
       .hrm-scroll { padding: 8px 18px; align-items: flex-start; }
       .hrm-stage {
-        max-width: min(1520px, calc(100vw - 32px));
+        max-width: min(1480px, calc(100vw - 32px));
         margin: auto 0;
         padding: 12px 16px;
-        display: grid;
-        grid-template-columns: minmax(0, 1.45fr) minmax(360px, 1.05fr);
-        grid-template-rows: auto 1fr;
-        gap: 10px 18px;
-        align-items: stretch;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
       }
       .hrm-root {
-        grid-column: 1 / -1;
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
         gap: 16px;
-        padding: 9px 16px;
+        padding: 8px 16px;
       }
-      .hrm-root-eyebrow { font-size: 0.71rem; margin-bottom: 2px; }
-      .hrm-root-title { font-size: clamp(1.24rem, 1.7vw, 1.56rem); }
+      .hrm-root-eyebrow { font-size: 0.7rem; margin-bottom: 2px; }
+      .hrm-root-title { font-size: clamp(1.22rem, 1.65vw, 1.54rem); }
       .hrm-phase-pill { font-size: 0.72rem; padding: 4px 11px; }
 
       .hrm-spine {
-        grid-column: 1;
-        justify-content: space-between;
         gap: 9px;
         padding-left: 38px;
       }
       .hrm-spine::before { left: 15px; width: 3px; }
       .hrm-node {
-        padding: 9px 14px;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
+        display: grid;
+        grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.18fr);
+        gap: 0 18px;
+        align-items: center;
+        padding: 11px 16px;
+      }
+      .hrm-node.no-deeper {
+        grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.18fr);
       }
       .hrm-node::before {
         left: -38px;
@@ -1054,48 +1206,102 @@ function injectStylesOnce() {
         height: 28px;
         font-size: 0.84rem;
       }
-      .hrm-node-tag { font-size: 0.7rem; }
-      .hrm-node-head { font-size: 1.12rem; margin-top: 2px; }
-      .hrm-chips { gap: 6px; margin-top: 6px; }
-      .hrm-chip { font-size: 0.79rem; padding: 2.5px 10px; }
-      .hrm-jbar { font-size: 0.82rem; padding: 6px 10px; margin-top: 6px; }
-      .hrm-jrole { font-size: 0.68rem; }
-
-      .hrm-side {
-        grid-column: 2;
+      .hrm-node-core {
         display: flex;
         flex-direction: column;
-        gap: 10px;
+        justify-content: center;
         min-width: 0;
       }
-      .hrm-verdict { padding: 11px 15px; border-radius: 14px; }
-      .hrm-vbadge { font-size: 0.66rem; padding: 2.5px 10px; margin-bottom: 4px; }
-      .hrm-vhead { font-size: 1.24rem; line-height: 1.2; }
-      .hrm-vsub { font-size: 0.86rem; margin-top: 3px; }
-      .hrm-counter { font-size: 0.78rem; margin-top: 7px; padding-top: 6px; }
+      .hrm-node-tag { font-size: 0.7rem; }
+      .hrm-node-head { font-size: 1.14rem; margin-top: 2px; }
+      .hrm-chips { gap: 6px; margin-top: 6px; }
+      .hrm-chip { font-size: 0.8rem; padding: 2.5px 10px; }
 
-      .hrm-deeper {
-        flex: 1 1 auto;
+      .hrm-node-right {
+        display: flex;
+        flex-direction: column;
         justify-content: center;
-        padding: 10px 14px;
         gap: 7px;
+        padding-left: 18px;
+        border-left: 1px dashed var(--hrm-border-strong);
+        align-self: stretch;
+        min-width: 0;
       }
-      .hrm-deeper-list { gap: 6px; }
-      .hrm-deeper-chip { font-size: 0.74rem; padding: 2.5px 9px; }
+      .hrm-node.p1-active .hrm-node-right { border-left-color: rgba(29, 78, 216, 0.35); }
+      .hrm-node.p2-active .hrm-node-right { border-left-color: rgba(180, 83, 9, 0.35); }
+      .hrm-node.winner .hrm-node-right { border-left-color: rgba(4, 120, 87, 0.35); }
+      .hrm-jbar { font-size: 0.82rem; padding: 6px 11px; margin-top: 0; }
+      .hrm-jrole { font-size: 0.68rem; }
+
+      .hrm-node-deeper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        min-width: 0;
+      }
+      .hrm-deeper-wing-lbl {
+        font-size: 0.62rem;
+        font-weight: 800;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--hrm-ink-muted);
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+      }
+      .hrm-deeper-wing-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .hrm-deeper-wing-chip {
+        font-size: 0.74rem;
+        font-weight: 600;
+        color: var(--hrm-ink-2);
+        background: var(--hrm-card-muted-bg);
+        border: 1px solid var(--hrm-border);
+        border-radius: 999px;
+        padding: 2.5px 10px;
+        line-height: 1.28;
+      }
+      .hrm-node.p1-active .hrm-deeper-wing-chip,
+      .hrm-node.p2-active .hrm-deeper-wing-chip,
+      .hrm-node.winner .hrm-deeper-wing-chip {
+        background: var(--hrm-card-bg);
+      }
+
+      .hrm-bottom-bar {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+        gap: 16px;
+        padding-left: 38px;
+        align-items: stretch;
+      }
+      .hrm-verdict {
+        padding: 11px 16px;
+        border-radius: 13px;
+        min-height: 102px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .hrm-vbadge { font-size: 0.65rem; padding: 2px 9px; margin-bottom: 3px; align-self: flex-start; }
+      .hrm-vhead { font-size: 1.22rem; line-height: 1.18; }
+      .hrm-vsub { font-size: 0.85rem; margin-top: 2px; }
+      .hrm-counter { font-size: 0.77rem; margin-top: 5px; padding-top: 5px; }
 
       .hrm-side-caption {
         display: flex;
         flex-direction: column;
         justify-content: center;
-        height: 76px;
-        min-height: 76px;
-        max-height: 76px;
+        height: 100%;
         overflow: hidden;
         background: var(--hrm-card-bg);
         border: 1px solid var(--hrm-border);
-        border-radius: 12px;
-        padding: 8px 13px;
-        flex-shrink: 0;
+        border-radius: 13px;
+        padding: 10px 15px;
+        min-width: 0;
       }
       .hrm-side-cap-lbl {
         font-size: 0.62rem;
@@ -1113,32 +1319,40 @@ function injectStylesOnce() {
         line-height: 1.32;
         color: var(--hrm-ink);
         font-weight: 600;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
       }
       .hrm-side-caption.blurt-hidden .hrm-side-cap-txt {
         color: var(--hrm-blurt-ink);
         font-weight: 700;
       }
 
-      .hrm-dock-inner { max-width: min(1520px, calc(100vw - 32px)); }
+      #hrm-deeper-mobile { display: none !important; }
+      .hrm-dock-inner { max-width: min(1480px, calc(100vw - 32px)); }
       .hrm-caption { display: none; }
     }
 
     /* Extra Breathing Room on Large Classroom Monitors / Projectors (>= 1400px) */
     @media (min-width: 1400px) {
-      .hrm-stage { padding: 16px 20px; gap: 12px 22px; }
+      .hrm-stage { padding: 15px 20px; gap: 11px; }
       .hrm-root { padding: 11px 18px; }
-      .hrm-node { padding: 12px 16px; }
-      .hrm-node-head { font-size: 1.24rem; }
-      .hrm-chip { font-size: 0.84rem; padding: 3px 11px; }
-      .hrm-jbar { font-size: 0.88rem; padding: 7px 12px; }
-      .hrm-verdict { padding: 15px 18px; }
-      .hrm-vhead { font-size: 1.42rem; }
-      .hrm-vsub { font-size: 0.94rem; }
+      .hrm-spine { gap: 11px; }
+      .hrm-node { padding: 14px 18px; gap: 0 22px; }
+      .hrm-node-head { font-size: 1.28rem; }
+      .hrm-chip { font-size: 0.86rem; padding: 3px 12px; }
+      .hrm-node-right { padding-left: 22px; gap: 9px; }
+      .hrm-jbar { font-size: 0.89rem; padding: 7px 13px; }
+      .hrm-deeper-wing-lbl { font-size: 0.65rem; }
+      .hrm-deeper-wing-chip { font-size: 0.8rem; padding: 3.5px 11px; }
+      .hrm-bottom-bar { gap: 20px; }
+      .hrm-verdict { padding: 14px 19px; min-height: 114px; }
+      .hrm-vhead { font-size: 1.38rem; }
+      .hrm-vsub { font-size: 0.93rem; }
       .hrm-counter { font-size: 0.83rem; }
-      .hrm-deeper { padding: 13px 16px; gap: 9px; }
-      .hrm-deeper-chip { font-size: 0.79rem; padding: 3px 10px; }
-      .hrm-side-caption { height: 84px; min-height: 84px; max-height: 84px; padding: 10px 15px; }
-      .hrm-side-cap-txt { font-size: 0.96rem; }
+      .hrm-side-caption { padding: 13px 17px; }
+      .hrm-side-cap-txt { font-size: 0.97rem; }
     }
 
     /* Mobile (390px) — keeps Core + Verdict above fold; Going Deeper directly below */
@@ -1272,7 +1486,7 @@ function ensureModal() {
           </div>
         </div>
         <div class="hrm-spine" id="hrm-nodes"></div>
-        <div class="hrm-side" id="hrm-side">
+        <div class="hrm-bottom-bar" id="hrm-bottom-bar">
           <div class="hrm-verdict" id="hrm-verdict">
             <div class="hrm-vbadge" id="hrm-vbadge"></div>
             <div class="hrm-vhead hrm-mask" id="hrm-vhead"></div>
@@ -1280,18 +1494,18 @@ function ensureModal() {
             <div class="hrm-counter hrm-mask" id="hrm-counter"></div>
             <div class="hrm-blurt-hint">Tap to reveal overall verdict</div>
           </div>
-          <div class="hrm-deeper" id="hrm-deeper">
-            <div class="hrm-deeper-head">
-              <span class="hrm-deeper-title"><i class="fa-solid fa-compass"></i> Going Deeper</span>
-              <span class="hrm-deeper-sub">Extra detail to read at your own pace</span>
-            </div>
-            <div class="hrm-deeper-list hrm-mask" id="hrm-deeper-list"></div>
-            <div class="hrm-blurt-hint">Tap to reveal extra details</div>
-          </div>
           <div class="hrm-side-caption" id="hrm-side-caption">
             <div class="hrm-side-cap-lbl"><i class="fa-solid fa-volume-high"></i> Spoken Recap</div>
             <div class="hrm-side-cap-txt" id="hrm-side-cap-txt"></div>
           </div>
+        </div>
+        <div class="hrm-deeper" id="hrm-deeper-mobile">
+          <div class="hrm-deeper-head">
+            <span class="hrm-deeper-title"><i class="fa-solid fa-compass"></i> Going Deeper</span>
+            <span class="hrm-deeper-sub">Extra detail to read at your own pace</span>
+          </div>
+          <div class="hrm-deeper-list hrm-mask" id="hrm-deeper-list"></div>
+          <div class="hrm-blurt-hint">Tap to reveal extra details</div>
         </div>
       </div>
     </div>
@@ -1322,6 +1536,23 @@ function ensureModal() {
         <div class="hrm-foot" id="hrm-foot"></div>
       </div>
     </footer>
+    <div class="hrm-deeper-modal" id="hrm-deeper-modal" role="dialog" aria-modal="true" aria-labelledby="hrm-pop-title">
+      <div class="hrm-pop-card">
+        <div class="hrm-pop-top">
+          <span class="hrm-pop-eyebrow" id="hrm-pop-eyebrow"></span>
+          <button type="button" class="hrm-pop-x" id="hrm-pop-x" aria-label="Close explanation">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+        <div class="hrm-pop-title" id="hrm-pop-title"></div>
+        <div class="hrm-pop-detail" id="hrm-pop-detail"></div>
+        <div class="hrm-pop-link" id="hrm-pop-link"></div>
+        <div class="hrm-pop-foot">
+          <span class="hrm-pop-hint">Press Esc or tap outside to close</span>
+          <button type="button" class="hrm-pop-btn" id="hrm-pop-close-btn">Close</button>
+        </div>
+      </div>
+    </div>
   `;
   document.body.appendChild(modalEl);
 
@@ -1381,8 +1612,8 @@ function ensureModal() {
       audioEl.play().catch(() => {});
     }
   });
-  modalEl.querySelector('#hrm-deeper').addEventListener('click', () => {
-    const dCard = modalEl.querySelector('#hrm-deeper');
+  modalEl.querySelector('#hrm-deeper-mobile').addEventListener('click', () => {
+    const dCard = modalEl.querySelector('#hrm-deeper-mobile');
     if (activeState.blurtOn && !dCard.classList.contains('peek')) {
       dCard.classList.add('peek');
     }
@@ -1421,7 +1652,7 @@ function ensureModal() {
     btn.innerHTML = activeState.blurtOn
       ? '<i class="fa-solid fa-eye"></i> Reveal All'
       : '<i class="fa-solid fa-brain"></i> Hide &amp; Blurt';
-    modalEl.querySelectorAll('.hrm-node, #hrm-verdict, #hrm-deeper').forEach((el) => {
+    modalEl.querySelectorAll('.hrm-node, #hrm-verdict, #hrm-deeper-mobile').forEach((el) => {
       el.classList.toggle('hrm-blurt', activeState.blurtOn);
       el.classList.remove('peek');
     });
@@ -1468,8 +1699,19 @@ function ensureModal() {
     }
   });
 
+  modalEl.querySelector('#hrm-pop-x').addEventListener('click', () => closeDeeperPopover(true));
+  modalEl.querySelector('#hrm-pop-close-btn').addEventListener('click', () => closeDeeperPopover(true));
+  modalEl.querySelector('#hrm-deeper-modal').addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) closeDeeperPopover(true);
+  });
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && modalEl.classList.contains('open')) {
+      const pop = modalEl.querySelector('#hrm-deeper-modal');
+      if (pop?.classList.contains('open')) {
+        closeDeeperPopover(true);
+        return;
+      }
       closeRapidMapModal();
     }
   });
@@ -1477,6 +1719,39 @@ function ensureModal() {
   updateThemeUi();
   updateCaptionsUi();
   return modalEl;
+}
+
+function openDeeperPopover(factorNum, detailObj) {
+  if (!modalEl || !detailObj) return;
+  const pop = modalEl.querySelector('#hrm-deeper-modal');
+  if (!pop) return;
+  activeState.resumeAfterPopover = Boolean(audioEl && !audioEl.paused);
+  if (audioEl) audioEl.pause();
+  modalEl.querySelector('#hrm-pop-eyebrow').innerHTML =
+    `<i class="fa-solid fa-compass"></i> Factor ${factorNum} · Going Deeper`;
+  modalEl.querySelector('#hrm-pop-title').textContent = detailObj.title || '';
+  modalEl.querySelector('#hrm-pop-detail').textContent = detailObj.detail || '';
+  const linkEl = modalEl.querySelector('#hrm-pop-link');
+  if (detailObj.link) {
+    linkEl.style.display = 'flex';
+    linkEl.innerHTML = `<span class="hrm-pop-arrow" aria-hidden="true">&rarr;</span><span>${escHtml(detailObj.link)}</span>`;
+  } else {
+    linkEl.style.display = 'none';
+    linkEl.innerHTML = '';
+  }
+  modalEl.querySelector('#hrm-pop-close-btn').textContent =
+    activeState.resumeAfterPopover ? 'Close & Resume' : 'Close';
+  pop.classList.add('open');
+}
+
+function closeDeeperPopover(resume = true) {
+  if (!modalEl) return;
+  const pop = modalEl.querySelector('#hrm-deeper-modal');
+  if (pop) pop.classList.remove('open');
+  if (resume && activeState.resumeAfterPopover && audioEl) {
+    audioEl.play().catch(() => {});
+  }
+  activeState.resumeAfterPopover = false;
 }
 
 function getCurrentLesson() {
@@ -1697,23 +1972,61 @@ function renderLesson(idx, autoplay = false) {
   modalEl.querySelector('#hrm-prev').disabled = pos <= 0;
   modalEl.querySelector('#hrm-next').disabled = pos < 0 || pos >= list.length - 1;
 
-  // Render clean 3 Core Factor Boxes (zero extra rows injected!)
+  // Render 3 zero-gap 2-column cards: Left = Pass 1 Facts, Right = Pass 2 Judgement + tappable Going Deeper
   const nodesHost = modalEl.querySelector('#hrm-nodes');
   nodesHost.innerHTML = '';
   const lensLabels = getLensFooterLabels(lesson.lens);
   lesson.nodes.forEach((n, nIdx) => {
+    const deeperItems = (n.boost || []).filter(Boolean);
+    const deeperDetails = Array.isArray(n.boostDetails) ? n.boostDetails : [];
+    const hasInteractive = deeperItems.some((_, i) => Boolean(deeperDetails[i]?.detail));
     const el = document.createElement('div');
-    el.className = `hrm-node${activeState.blurtOn ? ' hrm-blurt' : ''}`;
+    el.className = `hrm-node${activeState.blurtOn ? ' hrm-blurt' : ''}${deeperItems.length ? '' : ' no-deeper'}`;
     el.dataset.num = String(nIdx + 1);
     const chipsHtml = (n.chips || []).map((c) => `<span class="hrm-chip">${escHtml(c)}</span>`).join('');
     const roleTag = nIdx === winIdx ? lensLabels.winTag : lensLabels.normalTag;
+    const deeperChipsHtml = deeperItems
+      .map((b, bIdx) => {
+        const det = deeperDetails[bIdx];
+        if (det && det.detail) {
+          return `<button type="button" class="hrm-deeper-wing-chip is-interactive" data-deeper-idx="${bIdx}">${escHtml(b)} <i class="fa-solid fa-plus hrm-deeper-ico" aria-hidden="true"></i></button>`;
+        }
+        return `<span class="hrm-deeper-wing-chip">${escHtml(b)}</span>`;
+      })
+      .join('');
+    const deeperHtml = deeperItems.length
+      ? `
+        <div class="hrm-node-deeper hrm-mask">
+          <div class="hrm-deeper-wing-lbl"><i class="fa-solid fa-compass"></i> Going Deeper${
+            nIdx === 0 && hasInteractive ? ' <span class="hrm-deeper-tap-hint">· tap any to unpack</span>' : ''
+          }</div>
+          <div class="hrm-deeper-wing-chips">${deeperChipsHtml}</div>
+        </div>
+      `
+      : '';
     el.innerHTML = `
-      <div class="hrm-node-top"><span class="hrm-node-tag">${escHtml(n.tag)}</span><span class="hrm-win-pill">${escHtml(lensLabels.winPill)}</span></div>
-      <div class="hrm-node-head hrm-mask">${escHtml(n.headline)}</div>
-      <div class="hrm-chips hrm-mask">${chipsHtml}</div>
-      <div class="hrm-jbar hrm-mask" data-jbar="1"><span class="hrm-jbar-ph">Pass 2 judgement next</span><span class="hrm-jbar-real"><span class="hrm-jrole">${escHtml(roleTag)}</span><span>${escHtml(n.judgementLine || '')}</span></span></div>
+      <div class="hrm-node-core">
+        <div class="hrm-node-top"><span class="hrm-node-tag">${escHtml(n.tag)}</span><span class="hrm-win-pill">${escHtml(lensLabels.winPill)}</span></div>
+        <div class="hrm-node-head hrm-mask">${escHtml(n.headline)}</div>
+        <div class="hrm-chips hrm-mask">${chipsHtml}</div>
+      </div>
+      <div class="hrm-node-right">
+        <div class="hrm-jbar hrm-mask" data-jbar="1"><span class="hrm-jbar-ph">Pass 2 judgement next</span><span class="hrm-jbar-real"><span class="hrm-jrole">${escHtml(roleTag)}</span><span>${escHtml(n.judgementLine || '')}</span></span></div>
+        ${deeperHtml}
+      </div>
       <div class="hrm-blurt-hint">Tap to reveal facts &amp; judgement</div>
     `;
+    el.querySelectorAll('[data-deeper-idx]').forEach((chipBtn) => {
+      chipBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (activeState.blurtOn && !el.classList.contains('peek')) {
+          el.classList.add('peek');
+          return;
+        }
+        const bIdx = parseInt(chipBtn.dataset.deeperIdx, 10);
+        if (deeperDetails[bIdx]) openDeeperPopover(nIdx + 1, deeperDetails[bIdx]);
+      });
+    });
     el.addEventListener('click', () => {
       if (activeState.blurtOn && !el.classList.contains('peek')) {
         el.classList.add('peek');
@@ -1729,8 +2042,8 @@ function renderLesson(idx, autoplay = false) {
     nodesHost.appendChild(el);
   });
 
-  // Populate always-on silent Going Deeper panel (mapped 1 / 2 / 3 to Boxes 1–3)
-  const deeperCard = modalEl.querySelector('#hrm-deeper');
+  // Populate mobile-only Going Deeper card below Verdict (< 1080px)
+  const deeperCard = modalEl.querySelector('#hrm-deeper-mobile');
   const deeperList = modalEl.querySelector('#hrm-deeper-list');
   const hasDeeper = lesson.nodes.some((n) => Array.isArray(n.boost) && n.boost.some(Boolean));
   if (deeperCard && deeperList) {
@@ -1741,19 +2054,40 @@ function renderLesson(idx, autoplay = false) {
       ? lesson.nodes
           .map((n, nIdx) => {
             const items = (n.boost || []).filter(Boolean);
+            const dets = Array.isArray(n.boostDetails) ? n.boostDetails : [];
             if (!items.length) return '';
             return `
               <div class="hrm-deeper-row">
                 <span class="hrm-deeper-num">${nIdx + 1}</span>
                 <div class="hrm-deeper-chips">${items
-                  .map((b) => `<span class="hrm-deeper-chip">${escHtml(b)}</span>`)
+                  .map((b, bIdx) => {
+                    const det = dets[bIdx];
+                    if (det && det.detail) {
+                      return `<button type="button" class="hrm-deeper-chip is-interactive" data-mob-node="${nIdx}" data-mob-idx="${bIdx}">${escHtml(b)} <i class="fa-solid fa-plus hrm-deeper-ico" aria-hidden="true"></i></button>`;
+                    }
+                    return `<span class="hrm-deeper-chip">${escHtml(b)}</span>`;
+                  })
                   .join('')}</div>
               </div>
             `;
           })
           .join('')
       : '';
+    deeperList.querySelectorAll('[data-mob-node]').forEach((chipBtn) => {
+      chipBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (activeState.blurtOn && !deeperCard.classList.contains('peek')) {
+          deeperCard.classList.add('peek');
+          return;
+        }
+        const nIdx = parseInt(chipBtn.dataset.mobNode, 10);
+        const bIdx = parseInt(chipBtn.dataset.mobIdx, 10);
+        const det = lesson.nodes[nIdx]?.boostDetails?.[bIdx];
+        if (det) openDeeperPopover(nIdx + 1, det);
+      });
+    });
   }
+  closeDeeperPopover(false);
 
   const vCard = modalEl.querySelector('#hrm-verdict');
   vCard.classList.toggle('hrm-blurt', activeState.blurtOn);

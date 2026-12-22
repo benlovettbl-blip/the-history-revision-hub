@@ -23,32 +23,56 @@
         {
           "tag": "1915–1917",
           "headline": "Clashing Wartime Promises",
-          "chips": ["1915 McMahon letters", "1916 Sykes-Picot", "1917 Balfour pledge"],
+          "chips": [
+            "1915 McMahon letters",
+            "1916 Sykes-Picot",
+            "1917 Balfour pledge"
+          ],
           "color": "#38BDF8",
           "spoken": "First, vague McMahon promises, secret Sykes-Picot borders, and the 1917 Balfour pledge gave rivals clashing hopes.",
           "judgementLine": "Two national hopes over one small land",
           "judgementSpoken": "Conflicting pledges raised rival claims over the exact same land.",
-          "boost": ["Sharif Hussein of Mecca", "Lord Rothschild letter", "Over 90% Arab in 1917"]
+          "boost": [
+            "Sharif Hussein of Mecca",
+            "Lord Rothschild letter",
+            "Over 90% Arab in 1917"
+          ]
         },
         {
           "tag": "1922–1936",
           "headline": "Mandate & Rising Immigration",
-          "chips": ["1922 League Mandate", "Jewish share ~30%", "Jaffa & Jerusalem riots"],
+          "chips": [
+            "1922 League Mandate",
+            "Jewish share ~30%",
+            "Jaffa & Jerusalem riots"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, under the 1922 Mandate, European refugees lifted the Jewish share near thirty percent, sparking violent riots.",
           "judgementLine": "Land sales & riots deepened communal fear",
           "judgementSpoken": "Rapid immigration and land loss turned rival promises into street violence.",
-          "boost": ["Gen. Allenby (Dec 1917)", "Jewish Agency purchases", "Absentee landlord sales"]
+          "boost": [
+            "Gen. Allenby (Dec 1917)",
+            "Jewish Agency purchases",
+            "Absentee landlord sales"
+          ]
         },
         {
           "tag": "1936–1939",
           "headline": "Arab Revolt & 1939 White Paper",
-          "chips": ["1936–39 Arab Revolt", "75,000 refugee cap", "Both sides alienated"],
+          "chips": [
+            "1936–39 Arab Revolt",
+            "75,000 refugee cap",
+            "Both sides alienated"
+          ],
           "color": "#FB7185",
           "spoken": "Third, after crushing the Arab Revolt, Britain capped Jewish refugees at seventy-five thousand in the 1939 White Paper.",
           "judgementLine": "Lost trust of Arabs & Zionists before war",
           "judgementSpoken": "The quota pleased neither side and turned former Zionist allies against Britain.",
-          "boost": ["Peel Commission (1937)", "Haj Amin al-Husseini", "IPC pipeline sabotaged"]
+          "boost": [
+            "Peel Commission (1937)",
+            "Haj Amin al-Husseini",
+            "IPC pipeline sabotaged"
+          ]
         }
       ],
       "judgement": {
@@ -73,32 +97,56 @@
         {
           "tag": "1945–1946",
           "headline": "Refugee Cap & Militia Attacks",
-          "chips": ["1,500 monthly limit", "100k British troops", "King David blast (1946)"],
+          "chips": [
+            "1,500 monthly limit",
+            "100k British troops",
+            "King David blast (1946)"
+          ],
           "color": "#38BDF8",
           "spoken": "First, keeping a fifteen hundred monthly refugee limit sparked underground attacks, peaking in the King David Hotel bombing.",
           "judgementLine": "Drove British officials behind barbed wire",
           "judgementSpoken": "The King David blast killed ninety-one people and broke British confidence.",
-          "boost": ["Ernest Bevin kept quota", "Irgun, Lehi & Haganah", "Operation Agatha (1946)"]
+          "boost": [
+            "Ernest Bevin kept quota",
+            "Irgun, Lehi & Haganah",
+            "Operation Agatha (1946)"
+          ]
         },
         {
           "tag": "JULY 1947",
           "headline": "Sergeants Affair & SS Exodus",
-          "chips": ["2 sergeants hanged", "4,500 on SS Exodus", "Post-war debt crisis"],
+          "chips": [
+            "2 sergeants hanged",
+            "4,500 on SS Exodus",
+            "Post-war debt crisis"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, the Sergeants Affair shocked Britain, while sending the SS Exodus refugees back ruined Britain's global image.",
           "judgementLine": "Lost public support at home & abroad",
           "judgementSpoken": "Debt, backlash, and the Exodus scandal destroyed Britain's will to stay.",
-          "boost": ["Martin & Paice hanged", "Returned to Hamburg", "UK bread rationing & debt"]
+          "boost": [
+            "Martin & Paice hanged",
+            "Returned to Hamburg",
+            "UK bread rationing & debt"
+          ]
         },
         {
           "tag": "NOV 1947",
           "headline": "UN Partition Resolution 181",
-          "chips": ["Handed to UN (1947)", "Two-state UN plan", "Civil war broke out"],
+          "chips": [
+            "Handed to UN (1947)",
+            "Two-state UN plan",
+            "Civil war broke out"
+          ],
           "color": "#FB7185",
           "spoken": "Third, Britain passed Palestine to the UN; Resolution 181 proposed partition, accepted by Zionists but rejected by Arabs.",
           "judgementLine": "Ended Mandate, triggered local civil war",
           "judgementSpoken": "Partition ended British rule yet immediately plunged Palestine into civil war.",
-          "boost": ["UNSCOP recommended split", "Jerusalem international", "29 Nov 1947 UN vote"]
+          "boost": [
+            "UNSCOP recommended split",
+            "Jerusalem international",
+            "29 Nov 1947 UN vote"
+          ]
         }
       ],
       "judgement": {
@@ -123,32 +171,56 @@
         {
           "tag": "14–15 MAY 1948",
           "headline": "Statehood & Five-Army Invasion",
-          "chips": ["14 May: Ben-Gurion", "5 Arab armies invaded", "Arab Legion: Old City"],
+          "chips": [
+            "14 May: Ben-Gurion",
+            "5 Arab armies invaded",
+            "Arab Legion: Old City"
+          ],
           "color": "#38BDF8",
           "spoken": "First, David Ben-Gurion declared Israel on 14 May, and five Arab armies invaded next dawn with no unified command.",
           "judgementLine": "Outgunned Israel clung to desperate lines",
           "judgementSpoken": "Early Arab coordination faltered, though Jordan's Arab Legion took East Jerusalem.",
-          "boost": ["US & USSR backed day 1", "No unified Arab command", "Short of tanks & jets"]
+          "boost": [
+            "US & USSR backed day 1",
+            "No unified Arab command",
+            "Short of tanks & jets"
+          ]
         },
         {
           "tag": "JUNE 1948",
           "headline": "UN Truce, Czech Arms & IDF",
-          "chips": ["4-week UN ceasefire", "Czech arms airlift", "Unified IDF created"],
+          "chips": [
+            "4-week UN ceasefire",
+            "Czech arms airlift",
+            "Unified IDF created"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, during the June UN truce, Israel bypassed the embargo with Czech weapons and merged militias into one unified IDF.",
           "judgementLine": "Reversed weapons gap & boosted discipline",
           "judgementSpoken": "Using the four-week truce to rearm and unite transformed Israel's fighting power.",
-          "boost": ["Count Folke Bernadotte", "Avia S-199 fighter jets", "Haganah, Irgun & Lehi"]
+          "boost": [
+            "Count Folke Bernadotte",
+            "Avia S-199 fighter jets",
+            "Haganah, Irgun & Lehi"
+          ]
         },
         {
           "tag": "JULY 1948–1949",
           "headline": "IDF Push & Rhodes Armistices",
-          "chips": ["Broke Egyptian lines", "4 Rhodes armistices", "Iraq left unsigned"],
+          "chips": [
+            "Broke Egyptian lines",
+            "4 Rhodes armistices",
+            "Iraq left unsigned"
+          ],
           "color": "#FB7185",
           "spoken": "Third, when fighting resumed in July, reinforced Israeli brigades broke Egyptian lines before four Rhodes armistices ended war in 1949.",
           "judgementLine": "Sealed battlefield win without real peace",
           "judgementSpoken": "Separate truces ended open battle, yet left every core dispute unresolved.",
-          "boost": ["Dr Ralph Bunche chaired", "Egypt, Jordan, Syria, Leb.", "Green Line ceasefire"]
+          "boost": [
+            "Dr Ralph Bunche chaired",
+            "Egypt, Jordan, Syria, Leb.",
+            "Green Line ceasefire"
+          ]
         }
       ],
       "judgement": {
@@ -173,32 +245,56 @@
         {
           "tag": "1949–1952",
           "headline": "Israel Grew With US Aid",
-          "chips": ["1950 Law of Return", "Pop. doubled to 1.4m", "$100m US aid loan"],
+          "chips": [
+            "1950 Law of Return",
+            "Pop. doubled to 1.4m",
+            "$100m US aid loan"
+          ],
           "color": "#38BDF8",
           "spoken": "First, the 1950 Law of Return doubled Israel's Jewish population, backed by a hundred million dollar US aid loan.",
           "judgementLine": "Built a lasting state backed by open entry",
           "judgementSpoken": "Victory, US aid, and open immigration secured Israel's survival as a Jewish state.",
-          "boost": ["Operation Magic Carpet", "Ma'abarot transit camps", "Compulsory IDF service"]
+          "boost": [
+            "Operation Magic Carpet",
+            "Ma'abarot transit camps",
+            "Compulsory IDF service"
+          ]
         },
         {
           "tag": "1948–1949",
           "headline": "Al-Nakba & Refugee Camps",
-          "chips": ["~700,000 displaced", "400+ villages emptied", "UNRWA camps (1949)"],
+          "chips": [
+            "~700,000 displaced",
+            "400+ villages emptied",
+            "UNRWA camps (1949)"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, in the catastrophe Palestinians call Al-Nakba, around seven hundred thousand fled or were expelled into camps.",
           "judgementLine": "Locked families in permanent refugee life",
           "judgementSpoken": "Barring refugees from returning created a grievance that shaped every decade.",
-          "boost": ["Plan Dalet operations", "Deir Yassin (9 Apr 1948)", "No right of return"]
+          "boost": [
+            "Plan Dalet operations",
+            "Deir Yassin (9 Apr 1948)",
+            "No right of return"
+          ]
         },
         {
           "tag": "1949 RHODES",
           "headline": "Green Line & Suez Blockade",
-          "chips": ["Israel held 78%", "Egypt barred Suez", "No peace treaties"],
+          "chips": [
+            "Israel held 78%",
+            "Egypt barred Suez",
+            "No peace treaties"
+          ],
           "color": "#FB7185",
           "spoken": "Third, the 1949 Green Line left Israel holding 78 percent, while Egypt barred Israeli ships from the Suez Canal.",
           "judgementLine": "Froze conflict instead of solving it",
           "judgementSpoken": "Armistices paused the fighting, leaving borders and Egypt relations locked in hostility.",
-          "boost": ["Jordan took West Bank", "Egypt held Gaza Strip", "Up from 55% UN plan"]
+          "boost": [
+            "Jordan took West Bank",
+            "Egypt held Gaza Strip",
+            "Up from 55% UN plan"
+          ]
         }
       ],
       "judgement": {
@@ -223,32 +319,56 @@
         {
           "tag": "1955–JULY 1956",
           "headline": "Nasser Turned to Moscow & Suez",
-          "chips": ["Gaza raid (Feb 1955)", "Czech arms deal", "Canal nationalised"],
+          "chips": [
+            "Gaza raid (Feb 1955)",
+            "Czech arms deal",
+            "Canal nationalised"
+          ],
           "color": "#38BDF8",
           "spoken": "First, after Israel's Gaza raid, Nasser bought Soviet arms through Prague and nationalised the Suez Canal.",
           "judgementLine": "Brought Cold War rivalry into the region",
           "judgementSpoken": "Arms deals and nationalisation drew the Cold War straight into Cairo.",
-          "boost": ["Operation Black Arrow", "Aswan Dam loan cancelled", "Non-Aligned Movement"]
+          "boost": [
+            "Operation Black Arrow",
+            "Aswan Dam loan cancelled",
+            "Non-Aligned Movement"
+          ]
         },
         {
           "tag": "OCT 1956",
           "headline": "Secret Sèvres Invasion Plot",
-          "chips": ["Israel invaded Sinai", "UK & France landed", "Port Said airstrikes"],
+          "chips": [
+            "Israel invaded Sinai",
+            "UK & France landed",
+            "Port Said airstrikes"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, under the secret Sèvres plot, Israel invaded Sinai so Britain and France could seize Port Said.",
           "judgementLine": "Showed Israel's sharp military reach",
           "judgementSpoken": "The invasion opened the Straits of Tiran, yet exposed secret collusion.",
-          "boost": ["Operation Kadesh (Oct 56)", "Mitla Pass paratroopers", "Sir Anthony Eden lied"]
+          "boost": [
+            "Operation Kadesh (Oct 56)",
+            "Mitla Pass paratroopers",
+            "Sir Anthony Eden lied"
+          ]
         },
         {
           "tag": "NOV 1956–1958",
           "headline": "US Pressure Broke UK Empire",
-          "chips": ["US blocked UK loans", "UNEF on Sinai border", "1958 Arab Republic"],
+          "chips": [
+            "US blocked UK loans",
+            "UNEF on Sinai border",
+            "1958 Arab Republic"
+          ],
           "color": "#FB7185",
           "spoken": "Third, President Eisenhower forced a rapid ceasefire, leaving UN peacekeepers in Sinai and Nasser an Arab hero.",
           "judgementLine": "Ended British clout, lifted Nasser high",
           "judgementSpoken": "Washington's financial ultimatum broke British power and crowned Pan-Arabism.",
-          "boost": ["IMF pound crisis threat", "Straits of Tiran opened", "Egypt & Syria united"]
+          "boost": [
+            "IMF pound crisis threat",
+            "Straits of Tiran opened",
+            "Egypt & Syria united"
+          ]
         }
       ],
       "judgement": {
@@ -273,33 +393,108 @@
         {
           "tag": "1964–1966",
           "headline": "Cairo Conference & Water Row",
-          "chips": ["1964 Cairo Conference", "PLO founded (1964)", "Syria canal shelled"],
+          "chips": [
+            "1964 Cairo Conference",
+            "PLO founded (1964)",
+            "Syria canal shelled"
+          ],
           "color": "#38BDF8",
           "spoken": "First, at the 1964 Cairo Conference, Arab leaders founded the PLO while rival River Jordan water plans sparked heavy border shelling.",
           "ttsText": "First, at the 1964 Cairo Conference, Arab leaders founded the P-L-O while rival River Jordan water plans sparked heavy border shelling.",
           "judgementLine": "Hardened Arab unity & northern tension",
           "judgementSpoken": "Water clashes gave Syria and Israel a fierce frontline before 1967.",
-          "boost": ["Jan 1964 Arab summit", "Ahmad Shukeiri led PLO", "Israel Water Carrier"]
+          "boost": [
+            "Jan 1964 Arab summit",
+            "Ahmad Shukeiri led PLO",
+            "Israel Water Carrier"
+          ],
+          "boostDetails": [
+            {
+              "title": "January 1964 Cairo Summit",
+              "detail": "President Nasser hosted thirteen Arab monarchs and presidents in Cairo to oppose Israeli water plans without stumbling into an early war. Nasser warned fellow leaders that Arab regular armies were not yet strong enough for open battle.",
+              "link": "This showed Arab leaders trying to manage tension diplomatically while still raising regional hostility."
+            },
+            {
+              "title": "Ahmad Shukeiri & the PLO (May 1964)",
+              "detail": "Backed by the Cairo summit, veteran diplomat Ahmad Shukeiri founded the Palestine Liberation Organisation in Jordanian-ruled East Jerusalem in May 1964. Its National Charter rejected Israel's creation and gave displaced refugees an official national voice for the first time.",
+              "link": "This gave Palestinian resistance a formal political body under Arab League supervision."
+            },
+            {
+              "title": "Israel's National Water Carrier (1964)",
+              "detail": "Israel switched on giant pipes, canals, and pumps drawing fresh water south from the Sea of Galilee to irrigate dry Negev farms. Arab neighbours condemned it as theft of shared River Jordan waters and launched a rival Headwater Diversion Plan.",
+              "link": "This turned diplomatic anger into direct Israeli tank and jet shelling of Syrian canal works."
+            }
+          ]
         },
         {
           "tag": "1965–NOV 1966",
           "headline": "Fatah Raids & Samu Reprisal",
-          "chips": ["Arafat's Fatah raids", "Syria backed fighters", "Samu raid (100+ homes)"],
+          "chips": [
+            "Arafat's Fatah raids",
+            "Syria backed fighters",
+            "Samu raid (100+ homes)"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Arafat's Fatah launched sabotage raids, triggering Israel's huge Samu raid that levelled over a hundred homes.",
           "judgementLine": "Shook Jordan & raised war pressure",
           "judgementSpoken": "Samu humiliated King Hussein and pushed Arab states closer to war.",
-          "boost": ["1966 Syrian Ba'ath coup", "15 Jordanian soldiers", "West Bank riots grew"]
+          "boost": [
+            "1966 Syrian Ba'ath coup",
+            "15 Jordanian soldiers",
+            "West Bank riots grew"
+          ],
+          "boostDetails": [
+            {
+              "title": "February 1966 Syrian Ba'athist Coup",
+              "detail": "A radical Ba'athist military coup in Damascus transformed Syria's backing for Yasser Arafat's Fatah guerrillas, supplying weapons, funds, and training camps. Syrian artillery dug into the high Golan Heights also shelled Israeli farming kibbutzim below.",
+              "link": "This turned northern border clashes into state-backed military escalation."
+            },
+            {
+              "title": "15 Jordanian Soldiers Killed at Samu",
+              "detail": "After a Fatah landmine killed three Israeli paratroopers, 4,000 Israeli troops with Centurion tanks and Mirage jets raided Jordanian-ruled Samu on 13 November 1966. Fierce daylight fighting killed fifteen Jordanian soldiers and flattened over 100 houses, a clinic, and a school.",
+              "link": "This showed Israel striking a pro-Western Arab neighbour heavily to force frontier policing."
+            },
+            {
+              "title": "West Bank Riots Against King Hussein",
+              "detail": "Instead of calming the border, the Samu raid humiliated Jordan's pro-Western King Hussein and sparked furious Palestinian protests across West Bank cities. Critics accused Jordan of failing to defend Palestinian towns.",
+              "link": "This badly shook Hussein's throne and pushed Jordan closer to uniting with Egypt before 1967."
+            }
+          ]
         },
         {
           "tag": "7 APRIL 1967",
           "headline": "Six Syrian MiGs Shot Down",
-          "chips": ["Golan tractor clash", "6 Syrian jets lost", "Jets over Damascus"],
+          "chips": [
+            "Golan tractor clash",
+            "6 Syrian jets lost",
+            "Jets over Damascus"
+          ],
           "color": "#FB7185",
           "spoken": "Third, in April 1967, Israeli jets shot down six Syrian MiGs and roared directly over Damascus.",
           "judgementLine": "Humiliated Syria & pulled Egypt into crisis",
           "judgementSpoken": "Defeat above Damascus pushed Syria to demand Egyptian military backing.",
-          "boost": ["Armoured DMZ tractor", "French Mirage jets", "Syria-Egypt defence pact"]
+          "boost": [
+            "Armoured DMZ tractor",
+            "French Mirage jets",
+            "Syria-Egypt defence pact"
+          ],
+          "boostDetails": [
+            {
+              "title": "Armoured Tractor in the Demilitarised Zone",
+              "detail": "On 7 April 1967, an Israeli armoured tractor began ploughing disputed farmland in the demilitarised zone beside the Sea of Galilee. Syrian artillery on the Golan ridge immediately opened fire on the Israeli farmers below.",
+              "link": "This small local spark escalated within hours into a full supersonic air battle."
+            },
+            {
+              "title": "French-Built Israeli Mirage Jets",
+              "detail": "Israel scrambled French-built Mirage fighters to silence Syrian gun pits and intercept Soviet-built Syrian MiG-21s. Israeli pilots shot down six Syrian MiGs without losing a single plane and flew low over Damascus.",
+              "link": "This demonstrated overwhelming Israeli air superiority and deeply humiliated Syria's leaders."
+            },
+            {
+              "title": "Syria–Egypt Mutual Defence Pact",
+              "detail": "Stung by public humiliation over its own capital, Damascus demanded that President Nasser honour Egypt and Syria's mutual defence pact. Nasser faced intense Arab pressure to prove he was not hiding behind UN peacekeepers.",
+              "link": "This locked Cairo directly into Syria's confrontation just five weeks before the May 1967 crisis."
+            }
+          ]
         }
       ],
       "judgement": {
@@ -324,32 +519,56 @@
         {
           "tag": "13–16 MAY 1967",
           "headline": "Soviet Warning & UNEF Expelled",
-          "chips": ["False USSR report", "100k Sinai troops", "UNEF expelled (16 May)"],
+          "chips": [
+            "False USSR report",
+            "100k Sinai troops",
+            "UNEF expelled (16 May)"
+          ],
           "color": "#38BDF8",
           "spoken": "First, after a false Soviet warning of Israeli troops, Nasser marched a hundred thousand men into Sinai and expelled UN peacekeepers.",
           "judgementLine": "Removed the buffer stopping direct war",
           "judgementSpoken": "Moscow's bad tip sparked a move Nasser felt he could not back down from.",
-          "boost": ["UN saw no troop build-up", "U Thant withdrew UNEF", "1,000 Egyptian tanks"]
+          "boost": [
+            "UN saw no troop build-up",
+            "U Thant withdrew UNEF",
+            "1,000 Egyptian tanks"
+          ]
         },
         {
           "tag": "22 MAY 1967",
           "headline": "Nasser Shut Straits of Tiran",
-          "chips": ["Sharm el-Sheikh seized", "Blocked Israeli oil", "Crossed 1957 red line"],
+          "chips": [
+            "Sharm el-Sheikh seized",
+            "Blocked Israeli oil",
+            "Crossed 1957 red line"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Egyptian troops seized Sharm el-Sheikh and shut the Straits of Tiran, cutting off Israel's oil port at Eilat.",
           "judgementLine": "Crossed Israel's explicit trigger for war",
           "judgementSpoken": "Closing Tiran crossed the exact red line Israel had warned meant war since 1957.",
-          "boost": ["Gulf of Aqaba sealed", "US & UK stayed cautious", "Economy hit by call-ups"]
+          "boost": [
+            "Gulf of Aqaba sealed",
+            "US & UK stayed cautious",
+            "Economy hit by call-ups"
+          ]
         },
         {
           "tag": "30 MAY–1 JUNE",
           "headline": "Jordan Pact & US Naval Delay",
-          "chips": ["Hussein signed pact", "US failed convoy plan", "Moshe Dayan appointed"],
+          "chips": [
+            "Hussein signed pact",
+            "US failed convoy plan",
+            "Moshe Dayan appointed"
+          ],
           "color": "#FB7185",
           "spoken": "Third, Jordan joined Egypt's defence pact while President Johnson failed to send a naval convoy, pushing Israel to strike first.",
           "judgementLine": "Left Israel feeling trapped on 3 fronts",
           "judgementSpoken": "Encirclement and stalled US diplomacy convinced cabinet ministers to attack.",
-          "boost": ["Iraqi troops in Jordan", "Levi Eshkol unity govt", "Trenches dug in Tel Aviv"]
+          "boost": [
+            "Iraqi troops in Jordan",
+            "Levi Eshkol unity govt",
+            "Trenches dug in Tel Aviv"
+          ]
         }
       ],
       "judgement": {
@@ -374,32 +593,56 @@
         {
           "tag": "5 JUNE 1967",
           "headline": "Operation Focus Air Strike",
-          "chips": ["5 June, 7:45 am", "300+ jets destroyed", "Total air control"],
+          "chips": [
+            "5 June, 7:45 am",
+            "300+ jets destroyed",
+            "Total air control"
+          ],
           "color": "#38BDF8",
           "spoken": "First, after Nasser shut the Straits of Tiran, Operation Focus destroyed over three hundred Egyptian jets in hours.",
           "judgementLine": "Decided victory on the very first morning",
           "judgementSpoken": "Wiping out Arab airforces left Egyptian tanks defenceless across Sinai.",
-          "boost": ["Runway-cratering bombs", "Low radar-evading flight", "Jordan & Syria jets hit"]
+          "boost": [
+            "Runway-cratering bombs",
+            "Low radar-evading flight",
+            "Jordan & Syria jets hit"
+          ]
         },
         {
           "tag": "5–10 JUNE 1967",
           "headline": "Land Tripled on Three Fronts",
-          "chips": ["Sinai & Gaza taken", "East Jerusalem seized", "Golan Heights won"],
+          "chips": [
+            "Sinai & Gaza taken",
+            "East Jerusalem seized",
+            "Golan Heights won"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Israeli forces took Sinai, Gaza, the West Bank, East Jerusalem, and Syria's Golan Heights in six days.",
           "judgementLine": "Gave buffer zones, sparked new disputes",
           "judgementSpoken": "Israel tripled its territory, yet took charge of hostile borderlands.",
-          "boost": ["Western Wall (7 June)", "Quneitra on Golan", "Under 1,000 IDF killed"]
+          "boost": [
+            "Western Wall (7 June)",
+            "Quneitra on Golan",
+            "Under 1,000 IDF killed"
+          ]
         },
         {
           "tag": "JUNE–SEPT 1967",
           "headline": "Occupation & Arab Defiance",
-          "chips": ["1M+ under occupation", "300k–350k displaced", "Khartoum Three Noes"],
+          "chips": [
+            "1M+ under occupation",
+            "300k–350k displaced",
+            "Khartoum Three Noes"
+          ],
           "color": "#FB7185",
           "spoken": "Third, over one million Palestinians came under military rule, while Arab states vowed the Three Noes at Khartoum.",
           "judgementLine": "Created core conflict issues still open",
           "judgementSpoken": "New occupation and Arab defiance locked both sides deeper into stalemate.",
-          "boost": ["Syria boycotted Khartoum", "Gulf states funded Egypt", "10 June UN ceasefire"]
+          "boost": [
+            "Syria boycotted Khartoum",
+            "Gulf states funded Egypt",
+            "10 June UN ceasefire"
+          ]
         }
       ],
       "judgement": {
@@ -424,32 +667,56 @@
         {
           "tag": "1967 ANNEXATION",
           "headline": "East Jerusalem & Three Noes",
-          "chips": ["East Jerusalem annexed", "UN called it invalid", "No peace, no talks"],
+          "chips": [
+            "East Jerusalem annexed",
+            "UN called it invalid",
+            "No peace, no talks"
+          ],
           "color": "#38BDF8",
           "spoken": "First, Israel annexed East Jerusalem while Arab leaders at Khartoum rejected peace, recognition, or direct talks.",
           "judgementLine": "Closed diplomatic doors on both sides",
           "judgementSpoken": "Annexation and the Three Noes left almost no room to compromise.",
-          "boost": ["Knesset law (June 1967)", "Unified Jerusalem claim", "Second-time refugees"]
+          "boost": [
+            "Knesset law (June 1967)",
+            "Unified Jerusalem claim",
+            "Second-time refugees"
+          ]
         },
         {
           "tag": "NOV 1967",
           "headline": "UN Resolution 242 Disputes",
-          "chips": ["'Land for Peace' plan", "Missing word 'the'", "PLO rejected 242"],
+          "chips": [
+            "'Land for Peace' plan",
+            "Missing word 'the'",
+            "PLO rejected 242"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, UN Resolution 242 offered land for peace, yet omitted the word 'the', letting rivals argue over borders.",
           "judgementLine": "Vague wording blocked one clear deal",
           "judgementSpoken": "Because 242 ignored Palestinian statehood, the PLO rejected it outright.",
-          "boost": ["Lord Caradon drafted", "French: des territoires", "Refugee problem only"]
+          "boost": [
+            "Lord Caradon drafted",
+            "French: des territoires",
+            "Refugee problem only"
+          ]
         },
         {
           "tag": "1968 ONWARDS",
           "headline": "Settlements & Bar-Lev Line",
-          "chips": ["Allon Plan buffers", "West Bank settlements", "Suez sand rampart"],
+          "chips": [
+            "Allon Plan buffers",
+            "West Bank settlements",
+            "Suez sand rampart"
+          ],
           "color": "#FB7185",
           "spoken": "Third, West Bank settlements grew across disputed hilltops while Israel fortified Suez with the towering Bar-Lev Line.",
           "judgementLine": "Changed facts on ground, cut future land",
           "judgementSpoken": "Building permanent settlements sliced up land claimed for a Palestinian state.",
-          "boost": ["Gush Emunim settlers", "20m high sand rampart", "Suez blocked by wrecks"]
+          "boost": [
+            "Gush Emunim settlers",
+            "20m high sand rampart",
+            "Suez blocked by wrecks"
+          ]
         }
       ],
       "judgement": {
@@ -474,32 +741,56 @@
         {
           "tag": "1968–1969",
           "headline": "Karameh Made Arafat PLO Head",
-          "chips": ["21 Mar 1968 battle", "28 Israeli troops lost", "Arafat led PLO (1969)"],
+          "chips": [
+            "21 Mar 1968 battle",
+            "28 Israeli troops lost",
+            "Arafat led PLO (1969)"
+          ],
           "color": "#38BDF8",
           "spoken": "First, standing firm at Karameh boosted Fatah fighters and lifted Yasser Arafat to lead the PLO in 1969.",
           "judgementLine": "Turned Palestinians into active movement",
           "judgementSpoken": "Karameh put armed guerrillas at the heart of Palestinian politics.",
-          "boost": ["Jordan artillery backed", "TV coverage boosted Fatah", "Feb 1969 PLO chairman"]
+          "boost": [
+            "Jordan artillery backed",
+            "TV coverage boosted Fatah",
+            "Feb 1969 PLO chairman"
+          ]
         },
         {
           "tag": "SEPT 1970",
           "headline": "Hijacks & Black September",
-          "chips": ["Dawson's Field jets", "Jordan crushed PLO", "Moved to Lebanon"],
+          "chips": [
+            "Dawson's Field jets",
+            "Jordan crushed PLO",
+            "Moved to Lebanon"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, after PFLP jets burned at Dawson's Field, King Hussein crushed the PLO in Black September, forcing it into Lebanon.",
           "judgementLine": "Ended Jordan base, lit Lebanon's fuse",
           "judgementSpoken": "Expulsion from Jordan shifted the entire conflict onto Israel's northern border.",
-          "boost": ["George Habash & Khaled", "State-within-a-state", "Syrian tanks pushed back"]
+          "boost": [
+            "George Habash & Khaled",
+            "State-within-a-state",
+            "Syrian tanks pushed back"
+          ]
         },
         {
           "tag": "SEPT 1972",
           "headline": "Munich Massacre & Reprisals",
-          "chips": ["11 Israelis murdered", "900M watched on TV", "Wrath of God reprisals"],
+          "chips": [
+            "11 Israelis murdered",
+            "900M watched on TV",
+            "Wrath of God reprisals"
+          ],
           "color": "#FB7185",
           "spoken": "Third, Black September murdered eleven Israelis at the Munich Olympics, triggering Mossad's covert Wrath of God reprisals.",
           "judgementLine": "Won global eyes, hardened Western anger",
           "judgementSpoken": "Munich horrified the West yet kept Palestinian statelessness on world screens.",
-          "boost": ["Fürstenfeldbruck ambush", "Golda Meir ordered raids", "Tighter airport security"]
+          "boost": [
+            "Fürstenfeldbruck ambush",
+            "Golda Meir ordered raids",
+            "Tighter airport security"
+          ]
         }
       ],
       "judgement": {
@@ -524,32 +815,56 @@
         {
           "tag": "1969–AUG 1970",
           "headline": "War of Attrition & Soviet SAMs",
-          "chips": ["Daily canal shelling", "USSR SAMs & pilots", "US Aug 1970 truce"],
+          "chips": [
+            "Daily canal shelling",
+            "USSR SAMs & pilots",
+            "US Aug 1970 truce"
+          ],
           "color": "#38BDF8",
           "spoken": "First, Nasser waged the War of Attrition along Suez until Soviet missiles arrived and America brokered an August 1970 ceasefire.",
           "judgementLine": "Deepened Soviet ties, kept canal hot",
           "judgementSpoken": "Attrition stopped the 1967 line freezing, yet drained Egypt's tired economy.",
-          "boost": ["Phantom jets hit Cairo", "Arab oil-state subsidies", "Brezhnev sent missiles"]
+          "boost": [
+            "Phantom jets hit Cairo",
+            "Arab oil-state subsidies",
+            "Brezhnev sent missiles"
+          ]
         },
         {
           "tag": "SEPT 1970–1971",
           "headline": "Meir Rejected Sadat's Peace Bid",
-          "chips": ["Nasser died Sept 1970", "Offered Suez reopen", "Israel refused pullback"],
+          "chips": [
+            "Nasser died Sept 1970",
+            "Offered Suez reopen",
+            "Israel refused pullback"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, after Nasser died, Anwar Sadat offered to reopen Suez for a Sinai pullback, but Golda Meir rejected the deal.",
           "judgementLine": "Closed peace route, pushed Sadat to war",
           "judgementSpoken": "Confident after 1967, Israel brushed aside Sadat's first diplomatic opening.",
-          "boost": ["Feb 1971 peace proposal", "IDF overconfidence grew", "Economy hit by spending"]
+          "boost": [
+            "Feb 1971 peace proposal",
+            "IDF overconfidence grew",
+            "Economy hit by spending"
+          ]
         },
         {
           "tag": "JULY 1972",
           "headline": "Sadat Expelled 15,000 Soviets",
-          "chips": ["USSR urged caution", "Secret Syria war plan", "Mobile SAMs ready"],
+          "chips": [
+            "USSR urged caution",
+            "Secret Syria war plan",
+            "Mobile SAMs ready"
+          ],
           "color": "#FB7185",
           "spoken": "Third, frustrated by superpower talks, Sadat expelled fifteen thousand Soviet advisers in 1972 and planned a limited war with Syria.",
           "judgementLine": "Freed Egypt to fight for diplomacy",
           "judgementSpoken": "Sadat sought just enough surprise to break stalemate and force real US talks.",
-          "boost": ["Expelled July 1972", "Sagger anti-tank rockets", "Neutralised IDF jets"]
+          "boost": [
+            "Expelled July 1972",
+            "Sagger anti-tank rockets",
+            "Neutralised IDF jets"
+          ]
         }
       ],
       "judgement": {
@@ -574,32 +889,56 @@
         {
           "tag": "6 OCT 1973",
           "headline": "Surprise Attack Shook Israel",
-          "chips": ["Yom Kippur & Ramadan", "Bar-Lev Line breached", "1,400 Syrian tanks"],
+          "chips": [
+            "Yom Kippur & Ramadan",
+            "Bar-Lev Line breached",
+            "1,400 Syrian tanks"
+          ],
           "color": "#38BDF8",
           "spoken": "First, on Yom Kippur, Egyptian troops smashed the Bar-Lev Line while Syrian tanks surged across the Golan Heights.",
           "judgementLine": "Shattered myth of Israeli invincibility",
           "judgementSpoken": "Heavy losses proved Israel could never rely on fixed borders alone.",
-          "boost": ["2,000-gun barrage", "Water cannons cut sand", "80k crossed the canal"]
+          "boost": [
+            "2,000-gun barrage",
+            "Water cannons cut sand",
+            "80k crossed the canal"
+          ]
         },
         {
           "tag": "OCT 1973",
           "headline": "Superpower Airlifts & Alert",
-          "chips": ["US airlift: 22k tonnes", "Soviet arms to Cairo", "US nuclear alert"],
+          "chips": [
+            "US airlift: 22k tonnes",
+            "Soviet arms to Cairo",
+            "US nuclear alert"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, huge US and Soviet airlifts backed both sides until Sharon crossed Suez and Washington raised nuclear alert.",
           "judgementLine": "Showed local war risked global clash",
           "judgementSpoken": "Fear of nuclear conflict pushed both superpowers to force a ceasefire.",
-          "boost": ["Operation Nickel Grass", "Trapped Third Army", "100km from Cairo"]
+          "boost": [
+            "Operation Nickel Grass",
+            "Trapped Third Army",
+            "100km from Cairo"
+          ]
         },
         {
           "tag": "17–22 OCT 1973",
           "headline": "Oil Weapon & Resolution 338",
-          "chips": ["Oil prices quadrupled", "West faced fuel queues", "UN Resolution 338"],
+          "chips": [
+            "Oil prices quadrupled",
+            "West faced fuel queues",
+            "UN Resolution 338"
+          ],
           "color": "#FB7185",
           "spoken": "Third, Arab states cut oil exports, quadrupling fuel prices before UN Resolution 338 opened the door to talks.",
           "judgementLine": "Forced USA to drive real peace talks",
           "judgementSpoken": "The oil shock gave Washington urgent reason to broker real peace.",
-          "boost": ["OAPEC oil embargo", "Based on UN Res 242", "Golda Meir quit (1974)"]
+          "boost": [
+            "OAPEC oil embargo",
+            "Based on UN Res 242",
+            "Golda Meir quit (1974)"
+          ]
         }
       ],
       "judgement": {
@@ -624,32 +963,56 @@
         {
           "tag": "1974–1975",
           "headline": "Kissinger's Shuttle Diplomacy",
-          "chips": ["Sinai I & II deals", "Suez reopened (1975)", "Sidelined the USSR"],
+          "chips": [
+            "Sinai I & II deals",
+            "Suez reopened (1975)",
+            "Sidelined the USSR"
+          ],
           "color": "#38BDF8",
           "spoken": "First, Henry Kissinger flew between capitals to agree Sinai pullbacks, reopening the Suez Canal in June 1975.",
           "judgementLine": "Built trust & drew Egypt toward the USA",
           "judgementSpoken": "Step-by-step deals showed both rivals diplomacy could deliver real gains.",
-          "boost": ["Golan buffer (May 1974)", "Restored canal tolls", "US replaced Soviet aid"]
+          "boost": [
+            "Golan buffer (May 1974)",
+            "Restored canal tolls",
+            "US replaced Soviet aid"
+          ]
         },
         {
           "tag": "NOV 1977–1978",
           "headline": "Jerusalem, Egypt & Camp David",
-          "chips": ["Sadat in Jerusalem", "Begin visited Egypt", "13 days at Camp David"],
+          "chips": [
+            "Sadat in Jerusalem",
+            "Begin visited Egypt",
+            "13 days at Camp David"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Sadat met Menachem Begin in Jerusalem and Begin visited Egypt, before Carter brokered the Camp David Accords.",
           "judgementLine": "Broke thirty years of diplomatic taboo",
           "judgementSpoken": "Sadat's bold trip shattered old refusals and unlocked Sinai's return.",
-          "boost": ["Cairo bread riots (1977)", "Ismailia (Dec 1977)", "2 separate frameworks"]
+          "boost": [
+            "Cairo bread riots (1977)",
+            "Ismailia (Dec 1977)",
+            "2 separate frameworks"
+          ]
         },
         {
           "tag": "1979–1981",
           "headline": "Peace Treaty & Sadat's Murder",
-          "chips": ["Sinai returned (1982)", "Egypt boycotted", "Sadat killed (1981)"],
+          "chips": [
+            "Sinai returned (1982)",
+            "Egypt boycotted",
+            "Sadat killed (1981)"
+          ],
           "color": "#FB7185",
           "spoken": "Third, the 1979 treaty returned Sinai for peace, yet Arab states boycotted Egypt and extremists murdered Sadat in 1981.",
           "judgementLine": "Lasting peace — left Palestinians out",
           "judgementSpoken": "Sinai peace endured, though leaving Palestinians unresolved fuelled anger.",
-          "boost": ["Treaty of Washington", "Yamit evacuated (1982)", "1980 Jerusalem Law"]
+          "boost": [
+            "Treaty of Washington",
+            "Yamit evacuated (1982)",
+            "1980 Jerusalem Law"
+          ]
         }
       ],
       "judgement": {
@@ -674,32 +1037,56 @@
         {
           "tag": "1974–1978",
           "headline": "UN Speech & Fatahland Raids",
-          "chips": ["1974 UN observer seat", "Lebanon Civil War", "1978 Operation Litani"],
+          "chips": [
+            "1974 UN observer seat",
+            "Lebanon Civil War",
+            "1978 Operation Litani"
+          ],
           "color": "#38BDF8",
           "spoken": "First, Arafat won UN observer status in 1974, while PLO bases in Lebanon triggered Israel's 1978 Litani invasion.",
           "judgementLine": "Lifted PLO profile, destabilised Lebanon",
           "judgementSpoken": "Global recognition grew alongside fierce cross-border rocket raids.",
-          "boost": ["Olive branch & gun", "Coastal Road (38 dead)", "UNIFIL buffer deployed"]
+          "boost": [
+            "Olive branch & gun",
+            "Coastal Road (38 dead)",
+            "UNIFIL buffer deployed"
+          ]
         },
         {
           "tag": "JUNE–SEPT 1982",
           "headline": "Beirut Siege, Sabra & Shatila",
-          "chips": ["PLO sent to Tunis", "800–3,500 massacred", "Sharon forced to quit"],
+          "chips": [
+            "PLO sent to Tunis",
+            "800–3,500 massacred",
+            "Sharon forced to quit"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Israel besieged West Beirut to expel the PLO, before allied militias massacred refugees at Sabra and Shatila.",
           "judgementLine": "Shocked world, divided Israeli society",
           "judgementSpoken": "Civilian deaths wrecked Israel's image and triggered protests inside Tel Aviv.",
-          "boost": ["Peace for Galilee (1982)", "Philip Habib deal", "Kahan Commission (1983)"]
+          "boost": [
+            "Peace for Galilee (1982)",
+            "Philip Habib deal",
+            "Kahan Commission (1983)"
+          ]
         },
         {
           "tag": "1983–1985",
           "headline": "Buffer Zone & Rise of Hezbollah",
-          "chips": ["1985 partial pullback", "South buffer zone", "Iran-backed Hezbollah"],
+          "chips": [
+            "1985 partial pullback",
+            "South buffer zone",
+            "Iran-backed Hezbollah"
+          ],
           "color": "#FB7185",
           "spoken": "Third, Israel pulled back to a southern buffer zone in 1985, yet occupation sparked a new enemy: Hezbollah.",
           "judgementLine": "Swapped old PLO threat for a tougher foe",
           "judgementSpoken": "Removing the PLO failed to secure lasting calm on Israel's border.",
-          "boost": ["PLO 1,000 miles away", "1984 treaty collapsed", "Northern rockets halted"]
+          "boost": [
+            "PLO 1,000 miles away",
+            "1984 treaty collapsed",
+            "Northern rockets halted"
+          ]
         }
       ],
       "judgement": {
@@ -724,32 +1111,56 @@
         {
           "tag": "DEC 1987",
           "headline": "Boycotts, Stones & Hamas",
-          "chips": ["20 years army rule", "Boycotts & strikes", "Hamas founded (1987)"],
+          "chips": [
+            "20 years army rule",
+            "Boycotts & strikes",
+            "Hamas founded (1987)"
+          ],
           "color": "#38BDF8",
           "spoken": "First, after twenty years of occupation, the 1987 Intifada sparked boycotts, strikes, stone-throwing, and the rise of Hamas.",
           "judgementLine": "United locals & alarmed exiled PLO",
           "judgementSpoken": "Local resistance surprised Israel and pressured Arafat's exiled leadership.",
-          "boost": ["Gaza lorry crash spark", "UNLU secret leaflets", "No tax or ID cards"]
+          "boost": [
+            "Gaza lorry crash spark",
+            "UNLU secret leaflets",
+            "No tax or ID cards"
+          ]
         },
         {
           "tag": "1987–1993",
           "headline": "Iron Fist & Global TV Sympathy",
-          "chips": ["1,200 Palestinians dead", "160 Israelis killed", "Global TV backlash"],
+          "chips": [
+            "1,200 Palestinians dead",
+            "160 Israelis killed",
+            "Global TV backlash"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Rabin's Iron Fist killed around twelve hundred Palestinians, while TV images swung Western sympathy toward them.",
           "judgementLine": "Proved military rule couldn't hold calm",
           "judgementSpoken": "Daily TV coverage hurt Israel abroad and pushed voters toward talks.",
-          "boost": ["Curfews & closed schools", "800+ alleged collaborators", "Hurt both economies"]
+          "boost": [
+            "Curfews & closed schools",
+            "800+ alleged collaborators",
+            "Hurt both economies"
+          ]
         },
         {
           "tag": "DEC 1988",
           "headline": "Arafat Renounced Terror at UN",
-          "chips": ["Accepted UN Res 242", "Two-state goal backed", "USA began PLO talks"],
+          "chips": [
+            "Accepted UN Res 242",
+            "Two-state goal backed",
+            "USA began PLO talks"
+          ],
           "color": "#FB7185",
           "spoken": "Third, in December 1988, Arafat renounced terrorism at the UN, unlocking official peace talks with Washington.",
           "judgementLine": "Opened the real path to 1990s talks",
           "judgementSpoken": "Backing a two-state deal unlocked direct US diplomacy with the PLO.",
-          "boost": ["King Hussein dropped claim", "Geneva UN session", "80+ states backed state"]
+          "boost": [
+            "King Hussein dropped claim",
+            "Geneva UN session",
+            "80+ states backed state"
+          ]
         }
       ],
       "judgement": {
@@ -774,32 +1185,56 @@
         {
           "tag": "1991–1993",
           "headline": "Gulf War, Madrid & Secret Oslo",
-          "chips": ["1991 Gulf War & USSR", "14 secret Oslo rounds", "Mutual recognition"],
+          "chips": [
+            "1991 Gulf War & USSR",
+            "14 secret Oslo rounds",
+            "Mutual recognition"
+          ],
           "color": "#38BDF8",
           "spoken": "First, the USSR collapsed and US Gulf War leadership opened Madrid talks, then fourteen secret Oslo rounds built recognition.",
           "judgementLine": "Turned sworn enemies into talking partners",
           "judgementSpoken": "Secret talks in Norway built trust impossible beneath television lights.",
-          "boost": ["Bush chaired Madrid", "PLO lost Gulf funding", "Rabin replaced Shamir"]
+          "boost": [
+            "Bush chaired Madrid",
+            "PLO lost Gulf funding",
+            "Rabin replaced Shamir"
+          ]
         },
         {
           "tag": "1993–1995",
           "headline": "Oslo I, Jordan Deal & Oslo II",
-          "chips": ["1993 handshake & PNA", "1994 Jordan treaty", "Area C: 73% Israeli"],
+          "chips": [
+            "1993 handshake & PNA",
+            "1994 Jordan treaty",
+            "Area C: 73% Israeli"
+          ],
           "color": "#F59E0B",
           "spoken": "Second, Oslo I built the Palestinian Authority, Jordan signed peace, and Oslo II left Area C under Israeli control.",
           "judgementLine": "First self-rule — core issues delayed",
           "judgementSpoken": "Self-rule began, yet Jerusalem, refugees, and borders stayed unsolved.",
-          "boost": ["Gaza & Jericho (1994)", "Nobel Peace Prize (1994)", "Final status delayed 5y"]
+          "boost": [
+            "Gaza & Jericho (1994)",
+            "Nobel Peace Prize (1994)",
+            "Final status delayed 5y"
+          ]
         },
         {
           "tag": "1994–NOV 1995",
           "headline": "Extremist Violence & Rabin Shot",
-          "chips": ["Hebron attack (1994)", "Hamas bus bombings", "Rabin killed (Nov '95)"],
+          "chips": [
+            "Hebron attack (1994)",
+            "Hamas bus bombings",
+            "Rabin killed (Nov '95)"
+          ],
           "color": "#FB7185",
           "spoken": "Third, the Hebron mosque massacre, Hamas bus bombings, and Yitzhak Rabin's murder dealt a severe blow to peace.",
           "judgementLine": "Extremists on both sides stalled trust",
           "judgementSpoken": "Violence from extremists shattered public faith in lasting compromise.",
-          "boost": ["Baruch Goldstein (29)", "Islamic Jihad attacks", "Yigal Amir (4 Nov 1995)"]
+          "boost": [
+            "Baruch Goldstein (29)",
+            "Islamic Jihad attacks",
+            "Yigal Amir (4 Nov 1995)"
+          ]
         }
       ],
       "judgement": {
