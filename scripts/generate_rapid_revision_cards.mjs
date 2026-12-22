@@ -882,26 +882,22 @@ function buildHtml({ data, meta, coverUri }) {
     }
     .card-front .cf-chips {
       list-style: none;
+      flex: 1;
       display: flex;
       flex-direction: column;
-      gap: 2.8mm;
-      margin: auto 0;
-      padding: 0;
+      justify-content: space-evenly;
+      align-items: center;
+      text-align: center;
+      margin: 0;
+      padding: 2mm 0;
     }
     .card-front .cf-chips li {
-      font-size: 8.9pt;
-      font-weight: 600;
+      font-size: 9.2pt;
+      font-weight: 700;
       line-height: 1.24;
-      padding-left: 3.2mm;
-      position: relative;
+      padding: 0 2mm;
+      text-align: center;
       color: #0f172a;
-    }
-    .card-front .cf-chips li::before {
-      content: '▪';
-      position: absolute;
-      left: 0;
-      top: 0.2mm;
-      font-size: 7.2pt;
     }
     .card-front .cf-jbar {
       border-top: 0.6pt dashed #64748b;
