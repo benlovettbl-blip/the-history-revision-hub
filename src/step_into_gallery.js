@@ -83,6 +83,55 @@ async function copyTextToClipboard(text) {
   }
 }
 
+function resolvePreviewPinPositions(pins = []) {
+  if (!Array.isArray(pins) || !pins.length) return [];
+  // Scale to the 2.25:1 map canvas coordinate space (225 x 100) so repulsion is isotropic
+  const ASPECT = 2.25;
+  const MIN_DIST = 17.5; // ~28px center-to-center at 360px map width -> zero overlap for 22px pins
+  const pts = pins.map((pin) => ({
+    ...pin,
+    px: Number(pin.x) * ASPECT,
+    py: Number(pin.y),
+  }));
+
+  for (let iter = 0; iter < 18; iter += 1) {
+    let moved = false;
+    for (let i = 0; i < pts.length; i += 1) {
+      for (let j = i + 1; j < pts.length; j += 1) {
+        let dx = pts[j].px - pts[i].px;
+        let dy = pts[j].py - pts[i].py;
+        let dist = Math.hypot(dx, dy);
+        if (dist < MIN_DIST) {
+          if (dist < 0.01) {
+            dx = 1;
+            dy = 0.4;
+            dist = Math.hypot(dx, dy);
+          }
+          const push = (MIN_DIST - dist) * 0.52;
+          const ux = dx / dist;
+          const uy = dy / dist;
+          pts[i].px -= ux * push;
+          pts[i].py -= uy * push;
+          pts[j].px += ux * push;
+          pts[j].py += uy * push;
+          moved = true;
+        }
+      }
+    }
+    for (const p of pts) {
+      p.px = Math.max(6 * ASPECT, Math.min(94 * ASPECT, p.px));
+      p.py = Math.max(9, Math.min(91, p.py));
+    }
+    if (!moved) break;
+  }
+
+  return pts.map((p) => ({
+    ...p,
+    x: Number((p.px / ASPECT).toFixed(2)),
+    y: Number(p.py.toFixed(2)),
+  }));
+}
+
 function buildRoutePolylinePoints(pins = []) {
   if (!Array.isArray(pins) || pins.length < 2) return '';
   return pins
@@ -254,13 +303,14 @@ function buildSpotlightHtml(place, { isSingleFenced = false, ks1Only = false, st
   const clampedPct = Math.max(4, Math.min(96, Number(splitPct) || 52));
   const stopWord = ks1Only ? 'Stops' : 'Real Stops';
   const launchText = ks1Only ? `Start ${place.placeName} Story` : `Launch ${place.placeName}`;
-  const routePolyline = hasMap ? buildRoutePolylinePoints(mapPrev.pins) : '';
+  const resolvedPins = hasMap ? resolvePreviewPinPositions(mapPrev.pins) : [];
+  const routePolyline = hasMap ? buildRoutePolylinePoints(resolvedPins) : '';
 
   const examLinks = Array.isArray(place.examTags) ? place.examTags : [];
   const primaryUnit = place.primaryUnitLink || null;
 
   const mapPinsHtml = hasMap
-    ? (mapPrev.pins || [])
+    ? resolvedPins
         .map(
           (pin) => `
             <button
@@ -382,7 +432,7 @@ function buildSpotlightHtml(place, { isSingleFenced = false, ks1Only = false, st
                 <div class="hh-si-map-layer" data-si-map-layer ${resolvedMode !== 'map' ? 'inert' : ''}>
                   <div class="hh-si-map-kicker" aria-hidden="true">
                     <i class="fa-solid fa-compass" aria-hidden="true"></i>
-                    <span>Interactive Route Map &middot; Click any numbered stop to launch</span>
+                    <span>Interactive Route Map &middot; <span class="hh-si-verb-pointer">Click</span><span class="hh-si-verb-touch">Tap</span> any numbered stop to launch</span>
                   </div>
                   <div class="hh-si-map-canvas">
                     <img
@@ -870,7 +920,9 @@ export async function renderStepIntoView(options = {}) {
         } else {
           const pinEl = spotlightHost.querySelector(`[data-si-stop-pin="${stopIdx}"]`);
           const lbl = pinEl?.getAttribute('data-pin-label') || '';
-          if (lbl) captionEl.textContent = `Stop ${stopIdx} · ${lbl} — Click to launch directly at this stop`;
+          const actionVerb =
+            typeof window !== 'undefined' && window.matchMedia?.('(pointer: coarse)')?.matches ? 'Tap' : 'Click';
+          if (lbl) captionEl.textContent = `Stop ${stopIdx} · ${lbl} — ${actionVerb} to launch directly at this stop`;
         }
       }
     };

@@ -394,6 +394,10 @@
   opacity: 0.92;
 }
 
+.hh-si-verb-touch {
+  display: none;
+}
+
 .hh-si-stage-viewport.is-map-mode .hh-si-map-layer {
   opacity: 1;
   visibility: visible;
@@ -1245,8 +1249,15 @@ body.hh-si-overlay-open #hh-mobile-bottom-nav {
 }
 
 @media (max-width: 768px) {
+  body[data-active-view='step-into'] #main-content,
+  #main-content:has(> .hh-si-gallery-shell) {
+    padding-inline: 0 !important;
+    padding-top: 0 !important;
+    background: #060911;
+  }
+
   .hh-si-gallery-shell {
-    border-radius: 12px;
+    border-radius: 0;
     padding: 18px 14px 104px;
   }
 
@@ -1276,6 +1287,56 @@ body.hh-si-overlay-open #hh-mobile-bottom-nav {
   .hh-si-stage-viewport {
     min-height: 220px;
     aspect-ratio: 4 / 3;
+  }
+
+  .hh-si-stage-viewport.is-map-mode {
+    min-block-size: 274px;
+  }
+
+  .hh-si-map-layer {
+    padding: 12px 10px 62px;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  .hh-si-map-kicker {
+    font-size: 0.66rem;
+    line-height: 1.35;
+    text-align: center;
+  }
+
+  .hh-si-verb-pointer {
+    display: none;
+  }
+
+  .hh-si-verb-touch {
+    display: inline;
+  }
+
+  .hh-si-stage-mode-bar {
+    left: 50%;
+    bottom: 10px;
+    transform: translateX(-50%);
+    max-width: calc(100% - 20px);
+  }
+
+  .hh-si-mode-btn {
+    white-space: nowrap;
+    padding: 5px 13px;
+  }
+
+  .hh-si-map-pin {
+    min-inline-size: 22px;
+    min-block-size: 22px;
+    font-size: 0.65rem;
+    border-width: 1.5px;
+  }
+
+  .hh-si-map-pin::after {
+    content: '';
+    position: absolute;
+    inset: -5px;
+    border-radius: 50%;
   }
 
   .hh-si-lens-pill {
@@ -1308,6 +1369,14 @@ body.hh-si-overlay-open #hh-mobile-bottom-nav {
 }
 
 @media (pointer: coarse) {
+  .hh-si-verb-pointer {
+    display: none;
+  }
+
+  .hh-si-verb-touch {
+    display: inline;
+  }
+
   .hh-si-filter-btn,
   .hh-si-mode-btn,
   .hh-si-stop-btn,
@@ -1316,9 +1385,20 @@ body.hh-si-overlay-open #hh-mobile-bottom-nav {
     min-block-size: 40px;
   }
 
+  .hh-si-mode-btn {
+    min-block-size: 36px;
+  }
+
   .hh-si-map-pin {
-    min-inline-size: 32px;
-    min-block-size: 32px;
+    min-inline-size: 30px;
+    min-block-size: 30px;
+  }
+}
+
+@media (pointer: coarse) and (max-width: 768px) {
+  .hh-si-map-pin {
+    min-inline-size: 22px;
+    min-block-size: 22px;
   }
 }
 
