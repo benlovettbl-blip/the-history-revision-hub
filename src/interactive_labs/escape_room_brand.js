@@ -510,14 +510,13 @@ export function stopEscapeReadAloud() {
   }
 }
 
-export function speakEscapeSourceText(text = '', { audioUrl = '', btnEl = null } = {}) {
+export function speakEscapeSourceText(_text = '', { audioUrl = '', btnEl = null } = {}) {
   if (typeof window === 'undefined') return;
   const wasSameBtn = Boolean(btnEl && activeReadAloudBtn === btnEl);
   stopEscapeReadAloud();
   if (wasSameBtn) return;
 
-  const cleanText = String(text || '').replace(/\s+/g, ' ').trim();
-  if (!audioUrl && !cleanText) return;
+  if (!String(audioUrl || '').trim() || typeof Audio === 'undefined') return;
 
   if (btnEl) {
     activeReadAloudBtn = btnEl;
@@ -525,53 +524,18 @@ export function speakEscapeSourceText(text = '', { audioUrl = '', btnEl = null }
     btnEl.setAttribute('aria-pressed', 'true');
   }
 
-  if (audioUrl && typeof Audio !== 'undefined') {
-    const audio = new Audio(resolveAudioUrl(audioUrl));
-    audio.volume = 0.96;
-    audio.onended = () => {
-      if (activeReadAloudAudio === audio) stopEscapeReadAloud();
-    };
-    audio.onerror = () => {
-      if (activeReadAloudAudio === audio) {
-        activeReadAloudAudio = null;
-        if (cleanText) speakViaSpeechSynthesis(cleanText);
-        else stopEscapeReadAloud();
-      }
-    };
-    activeReadAloudAudio = audio;
-    audio.play().catch(() => {
-      if (activeReadAloudAudio === audio) {
-        activeReadAloudAudio = null;
-        if (cleanText) speakViaSpeechSynthesis(cleanText);
-        else stopEscapeReadAloud();
-      }
-    });
-    return;
-  }
-
-  speakViaSpeechSynthesis(cleanText);
-}
-
-function speakViaSpeechSynthesis(cleanText) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
-    stopEscapeReadAloud();
-    return;
-  }
-  try {
-    const utter = new SpeechSynthesisUtterance(cleanText);
-    const voices = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
-    const ukVoice =
-      voices.find((v) => /en[-_]GB/i.test(v.lang)) ||
-      voices.find((v) => /^en/i.test(v.lang));
-    if (ukVoice) utter.voice = ukVoice;
-    utter.lang = ukVoice?.lang || 'en-GB';
-    utter.rate = 0.96;
-    utter.onend = () => stopEscapeReadAloud();
-    utter.onerror = () => stopEscapeReadAloud();
-    window.speechSynthesis.speak(utter);
-  } catch (_) {
-    stopEscapeReadAloud();
-  }
+  const audio = new Audio(resolveAudioUrl(audioUrl));
+  audio.volume = 0.96;
+  audio.onended = () => {
+    if (activeReadAloudAudio === audio) stopEscapeReadAloud();
+  };
+  audio.onerror = () => {
+    if (activeReadAloudAudio === audio) stopEscapeReadAloud();
+  };
+  activeReadAloudAudio = audio;
+  audio.play().catch(() => {
+    if (activeReadAloudAudio === audio) stopEscapeReadAloud();
+  });
 }
 
 export function renderSourceReadAloudButtonHTML({
@@ -580,6 +544,7 @@ export function renderSourceReadAloudButtonHTML({
   audioUrl = '',
   label = 'Read Aloud',
 } = {}) {
+  if (!String(audioUrl || '').trim()) return '';
   return `
     <button type="button"
             class="hh-er-read-aloud-btn"
