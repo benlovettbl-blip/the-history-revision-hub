@@ -9,6 +9,7 @@
  * Usage:
  *   node scripts/audit_new_unit_completeness.cjs --all
  *   node scripts/audit_new_unit_completeness.cjs <unit_id>
+ *   node scripts/audit_new_unit_completeness.cjs <unit_id> --diff-against=<sibling_unit_id>
  *   node scripts/audit_new_unit_completeness.cjs --all --json
  */
 
@@ -94,10 +95,66 @@ function collectCatalogPdfUrls(catalogEntry) {
   return urls;
 }
 
+function hasUnitToken(text, unitId) {
+  if (!text || !unitId) return false;
+  const escaped = unitId.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?:'${escaped}'|"${escaped}"|\\b${escaped}\\s*:|/${escaped}(?:[/"'\\.]|$))`).test(text);
+}
+
+function collectRegistryFilesForDiff() {
+  const results = [];
+  const skipDirs = new Set([
+    'node_modules',
+    'dist',
+    'temp_backups',
+    'archive',
+    'audits',
+    '.git',
+    'pdfs',
+    'audio',
+    'images',
+    'mock_review_index',
+    'rapid_recap',
+    'quick_story_cinema',
+    'source_tours',
+    'stage_answers',
+    'mindmaps',
+    'timelines',
+    'spec_trees',
+    'ks3_scaffolding',
+    'teacher_guidance',
+  ]);
+  const roots = ['src', 'scripts'];
+  function walk(absDir, relDir) {
+    if (!fs.existsSync(absDir)) return;
+    for (const entry of fs.readdirSync(absDir, { withFileTypes: true })) {
+      if (skipDirs.has(entry.name)) continue;
+      const abs = path.join(absDir, entry.name);
+      const rel = `${relDir}/${entry.name}`;
+      if (entry.isDirectory()) {
+        // Skip per-unit subfolders containing standalone unit files
+        if (rel === 'src/data/museum_v2/units') continue;
+        walk(abs, rel);
+      } else if (/\.(js|mjs|cjs|json)$/.test(entry.name)) {
+        // Skip huge auto-generated dumps or per-unit data files
+        if (/^(master_rights_database|r2_.*_sync_manifest)\.json$/.test(entry.name)) continue;
+        if (/^(audit_|verify_|test_|e2e_|tmp_|debug_|inspect_|fix_|patch_|migrate_)/.test(entry.name)) continue;
+        const stat = fs.statSync(abs);
+        if (stat.size > 1_500_000) continue;
+        results.push(rel);
+      }
+    }
+  }
+  for (const r of roots) walk(path.join(ROOT, r), r);
+  return results.sort();
+}
+
 async function main() {
   const args = process.argv.slice(2);
   const runAll = args.includes('--all') || args.length === 0;
   const jsonOut = args.includes('--json');
+  const diffFlag = args.find((a) => a.startsWith('--diff-against='));
+  const diffAgainst = diffFlag ? diffFlag.split('=')[1].trim() : '';
   const targetUnits = args.filter((a) => !a.startsWith('--'));
 
   // Load Classroom Freeze list
@@ -204,6 +261,94 @@ async function main() {
 
   // Index sync_unit.cjs hardcoded branches for visibility
   const syncUnitSrc = fs.readFileSync(path.join(ROOT, 'scripts/sync_unit.cjs'), 'utf8');
+
+  // Load stage-aware Deep-Wiring registry sources once (read-only)
+  const readTextSafe = (relPath) => {
+    const full = path.join(ROOT, relPath);
+    return fs.existsSync(full) ? fs.readFileSync(full, 'utf8') : '';
+  };
+  const dwSources = {
+    people_v2: readTextSafe('src/people_v2_data.js'),
+    iconic_visuals: readTextSafe('src/data/iconic_lesson_visuals.js'),
+    workbook_page_map: readTextSafe('src/engine/workbook_page_map.json'),
+    rights_pdf_loop: readTextSafe('scripts/generate_rights_register_pdf.cjs'),
+    catch_the_ai_map: readTextSafe('src/data/catch_the_ai_lesson_map.js'),
+    cross_archive: readTextSafe('scripts/build_cross_archive_index.mjs'),
+    arena_corners: readTextSafe('src/engine/arena_corners_registry.js'),
+    arena_standoffs: readTextSafe('src/engine/arena_standoff_registry.js'),
+    causal_bridge: readTextSafe('src/engine/causal_bridge_engine.js'),
+    narrative_annotator: readTextSafe('src/engine/narrative_annotator.js'),
+    mock_review_index: readTextSafe('scripts/build_mock_review_question_index.cjs'),
+    mock_review_studio: readTextSafe('src/mock_review_studio.js'),
+  };
+  const narrPrefixMatch = dwSources.narrative_annotator.match(
+    /isGcseDossierUnit[\s\S]{0,400}\/\^\((?:\?:)?([^)]+)\)\//,
+  );
+  const narrPrefixRe = narrPrefixMatch ? new RegExp(`^(?:${narrPrefixMatch[1]})`) : null;
+
+  const DEEP_WIRING_CHECKS = [
+    {
+      key: 'people_v2_data.js',
+      applies: (p) => p !== 'ks1',
+      check: (u) => hasUnitToken(dwSources.people_v2, u),
+    },
+    {
+      key: 'iconic_lesson_visuals.js',
+      applies: (p) => p !== 'ks1',
+      check: (u) => hasUnitToken(dwSources.iconic_visuals, u),
+    },
+    {
+      key: 'workbook_page_map.json',
+      applies: (p) => p !== 'ks1',
+      check: (u) => hasUnitToken(dwSources.workbook_page_map, u),
+    },
+    {
+      key: 'generate_rights_register_pdf.cjs (bibliography)',
+      applies: (p) => p !== 'ks1' && p !== 'ks2',
+      check: (u) => hasUnitToken(dwSources.rights_pdf_loop, u),
+    },
+    {
+      key: 'catch_the_ai_lesson_map.js',
+      applies: (p) => p !== 'ks1' && p !== 'ks2',
+      check: (u) => hasUnitToken(dwSources.catch_the_ai_map, u),
+    },
+    {
+      key: 'build_cross_archive_index.mjs',
+      applies: (p) => p !== 'ks1' && p !== 'ks2',
+      check: (u) => hasUnitToken(dwSources.cross_archive, u),
+    },
+    {
+      key: 'arena_corners_registry.js',
+      applies: (p) => p !== 'ks1' && p !== 'alevel',
+      check: (u) => hasUnitToken(dwSources.arena_corners, u),
+    },
+    {
+      key: 'arena_standoff_registry.js',
+      applies: (p) => p !== 'ks1' && p !== 'alevel',
+      check: (u) => hasUnitToken(dwSources.arena_standoffs, u),
+    },
+    {
+      key: 'causal_bridge_engine.js',
+      applies: (p) => p === 'gcse_edexcel' || p === 'gcse_aqa' || p === 'gcse_ocr' || p === 'alevel',
+      check: (u) => hasUnitToken(dwSources.causal_bridge, u),
+    },
+    {
+      key: 'narrative_annotator.js (isGcseDossierUnit)',
+      applies: (p, _isExam) =>
+        p === 'gcse_edexcel' || p === 'gcse_aqa' || p === 'gcse_ocr' || p === 'igcse_cie' || p === 'igcse_edexcel' || p === 'alevel',
+      check: (u) => hasUnitToken(dwSources.narrative_annotator, u) || Boolean(narrPrefixRe && narrPrefixRe.test(u)),
+    },
+    {
+      key: 'build_mock_review_question_index.cjs',
+      applies: (p) => p === 'gcse_edexcel',
+      check: (u) => hasUnitToken(dwSources.mock_review_index, u),
+    },
+    {
+      key: 'src/mock_review_studio.js (hasFullUnit)',
+      applies: (p) => p === 'gcse_edexcel',
+      check: (u) => hasUnitToken(dwSources.mock_review_studio, u),
+    },
+  ];
 
   const results = [];
 
@@ -470,6 +615,17 @@ async function main() {
     if (hasOcrAtlas) tier3Active.push('OCR Ancient Atlas Tour');
     if (hasMasterTbReg) tier3Active.push('Unified Textbook Registry');
 
+    // Stage-aware Deep-Wiring (DW) scorecard — zero false alarms on non-applicable stages
+    const dwApplicable = DEEP_WIRING_CHECKS.filter((c) => c.applies(profile, isExam));
+    const dwMissing = dwApplicable.filter((c) => !c.check(unitId)).map((c) => c.key);
+    const dwPassed = dwApplicable.length - dwMissing.length;
+    const dwLabel =
+      dwApplicable.length === 0
+        ? '—'
+        : dwMissing.length === 0
+          ? `${dwPassed}/${dwApplicable.length}✅`
+          : `${dwPassed}/${dwApplicable.length}◐`;
+
     results.push({
       unitId,
       title: titleReg[unitId]?.title || indexEntry?.title || unitId,
@@ -484,6 +640,10 @@ async function main() {
       inSyncUnit,
       fmLabel,
       flagshipMissing,
+      dwPassed,
+      dwTotal: dwApplicable.length,
+      dwMissing,
+      dwLabel,
       tier1Fails,
       tier2Warns,
       tier3Active,
@@ -538,12 +698,38 @@ async function main() {
       }
 
       console.log(
-        `${badge} | ${r.unitId.padEnd(28)} | ${String(r.lessonsCount).padStart(2)}L | R2 Audio:${String(r.r2AudioCount).padStart(3)} | PDFs:${String(r.catalogPdfCount).padStart(2)} | T1:${r.tier1Fails.length} T2:${r.tier2Warns.length} | FM: ${r.fmLabel}`,
+        `${badge} | ${r.unitId.padEnd(28)} | ${String(r.lessonsCount).padStart(2)}L | R2 Audio:${String(r.r2AudioCount).padStart(3)} | PDFs:${String(r.catalogPdfCount).padStart(2)} | T1:${r.tier1Fails.length} T2:${r.tier2Warns.length} | DW:${r.dwLabel.padEnd(6)} | FM: ${r.fmLabel}`,
       );
       for (const f of r.tier1Fails) console.log(`    [T1 FAIL] ${f}`);
       for (const w of r.tier2Warns) console.log(`    [T2 WARN] ${w}`);
+      if (!runAll && r.dwMissing.length > 0) {
+        for (const m of r.dwMissing) console.log(`    [DW MISSING] ${m}`);
+      }
       if (!runAll && r.flagshipMissing.length > 0) {
         for (const m of r.flagshipMissing) console.log(`    [FLAGSHIP MISSING] ${m}`);
+      }
+    }
+  }
+
+  // Optional dynamic --diff-against=<sibling_unit_id> registry parity check
+  if (diffAgainst) {
+    console.log(`\n========================================================================`);
+    console.log(`REGISTRY DIFF: Files mentioning "${diffAgainst}" but missing target unit`);
+    console.log(`========================================================================`);
+    const candidateFiles = collectRegistryFilesForDiff();
+    for (const target of unitIds) {
+      const missingIn = [];
+      for (const rel of candidateFiles) {
+        const txt = readTextSafe(rel);
+        if (hasUnitToken(txt, diffAgainst) && !hasUnitToken(txt, target)) {
+          missingIn.push(rel);
+        }
+      }
+      if (missingIn.length === 0) {
+        console.log(`  ✅ ${target}: 0 registry gaps vs "${diffAgainst}" (scanned ${candidateFiles.length} files).`);
+      } else {
+        console.log(`  ⚠️  ${target}: missing in ${missingIn.length} file(s) that reference "${diffAgainst}":`);
+        for (const rel of missingIn) console.log(`      - ${rel}`);
       }
     }
   }

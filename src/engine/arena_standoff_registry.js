@@ -17,6 +17,7 @@
 import { CME_NEW_STANDOFFS } from './arena_standoffs/cme_new.js';
 import { GCSE_COLD_WAR_STANDOFFS } from './arena_standoffs/gcse_cold_war.js';
 import { AMERICAN_WEST_STANDOFFS } from './arena_standoffs/american_west.js';
+import { SPAIN_NEW_WORLD_STANDOFFS } from './arena_standoffs/spain_new_world.js';
 import { ANGLO_SAXON_NORMAN_STANDOFFS } from './arena_standoffs/anglo_saxon_norman.js';
 import { RICHARD_AND_JOHN_STANDOFFS } from './arena_standoffs/richard_and_john.js';
 import { HENRY_VIII_MINISTERS_STANDOFFS } from './arena_standoffs/henry_viii_ministers.js';
@@ -85,6 +86,7 @@ export const ARENA_STANDOFF_REGISTRY = {
   cme_new: CME_NEW_STANDOFFS,
   gcse_cold_war: GCSE_COLD_WAR_STANDOFFS,
   american_west: AMERICAN_WEST_STANDOFFS,
+  spain_new_world: SPAIN_NEW_WORLD_STANDOFFS,
   anglo_saxon_norman: ANGLO_SAXON_NORMAN_STANDOFFS,
   richard_and_john: RICHARD_AND_JOHN_STANDOFFS,
   henry_viii_ministers: HENRY_VIII_MINISTERS_STANDOFFS,

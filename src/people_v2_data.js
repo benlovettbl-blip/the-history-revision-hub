@@ -9,7 +9,7 @@
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
   'american_west',
-  'anglo_saxon_norman',
+  'spain_new_world',
   'richard_and_john',
   'henry_viii_ministers',
   'migrants_britain',
@@ -40,7 +40,8 @@ export function getPeopleUnitStage(unitId) {
     GCSE_UNIT_IDS.has(id) ||
     id.startsWith('aqa_') ||
     id.startsWith('ocr_') ||
-    id.startsWith('eduqas_')
+    id.startsWith('eduqas_') ||
+    id.startsWith('alevel_')
   ) {
     return 'gcse';
   }

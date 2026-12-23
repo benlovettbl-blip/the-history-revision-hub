@@ -2124,6 +2124,62 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // Paper 2 P1: spain_new_world (Spain and the ‘New World’, c1490–c1555)
+  // =========================================================================
+  spain_new_world: {
+    lesson_1: {
+      cardImage: "/images/spain_new_world/l01_banner_granada_1492.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_2: {
+      cardImage: "/images/spain_new_world/l02_banner_columbus_1492.jpg",
+      cardPosition: "center 25%",
+    },
+    lesson_3: {
+      cardImage: "/images/spain_new_world/l03_banner_cantino_map.jpg",
+    },
+    lesson_4: {
+      cardImage: "/images/spain_new_world/l04_banner_santo_domingo.jpg",
+      cardPosition: "center 25%",
+    },
+    lesson_5: {
+      cardImage: "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+    },
+    lesson_6: {
+      cardImage: "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+    },
+    lesson_7: {
+      cardImage: "/images/spain_new_world/l06_banner_cortes_montezuma.jpg",
+      cardPosition: "center 25%",
+    },
+    lesson_8: {
+      cardImage: "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
+      cardPosition: "center 25%",
+    },
+    lesson_9: {
+      cardImage: "/images/spain_new_world/l08_banner_new_spain_mexico.jpg",
+      cardPosition: "center 30%",
+    },
+    lesson_10: {
+      cardImage: "/images/spain_new_world/l09_banner_inca_machu_cuzco.jpg",
+      cardPosition: "center 25%",
+    },
+    lesson_11: {
+      cardImage: "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
+      cardPosition: "center 25%",
+    },
+    lesson_12: {
+      cardImage: "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+    },
+    lesson_13: {
+      cardImage: "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+    },
+    lesson_14: {
+      cardImage: "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
+      cardPosition: "center 28%",
+    },
+  },
+  // =========================================================================
   // Queue #09: crime_punishment
   // =========================================================================
   crime_punishment: {

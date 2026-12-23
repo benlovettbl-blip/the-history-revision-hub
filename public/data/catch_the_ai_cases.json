@@ -42,7 +42,8 @@
       "aqa_america_opportunity",
       "maos_china",
       "aqa_migration_empires",
-      "aqa_conflict_asia"
+      "aqa_conflict_asia",
+      "spain_new_world"
     ],
     "error_tags": {
       "fact_slip": {
@@ -9361,6 +9362,225 @@
           ],
           "historianNote": "Beyond the Archive! State photos of Idi Amin (Source E) and commemorative murals like Grunwick (Source C) remember leaders rather than capturing every private household’s daily experience.",
           "correctedSentence": "Public murals and official leader photographs remember landmark figures while leaving countless ordinary migrant families’ everyday domestic struggles unrecorded."
+        }
+      ]
+    },
+    {
+      "id": "snw_kt1_tordesillas_gold_tribute",
+      "unitId": "spain_new_world",
+      "keyStage": "GCSE",
+      "isSolemn": true,
+      "unitLabel": "GCSE Spain and the ‘New World’",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT1.3: Tainos, Caribs, Gold & the Treaty of Tordesillas (1494)",
+      "title": "Was the Treaty of Tordesillas Just a Peaceful Agreement Over Empty Lands?",
+      "examLink": "Paper 2 (P1): Early Caribbean, Gold Tribute & Treaty of Tordesillas (1494)",
+      "missingVoicesPrompt": "Notice how pairing European treaties and diplomatic reports with accounts of Taino sacred beliefs and the gold tribute exposes who was left out of the 1494 negotiations.",
+      "sourceUids": [
+        "spain_new_world::2::A",
+        "spain_new_world::2::B",
+        "spain_new_world::2::C",
+        "spain_new_world::2::D",
+        "spain_new_world::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The Treaty of Tordesillas in June 1494 drew a boundary line 370 leagues west of the Cape Verde Islands, granting lands west of the line to Castile and lands east of it to Portugal.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "spain_new_world::2::A",
+            "spain_new_world::2::E"
+          ],
+          "historianNote": "Supported! The Treaty clause (Source A) fixes the pole-to-pole boundary 370 leagues west of the Cape Verde Islands, and the Portuguese ambassador (Source E) confirms Portugal kept the sea road toward Guinea and the Indian Ocean."
+        },
+        {
+          "id": "s2",
+          "text": "European diplomats divided the Atlantic neatly in 1494 because the Caribbean islands were uninhabited lands with no communities or sacred traditions of their own.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "spain_new_world::2::A",
+            "spain_new_world::2::C",
+            "spain_new_world::2::E"
+          ],
+          "historianNote": "Overstated! Treaties written in Europe (Sources A and E) ignored living societies. Friar Ramón Pané (Source C) documents Taino chiefs passing sacred stories through songs called areítos and venerating carved spirits called cemís.",
+          "correctedSentence": "Although Castile and Portugal drew a line across the Atlantic as if claiming open territory, Caribbean islands already held complex Indigenous societies with their own beliefs and traditions.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "On Hispaniola, the gold tribute demanded only a small fee from chiefs and caused little disruption because gold lay easily available near every town.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "spain_new_world::2::D"
+          ],
+          "historianNote": "Contradicted! Bartolomé de las Casas (Source D) records that every Indigenous person above fourteen years old had to fill a hawk’s bell with gold every three months, and because most hills lacked gold, many fled into the woods and died of hunger.",
+          "correctedSentence": "The Spanish tribute demanded a hawk’s bell of gold every three months from everyone over fourteen, driving many people to flee and starve when no gold existed nearby."
+        },
+        {
+          "id": "s4",
+          "text": "Because we have the Treaty of Tordesillas, Dr Chanca’s letter, and Pané’s and Las Casas’s writings, we hear the direct, unfiltered first-hand voices of Taino and Carib families themselves.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "spain_new_world::2::A",
+            "spain_new_world::2::B",
+            "spain_new_world::2::C",
+            "spain_new_world::2::D"
+          ],
+          "historianNote": "Beyond the Archive! Every written record here comes from European diplomats, physicians, or Spanish friars (Sources A–D). Taino and Carib voices are filtered through European writers rather than preserved in their own written testimony.",
+          "correctedSentence": "The surviving written evidence reflects European officials and clergy, meaning Taino and Carib experiences come to us second-hand and must be read carefully."
+        }
+      ]
+    },
+    {
+      "id": "snw_kt2_cortes_tenochtitlan_alliances",
+      "unitId": "spain_new_world",
+      "keyStage": "GCSE",
+      "isSolemn": true,
+      "unitLabel": "GCSE Spain and the ‘New World’",
+      "lessonIndex": 6,
+      "lessonId": "lesson_7",
+      "lessonLabel": "KT2.3–KT2.4: Cortés, Alliances & the Fall of Tenochtitlan (1519–21)",
+      "title": "Did Spanish Steel Alone Topple the Aztec Empire?",
+      "examLink": "Paper 2 (P1): Conquest of Mexico, Alliances, Smallpox & Siege (1519–21)",
+      "missingVoicesPrompt": "Pairing Cortés’s letters with the Lienzo de Tlaxcala and the Florentine Codex reveals the crucial roles of Malintzin, Tlaxcalan allies, and smallpox — and preserves conflicting accounts of Montezuma’s death.",
+      "sourceUids": [
+        "spain_new_world::6::B",
+        "spain_new_world::6::C",
+        "spain_new_world::7::B",
+        "spain_new_world::7::D",
+        "spain_new_world::7::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1519, Malintzin acted as the vital interpreter between Cortés and Montezuma’s messengers, while Tlaxcalan warriors fought alongside Spanish soldiers as key allies.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "spain_new_world::6::B",
+            "spain_new_world::6::C"
+          ],
+          "historianNote": "Supported! The Florentine Codex (Source B, L7) highlights Malintzin carrying words between both worlds, and the Lienzo de Tlaxcala (Source C, L7) shows Tlaxcalan warriors striding beside Spanish horses as proud partners."
+        },
+        {
+          "id": "s2",
+          "text": "A tiny force of Spaniards conquered Tenochtitlan entirely on their own through superior bravery and horses, with disease and Indigenous alliances playing no real part.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "spain_new_world::6::C",
+            "spain_new_world::7::B",
+            "spain_new_world::7::E"
+          ],
+          "historianNote": "Overstated! The Lienzo de Tlaxcala (Source C, L7) proves Tlaxcalan armies partnered directly in the campaign, while the Florentine Codex (Source B, L8) shows smallpox swept through Tenochtitlan for sixty days, leaving victims unable to move or cook.",
+          "correctedSentence": "Spanish troops depended heavily on Tlaxcalan allies and benefited from a devastating sixty-day smallpox epidemic alongside their tactic of pulling houses down into the canals.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "Both Spanish chroniclers and Nahua elders agreed completely that Aztec crowds stoned Montezuma to death in June 1520 while he urged them to make peace.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "spain_new_world::7::D"
+          ],
+          "historianNote": "Contradicted! The dual-tradition comparison (Source D, L8) shows sharp disagreement: Spanish writers blamed Aztec crowds throwing stones, whereas Nahua elders told Sahagún that Spaniards strangled Montezuma and his nobles before fleeing at night.",
+          "correctedSentence": "Accounts of Montezuma’s death in June 1520 conflict: Spanish sources blamed Aztec crowds, while Nahua elders said Spaniards strangled him before retreating."
+        },
+        {
+          "id": "s4",
+          "text": "Cortés’s Third Letter to King Charles I in 1522 tells us the complete, neutral truth about how ordinary Mexica families experienced the siege of Tenochtitlan.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "spain_new_world::7::E",
+            "spain_new_world::7::B"
+          ],
+          "historianNote": "Beyond the Archive! Cortés wrote to King Charles I (Source E, L8) to justify pulling down every house and claiming victory for the Crown. Without Indigenous records like the Florentine Codex (Source B, L8), the hunger, grief, and illness suffered by Mexica civilians vanish.",
+          "correctedSentence": "Cortés’s letter highlights military conquest for the Spanish king, so Indigenous accounts like the Florentine Codex are essential to understand the human toll inside the city."
+        }
+      ]
+    },
+    {
+      "id": "snw_kt3_new_laws_potosi_silver",
+      "unitId": "spain_new_world",
+      "keyStage": "GCSE",
+      "isSolemn": true,
+      "unitLabel": "GCSE Spain and the ‘New World’",
+      "lessonIndex": 11,
+      "lessonId": "lesson_12",
+      "lessonLabel": "KT3.3–KT3.4: Encomiendas, New Laws (1542) & Silver at Potosí",
+      "title": "Did the New Laws and Potosí’s Silver Bring Order and Prosperity to All?",
+      "examLink": "Paper 2 (P1): Viceroys, Encomiendas, Las Casas, New Laws & Potosí Silver",
+      "missingVoicesPrompt": "Comparing royal laws and European traveller descriptions with Felipe Guaman Poma’s Andean testimony exposes the gulf between decrees written in Spain and lived reality in the mines.",
+      "sourceUids": [
+        "spain_new_world::11::B",
+        "spain_new_world::11::C",
+        "spain_new_world::11::D",
+        "spain_new_world::12::A",
+        "spain_new_world::12::B"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The New Laws of November 1542 commanded that no Indigenous person could be made a slave and stated that encomiendas could no longer pass to a settler’s heirs.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "spain_new_world::11::B"
+          ],
+          "historianNote": "Supported! The extract from the Leyes Nuevas of November 1542 (Source B, L12) explicitly bans Indigenous slavery for any cause, orders unpaid workers freed, and blocks hereditary encomiendas."
+        },
+        {
+          "id": "s2",
+          "text": "Spanish settlers in Mexico City welcomed the New Laws in 1543 and willingly gave up their encomiendas out of loyalty to the Crown.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "spain_new_world::11::C",
+            "spain_new_world::11::B"
+          ],
+          "historianNote": "Contradicted! In their 1543 petition (Source C, L12), settlers in Mexico City protested that they conquered the lands at their own cost without royal pay and warned that removing encomiendas would leave towns unguarded and trigger uprisings.",
+          "correctedSentence": "Spanish settlers strongly resisted the New Laws of 1542, arguing that taking away their encomiendas was unfair and risked unrest across New Spain."
+        },
+        {
+          "id": "s3",
+          "text": "Pedro Cieza de León’s account proves that the silver mountain of Potosí brought wealth, comfort, and opportunity to everyone who worked there.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "spain_new_world::12::A",
+            "spain_new_world::12::B"
+          ],
+          "historianNote": "Overstated! While Cieza de León (Source A, L13) praised Potosí as a bustling market yielding wealth beyond kings’ dreams, Felipe Guaman Poma (Source B, L13) reveals young Indigenous miners crushed by falling stone, poisoned by dust, and beaten by overseers in dark shafts.",
+          "correctedSentence": "Although Potosí enriched traders and the Spanish Crown, Indigenous miners endured freezing heights, deadly underground work, dust, and violence.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Royal laws passed in Spain and European traveller descriptions alone give us a full picture of how colonial rule actually worked on the ground in the Americas.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "spain_new_world::11::B",
+            "spain_new_world::11::D",
+            "spain_new_world::12::A",
+            "spain_new_world::12::B"
+          ],
+          "historianNote": "Beyond the Archive! Royal statutes (Source B, L12) show what the Crown wanted on paper, while Cieza de León (Source A, L13) marvels at silver trade. Andean testimony from Felipe Guaman Poma (Source D, L12; Source B, L13) exposes ongoing tribute abuse and lethal mining conditions far from the King’s court.",
+          "correctedSentence": "Combining royal decrees and European reports with Andean testimonies reveals the sharp gap between laws written in Spain and harsh colonial realities."
         }
       ]
     }

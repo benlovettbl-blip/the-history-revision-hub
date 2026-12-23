@@ -208,6 +208,7 @@ function classifyVoice(source, unitId) {
 // ---------------------------------------------------------------------------
 const UNIT_TIMESCALE_META = {
   american_west: { study_type: 'period', start: 1835, end: 1895, span: 60 },
+  spain_new_world: { study_type: 'period', start: 1490, end: 1555, span: 65 },
   anglo_saxon_norman: { study_type: 'depth', start: 1060, end: 1088, span: 28 },
   aqa_america_opportunity: { study_type: 'period', start: 1920, end: 1973, span: 53 },
   aqa_cold_war: { study_type: 'depth', start: 1945, end: 1972, span: 27 },

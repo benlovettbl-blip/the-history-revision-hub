@@ -37,6 +37,7 @@ const UNIT_META = [
   { unitId: 'henry_viii_ministers', slot: 'p2b', code: 'B3', specFile: 'paper2_b3_henry_viii_ministers.json', isThematic: false },
   { unitId: 'eee', slot: 'p2b', code: 'B4', specFile: 'paper2_b4_early_elizabethan_england.json', isThematic: false },
   { unitId: 'american_west', slot: 'p2p', code: 'P3', specFile: 'paper2_p3_american_west.json', isThematic: false },
+  { unitId: 'spain_new_world', slot: 'p2p', code: 'P1', specFile: 'paper2_p1_spain_new_world.json', isThematic: false },
   { unitId: 'gcse_cold_war', slot: 'p2p', code: 'P4', specFile: 'paper2_p4_superpower_cold_war.json', isThematic: false },
   { unitId: 'cme_new', slot: 'p2p', code: 'P5', specFile: 'paper2_p5_middle_east.json', isThematic: false },
   { unitId: 'russia_soviet_union', slot: 'p3', code: '30', specFile: 'paper3_30_russia_soviet_union.json', isThematic: false },

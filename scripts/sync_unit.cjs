@@ -404,7 +404,7 @@ async function runSync(preferDataJs = false) {
   // Step 2b: Audit GCSE Plain-English Language & Anti-Hindsight Guardrails
   const GCSE_UNITS = [
     'american_west',
-    'anglo_saxon_norman',
+    'spain_new_world',
     'henry_viii_ministers',
     'richard_and_john',
     'migrants_britain',
@@ -606,6 +606,17 @@ async function runSync(preferDataJs = false) {
           cwd: ROOT_DIR,
         });
         execSync(`node scripts/render_anglo_saxon_norman_workbook_markschemes.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+      }
+      if (unitId === 'spain_new_world') {
+        console.log(`\n📚 Compiling Golden double-page workbooks & Mark Schemes for [spain_new_world]...`);
+        execSync(`node scripts/render_spain_new_world_workbooks.cjs`, {
+          stdio: 'inherit',
+          cwd: ROOT_DIR,
+        });
+        execSync(`node scripts/render_spain_new_world_workbook_markschemes.cjs`, {
           stdio: 'inherit',
           cwd: ROOT_DIR,
         });

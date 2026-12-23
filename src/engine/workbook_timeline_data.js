@@ -3560,6 +3560,148 @@ export const WORKBOOK_TIMELINE_DATA = {
       "fullMissionText": "Turn to Pages 8–9 of your Key Topic 3 Pupil Workbook. Branch out Causes & Key Actors on the left and Direct Consequences on the right for William I’s Personality, Robert Curthose & the 1087–88 Succession."
     }
   ],
+  "spain_new_world": [
+      {
+          "lessonIndex": 0,
+          "lessonId": "lesson_1",
+          "milestoneBadge": "KT 1.1 (c1490–1512)",
+          "date": "c1490–1512",
+          "title": "Spain c1490, Queen Isabella & Sponsorship of Columbus",
+          "pageRef": "KT1 Workbook • pp. 2–3",
+          "desc": "Why did Queen Isabella agree to sponsor Columbus in 1492 after other rulers refused?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Spain c1490, Queen Isabella & Sponsorship of Col to the next turning point."
+      },
+      {
+          "lessonIndex": 1,
+          "lessonId": "lesson_2",
+          "milestoneBadge": "KT 1.2 (1492)",
+          "date": "1492",
+          "title": "Columbus’s First Voyage (1492) & La Navidad",
+          "pageRef": "KT1 Workbook • pp. 4–5",
+          "desc": "How did Columbus survive the 1492 crossing and found Spain’s first outpost in the Caribbean?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Columbus’s First Voyage (1492) & La Navidad to the next turning point."
+      },
+      {
+          "lessonIndex": 2,
+          "lessonId": "lesson_3",
+          "milestoneBadge": "KT 1.3 (1494)",
+          "date": "1494",
+          "title": "Tainos, Caribs, Gold & the Treaty of Tordesillas (1494)",
+          "pageRef": "KT1 Workbook • pp. 6–7",
+          "desc": "How did Spanish contact affect Caribbean peoples and divide the globe with Portugal?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Tainos, Caribs, Gold & the Treaty of Tordesillas to the next turning point."
+      },
+      {
+          "lessonIndex": 3,
+          "lessonId": "lesson_4",
+          "milestoneBadge": "KT 1.4 (1496)",
+          "date": "1496",
+          "title": "Santo Domingo (1496), Smallpox & Caribbean Imperial Policy",
+          "pageRef": "KT1 Workbook • pp. 8–9",
+          "desc": "How did Spain take direct control of the Caribbean from Columbus by 1512?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Santo Domingo (1496), Smallpox & Caribbean Imper to the next turning point."
+      },
+      {
+          "lessonIndex": 4,
+          "lessonId": "lesson_5",
+          "milestoneBadge": "KT 2.1 (1511–14)",
+          "date": "1511–14",
+          "title": "Conquest of Cuba (1511–14) & Balboa’s Pacific Claim (1513)",
+          "pageRef": "KT2 Workbook • pp. 2–3",
+          "desc": "How did conquering Cuba and claiming the Pacific launch Spain’s mainland empire?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Conquest of Cuba (1511–14) & Balboa’s Pacific Cl to the next turning point."
+      },
+      {
+          "lessonIndex": 5,
+          "lessonId": "lesson_6",
+          "milestoneBadge": "KT 2.2 (1519–22)",
+          "date": "1519–22",
+          "title": "Magellan’s Voyage & the Claim to the Philippines (1519–22)",
+          "pageRef": "KT2 Workbook • pp. 4–5",
+          "desc": "Why did Magellan’s voyage transform global geography despite costing 252 lives?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Magellan’s Voyage & the Claim to the Philippines to the next turning point."
+      },
+      {
+          "lessonIndex": 6,
+          "lessonId": "lesson_7",
+          "milestoneBadge": "KT 2.3 (1519)",
+          "date": "1519",
+          "title": "Cortés’s Expedition to Mexico (1519) & Tlaxcalans",
+          "pageRef": "KT2 Workbook • pp. 6–7",
+          "desc": "How did Cortés march 500 Spaniards into the heart of the mighty Aztec Empire?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Cortés’s Expedition to Mexico (1519) & Tlaxcalan to the next turning point."
+      },
+      {
+          "lessonIndex": 7,
+          "lessonId": "lesson_8",
+          "milestoneBadge": "KT 2.4 (1521)",
+          "date": "1521",
+          "title": "The Fall of Tenochtitlan (1521) & Aztec Surrender",
+          "pageRef": "KT2 Workbook • pp. 8–9",
+          "desc": "How did the Aztecs nearly defeat Cortés in 1520, yet surrender Tenochtitlan in 1521?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking The Fall of Tenochtitlan (1521) & Aztec Surrende to the next turning point."
+      },
+      {
+          "lessonIndex": 8,
+          "lessonId": "lesson_9",
+          "milestoneBadge": "KT 2.5 (1523–28)",
+          "date": "1523–28",
+          "title": "New Spain (1523–28), Aztec Aftermath & Base at Panama",
+          "pageRef": "KT2 Workbook • pp. 10–11",
+          "desc": "How did Cortés rebuild Mexico into New Spain, and why did Panama become vital?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking New Spain (1523–28), Aztec Aftermath & Base at P to the next turning point."
+      },
+      {
+          "lessonIndex": 9,
+          "lessonId": "lesson_10",
+          "milestoneBadge": "KT 3.1 (1528)",
+          "date": "1528",
+          "title": "Contact with the Incas (1528), Civil War & Pizarro (1530)",
+          "pageRef": "KT3 Workbook • pp. 2–3",
+          "desc": "Why was the mighty Inca Empire vulnerable when Pizarro sailed south from Panama in 1530?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Contact with the Incas (1528), Civil War & Pizar to the next turning point."
+      },
+      {
+          "lessonIndex": 10,
+          "lessonId": "lesson_11",
+          "milestoneBadge": "KT 3.2 (1532–37)",
+          "date": "1532–37",
+          "title": "Cajamarca, Inca Revolt & Siege of Cuzco (1532–37)",
+          "pageRef": "KT3 Workbook • pp. 4–5",
+          "desc": "How did 168 Spaniards capture Atahuallpa yet nearly lose Peru during the siege of Cuzco?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Cajamarca, Inca Revolt & Siege of Cuzco (1532–37 to the next turning point."
+      },
+      {
+          "lessonIndex": 11,
+          "lessonId": "lesson_12",
+          "milestoneBadge": "KT 3.3 (1542)",
+          "date": "1542",
+          "title": "Viceroys, Encomiendas, Las Casas & the New Laws (1542)",
+          "pageRef": "KT3 Workbook • pp. 6–7",
+          "desc": "Why did Spain’s battle between profit and justice explode over the New Laws of 1542?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Viceroys, Encomiendas, Las Casas & the New Laws  to the next turning point."
+      },
+      {
+          "lessonIndex": 12,
+          "lessonId": "lesson_13",
+          "milestoneBadge": "KT 3.4 (1545–46)",
+          "date": "1545–46",
+          "title": "Silver at Potosí & Zacatecas (1545–46) & La Paz (1548)",
+          "pageRef": "KT3 Workbook • pp. 8–9",
+          "desc": "How did silver mines and the founding of La Paz transform Spain into a global empire?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Silver at Potosí & Zacatecas (1545–46) & La Paz  to the next turning point."
+      },
+      {
+          "lessonIndex": 13,
+          "lessonId": "lesson_14",
+          "milestoneBadge": "KT 3.5 (1528–c1555)",
+          "date": "1528–c1555",
+          "title": "Impact on Spain — Gold, Silver, Slavery & Government",
+          "pageRef": "KT3 Workbook • pp. 10–11",
+          "desc": "Did American treasure truly strengthen Spain, or quietly weaken its economy by c1555?",
+          "sketchPrompt": "Branch out Causes, Key Actors & Consequences linking Impact on Spain — Gold, Silver, Slavery & Govern to the next turning point."
+      }
+  ],
   "american_west": [
     {
       "lessonIndex": 0,

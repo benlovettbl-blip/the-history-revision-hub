@@ -86,6 +86,25 @@ Every new unit MUST be registered in all of these before completion:
 11. `data/r2_audio_sync_manifest.json` (`npm run sync:audio:r2`) & `data/r2_pdfs_sync_manifest.json` (`npm run sync:pdfs:r2`)
 12. **Public `/schools/` Catalogue Count Sync (Unit #76+):** Whenever adding a new live course, refresh totals in `src/schools_showcase.js`, `vite.config.js` prerender, and `scripts/generate_schools_pdfs.cjs` so public course/lesson/PDF counts never go stale.
 
+**C. Stage-Aware Deep-Wiring Registries (`DW:` Scorecard — Zero False Alarms)**
+Not every deep registry applies to every Key Stage. `scripts/audit_new_unit_completeness.cjs` checks ONLY the registries relevant to the unit's stage:
+
+| Deep Registry | Applies To | Notes / Auto-Match |
+| :--- | :--- | :--- |
+| `src/people_v2_data.js` | All except KS1 | Add to `GCSE_UNIT_IDS` for GCSE; `alevel_` auto-matches |
+| `src/data/iconic_lesson_visuals.js` | All except KS1 | 1-to-1 lesson `cardImage` + `cardPosition` |
+| `src/engine/workbook_page_map.json` | All except KS1 | Exact workbook PDF page counts per KT/lesson |
+| `scripts/generate_rights_register_pdf.cjs` (bibliography loop) | KS3, GCSE, IGCSE, A-Level | Generates `<unit>_source_bibliography.pdf` |
+| `src/data/catch_the_ai_lesson_map.js` (via `audit_catch_the_ai.cjs`) | KS3, GCSE, IGCSE, A-Level | Author 2–4 grounded cases in `public/data/catch_the_ai_cases.json` |
+| `scripts/build_cross_archive_index.mjs` | KS3, GCSE, IGCSE, A-Level | Register `{ study_type, start, end, span }` & rebuild embeddings |
+| `src/engine/arena_corners_registry.js` | KS2, KS3, GCSE, IGCSE | 4-corner debate packs (`src/engine/arena_corners/<unit>.js`) |
+| `src/engine/arena_standoff_registry.js` | KS2, KS3, GCSE, IGCSE | Historiographical/Causal duels on sensitive topics (zero perpetrator roleplay) |
+| `src/engine/causal_bridge_engine.js` | GCSE, OCR, A-Level | Register sensitivity level + unit card |
+| `src/engine/narrative_annotator.js` (`isGcseDossierUnit`) | GCSE, IGCSE, A-Level | Auto-matches `aqa_`, `ocr_`, `igcse_`, `cie_`, `eduqas_`, `alevel_` prefixes |
+| `scripts/build_mock_review_question_index.cjs` & `src/mock_review_studio.js` | Edexcel GCSE `1HI0` only | Add `{ unitId, slot, code, specFile, isThematic }` + rebuild shards; set `hasFullUnit: true` & blueprint slot map |
+| `mock_exams` array in `data/<unit>.json` (+ `public/data/`, `units/<unit>/data.js`) | Exam units with mocks | Never leave `mock_exams: []` when mock HTML/PDFs exist |
+| `scripts/sync_unit.cjs`, `src/engine/workbook_timeline_data.js`, `src/curriculum_strands.cjs` | Custom-renderer / strand units | Only when unit uses bespoke workbook scripts or thematic strands |
+
 ### Tier 2 — Flagship & Active-Rollout Add-Ons (Tick Yes / No at Step 0)
 
 | Add-On Feature | Current Scope | Canonical Path / Skill |
@@ -133,7 +152,7 @@ Never jump straight to TTS or PDF compiles before prose and images are locked.
    - Wire all 12 registries in Section 3B, update `/schools/` counts (unit #76+), and run `node scripts/build_database.cjs`.
    - **GCSE 1-Min Revision Trio (`rapid-revision-trio-engine/SKILL.md`):** Run `node scripts/audit_rapid_recap_quality.mjs --unit=<unit_id> --require-backs` + `audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-recaps` before TTS; lock **100% of audio re-renders & end-to-end listens strictly BEFORE `npm run build`**; complete all 7 wiring files, R2 sync (`--prefix=rapid_recap/<unit_id>` + `sync:pdfs:r2`), and browser QA.
    - Run final gates:
-     - `node scripts/audit_new_unit_completeness.cjs <unit_id>` *(must report `0` Tier 1, `0` Tier 2, and explicit Flagship Media scorecard)*
+     - `node scripts/audit_new_unit_completeness.cjs <unit_id> --diff-against=<same_stage_sibling>` *(must report `0` Tier 1, `0` Tier 2, `DW: X/X✅`, `0` unexpected sibling registry gaps, and explicit Flagship Media scorecard)*
      - `node scripts/verify_unit_freshness.cjs <unit_id>`
      - `npm run audit:security` & `node scripts/verify_sanitization.cjs`
      - `npm run build`

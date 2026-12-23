@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T17:02:52.573Z",
+  "updatedAt": "2026-12-23T22:53:14.876Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "2d80d98d06d9cd5074986f80a8ab15f8c1754dce3055cee7963fb6b5b1fbbfab",
@@ -6976,11 +6976,11 @@
       "uploadedAt": "2026-12-19T15:06:55.264Z"
     },
     "pdfs/master_provenance_copyright_register.pdf": {
-      "sha256": "7994ab207b457f158523b8421d07f3ea0a6b70041ce39a70e76ce647fec97256",
-      "md5": "d33865107361af1138ad44b4e24f7941",
-      "bytes": 33197454,
-      "mtimeMs": 1798042777992,
-      "uploadedAt": "2026-12-23T16:21:19.565Z"
+      "sha256": "5cd907e19bf4dd14b5fab464e0cdc39bf324d19b44ed2b2f47bab9061f7280d2",
+      "md5": "b34f5e71594ad186cd2939d7e2e6ba14",
+      "bytes": 33220439,
+      "mtimeMs": 1798059565021,
+      "uploadedAt": "2026-12-23T21:01:30.848Z"
     },
     "pdfs/medieval_england/medieval_england_lesson_03_workbook.pdf": {
       "sha256": "f36c7a4c5b3bdf03d970551b45c54540d025ec5b4137e2a123f1b1e1dc509bba",
@@ -17301,11 +17301,11 @@
       "uploadedAt": "2026-12-23T15:54:21.823Z"
     },
     "pdfs/spain_new_world_retrieval_answer_key.pdf": {
-      "sha256": "5e7d3af96b588b6a490181c23ec358baca1bb74f9e1f124ed5729f838ff4077b",
-      "md5": "acf19b7d5f8c5c9fd674fa4f306e52b1",
+      "sha256": "847a06559073c98fbdedfb17856882f6ac2b6c586b26d2e1d75afb0c8a2d013c",
+      "md5": "9f55dfb6e085389dfcb36c9f4dab13b6",
       "bytes": 512792,
-      "mtimeMs": 1798040909144,
-      "uploadedAt": "2026-12-23T15:51:36.480Z"
+      "mtimeMs": 1798058430264,
+      "uploadedAt": "2026-12-23T20:41:04.802Z"
     },
     "pdfs/spain_new_world_pupil_workbook_KT3.pdf": {
       "sha256": "170c3d1156534571f4165822b981f46aa9d478a5513d0bb793129ac1cbf26497",
@@ -17315,25 +17315,25 @@
       "uploadedAt": "2026-12-23T15:54:21.747Z"
     },
     "pdfs/spain_new_world_retrieval_companion.pdf": {
-      "sha256": "865a7fbdddedb0325870354b5b3d2e9b55e8a75004ffed0fc1afdeb6192e3086",
-      "md5": "c34625a99ea56d0355edb5670033af51",
-      "bytes": 1305338,
-      "mtimeMs": 1798040907824,
-      "uploadedAt": "2026-12-23T15:51:36.547Z"
+      "sha256": "a5ccdfbeb1df100f83546c92aafb8c13e949e4f5c9c59afcddd1676c841fd18f",
+      "md5": "93a7c9383289e1ed1742accc1621704c",
+      "bytes": 1262054,
+      "mtimeMs": 1798058428896,
+      "uploadedAt": "2026-12-23T20:41:04.859Z"
     },
     "pdfs/spain_new_world_textbook_KT2.pdf": {
-      "sha256": "1a85daa7699ddb24e5363134add7d8c5224a9711f502660970e9f2fbe0935625",
-      "md5": "a8dfcfb89a62d827a4264fc15fded3cb",
-      "bytes": 1483301,
-      "mtimeMs": 1798040814452,
-      "uploadedAt": "2026-12-23T15:51:36.713Z"
+      "sha256": "ea7d075a205d63abeb3eff5ba5ab6bb52b63e97082c74e06554563c44f965ca6",
+      "md5": "d8d3b00eff94d22525b3b8da2f3be1d3",
+      "bytes": 1529718,
+      "mtimeMs": 1798058420496,
+      "uploadedAt": "2026-12-23T20:41:04.905Z"
     },
     "pdfs/spain_new_world_textbook_KT1.pdf": {
-      "sha256": "0f3dc5c8093146b9885ab2b1ff77d054f1ea0adbeb3bf32698d80a7fff3b4588",
-      "md5": "2bbc1e6d97dc4594558847e70c154e0c",
-      "bytes": 1506324,
-      "mtimeMs": 1798040812085,
-      "uploadedAt": "2026-12-23T15:51:36.717Z"
+      "sha256": "01eb3414eea02db9a2abe08e560a5a28e90e10a47efa08ac7e30f9588737eb2c",
+      "md5": "5356a6722c47d83abb8f66ecfc26988c",
+      "bytes": 1518327,
+      "mtimeMs": 1798058418031,
+      "uploadedAt": "2026-12-23T20:41:04.819Z"
     },
     "pdfs/spain_new_world_scheme_of_work.pdf": {
       "sha256": "34ef9a3dfe808c44edf8af9a61d066b5ae1bbb2d5da4a508302f7d2e4c9b9528",
@@ -17350,11 +17350,11 @@
       "uploadedAt": "2026-12-23T15:54:21.860Z"
     },
     "pdfs/spain_new_world_textbook_KT3.pdf": {
-      "sha256": "7fd0942498c7df0056673cf75ff2333079e77196092d9ca4b9f85d1ac32a8ee8",
-      "md5": "69f1242db519eea5bca9435a8e757fd3",
-      "bytes": 1733691,
-      "mtimeMs": 1798040816771,
-      "uploadedAt": "2026-12-23T15:51:36.798Z"
+      "sha256": "11a7046e745d5fff262cc506000b746503ffc65d370b509e9c0cdfe8a09376e7",
+      "md5": "613f6d466c378118fad135c569d8383a",
+      "bytes": 1778973,
+      "mtimeMs": 1798058422960,
+      "uploadedAt": "2026-12-23T20:41:04.887Z"
     },
     "pdfs/spain_new_world/spain_new_world_lesson_03_workbook.pdf": {
       "sha256": "9f7cd6523e657f16c876c0b6500f256ace29de9f62109ed35725778b0e2b421f",
@@ -17364,11 +17364,11 @@
       "uploadedAt": "2026-12-23T15:54:21.878Z"
     },
     "pdfs/spain_new_world_textbook.pdf": {
-      "sha256": "b3d0f46158dc452b28e0240be7f179dca891a215727110ecd62fcba37b79c22a",
-      "md5": "4c5863c2522ed242c4ec6bfd36571ecf",
-      "bytes": 1808813,
-      "mtimeMs": 1798040808419,
-      "uploadedAt": "2026-12-23T15:51:36.888Z"
+      "sha256": "200d874d51355e8c1587356005c9961c4a515af850fbb5c272097ee2cc35bb55",
+      "md5": "a68cb2769cc7f3504acace6b17f75cc1",
+      "bytes": 1829604,
+      "mtimeMs": 1798058414257,
+      "uploadedAt": "2026-12-23T20:41:04.871Z"
     },
     "pdfs/spain_new_world/spain_new_world_lesson_02_workbook.pdf": {
       "sha256": "3e3d086e34865b62763ec2c78a54f20eef2a2b69e19cc2da0dbda57ed9b7dbec",
@@ -17523,6 +17523,27 @@
       "bytes": 87566,
       "mtimeMs": 1798041049675,
       "uploadedAt": "2026-12-23T15:51:37.764Z"
+    },
+    "pdfs/spain_new_world_1min_revision_pack.pdf": {
+      "sha256": "affe0da7ece836d91bca0c4a384c74041ffdb5d79ab67cd2a64c5eddb454dcbc",
+      "md5": "ed5e65a765da3b569f5a2406555d53f4",
+      "bytes": 1684137,
+      "mtimeMs": 1798048327118,
+      "uploadedAt": "2026-12-23T18:30:57.795Z"
+    },
+    "pdfs/spain_new_world_1min_revision_cards.pdf": {
+      "sha256": "db59b3adc073e57c6c5cdeea3acdedc063f177c74a6faba048a77b63cdc7b4c7",
+      "md5": "0e34900453cd9d3efa2205ccda17dba0",
+      "bytes": 2270342,
+      "mtimeMs": 1798048332374,
+      "uploadedAt": "2026-12-23T18:30:57.830Z"
+    },
+    "pdfs/spain_new_world/spain_new_world_source_bibliography.pdf": {
+      "sha256": "cb08bac18ad3d170c9c73486c74c4332a6115a18e4163506387d14e889119865",
+      "md5": "3464c207fbd8083cd61feb2b1c84fccc",
+      "bytes": 991355,
+      "mtimeMs": 1798066342208,
+      "uploadedAt": "2026-12-23T22:53:14.876Z"
     }
   }
 }

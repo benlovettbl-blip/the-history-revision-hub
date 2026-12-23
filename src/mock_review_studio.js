@@ -108,8 +108,8 @@ export const EDEXCEL_OPTIONS = [
     specFile: '/data/specifications/paper2_p1_spain_new_world.json',
     shortTitle: 'Spain & the New World',
     fullTitle: 'Spain and the ‘New World’, c1490–c1555',
-    unitId: null,
-    hasFullUnit: false,
+    unitId: 'spain_new_world',
+    hasFullUnit: true,
   },
   {
     code: 'P2',
@@ -373,6 +373,13 @@ const UNIT_SLOT_MAP = {
     p2p_q2: 'p2p_q2',
     p2p_q3a: 'p2p_q3',
     p2p_q3b: 'p2p_q3',
+  },
+  spain_new_world: {
+    p2p_q1a: 'snw_q1',
+    p2p_q1b: 'snw_q1',
+    p2p_q2: 'snw_q2',
+    p2p_q3a: 'snw_q3',
+    p2p_q3b: 'snw_q3',
   },
   american_west: {
     p2p_q1a: 'aw_q1',

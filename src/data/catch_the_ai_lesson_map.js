@@ -37,6 +37,7 @@ export const CATCH_THE_AI_UNIT_IDS = [
   "richard_and_john",
   "russia_soviet_union",
   "second_british_empire",
+  "spain_new_world",
   "the_shoah",
   "usa",
   "warfare_british_society",
@@ -1200,5 +1201,25 @@ export const CATCH_THE_AI_LESSON_MAP = {
   "aqa_conflict_asia::10": {
     "id": "aqa_ca_paris_saigon_1973_75",
     "label": "Evidence Audit: Did the 1973 Paris Peace Accords Guarantee Lasting Safety for South Vietnam?"
+  },
+  "spain_new_world::2": {
+    "id": "snw_kt1_tordesillas_gold_tribute",
+    "label": "Evidence Audit: Was the Treaty of Tordesillas Just a Peaceful Agreement Over Empty Lands?"
+  },
+  "spain_new_world::6": {
+    "id": "snw_kt2_cortes_tenochtitlan_alliances",
+    "label": "Evidence Audit: Did Spanish Steel Alone Topple the Aztec Empire?"
+  },
+  "spain_new_world::7": {
+    "id": "snw_kt2_cortes_tenochtitlan_alliances",
+    "label": "Evidence Audit: Did Spanish Steel Alone Topple the Aztec Empire?"
+  },
+  "spain_new_world::11": {
+    "id": "snw_kt3_new_laws_potosi_silver",
+    "label": "Evidence Audit: Did the New Laws and Potosí’s Silver Bring Order and Prosperity to All?"
+  },
+  "spain_new_world::12": {
+    "id": "snw_kt3_new_laws_potosi_silver",
+    "label": "Evidence Audit: Did the New Laws and Potosí’s Silver Bring Order and Prosperity to All?"
   }
 };

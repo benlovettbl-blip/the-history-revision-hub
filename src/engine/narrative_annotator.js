@@ -1017,9 +1017,9 @@ export function initDossierPopover() {
       bulletsHtml = `<div class="dossier-pop-actions-str">${fmtDossierRichText(rawActions)}</div>`;
     }
 
-    const isGcseDossierUnit = ['cme_new', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'warfare_british_society', 'gcse_cold_war', 'crime_punishment', 'eee', 'edexcel_medicine', 'usa', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany'].includes(
+    const isGcseDossierUnit = ['cme_new', 'american_west', 'spain_new_world', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'migrants_britain', 'warfare_british_society', 'gcse_cold_war', 'crime_punishment', 'eee', 'edexcel_medicine', 'usa', 'russia_soviet_union', 'maos_china', 'weimar_nazi_germany'].includes(
       String(entity.unitId || '').toLowerCase(),
-    ) || String(entity.unitId || '').toLowerCase().startsWith('aqa_') || String(entity.unitId || '').toLowerCase().startsWith('ocr_');
+    ) || /^(?:aqa_|ocr_|igcse_|cie_|eduqas_|alevel_)/.test(String(entity.unitId || '').toLowerCase());
     const distinctionLabel = isGcseDossierUnit ? 'Exam Distinction:' : 'Key Distinction:';
     const distinctionHtml = entity.key_distinction
       ? `<div class="dossier-pop-distinction"><strong>${distinctionLabel}</strong> ${fmtDossierRichText(entity.key_distinction)}</div>`

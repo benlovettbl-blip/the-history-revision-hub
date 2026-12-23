@@ -92,7 +92,48 @@ export default {
     }
   ],
   "workbooks": [],
-  "mock_exams": [],
+  "mock_exams": [
+  {
+    "id": "spain_new_world_mock_a",
+    "title": "Paper 2 Option P1 Mock Paper A: Granada, Cortés’s Conquest of Mexico & Potosí Silver",
+    "url": "/units/spain_new_world/spain_new_world_mock_a.html",
+    "has_mark_scheme": true,
+    "mark_scheme_url": "/units/spain_new_world/spain_new_world_mock_a_mark_scheme.html",
+    "paper_reference": "1HI0/P1 (Paper 2)",
+    "total_marks": 32,
+    "time_minutes": 55
+  },
+  {
+    "id": "spain_new_world_mock_b",
+    "title": "Paper 2 Option P1 Mock Paper B: Santo Domingo, Conquest of Peru & the New Laws (1542)",
+    "url": "/units/spain_new_world/spain_new_world_mock_b.html",
+    "has_mark_scheme": true,
+    "mark_scheme_url": "/units/spain_new_world/spain_new_world_mock_b_mark_scheme.html",
+    "paper_reference": "1HI0/P1 (Paper 2)",
+    "total_marks": 32,
+    "time_minutes": 55
+  },
+  {
+    "id": "spain_new_world_mock_c",
+    "title": "Paper 2 Option P1 Mock Paper C: Atlantic Claims (1492–94), Tlaxcalans & Seville’s House of Trade",
+    "url": "/units/spain_new_world/spain_new_world_mock_c.html",
+    "has_mark_scheme": true,
+    "mark_scheme_url": "/units/spain_new_world/spain_new_world_mock_c_mark_scheme.html",
+    "paper_reference": "1HI0/P1 (Paper 2)",
+    "total_marks": 32,
+    "time_minutes": 55
+  },
+  {
+    "id": "spain_new_world_mock_radar",
+    "title": "Predicted Radar Mock Paper (High-Yield Targets: Laws of Burgos, Smallpox & Zacatecas/Potosí)",
+    "url": "/units/spain_new_world/spain_new_world_mock_radar.html",
+    "has_mark_scheme": true,
+    "mark_scheme_url": "/units/spain_new_world/spain_new_world_mock_radar_mark_scheme.html",
+    "paper_reference": "1HI0/P1 (Paper 2)",
+    "total_marks": 32,
+    "time_minutes": 55
+  }
+],
   "key_individuals": [
     {
       "id": "isabella_i",

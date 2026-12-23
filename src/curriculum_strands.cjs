@@ -105,6 +105,7 @@ const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'migrants_britain', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Migrants in Britain (c800–Present & Notting Hill)' },
   { unitId: 'warfare_british_society', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Warfare and British society (c1250–Present & London WWII)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
+  { unitId: 'spain_new_world', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Spain and the ‘New World’ (c1490–c1555)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
   { unitId: 'russia_soviet_union', phase: 'GCSE', cohort: 'Paper 3 (Y10–11)', displayTitle: 'Russia & the Soviet Union (1917–1941)' },
@@ -1360,6 +1361,37 @@ const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Exeter (1068), Edwin & Morcar, York & Hereward at Ely (1070–71) → Harrying of the North devastation → Revolt of the Earls (1075) & Bishop Odo’s 1088 rebellion (L6, L7, L8, L12)',
       lessonsCovered: [6, 7, 8, 12],
+    },
+  ],
+
+  spain_new_world: [
+    {
+      id: 'sovereignty_state_power',
+      title: 'Monarchs, Royal Courts, Viceroys & Colonial Law',
+      color: '#1e3a8a',
+      trajectory: '1492 Capitulations of Santa Fe & 1494 Tordesillas → 1503 House of Trade & 1524 Council of the Indies → Viceroys Mendoza & Núñez Vela, 1542 New Laws & 1548 peace in Peru (L1, L3, L4, L9, L12, L14)',
+      lessonsCovered: [1, 3, 4, 9, 12, 14],
+    },
+    {
+      id: 'trade_technology_empire',
+      title: 'Ocean Navigation, Silver Corridors & Global Inflation',
+      color: '#0369a1',
+      trajectory: '1492 trade winds & 1519–22 Magellan circumnavigation → Panamá Viejo crossroads → 1545–46 Potosí & Zacatecas silver, La Paz corridor, Seville monopoly & inflation trap (L2, L5, L6, L9, L13, L14)',
+      lessonsCovered: [2, 5, 6, 9, 13, 14],
+    },
+    {
+      id: 'ideology_faith_causation',
+      title: 'Conversion, Humanitarian Protest & Competing Worldviews',
+      color: '#b91c1c',
+      trajectory: 'Reconquista crusade & 1492 royal faith → Taino, Aztec & Inca sacred systems vs 1524 Franciscans → Montesinos (1511), Laws of Burgos (1512) & Bartolomé de las Casas (1542) (L1, L3, L4, L7, L9, L10, L12)',
+      lessonsCovered: [1, 3, 4, 7, 9, 10, 12],
+    },
+    {
+      id: 'resistance_agency_rights',
+      title: 'Indigenous Resistance, Alliances & Legal Pushback',
+      color: '#15803d',
+      trajectory: 'Caonabó (1493) & Chief Hatuey (1512) → Lapulapu at Mactan (1521) → Malintzin & Tlaxcalans (1519) → Cuauhtémoc (1521) & Manco Inca’s 1536 siege of Cuzco / Vilcabamba (L3, L5, L6, L7, L8, L11, L12)',
+      lessonsCovered: [3, 5, 6, 7, 8, 11, 12],
     },
   ],
 
