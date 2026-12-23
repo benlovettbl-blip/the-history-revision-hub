@@ -41,6 +41,9 @@ import { FIRST_BRITISH_EMPIRE_STANDOFFS } from './arena_standoffs/first_british_
 import { SECOND_BRITISH_EMPIRE_STANDOFFS } from './arena_standoffs/second_british_empire.js';
 import { POST_WAR_BRITAIN_STANDOFFS } from './arena_standoffs/post_war_britain.js';
 import { US_CIVIL_RIGHTS_STANDOFFS } from './arena_standoffs/us_civil_rights.js';
+import { AGE_OF_REVOLUTIONS_STANDOFFS } from './arena_standoffs/age_of_revolutions.js';
+import { INTERWAR_WW2_STANDOFFS } from './arena_standoffs/interwar_ww2.js';
+import { MEDIEVAL_WORLD_CONNECTED_STANDOFFS } from './arena_standoffs/medieval_world_connected.js';
 import { WATER_AND_SANITATION_STANDOFFS } from './arena_standoffs/water_and_sanitation.js';
 import { AUSTRALIA_STANDOFFS } from './arena_standoffs/australia.js';
 import { KS2_WW2_STANDOFFS } from './arena_standoffs/ks2_ww2.js';
@@ -110,6 +113,9 @@ export const ARENA_STANDOFF_REGISTRY = {
   second_british_empire: SECOND_BRITISH_EMPIRE_STANDOFFS,
   post_war_britain: POST_WAR_BRITAIN_STANDOFFS,
   us_civil_rights: US_CIVIL_RIGHTS_STANDOFFS,
+  age_of_revolutions: AGE_OF_REVOLUTIONS_STANDOFFS,
+  interwar_ww2: INTERWAR_WW2_STANDOFFS,
+  medieval_world_connected: MEDIEVAL_WORLD_CONNECTED_STANDOFFS,
   water_and_sanitation: WATER_AND_SANITATION_STANDOFFS,
   australia: AUSTRALIA_STANDOFFS,
   ks2_ww2: KS2_WW2_STANDOFFS,

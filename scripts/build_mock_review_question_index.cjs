@@ -42,6 +42,7 @@ const UNIT_META = [
   { unitId: 'cme_new', slot: 'p2p', code: 'P5', specFile: 'paper2_p5_middle_east.json', isThematic: false },
   { unitId: 'russia_soviet_union', slot: 'p3', code: '30', specFile: 'paper3_30_russia_soviet_union.json', isThematic: false },
   { unitId: 'weimar_nazi_germany', slot: 'p3', code: '31', specFile: 'paper3_31_weimar_nazi_germany.json', isThematic: false },
+  { unitId: 'maos_china', slot: 'p3', code: '32', specFile: 'paper3_32_maos_china.json', isThematic: false },
   { unitId: 'usa', slot: 'p3', code: '33', specFile: 'paper3_33_usa_conflict_home_abroad.json', isThematic: false },
 ];
 

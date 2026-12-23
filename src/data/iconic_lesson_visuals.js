@@ -2327,6 +2327,64 @@ export const ICONIC_LESSON_VISUALS = {
       cardPosition: "center 55%",
     },
   },
+
+  // =========================================================================
+  // AQA 8145: Elizabethan England, c1568–1603
+  // =========================================================================
+  aqa_elizabethan_england: {
+    lesson_1: {
+      cardImage: "/images/aqa_elizabethan_england/l01_banner_hampton_court.jpg",
+      cardPosition: "center 45%",
+    },
+    lesson_2: {
+      cardImage: "/images/aqa_elizabethan_england/l02_banner_elizabeth_parliament.jpg",
+      cardPosition: "center 42%",
+    },
+    lesson_3: {
+      cardImage: "/images/aqa_elizabethan_england/elizabeth_coronation_portrait.jpg",
+      cardPosition: "center 28%",
+    },
+    lesson_4: {
+      cardImage: "/images/aqa_elizabethan_england/l01_s_whitehall_hollar.jpg",
+      cardPosition: "center 48%",
+    },
+    lesson_5: {
+      cardImage: "/images/aqa_elizabethan_england/l05_banner_hardwick_hall.jpg",
+      cardPosition: "center 45%",
+    },
+    lesson_6: {
+      cardImage: "/images/aqa_elizabethan_england/l06_banner_visscher_southwark.jpg",
+      cardPosition: "center 40%",
+    },
+    lesson_7: {
+      cardImage: "/images/aqa_elizabethan_england/l07_banner_bruegel_harvesters.jpg",
+      cardPosition: "center 45%",
+    },
+    lesson_8: {
+      cardImage: "/images/aqa_elizabethan_england/l08_banner_vroom_galleons.jpg",
+      cardPosition: "center 48%",
+    },
+    lesson_9: {
+      cardImage: "/images/aqa_elizabethan_england/l09_banner_coronation_1559.jpg",
+      cardPosition: "center 55%",
+    },
+    lesson_10: {
+      cardImage: "/images/aqa_elizabethan_england/l10_banner_reformation_1566.jpg",
+      cardPosition: "center 42%",
+    },
+    lesson_11: {
+      cardImage: "/images/aqa_elizabethan_england/l11_banner_lochleven_castle.jpg",
+      cardPosition: "center 45%",
+    },
+    lesson_12: {
+      cardImage: "/images/aqa_elizabethan_england/l12_banner_spanish_armada.jpg",
+      cardPosition: "center 48%",
+    },
+    lesson_13: {
+      cardImage: "/images/aqa_elizabethan_england/he_2028_kenilworth_castle_aerial.jpg",
+      cardPosition: "center 45%",
+    },
+  },
 };
 
 export function getIconicLessonVisuals(unitId, lesson) {

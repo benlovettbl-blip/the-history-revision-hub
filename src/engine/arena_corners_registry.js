@@ -40,6 +40,9 @@ import { FIRST_BRITISH_EMPIRE_CORNERS } from './arena_corners/first_british_empi
 import { SECOND_BRITISH_EMPIRE_CORNERS } from './arena_corners/second_british_empire.js';
 import { POST_WAR_BRITAIN_CORNERS } from './arena_corners/post_war_britain.js';
 import { US_CIVIL_RIGHTS_CORNERS } from './arena_corners/us_civil_rights.js';
+import { AGE_OF_REVOLUTIONS_CORNERS } from './arena_corners/age_of_revolutions.js';
+import { INTERWAR_WW2_CORNERS } from './arena_corners/interwar_ww2.js';
+import { MEDIEVAL_WORLD_CONNECTED_CORNERS } from './arena_corners/medieval_world_connected.js';
 import { WATER_AND_SANITATION_CORNERS } from './arena_corners/water_and_sanitation.js';
 import { AUSTRALIA_CORNERS } from './arena_corners/australia.js';
 import { KS2_WW2_CORNERS } from './arena_corners/ks2_ww2.js';
@@ -109,6 +112,9 @@ export const ARENA_CORNERS_REGISTRY = {
   second_british_empire: SECOND_BRITISH_EMPIRE_CORNERS,
   post_war_britain: POST_WAR_BRITAIN_CORNERS,
   us_civil_rights: US_CIVIL_RIGHTS_CORNERS,
+  age_of_revolutions: AGE_OF_REVOLUTIONS_CORNERS,
+  interwar_ww2: INTERWAR_WW2_CORNERS,
+  medieval_world_connected: MEDIEVAL_WORLD_CONNECTED_CORNERS,
   water_and_sanitation: WATER_AND_SANITATION_CORNERS,
   australia: AUSTRALIA_CORNERS,
   ks2_ww2: KS2_WW2_CORNERS,

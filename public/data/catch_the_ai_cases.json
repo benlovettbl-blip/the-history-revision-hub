@@ -43,7 +43,22 @@
       "maos_china",
       "aqa_migration_empires",
       "aqa_conflict_asia",
-      "spain_new_world"
+      "spain_new_world",
+      "age_of_revolutions",
+      "interwar_ww2",
+      "medieval_world_connected",
+      "us_civil_rights",
+      "cie_20c_core",
+      "cie_germany",
+      "cie_russia",
+      "cie_usa",
+      "cie_ww1",
+      "igcse_edexcel_cold_war",
+      "igcse_edexcel_germany",
+      "igcse_edexcel_medicine",
+      "igcse_edexcel_usa",
+      "igcse_edexcel_ussr",
+      "igcse_edexcel_ww1"
     ],
     "error_tags": {
       "fact_slip": {
@@ -9581,6 +9596,2130 @@
           ],
           "historianNote": "Beyond the Archive! Royal statutes (Source B, L12) show what the Crown wanted on paper, while Cieza de León (Source A, L13) marvels at silver trade. Andean testimony from Felipe Guaman Poma (Source D, L12; Source B, L13) exposes ongoing tribute abuse and lethal mining conditions far from the King’s court.",
           "correctedSentence": "Combining royal decrees and European reports with Andean testimonies reveals the sharp gap between laws written in Spain and harsh colonial realities."
+        }
+      ]
+    },
+    {
+      "id": "aor_l2_terror_and_rights",
+      "unitId": "age_of_revolutions",
+      "keyStage": "KS3",
+      "isSolemn": true,
+      "unitLabel": "KS3 Age of Revolutions",
+      "lessonIndex": 1,
+      "lessonId": "l2_liberty_equality_or_terror",
+      "lessonLabel": "Enquiry 2: Liberty, Equality and the Terror (1791–1794)",
+      "title": "Did Revolutionary France Grant Equal Freedom to Everyone?",
+      "examLink": "KS3 Evidence Evaluation: Rights, Terror & Saint-Domingue",
+      "missingVoicesPrompt": "Comparing laws and speeches in Paris with Olympe de Gouges and Toussaint Louverture exposes who was left out of revolutionary slogans.",
+      "sourceUids": [
+        "age_of_revolutions::1::A",
+        "age_of_revolutions::1::B",
+        "age_of_revolutions::1::C",
+        "age_of_revolutions::1::D",
+        "age_of_revolutions::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The Law of Suspects of September 1793 allowed authorities to imprison people whose conduct, friendships, remarks, or writings suggested sympathy for tyranny.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "age_of_revolutions::1::B"
+          ],
+          "historianNote": "Supported! Source B explicitly defines suspects by their conduct, friendships, remarks, or writings and orders those without civic certificates imprisoned."
+        },
+        {
+          "id": "s2",
+          "text": "Paris delegates ended slavery in February 1794 purely out of generosity, without any resistance from enslaved people in Saint-Domingue.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "age_of_revolutions::1::E"
+          ],
+          "historianNote": "Overstated! Source E shows Paris outlawed slavery in February 1794 only after Toussaint Louverture’s disciplined Black armies defeated royalists and stalled British and Spanish invaders.",
+          "correctedSentence": "Revolutionary France abolished slavery in February 1794 only after armed resistance led by Toussaint Louverture forced the issue in Saint-Domingue.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "In February 1794, Maximilien Robespierre declared that revolutionary government should rely solely on virtue and completely rejected terror.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "age_of_revolutions::1::C"
+          ],
+          "historianNote": "Contradicted! In February 1794 (Source C), Robespierre explicitly argued that revolutionary government rests on both virtue and terror together.",
+          "correctedSentence": "In February 1794, Robespierre defended combining virtue and terror, claiming virtue was powerless without terror during revolution."
+        },
+        {
+          "id": "s4",
+          "text": "Robespierre’s speeches and the Law of Suspects capture the full experience of women and enslaved people throughout the French Revolution.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "age_of_revolutions::1::A",
+            "age_of_revolutions::1::B",
+            "age_of_revolutions::1::C",
+            "age_of_revolutions::1::E"
+          ],
+          "historianNote": "Beyond the Archive! State laws and speeches (Sources B and C) express official policy, leaving out women challenging exclusion (Source A) and Black soldiers fighting in Saint-Domingue (Source E).",
+          "correctedSentence": "Official decrees and speeches reflect male political leaders in Paris and must be paired with voices from women and Saint-Domingue."
+        }
+      ]
+    },
+    {
+      "id": "aor_l5_suffragists_suffragettes",
+      "unitId": "age_of_revolutions",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Age of Revolutions",
+      "lessonIndex": 4,
+      "lessonId": "l5_petitions_to_deeds_not_words",
+      "lessonLabel": "Enquiry 5: From Petitions to “Deeds, Not Words” (1866–1910)",
+      "title": "Did All Campaigners Agree on How to Win Votes for Women?",
+      "examLink": "KS3 Evidence Evaluation: NUWSS vs. WSPU Strategies",
+      "missingVoicesPrompt": "Notice how pairing Millicent Fawcett, mill worker Annie Kenney, and Princess Sophia Duleep Singh reveals diverse methods across class and background.",
+      "sourceUids": [
+        "age_of_revolutions::4::A",
+        "age_of_revolutions::4::B",
+        "age_of_revolutions::4::C",
+        "age_of_revolutions::4::D",
+        "age_of_revolutions::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "On Women’s Sunday in June 1908, seven coloured processions marched into Hyde Park with bands, stewards, and suffrage colours of purple, white, and green.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "age_of_revolutions::4::E"
+          ],
+          "historianNote": "Supported! The official 1908 programme (Source E) lists seven routes converging on Hyde Park’s twenty speaker platforms."
+        },
+        {
+          "id": "s2",
+          "text": "Every woman fighting for the vote between 1866 and 1911 supported breaking shop windows to grab press headlines.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "age_of_revolutions::4::B",
+            "age_of_revolutions::4::D",
+            "age_of_revolutions::4::E"
+          ],
+          "historianNote": "Overstated! Millicent Fawcett (Source B) firmly rejected window-breaking as harmful to winning MPs, while Sophia Duleep Singh (Source D) resisted taxes peacefully and Women’s Sunday (Source E) was a peaceful rally.",
+          "correctedSentence": "Campaigners used varied methods: NUWSS leader Millicent Fawcett opposed violence while others chose peaceful rallies, tax refusal, or militant disruption.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "When bailiffs seized Princess Sophia Duleep Singh’s diamond ring in 1911, she abandoned tax refusal and paid all future taxes obediently.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "age_of_revolutions::4::D"
+          ],
+          "historianNote": "Contradicted! Fellow suffragettes bought her ring back at auction (Source D), and Sophia declared she would pay taxes only when women won the vote.",
+          "correctedSentence": "After bailiffs took her ring in 1911, suffragettes returned it and Sophia continued refusing taxes until women were enfranchised."
+        },
+        {
+          "id": "s4",
+          "text": "Official rally programmes and middle-class speeches alone explain how working-class mill hands like Annie Kenney experienced the campaign.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "age_of_revolutions::4::C",
+            "age_of_revolutions::4::E",
+            "age_of_revolutions::4::A"
+          ],
+          "historianNote": "Beyond the Archive! Formal programmes (Source E) show public spectacle, whereas Annie Kenney’s memoir (Source C) exposes the frustration and rough physical arrest experienced by working-class activists.",
+          "correctedSentence": "Official leaflets capture organisation, so personal memoirs from working-class campaigners like Annie Kenney are vital to understand their frustration and risks."
+        }
+      ]
+    },
+    {
+      "id": "iw_l2_appeasement_munich",
+      "unitId": "interwar_ww2",
+      "keyStage": "KS3",
+      "isSolemn": true,
+      "unitLabel": "KS3 Interwar & WWII",
+      "lessonIndex": 1,
+      "lessonId": "l2_appeasement_road_to_war",
+      "lessonLabel": "Enquiry 2: Appeasement & The Road to War (1933–1939)",
+      "title": "Did Appeasement Bring Collective Security and Lasting Peace?",
+      "examLink": "KS3 Evidence Evaluation: Abyssinia, Munich & Nazi–Soviet Pact",
+      "missingVoicesPrompt": "Haile Selassie’s appeal and the empty chair for Czechoslovakia at Munich reveal whose voices were ignored during 1930s diplomacy.",
+      "sourceUids": [
+        "interwar_ww2::1::A",
+        "interwar_ww2::1::B",
+        "interwar_ww2::1::C",
+        "interwar_ww2::1::D",
+        "interwar_ww2::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In June 1936, Emperor Haile Selassie warned the League of Nations that failing to stop Italian aggression threatened collective security and the League’s very existence.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "interwar_ww2::1::A"
+          ],
+          "historianNote": "Supported! Source A records Selassie’s exact 1936 speech urging the Assembly to uphold collective security."
+        },
+        {
+          "id": "s2",
+          "text": "Chamberlain negotiated with Hitler in September 1938 as an equal three-way agreement that gave Czechoslovak leaders full say over their future.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "interwar_ww2::1::C"
+          ],
+          "historianNote": "Overstated! Source C explicitly shows Chamberlain meeting Hitler and Ribbentrop with zero Czechoslovak delegate invited to the room.",
+          "correctedSentence": "British and German leaders decided Czechoslovakia’s borders in September 1938 without inviting any Czechoslovak representative.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "The League of Nations stopped Mussolini’s army in 1936 by imposing a strict oil embargo and shutting the Suez Canal.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "interwar_ww2::1::B"
+          ],
+          "historianNote": "Contradicted! Source B explicitly notes the League refused to impose an oil embargo or close the Suez Canal while Ethiopian fighters faced tanks and poison gas.",
+          "correctedSentence": "In 1936, the League declined to impose an oil embargo or close the Suez Canal, leaving Ethiopian defenders facing tanks and poison gas alone."
+        },
+        {
+          "id": "s4",
+          "text": "European leaders’ broadcasts like Chamberlain’s \"peace for our time\" speech fully capture the reality faced by people in Ethiopia and Czechoslovakia.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "interwar_ww2::1::D",
+            "interwar_ww2::1::A",
+            "interwar_ww2::1::C"
+          ],
+          "historianNote": "Beyond the Archive! Chamberlain’s 1938 broadcast (Source D) reflects British relief, leaving out the fear of Ethiopians under invasion (Source A) and Czechoslovaks excluded from Munich (Source C).",
+          "correctedSentence": "British diplomatic broadcasts show relief in London, leaving out the plight of nations abandoned to aggression or excluded from negotiations."
+        }
+      ]
+    },
+    {
+      "id": "iw_l5_empire_commonwealth",
+      "unitId": "interwar_ww2",
+      "keyStage": "KS3",
+      "isSolemn": true,
+      "unitLabel": "KS3 Interwar & WWII",
+      "lessonIndex": 4,
+      "lessonId": "l5_empire_commonwealth_victory",
+      "lessonLabel": "Enquiry 5: Global Empire & Commonwealth Forces in WWII (1939–1945)",
+      "title": "Did Britain Really Stand \"Alone\" in the Second World War?",
+      "examLink": "KS3 Evidence Evaluation: Global & Imperial Contribution",
+      "missingVoicesPrompt": "Listening to Indian Sikh soldiers, East African veterans, Australian defenders, and Trinidad’s Ulric Cross challenges narrow island-only stories of WWII.",
+      "sourceUids": [
+        "interwar_ww2::4::A",
+        "interwar_ww2::4::B",
+        "interwar_ww2::4::C",
+        "interwar_ww2::4::D",
+        "interwar_ww2::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Australian troops from the 2/13th Infantry Battalion endured the eight-month Siege of Tobruk in 1941, earning the nickname \"Rats of Tobruk\".",
+          "isFlawed": false,
+          "validSourceUids": [
+            "interwar_ww2::4::C"
+          ],
+          "historianNote": "Supported! Source C confirms Australian troops held Tobruk for eight months in 1941 and adopted the defiant nickname."
+        },
+        {
+          "id": "s2",
+          "text": "Trinidadian RAF navigator Ulric Cross said wartime service wiped out racism in Britain immediately after 1945.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "interwar_ww2::4::E"
+          ],
+          "historianNote": "Contradicted! After flying eighty raids over Germany, Cross recalled (Source E) that many British landlords still slammed doors in veterans’ faces after the war.",
+          "correctedSentence": "Despite flying eighty RAF raids against Nazi racism, Ulric Cross faced continued racial discrimination from many landlords when returning to post-war Britain."
+        },
+        {
+          "id": "s3",
+          "text": "All African and Indian troops fought happily for Britain purely to defend the British Empire forever, without any hopes of independence.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "interwar_ww2::4::A",
+            "interwar_ww2::4::B"
+          ],
+          "historianNote": "Overstated! Both the Sikh soldier’s letter (Source A) and the East African veteran’s testimony (Source B) show soldiers wondered why Britain praised their bravery while denying India and Kenya freedom.",
+          "correctedSentence": "Many Indian and African soldiers took pride in their regiments while increasingly questioning why Britain denied their own homelands freedom.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Official London wartime statements tell the full human story of the Bengal famine and soldiers’ post-war experiences.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "interwar_ww2::4::D",
+            "interwar_ww2::4::A",
+            "interwar_ww2::4::E"
+          ],
+          "historianNote": "Beyond the Archive! Cabinet debates recorded in London (Source D) miss the lived grief of Indian families during famine and the personal voices of colonial veterans (Sources A and E).",
+          "correctedSentence": "Cabinet remarks in London must be paired with personal testimonies from Indian, African, and Caribbean volunteers to capture the true global war."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l2_silk_roads_networks",
+      "unitId": "medieval_world_connected",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Medieval World Connected",
+      "lessonIndex": 1,
+      "lessonId": "l2_silk_roads_indian_ocean",
+      "lessonLabel": "Enquiry 2: Highways of Silk, Silver and Ideas (c. 900–1350)",
+      "title": "Was the Medieval Trade Network Just One Land Road Carrying Silk?",
+      "examLink": "KS3 Evidence Evaluation: Maritime Routes, Mongols & Exchange",
+      "missingVoicesPrompt": "Maps, passports, medical manuscripts, and Chinese customs records show scholars, sailors, and diplomats linked Africa, Asia, and Europe together.",
+      "sourceUids": [
+        "medieval_world_connected::1::A",
+        "medieval_world_connected::1::B",
+        "medieval_world_connected::1::C",
+        "medieval_world_connected::1::D",
+        "medieval_world_connected::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1154, Andalusi Muslim geographer Muhammad al-Idrisi drew a world map for Norman Christian King Roger II of Sicily charting Afro-Eurasia and Indian Ocean islands.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "medieval_world_connected::1::A"
+          ],
+          "historianNote": "Supported! Source A confirms al-Idrisi created the Tabula Rogeriana in 1154 for King Roger II of Sicily."
+        },
+        {
+          "id": "s2",
+          "text": "Medieval trade connected China only by camel caravan, with zero sea trade across the Indian Ocean.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "medieval_world_connected::1::B"
+          ],
+          "historianNote": "Overstated! Song official Zhao Rugua (Source B) recorded great merchant ships catching seasonal monsoon winds carrying frankincense, ambergris, ivory, and pearls from Arab and Somali coasts to Quanzhou.",
+          "correctedSentence": "Alongside overland caravans, bustling monsoon sea lanes carried African and Arab cargo directly into Chinese harbours like Quanzhou.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "When Rabban Bar Sauma arrived in Bordeaux in 1288, King Edward I refused to receive him or accept gifts from the Mongol Khan.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "medieval_world_connected::1::D"
+          ],
+          "historianNote": "Contradicted! Source D confirms King Edward I received Rabban Bar Sauma joyfully, accepted gifts from the Mongol Khan, and asked him to celebrate the Christian liturgy.",
+          "correctedSentence": "In 1288, Edward I warmly welcomed Mongol envoy Rabban Bar Sauma in Bordeaux, accepted gifts, and invited him to celebrate liturgy."
+        },
+        {
+          "id": "s4",
+          "text": "Imperial passports like the Yuan paiza and customs logs tell us everything about the ordinary sailors and grape workers who kept trade alive.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "medieval_world_connected::1::C",
+            "medieval_world_connected::1::B",
+            "medieval_world_connected::1::E"
+          ],
+          "historianNote": "Beyond the Archive! Official passes (Source C) and customs records (Source B) speak for emperors and port clerks, rarely preserving the names or voices of ordinary sailors, porters, or artisans.",
+          "correctedSentence": "State passes and official trade logs record elite rules and cargoes while leaving ordinary sailors and labourers largely unnamed."
+        }
+      ]
+    },
+    {
+      "id": "mwc_l5_mansa_musa_mali",
+      "unitId": "medieval_world_connected",
+      "keyStage": "KS3",
+      "unitLabel": "KS3 Medieval World Connected",
+      "lessonIndex": 4,
+      "lessonId": "l5_mansa_musa_mali_timbuktu",
+      "lessonLabel": "Enquiry 5: Mansa Musa, Mali and Timbuktu (c. 1235–1450)",
+      "title": "Is Mansa Musa’s Gold the Only Thing Evidence Reveals About Mali?",
+      "examLink": "KS3 Evidence Evaluation: Oral Epic, Manuscripts & Architecture",
+      "missingVoicesPrompt": "Combining griot oral traditions, Timbuktu manuscripts, and Djenné architecture with North African travel accounts balances outside views with African evidence.",
+      "sourceUids": [
+        "medieval_world_connected::4::A",
+        "medieval_world_connected::4::B",
+        "medieval_world_connected::4::C",
+        "medieval_world_connected::4::D",
+        "medieval_world_connected::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Ibn Battuta praised Mali in 1352–1353 for its strong hatred of injustice and complete security for travellers.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "medieval_world_connected::4::B"
+          ],
+          "historianNote": "Supported! Source B records Ibn Battuta’s praise for justice and traveller security during his visit."
+        },
+        {
+          "id": "s2",
+          "text": "When the Sultan’s officer in Cairo ordered Mansa Musa to kiss the ground, Mansa Musa bowed immediately in submission.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "medieval_world_connected::4::C"
+          ],
+          "historianNote": "Contradicted! Al-Umari (Source C) reports Mansa Musa refused, declaring, \"I came for the Pilgrimage and nothing else.\"",
+          "correctedSentence": "According to Al-Umari, Mansa Musa firmly refused to kiss the ground before Cairo’s Sultan, insisting he came purely for pilgrimage."
+        },
+        {
+          "id": "s3",
+          "text": "Medieval Mali had no books, written learning, or lasting architecture of its own—only heaps of gold.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "medieval_world_connected::4::D",
+            "medieval_world_connected::4::E"
+          ],
+          "historianNote": "Overstated! The Maghrebi-script folio from the Mamma Haidara family library (Source D) reflects hundreds of thousands of Timbuktu manuscripts, while Djenné’s Great Mosque (Source E) shows monumental banco earthen architecture.",
+          "correctedSentence": "Alongside gold wealth, West Africa held rich manuscript libraries in Timbuktu and skilled Sudano-Sahelian earthen architecture like Djenné’s Great Mosque.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Travellers’ reports written in Cairo and North Africa alone capture how West African peoples understood their own history and clan duties.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "medieval_world_connected::4::C",
+            "medieval_world_connected::4::A",
+            "medieval_world_connected::4::D"
+          ],
+          "historianNote": "Beyond the Archive! Outside Arabic records (Source C) miss internal West African memory preserved by griots in the Sunjata oral tradition (Source A) and family scholars in Timbuktu (Source D).",
+          "correctedSentence": "External travel accounts must be paired with griot oral traditions like the Sunjata epic and Timbuktu’s family libraries."
+        }
+      ]
+    },
+    {
+      "id": "ucr_l2_montgomery_little_rock",
+      "unitId": "us_civil_rights",
+      "keyStage": "KS3",
+      "isSolemn": true,
+      "unitLabel": "KS3 US Civil Rights",
+      "lessonIndex": 1,
+      "lessonId": "l2_montgomery_little_rock",
+      "lessonLabel": "Enquiry 2: Montgomery and the Little Rock Nine (1955–1957)",
+      "title": "Did Presidents Alone Break Bus and School Segregation?",
+      "examLink": "KS3 Evidence Evaluation: Grassroots Action vs. Federal Force",
+      "missingVoicesPrompt": "Comparing Women’s Political Council flyers and Elizabeth Eckford’s memory with Eisenhower’s TV address shows ordinary courage forced leaders to act.",
+      "sourceUids": [
+        "us_civil_rights::1::A",
+        "us_civil_rights::1::B",
+        "us_civil_rights::1::C",
+        "us_civil_rights::1::D",
+        "us_civil_rights::1::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The Women’s Political Council leaflet of December 1955 urged residents not to ride buses on Monday, December 5 after a Black woman was arrested for keeping her seat.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "us_civil_rights::1::A"
+          ],
+          "historianNote": "Supported! Source A is the exact 2 December 1955 boycott flyer urging the Monday protest."
+        },
+        {
+          "id": "s2",
+          "text": "When Elizabeth Eckford walked to Central High on 4 September 1957, state guards calmly parted ranks to escort her inside.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "us_civil_rights::1::C"
+          ],
+          "historianNote": "Contradicted! Elizabeth Eckford recalled (Source C) that after letting white students through, the guard raised his bayonet and other guards closed ranks against her.",
+          "correctedSentence": "Outside Central High on 4 September 1957, guards let white students enter but raised bayonets and blocked Elizabeth Eckford."
+        },
+        {
+          "id": "s3",
+          "text": "President Eisenhower’s September 1957 TV address was the sole reason Montgomery and Little Rock desegregated, with local residents playing no active role.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "us_civil_rights::1::D",
+            "us_civil_rights::1::A",
+            "us_civil_rights::1::B",
+            "us_civil_rights::1::E"
+          ],
+          "historianNote": "Overstated! Eisenhower sent federal troops to Little Rock in 1957 (Source D), yet Montgomery’s victory came from organised grassroots boycotts (Sources A, B, and E) forcing court change after Browder v. Gayle.",
+          "correctedSentence": "Federal orders and troops mattered at Little Rock, yet grassroots organisers, Rosa Parks, and disciplined boycotters drove the breakthrough in Montgomery.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "White House TV broadcasts and sheriff arrest records tell the complete emotional story of students and everyday bus riders.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "us_civil_rights::1::D",
+            "us_civil_rights::1::E",
+            "us_civil_rights::1::C"
+          ],
+          "historianNote": "Beyond the Archive! Official statements (Source D) and police records (Source E) miss personal fear and resilience heard directly in Elizabeth Eckford’s memory (Source C).",
+          "correctedSentence": "Official broadcasts and police photographs must be read alongside first-hand memories from teenagers and community boycotters."
+        }
+      ]
+    },
+    {
+      "id": "ucr_l5_selma_voting_rights",
+      "unitId": "us_civil_rights",
+      "keyStage": "KS3",
+      "isSolemn": true,
+      "unitLabel": "KS3 US Civil Rights",
+      "lessonIndex": 4,
+      "lessonId": "l5_selma_voting_rights",
+      "lessonLabel": "Enquiry 5: Freedom Summer, Selma and the Vote (1964–1965)",
+      "title": "Did One Speech in Washington End Every Barrier to Voting?",
+      "examLink": "KS3 Evidence Evaluation: Freedom Summer, Selma & Poll Taxes",
+      "missingVoicesPrompt": "Notice Alice Irby’s January 1966 poll tax receipt alongside Fannie Lou Hamer’s testimony and John Lewis’s memory of Bloody Sunday.",
+      "sourceUids": [
+        "us_civil_rights::4::A",
+        "us_civil_rights::4::B",
+        "us_civil_rights::4::C",
+        "us_civil_rights::4::D",
+        "us_civil_rights::4::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "On Bloody Sunday, 7 March 1965, troopers struck marchers with nightsticks, used horses and tear gas, and knocked John Lewis unconscious on the bridge.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "us_civil_rights::4::C"
+          ],
+          "historianNote": "Supported! John Lewis’s eyewitness account (Source C) describes the troopers’ assault and his head injury on the bridge."
+        },
+        {
+          "id": "s2",
+          "text": "After President Johnson addressed Congress in March 1965, every financial barrier to voting in Selma vanished overnight.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "us_civil_rights::4::E",
+            "us_civil_rights::4::D"
+          ],
+          "historianNote": "Contradicted! Alice Irby’s official receipt (Source E) proves she still had to pay a $3.00 poll tax in Selma on 29 January 1966, ten months after Johnson’s March 1965 speech.",
+          "correctedSentence": "Even after President Johnson’s March 1965 address, residents like Alice Irby still faced local poll tax charges in Selma into January 1966."
+        },
+        {
+          "id": "s3",
+          "text": "Mississippi voting protests received identical national newspaper coverage whether Black workers or white northern students were involved.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "us_civil_rights::4::B"
+          ],
+          "historianNote": "Overstated! SNCC organiser Bob Moses explained (Source B) that when three Black workers disappeared in Mississippi, outsiders barely noticed until northern white college students arrived.",
+          "correctedSentence": "Bob Moses observed painful media bias: violence against local Black activists drew far less national attention than threats involving white northern volunteers.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Presidential speeches in Washington alone capture the daily danger faced by local Mississippi voters like Fannie Lou Hamer.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "us_civil_rights::4::D",
+            "us_civil_rights::4::A"
+          ],
+          "historianNote": "Beyond the Archive! Johnson’s formal address (Source D) reflects national lawmaking, whereas Fannie Lou Hamer’s testimony (Source A) exposes daily death threats and sleeping with telephones off the hook.",
+          "correctedSentence": "Congressional speeches must be read beside testimony from local organisers like Fannie Lou Hamer to see the everyday terror behind the ballot struggle."
+        }
+      ]
+    },
+    {
+      "id": "cie20_l3_league_1920s",
+      "unitId": "cie_20c_core",
+      "keyStage": "IGCSE",
+      "unitLabel": "CIE 0470 20th Century Core",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 2.1: League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929)",
+      "title": "Was the League of Nations Fair, Strong, and Complete in the 1920s?",
+      "examLink": "Paper 2 Source Analysis: League Membership & Double Standards",
+      "missingVoicesPrompt": "Notice how placing Article 16 beside Vilna, Corfu, and Fridtjof Nansen reveals both political double standards and quiet humanitarian successes.",
+      "sourceUids": [
+        "cie_20c_core::2::A",
+        "cie_20c_core::2::B",
+        "cie_20c_core::2::C",
+        "cie_20c_core::2::D",
+        "cie_20c_core::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Article 16 of the League Covenant required member states to sever all trade and financial ties immediately with any member resorting to war.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_20c_core::2::B"
+          ],
+          "historianNote": "Supported! Source B sets out Article 16’s collective trade and financial sanctions rule verbatim."
+        },
+        {
+          "id": "s2",
+          "text": "In 1920, Britain and France rushed soldiers to expel Polish forces from Vilna in strict obedience to the League Covenant.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_20c_core::2::C"
+          ],
+          "historianNote": "Contradicted! The British Foreign Secretary (Source C) refused to send troops or press Warsaw, valuing Poland as a buffer against Bolshevik Russia.",
+          "correctedSentence": "Britain and France declined to dislodge Polish troops from Vilna in 1920 because they saw a strong Poland as a barrier against Bolshevik Russia."
+        },
+        {
+          "id": "s3",
+          "text": "Because major powers bent the rules over Corfu and Vilna, the League achieved nothing worthwhile for ordinary people during the 1920s.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_20c_core::2::E",
+            "cie_20c_core::2::D"
+          ],
+          "historianNote": "Overstated! While Greece exposed double standards over Corfu (Source D), Fridtjof Nansen’s League certificate (Source E) helped over a million stateless refugees travel and work again.",
+          "correctedSentence": "Despite weak, uneven enforcement in political disputes, the League’s humanitarian work gave over a million stateless refugees vital Nansen certificates.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Diplomats’ memos and Article 16 alone capture how stateless refugees experienced life in 1920s Europe.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_20c_core::2::B",
+            "cie_20c_core::2::C",
+            "cie_20c_core::2::E"
+          ],
+          "historianNote": "Beyond the Archive! Diplomatic texts (Sources B and C) describe state interests, while individual refugees themselves remain unheard beyond Nansen’s official summary (Source E).",
+          "correctedSentence": "Official covenants and ministry notes represent governments, leaving the direct voices of displaced refugees largely absent from these records."
+        }
+      ]
+    },
+    {
+      "id": "cie20_l9_korea_cuba",
+      "unitId": "cie_20c_core",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 20th Century Core",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 5.1: US Containment in Korea (1950–53) & Cuba (1959–62)",
+      "title": "Were Korea and Cuba Simply High-Level Superpower Chess Games?",
+      "examLink": "Paper 2 Source Analysis: Containment, Brinkmanship & Civilians",
+      "missingVoicesPrompt": "Official military photos and leaders’ letters contrast sharply with displaced Korean refugees fleeing winter war.",
+      "sourceUids": [
+        "cie_20c_core::8::A",
+        "cie_20c_core::8::B",
+        "cie_20c_core::8::C",
+        "cie_20c_core::8::D",
+        "cie_20c_core::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In October 1962, Adlai Stevenson presented U-2 imagery from San Cristóbal at the UN, while Khrushchev privately warned Kennedy not to tighten \"the knot of war\".",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_20c_core::8::D",
+            "cie_20c_core::8::E"
+          ],
+          "historianNote": "Supported! Source D documents Stevenson’s UN presentation and Source E preserves Khrushchev’s 26 October 1962 rope-and-knot metaphor."
+        },
+        {
+          "id": "s2",
+          "text": "President Truman dismissed General MacArthur in April 1951 because Truman wanted to expand the Korean War into a full world war.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_20c_core::8::B"
+          ],
+          "historianNote": "Contradicted! Truman explicitly stated (Source B) he did not want the conflict extended and was trying to prevent a world war, not start one.",
+          "correctedSentence": "Truman dismissed MacArthur in April 1951 to keep the Korean War contained and avoid sparking a wider world war."
+        },
+        {
+          "id": "s3",
+          "text": "Superpower leaders held total calm control at every instant during Cuba and Korea without risking accidental catastrophe.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_20c_core::8::E",
+            "cie_20c_core::8::B"
+          ],
+          "historianNote": "Overstated! Khrushchev’s urgent private letter (Source E) warns both superpowers risked losing self-control and pulling the knot of war fatally tight.",
+          "correctedSentence": "Even as leaders sought restraint, private warnings like Khrushchev’s October 1962 letter show real fear of losing control under crisis pressure.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Admiral photographs of Inchon and UN meetings tell the complete human story of the Korean War.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_20c_core::8::A",
+            "cie_20c_core::8::D",
+            "cie_20c_core::8::C"
+          ],
+          "historianNote": "Beyond the Archive! Official military and diplomatic records (Sources A and D) leave out the silence and suffering of displaced Korean families shown in winter 1951 (Source C).",
+          "correctedSentence": "Military and diplomatic photographs leave out ordinary Korean civilians’ voices, whose displacement must stay central to understanding the war."
+        }
+      ]
+    },
+    {
+      "id": "cie_ger_l3_golden_twenties",
+      "unitId": "cie_germany",
+      "keyStage": "IGCSE",
+      "unitLabel": "CIE 0470 Germany, 1918–45",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+      "title": "Did Every German Enjoy Weimar’s \"Golden Twenties\"?",
+      "examLink": "Paper 4 Depth Study: Weimar Recovery & Fragility (1923–29)",
+      "missingVoicesPrompt": "Notice how Berlin nightlife contrasts with Bavarian farmers, Stresemann’s volcano warning, and nationalist anger over the Young Plan.",
+      "sourceUids": [
+        "cie_germany::2::A",
+        "cie_germany::2::B",
+        "cie_germany::2::C",
+        "cie_germany::2::D",
+        "cie_germany::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1929, Gustav Stresemann warned that Germany’s economy only looked healthy on the surface and was \"dancing on a volcano\" due to short-term foreign credits.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_germany::2::C"
+          ],
+          "historianNote": "Supported! Source C quotes Stresemann’s exact 1929 warning about short-term credits."
+        },
+        {
+          "id": "s2",
+          "text": "Because Berlin had jazz cafés, films like Metropolis, and independent women workers, rural farmers across Germany also felt wealthy by 1928.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_germany::2::B",
+            "cie_germany::2::D",
+            "cie_germany::2::A"
+          ],
+          "historianNote": "Overstated! The Bavarian smallholder (Source D) sold grain below seed cost while bank clerks visited twice a week, proving rural distress existed beside urban culture (Sources A and B).",
+          "correctedSentence": "Urban cultural freedom and jobs in Berlin existed alongside deep rural debt and falling crop prices in farming regions like Bavaria.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "By 1929, all German political groups warmly supported the Young Plan reparations deal.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_germany::2::E"
+          ],
+          "historianNote": "Contradicted! Source E is a 1929 nationalist campaign poster explicitly attacking the Young Plan reparations agreement.",
+          "correctedSentence": "Nationalists fiercely attacked the 1929 Young Plan, showing political resentment stayed strong despite economic recovery."
+        },
+        {
+          "id": "s4",
+          "text": "Film posters like Metropolis and Foreign Office speeches alone tell us how ordinary families experienced the late 1920s.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_germany::2::A",
+            "cie_germany::2::C",
+            "cie_germany::2::B",
+            "cie_germany::2::D"
+          ],
+          "historianNote": "Beyond the Archive! Cultural advertising (Source A) and minister speeches (Source C) miss contrasting voices from working women in Berlin (Source B) and struggling smallholders (Source D).",
+          "correctedSentence": "Film posters and speeches highlight headline glamour or policy, making everyday testimonies from urban workers and rural farmers essential."
+        }
+      ]
+    },
+    {
+      "id": "cie_ger_l9_resistance",
+      "unitId": "cie_germany",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 Germany, 1918–45",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 3.3: Opposition, Non-Conformity & Resistance (1933–1945)",
+      "title": "Was Opposition Inside Nazi Germany All the Same?",
+      "examLink": "Paper 4 Depth Study: Forms of Non-Conformity vs. Active Resistance",
+      "missingVoicesPrompt": "Comparing Swing Youth culture, Church protests, student leaflets, and the 1944 plot highlights very different motives and risks.",
+      "sourceUids": [
+        "cie_germany::8::A",
+        "cie_germany::8::B",
+        "cie_germany::8::C",
+        "cie_germany::8::D",
+        "cie_germany::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In August 1941, Bishop Galen publicly condemned killing \"unproductive fellow human beings\", while the sixth White Rose leaflet in February 1943 called tyranny loathsome.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_germany::8::B",
+            "cie_germany::8::D"
+          ],
+          "historianNote": "Supported! Sources B and D preserve Galen’s August 1941 sermon and the February 1943 White Rose leaflet."
+        },
+        {
+          "id": "s2",
+          "text": "Every opponent of the Nazi regime came from army officers trying to launch a military coup like Stauffenberg.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_germany::8::A",
+            "cie_germany::8::B",
+            "cie_germany::8::D",
+            "cie_germany::8::E"
+          ],
+          "historianNote": "Overstated! Opposition spanned banned Swing Youth jazz fans (Source A), churchmen like Galen (Source B), university students printing leaflets (Source D), and officers like Stauffenberg (Source E).",
+          "correctedSentence": "Opposition took varied forms—from cultural non-conformity through banned jazz to public sermons, student leaflets, and the 1944 army plot.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "The sixth White Rose leaflet praised Nazi rule for protecting German youth in February 1943.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_germany::8::D"
+          ],
+          "historianNote": "Contradicted! Source D calls on German youth to settle accounts with \"the most loathsome tyranny our people have ever endured.\"",
+          "correctedSentence": "The February 1943 White Rose leaflet fiercely denounced Nazi rule as the most loathsome tyranny Germans had endured."
+        },
+        {
+          "id": "s4",
+          "text": "Surviving famous speeches and memorials alone show how ordinary silent bystanders reacted to opposition inside Germany.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_germany::8::B",
+            "cie_germany::8::C",
+            "cie_germany::8::E"
+          ],
+          "historianNote": "Beyond the Archive! Famous resisters (Sources B, C, and E) represent courageous minorities; everyday Germans’ quiet fears and mixed loyalties are absent from these documents.",
+          "correctedSentence": "Famous resistance voices preserve rare moral courage, leaving the quiet fears and choices of ordinary German citizens outside this dossier."
+        }
+      ]
+    },
+    {
+      "id": "cie_rus_l3_1917_revolution",
+      "unitId": "cie_russia",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 Russia, 1905–41",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: The First World War, Rasputin & the March 1917 Revolution (1914–1917)",
+      "title": "Was Tsarist Collapse in March 1917 Purely a Palace Scandal?",
+      "examLink": "Paper 4 Depth Study: Causes of the March 1917 Revolution",
+      "missingVoicesPrompt": "Notice how textile workers’ bread queues and trench rifle shortages explain collapse alongside Rasputin cartoons and Rodzianko’s telegram.",
+      "sourceUids": [
+        "cie_russia::2::A",
+        "cie_russia::2::B",
+        "cie_russia::2::C",
+        "cie_russia::2::D",
+        "cie_russia::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In March 1917, Rodzianko wired Nicholas II warning that Petrograd was paralysed and that transport and fuel had broken down.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_russia::2::D"
+          ],
+          "historianNote": "Supported! Source D quotes Rodzianko’s urgent March 1917 telegram verbatim."
+        },
+        {
+          "id": "s2",
+          "text": "Nicholas II kept the throne safely through 1917 because Russian troops always had plenty of rifles and bread queues quickly ended.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_russia::2::B",
+            "cie_russia::2::A",
+            "cie_russia::2::E"
+          ],
+          "historianNote": "Contradicted! Soldiers shared three rifles between ten men in 1915 (Source B), textile workers struck for bread in March 1917 (Source A), and Nicholas II abdicated on 15 March 1917 (Source E).",
+          "correctedSentence": "Severe rifle shortages, four-hour frost-bound bread queues, and capital paralysis led Nicholas II to abdicate on 15 March 1917."
+        },
+        {
+          "id": "s3",
+          "text": "Satirical cartoons mocking Rasputin were the sole cause of the March 1917 revolution.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_russia::2::C",
+            "cie_russia::2::A",
+            "cie_russia::2::B",
+            "cie_russia::2::D"
+          ],
+          "historianNote": "Overstated! While the 1916 Rasputin caricature (Source C) damaged royal prestige, hunger in Petrograd (Source A), war shortages (Source B), and transport collapse (Source D) drove the actual overthrow.",
+          "correctedSentence": "Rasputin damaged the monarchy’s reputation, yet wartime shortages, bread strikes, and collapsing transport drove the March 1917 crisis.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Nicholas II’s abdication manifesto and Rodzianko’s telegram tell the complete lived experience of Petrograd’s working women.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_russia::2::E",
+            "cie_russia::2::D",
+            "cie_russia::2::A"
+          ],
+          "historianNote": "Beyond the Archive! Elite political texts (Sources D and E) speak of duty and anarchy, while working women’s accounts (Source A) reveal frost, ten-hour shifts, and hungry children.",
+          "correctedSentence": "Official telegrams and manifestos come from Russia’s political elite, making textile workers’ testimonies essential to explain the revolution from below."
+        }
+      ]
+    },
+    {
+      "id": "cie_rus_l9_propaganda_belief",
+      "unitId": "cie_russia",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 Russia, 1905–41",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 3.3: Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941)",
+      "title": "Did Soviet Propaganda Completely Erase Traditional Belief?",
+      "examLink": "Paper 4 Depth Study: Stalinist Cult, Literacy & Religion",
+      "missingVoicesPrompt": "Official posters and staged photographs contrast sharply with a village believer’s quiet memory of hidden icons.",
+      "sourceUids": [
+        "cie_russia::8::A",
+        "cie_russia::8::B",
+        "cie_russia::8::C",
+        "cie_russia::8::D",
+        "cie_russia::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The Soviet state actively promoted literacy in 1927 through public posters urging citizens to join the \"Down with Illiteracy\" society.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_russia::8::B"
+          ],
+          "historianNote": "Supported! Source B is the 1927 literacy campaign poster encouraging mass participation."
+        },
+        {
+          "id": "s2",
+          "text": "Because anti-religious posters mocked clergy and bells were hauled away, every Soviet villager completely abandoned religious faith in the 1930s.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_russia::8::D",
+            "cie_russia::8::E"
+          ],
+          "historianNote": "Overstated! Even after anti-religious campaigns (Source D) and church closures, the village believer (Source E) kept an icon wrapped behind the stove and taught prayers in whispers.",
+          "correctedSentence": "Despite aggressive anti-religious propaganda and closed churches, quiet private faith survived inside many homes across the 1930s.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "The 1935 photograph of Stalin and his daughter Svetlana was a candid snapshot published without state staging.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_russia::8::A"
+          ],
+          "historianNote": "Contradicted! Source A explicitly identifies it as a staged official photograph designed for Stalin’s public image.",
+          "correctedSentence": "The 1935 image of Stalin with Svetlana was a carefully staged official photograph used to promote a warm paternal cult of personality."
+        },
+        {
+          "id": "s4",
+          "text": "State posters and Artek summer camp photos tell us how all ordinary peasant families truly felt about Stalinist rule.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_russia::8::B",
+            "cie_russia::8::C",
+            "cie_russia::8::E"
+          ],
+          "historianNote": "Beyond the Archive! State media (Sources B and C) celebrates official ideals, hiding private doubt and whispered faith seen in ordinary villagers’ memories (Source E).",
+          "correctedSentence": "Official posters and camp photos showcase state ideals, so private memories are vital to uncover silent dissent and surviving traditions."
+        }
+      ]
+    },
+    {
+      "id": "cie_usa_l3_uneven_prosperity",
+      "unitId": "cie_usa",
+      "keyStage": "IGCSE",
+      "unitLabel": "CIE 0470 USA, 1919–41",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: Farmers, Old Industries & Uneven Prosperity",
+      "title": "Did Everyone Share in America’s 1920s Economic Boom?",
+      "examLink": "Paper 4 Depth Study: Winners & Losers of the 1920s",
+      "missingVoicesPrompt": "Pairing income statistics with an Iowa farmer, a coal miner, a rural woman, and Zitkala-Sa shatters simple \"Roaring Twenties\" myths.",
+      "sourceUids": [
+        "cie_usa::2::A",
+        "cie_usa::2::B",
+        "cie_usa::2::C",
+        "cie_usa::2::D",
+        "cie_usa::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1929, the richest 5% of Americans earned roughly 33% of US income while around 40% of families lived below $2,000 a year.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_usa::2::D"
+          ],
+          "historianNote": "Supported! Source D records both the 33% share for the richest 5% and the ~40% of families under $2,000."
+        },
+        {
+          "id": "s2",
+          "text": "Every American industry boomed equally during the 1920s, so farmers and coal miners easily paid off their loans.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_usa::2::A",
+            "cie_usa::2::B",
+            "cie_usa::2::C"
+          ],
+          "historianNote": "Overstated! The Iowa wheat farmer (Source A) faced falling grain prices and demanding banks, while the Appalachian coal miner (Source B) loaded coal for half his 1919 pay.",
+          "correctedSentence": "Prosperity was sharply uneven: falling farm prices and competition from oil hit farmers and coal miners hard throughout the 1920s.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "Zitkala-Sa praised the 1920s boom in 1924 for bringing wealth, modern clinics, and Indigenous language rights to reservations.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_usa::2::E"
+          ],
+          "historianNote": "Contradicted! Zitkala-Sa warned in 1924 (Source E) that reservation children lacked bread, doctors, and the right to speak their grandmothers’ tongue.",
+          "correctedSentence": "In 1924, Zitkala-Sa condemned the gap between golden-decade headlines and poverty, poor healthcare, and language loss on reservations."
+        },
+        {
+          "id": "s4",
+          "text": "City boom adverts and headline income averages tell the full story of rural women and Native American families in the 1920s.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_usa::2::D",
+            "cie_usa::2::C",
+            "cie_usa::2::E"
+          ],
+          "historianNote": "Beyond the Archive! Aggregate statistics (Source D) hide daily labour by rural women washing by oil lamp (Source C) and Indigenous hardships raised by Zitkala-Sa (Source E).",
+          "correctedSentence": "Economic averages hide sharp regional and cultural divides, making rural women’s and Indigenous testimonies essential."
+        }
+      ]
+    },
+    {
+      "id": "cie_usa_l9_hoover_1932",
+      "unitId": "cie_usa",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 USA, 1919–41",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 3.3: President Hoover’s Response, Bonus Army & 1932 Election",
+      "title": "Why Did Voters Turn Against President Hoover in 1932?",
+      "examLink": "Paper 4 Depth Study: Depression Policy, Tariffs & Bonus Army",
+      "missingVoicesPrompt": "Notice how Hoover’s policy speech contrasts sharply with economists’ warnings, bank queues, and a First World War veteran’s camp memory.",
+      "sourceUids": [
+        "cie_usa::8::A",
+        "cie_usa::8::B",
+        "cie_usa::8::C",
+        "cie_usa::8::D",
+        "cie_usa::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In May 1930, economists warned that Smoot-Hawley tariff increases would provoke matching tariffs abroad, raise prices, and hurt US exporters.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_usa::8::B"
+          ],
+          "historianNote": "Supported! Source B records the economists’ May 1930 open letter warning against Smoot-Hawley."
+        },
+        {
+          "id": "s2",
+          "text": "In 1931, President Hoover argued that Congress should cure the Depression immediately through huge direct federal spending laws.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_usa::8::A"
+          ],
+          "historianNote": "Contradicted! In 1931 (Source A), Hoover insisted depression could not be cured by legislative action and called for voluntary co-operation and local neighbourliness.",
+          "correctedSentence": "Hoover resisted sweeping direct relief laws in 1931, arguing recovery should come through voluntary co-operation and local neighbourliness."
+        },
+        {
+          "id": "s3",
+          "text": "Only lifelong Democrats opposed Hoover in 1932 because Republicans stayed unanimously satisfied with his handling of the Bonus Army.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_usa::8::E",
+            "cie_usa::8::D"
+          ],
+          "historianNote": "Overstated! The 1932 voter (Source E) switched after voting Republican in 1928, while clearing veterans’ huts in July 1932 (Source D) deeply angered former soldiers.",
+          "correctedSentence": "Even former 1928 Republican voters switched to Roosevelt in 1932, angered by Hoover’s tone and the July 1932 dispersal of Bonus Army families.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "White House speeches and tariff debates alone capture the human desperation of savers and veterans in 1930–32.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_usa::8::A",
+            "cie_usa::8::B",
+            "cie_usa::8::C",
+            "cie_usa::8::D"
+          ],
+          "historianNote": "Beyond the Archive! Policy texts (Sources A and B) discuss economic theory, while anxious bank queues (Source C) and evicted veterans’ families (Source D) reveal the human cost.",
+          "correctedSentence": "Policy letters and speeches must be paired with the voices of bank savers and evicted veterans to explain the 1932 landslide."
+        }
+      ]
+    },
+    {
+      "id": "cie_ww1_l3_attrition_1916",
+      "unitId": "cie_ww1",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 First World War, 1914–18",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+      "title": "Did Generals’ Diaries Match Ordinary Soldiers’ Front-Line Reality?",
+      "examLink": "Paper 4 Depth Study: Strategy vs. Reality of Attrition",
+      "missingVoicesPrompt": "Comparing Haig’s strategic diary with front-line accounts from Verdun and the Somme highlights two very different angles on 1916–17.",
+      "sourceUids": [
+        "cie_ww1::2::A",
+        "cie_ww1::2::B",
+        "cie_ww1::2::C",
+        "cie_ww1::2::D",
+        "cie_ww1::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "At Verdun in 1916, a French soldier observed lorries rolling continuously up the Sacred Way carrying bread, shells, and troops.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_ww1::2::A"
+          ],
+          "historianNote": "Supported! Source A describes supply lorries advancing every four seconds along the Sacred Way."
+        },
+        {
+          "id": "s2",
+          "text": "On the first day of the Somme in July 1916, British infantry walked smoothly through cut wire with almost no enemy fire.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_ww1::2::B"
+          ],
+          "historianNote": "Contradicted! The private’s diary from 1 July 1916 (Source B) records bullets snapping across the grass almost instantly while barbed wire lay thick and tangled ahead.",
+          "correctedSentence": "On 1 July 1916, attacking British soldiers met immediate heavy gunfire and thick tangled wire ahead of their packs."
+        },
+        {
+          "id": "s3",
+          "text": "Field Marshal Haig launched and continued the Somme purely out of carelessness, giving no strategic reason whatsoever in his diary.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_ww1::2::C"
+          ],
+          "historianNote": "Overstated! Regardless of debates over cost, Haig’s 1916 diary (Source C) argued pressure on the Somme relieved France at Verdun while draining German regiments.",
+          "correctedSentence": "Historians sharply debate Haig’s decisions, yet his diary shows he justified the Somme as relieving French forces at Verdun and draining enemy reserves.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Commanders’ headquarters diaries alone explain what soldiers endured hauling guns through mud at Passchendaele.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_ww1::2::C",
+            "cie_ww1::2::D",
+            "cie_ww1::2::E"
+          ],
+          "historianNote": "Beyond the Archive! Haig’s diary (Source C) tracks attrition strategy in abstract terms, leaving out the exhausting mud shown at Passchendaele (Source D) and the missing commemorated at Thiepval (Source E).",
+          "correctedSentence": "High-command diaries track overall strategy, so ordinary soldiers’ diaries and battlefield photographs are vital to understand human endurance."
+        }
+      ]
+    },
+    {
+      "id": "cie_ww1_l9_propaganda_co",
+      "unitId": "cie_ww1",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "CIE 0470 First World War, 1914–18",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 3.3: Propaganda, Censorship & Conscientious Objectors",
+      "title": "Did Everyone in Britain View the War and Conscience the Same Way?",
+      "examLink": "Paper 4 Depth Study: Propaganda, Dissent & Conscientious Objectors",
+      "missingVoicesPrompt": "Cinema audiences, Sassoon’s protest, a wounded veteran handed white feathers, and Quaker cell graffiti expose sharp divisions across Britain.",
+      "sourceUids": [
+        "cie_ww1::8::A",
+        "cie_ww1::8::B",
+        "cie_ww1::8::C",
+        "cie_ww1::8::D",
+        "cie_ww1::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In July 1917, Siegfried Sassoon protested against military authority because he believed the war was being deliberately prolonged by those able to end it.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "cie_ww1::8::B"
+          ],
+          "historianNote": "Supported! Source B quotes Sassoon’s July 1917 Soldier’s Declaration verbatim."
+        },
+        {
+          "id": "s2",
+          "text": "White feathers were handed out in 1915 only to confirmed cowards who had never served at the front.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "cie_ww1::8::C"
+          ],
+          "historianNote": "Contradicted! Source C records a veteran wounded at Ypres receiving white feathers silently in his coat pocket while wearing plain tweed to recover.",
+          "correctedSentence": "Because wounded soldiers recovering in civilian clothes looked eligible to enlist, even veterans from Ypres were mistakenly given white feathers."
+        },
+        {
+          "id": "s3",
+          "text": "Watching The Battle of the Somme film in 1916 made British audiences demand an instant end to fighting.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "cie_ww1::8::A"
+          ],
+          "historianNote": "Overstated! Although mothers wept in the dead-silent cinema (Source A), the viewer explicitly noted that nobody shouted to abandon the soldiers.",
+          "correctedSentence": "Audiences wept at the realism of The Battle of the Somme film in 1916, yet grief did not trigger universal calls to abandon the front.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Tribunal questions alone explain why Quaker and absolutist objectors like the Richmond Sixteen refused to fight.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "cie_ww1::8::D",
+            "cie_ww1::8::E"
+          ],
+          "historianNote": "Beyond the Archive! Tribunal questioning (Source D) tried to trap objectors on hypothetical threats, whereas the Richmond Sixteen’s cell graffiti (Source E) shows deep faith-based refusal to kill fellow humans.",
+          "correctedSentence": "Official tribunal records test loyalty under pressure, while prison cell writings reveal the personal conscience driving conscientious objectors."
+        }
+      ]
+    },
+    {
+      "id": "igcw_l3_iron_curtain_tito",
+      "unitId": "igcse_edexcel_cold_war",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 Cold War",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 2.1: Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49)",
+      "title": "Was the Eastern Bloc Unified and Peaceful in 1945–49?",
+      "examLink": "Paper 2 Depth Study: Satellite States, Prague 1948 & Yugoslavia",
+      "missingVoicesPrompt": "Comparing Stalin’s Pravda interview and US embassy telegrams with Marshal Tito reveals splits inside the communist world and communities divided by borders.",
+      "sourceUids": [
+        "igcse_edexcel_cold_war::2::A",
+        "igcse_edexcel_cold_war::2::B",
+        "igcse_edexcel_cold_war::2::C",
+        "igcse_edexcel_cold_war::2::D",
+        "igcse_edexcel_cold_war::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In March 1946, Stalin replied to Churchill in Pravda by pointing to huge Soviet war losses and saying Moscow wanted friendly neighbouring governments.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::2::A"
+          ],
+          "historianNote": "Supported! Source A records Stalin’s 13 March 1946 Pravda reply framing Eastern Europe around Soviet security."
+        },
+        {
+          "id": "s2",
+          "text": "Every communist leader in Eastern Europe obeyed Moscow without question in 1948, with zero resistance to Stalin’s demands.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::2::E"
+          ],
+          "historianNote": "Overstated! In May 1948, Marshal Tito (Source E) rejected Moscow’s dictates, declaring Yugoslavia would develop socialism in its own forms.",
+          "correctedSentence": "Although pro-Soviet regimes took control in states like Czechoslovakia, Yugoslavia under Marshal Tito broke away in May 1948 to follow its own path.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s3",
+          "text": "During the February 1948 Prague Coup, columns of Soviet tanks physically stormed into Prague to seize every ministry.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::2::C"
+          ],
+          "historianNote": "Contradicted! The US Embassy telegram of 26 February 1948 (Source C) reported communist action committees and armed workers’ militia seized power without a single Soviet tank crossing the frontier.",
+          "correctedSentence": "Domestic communist action committees and armed militia seized control of Prague in February 1948 without Soviet tanks crossing the border, though under the Red Army’s shadow."
+        },
+        {
+          "id": "s4",
+          "text": "Official Soviet posters and superpower telegrams alone capture what dividing a village like Mödlareuth felt like for ordinary families.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::2::B",
+            "igcse_edexcel_cold_war::2::C",
+            "igcse_edexcel_cold_war::2::D"
+          ],
+          "historianNote": "Beyond the Archive! State propaganda (Source B) and embassy cables (Source C) record superpower rivalry, leaving neighbours inside divided Mödlareuth (Source D) unheard.",
+          "correctedSentence": "Propaganda posters and embassy telegrams reflect elite politics rather than the personal voices of villagers split by new Cold War borders."
+        }
+      ]
+    },
+    {
+      "id": "igcw_l9_cuban_missile_crisis",
+      "unitId": "igcse_edexcel_cold_war",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 Cold War",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 4.2: Castro, Bay of Pigs & Cuban Missile Crisis (1959–62)",
+      "title": "Did the Cuban Missile Crisis Lead Only to Greater Danger?",
+      "examLink": "Paper 2 Depth Study: Brinkmanship & 1963 Limited Test Ban Treaty",
+      "missingVoicesPrompt": "Notice how intelligence plates and leader letters omit ordinary Cuban civilians caught directly between both superpowers.",
+      "sourceUids": [
+        "igcse_edexcel_cold_war::8::A",
+        "igcse_edexcel_cold_war::8::B",
+        "igcse_edexcel_cold_war::8::C",
+        "igcse_edexcel_cold_war::8::D",
+        "igcse_edexcel_cold_war::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In October 1962, US reconnaissance plates identified Soviet R-12 nuclear missile equipment at San Cristóbal while US Navy patrol aircraft shadowed freighters enforcing the 500-mile quarantine.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::8::C",
+            "igcse_edexcel_cold_war::8::B"
+          ],
+          "historianNote": "Supported! Sources B and C document both the San Cristóbal U-2 imagery and the 500-mile naval quarantine."
+        },
+        {
+          "id": "s2",
+          "text": "Fidel Castro visited Washington, D.C. in April 1959 to pledge total support for Fulgencio Batista.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::8::A"
+          ],
+          "historianNote": "Contradicted! Source A confirms Castro made the April 1959 goodwill visit three months after toppling Batista.",
+          "correctedSentence": "Castro’s April 1959 goodwill visit to Washington took place three months after his revolution overthrew Fulgencio Batista."
+        },
+        {
+          "id": "s3",
+          "text": "The October 1962 crisis made any arms-control agreement impossible for the rest of the decade.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::8::E"
+          ],
+          "historianNote": "Overstated! By 5 August 1963, leaders signed the Limited Test Ban Treaty in Moscow (Source E) seeking to end nuclear test explosions.",
+          "correctedSentence": "Rather than ending diplomacy, the close call of October 1962 pushed superpowers to sign the August 1963 Limited Test Ban Treaty.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "US military surveillance photos and Khrushchev’s letter fully capture how ordinary Cuban families experienced October 1962.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_cold_war::8::C",
+            "igcse_edexcel_cold_war::8::D"
+          ],
+          "historianNote": "Beyond the Archive! Overhead reconnaissance (Source C) and Kremlin–White House letters (Source D) track superpower strategy while leaving ordinary Cuban voices absent.",
+          "correctedSentence": "Military intelligence plates and superpower correspondence show strategic decisions, leaving everyday Cuban perspectives unrecorded here."
+        }
+      ]
+    },
+    {
+      "id": "iggr_l3_weimar_recovery",
+      "unitId": "igcse_edexcel_germany",
+      "keyStage": "IGCSE",
+      "unitLabel": "Edexcel 4HI1 Germany, 1918–45",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 2.1: Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+      "title": "How Solid Was Weimar Germany’s Recovery by 1929?",
+      "examLink": "Paper 1 Depth Study: Golden Twenties vs. Hidden Weakness",
+      "missingVoicesPrompt": "Notice how urban excitement, Stresemann’s warning, rural farm debt, and nationalist posters tell conflicting stories of 1927–29.",
+      "sourceUids": [
+        "igcse_edexcel_germany::2::A",
+        "igcse_edexcel_germany::2::B",
+        "igcse_edexcel_germany::2::C",
+        "igcse_edexcel_germany::2::D",
+        "igcse_edexcel_germany::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In 1928, a young Berlin woman recalled earning her own typewriter wages and visiting jazz cafés after work without asking permission.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_germany::2::B"
+          ],
+          "historianNote": "Supported! Source B captures that new urban independence directly."
+        },
+        {
+          "id": "s2",
+          "text": "Stresemann boasted in 1929 that Germany’s economy stood on unbreakable rock with zero reliance on foreign loans.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_germany::2::C"
+          ],
+          "historianNote": "Contradicted! Stresemann warned in 1929 (Source C) that Germany was \"dancing on a volcano\" because short-term credits could collapse the economy if recalled.",
+          "correctedSentence": "Stresemann warned privately in 1929 that Germany’s recovery depended dangerously on short-term foreign credits."
+        },
+        {
+          "id": "s3",
+          "text": "Rising city wages and Fritz Lang’s Metropolis prove all Germans felt prosperous and accepted foreign reparations deals.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_germany::2::A",
+            "igcse_edexcel_germany::2::D",
+            "igcse_edexcel_germany::2::E"
+          ],
+          "historianNote": "Overstated! The Bavarian smallholder (Source D) faced debt selling grain below seed cost, and nationalists attacked the 1929 Young Plan (Source E).",
+          "correctedSentence": "Urban culture masked serious rural debt in Bavaria and bitter nationalist hostility toward reparations agreements like the 1929 Young Plan.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "A Weimar film poster and foreign-ministry warning tell the whole story of tensions between young city workers and traditional families.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_germany::2::A",
+            "igcse_edexcel_germany::2::C",
+            "igcse_edexcel_germany::2::B"
+          ],
+          "historianNote": "Beyond the Archive! Commercial posters (Source A) and policy warnings (Source C) miss generational clashes felt directly inside households (Source B).",
+          "correctedSentence": "Official statements and adverts must be paired with everyday testimony to capture cultural tension across generations and regions."
+        }
+      ]
+    },
+    {
+      "id": "iggr_l9_nazi_youth_education",
+      "unitId": "igcse_edexcel_germany",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 Germany, 1918–45",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 4.4: Youth, Hitler Youth & Nazi Education",
+      "title": "Did All Young Germans Join the Hitler Youth Purely for Ideology?",
+      "examLink": "Paper 1 Depth Study: Nazi Youth Control & Schooling",
+      "missingVoicesPrompt": "Comparing official rallies, classroom charts, and maths problems with a former member’s camp memory and a mother’s complaint reveals mixed motives.",
+      "sourceUids": [
+        "igcse_edexcel_germany::8::A",
+        "igcse_edexcel_germany::8::B",
+        "igcse_edexcel_germany::8::C",
+        "igcse_edexcel_germany::8::D",
+        "igcse_edexcel_germany::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Nazi schooling embedded military ideas even into arithmetic—Source E asks pupils how long a bomber takes to fly 125 km carrying 1,500 kg of bombs.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_germany::8::E"
+          ],
+          "historianNote": "Supported! Source E is an actual 1936 Nazi school maths problem framed around bomber flight time."
+        },
+        {
+          "id": "s2",
+          "text": "By 1938, every German parent welcomed Hitler Youth Sunday marches because they strengthened family dinners and church attendance.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_germany::8::C"
+          ],
+          "historianNote": "Contradicted! A mother in 1938 (Source C) complained Sunday marches kept her son from the dinner table and led him to stop attending Mass.",
+          "correctedSentence": "Many parents resented Sunday Hitler Youth activities pulling children away from family life and religious worship."
+        },
+        {
+          "id": "s3",
+          "text": "Every eleven-year-old who joined the Hitler Youth did so purely out of fanatical belief in speeches and racial charts.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_germany::8::B",
+            "igcse_edexcel_germany::8::D"
+          ],
+          "historianNote": "Overstated! Despite state ideology (Source D), a former member recalled (Source B) boys cared most about camping tents, football matches, and wearing the same belt.",
+          "correctedSentence": "While Nazi classrooms and rallies pushed fierce ideology, youth clubs also attracted boys through sport, camping, and belonging.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Official rally photographs of Baldur von Schirach tell us how children targeted by Nazi racial wallcharts felt inside classrooms.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_germany::8::A",
+            "igcse_edexcel_germany::8::D"
+          ],
+          "historianNote": "Beyond the Archive! State leadership photos (Source A) and racial wallcharts (Source D) show regime ideology, leaving excluded Jewish and minority children completely silenced in this dossier.",
+          "correctedSentence": "Official rallies and teaching charts showcase propaganda while omitting the voices of children persecuted and excluded by Nazi policy."
+        }
+      ]
+    },
+    {
+      "id": "igmd_l3_cholera_snow",
+      "unitId": "igcse_edexcel_medicine",
+      "keyStage": "IGCSE",
+      "unitLabel": "Edexcel 4HI1 Medicine, c1848–c1948",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854)",
+      "title": "Did Everyone Immediately Accept Public Health Reform and Water Science?",
+      "examLink": "Paper 2 Breadth Study: Cholera, Chadwick & Snow’s Evidence",
+      "missingVoicesPrompt": "Notice how newspaper hostility to Chadwick contrasts sharply with Hassall’s microscope plate, mortality stats, and Snow’s 1855 table.",
+      "sourceUids": [
+        "igcse_edexcel_medicine::2::A",
+        "igcse_edexcel_medicine::2::B",
+        "igcse_edexcel_medicine::2::C",
+        "igcse_edexcel_medicine::2::D",
+        "igcse_edexcel_medicine::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "John Snow’s 1855 table showed Southwark & Vauxhall water customers suffered 315 cholera deaths per 10,000 houses compared with 37 for Lambeth Water.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_medicine::2::E"
+          ],
+          "historianNote": "Supported! Source E records Snow’s exact 1855 \"Grand Experiment\" death-rate figures."
+        },
+        {
+          "id": "s2",
+          "text": "Edwin Chadwick’s 1842 report proved Manchester factory labourers lived longer on average than rural labourers in Rutland.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_medicine::2::C"
+          ],
+          "historianNote": "Contradicted! Chadwick’s 1842 report (Source C) showed a Manchester factory labourer lived on average to just seventeen years compared with thirty-eight in Rutland.",
+          "correctedSentence": "Chadwick’s 1842 report showed stark inequality: factory labourers in Manchester averaged just seventeen years compared with thirty-eight in Rutland."
+        },
+        {
+          "id": "s3",
+          "text": "Because cholera killed thousands, newspapers immediately cheered Edwin Chadwick’s Board of Health with zero pushback.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_medicine::2::D"
+          ],
+          "historianNote": "Overstated! The Times on 1 August 1854 (Source D) fiercely attacked Chadwick’s Board of Health as interfering Whitehall bullying.",
+          "correctedSentence": "Even during severe outbreaks, influential papers like The Times strongly opposed central public-health boards on laissez-faire liberty grounds.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Official statistics and Times editorials tell us how poorer Victorian families themselves reacted to polluted water pumps.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_medicine::2::C",
+            "igcse_edexcel_medicine::2::D",
+            "igcse_edexcel_medicine::2::E"
+          ],
+          "historianNote": "Beyond the Archive! Reports (Source C), editorials (Source D), and statistical tables (Source E) speak for educated reformers and journalists, not the working-class families forced to drink bad water.",
+          "correctedSentence": "Statistical tables and newspapers reflect elite observers rather than the direct voices of slum residents facing daily cholera risks."
+        }
+      ]
+    },
+    {
+      "id": "igmd_l9_ww1_surgery",
+      "unitId": "igcse_edexcel_medicine",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 Medicine, c1848–c1948",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 4.2: WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays (1914–1918)",
+      "title": "Did Traditional Pre-War Methods Solve Trench Wound Surgery?",
+      "examLink": "Paper 2 Breadth Study: War Accelerating Medical Innovation",
+      "missingVoicesPrompt": "Official surgeons’ reports show rapid innovation, yet ordinary wounded soldiers’ voices remain outside these clinical records.",
+      "sourceUids": [
+        "igcse_edexcel_medicine::8::A",
+        "igcse_edexcel_medicine::8::B",
+        "igcse_edexcel_medicine::8::C",
+        "igcse_edexcel_medicine::8::D",
+        "igcse_edexcel_medicine::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "Marie Curie helped organise mobile field radiography vans (\"Petite Curie\") on the Western Front bringing X-rays closer to injured troops.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_medicine::8::D"
+          ],
+          "historianNote": "Supported! Source D documents the Allied mobile X-ray vans organised by Marie Curie alongside six British Sector lorries."
+        },
+        {
+          "id": "s2",
+          "text": "Carrel and Dakin reported in 1916 that traditional carbolic acid antiseptics worked perfectly on deep trench wounds.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_medicine::8::B"
+          ],
+          "historianNote": "Contradicted! Carrel and Dakin (Source B) explicitly explained that traditional carbolic acid failed in war wounds by killing healthy white blood cells without reaching deep muscle bacteria.",
+          "correctedSentence": "Carrel and Dakin found traditional carbolic acid failed against deep trench infections because it harmed healthy cells and missed hidden bacteria."
+        },
+        {
+          "id": "s3",
+          "text": "Wounded soldiers with fractured thigh bones always had high survival rates straight from 1914 before the Thomas Splint.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_medicine::8::C"
+          ],
+          "historianNote": "Overstated! Sir Robert Jones’s 1917 report (Source C) recorded mortality exceeding 80 per cent for compound femur fractures in 1914 and 1915.",
+          "correctedSentence": "In 1914–15, fractured thigh bones carried a mortality rate above 80 per cent before widespread adoption of the Thomas Splint.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Surgeons’ memoirs and official theatre photos capture the full experience of wounded infantry waiting for treatment.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_medicine::8::A",
+            "igcse_edexcel_medicine::8::E"
+          ],
+          "historianNote": "Beyond the Archive! Operating-hut photographs (Source A) and surgical team memoirs (Source E) record clinical endurance, leaving wounded patients’ pain and fear unrecorded here.",
+          "correctedSentence": "Medical papers and surgeons’ memoirs tell the doctors’ story, so patients’ accounts are needed to understand the full experience of trench injury."
+        }
+      ]
+    },
+    {
+      "id": "igus_l3_women_1920s",
+      "unitId": "igcse_edexcel_usa",
+      "keyStage": "IGCSE",
+      "unitLabel": "Edexcel 4HI1 USA, 1918–41",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 1.3: Changing Role of Women, Flappers, Jazz & Cinema",
+      "title": "Did Every American Woman Live the Flapper Lifestyle in the 1920s?",
+      "examLink": "Paper 1 Depth Study: Cultural Change vs. Rural Continuity",
+      "missingVoicesPrompt": "Comparing cinema marquees and Chicago typists with a small-town farm woman reveals sharp divides between city and countryside.",
+      "sourceUids": [
+        "igcse_edexcel_usa::2::A",
+        "igcse_edexcel_usa::2::B",
+        "igcse_edexcel_usa::2::C",
+        "igcse_edexcel_usa::2::D",
+        "igcse_edexcel_usa::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "During the 1920s, cinema palaces sold 90 million weekly tickets while newspapers listed evening jazz radio broadcasts.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_usa::2::B",
+            "igcse_edexcel_usa::2::A"
+          ],
+          "historianNote": "Supported! Sources A and B confirm both 1924 jazz radio listings and 90 million weekly movie tickets."
+        },
+        {
+          "id": "s2",
+          "text": "The 1925 Chicago typist recalled spending twenty years wearing long wool dresses inside her father’s parlour.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_usa::2::D"
+          ],
+          "historianNote": "Contradicted! Source D says it was her mother who spent twenty years that way—with switchboard pay, the young typist cut her hair short and visited jazz halls herself.",
+          "correctedSentence": "The Chicago typist contrasted her mother’s strict past with her own independence earned through switchboard wages."
+        },
+        {
+          "id": "s3",
+          "text": "Magazines showing women dancing the Charleston prove nearly all American women lived free from household chores and strict traditions.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_usa::2::C",
+            "igcse_edexcel_usa::2::E"
+          ],
+          "historianNote": "Overstated! The 1926 small-town farm woman (Source E) carried well water in tin pails, scrubbed overalls by hand, and preached modesty on Sundays.",
+          "correctedSentence": "Flapper fashion represented mainly young urban earners; millions of rural and traditional women still faced heavy manual chores and modest expectations.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "City movie marquees and Capitol Charleston photos represent the experiences of all working-class and rural women equally.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_usa::2::B",
+            "igcse_edexcel_usa::2::C",
+            "igcse_edexcel_usa::2::E"
+          ],
+          "historianNote": "Beyond the Archive! Glamorous city photos (Sources B and C) exaggerate uniformity, omitting rural women’s heavy toil seen in Source E.",
+          "correctedSentence": "Popular entertainment images spotlight urban modernity while hiding contrasting rural and conservative women’s lives."
+        }
+      ]
+    },
+    {
+      "id": "igus_l9_hoover_1932",
+      "unitId": "igcse_edexcel_usa",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 USA, 1918–41",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 3.3: Hoover, Bonus Marchers & the 1932 Election",
+      "title": "How Did Policy Debates and Hardship Shape the 1932 Election?",
+      "examLink": "Paper 1 Depth Study: Hoover, Smoot-Hawley & Bonus Army",
+      "missingVoicesPrompt": "Notice how Hoover’s philosophy clashes with economists’ tariff warnings, bank queues, and evicted veterans.",
+      "sourceUids": [
+        "igcse_edexcel_usa::8::A",
+        "igcse_edexcel_usa::8::B",
+        "igcse_edexcel_usa::8::C",
+        "igcse_edexcel_usa::8::D",
+        "igcse_edexcel_usa::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In July 1932, a First World War veteran at Anacostia Camp voiced shock that US cavalry cleared his wife and children from cardboard huts beside the Potomac.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_usa::8::D"
+          ],
+          "historianNote": "Supported! Source D preserves that veteran’s July 1932 memory directly."
+        },
+        {
+          "id": "s2",
+          "text": "Economists wrote an open letter in May 1930 cheering Smoot-Hawley tariffs for boosting foreign buyers.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_usa::8::B"
+          ],
+          "historianNote": "Contradicted! Source B warned higher duties would provoke matching tariffs abroad, raise prices, and rob US exporters of foreign buyers.",
+          "correctedSentence": "In May 1930, economists strongly opposed Smoot-Hawley tariffs, warning they would trigger retaliation and shrink export markets."
+        },
+        {
+          "id": "s3",
+          "text": "President Hoover’s rugged-individualism speeches kept every 1928 Republican voter loyal through 1932.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_usa::8::A",
+            "igcse_edexcel_usa::8::E"
+          ],
+          "historianNote": "Overstated! The 1932 rally voter (Source E) admitted voting Republican in 1928 before switching because Hoover felt like \"a lecture\" while Roosevelt promised action.",
+          "correctedSentence": "Many former 1928 Republican voters abandoned Hoover in 1932 in favour of Roosevelt’s promise to experiment with active relief.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Official policy speeches alone show why anxious bank savers lost patience before federal loans arrived.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_usa::8::A",
+            "igcse_edexcel_usa::8::C",
+            "igcse_edexcel_usa::8::D"
+          ],
+          "historianNote": "Beyond the Archive! Hoover’s 1931 principles (Source A) sound calm on paper, hiding panic outside failing banks (Source C) and families cleared from camps (Source D).",
+          "correctedSentence": "Official economic speeches omit the lived fear of savers queueing at failing banks and unemployed veterans’ families."
+        }
+      ]
+    },
+    {
+      "id": "igussr_l3_collectivisation",
+      "unitId": "igcse_edexcel_ussr",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 USSR, 1924–53",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 2.1: Collectivisation, Kulaks, Kolkhoz & the Great Famine",
+      "title": "Did Moscow’s Official Claims Match Famine Reality in 1930–33?",
+      "examLink": "Paper 1 Depth Study: Collectivisation & Human Catastrophe",
+      "missingVoicesPrompt": "Official posters and articles contrast starkly with a Ukrainian survivor, Gareth Jones’s reporting, and a Kazakh pastoralist’s memory.",
+      "sourceUids": [
+        "igcse_edexcel_ussr::2::A",
+        "igcse_edexcel_ussr::2::B",
+        "igcse_edexcel_ussr::2::C",
+        "igcse_edexcel_ussr::2::D",
+        "igcse_edexcel_ussr::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In March 1930, Stalin’s \"Dizzy with Success\" article claimed local officials had turned heads and insisted voluntary persuasion must guide collectivisation.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_ussr::2::B"
+          ],
+          "historianNote": "Supported! Source B quotes Stalin’s March 1930 article blaming local officials for coercion."
+        },
+        {
+          "id": "s2",
+          "text": "British journalist Gareth Jones reported in 1933 that Ukrainian villages confirmed Moscow’s claims of record socialist harvests.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_ussr::2::D"
+          ],
+          "historianNote": "Contradicted! Gareth Jones (Source D) heard cries of \"There is no bread! We are dying!\" inside empty villages while Moscow papers boasted of record harvests.",
+          "correctedSentence": "Gareth Jones exposed the sharp contradiction between Moscow’s boasts of record harvests and starving, empty villages in 1933."
+        },
+        {
+          "id": "s3",
+          "text": "Collectivisation harmed only wealthy landowners in Ukraine and spared nomadic Kazakh pastoralists completely.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_ussr::2::C",
+            "igcse_edexcel_ussr::2::E"
+          ],
+          "historianNote": "Overstated! Officials seized scattered rye even for spring sowing in Ukraine (Source C), while bans on seasonal migration wiped out Kazakh herds and clans (Source E).",
+          "correctedSentence": "Forced collectivisation devastated both settled Ukrainian grain farmers and nomadic Kazakh pastoralists across the steppe.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Soviet posters and official newspapers alone capture how rural families survived grain seizures in 1932–33.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_ussr::2::A",
+            "igcse_edexcel_ussr::2::B",
+            "igcse_edexcel_ussr::2::C",
+            "igcse_edexcel_ussr::2::E"
+          ],
+          "historianNote": "Beyond the Archive! State posters (Source A) and Stalin’s article (Source B) conceal famine reality revealed only by survivors (Sources C and E).",
+          "correctedSentence": "Official propaganda conceals coercive seizures, making Ukrainian and Kazakh survivor testimonies essential."
+        }
+      ]
+    },
+    {
+      "id": "igussr_l9_women_minorities",
+      "unitId": "igcse_edexcel_ussr",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 USSR, 1924–53",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 4.3: Women, Family Life, Religion & Ethnic Minorities",
+      "title": "Did Soviet Propaganda Deliver Equality for Women and Minorities?",
+      "examLink": "Paper 1 Depth Study: Double Burden, Hujum & Deportations",
+      "missingVoicesPrompt": "Notice how factory banners contrast with a working mother’s complaint and the August 1937 NKVD deportation order.",
+      "sourceUids": [
+        "igcse_edexcel_ussr::8::A",
+        "igcse_edexcel_ussr::8::B",
+        "igcse_edexcel_ussr::8::C",
+        "igcse_edexcel_ussr::8::D",
+        "igcse_edexcel_ussr::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "The June 1936 decree strictly prohibited abortion except where pregnancy threatened life and raised requirements and fees for divorce.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_ussr::8::A"
+          ],
+          "historianNote": "Supported! Source A sets out the 27 June 1936 Decree Protecting Motherhood and Childhood."
+        },
+        {
+          "id": "s2",
+          "text": "In the late 1930s, every Soviet factory nursery comfortably held enough cots for all working mothers’ children.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_ussr::8::C"
+          ],
+          "historianNote": "Contradicted! The working mother’s complaint (Source C) reports only forty cots for three hundred mothers, plus two-hour waits for milk after ten-hour shifts.",
+          "correctedSentence": "Despite celebrating women workers, severe nursery shortages left many mothers juggling ten-hour factory shifts, queues, and housework."
+        },
+        {
+          "id": "s3",
+          "text": "Soviet policy treated every ethnic minority equally with complete freedom to stay inside their home borderlands.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_ussr::8::E"
+          ],
+          "historianNote": "Overstated! In August 1937, a secret NKVD order (Source E) ordered the immediate eviction of the entire Korean population from Far Eastern districts to Central Asia.",
+          "correctedSentence": "Far from equal protection, secret 1937 NKVD orders forcibly deported entire borderland communities such as Soviet Koreans to Central Asia.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Official dormitory photos beneath \"Cadres Decide Everything\" banners capture the lived experience of deported Korean families.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_ussr::8::B",
+            "igcse_edexcel_ussr::8::E"
+          ],
+          "historianNote": "Beyond the Archive! Staged factory imagery (Source B) shows official celebration while secret state orders (Source E) erase the direct voices of deported Korean families themselves.",
+          "correctedSentence": "Optimistic industrial photography and secret police decrees leave the personal testimonies of deported families entirely outside the official frame."
+        }
+      ]
+    },
+    {
+      "id": "igww1_l3_crises_1905_1913",
+      "unitId": "igcse_edexcel_ww1",
+      "keyStage": "IGCSE",
+      "unitLabel": "Edexcel 4HI1 First World War, 1905–18",
+      "lessonIndex": 2,
+      "lessonId": "lesson_3",
+      "lessonLabel": "KT 2.1: Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13)",
+      "title": "Did International Conferences Calm Europe Between 1905 and 1913?",
+      "examLink": "Paper 2 Depth Study: Alliance Tension & the Balkan Cauldron",
+      "missingVoicesPrompt": "Diplomats’ memos and Punch’s boiling-point cartoon reveal fear and rivalry driving great powers closer to conflict.",
+      "sourceUids": [
+        "igcse_edexcel_ww1::2::A",
+        "igcse_edexcel_ww1::2::B",
+        "igcse_edexcel_ww1::2::C",
+        "igcse_edexcel_ww1::2::D",
+        "igcse_edexcel_ww1::2::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "In October 1912, Punch’s cartoon \"The Boiling Point\" showed Britain, Germany, Russia, France, and Austria trying to hold down the Balkan cauldron.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_ww1::2::D"
+          ],
+          "historianNote": "Supported! Source D is Leonard Raven-Hill’s 2 October 1912 Punch cartoon."
+        },
+        {
+          "id": "s2",
+          "text": "At the 1906 Algeciras Conference, Britain and Russia abandoned France and isolated Paris diplomatically.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_ww1::2::A"
+          ],
+          "historianNote": "Contradicted! The French diplomat (Source A) reported England stood squarely beside France, Russia backed them, and even Italy slipped from Berlin’s grasp.",
+          "correctedSentence": "Algeciras in 1906 strengthened the Entente as Britain and Russia backed France, leaving Germany increasingly isolated."
+        },
+        {
+          "id": "s3",
+          "text": "After the 1913 Balkan Wars, both Serbia and Austria-Hungary expected lasting peaceful compromise over Bosnia.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_ww1::2::C",
+            "igcse_edexcel_ww1::2::E"
+          ],
+          "historianNote": "Overstated! Serbian PM Pašić spoke of preparing for \"the second round against Austria\" (Source C), while Count Berchtold urged Vienna to speak \"with steel and finality\" (Source E).",
+          "correctedSentence": "Both Belgrade and Vienna viewed 1913 as temporary, bracing for a harder clash over Bosnia and southern Slav loyalties.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Foreign ministers’ letters and Lloyd George’s 1911 speech tell us how ordinary Balkan villagers experienced those crises.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_ww1::2::B",
+            "igcse_edexcel_ww1::2::C",
+            "igcse_edexcel_ww1::2::E"
+          ],
+          "historianNote": "Beyond the Archive! Great-power diplomacy (Sources B, C, and E) focuses on prestige and strategy, omitting the voices of ordinary Balkan civilians.",
+          "correctedSentence": "Diplomatic speeches and ambassador memos capture rulers’ rivalries while leaving local civilian voices largely unheard."
+        }
+      ]
+    },
+    {
+      "id": "igww1_l9_german_home_front",
+      "unitId": "igcse_edexcel_ww1",
+      "keyStage": "IGCSE",
+      "isSolemn": true,
+      "unitLabel": "Edexcel 4HI1 First World War, 1905–18",
+      "lessonIndex": 8,
+      "lessonId": "lesson_9",
+      "lessonLabel": "KT 5.1: German Home Front, Blockade & Turnip Winter (1916–18)",
+      "title": "Did Official Censorship Hide the True Collapse of Germany’s Home Front?",
+      "examLink": "Paper 2 Depth Study: Naval Blockade, Strikes & Morale (1916–18)",
+      "missingVoicesPrompt": "Ration figures, a Berlin mother’s diary, a striker’s leaflet, and a soldier’s letter strip away censored victory headlines.",
+      "sourceUids": [
+        "igcse_edexcel_ww1::8::A",
+        "igcse_edexcel_ww1::8::B",
+        "igcse_edexcel_ww1::8::C",
+        "igcse_edexcel_ww1::8::D",
+        "igcse_edexcel_ww1::8::E"
+      ],
+      "sentences": [
+        {
+          "id": "s1",
+          "text": "By summer 1918, German urban weekly rations had fallen sharply compared with 1914: meat to 12%, butter and fats to 7%, sugar to 50%, and eggs to 18%.",
+          "isFlawed": false,
+          "validSourceUids": [
+            "igcse_edexcel_ww1::8::A"
+          ],
+          "historianNote": "Supported! Source A records those exact 1918 ration percentages."
+        },
+        {
+          "id": "s2",
+          "text": "German munitions workers in January 1918 rejected strikes and demanded continuing war to seize more land.",
+          "isFlawed": true,
+          "expectedTag": "fact_slip",
+          "validSourceUids": [
+            "igcse_edexcel_ww1::8::D"
+          ],
+          "historianNote": "Contradicted! The January 1918 Berlin striker’s leaflet (Source D) called to down tools for \"peace without land-grabbing, honest rations, and equal votes.\"",
+          "correctedSentence": "In January 1918, striking Berlin munitions workers demanded peace without land-grabbing, fair rations, and equal voting rights."
+        },
+        {
+          "id": "s3",
+          "text": "Censored newspapers matched reality in 1918, convincing soldiers that Germany stayed far better supplied than the Allies.",
+          "isFlawed": true,
+          "expectedTag": "too_sweeping",
+          "validSourceUids": [
+            "igcse_edexcel_ww1::8::E",
+            "igcse_edexcel_ww1::8::B"
+          ],
+          "historianNote": "Overstated! The 1918 soldier’s letter (Source E) exposed the gap between paper boasts and hollow-cheeked men hearing American lorries overflowed with beef.",
+          "correctedSentence": "Front-line letters and diaries show citizens saw through censored victory headlines as severe shortages hit both home and front.",
+          "acceptedTags": [
+            "too_sweeping",
+            "fact_slip"
+          ]
+        },
+        {
+          "id": "s4",
+          "text": "Weekly ration charts and medical reports alone capture the daily misery inside freezing kitchens during the Turnip Winter.",
+          "isFlawed": true,
+          "expectedTag": "missing_voice",
+          "validSourceUids": [
+            "igcse_edexcel_ww1::8::A",
+            "igcse_edexcel_ww1::8::C",
+            "igcse_edexcel_ww1::8::B"
+          ],
+          "historianNote": "Beyond the Archive! Official statistics (Source A) and medical notes (Source C) quantify deficiency, whereas the Berlin mother’s diary (Source B) brings turnip soup, acorn coffee, and frozen glass to life.",
+          "correctedSentence": "Ration figures measure scarcity scientifically, so personal diaries from mothers and workers are vital to convey lived hardship."
         }
       ]
     }
