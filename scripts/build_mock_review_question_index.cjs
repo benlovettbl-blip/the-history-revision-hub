@@ -22,6 +22,10 @@ const { pathToFileURL } = require('url');
 const ROOT = path.resolve(__dirname, '..');
 const OUT_DIR = path.join(ROOT, 'public', 'data', 'mock_review_index');
 const LEGACY_MONOLITH = path.join(ROOT, 'public', 'data', 'mock_review_question_index.json');
+const KDP_BOOK_PRESETS_PATH = path.join(ROOT, 'data', 'kdp_book_mock_presets.json');
+const KDP_BOOK_PRESETS = fs.existsSync(KDP_BOOK_PRESETS_PATH)
+  ? JSON.parse(fs.readFileSync(KDP_BOOK_PRESETS_PATH, 'utf8'))
+  : {};
 
 const UNIT_META = [
   { unitId: 'crime_punishment', slot: 'p1', code: '10', specFile: 'paper1_10_crime_punishment.json', isThematic: true },
@@ -357,6 +361,35 @@ function mapQuestionToLessonsAndBlocks(qItem, unitMeta, lessons, specJson) {
     };
   }
 
+  // Explicit curated multi-lesson lock (e.g. KDP Revision Book unseen practice papers)
+  if (Array.isArray(qItem.lockedLessonIds) && qItem.lockedLessonIds.length > 0) {
+    const pickedTargets = qItem.lockedLessonIds
+      .map((lid) => {
+        const idx = lessons.findIndex((l) => l.id === lid);
+        if (idx === -1) return null;
+        const lObj = lessons[idx];
+        const meta = getLessonCodeAndCleanTitle(lObj, idx);
+        return {
+          lessonIndex: idx,
+          lessonId: lObj.id,
+          lessonCode: meta.code,
+          cleanTitle: meta.cleanTitle,
+          ktId: resolveLessonKtId(lObj, unitMeta, specJson),
+        };
+      })
+      .filter(Boolean);
+    if (pickedTargets.length > 0) {
+      return {
+        ktId: qItem.lockedKtId || pickedTargets[0].ktId,
+        linkScope: pickedTargets.length > 1 ? 'multi_lesson' : 'lesson',
+        lessonTargets: pickedTargets,
+        blockIndex: null,
+        stageNum: null,
+        blockTitle: '',
+      };
+    }
+  }
+
   const isHistoricEnvOnly = ['p1_q1', 'p1_q2a', 'p1_q2b'].includes(slotGroup);
   const isThematicOnly = unitMeta.isThematic && ['p1_q3', 'p1_q4', 'p1_q56'].includes(slotGroup);
 
@@ -677,6 +710,9 @@ async function main() {
       stem,
       sourceTag,
       lockedLessonId = null,
+      lockedLessonIds = null,
+      lockedKtId = null,
+      preferSourceFirst = false,
       topicHint = '',
       stimulusHint = '',
       eqNum = null,
@@ -686,11 +722,19 @@ async function main() {
       const dedupKey = `${slotGroup}::${stemNormKey(cleaned)}`;
       if (byNormKey.has(dedupKey)) {
         const existing = byNormKey.get(dedupKey);
-        if (sourceTag && !existing.sources.includes(sourceTag)) {
-          existing.sources.push(sourceTag);
+        if (sourceTag) {
+          if (preferSourceFirst) {
+            existing.sources = [sourceTag, ...existing.sources.filter((s) => s !== sourceTag)];
+          } else if (!existing.sources.includes(sourceTag)) {
+            existing.sources.push(sourceTag);
+          }
         }
         if (eqNum && !existing.eqNum) existing.eqNum = eqNum;
         if (lockedLessonId && !existing.lockedLessonId) existing.lockedLessonId = lockedLessonId;
+        if (Array.isArray(lockedLessonIds) && lockedLessonIds.length > 0) {
+          existing.lockedLessonIds = lockedLessonIds;
+        }
+        if (lockedKtId) existing.lockedKtId = lockedKtId;
         return existing;
       }
 
@@ -699,6 +743,8 @@ async function main() {
         stem: cleaned,
         sources: sourceTag ? [sourceTag] : [],
         lockedLessonId,
+        lockedLessonIds,
+        lockedKtId,
         topicHint,
         stimulusHint,
         eqNum,
@@ -818,6 +864,45 @@ async function main() {
       }
     }
 
+    // 4. KDP Revision Book Unseen Practice Papers (`data/kdp_book_mock_presets.json`)
+    const bookPresets = Array.isArray(KDP_BOOK_PRESETS[unitId]) ? KDP_BOOK_PRESETS[unitId] : [];
+    for (let bi = bookPresets.length - 1; bi >= 0; bi -= 1) {
+      const preset = bookPresets[bi];
+      const paperSlots = {};
+      const q3Options = [];
+      for (const q of preset.questions || []) {
+        const item = registerQuestion({
+          slotGroup: q.slotGroup,
+          stem: q.stem,
+          sourceTag: preset.title,
+          lockedLessonId: q.lockedLessonId || null,
+          lockedLessonIds: q.lockedLessonIds || null,
+          lockedKtId: q.lockedKtId || null,
+          preferSourceFirst: true,
+          stimulusHint: q.stimulusHint || '',
+        });
+        if (!item) continue;
+        if (q.slotId === 'p2p_q3') {
+          q3Options.push(item);
+        } else if (q.slotId === 'p1_q56' || q.slotId === 'p2b_q34') {
+          paperSlots[q.slotId] = paperSlots[q.slotId] || [];
+          paperSlots[q.slotId].push(item);
+        } else if (!paperSlots[q.slotId]) {
+          paperSlots[q.slotId] = item;
+        }
+      }
+      if (Object.keys(paperSlots).length > 0 || q3Options.length > 0) {
+        rawMockPapers.unshift({
+          id: preset.id,
+          title: preset.title,
+          bookPages: preset.bookPages || '',
+          selfMarkPage: preset.selfMarkPage || '',
+          paperSlots,
+          q3Options,
+        });
+      }
+    }
+
     // Finalize IDs, lesson/block mappings, and group by slotGroup
     const questionsBySlot = {};
     let qCounter = 1;
@@ -865,6 +950,8 @@ async function main() {
       return {
         id: mp.id,
         title: mp.title,
+        ...(mp.bookPages ? { bookPages: mp.bookPages } : {}),
+        ...(mp.selfMarkPage ? { selfMarkPage: mp.selfMarkPage } : {}),
         slots: slotsOut,
       };
     });

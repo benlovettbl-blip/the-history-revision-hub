@@ -1,0 +1,68 @@
+{
+  "edexcel_medicine": [
+    {
+      "id": "kdp_book_unseen_1",
+      "title": "HistoryStep Revision Book: Unseen Practice Paper 1 (pp. 68–69)",
+      "bookPages": "pp. 68–69",
+      "selfMarkPage": "p. 75",
+      "questions": [
+        {
+          "slotId": "p1_q1a",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of the use of mobile X-ray units on the Western Front.",
+          "lockedLessonId": "lesson_5_5"
+        },
+        {
+          "slotId": "p1_q1b",
+          "slotGroup": "p1_q1",
+          "stem": "Describe one feature of trench fever on the Western Front.",
+          "lockedLessonId": "lesson_5_2"
+        },
+        {
+          "slotId": "p1_q2a",
+          "slotGroup": "p1_q2a",
+          "stem": "How useful are Sources A and B for an enquiry into the effects of gas attacks and the methods used to protect soldiers against gas on the Western Front?",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q2b",
+          "slotGroup": "p1_q2b",
+          "stem": "How could you follow up Source B to find out more about the effects of gas attacks on British soldiers on the Western Front?",
+          "lockedLessonId": "lesson_5_3"
+        },
+        {
+          "slotId": "p1_q3",
+          "slotGroup": "p1_q3",
+          "stem": "Explain one way in which methods of preventing disease in the Medieval period, c1250–c1500, were different from methods of preventing disease in the period c1900–present.",
+          "stimulusHint": "Black Death 1348 prayer miasma NHS mass vaccination 2007 smoking ban lung cancer",
+          "lockedKtId": "cross_period",
+          "lockedLessonIds": ["lesson_1_5", "lesson_4_5"]
+        },
+        {
+          "slotId": "p1_q4",
+          "slotGroup": "p1_q4",
+          "stem": "Explain why there was little change in the treatment of disease in the period c1500–c1700.",
+          "stimulusHint": "The Theory of the Four Humours Andreas Vesalius William Harvey Great Plague 1665",
+          "lockedKtId": "thematic-era-2",
+          "lockedLessonIds": ["lesson_2_3", "lesson_2_4", "lesson_2_5"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘Edward Jenner’s discovery of vaccination was the most significant turning point in the prevention of disease in the period c1700–c1900.’ How far do you agree?",
+          "stimulusHint": "Smallpox vaccination 1796 Louis Pasteur Germ Theory 1861 1875 Public Health Act",
+          "lockedKtId": "thematic-era-3",
+          "lockedLessonIds": ["lesson_3_1", "lesson_3_2", "lesson_3_5"]
+        },
+        {
+          "slotId": "p1_q56",
+          "slotGroup": "p1_q56",
+          "stem": "‘The development of penicillin was the most significant breakthrough in the treatment of disease in the period c1900–present.’ How far do you agree?",
+          "stimulusHint": "Howard Florey Ernst Chain Magic bullets Salvarsan 606 Prontosil NHS 1948",
+          "lockedKtId": "thematic-era-4",
+          "lockedLessonIds": ["lesson_4_3", "lesson_4_4"]
+        }
+      ]
+    }
+  ]
+}

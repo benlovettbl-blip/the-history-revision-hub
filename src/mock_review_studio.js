@@ -434,14 +434,14 @@ const PAPER_QUESTIONS = {
       skillKey: 'features_2',
       blankReasonId: 'p1q1a_blank',
       fixRule:
-        'Write 2 crisp sentences only: name one clear feature [1m], then add one specific site detail [1m].',
+        'Write 1–2 crisp sentences (~25 words): state one clear feature [1m], comma, plus one specific site detail [1m].',
       rescueFixRule:
-        'Aim for 2/2 fast: Sentence 1 = name one clear thing from the site [1m]. Sentence 2 = add one exact fact or example [1m].',
+        'Aim for 2/2 fast: name one clear feature from the site [1m], comma, plus one exact fact or example [1m].',
       reasons: [
         {
           id: 'p1q1a_t1',
           cat: 'T',
-          label: 'Named a feature, but didn’t add a 2nd sentence with specific supporting detail',
+          label: 'Named a feature, but didn’t add a specific supporting detail (fact, comma, supported fact)',
         },
         {
           id: 'p1q1a_k1',
@@ -451,7 +451,7 @@ const PAPER_QUESTIONS = {
         {
           id: 'p1q1a_p1',
           cat: 'P',
-          label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
+          label: 'Wrote a full paragraph instead of 1–2 crisp sentences (wasted time)',
         },
         {
           id: 'p1q1a_blank',
@@ -470,14 +470,14 @@ const PAPER_QUESTIONS = {
       skillKey: 'features_2',
       blankReasonId: 'p1q1b_blank',
       fixRule:
-        'Write 2 crisp sentences only: name a second distinct feature [1m], then add specific detail [1m].',
+        'Write 1–2 crisp sentences (~25 words): state a second distinct feature [1m], comma, plus one specific detail [1m].',
       rescueFixRule:
-        'Aim for 2/2 fast: Sentence 1 = name a second different feature [1m]. Sentence 2 = add one specific fact [1m].',
+        'Aim for 2/2 fast: name a second different feature [1m], comma, plus one specific fact [1m].',
       reasons: [
         {
           id: 'p1q1b_t1',
           cat: 'T',
-          label: 'Named a feature, but didn’t add a 2nd sentence with specific supporting detail',
+          label: 'Named a feature, but didn’t add a specific supporting detail (fact, comma, supported fact)',
         },
         {
           id: 'p1q1b_k1',
@@ -487,7 +487,7 @@ const PAPER_QUESTIONS = {
         {
           id: 'p1q1b_p1',
           cat: 'P',
-          label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
+          label: 'Wrote a full paragraph instead of 1–2 crisp sentences (wasted time)',
         },
         {
           id: 'p1q1b_blank',
@@ -978,14 +978,14 @@ const PAPER_QUESTIONS = {
       skillKey: 'features_2',
       blankReasonId: 'p2bq1a_blank',
       fixRule:
-        'Write 2 crisp sentences only: name one clear feature [1m], then add one specific historical detail [1m].',
+        'Write 1–2 crisp sentences (~25 words): state one clear feature [1m], comma, plus one specific historical detail [1m].',
       rescueFixRule:
-        'Aim for 2/2 fast: Sentence 1 = name one clear feature [1m]. Sentence 2 = add one exact detail [1m].',
+        'Aim for 2/2 fast: name one clear feature [1m], comma, plus one exact detail [1m].',
       reasons: [
         {
           id: 'p2bq1a_t1',
           cat: 'T',
-          label: 'Named a feature, but didn’t add a 2nd sentence with specific supporting detail',
+          label: 'Named a feature, but didn’t add a specific supporting detail (fact, comma, supported fact)',
         },
         {
           id: 'p2bq1a_k1',
@@ -995,7 +995,7 @@ const PAPER_QUESTIONS = {
         {
           id: 'p2bq1a_p1',
           cat: 'P',
-          label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
+          label: 'Wrote a full paragraph instead of 1–2 crisp sentences (wasted time)',
         },
         {
           id: 'p2bq1a_blank',
@@ -1014,14 +1014,14 @@ const PAPER_QUESTIONS = {
       skillKey: 'features_2',
       blankReasonId: 'p2bq1b_blank',
       fixRule:
-        'Write 2 crisp sentences only: name a second distinct feature [1m], then add specific detail [1m].',
+        'Write 1–2 crisp sentences (~25 words): state a second distinct feature [1m], comma, plus one specific detail [1m].',
       rescueFixRule:
-        'Aim for 2/2 fast: Sentence 1 = name a second different feature [1m]. Sentence 2 = add one exact detail [1m].',
+        'Aim for 2/2 fast: name a second different feature [1m], comma, plus one exact detail [1m].',
       reasons: [
         {
           id: 'p2bq1b_t1',
           cat: 'T',
-          label: 'Named a feature, but didn’t add a 2nd sentence with specific supporting detail',
+          label: 'Named a feature, but didn’t add a specific supporting detail (fact, comma, supported fact)',
         },
         {
           id: 'p2bq1b_k1',
@@ -1031,7 +1031,7 @@ const PAPER_QUESTIONS = {
         {
           id: 'p2bq1b_p1',
           cat: 'P',
-          label: 'Wrote a full paragraph instead of 2 crisp sentences (wasted time)',
+          label: 'Wrote a full paragraph instead of 1–2 crisp sentences (wasted time)',
         },
         {
           id: 'p2bq1b_blank',
@@ -1579,7 +1579,8 @@ function saveState() {
 }
 
 function applyUrlOverrides(st, urlParams) {
-  if (!urlParams) return;
+  const explicitMpSlots = new Set();
+  if (!urlParams) return explicitMpSlots;
   ['p1', 'p2b', 'p2p', 'p3'].forEach((slot) => {
     const val = urlParams.get(slot);
     if (val) {
@@ -1588,7 +1589,9 @@ function applyUrlOverrides(st, urlParams) {
     }
     const mpVal = urlParams.get(`mp_${slot}`);
     if (mpVal !== null) {
-      st.selectedMockPapers[slot] = mpVal.trim();
+      const trimmed = mpVal.trim();
+      st.selectedMockPapers[slot] = trimmed;
+      if (trimmed) explicitMpSlots.add(slot);
     }
   });
   const papersParam = urlParams.get('papers');
@@ -1606,6 +1609,7 @@ function applyUrlOverrides(st, urlParams) {
   if (!Object.values(st.satPapers).some(Boolean)) {
     st.satPapers.p1 = true;
   }
+  return explicitMpSlots;
 }
 
 async function fetchSpec(specFile) {
@@ -3987,6 +3991,14 @@ function renderActivePaperQuestionsHTML(st) {
   const nextSlot = curIdx !== -1 && curIdx + 1 < satSlots.length ? satSlots[curIdx + 1] : null;
   const nextMeta = nextSlot ? PAPER_META[nextSlot] : null;
 
+  const bookBannerHtml =
+    selectedMockPaperObj && String(selectedPreset).startsWith('kdp_book_')
+      ? `<div class="mrs-book-banner" style="display:flex;align-items:center;gap:10px;padding:10px 14px;margin:0 0 12px;border:1.5px solid #1e3a8a;border-left:4px solid #d9a441;border-radius:8px;background:#f8fafc;color:#0f172a;font-size:0.84rem;line-height:1.4;">
+          <i class="fa-solid fa-book-open" style="color:#1e3a8a;font-size:1rem;flex-shrink:0;"></i>
+          <div><b>HistoryStep Revision Book loaded (${esc(selectedMockPaperObj.bookPages || 'Unseen Practice Paper')})</b> &mdash; all questions below are pre-filled. Copy your marks from ${esc(selectedMockPaperObj.selfMarkPage || 'your self-mark table')} (toggle Q5 or Q6 for your chosen essay) to generate tailored feedback and a personalised revision plan.</div>
+        </div>`
+      : '';
+
   return `
     <div class="mrs-card-head">
       <div>
@@ -3995,6 +4007,7 @@ function renderActivePaperQuestionsHTML(st) {
       </div>
     </div>
     ${presetBarHtml}
+    ${bookBannerHtml}
     <div class="mrs-q-list">${rowsHtml}</div>
     ${
       nextSlot && nextMeta
@@ -5060,19 +5073,40 @@ export async function renderMockReviewStudio(mountId = 'ehub-review-mount', opti
   if (!root) return;
 
   activeState = loadSavedState();
+  const prevSelectedMockPapers = { ...(activeState.selectedMockPapers || {}) };
   const urlParams =
     options.urlParams ||
     (typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null);
-  applyUrlOverrides(activeState, urlParams);
+  const explicitMpSlots = applyUrlOverrides(activeState, urlParams);
+  if (explicitMpSlots.size > 0) {
+    activeTabPaper = ['p1', 'p2b', 'p2p', 'p3'].find((s) => explicitMpSlots.has(s)) || activeTabPaper;
+  }
 
   root.innerHTML = `<div class="mrs-card" style="text-align:center;padding:28px;color:#475569;font-weight:700;">Loading Edexcel 1HI0 Specifications…</div>`;
   await ensureSelectedSpecsLoaded(activeState);
 
   ['p1', 'p2b', 'p2p', 'p3'].forEach((slot) => {
     const mpId = activeState.selectedMockPapers?.[slot];
+    const prevMpId = prevSelectedMockPapers[slot] || '';
+    const wasExplicit = explicitMpSlots.has(slot);
     if (mpId) {
       const anyPicked = (PAPER_QUESTIONS[slot] || []).some((q) => activeState.responses[q.id]?.questionId);
-      if (!anyPicked) {
+      if (!anyPicked || (wasExplicit && prevMpId !== mpId)) {
+        if (wasExplicit && prevMpId && prevMpId !== mpId) {
+          (PAPER_QUESTIONS[slot] || []).forEach((q) => {
+            const cur = activeState.responses[q.id] || {};
+            activeState.responses[q.id] = {
+              ...cur,
+              score: null,
+              spagScore: null,
+              reasons: [],
+              spagReasons: [],
+              notAttempted: false,
+              note: '',
+              choice: '',
+            };
+          });
+        }
         applyMockPaperPresetToSlot(activeState, slot, mpId);
       }
     }
