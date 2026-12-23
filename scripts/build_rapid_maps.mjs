@@ -239,6 +239,12 @@ function applyTtsPronunciations(text = '') {
     .replace(/\b3,500\b/g, 'three thousand five hundred')
     .replace(/\bV1\b/g, 'V one')
     .replace(/\bV2\b/g, 'V two')
+    // Paper 2 Spain and the 'New World' confirmed Wave 0 & Wave 3 overrides
+    .replace(/\bTordesillas\b/g, 'Tor-de-see-yas')
+    .replace(/\bLa\s+Noche\s+Triste\b/gi, 'La Noh-chay Trees-tay')
+    .replace(/\bmit[’']a\b/gi, 'mee-tah')
+    .replace(/\bTumbes\b/g, 'Toom-bez')
+    .replace(/\bcochineal\b/gi, 'cotch-in-eel')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }

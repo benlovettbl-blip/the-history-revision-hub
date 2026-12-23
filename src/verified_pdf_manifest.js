@@ -2266,6 +2266,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/spain_new_world/spain_new_world_lesson_12_workbook.pdf",
   "/pdfs/spain_new_world/spain_new_world_lesson_13_workbook.pdf",
   "/pdfs/spain_new_world/spain_new_world_lesson_14_workbook.pdf",
+  "/pdfs/spain_new_world_1min_revision_cards.pdf",
+  "/pdfs/spain_new_world_1min_revision_pack.pdf",
   "/pdfs/spain_new_world_mastery_pack_FULL.pdf",
   "/pdfs/spain_new_world_pupil_workbook.pdf",
   "/pdfs/spain_new_world_pupil_workbook_KT1.pdf",

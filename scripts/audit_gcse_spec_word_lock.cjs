@@ -91,6 +91,8 @@ function normalizeTextForMatch(raw) {
     .replace(/[\u2018\u2019']/g, "'")
     .replace(/\b(\w+)'s\b/gi, '$1') // strip singular possessive ("Koch's" -> "Koch", "King's" -> "King")
     .replace(/\b(\w+s)'\b/gi, '$1') // strip plural possessive ("Scots'" -> "Scots")
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '') // fold diacritics so "Cortés" matches spec "Cortes"
     .toLowerCase()
     .replace(/[^a-z0-9\s-]/g, ' ')
     .replace(/\s+/g, ' ')

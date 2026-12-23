@@ -15,7 +15,7 @@
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'spain_new_world', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
@@ -23,6 +23,7 @@ export const RAPID_MAP_COUNTS = {
   eee: 12,
   gcse_cold_war: 12,
   american_west: 12,
+  spain_new_world: 14,
   anglo_saxon_norman: 12,
   richard_and_john: 12,
   henry_viii_ministers: 12,
@@ -40,6 +41,7 @@ export const RAPID_REVISION_PACK_PDFS = {
   eee: '/pdfs/eee_1min_revision_pack.pdf',
   gcse_cold_war: '/pdfs/gcse_cold_war_1min_revision_pack.pdf',
   american_west: '/pdfs/american_west_1min_revision_pack.pdf',
+  spain_new_world: '/pdfs/spain_new_world_1min_revision_pack.pdf',
   anglo_saxon_norman: '/pdfs/anglo_saxon_norman_1min_revision_pack.pdf',
   richard_and_john: '/pdfs/richard_and_john_1min_revision_pack.pdf',
   henry_viii_ministers: '/pdfs/henry_viii_ministers_1min_revision_pack.pdf',
@@ -57,6 +59,7 @@ export const RAPID_REVISION_CARDS_PDFS = {
   eee: '/pdfs/eee_1min_revision_cards.pdf',
   gcse_cold_war: '/pdfs/gcse_cold_war_1min_revision_cards.pdf',
   american_west: '/pdfs/american_west_1min_revision_cards.pdf',
+  spain_new_world: '/pdfs/spain_new_world_1min_revision_cards.pdf',
   anglo_saxon_norman: '/pdfs/anglo_saxon_norman_1min_revision_cards.pdf',
   richard_and_john: '/pdfs/richard_and_john_1min_revision_cards.pdf',
   henry_viii_ministers: '/pdfs/henry_viii_ministers_1min_revision_cards.pdf',

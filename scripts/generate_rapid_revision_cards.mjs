@@ -109,6 +109,19 @@ const UNIT_CARD_META = {
       'KT 3': 'Later Developments in the West, c1876–\u206095',
     },
   },
+  spain_new_world: {
+    slug: 'gcse-spain-new-world-1490-1555',
+    shortTitle: 'Spain & the ‘New World’',
+    coverImage: '/images/spain_new_world/unit_cover_spain_new_world.jpg',
+    coverCaption: 'Reconstruction view of Tenochtitlan across Lake Texcoco before 1521 (Thomas Kole, Wikimedia Commons, CC BY 4.0)',
+    accentHex: '#9a3412',
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': 'Spain Reaches the Americas, c1490–\u20601512',
+      'KT 2': 'The Conquistadors, 1513–\u2060c1528',
+      'KT 3': 'The Spanish Empire, c1528–\u2060c1555',
+    },
+  },
   anglo_saxon_norman: {
     slug: 'anglo-saxon-norman-england',
     shortTitle: 'Anglo-Saxon & Norman England',
