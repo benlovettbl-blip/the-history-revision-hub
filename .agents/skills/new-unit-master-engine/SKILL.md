@@ -22,8 +22,10 @@ Activate this skill whenever creating, scaffolding, planning, or scoping a **bra
    - **If building a brand-new board (e.g. Eduqas, OCR B) or the first A-Level (KS5) unit:** pause and build the reusable Stage-0 foundation **once** before drafting Unit 1:
      - Deep Research + official examiner reports → add board/level rules (e.g. `alevel_stems`) to `data/calibration/examiner_memory_bank.json` and `src/engine/stage5_board_configs.js`.
      - Essay, extract, and historiography engine (plus KS5 home/navigation portal tab for A-Level).
+     - **A-Level Trio Lens & Budget:** Define KS5 Trio lenses (`causation`, `breadth_change`, `interpretation` / `significance`) where `OR ARGUE:` and `Going Deeper` contrast named historians/interpretations (`AO3`), with a roomier **`90–120s`** vertical Recap budget.
+     - **Canonical Route Lock:** Always register and read live unit slugs from `src/data/seo_routes.js` (e.g. `/alevel-.../`) so QR codes and YouTube links never drift to guessed short slugs.
      - Dedicated single canonical Textbook & Pupil Workbook print template for that stage.
-   - Once Unit 1's foundation is live, Units 2+ follow the standard 4-wave flow below.
+   - Once Unit 1's foundation is live, Units 2+ follow the standard 5-wave flow below.
 
 ---
 
@@ -129,11 +131,22 @@ Never jump straight to TTS or PDF compiles before prose and images are locked.
    - Sync media & PDFs: `npm run sync:audio:r2` and `npm run sync:pdfs:r2`.
 4. **Wave 4 — Registry Wiring, Completeness Gate & Batched Release:**
    - Wire all 12 registries in Section 3B, update `/schools/` counts (unit #76+), and run `node scripts/build_database.cjs`.
-   - **GCSE 1-Min Revision Trio (`rapid-revision-trio-engine/SKILL.md`):** Run `node scripts/audit_rapid_recap_quality.mjs --unit=<unit_id> --require-backs` + `audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-recaps` before TTS; complete all 7 wiring files, R2 sync (`--prefix=rapid_recap` + `sync:pdfs:r2`), and browser QA.
+   - **GCSE 1-Min Revision Trio (`rapid-revision-trio-engine/SKILL.md`):** Run `node scripts/audit_rapid_recap_quality.mjs --unit=<unit_id> --require-backs` + `audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-recaps` before TTS; lock **100% of audio re-renders & end-to-end listens strictly BEFORE `npm run build`**; complete all 7 wiring files, R2 sync (`--prefix=rapid_recap/<unit_id>` + `sync:pdfs:r2`), and browser QA.
    - Run final gates:
-     - `node scripts/audit_new_unit_completeness.cjs <unit_id>` *(must report `0` Tier 1 & `0` Tier 2 gaps)*
+     - `node scripts/audit_new_unit_completeness.cjs <unit_id>` *(must report `0` Tier 1, `0` Tier 2, and explicit Flagship Media scorecard)*
      - `node scripts/verify_unit_freshness.cjs <unit_id>`
      - `npm run audit:security` & `node scripts/verify_sanitization.cjs`
      - `npm run build`
    - Spot-check desktop + `390px` mobile + 1 neighbour surface in Chromium.
    - Commit locally at each clean milestone; batch `git push origin main` to save Cloudflare build minutes.
+5. **Wave 5 — Flagship Multimedia Pillars & Completion Scorecard (Never Skip Silently):**
+   - Before declaring any KS2, KS3, GCSE, IGCSE, or A-Level unit "completely finished", verify all **3 flagship multimedia pillars** surfaced in the `FM:` scorecard of `audit_new_unit_completeness.cjs <unit_id>` (either build them or log an explicit user decision to skip):
+     1. **Guided Source Tours & Unit Trailer** (`guided-source-tour-engine/SKILL.md` → `public/data/source_tours/<unit_id>.json` **with** `unitCoverTour` powering the Hero *"Unit Trailer · The Big Story"* button).
+     2. **Cinema Quick Stories** (`cinema-quick-story-engine/SKILL.md` → `public/data/quick_story_cinema/<unit_id>.json`, powers `2-Min Stories` & links straight from the 1-Min Recap player).
+     3. **Unexpected Museum Objects** (`src/data/museum_v2/units/<unit_id>.js` + `src/data/unit_relics.js`, `npm run audit:museum-hypotheses`).
+
+> **Permanent Build-Order & Hygiene Guardrails:**
+> - **Canonical Slugs Only:** Read QR & YouTube funnel slugs verbatim from `src/data/seo_routes.js` — never guess short slugs.
+> - **Audio Barrier Before Build:** Never run `npm run build` in parallel with delta TTS re-renders; confirm all MP3 listens first so `dist/` bundles final word timings.
+> - **Diacritics & TTS Splits:** `audit_gcse_spec_word_lock.cjs` uses NFD diacritic folding (`Cortés` ↔ `Cortes`). Never use 2-letter hyphenated vowel splits (`-ih-`, `-ee-`, `Ee-`, `Ca-`) in `applyTtsPronunciations()`.
+> - **Back-Cover Legibility:** Always inspect `node scripts/check_overflows.cjs <unit_id> --strict` — catch any `< 7.5pt` textbook or Retrieval Companion back-cover text before marking print complete.

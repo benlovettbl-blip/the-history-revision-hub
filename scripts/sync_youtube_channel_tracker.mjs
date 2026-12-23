@@ -24,6 +24,7 @@ const EXPORTS_YT_DIR = path.join(ROOT, 'exports', 'youtube');
 const TRACKER_MD_PATH = path.join(EXPORTS_YT_DIR, 'CHANNEL_MASTER_TRACKER.md');
 const STATE_JSON_PATH = path.join(EXPORTS_YT_DIR, 'channel_master_state.json');
 const V4_RECEIPT_PATH = path.join(EXPORTS_YT_DIR, 'V4_SHORTS_UPLOAD_RECEIPT.json');
+const RAPID_MAPS_RECEIPT_PATH = path.join(EXPORTS_YT_DIR, 'RAPID_MAPS_UPLOAD_RECEIPT.json');
 
 function loadClientConfig() {
   if (!fs.existsSync(CLIENT_SECRET_PATH)) {
@@ -86,9 +87,11 @@ function fmtDur(sec) {
   return `${m}:${String(s).padStart(2, '0')}`;
 }
 
-function isShortVideo(v, v4IdSet) {
+function isShortVideo(v, v4IdSet, rapidMapIdSet = new Set()) {
   if (v4IdSet.has(v.id)) return true;
+  if (rapidMapIdSet.has(v.id)) return true;
   if (/#shorts\b/i.test(v.snippet?.title || '')) return true;
+  if (/2-Pass GCSE Rapid Map/i.test(v.snippet?.description || '')) return true;
   const durSec = parseIsoDurationSec(v.contentDetails?.duration);
   return durSec > 0 && durSec <= 62;
 }
@@ -234,12 +237,17 @@ async function main() {
     }
   }
 
-  // 4. Load V4 receipt, local files & previous snapshot
+  // 4. Load V4 & Rapid Map receipts, local files & previous snapshot
   const v4Receipt = fs.existsSync(V4_RECEIPT_PATH)
     ? JSON.parse(fs.readFileSync(V4_RECEIPT_PATH, 'utf8'))
     : { items: [] };
   const v4ById = new Map((v4Receipt.items || []).map((x) => [x.videoId, x]));
   const v4CatalogUploadedIds = new Set((v4Receipt.items || []).map((x) => x.id));
+
+  const rapidMapsReceipt = fs.existsSync(RAPID_MAPS_RECEIPT_PATH)
+    ? JSON.parse(fs.readFileSync(RAPID_MAPS_RECEIPT_PATH, 'utf8'))
+    : { items: [] };
+  const rapidMapById = new Map((rapidMapsReceipt.items || []).filter((x) => x && x.videoId).map((x) => [x.videoId, x]));
 
   const prevState = fs.existsSync(STATE_JSON_PATH)
     ? JSON.parse(fs.readFileSync(STATE_JSON_PATH, 'utf8'))
@@ -260,9 +268,9 @@ async function main() {
     ? publicVids.filter((v) => !prevPubSet.has(v.id)).map((v) => ({ id: v.id, title: v.snippet?.title }))
     : [];
 
-  // Shorts Runway calculation
-  const scheduledShorts = scheduledVids.filter((v) => isShortVideo(v, v4ById));
-  const scheduledLongs = scheduledVids.filter((v) => !isShortVideo(v, v4ById));
+  // Shorts Runway calculation (includes V4 Shorts + vertical 2-Pass Rapid Maps up to 180s)
+  const scheduledShorts = scheduledVids.filter((v) => isShortVideo(v, v4ById, rapidMapById));
+  const scheduledLongs = scheduledVids.filter((v) => !isShortVideo(v, v4ById, rapidMapById));
   const lastShortPublishAt = scheduledShorts.length
     ? scheduledShorts[scheduledShorts.length - 1].status.publishAt
     : null;
@@ -342,9 +350,11 @@ async function main() {
     const dt = (v.status?.publishAt || '').slice(0, 16).replace('T', ' ') + ' UTC';
     const typeLabel = v4ById.has(v.id)
       ? 'V4 Short (Chirp 3)'
-      : isShortVideo(v, v4ById)
-        ? 'Short'
-        : 'Gallery Story';
+      : rapidMapById.has(v.id) || /2-Pass GCSE Rapid Map/i.test(v.snippet?.description || '')
+        ? 'Rapid Map Short'
+        : isShortVideo(v, v4ById, rapidMapById)
+          ? 'Short'
+          : 'Gallery Story';
     const studio = `https://studio.youtube.com/video/${v.id}/edit`;
     return `| ${dt} | ${typeLabel} | [${v.id}](https://youtu.be/${v.id}) · [Studio](${studio}) | ${sanitizeMdCell(v.snippet?.title)} |`;
   });
@@ -356,7 +366,13 @@ async function main() {
     const pubDate = (v.snippet?.publishedAt || '').slice(0, 10);
     const ret = retentionByVid.get(v.id);
     const retStr = ret ? `${ret.avd}s (${ret.avp.toFixed(1)}%)` : 'pending';
-    const typeTag = v4ById.has(v.id) ? 'V4 Short' : isShortVideo(v, v4ById) ? 'Short' : 'Long-Form / Story';
+    const typeTag = v4ById.has(v.id)
+      ? 'V4 Short'
+      : rapidMapById.has(v.id) || /2-Pass GCSE Rapid Map/i.test(v.snippet?.description || '')
+        ? 'Rapid Map Short'
+        : isShortVideo(v, v4ById, rapidMapById)
+          ? 'Short'
+          : 'Long-Form / Story';
     return `| ${views} | ${likes} | ${retStr} | ${dur} | ${pubDate} | ${typeTag} | [${v.id}](https://youtu.be/${v.id}) | ${sanitizeMdCell(v.snippet?.title)} |`;
   });
 

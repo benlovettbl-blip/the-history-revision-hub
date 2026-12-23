@@ -423,11 +423,37 @@ async function main() {
     const hasRapidTrio = hasRapidRecapData && hasRapidCardBacks && hasRapidPackPdf && hasRapidCardsPdf;
     const hasCinema = exists(`public/data/quick_story_cinema/${unitId}.json`);
     const hasSourceTour = exists(`public/data/source_tours/${unitId}.json`);
+    const sourceTourDoc = hasSourceTour ? readJsonSafe(`public/data/source_tours/${unitId}.json`) : null;
+    const tourEntries = sourceTourDoc && sourceTourDoc.tours && typeof sourceTourDoc.tours === 'object'
+      ? (Array.isArray(sourceTourDoc.tours) ? sourceTourDoc.tours.map((t, i) => [String(t?.id || i), t]) : Object.entries(sourceTourDoc.tours))
+      : [];
+    const hasUnitTrailer = tourEntries.some(
+      ([k, t]) =>
+        /unit_cover|overture|trailer/i.test(String(k)) ||
+        (t && typeof t === 'object' && (t.isUnitCover || t.type === 'unit_cover' || /unit_cover|overture|trailer/i.test(String(t.id || t.kind || t.targetType || '')))),
+    );
     const hasMuseum = museumV2UnitFiles.has(unitId) || Boolean(relicCollections[unitId]);
     const hasStepInto = stepIntoByUnit.has(unitId);
     const hasOcrAtlas = exists(`public/data/ocr_atlas_tours/${unitId}.json`);
     const hasMasterTbReg = textbookRegUnitIds.has(unitId);
     const inSyncUnit = syncUnitSrc.includes(`'${unitId}'`);
+
+    const flagshipMissing = [];
+    if (profile !== 'ks1') {
+      if (isExam && !hasRapidTrio) flagshipMissing.push('1-Min Revision Trio (Recaps + Pack + A5 Cards)');
+      if (!hasCinema) flagshipMissing.push('Cinema Quick Stories (2-Min Stories)');
+      if (!hasSourceTour) flagshipMissing.push('Guided Source Tours + Unit Trailer');
+      else if (!hasUnitTrailer) flagshipMissing.push('Unit Trailer (unitCoverTour in source_tours JSON)');
+      if (!hasMuseum) flagshipMissing.push('Unexpected Museum Objects (museum_v2 / unit_relics)');
+    }
+    const fmLabel = profile === 'ks1'
+      ? '—'
+      : [
+          isExam ? (hasRapidTrio ? 'Trio✅' : hasRapidRecapData ? 'Trio◐' : 'Trio❌') : 'Trio—',
+          hasCinema ? 'Cin✅' : 'Cin❌',
+          hasSourceTour ? (hasUnitTrailer ? 'Tour+Tr✅' : 'Tour◐') : 'Tour❌',
+          hasMuseum ? 'Mus✅' : 'Mus❌',
+        ].join(' ');
 
     if (hasRapidTrio) tier3Active.push('1-Min Revision Trio (Player + Pack + A5 Cards)');
     else if (hasRapidRecapData) tier3Active.push('1-Min Recaps (Partial Trio)');
@@ -436,7 +462,7 @@ async function main() {
     if (hasCinema) tier3Active.push('Cinema Quick Story');
     else if (profile !== 'ks1') tier3NotYet.push('Cinema Quick Story');
 
-    if (hasSourceTour) tier3Active.push('Guided Source Tour');
+    if (hasSourceTour) tier3Active.push(hasUnitTrailer ? 'Guided Source Tour + Unit Trailer' : 'Guided Source Tour');
     else if (profile !== 'ks1') tier3NotYet.push('Guided Source Tour');
 
     if (hasMuseum) tier3Active.push('Unexpected Museum');
@@ -456,6 +482,8 @@ async function main() {
       frozen: Boolean(freezeInfo),
       freezeReason: freezeInfo?.reason || null,
       inSyncUnit,
+      fmLabel,
+      flagshipMissing,
       tier1Fails,
       tier2Warns,
       tier3Active,
@@ -483,6 +511,8 @@ async function main() {
   let frozenCount = 0;
   let failUnits = 0;
   let warnOnlyUnits = 0;
+  let flagshipFullUnits = 0;
+  let flagshipGapUnits = 0;
 
   for (const [groupName, items] of groups.entries()) {
     console.log(`\n### ${groupName} (${items.length} units)`);
@@ -502,11 +532,19 @@ async function main() {
         cleanCount++;
       }
 
+      if (r.profile !== 'ks1') {
+        if (r.flagshipMissing.length === 0) flagshipFullUnits++;
+        else flagshipGapUnits++;
+      }
+
       console.log(
-        `${badge} | ${r.unitId.padEnd(28)} | ${String(r.lessonsCount).padStart(2)}L | R2 Audio:${String(r.r2AudioCount).padStart(3)} | PDFs:${String(r.catalogPdfCount).padStart(2)} | T1:${r.tier1Fails.length} T2:${r.tier2Warns.length}`,
+        `${badge} | ${r.unitId.padEnd(28)} | ${String(r.lessonsCount).padStart(2)}L | R2 Audio:${String(r.r2AudioCount).padStart(3)} | PDFs:${String(r.catalogPdfCount).padStart(2)} | T1:${r.tier1Fails.length} T2:${r.tier2Warns.length} | FM: ${r.fmLabel}`,
       );
       for (const f of r.tier1Fails) console.log(`    [T1 FAIL] ${f}`);
       for (const w of r.tier2Warns) console.log(`    [T2 WARN] ${w}`);
+      if (!runAll && r.flagshipMissing.length > 0) {
+        for (const m of r.flagshipMissing) console.log(`    [FLAGSHIP MISSING] ${m}`);
+      }
     }
   }
 
@@ -517,6 +555,7 @@ async function main() {
   console.log(`  🔒 Classroom Frozen:      ${frozenCount} (${Object.keys(frozenUnits).join(', ')})`);
   console.log(`  ❌ Tier 1 Wiring Issues:  ${failUnits} units`);
   console.log(`  ⚠️  Tier 2 Pillar Gaps:   ${warnOnlyUnits} units`);
+  console.log(`  🎬 Flagship Media Full:   ${flagshipFullUnits} units | Missing >=1 pillar: ${flagshipGapUnits} units`);
   console.log('========================================================================');
 }
 

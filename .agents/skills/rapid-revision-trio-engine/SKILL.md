@@ -32,7 +32,7 @@ description: Canonical publishing standard, Paper 1/2/3 lens matrix, anti-boiler
 4. **Zero Boilerplate Ban:** Reject vague filler phrases in both `boostDetails` and `card_backs`:
    - *Banned:* `played a key/crucial/major/vital role`, `this was important because`, `changed society forever`, `had a huge impact`, `was very important`, `in conclusion`, `overall this shows`, `helped to change history`.
    - Every `detail` and `link` MUST name concrete historical people, dates, laws, institutions, figures, or causal mechanisms grounded verbatim in `data/<unitId>.json` and the unit's specification JSON.
-5. **TTS Number, Proper-Noun & Cover-Wrap Safety:** Test **natural British Chirp 3 pronunciation on pilots first** before adding overrides in `applyTtsPronunciations()` inside `scripts/build_rapid_maps.mjs` (never mutate displayed card text solely for TTS, and never use 2-letter `Ee-`/`-ee`/`Ca-` phonetic splits). Add overrides only for confirmed mispronunciations (e.g. `"Resolution 242"` → `"Resolution two four two"`, `"Gravelines"` → `"Grav-leen"`, `"CROATOAN"` → `"Croatoan"`, `"Secotan"` → `"Sek-o-tan"`, plus verified Paper 1 overrides). On 3-column cover `ktNames`, insert a word joiner `\u2060` after en-dashes (`1569–\u206088`) so 2-digit closing years never orphan onto a new line.
+5. **TTS Number, Proper-Noun, Diacritic & Cover-Wrap Safety:** Test **natural British Chirp 3 pronunciation on pilots first** before adding overrides in `applyTtsPronunciations()` inside `scripts/build_rapid_maps.mjs` (never mutate displayed card text solely for TTS, and never use 2-letter `Ee-`/`-ee`/`-ih-`/`Ca-` phonetic splits — e.g. `kotch-ih-neel` broke while `cotch-in-eel` worked cleanly). Add overrides only for confirmed mispronunciations (e.g. `"Resolution 242"` → `"Resolution two four two"`, `"Gravelines"` → `"Grav-leen"`, `"CROATOAN"` → `"Croatoan"`, `"Secotan"` → `"Sek-o-tan"`, `"Tordesillas"` → `"Tor-de-see-yas"`, `"La Noche Triste"` → `"La Noh-chay Trees-tay"`, `"mit’a"` → `"mee-tah"`, `"Tumbes"` → `"Toom-bez"`, `"cochineal"` → `"cotch-in-eel"`, plus verified Paper 1 overrides). Keep authentic accents in prose/recaps — `scripts/audit_gcse_spec_word_lock.cjs` applies NFD diacritic folding (`Cortés` ↔ `Cortes`). On 3-column cover `ktNames`, insert a word joiner `\u2060` after en-dashes (`1569–\u206088`) so 2-digit closing years never orphan onto a new line.
 
 ---
 
@@ -190,7 +190,9 @@ Both MUST exit `0` with `0` errors before spending TTS credits.
 4. Visually inspect cover, guide, Front, first Back, densest Back, and final/Bonus pages via `read_file`.
 
 ### Wave 4 — 7-File Wiring, R2 Sync, Browser QA & Scoped Push
-1. Register `<unitId>` across all **7 files**:
+1. **Always verify the canonical unit `slug` in `src/data/seo_routes.js`** (never guess short slugs like `spain-new-world` when the live route is `gcse-spain-new-world-1490-1555`) before generating PDFs or YouTube links.
+2. **Lock 100% of audio re-renders & end-to-end listens strictly BEFORE `npm run build`** so `dist/` bundles final aligned word timings on the first clean build.
+3. Register `<unitId>` across all **7 files**:
    1. `src/rapid_map_player.js` (`RAPID_MAP_UNITS`, `RAPID_MAP_COUNTS`, `RAPID_REVISION_PACK_PDFS`, `RAPID_REVISION_CARDS_PDFS`, and `getLensFooterLabels` if new lenses added)
    2. `src/data/unit_resources_catalog.js` (`rapidRevisionPack` + `rapidRevisionCards` using `PRINT_SPEC_A5_CARDS`)
    3. `src/engine/hero_launchpad.js` (check dynamic lookup vs hardcoded unit lists)
@@ -205,3 +207,4 @@ Both MUST exit `0` with `0` errors before spending TTS credits.
 4. Run `npm run audit:security` + `node scripts/verify_sanitization.cjs` (`0` issues).
 5. **Mandatory Final Pupil Walkthrough:** Before closing any build or polish pass, inspect every card's `Q`, `Spoken Q`, `3 Box Tags & Rendered Footers`, `Winner Pill`, `Verdict`, `Counter`, and `Card Backs` as a 15-year-old revising from them.
 6. **Commit ONLY your scoped files** via `git commit --only -m "..." -- <exact files>` (NEVER bare `git commit`) and push ONCE (`git push origin main`).
+7. **YouTube Shorts Runway:** `scripts/sync_youtube_channel_tracker.mjs` recognises vertical 2-Pass Rapid Maps (`<= 180s` or listed in `RAPID_MAPS_UPLOAD_RECEIPT.json`) automatically as `Rapid Map Short` so the Shorts Runway stays accurate across GCSE and future 90–120s A-Level units.
