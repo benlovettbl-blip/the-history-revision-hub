@@ -2140,6 +2140,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/richard_and_john/richard_and_john_lesson_11_workbook.pdf",
   "/pdfs/richard_and_john/richard_and_john_lesson_12_workbook.pdf",
   "/pdfs/richard_and_john/richard_and_john_source_bibliography.pdf",
+  "/pdfs/richard_and_john_1min_revision_cards.pdf",
+  "/pdfs/richard_and_john_1min_revision_pack.pdf",
   "/pdfs/richard_and_john_mastery_pack_FULL.pdf",
   "/pdfs/richard_and_john_pupil_workbook.pdf",
   "/pdfs/richard_and_john_pupil_workbook_KT1.pdf",

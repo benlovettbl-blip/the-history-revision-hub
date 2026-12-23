@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T03:58:58.206Z",
+  "updatedAt": "2026-12-23T04:26:55.734Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "24c2412c51c79d446695807a34b5d652b67be8d059f95cd786cb1c302244e1f4",
@@ -17138,6 +17138,20 @@
       "bytes": 2137369,
       "mtimeMs": 1797998296770,
       "uploadedAt": "2026-12-23T03:58:58.206Z"
+    },
+    "pdfs/richard_and_john_1min_revision_pack.pdf": {
+      "sha256": "c22026bc7b1f2fea32276382a1fee8f6ffbf461b877afdd7b7ee27d54e086993",
+      "md5": "1f82f5ed2467f575125de39738157624",
+      "bytes": 1854767,
+      "mtimeMs": 1797999991395,
+      "uploadedAt": "2026-12-23T04:26:55.626Z"
+    },
+    "pdfs/richard_and_john_1min_revision_cards.pdf": {
+      "sha256": "aa72a223c03c6ff82bf6a267dc42168b382b50a8b888ed0f6431e3cb1f321be1",
+      "md5": "161e4641f7193557cf16f2da607dafa6",
+      "bytes": 2335703,
+      "mtimeMs": 1797999997279,
+      "uploadedAt": "2026-12-23T04:26:55.734Z"
     }
   }
 }

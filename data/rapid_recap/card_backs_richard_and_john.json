@@ -1,0 +1,642 @@
+{
+  "unitId": "richard_and_john",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "200 barons & homage",
+          "detail": "Roughly **200 elite barons** and bishops held huge estates directly from the Crown, kneeling unarmed to swear **homage** for life.",
+          "link": "Personal oaths bound England’s richest lords directly to royal obedience."
+        },
+        {
+          "title": "40 days knight service",
+          "detail": "Under **knight service**, mounted warriors owed **40 unpaid combat days** yearly plus castle-guard duty at royal fortresses like Dover.",
+          "link": "Fixed military quotas supplied kings with armed cavalry without standing armies."
+        },
+        {
+          "title": "Villein labour service",
+          "detail": "Unfree peasant **villeins** owed two or three unpaid **week-work days** ploughing manor land, plus extra harvest boon-work days each summer.",
+          "link": "Forced village labour funded the armour and horses of noble warriors."
+        }
+      ],
+      [
+        {
+          "title": "Forfeiture of estates",
+          "detail": "Rebelling, ignoring a summons, or betraying a castle brought **forfeiture**, stripping every acre cleanly back to the **Crown**.",
+          "link": "Fear of total land loss deterred barons from hasty armed defiance."
+        },
+        {
+          "title": "Wardship & marriages",
+          "detail": "When a baron died, kings claimed **wardship** over underage heirs’ estates and sold **widows’ or heiresses’ marriages** for cash.",
+          "link": "Feudal controls filled royal coffers and rewarded loyal noble supporters."
+        },
+        {
+          "title": "Oath-breaking = treason",
+          "detail": "Breaking a **feudal oath** counted as **treason law** betrayal, letting monarchs reassign confiscated estates straight to trusted followers.",
+          "link": "Severe penalties held loyalty firm when kings used feudal rules fairly."
+        }
+      ],
+      [
+        {
+          "title": "Fifth of English land",
+          "detail": "Monasteries and cathedrals owned about a **fifth of England’s farmland**, turning bishops and abbots into mighty **feudal barons**.",
+          "link": "Vast landholding made Church leaders vital military and political pillars."
+        },
+        {
+          "title": "Clergy ran royal courts",
+          "detail": "Because laypeople rarely knew **Latin**, clergy like **Hubert Walter** staffed the treasury, royal chancery, and travelling law courts.",
+          "link": "Literate priests kept taxation and written writs running across every shire."
+        },
+        {
+          "title": "Ties to Pope in Rome",
+          "detail": "Although bishops owed land service to the English king, their highest spiritual obedience belonged directly to the **Pope in Rome**.",
+          "link": "Dual loyalty created dangerous conflict whenever Crown and Papacy clashed."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Defend, protect & judge",
+          "detail": "In return for taxes and courts, every king owed three duties: **defend the realm**, **protect the Church**, and judge honestly.",
+          "link": "Failing those duties gave barons moral justification to oppose royal abuse."
+        },
+        {
+          "title": "Holy chrism coronation",
+          "detail": "At **Westminster Abbey**, bishops rubbed sacred **holy chrism oil** onto the king’s head, chest, and palms before crowning him.",
+          "link": "Sacred anointing presented royal authority as ordained directly by God."
+        },
+        {
+          "title": "Threefold royal oath",
+          "detail": "Standing before nobles, each monarch swore a **threefold oath** to uphold **peace**, punish theft, and govern with mercy.",
+          "link": "Chroniclers judged kings harshly whenever cruelty broke their coronation promises."
+        }
+      ],
+      [
+        {
+          "title": "Eldest surviving son",
+          "detail": "When Henry II died at **Chinon (July 1189)**, thirty-one-year-old **Richard** stood as eldest surviving son with an unshakeable claim.",
+          "link": "Clean hereditary right prevented rival plots from stalling Richard’s accession."
+        },
+        {
+          "title": "Freed Eleanor (1189)",
+          "detail": "Richard freed **Eleanor of Aquitaine** from sixteen years’ house arrest, sending her to gather **baronial oaths** before September 1189.",
+          "link": "Swift family backing secured England before Richard even arrived from France."
+        },
+        {
+          "title": "Only 6 months in England",
+          "detail": "During a ten-year reign, **Richard** spent barely **six months in England**, joking he would sell London for cash.",
+          "link": "Victories abroad persuaded nobles to excuse his absence and heavy taxes."
+        }
+      ],
+      [
+        {
+          "title": "Rival Prince Arthur",
+          "detail": "After Richard died in **April 1199**, Anjou backed twelve-year-old **Prince Arthur of Brittany**, son of dead middle brother Geoffrey.",
+          "link": "A living rival claimant weakened John’s legitimacy across Continental lands."
+        },
+        {
+          "title": "Moody, petty & cruel",
+          "detail": "Clever and hard-working inside royal courts, **John** remained wildly **moody and suspicious**, nursing petty grudges against England’s most powerful earls.",
+          "link": "Corrosive character flaws alienated loyal nobles despite his administrative skill."
+        },
+        {
+          "title": "Arthur killed (Apr 1203)",
+          "detail": "Captured at **Mirebeau**, sixteen-year-old **Arthur vanished at Rouen**; chroniclers accused drunken John of stabbing him and using the Seine.",
+          "link": "Rumoured nephew-murder disgusted lords, fuelling defections before Normandy fell."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Hubert Walter (1193)",
+          "detail": "Appointed **Chief Justiciar in 1193**, Archbishop **Hubert Walter** managed writs, travelling judges, and taxes while King Richard fought overseas.",
+          "link": "Capable ministers kept government reliable without needing the king in England."
+        },
+        {
+          "title": "John rode 30 miles/day",
+          "detail": "After losing Normandy, **John** travelled relentlessly across shires at **30 miles daily**, personally sitting inside local law courts.",
+          "link": "Constant royal presence pleased knights yet left earls feeling closely policed."
+        },
+        {
+          "title": "New Chancery Rolls",
+          "detail": "John’s royal clerks copied every outgoing letter onto parchment **Chancery Rolls**, creating a sharp **paper trail** of daily commands.",
+          "link": "Tighter records exposed unpopular royal orders directly to suspicious barons."
+        }
+      ],
+      [
+        {
+          "title": "Royal demesne rents",
+          "detail": "Regular Crown income came from the **royal demesne**—farms, ports, castles, and **royal forests** guarded by fining forest courts.",
+          "link": "Peacetime rents funded daily rule before extraordinary war taxes hit."
+        },
+        {
+          "title": "Exchequer tally sticks",
+          "detail": "Each Easter and Michaelmas, sheriffs balanced county leather bags across Westminster’s **chequered cloth** using notched wooden **tally sticks**.",
+          "link": "Twice-yearly audits kept England’s tax collection remarkably sharp and disciplined."
+        },
+        {
+          "title": "Sold sheriffdom offices",
+          "detail": "Both kings replaced local gentry by selling **sheriffdoms** to **greedy foreign captains** who profited by squeezing shire villagers.",
+          "link": "Profit-seeking sheriffs turned routine tax collection into widespread local anger."
+        }
+      ],
+      [
+        {
+          "title": "11 brutal scutages",
+          "detail": "John demanded **eleven scutages** in sixteen years, charging barons **shield money** per knight’s fee even without overseas campaigns.",
+          "link": "Excessive scutages convinced nobles John ignored traditional feudal military limits."
+        },
+        {
+          "title": "Crushing feudal reliefs",
+          "detail": "Heirs paid **feudal reliefs** to inherit estates; King John pushed modest traditional sums into **crushing debts** across noble families.",
+          "link": "Trap-like inheritance debts bred desperate resistance among leading noble families."
+        },
+        {
+          "title": "1207 tax: £60,000",
+          "detail": "The **1207 Thirteenth** taxed every layman’s personal goods and income on oath, raising **£60,000** without launching a French invasion.",
+          "link": "Paying record taxes for domestic security poisoned trust across every class."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "9 in 10 lived rurally",
+          "detail": "Nine out of ten subjects lived in the **countryside**, waking inside smoky **timber cottages** shared with livestock during winter.",
+          "link": "Rural farming anchored everyday medieval survival across almost every shire."
+        },
+        {
+          "title": "Strip farming & fallow",
+          "detail": "Open fields held scattered **narrow strips** rotating winter wheat, spring barley, and resting **fallow land** to protect tired soil.",
+          "link": "Wet summers ruined harvests, trapping peasants close to hunger and pottage."
+        },
+        {
+          "title": "Manor mill & oven fees",
+          "detail": "Villeins paid lordly fees to grind flour at the **manor watermill**, bake in his **oven**, or graze pigs in woods.",
+          "link": "Manor fees tightened peasant poverty and encouraged flight toward chartered towns."
+        }
+      ],
+      [
+        {
+          "title": "Year-and-a-day freedom",
+          "detail": "Any unfree runaway villein living unclaimed inside a **chartered town** for a **year and a day** became legally free.",
+          "link": "Town freedom drew skilled labour and separated urban life from manors."
+        },
+        {
+          "title": "Guilds & wool exports",
+          "detail": "Merchant and craft **guilds** policed weights and wages while Flemish looms bought fine **Yorkshire wool** and Cotswold fleeces for silver.",
+          "link": "Booming wool trade flooded towns with silver coins and growing influence."
+        },
+        {
+          "title": "Royal charters sold",
+          "detail": "Both **Richard I and John** sold dozens of **town charters**, trading self-government rights for fast royal war revenue.",
+          "link": "Charters weakened greedy sheriffs and turned towns into proud economic engines."
+        }
+      ],
+      [
+        {
+          "title": "Crown wards & lenders",
+          "detail": "Around **4,000 Jews** lived as royal wards barred from guilds; Church rules gave them a vital **moneylending** role.",
+          "link": "Borrowing from lenders like Aaron of Lincoln bred bitter debtor hatred."
+        },
+        {
+          "title": "1189–90 pogroms (York)",
+          "detail": "Anti-Jewish riots hit Richard’s **1189 coronation** (30 killed); in **March 1190**, 150 died at York Castle before debt bonds burned.",
+          "link": "Crusading preaching mixed violently with indebted nobles erasing loan records."
+        },
+        {
+          "title": "1210: 66,000-mark tax",
+          "detail": "After 1194 **Exchequer archae** logged loans, John demanded a **66,000-mark Bristol tallage** in 1210, torturing one reluctant merchant.",
+          "link": "Taxing Jewish wealth without consent turned Crown protection into extortion."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Pilgrimage & holy war",
+          "detail": "The **concept of crusade** fused a devout **pilgrimage to Jerusalem** with a just holy war called directly by the Pope.",
+          "link": "Blending prayer with combat made killing feel spiritually heroic to knights."
+        },
+        {
+          "title": "Full crusade indulgence",
+          "detail": "Pope **Gregory VIII** offered a **full indulgence**, wiping away penance for past sins so dead crusaders hoped for Heaven.",
+          "link": "Spiritual rewards motivated thousands to risk long, deadly sea voyages."
+        },
+        {
+          "title": "1188 Saladin Tithe",
+          "detail": "Back in England, non-crusaders paid the steep **1188 Saladin Tithe**, surrendering **one-tenth** of personal goods and annual income for war.",
+          "link": "Heavy taxes turned pious excitement into grumbling across English shires."
+        }
+      ],
+      [
+        {
+          "title": "Archers & siege miners",
+          "detail": "Beyond noble earls marched the army’s true backbone: thousands of **English archers**, crossbowmen, carpenters, and skilled **siege miners**.",
+          "link": "Skilled common foot soldiers enabled Richard to breach stone fortresses."
+        },
+        {
+          "title": "100+ coastal ships",
+          "detail": "Tough sailors from **Dartmouth and Southampton** steered over **100 supply ships** hauling food, water, and siege timber east.",
+          "link": "Reliable sea fleets kept crusading armies fed across hostile coasts."
+        },
+        {
+          "title": "Women pilgrims & nurses",
+          "detail": "Women sailed east as devout **pilgrims**, water carriers, and licensed **camp laundresses** tending wounded soldiers through harsh marches and sieges.",
+          "link": "Cleanliness and care reduced disease inside crowded crusader military camps."
+        }
+      ],
+      [
+        {
+          "title": "Fear of Hell & salvation",
+          "detail": "In a society terrified of **Hell**, rescuing Christ’s empty tomb offered supreme Christian love and **priceless soul insurance**.",
+          "link": "Genuine religious devotion remained the strongest pull across every social rank."
+        },
+        {
+          "title": "Debt interest frozen",
+          "detail": "Crusader vows legally froze **interest on mortgaged debts**, while the **Church** promised to protect wives and manors at home.",
+          "link": "Earthly protections let indebted knights depart without risking family ruin."
+        },
+        {
+          "title": "Chinon law & Templars",
+          "detail": "Richard’s **Chinon laws** drowned killers overboard, while **Templars and Hospitallers** banked English silver and guided armies along Syria’s coast.",
+          "link": "Harsh discipline and military orders prevented mutiny before reaching Syria."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Hattin & 1187 fall",
+          "detail": "In **July 1187**, Muslim Sultan **Saladin** crushed the Christian army at the Horns of Hattin, seizing Jerusalem that October.",
+          "link": "Shocking defeat forced European rulers to launch the Third Crusade."
+        },
+        {
+          "title": "Cyprus & Berengaria",
+          "detail": "Richard conquered rich **Cyprus (May 1191)** for grain and wed **Berengaria of Navarre**, breaking his engagement to Philip’s sister.",
+          "link": "Humiliating France wrecked Christian unity before reaching Syrian walls."
+        },
+        {
+          "title": "Philip sailed home",
+          "detail": "After clashing over Guy of Lusignan and Duke Leopold’s torn banner, sickly **Philip II** sailed back home to **France** early.",
+          "link": "French withdrawal weakened crusader manpower and turned rivals into enemies."
+        }
+      ],
+      [
+        {
+          "title": "Acre fell (12 Jul 1191)",
+          "detail": "Paying stone-miners with Sicilian gold, Richard shattered Acre’s **Cursed Tower** until the Muslim garrison surrendered on **12 July 1191**.",
+          "link": "Taking Acre delivered a vital deep-water supply port along Syria’s coast."
+        },
+        {
+          "title": "2,700 prisoners killed",
+          "detail": "When ransom talks stalled outside Acre, Richard ordered **2,700 Muslim prisoners** executed in full view of **Saladin’s camp** nearby.",
+          "link": "Cold ruthlessness ended delays yet deepened bitter enemy determination."
+        },
+        {
+          "title": "Arsuf win (7 Sep 1191)",
+          "detail": "Marching in a tight **moving box** beside his coastal fleet, Richard unleashed cavalry at **Arsuf**, scattering Saladin’s attacking centre.",
+          "link": "Tactical genius secured Jaffa without destroying Saladin’s core army."
+        }
+      ],
+      [
+        {
+          "title": "Beit Nuba (12 miles out)",
+          "detail": "Twice—in **January and June 1192**—English troops stood at **Beit Nuba**, waiting just twelve miles outside Jerusalem’s golden domes.",
+          "link": "Stopping twice showed hard reality, not cowardice, forced Richard’s retreat."
+        },
+        {
+          "title": "Wells poisoned & rain",
+          "detail": "Saladin **poisoned wells**, burned pastures, and fortified city walls, while **freezing winter rain** rotted biscuits and rusted English armour.",
+          "link": "Severe shortages made a long inland summer siege deadly and unworkable."
+        },
+        {
+          "title": "Treaty of Jaffa (1192)",
+          "detail": "Signed on **2 September 1192**, the three-year **Treaty of Jaffa** kept coastal towns from Tyre to Jaffa with safe pilgrim entry.",
+          "link": "Compromise salvaged partial success while John threatened Normandy at home."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Avoided Marseille trap",
+          "detail": "Sailing from **Acre** in October 1192, Richard dodged Marseille because vengeful **King Philip II** waited there to ambush him.",
+          "link": "Hostile French ports pushed Richard onto far riskier northern routes."
+        },
+        {
+          "title": "Shipwreck near Aquileia",
+          "detail": "Storms lashed Richard’s ship across the **Adriatic Sea**, wrecking it near **Aquileia** and forcing an overland winter disguise.",
+          "link": "Travelling on foot through enemy territory exposed the disguised king."
+        },
+        {
+          "title": "Vienna capture (1192)",
+          "detail": "At **Erdberg inn** near Vienna, a servant spent eastern gold coins and showed royal gloves, triggering arrest (**21 December 1192**).",
+          "link": "Caretakers’ slips handed Richard straight to humiliated Duke Leopold."
+        }
+      ],
+      [
+        {
+          "title": "150,000 silver marks",
+          "detail": "Sold to **Emperor Henry VI** at Trifels, Richard faced a staggering **150,000-mark ransom** while Philip and John offered bribes.",
+          "link": "Rival bidding kept the price brutally high beyond normal royal funds."
+        },
+        {
+          "title": "Equal to £100,000 cash",
+          "detail": "Those silver marks equalled roughly **£100,000 English pounds**, topping twice the Crown’s entire normal **yearly revenue** from taxes and rents.",
+          "link": "Raising two years’ income simultaneously pushed medieval England to extremes."
+        },
+        {
+          "title": "200 noble hostages",
+          "detail": "Henry VI also demanded **200 English noble hostages** and forced proud Richard to hold England’s crown as an **imperial vassal**.",
+          "link": "Hostages guaranteed full payment while bruising Richard’s European prestige."
+        }
+      ],
+      [
+        {
+          "title": "25% tax on rent & goods",
+          "detail": "**Eleanor and Hubert Walter** ran four tax waves (1193–94), taking a **quarter (25%)** of free men’s rent and goods.",
+          "link": "Heavy universal taxation inflicted England’s sharpest financial squeeze since 1066."
+        },
+        {
+          "title": "Church silver & wool",
+          "detail": "Cathedrals melted silver chalices, **Rievaulx Abbey** gave its full wool clip, and tiny Jewish communities paid **5,000 marks** towards freedom.",
+          "link": "No institution escaped sacrifice, draining reserves before Norman wars resumed."
+        },
+        {
+          "title": "Freed 1194 (Sandwich)",
+          "detail": "Freed in **February 1194** with 60 hostages delivered, Richard landed at **Sandwich** on 13 March and forced Nottingham Castle’s surrender.",
+          "link": "Swift return crushed John’s revolt, yet Richard soon sailed back to France."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Philip wanted Seine",
+          "detail": "Capetian **King Philip II** felt boxed inside Paris by Plantagenet lands and aimed to conquer the wealthy **Seine Valley**.",
+          "link": "French royal ambition kept Normandy under relentless military pressure."
+        },
+        {
+          "title": "Treaty of Le Goulet",
+          "detail": "Facing empty coffers and rival Prince Arthur, John signed **Le Goulet** in May 1200, paying Philip **20,000 marks** relief.",
+          "link": "Buying uneasy peace looked weak beside Richard’s five fierce victories."
+        },
+        {
+          "title": "Isabella marriage (1200)",
+          "detail": "John’s rash marriage to **Isabella of Angoulême** breached feudal duty, handing **Philip II** a lawful excuse to invade Normandy.",
+          "link": "Combined with Arthur’s murder, diplomatic blunders triggered massive lord defections."
+        }
+      ],
+      [
+        {
+          "title": "£12,000 in 2 years",
+          "detail": "Pipe Rolls show **Chateau Gaillard** cost **£12,000** between 1196 and 1198—double England’s peacetime castle budget for an entire decade.",
+          "link": "Colossal spending built genius walls yet heavily strained English taxpayers."
+        },
+        {
+          "title": "300 ft above Seine",
+          "detail": "Towering **300 feet** over a limestone cliff bend, its **concentric baileys** and curved scalloped towers deflected catapult stones.",
+          "link": "Innovative stonework slowed siege engineers for six gruelling winter months."
+        },
+        {
+          "title": "Blocked path to Rouen",
+          "detail": "Linked with **river bridges** and sunken oak stakes, this cliff fortress blocked French warships sailing downstream toward capital **Rouen**.",
+          "link": "Holding the river bend protected all of northern Normandy from direct attack."
+        }
+      ],
+      [
+        {
+          "title": "Mistimed boat relief",
+          "detail": "John’s night relief sent **70 river boats** and knights, yet **mistimed tides** stranded William Marshal as Philip smashed ships.",
+          "link": "Poor coordination wasted John’s best chance to break the eight-month siege."
+        },
+        {
+          "title": "John left (Dec 1203)",
+          "detail": "Promising rescue that never came, John sailed back to **England** in December 1203, abandoning **Roger de Lacy’s** starving garrison.",
+          "link": "Deserting Normandy shattered local lords’ loyalty to the English king."
+        },
+        {
+          "title": "Fell 6 Mar 1204 (Rouen)",
+          "detail": "French climbers scaled a **chapel latrine chute** on 6 March 1204; **Rouen fell by June**, ending 138 years of union.",
+          "link": "Losing half his revenues forced John to squeeze England relentlessly after 1204."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Hubert died (July 1205)",
+          "detail": "After **Hubert Walter** died in July 1205, younger monks backed Reginald while John pressured older monks into **John de Gray**.",
+          "link": "Sending rival elections to Rome sparked John’s fiercest papal clash."
+        },
+        {
+          "title": "Innocent picked Langton",
+          "detail": "Rejecting both rivals in 1207, **Pope Innocent III** appointed respected English Paris scholar **Stephen Langton** as Archbishop of Canterbury.",
+          "link": "An independent archbishop threatened John’s control over Church wealth and law."
+        },
+        {
+          "title": "Monks expelled (1207)",
+          "detail": "Seeing Crown rights insulted by Rome, **King John** confiscated Canterbury’s estates and expelled its **monks** into foreign exile.",
+          "link": "Escalating defiance pushed Innocent III toward harsh spiritual punishment."
+        }
+      ],
+      [
+        {
+          "title": "Interdict (March 1208)",
+          "detail": "In **March 1208**, Innocent laid an **Interdict** shutting churches, halting Mass, weddings, and proper burials across everyday medieval life.",
+          "link": "Burying corpses in silent ditches terrified ordinary medieval families."
+        },
+        {
+          "title": "£100,000 Church seized",
+          "detail": "John struck back by confiscating bishops’ estates; **vacant bishoprics** poured roughly **£100,000** straight into his waiting royal treasury.",
+          "link": "Seized cash funded Irish and Welsh campaigns despite papal anger."
+        },
+        {
+          "title": "Excommunicated (1209)",
+          "detail": "Innocent personally **excommunicated John** in November 1209; only Bishop **Peter des Roches** stayed openly beside the isolated king.",
+          "link": "Spiritual isolation left John exposed when domestic and French plots grew."
+        }
+      ],
+      [
+        {
+          "title": "French invasion threat",
+          "detail": "By early **1213**, baronial murder plots met Innocent’s threat blessing **King Philip II** for a French crusade invading England.",
+          "link": "Combined threats forced John to move swiftly before invasion sailed."
+        },
+        {
+          "title": "Dover oath (15 May 1213)",
+          "detail": "At **Temple Ewell** near Dover, John knelt to envoy **Pandulf**, accepted Langton, and promised repayment of seized Church money.",
+          "link": "Public submission ended the Interdict and halted Philip’s invasion fleet."
+        },
+        {
+          "title": "1,000 marks yearly fief",
+          "detail": "John surrendered England and Ireland as **papal fiefs** for **1,000 marks** yearly, winning Innocent’s fierce legal protection afterwards.",
+          "link": "Papal overlordship shielded John when barons forced Magna Carta in 1215."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "20,000-mark heir fine",
+          "detail": "John squeezed heirs with arbitrary fines: charging **Geoffrey de Mandeville** 20,000 marks to marry and Stuteville **7,000 marks**.",
+          "link": "Crushing Crown debts turned loyal lords into desperate future rebels."
+        },
+        {
+          "title": "Braose starved (1210)",
+          "detail": "After former favourite **William de Braose** fell behind, John’s troops starved **Maud de Braose** and her son in dungeons.",
+          "link": "Ruin without peer trial terrified noble households across England."
+        },
+        {
+          "title": "Plot of 1212 exposed",
+          "detail": "In **August 1212**, secret letters exposed **Robert FitzWalter** and Eustace de Vesci plotting to murder John during Welsh fighting.",
+          "link": "Hanged Welsh hostages and fleeing plotters revealed deep early treason."
+        }
+      ],
+      [
+        {
+          "title": "£40,000 pincer plan",
+          "detail": "Across 1213–14, John poured roughly **£40,000** into a pincer plan: John attacked Poitou while **Otto IV** marched north.",
+          "link": "Massive spending demanded victory to justify years of harsh taxation."
+        },
+        {
+          "title": "Bouvines (27 Jul 1214)",
+          "detail": "Poitevins deserted John, and **Philip II** crushed Otto’s allied army at **Bouvines (27 July 1214)**, ending Norman hopes.",
+          "link": "Ten years of taxes bought nothing, shattering fear of John overnight."
+        },
+        {
+          "title": "3-mark scutage demand",
+          "detail": "Returning defeated in **October 1214**, John demanded a **three-mark scutage**, provoking northern and eastern barons into open tax strike.",
+          "link": "Demanding cash after defeat drove moderates straight into open revolt."
+        }
+      ],
+      [
+        {
+          "title": "Renounced homage (May)",
+          "detail": "After John took a March 1215 crusader vow, the **Army of God** formally renounced **feudal homage** on 5 May 1215.",
+          "link": "Formal defiance turned tax protests into full civil war."
+        },
+        {
+          "title": "Northampton & Lincoln",
+          "detail": "Lacking heavy siege engines, rebel knights stalled two weeks outside **Northampton**, then shifted east to capture **Lincoln** easily.",
+          "link": "Slow starts left the rebellion needing a decisive wealthy prize."
+        },
+        {
+          "title": "London seized (17 May)",
+          "detail": "Sympathetic citizens opened **Aldgate** on **17 May 1215**, handing rebels England’s wealthiest port and inspiring Worcester and Exeter.",
+          "link": "Losing London emptied John’s leverage and forced Runnymede talks."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Runnymede (15 Jun 1215)",
+          "detail": "Guided by **Stephen Langton** and veteran William Marshal, John affixed his Great Seal at **Runnymede** on 15 June 1215.",
+          "link": "Temporary peace bought breathing room without healing deep mutual hatred."
+        },
+        {
+          "title": "Barons sought hard caps",
+          "detail": "Rebel barons sought binding **written limits** stopping extortionate scutages, arbitrary arrests, and **greedy foreign sheriffs** ruling English shires.",
+          "link": "Simple oaths failed earlier, so barons insisted on enforceable royal law."
+        },
+        {
+          "title": "John asked Rome to void",
+          "detail": "Sealing solely to regain **London**, John secretly dispatched fast riders begging **Pope Innocent III** to cancel the charter.",
+          "link": "Bad faith doomed Runnymede’s fragile truce inside nine short weeks."
+        }
+      ],
+      [
+        {
+          "title": "Clauses 1, 2 & 12 caps",
+          "detail": "Clause 1 protected the Church, **Clause 2** capped inheritance reliefs at **£100**, and Clause 12 required counsel for scutage.",
+          "link": "Financial caps struck straight at John’s most hated revenue tricks."
+        },
+        {
+          "title": "Clauses 39 & 40 justice",
+          "detail": "No freeman could face jail without **lawful peer trial**, nor buy delayed justice; unfree peasant **villeins** remained completely excluded.",
+          "link": "Fair justice mainly shielded property-owners rather than ordinary village labourers."
+        },
+        {
+          "title": "Clause 61: 25 barons",
+          "detail": "**Clause 61** empowered **twenty-five barons** to seize royal castles if John broke any promise written inside Magna Carta.",
+          "link": "Making subjects police their king ensured John never accepted it."
+        }
+      ],
+      [
+        {
+          "title": "Pope annulled (Aug 1215)",
+          "detail": "When rebels kept London, **Pope Innocent III** annulled Magna Carta in late August 1215, sparking the **First Barons’ War**.",
+          "link": "Papal annulment freed John to unleash hired Flemish mercenary armies."
+        },
+        {
+          "title": "Rochester fell (30 Nov)",
+          "detail": "John’s sappers burned **40 fat bacon pigs** under Rochester’s keep, collapsing half the stone tower on **30 November 1215**.",
+          "link": "Mercenary raids north to Berwick terrified cornered rebel barons."
+        },
+        {
+          "title": "Louis landed (May 1216)",
+          "detail": "Invited to take the crown, **Prince Louis** landed on **21 May 1216**, winning London, Scottish homage, and two-thirds of earls.",
+          "link": "Only Dover, Windsor, and Lincoln kept France off England’s throne."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Wash lost treasure (Oct)",
+          "detail": "On **11 October 1216**, John’s baggage train carrying **royal treasures** and chapel plate sank inside tidal Wash quicksand.",
+          "link": "Losing royal silver weakened John’s failing autumn military campaign."
+        },
+        {
+          "title": "Died Newark (18–19 Oct)",
+          "detail": "Struck by fierce dysentery, forty-nine-year-old **King John** died at **Newark Castle** during a midnight storm on 18–19 October 1216.",
+          "link": "John’s death immediately removed the tyrant rebels hated most."
+        },
+        {
+          "title": "9-year-old Henry III",
+          "detail": "Succession fell to blameless **nine-year-old Henry III**, even while French **Prince Louis** held Westminster Abbey and rich eastern towns.",
+          "link": "Few rebels felt personal hatred toward an innocent English child."
+        }
+      ],
+      [
+        {
+          "title": "Gloucester (28 Oct 1216)",
+          "detail": "Loyalists rushed west to **Gloucester Abbey**, crowning Henry with Isabella’s plain golden circlet beside **Papal Legate Guala** on 28 October.",
+          "link": "Renewed papal homage tied Catholic Europe behind the boy-king."
+        },
+        {
+          "title": "Marshal made Protector",
+          "detail": "Nearly seventy years old, respected tournament hero **William Marshal** accepted office as **Protector**, uniting loyalist knights and moderates.",
+          "link": "Seasoned leadership calmed noble fears about defending a child’s throne."
+        },
+        {
+          "title": "Bristol reissue (1216)",
+          "detail": "At **Bristol** in November 1216, Marshal reissued **Magna Carta**, cutting rebellious Clause 61 while keeping fair Clause 39 protections.",
+          "link": "Promising lawful English rule drained support from Prince Louis’s camp."
+        }
+      ],
+      [
+        {
+          "title": "Guala’s white crosses",
+          "detail": "Legate Guala branded war against Prince Louis a **papal crusade**, pinning **white crosses** onto Henry III’s royalist soldiers.",
+          "link": "Religious backing plus French arrogance pulled wavering English earls home."
+        },
+        {
+          "title": "Nicola held Lincoln",
+          "detail": "Royalist castellan **Nicola de la Haye** defended **Lincoln Castle** stubbornly through winter, guarding crucial eastern supply links for Marshal.",
+          "link": "Holding Lincoln bought Marshal vital time before spring relief arrived."
+        },
+        {
+          "title": "1217 Lincoln & Sandwich",
+          "detail": "Marshal relieved **Lincoln** in May 1217, before Hubert de Burgh’s naval victory off **Sandwich** cut off French reinforcements.",
+          "link": "Twin victories forced Prince Louis out, securing Henry III’s crown."
+        }
+      ]
+    ]
+  }
+}

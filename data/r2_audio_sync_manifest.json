@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T03:58:57.466Z",
+  "updatedAt": "2026-12-23T04:26:55.033Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273772,6 +273772,90 @@
       "bytes": 907053,
       "mtimeMs": 1797998228872,
       "uploadedAt": "2026-12-23T03:58:57.466Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_10.mp3": {
+      "sha256": "0824bd37953a3c8f84d860356f6ade9efe15a1cef291e2e362af4b96f0123d8c",
+      "md5": "ae33a033a01e96d06dd7c666dc8ab253",
+      "bytes": 1155501,
+      "mtimeMs": 1797999684672,
+      "uploadedAt": "2026-12-23T04:26:54.956Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_2.mp3": {
+      "sha256": "fad9ba88aa0c0c078e06a5384f98c7a5c33a62d1c259c237cbb95a75ff650891",
+      "md5": "4b7517c1f4c7a6c94c3523976bee3f28",
+      "bytes": 1033389,
+      "mtimeMs": 1797998826340,
+      "uploadedAt": "2026-12-23T04:26:54.957Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_3.mp3": {
+      "sha256": "4b5143418e74fad616a1d0018634594b54cf3a81d4c1ec900e7f3a5ea6773421",
+      "md5": "c1f37084a90b3fc31e8107be300e7c16",
+      "bytes": 1101357,
+      "mtimeMs": 1797998928958,
+      "uploadedAt": "2026-12-23T04:26:54.957Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_7.mp3": {
+      "sha256": "8904c8f1bf354e4d7b6a5357f7a5ccfc09eb705644abda1f133ec002efa8ca50",
+      "md5": "52c9fa0b76d76d1508d474fd596d2ec5",
+      "bytes": 1154349,
+      "mtimeMs": 1797999349744,
+      "uploadedAt": "2026-12-23T04:26:54.968Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_4.mp3": {
+      "sha256": "b4d052bf01daabfa4e715a398cf0c9ab8e58d261e037cea11daae473eea0ea21",
+      "md5": "378dd4ab20b35ccec673ad59daa12280",
+      "bytes": 1049133,
+      "mtimeMs": 1797999033189,
+      "uploadedAt": "2026-12-23T04:26:54.971Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_1.mp3": {
+      "sha256": "03fcd38c502464262fc7957014ebbeae23c52b1c5f4b3480e17a48be5283bd50",
+      "md5": "4ed2b97e2bd3a5cfd3f01c08022cc2bc",
+      "bytes": 965421,
+      "mtimeMs": 1797998728587,
+      "uploadedAt": "2026-12-23T04:26:54.975Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_5.mp3": {
+      "sha256": "0fed350dcd64ababead1352850de5a8212f683aa0a9842f50bbe4caf77c8961e",
+      "md5": "5b01b45c836209efa32ecf9fef9ef7dc",
+      "bytes": 1046829,
+      "mtimeMs": 1797999134273,
+      "uploadedAt": "2026-12-23T04:26:54.978Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_12.mp3": {
+      "sha256": "c9074f7574d4b561d5ead262c347af6565185430a76f06430a3af2e7ec96214e",
+      "md5": "e98b789199317156f97ea5ebf48f9565",
+      "bytes": 1039533,
+      "mtimeMs": 1797999898915,
+      "uploadedAt": "2026-12-23T04:26:55.016Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_11.mp3": {
+      "sha256": "65daa93c4fb215ee5f82c365b7f39c1491594a13f9b0d08c6ea63c8fb1fb544a",
+      "md5": "dcbeff32a5adabd069da2131d78ee8a2",
+      "bytes": 1077933,
+      "mtimeMs": 1797999793503,
+      "uploadedAt": "2026-12-23T04:26:55.016Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_9.mp3": {
+      "sha256": "f4bd07b2d9e15410acd50de0f18bd5dafda0f2d4c4523882d8f1056562303860",
+      "md5": "d556b26493f61f2af4dfee9a76939e04",
+      "bytes": 1097901,
+      "mtimeMs": 1797999568463,
+      "uploadedAt": "2026-12-23T04:26:55.017Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_8.mp3": {
+      "sha256": "d646944bd39f920e2fdf5048e041fecf6e955facf3d4e649d2c7bc8f6b93d6b4",
+      "md5": "b65cb00a7da76628eceac420b35cda7c",
+      "bytes": 1149741,
+      "mtimeMs": 1797999458597,
+      "uploadedAt": "2026-12-23T04:26:55.020Z"
+    },
+    "audio/rapid_recap/richard_and_john/rapid_map_lesson_6.mp3": {
+      "sha256": "ba41d8a917955c9e5edd63307655fe552d68f366b5c933d3447907cd5479deb3",
+      "md5": "b4df32a8306814e691cd1f8a0e7816d1",
+      "bytes": 1072941,
+      "mtimeMs": 1797999236786,
+      "uploadedAt": "2026-12-23T04:26:55.032Z"
     }
   }
 }

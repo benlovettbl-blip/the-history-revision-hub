@@ -122,6 +122,19 @@ const UNIT_CARD_META = {
       'KT 3': 'Norman England, 1066–\u206088',
     },
   },
+  richard_and_john: {
+    slug: 'richard-and-john',
+    shortTitle: 'King Richard I & King John',
+    coverImage: '/images/richard_and_john/l10_banner_battle_of_bouvines_1214.jpg',
+    coverCaption: 'The Battle of Bouvines (27 July 1214), illuminated miniature by Loyset Liédet (c.1470, Bibliothèque de l’Arsenal Ms. 5090, Public Domain)',
+    accentHex: '#1b365d',
+    expectedPages: 14,
+    ktNames: {
+      'KT 1': 'Life & Government, 1189–\u20601216',
+      'KT 2': 'Involvements Overseas, 1189–\u20601204',
+      'KT 3': 'King John’s Downfall, 1205–\u206016',
+    },
+  },
 };
 
 function parseArgs(argv) {
