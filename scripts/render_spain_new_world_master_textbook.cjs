@@ -265,6 +265,8 @@ function baseCss() {
       flex-direction: column;
     }
     .a4-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
+    .a4-page:last-of-type .run-head,
+    .a4-page:last-of-type .run-foot { font-size: 7.5pt; }
     @media print {
       html, body { background: #ffffff; }
       .a4-page { margin: 0; box-shadow: none; }
@@ -622,16 +624,19 @@ function renderQuizBackCover(lessons, pageNum, totalPages, bookLabel, title) {
   const cards = buildQuizCards(lessons);
   const totalQs = cards.reduce((a, c) => a + c.qs.length, 0);
   const balanceCard = cards.length % 2 === 1
-    ? `<div class="q-card" style="background:var(--accent-tint); border-top-color:#0f172a; display:flex; flex-direction:column; justify-content:space-between;">
+    ? `<div class="q-card" style="background:var(--accent-tint); border-top-color:#0f172a; display:flex; flex-direction:column; justify-content:flex-start; gap:2.2mm;">
         <div>
-          <div class="q-card-head"><span>How to Revise With This Quiz</span><span>6 Anchor Dates</span></div>
-          <p style="font-family:var(--font-body); font-size:7.6pt; line-height:1.3; color:#1e293b; margin-bottom:2mm;"><strong>1.</strong> Cover the spreads and quiz a partner on one card for 3 minutes.<br/><strong>2.</strong> Circle any missed question and re-read its exact spread in this booklet.<br/><strong>3.</strong> Retest 48 hours later to lock dates, names, and empires into memory.</p>
+          <div class="q-card-head"><span>How to Revise With This Quiz</span><span>8 Anchor Dates</span></div>
+          <p style="font-family:var(--font-body); font-size:8.0pt; line-height:1.4; color:#1e293b; margin-bottom:1.5mm;"><strong>1.</strong> Cover the spreads and quiz a partner on one card for 3 minutes.<br/><strong>2.</strong> Circle any missed question and re-read its exact spread in this booklet.<br/><strong>3.</strong> Retest 48 hours later to lock dates, names, and empires into memory.</p>
         </div>
-        <div style="border-top:1px solid #fdba74; padding-top:1.5mm; font-family:var(--font-sans); font-size:7.5pt; line-height:1.35; color:var(--accent-dark);">
+        <div style="border-top:1px solid #fdba74; padding-top:1.8mm; font-family:var(--font-sans); font-size:7.6pt; line-height:1.45; color:var(--accent-dark);">
           <strong>1492</strong> Granada &amp; First Voyage &bull; <strong>1494</strong> Tordesillas<br/>
           <strong>1513</strong> Balboa Pacific &bull; <strong>1521</strong> Tenochtitlan Falls<br/>
           <strong>1532</strong> Cajamarca Ambush &bull; <strong>1542</strong> New Laws<br/>
           <strong>1545–46</strong> Potosí &amp; Zacatecas &bull; <strong>1548</strong> La Paz
+        </div>
+        <div style="border-top:1px dashed #cbd5e1; padding-top:1.6mm; font-family:var(--font-body); font-size:7.6pt; line-height:1.36; color:#334155;">
+          <strong>Tip:</strong> Trace each event as a chain—how did one decision, discovery, or crisis create the next?
         </div>
       </div>`
     : '';

@@ -37,6 +37,8 @@
       flex-direction: column;
     }
     .a4-page:last-of-type { page-break-after: avoid !important; break-after: avoid !important; }
+    .a4-page:last-of-type .run-head,
+    .a4-page:last-of-type .run-foot { font-size: 7.5pt; }
     @media print {
       html, body { background: #ffffff; }
       .a4-page { margin: 0; box-shadow: none; }

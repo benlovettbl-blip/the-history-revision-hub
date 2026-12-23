@@ -1067,9 +1067,9 @@ function styles(meta) {
   .ht-step, .ht-tier { display: flex; gap: 2.6mm; align-items: flex-start; }
   .ht-n { flex-shrink: 0; width: 6.6mm; height: 6.6mm; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 10pt; }
   .ht-tier > span { flex-shrink: 0; width: 9mm; font-size: 12pt; text-align: center; }
-  .ht b { font-size: calc(9.4pt * var(--bks)); color: #111827; }
-  .ht p { font-size: calc(8.8pt * var(--bks)); line-height: 1.38; color: #374151; margin-top: 0.4mm; }
-  .hon { border: 0.8pt solid var(--accent-mid); background: var(--accent-soft); border-radius: 1.6mm; padding: 3mm 4mm; margin-bottom: 4mm; font-size: calc(9pt * var(--bks)); line-height: 1.42; color: #1f2937; }
+  .ht b { font-size: max(7.8pt, calc(9.4pt * var(--bks))); color: #111827; }
+  .ht p { font-size: max(7.6pt, calc(8.8pt * var(--bks))); line-height: 1.38; color: #374151; margin-top: 0.4mm; }
+  .hon { border: 0.8pt solid var(--accent-mid); background: var(--accent-soft); border-radius: 1.6mm; padding: 3mm 4mm; margin-bottom: 4mm; font-size: max(7.6pt, calc(9pt * var(--bks))); line-height: 1.42; color: #1f2937; }
   .hon-h { font-family: 'Playfair Display', serif; font-weight: 800; font-size: 11pt; color: var(--accent); margin-bottom: 1.2mm; }
   .hon-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin-bottom: 1.2mm; }
   .pen { display: inline-block; width: 7mm; height: 1.8mm; border-radius: 1mm; vertical-align: middle; margin-right: 1.6mm; }
