@@ -914,6 +914,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/henry_viii_ministers_pupil_workbook_master.pdf",
   "/pdfs/henry_viii_ministers_pupil_workbook_master_markscheme.pdf",
   "/pdfs/henry_viii_ministers_retrieval_answer_key.pdf",
+  "/pdfs/henry_viii_ministers_1min_revision_cards.pdf",
+  "/pdfs/henry_viii_ministers_1min_revision_pack.pdf",
   "/pdfs/henry_viii_ministers_retrieval_companion.pdf",
   "/pdfs/henry_viii_ministers_scheme_of_work.pdf",
   "/pdfs/henry_viii_ministers_textbook.pdf",

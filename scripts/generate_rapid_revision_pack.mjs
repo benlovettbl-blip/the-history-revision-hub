@@ -135,6 +135,19 @@ const UNIT_PACK_META = {
       'KT 3': 'King John’s Downfall, 1205–\u206016',
     },
   },
+  henry_viii_ministers: {
+    slug: 'henry-viii-ministers',
+    shortTitle: 'Henry VIII & his Ministers',
+    coverImage: '/images/henry_viii_ministers/unit_cover_field_of_cloth_of_gold_1520.jpg',
+    coverCaption: 'The Field of the Cloth of Gold (June 1520 Anglo-French summit near Calais), Tudor Court Workshop (c.1545, Royal Collection Trust RCIN 405794, Public Domain)',
+    accentHex: '#1b365d',
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': 'Henry VIII & Wolsey, 1509–\u206029',
+      'KT 2': 'Henry VIII & Cromwell, 1529–\u206040',
+      'KT 3': 'The Reformation & Impact, 1529–\u206040',
+    },
+  },
 };
 
 function parseArgs(argv) {

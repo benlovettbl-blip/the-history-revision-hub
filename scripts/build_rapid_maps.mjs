@@ -217,6 +217,10 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bceorl's\b/gi, "churl's")
     .replace(/\bceorl\b/gi, 'churl')
     .replace(/\bDomesday\b/g, 'Doomsday')
+    // Paper 2 Henry VIII & his Ministers confirmed overrides (Chirp 3 misread non-000 comma & "minute book" homograph)
+    .replace(/£118,840\b/g, 'one hundred and eighteen thousand eight hundred and forty pounds')
+    .replace(/\bminute\s+books\b/gi, 'minit books')
+    .replace(/\bminute\s+book\b/gi, 'minit book')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }
