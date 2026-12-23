@@ -274,8 +274,15 @@ function renderStage5PlanningDrawer(q, qUid, unitId, boardConfig) {
   const stepsHtml = customSteps
     ? `<div class="hh-s5-steps-list">
         ${customSteps
-          .map(
-            (step) => `
+          .map((step, sIdx) => {
+            if (typeof step === 'string') {
+              return `
+            <div class="hh-s5-step-row">
+              <span class="hh-s5-step-tag">${sIdx + 1}</span>
+              <div class="hh-s5-step-body"><div>${escHtml(step)}</div></div>
+            </div>`;
+            }
+            return `
             <div class="hh-s5-step-row">
               <span class="hh-s5-step-tag">${escHtml(step.letter || '•')}</span>
               <div class="hh-s5-step-body">
@@ -283,8 +290,8 @@ function renderStage5PlanningDrawer(q, qUid, unitId, boardConfig) {
                 <div>${step.prompt || ''}</div>
                 ${step.starter ? `<div class="hh-s5-step-starter"><strong>Starter:</strong> “${escHtml(step.starter)}”</div>` : ''}
               </div>
-            </div>`,
-          )
+            </div>`;
+          })
           .join('')}
       </div>`
     : fallbackGuide

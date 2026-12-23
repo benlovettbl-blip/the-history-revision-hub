@@ -116,6 +116,11 @@ Never jump straight to TTS or PDF compiles before prose and images are locked.
    - `node scripts/audit_model_calibration.cjs <unit_id> --strict` *(KS3 + exam units)*
    - `node scripts/audit_narrative_question_answerability.cjs <unit_id> --strict`
    - `node scripts/verify_curriculum_facts.cjs <unit_id>` & `node scripts/verify_images.cjs --unit=<unit_id>` & `npm run audit:provenance`
+   - **Wave-2 Anti-Bug Quality Gates (Permanent Rules):**
+     - **Zero Script-Sliced Spotlights:** Author every `public/data/stage_answers/<unit_id>.json` stage in plain English (no sliced sentence fragments, no generic `→ key turning point / shaped next step / lasting impact` tails, no repeated `watch_out` boilerplate, zero `()`). Enforce with `node scripts/sync_spotlight_stage_answers.cjs <unit_id> --audit`.
+     - **Source Body Parity (`content === text`):** App renderers read `source.content || source.text`. Always set `source.content === source.text` on Layer 3 sources so full quotes are never hidden behind title stubs; enforce with `node scripts/lint_source_fidelity.cjs <unit_id>`.
+     - **In-Lesson `d3-geo` Map Placement:** Do not dump maps exclusively into the Top-Bar Interactive Atlas. Embed zoomed Natural Earth `d3-geo` SVG maps directly inside Layer 2 narrative blocks at first-learning moments **and** mirror them in `eraAtlases` (`src/data/unit_resources_catalog.js`).
+     - **Mandatory Wave-2 Open-Drawer Browser Verification Gate:** Before starting Wave 3 (paid Studio TTS / print compiles), open 3–4 sample lessons on the local dev server and **click open** `Answers`, `Hints`, `View Source` + `Reveal Answer`, `Sentence Starters & Word Bank`, in-lesson maps, and the Top-Bar Atlas — inspecting screenshots via `read_file`.
    - Get user sign-off on lesson plan & prose before paying for Studio TTS.
 3. **Wave 3 — Studio Audio, Canonical Print Suite & Cloudflare R2 Sync:**
    - `node scripts/sync_unit_studio_media.mjs <unit_id>` (Gemini Studio Voices; `edge-tts` fallback only if credits run out, logged in `.agents/tts_backlog.md`).

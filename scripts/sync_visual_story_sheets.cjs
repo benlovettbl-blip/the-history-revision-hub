@@ -1336,7 +1336,18 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
 
   const canonicalLessons = lessons
     .map((l, idx) => ({ lesson: l, idx, sheet: l && l.visual_story_sheet }))
-    .filter((entry) => isCanonicalSheetSchema(entry.sheet));
+    .filter((entry) => {
+      if (!entry.sheet) return false;
+      if (isCanonicalSheetSchema(entry.sheet)) return true;
+      if (Array.isArray(entry.sheet.cards)) {
+        const cardCount = entry.sheet.cards.length;
+        const bridgeCount = Array.isArray(entry.sheet.bridges) ? entry.sheet.bridges.length : 0;
+        console.warn(
+          `  ⚠️  [${unitId}] Skipping visual_story_sheet on ${entry.lesson.id || `L${entry.idx + 1}`}: unsupported schema (${cardCount} cards, ${bridgeCount} bridges — canonical requires 4 or 6 cards with >= cards-1 bridges).`
+        );
+      }
+      return false;
+    });
 
   if (canonicalLessons.length === 0) {
     const mirrored = mirrorBespokeDir(pubSheetDir, srcSheetDir, fs.existsSync(unitRootDir), dryRun);

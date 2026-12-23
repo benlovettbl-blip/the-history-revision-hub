@@ -101,6 +101,16 @@ units.forEach(unit => {
 
     // 2. Lesson sources
     (lesson.sources || []).forEach((s, sIdx) => {
+      const textBody = String(s.text || '').trim();
+      const contentBody = String(s.content || '').trim();
+      const titleBody = String(s.title || '').trim();
+      if (textBody.length > 80 && contentBody.length > 0 && (contentBody.length < 60 || (titleBody && contentBody === titleBody))) {
+        unitIssues.push({
+          type: 'ERROR',
+          message: `Hidden source body mismatch in Lesson ${lesson.id} Source ${s.letter || s.id || sIdx + 1}: "text" has ${textBody.length} chars while app-rendered "content" has ${contentBody.length} chars (or duplicates title). Set content === text.`
+        });
+        totalErrors++;
+      }
       const img = s.image || s.image_url || s.src;
       if (img) {
         visualItems.push({

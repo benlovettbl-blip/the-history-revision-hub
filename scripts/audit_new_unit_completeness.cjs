@@ -386,6 +386,23 @@ async function main() {
         if (missingExamPractice > 0) {
           tier2Warns.push(`${missingExamPractice}/${examLessons.length} lessons missing exam_practice / tasks`);
         }
+        const isGcseExam = profile === 'gcse_edexcel' || profile === 'gcse_aqa' || profile === 'gcse_ocr';
+        if (isGcseExam) {
+          let totalQs = 0;
+          let unscaffoldedQs = 0;
+          for (const l of examLessons) {
+            const qs = l.exam_practice && Array.isArray(l.exam_practice.questions) ? l.exam_practice.questions : [];
+            for (const q of qs) {
+              totalQs++;
+              if (!q || !q.scaffolding || typeof q.scaffolding !== 'object') {
+                unscaffoldedQs++;
+              }
+            }
+          }
+          if (totalQs > 0 && unscaffoldedQs > 0) {
+            tier2Warns.push(`${unscaffoldedQs}/${totalQs} GCSE exam_practice questions missing interactive scaffolding`);
+          }
+        }
       }
     }
 

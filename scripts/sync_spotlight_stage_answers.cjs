@@ -339,6 +339,9 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
 
   let updatedCount = 0;
   const errors = [];
+  const unitWatchOutCounts = new Map();
+  const unitArrowTailCounts = new Map();
+  const GENERIC_ARROW_TAIL_RX = /→\s*(?:key turning point|shaped next step|lasting impact)\s*$/i;
 
   lessons.forEach((lesson, lessonIdx) => {
     const lessonKey = lesson.id || `lesson_${lessonIdx + 1}`;
@@ -483,6 +486,16 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
           if (h && b.startsWith(`${h} →`)) {
             errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Echo-prefix passage bullet starting with "${h} →"`);
           }
+          if (GENERIC_ARROW_TAIL_RX.test(b)) {
+            errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Generic boilerplate arrow tail in passage bullet: "${b}"`);
+          }
+          const tailMatch = b.match(/→\s*(.+)$/);
+          if (tailMatch) {
+            const tailKey = tailMatch[1].trim().toLowerCase().replace(/[.,;:!?]+$/, '');
+            if (tailKey.length >= 6) {
+              unitArrowTailCounts.set(tailKey, (unitArrowTailCounts.get(tailKey) || 0) + 1);
+            }
+          }
         }
         for (const c of current.context || []) {
           const ch = String(c.hint || '').trim();
@@ -496,6 +509,10 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
         }
         if (current.watch_out && TEMPLATE_WATCHOUT_RX.test(String(current.watch_out).trim())) {
           errors.push(`[${unitId}/${lessonKey} Stage ${stageNum}] Template watch_out boilerplate: "${current.watch_out}"`);
+        }
+        const normWatch = String(current.watch_out || '').trim().toLowerCase();
+        if (normWatch.length > 0) {
+          unitWatchOutCounts.set(normWatch, (unitWatchOutCounts.get(normWatch) || 0) + 1);
         }
       }
 
@@ -543,6 +560,19 @@ function processUnit(unitId, { auditOnly = false, scaffoldMissing = false, force
 
     bank.lessons[lessonKey] = nextList;
   });
+
+  if (auditOnly) {
+    for (const [wo, count] of unitWatchOutCounts.entries()) {
+      if (count > 3) {
+        errors.push(`[${unitId}] Duplicate watch_out boilerplate repeated ${count}x (>3 cap): "${wo.slice(0, 90)}"`);
+      }
+    }
+    for (const [tail, count] of unitArrowTailCounts.entries()) {
+      if (count >= 5) {
+        errors.push(`[${unitId}] Identical "→ ${tail}" passage tail repeated ${count}x (>=5 cap)`);
+      }
+    }
+  }
 
   if (!auditOnly && updatedCount > 0) {
     const serialized = `${JSON.stringify(bank, null, 2)}\n`;
