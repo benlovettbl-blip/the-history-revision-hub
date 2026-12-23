@@ -120,34 +120,64 @@
     "definition": "The 1512 royal laws ordering fairer treatment and Christian teaching for Tainos, though widely ignored by settlers."
   },
   {
-    "term": "Hatuey",
-    "pronunciation": "ah-TWAY",
-    "definition": "A Taino chief who fled Hispaniola to warn Cuba against Spanish rule and led resistance until executed in 1512."
+    "term": "Diego Velázquez",
+    "pronunciation": "dyeh-goh veh-LAHTH-keth",
+    "definition": "Spanish soldier sent from Hispaniola in 1511 to conquer Cuba; later governor who backed early Mexico voyages."
   },
   {
-    "term": "Diego Velázquez",
-    "pronunciation": "dee-AY-goh vay-LAHS-kez",
-    "definition": "The Spanish governor who led the 1511 conquest of Cuba and later backed early expeditions to Mexico."
+    "term": "Hatuey",
+    "pronunciation": "ah-TWAY",
+    "definition": "Taino chief who fled Hispaniola to warn Cuba against Spanish rule and led resistance until executed in 1512."
+  },
+  {
+    "term": "Caonao",
+    "pronunciation": "kah-oh-NAH-oh",
+    "definition": "Cuban Taino town where Spanish troops killed unarmed villagers in 1513, witnessed by Bartolomé de las Casas."
+  },
+  {
+    "term": "Baracoa",
+    "pronunciation": "bah-rah-KOH-ah",
+    "definition": "First permanent Spanish town founded in Cuba by Velázquez in 1511."
   },
   {
     "term": "Vasco Núñez de Balboa",
-    "pronunciation": "VAS-koh NOON-yez day bal-BOH-uh",
-    "definition": "The Spanish explorer who crossed Panama in 1513, sighted the Pacific Ocean, and claimed it for Spain."
+    "pronunciation": "VAHS-koh NOO-nyeth deh bahl-BOH-ah",
+    "definition": "Spanish explorer who crossed Panama with local guides and claimed the Pacific Ocean for Spain in 1513."
+  },
+  {
+    "term": "Pedrarias Dávila",
+    "pronunciation": "peh-DRAH-ryahs DAH-vee-lah",
+    "definition": "Royal governor of Darién who feared Balboa’s fame and executed him in 1519 before founding Panama City."
   },
   {
     "term": "Ferdinand Magellan",
-    "pronunciation": "FER-dih-nand muh-JEL-un",
-    "definition": "Portuguese captain sailing for Spain (1519–21) who crossed the Pacific and claimed the Philippines."
+    "pronunciation": "FUR-dih-nand muh-JELL-un",
+    "definition": "Portuguese captain hired by Spain in 1519 to find a western sea route to the Spice Islands."
+  },
+  {
+    "term": "Strait of Magellan",
+    "pronunciation": "strayt ov muh-JELL-un",
+    "definition": "Twisting, icy sea channel at South America’s southern tip linking the Atlantic and Pacific oceans."
+  },
+  {
+    "term": "Scurvy",
+    "pronunciation": "SKUR-vee",
+    "definition": "Deadly sickness caused by lack of vitamin C during long sea voyages without fresh fruit."
   },
   {
     "term": "Philippines",
     "pronunciation": "FIL-ih-peenz",
-    "definition": "Pacific island chain claimed for Spain by Magellan in March 1521, where Chief Lapulapu killed him at Mactan."
+    "definition": "Southeast Asian island chain claimed for Spain by Magellan in March 1521."
+  },
+  {
+    "term": "Chief Lapulapu",
+    "pronunciation": "lah-poo-LAH-poo",
+    "definition": "Leader of Mactan Island in the Philippines whose warriors defeated and killed Magellan in April 1521."
   },
   {
     "term": "Circumnavigation",
-    "pronunciation": "sir-kum-nav-ih-GAY-shun",
-    "definition": "Sailing completely around the globe, first completed in 1522 by Elcano aboard the Victoria."
+    "pronunciation": "sur-kum-nav-ih-GAY-shun",
+    "definition": "Sailing completely around the entire Earth, achieved for the first time by Elcano’s Victoria in 1522."
   },
   {
     "term": "Hernán Cortés",
@@ -300,34 +330,64 @@
     "definition": "The coastal Spanish capital founded by Pizarro in 1535 to connect Peru directly to Panama’s treasure ships."
   },
   {
-    "term": "Viceroys",
-    "pronunciation": "VYS-royz",
-    "definition": "Trusted Spanish nobles appointed to rule huge colonies like New Spain and Peru directly in the king’s name."
+    "term": "Viceroy",
+    "pronunciation": "VYS-roy",
+    "definition": "Senior Spanish noble appointed to govern Mexico or Peru directly in the king’s name."
   },
   {
-    "term": "Bartolomé de las Casas",
-    "pronunciation": "bar-toh-loh-MAY day lahs KAH-sahs",
-    "definition": "Former encomienda owner turned Dominican friar whose protests led straight to the 1542 New Laws."
+    "term": "Antonio de Mendoza",
+    "pronunciation": "ahn-TOH-nyoh deh men-DOH-thah",
+    "definition": "First Viceroy of New Spain (1535–50), praised for calm rule and avoiding civil war over the New Laws."
+  },
+  {
+    "term": "Audiencia",
+    "pronunciation": "ow-DYEN-thyah",
+    "definition": "Royal court of Spanish judges sent to check governors’ power and hear legal appeals in the colonies."
   },
   {
     "term": "New Laws",
     "pronunciation": "nyoo lawz",
-    "definition": "The November 1542 royal laws banning new Indigenous slavery and ending hereditary encomiendas."
+    "definition": "November 1542 decrees banning new Indigenous slavery, unpaid forced work, and inherited encomiendas."
+  },
+  {
+    "term": "Gonzalo Pizarro",
+    "pronunciation": "gon-THAH-loh pee-THAH-roh",
+    "definition": "Francisco Pizarro’s brother who led Peru’s settler revolt against the New Laws (1544–48)."
+  },
+  {
+    "term": "Pedro de la Gasca",
+    "pronunciation": "PEH-droh deh lah GAHS-kah",
+    "definition": "Royal priest and diplomat sent by Charles I who used pardons to crush Gonzalo Pizarro’s revolt in 1548."
   },
   {
     "term": "Potosí",
     "pronunciation": "poh-toh-SEE",
-    "definition": "The giant silver mountain (Cerro Rico) discovered in Upper Peru (Bolivia) in 1545."
+    "definition": "High Andean silver boomtown in Upper Peru (modern Bolivia), founded after 1545 strikes."
+  },
+  {
+    "term": "Cerro Rico",
+    "pronunciation": "SEH-roh REE-koh",
+    "definition": "“Rich Mountain” towering above Potosí, holding the richest silver veins in the Spanish Empire."
   },
   {
     "term": "Zacatecas",
-    "pronunciation": "zah-kah-TAY-kahs",
-    "definition": "The major silver-mining boomtown discovered in northern Mexico in 1546."
+    "pronunciation": "zah-kah-TEH-kahs",
+    "definition": "Major silver mining town opened in northern Mexico in 1546, expanding Spanish roads and ranches."
+  },
+  {
+    "term": "Quinto real",
+    "pronunciation": "KEEN-toh reh-AHL",
+    "definition": "The “royal fifth” tax—twenty per cent of all American gold and silver owed straight to Spain’s king."
   },
   {
     "term": "La Paz",
     "pronunciation": "lah PAHS",
-    "definition": "Highland Bolivian city founded in October 1548 to celebrate peace and guard the Potosí silver trail."
+    "definition": "City founded in October 1548 by Alonso de Mendoza to mark peace and guard silver routes from Potosí."
+  },
+  {
+    "term": "Alonso de Mendoza",
+    "pronunciation": "ah-LON-soh deh men-DOH-thah",
+    "definition": "Royal commander who ordered the founding of La Paz in October 1548 after Gonzalo Pizarro’s defeat."
   },
   {
     "term": "Inflation",

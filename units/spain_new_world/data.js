@@ -75,17 +75,19 @@ export default {
         "lesson_5",
         "lesson_6",
         "lesson_7",
-        "lesson_8"
+        "lesson_8",
+        "lesson_9"
       ]
     },
     {
       "id": "kt3",
       "title": "Key Topic 3: The Spanish Empire, c1528–c1555",
       "lessons": [
-        "lesson_9",
         "lesson_10",
         "lesson_11",
-        "lesson_12"
+        "lesson_12",
+        "lesson_13",
+        "lesson_14"
       ]
     }
   ],
@@ -448,7 +450,7 @@ export default {
             "crusading spirit"
           ],
           "dates": "c1490–92",
-          "heading": "Spain in c1490 and the Reconquista",
+          "heading": "How did the Reconquista shape Spain’s crusading spirit by 1492?",
           "model_sentence": "In 1490, Spain was not yet one single country. Queen Isabella ruled Castile and King Ferdinand ruled Aragon, uniting their crowns through marriage.",
           "prose_hash": "fac18fc88b"
         },
@@ -465,7 +467,7 @@ export default {
             "spices"
           ],
           "dates": "1488–92",
-          "heading": "Foreign Ambitions and Rival Portugal",
+          "heading": "Why did Portugal push Spain to search for a new sea route?",
           "model_sentence": "Spain’s foreign ambitions grew from fear of falling behind Portugal. Portuguese sailors had already crept down the African coast seeking gold, enslaved workers, and a sea route to Asian spices.",
           "prose_hash": "dbc8a12372"
         },
@@ -482,7 +484,7 @@ export default {
             "King John II"
           ],
           "dates": "1484–91",
-          "heading": "Columbus’s Failed Attempts for Sponsorship",
+          "heading": "Why did rulers refuse to sponsor Columbus between 1484 and 1491?",
           "model_sentence": "Christopher Columbus was a skilled sailor born in Genoa, Italy. He believed Asia lay just 3,000 miles west of the Canary Islands.",
           "prose_hash": "23f4d6837d"
         },
@@ -499,7 +501,7 @@ export default {
             "Capitulations of Santa Fe"
           ],
           "dates": "Apr 1492",
-          "heading": "Queen Isabella’s Faith and Final Sponsorship",
+          "heading": "Why did Queen Isabella finally agree to back Columbus in 1492?",
           "model_sentence": "Two things changed everything in early 1492. Granada fell, freeing Spain’s monarchs to take a bold gamble.",
           "prose_hash": "7e13798b6c"
         },
@@ -516,7 +518,7 @@ export default {
             "Atlantic"
           ],
           "dates": "Aug 1492",
-          "heading": "Why 1492 Changed Spain’s Destiny",
+          "heading": "How did Spain pay for and launch Columbus’s three ships?",
           "model_sentence": "The monarchs did not even pay the full cost directly from Castile’s empty purse. They forced the southern port town of Palos to supply two light caravels, the Niña and Pinta, as a fine.",
           "prose_hash": "cb0752c5a9"
         }
@@ -711,7 +713,7 @@ export default {
           "pronunciation": "KAR-uh-vel"
         }
       ],
-      "vocab_cloze_text": "After the long [Reconquista] ended with the surrender of [Granada] in 1492, a fierce [crusading spirit] pushed Spanish nobles to look overseas. Rival Portugal already sailed around Africa, so [Queen Isabella] signed the [Capitulations of Santa Fe] to sponsor Columbus. The town of Palos supplied two light [caravel] ships for the daring Atlantic crossing.",
+      "vocab_cloze_text": "After the long [Reconquista] ended with the surrender of [Granada] in 1492, a fierce [Crusading spirit] pushed Spanish nobles to look overseas. Rival Portugal already sailed around Africa, so [Queen Isabella] signed the [Capitulations of Santa Fe] to sponsor Columbus. The town of Palos supplied two light [Caravel] ships for the daring Atlantic crossing.",
       "do_now": {
         "type": "questions",
         "is_baseline": true,
@@ -1071,7 +1073,7 @@ export default {
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "1(a). Explain one consequence of the end of the Reconquista in 1492 for Spanish exploration. [4 marks]",
+            "question": "1(a). Explain one consequence of the crusading spirit in Spain c1490 for Spanish exploration. [4 marks]",
             "prompt": "State one clear consequence → link it directly to Granada falling in 1492 → add specific detail about soldiers or Queen Isabella.",
             "examiner_tip": "Focus on what happened AFTER Granada surrendered. Link the peace directly to sponsoring Columbus.",
             "model": "One consequence of the end of the Reconquista in 1492 was that Spain gained the focus and manpower to sponsor Atlantic exploration. When Granada surrendered in January 1492, thousands of nobles and soldiers raised in a crusading spirit suddenly had no war left to fight. Consequently, Ferdinand and Isabella backed Columbus in April 1492 so Spain could win overseas lands and spread Christianity.",
@@ -1253,7 +1255,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Low-Risk Crown Gamble",
             "date": "1492",
-            "img": "/images/spain_new_world/l01_p3_columbus_negotiation.jpg",
+            "img": "/images/spain_new_world/portrait_columbus.jpg",
             "stat": "Santa Fe Contract",
             "html": "Spain risked little cash but promised titles and profits if Columbus succeeded.",
             "spoken": "Spain risked little cash upfront but promised titles and a tenth of profits if Columbus succeeded."
@@ -1363,11 +1365,11 @@ export default {
           "image_alt": "John Vanderlyn painting showing Columbus landing on an island in the Bahamas in October 1492",
           "caption": "European artists imagined the October 1492 landing in the Bahamas as a triumph, though Columbus actually believed he had reached islands off Asia.",
           "paragraphs": [
-            "Two hours after midnight on **12 October 1492**, a lookout cried land. Columbus stepped ashore on an island in the **Bahamas** called Guanahani by its **Taino** people. He renamed it **San Salvador** and claimed it for Spain without asking the people who already lived there.",
-            "Still certain he stood near Asia, Columbus sailed onward through the **Caribbean**. He explored eastern **Cuba**, mistaking it for mainland China, and reached a larger island he called **Hispaniola**. In his journal, he praised the rich soil, deep harbours, and generous welcomes from local communities."
+            "Two hours after midnight on **12 October 1492**, a lookout cried land. Columbus stepped ashore on an island in the **Bahamas** called Guanahani by its **Taino** people. He renamed it **San Salvador** and claimed it for Spain without asking the families already living there. They traded cotton and parrots peacefully for glass beads and brass bells.",
+            "Still certain he stood near Asia, Columbus sailed onward through the **Caribbean**. He charted **Cuba** and **Hispaniola**, asking where gold mines lay. Yet finding only tiny nose ornaments left his crew disappointed."
           ],
-          "text": "<p>Two hours after midnight on <strong>12 October 1492</strong>, a lookout cried land. Columbus stepped ashore on an island in the <strong>Bahamas</strong> called Guanahani by its <strong>Taino</strong> people. He renamed it <strong>San Salvador</strong> and claimed it for Spain without asking the people who already lived there.</p><p>Still certain he stood near Asia, Columbus sailed onward through the <strong>Caribbean</strong>. He explored eastern <strong>Cuba</strong>, mistaking it for mainland China, and reached a larger island he called <strong>Hispaniola</strong>. In his journal, he praised the rich soil, deep harbours, and generous welcomes from local communities.</p>",
-          "content": "<p>Two hours after midnight on <strong>12 October 1492</strong>, a lookout cried land. Columbus stepped ashore on an island in the <strong>Bahamas</strong> called Guanahani by its <strong>Taino</strong> people. He renamed it <strong>San Salvador</strong> and claimed it for Spain without asking the people who already lived there.</p><p>Still certain he stood near Asia, Columbus sailed onward through the <strong>Caribbean</strong>. He explored eastern <strong>Cuba</strong>, mistaking it for mainland China, and reached a larger island he called <strong>Hispaniola</strong>. In his journal, he praised the rich soil, deep harbours, and generous welcomes from local communities.</p>"
+          "text": "<p>Two hours after midnight on <strong>12 October 1492</strong>, a lookout cried land. Columbus stepped ashore on an island in the <strong>Bahamas</strong> called Guanahani by its <strong>Taino</strong> people. He renamed it <strong>San Salvador</strong> and claimed it for Spain without asking the families already living there. They traded cotton and parrots peacefully for glass beads and brass bells.</p><p>Still certain he stood near Asia, Columbus sailed onward through the <strong>Caribbean</strong>. He charted <strong>Cuba</strong> and <strong>Hispaniola</strong>, asking where gold mines lay. Yet finding only tiny nose ornaments left his crew disappointed.</p>",
+          "content": "<p>Two hours after midnight on <strong>12 October 1492</strong>, a lookout cried land. Columbus stepped ashore on an island in the <strong>Bahamas</strong> called Guanahani by its <strong>Taino</strong> people. He renamed it <strong>San Salvador</strong> and claimed it for Spain without asking the families already living there. They traded cotton and parrots peacefully for glass beads and brass bells.</p><p>Still certain he stood near Asia, Columbus sailed onward through the <strong>Caribbean</strong>. He charted <strong>Cuba</strong> and <strong>Hispaniola</strong>, asking where gold mines lay. Yet finding only tiny nose ornaments left his crew disappointed.</p>"
         },
         {
           "act": 4,
@@ -1378,11 +1380,11 @@ export default {
           "image_alt": "1493 Basel woodcut illustrating Columbus’s first letter describing Caribbean islands",
           "caption": "A 1493 woodcut printed in Basel to spread news of Columbus’s first voyage across Europe.",
           "paragraphs": [
-            "Disaster struck on Christmas Eve, December 1492. Exhausted sailors left a young cabin boy at the wheel of the Santa María. Just after midnight, the flagship slammed onto a reef off northern Hispaniola and split open. Guacanagarí, a local Taino chief, sent canoes to rescue the Spanish cargo.",
-            "The Niña was far too small to carry every man back across the Atlantic. Using timbers from the wrecked Santa María, Columbus led the foundation of La Navidad, meaning Christmas. He left 39 men behind with orders to search for gold and keep peace until he returned."
+            "Disaster struck on **Christmas Eve, December 1492**. Exhausted sailors left a young cabin boy at the wheel of the **Santa María**. Just after midnight, the flagship slammed onto a coral reef off northern **Hispaniola** and split open.",
+            "Taino chief **Guacanagarí** kindly sent canoes to save the cargo and men. Columbus had no room for everyone aboard two tiny remaining ships. Using wrecked planks, he ordered the **foundation of La Navidad**, a wooden fort holding thirty-nine men—Spain’s first European outpost in the Americas."
           ],
-          "text": "<p>Disaster struck on <strong>Christmas Eve, December 1492</strong>. Exhausted sailors left a young cabin boy at the wheel of the <em>Santa María</em>. Just after midnight, the flagship slammed onto a reef off northern Hispaniola and split open. <strong>Guacanagarí</strong>, a local Taino chief, sent canoes to rescue the Spanish cargo.</p><p>The <em>Niña</em> was far too small to carry every man back across the Atlantic. Using timbers from the wrecked <em>Santa María</em>, Columbus led the <strong>foundation of La Navidad</strong>, meaning Christmas. He left <strong>39 men</strong> behind with orders to search for gold and keep peace until he returned.</p>",
-          "content": "<p>Disaster struck on <strong>Christmas Eve, December 1492</strong>. Exhausted sailors left a young cabin boy at the wheel of the <em>Santa María</em>. Just after midnight, the flagship slammed onto a reef off northern Hispaniola and split open. <strong>Guacanagarí</strong>, a local Taino chief, sent canoes to rescue the Spanish cargo.</p><p>The <em>Niña</em> was far too small to carry every man back across the Atlantic. Using timbers from the wrecked <em>Santa María</em>, Columbus led the <strong>foundation of La Navidad</strong>, meaning Christmas. He left <strong>39 men</strong> behind with orders to search for gold and keep peace until he returned.</p>"
+          "text": "<p>Disaster struck on <strong>Christmas Eve, December 1492</strong>. Exhausted sailors left a young cabin boy at the wheel of the <strong>Santa María</strong>. Just after midnight, the flagship slammed onto a coral reef off northern <strong>Hispaniola</strong> and split open.</p><p>Taino chief <strong>Guacanagarí</strong> kindly sent canoes to save the cargo and men. Columbus had no room for everyone aboard two tiny remaining ships. Using wrecked planks, he ordered the <strong>foundation of La Navidad</strong>, a wooden fort holding thirty-nine men—Spain’s first European outpost in the Americas.</p>",
+          "content": "<p>Disaster struck on <strong>Christmas Eve, December 1492</strong>. Exhausted sailors left a young cabin boy at the wheel of the <strong>Santa María</strong>. Just after midnight, the flagship slammed onto a coral reef off northern <strong>Hispaniola</strong> and split open.</p><p>Taino chief <strong>Guacanagarí</strong> kindly sent canoes to save the cargo and men. Columbus had no room for everyone aboard two tiny remaining ships. Using wrecked planks, he ordered the <strong>foundation of La Navidad</strong>, a wooden fort holding thirty-nine men—Spain’s first European outpost in the Americas.</p>"
         },
         {
           "act": 5,
@@ -1414,7 +1416,7 @@ export default {
             "trade winds"
           ],
           "dates": "Aug–Sept 1492",
-          "heading": "Leaving Palos and Early Ship Problems",
+          "heading": "What ship and wind problems troubled Columbus early in 1492?",
           "model_sentence": "Columbus’s first voyage of 1492 ran into serious problems encountered within days. The Pinta broke its rudder, forcing the fleet to stop for repairs in the Canary Islands.",
           "prose_hash": "3c72f3f101"
         },
@@ -1431,7 +1433,7 @@ export default {
             "compasses"
           ],
           "dates": "Sept–Oct 1492",
-          "heading": "Fear, Deception, and Near-Mutiny at Sea",
+          "heading": "How did Columbus stop his scared crew from turning back?",
           "model_sentence": "By late September, food stocks shrank and drinking water turned sour. Compasses shifted slightly away from true north, panicking the pilots.",
           "prose_hash": "bd98087dcf"
         },
@@ -1448,9 +1450,9 @@ export default {
             "Hispaniola"
           ],
           "dates": "Oct–Dec 1492",
-          "heading": "Exploring the Bahamas and the Caribbean",
+          "heading": "Which islands did Columbus explore in the Bahamas and Caribbean?",
           "model_sentence": "Two hours after midnight on 12 October 1492, a lookout cried land. Columbus stepped ashore on an island in the Bahamas called Guanahani by its Taino people.",
-          "prose_hash": "1e554263d9"
+          "prose_hash": "6a5fe99fed"
         },
         {
           "step": 4,
@@ -1465,9 +1467,9 @@ export default {
             "Guacanagarí"
           ],
           "dates": "Dec 1492",
-          "heading": "Shipwreck and the Foundation of La Navidad",
+          "heading": "Why and how did Columbus found La Navidad in December 1492?",
           "model_sentence": "Disaster struck on Christmas Eve, December 1492. Exhausted sailors left a young cabin boy at the wheel of the Santa María.",
-          "prose_hash": "63fe9580bb"
+          "prose_hash": "4698b6d44e"
         },
         {
           "step": 5,
@@ -1482,7 +1484,7 @@ export default {
             "Asia"
           ],
           "dates": "Jan–Mar 1493",
-          "heading": "The Perilous Return to Spain",
+          "heading": "Why did Columbus’s return voyage prove so vital for Spain?",
           "model_sentence": "In January 1493, Columbus steered the Niña and Pinta north to catch the westerly winds home. Fierce winter storms nearly sank both ships, forcing an emergency stop in Portuguese Lisbon.",
           "prose_hash": "1334372db3"
         }
@@ -1530,7 +1532,7 @@ export default {
             "connective": "Then a careless night watch wrecked his flagship...",
             "exam_link": "Q3 Importance: Opened Spanish claims across the Caribbean.",
             "question": "Which islands did Columbus explore in the Bahamas and Caribbean?",
-            "prose_hash": "1e554263d9"
+            "prose_hash": "6a5fe99fed"
           },
           {
             "step": 4,
@@ -1544,7 +1546,7 @@ export default {
             "connective": "Now Columbus had to survive the winter ocean home...",
             "exam_link": "Q1 Consequence: Shipwreck unintentionally created Spain’s first settlement.",
             "question": "Why and how did Columbus found La Navidad in December 1492?",
-            "prose_hash": "63fe9580bb"
+            "prose_hash": "4698b6d44e"
           },
           {
             "step": 5,
@@ -1677,28 +1679,70 @@ export default {
           "pronunciation": "gwah-kah-nah-gah-REE"
         }
       ],
-      "vocab_cloze_text": "Steady westward [trade winds] sped Columbus’s ships across the Atlantic but scared sailors close to [mutiny]. On 12 October 1492 they reached the [Bahamas] before sailing to Cuba and [Hispaniola]. After the flagship wrecked, the Taino chief [Guacanagarí] helped rescue cargo, letting Columbus build [La Navidad] from its timbers.",
+      "vocab_cloze_text": "Steady westward [Trade winds] sped Columbus’s ships across the Atlantic but scared sailors close to [Mutiny]. On 12 October 1492 they reached the [Bahamas] before sailing to Cuba and [Hispaniola]. After the flagship wrecked, the Taino chief [Guacanagarí] helped rescue cargo, letting Columbus build [La Navidad] from its timbers.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which city surrendered in January 1492 to end the Spanish Reconquista?",
-            "answer": "Granada",
-            "explanation": "Granada was the last Muslim kingdom in Spain."
+            "question": "Which two monarchs united Castile and Aragon through marriage?",
+            "answer": "Queen Isabella and King Ferdinand",
+            "explanation": "Isabella of Castile and Ferdinand of Aragon ruled the two main Spanish kingdoms together."
+          },
+          {
+            "stage": 1,
+            "question": "Which event ended the Reconquista in January 1492?",
+            "answer": "The surrender of Granada",
+            "explanation": "Granada was the last Muslim-ruled city in Iberia and fell on 2 January 1492."
+          },
+          {
+            "stage": 1,
+            "question": "What did centuries of fighting in the Reconquista create among Spanish nobles?",
+            "answer": "A crusading spirit hungry for land and glory",
+            "explanation": "Nobles valued military conquest, honour, land, and spreading Christianity."
           },
           {
             "stage": 2,
-            "question": "Which Portuguese explorer rounded southern Africa in 1488?",
-            "answer": "Bartolomeu Dias",
-            "explanation": "Dias opened Portugal’s sea route toward the Indian Ocean."
+            "question": "Which European kingdom was Spain’s main rival at sea in c1490?",
+            "answer": "Portugal",
+            "explanation": "Portugal had been exploring down the West African coast for decades."
+          },
+          {
+            "stage": 2,
+            "question": "What did Portuguese sailor Bartolomeu Dias achieve in 1488?",
+            "answer": "He rounded the southern tip of Africa",
+            "explanation": "Dias proved European ships could sail around Africa toward the Indian Ocean."
           },
           {
             "stage": 3,
-            "question": "What contract granted Columbus titles and a tenth of all wealth found?",
-            "answer": "The Capitulations of Santa Fe",
-            "explanation": "Signed in April 1492 by Ferdinand and Isabella."
+            "question": "How far west of the Canaries did Columbus wrongly claim Asia lay?",
+            "answer": "About 3,000 miles",
+            "explanation": "Columbus miscalculated the Earth’s size; the true distance was over 10,000 miles."
+          },
+          {
+            "stage": 4,
+            "question": "Which royal treasurer persuaded Isabella not to lose Columbus to France?",
+            "answer": "Luis de Santángel",
+            "explanation": "Santángel argued the cost was small compared with the risk of France winning the prize."
+          },
+          {
+            "stage": 5,
+            "question": "Which of Columbus’s three ships was the largest flagship?",
+            "answer": "Santa María",
+            "explanation": "The Santa María was a larger cargo vessel hired with backing from Italian bankers."
+          },
+          {
+            "stage": 3,
+            "question": "Why did European scholars advise kings to reject Columbus’s plan?",
+            "answer": "His maths was badly wrong",
+            "explanation": "Educated scholars knew the Earth was round; they doubted ships could carry enough food for the real distance."
+          },
+          {
+            "stage": 5,
+            "question": "Why did the town of Palos provide the Niña and the Pinta?",
+            "answer": "As a fine",
+            "explanation": "Ferdinand and Isabella kept upfront costs tiny by forcing Palos to pay a penalty in ships."
           }
         ]
       },
@@ -1847,15 +1891,15 @@ export default {
           "stage": 3,
           "question": "What did Columbus wrongly believe Cuba was?",
           "options": [
-            "Part of mainland China",
+            "Near Asia",
             "An empty polar desert",
             "A Portuguese colony",
             "The coast of Peru"
           ],
-          "answer": "Part of mainland China",
+          "answer": "Near Asia",
           "explanation": "He remained convinced he had reached the edge of Asia.",
           "q": "What did Columbus wrongly believe Cuba was?",
-          "a": "Part of mainland China"
+          "a": "Near Asia"
         },
         {
           "stage": 3,
@@ -1994,7 +2038,7 @@ export default {
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "1(a). Explain one consequence of the wreck of the Santa María in December 1492. [4 marks]",
+            "question": "1(a). Explain one consequence of the foundation of La Navidad in December 1492. [4 marks]",
             "prompt": "State one clear consequence → mention the Niña being too small → explain the building of La Navidad.",
             "examiner_tip": "Keep the link crisp: shipwreck → no room on the Niña → 39 men left in La Navidad.",
             "model": "One consequence of the wreck of the Santa María was the foundation of Spain’s first settlement in the Americas, La Navidad. Because the smaller Niña could not carry every sailor back to Spain, Columbus had to leave thirty-nine men on northern Hispaniola. With help from Taino chief Guacanagarí, the crew built a wooden fort from wrecked timbers to search for gold until Columbus returned.",
@@ -2176,7 +2220,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Mistaken Geography",
             "date": "1493",
-            "img": "/images/spain_new_world/l02_p2_bahamas_map_cosa.jpg",
+            "img": "/images/spain_new_world/l03_p1_taino_canoes.jpg",
             "stat": "Not Asia",
             "html": "Columbus still claimed he had reached islands off China, shaping later royal policy.",
             "spoken": "Columbus still claimed he had reached islands off China, shaping later Spanish policy."
@@ -2297,11 +2341,11 @@ export default {
           "image_alt": "The 1502 Cantino Planisphere map showing the Atlantic world and Treaty of Tordesillas line",
           "caption": "The 1502 Cantino Planisphere clearly marks the vertical line dividing Spanish and Portuguese claims across the Atlantic.",
           "paragraphs": [
-            "Back in Europe, **rivalry with Portugal** flared dangerously after Columbus stopped in Lisbon. King John II argued that the new islands fell south of the Canary line agreed in **1479**, so they belonged to Portugal. Both kingdoms began preparing warships to guard their claims.",
-            "To stop war between two Catholic powers, **Pope Alexander VI** stepped in during May 1493. Born in Spain, the Pope issued a decree placing a north–south line **100 leagues west** of the Cape Verde Islands. Everything west belonged to Spain; everything east went to Portugal. King John II furiously rejected this unfair line."
+            "Back in Europe, **rivalry with Portugal** flared dangerously after Columbus stopped in Lisbon during March 1493. King John II argued that the new islands fell south of the Canary line agreed in **1479**, so Portugal began readying warships.",
+            "To stop two Catholic kingdoms fighting, Spanish-born **Pope Alexander VI** issued a papal bull in May 1493 called *Inter Caetera*. He drew a north–south line **100 leagues** west of the Cape Verde Islands. Land west went to Spain; land east went to Portugal. King John II furiously rejected the line as far too close to Africa."
           ],
-          "text": "<p>Back in Europe, <strong>rivalry with Portugal</strong> flared dangerously after Columbus stopped in Lisbon. King John II argued that the new islands fell south of the Canary line agreed in <strong>1479</strong>, so they belonged to Portugal. Both kingdoms began preparing warships to guard their claims.</p><p>To stop war between two Catholic powers, <strong>Pope Alexander VI</strong> stepped in during May 1493. Born in Spain, the Pope issued a decree placing a north–south line <strong>100 leagues west</strong> of the Cape Verde Islands. Everything west belonged to Spain; everything east went to Portugal. King John II furiously rejected this unfair line.</p>",
-          "content": "<p>Back in Europe, <strong>rivalry with Portugal</strong> flared dangerously after Columbus stopped in Lisbon. King John II argued that the new islands fell south of the Canary line agreed in <strong>1479</strong>, so they belonged to Portugal. Both kingdoms began preparing warships to guard their claims.</p><p>To stop war between two Catholic powers, <strong>Pope Alexander VI</strong> stepped in during May 1493. Born in Spain, the Pope issued a decree placing a north–south line <strong>100 leagues west</strong> of the Cape Verde Islands. Everything west belonged to Spain; everything east went to Portugal. King John II furiously rejected this unfair line.</p>"
+          "text": "<p>Back in Europe, <strong>rivalry with Portugal</strong> flared dangerously after Columbus stopped in Lisbon during March 1493. King John II argued that the new islands fell south of the Canary line agreed in <strong>1479</strong>, so Portugal began readying warships.</p><p>To stop two Catholic kingdoms fighting, Spanish-born <strong>Pope Alexander VI</strong> issued a papal bull in May 1493 called <em>Inter Caetera</em>. He drew a north–south line <strong>100 leagues</strong> west of the Cape Verde Islands. Land west went to Spain; land east went to Portugal. King John II furiously rejected the line as far too close to Africa.</p>",
+          "content": "<p>Back in Europe, <strong>rivalry with Portugal</strong> flared dangerously after Columbus stopped in Lisbon during March 1493. King John II argued that the new islands fell south of the Canary line agreed in <strong>1479</strong>, so Portugal began readying warships.</p><p>To stop two Catholic kingdoms fighting, Spanish-born <strong>Pope Alexander VI</strong> issued a papal bull in May 1493 called <em>Inter Caetera</em>. He drew a north–south line <strong>100 leagues</strong> west of the Cape Verde Islands. Land west went to Spain; land east went to Portugal. King John II furiously rejected the line as far too close to Africa.</p>"
         },
         {
           "act": 5,
@@ -2312,11 +2356,11 @@ export default {
           "image_alt": "World map comparing the 1493 papal line, the 1494 Treaty of Tordesillas, and the 1529 Treaty of Zaragoza",
           "caption": "Shifting the dividing line 270 leagues further west in 1494 later placed eastern Brazil inside Portugal’s sphere.",
           "paragraphs": [
-            "Spanish and Portuguese diplomats met at **Tordesillas** to negotiate without the Pope. On 7 June 1494 they signed the **Treaty of Tordesillas**. It moved the dividing line **370 leagues west** of the Cape Verde Islands, roughly halfway across the Atlantic.",
-            "Portugal gained space to sail safely around Africa and, by surprise in 1500, claimed **Brazil**. Spain kept legal rights to almost all of the Americas—ignoring millions of Indigenous peoples who already lived there. Within six years, Spain’s grip moved from tiny forts to lasting colonial cities."
+            "Spanish and Portuguese diplomats met at **Tordesillas** to negotiate without the Pope. On **7 June 1494** they signed the **Treaty of Tordesillas**. It moved the dividing line **370 leagues** west of Cape Verde, giving Portugal safer Atlantic winds toward Africa and India.",
+            "Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern **Brazil** in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak."
           ],
-          "text": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On 7 June 1494 they signed the <strong>Treaty of Tordesillas</strong>. It moved the dividing line <strong>370 leagues west</strong> of the Cape Verde Islands, roughly halfway across the Atlantic.</p><p>Portugal gained space to sail safely around Africa and, by surprise in 1500, claimed <strong>Brazil</strong>. Spain kept legal rights to almost all of the Americas—ignoring millions of Indigenous peoples who already lived there. Within six years, Spain’s grip moved from tiny forts to lasting colonial cities.</p>",
-          "content": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On 7 June 1494 they signed the <strong>Treaty of Tordesillas</strong>. It moved the dividing line <strong>370 leagues west</strong> of the Cape Verde Islands, roughly halfway across the Atlantic.</p><p>Portugal gained space to sail safely around Africa and, by surprise in 1500, claimed <strong>Brazil</strong>. Spain kept legal rights to almost all of the Americas—ignoring millions of Indigenous peoples who already lived there. Within six years, Spain’s grip moved from tiny forts to lasting colonial cities.</p>"
+          "text": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On <strong>7 June 1494</strong> they signed the <strong>Treaty of Tordesillas</strong>. It moved the dividing line <strong>370 leagues</strong> west of Cape Verde, giving Portugal safer Atlantic winds toward Africa and India.</p><p>Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern <strong>Brazil</strong> in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak.</p>",
+          "content": "<p>Spanish and Portuguese diplomats met at <strong>Tordesillas</strong> to negotiate without the Pope. On <strong>7 June 1494</strong> they signed the <strong>Treaty of Tordesillas</strong>. It moved the dividing line <strong>370 leagues</strong> west of Cape Verde, giving Portugal safer Atlantic winds toward Africa and India.</p><p>Spain claimed almost all the Americas—leaving the Caribbean, Mexico, and Peru free from Portuguese rivals. By geographic surprise, Portugal’s ships reached eastern <strong>Brazil</strong> in 1500, which fell inside Portugal’s half. Neither crown invited England, France, or any Indigenous nation to speak.</p>"
         }
       ],
       "workbook_stages": [
@@ -2333,7 +2377,7 @@ export default {
             "Indigenous peoples"
           ],
           "dates": "1492–95",
-          "heading": "Two Caribbean Peoples: Tainos and Caribs",
+          "heading": "How did Spanish views of the Tainos and Caribs differ?",
           "model_sentence": "Contact with Indigenous peoples brought Spain into two main Caribbean groups. The Tainos lived in large farming villages on Hispaniola, Cuba, and Jamaica.",
           "prose_hash": "6b5f89890a"
         },
@@ -2350,7 +2394,7 @@ export default {
             "La Isabela"
           ],
           "dates": "Nov 1493",
-          "heading": "The Discovery of Gold and La Navidad’s Fall",
+          "heading": "Why was La Navidad destroyed before Columbus returned in 1493?",
           "model_sentence": "The discovery of gold turned peaceful trade into open conflict. In 1492, Columbus saw small gold nose rings and ornaments worn by Taino leaders.",
           "prose_hash": "1f4d5b8347"
         },
@@ -2367,7 +2411,7 @@ export default {
             "famine"
           ],
           "dates": "1494–96",
-          "heading": "Gold Tribute and Rising Violence",
+          "heading": "How did Columbus’s gold tribute damage Taino communities?",
           "model_sentence": "Columbus ordered every Taino person over age fourteen to deliver a hawk’s bell full of gold every three months. Those who paid wore a stamped copper tag around their necks.",
           "prose_hash": "3482e3c666"
         },
@@ -2384,9 +2428,9 @@ export default {
             "100 leagues"
           ],
           "dates": "May 1493",
-          "heading": "Rivalry with Portugal and the Papal Bull",
-          "model_sentence": "Back in Europe, rivalry with Portugal flared dangerously after Columbus stopped in Lisbon. King John II argued that the new islands fell south of the Canary line agreed in 1479, so they belonged to Portugal.",
-          "prose_hash": "b185787160"
+          "heading": "Why did Portugal reject Pope Alexander VI’s 1493 dividing line?",
+          "model_sentence": "Back in Europe, rivalry with Portugal flared dangerously after Columbus stopped in Lisbon during March 1493. King John II argued that the new islands fell south of the Canary line agreed in 1479, so Portugal began readying warships.",
+          "prose_hash": "a8b035595f"
         },
         {
           "step": 5,
@@ -2401,9 +2445,9 @@ export default {
             "Brazil"
           ],
           "dates": "Jun 1494",
-          "heading": "The Treaty of Tordesillas (June 1494)",
+          "heading": "What did the 1494 Treaty of Tordesillas give to Spain and Portugal?",
           "model_sentence": "Spanish and Portuguese diplomats met at Tordesillas to negotiate without the Pope. On 7 June 1494 they signed the Treaty of Tordesillas.",
-          "prose_hash": "90cb3ecc51"
+          "prose_hash": "eaf293a610"
         }
       ],
       "causal_domino_spine": {
@@ -2463,7 +2507,7 @@ export default {
             "connective": "Direct talks in June 1494 pulled both kings back from battle...",
             "exam_link": "Q2 Narrative: Explains why Europe needed a new treaty in 1494.",
             "question": "Why did Portugal reject Pope Alexander VI’s 1493 dividing line?",
-            "prose_hash": "b185787160"
+            "prose_hash": "a8b035595f"
           },
           {
             "step": 5,
@@ -2477,7 +2521,7 @@ export default {
             "connective": "Spain now turned to building a lasting colony at Santo Domingo...",
             "exam_link": "Bridge to KT 1.4: Sets the legal stage for permanent Spanish rule.",
             "question": "What did the 1494 Treaty of Tordesillas give to Spain and Portugal?",
-            "prose_hash": "90cb3ecc51"
+            "prose_hash": "eaf293a610"
           }
         ]
       },
@@ -2596,28 +2640,70 @@ export default {
           "pronunciation": "LEEG"
         }
       ],
-      "vocab_cloze_text": "Spanish settlers praised the farming [Tainos] yet feared the resisting [Caribs]. After abuses destroyed La Navidad, Chief [Caonabó] fought Columbus’s men, who soon demanded a [hawk’s bell] of gold every three months. Meanwhile, rival Spain and Portugal signed the [Treaty of Tordesillas], drawing a line 370 [league] units west of Cape Verde.",
+      "vocab_cloze_text": "Spanish settlers praised the farming [Tainos] yet feared the resisting [Caribs]. After abuses destroyed La Navidad, Chief [Caonabó] fought Columbus’s men, who soon demanded a [Hawk’s bell] of gold every three months. Meanwhile, rival Spain and Portugal signed the [Treaty of Tordesillas], drawing a line 370 [League] units west of Cape Verde.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "How did Columbus hide the real crossing distance from his scared crew in 1492?",
-            "answer": "He kept two logbooks",
-            "explanation": "His public logbook always showed a shorter total than his private record."
+            "question": "Which ship suffered a broken rudder early in the 1492 voyage?",
+            "answer": "Pinta",
+            "explanation": "The Pinta’s rudder broke days after leaving Palos, forcing a stop in the Canaries."
           },
           {
-            "stage": 2,
-            "question": "Which fort did Columbus build from the wrecked Santa María on Christmas Day 1492?",
-            "answer": "La Navidad",
-            "explanation": "Thirty-nine men stayed behind inside the wooden fort."
+            "stage": 1,
+            "question": "Where did Columbus repair his ships and change sails before crossing the Atlantic?",
+            "answer": "The Canary Islands",
+            "explanation": "Spanish-held Canary Islands were the last stop before the open crossing."
           },
           {
             "stage": 3,
-            "question": "Which rival kingdom’s African voyages pushed Spain to gamble west?",
-            "answer": "Portugal",
-            "explanation": "Bartolomeu Dias rounded southern Africa for Portugal in 1488."
+            "question": "What did the Taino people call the Bahamian island Columbus renamed San Salvador?",
+            "answer": "Guanahani",
+            "explanation": "Guanahani was its Indigenous Taino name."
+          },
+          {
+            "stage": 3,
+            "question": "In which island group did Columbus first make landfall in October 1492?",
+            "answer": "The Bahamas",
+            "explanation": "He landed in the Bahamas on 12 October 1492."
+          },
+          {
+            "stage": 4,
+            "question": "What happened to the Santa María on Christmas Eve 1492?",
+            "answer": "It struck a reef and wrecked off Hispaniola",
+            "explanation": "Left under a young cabin boy’s watch, the flagship ran aground."
+          },
+          {
+            "stage": 4,
+            "question": "Which Taino chief rescued cargo from the wrecked Santa María?",
+            "answer": "Guacanagarí",
+            "explanation": "Guacanagarí sent canoes to protect and unload the Spanish supplies."
+          },
+          {
+            "stage": 5,
+            "question": "Which winds carried Columbus back toward Europe in early 1493?",
+            "answer": "The northerly westerly winds",
+            "explanation": "Steering north unlocked the clockwise Atlantic wind loop."
+          },
+          {
+            "stage": 5,
+            "question": "Where did winter storms force Columbus to stop on his way home in March 1493?",
+            "answer": "Lisbon, Portugal",
+            "explanation": "Meeting King John II sparked immediate rivalry between Spain and Portugal."
+          },
+          {
+            "stage": 2,
+            "question": "How did Columbus hide the real distance travelled from his anxious sailors?",
+            "answer": "He kept two separate logbooks",
+            "explanation": "His public logbook always showed a smaller distance than his private record."
+          },
+          {
+            "stage": 2,
+            "question": "Why did shifting compass needles alarm pilots in mid-Atlantic?",
+            "answer": "Compasses shifted away from true north",
+            "explanation": "Compass variation surprised European sailors far from familiar seas."
           }
         ]
       },
@@ -2892,15 +2978,15 @@ export default {
           "stage": 5,
           "question": "How did England and France react to the Treaty of Tordesillas?",
           "options": [
-            "They ignored it completely",
+            "They were not invited",
             "They signed it in 1495",
             "They gave their fleets to Spain",
             "They obeyed Pope Alexander VI"
           ],
-          "answer": "They ignored it completely",
+          "answer": "They were not invited",
           "explanation": "Only Spain and Portugal recognised the treaty’s split.",
           "q": "How did England and France react to the Treaty of Tordesillas?",
-          "a": "They ignored it completely"
+          "a": "They were not invited"
         }
       ],
       "exam_practice": {
@@ -3095,7 +3181,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Ignored Voices",
             "date": "1494",
-            "img": "/images/spain_new_world/l03_p4_treaty_tordesillas_doc.png",
+            "img": "/images/spain_new_world/l04_banner_santo_domingo.jpg",
             "stat": "Zero Indigenous Seat",
             "html": "Spain and Portugal carved up lands already owned by millions of people.",
             "spoken": "Spain and Portugal carved up lands already lived on by millions of Indigenous people."
@@ -3156,11 +3242,11 @@ export default {
           "image_alt": "Stone towers of Fortaleza Ozama overlooking Santo Domingo harbour, begun in 1502",
           "caption": "Fortaleza Ozama (begun 1502) in Santo Domingo is the oldest European stone fortress in the Americas, anchoring Spain’s Caribbean capital.",
           "paragraphs": [
-            "Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at Santo Domingo in 1496. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming. Soon it became Spain’s first lasting city in the Americas.",
-            "After 1502, royal governor Nicolás de Ovando arrived with 2,500 settlers and rebuilt Santo Domingo in stone. He constructed a cathedral, Fortaleza Ozama, a hospital, and royal law courts. Every future voyage to Cuba, Panama, and Mexico launched from its docks."
+            "Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at **Santo Domingo** in **1496**. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming. Soon it became Spain’s first lasting stone city in the Americas.",
+            "After 1502, strict royal governor **Nicolás de Ovando** arrived with 2,500 settlers, replacing Columbus’s chaotic family rule. Ovando built a stone cathedral, **Fortaleza Ozama**, a hospital, and royal law courts. Every early voyage to Cuba, Panama, and Mexico launched from Santo Domingo’s docks."
           ],
-          "text": "<p>Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at <strong>Santo Domingo</strong> in <strong>1496</strong>. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming. Soon it became Spain’s first lasting city in the Americas.</p><p>After 1502, royal governor <strong>Nicolás de Ovando</strong> arrived with 2,500 settlers and rebuilt Santo Domingo in stone. He constructed a cathedral, Fortaleza Ozama, a hospital, and royal law courts. Every future voyage to Cuba, Panama, and Mexico launched from its docks.</p>",
-          "content": "<p>Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at <strong>Santo Domingo</strong> in <strong>1496</strong>. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming. Soon it became Spain’s first lasting city in the Americas.</p><p>After 1502, royal governor <strong>Nicolás de Ovando</strong> arrived with 2,500 settlers and rebuilt Santo Domingo in stone. He constructed a cathedral, Fortaleza Ozama, a hospital, and royal law courts. Every future voyage to Cuba, Panama, and Mexico launched from its docks.</p>"
+          "text": "<p>Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at <strong>Santo Domingo</strong> in <strong>1496</strong>. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming. Soon it became Spain’s first lasting stone city in the Americas.</p><p>After 1502, strict royal governor <strong>Nicolás de Ovando</strong> arrived with 2,500 settlers, replacing Columbus’s chaotic family rule. Ovando built a stone cathedral, <strong>Fortaleza Ozama</strong>, a hospital, and royal law courts. Every early voyage to Cuba, Panama, and Mexico launched from Santo Domingo’s docks.</p>",
+          "content": "<p>Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at <strong>Santo Domingo</strong> in <strong>1496</strong>. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming. Soon it became Spain’s first lasting stone city in the Americas.</p><p>After 1502, strict royal governor <strong>Nicolás de Ovando</strong> arrived with 2,500 settlers, replacing Columbus’s chaotic family rule. Ovando built a stone cathedral, <strong>Fortaleza Ozama</strong>, a hospital, and royal law courts. Every early voyage to Cuba, Panama, and Mexico launched from Santo Domingo’s docks.</p>"
         },
         {
           "act": 3,
@@ -3186,10 +3272,10 @@ export default {
           "image_alt": "16th-century engraving illustrating harsh Spanish colonial rule over Indigenous peoples",
           "caption": "Reports of settler cruelty pushed the Spanish crown to regulate exploration, trade, labour, and royal law across the Caribbean.",
           "paragraphs": [
-            "Ferdinand and Isabella built a clear imperial policy to keep the Caribbean under royal control. First came the regulation of further exploration, so every captain needed a crown licence and paid a fifth of all gold to Spain. Second, the House of Trade opened in Seville in 1503 for the establishment of a monopoly on trade.",
-            "Third, royal governors marked the extension of Spanish authority, replacing Columbus’s private rule with crown judges. Fourth, as Taino numbers crashed, the crown permitted the use of slavery. Settlers raided nearby islands and imported enslaved Africans starting around 1502 to work sugar and gold."
+            "Ferdinand and Isabella built a clear **imperial policy** to keep the Caribbean tightly under royal control. First came the regulation of further exploration: every captain needed a crown licence and paid a fifth of all gold straight to Spain. Second, the **House of Trade** opened in Seville in **1503** for the establishment of a **monopoly on trade**.",
+            "Third, royal governors marked the **extension of Spanish authority**, replacing Columbus’s private rule with crown judges. Fourth, as Taino numbers crashed, the crown permitted **the use of slavery**. Settlers raided nearby islands and began importing enslaved Africans from around 1502 to work sugar mills and gold fields."
           ],
-          "text": "<p>Ferdinand and Isabella built a clear <strong>imperial policy</strong> to keep the Caribbean under royal control. First came the regulation of further exploration, so every captain needed a crown licence and paid a fifth of all gold to Spain. Second, the <strong>House of Trade</strong> opened in <strong>Seville</strong> in 1503 for the establishment of a <strong>monopoly on trade</strong>.</p><p>Third, royal governors marked the extension of Spanish authority, replacing Columbus’s private rule with crown judges. Fourth, as Taino numbers crashed, the crown permitted the <strong>use of slavery</strong>. Settlers raided nearby islands and imported <strong>enslaved Africans</strong> starting around 1502 to work sugar and gold.</p>",
+          "text": "<p>Ferdinand and Isabella built a clear <strong>imperial policy</strong> to keep the Caribbean tightly under royal control. First came the regulation of further exploration: every captain needed a crown licence and paid a fifth of all gold straight to Spain. Second, the <strong>House of Trade</strong> opened in Seville in <strong>1503</strong> for the establishment of a <strong>monopoly on trade</strong>.</p><p>Third, royal governors marked the <strong>extension of Spanish authority</strong>, replacing Columbus’s private rule with crown judges. Fourth, as Taino numbers crashed, the crown permitted <strong>the use of slavery</strong>. Settlers raided nearby islands and began importing enslaved Africans from around 1502 to work sugar mills and gold fields.</p>",
           "concept_widget": {
             "layout": "pyramid",
             "placement": "stage",
@@ -3224,9 +3310,9 @@ export default {
               }
             ],
             "discussion_prompt": "Which tool gave Spain stronger control over its new colonies: the Seville trade monopoly or royal governors?",
-            "prose_hash": "fa5a17b58167"
+            "prose_hash": "056e9fc419b6"
           },
-          "content": "<p>Ferdinand and Isabella built a clear <strong>imperial policy</strong> to keep the Caribbean under royal control. First came the regulation of further exploration, so every captain needed a crown licence and paid a fifth of all gold to Spain. Second, the <strong>House of Trade</strong> opened in <strong>Seville</strong> in 1503 for the establishment of a <strong>monopoly on trade</strong>.</p><p>Third, royal governors marked the extension of Spanish authority, replacing Columbus’s private rule with crown judges. Fourth, as Taino numbers crashed, the crown permitted the <strong>use of slavery</strong>. Settlers raided nearby islands and imported <strong>enslaved Africans</strong> starting around 1502 to work sugar and gold.</p>"
+          "content": "<p>Ferdinand and Isabella built a clear <strong>imperial policy</strong> to keep the Caribbean tightly under royal control. First came the regulation of further exploration: every captain needed a crown licence and paid a fifth of all gold straight to Spain. Second, the <strong>House of Trade</strong> opened in Seville in <strong>1503</strong> for the establishment of a <strong>monopoly on trade</strong>.</p><p>Third, royal governors marked the <strong>extension of Spanish authority</strong>, replacing Columbus’s private rule with crown judges. Fourth, as Taino numbers crashed, the crown permitted <strong>the use of slavery</strong>. Settlers raided nearby islands and began importing enslaved Africans from around 1502 to work sugar mills and gold fields.</p>"
         },
         {
           "act": 5,
@@ -3237,11 +3323,11 @@ export default {
           "image_alt": "Title page of Bartolome de las Casas account protesting Spanish cruelty in the Indies",
           "caption": "Dominican protests led straight to the 1512 Laws of Burgos and later books by Bartolomé de las Casas exposing colonial abuses.",
           "paragraphs": [
-            "Alongside soldiers sailed **Catholic missionaries**—Franciscan and Dominican friars sent to baptise Indigenous peoples. In December 1511, Dominican friar **Antonio de Montesinos** stunned Santo Domingo’s settlers from the church pulpit. He demanded to know by what right they waged cruel war and worked peaceful peoples to death.",
-            "His sermon shocked Spain’s king. In **1512**, Ferdinand issued the **Laws of Burgos**, ordering fair food, rest, and Christian teaching for Taino workers. Yet settlers largely ignored the rules thousands of miles from Madrid. Spain now ruled the Caribbean, but the battle between profit and conscience had only just begun."
+            "Alongside soldiers sailed **Catholic missionaries**—Franciscan and Dominican friars sent to baptise Indigenous peoples and build churches and schools. Many friars defended families against cruel landlords. In December 1511, Dominican friar **Antonio de Montesinos** stunned Santo Domingo’s settlers from the church pulpit. He demanded to know by what right they waged cruel war and worked peaceful peoples to death.",
+            "His sermon shocked Spain’s king. In **1512**, Ferdinand issued the **Laws of Burgos**, ordering fair food, rest, and Christian teaching for Taino workers, along with reading a legal notice called the **Requerimiento**. Yet settlers largely ignored the rules thousands of miles from Madrid."
           ],
-          "text": "<p>Alongside soldiers sailed <strong>Catholic missionaries</strong>—Franciscan and Dominican friars sent to baptise Indigenous peoples. In December 1511, Dominican friar <strong>Antonio de Montesinos</strong> stunned Santo Domingo’s settlers from the church pulpit. He demanded to know by what right they waged cruel war and worked peaceful peoples to death.</p><p>His sermon shocked Spain’s king. In <strong>1512</strong>, Ferdinand issued the <strong>Laws of Burgos</strong>, ordering fair food, rest, and Christian teaching for Taino workers. Yet settlers largely ignored the rules thousands of miles from Madrid. Spain now ruled the Caribbean, but the battle between profit and conscience had only just begun.</p>",
-          "content": "<p>Alongside soldiers sailed <strong>Catholic missionaries</strong>—Franciscan and Dominican friars sent to baptise Indigenous peoples. In December 1511, Dominican friar <strong>Antonio de Montesinos</strong> stunned Santo Domingo’s settlers from the church pulpit. He demanded to know by what right they waged cruel war and worked peaceful peoples to death.</p><p>His sermon shocked Spain’s king. In <strong>1512</strong>, Ferdinand issued the <strong>Laws of Burgos</strong>, ordering fair food, rest, and Christian teaching for Taino workers. Yet settlers largely ignored the rules thousands of miles from Madrid. Spain now ruled the Caribbean, but the battle between profit and conscience had only just begun.</p>"
+          "text": "<p>Alongside soldiers sailed <strong>Catholic missionaries</strong>—Franciscan and Dominican friars sent to baptise Indigenous peoples and build churches and schools. Many friars defended families against cruel landlords. In December 1511, Dominican friar <strong>Antonio de Montesinos</strong> stunned Santo Domingo’s settlers from the church pulpit. He demanded to know by what right they waged cruel war and worked peaceful peoples to death.</p><p>His sermon shocked Spain’s king. In <strong>1512</strong>, Ferdinand issued the <strong>Laws of Burgos</strong>, ordering fair food, rest, and Christian teaching for Taino workers, along with reading a legal notice called the <strong>Requerimiento</strong>. Yet settlers largely ignored the rules thousands of miles from Madrid.</p>",
+          "content": "<p>Alongside soldiers sailed <strong>Catholic missionaries</strong>—Franciscan and Dominican friars sent to baptise Indigenous peoples and build churches and schools. Many friars defended families against cruel landlords. In December 1511, Dominican friar <strong>Antonio de Montesinos</strong> stunned Santo Domingo’s settlers from the church pulpit. He demanded to know by what right they waged cruel war and worked peaceful peoples to death.</p><p>His sermon shocked Spain’s king. In <strong>1512</strong>, Ferdinand issued the <strong>Laws of Burgos</strong>, ordering fair food, rest, and Christian teaching for Taino workers, along with reading a legal notice called the <strong>Requerimiento</strong>. Yet settlers largely ignored the rules thousands of miles from Madrid.</p>"
         }
       ],
       "workbook_stages": [
@@ -3258,7 +3344,7 @@ export default {
             "chains"
           ],
           "dates": "1493–1502",
-          "heading": "Columbus’s Later Voyages and Weak Governorship",
+          "heading": "Why was Columbus removed as governor of Hispaniola in 1500?",
           "model_sentence": "Columbus made later voyages in 1493, 1498, and 1502. He reached South America in 1498 and Central America in 1502, yet never accepted he had found a new continent.",
           "prose_hash": "364e1492d3"
         },
@@ -3275,9 +3361,9 @@ export default {
             "Ovando"
           ],
           "dates": "1496–1502",
-          "heading": "The Colony at Santo Domingo (1496)",
+          "heading": "Why did Santo Domingo become Spain’s first lasting colony?",
           "model_sentence": "Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at Santo Domingo in 1496. Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river water, and open fields for farming.",
-          "prose_hash": "9cc5abc50d"
+          "prose_hash": "09bdb9d6b7"
         },
         {
           "step": 3,
@@ -3292,7 +3378,7 @@ export default {
             "encomiendas"
           ],
           "dates": "1496–1514",
-          "heading": "Mistreatment, Forced Labour, and Smallpox",
+          "heading": "How did forced work and smallpox affect Hispaniola’s Taino people?",
           "model_sentence": "The effects of Spanish settlement hit the treatment of Indigenous peoples hard under early colonial rule. Settlers received encomiendas, grants of Taino villages forced to mine gold and grow food without pay.",
           "prose_hash": "4d277b4da7"
         },
@@ -3309,9 +3395,9 @@ export default {
             "use of slavery"
           ],
           "dates": "1503–12",
-          "heading": "Building Spain’s Caribbean Imperial Policy",
-          "model_sentence": "Ferdinand and Isabella built a clear imperial policy to keep the Caribbean under royal control. First came the regulation of further exploration, so every captain needed a crown licence and paid a fifth of all gold to Spain.",
-          "prose_hash": "fa5a17b581"
+          "heading": "How did Spain control exploration, trade, and labour in the Caribbean?",
+          "model_sentence": "Ferdinand and Isabella built a clear imperial policy to keep the Caribbean tightly under royal control. First came the regulation of further exploration: every captain needed a crown licence and paid a fifth of all gold straight to Spain.",
+          "prose_hash": "056e9fc419"
         },
         {
           "step": 5,
@@ -3326,9 +3412,9 @@ export default {
             "Laws of Burgos"
           ],
           "dates": "1511–12",
-          "heading": "Catholic Missionaries and the Laws of Burgos (1512)",
-          "model_sentence": "Alongside soldiers sailed Catholic missionaries—Franciscan and Dominican friars sent to baptise Indigenous peoples. In December 1511, Dominican friar Antonio de Montesinos stunned Santo Domingo’s settlers from the church pulpit.",
-          "prose_hash": "311b31b652"
+          "heading": "Why did the 1512 Laws of Burgos fail to stop settler cruelty?",
+          "model_sentence": "Alongside soldiers sailed Catholic missionaries—Franciscan and Dominican friars sent to baptise Indigenous peoples and build churches and schools. Many friars defended families against cruel landlords.",
+          "prose_hash": "e425dcf384"
         }
       ],
       "causal_domino_spine": {
@@ -3360,7 +3446,7 @@ export default {
             "connective": "Yet growth came at a devastating human cost...",
             "exam_link": "Q3 Importance: Santo Domingo anchored Spain’s empire in America.",
             "question": "Why did Santo Domingo become Spain’s first lasting colony?",
-            "prose_hash": "9cc5abc50d"
+            "prose_hash": "09bdb9d6b7"
           },
           {
             "step": 3,
@@ -3388,7 +3474,7 @@ export default {
             "connective": "Inside Santo Domingo’s churches, friars began fighting back...",
             "exam_link": "Q2 Narrative: Shows how Spain moved from chaos to regulated empire.",
             "question": "How did Spain control exploration, trade, and labour in the Caribbean?",
-            "prose_hash": "fa5a17b581"
+            "prose_hash": "056e9fc419"
           },
           {
             "step": 5,
@@ -3402,7 +3488,7 @@ export default {
             "connective": "Those licensed expeditions now pushed into the wider Americas...",
             "exam_link": "Bridge to KT 2.1: Sets up Cuba, Balboa, and Magellan.",
             "question": "Why did the 1512 Laws of Burgos fail to stop settler cruelty?",
-            "prose_hash": "311b31b652"
+            "prose_hash": "e425dcf384"
           }
         ]
       },
@@ -3521,28 +3607,70 @@ export default {
           "pronunciation": "lawz ov BOOR-gohs"
         }
       ],
-      "vocab_cloze_text": "After Columbus failed as governor, [Santo Domingo] grew into Spain’s stone capital, yet [smallpox] and forced mining wrecked Taino villages. Seville enforced a strict [monopoly on trade] while [Catholic missionaries] sailed to convert peoples. Friar [Antonio de Montesinos] preached against cruelty in 1511, leading directly to the [Laws of Burgos].",
+      "vocab_cloze_text": "After Columbus failed as governor, [Santo Domingo] grew into Spain’s stone capital, yet [Smallpox] and forced mining wrecked Taino villages. Seville enforced a strict [Monopoly on trade] while [Catholic missionaries] sailed to convert peoples. Friar [Antonio de Montesinos] preached against cruelty in 1511, leading directly to the [Laws of Burgos].",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "What dividing line did the 1494 Treaty of Tordesillas set?",
-            "answer": "370 leagues west of the Cape Verde Islands",
-            "explanation": "It split Atlantic claims between Spain and Portugal."
+            "question": "Which Indigenous group grew cassava in farming villages on Hispaniola and Cuba?",
+            "answer": "Tainos",
+            "explanation": "The Tainos lived across the Greater Antilles including Hispaniola and Cuba."
           },
           {
             "stage": 2,
-            "question": "What gold tribute did Columbus demand from Tainos over fourteen?",
-            "answer": "A hawk’s bell full of gold every three months",
-            "explanation": "Shortfalls brought whipping, lost hands, and mass flight."
+            "question": "How many ships sailed on Columbus’s second voyage in late 1493?",
+            "answer": "Seventeen ships",
+            "explanation": "Seventeen ships carried around 1,200 settlers, soldiers, animals, and seeds."
+          },
+          {
+            "stage": 2,
+            "question": "What did Columbus find when he returned to La Navidad in November 1493?",
+            "answer": "La Navidad was gone",
+            "explanation": "Taino fighters wiped out the garrison after Spaniards stole gold and abused locals."
+          },
+          {
+            "stage": 2,
+            "question": "Which Taino leader was blamed for destroying La Navidad?",
+            "answer": "Caonabó",
+            "explanation": "Chief Caonabó led resistance against the abusive Spanish garrison."
           },
           {
             "stage": 3,
-            "question": "Why did Queen Isabella agree to sponsor Columbus in April 1492?",
-            "answer": "Desire to spread Christianity, Granada’s fall, and rival fear",
-            "explanation": "Isabella backed Columbus just after Granada surrendered."
+            "question": "What gold quota did Columbus impose on every Taino over fourteen?",
+            "answer": "A hawk’s bell full every three months",
+            "explanation": "Those who paid wore a stamped copper tag around their necks."
+          },
+          {
+            "stage": 4,
+            "question": "Which Pope issued the May 1493 dividing line between Spain and Portugal?",
+            "answer": "Pope Alexander VI",
+            "explanation": "He was Spanish-born and favoured Castile with a line 100 leagues west."
+          },
+          {
+            "stage": 5,
+            "question": "Where did Spanish and Portuguese diplomats sign the June 1494 treaty?",
+            "answer": "Tordesillas",
+            "explanation": "The Treaty of Tordesillas replaced the Pope’s 1493 line."
+          },
+          {
+            "stage": 1,
+            "question": "How did Spanish writers typically describe the Caribs of the southern Caribbean?",
+            "answer": "Warlike cannibals who resisted Spain",
+            "explanation": "That exaggerated label gave settlers an excuse to raid and enslave Caribs."
+          },
+          {
+            "stage": 1,
+            "question": "Why did calling Caribs cannibals matter under Spanish law?",
+            "answer": "It gave Spain an excuse to enslave them",
+            "explanation": "Spanish rulers banned enslaving peaceful peoples but allowed enslaving supposed cannibals."
+          },
+          {
+            "stage": 4,
+            "question": "Why did King John II of Portugal claim Columbus’s islands belonged to Portugal?",
+            "answer": "They sat south of the 1479 treaty line",
+            "explanation": "The 1479 Treaty of Alcáçovas had split Atlantic claims at a Canary line."
           }
         ]
       },
@@ -3838,7 +3966,7 @@ export default {
             "type": "4-mark",
             "marks": 4,
             "inWorkbook": true,
-            "question": "1(a). Explain one consequence of the spread of smallpox on Hispaniola. [4 marks]",
+            "question": "1(a). Explain one consequence of the effects of smallpox in the Caribbean. [4 marks]",
             "prompt": "State one clear consequence → explain zero immunity → link to labour collapse and the slave trade.",
             "examiner_tip": "Connect the disease to a clear historical outcome—population crash leading to African slavery or island raids.",
             "model": "One consequence of smallpox on Hispaniola was the collapse of the Taino population and a turn toward enslaved African labour. Because Tainos held no immunity to Old World germs, fevers wiped out whole farming villages, leaving barely thirty thousand people alive by 1514. Consequently, Spanish settlers began raiding nearby islands and importing enslaved Africans to work mines and plantations.",
@@ -4020,7 +4148,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Empire Blueprint",
             "date": "1512",
-            "img": "/images/spain_new_world/l04_p1_santo_domingo_cathedral.jpg",
+            "img": "/images/spain_new_world/portrait_columbus.jpg",
             "stat": "KT1 Complete",
             "html": "Every tool used later in Mexico and Peru began in Santo Domingo and Seville.",
             "spoken": "Every tool used later in Mexico and Peru began in Santo Domingo and Seville."
@@ -4032,296 +4160,296 @@ export default {
     },
     {
       "id": "lesson_5",
-      "slug": "balboa-cuba-magellan-philippines",
+      "slug": "kt-2-1-cuba-and-balboa",
       "alias_ids": [
-        "kt2_1",
-        "spain_l5"
+        "snw_l5",
+        "cuba_balboa"
       ],
       "prefix": "KT 2.1",
-      "thematic_strand": "exploration_empire",
-      "title": "KT 2.1: Balboa, Cuba & Magellan’s Voyage to the Philippines",
-      "enquiry": "How did Balboa, Cuba’s conquest, and Magellan open the wider Americas and the Pacific?",
-      "enquiry_question": "How did Balboa, Cuba’s conquest, and Magellan open the wider Americas and the Pacific?",
-      "enquiryQuestion": "How did Balboa, Cuba’s conquest, and Magellan open the wider Americas and the Pacific?",
-      "specification_anchor": "KT 2.1: Balboa’s claim of Spanish authority over the Pacific (1513); conquest of Cuba; voyage of Magellan & Spanish claim to the Philippines",
-      "card_image": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-      "card_position": "center 25%",
-      "banner": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-      "banner_image": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-      "hero_image": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-      "learning_objective": "Explain how Cuba, Balboa’s 1513 Pacific claim, and Magellan’s voyage transformed Spanish ambition.",
+      "thematic_strand": "Conquest & Exploration",
+      "title": "KT 2.1: Conquest of Cuba (1511–14) & Balboa’s Pacific Claim (1513)",
+      "enquiry": "How did conquering Cuba and claiming the Pacific launch Spain’s mainland empire?",
+      "enquiry_question": "How did conquering Cuba and claiming the Pacific launch Spain’s mainland empire?",
+      "enquiryQuestion": "How did conquering Cuba and claiming the Pacific launch Spain’s mainland empire?",
+      "specification_anchor": "Key Topic 2.1 — Conquest of Cuba; Balboa’s claim of Spanish authority over the Pacific (1513)",
+      "card_image": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+      "card_position": "center",
+      "banner": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+      "banner_image": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+      "hero_image": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+      "learning_objective": "Explain the conquest of Cuba (1511–14) and the significance of Balboa’s Pacific claim (1513).",
       "learning_objectives": [
-        "Explain how Spain conquered Cuba in 1511–14 and the role of Hatuey’s resistance.",
-        "Analyse the significance of Balboa claiming the Pacific Ocean for Spain in 1513.",
-        "Trace Magellan’s 1519–22 voyage and Spain’s claim to the Philippines."
+        "Trace the chronological sequence of Velázquez’s conquest of Cuba (1511–14), including Baracoa, Hatuey, Caonao, and Havana.",
+        "Explain why Cuba replaced Hispaniola as Spain’s launchpad for mainland expeditions.",
+        "Evaluate why Balboa’s 1513 Pacific claim reshaped Spanish geography and opened the road to Peru."
       ],
-      "prologue": "In September 1513, a stowaway turned leader named Vasco Núñez de Balboa waded waist-deep into breaking ocean surf holding a sword and royal banner. Nobody in Spain had imagined a second vast ocean lay behind the narrow jungles of Panama.",
+      "prologue": "By 1511, gold on Hispaniola was fading fast. Two bold moves transformed Spain’s reach: seizing the huge island of Cuba and hacking across Panama’s jungle to sight an ocean Columbus never dreamed existed.",
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "The Conquest of Cuba (1511–14)",
-          "theme_heading": "Hatuey Warns Cuba’s People",
-          "act_title": "The Conquest of Cuba (1511–14)",
+          "title": "Velázquez Invades Cuba (1511)",
+          "theme_heading": "Spain Turns to a Bigger Island",
+          "act_title": "Velázquez Invades Cuba (1511)",
           "image": "/images/spain_new_world/l05_p2_cuba_map_16th.jpg",
-          "image_alt": "Historic monument honouring Taino chief Hatuey who led resistance against the Spanish conquest of Cuba",
-          "caption": "Taino chief Hatuey fled Hispaniola to warn Cuba that Spanish invaders worshipped gold as their god.",
+          "image_alt": "Historic monument honouring Taino chief Hatuey in Baracoa, Cuba",
+          "caption": "Cuba offered fertile farmland and large Taino villages as Hispaniola’s gold ran dry.",
           "paragraphs": [
-            "By 1511, gold on Hispaniola was running low. Governor Diego Columbus sent **Diego Velázquez** with 300 men to begin the **conquest of Cuba**. Their advance was brutal. Spaniards wiped out towns like Caonao to terrify local Tainos into surrender.",
-            "Fleeing Hispaniola, Taino chief **Hatuey** united Cuban fighters and fought back with hit-and-run raids. Caught and sentenced to burn at the stake in 1512, Hatuey famously refused baptism if Spaniards went to heaven. By 1514, **Cuba** was conquered and became the launchpad for expeditions to Mexico."
+            "By 1511, **Hispaniola’s** gold streams were drying up and its Taino population had collapsed. Seeking fresh land and workers, Governor Diego Columbus sent **Diego Velázquez** across the narrow sea with roughly 300 men to begin the **conquest of Cuba**. Hernán Cortés served as Velázquez’s clerk on this early expedition.",
+            "Velázquez landed on Cuba’s eastern tip and founded **Baracoa** in late 1511, Spain’s first permanent town on the island. Compared to rocky Hispaniola, Cuba looked vast, green, and packed with coastal harbours. Settlers expected easy wealth—yet fierce resistance waited in the hills."
           ],
-          "text": "<p>By 1511, gold on Hispaniola was running low. Governor Diego Columbus sent <strong>Diego Velázquez</strong> with 300 men to begin the <strong>conquest of Cuba</strong>. Their advance was brutal. Spaniards wiped out towns like Caonao to terrify local Tainos into surrender.</p><p>Fleeing Hispaniola, Taino chief <strong>Hatuey</strong> united Cuban fighters and fought back with hit-and-run raids. Caught and sentenced to burn at the stake in 1512, Hatuey famously refused baptism if Spaniards went to heaven. By 1514, <strong>Cuba</strong> was conquered and became the launchpad for expeditions to Mexico.</p>",
-          "content": "<p>By 1511, gold on Hispaniola was running low. Governor Diego Columbus sent <strong>Diego Velázquez</strong> with 300 men to begin the <strong>conquest of Cuba</strong>. Their advance was brutal. Spaniards wiped out towns like Caonao to terrify local Tainos into surrender.</p><p>Fleeing Hispaniola, Taino chief <strong>Hatuey</strong> united Cuban fighters and fought back with hit-and-run raids. Caught and sentenced to burn at the stake in 1512, Hatuey famously refused baptism if Spaniards went to heaven. By 1514, <strong>Cuba</strong> was conquered and became the launchpad for expeditions to Mexico.</p>"
+          "text": "<p>By 1511, <strong>Hispaniola’s</strong> gold streams were drying up and its Taino population had collapsed. Seeking fresh land and workers, Governor Diego Columbus sent <strong>Diego Velázquez</strong> across the narrow sea with roughly 300 men to begin the <strong>conquest of Cuba</strong>. Hernán Cortés served as Velázquez’s clerk on this early expedition.</p><p>Velázquez landed on Cuba’s eastern tip and founded <strong>Baracoa</strong> in late 1511, Spain’s first permanent town on the island. Compared to rocky Hispaniola, Cuba looked vast, green, and packed with coastal harbours. Settlers expected easy wealth—yet fierce resistance waited in the hills.</p>",
+          "content": "<p>By 1511, <strong>Hispaniola’s</strong> gold streams were drying up and its Taino population had collapsed. Seeking fresh land and workers, Governor Diego Columbus sent <strong>Diego Velázquez</strong> across the narrow sea with roughly 300 men to begin the <strong>conquest of Cuba</strong>. Hernán Cortés served as Velázquez’s clerk on this early expedition.</p><p>Velázquez landed on Cuba’s eastern tip and founded <strong>Baracoa</strong> in late 1511, Spain’s first permanent town on the island. Compared to rocky Hispaniola, Cuba looked vast, green, and packed with coastal harbours. Settlers expected easy wealth—yet fierce resistance waited in the hills.</p>"
         },
         {
           "act": 2,
-          "title": "Crossing Panama to the Pacific (1513)",
-          "theme_heading": "Balboa Spots the South Sea",
-          "act_title": "Crossing Panama to the Pacific (1513)",
-          "image": "/images/spain_new_world/l08_p3_panama_viejo_ruins.jpg",
-          "image_alt": "Martin Waldseemuller 1507 world map showing America as a separate continent",
-          "caption": "Early 16th-century maps began showing the Americas as a brand-new landmass blocking the way to Asia.",
+          "title": "Hatuey’s Resistance and Caonao (1512–13)",
+          "theme_heading": "War, Terror, and a Witness Priest",
+          "act_title": "Hatuey’s Resistance and Caonao (1512–13)",
+          "image": "/images/spain_new_world/l05_p5_hatuey_relief.jpg",
+          "image_alt": "Bronze bas-relief from El Capitolio showing Taino chief Hatuey refusing baptism before execution in Cuba",
+          "caption": "Chief Hatuey fled Hispaniola to warn Cuban villages against Spanish rule and gold greed.",
           "paragraphs": [
-            "Meanwhile, settlers searched Central America for a sea lane to Asia. In 1510, **Vasco Núñez de Balboa** escaped debts on Hispaniola by hiding in a barrel bound for Darien in modern **Panama**. Local leaders told him a mighty ocean and kingdoms rich in gold lay beyond the mountains.",
-            "In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides across dense jungle swamps. Climbing a ridge, he saw the gleaming **Pacific Ocean**—which he called the South Sea. Four days later, he marched into the surf and proclaimed **Spanish authority** over the Pacific and all shores touching it."
+            "A Taino leader named **Hatuey** had escaped Hispaniola in canoes to warn Cuban villages. Throwing a basket of gold into a river, he told people that gold was the Spaniards’ real god. Hatuey led clever hit-and-run raids from forest hideouts until Spanish soldiers captured him in early 1512. Sentenced to burn at the stake, he famously refused baptism if Spaniards went to heaven.",
+            "In 1513, horror followed at **Caonao**. Thousands of unarmed Tainos gathered peacefully to feed Spanish troops. Suddenly, Spaniards attacked, killing men, women, and children while priest **Bartolomé de las Casas** watched in shock. Terror broke island-wide resistance."
           ],
-          "text": "<p>Meanwhile, settlers searched Central America for a sea lane to Asia. In 1510, <strong>Vasco Núñez de Balboa</strong> escaped debts on Hispaniola by hiding in a barrel bound for Darien in modern <strong>Panama</strong>. Local leaders told him a mighty ocean and kingdoms rich in gold lay beyond the mountains.</p><p>In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides across dense jungle swamps. Climbing a ridge, he saw the gleaming <strong>Pacific Ocean</strong>—which he called the South Sea. Four days later, he marched into the surf and proclaimed <strong>Spanish authority</strong> over the Pacific and all shores touching it.</p>",
-          "content": "<p>Meanwhile, settlers searched Central America for a sea lane to Asia. In 1510, <strong>Vasco Núñez de Balboa</strong> escaped debts on Hispaniola by hiding in a barrel bound for Darien in modern <strong>Panama</strong>. Local leaders told him a mighty ocean and kingdoms rich in gold lay beyond the mountains.</p><p>In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides across dense jungle swamps. Climbing a ridge, he saw the gleaming <strong>Pacific Ocean</strong>—which he called the South Sea. Four days later, he marched into the surf and proclaimed <strong>Spanish authority</strong> over the Pacific and all shores touching it.</p>"
+          "text": "<p>A Taino leader named <strong>Hatuey</strong> had escaped Hispaniola in canoes to warn Cuban villages. Throwing a basket of gold into a river, he told people that gold was the Spaniards’ real god. Hatuey led clever hit-and-run raids from forest hideouts until Spanish soldiers captured him in early 1512. Sentenced to burn at the stake, he famously refused baptism if Spaniards went to heaven.</p><p>In 1513, horror followed at <strong>Caonao</strong>. Thousands of unarmed Tainos gathered peacefully to feed Spanish troops. Suddenly, Spaniards attacked, killing men, women, and children while priest <strong>Bartolomé de las Casas</strong> watched in shock. Terror broke island-wide resistance.</p>",
+          "content": "<p>A Taino leader named <strong>Hatuey</strong> had escaped Hispaniola in canoes to warn Cuban villages. Throwing a basket of gold into a river, he told people that gold was the Spaniards’ real god. Hatuey led clever hit-and-run raids from forest hideouts until Spanish soldiers captured him in early 1512. Sentenced to burn at the stake, he famously refused baptism if Spaniards went to heaven.</p><p>In 1513, horror followed at <strong>Caonao</strong>. Thousands of unarmed Tainos gathered peacefully to feed Spanish troops. Suddenly, Spaniards attacked, killing men, women, and children while priest <strong>Bartolomé de las Casas</strong> watched in shock. Terror broke island-wide resistance.</p>"
         },
         {
           "act": 3,
-          "title": "Why Balboa’s Claim Mattered",
-          "theme_heading": "A New Continent Confirmed",
-          "act_title": "Why Balboa’s Claim Mattered",
-          "image": "/images/spain_new_world/l05_banner_balboa_pacific.jpg",
-          "image_alt": "Historical depiction of Vasco Nunez de Balboa claiming the Pacific Ocean in 1513",
-          "caption": "Balboa’s 1513 Pacific claim shattered Columbus’s dream that the Caribbean sat just off the coast of Asia.",
+          "title": "Towns, Encomiendas, and the Launchpad (1514)",
+          "theme_heading": "Cuba Becomes Spain’s Springboard",
+          "act_title": "Towns, Encomiendas, and the Launchpad (1514)",
+          "image": "/images/spain_new_world/l04_p3_encomienda_de_bry.jpg",
+          "image_alt": "Historical engraving illustrating Indigenous forced labour under early Spanish colonial rule",
+          "caption": "Under Diego Velázquez, Spanish towns and encomiendas turned Cuba into the launchpad for Mexico.",
           "paragraphs": [
-            "Balboa’s 1513 Pacific claim proved once and for all that Columbus was wrong. America was not the edge of Asia. It was a separate continent sitting between two enormous oceans. Now Spain knew ships had to sail around or past America to reach Asian spices.",
-            "Balboa also began building ships on the Pacific coast to search southward for the golden kingdom rumours described, later known as Peru. Yet jealous rival governor Pedrarias Dávila feared Balboa’s fame. In 1519, Pedrarias arrested Balboa on false treason charges and had him beheaded."
+            "With organised fighting crushed, Velázquez divided Cuba’s people and land into **encomiendas** for his loyal soldiers. Between 1514 and 1515, settlers founded seven coastal towns, including **Santiago de Cuba** and early **Havana**. Farms planted sugar and raised pigs, cattle, and horses brought from Spain.",
+            "Within three years, Cuba became richer and safer than Hispaniola. Its western tip sat just a short sail from the **Yucatán** coast of mainland America. By 1517, **Cuba** served as Spain’s chief launchpad for ships, horses, and men sailing toward Mexico."
           ],
-          "text": "<p>Balboa’s <strong>1513 Pacific claim</strong> proved once and for all that Columbus was wrong. America was not the edge of Asia. It was a separate continent sitting between two enormous oceans. Now Spain knew ships had to sail around or past America to reach Asian spices.</p><p>Balboa also began building ships on the Pacific coast to search southward for the golden kingdom rumours described, later known as <strong>Peru</strong>. Yet jealous rival governor <strong>Pedrarias Dávila</strong> feared Balboa’s fame. In 1519, Pedrarias arrested Balboa on false treason charges and had him beheaded.</p>",
-          "content": "<p>Balboa’s <strong>1513 Pacific claim</strong> proved once and for all that Columbus was wrong. America was not the edge of Asia. It was a separate continent sitting between two enormous oceans. Now Spain knew ships had to sail around or past America to reach Asian spices.</p><p>Balboa also began building ships on the Pacific coast to search southward for the golden kingdom rumours described, later known as <strong>Peru</strong>. Yet jealous rival governor <strong>Pedrarias Dávila</strong> feared Balboa’s fame. In 1519, Pedrarias arrested Balboa on false treason charges and had him beheaded.</p>"
+          "text": "<p>With organised fighting crushed, Velázquez divided Cuba’s people and land into <strong>encomiendas</strong> for his loyal soldiers. Between 1514 and 1515, settlers founded seven coastal towns, including <strong>Santiago de Cuba</strong> and early <strong>Havana</strong>. Farms planted sugar and raised pigs, cattle, and horses brought from Spain.</p><p>Within three years, Cuba became richer and safer than Hispaniola. Its western tip sat just a short sail from the <strong>Yucatán</strong> coast of mainland America. By 1517, <strong>Cuba</strong> served as Spain’s chief launchpad for ships, horses, and men sailing toward Mexico.</p>",
+          "content": "<p>With organised fighting crushed, Velázquez divided Cuba’s people and land into <strong>encomiendas</strong> for his loyal soldiers. Between 1514 and 1515, settlers founded seven coastal towns, including <strong>Santiago de Cuba</strong> and early <strong>Havana</strong>. Farms planted sugar and raised pigs, cattle, and horses brought from Spain.</p><p>Within three years, Cuba became richer and safer than Hispaniola. Its western tip sat just a short sail from the <strong>Yucatán</strong> coast of mainland America. By 1517, <strong>Cuba</strong> served as Spain’s chief launchpad for ships, horses, and men sailing toward Mexico.</p>"
         },
         {
           "act": 4,
-          "title": "The Voyage of Magellan (1519–21)",
-          "theme_heading": "Finding the Southern Strait",
-          "act_title": "The Voyage of Magellan (1519–21)",
-          "image": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
-          "image_alt": "Replica of the carrack Victoria, the only ship of Magellan’s fleet to sail around the world",
-          "caption": "Only one of Magellan’s five ships, the Victoria, survived the three-year voyage around the globe.",
+          "title": "Balboa Crosses Panama to the Pacific (1513)",
+          "theme_heading": "Through Jungle Swamps to a New Sea",
+          "act_title": "Balboa Crosses Panama to the Pacific (1513)",
+          "image": "/images/spain_new_world/l05_p6_panama_isthmus_1850.jpg",
+          "image_alt": "Nineteenth-century painting by Charles Christian Nahl showing travellers crossing the Chagres River jungle in Panama",
+          "caption": "Thick rainforest rivers made crossing the Isthmus of Panama exhausting for Balboa’s expedition.",
           "paragraphs": [
-            "Determined to reach Asia’s Spice Islands from the west, **Ferdinand Magellan** sailed for Spain in September 1519 with five ships and 270 men. Magellan was Portuguese, yet Spain’s king backed him to claim spices inside Spain’s Tordesillas half of the world.",
-            "After surviving storms, mutiny, and freezing winters near Argentina, Magellan found the narrow **Strait of Magellan** at South America’s tip in late 1520. He entered a calm ocean he named the **Pacific**. Crossing it took nearly four brutal months with no fresh food, forcing sailors to eat sawdust and leather."
+            "While Velázquez conquered Cuba, settlers on the mainland hunted for a western sea lane to Asia. In 1510, **Vasco Núñez de Balboa** hid inside a barrel to escape debts on Hispaniola and reached **Darién** in modern Panama. Local leaders told him a mighty ocean and kingdoms rich in gold lay beyond the mountain ridge.",
+            "In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides through snake-filled swamps. Climbing a high peak, he stared down at the gleaming **Pacific Ocean**, naming it the **South Sea**. Four days later, he waded into the surf and proclaimed **Spanish authority** over all shores touching it."
           ],
-          "text": "<p>Determined to reach Asia’s Spice Islands from the west, <strong>Ferdinand Magellan</strong> sailed for Spain in September 1519 with five ships and 270 men. Magellan was Portuguese, yet Spain’s king backed him to claim spices inside Spain’s Tordesillas half of the world.</p><p>After surviving storms, mutiny, and freezing winters near Argentina, Magellan found the narrow <strong>Strait of Magellan</strong> at South America’s tip in late 1520. He entered a calm ocean he named the <strong>Pacific</strong>. Crossing it took nearly four brutal months with no fresh food, forcing sailors to eat sawdust and leather.</p>",
+          "text": "<p>While Velázquez conquered Cuba, settlers on the mainland hunted for a western sea lane to Asia. In 1510, <strong>Vasco Núñez de Balboa</strong> hid inside a barrel to escape debts on Hispaniola and reached <strong>Darién</strong> in modern Panama. Local leaders told him a mighty ocean and kingdoms rich in gold lay beyond the mountain ridge.</p><p>In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides through snake-filled swamps. Climbing a high peak, he stared down at the gleaming <strong>Pacific Ocean</strong>, naming it the <strong>South Sea</strong>. Four days later, he waded into the surf and proclaimed <strong>Spanish authority</strong> over all shores touching it.</p>",
+          "content": "<p>While Velázquez conquered Cuba, settlers on the mainland hunted for a western sea lane to Asia. In 1510, <strong>Vasco Núñez de Balboa</strong> hid inside a barrel to escape debts on Hispaniola and reached <strong>Darién</strong> in modern Panama. Local leaders told him a mighty ocean and kingdoms rich in gold lay beyond the mountain ridge.</p><p>In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides through snake-filled swamps. Climbing a high peak, he stared down at the gleaming <strong>Pacific Ocean</strong>, naming it the <strong>South Sea</strong>. Four days later, he waded into the surf and proclaimed <strong>Spanish authority</strong> over all shores touching it.</p>",
           "concept_widget": {
-            "layout": "ripple",
+            "layout": "domino",
             "placement": "stage",
-            "eyebrow": "Expanding Reach (1511–22)",
-            "title": "How Three Early Steps Launched Spain’s Global Empire",
-            "bands": [
+            "eyebrow": "Cuba & Panama (1511–13)",
+            "title": "How Two Early Moves Unlocked the Mainland",
+            "steps": [
               {
-                "horizon": "1511–14",
-                "title": "Cuba Conquered",
-                "detail": "Velázquez crushed Hatuey’s resistance, giving Spain a staging base straight across from Mexico."
+                "tag": "1511",
+                "title": "Hispaniola Runs Dry",
+                "detail": "Falling gold and Taino collapse pushed Diego Columbus to send Velázquez to Cuba."
               },
               {
-                "horizon": "1513",
-                "title": "Balboa Reaches Pacific",
-                "detail": "Claimed the Pacific for Spain, proving America was separate from Asia and pointing south to Peru."
+                "tag": "1512–13",
+                "title": "Hatuey & Caonao",
+                "detail": "Brutal terror broke Taino resistance, prompting Las Casas to turn against cruelty."
               },
               {
-                "horizon": "1521",
-                "title": "Philippines Claimed",
-                "detail": "Magellan sailed around South America, reached the Philippines, and died fighting Chief Lapulapu."
+                "tag": "1514",
+                "title": "Cuba Launchpad",
+                "detail": "Havana and Santiago supplied ships, horses, and soldiers for future Mexico voyages."
               },
               {
-                "horizon": "1522",
-                "title": "Victoria Returns",
-                "detail": "Elcano brought 18 survivors back to Seville, completing the first voyage around the Earth."
+                "tag": "1513",
+                "title": "Pacific Claimed",
+                "detail": "Balboa crossed Panama, proving America sat between two vast oceans."
               }
             ],
-            "discussion_prompt": "Which milestone expanded Spain’s ambitions most sharply: conquering Cuba, sighting the Pacific, or circumnavigating the globe?",
-            "prose_hash": "6c1b15cd7518"
-          },
-          "content": "<p>Determined to reach Asia’s Spice Islands from the west, <strong>Ferdinand Magellan</strong> sailed for Spain in September 1519 with five ships and 270 men. Magellan was Portuguese, yet Spain’s king backed him to claim spices inside Spain’s Tordesillas half of the world.</p><p>After surviving storms, mutiny, and freezing winters near Argentina, Magellan found the narrow <strong>Strait of Magellan</strong> at South America’s tip in late 1520. He entered a calm ocean he named the <strong>Pacific</strong>. Crossing it took nearly four brutal months with no fresh food, forcing sailors to eat sawdust and leather.</p>"
+            "discussion_prompt": "Which mattered more for future conquests: securing Cuba or crossing Panama to reach the Pacific?",
+            "prose_hash": "9c1634d1b2df"
+          }
         },
         {
           "act": 5,
-          "title": "The Philippines and First Circumnavigation",
-          "theme_heading": "Death at Mactan, Return to Seville",
-          "act_title": "The Philippines and First Circumnavigation",
-          "image": "/images/spain_new_world/l05_p4_battle_mactan.jpg",
-          "image_alt": "18th-century map of the Philippine Islands claimed by Magellan for Spain in 1521",
-          "caption": "Magellan claimed the Philippine archipelago for Spain in March 1521, though he was killed there weeks later.",
+          "title": "Why Balboa’s 1513 Claim Mattered",
+          "theme_heading": "A Separate Continent Between Two Oceans",
+          "act_title": "Why Balboa’s 1513 Claim Mattered",
+          "image": "/images/spain_new_world/l05_banner_balboa_pacific.jpg",
+          "image_alt": "Historic illustration depicting Vasco Núñez de Balboa claiming the South Sea (Pacific Ocean) for Spain in 1513",
+          "caption": "Balboa’s claim shattered Columbus’s claim that the Caribbean stood next to Asia.",
           "paragraphs": [
-            "In March 1521, Magellan’s starving fleet reached islands later named the **Philippines**. He converted several local rulers and made a **Spanish claim to the Philippines** for King Charles I. Yet his interference in island politics proved fatal. In April 1521, warriors led by **Chief Lapulapu** killed Magellan on the beach at **Mactan**.",
-            "Spanish captain **Juan Sebastián Elcano** took command of the last leaky ship, the *Victoria*. Loaded with cloves from the Spice Islands, he sailed west across the Indian Ocean and around Africa. Just 18 survivors limped into Seville in September 1522—proving the Earth was round, and far bigger than Spain ever dreamed."
+            "Balboa’s 1513 Pacific claim shattered **Columbus’s** greatest mistake once and for all. America was not the eastern fringe of Asia. It was a vast separate continent sitting between the Atlantic and the **Pacific Ocean**. Now Spain knew ships had to sail south around America, or cross Panama, to reach Asian spices.",
+            "Balboa quickly hauled timber across jungle hills to build ships on the Pacific shore, planning to sail south toward rumours of golden **Peru**. Yet jealous governor **Pedrarias Dávila** feared Balboa’s popularity. In 1519, Pedrarias arrested him on false treason charges and had him beheaded."
           ],
-          "text": "<p>In March 1521, Magellan’s starving fleet reached islands later named the <strong>Philippines</strong>. He converted several local rulers and made a <strong>Spanish claim to the Philippines</strong> for King Charles I. Yet his interference in island politics proved fatal. In April 1521, warriors led by <strong>Chief Lapulapu</strong> killed Magellan on the beach at <strong>Mactan</strong>.</p><p>Spanish captain <strong>Juan Sebastián Elcano</strong> took command of the last leaky ship, the <em>Victoria</em>. Loaded with cloves from the Spice Islands, he sailed west across the Indian Ocean and around Africa. Just 18 survivors limped into Seville in September 1522—proving the Earth was round, and far bigger than Spain ever dreamed.</p>",
-          "content": "<p>In March 1521, Magellan’s starving fleet reached islands later named the <strong>Philippines</strong>. He converted several local rulers and made a <strong>Spanish claim to the Philippines</strong> for King Charles I. Yet his interference in island politics proved fatal. In April 1521, warriors led by <strong>Chief Lapulapu</strong> killed Magellan on the beach at <strong>Mactan</strong>.</p><p>Spanish captain <strong>Juan Sebastián Elcano</strong> took command of the last leaky ship, the <em>Victoria</em>. Loaded with cloves from the Spice Islands, he sailed west across the Indian Ocean and around Africa. Just 18 survivors limped into Seville in September 1522—proving the Earth was round, and far bigger than Spain ever dreamed.</p>"
+          "text": "<p>Balboa’s 1513 Pacific claim shattered <strong>Columbus’s</strong> greatest mistake once and for all. America was not the eastern fringe of Asia. It was a vast separate continent sitting between the Atlantic and the <strong>Pacific Ocean</strong>. Now Spain knew ships had to sail south around America, or cross Panama, to reach Asian spices.</p><p>Balboa quickly hauled timber across jungle hills to build ships on the Pacific shore, planning to sail south toward rumours of golden <strong>Peru</strong>. Yet jealous governor <strong>Pedrarias Dávila</strong> feared Balboa’s popularity. In 1519, Pedrarias arrested him on false treason charges and had him beheaded.</p>",
+          "content": "<p>Balboa’s 1513 Pacific claim shattered <strong>Columbus’s</strong> greatest mistake once and for all. America was not the eastern fringe of Asia. It was a vast separate continent sitting between the Atlantic and the <strong>Pacific Ocean</strong>. Now Spain knew ships had to sail south around America, or cross Panama, to reach Asian spices.</p><p>Balboa quickly hauled timber across jungle hills to build ships on the Pacific shore, planning to sail south toward rumours of golden <strong>Peru</strong>. Yet jealous governor <strong>Pedrarias Dávila</strong> feared Balboa’s popularity. In 1519, Pedrarias arrested him on false treason charges and had him beheaded.</p>"
         }
       ],
       "workbook_stages": [
         {
           "step": 1,
-          "date": "1511–14",
-          "title": "The Conquest of Cuba (1511–14)",
-          "question": "How did Spaniards conquer Cuba despite Chief Hatuey’s resistance?",
-          "questionHeading": "How did Spaniards conquer Cuba despite Chief Hatuey’s resistance?",
-          "focus_clue": "Velázquez, Caonao, Hatuey 1512",
+          "date": "1511",
+          "title": "Velázquez Invades Cuba (1511)",
+          "question": "Why did Diego Velázquez invade Cuba and found Baracoa in 1511?",
+          "questionHeading": "Why did Diego Velázquez invade Cuba and found Baracoa in 1511?",
+          "focus_clue": "Hispaniola gold, 300 men, Baracoa",
           "words": [
             "conquest of Cuba",
-            "Hatuey",
-            "Diego Velázquez"
+            "Diego Velázquez",
+            "Baracoa"
           ],
-          "dates": "1511–14",
-          "heading": "The Conquest of Cuba (1511–14)",
-          "model_sentence": "By 1511, gold on Hispaniola was running low. Governor Diego Columbus sent Diego Velázquez with 300 men to begin the conquest of Cuba.",
-          "prose_hash": "110f9a3e8e"
+          "dates": "1511",
+          "heading": "Why did Diego Velázquez invade Cuba and found Baracoa in 1511?",
+          "model_sentence": "By 1511, Hispaniola’s gold streams were drying up and its Taino population had collapsed. Seeking fresh land and workers, Governor Diego Columbus sent Diego Velázquez across the narrow sea with roughly 300 men to begin the conquest of Cuba.",
+          "prose_hash": "9f8495c88a"
         },
         {
           "step": 2,
-          "date": "Sept 1513",
-          "title": "Crossing Panama to the Pacific (1513)",
-          "question": "How did Balboa reach and claim the Pacific Ocean in 1513?",
-          "questionHeading": "How did Balboa reach and claim the Pacific Ocean in 1513?",
-          "focus_clue": "Darien jungle, Indigenous guides, surf claim",
+          "date": "1512–13",
+          "title": "Hatuey’s Resistance and Caonao (1512–13)",
+          "question": "How did Hatuey resist and what happened at Caonao in 1513?",
+          "questionHeading": "How did Hatuey resist and what happened at Caonao in 1513?",
+          "focus_clue": "Hit-and-run raids, 1512 stake, Las Casas",
           "words": [
-            "Balboa",
-            "Panama",
-            "Pacific Ocean"
+            "Hatuey",
+            "Caonao",
+            "Bartolomé de las Casas"
           ],
-          "dates": "Sept 1513",
-          "heading": "Crossing Panama to the Pacific (1513)",
-          "model_sentence": "Meanwhile, settlers searched Central America for a sea lane to Asia. In 1510, Vasco Núñez de Balboa escaped debts on Hispaniola by hiding in a barrel bound for Darien in modern Panama.",
-          "prose_hash": "697ea00302"
+          "dates": "1512–13",
+          "heading": "How did Hatuey resist and what happened at Caonao in 1513?",
+          "model_sentence": "A Taino leader named Hatuey had escaped Hispaniola in canoes to warn Cuban villages. Throwing a basket of gold into a river, he told people that gold was the Spaniards’ real god.",
+          "prose_hash": "ed19fafb9d"
         },
         {
           "step": 3,
-          "date": "1513–19",
-          "title": "Why Balboa’s Claim Mattered",
-          "question": "Why was Balboa’s 1513 claim to the Pacific so important for Spain?",
-          "questionHeading": "Why was Balboa’s 1513 claim to the Pacific so important for Spain?",
-          "focus_clue": "separate continent, Peru, Pedrarias",
+          "date": "1514",
+          "title": "Towns, Encomiendas, and the Launchpad (1514)",
+          "question": "How did Santiago, Havana, and encomiendas turn Cuba into a launchpad?",
+          "questionHeading": "How did Santiago, Havana, and encomiendas turn Cuba into a launchpad?",
+          "focus_clue": "Encomiendas, 7 towns, Yucatán sail",
           "words": [
-            "Spanish authority",
-            "separate continent",
-            "Peru"
+            "encomiendas",
+            "Santiago de Cuba",
+            "Havana"
           ],
-          "dates": "1513–19",
-          "heading": "Why Balboa’s Claim Mattered",
-          "model_sentence": "Balboa’s 1513 Pacific claim proved once and for all that Columbus was wrong. America was not the edge of Asia.",
-          "prose_hash": "516e7ac2de"
+          "dates": "1514",
+          "heading": "How did Santiago, Havana, and encomiendas turn Cuba into a launchpad?",
+          "model_sentence": "With organised fighting crushed, Velázquez divided Cuba’s people and land into encomiendas for his loyal soldiers. Between 1514 and 1515, settlers founded seven coastal towns, including Santiago de Cuba and early Havana.",
+          "prose_hash": "c4fa662fcc"
         },
         {
           "step": 4,
-          "date": "1519–21",
-          "title": "The Voyage of Magellan (1519–21)",
-          "question": "What hardships did Magellan face finding a western route to Asia?",
-          "questionHeading": "What hardships did Magellan face finding a western route to Asia?",
-          "focus_clue": "5 ships, strait, sawdust and leather",
+          "date": "1513",
+          "title": "Balboa Crosses Panama to the Pacific (1513)",
+          "question": "How did Balboa claim the Pacific Ocean in September 1513?",
+          "questionHeading": "How did Balboa claim the Pacific Ocean in September 1513?",
+          "focus_clue": "Barrel, Darién, 190 men, South Sea",
           "words": [
-            "voyage of Magellan",
-            "Strait of Magellan",
-            "Pacific"
+            "Vasco Núñez de Balboa",
+            "Pacific Ocean",
+            "Darién"
           ],
-          "dates": "1519–21",
-          "heading": "The Voyage of Magellan (1519–21)",
-          "model_sentence": "Determined to reach Asia’s Spice Islands from the west, Ferdinand Magellan sailed for Spain in September 1519 with five ships and 270 men. Magellan was Portuguese, yet Spain’s king backed him to claim spices inside Spain’s Tordesillas half of the world.",
-          "prose_hash": "6c1b15cd75"
+          "dates": "1513",
+          "heading": "How did Balboa claim the Pacific Ocean in September 1513?",
+          "model_sentence": "While Velázquez conquered Cuba, settlers on the mainland hunted for a western sea lane to Asia. In 1510, Vasco Núñez de Balboa hid inside a barrel to escape debts on Hispaniola and reached Darién in modern Panama.",
+          "prose_hash": "9c1634d1b2"
         },
         {
           "step": 5,
-          "date": "1521–22",
-          "title": "The Philippines and First Circumnavigation",
-          "question": "What did Magellan’s expedition achieve despite his death in 1521?",
-          "questionHeading": "What did Magellan’s expedition achieve despite his death in 1521?",
-          "focus_clue": "Philippines claim, Mactan, Elcano 18 survivors",
+          "date": "1513–19",
+          "title": "Why Balboa’s 1513 Claim Mattered",
+          "question": "Why did Balboa’s 1513 claim matter before his death in 1519?",
+          "questionHeading": "Why did Balboa’s 1513 claim matter before his death in 1519?",
+          "focus_clue": "Separate continent, Peru ships, Pedrarias",
           "words": [
-            "Philippines",
-            "Lapulapu",
-            "Victoria"
+            "separate continent",
+            "Peru",
+            "Pedrarias Dávila"
           ],
-          "dates": "1521–22",
-          "heading": "The Philippines and First Circumnavigation",
-          "model_sentence": "In March 1521, Magellan’s starving fleet reached islands later named the Philippines. He converted several local rulers and made a Spanish claim to the Philippines for King Charles I.",
-          "prose_hash": "f8c6084dc6"
+          "dates": "1513–19",
+          "heading": "Why did Balboa’s 1513 claim matter before his death in 1519?",
+          "model_sentence": "Balboa’s 1513 Pacific claim shattered Columbus’s greatest mistake once and for all. America was not the eastern fringe of Asia.",
+          "prose_hash": "8f2294ec85"
         }
       ],
       "causal_domino_spine": {
-        "title": "Cuba, the Pacific & Around the Globe (1511–22)",
+        "title": "Causal Domino Spine: Cuba (1511–14) & Balboa (1513)",
         "stages": [
           {
             "step": 1,
-            "date": "1511–14",
-            "title": "The Conquest of Cuba (1511–14)",
-            "actor": "Velázquez & Hatuey",
-            "tag": "Launchpad",
-            "trigger": "Velázquez conquers Cuba despite Hatuey’s fierce resistance.",
-            "because": "Gold on Hispaniola was running low.",
-            "therefore": "Cuba became Spain’s springboard toward Mexico.",
-            "connective": "Further south in Panama, another bold leader crossed the jungle...",
-            "exam_link": "Q1 Consequence: Cuba directly launched Cortés’s 1519 expedition.",
-            "question": "How did Spaniards conquer Cuba despite Chief Hatuey’s resistance?",
-            "prose_hash": "110f9a3e8e"
+            "date": "1511",
+            "title": "Velázquez Invades Cuba (1511)",
+            "actor": "Diego Velázquez",
+            "tag": "Invasion",
+            "trigger": "Velázquez lands on Cuba and founds Baracoa (1511).",
+            "because": "Gold and Taino numbers on Hispaniola had collapsed.",
+            "therefore": "Spain gained a foothold on the largest Caribbean island.",
+            "connective": "However, Taino leaders prepared to fight back...",
+            "exam_link": "Q2 Cuba 2018: Start with Velázquez, 1511, and Baracoa.",
+            "question": "Why did Diego Velázquez invade Cuba and found Baracoa in 1511?",
+            "prose_hash": "9f8495c88a"
           },
           {
             "step": 2,
-            "date": "Sept 1513",
-            "title": "Crossing Panama to the Pacific (1513)",
-            "actor": "Balboa & Guides",
-            "tag": "South Sea",
-            "trigger": "Balboa crosses Panama and claims the Pacific Ocean in 1513.",
-            "because": "Local leaders spoke of a great western sea and rich southern realms.",
-            "therefore": "Spain claimed legal rights over an entire second ocean.",
-            "connective": "That single view shattered Columbus’s old maps...",
-            "exam_link": "Q2 Narrative: Proved the Americas were not the edge of Asia.",
-            "question": "How did Balboa reach and claim the Pacific Ocean in 1513?",
-            "prose_hash": "697ea00302"
+            "date": "1512–13",
+            "title": "Hatuey’s Resistance and Caonao (1512–13)",
+            "actor": "Chief Hatuey",
+            "tag": "Resistance",
+            "trigger": "Hatuey burned in 1512; Caonao massacre in 1513.",
+            "because": "Tainos refused to submit to Spanish violence and gold demands.",
+            "therefore": "Terror crushed organised island-wide resistance.",
+            "connective": "With fighting over, Velázquez built towns and farms...",
+            "exam_link": "Q2 Cuba 2018: Middle link—resistance, Hatuey, and Caonao.",
+            "question": "How did Hatuey resist and what happened at Caonao in 1513?",
+            "prose_hash": "ed19fafb9d"
           },
           {
             "step": 3,
-            "date": "1513–19",
-            "title": "Why Balboa’s Claim Mattered",
-            "actor": "Balboa & Pedrarias",
-            "tag": "New Strategy",
-            "trigger": "Spain accepts America sits between two vast oceans.",
-            "because": "Columbus’s western Asian claim was finally disproved.",
-            "therefore": "Spanish eyes turned south to Peru and west toward a sea strait.",
-            "connective": "In 1519 Magellan sailed to find that strait...",
-            "exam_link": "Q3 Importance: Pointed Spain toward both Peru and the Spice Islands.",
-            "question": "Why was Balboa’s 1513 claim to the Pacific so important for Spain?",
-            "prose_hash": "516e7ac2de"
+            "date": "1514",
+            "title": "Towns, Encomiendas, and the Launchpad (1514)",
+            "actor": "Spanish Settlers",
+            "tag": "Launchpad",
+            "trigger": "Seven towns including Havana built by 1514–15.",
+            "because": "Settlers needed steady labour and supply harbours.",
+            "therefore": "Cuba replaced Hispaniola as the base for invading Mexico.",
+            "connective": "Meanwhile, settlers on the mainland hunted a new sea...",
+            "exam_link": "Q2 Cuba 2018: End point—towns and springboard to Mexico.",
+            "question": "How did Santiago, Havana, and encomiendas turn Cuba into a launchpad?",
+            "prose_hash": "c4fa662fcc"
           },
           {
             "step": 4,
-            "date": "1519–21",
-            "title": "The Voyage of Magellan (1519–21)",
-            "actor": "Ferdinand Magellan",
-            "tag": "Hard Crossing",
-            "trigger": "Five ships pass the southern strait into the Pacific.",
-            "because": "The ocean was vastly wider than anyone in Europe predicted.",
-            "therefore": "Starvation killed dozens of sailors before land appeared.",
-            "connective": "At last the surviving ships reached island kingdoms in Asia...",
-            "exam_link": "Q2 Narrative: Links Spain’s Caribbean start to global sea routes.",
-            "question": "What hardships did Magellan face finding a western route to Asia?",
-            "prose_hash": "6c1b15cd75"
+            "date": "1513",
+            "title": "Balboa Crosses Panama to the Pacific (1513)",
+            "actor": "Balboa & Guides",
+            "tag": "Breakthrough",
+            "trigger": "Balboa sights the Pacific in September 1513.",
+            "because": "Indigenous leaders told Spaniards a sea lay beyond Panama’s ridge.",
+            "therefore": "Spain formally claimed the entire Pacific Ocean.",
+            "connective": "That sighting changed how Spain understood the whole globe...",
+            "exam_link": "Q3 Importance: Link guides, swamps, and royal claim.",
+            "question": "How did Balboa claim the Pacific Ocean in September 1513?",
+            "prose_hash": "9c1634d1b2"
           },
           {
             "step": 5,
-            "date": "1521–22",
-            "title": "The Philippines and First Circumnavigation",
-            "actor": "Lapulapu & Elcano",
-            "tag": "Globe Circled",
-            "trigger": "Magellan claims the Philippines (1521), dies at Mactan, and Elcano sails home.",
-            "because": "Elcano kept pushing west on the Victoria with cloves.",
-            "therefore": "Eighteen survivors reached Seville, proving Earth’s true scale.",
-            "connective": "Meanwhile, a much richer conquest was already exploding in Mexico...",
-            "exam_link": "Bridge to KT 2.2: Connects Cuba directly to Cortés landing in 1519.",
-            "question": "What did Magellan’s expedition achieve despite his death in 1521?",
-            "prose_hash": "f8c6084dc6"
+            "date": "1513–19",
+            "title": "Why Balboa’s 1513 Claim Mattered",
+            "actor": "Pedrarias Dávila",
+            "tag": "Impact",
+            "trigger": "Balboa proves America is separate from Asia.",
+            "because": "Columbus had wrongly assumed he stood near Asian lands.",
+            "therefore": "Spain began seeking southern routes toward Peru and Asia.",
+            "connective": "To reach Asia by sea, Spain next backed Magellan...",
+            "exam_link": "Q3 Importance: Geography + gateway to Peru.",
+            "question": "Why did Balboa’s 1513 claim matter before his death in 1519?",
+            "prose_hash": "8f2294ec85"
           }
         ]
       },
@@ -4330,145 +4458,201 @@ export default {
           "id": "snw_l5_src_a",
           "letter": "A",
           "title": "Bartolomé de las Casas Recording Hatuey’s Last Words (1512)",
-          "text": "“When a friar asked Hatuey if he wished to be baptised so he might go to heaven, Hatuey asked whether Christians went there. Told that the good ones did, he replied he did not wish to go to a place where he would see such cruel people.”",
-          "content": "Recorded exchange before Hatuey’s execution in Cuba",
-          "provenance": "Recorded by Bartolomé de las Casas, who witnessed the conquest of Cuba.",
+          "text": "“When a friar asked Hatuey if he wished to be baptised to go to heaven, Hatuey asked whether Christians went there. Told the good ones did, he answered he did not want to go to a place where he would see such cruel people.”",
+          "content": "Eyewitness record of Hatuey’s defiance in Cuba",
+          "provenance": "Written by Dominican friar Bartolomé de las Casas, who sailed with Velázquez’s Cuban expedition.",
           "citation": "Brevísima relación (1552).",
           "question_badge": "What Can We Infer?",
           "question_type": "inference",
-          "question": "What does Hatuey’s reply reveal about how Spanish brutality affected conversion?",
-          "model_answer": "It shows Spanish violence deeply damaged the message of Catholic missionaries. Hatuey judged Christianity by the cruelty of the soldiers rather than the friar’s words.",
-          "context": "Hatuey had fled Hispaniola to warn Cuban villages.",
-          "source_context": "A vital Indigenous voice of defiance during Cuba’s conquest. Class Discussion: Why did Hatuey’s warning make Cuba’s conquest so memorable?"
+          "question": "What does Hatuey’s reply reveal about how Spanish soldiers affected Christian conversion?",
+          "model_answer": "It shows brutal violence damaged Spain’s religious mission. Hatuey judged Christianity by soldiers’ cruelty rather than the friar’s preaching.",
+          "context": "Hatuey fled Hispaniola to warn Cuba.",
+          "source_context": "A vital Indigenous voice of resistance. Class Discussion: Why did Hatuey tell villagers that gold was the Spaniards’ real god?"
         },
         {
           "id": "snw_l5_src_b",
           "letter": "B",
-          "title": "Balboa’s Proclamation on the Pacific Shore (September 1513)",
-          "text": "“Long live the high and mighty monarchs Don Ferdinand and Doña Juana! In their name I take real and corporal possession of these seas, lands, coasts, ports, and islands of the South Sea, from this hour until the final day of judgement.”",
-          "content": "Formal legal act claiming the Pacific Ocean",
-          "provenance": "Notarised by Andrés de Valderrábano on the Gulf of San Miguel, 29 September 1513.",
-          "citation": "AGI Seville records.",
-          "question_badge": "Can We Trust It?",
-          "question_type": "provenance",
-          "question": "Why did Balboa bring a royal notary to write down his speech on an empty beach?",
-          "model_answer": "Spanish explorers needed written legal proof to defend claims against rival European kings and ambitious Spanish governors back in Santo Domingo.",
-          "context": "Balboa stood ankle-deep in water holding sword and banner.",
-          "source_context": "Notice how ceremony and paperwork travelled hand in hand with swords. Class Discussion: Why did Spain act as though shouting on one beach meant owning a whole ocean?"
+          "title": "Las Casas on the Caonao Massacre (1513)",
+          "text": "“Two thousand souls sat peacefully on the ground watching our horses and handing out cassava bread. Suddenly one Spaniard drew his sword, and like wolves among sheep they slashed without mercy while I ran begging them to stop.”",
+          "content": "Eyewitness Spanish priest account of Caonao",
+          "provenance": "Las Casas witnessed the 1513 attack personally while acting as chaplain in Cuba.",
+          "citation": "Historia de las Indias.",
+          "question_badge": "Can We Trust This?",
+          "question_type": "reliability",
+          "question": "Why might Las Casas be reliable on the attack yet still need careful checking on exact numbers?",
+          "model_answer": "He stood directly at Caonao and witnessed the violence, making him strong evidence of brutality, though he later rounded numbers up to shock Spain’s king into passing protective laws.",
+          "context": "Caonao turned Las Casas into a lifelong critic of encomiendas.",
+          "source_context": "Connects Cuba directly to the later New Laws of 1542. Class Discussion: Why did seeing Caonao change Las Casas forever?"
         },
         {
           "id": "snw_l5_src_c",
           "letter": "C",
-          "title": "Antonio Pigafetta on Crossing the Pacific (1520–21)",
-          "text": "“We ate biscuit that was no longer biscuit, but powder of worms. We drank yellow water that had been foul for days, and also ate ox hides from the mainyard, soaking them in sea water to soften them.”",
-          "content": "Eyewitness diary from Magellan’s voyage",
-          "provenance": "Written by Italian scholar Antonio Pigafetta, one of the 18 survivors on the Victoria.",
-          "citation": "First Voyage Around the World (c1525).",
-          "question_badge": "What Can We Infer?",
-          "question_type": "inference",
-          "question": "What does Pigafetta’s diary show about European knowledge of the Pacific in 1520?",
-          "model_answer": "It proves Magellan badly underestimated the ocean’s size, leaving crews starving for nearly four months without islands or fresh supplies.",
-          "context": "Pigafetta survived all three years of the voyage.",
-          "source_context": "Without Pigafetta’s notebook, almost nothing detailed about Magellan’s ordeal would survive. Class Discussion: What kept eighteen men sailing onward when most died?"
+          "title": "Letter from Diego Velázquez to King Ferdinand (1514)",
+          "text": "“Your Highness now holds seven towns across fertile Cuba. The land feeds cattle and pigs easily, harbours sit safe from storms, and ships may sail swiftly west toward richer coasts beyond the sea.”",
+          "content": "Official royal governor report on Cuba’s settlement",
+          "provenance": "Reported by Diego Velázquez after dividing Cuban land into encomiendas.",
+          "citation": "Letters to the Spanish Crown (1514).",
+          "question_badge": "Why Was It Written?",
+          "question_type": "purpose",
+          "question": "Why does Velázquez stress Cuba’s farms and safe harbours to King Ferdinand?",
+          "model_answer": "He wants royal approval and funding to remain governor by proving Cuba is profitable and ideally placed to launch mainland conquests.",
+          "context": "Velázquez did not mention the cost to Taino villages.",
+          "source_context": "Notice the sharp contrast with Sources A and B. Class Discussion: What major truth does Velázquez leave out of his report?"
         },
         {
           "id": "snw_l5_src_d",
           "letter": "D",
-          "title": "Pigafetta’s Account of the Battle of Mactan (April 1521)",
-          "text": "“When morning came, forty-nine of us leaped into the water up to our thighs. More than fifteen hundred islanders threw bamboo spears and poisoned arrows. Recognising the captain, they knocked off his helmet twice and cut down his leg.”",
-          "content": "Eyewitness record of Magellan’s death in the Philippines",
-          "provenance": "Pigafetta diary entry, 27 April 1521.",
-          "citation": "First Voyage Around the World (c1525).",
-          "question_badge": "How Useful?",
-          "question_type": "utility",
-          "question": "Why is this source crucial for understanding the limits of Spanish power?",
-          "model_answer": "It reminds historians that Spanish armour and guns did not guarantee victory. Outnumbered in shallow water where ship cannons could not reach, Magellan lost to Chief Lapulapu’s fighters.",
-          "context": "Occurred just weeks after Magellan claimed the islands.",
-          "source_context": "Lapulapu is still celebrated in the Philippines as an early hero resisting foreign rule. Class Discussion: Why did Magellan underestimate Chief Lapulapu’s defenders?"
+          "title": "Balboa’s Proclamation on the Pacific Shore (September 1513)",
+          "text": "“Raising the royal banner and stepping knee-deep into the salt waves, I take possession of this South Sea and all lands, islands, and ports washed by it in the name of Castile’s King and Queen.”",
+          "content": "Legal claim shouted on the coast of Panama",
+          "provenance": "Notarised by clerk Andrés de Valderrábano on the Pacific coast, 29 September 1513.",
+          "citation": "Official Act of Possession (1513).",
+          "question_badge": "Historical Significance",
+          "question_type": "significance",
+          "question": "Why was taking a notary to write down Balboa’s claim so important to Spain?",
+          "model_answer": "Spanish kings treated written legal acts as proof of ownership against rival European kingdoms like Portugal, even though Indigenous peoples already lived along those shores.",
+          "context": "Panama’s local allies received no share of the legal claim.",
+          "source_context": "Shows legal ceremony alongside military conquest. Class Discussion: Who did Balboa ignore when he claimed every shore touching the Pacific?"
         },
         {
           "id": "snw_l5_src_e",
           "letter": "E",
-          "title": "Juan Sebastián Elcano’s Letter to Charles I (September 1522)",
-          "text": "“Your Majesty should know that we have discovered and circled the entire roundness of the world. Leaving by the west, we have returned home by the east with the Victoria loaded with rich cloves.”",
-          "content": "Captain’s report upon returning to Spain",
-          "provenance": "Written by Juan Sebastián Elcano at Sanlúcar de Barrameda, 6 September 1522.",
-          "citation": "Archivo General de Indias.",
-          "question_badge": "What Changed?",
-          "question_type": "change",
-          "question": "How did the Victoria’s return change European trade and geography?",
-          "model_answer": "It proved the Earth could be sailed continuously around and that spices could reach Spain by sea, even though the western strait was too long and dangerous for regular fleets.",
-          "context": "Only 18 of the original 270 sailors returned.",
-          "source_context": "The cargo of cloves actually covered the cost of the whole expedition. Class Discussion: Was Magellan’s voyage a success for Spain or mostly a costly lesson?"
+          "title": "Peter Martyr on Rumours of a Golden Kingdom South of Panama (1515)",
+          "text": "“The Indigenous guide told Balboa’s men to look beyond those southern peaks. There, he said, kings drank from golden cups, sailed ships with square sails, and carried treasure by woolly beasts along wide stone roads.”",
+          "content": "Early European summary of stories about the Inca Empire",
+          "provenance": "Italian scholar Peter Martyr interviewed returning sailors in Spain.",
+          "citation": "Decades of the New World (1516).",
+          "question_badge": "Linking Cause & Effect",
+          "question_type": "causation",
+          "question": "How did stories like this drive Spanish exploration after 1513?",
+          "model_answer": "Rumours of golden cities and mountain roads sparked huge excitement, pushing Spaniards to build ships on Panama’s Pacific coast and eventually launch Pizarro’s voyages to Peru.",
+          "context": "Early rumours mixed fact with wild exaggeration.",
+          "source_context": "Connects KT 2.1 straight forward to KT 3.1. Class Discussion: How did Indigenous guides shape where Spanish expeditions sailed next?"
         }
       ],
       "vocab": [
         {
+          "term": "Diego Velázquez",
+          "definition": "Spanish soldier sent from Hispaniola in 1511 to conquer Cuba; later governor who backed early Mexico voyages.",
+          "phonetic": "dyeh-goh veh-LAHTH-keth",
+          "pronunciation": "dyeh-goh veh-LAHTH-keth"
+        },
+        {
           "term": "Hatuey",
-          "definition": "A Taino chief who fled Hispaniola to warn Cuba against Spanish rule and led resistance until executed in 1512.",
+          "definition": "Taino chief who fled Hispaniola to warn Cuba against Spanish rule and led resistance until executed in 1512.",
           "phonetic": "ah-TWAY",
           "pronunciation": "ah-TWAY"
         },
         {
-          "term": "Diego Velázquez",
-          "definition": "The Spanish governor who led the 1511 conquest of Cuba and later backed early expeditions to Mexico.",
-          "phonetic": "dee-AY-goh vay-LAHS-kez",
-          "pronunciation": "dee-AY-goh vay-LAHS-kez"
+          "term": "Caonao",
+          "definition": "Cuban Taino town where Spanish troops killed unarmed villagers in 1513, witnessed by Bartolomé de las Casas.",
+          "phonetic": "kah-oh-NAH-oh",
+          "pronunciation": "kah-oh-NAH-oh"
+        },
+        {
+          "term": "Baracoa",
+          "definition": "First permanent Spanish town founded in Cuba by Velázquez in 1511.",
+          "phonetic": "bah-rah-KOH-ah",
+          "pronunciation": "bah-rah-KOH-ah"
         },
         {
           "term": "Vasco Núñez de Balboa",
-          "definition": "The Spanish explorer who crossed Panama in 1513, sighted the Pacific Ocean, and claimed it for Spain.",
-          "phonetic": "VAS-koh NOON-yez day bal-BOH-uh",
-          "pronunciation": "VAS-koh NOON-yez day bal-BOH-uh"
+          "definition": "Spanish explorer who crossed Panama with local guides and claimed the Pacific Ocean for Spain in 1513.",
+          "phonetic": "VAHS-koh NOO-nyeth deh bahl-BOH-ah",
+          "pronunciation": "VAHS-koh NOO-nyeth deh bahl-BOH-ah"
         },
         {
-          "term": "Ferdinand Magellan",
-          "definition": "Portuguese captain sailing for Spain (1519–21) who crossed the Pacific and claimed the Philippines.",
-          "phonetic": "FER-dih-nand muh-JEL-un",
-          "pronunciation": "FER-dih-nand muh-JEL-un"
-        },
-        {
-          "term": "Philippines",
-          "definition": "Pacific island chain claimed for Spain by Magellan in March 1521, where Chief Lapulapu killed him at Mactan.",
-          "phonetic": "FIL-ih-peenz",
-          "pronunciation": "FIL-ih-peenz"
-        },
-        {
-          "term": "Circumnavigation",
-          "definition": "Sailing completely around the globe, first completed in 1522 by Elcano aboard the Victoria.",
-          "phonetic": "sir-kum-nav-ih-GAY-shun",
-          "pronunciation": "sir-kum-nav-ih-GAY-shun"
+          "term": "Pedrarias Dávila",
+          "definition": "Royal governor of Darién who feared Balboa’s fame and executed him in 1519 before founding Panama City.",
+          "phonetic": "peh-DRAH-ryahs DAH-vee-lah",
+          "pronunciation": "peh-DRAH-ryahs DAH-vee-lah"
         }
       ],
-      "vocab_cloze_text": "During the conquest of Cuba, [Diego Velázquez] crushed resistance led by [Hatuey]. Further south, [Vasco Núñez de Balboa] crossed Panama and claimed the Pacific Ocean in 1513. Later, [Ferdinand Magellan] sailed west to claim the [Philippines], and his ship Victoria completed the first [circumnavigation] in 1522.",
+      "vocab_cloze_text": "In 1511, [Diego Velázquez] invaded Cuba and founded [Baracoa], but Taino chief [Hatuey] warned villagers against Spanish gold greed. After the 1513 attack at [Caonao], Spain built towns across the island. Further south, [Vasco Núñez de Balboa] crossed Panama to claim the Pacific before rival governor [Pedrarias Dávila] had him executed.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which stone city on Hispaniola became Spain’s permanent colonial capital after 1496?",
-            "answer": "Santo Domingo",
-            "explanation": "Rebuilt in stone by Ovando after 1502, it launched later conquests."
+            "question": "How many voyages across the Atlantic did Christopher Columbus make in total?",
+            "answer": "Four voyages",
+            "explanation": "He sailed in 1492, 1493, 1498, and 1502."
           },
           {
             "stage": 2,
-            "question": "Which Spanish port enforced a trade monopoly through the House of Trade from 1503?",
-            "answer": "Seville",
-            "explanation": "Every ship to and from America had to pass through Seville."
+            "question": "In which year was Santo Domingo founded on Hispaniola?",
+            "answer": "1496",
+            "explanation": "Bartholomew Columbus founded Santo Domingo on the southern coast in 1496."
           },
           {
             "stage": 3,
-            "question": "What dividing line did Spain and Portugal agree in the 1494 Treaty of Tordesillas?",
-            "answer": "370 leagues west of the Cape Verde Islands",
-            "explanation": "It gave Spain most of the Americas on paper."
+            "question": "What disease brought from Europe killed Tainos who had no immunity?",
+            "answer": "Smallpox",
+            "explanation": "Smallpox devastated whole villages because Indigenous peoples had no prior exposure."
+          },
+          {
+            "stage": 3,
+            "question": "What were encomiendas on Hispaniola?",
+            "answer": "Grants giving settlers forced Indigenous labour",
+            "explanation": "Set up to reward settlers, encomiendas drove brutal gold mining."
+          },
+          {
+            "stage": 4,
+            "question": "Which Spanish port held a monopoly on American trade from 1503?",
+            "answer": "Seville",
+            "explanation": "Seville’s House of Trade registered ships, goods, and the royal fifth tax."
+          },
+          {
+            "stage": 4,
+            "question": "What share of all gold did captains owe to the Spanish Crown?",
+            "answer": "One fifth (20 per cent)",
+            "explanation": "Known as the royal fifth, it funded Spain’s crown."
+          },
+          {
+            "stage": 5,
+            "question": "Who preached the famous December 1511 sermon defending the Tainos?",
+            "answer": "Antonio de Montesinos",
+            "explanation": "His sermon challenged encomienda abuses straight from Santo Domingo’s pulpit."
+          },
+          {
+            "stage": 5,
+            "question": "What laws did King Ferdinand pass in 1512 after Montesinos’s sermon?",
+            "answer": "The Laws of Burgos",
+            "explanation": "The 1512 Laws of Burgos aimed to improve food, rest, and teaching."
+          },
+          {
+            "stage": 1,
+            "question": "Why did angry settlers complain about Columbus as governor of Hispaniola?",
+            "answer": "He favoured his brothers and hanged rebels",
+            "explanation": "Settlers hated his harsh punishments and lack of instant gold."
+          },
+          {
+            "stage": 2,
+            "question": "Why was Santo Domingo a better base than La Isabela?",
+            "answer": "Safe harbour, fresh water, and fertile soil",
+            "explanation": "Those advantages turned it into Spain’s lasting colonial capital."
           }
         ]
       },
       "quiz": [
         {
           "stage": 1,
-          "question": "Who led Spain’s 1511 conquest of Cuba?",
+          "question": "Why did Diego Columbus send troops to Cuba in 1511?",
+          "options": [
+            "Hispaniola’s gold was running dry",
+            "Portugal seized Jamaica",
+            "France invaded Santo Domingo",
+            "Mexico offered silver"
+          ],
+          "answer": "Hispaniola’s gold was running dry",
+          "explanation": "Falling gold and Taino collapse pushed Spain to Cuba.",
+          "q": "Why did Diego Columbus send troops to Cuba in 1511?",
+          "a": "Hispaniola’s gold was running dry"
+        },
+        {
+          "stage": 1,
+          "question": "Who commanded the 1511 Spanish conquest of Cuba?",
           "options": [
             "Diego Velázquez",
             "Hernán Cortés",
@@ -4476,312 +4660,299 @@ export default {
             "Luis de Santángel"
           ],
           "answer": "Diego Velázquez",
-          "explanation": "Velázquez led 300 men from Hispaniola to seize Cuba.",
-          "q": "Who led Spain’s 1511 conquest of Cuba?",
+          "explanation": "Velázquez led roughly 300 men to Cuba.",
+          "q": "Who commanded the 1511 Spanish conquest of Cuba?",
           "a": "Diego Velázquez"
         },
         {
           "stage": 1,
-          "question": "Why did Spain invade Cuba in 1511?",
+          "question": "Which first Spanish town did Velázquez found in Cuba in 1511?",
           "options": [
-            "Gold on Hispaniola was running low",
-            "Portugal attacked Havana",
-            "Aztecs sailed to Santo Domingo",
-            "The Pope banned Hispaniola"
+            "Baracoa",
+            "Lima",
+            "Veracruz",
+            "La Paz"
           ],
-          "answer": "Gold on Hispaniola was running low",
-          "explanation": "Settlers needed fresh lands, gold, and Indigenous labour.",
-          "q": "Why did Spain invade Cuba in 1511?",
-          "a": "Gold on Hispaniola was running low"
+          "answer": "Baracoa",
+          "explanation": "Baracoa was built on Cuba’s eastern tip in late 1511.",
+          "q": "Which first Spanish town did Velázquez found in Cuba in 1511?",
+          "a": "Baracoa"
         },
         {
           "stage": 1,
-          "question": "Which Taino chief fled Hispaniola to lead resistance in Cuba?",
+          "question": "Which future conqueror of Mexico served as Velázquez’s clerk in Cuba?",
           "options": [
-            "Hatuey",
-            "Caonabó",
-            "Cuauhtémoc",
-            "Atahuallpa"
+            "Hernán Cortés",
+            "Balboa",
+            "Magellan",
+            "Elcano"
           ],
-          "answer": "Hatuey",
-          "explanation": "Hatuey warned Cuban peoples that gold was Spain’s true god.",
-          "q": "Which Taino chief fled Hispaniola to lead resistance in Cuba?",
-          "a": "Hatuey"
-        },
-        {
-          "stage": 1,
-          "question": "Why did conquering Cuba matter for Key Topic 2?",
-          "options": [
-            "It became Spain’s launchpad for Mexico",
-            "It ended all Spanish slavery",
-            "It discovered Potosí silver",
-            "It defeated the Incas"
-          ],
-          "answer": "It became Spain’s launchpad for Mexico",
-          "explanation": "Cortés sailed straight from Cuba to Mexico in 1519.",
-          "q": "Why did conquering Cuba matter for Key Topic 2?",
-          "a": "It became Spain’s launchpad for Mexico"
+          "answer": "Hernán Cortés",
+          "explanation": "Cortés sailed to Cuba as clerk under Velázquez.",
+          "q": "Which future conqueror of Mexico served as Velázquez’s clerk in Cuba?",
+          "a": "Hernán Cortés"
         },
         {
           "stage": 2,
-          "question": "In which year did Balboa sight and claim the Pacific Ocean?",
+          "question": "Why did Chief Hatuey flee from Hispaniola to Cuba?",
           "options": [
-            "1513",
-            "1492",
-            "1521",
+            "To warn Cuban Tainos against Spanish cruelty",
+            "To trade silver coins",
+            "To join Columbus in Spain",
+            "To map the Pacific"
+          ],
+          "answer": "To warn Cuban Tainos against Spanish cruelty",
+          "explanation": "Hatuey warned gold was the Spaniards’ real god.",
+          "q": "Why did Chief Hatuey flee from Hispaniola to Cuba?",
+          "a": "To warn Cuban Tainos against Spanish cruelty"
+        },
+        {
+          "stage": 2,
+          "question": "How did Hatuey fight the advancing Spaniards in Cuba?",
+          "options": [
+            "Hit-and-run raids from forest hideouts",
+            "Stone castle sieges",
+            "Heavy iron cannons",
+            "Ocean warships"
+          ],
+          "answer": "Hit-and-run raids from forest hideouts",
+          "explanation": "Hatuey avoided open pitch battles.",
+          "q": "How did Hatuey fight the advancing Spaniards in Cuba?",
+          "a": "Hit-and-run raids from forest hideouts"
+        },
+        {
+          "stage": 2,
+          "question": "In what year was Chief Hatuey executed by burning at the stake?",
+          "options": [
+            "1512",
+            "1494",
+            "1519",
             "1532"
           ],
-          "answer": "1513",
-          "explanation": "Balboa crossed Panama and waded into the Pacific in September 1513.",
-          "q": "In which year did Balboa sight and claim the Pacific Ocean?",
-          "a": "1513"
+          "answer": "1512",
+          "explanation": "Captured in early 1512, he refused baptism.",
+          "q": "In what year was Chief Hatuey executed by burning at the stake?",
+          "a": "1512"
         },
         {
           "stage": 2,
-          "question": "What narrow stretch of jungle land did Balboa cross to see the Pacific?",
+          "question": "Which Spanish priest watched the 1513 massacre at Caonao in shock?",
           "options": [
-            "Panama",
-            "Cuba",
-            "Mexico",
-            "Peru"
+            "Bartolomé de las Casas",
+            "Vicente de Valverde",
+            "Juan de Zumárraga",
+            "Antonio de Mendoza"
           ],
-          "answer": "Panama",
-          "explanation": "He marched across the narrow Isthmus of Panama with Indigenous guides.",
-          "q": "What narrow stretch of jungle land did Balboa cross to see the Pacific?",
-          "a": "Panama"
+          "answer": "Bartolomé de las Casas",
+          "explanation": "Caonao helped convert Las Casas into a reformer.",
+          "q": "Which Spanish priest watched the 1513 massacre at Caonao in shock?",
+          "a": "Bartolomé de las Casas"
         },
         {
-          "stage": 2,
-          "question": "What name did Balboa give to the ocean he saw?",
+          "stage": 3,
+          "question": "What labour grant system did Velázquez use to reward soldiers in Cuba?",
           "options": [
-            "The South Sea",
-            "The Indian Sea",
-            "The Atlantic Bay",
-            "The Gold Sea"
+            "Encomiendas",
+            "Treaty of Tordesillas",
+            "Asiento licences",
+            "Mit’a roads"
           ],
-          "answer": "The South Sea",
-          "explanation": "Magellan later renamed it the Pacific Ocean because it looked calm.",
-          "q": "What name did Balboa give to the ocean he saw?",
-          "a": "The South Sea"
+          "answer": "Encomiendas",
+          "explanation": "Soldiers received Taino villages for forced work and tribute.",
+          "q": "What labour grant system did Velázquez use to reward soldiers in Cuba?",
+          "a": "Encomiendas"
         },
         {
-          "stage": 2,
-          "question": "Who helped guide Balboa safely across the jungles of Panama?",
+          "stage": 3,
+          "question": "Which two major Cuban towns were founded between 1514 and 1515?",
+          "options": [
+            "Santiago de Cuba and Havana",
+            "Santo Domingo and La Isabela",
+            "Veracruz and Cholula",
+            "Lima and Cuzco"
+          ],
+          "answer": "Santiago de Cuba and Havana",
+          "explanation": "Velázquez established seven towns across Cuba.",
+          "q": "Which two major Cuban towns were founded between 1514 and 1515?",
+          "a": "Santiago de Cuba and Havana"
+        },
+        {
+          "stage": 3,
+          "question": "Which mainland peninsula sat just a short sail from western Cuba?",
+          "options": [
+            "Yucatán",
+            "Andes",
+            "Patagonia",
+            "Iberia"
+          ],
+          "answer": "Yucatán",
+          "explanation": "That proximity made Cuba the launchpad for Mexico.",
+          "q": "Which mainland peninsula sat just a short sail from western Cuba?",
+          "a": "Yucatán"
+        },
+        {
+          "stage": 3,
+          "question": "By 1517, what key strategic role did Cuba play for Spain?",
+          "options": [
+            "Main launchpad for Mexico expeditions",
+            "Capital of Peru",
+            "Home of the House of Trade",
+            "Base for Portugal"
+          ],
+          "answer": "Main launchpad for Mexico expeditions",
+          "explanation": "Cuba supplied ships, horses, and men sailing west.",
+          "q": "By 1517, what key strategic role did Cuba play for Spain?",
+          "a": "Main launchpad for Mexico expeditions"
+        },
+        {
+          "stage": 4,
+          "question": "How did Balboa escape his debts on Hispaniola in 1510?",
+          "options": [
+            "Hiding inside a barrel bound for Darién",
+            "Borrowing from Portugal",
+            "Swimming to Cuba",
+            "Joining Columbus’s fourth voyage"
+          ],
+          "answer": "Hiding inside a barrel bound for Darién",
+          "explanation": "He stowed away to Panama’s Caribbean coast.",
+          "q": "How did Balboa escape his debts on Hispaniola in 1510?",
+          "a": "Hiding inside a barrel bound for Darién"
+        },
+        {
+          "stage": 4,
+          "question": "Who helped guide Balboa’s 190 Spaniards across Panama’s jungle?",
           "options": [
             "Hundreds of Indigenous guides",
-            "French pirates",
-            "Portuguese kings",
-            "Aztec emperors"
+            "Portuguese sailors",
+            "Royal judges from Seville",
+            "Aztec traders"
           ],
           "answer": "Hundreds of Indigenous guides",
-          "explanation": "Balboa relied closely on local allies and translators.",
-          "q": "Who helped guide Balboa safely across the jungles of Panama?",
+          "explanation": "Local allies knew the mountain trails.",
+          "q": "Who helped guide Balboa’s 190 Spaniards across Panama’s jungle?",
           "a": "Hundreds of Indigenous guides"
         },
         {
-          "stage": 3,
-          "question": "What major fact did Balboa’s 1513 discovery prove?",
+          "stage": 4,
+          "question": "What name did Balboa give the Pacific Ocean in September 1513?",
           "options": [
-            "America was a separate continent, not Asia",
-            "The Earth was flat",
-            "Gold grew on trees in Cuba",
-            "Portugal controlled Peru"
+            "The South Sea",
+            "The Atlantic Gate",
+            "The Spice Strait",
+            "The Golden Lake"
           ],
-          "answer": "America was a separate continent, not Asia",
-          "explanation": "A second vast ocean proved Columbus had not reached Asian shores.",
-          "q": "What major fact did Balboa’s 1513 discovery prove?",
-          "a": "America was a separate continent, not Asia"
-        },
-        {
-          "stage": 3,
-          "question": "Which future wealthy empire lay south along the Pacific coast?",
-          "options": [
-            "Peru",
-            "The Ottoman Empire",
-            "The Kingdom of England",
-            "The Aztec Empire in Cuba"
-          ],
-          "answer": "Peru",
-          "explanation": "Rumours of gold to the south drew Spanish explorers straight to Peru.",
-          "q": "Which future wealthy empire lay south along the Pacific coast?",
-          "a": "Peru"
-        },
-        {
-          "stage": 3,
-          "question": "Why was Balboa beheaded in 1519?",
-          "options": [
-            "Jealous rival Governor Pedrarias charged him with treason",
-            "He joined the Aztec army",
-            "He attacked Seville",
-            "He sank Magellan’s fleet"
-          ],
-          "answer": "Jealous rival Governor Pedrarias charged him with treason",
-          "explanation": "Pedrarias Dávila feared Balboa’s growing fame and wealth.",
-          "q": "Why was Balboa beheaded in 1519?",
-          "a": "Jealous rival Governor Pedrarias charged him with treason"
-        },
-        {
-          "stage": 3,
-          "question": "What did Balboa build on the Pacific shore before his death?",
-          "options": [
-            "Ships on the Pacific coast",
-            "A huge silver bank",
-            "A cathedral in Lima",
-            "A wall around Cuba"
-          ],
-          "answer": "Ships on the Pacific coast",
-          "explanation": "Workers hauled timber across the jungle to launch Pacific vessels.",
-          "q": "What did Balboa build on the Pacific shore before his death?",
-          "a": "Ships on the Pacific coast"
+          "answer": "The South Sea",
+          "explanation": "He claimed all shores touching it for Spain.",
+          "q": "What name did Balboa give the Pacific Ocean in September 1513?",
+          "a": "The South Sea"
         },
         {
           "stage": 4,
-          "question": "What nationality was Ferdinand Magellan, though he sailed for Spain?",
+          "question": "What did Balboa do four days after sighting the Pacific Ocean?",
           "options": [
-            "Portuguese",
-            "English",
-            "French",
-            "Aztec"
+            "Waded into the surf claiming it for Spain",
+            "Returned straight to Seville",
+            "Conquered Cuzco",
+            "Signed the Treaty of Tordesillas"
           ],
-          "answer": "Portuguese",
-          "explanation": "After Portugal refused him, Magellan sailed under Spain’s flag.",
-          "q": "What nationality was Ferdinand Magellan, though he sailed for Spain?",
-          "a": "Portuguese"
-        },
-        {
-          "stage": 4,
-          "question": "How many ships left Spain with Magellan in September 1519?",
-          "options": [
-            "Five ships",
-            "Three ships",
-            "Seventeen ships",
-            "One ship"
-          ],
-          "answer": "Five ships",
-          "explanation": "Five ships carried roughly 270 sailors.",
-          "q": "How many ships left Spain with Magellan in September 1519?",
-          "a": "Five ships"
-        },
-        {
-          "stage": 4,
-          "question": "What passage did Magellan find at the southern tip of South America?",
-          "options": [
-            "The Strait of Magellan",
-            "The Panama Canal",
-            "The English Channel",
-            "Lake Texcoco"
-          ],
-          "answer": "The Strait of Magellan",
-          "explanation": "That stormy strait opened Spain’s path into the Pacific Ocean.",
-          "q": "What passage did Magellan find at the southern tip of South America?",
-          "a": "The Strait of Magellan"
-        },
-        {
-          "stage": 4,
-          "question": "What did Magellan’s starving sailors eat crossing the Pacific?",
-          "options": [
-            "Sawdust and leather",
-            "Fresh bread and beef",
-            "Taino cassava cakes",
-            "Chocolate beans from Mexico"
-          ],
-          "answer": "Sawdust and leather",
-          "explanation": "The Pacific crossing stretched almost four months with no fresh food.",
-          "q": "What did Magellan’s starving sailors eat crossing the Pacific?",
-          "a": "Sawdust and leather"
+          "answer": "Waded into the surf claiming it for Spain",
+          "explanation": "He held a legal act of possession on the beach.",
+          "q": "What did Balboa do four days after sighting the Pacific Ocean?",
+          "a": "Waded into the surf claiming it for Spain"
         },
         {
           "stage": 5,
-          "question": "Which island group did Magellan claim for Spain in March 1521?",
+          "question": "What major error by Columbus did Balboa’s 1513 sighting disprove?",
           "options": [
-            "The Philippines",
-            "The Bahamas",
-            "Cuba",
-            "The Azores"
+            "That America was the edge of Asia",
+            "That the Earth was curved",
+            "That ships needed sails",
+            "That gold existed in America"
           ],
-          "answer": "The Philippines",
-          "explanation": "Named later for Prince Philip of Spain, they anchored Pacific trade.",
-          "q": "Which island group did Magellan claim for Spain in March 1521?",
-          "a": "The Philippines"
+          "answer": "That America was the edge of Asia",
+          "explanation": "America was a separate continent between two oceans.",
+          "q": "What major error by Columbus did Balboa’s 1513 sighting disprove?",
+          "a": "That America was the edge of Asia"
         },
         {
           "stage": 5,
-          "question": "Which local leader’s warriors killed Magellan at Mactan in April 1521?",
+          "question": "What project did Balboa start on Panama’s Pacific shore?",
           "options": [
-            "Chief Lapulapu",
-            "Chief Hatuey",
-            "Montezuma",
-            "Atahuallpa"
+            "Building ships to search south for Peru",
+            "Building a stone cathedral",
+            "Opening silver mines",
+            "Writing the New Laws"
           ],
-          "answer": "Chief Lapulapu",
-          "explanation": "Magellan died wading ashore in shallow water out of cannon range.",
-          "q": "Which local leader’s warriors killed Magellan at Mactan in April 1521?",
-          "a": "Chief Lapulapu"
+          "answer": "Building ships to search south for Peru",
+          "explanation": "He hauled timber over jungle ridges.",
+          "q": "What project did Balboa start on Panama’s Pacific shore?",
+          "a": "Building ships to search south for Peru"
         },
         {
           "stage": 5,
-          "question": "Who captained the last ship home to Seville in September 1522?",
+          "question": "Which jealous rival governor had Balboa beheaded in 1519?",
           "options": [
-            "Juan Sebastián Elcano",
-            "Hernán Cortés",
+            "Pedrarias Dávila",
             "Diego Velázquez",
-            "Christopher Columbus"
+            "Nicolás de Ovando",
+            "Alonso de Mendoza"
           ],
-          "answer": "Juan Sebastián Elcano",
-          "explanation": "Elcano brought the Victoria home loaded with cloves.",
-          "q": "Who captained the last ship home to Seville in September 1522?",
-          "a": "Juan Sebastián Elcano"
+          "answer": "Pedrarias Dávila",
+          "explanation": "Pedrarias arrested Balboa on false treason charges.",
+          "q": "Which jealous rival governor had Balboa beheaded in 1519?",
+          "a": "Pedrarias Dávila"
         },
         {
           "stage": 5,
-          "question": "How many of Magellan’s original 270 men survived the return to Spain?",
+          "question": "What did Spain realise it now needed in order to reach Asian spices?",
           "options": [
-            "Only 18 men",
-            "All 270 men",
-            "Around 150 men",
-            "Just 2 men"
+            "Sail around America or cross Panama",
+            "More forts in Granada",
+            "Fewer caravels",
+            "A treaty with the Aztecs"
           ],
-          "answer": "Only 18 men",
-          "explanation": "The journey showed both Earth’s huge size and brutal sailing hazards.",
-          "q": "How many of Magellan’s original 270 men survived the return to Spain?",
-          "a": "Only 18 men"
+          "answer": "Sail around America or cross Panama",
+          "explanation": "That pushed Spain to back Magellan in 1519.",
+          "q": "What did Spain realise it now needed in order to reach Asian spices?",
+          "a": "Sail around America or cross Panama"
         }
       ],
       "exam_practice": {
-        "type": "consequence_and_extended",
+        "type": "narrative_and_importance",
         "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.1)",
-        "tariff": "4 marks Consequence + 8 marks Importance",
+        "tariff": "8 marks Narrative + 8 marks Importance",
         "questions": [
           {
-            "tariff": "4 marks",
-            "type": "4-mark",
-            "marks": 4,
+            "tariff": "8 marks",
+            "type": "8-mark",
+            "marks": 8,
             "inWorkbook": true,
-            "question": "1(a). Explain one consequence of the conquest of Cuba (1511–14) for Spanish expansion. [4 marks]",
-            "prompt": "State one clear consequence → link Cuba directly to Mexico → mention Velázquez or supplies.",
-            "examiner_tip": "Focus on how Cuba acted as the launchpad for Cortés in 1519.",
-            "model": "One consequence of the conquest of Cuba was that Spain gained a powerful launchpad for invading mainland Mexico. After Diego Velázquez crushed Taino resistance led by Hatuey by 1514, settlers built farms and ports directly across the sea from the Yucatan coast. Consequently, Hernán Cortés gathered ships, horses, and five hundred soldiers in Cuba before sailing to Mexico in 1519.",
+            "question": "2. Write a narrative account analysing the Spanish conquest of Cuba, 1511–14. [8 marks]",
+            "prompt": "Stimulus: Diego Velázquez · Hatuey. Link invasion (1511) → resistance & Caonao (1512–13) → towns & Mexico launchpad (1514).",
+            "examiner_tip": "Use chronological connectives like \"Because of this…\", \"Consequently…\", and \"As a result…\" — zero parentheses!",
+            "model": "Initially, in 1511, Governor Diego Columbus sent Diego Velázquez with 300 men to invade Cuba because gold supplies and Taino workers on Hispaniola were collapsing rapidly. Velázquez landed on Cuba’s eastern coast and founded Baracoa, aiming to secure fertile farmland, livestock, and safe coastal harbours. Consequently, news of Spanish brutality spread quickly across the island, uniting local Taino villages behind Chief Hatuey, who had escaped Hispaniola by canoe specifically to warn Cubans that gold was the Spaniards’ real god.<br><br>This warning led directly to fierce hit-and-run fighting through Cuba’s forests during 1512. However, Spanish horses, steel swords, and hunting dogs gave Velázquez a decisive advantage. Hatuey was captured and sentenced to burn at the stake in early 1512, famously refusing Christian baptism if cruel Spaniards went to heaven. Shortly afterwards, in 1513, Spanish troops slaughtered thousands of unarmed Tainos peacefully feeding them at Caonao while Dominican witness Bartolomé de las Casas watched in horror. Terror shattered organised resistance across the whole island.<br><br>As a result, Velázquez rewarded loyal soldiers with encomiendas and founded seven coastal towns including Santiago de Cuba and early Havana between 1514 and 1515. These settlements raised pigs, cattle, and horses in safe ports just across the narrow sea from the Yucatán peninsula. By 1517, Cuba had replaced Hispaniola as Spain’s vital launchpad for mainland expeditions invading Mexico.",
             "model_tiers": {
-              "tier_1m": {
-                "title": "1/4 Simple Statement",
-                "score": "1 / 4 Marks",
-                "level": "Level 1 Bottom",
-                "text": "One consequence of conquering Cuba was that Spain gained a much bigger island base close to the mainland for launching new expeditions.",
-                "verdict": "Needs clear link to Mexico and specific Cuba facts."
-              },
               "tier_2m": {
-                "title": "2/4 Basic Knowledge",
-                "score": "2 / 4 Marks",
-                "level": "Level 1 Top",
-                "text": "One consequence of Diego Velázquez conquering Cuba by 1514 was that Spain crushed Hatuey’s resistance and built new ranches and ports across the island. These ports gave Spaniards an ideal base right across the water from Mexico.",
-                "verdict": "Good facts, sharpen the causal link."
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1",
+                "text": "Spain wanted more gold because Hispaniola was running low. Diego Velázquez sailed to Cuba in 1511 with soldiers and fought local Taino people. A chief named Hatuey tried to stop them but he was captured and killed by burning. Later Spanish troops killed more villagers and took over the island. Soon settlers built towns like Havana and used Cuba to prepare new trips to Mexico.",
+                "verdict": "Basic story lacking dates, Caonao, and causal links."
               },
               "tier_4m": {
-                "title": "4/4 Grade 9 Exam ★",
-                "score": "4 / 4 Marks",
-                "level": "Level 2 Top",
-                "text": "One consequence of the conquest of Cuba was that Spain gained a powerful launchpad for invading mainland Mexico. After Diego Velázquez crushed Taino resistance led by Hatuey by 1514, settlers built farms and ports directly across the sea from the Yucatan coast. Consequently, Hernán Cortés gathered ships, horses, and five hundred soldiers in Cuba before sailing to Mexico in 1519.",
-                "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m."
+                "title": "4/8 Descriptive",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In 1511 Governor Diego Columbus sent Diego Velázquez with 300 men to invade Cuba because gold and Taino workers on Hispaniola were falling rapidly. Velázquez landed on the eastern coast and built Baracoa, Spain’s first permanent Cuban town. Taino chief Hatuey fled from Hispaniola to warn Cuban villages about Spanish cruelty and gold greed. Hatuey led hit-and-run forest raids until Spanish soldiers caught and burned him at the stake in 1512 after he refused baptism. In 1513 Spanish soldiers attacked unarmed Tainos at Caonao while priest Bartolomé de las Casas watched in shock. After fighting ended, Velázquez gave encomiendas to settlers and founded seven towns including Santiago de Cuba and early Havana between 1514 and 1515, turning Cuba into a base near Mexico.",
+                "verdict": "Accurate sequence; strengthen analytical connectives to launchpad."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "Initially, in 1511, Governor Diego Columbus sent Diego Velázquez with 300 men to invade Cuba because gold supplies and Taino workers on Hispaniola were collapsing rapidly. Velázquez landed on Cuba’s eastern coast and founded Baracoa, aiming to secure fertile farmland, livestock, and safe coastal harbours. Consequently, news of Spanish brutality spread quickly across the island, uniting local Taino villages behind Chief Hatuey, who had escaped Hispaniola by canoe specifically to warn Cubans that gold was the Spaniards’ real god.<br><br>This warning led directly to fierce hit-and-run fighting through Cuba’s forests during 1512. However, Spanish horses, steel swords, and hunting dogs gave Velázquez a decisive advantage. Hatuey was captured and sentenced to burn at the stake in early 1512, famously refusing Christian baptism if cruel Spaniards went to heaven. Shortly afterwards, in 1513, Spanish troops slaughtered thousands of unarmed Tainos peacefully feeding them at Caonao while Dominican witness Bartolomé de las Casas watched in horror. Terror shattered organised resistance across the whole island.<br><br>As a result, Velázquez rewarded loyal soldiers with encomiendas and founded seven coastal towns including Santiago de Cuba and early Havana between 1514 and 1515. These settlements raised pigs, cattle, and horses in safe ports just across the narrow sea from the Yucatán peninsula. By 1517, Cuba had replaced Hispaniola as Spain’s vital launchpad for mainland expeditions invading Mexico.",
+                "verdict": "AO2 Level 3: 4m • AO1 Level 3: 4m."
               }
             }
           },
@@ -4791,174 +4962,1110 @@ export default {
             "marks": 8,
             "inWorkbook": true,
             "question": "3. Explain the importance of Balboa’s claim over the Pacific (1513) for Spanish exploration. [8 marks]",
-            "prompt": "Two paragraphs: (1) proved America was separate from Asia; (2) opened routes southward to Peru and inspired Magellan.",
-            "examiner_tip": "Keep tying Balboa’s discovery back to what Spain did NEXT.",
-            "model": "First, Balboa’s claim of Spanish authority over the Pacific in 1513 was decisive because it shattered Columbus’s mistaken geography once and for all. Walking across the narrow jungles of Panama with Indigenous guides, Balboa proved a second vast ocean separated the Americas from Asia. This meant Spain finally understood it had claimed a brand-new continent, not the edge of China. Consequently, Spanish kings stopped searching for Asian cities inside the Caribbean and instead backed Ferdinand Magellan’s 1519 voyage to find a southern strait past America, leading to Spain’s 1521 claim to the Philippines and the first voyage around the Earth.<br><br>Second, Balboa’s Pacific claim mattered greatly because it directed Spanish ambition straight toward the riches of South America. While standing on the South Sea shore, Balboa heard local reports of wealthy golden kingdoms further south and began hauling timber over the hills to build Pacific ships. Even though jealous rival Governor Pedrarias Dávila had Balboa beheaded on false treason charges in 1519, Panama’s new Pacific coast remained open for later captains. Without Balboa’s route across Panama, Francisco Pizarro could never have launched his expeditions to the Inca Empire in Peru. Therefore, Balboa’s 1513 claim transformed Spanish exploration from Caribbean island-hopping into a global ocean empire.",
+            "prompt": "Develop 2 clear reasons: (1) disproving Columbus and proving America was separate from Asia; (2) opening the Pacific road south toward Peru.",
+            "examiner_tip": "Avoid telling Balboa’s biography—explain why his claim changed what Spain did next.",
+            "model": "First, Balboa’s claim of Spanish authority over the Pacific Ocean in September 1513 was vital because it corrected Columbus’s geography forever. Guided by Indigenous allies across the dense jungle swamps of Panama, Balboa sighted a vast ocean beyond the mountains and named it the South Sea. Wading into the surf, he claimed all touching shores for Spain. This proved once and for all that America was not the eastern edge of Asia, but a separate continent lying between two enormous oceans. Consequently, Spain realised ships had to sail south around America or cross Panama to reach Asian spices, directly pushing King Charles I to back Magellan’s 1519 western voyage.<br><br>Second, Balboa’s claim mattered enormously because it opened the Pacific gateway to South America’s wealthiest empire. Stories from local leaders promised rich southern kingdoms where rulers used golden cups and travelled wide stone roads. Balboa began hauling timber across jungle ridges to build ships on the Pacific coast specifically to search south for Peru. Even though jealous rival governor Pedrarias Dávila executed Balboa on false treason charges in 1519, Spanish control of Panama’s Pacific coast allowed Pedrarias to found Panama City that same year and gave Francisco Pizarro the shipyards he needed to conquer the Incas.",
             "model_tiers": {
               "tier_2m": {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1",
-                "text": "Balboa’s claim over the Pacific Ocean in 1513 was very important because he proved another huge ocean lay on the far side of America. He walked across Panama with local guides and claimed the South Sea for the Spanish king. This discovery helped explorers realise where Asia really was and opened the door to sailing south toward Peru.",
-                "verdict": "Basic point without proof of Asia separation or Peru link."
+                "text": "Balboa was very important because he walked across Panama in 1513 and saw the Pacific Ocean for the first time. He claimed the sea and nearby lands for Spain’s king and queen. This showed explorers there was another ocean beyond America. It later helped Spanish ships sail further south and look for rich kingdoms like Peru and Asian spice lands.",
+                "verdict": "General assertion lacking geography or Peru docks link."
               },
               "tier_4m": {
                 "title": "4/8 Descriptive",
                 "score": "4 / 8 Marks",
                 "level": "Level 2",
-                "text": "In 1510 Vasco Núñez de Balboa escaped debts on Hispaniola and sailed to Darien in modern Panama. Local leaders told him a mighty sea and wealthy golden kingdoms lay beyond the jungle mountains. In September 1513 Balboa marched across the Isthmus of Panama with 190 Spaniards and hundreds of Indigenous guides, sighting the Pacific Ocean and wading into the surf to claim it for Spain. That discovery disproved Columbus’s belief that the Caribbean stood right beside Asia. Balboa then started building wooden ships on the Pacific shore to explore south toward Peru before jealous rival Governor Pedrarias Dávila arrested and beheaded him in 1519. Soon after, Ferdinand Magellan sailed around South America through the strait into the Pacific.",
-                "verdict": "Accurate facts, lacks explanation of why this changed exploration."
+                "text": "In September 1513 Vasco Núñez de Balboa crossed the thick jungles of Panama with 190 Spaniards and hundreds of Indigenous guides after stowing away to Darién earlier. Climbing a mountain ridge, he saw the Pacific Ocean and named it the South Sea. Four days later he waded into the water and claimed the ocean and every shore touching it for Spain. Balboa proved Columbus was wrong to think America was the edge of Asia. He also started cutting timber to build ships on the Pacific coast to search south for rumoured golden kingdoms in Peru. Later, jealous governor Pedrarias Dávila arrested Balboa on false treason charges and executed him in 1519.",
+                "verdict": "Good facts; explain importance for Asia routes and Peru."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
                 "score": "8 / 8 Marks",
                 "level": "Level 3 Top",
-                "text": "First, Balboa’s claim of Spanish authority over the Pacific in 1513 was decisive because it shattered Columbus’s mistaken geography once and for all. Walking across the narrow jungles of Panama with Indigenous guides, Balboa proved a second vast ocean separated the Americas from Asia. This meant Spain finally understood it had claimed a brand-new continent, not the edge of China. Consequently, Spanish kings stopped searching for Asian cities inside the Caribbean and instead backed Ferdinand Magellan’s 1519 voyage to find a southern strait past America, leading to Spain’s 1521 claim to the Philippines and the first voyage around the Earth.<br><br>Second, Balboa’s Pacific claim mattered greatly because it directed Spanish ambition straight toward the riches of South America. While standing on the South Sea shore, Balboa heard local reports of wealthy golden kingdoms further south and began hauling timber over the hills to build Pacific ships. Even though jealous rival Governor Pedrarias Dávila had Balboa beheaded on false treason charges in 1519, Panama’s new Pacific coast remained open for later captains. Without Balboa’s route across Panama, Francisco Pizarro could never have launched his expeditions to the Inca Empire in Peru. Therefore, Balboa’s 1513 claim transformed Spanish exploration from Caribbean island-hopping into a global ocean empire.",
-                "verdict": "AO1 Level 3 + AO2 Level 3."
+                "badge": "Edexcel Benchmark",
+                "text": "First, Balboa’s claim of Spanish authority over the Pacific Ocean in September 1513 was vital because it corrected Columbus’s geography forever. Guided by Indigenous allies across the dense jungle swamps of Panama, Balboa sighted a vast ocean beyond the mountains and named it the South Sea. Wading into the surf, he claimed all touching shores for Spain. This proved once and for all that America was not the eastern edge of Asia, but a separate continent lying between two enormous oceans. Consequently, Spain realised ships had to sail south around America or cross Panama to reach Asian spices, directly pushing King Charles I to back Magellan’s 1519 western voyage.<br><br>Second, Balboa’s claim mattered enormously because it opened the Pacific gateway to South America’s wealthiest empire. Stories from local leaders promised rich southern kingdoms where rulers used golden cups and travelled wide stone roads. Balboa began hauling timber across jungle ridges to build ships on the Pacific coast specifically to search south for Peru. Even though jealous rival governor Pedrarias Dávila executed Balboa on false treason charges in 1519, Spanish control of Panama’s Pacific coast allowed Pedrarias to found Panama City that same year and gave Francisco Pizarro the shipyards he needed to conquer the Incas.",
+                "verdict": "AO2 Level 3: 4m • AO1 Level 3: 4m."
               }
             }
           }
         ]
       },
       "teacher_notes": {
-        "primer": "Connect the dots geographically for pupils: Cuba → Mexico (Cortés) AND Panama → Peru (Pizarro) AND Strait of Magellan → Philippines. This stops Key Topic 2 feeling like random explorer biographies.",
+        "primer": "Split from the old crowded KT 2.1 lesson so students can write a genuinely full 8/8 narrative on Cuba (2018 Q2) without conflating Velázquez, Hatuey, Balboa, and Magellan.",
         "objectives": [
           {
-            "objective": "Explain why Cuba replaced Hispaniola as Spain’s main launchpad.",
-            "primer": "Highlight Hatuey’s bravery and warning.",
-            "question": "Why did Hatuey flee Hispaniola to warn Cuba?"
+            "objective": "Sequence Velázquez’s conquest of Cuba from Baracoa (1511) to Havana (1514–15).",
+            "primer": "Use Las Casas’s eyewitness shock at Caonao to plant seeds for KT 3.3.",
+            "question": "Why did Caonao change Spanish religious debates?"
           },
           {
-            "objective": "Show how Balboa solved Columbus’s geography puzzle.",
-            "primer": "Stress the narrow jungle bridge of Panama.",
-            "question": "Why did Balboa’s rival Pedrarias fear him?"
+            "objective": "Explain why Hatuey resisted and how terror broke island opposition.",
+            "primer": "Stress Hatuey’s agency—he crossed from Hispaniola deliberately to warn Cuba.",
+            "question": "What did Hatuey mean by calling gold the Spaniards’ god?"
           },
           {
-            "objective": "Evaluate the costs and gains of Magellan’s circumnavigation.",
-            "primer": "Include Chief Lapulapu’s victory at Mactan.",
-            "question": "What did only 18 survivors returning prove about ocean voyages?"
+            "objective": "Link Balboa’s 1513 claim to both Magellan (1519) and Pizarro (1530).",
+            "primer": "Show Panama on a wall map: Caribbean left, Pacific right.",
+            "question": "Why did Balboa’s claim disprove Columbus?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Cuba (Hatuey) & Balboa with Sources A–B. Lesson B covers Magellan & Mactan with Sources C–E, the Ripple organiser, and 4m/8m practice."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, Sources A–C, and Q2 Cuba narrative planning. Lesson B covers Stages 4–5, Sources D–E, and Q3 Balboa importance."
       },
       "pair_share": {
         "after_stage": 3,
-        "prompt": "Was Balboa’s sighting of the Pacific more important than Magellan’s voyage to the Philippines?",
+        "prompt": "Was Cuba more valuable to Spain for its gold or for its position near Mexico?",
         "starters": [
-          "Balboa’s sighting mattered more because…",
-          "Magellan’s circumnavigation mattered more because…"
+          "Cuba mattered most for its position because…",
+          "Gold mattered at first because…"
         ],
         "connectives": [
-          "However",
           "Consequently",
-          "Without Balboa",
-          "Ultimately"
+          "However",
+          "By 1517"
         ],
         "timer_seconds": 90
       },
       "four_corners": {
-        "statement": "Magellan’s expedition was more of a deadly disaster than a triumph for Spain.",
+        "statement": "Balboa’s crossing of Panama was more important than Velázquez’s conquest of Cuba.",
         "options": [
           "Strongly Agree",
           "Somewhat Agree",
           "Somewhat Disagree",
           "Strongly Disagree"
         ],
-        "follow_up": "Weigh 252 dead sailors against proving Earth’s scale and claiming the Philippines."
+        "follow_up": "Compare Cuba launching Cortés against Panama unlocking both Magellan and Pizarro."
       },
       "standoff": {
-        "title": "Spanish Royal Court (1518)",
-        "question": "Should Spain fund Magellan’s risky western route to Asia?",
-        "side_a": "Back Magellan",
-        "side_b": "Focus on America"
+        "title": "Hispaniola Council (1511)",
+        "question": "Should Spain invest troops in conquering Cuba despite Hatuey’s resistance?",
+        "side_a": "Invade Cuba",
+        "side_b": "Hold Hispaniola"
       },
       "visual_story_sheet": {
         "num": "05",
         "slug": "snw_l05_visual_story_sheet",
         "ktBadge": "Key Topic 2.1 • Lesson 5",
-        "datesBadge": "1511 – 1522",
-        "topicLabel": "Key Topic 2.1: Balboa, Cuba & Magellan’s Voyage",
-        "title": "How Did Cuba, Balboa, and Magellan Open the Pacific?",
-        "spokenTitle": "How did Cuba, Balboa, and Magellan open the Pacific?",
-        "thumbUrl": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-        "provenanceNote": "Public Domain archival plates & Wikimedia Commons (Zero AI Imagery)",
+        "datesBadge": "1511 – 1519",
+        "topicLabel": "Key Topic 2.1: Conquest of Cuba & Balboa",
+        "title": "How Did Cuba and Balboa Launch Spain’s Mainland Empire?",
+        "spokenTitle": "How did Cuba and Balboa launch Spain’s mainland empire?",
+        "thumbUrl": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+        "provenanceNote": "Public Domain / CC BY archival plates & Wikimedia Commons (Zero AI Imagery)",
         "bridges": [
-          "Cuba 1511–14",
-          "Balboa 1513",
-          "Pacific Proven",
-          "Magellan 1519",
-          "Philippines 1521"
+          "Baracoa 1511",
+          "Hatuey 1512",
+          "Havana 1514",
+          "Pacific 1513",
+          "Gateway to Peru"
         ],
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Conquest of Cuba",
-            "date": "1511–14",
+            "heading": "Velázquez Invades",
+            "date": "1511",
             "img": "/images/spain_new_world/l05_p2_cuba_map_16th.jpg",
-            "stat": "Hatuey Resists",
-            "html": "The <strong>conquest of Cuba</strong> gave Spain its springboard toward Mexico.",
-            "spoken": "The conquest of Cuba under Velázquez crushed Hatuey and gave Spain a launchpad toward Mexico."
+            "stat": "300 Men",
+            "html": "<strong>Diego Velázquez</strong> invaded Cuba and founded Baracoa."
           },
           {
             "badge": "Stage 2",
-            "heading": "Balboa Reaches Pacific",
-            "date": "Sept 1513",
-            "img": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
-            "stat": "Panama Crossing",
-            "html": "<strong>Balboa’s claim of Spanish authority over the Pacific (1513)</strong> stunned Europe.",
-            "spoken": "Balboa’s claim of Spanish authority over the Pacific in 1513 proved another ocean lay ahead."
+            "heading": "Hatuey & Caonao",
+            "date": "1512–13",
+            "img": "/images/spain_new_world/l05_p5_hatuey_relief.jpg",
+            "stat": "Las Casas",
+            "html": "<strong>Hatuey</strong> burned (1512); Caonao massacre shocked Las Casas."
           },
           {
             "badge": "Stage 3",
-            "heading": "New Continent Proven",
-            "date": "1513–19",
-            "img": "/images/spain_new_world/l05_banner_balboa_pacific.jpg",
-            "stat": "Separate Continent",
-            "html": "America stood between two oceans; rumours pointed straight south to Peru.",
-            "spoken": "America stood between two oceans, and rumours of gold pointed south to Peru."
+            "heading": "Cuba Launchpad",
+            "date": "1514",
+            "img": "/images/spain_new_world/l04_p3_encomienda_de_bry.jpg",
+            "stat": "7 Towns",
+            "html": "<strong>Havana & Santiago</strong> supplied Mexico voyages."
           },
           {
             "badge": "Stage 4",
-            "heading": "Voyage of Magellan",
-            "date": "1519–21",
-            "img": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
-            "stat": "5 Ships • 270 Men",
-            "html": "The <strong>voyage of Magellan</strong> crossed the southern strait into the Pacific.",
-            "spoken": "The voyage of Magellan crossed South America’s strait into the vast Pacific Ocean."
+            "heading": "Balboa Crosses",
+            "date": "Sept 1513",
+            "img": "/images/spain_new_world/l05_p6_panama_isthmus_1850.jpg",
+            "stat": "South Sea",
+            "html": "<strong>Balboa</strong> claimed Spanish authority over the Pacific."
           },
           {
             "badge": "Stage 5",
-            "heading": "Philippines Claimed",
-            "date": "1521–22",
-            "img": "/images/spain_new_world/l05_p4_battle_mactan.jpg",
-            "stat": "18 Survivors",
-            "html": "A <strong>Spanish claim to the Philippines</strong> ended in Magellan’s death at Mactan.",
-            "spoken": "The Spanish claim to the Philippines ended in Magellan’s death, while Elcano sailed home."
-          },
-          {
-            "badge": "Key Idea",
-            "heading": "Global Reach",
-            "date": "1522",
-            "img": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
-            "stat": "Earth Circled",
-            "html": "By 1522 Spain spanned the Caribbean, Panama, and the Pacific edge of Asia.",
-            "spoken": "By 1522 Spain’s ambitions spanned the Caribbean, Panama, and the Pacific edge of Asia."
+            "heading": "Two Oceans Proven",
+            "date": "1513–19",
+            "img": "/images/spain_new_world/l05_banner_balboa_pacific.jpg",
+            "stat": "Peru Next",
+            "html": "America stood separate from Asia before <strong>Pedrarias</strong> killed Balboa."
           }
         ],
-        "takeaway": "Conquering Cuba launched Mexico, Balboa proved two oceans, and Magellan’s Victoria circled the globe."
+        "takeaway": "Cuba launched Cortés to Mexico; Balboa’s Panama crossing opened the Pacific road to Magellan and Peru.",
+        "spokenTakeaway": "Cuba launched Cortés to Mexico, while Balboa’s Panama crossing opened the Pacific road to Magellan and Peru."
       },
       "unitId": "spain_new_world"
     },
     {
       "id": "lesson_6",
+      "slug": "kt-2-2-magellan-and-philippines",
+      "alias_ids": [
+        "snw_l6_magellan",
+        "magellan"
+      ],
+      "prefix": "KT 2.2",
+      "thematic_strand": "Conquest & Exploration",
+      "title": "KT 2.2: Magellan’s Voyage & the Claim to the Philippines (1519–22)",
+      "enquiry": "Why did Magellan’s voyage transform global geography despite costing 252 lives?",
+      "enquiry_question": "Why did Magellan’s voyage transform global geography despite costing 252 lives?",
+      "enquiryQuestion": "Why did Magellan’s voyage transform global geography despite costing 252 lives?",
+      "specification_anchor": "Key Topic 2.1 — Voyage of Magellan & Spanish claim to the Philippines",
+      "card_image": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+      "card_position": "center",
+      "banner": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+      "banner_image": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+      "hero_image": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+      "learning_objective": "Explain the causes, key events, and global importance of Magellan’s expedition (1519–22).",
+      "learning_objectives": [
+        "Explain why King Charles I sponsored Magellan’s western voyage to the Spice Islands.",
+        "Analyse the linked hardships of mutiny, the Strait of Magellan, Pacific starvation, and Mactan.",
+        "Evaluate the significance of Elcano’s circumnavigation, the Philippines claim, and the 1529 Treaty of Zaragoza."
+      ],
+      "prologue": "Five wooden ships sailed from Seville in 1519 hunting for cloves. Three years later, just eighteen starving men crawled home on one leaking vessel—having shattered every map in Europe.",
+      "narrative_blocks": [
+        {
+          "act": 1,
+          "title": "Charles I Funds Magellan’s Fleet (1519)",
+          "theme_heading": "A Portuguese Captain Sails for Spain",
+          "act_title": "Charles I Funds Magellan’s Fleet (1519)",
+          "image": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
+          "image_alt": "Sixteenth-century engraving from Abraham Ortelius’s map depicting Magellan’s ship Victoria",
+          "caption": "Ortelius’s 1589 map celebrated the Victoria as the first ship to circle the globe.",
+          "paragraphs": [
+            "Even after Balboa saw the Pacific, Spain still wanted a direct sea route to Asia’s rich **Spice Islands** for cloves and nutmeg. Under the 1494 **Treaty of Tordesillas**, Portugal blocked Spain from sailing east around Africa. **Ferdinand Magellan**, a skilled Portuguese navigator rejected by his own king, pitched a bold western plan to **King Charles I of Spain**.",
+            "Charles agreed, hoping to prove the Spice Islands lay inside Spain’s half of the globe. In September 1519, **Magellan** left Seville commanding five small ships and roughly 270 sailors, including chronicler **Antonio Pigafetta**."
+          ],
+          "text": "<p>Even after Balboa saw the Pacific, Spain still wanted a direct sea route to Asia’s rich <strong>Spice Islands</strong> for cloves and nutmeg. Under the 1494 <strong>Treaty of Tordesillas</strong>, Portugal blocked Spain from sailing east around Africa. <strong>Ferdinand Magellan</strong>, a skilled Portuguese navigator rejected by his own king, pitched a bold western plan to <strong>King Charles I of Spain</strong>.</p><p>Charles agreed, hoping to prove the Spice Islands lay inside Spain’s half of the globe. In September 1519, <strong>Magellan</strong> left Seville commanding five small ships and roughly 270 sailors, including chronicler <strong>Antonio Pigafetta</strong>.</p>",
+          "content": "<p>Even after Balboa saw the Pacific, Spain still wanted a direct sea route to Asia’s rich <strong>Spice Islands</strong> for cloves and nutmeg. Under the 1494 <strong>Treaty of Tordesillas</strong>, Portugal blocked Spain from sailing east around Africa. <strong>Ferdinand Magellan</strong>, a skilled Portuguese navigator rejected by his own king, pitched a bold western plan to <strong>King Charles I of Spain</strong>.</p><p>Charles agreed, hoping to prove the Spice Islands lay inside Spain’s half of the globe. In September 1519, <strong>Magellan</strong> left Seville commanding five small ships and roughly 270 sailors, including chronicler <strong>Antonio Pigafetta</strong>.</p>"
+        },
+        {
+          "act": 2,
+          "title": "Mutiny and the Strait of Magellan (1520)",
+          "theme_heading": "Ice, Rebellion, and Lost Ships",
+          "act_title": "Mutiny and the Strait of Magellan (1520)",
+          "image": "/images/spain_new_world/l06_p1_strait_magellan_map.jpg",
+          "image_alt": "Satellite photograph showing the icy, winding channels of the Strait of Magellan at South America’s southern tip",
+          "caption": "Jagged cliffs, freezing winds, and blind bays made navigating the Strait of Magellan terrifying.",
+          "paragraphs": [
+            "Sailing down South America’s coast proved brutal. By March 1520, icy storms forced the fleet to winter at **Port San Julián** in modern Argentina. Angry Spanish captains distrusted their Portuguese leader and launched a **mutiny** demanding to turn home. Magellan crushed the revolt harshly, executing one captain and marooning another on the frozen shore.",
+            "Soon one ship wrecked, and another deserted back to Spain carrying vital food. Still pushing south, Magellan entered a narrow, twisting sea passage in October 1520, later called the **Strait of Magellan**. After five tense weeks, three surviving ships burst into calm **Pacific** waters."
+          ],
+          "text": "<p>Sailing down South America’s coast proved brutal. By March 1520, icy storms forced the fleet to winter at <strong>Port San Julián</strong> in modern Argentina. Angry Spanish captains distrusted their Portuguese leader and launched a <strong>mutiny</strong> demanding to turn home. Magellan crushed the revolt harshly, executing one captain and marooning another on the frozen shore.</p><p>Soon one ship wrecked, and another deserted back to Spain carrying vital food. Still pushing south, Magellan entered a narrow, twisting sea passage in October 1520, later called the <strong>Strait of Magellan</strong>. After five tense weeks, three surviving ships burst into calm <strong>Pacific</strong> waters.</p>",
+          "content": "<p>Sailing down South America’s coast proved brutal. By March 1520, icy storms forced the fleet to winter at <strong>Port San Julián</strong> in modern Argentina. Angry Spanish captains distrusted their Portuguese leader and launched a <strong>mutiny</strong> demanding to turn home. Magellan crushed the revolt harshly, executing one captain and marooning another on the frozen shore.</p><p>Soon one ship wrecked, and another deserted back to Spain carrying vital food. Still pushing south, Magellan entered a narrow, twisting sea passage in October 1520, later called the <strong>Strait of Magellan</strong>. After five tense weeks, three surviving ships burst into calm <strong>Pacific</strong> waters.</p>"
+        },
+        {
+          "act": 3,
+          "title": "Starvation Across the Pacific (1520–21)",
+          "theme_heading": "Four Months With Zero Fresh Food",
+          "act_title": "Starvation Across the Pacific (1520–21)",
+          "image": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
+          "image_alt": "Historical illustration of Magellan’s battered ships crossing the vast Pacific Ocean",
+          "caption": "Magellan expected Asia within days—yet the Pacific crossing took nearly four starving months.",
+          "paragraphs": [
+            "Magellan named the calm ocean the **Pacific**, expecting to sight Asian spice ports within days. Nobody knew how gigantic the globe truly was. For **ninety-eight days**, the three ships drifted west with no fresh land, food, or rain.",
+            "Drinking water turned thick and yellow. Hard biscuits crumbled into maggot dust, forcing desperate men to boil ox-hide leather and eat **sawdust** and rats. Over nineteen sailors died of **scurvy**, their gums swollen and teeth loose. Only sighting **Guam** in March 1521 finally saved the starving crew with fresh fruit and coconuts."
+          ],
+          "text": "<p>Magellan named the calm ocean the <strong>Pacific</strong>, expecting to sight Asian spice ports within days. Nobody knew how gigantic the globe truly was. For <strong>ninety-eight days</strong>, the three ships drifted west with no fresh land, food, or rain.</p><p>Drinking water turned thick and yellow. Hard biscuits crumbled into maggot dust, forcing desperate men to boil ox-hide leather and eat <strong>sawdust</strong> and rats. Over nineteen sailors died of <strong>scurvy</strong>, their gums swollen and teeth loose. Only sighting <strong>Guam</strong> in March 1521 finally saved the starving crew with fresh fruit and coconuts.</p>",
+          "content": "<p>Magellan named the calm ocean the <strong>Pacific</strong>, expecting to sight Asian spice ports within days. Nobody knew how gigantic the globe truly was. For <strong>ninety-eight days</strong>, the three ships drifted west with no fresh land, food, or rain.</p><p>Drinking water turned thick and yellow. Hard biscuits crumbled into maggot dust, forcing desperate men to boil ox-hide leather and eat <strong>sawdust</strong> and rats. Over nineteen sailors died of <strong>scurvy</strong>, their gums swollen and teeth loose. Only sighting <strong>Guam</strong> in March 1521 finally saved the starving crew with fresh fruit and coconuts.</p>"
+        },
+        {
+          "act": 4,
+          "title": "The Philippines and Mactan (1521)",
+          "theme_heading": "Alliances, Baptism, and Lapulapu’s Stand",
+          "act_title": "The Philippines and Mactan (1521)",
+          "image": "/images/spain_new_world/l05_p4_battle_mactan.jpg",
+          "image_alt": "Historic painting showing Chief Lapulapu’s warriors defeating Ferdinand Magellan in the shallow surf at Mactan, 1521",
+          "caption": "Chief Lapulapu refused Spanish demands to submit and defeated Magellan at Mactan in April 1521.",
+          "paragraphs": [
+            "Nine days after Guam, Magellan reached islands later named the **Philippines**, giving Spain a lasting **Spanish claim to the Philippines** for **King Charles I**. On the island of **Cebu**, Magellan befriended local ruler Raja Humabon, baptising him and hundreds of followers in April 1521.",
+            "Seeking to impress his new ally, Magellan sailed across to **Mactan** to force rival **Chief Lapulapu** to obey Spain. Heavy armour slowed Spaniards wading through shallow coral water. On 27 April 1521, Lapulapu’s warriors rushed in with bamboo spears and killed Magellan on the beach."
+          ],
+          "text": "<p>Nine days after Guam, Magellan reached islands later named the <strong>Philippines</strong>, giving Spain a lasting <strong>Spanish claim to the Philippines</strong> for <strong>King Charles I</strong>. On the island of <strong>Cebu</strong>, Magellan befriended local ruler Raja Humabon, baptising him and hundreds of followers in April 1521.</p><p>Seeking to impress his new ally, Magellan sailed across to <strong>Mactan</strong> to force rival <strong>Chief Lapulapu</strong> to obey Spain. Heavy armour slowed Spaniards wading through shallow coral water. On 27 April 1521, Lapulapu’s warriors rushed in with bamboo spears and killed Magellan on the beach.</p>",
+          "content": "<p>Nine days after Guam, Magellan reached islands later named the <strong>Philippines</strong>, giving Spain a lasting <strong>Spanish claim to the Philippines</strong> for <strong>King Charles I</strong>. On the island of <strong>Cebu</strong>, Magellan befriended local ruler Raja Humabon, baptising him and hundreds of followers in April 1521.</p><p>Seeking to impress his new ally, Magellan sailed across to <strong>Mactan</strong> to force rival <strong>Chief Lapulapu</strong> to obey Spain. Heavy armour slowed Spaniards wading through shallow coral water. On 27 April 1521, Lapulapu’s warriors rushed in with bamboo spears and killed Magellan on the beach.</p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "stage",
+            "eyebrow": "Global Turning Point (1519–29)",
+            "title": "How Magellan’s Voyage Reshaped Global Power",
+            "bands": [
+              {
+                "horizon": "1519–20",
+                "title": "Western Route Proven",
+                "detail": "Survived mutiny at San Julián to discover the Strait of Magellan into the Pacific."
+              },
+              {
+                "horizon": "1521",
+                "title": "Philippines Claimed",
+                "detail": "Baptised Cebu allies, giving Spain a future Pacific colony; Lapulapu killed Magellan."
+              },
+              {
+                "horizon": "1522",
+                "title": "First Circumnavigation",
+                "detail": "Elcano’s Victoria returned to Seville with 18 survivors and cloves from the Moluccas."
+              },
+              {
+                "horizon": "1529",
+                "title": "Treaty of Zaragoza",
+                "detail": "Charles I sold Spice Islands claims to Portugal for gold, keeping focus on the Americas."
+              }
+            ],
+            "discussion_prompt": "Was Magellan’s expedition a triumph of daring exploration or a disastrous miscalculation?",
+            "prose_hash": "42c9eba28c59"
+          }
+        },
+        {
+          "act": 5,
+          "title": "Elcano, Cloves, and Global Impact (1522)",
+          "theme_heading": "Eighteen Survivors Circle the Earth",
+          "act_title": "Elcano, Cloves, and Global Impact (1522)",
+          "image": "/images/spain_new_world/l06_p3_moluccas_map_blaeu.jpg",
+          "image_alt": "Willem Blaeu’s 1630 map of the Moluccas (Spice Islands), showing Ternate and Tidore",
+          "caption": "Cloves loaded in the Moluccas paid the entire cost of Magellan’s five-ship voyage.",
+          "paragraphs": [
+            "After Mactan, survivors burned one rotting ship and pressed on to the **Spice Islands**, loading tons of valuable **cloves** at Tidore. Fearing Portuguese warships, Spanish captain **Juan Sebastián Elcano** took command of the last leaky ship, the **Victoria**. He steered bravely west across the Indian Ocean and around Africa.",
+            "On 6 September 1522, just **18 gaunt survivors** limped into Seville—completing the first **circumnavigation** of the Earth. That single cargo of cloves paid for the whole expedition. Spain later sold its Spice Islands claim to Portugal in the **1529 Treaty of Zaragoza**, yet kept its claim to the Philippines."
+          ],
+          "text": "<p>After Mactan, survivors burned one rotting ship and pressed on to the <strong>Spice Islands</strong>, loading tons of valuable <strong>cloves</strong> at Tidore. Fearing Portuguese warships, Spanish captain <strong>Juan Sebastián Elcano</strong> took command of the last leaky ship, the <strong>Victoria</strong>. He steered bravely west across the Indian Ocean and around Africa.</p><p>On 6 September 1522, just <strong>18 gaunt survivors</strong> limped into Seville—completing the first <strong>circumnavigation</strong> of the Earth. That single cargo of cloves paid for the whole expedition. Spain later sold its Spice Islands claim to Portugal in the <strong>1529 Treaty of Zaragoza</strong>, yet kept its claim to the Philippines.</p>",
+          "content": "<p>After Mactan, survivors burned one rotting ship and pressed on to the <strong>Spice Islands</strong>, loading tons of valuable <strong>cloves</strong> at Tidore. Fearing Portuguese warships, Spanish captain <strong>Juan Sebastián Elcano</strong> took command of the last leaky ship, the <strong>Victoria</strong>. He steered bravely west across the Indian Ocean and around Africa.</p><p>On 6 September 1522, just <strong>18 gaunt survivors</strong> limped into Seville—completing the first <strong>circumnavigation</strong> of the Earth. That single cargo of cloves paid for the whole expedition. Spain later sold its Spice Islands claim to Portugal in the <strong>1529 Treaty of Zaragoza</strong>, yet kept its claim to the Philippines.</p>"
+        }
+      ],
+      "workbook_stages": [
+        {
+          "step": 1,
+          "date": "Sept 1519",
+          "title": "Charles I Funds Magellan’s Fleet (1519)",
+          "question": "Why did King Charles I back Magellan’s five ships in 1519?",
+          "questionHeading": "Why did King Charles I back Magellan’s five ships in 1519?",
+          "focus_clue": "Tordesillas block, Spice Islands, 270 men",
+          "words": [
+            "Ferdinand Magellan",
+            "King Charles I",
+            "Spice Islands"
+          ],
+          "dates": "Sept 1519",
+          "heading": "Why did King Charles I back Magellan’s five ships in 1519?",
+          "model_sentence": "Even after Balboa saw the Pacific, Spain still wanted a direct sea route to Asia’s rich Spice Islands for cloves and nutmeg. Under the 1494 Treaty of Tordesillas, Portugal blocked Spain from sailing east around Africa.",
+          "prose_hash": "e8172689e3"
+        },
+        {
+          "step": 2,
+          "date": "1520",
+          "title": "Mutiny and the Strait of Magellan (1520)",
+          "question": "How did Magellan survive mutiny and reach the Pacific in 1520?",
+          "questionHeading": "How did Magellan survive mutiny and reach the Pacific in 1520?",
+          "focus_clue": "Port San Julián, desertion, 5-week strait",
+          "words": [
+            "Port San Julián",
+            "mutiny",
+            "Strait of Magellan"
+          ],
+          "dates": "1520",
+          "heading": "How did Magellan survive mutiny and reach the Pacific in 1520?",
+          "model_sentence": "Sailing down South America’s coast proved brutal. By March 1520, icy storms forced the fleet to winter at Port San Julián in modern Argentina.",
+          "prose_hash": "91f6d6ef65"
+        },
+        {
+          "step": 3,
+          "date": "1520–21",
+          "title": "Starvation Across the Pacific (1520–21)",
+          "question": "What killed sailors during the 98-day Pacific crossing?",
+          "questionHeading": "What killed sailors during the 98-day Pacific crossing?",
+          "focus_clue": "Leather, sawdust, scurvy, Guam March 1521",
+          "words": [
+            "Pacific",
+            "scurvy",
+            "Guam"
+          ],
+          "dates": "1520–21",
+          "heading": "What killed sailors during the 98-day Pacific crossing?",
+          "model_sentence": "Magellan named the calm ocean the Pacific, expecting to sight Asian spice ports within days. Nobody knew how gigantic the globe truly was.",
+          "prose_hash": "a873f2a6bd"
+        },
+        {
+          "step": 4,
+          "date": "Mar–Apr 1521",
+          "title": "The Philippines and Mactan (1521)",
+          "question": "Why was Magellan killed at Mactan after claiming the Philippines?",
+          "questionHeading": "Why was Magellan killed at Mactan after claiming the Philippines?",
+          "focus_clue": "Cebu, Raja Humabon, Chief Lapulapu",
+          "words": [
+            "Philippines",
+            "Cebu",
+            "Chief Lapulapu"
+          ],
+          "dates": "Mar–Apr 1521",
+          "heading": "Why was Magellan killed at Mactan after claiming the Philippines?",
+          "model_sentence": "Nine days after Guam, Magellan reached islands later named the Philippines, giving Spain a lasting Spanish claim to the Philippines for King Charles I. On the island of Cebu, Magellan befriended local ruler Raja Humabon, baptising him and hundreds of followers in April 1521.",
+          "prose_hash": "42c9eba28c"
+        },
+        {
+          "step": 5,
+          "date": "Sept 1522",
+          "title": "Elcano, Cloves, and Global Impact (1522)",
+          "question": "How did Elcano’s Victoria complete the voyage and shape empire?",
+          "questionHeading": "How did Elcano’s Victoria complete the voyage and shape empire?",
+          "focus_clue": "Tidore cloves, 18 survivors, Zaragoza 1529",
+          "words": [
+            "Juan Sebastián Elcano",
+            "Victoria",
+            "cloves"
+          ],
+          "dates": "Sept 1522",
+          "heading": "How did Elcano’s Victoria complete the voyage and shape empire?",
+          "model_sentence": "After Mactan, survivors burned one rotting ship and pressed on to the Spice Islands, loading tons of valuable cloves at Tidore. Fearing Portuguese warships, Spanish captain Juan Sebastián Elcano took command of the last leaky ship, the Victoria.",
+          "prose_hash": "6238529b3c"
+        }
+      ],
+      "causal_domino_spine": {
+        "title": "Causal Domino Spine: Magellan’s Voyage (1519–22)",
+        "stages": [
+          {
+            "step": 1,
+            "date": "Sept 1519",
+            "title": "Charles I Funds Magellan’s Fleet (1519)",
+            "actor": "Magellan & Charles I",
+            "tag": "Departure",
+            "trigger": "Five ships and 270 sailors leave Seville (Sept 1519).",
+            "because": "Treaty of Tordesillas barred Spain from African routes to Asia.",
+            "therefore": "Spain gambled on a western sea lane around America.",
+            "connective": "Yet freezing winter storms soon triggered rebellion...",
+            "exam_link": "Q2 Magellan 2020: Open with Charles I, 1519, and Tordesillas.",
+            "question": "Why did King Charles I back Magellan’s five ships in 1519?",
+            "prose_hash": "e8172689e3"
+          },
+          {
+            "step": 2,
+            "date": "1520",
+            "title": "Mutiny and the Strait of Magellan (1520)",
+            "actor": "Magellan & Captains",
+            "tag": "Breakthrough",
+            "trigger": "Mutiny crushed; Strait of Magellan crossed (Oct 1520).",
+            "because": "Freezing winter and mistrust split Spanish captains from Magellan.",
+            "therefore": "Only three ships entered the calm southern ocean.",
+            "connective": "Nobody guessed how enormous that new ocean truly was...",
+            "exam_link": "Q2 Magellan 2020: Show linked hardship leading to Pacific.",
+            "question": "How did Magellan survive mutiny and reach the Pacific in 1520?",
+            "prose_hash": "91f6d6ef65"
+          },
+          {
+            "step": 3,
+            "date": "1520–21",
+            "title": "Starvation Across the Pacific (1520–21)",
+            "actor": "Starving Crew",
+            "tag": "Ordeal",
+            "trigger": "98 days at sea with 19+ scurvy deaths before Guam.",
+            "because": "True size of the Earth was far larger than maps claimed.",
+            "therefore": "Fresh fruit at Guam saved survivors from total death.",
+            "connective": "Nine days later, Spain sighted the Philippines...",
+            "exam_link": "Q3 Importance: Proved true scale of the Pacific Ocean.",
+            "question": "What killed sailors during the 98-day Pacific crossing?",
+            "prose_hash": "a873f2a6bd"
+          },
+          {
+            "step": 4,
+            "date": "Mar–Apr 1521",
+            "title": "The Philippines and Mactan (1521)",
+            "actor": "Magellan & Lapulapu",
+            "tag": "Climax",
+            "trigger": "Philippines claimed; Magellan killed at Mactan (27 Apr 1521).",
+            "because": "Magellan interfered in local island rivalry to show Spanish strength.",
+            "therefore": "Spain gained a claim to the Philippines but lost its leader.",
+            "connective": "Survivors now raced west for cloves and home...",
+            "exam_link": "Q1/Q2 2020 & 2022: Link Philippines claim to Lapulapu.",
+            "question": "Why was Magellan killed at Mactan after claiming the Philippines?",
+            "prose_hash": "42c9eba28c"
+          },
+          {
+            "step": 5,
+            "date": "Sept 1522",
+            "title": "Elcano, Cloves, and Global Impact (1522)",
+            "actor": "Juan Sebastián Elcano",
+            "tag": "Legacy",
+            "trigger": "Victoria reaches Seville (Sept 1522); Zaragoza Treaty (1529).",
+            "because": "Clove profits and avoiding Portugal pushed Elcano west.",
+            "therefore": "Earth was proven round; Spain later sold Moluccas claims.",
+            "connective": "Meanwhile, news from Mexico stunned Europe’s courts...",
+            "exam_link": "Q3 Importance 2022: Prestige, profits, and Philippines.",
+            "question": "How did Elcano’s Victoria complete the voyage and shape empire?",
+            "prose_hash": "6238529b3c"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "snw_l6_src_a",
+          "letter": "A",
+          "title": "Royal Contract Between King Charles I and Magellan (1518)",
+          "text": "“Because you agree to discover islands and spices inside Our own half of the sea line agreed with Portugal, We grant you five ships, a twentieth share of profits, and governorship over new lands you claim.”",
+          "content": "Spanish crown sponsorship agreement before departure",
+          "provenance": "Signed at Valladolid in March 1518 before Magellan’s fleet sailed.",
+          "citation": "Capitulation of Valladolid (1518).",
+          "question_badge": "Linking Cause & Effect",
+          "question_type": "causation",
+          "question": "Why did the Treaty of Tordesillas motivate Charles I to sign this contract?",
+          "model_answer": "Portugal controlled the eastern African sea route to Asia, so Charles hoped Magellan could reach the profitable Spice Islands westward inside Spain’s treaty zone.",
+          "context": "Portuguese king Manuel I had previously rejected Magellan.",
+          "source_context": "Shows economic rivalry driving exploration. Class Discussion: Why was Charles willing to reward Magellan with a twentieth of profits?"
+        },
+        {
+          "id": "snw_l6_src_b",
+          "letter": "B",
+          "title": "Antonio Pigafetta’s Diary of the Pacific Crossing (1521)",
+          "text": "“We ate biscuit that was no longer biscuit, but powder full of worms. We drank yellow water that had stunk for days. We also ate ox hides from the main yard, soaked in sea water, and sawdust of wood.”",
+          "content": "Eyewitness Italian sailor journal during the Pacific crossing",
+          "provenance": "Written daily aboard the Trinidad by Antonio Pigafetta, one of the 18 survivors.",
+          "citation": "Report of the First Voyage Around the World (1525).",
+          "question_badge": "What Can We Infer?",
+          "question_type": "inference",
+          "question": "What does Pigafetta’s journal reveal about the accuracy of 1519 European maps?",
+          "model_answer": "It proves European maps massively underestimated the width of the Pacific Ocean, causing the fleet to pack far too little food and water.",
+          "context": "Over 19 sailors died of scurvy before Guam.",
+          "source_context": "One of history’s most vivid primary travel diaries. Class Discussion: Why did Pigafetta’s diary become a bestseller across Europe?"
+        },
+        {
+          "id": "snw_l6_src_c",
+          "letter": "C",
+          "title": "Chief Lapulapu’s Defiance at Mactan (April 1521)",
+          "text": "“Our island leader answered that if Magellan wished to fight, let him wait until morning. We have lances of bamboo and stakes hardened with fire—we will obey no foreign king across the sea.”",
+          "content": "Reply of Mactan’s defenders recorded by Pigafetta",
+          "provenance": "Paraphrased in Pigafetta’s eyewitness account of the battle at Mactan, 27 April 1521.",
+          "citation": "Pigafetta Journal (1521).",
+          "question_badge": "Multi-Perspective Voice",
+          "question_type": "inference",
+          "question": "Why did Magellan’s overconfidence prove fatal at Mactan?",
+          "model_answer": "He assumed European guns and armour would terrify islanders, wading through shallow reefs out of cannon range where Lapulapu’s fighters outnumbered and overwhelmed him.",
+          "context": "Lapulapu is celebrated in the Philippines today as a national hero.",
+          "source_context": "Balances Spanish expedition accounts with Indigenous agency. Class Discussion: How does Mactan challenge the idea that European weapons always guaranteed victory?"
+        },
+        {
+          "id": "snw_l6_src_d",
+          "letter": "D",
+          "title": "Juan Sebastián Elcano’s Letter to Charles I (September 1522)",
+          "text": "“Your Majesty should know that we have sailed round the entire roundness of the world. Going west we have returned from the east, bringing cloves enough to repay the full charge of your ships.”",
+          "content": "Captain’s report upon reaching Seville aboard Victoria",
+          "provenance": "Sent by Elcano from Sanlúcar de Barrameda, 6 September 1522.",
+          "citation": "Letter to Emperor Charles V (1522).",
+          "question_badge": "Historical Significance",
+          "question_type": "significance",
+          "question": "What two achievements does Elcano highlight to prove the voyage succeeded?",
+          "model_answer": "First, proving practically that the globe had been circumnavigated; second, carrying enough valuable cloves from the Spice Islands to pay the voyage’s entire cost.",
+          "context": "Out of 270 sailors who left in 1519, only 18 returned on Victoria.",
+          "source_context": "Highlights the gap between royal profit and human cost. Class Discussion: Should history celebrate Magellan or Elcano for the circumnavigation?"
+        },
+        {
+          "id": "snw_l6_src_e",
+          "letter": "E",
+          "title": "Reference Map: Tordesillas (1494) & Zaragoza (1529) Lines",
+          "text": "Look at the two global dividing lines shown on the map. The purple line in the Atlantic (1494) divided the Americas; the green line in the Pacific (1529) settled rivalry over the Spice Islands.",
+          "content": "Cartographic summary of Spanish–Portuguese global treaties",
+          "provenance": "Modern reference diagram showing 1493, 1494, and 1529 treaties (CC BY-SA 3.0).",
+          "citation": "Reference Map: Spain and Portugal Demarcation Lines.",
+          "question_badge": "Reading Evidence",
+          "question_type": "causation",
+          "question": "Why did Magellan’s voyage force Spain and Portugal to draw a second line in 1529?",
+          "model_answer": "Proving the Earth was round showed the 1494 Atlantic line met on the far side of the globe near the Spice Islands, creating a fierce dispute solved by the Treaty of Zaragoza.",
+          "context": "Charles I sold his Moluccas claim for 350,000 gold ducats.",
+          "source_context": "Connects KT 1.3 (Tordesillas) right through KT 2.2 (Magellan). Class Discussion: Why was silver from Mexico and Peru soon worth far more to Spain than distant Spice Islands?"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "Ferdinand Magellan",
+          "definition": "Portuguese captain hired by Spain in 1519 to find a western sea route to the Spice Islands.",
+          "phonetic": "FUR-dih-nand muh-JELL-un",
+          "pronunciation": "FUR-dih-nand muh-JELL-un"
+        },
+        {
+          "term": "Strait of Magellan",
+          "definition": "Twisting, icy sea channel at South America’s southern tip linking the Atlantic and Pacific oceans.",
+          "phonetic": "strayt ov muh-JELL-un",
+          "pronunciation": "strayt ov muh-JELL-un"
+        },
+        {
+          "term": "Scurvy",
+          "definition": "Deadly sickness caused by lack of vitamin C during long sea voyages without fresh fruit.",
+          "phonetic": "SKUR-vee",
+          "pronunciation": "SKUR-vee"
+        },
+        {
+          "term": "Philippines",
+          "definition": "Southeast Asian island chain claimed for Spain by Magellan in March 1521.",
+          "phonetic": "FIL-ih-peenz",
+          "pronunciation": "FIL-ih-peenz"
+        },
+        {
+          "term": "Chief Lapulapu",
+          "definition": "Leader of Mactan Island in the Philippines whose warriors defeated and killed Magellan in April 1521.",
+          "phonetic": "lah-poo-LAH-poo",
+          "pronunciation": "lah-poo-LAH-poo"
+        },
+        {
+          "term": "Circumnavigation",
+          "definition": "Sailing completely around the entire Earth, achieved for the first time by Elcano’s Victoria in 1522.",
+          "phonetic": "sur-kum-nav-ih-GAY-shun",
+          "pronunciation": "sur-kum-nav-ih-GAY-shun"
+        }
+      ],
+      "vocab_cloze_text": "In 1519, [Ferdinand Magellan] sailed west to find Asia, passing through the icy [Strait of Magellan] into the Pacific. Crossing it caused deadly [Scurvy]. Reaching the [Philippines], Magellan clashed with [Chief Lapulapu] and died at Mactan. Captain Elcano completed the first [Circumnavigation] in 1522.",
+      "do_now": {
+        "type": "questions",
+        "derived_from_prev": true,
+        "items": [
+          {
+            "stage": 1,
+            "question": "Who commanded the 1511 Spanish conquest of Cuba?",
+            "answer": "Diego Velázquez",
+            "explanation": "Velázquez led roughly 300 men to Cuba."
+          },
+          {
+            "stage": 3,
+            "question": "What labour grant system did Velázquez use to reward soldiers in Cuba?",
+            "answer": "Encomiendas",
+            "explanation": "Soldiers received Taino villages for forced work and tribute."
+          },
+          {
+            "stage": 3,
+            "question": "Which two major Cuban towns were founded between 1514 and 1515?",
+            "answer": "Santiago de Cuba and Havana",
+            "explanation": "Velázquez established seven towns across Cuba."
+          },
+          {
+            "stage": 4,
+            "question": "Who helped guide Balboa’s 190 Spaniards across Panama’s jungle?",
+            "answer": "Hundreds of Indigenous guides",
+            "explanation": "Local allies knew the mountain trails."
+          },
+          {
+            "stage": 5,
+            "question": "What major error by Columbus did Balboa’s 1513 sighting disprove?",
+            "answer": "That America was the edge of Asia",
+            "explanation": "America was a separate continent between two oceans."
+          },
+          {
+            "stage": 5,
+            "question": "What project did Balboa start on Panama’s Pacific shore?",
+            "answer": "Building ships to search south for Peru",
+            "explanation": "He hauled timber over jungle ridges."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Diego Columbus send troops to Cuba in 1511?",
+            "answer": "Hispaniola’s gold was running dry",
+            "explanation": "Falling gold and Taino collapse pushed Spain to Cuba."
+          },
+          {
+            "stage": 2,
+            "question": "Why did Chief Hatuey flee from Hispaniola to Cuba?",
+            "answer": "To warn Cuban Tainos against Spanish cruelty",
+            "explanation": "Hatuey warned gold was the Spaniards’ real god."
+          },
+          {
+            "stage": 2,
+            "question": "How did Hatuey fight the advancing Spaniards in Cuba?",
+            "answer": "Hit-and-run raids from forest hideouts",
+            "explanation": "Hatuey avoided open pitch battles."
+          },
+          {
+            "stage": 4,
+            "question": "How did Balboa escape his debts on Hispaniola in 1510?",
+            "answer": "Hiding inside a barrel bound for Darién",
+            "explanation": "He stowed away to Panama’s Caribbean coast."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "stage": 1,
+          "question": "Why did King Charles I back Magellan’s western route in 1519?",
+          "options": [
+            "Tordesillas blocked eastern African routes",
+            "France paid half the cost",
+            "Balboa mapped China",
+            "Portugal gifted Spain five ships"
+          ],
+          "answer": "Tordesillas blocked eastern African routes",
+          "explanation": "Spain wanted spices inside its Tordesillas half.",
+          "q": "Why did King Charles I back Magellan’s western route in 1519?",
+          "a": "Tordesillas blocked eastern African routes"
+        },
+        {
+          "stage": 1,
+          "question": "What nationality was Ferdinand Magellan?",
+          "options": [
+            "Portuguese",
+            "Italian",
+            "English",
+            "French"
+          ],
+          "answer": "Portuguese",
+          "explanation": "Portugal’s king had rejected his western plan.",
+          "q": "What nationality was Ferdinand Magellan?",
+          "a": "Portuguese"
+        },
+        {
+          "stage": 1,
+          "question": "How many ships left Seville under Magellan in September 1519?",
+          "options": [
+            "Five ships",
+            "Three caravels",
+            "Twelve galleons",
+            "Two brigantines"
+          ],
+          "answer": "Five ships",
+          "explanation": "Carrying roughly 270 sailors.",
+          "q": "How many ships left Seville under Magellan in September 1519?",
+          "a": "Five ships"
+        },
+        {
+          "stage": 1,
+          "question": "Who kept the famous daily diary of Magellan’s voyage?",
+          "options": [
+            "Antonio Pigafetta",
+            "Bartolomé de las Casas",
+            "Juan de Zumárraga",
+            "Hernán Cortés"
+          ],
+          "answer": "Antonio Pigafetta",
+          "explanation": "Pigafetta was one of the 18 survivors.",
+          "q": "Who kept the famous daily diary of Magellan’s voyage?",
+          "a": "Antonio Pigafetta"
+        },
+        {
+          "stage": 2,
+          "question": "Where did Spanish captains launch a mutiny in March 1520?",
+          "options": [
+            "Port San Julián",
+            "Havana",
+            "Santo Domingo",
+            "Veracruz"
+          ],
+          "answer": "Port San Julián",
+          "explanation": "Magellan crushed the revolt during Patagonia’s winter.",
+          "q": "Where did Spanish captains launch a mutiny in March 1520?",
+          "a": "Port San Julián"
+        },
+        {
+          "stage": 2,
+          "question": "What happened to two ships before entering the Pacific?",
+          "options": [
+            "One wrecked and one deserted home",
+            "Both reached Guam",
+            "Portugal captured both",
+            "Aztecs burned them"
+          ],
+          "answer": "One wrecked and one deserted home",
+          "explanation": "Only three ships entered the strait.",
+          "q": "What happened to two ships before entering the Pacific?",
+          "a": "One wrecked and one deserted home"
+        },
+        {
+          "stage": 2,
+          "question": "What name did the twisting passage at South America’s tip receive?",
+          "options": [
+            "Strait of Magellan",
+            "Panama Channel",
+            "Cape Verde Line",
+            "Gulf of Darién"
+          ],
+          "answer": "Strait of Magellan",
+          "explanation": "Navigated in five tense weeks during late 1520.",
+          "q": "What name did the twisting passage at South America’s tip receive?",
+          "a": "Strait of Magellan"
+        },
+        {
+          "stage": 2,
+          "question": "Why did Spanish captains distrust Magellan during winter 1520?",
+          "options": [
+            "He was Portuguese during icy storms",
+            "He refused to carry gold",
+            "He surrendered to Tainos",
+            "He burned the sails"
+          ],
+          "answer": "He was Portuguese during icy storms",
+          "explanation": "Freezing conditions inflamed national tension.",
+          "q": "Why did Spanish captains distrust Magellan during winter 1520?",
+          "a": "He was Portuguese during icy storms"
+        },
+        {
+          "stage": 3,
+          "question": "Why did Magellan name the ocean he entered the Pacific?",
+          "options": [
+            "Calm ocean expecting Asian spice ports",
+            "It was shallow",
+            "It bordered Spain",
+            "It had zero wind"
+          ],
+          "answer": "Calm ocean expecting Asian spice ports",
+          "explanation": "Calm waters hid its enormous width.",
+          "q": "Why did Magellan name the ocean he entered the Pacific?",
+          "a": "Calm ocean expecting Asian spice ports"
+        },
+        {
+          "stage": 3,
+          "question": "How many days did the fleet sail before reaching Guam?",
+          "options": [
+            "Ninety-eight days",
+            "Thirty days",
+            "Twelve days",
+            "Two years"
+          ],
+          "answer": "Ninety-eight days",
+          "explanation": "Nearly four months with zero fresh food.",
+          "q": "How many days did the fleet sail before reaching Guam?",
+          "a": "Ninety-eight days"
+        },
+        {
+          "stage": 3,
+          "question": "Which deadly deficiency sickness killed over 19 sailors?",
+          "options": [
+            "Scurvy",
+            "Smallpox",
+            "Plague",
+            "Measles"
+          ],
+          "answer": "Scurvy",
+          "explanation": "Lack of vitamin C rotted gums and weakened bodies.",
+          "q": "Which deadly deficiency sickness killed over 19 sailors?",
+          "a": "Scurvy"
+        },
+        {
+          "stage": 3,
+          "question": "Which island supplied fresh fruit and saved the starving crew in March 1521?",
+          "options": [
+            "Guam",
+            "Cuba",
+            "Cuzco",
+            "Tordesillas"
+          ],
+          "answer": "Guam",
+          "explanation": "Crew had been eating leather and sawdust.",
+          "q": "Which island supplied fresh fruit and saved the starving crew in March 1521?",
+          "a": "Guam"
+        },
+        {
+          "stage": 4,
+          "question": "Which island ruler did Magellan baptise in April 1521?",
+          "options": [
+            "Raja Humabon of Cebu",
+            "Chief Hatuey",
+            "Emperor Montezuma",
+            "Manco Inca"
+          ],
+          "answer": "Raja Humabon of Cebu",
+          "explanation": "Magellan allied with Cebu against rival Mactan.",
+          "q": "Which island ruler did Magellan baptise in April 1521?",
+          "a": "Raja Humabon of Cebu"
+        },
+        {
+          "stage": 4,
+          "question": "Who defeated and killed Magellan at Mactan on 27 April 1521?",
+          "options": [
+            "Chief Lapulapu",
+            "Chief Caonabó",
+            "Chief Guacanagarí",
+            "Diego Velázquez"
+          ],
+          "answer": "Chief Lapulapu",
+          "explanation": "Lapulapu’s warriors attacked in shallow water.",
+          "q": "Who defeated and killed Magellan at Mactan on 27 April 1521?",
+          "a": "Chief Lapulapu"
+        },
+        {
+          "stage": 4,
+          "question": "Why could Spanish cannons not save Magellan at Mactan?",
+          "options": [
+            "Heavy armour in shallow water",
+            "Powder ran out in Spain",
+            "Rain ruined every match",
+            "Elcano sailed away first"
+          ],
+          "answer": "Heavy armour in shallow water",
+          "explanation": "Heavy armour slowed Spaniards wading ashore.",
+          "q": "Why could Spanish cannons not save Magellan at Mactan?",
+          "a": "Heavy armour in shallow water"
+        },
+        {
+          "stage": 4,
+          "question": "What territory did Magellan claim for King Charles I in 1521?",
+          "options": [
+            "The Philippines",
+            "Brazil",
+            "Peru",
+            "Honduras"
+          ],
+          "answer": "The Philippines",
+          "explanation": "Later became Spain’s Pacific trading colony.",
+          "q": "What territory did Magellan claim for King Charles I in 1521?",
+          "a": "The Philippines"
+        },
+        {
+          "stage": 5,
+          "question": "Which Spanish captain sailed the Victoria home to Seville in 1522?",
+          "options": [
+            "Juan Sebastián Elcano",
+            "Vasco Núñez de Balboa",
+            "Pedro de Alvarado",
+            "Alonso de Mendoza"
+          ],
+          "answer": "Juan Sebastián Elcano",
+          "explanation": "Elcano chose to steer west around Africa.",
+          "q": "Which Spanish captain sailed the Victoria home to Seville in 1522?",
+          "a": "Juan Sebastián Elcano"
+        },
+        {
+          "stage": 5,
+          "question": "What cargo from Tidore paid for the entire five-ship expedition?",
+          "options": [
+            "Cloves",
+            "Potatoes",
+            "Cotton",
+            "Silver bars"
+          ],
+          "answer": "Cloves",
+          "explanation": "Spice prices in Europe were extraordinarily high.",
+          "q": "What cargo from Tidore paid for the entire five-ship expedition?",
+          "a": "Cloves"
+        },
+        {
+          "stage": 5,
+          "question": "How many survivors limped into Seville aboard Victoria in September 1522?",
+          "options": [
+            "18 survivors",
+            "168 survivors",
+            "90 survivors",
+            "270 survivors"
+          ],
+          "answer": "18 survivors",
+          "explanation": "Out of roughly 270 sailors who left in 1519.",
+          "q": "How many survivors limped into Seville aboard Victoria in September 1522?",
+          "a": "18 survivors"
+        },
+        {
+          "stage": 5,
+          "question": "What 1529 agreement sold Spain’s Spice Islands claim to Portugal?",
+          "options": [
+            "Treaty of Zaragoza",
+            "Treaty of Tordesillas",
+            "Laws of Burgos",
+            "New Laws"
+          ],
+          "answer": "Treaty of Zaragoza",
+          "explanation": "Spain focused its wealth on Mexico and Peru instead.",
+          "q": "What 1529 agreement sold Spain’s Spice Islands claim to Portugal?",
+          "a": "Treaty of Zaragoza"
+        }
+      ],
+      "exam_practice": {
+        "type": "consequence_and_narrative",
+        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.2)",
+        "tariff": "4 marks Consequence + 8 marks Narrative",
+        "questions": [
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "inWorkbook": true,
+            "question": "1(a). Explain one consequence of Magellan’s claim to the Philippines (1521). [4 marks]",
+            "prompt": "State one clear consequence → mention King Charles I / Pacific trade or Zaragoza 1529 → link to Spain’s global reach.",
+            "examiner_tip": "Avoid just saying Magellan died—explain what the Philippines claim meant for Spain.",
+            "model": "One consequence of Magellan’s claim to the Philippines in 1521 was that Spain gained a permanent foothold in Asia that shaped global trade for centuries. Even though Chief Lapulapu killed Magellan at Mactan and Spain later sold its Spice Islands claim to Portugal under the 1529 Treaty of Zaragoza, the Spanish Crown kept its claim to the Philippines, turning it into Spain’s key Pacific outpost.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "One consequence was that Spain claimed new islands in Asia and later traded spices there.",
+                "verdict": "Simple assertion without 1529 or Lapulapu."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "One consequence of Magellan’s claim to the Philippines in 1521 was that Spain claimed new islands in Asia for King Charles I, although Chief Lapulapu killed Magellan during fighting on Mactan soon afterwards.",
+                "verdict": "Good detail; link to Zaragoza 1529 and Pacific trade."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "One consequence of Magellan’s claim to the Philippines in 1521 was that Spain gained a permanent foothold in Asia that shaped global trade for centuries. Even though Chief Lapulapu killed Magellan at Mactan and Spain later sold its Spice Islands claim to Portugal under the 1529 Treaty of Zaragoza, the Spanish Crown kept its claim to the Philippines, turning it into Spain’s key Pacific outpost.",
+                "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark",
+            "marks": 8,
+            "inWorkbook": true,
+            "question": "2. Write a narrative account analysing Magellan’s voyage, 1519–22. [8 marks]",
+            "prompt": "Stimulus: King Charles I of Spain · the Philippines. Link 1519 departure → San Julián & Strait (1520) → Guam/Philippines/Mactan (1521) → Elcano’s return (1522).",
+            "examiner_tip": "Connect each stage causally so the examiner sees a linked chain, not a diary list. Zero parentheses!",
+            "model": "Initially, in September 1519, King Charles I of Spain sponsored Ferdinand Magellan with five ships and 270 sailors to find a western sea route to the Spice Islands, because the Treaty of Tordesillas blocked Spain from eastern African routes. Sailing down South America’s freezing coast caused fierce tensions, leading Spanish captains to mutiny at Port San Julián in 1520. After crushing the revolt and losing two ships, Magellan forced three vessels through the treacherous Strait of Magellan into the Pacific Ocean.<br><br>Consequently, the fleet entered an unexpectedly gigantic crossing lasting ninety-eight days with no fresh food. Scurvy killed over nineteen men while survivors ate sawdust and leather before fresh fruit at Guam saved them in March 1521. Shortly afterwards, they reached the Philippines, where Magellan claimed the islands for Spain and baptised Raja Humabon of Cebu. However, interfering in local politics proved fatal when Chief Lapulapu’s warriors defeated and killed Magellan in shallow reefs at Mactan in April 1521.<br><br>Following Magellan’s death, survivors reached Tidore in the Spice Islands and loaded valuable cloves. Spanish captain Juan Sebastián Elcano then steered the last leaky ship, the Victoria, west around Africa to avoid Portuguese warships. Just eighteen survivors reached Seville in September 1522, completing the first circumnavigation, paying the expedition’s costs, and proving the true size of the globe.",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1",
+                "text": "King Charles I gave Ferdinand Magellan five ships in 1519 to sail west to Asia. His men suffered terrible storms and ran out of food crossing the big ocean. They reached the Philippines in 1521, where fighters killed Magellan on a beach. Only one ship called the Victoria sailed back to Spain in 1522 carrying eighteen tired sailors.",
+                "verdict": "Basic outline missing strait, scurvy, Lapulapu, and Elcano."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In September 1519 King Charles I sponsored Ferdinand Magellan with five ships and 270 sailors to find a western sea route to the Spice Islands. Wintering in Argentina caused Spanish captains to mutiny at Port San Julián in 1520, which Magellan crushed harshly. After losing two ships, three vessels navigated the narrow Strait of Magellan and entered the Pacific Ocean. Nobody expected the ocean to be so huge, so the crew sailed ninety-eight days without fresh food and ate sawdust and leather until reaching Guam in March 1521. Next they reached the Philippines, where Magellan baptised Raja Humabon at Cebu before Chief Lapulapu killed him at Mactan. Juan Sebastián Elcano sailed the Victoria home with cloves in 1522.",
+                "verdict": "Accurate sequence; strengthen causal links and Zaragoza impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "Initially, in September 1519, King Charles I of Spain sponsored Ferdinand Magellan with five ships and 270 sailors to find a western sea route to the Spice Islands, because the Treaty of Tordesillas blocked Spain from eastern African routes. Sailing down South America’s freezing coast caused fierce tensions, leading Spanish captains to mutiny at Port San Julián in 1520. After crushing the revolt and losing two ships, Magellan forced three vessels through the treacherous Strait of Magellan into the Pacific Ocean.<br><br>Consequently, the fleet entered an unexpectedly gigantic crossing lasting ninety-eight days with no fresh food. Scurvy killed over nineteen men while survivors ate sawdust and leather before fresh fruit at Guam saved them in March 1521. Shortly afterwards, they reached the Philippines, where Magellan claimed the islands for Spain and baptised Raja Humabon of Cebu. However, interfering in local politics proved fatal when Chief Lapulapu’s warriors defeated and killed Magellan in shallow reefs at Mactan in April 1521.<br><br>Following Magellan’s death, survivors reached Tidore in the Spice Islands and loaded valuable cloves. Spanish captain Juan Sebastián Elcano then steered the last leaky ship, the Victoria, west around Africa to avoid Portuguese warships. Just eighteen survivors reached Seville in September 1522, completing the first circumnavigation, paying the expedition’s costs, and proving the true size of the globe.",
+                "verdict": "AO2 Level 3: 4m • AO1 Level 3: 4m."
+              }
+            }
+          }
+        ]
+      },
+      "teacher_notes": {
+        "primer": "Now Magellan gets a full dedicated lesson — ideal for 2020 Q2 (8m narrative) and 2022 Q3 (8m importance). Stress why Lapulapu mattered and link straight back to Tordesillas (1494) → Zaragoza (1529).",
+        "objectives": [
+          {
+            "objective": "Explain why Tordesillas drove Spain to fund a western route to Asia.",
+            "primer": "Use Source E (1494 vs 1529 map) as a visual anchor.",
+            "question": "Why could Spain not sail around Africa like Portugal?"
+          },
+          {
+            "objective": "Analyse the linked sequence of hardships from San Julián to Mactan.",
+            "primer": "Let Pigafetta (Source B) bring Pacific scurvy alive.",
+            "question": "Why did Magellan underestimate the width of the Pacific?"
+          },
+          {
+            "objective": "Evaluate the voyage’s human cost against Spain’s scientific and commercial gains.",
+            "primer": "Compare 252 lost lives against cloves paying the bill.",
+            "question": "Why did Spain keep the Philippines yet sell its Moluccas claim in 1529?"
+          }
+        ],
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3, Sources A–B, and the Pacific crossing. Lesson B covers Stages 4–5, Sources C–E, and Q2 8-mark narrative practice."
+      },
+      "pair_share": {
+        "after_stage": 4,
+        "prompt": "Did Magellan fail when he died at Mactan, or did his voyage succeed overall?",
+        "starters": [
+          "Overall the voyage succeeded because…",
+          "Magellan failed personally because…"
+        ],
+        "connectives": [
+          "However",
+          "Consequently",
+          "Ultimately"
+        ],
+        "timer_seconds": 90
+      },
+      "four_corners": {
+        "statement": "Juan Sebastián Elcano deserves more credit than Ferdinand Magellan for the first circumnavigation.",
+        "options": [
+          "Strongly Agree",
+          "Somewhat Agree",
+          "Somewhat Disagree",
+          "Strongly Disagree"
+        ],
+        "follow_up": "Weigh planning the western strait against bringing Victoria safely home."
+      },
+      "standoff": {
+        "title": "Spanish Royal Court (1529)",
+        "question": "Should Spain fight Portugal for the Spice Islands or sell its claim for gold?",
+        "side_a": "Keep Fighting",
+        "side_b": "Sell for Gold"
+      },
+      "visual_story_sheet": {
+        "num": "06",
+        "slug": "snw_l06_visual_story_sheet",
+        "ktBadge": "Key Topic 2.2 • Lesson 6",
+        "datesBadge": "1519 – 1522",
+        "topicLabel": "Key Topic 2.2: Magellan’s Voyage & Philippines",
+        "title": "How Did 18 Survivors Complete the First Trip Around Earth?",
+        "spokenTitle": "How did 18 survivors complete the first trip around Earth?",
+        "thumbUrl": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+        "provenanceNote": "Public Domain / CC BY archival plates & Wikimedia Commons (Zero AI Imagery)",
+        "bridges": [
+          "Seville 1519",
+          "Strait 1520",
+          "98-Day Pacific",
+          "Mactan 1521",
+          "Victoria 1522"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "Charles I Funds Fleet",
+            "date": "Sept 1519",
+            "img": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
+            "stat": "5 Ships",
+            "html": "<strong>Magellan</strong> sailed west around Portugal’s Tordesillas zone."
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "Mutiny & Strait",
+            "date": "1520",
+            "img": "/images/spain_new_world/l06_p1_strait_magellan_map.jpg",
+            "stat": "3 Left",
+            "html": "Crushed revolt at <strong>San Julián</strong>; crossed icy strait."
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Pacific Starvation",
+            "date": "1520–21",
+            "img": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
+            "stat": "98 Days",
+            "html": "<strong>Scurvy</strong> killed 19+ before Guam saved the crew."
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "Philippines & Mactan",
+            "date": "Apr 1521",
+            "img": "/images/spain_new_world/l05_p4_battle_mactan.jpg",
+            "stat": "Lapulapu",
+            "html": "Claimed <strong>Philippines</strong>; killed by Lapulapu at Mactan."
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Elcano Returns",
+            "date": "Sept 1522",
+            "img": "/images/spain_new_world/l06_p3_moluccas_map_blaeu.jpg",
+            "stat": "18 Survivors",
+            "html": "<strong>Victoria</strong> carried cloves home; Zaragoza settled 1529."
+          }
+        ],
+        "takeaway": "Despite 252 lost lives, Magellan and Elcano proved Earth’s huge scale and gave Spain a lasting claim to the Philippines.",
+        "spokenTakeaway": "Despite 252 lost lives, Magellan and Elcano proved Earth’s huge scale and gave Spain a lasting claim to the Philippines."
+      },
+      "unitId": "spain_new_world"
+    },
+    {
+      "id": "lesson_7",
       "slug": "cortes-mexico-1519-tlaxcalan-alliance",
       "alias_ids": [
         "kt2_2",
         "spain_l6"
       ],
-      "prefix": "KT 2.2",
+      "prefix": "KT 2.3",
       "thematic_strand": "indigenous_impact",
-      "title": "KT 2.2: Cortés’s Expedition to Mexico (1519) & Tlaxcalans",
+      "title": "KT 2.3: Cortés’s Expedition to Mexico (1519) & Tlaxcalans",
       "enquiry": "How did Cortés march 500 Spaniards into the heart of the mighty Aztec Empire?",
       "enquiry_question": "How did Cortés march 500 Spaniards into the heart of the mighty Aztec Empire?",
       "enquiryQuestion": "How did Cortés march 500 Spaniards into the heart of the mighty Aztec Empire?",
@@ -5000,11 +6107,11 @@ export default {
           "image_alt": "Folio from the Codex Mendoza depicting the founding myth and districts of Aztec Tenochtitlan",
           "caption": "The Codex Mendoza shows Tenochtitlan’s island capital, canals, and the tributary power of the Aztec Empire.",
           "paragraphs": [
-            "Before marching inland, Cortés received twenty enslaved women as gifts from local chiefs. Among them was **Malintzin**, whom Spaniards called **Doña Marina**. Fluent in both Maya and Nahuatl, she quickly learned Spanish and became Cortés’s essential translator and adviser.",
-            "Through Malintzin, Cortés learned the **key events** and weak spots of the **Aztec Empire**. Emperor **Montezuma** ruled millions from **Tenochtitlan**, demanding heavy taxes and human captives from conquered towns. Many subject peoples deeply hated Aztec tribute and prayed for someone to break Montezuma’s grip."
+            "Before marching inland, **Cortés** received twenty enslaved women as gifts from local chiefs. Among them was **Malintzin**, whom Spaniards called Doña Marina. Fluent in Maya and Nahuatl, she learned Spanish quickly and became Cortés’s vital translator and adviser.",
+            "On the coast, messengers from Aztec emperor **Montezuma** arrived bearing feathered cloaks, silver discs, and **gold gifts**, politely asking Cortés to sail home. Montezuma’s cautious bribery backfired terribly—the gleaming treasure only made Spanish greed burn fiercer. Through Malintzin, Cortés also learned the **key events** and weak spots of the **Aztec Empire**, where conquered towns hated paying taxes and captives."
           ],
-          "text": "<p>Before marching inland, Cortés received twenty enslaved women as gifts from local chiefs. Among them was <strong>Malintzin</strong>, whom Spaniards called <strong>Doña Marina</strong>. Fluent in both Maya and Nahuatl, she quickly learned Spanish and became Cortés’s essential translator and adviser.</p><p>Through Malintzin, Cortés learned the <strong>key events</strong> and weak spots of the <strong>Aztec Empire</strong>. Emperor <strong>Montezuma</strong> ruled millions from <strong>Tenochtitlan</strong>, demanding heavy taxes and human captives from conquered towns. Many subject peoples deeply hated Aztec tribute and prayed for someone to break Montezuma’s grip.</p>",
-          "content": "<p>Before marching inland, Cortés received twenty enslaved women as gifts from local chiefs. Among them was <strong>Malintzin</strong>, whom Spaniards called <strong>Doña Marina</strong>. Fluent in both Maya and Nahuatl, she quickly learned Spanish and became Cortés’s essential translator and adviser.</p><p>Through Malintzin, Cortés learned the <strong>key events</strong> and weak spots of the <strong>Aztec Empire</strong>. Emperor <strong>Montezuma</strong> ruled millions from <strong>Tenochtitlan</strong>, demanding heavy taxes and human captives from conquered towns. Many subject peoples deeply hated Aztec tribute and prayed for someone to break Montezuma’s grip.</p>"
+          "text": "<p>Before marching inland, <strong>Cortés</strong> received twenty enslaved women as gifts from local chiefs. Among them was <strong>Malintzin</strong>, whom Spaniards called Doña Marina. Fluent in Maya and Nahuatl, she learned Spanish quickly and became Cortés’s vital translator and adviser.</p><p>On the coast, messengers from Aztec emperor <strong>Montezuma</strong> arrived bearing feathered cloaks, silver discs, and <strong>gold gifts</strong>, politely asking Cortés to sail home. Montezuma’s cautious bribery backfired terribly—the gleaming treasure only made Spanish greed burn fiercer. Through Malintzin, Cortés also learned the <strong>key events</strong> and weak spots of the <strong>Aztec Empire</strong>, where conquered towns hated paying taxes and captives.</p>",
+          "content": "<p>Before marching inland, <strong>Cortés</strong> received twenty enslaved women as gifts from local chiefs. Among them was <strong>Malintzin</strong>, whom Spaniards called Doña Marina. Fluent in Maya and Nahuatl, she learned Spanish quickly and became Cortés’s vital translator and adviser.</p><p>On the coast, messengers from Aztec emperor <strong>Montezuma</strong> arrived bearing feathered cloaks, silver discs, and <strong>gold gifts</strong>, politely asking Cortés to sail home. Montezuma’s cautious bribery backfired terribly—the gleaming treasure only made Spanish greed burn fiercer. Through Malintzin, Cortés also learned the <strong>key events</strong> and weak spots of the <strong>Aztec Empire</strong>, where conquered towns hated paying taxes and captives.</p>"
         },
         {
           "act": 3,
@@ -5079,11 +6186,11 @@ export default {
           "image_alt": "Historic illustration of Hernan Cortes meeting Aztec Emperor Montezuma II in 1519",
           "caption": "Spaniards gasped at Tenochtitlan’s floating gardens, causeways, white temples, and bustling markets of 200,000 people.",
           "paragraphs": [
-            "In **November 1519**, Cortés and his Tlaxcalan allies walked down a wide stone causeway across Lake Texcoco into **Tenochtitlan**. Spaniards were stunned by pyramids, gleaming canals, and markets bigger than Seville. Around **200,000 people** lived there—far larger than any city in Spain.",
-            "Emperor **Montezuma** greeted Cortés peacefully with flowers and gold necklaces, housing the strangers inside his late father’s palace. It looked like a polite diplomatic welcome. Yet Cortés was already inside a lake island fortress with 500 men, watching for his chance to strike."
+            "Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. **Emperor Montezuma** hesitated to launch an all-out attack before seeing their strength inside his island capital. In **November 1519**, Cortés and thousands of **Tlaxcalan** allies walked down a wide stone causeway across Lake Texcoco into **Tenochtitlan**.",
+            "Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike."
           ],
-          "text": "<p>In <strong>November 1519</strong>, Cortés and his Tlaxcalan allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>. Spaniards were stunned by pyramids, gleaming canals, and markets bigger than Seville. Around <strong>200,000 people</strong> lived there—far larger than any city in Spain.</p><p>Emperor <strong>Montezuma</strong> greeted Cortés peacefully with flowers and gold necklaces, housing the strangers inside his late father’s palace. It looked like a polite diplomatic welcome. Yet Cortés was already inside a lake island fortress with 500 men, watching for his chance to strike.</p>",
-          "content": "<p>In <strong>November 1519</strong>, Cortés and his Tlaxcalan allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>. Spaniards were stunned by pyramids, gleaming canals, and markets bigger than Seville. Around <strong>200,000 people</strong> lived there—far larger than any city in Spain.</p><p>Emperor <strong>Montezuma</strong> greeted Cortés peacefully with flowers and gold necklaces, housing the strangers inside his late father’s palace. It looked like a polite diplomatic welcome. Yet Cortés was already inside a lake island fortress with 500 men, watching for his chance to strike.</p>"
+          "text": "<p>Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. <strong>Emperor Montezuma</strong> hesitated to launch an all-out attack before seeing their strength inside his island capital. In <strong>November 1519</strong>, Cortés and thousands of <strong>Tlaxcalan</strong> allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>.</p><p>Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike.</p>",
+          "content": "<p>Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. <strong>Emperor Montezuma</strong> hesitated to launch an all-out attack before seeing their strength inside his island capital. In <strong>November 1519</strong>, Cortés and thousands of <strong>Tlaxcalan</strong> allies walked down a wide stone causeway across Lake Texcoco into <strong>Tenochtitlan</strong>.</p><p>Spaniards gasped at gleaming canals, white pyramids, and markets bigger than Seville. Around 200,000 people lived there—far larger than any city in Spain. Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing him inside his late father’s palace. Yet Cortés now stood inside the Aztec capital watching for a chance to strike.</p>"
         }
       ],
       "workbook_stages": [
@@ -5100,7 +6207,7 @@ export default {
             "scuttled his ships"
           ],
           "dates": "Feb–Apr 1519",
-          "heading": "Cortés’s Rebel Expedition to Mexico (1519)",
+          "heading": "Why did Cortés found Veracruz and scuttle his ships in 1519?",
           "model_sentence": "In 1519, Hernán Cortés led Cortes’s expedition to Mexico straight from Cuba. Governor Velázquez had grown suspicious of Cortés’s ambition and cancelled his command.",
           "prose_hash": "9c1c2f0222"
         },
@@ -5117,9 +6224,9 @@ export default {
             "Montezuma"
           ],
           "dates": "Spring 1519",
-          "heading": "Malintzin and the Aztec Empire",
+          "heading": "How did Malintzin help Cortés understand the Aztec Empire?",
           "model_sentence": "Before marching inland, Cortés received twenty enslaved women as gifts from local chiefs. Among them was Malintzin, whom Spaniards called Doña Marina.",
-          "prose_hash": "9a69e46555"
+          "prose_hash": "75f93a1fef"
         },
         {
           "step": 3,
@@ -5134,7 +6241,7 @@ export default {
             "alliance"
           ],
           "dates": "Sept 1519",
-          "heading": "The War Between Aztecs and Tlaxcalans",
+          "heading": "Why did the Tlaxcalans ally with Cortés against the Aztecs?",
           "model_sentence": "Inland stood Tlaxcala, a proud mountain state trapped in a bitter war between Aztecs and Tlaxcalans. For decades, Aztec armies surrounded Tlaxcala, blocking salt and cotton while seizing prisoners for temple sacrifice.",
           "prose_hash": "92c4d3b61e"
         },
@@ -5151,7 +6258,7 @@ export default {
             "Montezuma"
           ],
           "dates": "Oct 1519",
-          "heading": "Warning Terror at Cholula (October 1519)",
+          "heading": "How did the attack at Cholula affect Montezuma and Cortés?",
           "model_sentence": "Next, Cortés marched into Cholula, a sacred city loyal to Montezuma. Warned by Malintzin and Tlaxcalan scouts of a suspected ambush, Cortés invited thousands of unarmed Cholulan nobles and priests into the central temple square.",
           "prose_hash": "8eb026df92"
         },
@@ -5168,9 +6275,9 @@ export default {
             "November 1519"
           ],
           "dates": "Nov 1519",
-          "heading": "Meeting Montezuma in Tenochtitlan",
-          "model_sentence": "In November 1519, Cortés and his Tlaxcalan allies walked down a wide stone causeway across Lake Texcoco into Tenochtitlan. Spaniards were stunned by pyramids, gleaming canals, and markets bigger than Seville.",
-          "prose_hash": "e209d05355"
+          "heading": "How did Montezuma welcome Cortés into Tenochtitlan in November 1519?",
+          "model_sentence": "Aztec advisers argued fiercely over whether the bearded strangers were rivals, envoys, or omens of trouble. Emperor Montezuma hesitated to launch an all-out attack before seeing their strength inside his island capital.",
+          "prose_hash": "1b088866c7"
         }
       ],
       "causal_domino_spine": {
@@ -5202,7 +6309,7 @@ export default {
             "connective": "The fiercest Aztec enemy waited in the mountains ahead...",
             "exam_link": "Q3 Importance: Essential intelligence and diplomacy.",
             "question": "How did Malintzin help Cortés understand the Aztec Empire?",
-            "prose_hash": "9a69e46555"
+            "prose_hash": "75f93a1fef"
           },
           {
             "step": 3,
@@ -5244,13 +6351,13 @@ export default {
             "connective": "Within days, polite welcomes turned into hostage drama and war...",
             "exam_link": "Bridge to KT 2.3: Sets up the fall of Tenochtitlan.",
             "question": "How did Montezuma welcome Cortés into Tenochtitlan in November 1519?",
-            "prose_hash": "e209d05355"
+            "prose_hash": "1b088866c7"
           }
         ]
       },
       "sources": [
         {
-          "id": "snw_l6_src_a",
+          "id": "snw_l7_src_a",
           "letter": "A",
           "title": "Bernal Díaz del Castillo’s First Sight of Tenochtitlan (1519)",
           "text": "“When we saw so many cities and villages built in the water, and that straight and level causeway, we were amazed… Some of our soldiers asked whether the things we saw were not a dream.”",
@@ -5265,7 +6372,7 @@ export default {
           "source_context": "A classic contrast between proud Spanish conquerors and awe at Indigenous engineering. Class Discussion: Why does Díaz remember Tenochtitlan so vividly fifty years later?"
         },
         {
-          "id": "snw_l6_src_b",
+          "id": "snw_l7_src_b",
           "letter": "B",
           "title": "Florentine Codex: Aztec View of Malintzin (c1555–77)",
           "text": "“And Marina [Malintzin] spoke clearly to Moctezuma: ‘Be not afraid, our lord, for the captain loves you greatly.’ All the messengers watched her closely, for she alone carried the words between both worlds.”",
@@ -5280,7 +6387,7 @@ export default {
           "source_context": "Malintzin is sometimes unfairly blamed as a traitor, yet she was sold into slavery long before meeting Cortés. Class Discussion: Was Malintzin a survivor using sharp intelligence or a villain?"
         },
         {
-          "id": "snw_l6_src_c",
+          "id": "snw_l7_src_c",
           "letter": "C",
           "title": "Tlaxcalan Chronicle: The Lienzo de Tlaxcala (c1552)",
           "text": "“In the painted panels of Tlaxcala, Lord Xicotencatl greets Captain Cortés and Lady Marina holding gifts of jade and feathered cloth. Tlaxcalan warriors stride in front of Spanish horses as proud partners, never defeated servants.”",
@@ -5295,7 +6402,7 @@ export default {
           "source_context": "This source turns the myth of \"500 Spaniards alone\" completely upside down. Class Discussion: Could Cortés have reached Tenochtitlan without Tlaxcala?"
         },
         {
-          "id": "snw_l6_src_d",
+          "id": "snw_l7_src_d",
           "letter": "D",
           "title": "Cortés’s Second Letter to King Charles I (1520)",
           "text": "“Seeing there were many loyal to Velázquez who wished to return to Cuba, I arranged for the ships to be declared unseaworthy and run aground, so that every hope of escape was removed.”",
@@ -5310,7 +6417,7 @@ export default {
           "source_context": "A textbook example of why we always check who a letter is written to. Class Discussion: Why is \"Cortés burned his boats\" slightly inaccurate compared to his own words?"
         },
         {
-          "id": "snw_l6_src_e",
+          "id": "snw_l7_src_e",
           "letter": "E",
           "title": "Nahua Account of Cholula (Florentine Codex, Book XII)",
           "text": "“When everyone had gathered in the courtyard, suddenly the Spaniards drew their iron swords and stabbed the unarmed people. The Tlaxcalans poured in behind them, striking from all sides until blood ran like water.”",
@@ -5370,21 +6477,63 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which Spanish governor conquered Cuba between 1511 and 1514?",
-            "answer": "Diego Velázquez",
-            "explanation": "Cuba became Spain’s launchpad for invading Mexico."
+            "question": "What nationality was Ferdinand Magellan?",
+            "answer": "Portuguese",
+            "explanation": "Portugal’s king had rejected his western plan."
           },
           {
             "stage": 2,
-            "question": "Which explorer crossed Panama to claim the Pacific Ocean in 1513?",
-            "answer": "Vasco Núñez de Balboa",
-            "explanation": "Balboa proved America was a separate continent from Asia."
+            "question": "Where did Spanish captains launch a mutiny in March 1520?",
+            "answer": "Port San Julián",
+            "explanation": "Magellan crushed the revolt during Patagonia’s winter."
+          },
+          {
+            "stage": 2,
+            "question": "What happened to two ships before entering the Pacific?",
+            "answer": "One wrecked and one deserted home",
+            "explanation": "Only three ships entered the strait."
           },
           {
             "stage": 3,
-            "question": "Why did Spanish kings introduce royal licences for expeditions after 1503?",
-            "answer": "To control rogue captains and protect the royal fifth tax",
-            "explanation": "Cortés broke this rule when he sailed from Cuba in 1519."
+            "question": "How many days did the fleet sail before reaching Guam?",
+            "answer": "Ninety-eight days",
+            "explanation": "Nearly four months with zero fresh food."
+          },
+          {
+            "stage": 4,
+            "question": "Which island ruler did Magellan baptise in April 1521?",
+            "answer": "Raja Humabon of Cebu",
+            "explanation": "Magellan allied with Cebu against rival Mactan."
+          },
+          {
+            "stage": 4,
+            "question": "Who defeated and killed Magellan at Mactan on 27 April 1521?",
+            "answer": "Chief Lapulapu",
+            "explanation": "Lapulapu’s warriors attacked in shallow water."
+          },
+          {
+            "stage": 5,
+            "question": "Which Spanish captain sailed the Victoria home to Seville in 1522?",
+            "answer": "Juan Sebastián Elcano",
+            "explanation": "Elcano chose to steer west around Africa."
+          },
+          {
+            "stage": 5,
+            "question": "What cargo from Tidore paid for the entire five-ship expedition?",
+            "answer": "Cloves",
+            "explanation": "Spice prices in Europe were extraordinarily high."
+          },
+          {
+            "stage": 1,
+            "question": "Why did King Charles I back Magellan’s western route in 1519?",
+            "answer": "Tordesillas blocked eastern African routes",
+            "explanation": "Spain wanted spices inside its Tordesillas half."
+          },
+          {
+            "stage": 3,
+            "question": "Why did Magellan name the ocean he entered the Pacific?",
+            "answer": "Calm ocean expecting Asian spice ports",
+            "explanation": "Calm waters hid its enormous width."
           }
         ]
       },
@@ -5463,15 +6612,15 @@ export default {
           "stage": 2,
           "question": "What weakness inside the Aztec Empire did Malintzin help expose?",
           "options": [
-            "Subject towns hated Aztec tribute and human sacrifice",
+            "Conquered towns hated taxes and captives",
             "Aztecs had no farming or canals",
             "Montezuma ruled from Spain",
             "Aztecs were already Christians"
           ],
-          "answer": "Subject towns hated Aztec tribute and human sacrifice",
+          "answer": "Conquered towns hated taxes and captives",
           "explanation": "Many angry towns joined Cortés to break Aztec control.",
           "q": "What weakness inside the Aztec Empire did Malintzin help expose?",
-          "a": "Subject towns hated Aztec tribute and human sacrifice"
+          "a": "Conquered towns hated taxes and captives"
         },
         {
           "stage": 2,
@@ -5489,17 +6638,17 @@ export default {
         },
         {
           "stage": 2,
-          "question": "What was the name of the Aztec island capital on Lake Texcoco?",
+          "question": "Which empire did Cortés learn about through Malintzin and coastal messengers?",
           "options": [
-            "Tenochtitlan",
-            "Cuzco",
-            "Santo Domingo",
-            "Lima"
+            "Aztec Empire",
+            "Inca Empire",
+            "Maya Kingdom",
+            "Portuguese Empire"
           ],
-          "answer": "Tenochtitlan",
+          "answer": "Aztec Empire",
           "explanation": "Around 200,000 people lived on canals and causeways across the lake.",
-          "q": "What was the name of the Aztec island capital on Lake Texcoco?",
-          "a": "Tenochtitlan"
+          "q": "Which empire did Cortés learn about through Malintzin and coastal messengers?",
+          "a": "Aztec Empire"
         },
         {
           "stage": 3,
@@ -5659,20 +6808,20 @@ export default {
           "stage": 5,
           "question": "Why was Cortés still in grave danger inside Tenochtitlan?",
           "options": [
-            "He was trapped on an island city with only 500 Spaniards",
+            "He was inside the capital with 500 men",
             "His cannons had no gunpowder",
             "The Incas marched from Peru",
             "Portugal blockaded the lake"
           ],
-          "answer": "He was trapped on an island city with only 500 Spaniards",
+          "answer": "He was inside the capital with 500 men",
           "explanation": "Aztec warriors could lift the causeway bridges at any moment.",
           "q": "Why was Cortés still in grave danger inside Tenochtitlan?",
-          "a": "He was trapped on an island city with only 500 Spaniards"
+          "a": "He was inside the capital with 500 men"
         }
       ],
       "exam_practice": {
         "type": "consequence_and_extended",
-        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.2)",
+        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.3)",
         "tariff": "4 marks Consequence + 8 marks Importance",
         "questions": [
           {
@@ -5713,7 +6862,7 @@ export default {
             "type": "8-mark",
             "marks": 8,
             "inWorkbook": true,
-            "question": "3. Explain the importance of Malintzin and the Tlaxcalans for Cortés’s advance to Tenochtitlan in 1519. [8 marks]",
+            "question": "3. Explain the importance of the war between Aztecs and Tlaxcalans for Cortés’s expedition to Mexico in 1519. [8 marks]",
             "prompt": "One paragraph on Malintzin (translation, Cholula, Aztec divisions), one paragraph on Tlaxcala (warriors, supplies, Cholula).",
             "examiner_tip": "Keep tying both back to HOW Cortés reached Tenochtitlan with only 500 Spaniards.",
             "model": "First, Malintzin was essential to Cortés’s 1519 advance because she gave him the language and political intelligence he completely lacked. Fluent in Maya and Nahuatl before quickly learning Spanish, Malintzin did far more than repeat words during meetings. She read local customs, exposed deep resentment against Aztec tribute and human sacrifice, and alerted Cortés to suspected dangers such as the alleged plot at Cholula. Without her diplomatic skill translating between rival worlds, Cortés could never have turned angry Aztec subjects into partners or negotiated safely with Emperor Montezuma at the gates of Tenochtitlan.<br><br>Second, the Tlaxcalan alliance mattered decisively because five hundred Spaniards alone could never have challenged an empire of millions. Trapped for decades by bitter war with the Aztecs, Tlaxcalan leaders chose to partner with Cortés in September 1519 in order to break Montezuma’s blockade. Tlaxcala supplied thousands of battle-hardened warriors, scouts, roads, and food porters, joining Spaniards in the brutal shock attack at Cholula that stunned Aztec advisers into hesitation. Therefore, while steel weapons and horses helped in open fights, Malintzin’s diplomacy and Tlaxcalan fighting power were the real forces that carried Cortés safely into Tenochtitlan by November 1519.",
@@ -5796,11 +6945,11 @@ export default {
         "side_b": "Fight the Strangers"
       },
       "visual_story_sheet": {
-        "num": "06",
-        "slug": "snw_l06_visual_story_sheet",
-        "ktBadge": "Key Topic 2.2 • Lesson 6",
+        "num": "07",
+        "slug": "snw_l07_visual_story_sheet",
+        "ktBadge": "Key Topic 2.3 • Lesson 7",
         "datesBadge": "Feb – Nov 1519",
-        "topicLabel": "Key Topic 2.2: Cortés’s Expedition to Mexico (1519)",
+        "topicLabel": "Key Topic 2.3: Cortés’s Expedition to Mexico (1519)",
         "title": "How Did Cortés Reach Montezuma’s Tenochtitlan?",
         "spokenTitle": "How did Cortés reach Montezuma’s Tenochtitlan?",
         "thumbUrl": "/images/spain_new_world/l06_banner_cortes_montezuma.jpg",
@@ -5862,7 +7011,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Not Spain Alone",
             "date": "1519",
-            "img": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
+            "img": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
             "stat": "Remember: Mexico",
             "html": "Cortés = Aztecs = Mexico. Allies and intelligence unlocked the capital.",
             "spoken": "Remember: Cortés fought the Aztecs in Mexico with crucial Tlaxcalan allies."
@@ -5873,15 +7022,15 @@ export default {
       "unitId": "spain_new_world"
     },
     {
-      "id": "lesson_7",
+      "id": "lesson_8",
       "slug": "fall-of-tenochtitlan-1521-aztec-surrender",
       "alias_ids": [
         "kt2_3",
         "spain_l7"
       ],
-      "prefix": "KT 2.3",
+      "prefix": "KT 2.4",
       "thematic_strand": "indigenous_impact",
-      "title": "KT 2.3: The Fall of Tenochtitlan (1521) & Aztec Surrender",
+      "title": "KT 2.4: The Fall of Tenochtitlan (1521) & Aztec Surrender",
       "enquiry": "How did the Aztecs nearly defeat Cortés in 1520, yet surrender Tenochtitlan in 1521?",
       "enquiry_question": "How did the Aztecs nearly defeat Cortés in 1520, yet surrender Tenochtitlan in 1521?",
       "enquiryQuestion": "How did the Aztecs nearly defeat Cortés in 1520, yet surrender Tenochtitlan in 1521?",
@@ -5908,11 +7057,11 @@ export default {
           "image_alt": "16th-century Florentine Codex drawing of the conquest conflict in Tenochtitlan",
           "caption": "Indigenous artists recorded the bitter street fighting and hostage crisis inside Tenochtitlan in the Florentine Codex.",
           "paragraphs": [
-            "Barely a week after entering Tenochtitlan, Cortés seized **Emperor Montezuma** as a hostage. He falsely blamed him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, gather treasure, and stop Aztec warriors attacking their palace.",
-            "Then a fresh threat pulled Cortés away in May 1520. Governor Velázquez sent **Pánfilo de Narváez** with 900 soldiers to arrest him. Cortés left **Pedro de Alvarado** in charge, marched to the coast, defeated Narváez at night, and persuaded most rival troops to join him."
+            "Barely a week after entering **Tenochtitlan**, Cortés seized **Emperor Montezuma** as a hostage, falsely blaming him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, force loyalty to King Charles I, and gather royal gold. Next, Cortés placed **Catholic symbols** inside the sacred **Great Temple**. He raised a wooden cross and statue of the Virgin Mary while banning human sacrifice, infuriating Aztec priests and nobles.",
+            "In May 1520, a fresh threat pulled Cortés away. Governor Velázquez sent **Pánfilo de Narváez** with 900 troops to arrest him. Cortés left **Pedro de Alvarado** in charge, defeated Narváez at night, and recruited his men."
           ],
-          "text": "<p>Barely a week after entering Tenochtitlan, Cortés seized <strong>Emperor Montezuma</strong> as a hostage. He falsely blamed him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, gather treasure, and stop Aztec warriors attacking their palace.</p><p>Then a fresh threat pulled Cortés away in May 1520. Governor Velázquez sent <strong>Pánfilo de Narváez</strong> with 900 soldiers to arrest him. Cortés left <strong>Pedro de Alvarado</strong> in charge, marched to the coast, defeated Narváez at night, and persuaded most rival troops to join him.</p>",
-          "content": "<p>Barely a week after entering Tenochtitlan, Cortés seized <strong>Emperor Montezuma</strong> as a hostage. He falsely blamed him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, gather treasure, and stop Aztec warriors attacking their palace.</p><p>Then a fresh threat pulled Cortés away in May 1520. Governor Velázquez sent <strong>Pánfilo de Narváez</strong> with 900 soldiers to arrest him. Cortés left <strong>Pedro de Alvarado</strong> in charge, marched to the coast, defeated Narváez at night, and persuaded most rival troops to join him.</p>"
+          "text": "<p>Barely a week after entering <strong>Tenochtitlan</strong>, Cortés seized <strong>Emperor Montezuma</strong> as a hostage, falsely blaming him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, force loyalty to King Charles I, and gather royal gold. Next, Cortés placed <strong>Catholic symbols</strong> inside the sacred <strong>Great Temple</strong>. He raised a wooden cross and statue of the Virgin Mary while banning human sacrifice, infuriating Aztec priests and nobles.</p><p>In May 1520, a fresh threat pulled Cortés away. Governor Velázquez sent <strong>Pánfilo de Narváez</strong> with 900 troops to arrest him. Cortés left <strong>Pedro de Alvarado</strong> in charge, defeated Narváez at night, and recruited his men.</p>",
+          "content": "<p>Barely a week after entering <strong>Tenochtitlan</strong>, Cortés seized <strong>Emperor Montezuma</strong> as a hostage, falsely blaming him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, force loyalty to King Charles I, and gather royal gold. Next, Cortés placed <strong>Catholic symbols</strong> inside the sacred <strong>Great Temple</strong>. He raised a wooden cross and statue of the Virgin Mary while banning human sacrifice, infuriating Aztec priests and nobles.</p><p>In May 1520, a fresh threat pulled Cortés away. Governor Velázquez sent <strong>Pánfilo de Narváez</strong> with 900 troops to arrest him. Cortés left <strong>Pedro de Alvarado</strong> in charge, defeated Narváez at night, and recruited his men.</p>"
         },
         {
           "act": 2,
@@ -5923,11 +7072,11 @@ export default {
           "image_alt": "Historic painting of La Noche Triste showing Spaniards retreating along the causeway in June 1520",
           "caption": "During La Noche Triste in June 1520, Aztec warriors drove Cortés out of Tenochtitlan with heavy losses.",
           "paragraphs": [
-            "While Cortés was away, **Pedro de Alvarado** panicked during the sacred **Toxcatl** festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The city exploded in fury. Even when Cortés hurried back, Montezuma was killed—struck by stones according to Spaniards, or murdered by Spaniards according to Aztec witnesses.",
-            "Trapped without food or water, Cortés fled on the night of **30 June 1520**, remembered as **La Noche Triste** (the Night of Sorrows). Aztec canoes swarmed the causeways. Over **600 Spaniards** and thousands of Tlaxcalans died—many weighed down by gold bars they refused to drop."
+            "While Cortés was away, **Pedro de Alvarado** panicked during the sacred **Toxcatl** festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The whole city exploded in fury. Hurrying back, Cortés forced **Montezuma** onto the palace rooftop to beg his angry crowd to stop fighting.",
+            "Montezuma died soon after—stoned by rebels according to Spanish writers, or murdered by Spaniards according to Aztec witnesses. Trapped without food or water, Cortés fled on the night of **30 June 1520**, remembered as **La Noche Triste**. Aztec canoes swarmed the causeways, killing over **600 Spaniards** and thousands of **Tlaxcalans**—many weighed down by gold bars."
           ],
-          "text": "<p>While Cortés was away, <strong>Pedro de Alvarado</strong> panicked during the sacred <strong>Toxcatl</strong> festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The city exploded in fury. Even when Cortés hurried back, Montezuma was killed—struck by stones according to Spaniards, or murdered by Spaniards according to Aztec witnesses.</p><p>Trapped without food or water, Cortés fled on the night of <strong>30 June 1520</strong>, remembered as <strong>La Noche Triste</strong> (the Night of Sorrows). Aztec canoes swarmed the causeways. Over <strong>600 Spaniards</strong> and thousands of Tlaxcalans died—many weighed down by gold bars they refused to drop.</p>",
-          "content": "<p>While Cortés was away, <strong>Pedro de Alvarado</strong> panicked during the sacred <strong>Toxcatl</strong> festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The city exploded in fury. Even when Cortés hurried back, Montezuma was killed—struck by stones according to Spaniards, or murdered by Spaniards according to Aztec witnesses.</p><p>Trapped without food or water, Cortés fled on the night of <strong>30 June 1520</strong>, remembered as <strong>La Noche Triste</strong> (the Night of Sorrows). Aztec canoes swarmed the causeways. Over <strong>600 Spaniards</strong> and thousands of Tlaxcalans died—many weighed down by gold bars they refused to drop.</p>"
+          "text": "<p>While Cortés was away, <strong>Pedro de Alvarado</strong> panicked during the sacred <strong>Toxcatl</strong> festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The whole city exploded in fury. Hurrying back, Cortés forced <strong>Montezuma</strong> onto the palace rooftop to beg his angry crowd to stop fighting.</p><p>Montezuma died soon after—stoned by rebels according to Spanish writers, or murdered by Spaniards according to Aztec witnesses. Trapped without food or water, Cortés fled on the night of <strong>30 June 1520</strong>, remembered as <strong>La Noche Triste</strong>. Aztec canoes swarmed the causeways, killing over <strong>600 Spaniards</strong> and thousands of <strong>Tlaxcalans</strong>—many weighed down by gold bars.</p>",
+          "content": "<p>While Cortés was away, <strong>Pedro de Alvarado</strong> panicked during the sacred <strong>Toxcatl</strong> festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The whole city exploded in fury. Hurrying back, Cortés forced <strong>Montezuma</strong> onto the palace rooftop to beg his angry crowd to stop fighting.</p><p>Montezuma died soon after—stoned by rebels according to Spanish writers, or murdered by Spaniards according to Aztec witnesses. Trapped without food or water, Cortés fled on the night of <strong>30 June 1520</strong>, remembered as <strong>La Noche Triste</strong>. Aztec canoes swarmed the causeways, killing over <strong>600 Spaniards</strong> and thousands of <strong>Tlaxcalans</strong>—many weighed down by gold bars.</p>"
         },
         {
           "act": 3,
@@ -6014,35 +7163,35 @@ export default {
           "step": 1,
           "date": "Nov 1519–May 1520",
           "title": "Montezuma Taken Hostage (November 1519)",
-          "question": "Why did Cortés seize Montezuma and leave Alvarado in Tenochtitlan?",
-          "questionHeading": "Why did Cortés seize Montezuma and leave Alvarado in Tenochtitlan?",
-          "focus_clue": "control city, Narváez threat",
+          "question": "How did Cortés seize Montezuma and spark anger with Catholic symbols?",
+          "questionHeading": "How did Cortés seize Montezuma and spark anger with Catholic symbols?",
+          "focus_clue": "Hostage, Charles I, Great Temple cross",
           "words": [
             "Montezuma",
-            "Narváez",
-            "Pedro de Alvarado"
+            "Catholic symbols",
+            "Great Temple"
           ],
           "dates": "Nov 1519–May 1520",
-          "heading": "Montezuma Taken Hostage (November 1519)",
-          "model_sentence": "Barely a week after entering Tenochtitlan, Cortés seized Emperor Montezuma as a hostage. He falsely blamed him for an Aztec attack near Veracruz.",
-          "prose_hash": "57cbd5b0aa"
+          "heading": "How did Cortés seize Montezuma and spark anger with Catholic symbols?",
+          "model_sentence": "Barely a week after entering Tenochtitlan, Cortés seized Emperor Montezuma as a hostage, falsely blaming him for an Aztec attack near Veracruz. Keeping Montezuma alive let Spaniards rule indirectly, force loyalty to King Charles I, and gather royal gold.",
+          "prose_hash": "49e1d81212"
         },
         {
           "step": 2,
           "date": "May–Jun 1520",
           "title": "Temple Massacre and La Noche Triste (June 1520)",
-          "question": "Why did Cortés lose over 600 men during La Noche Triste?",
-          "questionHeading": "Why did Cortés lose over 600 men during La Noche Triste?",
-          "focus_clue": "Toxcatl massacre, night escape, gold",
+          "question": "How did the Toxcatl massacre and Montezuma’s death lead to La Noche Triste?",
+          "questionHeading": "How did the Toxcatl massacre and Montezuma’s death lead to La Noche Triste?",
+          "focus_clue": "Rooftop plea, 30 June 1520, 600 dead",
           "words": [
-            "La Noche Triste",
-            "Toxcatl",
-            "gold"
+            "Pedro de Alvarado",
+            "Montezuma",
+            "La Noche Triste"
           ],
           "dates": "May–Jun 1520",
-          "heading": "Temple Massacre and La Noche Triste (June 1520)",
-          "model_sentence": "While Cortés was away, Pedro de Alvarado panicked during the sacred Toxcatl festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The city exploded in fury.",
-          "prose_hash": "4949ee02cf"
+          "heading": "How did the Toxcatl massacre and Montezuma’s death lead to La Noche Triste?",
+          "model_sentence": "While Cortés was away, Pedro de Alvarado panicked during the sacred Toxcatl festival and slaughtered unarmed Aztec nobles dancing in the Great Temple. The whole city exploded in fury.",
+          "prose_hash": "c2e06816d3"
         },
         {
           "step": 3,
@@ -6057,7 +7206,7 @@ export default {
             "40 per cent"
           ],
           "dates": "Autumn 1520",
-          "heading": "The Invisible Killer: Smallpox Hits Tenochtitlan",
+          "heading": "How did smallpox weaken Tenochtitlan before the siege?",
           "model_sentence": "Cortés retreated to Tlaxcala to recover. Right then, an unseen weapon broke Aztec power.",
           "prose_hash": "50a45e65f1"
         },
@@ -6074,7 +7223,7 @@ export default {
             "aqueduct"
           ],
           "dates": "Spring 1521",
-          "heading": "The Siege and Capture of Tenochtitlan (1521)",
+          "heading": "How did brigantines and allies help Cortés besiege Tenochtitlan?",
           "model_sentence": "In spring 1521, Cortés launched the final capture of Tenochtitlan. He marched back with 900 Spaniards and over 50,000 Indigenous allies, led by Tlaxcala.",
           "prose_hash": "347e855a35"
         },
@@ -6091,7 +7240,7 @@ export default {
             "Tlatelolco"
           ],
           "dates": "Aug 1521",
-          "heading": "Cuauhtémoc and the Aztec Surrender (August 1521)",
+          "heading": "What brought about Cuauhtémoc’s surrender in August 1521?",
           "model_sentence": "The last young Aztec emperor, Cuauhtémoc, refused every offer to yield. Men, women, and children fought fiercely across burning causeways until starving families crowded into one northern corner of Tlatelolco.",
           "prose_hash": "e9a1e8d84a"
         }
@@ -6105,13 +7254,13 @@ export default {
             "title": "Montezuma Taken Hostage (November 1519)",
             "actor": "Cortés & Narváez",
             "tag": "Hostage Rule",
-            "trigger": "Cortés captures Montezuma and leaves to beat Narváez.",
+            "trigger": "Cortés arrests Montezuma and places Catholic symbols in the Great Temple.",
             "because": "Controlling the emperor kept Aztec warriors from striking.",
-            "therefore": "Spanish troops held power yet split into two fronts.",
+            "therefore": "Aztec priests and nobles grew furious as Cortés rushed away to fight Narváez.",
             "connective": "Inside the capital, panic triggered an explosive massacre...",
-            "exam_link": "Q2 Narrative: Sets the fuse for the June 1520 uprising.",
-            "question": "Why did Cortés seize Montezuma and leave Alvarado in Tenochtitlan?",
-            "prose_hash": "57cbd5b0aa"
+            "exam_link": "Q2 2022 Montezuma: Explicitly link Tenochtitlan & Catholic symbols!",
+            "question": "How did Cortés seize Montezuma and spark anger with Catholic symbols?",
+            "prose_hash": "49e1d81212"
           },
           {
             "step": 2,
@@ -6124,8 +7273,8 @@ export default {
             "therefore": "Cortés fled battered to Tlaxcala.",
             "connective": "At the very moment Aztecs won, smallpox struck...",
             "exam_link": "Q1 Consequence: Proved Aztecs could defeat Spain militarily.",
-            "question": "Why did Cortés lose over 600 men during La Noche Triste?",
-            "prose_hash": "4949ee02cf"
+            "question": "How did the Toxcatl massacre and Montezuma’s death lead to La Noche Triste?",
+            "prose_hash": "c2e06816d3"
           },
           {
             "step": 3,
@@ -6173,7 +7322,7 @@ export default {
       },
       "sources": [
         {
-          "id": "snw_l7_src_a",
+          "id": "snw_l8_src_a",
           "letter": "A",
           "title": "Anales de Tlatelolco: Aztec Lament (1528)",
           "text": "“Broken spears lie in the roads; we have torn our hair in our grief. The houses are roofless now, and their walls are red with blood. Worms are swarming in the streets and plazas.”",
@@ -6188,7 +7337,7 @@ export default {
           "source_context": "One of the most haunting eyewitness poems in world history. Class Discussion: Why is a poem like Source A important alongside battle maps and soldier diaries?"
         },
         {
-          "id": "snw_l7_src_b",
+          "id": "snw_l8_src_b",
           "letter": "B",
           "title": "Florentine Codex on Smallpox in Tenochtitlan (1520)",
           "text": "“The pestilence lasted sixty days. Sores covered their faces, chests, and bellies. Many could not even move or turn over in bed, and great numbers died simply of hunger because no one could rise to cook.”",
@@ -6203,7 +7352,7 @@ export default {
           "source_context": "Notice the sharp difference between Spanish silence on disease and Nahua focus on it. Class Discussion: Why did Cortés write very little about smallpox in his letters?"
         },
         {
-          "id": "snw_l7_src_c",
+          "id": "snw_l8_src_c",
           "letter": "C",
           "title": "Bernal Díaz on La Noche Triste (30 June 1520)",
           "text": "“The gold weighted down the greedy newcomers who had joined us from Narváez. When the Aztecs tore away our portable bridge, men sank screaming into the deep dark canals clutching heavy bars of gold.”",
@@ -6218,7 +7367,7 @@ export default {
           "source_context": "Díaz often criticised newcomers while praising Cortés’s original veterans. Class Discussion: Does greed explain La Noche Triste, or was Aztec strategy the real reason?"
         },
         {
-          "id": "snw_l7_src_d",
+          "id": "snw_l8_src_d",
           "letter": "D",
           "title": "Contrasting Accounts of Montezuma’s Death (June 1520)",
           "text": "“Spanish writers claim Aztec crowds threw stones at Montezuma while he begged them for peace. Yet Nahua elders told Sahagún that Spaniards strangled Montezuma and his nobles before fleeing at night.”",
@@ -6233,7 +7382,7 @@ export default {
           "source_context": "When two eyewitness traditions clash, historians examine motive and audience. Class Discussion: Which story sounds more likely given what happened next?"
         },
         {
-          "id": "snw_l7_src_e",
+          "id": "snw_l8_src_e",
           "letter": "E",
           "title": "Cortés’s Third Letter on Destroying Tenochtitlan (1522)",
           "text": "“We resolved to pull down every house along each street we gained, throwing rubble straight into the canals so our horses could ride over solid ground until the city belonged wholly to Your Majesty.”",
@@ -6286,28 +7435,70 @@ export default {
           "pronunciation": "AK-wih-dukt"
         }
       ],
-      "vocab_cloze_text": "After [Pedro de Alvarado] massacred dancers in Tenochtitlan, Aztecs drove Cortés out during [La Noche Triste]. Victorious ruler [Cuitláhuac] died soon after from smallpox, leaving [Cuauhtémoc] to face thirteen Spanish [brigantines] and a smashed freshwater [aqueduct] until August 1521.",
+      "vocab_cloze_text": "After [Pedro de Alvarado] massacred dancers in Tenochtitlan, Aztecs drove Cortés out during [La Noche Triste]. Victorious ruler [Cuitláhuac] died soon after from smallpox, leaving [Cuauhtémoc] to face thirteen Spanish [Brigantines] and a smashed freshwater [Aqueduct] until August 1521.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which Indigenous translator guided Cortés in Maya, Nahuatl, and Spanish?",
-            "answer": "Malintzin (Doña Marina)",
-            "explanation": "She was vital to diplomacy and warnings."
+            "question": "Which coastal town did Cortés found so his men could elect him captain legally?",
+            "answer": "Veracruz",
+            "explanation": "By setting up a town council, Cortés bypassed Cuba’s governor."
+          },
+          {
+            "stage": 1,
+            "question": "What were the only two choices left to Cortés’s 500 men after he scuttled his ships?",
+            "answer": "Conquer or die",
+            "explanation": "Removing retreat forced all 500 men to march inland together."
           },
           {
             "stage": 2,
-            "question": "Which rival people allied with Cortés against the Aztecs in September 1519?",
-            "answer": "The Tlaxcalans",
-            "explanation": "They provided thousands of essential warriors and scouts."
+            "question": "Which two languages did Malintzin (Doña Marina) translate before learning Spanish?",
+            "answer": "Maya and Nahuatl",
+            "explanation": "She was indispensable for diplomacy and spying across central Mexico."
+          },
+          {
+            "stage": 2,
+            "question": "What weakness inside the Aztec Empire did Malintzin help expose?",
+            "answer": "Conquered towns hated taxes and captives",
+            "explanation": "Many angry towns joined Cortés to break Aztec control."
           },
           {
             "stage": 3,
-            "question": "What city’s destruction shocked Montezuma in October 1519?",
+            "question": "What happened when Cortés first met Tlaxcalan warriors in 1519?",
+            "answer": "They fought fiercely before making an alliance",
+            "explanation": "Once Tlaxcala judged Spain useful against Montezuma, it became Cortés’s key army."
+          },
+          {
+            "stage": 4,
+            "question": "Which sacred city suffered a bloody Spanish and Tlaxcalan attack in October 1519?",
             "answer": "Cholula",
-            "explanation": "Around 3,000 unarmed people were killed there."
+            "explanation": "Around 3,000 unarmed people were killed inside the temple square."
+          },
+          {
+            "stage": 5,
+            "question": "When did Cortés and his Tlaxcalan allies enter Tenochtitlan?",
+            "answer": "November 1519",
+            "explanation": "They walked peacefully down the southern causeway."
+          },
+          {
+            "stage": 5,
+            "question": "Roughly how many people lived in Tenochtitlan in 1519?",
+            "answer": "Around 200,000 people",
+            "explanation": "It was far larger and cleaner than Seville or Madrid."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Hernán Cortés risk execution when he sailed from Cuba in February 1519?",
+            "answer": "Governor Velázquez had cancelled his command",
+            "explanation": "Cortés slipped out illegally and needed a huge victory to win royal pardon."
+          },
+          {
+            "stage": 3,
+            "question": "Why were the Tlaxcalans trapped in bitter war with the Aztecs?",
+            "answer": "Aztecs blocked salt and cotton",
+            "explanation": "Decades of blockade made Tlaxcala eager for allies."
           }
         ]
       },
@@ -6344,15 +7535,15 @@ export default {
           "stage": 1,
           "question": "How did Cortés deal with Narváez’s army?",
           "options": [
-            "He beat him at night and won over his soldiers",
+            "Defeated him at night and recruited his men",
             "He surrendered and went back to Cuba",
             "He sailed away to Peru",
             "He gave him Tenochtitlan"
           ],
-          "answer": "He beat him at night and won over his soldiers",
+          "answer": "Defeated him at night and recruited his men",
           "explanation": "Cortés actually grew stronger by recruiting Narváez’s troops.",
           "q": "How did Cortés deal with Narváez’s army?",
-          "a": "He beat him at night and won over his soldiers"
+          "a": "Defeated him at night and recruited his men"
         },
         {
           "stage": 1,
@@ -6414,15 +7605,15 @@ export default {
           "stage": 2,
           "question": "Why did many retreating Spanish newcomers drown during La Noche Triste?",
           "options": [
-            "They refused to drop heavy stolen gold bars",
+            "Weighed down by gold bars",
             "They wore wooden armour",
             "Aztec ships used cannons",
             "The lake froze solid"
           ],
-          "answer": "They refused to drop heavy stolen gold bars",
+          "answer": "Weighed down by gold bars",
           "explanation": "Gold weighed men down when causeway bridges broke.",
           "q": "Why did many retreating Spanish newcomers drown during La Noche Triste?",
-          "a": "They refused to drop heavy stolen gold bars"
+          "a": "Weighed down by gold bars"
         },
         {
           "stage": 3,
@@ -6595,7 +7786,7 @@ export default {
       ],
       "exam_practice": {
         "type": "consequence_and_extended",
-        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.3)",
+        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.4)",
         "tariff": "4 marks Consequence + 8 marks Narrative",
         "questions": [
           {
@@ -6719,13 +7910,13 @@ export default {
         "side_b": "Seek Peace Terms"
       },
       "visual_story_sheet": {
-        "num": "07",
-        "slug": "snw_l07_visual_story_sheet",
-        "ktBadge": "Key Topic 2.3 • Lesson 7",
+        "num": "08",
+        "slug": "snw_l08_visual_story_sheet",
+        "ktBadge": "Key Topic 2.4 • Lesson 8",
         "datesBadge": "1519 – 1521",
-        "topicLabel": "Key Topic 2.3: Fall of Tenochtitlan & Aztec Surrender",
-        "title": "How Did Tenochtitlan Fall in August 1521?",
-        "spokenTitle": "How did Tenochtitlan fall in August 1521?",
+        "topicLabel": "Key Topic 2.4: Fall of Tenochtitlan & Aztec Surrender",
+        "title": "How Did Catholic Symbols, Smallpox, and Siege Topple Tenochtitlan?",
+        "spokenTitle": "How did Catholic symbols, smallpox, and siege topple Tenochtitlan?",
         "thumbUrl": "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
         "provenanceNote": "Public Domain archival plates & Wikimedia Commons (Zero AI Imagery)",
         "bridges": [
@@ -6742,7 +7933,7 @@ export default {
             "date": "Nov 1519",
             "img": "/images/spain_new_world/l07_p1_florentine_codex_siege.jpg",
             "stat": "Narváez Beaten",
-            "html": "Cortés seized Montezuma and left Alvarado while beating Narváez.",
+            "html": "<strong>Montezuma</strong> seized; <strong>Catholic symbols</strong> placed in Great Temple.",
             "spoken": "Cortés seized Montezuma and beat Narváez while leaving Alvarado in charge."
           },
           {
@@ -6796,15 +7987,15 @@ export default {
       "unitId": "spain_new_world"
     },
     {
-      "id": "lesson_8",
+      "id": "lesson_9",
       "slug": "new-spain-1523-aztec-aftermath-panama",
       "alias_ids": [
         "kt2_4",
         "spain_l8"
       ],
-      "prefix": "KT 2.4",
+      "prefix": "KT 2.5",
       "thematic_strand": "colonial_rule",
-      "title": "KT 2.4: New Spain (1523–28), Aztec Aftermath & Base at Panama",
+      "title": "KT 2.5: New Spain (1523–28), Aztec Aftermath & Base at Panama",
       "enquiry": "How did Cortés rebuild Mexico into New Spain, and why did Panama become vital?",
       "enquiry_question": "How did Cortés rebuild Mexico into New Spain, and why did Panama become vital?",
       "enquiryQuestion": "How did Cortés rebuild Mexico into New Spain, and why did Panama become vital?",
@@ -6831,11 +8022,11 @@ export default {
           "image_alt": "Early colonial panoramic view of Mexico City built over the ruins of Tenochtitlan",
           "caption": "Mexico City rose straight above the filled canals of Tenochtitlan as the new capital of New Spain.",
           "paragraphs": [
-            "Amazed by the treasure sent home, King Charles I forgave Cortés for sailing illegally from Cuba. He named him Governor and Captain-General of New Spain from 1523 to 1528. Cortés quickly rebuilt Mexico City directly on top of Tenochtitlan’s ruins.",
-            "To keep restless Spanish soldiers loyal, Cortés handed out encomiendas, giving villages forced to pay tribute and labour. He also encouraged Spanish settlers to bring wheat, cattle, horses, and families across the Atlantic so the colony could feed itself and stay permanent."
+            "Amazed by the gold sent home, **King Charles I** forgave Cortés for sailing illegally from Cuba. He named him **Governor and Captain-General** of New Spain from **1523 to 1528**. Cortés rebuilt **Mexico City** directly on top of Tenochtitlan’s ruins with straight grid streets, a central square, and a grand cathedral.",
+            "To keep restless soldiers loyal, Cortés handed out **encomiendas**, giving captains tribute and forced labour from surviving towns. He also encouraged settlers to import European wheat, cattle, sheep, horses, and silk alongside Spanish families so **New Spain** could feed itself and stay permanent."
           ],
-          "text": "<p>Amazed by the treasure sent home, <strong>King Charles I</strong> forgave Cortés for sailing illegally from Cuba. He named him <strong>Governor and Captain-General</strong> of <strong>New Spain</strong> from 1523 to 1528. Cortés quickly rebuilt <strong>Mexico City</strong> directly on top of Tenochtitlan’s ruins.</p><p>To keep restless Spanish soldiers loyal, Cortés handed out <strong>encomiendas</strong>, giving villages forced to pay tribute and labour. He also encouraged <strong>Spanish settlers</strong> to bring wheat, cattle, horses, and families across the Atlantic so the colony could feed itself and stay permanent.</p>",
-          "content": "<p>Amazed by the treasure sent home, <strong>King Charles I</strong> forgave Cortés for sailing illegally from Cuba. He named him <strong>Governor and Captain-General</strong> of <strong>New Spain</strong> from 1523 to 1528. Cortés quickly rebuilt <strong>Mexico City</strong> directly on top of Tenochtitlan’s ruins.</p><p>To keep restless Spanish soldiers loyal, Cortés handed out <strong>encomiendas</strong>, giving villages forced to pay tribute and labour. He also encouraged <strong>Spanish settlers</strong> to bring wheat, cattle, horses, and families across the Atlantic so the colony could feed itself and stay permanent.</p>"
+          "text": "<p>Amazed by the gold sent home, <strong>King Charles I</strong> forgave Cortés for sailing illegally from Cuba. He named him <strong>Governor and Captain-General</strong> of New Spain from <strong>1523 to 1528</strong>. Cortés rebuilt <strong>Mexico City</strong> directly on top of Tenochtitlan’s ruins with straight grid streets, a central square, and a grand cathedral.</p><p>To keep restless soldiers loyal, Cortés handed out <strong>encomiendas</strong>, giving captains tribute and forced labour from surviving towns. He also encouraged settlers to import European wheat, cattle, sheep, horses, and silk alongside Spanish families so <strong>New Spain</strong> could feed itself and stay permanent.</p>",
+          "content": "<p>Amazed by the gold sent home, <strong>King Charles I</strong> forgave Cortés for sailing illegally from Cuba. He named him <strong>Governor and Captain-General</strong> of New Spain from <strong>1523 to 1528</strong>. Cortés rebuilt <strong>Mexico City</strong> directly on top of Tenochtitlan’s ruins with straight grid streets, a central square, and a grand cathedral.</p><p>To keep restless soldiers loyal, Cortés handed out <strong>encomiendas</strong>, giving captains tribute and forced labour from surviving towns. He also encouraged settlers to import European wheat, cattle, sheep, horses, and silk alongside Spanish families so <strong>New Spain</strong> could feed itself and stay permanent.</p>"
         },
         {
           "act": 2,
@@ -6846,11 +8037,11 @@ export default {
           "image_alt": "Early colonial stone monastery church at Huejotzingo built by Spanish friars in Mexico",
           "caption": "Spanish Franciscan friars built stone churches and monasteries atop dismantled Aztec temple platforms.",
           "paragraphs": [
-            "As Governor and Captain-General, Cortés invited Catholic missionaries to convert Mexico’s peoples, starting with twelve Franciscan friars in 1524. Friars tore down Aztec temples, burned sacred painted books, and baptised millions, while teaching Spanish language and European crafts.",
-            "Cortés also pushed exploration far beyond central Mexico into Honduras and coastal Pacific ports. Yet royal officials grew uneasy about his growing wealth and power. In 1528, Spain stripped Cortés of his governorship and placed royal judges in charge of New Spain."
+            "As **Governor and Captain-General**, Cortés invited **Catholic missionaries** to convert Mexico’s peoples, starting with twelve Franciscan friars in **1524**. Friars tore down Aztec temples, burned sacred painted books called **codices**, and baptised millions while teaching Spanish crafts and writing.",
+            "Cortés also pushed exploration southward into **Honduras** and along Pacific ports seeking fresh wealth. Yet royal officials feared he was growing too rich and independent. In **1528**, Spain stripped Cortés of his governorship and sent a royal court of judges, called an **Audiencia**, to rule New Spain directly."
           ],
-          "text": "<p>As <strong>Governor and Captain-General</strong>, Cortés invited <strong>Catholic missionaries</strong> to convert Mexico’s peoples, starting with twelve Franciscan friars in 1524. Friars tore down Aztec temples, burned sacred painted books, and baptised millions, while teaching Spanish language and European crafts.</p><p>Cortés also pushed exploration far beyond central Mexico into Honduras and coastal <strong>Pacific</strong> ports. Yet royal officials grew uneasy about his growing wealth and power. In <strong>1528</strong>, Spain stripped Cortés of his governorship and placed royal judges in charge of <strong>New Spain</strong>.</p>",
-          "content": "<p>As <strong>Governor and Captain-General</strong>, Cortés invited <strong>Catholic missionaries</strong> to convert Mexico’s peoples, starting with twelve Franciscan friars in 1524. Friars tore down Aztec temples, burned sacred painted books, and baptised millions, while teaching Spanish language and European crafts.</p><p>Cortés also pushed exploration far beyond central Mexico into Honduras and coastal <strong>Pacific</strong> ports. Yet royal officials grew uneasy about his growing wealth and power. In <strong>1528</strong>, Spain stripped Cortés of his governorship and placed royal judges in charge of <strong>New Spain</strong>.</p>"
+          "text": "<p>As <strong>Governor and Captain-General</strong>, Cortés invited <strong>Catholic missionaries</strong> to convert Mexico’s peoples, starting with twelve Franciscan friars in <strong>1524</strong>. Friars tore down Aztec temples, burned sacred painted books called <strong>codices</strong>, and baptised millions while teaching Spanish crafts and writing.</p><p>Cortés also pushed exploration southward into <strong>Honduras</strong> and along Pacific ports seeking fresh wealth. Yet royal officials feared he was growing too rich and independent. In <strong>1528</strong>, Spain stripped Cortés of his governorship and sent a royal court of judges, called an <strong>Audiencia</strong>, to rule New Spain directly.</p>",
+          "content": "<p>As <strong>Governor and Captain-General</strong>, Cortés invited <strong>Catholic missionaries</strong> to convert Mexico’s peoples, starting with twelve Franciscan friars in <strong>1524</strong>. Friars tore down Aztec temples, burned sacred painted books called <strong>codices</strong>, and baptised millions while teaching Spanish crafts and writing.</p><p>Cortés also pushed exploration southward into <strong>Honduras</strong> and along Pacific ports seeking fresh wealth. Yet royal officials feared he was growing too rich and independent. In <strong>1528</strong>, Spain stripped Cortés of his governorship and sent a royal court of judges, called an <strong>Audiencia</strong>, to rule New Spain directly.</p>"
         },
         {
           "act": 3,
@@ -6861,10 +8052,10 @@ export default {
           "image_alt": "Indigenous painting from the Codex Kingsborough recording Spanish encomienda tribute abuses",
           "caption": "Indigenous artists documented heavy tribute quotas, whippings, and forced labour demanded under Spanish encomiendas.",
           "paragraphs": [
-            "The consequences of the Spanish invasion for the Aztecs were devastating. Smallpox and new fevers kept sweeping central Mexico, wiping out millions over the next fifty years. Former Aztec nobles lost power unless they adopted Spanish clothes, Catholic names, and royal tribute rules.",
-            "Ordinary families worked harder than ever under Spanish encomiendas, mining silver and farming wheat for outsiders. Yet Aztec culture did not vanish completely. Many people blended Catholic saints with older traditions, kept speaking Nahuatl, and used Spanish courts to fight cruel landlords."
+            "The consequences of the **Spanish invasion** for the **Aztecs** were devastating. Old World diseases, especially **smallpox** and new fevers, swept central Mexico repeatedly, wiping out millions over the next fifty years. Aztec temples lay in rubble, and former nobles lost power unless they adopted Spanish clothes, Catholic names, and royal tribute rules.",
+            "Ordinary families worked harder than ever under **encomiendas**, farming wheat and mining silver for outsiders. Yet Aztec culture did not vanish completely. Many people blended Catholic saints with older traditions, kept speaking **Nahuatl**, and even learned Spanish law to challenge cruel landlords in royal courts."
           ],
-          "text": "<p>The consequences of the Spanish invasion for the <strong>Aztecs</strong> were devastating. <strong>Smallpox</strong> and new fevers kept sweeping central Mexico, wiping out millions over the next fifty years. Former Aztec nobles lost power unless they adopted Spanish clothes, Catholic names, and royal tribute rules.</p><p>Ordinary families worked harder than ever under Spanish <strong>encomiendas</strong>, mining silver and farming wheat for outsiders. Yet Aztec culture did not vanish completely. Many people blended <strong>Catholic saints</strong> with older traditions, kept speaking Nahuatl, and used Spanish courts to fight cruel landlords.</p>",
+          "text": "<p>The consequences of the <strong>Spanish invasion</strong> for the <strong>Aztecs</strong> were devastating. Old World diseases, especially <strong>smallpox</strong> and new fevers, swept central Mexico repeatedly, wiping out millions over the next fifty years. Aztec temples lay in rubble, and former nobles lost power unless they adopted Spanish clothes, Catholic names, and royal tribute rules.</p><p>Ordinary families worked harder than ever under <strong>encomiendas</strong>, farming wheat and mining silver for outsiders. Yet Aztec culture did not vanish completely. Many people blended Catholic saints with older traditions, kept speaking <strong>Nahuatl</strong>, and even learned Spanish law to challenge cruel landlords in royal courts.</p>",
           "concept_widget": {
             "layout": "continuity",
             "placement": "stage",
@@ -6894,9 +8085,9 @@ export default {
             ],
             "continuity_anchor": "Just as before 1521, ordinary Indigenous farmers still carried the heavy tax burden supporting distant rulers.",
             "discussion_prompt": "Did the conquest destroy Aztec identity completely, or did Indigenous people adapt to survive?",
-            "prose_hash": "1d14b666ae05"
+            "prose_hash": "cdc79279c00b"
           },
-          "content": "<p>The consequences of the Spanish invasion for the <strong>Aztecs</strong> were devastating. <strong>Smallpox</strong> and new fevers kept sweeping central Mexico, wiping out millions over the next fifty years. Former Aztec nobles lost power unless they adopted Spanish clothes, Catholic names, and royal tribute rules.</p><p>Ordinary families worked harder than ever under Spanish <strong>encomiendas</strong>, mining silver and farming wheat for outsiders. Yet Aztec culture did not vanish completely. Many people blended <strong>Catholic saints</strong> with older traditions, kept speaking Nahuatl, and used Spanish courts to fight cruel landlords.</p>"
+          "content": "<p>The consequences of the <strong>Spanish invasion</strong> for the <strong>Aztecs</strong> were devastating. Old World diseases, especially <strong>smallpox</strong> and new fevers, swept central Mexico repeatedly, wiping out millions over the next fifty years. Aztec temples lay in rubble, and former nobles lost power unless they adopted Spanish clothes, Catholic names, and royal tribute rules.</p><p>Ordinary families worked harder than ever under <strong>encomiendas</strong>, farming wheat and mining silver for outsiders. Yet Aztec culture did not vanish completely. Many people blended Catholic saints with older traditions, kept speaking <strong>Nahuatl</strong>, and even learned Spanish law to challenge cruel landlords in royal courts.</p>"
         },
         {
           "act": 4,
@@ -6907,11 +8098,11 @@ export default {
           "image_alt": "Stone bell tower ruins of Panama Viejo, Spain’s oldest Pacific settlement founded in 1519",
           "caption": "The stone ruins of Panama Viejo mark the Pacific base founded by Pedrarias Dávila in August 1519.",
           "paragraphs": [
-            "While Cortés marched into Mexico, Governor **Pedrarias Dávila** shifted focus to the narrow land bridge of **Panama**. In **August 1519**, right after executing Balboa, Pedrarias founded **Panama City** on the Pacific coast—the first European town on the American Pacific.",
-            "The site sat close to a swampy yet vital overland trail linking the Pacific port to **Nombre de Dios** on the Caribbean Sea. Using Indigenous and enslaved African labour, Spain paved a narrow mule track across the jungle so treasure could move between both oceans."
+            "Even while Cortés marched into Mexico, Governor **Pedrarias Dávila** shifted Spain’s focus to the narrow land bridge of **Panama**. In **August 1519**, right after executing Balboa, Pedrarias founded **Panama City** on the Pacific coast—the first permanent European town on America’s Pacific shore.",
+            "The site sat close to a swampy yet vital jungle trail called the **Camino Real**, linking Panama City to **Nombre de Dios** on the Caribbean Sea. Using Indigenous and enslaved African labour, Spain paved a narrow mule track across the mountains so goods, soldiers, and treasure could cross smoothly between both oceans."
           ],
-          "text": "<p>While Cortés marched into Mexico, Governor <strong>Pedrarias Dávila</strong> shifted focus to the narrow land bridge of <strong>Panama</strong>. In <strong>August 1519</strong>, right after executing Balboa, Pedrarias founded <strong>Panama City</strong> on the Pacific coast—the first European town on the American Pacific.</p><p>The site sat close to a swampy yet vital overland trail linking the Pacific port to <strong>Nombre de Dios</strong> on the Caribbean Sea. Using Indigenous and enslaved African labour, Spain paved a narrow mule track across the jungle so treasure could move between both oceans.</p>",
-          "content": "<p>While Cortés marched into Mexico, Governor <strong>Pedrarias Dávila</strong> shifted focus to the narrow land bridge of <strong>Panama</strong>. In <strong>August 1519</strong>, right after executing Balboa, Pedrarias founded <strong>Panama City</strong> on the Pacific coast—the first European town on the American Pacific.</p><p>The site sat close to a swampy yet vital overland trail linking the Pacific port to <strong>Nombre de Dios</strong> on the Caribbean Sea. Using Indigenous and enslaved African labour, Spain paved a narrow mule track across the jungle so treasure could move between both oceans.</p>"
+          "text": "<p>Even while Cortés marched into Mexico, Governor <strong>Pedrarias Dávila</strong> shifted Spain’s focus to the narrow land bridge of <strong>Panama</strong>. In <strong>August 1519</strong>, right after executing Balboa, Pedrarias founded <strong>Panama City</strong> on the Pacific coast—the first permanent European town on America’s Pacific shore.</p><p>The site sat close to a swampy yet vital jungle trail called the <strong>Camino Real</strong>, linking Panama City to <strong>Nombre de Dios</strong> on the Caribbean Sea. Using Indigenous and enslaved African labour, Spain paved a narrow mule track across the mountains so goods, soldiers, and treasure could cross smoothly between both oceans.</p>",
+          "content": "<p>Even while Cortés marched into Mexico, Governor <strong>Pedrarias Dávila</strong> shifted Spain’s focus to the narrow land bridge of <strong>Panama</strong>. In <strong>August 1519</strong>, right after executing Balboa, Pedrarias founded <strong>Panama City</strong> on the Pacific coast—the first permanent European town on America’s Pacific shore.</p><p>The site sat close to a swampy yet vital jungle trail called the <strong>Camino Real</strong>, linking Panama City to <strong>Nombre de Dios</strong> on the Caribbean Sea. Using Indigenous and enslaved African labour, Spain paved a narrow mule track across the mountains so goods, soldiers, and treasure could cross smoothly between both oceans.</p>"
         },
         {
           "act": 5,
@@ -6922,11 +8113,11 @@ export default {
           "image_alt": "Codex Osuna illustration showing colonial governance and Indigenous leaders in central New Spain",
           "caption": "By 1528, Spain linked New Spain’s wealth north and Panama’s Pacific docks south toward Peru.",
           "paragraphs": [
-            "The founding and significance of a base at Panama reshaped the entire Americas. First, Panama became the shipyard and launchpad for every southern expedition searching for the golden empire of the Incas in Peru. Without its Pacific docks, Francisco Pizarro could never have built his fleet.",
-            "Second, Panama became the great treasure crossroads of the Spanish Empire. Silver and gold sailed up from Peru to Panama, crossed the narrow jungle by mule train, and loaded onto Spanish galleons bound for Seville. Spain now held the keys to both Mexico and the Pacific, and Peru waited just ahead."
+            "The founding and significance of a **base at Panama** reshaped the entire Spanish Empire. First, Panama became the **shipyard and launchpad** for southern voyages chasing golden rumours of the **Incas** in Peru. Without its Pacific docks, **Francisco Pizarro** could never have built ships, repaired sails, or recruited horses.",
+            "Second, Panama became the great **treasure crossroads** of the Americas. Silver and gold sailed up from Peru to **Panama City**, crossed the jungle mule trail to Nombre de Dios, and loaded onto armed Spanish **galleons** bound for **Seville**. Spain now held the keys to both Mexico and the Pacific—and Peru waited south."
           ],
-          "text": "<p>The founding and significance of a base at <strong>Panama</strong> reshaped the entire Americas. First, Panama became the shipyard and launchpad for every southern expedition searching for the golden empire of the <strong>Incas</strong> in Peru. Without its Pacific docks, <strong>Francisco Pizarro</strong> could never have built his fleet.</p><p>Second, Panama became the great <strong>treasure crossroads</strong> of the Spanish Empire. Silver and gold sailed up from Peru to Panama, crossed the narrow jungle by mule train, and loaded onto Spanish galleons bound for Seville. Spain now held the keys to both Mexico and the Pacific, and Peru waited just ahead.</p>",
-          "content": "<p>The founding and significance of a base at <strong>Panama</strong> reshaped the entire Americas. First, Panama became the shipyard and launchpad for every southern expedition searching for the golden empire of the <strong>Incas</strong> in Peru. Without its Pacific docks, <strong>Francisco Pizarro</strong> could never have built his fleet.</p><p>Second, Panama became the great <strong>treasure crossroads</strong> of the Spanish Empire. Silver and gold sailed up from Peru to Panama, crossed the narrow jungle by mule train, and loaded onto Spanish galleons bound for Seville. Spain now held the keys to both Mexico and the Pacific, and Peru waited just ahead.</p>"
+          "text": "<p>The founding and significance of a <strong>base at Panama</strong> reshaped the entire Spanish Empire. First, Panama became the <strong>shipyard and launchpad</strong> for southern voyages chasing golden rumours of the <strong>Incas</strong> in Peru. Without its Pacific docks, <strong>Francisco Pizarro</strong> could never have built ships, repaired sails, or recruited horses.</p><p>Second, Panama became the great <strong>treasure crossroads</strong> of the Americas. Silver and gold sailed up from Peru to <strong>Panama City</strong>, crossed the jungle mule trail to Nombre de Dios, and loaded onto armed Spanish <strong>galleons</strong> bound for <strong>Seville</strong>. Spain now held the keys to both Mexico and the Pacific—and Peru waited south.</p>",
+          "content": "<p>The founding and significance of a <strong>base at Panama</strong> reshaped the entire Spanish Empire. First, Panama became the <strong>shipyard and launchpad</strong> for southern voyages chasing golden rumours of the <strong>Incas</strong> in Peru. Without its Pacific docks, <strong>Francisco Pizarro</strong> could never have built ships, repaired sails, or recruited horses.</p><p>Second, Panama became the great <strong>treasure crossroads</strong> of the Americas. Silver and gold sailed up from Peru to <strong>Panama City</strong>, crossed the jungle mule trail to Nombre de Dios, and loaded onto armed Spanish <strong>galleons</strong> bound for <strong>Seville</strong>. Spain now held the keys to both Mexico and the Pacific—and Peru waited south.</p>"
         }
       ],
       "workbook_stages": [
@@ -6943,9 +8134,9 @@ export default {
             "Mexico City"
           ],
           "dates": "1522–28",
-          "heading": "Cortés as Governor of New Spain (1523–28)",
-          "model_sentence": "Amazed by the treasure sent home, King Charles I forgave Cortés for sailing illegally from Cuba. He named him Governor and Captain-General of New Spain from 1523 to 1528.",
-          "prose_hash": "a18bf22779"
+          "heading": "How did Cortés rebuild and govern New Spain from 1523 to 1528?",
+          "model_sentence": "Amazed by the gold sent home, King Charles I forgave Cortés for sailing illegally from Cuba. He named him Governor and Captain-General of New Spain from 1523 to 1528.",
+          "prose_hash": "5421ce7dc4"
         },
         {
           "step": 2,
@@ -6960,9 +8151,9 @@ export default {
             "1528"
           ],
           "dates": "1524–28",
-          "heading": "Replacing Aztec Gods and Expanding Control",
-          "model_sentence": "As Governor and Captain-General, Cortés invited Catholic missionaries to convert Mexico’s peoples, starting with twelve Franciscan friars in 1524. Friars tore down Aztec temples, burned sacred painted books, and baptised millions, while teaching Spanish language and European crafts.",
-          "prose_hash": "1ef52fa246"
+          "heading": "Why did Spain replace Cortés as governor of New Spain in 1528?",
+          "model_sentence": "As Governor and Captain-General, Cortés invited Catholic missionaries to convert Mexico’s peoples, starting with twelve Franciscan friars in 1524. Friars tore down Aztec temples, burned sacred painted books called codices, and baptised millions while teaching Spanish crafts and writing.",
+          "prose_hash": "2a4bd9ee1e"
         },
         {
           "step": 3,
@@ -6977,9 +8168,9 @@ export default {
             "Nahuatl"
           ],
           "dates": "1521–28",
-          "heading": "Consequences of the Spanish Invasion for the Aztecs",
-          "model_sentence": "The consequences of the Spanish invasion for the Aztecs were devastating. Smallpox and new fevers kept sweeping central Mexico, wiping out millions over the next fifty years.",
-          "prose_hash": "1d14b666ae"
+          "heading": "What were the main consequences of Spanish rule for the Aztecs?",
+          "model_sentence": "The consequences of the Spanish invasion for the Aztecs were devastating. Old World diseases, especially smallpox and new fevers, swept central Mexico repeatedly, wiping out millions over the next fifty years.",
+          "prose_hash": "cdc79279c0"
         },
         {
           "step": 4,
@@ -6994,9 +8185,9 @@ export default {
             "Nombre de Dios"
           ],
           "dates": "1519",
-          "heading": "Founding of the Spanish Base at Panama (1519)",
-          "model_sentence": "While Cortés marched into Mexico, Governor Pedrarias Dávila shifted focus to the narrow land bridge of Panama. In August 1519, right after executing Balboa, Pedrarias founded Panama City on the Pacific coast—the first European town on the American Pacific.",
-          "prose_hash": "1c102e10b6"
+          "heading": "Why did Pedrarias build a trail linking Panama to Nombre de Dios?",
+          "model_sentence": "Even while Cortés marched into Mexico, Governor Pedrarias Dávila shifted Spain’s focus to the narrow land bridge of Panama. In August 1519, right after executing Balboa, Pedrarias founded Panama City on the Pacific coast—the first permanent European town on America’s Pacific shore.",
+          "prose_hash": "ec20a247c2"
         },
         {
           "step": 5,
@@ -7011,9 +8202,9 @@ export default {
             "treasure crossroads"
           ],
           "dates": "1519–28",
-          "heading": "Why Panama Was Vital to Spain’s Empire",
-          "model_sentence": "The founding and significance of a base at Panama reshaped the entire Americas. First, Panama became the shipyard and launchpad for every southern expedition searching for the golden empire of the Incas in Peru.",
-          "prose_hash": "0b7a88f6d4"
+          "heading": "Why was Spain’s base at Panama so significant for the wider empire?",
+          "model_sentence": "The founding and significance of a base at Panama reshaped the entire Spanish Empire. First, Panama became the shipyard and launchpad for southern voyages chasing golden rumours of the Incas in Peru.",
+          "prose_hash": "817346eec7"
         }
       ],
       "causal_domino_spine": {
@@ -7031,7 +8222,7 @@ export default {
             "connective": "Missionaries soon reshaped belief while kings watched Cortés closely...",
             "exam_link": "Q3 Importance: Turned conquest into permanent royal settlement.",
             "question": "How did Cortés rebuild and govern New Spain from 1523 to 1528?",
-            "prose_hash": "a18bf22779"
+            "prose_hash": "5421ce7dc4"
           },
           {
             "step": 2,
@@ -7045,7 +8236,7 @@ export default {
             "connective": "Under that new order, Aztec lives changed dramatically...",
             "exam_link": "Q1 Consequence: Repeated Columbus’s pattern of royal takeover.",
             "question": "Why did Spain replace Cortés as governor of New Spain in 1528?",
-            "prose_hash": "1ef52fa246"
+            "prose_hash": "2a4bd9ee1e"
           },
           {
             "step": 3,
@@ -7059,7 +8250,7 @@ export default {
             "connective": "Far to the south, another port unlocked Spain’s next huge prize...",
             "exam_link": "Q1 Consequence: Tracks social, religious, and economic fallout.",
             "question": "What were the main consequences of Spanish rule for the Aztecs?",
-            "prose_hash": "1d14b666ae"
+            "prose_hash": "cdc79279c0"
           },
           {
             "step": 4,
@@ -7073,7 +8264,7 @@ export default {
             "connective": "Soon ships built in Panama pointed straight south to Peru...",
             "exam_link": "Q3 Importance: Solved the transport barrier between two oceans.",
             "question": "Why did Pedrarias build a trail linking Panama to Nombre de Dios?",
-            "prose_hash": "1c102e10b6"
+            "prose_hash": "ec20a247c2"
           },
           {
             "step": 5,
@@ -7087,13 +8278,13 @@ export default {
             "connective": "Next, Spanish sailors made first contact with the mighty Incas...",
             "exam_link": "Bridge to KT 3.1: Launches Pizarro’s expeditions to Peru.",
             "question": "Why was Spain’s base at Panama so significant for the wider empire?",
-            "prose_hash": "0b7a88f6d4"
+            "prose_hash": "817346eec7"
           }
         ]
       },
       "sources": [
         {
-          "id": "snw_l8_src_a",
+          "id": "snw_l9_src_a",
           "letter": "A",
           "title": "Indigenous Nahua Petition in Codex Osuna (1565)",
           "text": "“Our townsmen worked on the royal churches and hauled heavy beams to Mexico City without receiving the maize or coins promised. We ask the Viceroy to enforce justice as written in the King’s law.”",
@@ -7108,7 +8299,7 @@ export default {
           "source_context": "A superb counterbalance showing Indigenous peoples navigating new colonial courts. Class Discussion: Why does Source A show Aztec culture did not simply vanish?"
         },
         {
-          "id": "snw_l8_src_b",
+          "id": "snw_l9_src_b",
           "letter": "B",
           "title": "Franciscan Friar Toribio Motolinía on Tenochtitlan’s Ruins (1541)",
           "text": "“Stone from the fallen temples of the idols was broken up to raise the great Christian church. Thousands carried timber and lime from distant hills so the new city looked wholly Spanish.”",
@@ -7123,7 +8314,7 @@ export default {
           "source_context": "Notice Motolinía celebrates conversion while hinting at the brutal labour required. Class Discussion: What message did replacing temples send to surviving Aztecs?"
         },
         {
-          "id": "snw_l8_src_c",
+          "id": "snw_l9_src_c",
           "letter": "C",
           "title": "Cortés’s Ordinance for New Spain Settlers (1524)",
           "text": "“Every holder of an encomienda shall keep horses, lances, and swords ready for war, plant vines and European wheat within eighteen months, and ensure Indigenous children attend Christian teaching.”",
@@ -7138,7 +8329,7 @@ export default {
           "source_context": "Like Columbus before him, Cortés soon lost royal trust because he grew too powerful. Class Discussion: Why did King Charles I still remove Cortés in 1528?"
         },
         {
-          "id": "snw_l8_src_d",
+          "id": "snw_l9_src_d",
           "letter": "D",
           "title": "Royal Report on Panama City & Nombre de Dios (1520s)",
           "text": "“Panama sits well for building ships on the South Sea, yet the air is humid and fevers kill many newcomers. Still, every ounce of gold from the southern coasts passes by mule to Nombre de Dios for Seville.”",
@@ -7153,7 +8344,7 @@ export default {
           "source_context": "Disease killed Spanish sailors and enslaved workers alike along the Panama trail. Class Discussion: Why didn’t Spain move its Pacific base somewhere cooler?"
         },
         {
-          "id": "snw_l8_src_e",
+          "id": "snw_l9_src_e",
           "letter": "E",
           "title": "Codex Kingsborough Tribute Record (c1555)",
           "text": "“Painted glyphs record villagers forced to weave fine cotton blankets, haul water, and pay gold dust to Spanish masters far heavier than ancient tribute quotas, showing beatings when families fell short.”",
@@ -7206,28 +8397,70 @@ export default {
           "pronunciation": "en-kom-ee-EN-dah"
         }
       ],
-      "vocab_cloze_text": "As [Governor and Captain-General] of [New Spain], Cortés raised [Mexico City] over Tenochtitlan’s ruins and awarded [encomienda] villages to loyal soldiers. Far south, the Pacific base at [Panama] linked by mule track to [Nombre de Dios] to launch expeditions toward Peru.",
+      "vocab_cloze_text": "As [Governor and Captain-General] of [New Spain], Cortés raised [Mexico City] over Tenochtitlan’s ruins and awarded [Encomienda] villages to loyal soldiers. Far south, the Pacific base at [Panama] linked by mule track to [Nombre de Dios] to launch expeditions toward Peru.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "What happened during La Noche Triste on 30 June 1520?",
-            "answer": "Over 600 Spaniards died fleeing Tenochtitlan",
-            "explanation": "Alvarado’s massacre triggered a huge Aztec counter-attack."
+            "question": "Who sailed from Cuba with 900 men in 1520 to arrest Cortés?",
+            "answer": "Pánfilo de Narváez",
+            "explanation": "Governor Velázquez sent Narváez to punish Cortés for sailing illegally."
           },
           {
             "stage": 2,
-            "question": "Who was the final Aztec emperor who surrendered in August 1521?",
-            "answer": "Cuauhtémoc",
-            "explanation": "Captured by a Spanish brigantine after 75 days of siege."
+            "question": "What sparked the Aztec uprising inside Tenochtitlan in May 1520?",
+            "answer": "Alvarado’s slaughter of unarmed nobles at Toxcatl",
+            "explanation": "Attacking sacred festival dancers united the whole city against Spain."
+          },
+          {
+            "stage": 2,
+            "question": "What is meant by La Noche Triste (30 June 1520)?",
+            "answer": "The Night of Sorrows when Spaniards were driven out",
+            "explanation": "Over 600 Spaniards and thousands of allies died on the broken causeways."
           },
           {
             "stage": 3,
-            "question": "Which Spanish explorer crossed Panama to sight the Pacific in 1513?",
-            "answer": "Vasco Núñez de Balboa",
-            "explanation": "His rival Pedrarias later founded Panama City in 1519."
+            "question": "Roughly what share of Tenochtitlan’s population died of smallpox in 1520?",
+            "answer": "Around 40 per cent",
+            "explanation": "It shattered fighting strength, food prep, and leadership."
+          },
+          {
+            "stage": 4,
+            "question": "What were the thirteen brigantines Cortés used in 1521?",
+            "answer": "Gunboats carried in pieces over the mountains",
+            "explanation": "Rebuilt on Lake Texcoco, they beat Aztec canoes and cut off food."
+          },
+          {
+            "stage": 4,
+            "question": "Roughly how many Indigenous allies marched with Cortés in 1521?",
+            "answer": "Over 50,000 allies",
+            "explanation": "Tlaxcala and angry subject towns supplied the bulk of the army."
+          },
+          {
+            "stage": 5,
+            "question": "Who was the final Aztec emperor defending Tenochtitlan in 1521?",
+            "answer": "Cuauhtémoc",
+            "explanation": "Keep Cuauhtémoc (Aztec) strictly separate from Manco Inca (Peru)."
+          },
+          {
+            "stage": 5,
+            "question": "When did Tenochtitlan finally surrender to Cortés?",
+            "answer": "13 August 1521",
+            "explanation": "The seventy-five-day siege ended when Cuauhtémoc was caught by canoe."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Cortés seize Emperor Montezuma as a hostage in November 1519?",
+            "answer": "To control the city indirectly and prevent attacks",
+            "explanation": "Holding the emperor kept Aztec armies from attacking 500 Spaniards."
+          },
+          {
+            "stage": 3,
+            "question": "How did smallpox first enter central Mexico in 1520?",
+            "answer": "An enslaved African travelling with Narváez",
+            "explanation": "An infected enslaved man on Narváez’s fleet sparked the outbreak."
           }
         ]
       },
@@ -7515,7 +8748,7 @@ export default {
       ],
       "exam_practice": {
         "type": "consequence_and_extended",
-        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.4)",
+        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 2.5)",
         "tariff": "4 marks Consequence + 8 marks Importance",
         "questions": [
           {
@@ -7639,11 +8872,11 @@ export default {
         "side_b": "Replace Him (Royal Judges)"
       },
       "visual_story_sheet": {
-        "num": "08",
-        "slug": "snw_l08_visual_story_sheet",
-        "ktBadge": "Key Topic 2.4 • Lesson 8",
+        "num": "09",
+        "slug": "snw_l09_visual_story_sheet",
+        "ktBadge": "Key Topic 2.5 • Lesson 9",
         "datesBadge": "1519 – 1528",
-        "topicLabel": "Key Topic 2.4: New Spain, Aztec Aftermath & Panama",
+        "topicLabel": "Key Topic 2.5: New Spain, Aztec Aftermath & Panama",
         "title": "How Did Spain Turn Conquest Into Lasting Empire?",
         "spokenTitle": "How did Spain turn conquest into lasting empire?",
         "thumbUrl": "/images/spain_new_world/l08_banner_new_spain_mexico.jpg",
@@ -7705,7 +8938,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Bridge to KT3",
             "date": "1528",
-            "img": "/images/spain_new_world/l08_p3_panama_viejo_ruins.jpg",
+            "img": "/images/spain_new_world/portrait_cortes.jpg",
             "stat": "South to Incas",
             "html": "New Spain grew north while Panama prepared the leap to the Incas.",
             "spoken": "New Spain grew in the north while Panama launched the leap toward the Inca Empire."
@@ -7716,7 +8949,7 @@ export default {
       "unitId": "spain_new_world"
     },
     {
-      "id": "lesson_9",
+      "id": "lesson_10",
       "slug": "incas-1528-civil-war-pizarro-1530",
       "alias_ids": [
         "kt3_1",
@@ -7796,10 +9029,10 @@ export default {
           "image_alt": "Colonial portrait depicting Inca prince Huascar, rival of Atahuallpa in the Inca civil war",
           "caption": "Huascar ruled southern Cuzco while his half-brother Atahuallpa commanded northern Quito—splitting the empire in two.",
           "paragraphs": [
-            "Two rival half-brothers fought a fierce **war between Atahuallpa and Huascar** for the throne. **Huascar** held the old capital Cuzco in the south, while **Atahuallpa** commanded veteran armies in northern Quito. Cities burned, families turned on each other, and tens of thousands of soldiers died.",
-            "By **1532**, **Atahuallpa’s** generals finally defeated and captured Huascar. Yet victory left the Inca Empire exhausted, deeply divided, and full of bitter conquered peoples ready to welcome outsiders against Atahuallpa."
+            "Two rival half-brothers fought a fierce **war between Atahuallpa and Huascar** for the Inca throne. **Huascar** held the ancient southern capital **Cuzco**, supported by traditional nobles. Atahuallpa commanded veteran battle-hardened armies in northern **Quito** left behind by his late father.",
+            "For nearly three years, Inca cities burned, families turned against each other, and tens of thousands of soldiers died. By **1532**, **Atahuallpa’s** generals finally defeated and captured Huascar. Yet victory left the **Inca Empire** exhausted, deeply divided, and packed with bitter conquered groups ready to welcome Spanish outsiders against Atahuallpa."
           ],
-          "text": "<p>Two rival half-brothers fought a fierce <strong>war between Atahuallpa and Huascar</strong> for the throne. <strong>Huascar</strong> held the old capital Cuzco in the south, while <strong>Atahuallpa</strong> commanded veteran armies in northern Quito. Cities burned, families turned on each other, and tens of thousands of soldiers died.</p><p>By <strong>1532</strong>, <strong>Atahuallpa’s</strong> generals finally defeated and captured Huascar. Yet victory left the Inca Empire exhausted, deeply divided, and full of bitter conquered peoples ready to welcome outsiders against Atahuallpa.</p>",
+          "text": "<p>Two rival half-brothers fought a fierce <strong>war between Atahuallpa and Huascar</strong> for the Inca throne. <strong>Huascar</strong> held the ancient southern capital <strong>Cuzco</strong>, supported by traditional nobles. Atahuallpa commanded veteran battle-hardened armies in northern <strong>Quito</strong> left behind by his late father.</p><p>For nearly three years, Inca cities burned, families turned against each other, and tens of thousands of soldiers died. By <strong>1532</strong>, <strong>Atahuallpa’s</strong> generals finally defeated and captured Huascar. Yet victory left the <strong>Inca Empire</strong> exhausted, deeply divided, and packed with bitter conquered groups ready to welcome Spanish outsiders against Atahuallpa.</p>",
           "concept_widget": {
             "layout": "clash",
             "placement": "stage",
@@ -7828,9 +9061,9 @@ export default {
             ],
             "outcome": "Pizarro arrived at the exact moment a brutal civil war had split Inca armies and created angry local enemies.",
             "discussion_prompt": "Did smallpox weaken the Incas more than the civil war between Atahuallpa and Huascar?",
-            "prose_hash": "04627d73171f"
+            "prose_hash": "47888df0d5cb"
           },
-          "content": "<p>Two rival half-brothers fought a fierce <strong>war between Atahuallpa and Huascar</strong> for the throne. <strong>Huascar</strong> held the old capital Cuzco in the south, while <strong>Atahuallpa</strong> commanded veteran armies in northern Quito. Cities burned, families turned on each other, and tens of thousands of soldiers died.</p><p>By <strong>1532</strong>, <strong>Atahuallpa’s</strong> generals finally defeated and captured Huascar. Yet victory left the Inca Empire exhausted, deeply divided, and full of bitter conquered peoples ready to welcome outsiders against Atahuallpa.</p>"
+          "content": "<p>Two rival half-brothers fought a fierce <strong>war between Atahuallpa and Huascar</strong> for the Inca throne. <strong>Huascar</strong> held the ancient southern capital <strong>Cuzco</strong>, supported by traditional nobles. Atahuallpa commanded veteran battle-hardened armies in northern <strong>Quito</strong> left behind by his late father.</p><p>For nearly three years, Inca cities burned, families turned against each other, and tens of thousands of soldiers died. By <strong>1532</strong>, <strong>Atahuallpa’s</strong> generals finally defeated and captured Huascar. Yet victory left the <strong>Inca Empire</strong> exhausted, deeply divided, and packed with bitter conquered groups ready to welcome Spanish outsiders against Atahuallpa.</p>"
         },
         {
           "act": 5,
@@ -7862,7 +9095,7 @@ export default {
             "quipu"
           ],
           "dates": "c1490–1527",
-          "heading": "The Mighty Inca Empire in the Andes",
+          "heading": "How did the Incas govern ten million people without wheels or books?",
           "model_sentence": "Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro faced the Incas in Peru. Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from its stone capital at Cuzco.",
           "prose_hash": "bbd0db7d98"
         },
@@ -7879,7 +9112,7 @@ export default {
             "Francisco Pizarro"
           ],
           "dates": "1524–28",
-          "heading": "First Contact with the Incas (1528)",
+          "heading": "What did Pizarro discover at Tumbes during first contact in 1528?",
           "model_sentence": "Sailing from Panama in 1524 and 1526, Francisco Pizarro struggled through swamps, hunger, and storms. When ordered back to Panama in 1527, legend says he drew a line in the sand on Isla del Gallo—only thirteen men stepped across to keep sailing south.",
           "prose_hash": "c1414217f7"
         },
@@ -7896,7 +9129,7 @@ export default {
             "heir"
           ],
           "dates": "c1527–28",
-          "heading": "Smallpox and the Death of Huayna Capac",
+          "heading": "Why did the death of Huayna Capac destabilise the Inca Empire?",
           "model_sentence": "Even before Pizarro marched inland, Old World germs raced ahead of Spanish boots. Around 1527, smallpox swept southward down Inca roads from Central America.",
           "prose_hash": "f2c9e234cd"
         },
@@ -7913,9 +9146,9 @@ export default {
             "civil war"
           ],
           "dates": "c1529–32",
-          "heading": "Civil War: Atahuallpa vs Huascar",
-          "model_sentence": "Two rival half-brothers fought a fierce war between Atahuallpa and Huascar for the throne. Huascar held the old capital Cuzco in the south, while Atahuallpa commanded veteran armies in northern Quito.",
-          "prose_hash": "04627d7317"
+          "heading": "How did the war between Atahuallpa and Huascar weaken the Incas?",
+          "model_sentence": "Two rival half-brothers fought a fierce war between Atahuallpa and Huascar for the Inca throne. Huascar held the ancient southern capital Cuzco, supported by traditional nobles.",
+          "prose_hash": "47888df0d5"
         },
         {
           "step": 5,
@@ -7930,7 +9163,7 @@ export default {
             "Cajamarca"
           ],
           "dates": "1530–32",
-          "heading": "The Voyage of Pizarro (1530)",
+          "heading": "What did Pizarro bring when he sailed south in 1530?",
           "model_sentence": "In Spain, Queen Isabella’s daughter backed Pizarro with the Capitulation of Toledo (1529), naming him governor of Peru. Returning to Panama, Pizarro launched the voyage of Pizarro (1530) southward with just 168 Spanish soldiers, 62 horses, and his ambitious brothers.",
           "prose_hash": "ec7c0b0fa9"
         }
@@ -7992,7 +9225,7 @@ export default {
             "connective": "At that exact weak moment, 168 Spaniards marched up the road...",
             "exam_link": "Q3 Importance: Civil war handed Pizarro local enemies as allies.",
             "question": "How did the war between Atahuallpa and Huascar weaken the Incas?",
-            "prose_hash": "04627d7317"
+            "prose_hash": "47888df0d5"
           },
           {
             "step": 5,
@@ -8012,7 +9245,7 @@ export default {
       },
       "sources": [
         {
-          "id": "snw_l9_src_a",
+          "id": "snw_l10_src_a",
           "letter": "A",
           "title": "Guaman Poma de Ayala on Inca Justice and Order (c1615)",
           "text": "“Before the Christians came, there were no thieves, no lazy men, and no starving beggars across the four quarters of the Inca realm. Every storehouse stayed full of maize and dried potatoes for hard winters.”",
@@ -8027,7 +9260,7 @@ export default {
           "source_context": "Keep in mind Guaman Poma romanticised the past to argue for fairer Spanish governance. Class Discussion: Does nostalgia make Source A useless, or still valuable?"
         },
         {
-          "id": "snw_l9_src_b",
+          "id": "snw_l10_src_b",
           "letter": "B",
           "title": "Ruiz & Pizarro’s Discovery of the Inca Raft at Sea (1526–28)",
           "text": "“They sighted a balsa raft with cotton sails carrying twenty people, laden with fine wool cloaks dyed scarlet and blue, silver mirrors, and golden crowns—more wealth than any ship seen since leaving Spain.”",
@@ -8042,7 +9275,7 @@ export default {
           "source_context": "Many people forget the Incas traded along the Pacific coast in large ocean rafts. Class Discussion: Why was finding Tumbes so different from early Caribbean islands?"
         },
         {
-          "id": "snw_l9_src_c",
+          "id": "snw_l10_src_c",
           "letter": "C",
           "title": "Pedro Cieza de León on the Death of Huayna Capac (1553)",
           "text": "“A terrible pestilence of smallpox swept across the land… The great Lord Huayna Capac was struck down suddenly, and as he died, his captains argued bitterly over which son should wear the royal fringe.”",
@@ -8057,7 +9290,7 @@ export default {
           "source_context": "Disease killed the ruler before a single Spanish soldier entered the highlands. Class Discussion: Could Pizarro have conquered Peru if Huayna Capac had lived?"
         },
         {
-          "id": "snw_l9_src_d",
+          "id": "snw_l10_src_d",
           "letter": "D",
           "title": "Capitulation of Toledo (26 July 1529)",
           "text": "“We grant to you, Francisco Pizarro, the right to discover and govern the province of Peru for life… while your partner Diego de Almagro shall command the fortress of Tumbes with a smaller salary.”",
@@ -8072,7 +9305,7 @@ export default {
           "source_context": "A neat parallel to Columbus’s Santa Fe contract—ambition and unequal rewards bred conflict. Class Discussion: Was Pizarro unfair to his partner Almagro?"
         },
         {
-          "id": "snw_l9_src_e",
+          "id": "snw_l10_src_e",
           "letter": "E",
           "title": "Andean Testimony on the Civil War (c1570)",
           "text": "“When Atahuallpa’s captains entered Cuzco, they killed the supporters of Huascar without mercy and burned the mummy of Tupac Inca. Many Andean lords cursed Atahuallpa and prayed for revenge.”",
@@ -8125,28 +9358,70 @@ export default {
           "pronunciation": "WAHS-kar"
         }
       ],
-      "vocab_cloze_text": "From Cuzco, the [Incas] ran roads and tracked taxes on knotted [quipu] cords. After the sudden death of [Huayna Capac], civil war raged between [Atahuallpa] and [Huascar]. Seeing a divided Peru, [Francisco Pizarro] sailed south from Panama in 1530.",
+      "vocab_cloze_text": "From Cuzco, the [Incas] ran roads and tracked taxes on knotted [Quipu] cords. After the sudden death of [Huayna Capac], civil war raged between [Atahuallpa] and [Huascar]. Seeing a divided Peru, [Francisco Pizarro] sailed south from Panama in 1530.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which Spanish Pacific port founded in 1519 launched expeditions south to Peru?",
-            "answer": "Panama City",
-            "explanation": "Pedrarias Dávila founded Panama City on the Pacific shore."
+            "question": "What title did King Charles I give Cortés in 1522?",
+            "answer": "Governor and Captain-General of New Spain",
+            "explanation": "Victory and treasure earned Cortés a royal pardon."
+          },
+          {
+            "stage": 1,
+            "question": "Where did Cortés build the new capital Mexico City?",
+            "answer": "Directly on the ruins of Tenochtitlan",
+            "explanation": "Reusing Tenochtitlan’s site proved Spanish dominance."
           },
           {
             "stage": 2,
-            "question": "What title did King Charles I grant Cortés in New Spain (1523–28)?",
-            "answer": "Governor and Captain-General",
-            "explanation": "He was later replaced by royal judges in 1528."
+            "question": "Which missionary group sent twelve friars to New Spain in 1524?",
+            "answer": "Franciscans",
+            "explanation": "They demolished Aztec temples and baptized millions."
           },
           {
             "stage": 3,
-            "question": "Which empire did Cortés defeat in Mexico (never mix up with the Incas!)?",
-            "answer": "The Aztec Empire",
-            "explanation": "Cortés = Aztecs = Mexico; Pizarro = Incas = Peru."
+            "question": "Which disease continued killing millions across central Mexico after 1521?",
+            "answer": "Smallpox and Old World fevers",
+            "explanation": "Indigenous peoples had zero inherited immunity."
+          },
+          {
+            "stage": 4,
+            "question": "Who founded Panama City on the Pacific coast in August 1519?",
+            "answer": "Pedrarias Dávila",
+            "explanation": "He founded Panama shortly after executing Balboa."
+          },
+          {
+            "stage": 4,
+            "question": "Which Caribbean port connected directly to Panama City by jungle mule trail?",
+            "answer": "Nombre de Dios",
+            "explanation": "Treasure crossed the isthmus from Panama to Nombre de Dios."
+          },
+          {
+            "stage": 2,
+            "question": "Why did the Spanish Crown remove Cortés as governor in 1528?",
+            "answer": "Uneasy about his growing wealth and power",
+            "explanation": "Just like Columbus, Cortés was replaced by crown officials."
+          },
+          {
+            "stage": 3,
+            "question": "How did many Aztec families preserve parts of their identity after 1521?",
+            "answer": "They kept speaking Nahuatl and blended traditions",
+            "explanation": "Culture survived through language, crafts, and legal petitions."
+          },
+          {
+            "stage": 5,
+            "question": "Why was Panama vital for conquering the Inca Empire in Peru?",
+            "answer": "It was the shipyard and launchpad for Pizarro’s fleet",
+            "explanation": "Pizarro launched all his southern voyages directly from Panama."
+          },
+          {
+            "stage": 5,
+            "question": "What role did Panama play for Spanish silver and gold after 1532?",
+            "answer": "Silver and gold crossed by mule train for Seville",
+            "explanation": "Mule trains carried treasure to ships bound for Seville."
           }
         ]
       },
@@ -8558,9 +9833,9 @@ export default {
         "side_b": "Meet at Cajamarca"
       },
       "visual_story_sheet": {
-        "num": "09",
-        "slug": "snw_l09_visual_story_sheet",
-        "ktBadge": "Key Topic 3.1 • Lesson 9",
+        "num": "10",
+        "slug": "snw_l10_visual_story_sheet",
+        "ktBadge": "Key Topic 3.1 • Lesson 10",
         "datesBadge": "1528 – 1532",
         "topicLabel": "Key Topic 3.1: Incas, Civil War & Pizarro (1530)",
         "title": "Why Was the Inca Empire Vulnerable in 1532?",
@@ -8624,7 +9899,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Exam Rule",
             "date": "1532",
-            "img": "/images/spain_new_world/l09_p1_inca_cuzco_guaman.jpg",
+            "img": "/images/spain_new_world/portrait_pizarro.jpg",
             "stat": "Remember: Peru",
             "html": "Pizarro = Incas = Peru. Disease and civil war opened the gates.",
             "spoken": "Remember: Pizarro fought the Incas in Peru after smallpox and civil war weakened them."
@@ -8635,7 +9910,7 @@ export default {
       "unitId": "spain_new_world"
     },
     {
-      "id": "lesson_10",
+      "id": "lesson_11",
       "slug": "cajamarca-inca-revolt-siege-of-cuzco",
       "alias_ids": [
         "kt3_2",
@@ -8670,11 +9945,11 @@ export default {
           "image_alt": "Historical painting depicting Pizarro’s ambush and capture of Atahuallpa at Cajamarca in 1532",
           "caption": "Atahuallpa entered Cajamarca expecting a diplomatic meeting, only to face hidden cavalry and cannon fire.",
           "paragraphs": [
-            "The **Battle of Cajamarca** was a trap, not a fair battle. Pizarro hid his 168 men, horses, and small cannons inside stone buildings around the town square. Confident after beating Huascar, **Atahuallpa** entered with around 6,000 mostly unarmed followers wearing ceremonial robes.",
-            "Spanish friar Vicente de Valverde stepped forward holding a Bible, demanding Atahuallpa obey Spain’s king and Christ. When Atahuallpa dropped the book, Pizarro shouted the signal. Cannons thundered, horses charged, and steel swords struck panicked crowds. Not one Spaniard died, while thousands of Incas perished—and Pizarro seized **Atahuallpa** alive."
+            "The **Battle of Cajamarca** on **16 November 1532** was a trap, not a fair battle. Pizarro hid his **168 men**, horses, and small cannons inside stone buildings around the town square. Confident after beating Huascar, **Atahuallpa** entered with roughly 6,000 mostly unarmed followers wearing ceremonial robes and gold crowns.",
+            "Spanish friar **Vicente de Valverde** stepped forward reading the **Requerimiento** and holding a Bible, demanding Atahuallpa obey Spain’s king and Christ. When Atahuallpa dropped the book, Pizarro shouted the signal. Cannons thundered, horses charged, and steel swords struck panicked crowds. Not one Spaniard died, thousands of Incas fell—and Pizarro seized **Atahuallpa** alive."
           ],
-          "text": "<p>The <strong>Battle of Cajamarca</strong> was a trap, not a fair battle. Pizarro hid his 168 men, horses, and small cannons inside stone buildings around the town square. Confident after beating Huascar, <strong>Atahuallpa</strong> entered with around 6,000 mostly unarmed followers wearing ceremonial robes.</p><p>Spanish friar Vicente de Valverde stepped forward holding a Bible, demanding Atahuallpa obey Spain’s king and Christ. When Atahuallpa dropped the book, Pizarro shouted the signal. Cannons thundered, horses charged, and steel swords struck panicked crowds. Not one Spaniard died, while thousands of Incas perished—and Pizarro seized <strong>Atahuallpa</strong> alive.</p>",
-          "content": "<p>The <strong>Battle of Cajamarca</strong> was a trap, not a fair battle. Pizarro hid his 168 men, horses, and small cannons inside stone buildings around the town square. Confident after beating Huascar, <strong>Atahuallpa</strong> entered with around 6,000 mostly unarmed followers wearing ceremonial robes.</p><p>Spanish friar Vicente de Valverde stepped forward holding a Bible, demanding Atahuallpa obey Spain’s king and Christ. When Atahuallpa dropped the book, Pizarro shouted the signal. Cannons thundered, horses charged, and steel swords struck panicked crowds. Not one Spaniard died, while thousands of Incas perished—and Pizarro seized <strong>Atahuallpa</strong> alive.</p>"
+          "text": "<p>The <strong>Battle of Cajamarca</strong> on <strong>16 November 1532</strong> was a trap, not a fair battle. Pizarro hid his <strong>168 men</strong>, horses, and small cannons inside stone buildings around the town square. Confident after beating Huascar, <strong>Atahuallpa</strong> entered with roughly 6,000 mostly unarmed followers wearing ceremonial robes and gold crowns.</p><p>Spanish friar <strong>Vicente de Valverde</strong> stepped forward reading the <strong>Requerimiento</strong> and holding a Bible, demanding Atahuallpa obey Spain’s king and Christ. When Atahuallpa dropped the book, Pizarro shouted the signal. Cannons thundered, horses charged, and steel swords struck panicked crowds. Not one Spaniard died, thousands of Incas fell—and Pizarro seized <strong>Atahuallpa</strong> alive.</p>",
+          "content": "<p>The <strong>Battle of Cajamarca</strong> on <strong>16 November 1532</strong> was a trap, not a fair battle. Pizarro hid his <strong>168 men</strong>, horses, and small cannons inside stone buildings around the town square. Confident after beating Huascar, <strong>Atahuallpa</strong> entered with roughly 6,000 mostly unarmed followers wearing ceremonial robes and gold crowns.</p><p>Spanish friar <strong>Vicente de Valverde</strong> stepped forward reading the <strong>Requerimiento</strong> and holding a Bible, demanding Atahuallpa obey Spain’s king and Christ. When Atahuallpa dropped the book, Pizarro shouted the signal. Cannons thundered, horses charged, and steel swords struck panicked crowds. Not one Spaniard died, thousands of Incas fell—and Pizarro seized <strong>Atahuallpa</strong> alive.</p>"
         },
         {
           "act": 2,
@@ -8781,9 +10056,9 @@ export default {
             "cannons"
           ],
           "dates": "Nov 1532",
-          "heading": "The Battle of Cajamarca (16 November 1532)",
-          "model_sentence": "The Battle of Cajamarca was a trap, not a fair battle. Pizarro hid his 168 men, horses, and small cannons inside stone buildings around the town square.",
-          "prose_hash": "475de5fd20"
+          "heading": "How did Pizarro ambush and capture Atahuallpa at Cajamarca?",
+          "model_sentence": "The Battle of Cajamarca on 16 November 1532 was a trap, not a fair battle. Pizarro hid his 168 men, horses, and small cannons inside stone buildings around the town square.",
+          "prose_hash": "be7fe169cc"
         },
         {
           "step": 2,
@@ -8798,7 +10073,7 @@ export default {
             "July 1533"
           ],
           "dates": "1532–33",
-          "heading": "The Ransom Room and Atahuallpa’s Death",
+          "heading": "Why did Pizarro execute Atahuallpa even after his ransom was paid?",
           "model_sentence": "Held prisoner, Atahuallpa quickly spotted Spanish greed. He offered to fill one large stone room once with gold and a smaller room twice with silver in exchange for his freedom.",
           "prose_hash": "388a66bd69"
         },
@@ -8815,7 +10090,7 @@ export default {
             "1536"
           ],
           "dates": "1533–36",
-          "heading": "Manco Inca and the Revolt of the Incas (1536)",
+          "heading": "Why did puppet emperor Manco Inca launch the 1536 revolt?",
           "model_sentence": "Pizarro marched straight into Cuzco in November 1533 and crowned Manco Inca, a young brother of Huascar, as a puppet ruler. Spaniards expected him to obey quietly while they robbed temples, seized estates, and beat Andean villagers.",
           "prose_hash": "c8e2b2bfa2"
         },
@@ -8832,7 +10107,7 @@ export default {
             "Almagro"
           ],
           "dates": "1536–37",
-          "heading": "The Ten-Month Siege of Cuzco (1536–37)",
+          "heading": "How did Manco’s siege of Cuzco threaten Spanish rule—and why did it fail?",
           "model_sentence": "The siege of Cuzco (1536–37) nearly ended Spanish rule in Peru. Only 190 Spaniards and roughly 1,000 local allies were trapped inside the city.",
           "prose_hash": "7741472336"
         },
@@ -8849,7 +10124,7 @@ export default {
             "Almagro"
           ],
           "dates": "1535–41",
-          "heading": "Impact of the Conquest on Peru",
+          "heading": "What was the impact of conquest on Peru and Spanish leaders?",
           "model_sentence": "The impact of the conquest reshaped Peru completely. Spaniards built Lima on the Pacific coast in 1535 as the new seat of power, shifting wealth away from mountain Cuzco toward ships bound for Panama.",
           "prose_hash": "b592a1711a"
         }
@@ -8869,7 +10144,7 @@ export default {
             "connective": "Inside prison, Atahuallpa tried buying freedom with treasure...",
             "exam_link": "Q2 Narrative: Key turning point opening Peru.",
             "question": "How did Pizarro ambush and capture Atahuallpa at Cajamarca?",
-            "prose_hash": "475de5fd20"
+            "prose_hash": "be7fe169cc"
           },
           {
             "step": 2,
@@ -8931,7 +10206,7 @@ export default {
       },
       "sources": [
         {
-          "id": "snw_l10_src_a",
+          "id": "snw_l11_src_a",
           "letter": "A",
           "title": "Titu Cusi Yupanqui (Son of Manco Inca) on Spanish Greed (1570)",
           "text": "“My father thought they were sent by Viracocha at first, until he saw them take his gold, chain his neck, and spit in his face like a dog. Then he vowed to fight until not one bearded man remained in Peru.”",
@@ -8946,7 +10221,7 @@ export default {
           "source_context": "Notice how directly Source A refutes claims that Incas passively accepted Spanish rule. Class Discussion: How did Spanish arrogance nearly cost them Peru in 1536?"
         },
         {
-          "id": "snw_l10_src_b",
+          "id": "snw_l11_src_b",
           "letter": "B",
           "title": "Francisco de Jerez on the Ambush at Cajamarca (1534)",
           "text": "“When Atahuallpa threw the book aside, the friar cried out: ‘The Christians are attacked!’ At once the Governor gave the signal, guns roared from the doorways, and horses charged out trampling hundreds without a single Spaniard wounded.”",
@@ -8961,7 +10236,7 @@ export default {
           "source_context": "Always watch for words like \"Christians are attacked\" when only one side carried steel and guns. Class Discussion: Was Cajamarca a battle or an ambush?"
         },
         {
-          "id": "snw_l10_src_c",
+          "id": "snw_l11_src_c",
           "letter": "C",
           "title": "Pedro Pizarro on Melting Atahuallpa’s Ransom (1571)",
           "text": "“So much gold arrived from Cuzco’s sun temple—golden fountains, sheaves of maize, and life-sized statues of women—that the furnaces burned night and day for months, turning priceless art into plain square bars.”",
@@ -8976,7 +10251,7 @@ export default {
           "source_context": "Think about how much Andean craftsmanship vanished inside those 1533 furnaces. Class Discussion: Why was melting art into bars easier to divide and tax?"
         },
         {
-          "id": "snw_l10_src_d",
+          "id": "snw_l11_src_d",
           "letter": "D",
           "title": "Spanish Account of the Siege of Cuzco (1536)",
           "text": "“The Indians hurled red-hot stones wrapped in burning cotton onto the dry thatched roofs until the whole city burned. Yet they also dug holes and staked pits so our horses stumbled whenever we charged.”",
@@ -8991,7 +10266,7 @@ export default {
           "source_context": "Tactical adaptation matters enormously in military history. Class Discussion: Why did Cuzco still hold out for ten months?"
         },
         {
-          "id": "snw_l10_src_e",
+          "id": "snw_l11_src_e",
           "letter": "E",
           "title": "Royal Notice on Lima’s Founding (January 1535)",
           "text": "“Because Cuzco lies high and distant in the mountains, the Governor founds the City of the Kings [Lima] beside a wide coastal harbour, so ships sailing from Panama may land soldiers and receive silver quickly.”",
@@ -9051,21 +10326,63 @@ export default {
         "items": [
           {
             "stage": 1,
-            "question": "Which two brothers fought the Inca civil war before Pizarro reached Cajamarca?",
-            "answer": "Atahuallpa and Huascar",
-            "explanation": "Atahuallpa beat Huascar in 1532 just before Pizarro climbed the Andes."
+            "question": "Which city was the capital of the Inca Empire?",
+            "answer": "Cuzco",
+            "explanation": "Keep Cuzco (Inca, Peru) strictly separate from Tenochtitlan (Aztec, Mexico)."
+          },
+          {
+            "stage": 1,
+            "question": "Which conquistador invaded the Inca Empire in Peru?",
+            "answer": "Francisco Pizarro",
+            "explanation": "Pizarro sailed south from Panama to conquer Peru."
           },
           {
             "stage": 2,
-            "question": "What disease killed Emperor Huayna Capac around 1527?",
-            "answer": "Smallpox",
-            "explanation": "His sudden death triggered the succession crisis."
+            "question": "Where did Spain make first contact with the Incas in 1528?",
+            "answer": "Tumbes",
+            "explanation": "Pizarro saw fine cloth, llamas, and gold at coastal Tumbes."
+          },
+          {
+            "stage": 2,
+            "question": "How many men crossed Pizarro’s famous line in the sand at Isla del Gallo?",
+            "answer": "Thirteen men",
+            "explanation": "Those loyal volunteers refused to turn back to Panama."
           },
           {
             "stage": 3,
-            "question": "How did Cortés’s 1521 siege finally defeat Aztec Tenochtitlan?",
-            "answer": "Smallpox, Tlaxcalan allies, brigantines, and cutting the aqueduct",
-            "explanation": "Compare Mexico 1521 directly with Cuzco 1536–37."
+            "question": "What killed Inca Emperor Huayna Capac around 1527?",
+            "answer": "Smallpox",
+            "explanation": "Old World disease raced ahead of Spanish troops down Inca roads."
+          },
+          {
+            "stage": 4,
+            "question": "Which two brothers fought the Inca civil war?",
+            "answer": "Atahuallpa and Huascar",
+            "explanation": "Atahuallpa led Quito (north); Huascar held Cuzco (south)."
+          },
+          {
+            "stage": 5,
+            "question": "Which 1529 agreement named Pizarro governor of Peru?",
+            "answer": "The Capitulation of Toledo",
+            "explanation": "It gave Pizarro far higher rewards than his partner Almagro."
+          },
+          {
+            "stage": 5,
+            "question": "In which year did Pizarro sail south from Panama on his third voyage?",
+            "answer": "1530",
+            "explanation": "He departed in December 1530 after winning royal backing."
+          },
+          {
+            "stage": 1,
+            "question": "How did Inca officials track taxes and harvests without written books?",
+            "answer": "Knotted coloured wool cords called quipu",
+            "explanation": "Quipu kept exact records across 25,000 miles of stone roads."
+          },
+          {
+            "stage": 3,
+            "question": "Why was the death of Huayna Capac doubly dangerous for Inca peace?",
+            "answer": "His chosen heir also died, leaving no clear successor",
+            "explanation": "Without a clear heir, rival brothers fought for the throne."
           }
         ]
       },
@@ -9477,9 +10794,9 @@ export default {
         "side_b": "Execute Him for Safety"
       },
       "visual_story_sheet": {
-        "num": "10",
-        "slug": "snw_l10_visual_story_sheet",
-        "ktBadge": "Key Topic 3.2 • Lesson 10",
+        "num": "11",
+        "slug": "snw_l11_visual_story_sheet",
+        "ktBadge": "Key Topic 3.2 • Lesson 11",
         "datesBadge": "1532 – 1537",
         "topicLabel": "Key Topic 3.2: Cajamarca, Inca Revolt & Siege of Cuzco",
         "title": "How Did Peru Fall—and Nearly Break Free Again?",
@@ -9543,7 +10860,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Key Events Check",
             "date": "1532–37",
-            "img": "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
+            "img": "/images/spain_new_world/portrait_atahuallpa.jpg",
             "stat": "Peru Only",
             "html": "<strong>Key events of the Spanish conquest of Peru</strong> spanned five bloody years.",
             "spoken": "The key events of the Spanish conquest of Peru took five bloody years, not one day."
@@ -9554,724 +10871,756 @@ export default {
       "unitId": "spain_new_world"
     },
     {
-      "id": "lesson_11",
-      "slug": "viceroys-encomiendas-las-casas-new-laws-silver",
+      "id": "lesson_12",
+      "slug": "kt-3-3-viceroys-and-new-laws",
       "alias_ids": [
-        "kt3_3",
-        "spain_l11"
+        "snw_l12_new_laws",
+        "new_laws"
       ],
       "prefix": "KT 3.3",
-      "thematic_strand": "colonial_rule",
-      "title": "KT 3.3: Viceroys, Encomiendas, New Laws (1542) & Silver",
-      "enquiry": "How did the New Laws and giant silver strikes reshape the Spanish Empire by 1548?",
-      "enquiry_question": "How did the New Laws and giant silver strikes reshape the Spanish Empire by 1548?",
-      "enquiryQuestion": "How did the New Laws and giant silver strikes reshape the Spanish Empire by 1548?",
-      "specification_anchor": "KT 3.3: Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542); significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548)",
-      "card_image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-      "card_position": "center 30%",
-      "banner": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-      "banner_image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-      "hero_image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-      "learning_objective": "Explain how Spain introduced Viceroys and the New Laws (1542), and analyse the significance of silver in Bolivia, Mexico, and La Paz (1548).",
+      "thematic_strand": "Crown Law & Resistance",
+      "title": "KT 3.3: Viceroys, Encomiendas, Las Casas & the New Laws (1542)",
+      "enquiry": "Why did Spain’s battle between profit and justice explode over the New Laws of 1542?",
+      "enquiry_question": "Why did Spain’s battle between profit and justice explode over the New Laws of 1542?",
+      "enquiryQuestion": "Why did Spain’s battle between profit and justice explode over the New Laws of 1542?",
+      "specification_anchor": "Key Topic 3.2 — Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542)",
+      "card_image": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+      "card_position": "center",
+      "banner": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+      "banner_image": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+      "hero_image": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+      "learning_objective": "Explain how Viceroys governed, how encomiendas worked, and why the New Laws of 1542 sparked revolt.",
       "learning_objectives": [
-        "Explain how Viceroys and encomiendas operated inside the Spanish Empire.",
-        "Analyse Bartolomé de las Casas’s campaign and why the New Laws (1542) sparked revolt in Peru.",
-        "Evaluate the significance of silver at Potosí (Bolivia) and Zacatecas (Mexico) and the foundation of La Paz (1548)."
+        "Explain why Charles I replaced conquistador rule with Viceroys and royal Audiencia courts.",
+        "Evaluate the importance of the encomienda system for Spanish control and Indigenous populations.",
+        "Analyse why Bartolomé de las Casas’s campaign led to the New Laws (1542) and settler rebellion in Peru."
       ],
-      "prologue": "In 1545, high above the clouds in modern Bolivia, a Quechua prospector stumbled upon veins of almost pure silver inside a stark red peak called Cerro Rico. Within years, that freezing mountain fed the largest silver city on Earth.",
+      "prologue": "Conquistadors built the empire, yet Spain’s king did not trust them to keep it. When Charles I sent royal Viceroys and passed the New Laws to curb brutal encomiendas, Peru exploded into civil war.",
       "narrative_blocks": [
         {
           "act": 1,
-          "title": "Viceroys and Encomiendas in the Empire",
-          "theme_heading": "Kings Rule Through Loyal Deputies",
-          "act_title": "Viceroys and Encomiendas in the Empire",
+          "title": "Viceroys Curb the Conquistadors",
+          "theme_heading": "Royal Nobles Replace Wild Rule",
+          "act_title": "Viceroys Curb the Conquistadors",
           "image": "/images/spain_new_world/l11_p1_antonio_de_mendoza.jpg",
-          "image_alt": "Colonial portrait of Antonio de Mendoza, the first Viceroy of New Spain from 1535",
-          "caption": "Antonio de Mendoza became the first Viceroy of New Spain in 1535, bringing strict royal law to Mexico.",
+          "image_alt": "Historic portrait of Antonio de Mendoza, first Viceroy of New Spain (1535–50)",
+          "caption": "Antonio de Mendoza governed New Spain calmly for fifteen years in King Charles I’s name.",
           "paragraphs": [
-            "By 1542, Spain’s lands were too huge for conquistadors to rule alone. King Charles I created **Viceroys**—trusted Spanish nobles acting directly in the king’s place. **Antonio de Mendoza** became Viceroy of New Spain in 1535, and **Peru** gained its own Viceroy in 1542.",
-            "Under them sat powerful settlers holding **encomiendas in the Spanish Empire**. In theory, holders protected Indigenous families and taught Catholic faith in return for tribute. In reality, many treated villagers like unpaid property, prompting bitter complaints from friars across both colonies."
+            "By the 1530s, conquistadors owned vast private armies and estates thousands of miles from Madrid. Fearing rival kingdoms, **King Charles I** created **Viceroys**—trusted Spanish nobles acting directly in the king’s place. **Antonio de Mendoza** became the first Viceroy of **New Spain** in 1535, governing Mexico fairly for fifteen years.",
+            "In 1542, **Blasco Núñez Vela** became Peru’s first Viceroy alongside royal courts called **Audiencias**. Together, Viceroys and judges worked to tame unruly settlers, collect royal taxes honestly, and prove America belonged to Spain’s Crown rather than private conquerors."
           ],
-          "text": "<p>By 1542, Spain’s lands were too huge for conquistadors to rule alone. King Charles I created <strong>Viceroys</strong>—trusted Spanish nobles acting directly in the king’s place. <strong>Antonio de Mendoza</strong> became Viceroy of New Spain in 1535, and <strong>Peru</strong> gained its own Viceroy in 1542.</p><p>Under them sat powerful settlers holding <strong>encomiendas in the Spanish Empire</strong>. In theory, holders protected Indigenous families and taught Catholic faith in return for tribute. In reality, many treated villagers like unpaid property, prompting bitter complaints from friars across both colonies.</p>",
-          "content": "<p>By 1542, Spain’s lands were too huge for conquistadors to rule alone. King Charles I created <strong>Viceroys</strong>—trusted Spanish nobles acting directly in the king’s place. <strong>Antonio de Mendoza</strong> became Viceroy of New Spain in 1535, and <strong>Peru</strong> gained its own Viceroy in 1542.</p><p>Under them sat powerful settlers holding <strong>encomiendas in the Spanish Empire</strong>. In theory, holders protected Indigenous families and taught Catholic faith in return for tribute. In reality, many treated villagers like unpaid property, prompting bitter complaints from friars across both colonies.</p>"
+          "text": "<p>By the 1530s, conquistadors owned vast private armies and estates thousands of miles from Madrid. Fearing rival kingdoms, <strong>King Charles I</strong> created <strong>Viceroys</strong>—trusted Spanish nobles acting directly in the king’s place. <strong>Antonio de Mendoza</strong> became the first Viceroy of <strong>New Spain</strong> in 1535, governing Mexico fairly for fifteen years.</p><p>In 1542, <strong>Blasco Núñez Vela</strong> became Peru’s first Viceroy alongside royal courts called <strong>Audiencias</strong>. Together, Viceroys and judges worked to tame unruly settlers, collect royal taxes honestly, and prove America belonged to Spain’s Crown rather than private conquerors.</p>",
+          "content": "<p>By the 1530s, conquistadors owned vast private armies and estates thousands of miles from Madrid. Fearing rival kingdoms, <strong>King Charles I</strong> created <strong>Viceroys</strong>—trusted Spanish nobles acting directly in the king’s place. <strong>Antonio de Mendoza</strong> became the first Viceroy of <strong>New Spain</strong> in 1535, governing Mexico fairly for fifteen years.</p><p>In 1542, <strong>Blasco Núñez Vela</strong> became Peru’s first Viceroy alongside royal courts called <strong>Audiencias</strong>. Together, Viceroys and judges worked to tame unruly settlers, collect royal taxes honestly, and prove America belonged to Spain’s Crown rather than private conquerors.</p>"
         },
         {
           "act": 2,
-          "title": "Las Casas and the New Laws (1542)",
-          "theme_heading": "A Settler Turns Fierce Defender",
-          "act_title": "Las Casas and the New Laws (1542)",
+          "title": "How the Encomienda System Worked",
+          "theme_heading": "Tribute, Forced Labour, and Decline",
+          "act_title": "How the Encomienda System Worked",
           "image": "/images/spain_new_world/l11_p2_guaman_encomendero.jpg",
-          "image_alt": "Facsimile page of Spain’s 1542 New Laws drafted to protect Indigenous peoples",
-          "caption": "Lobbying by Bartolomé de las Casas convinced King Charles I to issue the landmark New Laws in November 1542.",
+          "image_alt": "Drawing by Andean chronicler Felipe Guaman Poma de Ayala illustrating colonial abuse under Spanish settlers",
+          "caption": "Guaman Poma’s drawings exposed how encomienda holders whipped and exploited Andean families.",
           "paragraphs": [
-            "The loudest voice for justice was Bartolomé de las Casas, a former encomienda holder who became a Dominican friar after hearing Montesinos preach. He travelled across the Atlantic begging King Charles I to stop cruelty and wrote his famous book condemning colonial violence.",
-            "In November 1542, Charles I passed the New Laws. They banned making new Indigenous slaves, forbade forcing free people to work without pay, and stopped families passing encomiendas from parent to child. Furious settlers saw their fortunes collapsing overnight."
+            "Beneath the Viceroys sat powerful settlers holding **encomiendas** across the **Spanish Empire**. In theory, the Crown gave a settler tribute and labour from a named Indigenous village in exchange for protecting families and teaching Catholic faith. Land itself stayed under village ownership.",
+            "In reality, encomienda holders, called **encomenderos**, acted like cruel landlords. Families were worked to exhaustion in silver mines, sugar fields, and weaving workshops with little food or rest. Combined with smallpox and war, harsh **encomienda** abuse drove steep population decline across Mexico and Peru and triggered bitter anger from Catholic friars."
           ],
-          "text": "<p>The loudest voice for justice was <strong>Bartolomé de las Casas</strong>, a former encomienda holder who became a Dominican friar after hearing Montesinos preach. He travelled across the Atlantic begging King Charles I to stop cruelty and wrote his famous book condemning colonial violence.</p><p>In <strong>November 1542</strong>, Charles I passed the <strong>New Laws</strong>. They banned making new Indigenous slaves, forbade forcing free people to work without pay, and stopped families passing <strong>encomiendas</strong> from parent to child. Furious settlers saw their fortunes collapsing overnight.</p>",
-          "content": "<p>The loudest voice for justice was <strong>Bartolomé de las Casas</strong>, a former encomienda holder who became a Dominican friar after hearing Montesinos preach. He travelled across the Atlantic begging King Charles I to stop cruelty and wrote his famous book condemning colonial violence.</p><p>In <strong>November 1542</strong>, Charles I passed the <strong>New Laws</strong>. They banned making new Indigenous slaves, forbade forcing free people to work without pay, and stopped families passing <strong>encomiendas</strong> from parent to child. Furious settlers saw their fortunes collapsing overnight.</p>"
+          "text": "<p>Beneath the Viceroys sat powerful settlers holding <strong>encomiendas</strong> across the <strong>Spanish Empire</strong>. In theory, the Crown gave a settler tribute and labour from a named Indigenous village in exchange for protecting families and teaching Catholic faith. Land itself stayed under village ownership.</p><p>In reality, encomienda holders, called <strong>encomenderos</strong>, acted like cruel landlords. Families were worked to exhaustion in silver mines, sugar fields, and weaving workshops with little food or rest. Combined with smallpox and war, harsh <strong>encomienda</strong> abuse drove steep population decline across Mexico and Peru and triggered bitter anger from Catholic friars.</p>",
+          "content": "<p>Beneath the Viceroys sat powerful settlers holding <strong>encomiendas</strong> across the <strong>Spanish Empire</strong>. In theory, the Crown gave a settler tribute and labour from a named Indigenous village in exchange for protecting families and teaching Catholic faith. Land itself stayed under village ownership.</p><p>In reality, encomienda holders, called <strong>encomenderos</strong>, acted like cruel landlords. Families were worked to exhaustion in silver mines, sugar fields, and weaving workshops with little food or rest. Combined with smallpox and war, harsh <strong>encomienda</strong> abuse drove steep population decline across Mexico and Peru and triggered bitter anger from Catholic friars.</p>"
         },
         {
           "act": 3,
-          "title": "Rebellion in Peru and Weak Enforcement",
-          "theme_heading": "“I Obey, But I Do Not Comply”",
-          "act_title": "Rebellion in Peru and Weak Enforcement",
+          "title": "Las Casas Campaigns for Justice",
+          "theme_heading": "From Encomendero to Fierce Critic",
+          "act_title": "Las Casas Campaigns for Justice",
           "image": "/images/spain_new_world/l04_p4_las_casas_devastation.jpg",
-          "image_alt": "Printed 1552 Seville edition of Las Casas’s protest account against colonial cruelty",
-          "caption": "Even after settlers rebelled against the New Laws, Las Casas kept fighting in print and court debates at Valladolid.",
+          "image_alt": "Sixteenth-century engraving illustrating Bartolomé de las Casas’s account condemning Spanish colonial violence",
+          "caption": "Las Casas argued across Spain that Indigenous people were free human beings protected by law.",
           "paragraphs": [
-            "In Mexico, Viceroy Mendoza avoided war by quietly pausing the harshest New Laws. In Peru, settlers exploded in fury. Gonzalo Pizarro, Francisco’s brother, led a settler revolt and killed Peru’s first Viceroy, Blasco Núñez Vela, in 1546.",
-            "Spain crushed Gonzalo in 1548, yet Charles I had already watered down the inheritance ban to calm settlers. Though thousands of enslaved Indigenous people won freedom, many abuses continued under a famous colonial phrase: “I obey the King’s law, yet I do not carry it out.”"
+            "The fiercest defender of Indigenous rights was **Bartolomé de las Casas**. Once a Cuban encomienda holder himself, he gave up his estate after witnessing **Caonao** and hearing Montesinos preach. Becoming a Dominican friar, Las Casas crossed the Atlantic repeatedly to lobby **King Charles I** in person.",
+            "In 1542, he handed royal ministers his explosive book, *A Short Account of the Destruction of the Indies*. Describing massacres, burnt villages, and forced labour, Las Casas argued Indigenous peoples were free subjects of Spain’s king with souls equal to Europeans. His arguments shocked Charles I’s court."
           ],
-          "text": "<p>In Mexico, Viceroy Mendoza avoided war by quietly pausing the harshest <strong>New Laws</strong>. In <strong>Peru</strong>, settlers exploded in fury. <strong>Gonzalo Pizarro</strong>, Francisco’s brother, led a settler revolt and killed Peru’s first Viceroy, Blasco Núñez Vela, in <strong>1546</strong>.</p><p>Spain crushed Gonzalo in <strong>1548</strong>, yet Charles I had already watered down the inheritance ban to calm settlers. Though thousands of enslaved Indigenous people won freedom, many abuses continued under a famous colonial phrase: <em>“I obey the King’s law, yet I do not carry it out.”</em></p>",
-          "content": "<p>In Mexico, Viceroy Mendoza avoided war by quietly pausing the harshest <strong>New Laws</strong>. In <strong>Peru</strong>, settlers exploded in fury. <strong>Gonzalo Pizarro</strong>, Francisco’s brother, led a settler revolt and killed Peru’s first Viceroy, Blasco Núñez Vela, in <strong>1546</strong>.</p><p>Spain crushed Gonzalo in <strong>1548</strong>, yet Charles I had already watered down the inheritance ban to calm settlers. Though thousands of enslaved Indigenous people won freedom, many abuses continued under a famous colonial phrase: <em>“I obey the King’s law, yet I do not carry it out.”</em></p>"
+          "text": "<p>The fiercest defender of Indigenous rights was <strong>Bartolomé de las Casas</strong>. Once a Cuban encomienda holder himself, he gave up his estate after witnessing <strong>Caonao</strong> and hearing Montesinos preach. Becoming a Dominican friar, Las Casas crossed the Atlantic repeatedly to lobby <strong>King Charles I</strong> in person.</p><p>In 1542, he handed royal ministers his explosive book, <em>A Short Account of the Destruction of the Indies</em>. Describing massacres, burnt villages, and forced labour, Las Casas argued Indigenous peoples were free subjects of Spain’s king with souls equal to Europeans. His arguments shocked Charles I’s court.</p>",
+          "content": "<p>The fiercest defender of Indigenous rights was <strong>Bartolomé de las Casas</strong>. Once a Cuban encomienda holder himself, he gave up his estate after witnessing <strong>Caonao</strong> and hearing Montesinos preach. Becoming a Dominican friar, Las Casas crossed the Atlantic repeatedly to lobby <strong>King Charles I</strong> in person.</p><p>In 1542, he handed royal ministers his explosive book, <em>A Short Account of the Destruction of the Indies</em>. Describing massacres, burnt villages, and forced labour, Las Casas argued Indigenous peoples were free subjects of Spain’s king with souls equal to Europeans. His arguments shocked Charles I’s court.</p>"
         },
         {
           "act": 4,
-          "title": "Silver Strikes in Bolivia and Mexico (1545–46)",
-          "theme_heading": "Mountains Made of Silver",
-          "act_title": "Silver Strikes in Bolivia and Mexico (1545–46)",
-          "image": "/images/spain_new_world/l11_p3_potosi_painting_1758.jpg",
-          "image_alt": "Colonial painting of the silver city of Potosi nestled beneath Cerro Rico in modern Bolivia",
-          "caption": "Potosí’s towering Cerro Rico peak in Bolivia became one of the richest—and deadliest—silver mines in world history.",
+          "title": "The New Laws of November 1542",
+          "theme_heading": "Madrid Strikes at Settler Power",
+          "act_title": "The New Laws of November 1542",
+          "image": "/images/spain_new_world/l12_p1_new_laws_1542.jpg",
+          "image_alt": "Original 1543 printed title page of Spain’s New Laws (Leyes Nuevas) issued by Emperor Charles V",
+          "caption": "The printed cover of the New Laws carried the double-headed imperial eagle of Charles V.",
           "paragraphs": [
-            "Right as the New Laws cooled, the discovery of silver in Bolivia and Mexico transformed the world. In 1545, miners uncovered colossal silver veins at Potosí in Upper Peru, modern Bolivia. One year later, rich deposits opened at Zacatecas in northern Mexico.",
-            "The significance was staggering. Potosí mushroomed into an icy boomtown of over 100,000 people. Spain later adapted the Inca mit’a system to force Andean miners underground in freezing shafts filled with choking dust and poisonous mercury fumes, costing countless Indigenous lives."
+            "Pressured by Las Casas and eager to break greedy conquistador families, **Charles I** issued the **New Laws** in November 1542. They carried three sweeping rules meant to transform colonial life overnight. First, no new Indigenous slaves could be created anywhere in the empire.",
+            "Second, officials could no longer force free Indigenous people to work without pay or carry heavy loads. Third, and most explosive of all, **encomiendas** could no longer pass from parent to child. When an encomendero died, his villages returned straight to Spain’s Crown. Furious settlers saw their family fortunes vanishing."
           ],
-          "text": "<p>Right as the New Laws cooled, the discovery of <strong>silver</strong> in <strong>Bolivia</strong> and <strong>Mexico</strong> transformed the world. In 1545, miners uncovered colossal silver veins at <strong>Potosí</strong> in Upper Peru, modern Bolivia. One year later, rich deposits opened at Zacatecas in northern Mexico.</p><p>The significance was staggering. Potosí mushroomed into an icy boomtown of over 100,000 people. Spain later adapted the Inca <strong>mit’a</strong> system to force Andean miners underground in freezing shafts filled with choking dust and poisonous <strong>mercury</strong> fumes, costing countless Indigenous lives.</p>",
+          "text": "<p>Pressured by Las Casas and eager to break greedy conquistador families, <strong>Charles I</strong> issued the <strong>New Laws</strong> in November 1542. They carried three sweeping rules meant to transform colonial life overnight. First, no new Indigenous slaves could be created anywhere in the empire.</p><p>Second, officials could no longer force free Indigenous people to work without pay or carry heavy loads. Third, and most explosive of all, <strong>encomiendas</strong> could no longer pass from parent to child. When an encomendero died, his villages returned straight to Spain’s Crown. Furious settlers saw their family fortunes vanishing.</p>",
+          "content": "<p>Pressured by Las Casas and eager to break greedy conquistador families, <strong>Charles I</strong> issued the <strong>New Laws</strong> in November 1542. They carried three sweeping rules meant to transform colonial life overnight. First, no new Indigenous slaves could be created anywhere in the empire.</p><p>Second, officials could no longer force free Indigenous people to work without pay or carry heavy loads. Third, and most explosive of all, <strong>encomiendas</strong> could no longer pass from parent to child. When an encomendero died, his villages returned straight to Spain’s Crown. Furious settlers saw their family fortunes vanishing.</p>",
           "concept_widget": {
-            "layout": "ripple",
+            "layout": "scale",
             "placement": "stage",
-            "eyebrow": "The 1540s Transformation (1542–48)",
-            "title": "How Laws and Silver Reshaped Spain’s Empire",
-            "bands": [
-              {
-                "horizon": "1542",
-                "title": "New Laws Passed",
-                "detail": "Las Casas pushed Charles I to limit encomiendas and ban new Indigenous slavery."
-              },
-              {
-                "horizon": "1545–46",
-                "title": "Potosí & Zacatecas",
-                "detail": "Silver strikes in Bolivia and Mexico eclipsed early river gold hunting."
-              },
-              {
-                "horizon": "1546–48",
-                "title": "Peru Revolt Crushed",
-                "detail": "Gonzalo Pizarro killed a Viceroy before royal troops restored crown control."
-              },
-              {
-                "horizon": "1548",
-                "title": "La Paz Founded",
-                "detail": "Built along the highland silver trail to guard royal treasure leaving Bolivia."
-              }
+            "eyebrow": "Crown vs Settlers (1542–48)",
+            "title": "Weighing the Success of the New Laws of 1542",
+            "left_label": "What Succeeded",
+            "left_items": [
+              "Banned creating new Indigenous slaves legally across the empire.",
+              "Freed thousands of illegally enslaved workers through royal courts.",
+              "Asserted Madrid’s moral and legal authority over far-off colonies."
             ],
-            "discussion_prompt": "Why did the discovery of Potosí silver make the crown less willing to abolish forced labour?",
-            "prose_hash": "e53b07bd3820"
-          },
-          "content": "<p>Right as the New Laws cooled, the discovery of <strong>silver</strong> in <strong>Bolivia</strong> and <strong>Mexico</strong> transformed the world. In 1545, miners uncovered colossal silver veins at <strong>Potosí</strong> in Upper Peru, modern Bolivia. One year later, rich deposits opened at Zacatecas in northern Mexico.</p><p>The significance was staggering. Potosí mushroomed into an icy boomtown of over 100,000 people. Spain later adapted the Inca <strong>mit’a</strong> system to force Andean miners underground in freezing shafts filled with choking dust and poisonous <strong>mercury</strong> fumes, costing countless Indigenous lives.</p>"
+            "right_label": "What Failed",
+            "right_items": [
+              "Triggered Gonzalo Pizarro’s bloody armed revolt across Peru (1544–48).",
+              "Charles I repealed the inheritance ban in 1545 to calm angry settlers.",
+              "Enforced weakly: “I obey the King’s law, yet I do not carry it out.”"
+            ],
+            "discussion_prompt": "Were the New Laws of 1542 a brave victory for justice or a failure crushed by distance and greed?",
+            "prose_hash": "40d1d4379a4a"
+          }
         },
         {
           "act": 5,
-          "title": "The Foundation of La Paz (1548)",
-          "theme_heading": "Guarding the Highland Silver Road",
-          "act_title": "The Foundation of La Paz (1548)",
-          "image": "/images/spain_new_world/l11_p4_la_paz_historic.jpg",
-          "image_alt": "Panoramic view of highland La Paz in Bolivia beneath the snowy Andes peaks",
-          "caption": "Founded in October 1548 to honour peace after Peru’s revolt, La Paz became a vital stop on the Potosí silver trail.",
+          "title": "Settler Revolt in Peru and Weak Laws (1544–48)",
+          "theme_heading": "“I Obey, Yet I Do Not Carry Out”",
+          "act_title": "Settler Revolt in Peru and Weak Laws (1544–48)",
+          "image": "/images/spain_new_world/l12_p2_gonzalo_pizarro.jpg",
+          "image_alt": "Sixteenth-century printed Dutch chronicle page describing Pedro de la Gasca defeating Gonzalo Pizarro in Peru",
+          "caption": "European presses followed Peru’s bitter civil war between royal armies and rebellious settlers.",
           "paragraphs": [
-            "After crushing Gonzalo Pizarro’s revolt, royal commander Alonso de Mendoza ordered the foundation of La Paz in October 1548. Named Our Lady of Peace to celebrate ending civil war between Spaniards, it sat in a sheltered canyon in Bolivia with milder weather and fresh water.",
-            "Its real job was practical power and treasure. Sitting straight between Potosí and the Pacific coast, La Paz protected llama trains carrying silver to ships heading for Lima, Panama, and Seville. By 1550, Spain’s wild frontier had hardened into an iron-fisted global silver empire."
+            "Reaction split sharply across both empires. In Mexico, calm **Viceroy Mendoza** avoided bloodshed by politely pausing the **New Laws** inheritance rule and sending a delegation to negotiate in Spain. In Peru, settlers exploded into open rebellion. Francisco’s younger brother, **Gonzalo Pizarro**, led armed encomenderos against **Viceroy Blasco Núñez Vela**.",
+            "At Añaquito in 1546, rebels killed and beheaded the king’s own Viceroy. Spain finally sent priest-diplomat **Pedro de la Gasca**, who offered pardons and crushed Gonzalo in 1548. Yet Charles I had already cancelled the inheritance ban to restore peace. Officials summed up weak enforcement bluntly: *\"I obey the King’s law, yet I do not carry it out.\"*"
           ],
-          "text": "<p>After crushing Gonzalo Pizarro’s revolt, royal commander <strong>Alonso de Mendoza</strong> ordered the <strong>foundation of La Paz</strong> in October 1548. Named <em>Our Lady of Peace</em> to celebrate ending civil war between Spaniards, it sat in a sheltered canyon in <strong>Bolivia</strong> with milder weather and fresh water.</p><p>Its real job was practical power and treasure. Sitting straight between <strong>Potosí</strong> and the Pacific coast, <strong>La Paz</strong> protected llama trains carrying silver to ships heading for Lima, Panama, and Seville. By 1550, Spain’s wild frontier had hardened into an iron-fisted global silver empire.</p>",
-          "content": "<p>After crushing Gonzalo Pizarro’s revolt, royal commander <strong>Alonso de Mendoza</strong> ordered the <strong>foundation of La Paz</strong> in October 1548. Named <em>Our Lady of Peace</em> to celebrate ending civil war between Spaniards, it sat in a sheltered canyon in <strong>Bolivia</strong> with milder weather and fresh water.</p><p>Its real job was practical power and treasure. Sitting straight between <strong>Potosí</strong> and the Pacific coast, <strong>La Paz</strong> protected llama trains carrying silver to ships heading for Lima, Panama, and Seville. By 1550, Spain’s wild frontier had hardened into an iron-fisted global silver empire.</p>"
+          "text": "<p>Reaction split sharply across both empires. In Mexico, calm <strong>Viceroy Mendoza</strong> avoided bloodshed by politely pausing the <strong>New Laws</strong> inheritance rule and sending a delegation to negotiate in Spain. In Peru, settlers exploded into open rebellion. Francisco’s younger brother, <strong>Gonzalo Pizarro</strong>, led armed encomenderos against <strong>Viceroy Blasco Núñez Vela</strong>.</p><p>At Añaquito in 1546, rebels killed and beheaded the king’s own Viceroy. Spain finally sent priest-diplomat <strong>Pedro de la Gasca</strong>, who offered pardons and crushed Gonzalo in 1548. Yet Charles I had already cancelled the inheritance ban to restore peace. Officials summed up weak enforcement bluntly: <em>\"I obey the King’s law, yet I do not carry it out.\"</em></p>",
+          "content": "<p>Reaction split sharply across both empires. In Mexico, calm <strong>Viceroy Mendoza</strong> avoided bloodshed by politely pausing the <strong>New Laws</strong> inheritance rule and sending a delegation to negotiate in Spain. In Peru, settlers exploded into open rebellion. Francisco’s younger brother, <strong>Gonzalo Pizarro</strong>, led armed encomenderos against <strong>Viceroy Blasco Núñez Vela</strong>.</p><p>At Añaquito in 1546, rebels killed and beheaded the king’s own Viceroy. Spain finally sent priest-diplomat <strong>Pedro de la Gasca</strong>, who offered pardons and crushed Gonzalo in 1548. Yet Charles I had already cancelled the inheritance ban to restore peace. Officials summed up weak enforcement bluntly: <em>\"I obey the King’s law, yet I do not carry it out.\"</em></p>"
         }
       ],
       "workbook_stages": [
         {
           "step": 1,
           "date": "1535–42",
-          "title": "Viceroys and Encomiendas in the Empire",
-          "question": "Why did King Charles I appoint Viceroys over New Spain and Peru?",
-          "questionHeading": "Why did King Charles I appoint Viceroys over New Spain and Peru?",
-          "focus_clue": "royal deputies, Mendoza, abuses",
+          "title": "Viceroys Curb the Conquistadors",
+          "question": "Why did King Charles I appoint Viceroys and Audiencias after 1535?",
+          "questionHeading": "Why did King Charles I appoint Viceroys and Audiencias after 1535?",
+          "focus_clue": "Antonio de Mendoza, Núñez Vela, royal courts",
           "words": [
             "Viceroys",
-            "encomiendas",
-            "New Spain"
+            "Antonio de Mendoza",
+            "Audiencias"
           ],
           "dates": "1535–42",
-          "heading": "Viceroys and Encomiendas in the Empire",
-          "model_sentence": "By 1542, Spain’s lands were too huge for conquistadors to rule alone. King Charles I created Viceroys—trusted Spanish nobles acting directly in the king’s place.",
-          "prose_hash": "10599f369f"
+          "heading": "Why did King Charles I appoint Viceroys and Audiencias after 1535?",
+          "model_sentence": "By the 1530s, conquistadors owned vast private armies and estates thousands of miles from Madrid. Fearing rival kingdoms, King Charles I created Viceroys—trusted Spanish nobles acting directly in the king’s place.",
+          "prose_hash": "a420854d43"
         },
         {
           "step": 2,
-          "date": "1542",
-          "title": "Las Casas and the New Laws (1542)",
-          "question": "What did Bartolomé de las Casas achieve in the 1542 New Laws?",
-          "questionHeading": "What did Bartolomé de las Casas achieve in the 1542 New Laws?",
-          "focus_clue": "no new slaves, no inheritance",
+          "date": "1500s–40s",
+          "title": "How the Encomienda System Worked",
+          "question": "How did the encomienda system work and harm Indigenous peoples?",
+          "questionHeading": "How did the encomienda system work and harm Indigenous peoples?",
+          "focus_clue": "Tribute, teaching theory, mine abuse",
           "words": [
-            "Las Casas",
-            "New Laws",
-            "encomiendas"
+            "encomiendas",
+            "encomenderos",
+            "tribute"
           ],
-          "dates": "1542",
-          "heading": "Las Casas and the New Laws (1542)",
-          "model_sentence": "The loudest voice for justice was Bartolomé de las Casas, a former encomienda holder who became a Dominican friar after hearing Montesinos preach. He travelled across the Atlantic begging King Charles I to stop cruelty and wrote his famous book condemning colonial violence.",
-          "prose_hash": "353dd2a61c"
+          "dates": "1500s–40s",
+          "heading": "How did the encomienda system work and harm Indigenous peoples?",
+          "model_sentence": "Beneath the Viceroys sat powerful settlers holding encomiendas across the Spanish Empire. In theory, the Crown gave a settler tribute and labour from a named Indigenous village in exchange for protecting families and teaching Catholic faith.",
+          "prose_hash": "c08ca452a9"
         },
         {
           "step": 3,
-          "date": "1544–48",
-          "title": "Rebellion in Peru and Weak Enforcement",
-          "question": "Why did the New Laws face violent resistance in Peru?",
-          "questionHeading": "Why did the New Laws face violent resistance in Peru?",
-          "focus_clue": "Gonzalo Pizarro, Viceroy killed",
+          "date": "1514–42",
+          "title": "Las Casas Campaigns for Justice",
+          "question": "How did Bartolomé de las Casas challenge colonial cruelty?",
+          "questionHeading": "How did Bartolomé de las Casas challenge colonial cruelty?",
+          "focus_clue": "Former holder, Caonao, 1542 book",
           "words": [
-            "Gonzalo Pizarro",
-            "1546",
-            "watered down"
+            "Bartolomé de las Casas",
+            "Dominican friar",
+            "Charles I"
           ],
-          "dates": "1544–48",
-          "heading": "Rebellion in Peru and Weak Enforcement",
-          "model_sentence": "In Mexico, Viceroy Mendoza avoided war by quietly pausing the harshest New Laws. In Peru, settlers exploded in fury.",
-          "prose_hash": "448c9978a2"
+          "dates": "1514–42",
+          "heading": "How did Bartolomé de las Casas challenge colonial cruelty?",
+          "model_sentence": "The fiercest defender of Indigenous rights was Bartolomé de las Casas. Once a Cuban encomienda holder himself, he gave up his estate after witnessing Caonao and hearing Montesinos preach.",
+          "prose_hash": "d2342e074d"
         },
         {
           "step": 4,
-          "date": "1545–46",
-          "title": "Silver Strikes in Bolivia and Mexico (1545–46)",
-          "question": "Why was the discovery of silver at Potosí and Zacatecas so important?",
-          "questionHeading": "Why was the discovery of silver at Potosí and Zacatecas so important?",
-          "focus_clue": "Bolivia, Mexico, mit’a, mercury",
+          "date": "Nov 1542",
+          "title": "The New Laws of November 1542",
+          "question": "What three sweeping rules did the New Laws of 1542 introduce?",
+          "questionHeading": "What three sweeping rules did the New Laws of 1542 introduce?",
+          "focus_clue": "No new slaves, no unpaid work, inheritance",
           "words": [
-            "silver",
-            "Bolivia",
-            "Mexico"
+            "New Laws",
+            "Charles I",
+            "inheritance"
           ],
-          "dates": "1545–46",
-          "heading": "Silver Strikes in Bolivia and Mexico (1545–46)",
-          "model_sentence": "Right as the New Laws cooled, the discovery of silver in Bolivia and Mexico transformed the world. In 1545, miners uncovered colossal silver veins at Potosí in Upper Peru, modern Bolivia.",
-          "prose_hash": "e53b07bd38"
+          "dates": "Nov 1542",
+          "heading": "What three sweeping rules did the New Laws of 1542 introduce?",
+          "model_sentence": "Pressured by Las Casas and eager to break greedy conquistador families, Charles I issued the New Laws in November 1542. They carried three sweeping rules meant to transform colonial life overnight.",
+          "prose_hash": "40d1d4379a"
         },
         {
           "step": 5,
-          "date": "Oct 1548",
-          "title": "The Foundation of La Paz (1548)",
-          "question": "Why did Spain found La Paz in Bolivia in October 1548?",
-          "questionHeading": "Why did Spain found La Paz in Bolivia in October 1548?",
-          "focus_clue": "mark peace, guard silver road",
+          "date": "1544–48",
+          "title": "Settler Revolt in Peru and Weak Laws (1544–48)",
+          "question": "Why did Gonzalo Pizarro revolt in Peru and weaken the New Laws?",
+          "questionHeading": "Why did Gonzalo Pizarro revolt in Peru and weaken the New Laws?",
+          "focus_clue": "Mendoza pause, Núñez Vela 1546, Gasca 1548",
           "words": [
-            "foundation of La Paz",
-            "Potosí",
-            "1548"
+            "Gonzalo Pizarro",
+            "Blasco Núñez Vela",
+            "Pedro de la Gasca"
           ],
-          "dates": "Oct 1548",
-          "heading": "The Foundation of La Paz (1548)",
-          "model_sentence": "After crushing Gonzalo Pizarro’s revolt, royal commander Alonso de Mendoza ordered the foundation of La Paz in October 1548. Named Our Lady of Peace to celebrate ending civil war between Spaniards, it sat in a sheltered canyon in Bolivia with milder weather and fresh water.",
-          "prose_hash": "f5dbe6a1ee"
+          "dates": "1544–48",
+          "heading": "Why did Gonzalo Pizarro revolt in Peru and weaken the New Laws?",
+          "model_sentence": "Reaction split sharply across both empires. In Mexico, calm Viceroy Mendoza avoided bloodshed by politely pausing the New Laws inheritance rule and sending a delegation to negotiate in Spain.",
+          "prose_hash": "3d6949e97d"
         }
       ],
       "causal_domino_spine": {
-        "title": "Law, Rebellion & Silver in the 1540s (1535–48)",
+        "title": "Causal Domino Spine: Viceroys & New Laws (1535–48)",
         "stages": [
           {
             "step": 1,
             "date": "1535–42",
-            "title": "Viceroys and Encomiendas in the Empire",
-            "actor": "Viceroy Mendoza",
-            "tag": "Royal Deputies",
-            "trigger": "Charles I names Viceroys over New Spain (1535) and Peru (1542).",
-            "because": "Conquistadors fought civil wars and abused encomienda workers.",
-            "therefore": "Direct royal nobles replaced private conqueror rule.",
-            "connective": "One former encomienda holder pressed the king to go even further...",
-            "exam_link": "Q3 Importance: Anchored royal control over vast continents.",
-            "question": "Why did King Charles I appoint Viceroys over New Spain and Peru?",
-            "prose_hash": "10599f369f"
+            "title": "Viceroys Curb the Conquistadors",
+            "actor": "Charles I & Viceroys",
+            "tag": "Control",
+            "trigger": "Mendoza rules New Spain (1535); Núñez Vela sent to Peru (1542).",
+            "because": "Conquistadors held dangerous private power far from Spain.",
+            "therefore": "Royal officials replaced conqueror rule with Crown law.",
+            "connective": "Yet settlers still clung to harsh encomiendas...",
+            "exam_link": "Q3 Importance: Viceroys centralised imperial authority.",
+            "question": "Why did King Charles I appoint Viceroys and Audiencias after 1535?",
+            "prose_hash": "a420854d43"
           },
           {
             "step": 2,
-            "date": "1542",
-            "title": "Las Casas and the New Laws (1542)",
-            "actor": "Bartolomé de las Casas",
-            "tag": "New Laws",
-            "trigger": "New Laws (1542) ban new slavery and hereditary encomiendas.",
-            "because": "Las Casas exposed terrible abuses across the Indies.",
-            "therefore": "Settlers feared losing their estates and wealth overnight.",
-            "connective": "Across Peru, angry encomienda owners grabbed their swords...",
-            "exam_link": "Q1 Consequence: Sparked major colonial pushback and partial reform.",
-            "question": "What did Bartolomé de las Casas achieve in the 1542 New Laws?",
-            "prose_hash": "353dd2a61c"
+            "date": "1500s–40s",
+            "title": "How the Encomienda System Worked",
+            "actor": "Encomenderos",
+            "tag": "Exploitation",
+            "trigger": "Encomienda abuse accelerates population collapse.",
+            "because": "Settlers relied on cheap unpaid Indigenous labour.",
+            "therefore": "Friars demanded royal reform to stop cruelty.",
+            "connective": "One former encomendero stepped forward as the loudest critic...",
+            "exam_link": "Q1/Q3 2019 & 2022: Explain theory vs harsh reality.",
+            "question": "How did the encomienda system work and harm Indigenous peoples?",
+            "prose_hash": "c08ca452a9"
           },
           {
             "step": 3,
-            "date": "1544–48",
-            "title": "Rebellion in Peru and Weak Enforcement",
-            "actor": "Gonzalo Pizarro",
-            "tag": "Settler Revolt",
-            "trigger": "Gonzalo Pizarro kills Peru’s Viceroy (1546) before losing in 1548.",
-            "because": "Settlers refused to surrender forced labour.",
-            "therefore": "Crown crushed the revolt yet watered down inheritance limits.",
-            "connective": "Right then, vast silver mountains changed Spain’s whole economy...",
-            "exam_link": "Q2 Narrative: Shows distance limited Spain’s ability to enforce reform.",
-            "question": "Why did the New Laws face violent resistance in Peru?",
-            "prose_hash": "448c9978a2"
+            "date": "1514–42",
+            "title": "Las Casas Campaigns for Justice",
+            "actor": "Bartolomé de las Casas",
+            "tag": "Reform",
+            "trigger": "Las Casas presents his book to Charles I (1542).",
+            "because": "He witnessed Caonao and believed Indigenous peoples were free subjects.",
+            "therefore": "Royal ministers drafted sweeping new laws against abuse.",
+            "connective": "In November 1542, Madrid acted...",
+            "exam_link": "Q1 2019: Moral and legal debates caused by encomiendas.",
+            "question": "How did Bartolomé de las Casas challenge colonial cruelty?",
+            "prose_hash": "d2342e074d"
           },
           {
             "step": 4,
-            "date": "1545–46",
-            "title": "Silver Strikes in Bolivia and Mexico (1545–46)",
-            "actor": "Potosí & Zacatecas",
-            "tag": "Silver Boom",
-            "trigger": "Silver discovered at Potosí (1545) and Zacatecas (1546).",
-            "because": "Giant mountain veins dwarfed early Caribbean river gold.",
-            "therefore": "Spain relied on deadly mit’a labour to mine global silver.",
-            "connective": "To guard silver trains leaving Bolivia, Spain built a new city...",
-            "exam_link": "Q3 Importance: Transformed Spain into Europe’s richest silver power.",
-            "question": "Why was the discovery of silver at Potosí and Zacatecas so important?",
-            "prose_hash": "e53b07bd38"
+            "date": "Nov 1542",
+            "title": "The New Laws of November 1542",
+            "actor": "King Charles I",
+            "tag": "Law",
+            "trigger": "New Laws issued in November 1542.",
+            "because": "Las Casas’s pressure met Crown fear of rich settler families.",
+            "therefore": "Encomenderos feared losing their wealth and rebelled.",
+            "connective": "Mexico and Peru reacted in very different ways...",
+            "exam_link": "Q1 2019/2026: Detail all three clauses accurately.",
+            "question": "What three sweeping rules did the New Laws of 1542 introduce?",
+            "prose_hash": "40d1d4379a"
           },
           {
             "step": 5,
-            "date": "Oct 1548",
-            "title": "The Foundation of La Paz (1548)",
-            "actor": "Alonso de Mendoza",
-            "tag": "La Paz 1548",
-            "trigger": "La Paz founded in October 1548 along the Potosí trail.",
-            "because": "Spain wanted peace marked and silver convoys guarded.",
-            "therefore": "Secured Andean silver flowing to Lima, Panama, and Seville.",
-            "connective": "Now floods of silver hit Spain’s own economy and Europe’s wars...",
-            "exam_link": "Bridge to KT 3.4: Connects silver straight into Seville and Charles V.",
-            "question": "Why did Spain found La Paz in Bolivia in October 1548?",
-            "prose_hash": "f5dbe6a1ee"
+            "date": "1544–48",
+            "title": "Settler Revolt in Peru and Weak Laws (1544–48)",
+            "actor": "Gonzalo Pizarro",
+            "tag": "Rebellion",
+            "trigger": "Peru revolt (1546); inheritance ban watered down.",
+            "because": "Settlers refused to surrender hereditary encomienda fortunes.",
+            "therefore": "Thousands won freedom, yet distant abuses kept continuing.",
+            "connective": "Right as revolt cooled, mountain silver changed everything...",
+            "exam_link": "Q1 Consequence: Show both settler revolt and partial victory.",
+            "question": "Why did Gonzalo Pizarro revolt in Peru and weaken the New Laws?",
+            "prose_hash": "3d6949e97d"
           }
         ]
       },
       "sources": [
         {
-          "id": "snw_l11_src_a",
+          "id": "snw_l12_src_a",
           "letter": "A",
-          "title": "Bartolomé de las Casas: A Short Account (1542 / 1552)",
-          "text": "“They divided them up among themselves, giving each Spaniard fifty or a hundred Indians, sending the men to the mines and keeping the women working the soil until they dropped dead from exhaustion and hunger.”",
-          "content": "Famous protest against the encomienda system",
-          "provenance": "Written by Dominican friar Bartolomé de las Casas for Prince Philip, 1542.",
-          "citation": "Brevísima relación de la destrucción de las Indias (1552).",
-          "question_badge": "Can We Trust It?",
-          "question_type": "provenance",
-          "question": "Why do historians treat Las Casas as vital yet sometimes exaggerated?",
-          "model_answer": "He personally witnessed abuses on Hispaniola and Cuba, making his core claims credible. Still, writing to shock the King into passing laws meant he often rounded numbers up.",
-          "context": "Later used by England and Holland as \"Black Legend\" propaganda.",
-          "source_context": "Las Casas also later deeply regretted suggesting enslaved Africans to replace Indigenous workers. Class Discussion: Why was Las Casas still a remarkably brave critic in 1542?"
+          "title": "Bartolomé de las Casas Before the Royal Court (1542)",
+          "text": "“These peoples are gentle, faithful, and eager to learn our faith. Yet Spaniards have entered like ravenous wolves, tearing whole towns apart through greed, whips, and endless toil inside dark mines.”",
+          "content": "Extract condemning encomienda violence to Charles I",
+          "provenance": "Written by Bartolomé de las Casas to urge Emperor Charles V to outlaw abuse.",
+          "citation": "A Short Account of the Destruction of the Indies (1542/1552).",
+          "question_badge": "Why Was It Written?",
+          "question_type": "purpose",
+          "question": "Why does Las Casas contrast “gentle” Indigenous peoples with “ravenous wolves”?",
+          "model_answer": "His stark moral language aims to shock Charles I’s religious conscience and persuade royal ministers that conquistadors cannot be trusted to govern without strict new laws.",
+          "context": "Spain’s enemies later reprinted his book as anti-Spanish propaganda.",
+          "source_context": "A key European human-rights debate. Class Discussion: Why might a reformer exaggerate some details while still telling a core truth?"
         },
         {
-          "id": "snw_l11_src_b",
+          "id": "snw_l12_src_b",
           "letter": "B",
-          "title": "Clause 35 of the New Laws (20 November 1542)",
-          "text": "“We order and command that no Viceroy, governor, priest, or private person may henceforth grant any new encomienda, and when a current holder dies, those Indians shall pass directly under our royal protection.”",
-          "content": "Key clause of Charles I’s 1542 New Laws",
-          "provenance": "Issued at Barcelona by Holy Roman Emperor Charles V (King Charles I of Spain).",
-          "citation": "Leyes Nuevas, 20 November 1542.",
-          "question_badge": "What Can We Infer?",
-          "question_type": "inference",
-          "question": "Why did Clause 35 have two separate goals for King Charles I?",
-          "model_answer": "It aimed both to protect Indigenous workers from cruelty AND to break the power of rich, independent settler lords so the Crown collected taxes directly.",
-          "context": "Spurred fierce anger in both Peru and Mexico.",
-          "source_context": "Protecting people and strengthening royal power often travelled hand in hand. Class Discussion: Which mattered more to Charles I—justice or controlling settlers?"
+          "title": "Extract from the New Laws of November 1542",
+          "text": "“We command that from this day onward no Indigenous person may be made a slave for any cause whatsoever. Those who have worked without pay must be freed, and no encomienda shall pass to a settler’s heirs.”",
+          "content": "Royal decree signed by King Charles I at Barcelona",
+          "provenance": "Issued formally by the Spanish Crown on 20 November 1542.",
+          "citation": "Leyes Nuevas (1542–43).",
+          "question_badge": "Reading Evidence",
+          "question_type": "causation",
+          "question": "Which clause angered rich Spanish settlers in Peru and Mexico most fiercely?",
+          "model_answer": "Ending the inheritance of encomiendas threatened to strip settlers’ families of their land-based wealth and unpaid labour upon the holder’s death.",
+          "context": "Notice the law strengthened the King’s power at the same time as protecting workers.",
+          "source_context": "Connects moral reform with royal politics. Class Discussion: How did the New Laws help King Charles I as well as Indigenous workers?"
         },
         {
-          "id": "snw_l11_src_c",
+          "id": "snw_l12_src_c",
           "letter": "C",
-          "title": "Pedro Cieza de León on Potosí Silver (1553)",
-          "text": "“So much silver pours down from this mountain that in a single day’s auction more wealth changes hands than in the richest market in Spain. Merchants from every kingdom flock up the cold bare slopes.”",
-          "content": "Early eyewitness description of Potosí boomtown",
-          "provenance": "Written by Pedro Cieza de León after visiting Potosí around 1549.",
-          "citation": "Crónica del Perú (1553).",
-          "question_badge": "How Useful?",
-          "question_type": "utility",
-          "question": "What does this source prove about how fast silver transformed Bolivia?",
-          "model_answer": "Within just four years of discovery in 1545, Potosí had grown from an empty cold mountain slope into one of the busiest commercial centres in the Spanish world.",
-          "context": "Altitude sits above 4,000 metres.",
-          "source_context": "Potosí briefly held more people than London or Madrid! Class Discussion: What hidden human cost is missing from Cieza’s description of bustling markets?"
+          "title": "Petition from Spanish Settlers in Mexico City (1543)",
+          "text": "“We conquered these lands at our own blood and cost without royal pay. If Your Majesty takes away our encomiendas, who will guard the towns, feed the churches, or stop uprisings across New Spain?”",
+          "content": "Colonists’ protest against losing inherited encomiendas",
+          "provenance": "Carried to Spain by delegates sent with Viceroy Mendoza’s calm blessing.",
+          "citation": "Cabildo Petition of Mexico City (1543).",
+          "question_badge": "Multi-Perspective Voice",
+          "question_type": "inference",
+          "question": "What threat lies hidden inside the settlers’ polite warning to the King?",
+          "model_answer": "They imply that without encomienda profits they may abandon defending the colony—or even resist royal authority, as settlers in Peru actually did.",
+          "context": "Mendoza handled protests through letters rather than fighting.",
+          "source_context": "Shows why Mexico avoided civil war while Peru burned. Class Discussion: Why was Mendoza’s calm response wiser than Núñez Vela’s?"
         },
         {
-          "id": "snw_l11_src_d",
+          "id": "snw_l12_src_d",
           "letter": "D",
-          "title": "Guaman Poma de Ayala on Forced Silver Mining (c1615)",
-          "text": "“They drive the poor mit’a miners deep into the dark pit with candles tied to their heads. Many never see the sun again—crushed by falling rock, poisoned by smoke, or beaten by overseers.”",
-          "content": "Andean witness drawing and text on mining conditions",
-          "provenance": "Felipe Guaman Poma de Ayala, Andean nobleman and chronicler.",
+          "title": "Andean Testimony of Felipe Guaman Poma de Ayala (c1615)",
+          "text": "“The encomendero arrives demanding silver, cloth, maize, and women workers. He shouts that he owns our bodies because he pays a priest once a year. Who will carry our plea across the great sea to the King?”",
+          "content": "Indigenous Andean writer describing encomienda extortion",
+          "provenance": "Written and illustrated by Felipe Guaman Poma in his 1,200-page letter to Spain’s king.",
           "citation": "Nueva Corónica y Buen Gobierno.",
           "question_badge": "What Can We Infer?",
           "question_type": "inference",
-          "question": "How does Source D show Spain kept an Inca system yet made it far deadlier?",
-          "model_answer": "Spain borrowed the Inca mit’a labour draft, turning a community road-building duty into deadly underground mercury and silver mining for distant European profit.",
-          "context": "Directly balances Spanish celebration of Potosí’s wealth.",
-          "source_context": "Comparing Source C and Source D reveals both faces of Spain’s silver boom. Class Discussion: Why was adapting the Inca mit’a so profitable for Spain?"
+          "question": "How does Guaman Poma expose the gap between encomienda theory and reality?",
+          "model_answer": "In theory settlers owed religious teaching and protection, yet Guaman Poma shows they paid minimal lip service to priests while exploiting villagers mercilessly.",
+          "context": "Andean nobles learned Spanish law to petition royal courts directly.",
+          "source_context": "Essential Indigenous voice on colonial rule. Class Discussion: Why did Andean communities appeal directly to the distant King?"
         },
         {
-          "id": "snw_l11_src_e",
+          "id": "snw_l12_src_e",
           "letter": "E",
-          "title": "Charter of La Paz (20 October 1548)",
-          "text": "“In memory of the peace restored to these realms of Peru after recent rebellions, we establish this city of Our Lady of Peace [La Paz], halfway along the royal highway joining Potosí’s silver hills to the sea.”",
-          "content": "Summary of the founding purpose of La Paz in 1548",
-          "provenance": "Alonso de Mendoza founding act, October 1548.",
-          "citation": "Actas del Cabildo de La Paz (1548).",
-          "question_badge": "What Changed?",
-          "question_type": "change",
-          "question": "Why was La Paz founded at that exact spot in 1548?",
-          "model_answer": "It celebrated royal victory over Gonzalo Pizarro’s revolt while guarding the vital highland silver highway carrying Potosí treasure down to coastal ports.",
-          "context": "Shows royal authority and silver moving together.",
-          "source_context": "La Paz still serves as Bolivia’s seat of government today. Class Discussion: Why did Spain prefer towns along silver roads over scattered jungle forts?"
+          "title": "Colonial Saying Reported to Royal Judges (1540s)",
+          "text": "“Obedezco pero no cumplo — I obey the King’s law, yet I do not carry it out.”",
+          "content": "Traditional legal formula used by distant colonial governors",
+          "provenance": "Repeated across Spanish American courts when royal orders clashed with local realities.",
+          "citation": "Sixteenth-Century Colonial Legal Maxim.",
+          "question_badge": "Historical Significance",
+          "question_type": "significance",
+          "question": "What does this saying reveal about the limits of royal power in the 1540s?",
+          "model_answer": "Because wooden sailing ships took months to cross the Atlantic, local officials bowed respectfully to Madrid’s authority while delaying or ignoring laws settlers strongly resisted.",
+          "context": "Charles I repealed the inheritance ban in 1545.",
+          "source_context": "A memorable quote pupils can drop straight into 8-mark exam answers. Class Discussion: How did distance limit the success of the New Laws?"
         }
       ],
       "vocab": [
         {
-          "term": "Viceroys",
-          "definition": "Trusted Spanish nobles appointed to rule huge colonies like New Spain and Peru directly in the king’s name.",
-          "phonetic": "VYS-royz",
-          "pronunciation": "VYS-royz"
+          "term": "Viceroy",
+          "definition": "Senior Spanish noble appointed to govern Mexico or Peru directly in the king’s name.",
+          "phonetic": "VYS-roy",
+          "pronunciation": "VYS-roy"
         },
         {
-          "term": "Bartolomé de las Casas",
-          "definition": "Former encomienda owner turned Dominican friar whose protests led straight to the 1542 New Laws.",
-          "phonetic": "bar-toh-loh-MAY day lahs KAH-sahs",
-          "pronunciation": "bar-toh-loh-MAY day lahs KAH-sahs"
+          "term": "Antonio de Mendoza",
+          "definition": "First Viceroy of New Spain (1535–50), praised for calm rule and avoiding civil war over the New Laws.",
+          "phonetic": "ahn-TOH-nyoh deh men-DOH-thah",
+          "pronunciation": "ahn-TOH-nyoh deh men-DOH-thah"
+        },
+        {
+          "term": "Audiencia",
+          "definition": "Royal court of Spanish judges sent to check governors’ power and hear legal appeals in the colonies.",
+          "phonetic": "ow-DYEN-thyah",
+          "pronunciation": "ow-DYEN-thyah"
         },
         {
           "term": "New Laws",
-          "definition": "The November 1542 royal laws banning new Indigenous slavery and ending hereditary encomiendas.",
+          "definition": "November 1542 decrees banning new Indigenous slavery, unpaid forced work, and inherited encomiendas.",
           "phonetic": "nyoo lawz",
           "pronunciation": "nyoo lawz"
         },
         {
-          "term": "Potosí",
-          "definition": "The giant silver mountain (Cerro Rico) discovered in Upper Peru (Bolivia) in 1545.",
-          "phonetic": "poh-toh-SEE",
-          "pronunciation": "poh-toh-SEE"
+          "term": "Gonzalo Pizarro",
+          "definition": "Francisco Pizarro’s brother who led Peru’s settler revolt against the New Laws (1544–48).",
+          "phonetic": "gon-THAH-loh pee-THAH-roh",
+          "pronunciation": "gon-THAH-loh pee-THAH-roh"
         },
         {
-          "term": "Zacatecas",
-          "definition": "The major silver-mining boomtown discovered in northern Mexico in 1546.",
-          "phonetic": "zah-kah-TAY-kahs",
-          "pronunciation": "zah-kah-TAY-kahs"
-        },
-        {
-          "term": "La Paz",
-          "definition": "Highland Bolivian city founded in October 1548 to celebrate peace and guard the Potosí silver trail.",
-          "phonetic": "lah PAHS",
-          "pronunciation": "lah PAHS"
+          "term": "Pedro de la Gasca",
+          "definition": "Royal priest and diplomat sent by Charles I who used pardons to crush Gonzalo Pizarro’s revolt in 1548.",
+          "phonetic": "PEH-droh deh lah GAHS-kah",
+          "pronunciation": "PEH-droh deh lah GAHS-kah"
         }
       ],
-      "vocab_cloze_text": "Charles I appointed royal [Viceroys] over New Spain and Peru, and [Bartolomé de las Casas] helped win the 1542 [New Laws]. Soon colossal silver strikes at [Potosí] in Bolivia and [Zacatecas] in Mexico poured wealth out along trails guarded by [La Paz].",
+      "vocab_cloze_text": "To tame conquistadors, Charles I named [Antonio de Mendoza] as first [Viceroy] of New Spain alongside royal [Audiencia] courts. After Las Casas’s campaign, Madrid passed the [New Laws] of 1542. Furious settler [Gonzalo Pizarro] killed Peru’s Viceroy until [Pedro de la Gasca] crushed his revolt in 1548.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which rebel Inca leader led the ten-month siege of Cuzco in 1536–37?",
-            "answer": "Manco Inca",
-            "explanation": "Humiliated by Pizarro’s brothers, Manco rallied up to 100,000 fighters."
+            "question": "When did the Battle of Cajamarca take place?",
+            "answer": "November 1532",
+            "explanation": "Pizarro ambushed Atahuallpa on 16 November 1532."
+          },
+          {
+            "stage": 1,
+            "question": "Which friar demanded Atahuallpa accept a Bible right before the ambush?",
+            "answer": "Vicente de Valverde",
+            "explanation": "When the book dropped, Pizarro signalled the attack."
           },
           {
             "stage": 2,
-            "question": "Why did Spanish leaders Pizarro and Almagro fight a civil war after 1537?",
-            "answer": "Unequal rewards under the 1529 Capitulation of Toledo",
-            "explanation": "Pizarro died assassinated in 1541, forcing royal intervention."
+            "question": "What ransom did Atahuallpa offer for his freedom?",
+            "answer": "One room filled with gold and two with silver",
+            "explanation": "Over six tons of gold and eleven tons of silver were gathered."
+          },
+          {
+            "stage": 2,
+            "question": "What did Spaniards do with priceless Inca gold goblets and statues?",
+            "answer": "Melted everything into plain bars",
+            "explanation": "Bars were easier to weigh, split, and pay the royal fifth."
           },
           {
             "stage": 3,
-            "question": "Which 1511 sermon first sparked early royal laws on Hispaniola?",
-            "answer": "Antonio de Montesinos’s sermon (leading to the 1512 Laws of Burgos)",
-            "explanation": "Montesinos inspired Las Casas to fight for the 1542 New Laws."
+            "question": "Who led the massive 1536 revolt of the Incas?",
+            "answer": "Manco Inca",
+            "explanation": "Installed as a puppet ruler, Manco rebelled after brutal humiliation."
+          },
+          {
+            "stage": 4,
+            "question": "How long did the 1536–37 siege of Cuzco last?",
+            "answer": "Roughly ten months",
+            "explanation": "Only 190 Spaniards and local allies were trapped inside."
+          },
+          {
+            "stage": 4,
+            "question": "What clever tactic did Inca warriors use against Cuzco’s buildings?",
+            "answer": "Hurled red-hot stones to burn thatched roofs",
+            "explanation": "They also dug pits against Spanish cavalry."
+          },
+          {
+            "stage": 5,
+            "question": "Which coastal capital did Pizarro found in 1535?",
+            "answer": "Lima",
+            "explanation": "Lima linked Peru straight to Panama’s Pacific fleets."
+          },
+          {
+            "stage": 5,
+            "question": "What happened between Spanish leaders Almagro and Pizarro after 1537?",
+            "answer": "They fought a civil war; both ended up dead by 1541",
+            "explanation": "Unequal rewards from Toledo (1529) tore Spain’s conquerors apart."
+          },
+          {
+            "stage": 1,
+            "question": "Why did Pizarro win so easily at Cajamarca with only 168 men?",
+            "answer": "It was a surprise trap using hidden horses and cannons",
+            "explanation": "Atahuallpa entered with mostly unarmed ceremonial followers."
           }
         ]
       },
       "quiz": [
         {
           "stage": 1,
-          "question": "Who ruled huge colonies directly in the king’s name from 1535 in New Spain?",
+          "question": "Why did King Charles I appoint Viceroys in the 1530s and 1540s?",
           "options": [
-            "Viceroys",
-            "Carib chiefs",
-            "Port judges from Lisbon",
-            "Pirate captains"
+            "To replace private conquistador power with direct royal rule",
+            "To surrender Mexico to Portugal",
+            "To end all silver mining",
+            "To elect local Aztec kings"
           ],
-          "answer": "Viceroys",
-          "explanation": "Antonio de Mendoza became New Spain’s first Viceroy in 1535.",
-          "q": "Who ruled huge colonies directly in the king’s name from 1535 in New Spain?",
-          "a": "Viceroys"
+          "answer": "To replace private conquistador power with direct royal rule",
+          "explanation": "Charles feared conquerors growing too independent.",
+          "q": "Why did King Charles I appoint Viceroys in the 1530s and 1540s?",
+          "a": "To replace private conquistador power with direct royal rule"
         },
         {
           "stage": 1,
-          "question": "When did Peru receive its own royal Viceroy?",
-          "options": [
-            "1542",
-            "1492",
-            "1519",
-            "1555"
-          ],
-          "answer": "1542",
-          "explanation": "The Viceroyalty of Peru aimed to tame civil war between Spaniards.",
-          "q": "When did Peru receive its own royal Viceroy?",
-          "a": "1542"
-        },
-        {
-          "stage": 1,
-          "question": "Who was New Spain’s first Viceroy appointed in 1535?",
+          "question": "Who served as the first Viceroy of New Spain from 1535?",
           "options": [
             "Antonio de Mendoza",
-            "Hernán Cortés",
-            "Francisco Pizarro",
-            "Christopher Columbus"
+            "Blasco Núñez Vela",
+            "Gonzalo Pizarro",
+            "Alonso de Mendoza"
           ],
           "answer": "Antonio de Mendoza",
-          "explanation": "He kept Mexico calm even when the New Laws arrived.",
-          "q": "Who was New Spain’s first Viceroy appointed in 1535?",
+          "explanation": "Mendoza ruled calmly for fifteen years.",
+          "q": "Who served as the first Viceroy of New Spain from 1535?",
           "a": "Antonio de Mendoza"
         },
         {
           "stage": 1,
-          "question": "What were encomiendas supposed to offer in return for Indigenous labour?",
+          "question": "What role did royal Audiencias play in the colonies?",
+          "options": [
+            "Royal courts of judges called Audiencias",
+            "Silver mints in Seville",
+            "Warship fleets crossing Panama",
+            "Schools for navigators"
+          ],
+          "answer": "Royal courts of judges called Audiencias",
+          "explanation": "Judges ensured Crown law stood above private settlers.",
+          "q": "What role did royal Audiencias play in the colonies?",
+          "a": "Royal courts of judges called Audiencias"
+        },
+        {
+          "stage": 1,
+          "question": "Who arrived as Peru’s first Viceroy in 1542?",
+          "options": [
+            "Blasco Núñez Vela",
+            "Hernán Cortés",
+            "Diego Velázquez",
+            "Pedrarias Dávila"
+          ],
+          "answer": "Blasco Núñez Vela",
+          "explanation": "He enforced the New Laws strictly and angered settlers.",
+          "q": "Who arrived as Peru’s first Viceroy in 1542?",
+          "a": "Blasco Núñez Vela"
+        },
+        {
+          "stage": 2,
+          "question": "What were encomenderos supposed to give Indigenous villages in theory?",
           "options": [
             "Protection and Catholic teaching",
+            "Gold coins and horses",
             "Free passage to Spain",
-            "Silver mines in Bolivia",
-            "Votes in Madrid"
+            "Silver mines"
           ],
           "answer": "Protection and Catholic teaching",
-          "explanation": "In reality many holders exploited workers ruthlessly.",
-          "q": "What were encomiendas supposed to offer in return for Indigenous labour?",
+          "explanation": "In exchange for tribute and labour.",
+          "q": "What were encomenderos supposed to give Indigenous villages in theory?",
           "a": "Protection and Catholic teaching"
         },
         {
           "stage": 2,
-          "question": "Who campaigned relentlessly to win the 1542 New Laws?",
+          "question": "How did encomiendas work in harsh colonial reality?",
           "options": [
-            "Bartolomé de las Casas",
-            "Diego Velázquez",
-            "Pedro de Alvarado",
-            "King John II"
+            "Forced deadly labour in mines and farms with little rest",
+            "Equal land sharing",
+            "Paid wages every Friday",
+            "Full self-government"
           ],
-          "answer": "Bartolomé de las Casas",
-          "explanation": "A former encomienda holder who became a fierce Dominican critic.",
-          "q": "Who campaigned relentlessly to win the 1542 New Laws?",
-          "a": "Bartolomé de las Casas"
+          "answer": "Forced deadly labour in mines and farms with little rest",
+          "explanation": "Abuse drove severe population decline.",
+          "q": "How did encomiendas work in harsh colonial reality?",
+          "a": "Forced deadly labour in mines and farms with little rest"
         },
         {
           "stage": 2,
-          "question": "In which year did King Charles I issue the New Laws?",
+          "question": "Who protested bitterly against harsh encomienda abuse in the colonies?",
           "options": [
-            "1542",
-            "1512",
-            "1532",
-            "1548"
+            "Catholic friars",
+            "Portuguese sailors",
+            "Encomenderos",
+            "Aztec soldiers"
           ],
-          "answer": "1542",
-          "explanation": "Issued in November 1542 to curb settler abuses and power.",
-          "q": "In which year did King Charles I issue the New Laws?",
-          "a": "1542"
+          "answer": "Catholic friars",
+          "explanation": "His drawings petitioned Spain’s king directly.",
+          "q": "Who protested bitterly against harsh encomienda abuse in the colonies?",
+          "a": "Catholic friars"
         },
         {
           "stage": 2,
-          "question": "What did the New Laws try to stop families doing with encomiendas?",
+          "question": "Did an encomienda grant legal ownership of Indigenous land?",
           "options": [
-            "Passing them down from parent to child",
-            "Using them to grow wheat",
-            "Paying royal fifth taxes",
-            "Building churches"
+            "No, only rights to tribute and labour",
+            "Yes, forever",
+            "Only inside Seville",
+            "Only for silver mines"
           ],
-          "answer": "Passing them down from parent to child",
-          "explanation": "Upon death, encomiendas were meant to return to royal control.",
-          "q": "What did the New Laws try to stop families doing with encomiendas?",
-          "a": "Passing them down from parent to child"
-        },
-        {
-          "stage": 2,
-          "question": "What practice did the New Laws strictly ban?",
-          "options": [
-            "Making new Indigenous slaves",
-            "Shipping silver to Seville",
-            "Sailing from Panama",
-            "Converting Incas"
-          ],
-          "answer": "Making new Indigenous slaves",
-          "explanation": "Thousands of enslaved Indigenous people gained legal freedom.",
-          "q": "What practice did the New Laws strictly ban?",
-          "a": "Making new Indigenous slaves"
+          "answer": "No, only rights to tribute and labour",
+          "explanation": "Crown technically kept title to the land.",
+          "q": "Did an encomienda grant legal ownership of Indigenous land?",
+          "a": "No, only rights to tribute and labour"
         },
         {
           "stage": 3,
-          "question": "Who led the violent settler revolt against Peru’s first Viceroy in 1544–46?",
+          "question": "What happened to Bartolomé de las Casas earlier in his life?",
+          "options": [
+            "He held a Cuban encomienda before becoming a friar",
+            "He commanded Cajamarca",
+            "He sailed with Magellan",
+            "He founded La Paz"
+          ],
+          "answer": "He held a Cuban encomienda before becoming a friar",
+          "explanation": "Witnessing Caonao helped transform him.",
+          "q": "What happened to Bartolomé de las Casas earlier in his life?",
+          "a": "He held a Cuban encomienda before becoming a friar"
+        },
+        {
+          "stage": 3,
+          "question": "What famous book did Las Casas bring to Charles I’s court in 1542?",
+          "options": [
+            "A Short Account of the Destruction of the Indies",
+            "Letters from Panama",
+            "Chronicles of Cuzco",
+            "The Price Revolution"
+          ],
+          "answer": "A Short Account of the Destruction of the Indies",
+          "explanation": "It exposed massacres and forced labour vividly.",
+          "q": "What famous book did Las Casas bring to Charles I’s court in 1542?",
+          "a": "A Short Account of the Destruction of the Indies"
+        },
+        {
+          "stage": 3,
+          "question": "What legal status did Las Casas argue Indigenous peoples deserved?",
+          "options": [
+            "Free subjects of the Spanish Crown equal in soul",
+            "Property of conquerors",
+            "Enemies outside the law",
+            "Soldiers for Portugal"
+          ],
+          "answer": "Free subjects of the Spanish Crown equal in soul",
+          "explanation": "He argued brutality broke Christian teaching.",
+          "q": "What legal status did Las Casas argue Indigenous peoples deserved?",
+          "a": "Free subjects of the Spanish Crown equal in soul"
+        },
+        {
+          "stage": 3,
+          "question": "Which religious order did Las Casas join after leaving his estate?",
+          "options": [
+            "Dominican friars",
+            "Jesuit sailors",
+            "Franciscan miners",
+            "Carib priests"
+          ],
+          "answer": "Dominican friars",
+          "explanation": "Following Antonio de Montesinos’s example.",
+          "q": "Which religious order did Las Casas join after leaving his estate?",
+          "a": "Dominican friars"
+        },
+        {
+          "stage": 4,
+          "question": "When did King Charles I issue the New Laws?",
+          "options": [
+            "November 1542",
+            "June 1494",
+            "August 1521",
+            "October 1548"
+          ],
+          "answer": "November 1542",
+          "explanation": "Issued at Barcelona after Las Casas’s lobbying.",
+          "q": "When did King Charles I issue the New Laws?",
+          "a": "November 1542"
+        },
+        {
+          "stage": 4,
+          "question": "Which rule banned settlers passing encomiendas to their children?",
+          "options": [
+            "No longer pass from parent to child",
+            "Closing the House of Trade",
+            "Banning cattle farms",
+            "Closing Lima’s port"
+          ],
+          "answer": "No longer pass from parent to child",
+          "explanation": "Villages were to revert straight to the Crown.",
+          "q": "Which rule banned settlers passing encomiendas to their children?",
+          "a": "No longer pass from parent to child"
+        },
+        {
+          "stage": 4,
+          "question": "What did the New Laws say about enslaving Indigenous peoples?",
+          "options": [
+            "No new Indigenous slaves could be made",
+            "Only soldiers could own slaves",
+            "All mines could buy slaves",
+            "Only Peru banned slavery"
+          ],
+          "answer": "No new Indigenous slaves could be made",
+          "explanation": "Freed thousands of illegally enslaved workers.",
+          "q": "What did the New Laws say about enslaving Indigenous peoples?",
+          "a": "No new Indigenous slaves could be made"
+        },
+        {
+          "stage": 4,
+          "question": "Who stood to lose huge fortunes from the 1542 New Laws?",
+          "options": [
+            "Furious settlers and encomendero families",
+            "Portuguese clove traders",
+            "Seville shipbuilders",
+            "Taino farmers"
+          ],
+          "answer": "Furious settlers and encomendero families",
+          "explanation": "Their labour-free income faced collapse.",
+          "q": "Who stood to lose huge fortunes from the 1542 New Laws?",
+          "a": "Furious settlers and encomendero families"
+        },
+        {
+          "stage": 5,
+          "question": "How did Viceroy Mendoza handle the New Laws in Mexico?",
+          "options": [
+            "Paused the harshest rule calmly and sent talks to Spain",
+            "Declared independence",
+            "Executed every settler",
+            "Joined Gonzalo Pizarro"
+          ],
+          "answer": "Paused the harshest rule calmly and sent talks to Spain",
+          "explanation": "His diplomacy prevented civil war in Mexico.",
+          "q": "How did Viceroy Mendoza handle the New Laws in Mexico?",
+          "a": "Paused the harshest rule calmly and sent talks to Spain"
+        },
+        {
+          "stage": 5,
+          "question": "Who led Peru’s armed settler revolt and killed Viceroy Núñez Vela in 1546?",
           "options": [
             "Gonzalo Pizarro",
-            "Manco Inca",
-            "Atahuallpa",
-            "Antonio de Mendoza"
+            "Francisco Pizarro",
+            "Diego de Almagro",
+            "Hernán Cortés"
           ],
           "answer": "Gonzalo Pizarro",
-          "explanation": "Francisco’s brother defeated and beheaded Viceroy Núñez Vela.",
-          "q": "Who led the violent settler revolt against Peru’s first Viceroy in 1544–46?",
+          "explanation": "Francisco Pizarro’s younger brother led the rebels.",
+          "q": "Who led Peru’s armed settler revolt and killed Viceroy Núñez Vela in 1546?",
           "a": "Gonzalo Pizarro"
         },
         {
-          "stage": 3,
-          "question": "Why did King Charles I water down the New Laws’ inheritance ban?",
+          "stage": 5,
+          "question": "Which royal diplomat crushed Gonzalo Pizarro’s revolt in 1548?",
           "options": [
-            "To calm angry settlers",
-            "Because Las Casas retired in 1543",
-            "Because England captured Lima",
-            "Because gold ran out in Spain"
+            "Pedro de la Gasca",
+            "Juan Sebastián Elcano",
+            "Luis de Santángel",
+            "Antonio Pigafetta"
           ],
-          "answer": "To calm angry settlers",
-          "explanation": "Distance made total enforcement nearly impossible.",
-          "q": "Why did King Charles I water down the New Laws’ inheritance ban?",
-          "a": "To calm angry settlers"
-        },
-        {
-          "stage": 3,
-          "question": "How did Viceroy Mendoza in New Spain handle the New Laws safely?",
-          "options": [
-            "He quietly paused the harshest rules to avoid revolt",
-            "He hanged every Spanish settler",
-            "He burned Mexico City",
-            "He fled to Cuba"
-          ],
-          "answer": "He quietly paused the harshest rules to avoid revolt",
-          "explanation": "Tact avoided the civil war seen in Peru.",
-          "q": "How did Viceroy Mendoza in New Spain handle the New Laws safely?",
-          "a": "He quietly paused the harshest rules to avoid revolt"
-        },
-        {
-          "stage": 3,
-          "question": "When did royal troops finally crush Gonzalo Pizarro’s revolt in Peru?",
-          "options": [
-            "1548",
-            "1532",
-            "1519",
-            "1528"
-          ],
-          "answer": "1548",
-          "explanation": "Victory paved the way for founding La Paz.",
-          "q": "When did royal troops finally crush Gonzalo Pizarro’s revolt in Peru?",
-          "a": "1548"
-        },
-        {
-          "stage": 4,
-          "question": "Where was the giant Cerro Rico silver mountain discovered in 1545?",
-          "options": [
-            "Potosí, Bolivia (Upper Peru)",
-            "Cuba",
-            "Seville, Spain",
-            "Panama City"
-          ],
-          "answer": "Potosí, Bolivia (Upper Peru)",
-          "explanation": "Potosí became one of the richest mining towns on Earth.",
-          "q": "Where was the giant Cerro Rico silver mountain discovered in 1545?",
-          "a": "Potosí, Bolivia (Upper Peru)"
-        },
-        {
-          "stage": 4,
-          "question": "Which major silver strike opened in northern Mexico in 1546?",
-          "options": [
-            "Zacatecas",
-            "Tenochtitlan",
-            "Veracruz",
-            "Cholula"
-          ],
-          "answer": "Zacatecas",
-          "explanation": "Bolivia and Mexico together fuelled Spain’s global silver boom.",
-          "q": "Which major silver strike opened in northern Mexico in 1546?",
-          "a": "Zacatecas"
-        },
-        {
-          "stage": 4,
-          "question": "Which ancient Inca labour system did Spain adapt for Potosí mining?",
-          "options": [
-            "Mit’a",
-            "Quipu",
-            "Caravel",
-            "Encomienda"
-          ],
-          "answer": "Mit’a",
-          "explanation": "Forced underground mining with mercury poisoned countless workers.",
-          "q": "Which ancient Inca labour system did Spain adapt for Potosí mining?",
-          "a": "Mit’a"
-        },
-        {
-          "stage": 4,
-          "question": "What poisonous metal helped purify silver ore—killing many miners?",
-          "options": [
-            "Mercury fumes",
-            "Copper",
-            "Tin",
-            "Iron"
-          ],
-          "answer": "Mercury fumes",
-          "explanation": "Mercury fumes and cave-ins made mines lethal.",
-          "q": "What poisonous metal helped purify silver ore—killing many miners?",
-          "a": "Mercury fumes"
+          "answer": "Pedro de la Gasca",
+          "explanation": "He used pardons to win back rebel followers.",
+          "q": "Which royal diplomat crushed Gonzalo Pizarro’s revolt in 1548?",
+          "a": "Pedro de la Gasca"
         },
         {
           "stage": 5,
-          "question": "In which year was La Paz founded in modern Bolivia?",
+          "question": "What colonial saying summed up weak enforcement far from Madrid?",
           "options": [
-            "1548",
-            "1542",
-            "1528",
-            "1494"
+            "I obey the King’s law, yet I do not carry it out",
+            "Gold is our true king",
+            "Westward to Asia",
+            "Silver rules Seville"
           ],
-          "answer": "1548",
-          "explanation": "Founded on 20 October 1548 after Peru’s revolt ended.",
-          "q": "In which year was La Paz founded in modern Bolivia?",
-          "a": "1548"
-        },
-        {
-          "stage": 5,
-          "question": "Who founded La Paz in 1548?",
-          "options": [
-            "Alonso de Mendoza",
-            "Hernán Cortés",
-            "Francisco Pizarro",
-            "Balboa"
-          ],
-          "answer": "Alonso de Mendoza",
-          "explanation": "He named it Our Lady of Peace.",
-          "q": "Who founded La Paz in 1548?",
-          "a": "Alonso de Mendoza"
-        },
-        {
-          "stage": 5,
-          "question": "What practical economic job did La Paz perform?",
-          "options": [
-            "Guarding silver trains travelling from Potosí to the coast",
-            "Building caravels for Palos",
-            "Printing books for France",
-            "Training Aztec warriors"
-          ],
-          "answer": "Guarding silver trains travelling from Potosí to the coast",
-          "explanation": "It connected Bolivia’s mines to Lima, Panama, and Seville.",
-          "q": "What practical economic job did La Paz perform?",
-          "a": "Guarding silver trains travelling from Potosí to the coast"
-        },
-        {
-          "stage": 5,
-          "question": "What did La Paz’s name celebrate?",
-          "options": [
-            "Peace restored after crushing Gonzalo Pizarro’s revolt",
-            "Victory over the Aztecs",
-            "End of the Reconquista",
-            "Treaty with Portugal"
-          ],
-          "answer": "Peace restored after crushing Gonzalo Pizarro’s revolt",
-          "explanation": "Spain wanted lasting royal order across Peru.",
-          "q": "What did La Paz’s name celebrate?",
-          "a": "Peace restored after crushing Gonzalo Pizarro’s revolt"
+          "answer": "I obey the King’s law, yet I do not carry it out",
+          "explanation": "Atlantic distance limited royal control.",
+          "q": "What colonial saying summed up weak enforcement far from Madrid?",
+          "a": "I obey the King’s law, yet I do not carry it out"
         }
       ],
       "exam_practice": {
-        "type": "consequence_and_extended",
+        "type": "consequence_and_importance",
         "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 3.3)",
         "tariff": "4 marks Consequence + 8 marks Importance",
         "questions": [
@@ -10281,29 +11630,30 @@ export default {
             "marks": 4,
             "inWorkbook": true,
             "question": "1(a). Explain one consequence of the New Laws of 1542 for Spanish settlers in Peru. [4 marks]",
-            "prompt": "State one consequence → link banning inheritance to settler fury → mention Gonzalo Pizarro & Viceroy killed.",
-            "examiner_tip": "Focus on what happened AFTER 1542—not only listing Las Casas’s ideas.",
-            "model": "One consequence of the New Laws of 1542 was violent rebellion among Spanish settlers in Peru. Because the laws banned new Indigenous slavery and stopped families passing encomiendas to their children, holders feared losing their fortunes. Consequently, Gonzalo Pizarro led a revolt, killed Peru’s first Viceroy in 1546, and forced King Charles I to water down the rules.",
+            "prompt": "State one clear consequence → link inheritance ban to Gonzalo Pizarro’s revolt (1544–48) → mention Núñez Vela or Charles I watering down the law.",
+            "examiner_tip": "Keep Peru strictly separate from Mexico’s peaceful pause.",
+            "model": "One consequence of the New Laws of 1542 was violent settler rebellion across Peru. Because the laws banned unpaid forced work and stopped families inheriting encomiendas, angry encomenderos rallied behind Gonzalo Pizarro and killed Peru’s first Viceroy, Blasco Núñez Vela, in 1546. Although royal diplomat Pedro de la Gasca crushed the revolt in 1548, Charles I had already cancelled the inheritance ban to calm settlers.",
             "model_tiers": {
               "tier_1m": {
-                "title": "1/4 Simple Statement",
+                "title": "1/4 Assertion",
                 "score": "1 / 4 Marks",
                 "level": "Level 1 Bottom",
-                "text": "One consequence of the 1542 New Laws was that Spanish settlers in Peru became furious and rebelled loudly against the king’s rules.",
-                "verdict": "Needs Gonzalo Pizarro and specific law clause."
+                "text": "One consequence was that settlers in Peru became angry and started a fight against the Spanish king.",
+                "verdict": "Vague assertion without Gonzalo Pizarro or 1546."
               },
               "tier_2m": {
                 "title": "2/4 Basic Knowledge",
                 "score": "2 / 4 Marks",
                 "level": "Level 1 Top",
-                "text": "One consequence of the New Laws in 1542 was that settlers lost the right to pass encomiendas to their children. In Peru, Gonzalo Pizarro led an armed revolt and killed the first Viceroy in 1546.",
-                "verdict": "Strong fact, add why the New Laws enraged settlers."
+                "text": "One consequence of the New Laws of 1542 was that angry settlers in Peru rebelled under Gonzalo Pizarro because they did not want to lose their encomiendas, and they killed Viceroy Núñez Vela in 1546.",
+                "verdict": "Good facts; add inheritance ban and 1548 outcome."
               },
               "tier_4m": {
                 "title": "4/4 Grade 9 Exam ★",
                 "score": "4 / 4 Marks",
                 "level": "Level 2 Top",
-                "text": "One consequence of the New Laws of 1542 was violent rebellion among Spanish settlers in Peru. Because the laws banned new Indigenous slavery and stopped families passing encomiendas to their children, holders feared losing their fortunes. Consequently, Gonzalo Pizarro led a revolt, killed Peru’s first Viceroy in 1546, and forced King Charles I to water down the rules.",
+                "badge": "Edexcel Benchmark",
+                "text": "One consequence of the New Laws of 1542 was violent settler rebellion across Peru. Because the laws banned unpaid forced work and stopped families inheriting encomiendas, angry encomenderos rallied behind Gonzalo Pizarro and killed Peru’s first Viceroy, Blasco Núñez Vela, in 1546. Although royal diplomat Pedro de la Gasca crushed the revolt in 1548, Charles I had already cancelled the inheritance ban to calm settlers.",
                 "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m."
               }
             }
@@ -10313,175 +11663,1111 @@ export default {
             "type": "8-mark",
             "marks": 8,
             "inWorkbook": true,
-            "question": "3. Explain the importance of the discovery of silver in Bolivia and Mexico (1545–46) for the Spanish Empire. [8 marks]",
-            "prompt": "Paragraph 1: Wealth scale, Potosí/Zacatecas boomtowns & La Paz (1548). Paragraph 2: Human cost via mit’a & mercury.",
-            "examiner_tip": "Always include both Potosí (Bolivia) AND Zacatecas (Mexico) to match the question.",
-            "model": "First, discovering silver at Potosí in Bolivia in 1545 and Zacatecas in Mexico in 1546 was transformative because it replaced dwindling loot with steady industrial wealth. Potosí’s Cerro Rico peak ballooned into a boomtown of over one hundred thousand people, dwarfing earlier Caribbean gold panning. To protect this Andean lifeline after crushing Gonzalo Pizarro’s settler revolt, Alonso de Mendoza founded La Paz in October 1548 halfway down the royal highway to guard llama trains hauling silver toward Lima, Panama, and Seville. Consequently, silver transformed Spain’s colonies into the richest treasure engine in the world.<br><br>Second, those silver strikes mattered deeply because they hardened forced labour and weakened humanitarian reform inside the empire. Although Bartolomé de las Casas had persuaded Charles I to pass the 1542 New Laws banning new Indigenous slavery, booming silver profits made Madrid desperately reliant on mine workers. Spanish officials adapted the ancient Inca mit’a draft to drive villagers into freezing shafts filled with choking dust and deadly mercury fumes, costing countless lives. Therefore, silver in Bolivia and Mexico enriched Spain’s royal crown dramatically while locking Indigenous communities into brutal mining labour long after the New Laws were signed.",
+            "question": "3. Explain the importance of the encomienda system for Spanish control over the Indigenous population. [8 marks]",
+            "prompt": "Develop 2 clear angles: (1) anchor for permanent settlement, tax tribute, and forced labour; (2) severe population loss sparking Las Casas, moral debate, and New Laws.",
+            "examiner_tip": "Balance Spanish economic/political gains against human devastation and royal backlash. Zero parentheses!",
+            "model": "First, the encomienda system was vital because it enabled a tiny minority of Spanish settlers to control millions of Indigenous people and build lasting colonies. In theory, encomenderos protected villages and taught Catholic faith in return for tribute, while village land stayed outside private sale. In harsh reality, settlers forced families to mine gold and silver, grow European wheat, and haul heavy supplies without pay. This steady unpaid labour built permanent cities like Santo Domingo, Mexico City, and Lima, anchoring Spanish power across both mainland empires and feeding steady royal tax revenue straight back to Madrid.<br><br>Second, the encomienda system mattered enormously because its brutal cruelty triggered demographic collapse and fierce political battles inside Spain. Exhaustion, beatings, and European diseases such as smallpox shattered Indigenous populations across Mexico and Peru. Horrified Dominican friars like Antonio de Montesinos and Bartolomé de las Casas lobbied King Charles I, exposing abuses in sermons and vivid printed books. Consequently, Spain passed the New Laws of November 1542 to ban new Indigenous slavery and end inherited encomiendas. Although Gonzalo Pizarro’s bloody revolt in Peru forced Charles I to water down inheritance rules, the encomienda drove the defining struggle between settler greed and royal justice.",
             "model_tiers": {
               "tier_2m": {
                 "title": "2/8 Simple Statement",
                 "score": "2 / 8 Marks",
                 "level": "Level 1",
-                "text": "Silver in Bolivia and Mexico was hugely important because it made Spain the richest empire in Europe. Huge mines opened at Potosí in 1545 and Zacatecas in 1546, producing far more treasure than early Caribbean rivers. Spain also built La Paz in 1548 to protect the silver travelling safely toward ships heading home to Seville.",
-                "verdict": "General statement without Potosí, Zacatecas, or La Paz."
+                "text": "The encomienda system was important because Spanish settlers used it to make Indigenous people work in mines and on farms. In theory settlers taught Christianity, but in real life they were very cruel. Many Indigenous people died from hard work and disease, so friars like Las Casas asked the Spanish king to pass fairer laws.",
+                "verdict": "Basic outline lacking laws, tribute, or Charles I."
               },
               "tier_4m": {
                 "title": "4/8 Descriptive",
                 "score": "4 / 8 Marks",
                 "level": "Level 2",
-                "text": "Before 1545 Spain gathered mostly small amounts of river gold and melted Inca or Aztec treasures. That changed suddenly when vast veins of silver were uncovered at Potosí in Upper Peru, modern Bolivia, during 1545, followed quickly by rich mines at Zacatecas in northern Mexico in 1546. Potosí rapidly expanded into a freezing mountain boomtown of more than one hundred thousand people. To dig out silver deep underground, Spanish overseers adapted the Inca mit’a labour system and used poisonous mercury fumes. After royal troops defeated Gonzalo Pizarro’s revolt in 1548, commander Alonso de Mendoza founded La Paz along the highway between Potosí and coastal ports to guard llama trains moving silver toward Lima, Panama, and Seville.",
-                "verdict": "Solid facts, deepen explicit importance links."
+                "text": "Under the encomienda system, the Spanish Crown gave settlers the right to collect tribute and unpaid labour from named Indigenous villages. In theory, encomenderos promised to protect local families and teach them the Catholic faith, while land stayed owned by the village. In practice, holders treated workers cruelly inside silver mines, weaving workshops, and sugar fields. This harsh system helped Spaniards build permanent towns like Santo Domingo, Mexico City, and Lima. However, overwork and diseases such as smallpox caused massive population decline. Shocked friars like Antonio de Montesinos and Bartolomé de las Casas protested bitterly, persuading Charles I to issue the New Laws in November 1542 to limit settler abuses across the empire.",
+                "verdict": "Good facts; explain importance for lasting control and revolt."
               },
               "tier_8m": {
                 "title": "8/8 Grade 9 Exam ★",
                 "score": "8 / 8 Marks",
                 "level": "Level 3 Top",
-                "text": "First, discovering silver at Potosí in Bolivia in 1545 and Zacatecas in Mexico in 1546 was transformative because it replaced dwindling loot with steady industrial wealth. Potosí’s Cerro Rico peak ballooned into a boomtown of over one hundred thousand people, dwarfing earlier Caribbean gold panning. To protect this Andean lifeline after crushing Gonzalo Pizarro’s settler revolt, Alonso de Mendoza founded La Paz in October 1548 halfway down the royal highway to guard llama trains hauling silver toward Lima, Panama, and Seville. Consequently, silver transformed Spain’s colonies into the richest treasure engine in the world.<br><br>Second, those silver strikes mattered deeply because they hardened forced labour and weakened humanitarian reform inside the empire. Although Bartolomé de las Casas had persuaded Charles I to pass the 1542 New Laws banning new Indigenous slavery, booming silver profits made Madrid desperately reliant on mine workers. Spanish officials adapted the ancient Inca mit’a draft to drive villagers into freezing shafts filled with choking dust and deadly mercury fumes, costing countless lives. Therefore, silver in Bolivia and Mexico enriched Spain’s royal crown dramatically while locking Indigenous communities into brutal mining labour long after the New Laws were signed.",
-                "verdict": "AO1 Level 3 + AO2 Level 3."
+                "badge": "Edexcel Benchmark",
+                "text": "First, the encomienda system was vital because it enabled a tiny minority of Spanish settlers to control millions of Indigenous people and build lasting colonies. In theory, encomenderos protected villages and taught Catholic faith in return for tribute, while village land stayed outside private sale. In harsh reality, settlers forced families to mine gold and silver, grow European wheat, and haul heavy supplies without pay. This steady unpaid labour built permanent cities like Santo Domingo, Mexico City, and Lima, anchoring Spanish power across both mainland empires and feeding steady royal tax revenue straight back to Madrid.<br><br>Second, the encomienda system mattered enormously because its brutal cruelty triggered demographic collapse and fierce political battles inside Spain. Exhaustion, beatings, and European diseases such as smallpox shattered Indigenous populations across Mexico and Peru. Horrified Dominican friars like Antonio de Montesinos and Bartolomé de las Casas lobbied King Charles I, exposing abuses in sermons and vivid printed books. Consequently, Spain passed the New Laws of November 1542 to ban new Indigenous slavery and end inherited encomiendas. Although Gonzalo Pizarro’s bloody revolt in Peru forced Charles I to water down inheritance rules, the encomienda drove the defining struggle between settler greed and royal justice.",
+                "verdict": "AO2 Level 3: 4m • AO1 Level 3: 4m."
               }
             }
           }
         ]
       },
       "teacher_notes": {
-        "primer": "Connect the tension directly: 1542 New Laws tried to protect Indigenous peoples → 1545–46 Potosí/Zacatecas made forced labour hugely profitable → 1548 La Paz locked in crown control. Pair Source C (Spanish excitement) against Source D (Guaman Poma’s horror).",
+        "primer": "Directly targets 2019 Q1 (encomienda consequences) and 2022 Q3 (encomienda importance). Contrast Viceroy Mendoza’s calm diplomacy in Mexico with Núñez Vela’s rigid disaster in Peru.",
         "objectives": [
           {
-            "objective": "Contrast royal Viceroys with private encomienda holders.",
-            "primer": "Use Antonio de Mendoza vs Gonzalo Pizarro.",
-            "question": "Why did the crown want hereditary encomiendas abolished?"
+            "objective": "Explain why Viceroys and Audiencias replaced private conquistador rule.",
+            "primer": "Connect back to Almagro vs Pizarro chaos in L11.",
+            "question": "Why did Charles I fear leaving conquerors in charge?"
           },
           {
-            "objective": "Evaluate Bartolomé de las Casas’s achievements and limits.",
-            "primer": "Show why Peru exploded while Mexico compromised.",
-            "question": "Why was enforcing law across the Atlantic so difficult?"
+            "objective": "Contrast encomienda theory with harsh reality using Guaman Poma (Source D).",
+            "primer": "Make sure pupils know land stayed village-owned in law.",
+            "question": "Why did Las Casas call encomenderos \"ravenous wolves\"?"
           },
           {
-            "objective": "Explain the significance of Potosí, Zacatecas, and La Paz (1548).",
-            "primer": "Keep Bolivia/Potosí and Mexico/Zacatecas distinct.",
-            "question": "How did Potosí undermine the spirit of the 1542 New Laws?"
+            "objective": "Evaluate the short-term failure vs long-term impact of the New Laws (1542).",
+            "primer": "Use the famous phrase \"Obedezco pero no cumplo\".",
+            "question": "Why did Peru explode while Mexico stayed calm?"
           }
         ],
-        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Viceroys, Las Casas, and New Laws (Sources A–B). Lesson B covers Potosí, Zacatecas, La Paz (Sources C–E), Ripple organiser, and 4m/8m practice."
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3 and Sources A & D. Lesson B covers Stages 4–5, Sources B, C & E, and the 8m encomienda importance essay."
       },
       "pair_share": {
         "after_stage": 4,
-        "prompt": "Were the 1542 New Laws a real victory for Bartolomé de las Casas or mostly a failure?",
+        "prompt": "Did Charles I pass the New Laws mainly to help Indigenous people or to weaken rich settlers?",
         "starters": [
-          "They were an important step forward because…",
-          "They mostly failed in practice because…"
+          "Protecting Indigenous people mattered most because…",
+          "Weakening powerful settlers mattered most because…"
         ],
         "connectives": [
           "However",
-          "Even though",
           "Consequently",
           "Ultimately"
         ],
         "timer_seconds": 90
       },
       "four_corners": {
-        "statement": "The discovery of Potosí silver did more harm than good to the Spanish Empire.",
+        "statement": "The New Laws of 1542 failed completely.",
         "options": [
           "Strongly Agree",
           "Somewhat Agree",
           "Somewhat Disagree",
           "Strongly Disagree"
         ],
-        "follow_up": "Weigh mining deaths and European wars against royal wealth."
+        "follow_up": "Weigh thousands freed from slavery against the repealed inheritance ban."
       },
       "standoff": {
-        "title": "Lima Royal Council (1544)",
-        "question": "Should Viceroy Núñez Vela enforce every clause of the New Laws immediately?",
-        "side_a": "Enforce Now",
-        "side_b": "Delay Like Mexico"
+        "title": "Barcelona Royal Court (1542)",
+        "question": "Should Charles I abolish inherited encomiendas at once?",
+        "side_a": "Abolish Now",
+        "side_b": "Protect Settlers"
       },
       "visual_story_sheet": {
-        "num": "11",
-        "slug": "snw_l11_visual_story_sheet",
-        "ktBadge": "Key Topic 3.3 • Lesson 11",
+        "num": "12",
+        "slug": "snw_l12_visual_story_sheet",
+        "ktBadge": "Key Topic 3.3 • Lesson 12",
         "datesBadge": "1535 – 1548",
-        "topicLabel": "Key Topic 3.3: Viceroys, New Laws & Silver",
-        "title": "How Did Law and Silver Reshape the Spanish Empire?",
-        "spokenTitle": "How did law and silver reshape the Spanish Empire?",
-        "thumbUrl": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-        "provenanceNote": "Public Domain archival plates & Wikimedia Commons (Zero AI Imagery)",
+        "topicLabel": "Key Topic 3.3: Viceroys, Encomiendas & New Laws",
+        "title": "Why Did Spain’s New Laws Spark Revolt in Peru?",
+        "spokenTitle": "Why did Spain’s New Laws spark revolt in Peru?",
+        "thumbUrl": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+        "provenanceNote": "Public Domain / CC BY archival plates & Wikimedia Commons (Zero AI Imagery)",
         "bridges": [
-          "Viceroys Rule",
-          "New Laws 1542",
-          "Peru Revolt",
-          "Silver Boom",
-          "La Paz 1548"
+          "Viceroys 1535",
+          "Encomienda Abuse",
+          "Las Casas 1542",
+          "New Laws",
+          "Peru Revolt 1546"
         ],
         "cards": [
           {
             "badge": "Stage 1",
-            "heading": "Viceroys & Encomiendas",
+            "heading": "Viceroys Appointed",
             "date": "1535–42",
             "img": "/images/spain_new_world/l11_p1_antonio_de_mendoza.jpg",
-            "stat": "Royal Deputies",
-            "html": "<strong>Viceroys and encomiendas in the Spanish Empire</strong> clashed over power.",
-            "spoken": "Viceroys and encomiendas in the Spanish Empire clashed as royal deputies replaced conquistadors."
+            "stat": "Crown Law",
+            "html": "<strong>Mendoza</strong> & Audiencias curbed wild conquerors."
           },
           {
             "badge": "Stage 2",
-            "heading": "Las Casas & New Laws",
-            "date": "Nov 1542",
+            "heading": "Encomienda Reality",
+            "date": "1500s–40s",
             "img": "/images/spain_new_world/l11_p2_guaman_encomendero.jpg",
-            "stat": "No New Slaves",
-            "html": "<strong>Las Casas and New Laws (1542)</strong> tried to end slavery and inheritance.",
-            "spoken": "Las Casas pushed Charles I to pass the 1542 New Laws limiting encomiendas."
+            "stat": "Forced Work",
+            "html": "Settlers abused villages for tribute and unpaid toil."
           },
           {
             "badge": "Stage 3",
-            "heading": "Settler Backlash",
-            "date": "1546–48",
+            "heading": "Las Casas Lobbies",
+            "date": "1542",
             "img": "/images/spain_new_world/l04_p4_las_casas_devastation.jpg",
-            "stat": "Viceroy Killed",
-            "html": "Gonzalo Pizarro’s Peru revolt forced Spain to soften enforcement.",
-            "spoken": "Gonzalo Pizarro killed Peru’s Viceroy, forcing Spain to water down the rules."
+            "stat": "Moral Debate",
+            "html": "<strong>Las Casas</strong> exposed massacres directly to Charles I."
           },
           {
             "badge": "Stage 4",
-            "heading": "Silver in Bolivia & Mexico",
-            "date": "1545–46",
-            "img": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-            "stat": "Potosí + Zacatecas",
-            "html": "<strong>Discovery of silver in Bolivia and in Mexico</strong> created colossal wealth.",
-            "spoken": "The discovery of silver in Bolivia at Potosí and in Mexico at Zacatecas changed the world."
+            "heading": "New Laws Passed",
+            "date": "Nov 1542",
+            "img": "/images/spain_new_world/l12_p1_new_laws_1542.jpg",
+            "stat": "3 Rules",
+            "html": "Banned new slaves, unpaid work & inherited estates."
           },
           {
             "badge": "Stage 5",
-            "heading": "Foundation of La Paz",
-            "date": "Oct 1548",
-            "img": "/images/spain_new_world/l11_p4_la_paz_historic.jpg",
-            "stat": "Silver Highway",
-            "html": "The <strong>foundation of La Paz (1548)</strong> guarded Bolivia’s silver trail.",
-            "spoken": "The foundation of La Paz in 1548 celebrated peace and guarded Bolivia’s silver road."
-          },
-          {
-            "badge": "Key Idea",
-            "heading": "Wealth vs Justice",
-            "date": "1548",
-            "img": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
-            "stat": "Mit’a Mining",
-            "html": "Silver profits kept brutal forced mining alive despite the 1542 laws.",
-            "spoken": "Massive silver profits kept forced mining alive despite the 1542 New Laws."
+            "heading": "Peru Revolt",
+            "date": "1544–48",
+            "img": "/images/spain_new_world/l12_p2_gonzalo_pizarro.jpg",
+            "stat": "Beheaded",
+            "html": "<strong>Gonzalo Pizarro</strong> killed Viceroy; Gasca crushed 1548."
           }
         ],
-        "takeaway": "Viceroys and the 1542 New Laws tried to curb cruelty, yet Potosí and Zacatecas silver locked in global forced labour."
+        "takeaway": "Spain’s New Laws proved the Crown wanted justice and control—but Atlantic distance let settlers block full enforcement.",
+        "spokenTakeaway": "Spain’s New Laws proved the Crown wanted justice and control, but Atlantic distance let settlers block full enforcement."
       },
       "unitId": "spain_new_world"
     },
     {
-      "id": "lesson_12",
+      "id": "lesson_13",
+      "slug": "kt-3-4-silver-and-la-paz",
+      "alias_ids": [
+        "snw_l13_silver",
+        "potosi_la_paz"
+      ],
+      "prefix": "KT 3.4",
+      "thematic_strand": "Silver, Trade & Spain",
+      "title": "KT 3.4: Silver at Potosí & Zacatecas (1545–46) & La Paz (1548)",
+      "enquiry": "How did silver mines and the founding of La Paz transform Spain into a global empire?",
+      "enquiry_question": "How did silver mines and the founding of La Paz transform Spain into a global empire?",
+      "enquiryQuestion": "How did silver mines and the founding of La Paz transform Spain into a global empire?",
+      "specification_anchor": "Key Topic 3.2 — Significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548)",
+      "card_image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+      "card_position": "center",
+      "banner": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+      "banner_image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+      "hero_image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+      "learning_objective": "Explain the discovery of silver at Potosí and Zacatecas and the importance of La Paz (1548).",
+      "learning_objectives": [
+        "Explain how silver strikes at Potosí (1545) and Zacatecas (1546) reshaped Spain’s economy and frontier towns.",
+        "Analyse the devastating human impact of the adapted Inca mit’a and mercury extraction.",
+        "Evaluate why Alonso de Mendoza founded La Paz (1548) and how it protected the silver corridor to Seville."
+      ],
+      "prologue": "In 1545, high inside a freezing red mountain in Bolivia, an Andean prospector lit a campfire that revealed molten silver seams. Within five years, silver poured from the Andes and Mexico into every corner of the globe.",
+      "narrative_blocks": [
+        {
+          "act": 1,
+          "title": "Silver Strike at Potosí (1545)",
+          "theme_heading": "The Mountain of Endless Silver",
+          "act_title": "Silver Strike at Potosí (1545)",
+          "image": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
+          "image_alt": "1553 woodcut from Pedro Cieza de León showing rich silver veins inside Cerro del Potosí",
+          "caption": "Cieza de León’s 1553 woodcut mapped the gleaming silver seams running up Potosí’s cone.",
+          "paragraphs": [
+            "Right as Peru’s settler revolt raged, the **discovery of silver in Bolivia** changed world history. In 1545, Andean prospector **Diego Gualpa** uncovered colossal silver veins high inside **Cerro Rico**, meaning Rich Mountain, at **Potosí** in Upper Peru, modern Bolivia. Sitting over 4,000 metres above sea level, the freezing peak held the richest silver ore ever found.",
+            "Gold had built Spain’s early legends, yet **silver** paid for its empire. Within years, **Potosí** exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time."
+          ],
+          "text": "<p>Right as Peru’s settler revolt raged, the <strong>discovery of silver in Bolivia</strong> changed world history. In 1545, Andean prospector <strong>Diego Gualpa</strong> uncovered colossal silver veins high inside <strong>Cerro Rico</strong>, meaning Rich Mountain, at <strong>Potosí</strong> in Upper Peru, modern Bolivia. Sitting over 4,000 metres above sea level, the freezing peak held the richest silver ore ever found.</p><p>Gold had built Spain’s early legends, yet <strong>silver</strong> paid for its empire. Within years, <strong>Potosí</strong> exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time.</p>",
+          "content": "<p>Right as Peru’s settler revolt raged, the <strong>discovery of silver in Bolivia</strong> changed world history. In 1545, Andean prospector <strong>Diego Gualpa</strong> uncovered colossal silver veins high inside <strong>Cerro Rico</strong>, meaning Rich Mountain, at <strong>Potosí</strong> in Upper Peru, modern Bolivia. Sitting over 4,000 metres above sea level, the freezing peak held the richest silver ore ever found.</p><p>Gold had built Spain’s early legends, yet <strong>silver</strong> paid for its empire. Within years, <strong>Potosí</strong> exploded into an icy boomtown of over 100,000 miners, merchants, and priests, bigger than London or Seville at the time.</p>"
+        },
+        {
+          "act": 2,
+          "title": "Silver Strikes in Mexico: Zacatecas (1546)",
+          "theme_heading": "New Towns Push the Northern Frontier",
+          "act_title": "Silver Strikes in Mexico: Zacatecas (1546)",
+          "image": "/images/spain_new_world/l13_p2_zacatecas_historic.jpg",
+          "image_alt": "Facade of the historic Casa Nacional de la Moneda (Royal Mint) in Potosí, Bolivia",
+          "caption": "Colonial royal mints stamped American silver into trusted coins shipped worldwide.",
+          "paragraphs": [
+            "Just one year later, a second vast strike hit **Mexico**. In 1546, Spanish prospectors opened rich silver veins at **Zacatecas** in dry northern hills far beyond old Aztec lands. Soon more strikes followed at Guanajuato and San Luis Potosí, multiplying **Mexico’s** silver output alongside Bolivia.",
+            "Mining transformed northern New Spain. Settlers built guarded wagon roads, stone mints, cattle ranches, and grain farms just to feed booming mining towns. Spain’s **quinto real**, the king’s **royal fifth** tax, turned both Zacatecas and Potosí into steady engines funding Madrid’s global power."
+          ],
+          "text": "<p>Just one year later, a second vast strike hit <strong>Mexico</strong>. In 1546, Spanish prospectors opened rich silver veins at <strong>Zacatecas</strong> in dry northern hills far beyond old Aztec lands. Soon more strikes followed at Guanajuato and San Luis Potosí, multiplying <strong>Mexico’s</strong> silver output alongside Bolivia.</p><p>Mining transformed northern New Spain. Settlers built guarded wagon roads, stone mints, cattle ranches, and grain farms just to feed booming mining towns. Spain’s <strong>quinto real</strong>, the king’s <strong>royal fifth</strong> tax, turned both Zacatecas and Potosí into steady engines funding Madrid’s global power.</p>",
+          "content": "<p>Just one year later, a second vast strike hit <strong>Mexico</strong>. In 1546, Spanish prospectors opened rich silver veins at <strong>Zacatecas</strong> in dry northern hills far beyond old Aztec lands. Soon more strikes followed at Guanajuato and San Luis Potosí, multiplying <strong>Mexico’s</strong> silver output alongside Bolivia.</p><p>Mining transformed northern New Spain. Settlers built guarded wagon roads, stone mints, cattle ranches, and grain farms just to feed booming mining towns. Spain’s <strong>quinto real</strong>, the king’s <strong>royal fifth</strong> tax, turned both Zacatecas and Potosí into steady engines funding Madrid’s global power.</p>"
+        },
+        {
+          "act": 3,
+          "title": "The Human Cost: Mit’a and Mercury",
+          "theme_heading": "Poisoned Lungs Beneath Cerro Rico",
+          "act_title": "The Human Cost: Mit’a and Mercury",
+          "image": "/images/spain_new_world/l13_p4_patio_process_silver.jpg",
+          "image_alt": "Nineteenth-century photograph showing the Spanish-invented patio mercury process used to extract silver from crushed ore",
+          "caption": "Mixing crushed ore with liquid mercury freed vast silver output—at a deadly cost to workers.",
+          "paragraphs": [
+            "Digging silver out of **Cerro Rico** demanded huge numbers of workers. Spanish authorities twisted the old Inca **mit’a** system into brutal forced labour. **Andean** villages across Peru were forced to send men every few years to climb down slick ladders into freezing dark shafts, hauling heavy ore sacks back up.",
+            "Dust wrecked miners’ lungs, tunnels collapsed, and accidents killed thousands. Later, miners crushed rock and mixed it with liquid **mercury** in open courtyards to pull pure silver from ore. Toxic mercury fumes poisoned workers slowly, turning Potosí into what Spaniards themselves called the *\"mouth of hell.\"*"
+          ],
+          "text": "<p>Digging silver out of <strong>Cerro Rico</strong> demanded huge numbers of workers. Spanish authorities twisted the old Inca <strong>mit’a</strong> system into brutal forced labour. <strong>Andean</strong> villages across Peru were forced to send men every few years to climb down slick ladders into freezing dark shafts, hauling heavy ore sacks back up.</p><p>Dust wrecked miners’ lungs, tunnels collapsed, and accidents killed thousands. Later, miners crushed rock and mixed it with liquid <strong>mercury</strong> in open courtyards to pull pure silver from ore. Toxic mercury fumes poisoned workers slowly, turning Potosí into what Spaniards themselves called the <em>\"mouth of hell.\"</em></p>",
+          "content": "<p>Digging silver out of <strong>Cerro Rico</strong> demanded huge numbers of workers. Spanish authorities twisted the old Inca <strong>mit’a</strong> system into brutal forced labour. <strong>Andean</strong> villages across Peru were forced to send men every few years to climb down slick ladders into freezing dark shafts, hauling heavy ore sacks back up.</p><p>Dust wrecked miners’ lungs, tunnels collapsed, and accidents killed thousands. Later, miners crushed rock and mixed it with liquid <strong>mercury</strong> in open courtyards to pull pure silver from ore. Toxic mercury fumes poisoned workers slowly, turning Potosí into what Spaniards themselves called the <em>\"mouth of hell.\"</em></p>",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "stage",
+            "eyebrow": "Global Silver Shock (1545–55)",
+            "title": "How Potosí, Zacatecas & La Paz Transformed Empire",
+            "bands": [
+              {
+                "horizon": "1545",
+                "title": "Potosí Discovered",
+                "detail": "Diego Gualpa finds Cerro Rico veins in Bolivia; 100,000+ boomtown springs up."
+              },
+              {
+                "horizon": "1546",
+                "title": "Zacatecas Opens",
+                "detail": "Mexican silver pushes roads, ranches, and royal mints far north of Mexico City."
+              },
+              {
+                "horizon": "Human Cost",
+                "title": "Mit’a & Mercury",
+                "detail": "Adapted Inca forced labour and mercury fumes killed countless Andean miners."
+              },
+              {
+                "horizon": "Oct 1548",
+                "title": "La Paz Founded",
+                "detail": "Secured the silver llama corridor from Potosí to Pacific ports, Lima, and Spain."
+              }
+            ],
+            "discussion_prompt": "Why did silver transform Spain’s empire even more permanently than earlier gold?",
+            "prose_hash": "21ba83a29ab1"
+          }
+        },
+        {
+          "act": 4,
+          "title": "The Foundation of La Paz (1548)",
+          "theme_heading": "A City Born to End Spanish Civil War",
+          "act_title": "The Foundation of La Paz (1548)",
+          "image": "/images/spain_new_world/l11_p4_la_paz_historic.jpg",
+          "image_alt": "Historic colonial painting of Potosí and the surrounding Andean mountains",
+          "caption": "Settled Andean cities anchored Spain’s royal grip along high mountain trade roads.",
+          "paragraphs": [
+            "Once **Pedro de la Gasca** crushed Gonzalo Pizarro’s revolt in 1548, Spain needed a loyal city to seal peace inside Upper Peru. In October 1548, royal commander **Alonso de Mendoza** ordered the **foundation of La Paz**, meaning *Our Lady of Peace*, to celebrate ending civil war between Spaniards.",
+            "Rather than sitting on Potosí’s icy peak, La Paz nestled inside a sheltered Andean canyon with fresh river water, fertile valley crops, and milder air. Spaniards quickly built churches, inns, and royal law offices there, proving conquistador chaos had given way to permanent Crown government."
+          ],
+          "text": "<p>Once <strong>Pedro de la Gasca</strong> crushed Gonzalo Pizarro’s revolt in 1548, Spain needed a loyal city to seal peace inside Upper Peru. In October 1548, royal commander <strong>Alonso de Mendoza</strong> ordered the <strong>foundation of La Paz</strong>, meaning <em>Our Lady of Peace</em>, to celebrate ending civil war between Spaniards.</p><p>Rather than sitting on Potosí’s icy peak, La Paz nestled inside a sheltered Andean canyon with fresh river water, fertile valley crops, and milder air. Spaniards quickly built churches, inns, and royal law offices there, proving conquistador chaos had given way to permanent Crown government.</p>",
+          "content": "<p>Once <strong>Pedro de la Gasca</strong> crushed Gonzalo Pizarro’s revolt in 1548, Spain needed a loyal city to seal peace inside Upper Peru. In October 1548, royal commander <strong>Alonso de Mendoza</strong> ordered the <strong>foundation of La Paz</strong>, meaning <em>Our Lady of Peace</em>, to celebrate ending civil war between Spaniards.</p><p>Rather than sitting on Potosí’s icy peak, La Paz nestled inside a sheltered Andean canyon with fresh river water, fertile valley crops, and milder air. Spaniards quickly built churches, inns, and royal law offices there, proving conquistador chaos had given way to permanent Crown government.</p>"
+        },
+        {
+          "act": 5,
+          "title": "La Paz and the Silver Corridor",
+          "theme_heading": "From Mountain Mines to Seville Fleets",
+          "act_title": "La Paz and the Silver Corridor",
+          "image": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
+          "image_alt": "Photograph of Cerro Rico mountain towering over colonial tiled roofs in Potosí, Bolivia",
+          "caption": "Cerro Rico still dominates Potosí’s skyline, towering above streets shaped by the 1545 boom.",
+          "paragraphs": [
+            "La Paz’s real significance was practical treasure and control. Sitting straight along the royal road linking **Potosí** to the Pacific coast, **La Paz** guarded slow trains of thousands of **llamas**. Those trains hauled silver bars through high mountain passes down to coastal ships.",
+            "From Pacific ports, silver sailed north to **Lima** and **Panama**, crossed the jungle by mule train, and loaded onto armed galleons sailing for **Seville**. By 1550, Potosí, Zacatecas, and La Paz had turned Spain’s wild frontier into the wealthiest and harshest global silver empire on Earth."
+          ],
+          "text": "<p>La Paz’s real significance was practical treasure and control. Sitting straight along the royal road linking <strong>Potosí</strong> to the Pacific coast, <strong>La Paz</strong> guarded slow trains of thousands of <strong>llamas</strong>. Those trains hauled silver bars through high mountain passes down to coastal ships.</p><p>From Pacific ports, silver sailed north to <strong>Lima</strong> and <strong>Panama</strong>, crossed the jungle by mule train, and loaded onto armed galleons sailing for <strong>Seville</strong>. By 1550, Potosí, Zacatecas, and La Paz had turned Spain’s wild frontier into the wealthiest and harshest global silver empire on Earth.</p>",
+          "content": "<p>La Paz’s real significance was practical treasure and control. Sitting straight along the royal road linking <strong>Potosí</strong> to the Pacific coast, <strong>La Paz</strong> guarded slow trains of thousands of <strong>llamas</strong>. Those trains hauled silver bars through high mountain passes down to coastal ships.</p><p>From Pacific ports, silver sailed north to <strong>Lima</strong> and <strong>Panama</strong>, crossed the jungle by mule train, and loaded onto armed galleons sailing for <strong>Seville</strong>. By 1550, Potosí, Zacatecas, and La Paz had turned Spain’s wild frontier into the wealthiest and harshest global silver empire on Earth.</p>"
+        }
+      ],
+      "workbook_stages": [
+        {
+          "step": 1,
+          "date": "1545",
+          "title": "Silver Strike at Potosí (1545)",
+          "question": "Why did Potosí become a massive boomtown after 1545?",
+          "questionHeading": "Why did Potosí become a massive boomtown after 1545?",
+          "focus_clue": "Diego Gualpa, Cerro Rico, 100,000",
+          "words": [
+            "discovery of silver",
+            "Potosí",
+            "Cerro Rico"
+          ],
+          "dates": "1545",
+          "heading": "Why did Potosí become a massive boomtown after 1545?",
+          "model_sentence": "Right as Peru’s settler revolt raged, the discovery of silver in Bolivia changed world history. In 1545, Andean prospector Diego Gualpa uncovered colossal silver veins high inside Cerro Rico, meaning Rich Mountain, at Potosí in Upper Peru, modern Bolivia.",
+          "prose_hash": "769b9af2db"
+        },
+        {
+          "step": 2,
+          "date": "1546",
+          "title": "Silver Strikes in Mexico: Zacatecas (1546)",
+          "question": "How did Zacatecas reshape northern Mexico after 1546?",
+          "questionHeading": "How did Zacatecas reshape northern Mexico after 1546?",
+          "focus_clue": "Zacatecas, wagon roads, royal fifth",
+          "words": [
+            "Zacatecas",
+            "Mexico",
+            "quinto real"
+          ],
+          "dates": "1546",
+          "heading": "How did Zacatecas reshape northern Mexico after 1546?",
+          "model_sentence": "Just one year later, a second vast strike hit Mexico. In 1546, Spanish prospectors opened rich silver veins at Zacatecas in dry northern hills far beyond old Aztec lands.",
+          "prose_hash": "8357a958dc"
+        },
+        {
+          "step": 3,
+          "date": "1545–55",
+          "title": "The Human Cost: Mit’a and Mercury",
+          "question": "How did the adapted mit’a and mercury harm Andean miners?",
+          "questionHeading": "How did the adapted mit’a and mercury harm Andean miners?",
+          "focus_clue": "Freezing shafts, dust, poisonous fumes",
+          "words": [
+            "mit’a",
+            "mercury",
+            "Andean miners"
+          ],
+          "dates": "1545–55",
+          "heading": "How did the adapted mit’a and mercury harm Andean miners?",
+          "model_sentence": "Digging silver out of Cerro Rico demanded huge numbers of workers. Spanish authorities twisted the old Inca mit’a system into brutal forced labour.",
+          "prose_hash": "21ba83a29a"
+        },
+        {
+          "step": 4,
+          "date": "Oct 1548",
+          "title": "The Foundation of La Paz (1548)",
+          "question": "Why did Alonso de Mendoza found La Paz in October 1548?",
+          "questionHeading": "Why did Alonso de Mendoza found La Paz in October 1548?",
+          "focus_clue": "Our Lady of Peace, civil war end, canyon",
+          "words": [
+            "foundation of La Paz",
+            "Alonso de Mendoza",
+            "civil war"
+          ],
+          "dates": "Oct 1548",
+          "heading": "Why did Alonso de Mendoza found La Paz in October 1548?",
+          "model_sentence": "Once Pedro de la Gasca crushed Gonzalo Pizarro’s revolt in 1548, Spain needed a loyal city to seal peace inside Upper Peru. In October 1548, royal commander Alonso de Mendoza ordered the foundation of La Paz, meaning Our Lady of Peace, to celebrate ending civil war between Spaniards.",
+          "prose_hash": "5a0d48deec"
+        },
+        {
+          "step": 5,
+          "date": "1548–55",
+          "title": "La Paz and the Silver Corridor",
+          "question": "Why was La Paz vital to moving silver to Seville?",
+          "questionHeading": "Why was La Paz vital to moving silver to Seville?",
+          "focus_clue": "Llama trains, Lima, Panama, galleons",
+          "words": [
+            "La Paz",
+            "llamas",
+            "Seville"
+          ],
+          "dates": "1548–55",
+          "heading": "Why was La Paz vital to moving silver to Seville?",
+          "model_sentence": "La Paz’s real significance was practical treasure and control. Sitting straight along the royal road linking Potosí to the Pacific coast, La Paz guarded slow trains of thousands of llamas.",
+          "prose_hash": "024170f60e"
+        }
+      ],
+      "causal_domino_spine": {
+        "title": "Causal Domino Spine: Silver & La Paz (1545–48)",
+        "stages": [
+          {
+            "step": 1,
+            "date": "1545",
+            "title": "Silver Strike at Potosí (1545)",
+            "actor": "Diego Gualpa & Miners",
+            "tag": "Silver Boom",
+            "trigger": "Cerro Rico silver veins found at Potosí (1545).",
+            "because": "Massive high-grade silver ore lay inside Bolivia’s Andes.",
+            "therefore": "Silver replaced gold as the backbone of Spain’s empire.",
+            "connective": "One year later, Mexico struck silver too...",
+            "exam_link": "Q1/Q3 2019 & 2023: Potosí, Bolivia, 1545, Cerro Rico.",
+            "question": "Why did Potosí become a massive boomtown after 1545?",
+            "prose_hash": "769b9af2db"
+          },
+          {
+            "step": 2,
+            "date": "1546",
+            "title": "Silver Strikes in Mexico: Zacatecas (1546)",
+            "actor": "Mexican Miners",
+            "tag": "Frontier",
+            "trigger": "Zacatecas silver opened in northern Mexico (1546).",
+            "because": "Prospectors searched far north beyond Aztec heartlands.",
+            "therefore": "Ranches, towns, and mints anchored northern New Spain.",
+            "connective": "Yet mining carried a terrible human price...",
+            "exam_link": "Q3 Importance: Pair Zacatecas with Potosí!",
+            "question": "How did Zacatecas reshape northern Mexico after 1546?",
+            "prose_hash": "8357a958dc"
+          },
+          {
+            "step": 3,
+            "date": "1545–55",
+            "title": "The Human Cost: Mit’a and Mercury",
+            "actor": "Andean Miners",
+            "tag": "Human Cost",
+            "trigger": "Adapted mit’a and mercury kill countless workers.",
+            "because": "Extracting deep silver required intense dangerous labour.",
+            "therefore": "Potosí gained massive output alongside devastating loss.",
+            "connective": "To guard this wealth after civil war, Spain founded a city...",
+            "exam_link": "Q1 2023 Consequence 2: Harsh exploitation of miners.",
+            "question": "How did the adapted mit’a and mercury harm Andean miners?",
+            "prose_hash": "21ba83a29a"
+          },
+          {
+            "step": 4,
+            "date": "Oct 1548",
+            "title": "The Foundation of La Paz (1548)",
+            "actor": "Alonso de Mendoza",
+            "tag": "Peace & Order",
+            "trigger": "La Paz founded in October 1548.",
+            "because": "Spain needed loyal Crown authority after Gonzalo Pizarro’s revolt.",
+            "therefore": "A stable valley town anchored Upper Peru peacefully.",
+            "connective": "Its location also served an even bigger job...",
+            "exam_link": "Q3 Importance: Date, founder, and civil-war context.",
+            "question": "Why did Alonso de Mendoza found La Paz in October 1548?",
+            "prose_hash": "5a0d48deec"
+          },
+          {
+            "step": 5,
+            "date": "1548–55",
+            "title": "La Paz and the Silver Corridor",
+            "actor": "Royal Officials",
+            "tag": "Corridor",
+            "trigger": "La Paz links Potosí mines to Pacific galleons.",
+            "because": "Heavy silver bars needed safe routes through mountain passes.",
+            "therefore": "Spain hardened into a global silver trading empire.",
+            "connective": "Soon floods of silver changed Europe’s economy too...",
+            "exam_link": "Q3 Importance: Trade link to Panama & Seville.",
+            "question": "Why was La Paz vital to moving silver to Seville?",
+            "prose_hash": "024170f60e"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "snw_l13_src_a",
+          "letter": "A",
+          "title": "Pedro Cieza de León Describing Potosí (1553)",
+          "text": "“It is the richest mountain ever seen in all the world. In freezing winds where no tree grows, men of every nation gather to trade cloth, wine, and food beside silver veins yielding wealth beyond kings’ dreams.”",
+          "content": "Eyewitness Spanish soldier-chronicler account of Potosí",
+          "provenance": "Published in Seville in 1553 after Cieza de León travelled through Upper Peru.",
+          "citation": "Crónica del Perú (1553).",
+          "question_badge": "What Can We Infer?",
+          "question_type": "inference",
+          "question": "What does this source reveal about how silver turned a harsh mountain into a thriving market?",
+          "model_answer": "Despite freezing altitude where crops could not grow, vast silver wealth attracted merchants from across the empire selling food, clothes, and wine at high prices.",
+          "context": "Potosí grew larger than London within decades.",
+          "source_context": "Shows silver driving wider colonial trade. Class Discussion: Why did farmers and cloth-makers grow rich supplying Potosí?"
+        },
+        {
+          "id": "snw_l13_src_b",
+          "letter": "B",
+          "title": "Felipe Guaman Poma on Miners Inside Potosí (c1615)",
+          "text": "“Down the dark shafts go our young men with candles tied to their foreheads. Many never see the sun again—crushed by falling stone, poisoned by dust, or beaten by overseers if their ore basket weighs light.”",
+          "content": "Indigenous Andean testimony on forced mit’a mining",
+          "provenance": "Written by Andean noble Felipe Guaman Poma protesting colonial abuses.",
+          "citation": "Nueva Corónica y Buen Gobierno.",
+          "question_badge": "Multi-Perspective Voice",
+          "question_type": "inference",
+          "question": "How does Source B challenge the proud image of Spanish wealth in Source A?",
+          "model_answer": "While Cieza de León marvels at merchants’ wealth, Guaman Poma reveals that Spain’s silver empire depended on terrifying danger and forced Andean suffering underground.",
+          "context": "Communities wept when men left on their mit’a turn.",
+          "source_context": "Essential balance to European chronicle praise. Class Discussion: How did Spain alter the Inca mit’a compared to before 1532?"
+        },
+        {
+          "id": "snw_l13_src_c",
+          "letter": "C",
+          "title": "Founding Act of Our Lady of Peace — La Paz (20 October 1548)",
+          "text": "“To praise God for ending cruel wars among Spaniards and bringing lasting harmony, Captain Alonso de Mendoza establishes this city of Nuestra Señora de la Paz, midway between Cuzco and Potosí, to guard the King’s roads.”",
+          "content": "Official municipal founding charter of La Paz",
+          "provenance": "Signed under orders from royal governor Pedro de la Gasca in October 1548.",
+          "citation": "Acta de Fundación de La Paz (1548).",
+          "question_badge": "Why Was It Written?",
+          "question_type": "purpose",
+          "question": "What two aims—political and practical—does the founding charter give for La Paz?",
+          "model_answer": "Politically, it celebrated peace and royal unity after crushing Gonzalo Pizarro’s revolt; practically, it guarded the vital road connecting Cuzco, Potosí, and coastal ports.",
+          "context": "La Paz lay in a warmer canyon with fresh water.",
+          "source_context": "Direct link to the 2019 Q3 importance question on La Paz. Class Discussion: Why was Potosí itself too harsh to serve as the main administrative city?"
+        },
+        {
+          "id": "snw_l13_src_d",
+          "letter": "D",
+          "title": "Royal Mint Accountant Report on the Quinto Real (1550s)",
+          "text": "“Every silver bar stamped in Potosí and Zacatecas pays one clear fifth directly into His Majesty’s chest before leaving port. Without this steady tax, our armies in Germany and the Netherlands could not remain in the field.”",
+          "content": "Crown treasury summary linking silver to European war",
+          "provenance": "Recorded by royal officials monitoring the king’s fifth tax.",
+          "citation": "Casa de Contratación Treasury Notes.",
+          "question_badge": "Historical Significance",
+          "question_type": "significance",
+          "question": "How does this report link American silver directly to Spain’s power in Europe?",
+          "model_answer": "It shows the royal fifth tax gave Charles I immediate cash to pay armies and guarantee banker loans fighting France, Protestant princes, and Ottoman Turks.",
+          "context": "Links straight forward to Lesson 14 (Impact on Spain).",
+          "source_context": "Connects KT 3.2 directly to KT 3.3. Class Discussion: What risked happening if treasure fleets sank or wars lasted longer?"
+        },
+        {
+          "id": "snw_l13_src_e",
+          "letter": "E",
+          "title": "Reference Plate: Silver Bar Extraction via Mercury (Patio Process)",
+          "text": "Look closely at the mules walking in circles across the stone courtyard. Spanish miners invented the patio process in Mexico during the 1550s, mixing crushed silver ore, salt, and poisonous mercury to pull out pure metal.",
+          "content": "Nineteenth-century photograph preserving the 1550s Spanish technique",
+          "provenance": "Albumen photograph (Public Domain), showing the Spanish-invented patio amalgamation method.",
+          "citation": "Historical Archive Plate: The Patio Process.",
+          "question_badge": "Linking Cause & Effect",
+          "question_type": "causation",
+          "question": "Why did mercury extraction boost Spanish wealth yet worsen miners’ suffering?",
+          "model_answer": "Mercury pulled far more silver from low-grade ore than firewood smelting, boosting royal profits dramatically, yet inhaling toxic mercury fumes slowly poisoned workers.",
+          "context": "Notice the photograph is 19th-century evidence of a 16th-century method.",
+          "source_context": "Good provenance check for historical images. Class Discussion: What made silver mining in Bolivia and Mexico different from earlier gold panning?"
+        }
+      ],
+      "vocab": [
+        {
+          "term": "Potosí",
+          "definition": "High Andean silver boomtown in Upper Peru (modern Bolivia), founded after 1545 strikes.",
+          "phonetic": "poh-toh-SEE",
+          "pronunciation": "poh-toh-SEE"
+        },
+        {
+          "term": "Cerro Rico",
+          "definition": "“Rich Mountain” towering above Potosí, holding the richest silver veins in the Spanish Empire.",
+          "phonetic": "SEH-roh REE-koh",
+          "pronunciation": "SEH-roh REE-koh"
+        },
+        {
+          "term": "Zacatecas",
+          "definition": "Major silver mining town opened in northern Mexico in 1546, expanding Spanish roads and ranches.",
+          "phonetic": "zah-kah-TEH-kahs",
+          "pronunciation": "zah-kah-TEH-kahs"
+        },
+        {
+          "term": "Quinto real",
+          "definition": "The “royal fifth” tax—twenty per cent of all American gold and silver owed straight to Spain’s king.",
+          "phonetic": "KEEN-toh reh-AHL",
+          "pronunciation": "KEEN-toh reh-AHL"
+        },
+        {
+          "term": "La Paz",
+          "definition": "City founded in October 1548 by Alonso de Mendoza to mark peace and guard silver routes from Potosí.",
+          "phonetic": "lah PAHS",
+          "pronunciation": "lah PAHS"
+        },
+        {
+          "term": "Alonso de Mendoza",
+          "definition": "Royal commander who ordered the founding of La Paz in October 1548 after Gonzalo Pizarro’s defeat.",
+          "phonetic": "ah-LON-soh deh men-DOH-thah",
+          "pronunciation": "ah-LON-soh deh men-DOH-thah"
+        }
+      ],
+      "vocab_cloze_text": "In 1545, miners uncovered silver inside [Cerro Rico] at [Potosí] in Bolivia, followed by [Zacatecas] in Mexico in 1546. Spain collected the [Quinto real] tax on every bar. In 1548, [Alonso de Mendoza] founded [La Paz] to guard silver trains heading for the Pacific.",
+      "do_now": {
+        "type": "questions",
+        "derived_from_prev": true,
+        "items": [
+          {
+            "stage": 1,
+            "question": "Who served as the first Viceroy of New Spain from 1535?",
+            "answer": "Antonio de Mendoza",
+            "explanation": "Mendoza ruled calmly for fifteen years."
+          },
+          {
+            "stage": 2,
+            "question": "What were encomenderos supposed to give Indigenous villages in theory?",
+            "answer": "Protection and Catholic teaching",
+            "explanation": "In exchange for tribute and labour."
+          },
+          {
+            "stage": 3,
+            "question": "What happened to Bartolomé de las Casas earlier in his life?",
+            "answer": "He held a Cuban encomienda before becoming a friar",
+            "explanation": "Witnessing Caonao helped transform him."
+          },
+          {
+            "stage": 3,
+            "question": "What famous book did Las Casas bring to Charles I’s court in 1542?",
+            "answer": "A Short Account of the Destruction of the Indies",
+            "explanation": "It exposed massacres and forced labour vividly."
+          },
+          {
+            "stage": 4,
+            "question": "When did King Charles I issue the New Laws?",
+            "answer": "November 1542",
+            "explanation": "Issued at Barcelona after Las Casas’s lobbying."
+          },
+          {
+            "stage": 4,
+            "question": "Which rule banned settlers passing encomiendas to their children?",
+            "answer": "No longer pass from parent to child",
+            "explanation": "Villages were to revert straight to the Crown."
+          },
+          {
+            "stage": 5,
+            "question": "Who led Peru’s armed settler revolt and killed Viceroy Núñez Vela in 1546?",
+            "answer": "Gonzalo Pizarro",
+            "explanation": "Francisco Pizarro’s younger brother led the rebels."
+          },
+          {
+            "stage": 1,
+            "question": "Why did King Charles I appoint Viceroys in the 1530s and 1540s?",
+            "answer": "To replace private conquistador power with direct royal rule",
+            "explanation": "Charles feared conquerors growing too independent."
+          },
+          {
+            "stage": 2,
+            "question": "How did encomiendas work in harsh colonial reality?",
+            "answer": "Forced deadly labour in mines and farms with little rest",
+            "explanation": "Abuse drove severe population decline."
+          },
+          {
+            "stage": 5,
+            "question": "How did Viceroy Mendoza handle the New Laws in Mexico?",
+            "answer": "Paused the harshest rule calmly and sent talks to Spain",
+            "explanation": "His diplomacy prevented civil war in Mexico."
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "stage": 1,
+          "question": "In what year were the colossal silver veins at Potosí discovered?",
+          "options": [
+            "1545",
+            "1519",
+            "1532",
+            "1548"
+          ],
+          "answer": "1545",
+          "explanation": "High inside Cerro Rico in modern Bolivia.",
+          "q": "In what year were the colossal silver veins at Potosí discovered?",
+          "a": "1545"
+        },
+        {
+          "stage": 1,
+          "question": "Who is credited with uncovering Potosí’s main silver vein in 1545?",
+          "options": [
+            "Diego Gualpa",
+            "Hernán Cortés",
+            "Vasco Núñez de Balboa",
+            "Raja Humabon"
+          ],
+          "answer": "Diego Gualpa",
+          "explanation": "An Andean prospector searching Cerro Rico.",
+          "q": "Who is credited with uncovering Potosí’s main silver vein in 1545?",
+          "a": "Diego Gualpa"
+        },
+        {
+          "stage": 1,
+          "question": "What does the Spanish name Cerro Rico mean in English?",
+          "options": [
+            "Rich Mountain",
+            "Red River",
+            "Peace Valley",
+            "Silver Gate"
+          ],
+          "answer": "Rich Mountain",
+          "explanation": "It towered over Potosí at 4,000 metres.",
+          "q": "What does the Spanish name Cerro Rico mean in English?",
+          "a": "Rich Mountain"
+        },
+        {
+          "stage": 1,
+          "question": "Roughly how big did Potosí grow during the silver boom?",
+          "options": [
+            "Over 100,000 people",
+            "Under 500 settlers",
+            "Only 2,000 soldiers",
+            "Around 10,000 people"
+          ],
+          "answer": "Over 100,000 people",
+          "explanation": "Larger than London or Seville at the time.",
+          "q": "Roughly how big did Potosí grow during the silver boom?",
+          "a": "Over 100,000 people"
+        },
+        {
+          "stage": 2,
+          "question": "Which major Mexican silver town opened in 1546?",
+          "options": [
+            "Zacatecas",
+            "Cholula",
+            "Veracruz",
+            "Tlaxcala"
+          ],
+          "answer": "Zacatecas",
+          "explanation": "Located in dry hills north of Mexico City.",
+          "q": "Which major Mexican silver town opened in 1546?",
+          "a": "Zacatecas"
+        },
+        {
+          "stage": 2,
+          "question": "How did Zacatecas change northern New Spain?",
+          "options": [
+            "Brought guarded wagon roads, ranches, and towns",
+            "Closed all ports",
+            "Ended cattle farming",
+            "Gave land back to Portugal"
+          ],
+          "answer": "Brought guarded wagon roads, ranches, and towns",
+          "explanation": "Farms expanded just to feed mining towns.",
+          "q": "How did Zacatecas change northern New Spain?",
+          "a": "Brought guarded wagon roads, ranches, and towns"
+        },
+        {
+          "stage": 2,
+          "question": "What fraction of American silver did Spain’s quinto real tax take?",
+          "options": [
+            "One-fifth (20 per cent)",
+            "One-half (50 per cent)",
+            "One-tenth (10 per cent)",
+            "Nothing"
+          ],
+          "answer": "One-fifth (20 per cent)",
+          "explanation": "Collected straight into the king’s treasury.",
+          "q": "What fraction of American silver did Spain’s quinto real tax take?",
+          "a": "One-fifth (20 per cent)"
+        },
+        {
+          "stage": 2,
+          "question": "How did Zacatecas and Potosí taxes help Spain’s capital Madrid?",
+          "options": [
+            "Funded Madrid’s global power via royal fifth",
+            "Closed all ports",
+            "Paid off France",
+            "Built Lisbon docks"
+          ],
+          "answer": "Funded Madrid’s global power via royal fifth",
+          "explanation": "Mints ensured purity and royal tax stamps.",
+          "q": "How did Zacatecas and Potosí taxes help Spain’s capital Madrid?",
+          "a": "Funded Madrid’s global power via royal fifth"
+        },
+        {
+          "stage": 3,
+          "question": "Which ancient Inca system did Spain twist for forced mining at Potosí?",
+          "options": [
+            "Mit’a",
+            "Quipu",
+            "Reconquista",
+            "Capitulation"
+          ],
+          "answer": "Mit’a",
+          "explanation": "Villages had to send men into dangerous shafts.",
+          "q": "Which ancient Inca system did Spain twist for forced mining at Potosí?",
+          "a": "Mit’a"
+        },
+        {
+          "stage": 3,
+          "question": "What toxic liquid metal helped pull pure silver from crushed ore?",
+          "options": [
+            "Mercury",
+            "Lead",
+            "Copper",
+            "Iron"
+          ],
+          "answer": "Mercury",
+          "explanation": "Mercury fumes slowly poisoned workers.",
+          "q": "What toxic liquid metal helped pull pure silver from crushed ore?",
+          "a": "Mercury"
+        },
+        {
+          "stage": 3,
+          "question": "What killed many Andean miners inside Cerro Rico?",
+          "options": [
+            "Tunnel collapses, dust, cold, and mercury fumes",
+            "Sea storms and scurvy",
+            "Aztec ambushes",
+            "Portuguese warships"
+          ],
+          "answer": "Tunnel collapses, dust, cold, and mercury fumes",
+          "explanation": "Spaniards called it the mouth of hell.",
+          "q": "What killed many Andean miners inside Cerro Rico?",
+          "a": "Tunnel collapses, dust, cold, and mercury fumes"
+        },
+        {
+          "stage": 3,
+          "question": "What grim nickname did Spaniards themselves give to Potosí’s deadly mines?",
+          "options": [
+            "Spaniards called it the mouth of hell",
+            "Rich Silver Valley",
+            "Our Lady of Peace",
+            "Golden Gate"
+          ],
+          "answer": "Spaniards called it the mouth of hell",
+          "explanation": "He protested colonial cruelty to Spain’s king.",
+          "q": "What grim nickname did Spaniards themselves give to Potosí’s deadly mines?",
+          "a": "Spaniards called it the mouth of hell"
+        },
+        {
+          "stage": 4,
+          "question": "Who ordered the foundation of La Paz in October 1548?",
+          "options": [
+            "Alonso de Mendoza",
+            "Diego Velázquez",
+            "Francisco Pizarro",
+            "Ferdinand Magellan"
+          ],
+          "answer": "Alonso de Mendoza",
+          "explanation": "Acting under orders from Pedro de la Gasca.",
+          "q": "Who ordered the foundation of La Paz in October 1548?",
+          "a": "Alonso de Mendoza"
+        },
+        {
+          "stage": 4,
+          "question": "Why was the city named Our Lady of Peace (La Paz)?",
+          "options": [
+            "To celebrate ending Spanish civil war in Peru",
+            "To honour Columbus’s first voyage",
+            "To mark the Treaty of Zaragoza",
+            "To praise Taino farmers"
+          ],
+          "answer": "To celebrate ending Spanish civil war in Peru",
+          "explanation": "Built right after Gonzalo Pizarro’s defeat.",
+          "q": "Why was the city named Our Lady of Peace (La Paz)?",
+          "a": "To celebrate ending Spanish civil war in Peru"
+        },
+        {
+          "stage": 4,
+          "question": "Why was La Paz’s canyon location better than Potosí’s peak for living?",
+          "options": [
+            "Milder weather, fresh water, and valley crops",
+            "Close to Havana",
+            "Below sea level",
+            "Surrounded by jungles"
+          ],
+          "answer": "Milder weather, fresh water, and valley crops",
+          "explanation": "Ideal base for royal law offices and inns.",
+          "q": "Why was La Paz’s canyon location better than Potosí’s peak for living?",
+          "a": "Milder weather, fresh water, and valley crops"
+        },
+        {
+          "stage": 4,
+          "question": "Which rebel had just been crushed in 1548 before La Paz was founded?",
+          "options": [
+            "Gonzalo Pizarro",
+            "Manco Inca",
+            "Atahuallpa",
+            "Huascar"
+          ],
+          "answer": "Gonzalo Pizarro",
+          "explanation": "Spain sought loyal towns to hold Upper Peru.",
+          "q": "Which rebel had just been crushed in 1548 before La Paz was founded?",
+          "a": "Gonzalo Pizarro"
+        },
+        {
+          "stage": 5,
+          "question": "Which animals hauled heavy silver bars along mountain trails from Potosí?",
+          "options": [
+            "Llamas",
+            "Oxen from Cuba",
+            "Camels",
+            "Elephants"
+          ],
+          "answer": "Llamas",
+          "explanation": "Thousands moved in guarded trains past La Paz.",
+          "q": "Which animals hauled heavy silver bars along mountain trails from Potosí?",
+          "a": "Llamas"
+        },
+        {
+          "stage": 5,
+          "question": "Which three hubs formed the silver route from Potosí to Spain?",
+          "options": [
+            "La Paz, Lima, and Panama",
+            "Baracoa, Cuba, and Guam",
+            "Tlaxcala, Cholula, and Veracruz",
+            "Cebu, Mactan, and Lisbon"
+          ],
+          "answer": "La Paz, Lima, and Panama",
+          "explanation": "Then armed galleons carried bars to Seville.",
+          "q": "Which three hubs formed the silver route from Potosí to Spain?",
+          "a": "La Paz, Lima, and Panama"
+        },
+        {
+          "stage": 5,
+          "question": "Why was La Paz vital to Spain’s control of Bolivia?",
+          "options": [
+            "It guarded the main silver road and royal authority",
+            "It replaced Seville’s House of Trade",
+            "It ended Portugal’s rule in Brazil",
+            "It stopped smallpox"
+          ],
+          "answer": "It guarded the main silver road and royal authority",
+          "explanation": "Kept treasure moving safely toward coastal ships.",
+          "q": "Why was La Paz vital to Spain’s control of Bolivia?",
+          "a": "It guarded the main silver road and royal authority"
+        },
+        {
+          "stage": 5,
+          "question": "By 1550, what had become the main engine powering Spain’s empire?",
+          "options": [
+            "Wealthiest and harshest global silver empire",
+            "Caribbean pearls",
+            "Cloves from Tidore",
+            "Fur trading"
+          ],
+          "answer": "Wealthiest and harshest global silver empire",
+          "explanation": "Far outstripping earlier gold finds.",
+          "q": "By 1550, what had become the main engine powering Spain’s empire?",
+          "a": "Wealthiest and harshest global silver empire"
+        }
+      ],
+      "exam_practice": {
+        "type": "consequence_and_importance",
+        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 3.4)",
+        "tariff": "4 marks Consequence + 8 marks Importance",
+        "questions": [
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "inWorkbook": true,
+            "question": "1(a). Explain one consequence of the discovery of silver in Bolivia and Mexico, c1545–55. [4 marks]",
+            "prompt": "State one clear consequence → cite Potosí (1545) and Zacatecas (1546) → link to royal fifth wealth OR deadly mit’a labour.",
+            "examiner_tip": "You can pick either economic power or human cost — develop one sharp chain!",
+            "model": "One consequence of the discovery of silver in Bolivia and Mexico was a devastating expansion of forced Indigenous labour. Following the 1545 strike at Potosí inside Cerro Rico and the 1546 opening of Zacatecas, Spanish rulers needed vast workforces underground. Authorities adapted the Inca mit’a system to send Andean villagers into freezing shafts choked with dust and poisonous mercury fumes, causing countless deaths while silver enriched the Spanish Crown.",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Assertion",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "One consequence was that Spain got very rich from digging up silver in South America and Mexico.",
+                "verdict": "General assertion lacking Potosí, Zacatecas, or mit’a."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Knowledge",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "One consequence of finding silver at Potosí in 1545 and Zacatecas in 1546 was that many Andean Indigenous workers died inside dangerous mines under forced Spanish labour while Spain grew richer.",
+                "verdict": "Good direction; add mit’a, mercury, and royal fifth."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "One consequence of the discovery of silver in Bolivia and Mexico was a devastating expansion of forced Indigenous labour. Following the 1545 strike at Potosí inside Cerro Rico and the 1546 opening of Zacatecas, Spanish rulers needed vast workforces underground. Authorities adapted the Inca mit’a system to send Andean villagers into freezing shafts choked with dust and poisonous mercury fumes, causing countless deaths while silver enriched the Spanish Crown.",
+                "verdict": "AO2 Level 2: 2m • AO1 Level 2: 2m."
+              }
+            }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark",
+            "marks": 8,
+            "inWorkbook": true,
+            "question": "3. Explain the importance of the foundation of La Paz (1548) for the Spanish Empire. [8 marks]",
+            "prompt": "Develop 2 clear reasons: (1) restoring loyal royal authority after Gonzalo Pizarro’s civil war; (2) guarding the silver corridor from Potosí to Pacific ships.",
+            "examiner_tip": "Connect La Paz straight back to BOTH Lesson 12 (civil war) AND Potosí silver! Zero parentheses.",
+            "model": "First, the foundation of La Paz in October 1548 was vital for restoring loyal Spanish government inside Upper Peru. Right after royal diplomat Pedro de la Gasca defeated Gonzalo Pizarro’s violent settler revolt, commander Alonso de Mendoza established the city as Our Lady of Peace to celebrate ending Spanish civil war. Nestled inside a sheltered Andean canyon with milder weather, valley crops, and fresh river water compared to freezing Potosí, La Paz gave royal judges and officials a stable base to replace rebellious conquistador rule with lasting Crown authority.<br><br>Second, La Paz mattered enormously because it guarded the empire’s main silver corridor linking Andean mines to Spain. Sitting straight along the royal road between Cerro Rico at Potosí and the Pacific coast, La Paz sheltered and protected slow llama trains carrying stamped silver bars through high mountain passes. From coastal ports, that treasure sailed north to Lima and Panama, crossed the jungle by mule train, and loaded onto armed galleons heading for Seville. Consequently, La Paz safeguarded the royal fifth tax that funded Spain’s European armies, turning a wild frontier into an organised global silver empire by 1555.",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1",
+                "text": "The foundation of La Paz in 1548 was important because Spain built a new city in Bolivia after ending a war among settlers. It sat in a warmer valley with fresh water near the silver mines at Potosí. This helped Spain look after its silver road and keep stronger control over South America.",
+                "verdict": "Basic outline missing 1548 civil war and Lima/Panama link."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In October 1548 royal commander Alonso de Mendoza founded La Paz, meaning Our Lady of Peace, under orders from Pedro de la Gasca. The city celebrated ending Gonzalo Pizarro’s bloody civil war against Spain’s Viceroy in Peru. Rather than building on freezing Potosí, Spaniards placed La Paz inside a sheltered Andean canyon with milder weather, fresh river water, and valley crops. Officials opened churches, inns, and royal law offices to bring stable Crown rule to Upper Peru. Crucially, La Paz sat directly along the mountain road between Potosí’s silver mines and the Pacific coast, helping guard slow llama trains moving treasure bars toward ships sailing for Lima, Panama, and Seville.",
+                "verdict": "Strong facts; explain importance for royal fifth and empire."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top",
+                "badge": "Edexcel Benchmark",
+                "text": "First, the foundation of La Paz in October 1548 was vital for restoring loyal Spanish government inside Upper Peru. Right after royal diplomat Pedro de la Gasca defeated Gonzalo Pizarro’s violent settler revolt, commander Alonso de Mendoza established the city as Our Lady of Peace to celebrate ending Spanish civil war. Nestled inside a sheltered Andean canyon with milder weather, valley crops, and fresh river water compared to freezing Potosí, La Paz gave royal judges and officials a stable base to replace rebellious conquistador rule with lasting Crown authority.<br><br>Second, La Paz mattered enormously because it guarded the empire’s main silver corridor linking Andean mines to Spain. Sitting straight along the royal road between Cerro Rico at Potosí and the Pacific coast, La Paz sheltered and protected slow llama trains carrying stamped silver bars through high mountain passes. From coastal ports, that treasure sailed north to Lima and Panama, crossed the jungle by mule train, and loaded onto armed galleons heading for Seville. Consequently, La Paz safeguarded the royal fifth tax that funded Spain’s European armies, turning a wild frontier into an organised global silver empire by 1555.",
+                "verdict": "AO2 Level 3: 4m • AO1 Level 3: 4m."
+              }
+            }
+          }
+        ]
+      },
+      "teacher_notes": {
+        "primer": "Now Potosí (1545), Zacatecas (1546), and La Paz (1548) get a dedicated high-impact lesson matching 2019 Q3 (silver in Bolivia) and 2023 Q1 (consequences of silver). Balance economic triumph against Guaman Poma’s mining testimony.",
+        "objectives": [
+          {
+            "objective": "Compare Potosí (Bolivia, 1545) and Zacatecas (Mexico, 1546) as engines of silver wealth.",
+            "primer": "Keep Bolivia/Upper Peru distinct from Mexico!",
+            "question": "Why did silver matter more long-term than earlier Caribbean gold?"
+          },
+          {
+            "objective": "Explain the human cost of the adapted Inca mit’a and mercury amalgamation.",
+            "primer": "Contrast Source A (Cieza de León) with Source B (Guaman Poma).",
+            "question": "Why did Spaniards call Potosí the \"mouth of hell\"?"
+          },
+          {
+            "objective": "Analyse why La Paz (1548) secured both civil peace and the silver route to Seville.",
+            "primer": "Trace Potosí → La Paz → Lima → Panama → Seville.",
+            "question": "Why did Spain pick a canyon site instead of Potosí’s icy peak?"
+          }
+        ],
+        "delivery_plan": "2-Lesson Sequence (50 mins each): Lesson A covers Stages 1–3 and Sources A, B & E. Lesson B covers Stages 4–5, Sources C & D, and Q3 La Paz importance planning."
+      },
+      "pair_share": {
+        "after_stage": 3,
+        "prompt": "Was the silver strike at Potosí a blessing or a curse for Spain’s empire?",
+        "starters": [
+          "It was a blessing for Spain because…",
+          "It was a curse overall because…"
+        ],
+        "connectives": [
+          "However",
+          "Consequently",
+          "For Andean families"
+        ],
+        "timer_seconds": 90
+      },
+      "four_corners": {
+        "statement": "Spain’s silver wealth mattered more to world history than the fall of Tenochtitlan or Cuzco.",
+        "options": [
+          "Strongly Agree",
+          "Somewhat Agree",
+          "Somewhat Disagree",
+          "Strongly Disagree"
+        ],
+        "follow_up": "Consider how silver paid armies, caused inflation, and connected global trade."
+      },
+      "standoff": {
+        "title": "Lima Council (1548)",
+        "question": "Should the Crown spend gold building La Paz in the canyon or fortifying Potosí directly?",
+        "side_a": "Build La Paz",
+        "side_b": "Fortify Potosí"
+      },
+      "visual_story_sheet": {
+        "num": "13",
+        "slug": "snw_l13_visual_story_sheet",
+        "ktBadge": "Key Topic 3.4 • Lesson 13",
+        "datesBadge": "1545 – 1555",
+        "topicLabel": "Key Topic 3.4: Silver Mines & La Paz",
+        "title": "How Did Potosí, Zacatecas & La Paz Build a Silver Empire?",
+        "spokenTitle": "How did Potosí, Zacatecas and La Paz build a silver empire?",
+        "thumbUrl": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+        "provenanceNote": "Public Domain / CC BY archival plates & Wikimedia Commons (Zero AI Imagery)",
+        "bridges": [
+          "Potosí 1545",
+          "Zacatecas 1546",
+          "Mit’a & Mercury",
+          "La Paz 1548",
+          "Road to Seville"
+        ],
+        "cards": [
+          {
+            "badge": "Stage 1",
+            "heading": "Potosí Strike",
+            "date": "1545",
+            "img": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
+            "stat": "100,000+",
+            "html": "Discovery of silver at <strong>Potosí</strong> in Bolivia."
+          },
+          {
+            "badge": "Stage 2",
+            "heading": "Zacatecas Opens",
+            "date": "1546",
+            "img": "/images/spain_new_world/l13_p2_zacatecas_historic.jpg",
+            "stat": "Royal Fifth",
+            "html": "Silver strike in <strong>Mexico</strong> at Zacatecas grew roads and mints."
+          },
+          {
+            "badge": "Stage 3",
+            "heading": "Mit’a & Mercury",
+            "date": "1545–55",
+            "img": "/images/spain_new_world/l13_p4_patio_process_silver.jpg",
+            "stat": "Deadly Toil",
+            "html": "Forced <strong>mit’a</strong> and mercury fumes poisoned miners."
+          },
+          {
+            "badge": "Stage 4",
+            "heading": "La Paz Founded",
+            "date": "Oct 1548",
+            "img": "/images/spain_new_world/l11_p4_la_paz_historic.jpg",
+            "stat": "Peace City",
+            "html": "Foundation of <strong>La Paz</strong> sealed loyal Crown order."
+          },
+          {
+            "badge": "Stage 5",
+            "heading": "Silver Corridor",
+            "date": "1548–55",
+            "img": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
+            "stat": "To Seville",
+            "html": "Guarded llama trains linking <strong>Potosí</strong> to Pacific ships."
+          }
+        ],
+        "takeaway": "Potosí and Zacatecas silver—guarded by La Paz—funded Spain’s European ambitions at a terrible human cost.",
+        "spokenTakeaway": "Potosí and Zacatecas silver, guarded by La Paz, funded Spain’s European ambitions at a terrible human cost."
+      },
+      "unitId": "spain_new_world"
+    },
+    {
+      "id": "lesson_14",
       "slug": "impact-on-spain-silver-slave-trade-government",
       "alias_ids": [
         "kt3_4",
         "spain_l12"
       ],
-      "prefix": "KT 3.4",
+      "prefix": "KT 3.5",
       "thematic_strand": "colonial_rule",
-      "title": "KT 3.4: Impact on Spain — Gold, Silver, Slavery & Government",
+      "title": "KT 3.5: Impact on Spain — Gold, Silver, Slavery & Government",
       "enquiry": "Did American treasure truly strengthen Spain, or quietly weaken its economy by c1555?",
       "enquiry_question": "Did American treasure truly strengthen Spain, or quietly weaken its economy by c1555?",
       "enquiryQuestion": "Did American treasure truly strengthen Spain, or quietly weaken its economy by c1555?",
@@ -10508,11 +12794,11 @@ export default {
           "image_alt": "Authentic Spanish silver eight-reales coin minted from American silver",
           "caption": "Spanish silver eight-reales coins became the first global currency, yet flooded Spain with sharp rising prices.",
           "paragraphs": [
-            "The significance of American gold and silver for the Spanish economy cut both ways. Vast shipments poured into Seville, making Spain look like Europe’s richest power. Yet because floods of coins chased the same goods, prices doubled and tripled in a severe inflation crisis called the Price Revolution.",
-            "Rich Spaniards bought cloth, tools, and luxuries from England, France, and Holland instead of building factories at home. Spanish workshops shrank, ordinary workers struggled to afford bread, and wealth slipped straight past Madrid into rival European pockets."
+            "The significance of American **gold and silver** for the **Spanish economy** cut both ways. Vast shipments poured into **Seville**, making Spain look like Europe’s richest empire. Yet because floods of silver coins chased the same supply of bread, wool, and tools, prices doubled and tripled in a severe inflation crisis called the **Price Revolution**.",
+            "Rich Spaniards bought cloth, ships, and luxuries from **England, France, and Holland** instead of building workshops at home. Spanish industry shrank, ordinary workers struggled to afford food, and silver slipped straight past Madrid into rival European pockets."
           ],
-          "text": "<p>The significance of American <strong>gold and silver</strong> for the <strong>Spanish economy</strong> cut both ways. Vast shipments poured into <strong>Seville</strong>, making Spain look like Europe’s richest power. Yet because floods of coins chased the same goods, prices doubled and tripled in a severe <strong>inflation</strong> crisis called the Price Revolution.</p><p>Rich Spaniards bought cloth, tools, and luxuries from England, France, and Holland instead of building factories at home. Spanish workshops shrank, ordinary workers struggled to afford bread, and wealth slipped straight past Madrid into rival European pockets.</p>",
-          "content": "<p>The significance of American <strong>gold and silver</strong> for the <strong>Spanish economy</strong> cut both ways. Vast shipments poured into <strong>Seville</strong>, making Spain look like Europe’s richest power. Yet because floods of coins chased the same goods, prices doubled and tripled in a severe <strong>inflation</strong> crisis called the Price Revolution.</p><p>Rich Spaniards bought cloth, tools, and luxuries from England, France, and Holland instead of building factories at home. Spanish workshops shrank, ordinary workers struggled to afford bread, and wealth slipped straight past Madrid into rival European pockets.</p>"
+          "text": "<p>The significance of American <strong>gold and silver</strong> for the <strong>Spanish economy</strong> cut both ways. Vast shipments poured into <strong>Seville</strong>, making Spain look like Europe’s richest empire. Yet because floods of silver coins chased the same supply of bread, wool, and tools, prices doubled and tripled in a severe inflation crisis called the <strong>Price Revolution</strong>.</p><p>Rich Spaniards bought cloth, ships, and luxuries from <strong>England, France, and Holland</strong> instead of building workshops at home. Spanish industry shrank, ordinary workers struggled to afford food, and silver slipped straight past Madrid into rival European pockets.</p>",
+          "content": "<p>The significance of American <strong>gold and silver</strong> for the <strong>Spanish economy</strong> cut both ways. Vast shipments poured into <strong>Seville</strong>, making Spain look like Europe’s richest empire. Yet because floods of silver coins chased the same supply of bread, wool, and tools, prices doubled and tripled in a severe inflation crisis called the <strong>Price Revolution</strong>.</p><p>Rich Spaniards bought cloth, ships, and luxuries from <strong>England, France, and Holland</strong> instead of building workshops at home. Spanish industry shrank, ordinary workers struggled to afford food, and silver slipped straight past Madrid into rival European pockets.</p>"
         },
         {
           "act": 2,
@@ -10523,11 +12809,11 @@ export default {
           "image_alt": "Portrait of Holy Roman Emperor Charles V, King Charles I of Spain",
           "caption": "King Charles I of Spain (Emperor Charles V) spent American silver fighting France, Ottoman Turks, and German Protestants.",
           "paragraphs": [
-            "American **gold and silver** also existed **to support Spain’s European empire**. As **King Charles I** of Spain and Holy Roman Emperor **Charles V**, he ruled Germany, the Netherlands, and parts of Italy. Fighting France, Ottoman Turks, and Protestant princes drained colossal sums every single year.",
-            "Royal treasure fleets guaranteed **credit** from foreign bankers in Germany and Italy. Yet wars swallowed silver even faster than Potosí miners dug it out. By **1555**, Spain stood heavily in debt—and its enemies grew desperate to raid its floating treasure."
+            "American **gold and silver** also existed to support **Spain’s European empire**. As King Charles I of Spain and Holy Roman Emperor **Charles V**, he ruled Spain, the **Netherlands**, parts of Italy, and lands across Germany. Fighting France, Ottoman Turks, and Protestant princes drained colossal sums every single year.",
+            "Royal treasure fleets guaranteed huge loans from German and Italian bankers. Yet endless European wars swallowed silver even faster than Potosí miners dug it out. By **1555**, Spain stood heavily in debt—while rival nations grew desperate to raid its floating treasure."
           ],
-          "text": "<p>American <strong>gold and silver</strong> also existed <strong>to support Spain’s European empire</strong>. As <strong>King Charles I</strong> of Spain and Holy Roman Emperor <strong>Charles V</strong>, he ruled Germany, the Netherlands, and parts of Italy. Fighting France, Ottoman Turks, and Protestant princes drained colossal sums every single year.</p><p>Royal treasure fleets guaranteed <strong>credit</strong> from foreign bankers in Germany and Italy. Yet wars swallowed silver even faster than Potosí miners dug it out. By <strong>1555</strong>, Spain stood heavily in debt—and its enemies grew desperate to raid its floating treasure.</p>",
-          "content": "<p>American <strong>gold and silver</strong> also existed <strong>to support Spain’s European empire</strong>. As <strong>King Charles I</strong> of Spain and Holy Roman Emperor <strong>Charles V</strong>, he ruled Germany, the Netherlands, and parts of Italy. Fighting France, Ottoman Turks, and Protestant princes drained colossal sums every single year.</p><p>Royal treasure fleets guaranteed <strong>credit</strong> from foreign bankers in Germany and Italy. Yet wars swallowed silver even faster than Potosí miners dug it out. By <strong>1555</strong>, Spain stood heavily in debt—and its enemies grew desperate to raid its floating treasure.</p>"
+          "text": "<p>American <strong>gold and silver</strong> also existed to support <strong>Spain’s European empire</strong>. As King Charles I of Spain and Holy Roman Emperor <strong>Charles V</strong>, he ruled Spain, the <strong>Netherlands</strong>, parts of Italy, and lands across Germany. Fighting France, Ottoman Turks, and Protestant princes drained colossal sums every single year.</p><p>Royal treasure fleets guaranteed huge loans from German and Italian bankers. Yet endless European wars swallowed silver even faster than Potosí miners dug it out. By <strong>1555</strong>, Spain stood heavily in debt—while rival nations grew desperate to raid its floating treasure.</p>",
+          "content": "<p>American <strong>gold and silver</strong> also existed to support <strong>Spain’s European empire</strong>. As King Charles I of Spain and Holy Roman Emperor <strong>Charles V</strong>, he ruled Spain, the <strong>Netherlands</strong>, parts of Italy, and lands across Germany. Fighting France, Ottoman Turks, and Protestant princes drained colossal sums every single year.</p><p>Royal treasure fleets guaranteed huge loans from German and Italian bankers. Yet endless European wars swallowed silver even faster than Potosí miners dug it out. By <strong>1555</strong>, Spain stood heavily in debt—while rival nations grew desperate to raid its floating treasure.</p>"
         },
         {
           "act": 3,
@@ -10587,11 +12873,11 @@ export default {
           "image_alt": "16th-century painting of the busy port of Seville along the Guadalquivir River",
           "caption": "Seville sat safely inland from sea pirates while funnelling every single American cargo through its House of Trade.",
           "paragraphs": [
-            "The government of the Spanish Empire rested on two twin bodies inside Spain. The House of Trade, or Casa de Contratación, opened in Seville in 1503 to manage practical shipping. It inspected every ship, trained pilots, kept secret sea maps, logged emigrants, and collected the king’s royal fifth tax.",
-            "Because pirates and rivals hunted lone treasure ships, Spain also ordered vessels to sail in armed convoy fleets. Forcing all American trade through Seville gave tight royal control, yet it also slowed supplies, raised prices, and tempted smugglers."
+            "The government of the **Spanish Empire** rested on two twin bodies inside Spain. First came the **House of Trade**, or *Casa de Contratación*, opened in **Seville** in **1503** to manage all American shipping. It inspected every ship, trained pilots, kept secret sea charts, logged emigrants, and collected the king’s royal fifth tax.",
+            "Because French and rival pirates hunted lone treasure ships, Spain ordered vessels to sail together in armed **flota convoy fleets**. Forcing every barrel of trade through Seville gave tight royal control—yet it also slowed supplies, raised prices, and tempted **smugglers**."
           ],
-          "text": "<p>The government of the Spanish Empire rested on two twin bodies inside Spain. The <strong>House of Trade</strong>, or <em>Casa de Contratación</em>, opened in <strong>Seville</strong> in 1503 to manage practical shipping. It inspected every ship, trained pilots, kept secret sea maps, logged emigrants, and collected the king’s <strong>royal fifth</strong> tax.</p><p>Because pirates and rivals hunted lone treasure ships, Spain also ordered vessels to sail in <strong>armed convoy fleets</strong>. Forcing all American trade through Seville gave tight royal control, yet it also slowed supplies, raised prices, and tempted smugglers.</p>",
-          "content": "<p>The government of the Spanish Empire rested on two twin bodies inside Spain. The <strong>House of Trade</strong>, or <em>Casa de Contratación</em>, opened in <strong>Seville</strong> in 1503 to manage practical shipping. It inspected every ship, trained pilots, kept secret sea maps, logged emigrants, and collected the king’s <strong>royal fifth</strong> tax.</p><p>Because pirates and rivals hunted lone treasure ships, Spain also ordered vessels to sail in <strong>armed convoy fleets</strong>. Forcing all American trade through Seville gave tight royal control, yet it also slowed supplies, raised prices, and tempted smugglers.</p>"
+          "text": "<p>The government of the <strong>Spanish Empire</strong> rested on two twin bodies inside Spain. First came the <strong>House of Trade</strong>, or <em>Casa de Contratación</em>, opened in <strong>Seville</strong> in <strong>1503</strong> to manage all American shipping. It inspected every ship, trained pilots, kept secret sea charts, logged emigrants, and collected the king’s royal fifth tax.</p><p>Because French and rival pirates hunted lone treasure ships, Spain ordered vessels to sail together in armed <strong>flota convoy fleets</strong>. Forcing every barrel of trade through Seville gave tight royal control—yet it also slowed supplies, raised prices, and tempted <strong>smugglers</strong>.</p>",
+          "content": "<p>The government of the <strong>Spanish Empire</strong> rested on two twin bodies inside Spain. First came the <strong>House of Trade</strong>, or <em>Casa de Contratación</em>, opened in <strong>Seville</strong> in <strong>1503</strong> to manage all American shipping. It inspected every ship, trained pilots, kept secret sea charts, logged emigrants, and collected the king’s royal fifth tax.</p><p>Because French and rival pirates hunted lone treasure ships, Spain ordered vessels to sail together in armed <strong>flota convoy fleets</strong>. Forcing every barrel of trade through Seville gave tight royal control—yet it also slowed supplies, raised prices, and tempted <strong>smugglers</strong>.</p>"
         },
         {
           "act": 5,
@@ -10602,11 +12888,11 @@ export default {
           "image_alt": "Stone Renaissance facade of the General Archive of the Indies in Seville, Spain",
           "caption": "Today the General Archive of the Indies in Seville still houses millions of laws and reports managed under Spain’s empire.",
           "paragraphs": [
-            "Beside it sat the **Council of the Indies**, created formally in **1524** to make laws, pick **Viceroys**, and judge colonial appeals. It sent inspectors called *visitadores* and reviewed every governor’s record when his term ended. Yet messages took months to cross the Atlantic by wooden ship.",
-            "Between 1492 and **1555**, Spain built the first vast European sea empire spanning the Caribbean, Mexico, Peru, and the Pacific. Driven by faith, silver, and stubborn law, it reshaped four continents—and left a storm of wealth, suffering, and rival envy that would soon test Spain to its limits."
+            "Beside it sat the **Council of the Indies**, created formally in 1524 to draft imperial laws, choose **Viceroys**, and judge colonial appeals. It sent royal inspectors called **visitadores** and ran a strict **residencia** review of every governor when his term ended. Yet wooden ships took months to cross the Atlantic, limiting fast royal control.",
+            "Between **1492 and 1555**, Spain built the first vast European sea empire spanning the Caribbean, Mexico, Peru, and the Pacific. Driven by faith, silver, and stubborn law, it reshaped four continents—and left a storm of wealth, suffering, and rival envy."
           ],
-          "text": "<p>Beside it sat the <strong>Council of the Indies</strong>, created formally in <strong>1524</strong> to make laws, pick <strong>Viceroys</strong>, and judge colonial appeals. It sent inspectors called <em>visitadores</em> and reviewed every governor’s record when his term ended. Yet messages took months to cross the Atlantic by wooden ship.</p><p>Between 1492 and <strong>1555</strong>, Spain built the first vast European sea empire spanning the Caribbean, Mexico, Peru, and the Pacific. Driven by faith, silver, and stubborn law, it reshaped four continents—and left a storm of wealth, suffering, and rival envy that would soon test Spain to its limits.</p>",
-          "content": "<p>Beside it sat the <strong>Council of the Indies</strong>, created formally in <strong>1524</strong> to make laws, pick <strong>Viceroys</strong>, and judge colonial appeals. It sent inspectors called <em>visitadores</em> and reviewed every governor’s record when his term ended. Yet messages took months to cross the Atlantic by wooden ship.</p><p>Between 1492 and <strong>1555</strong>, Spain built the first vast European sea empire spanning the Caribbean, Mexico, Peru, and the Pacific. Driven by faith, silver, and stubborn law, it reshaped four continents—and left a storm of wealth, suffering, and rival envy that would soon test Spain to its limits.</p>"
+          "text": "<p>Beside it sat the <strong>Council of the Indies</strong>, created formally in 1524 to draft imperial laws, choose <strong>Viceroys</strong>, and judge colonial appeals. It sent royal inspectors called <strong>visitadores</strong> and ran a strict <strong>residencia</strong> review of every governor when his term ended. Yet wooden ships took months to cross the Atlantic, limiting fast royal control.</p><p>Between <strong>1492 and 1555</strong>, Spain built the first vast European sea empire spanning the Caribbean, Mexico, Peru, and the Pacific. Driven by faith, silver, and stubborn law, it reshaped four continents—and left a storm of wealth, suffering, and rival envy.</p>",
+          "content": "<p>Beside it sat the <strong>Council of the Indies</strong>, created formally in 1524 to draft imperial laws, choose <strong>Viceroys</strong>, and judge colonial appeals. It sent royal inspectors called <strong>visitadores</strong> and ran a strict <strong>residencia</strong> review of every governor when his term ended. Yet wooden ships took months to cross the Atlantic, limiting fast royal control.</p><p>Between <strong>1492 and 1555</strong>, Spain built the first vast European sea empire spanning the Caribbean, Mexico, Peru, and the Pacific. Driven by faith, silver, and stubborn law, it reshaped four continents—and left a storm of wealth, suffering, and rival envy.</p>"
         }
       ],
       "workbook_stages": [
@@ -10623,9 +12909,9 @@ export default {
             "inflation"
           ],
           "dates": "1503–55",
-          "heading": "Gold, Silver, and Spain’s Inflation Trap",
-          "model_sentence": "The significance of American gold and silver for the Spanish economy cut both ways. Vast shipments poured into Seville, making Spain look like Europe’s richest power.",
-          "prose_hash": "12588a1090"
+          "heading": "How did American gold and silver harm Spain’s own economy?",
+          "model_sentence": "The significance of American gold and silver for the Spanish economy cut both ways. Vast shipments poured into Seville, making Spain look like Europe’s richest empire.",
+          "prose_hash": "65e0dffb44"
         },
         {
           "step": 2,
@@ -10640,9 +12926,9 @@ export default {
             "debt"
           ],
           "dates": "1519–55",
-          "heading": "Funding Spain’s European Empire and Wars",
-          "model_sentence": "American gold and silver also existed to support Spain’s European empire. As King Charles I of Spain and Holy Roman Emperor Charles V, he ruled Germany, the Netherlands, and parts of Italy.",
-          "prose_hash": "f098028ff3"
+          "heading": "How did American silver support Spain’s European empire?",
+          "model_sentence": "American gold and silver also existed to support Spain’s European empire. As King Charles I of Spain and Holy Roman Emperor Charles V, he ruled Spain, the Netherlands, parts of Italy, and lands across Germany.",
+          "prose_hash": "7b8d16fd65"
         },
         {
           "step": 3,
@@ -10657,7 +12943,7 @@ export default {
             "asiento"
           ],
           "dates": "1502–55",
-          "heading": "The Slave Trade and Goods from the Americas",
+          "heading": "How did the slave trade and American goods affect Spain?",
           "model_sentence": "The impact on Spain of the slave trade grew rapidly after 1500. Because Indigenous populations crashed from smallpox and overwork, Spain sold asiento licences letting traders ship tens of thousands of enslaved Africans across the Atlantic to sugar farms and mines.",
           "prose_hash": "a9850b9d6d"
         },
@@ -10674,9 +12960,9 @@ export default {
             "royal fifth"
           ],
           "dates": "1503–55",
-          "heading": "Government: House of Trade (Seville)",
-          "model_sentence": "The government of the Spanish Empire rested on two twin bodies inside Spain. The House of Trade, or Casa de Contratación, opened in Seville in 1503 to manage practical shipping.",
-          "prose_hash": "0a9d80ab78"
+          "heading": "What did the House of Trade in Seville control from 1503?",
+          "model_sentence": "The government of the Spanish Empire rested on two twin bodies inside Spain. First came the House of Trade, or Casa de Contratación, opened in Seville in 1503 to manage all American shipping.",
+          "prose_hash": "49160df147"
         },
         {
           "step": 5,
@@ -10691,9 +12977,9 @@ export default {
             "1524"
           ],
           "dates": "1524–55",
-          "heading": "Government: Council of the Indies (1524)",
-          "model_sentence": "Beside it sat the Council of the Indies, created formally in 1524 to make laws, pick Viceroys, and judge colonial appeals. It sent inspectors called visitadores and reviewed every governor’s record when his term ended.",
-          "prose_hash": "a619eefe56"
+          "heading": "How did the Council of the Indies govern Spain’s distant empire?",
+          "model_sentence": "Beside it sat the Council of the Indies, created formally in 1524 to draft imperial laws, choose Viceroys, and judge colonial appeals. It sent royal inspectors called visitadores and ran a strict residencia review of every governor when his term ended.",
+          "prose_hash": "dc82bb4f1d"
         }
       ],
       "causal_domino_spine": {
@@ -10711,7 +12997,7 @@ export default {
             "connective": "At the same time, Charles V poured silver into Europe’s wars...",
             "exam_link": "Q1 Consequence: Treasure weakened Spain’s domestic industry.",
             "question": "How did American gold and silver harm Spain’s own economy?",
-            "prose_hash": "12588a1090"
+            "prose_hash": "65e0dffb44"
           },
           {
             "step": 2,
@@ -10725,7 +13011,7 @@ export default {
             "connective": "Across the Atlantic, new crops and tragic human cargo filled galleons...",
             "exam_link": "Q3 Importance: Silver sustained Habsburg armies across Europe.",
             "question": "How did American silver support Spain’s European empire?",
-            "prose_hash": "f098028ff3"
+            "prose_hash": "7b8d16fd65"
           },
           {
             "step": 3,
@@ -10753,7 +13039,7 @@ export default {
             "connective": "Above trade sat the lawmakers advising the King...",
             "exam_link": "Q3 Importance: Centralised taxation and shipping safety.",
             "question": "What did the House of Trade in Seville control from 1503?",
-            "prose_hash": "0a9d80ab78"
+            "prose_hash": "49160df147"
           },
           {
             "step": 5,
@@ -10767,13 +13053,13 @@ export default {
             "connective": "Course Complete: 1492–1555 transformed four continents forever.",
             "exam_link": "Full Course Synthesis: Links KT1, KT2 & KT3 cleanly to c1555.",
             "question": "How did the Council of the Indies govern Spain’s distant empire?",
-            "prose_hash": "a619eefe56"
+            "prose_hash": "dc82bb4f1d"
           }
         ]
       },
       "sources": [
         {
-          "id": "snw_l12_src_a",
+          "id": "snw_l14_src_a",
           "letter": "A",
           "title": "Spanish Complaints Against Rising Prices (Cortes of Castile, 1548)",
           "text": "“Bread, wool, and shoes cost three times what our fathers paid, yet royal taxes climb higher every year. Foreign merchants carry our silver away while Spanish looms stand silent.”",
@@ -10788,7 +13074,7 @@ export default {
           "source_context": "A superb antidote to assuming \"more silver automatically meant richer citizens\". Class Discussion: Who actually benefitted most from Spain’s silver boom?"
         },
         {
-          "id": "snw_l12_src_b",
+          "id": "snw_l14_src_b",
           "letter": "B",
           "title": "Martin de Azpilcueta Explaining Inflation (1556)",
           "text": "“In Spain, where money is far more plentiful than in France, bread, wine, cloth, and labour are far dearer. Money is worth less whenever it becomes abundant.”",
@@ -10803,7 +13089,7 @@ export default {
           "source_context": "Scholars at Salamanca University noticed rising Seville prices firsthand. Class Discussion: Why didn’t King Charles I simply slow down silver imports?"
         },
         {
-          "id": "snw_l12_src_c",
+          "id": "snw_l14_src_c",
           "letter": "C",
           "title": "Royal Asiento Licence Record (c1518–40)",
           "text": "“Permission is granted to transport four thousand enslaved Africans from Guinea straight to the mines and sugar mills of Hispaniola, Cuba, and New Spain, paying the royal licence duty per head.”",
@@ -10818,7 +13104,7 @@ export default {
           "source_context": "Make sure pupils remember the human cost behind Seville’s growing wealth. Class Discussion: How did the crown justify granting asiento licences after the 1542 New Laws?"
         },
         {
-          "id": "snw_l12_src_d",
+          "id": "snw_l14_src_d",
           "letter": "D",
           "title": "Rules of the House of Trade (Seville, 1503–43)",
           "text": "“No ship may clear Seville without inspection of cannons, crew lists, and cargo. Every pilot shall copy the Master Sea Chart, and returning fleets shall travel armed together to defeat pirates.”",
@@ -10833,7 +13119,7 @@ export default {
           "source_context": "Contrast House of Trade (shipping/trade) with Council of the Indies (laws/Viceroys). Class Discussion: Why do students often confuse these two institutions in exams?"
         },
         {
-          "id": "snw_l12_src_e",
+          "id": "snw_l14_src_e",
           "letter": "E",
           "title": "Nicolás Monardes on Goods from the Americas (1565)",
           "text": "“From the West Indies come strange new roots, seeds, and leaves: maize that feeds whole towns, cocoa boiled into rich dark drink, bright red dye, and tobacco smoke praised by physicians for easing coughs.”",
@@ -10886,28 +13172,70 @@ export default {
           "pronunciation": "KOWN-sul ov the IN-deez"
         }
       ],
-      "vocab_cloze_text": "Floods of American silver caused sharp [inflation] while funding [Charles V]’s European wars. Traders bought [asiento] licences for enslaved Africans, while the [House of Trade] collected the [royal fifth] in Seville and the [Council of the Indies] wrote laws for distant colonies.",
+      "vocab_cloze_text": "Floods of American silver caused sharp [Inflation] while funding [Charles V]’s European wars. Traders bought [Asiento] licences for enslaved Africans, while the [House of Trade] collected the [Royal fifth] in Seville and the [Council of the Indies] wrote laws for distant colonies.",
       "do_now": {
         "type": "questions",
         "derived_from_prev": true,
         "items": [
           {
             "stage": 1,
-            "question": "Which Bolivian mountain unleashed vast silver wealth from 1545?",
-            "answer": "Potosí (Cerro Rico)",
-            "explanation": "Zacatecas in Mexico followed one year later in 1546."
+            "question": "In what year were the colossal silver veins at Potosí discovered?",
+            "answer": "1545",
+            "explanation": "High inside Cerro Rico in modern Bolivia."
+          },
+          {
+            "stage": 1,
+            "question": "Who is credited with uncovering Potosí’s main silver vein in 1545?",
+            "answer": "Diego Gualpa",
+            "explanation": "An Andean prospector searching Cerro Rico."
+          },
+          {
+            "stage": 1,
+            "question": "What does the Spanish name Cerro Rico mean in English?",
+            "answer": "Rich Mountain",
+            "explanation": "It towered over Potosí at 4,000 metres."
           },
           {
             "stage": 2,
-            "question": "Which city was founded in October 1548 to guard the Potosí silver trail?",
-            "answer": "La Paz",
-            "explanation": "Named Our Lady of Peace after crushing Gonzalo Pizarro’s revolt."
+            "question": "Which major Mexican silver town opened in 1546?",
+            "answer": "Zacatecas",
+            "explanation": "Located in dry hills north of Mexico City."
           },
           {
             "stage": 3,
-            "question": "What did Bartolomé de las Casas campaign for in the 1542 New Laws?",
-            "answer": "Ending new Indigenous slavery and hereditary encomiendas",
-            "explanation": "Resistance in Peru forced Charles I to water down enforcement."
+            "question": "Which ancient Inca system did Spain twist for forced mining at Potosí?",
+            "answer": "Mit’a",
+            "explanation": "Villages had to send men into dangerous shafts."
+          },
+          {
+            "stage": 3,
+            "question": "What toxic liquid metal helped pull pure silver from crushed ore?",
+            "answer": "Mercury",
+            "explanation": "Mercury fumes slowly poisoned workers."
+          },
+          {
+            "stage": 4,
+            "question": "Who ordered the foundation of La Paz in October 1548?",
+            "answer": "Alonso de Mendoza",
+            "explanation": "Acting under orders from Pedro de la Gasca."
+          },
+          {
+            "stage": 5,
+            "question": "Which animals hauled heavy silver bars along mountain trails from Potosí?",
+            "answer": "Llamas",
+            "explanation": "Thousands moved in guarded trains past La Paz."
+          },
+          {
+            "stage": 5,
+            "question": "Which three hubs formed the silver route from Potosí to Spain?",
+            "answer": "La Paz, Lima, and Panama",
+            "explanation": "Then armed galleons carried bars to Seville."
+          },
+          {
+            "stage": 4,
+            "question": "Why was the city named Our Lady of Peace (La Paz)?",
+            "answer": "To celebrate ending Spanish civil war in Peru",
+            "explanation": "Built right after Gonzalo Pizarro’s defeat."
           }
         ]
       },
@@ -11195,7 +13523,7 @@ export default {
       ],
       "exam_practice": {
         "type": "consequence_and_extended",
-        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 3.4)",
+        "title": "Edexcel GCSE (9–1) Paper 2 Option P1 Exam Practice (KT 3.5)",
         "tariff": "4 marks Consequence + 8 marks Importance",
         "questions": [
           {
@@ -11319,11 +13647,11 @@ export default {
         "side_b": "Defend European Empire"
       },
       "visual_story_sheet": {
-        "num": "12",
-        "slug": "snw_l12_visual_story_sheet",
-        "ktBadge": "Key Topic 3.4 • Lesson 12",
+        "num": "14",
+        "slug": "snw_l14_visual_story_sheet",
+        "ktBadge": "Key Topic 3.5 • Lesson 14",
         "datesBadge": "1503 – c1555",
-        "topicLabel": "Key Topic 3.4: Impact on Spain & Imperial Government",
+        "topicLabel": "Key Topic 3.5: Impact on Spain & Imperial Government",
         "title": "How Did American Empire Transform Spain by c1555?",
         "spokenTitle": "How did American empire transform Spain by 1555?",
         "thumbUrl": "/images/spain_new_world/l12_banner_seville_port.jpg",
@@ -11385,7 +13713,7 @@ export default {
             "badge": "Key Idea",
             "heading": "Government Check",
             "date": "1555",
-            "img": "/images/spain_new_world/l12_p2_archivo_indias_seville.jpg",
+            "img": "/images/spain_new_world/l04_p1_santo_domingo_cathedral.jpg",
             "stat": "KT3 Complete",
             "html": "<strong>Government of the Spanish Empire</strong> blended tight rules with slow sea travel.",
             "spoken": "Government of the Spanish Empire combined Seville’s rules with long Atlantic delays."

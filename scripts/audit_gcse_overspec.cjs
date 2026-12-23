@@ -389,7 +389,8 @@ function getLessonKtNumber(lesson, idx, unitId) {
   if (m) return parseInt(m[1], 10);
   const idMatch = String(lesson.id || '').match(/^lesson_(\d+)_\d+/i);
   if (idMatch) return parseInt(idMatch[1], 10);
-  if (unitId === 'gcse_cold_war' || unitId === 'american_west' || unitId === 'spain_new_world') return Math.floor(idx / 4) + 1;
+  if (unitId === 'gcse_cold_war' || unitId === 'american_west') return Math.floor(idx / 4) + 1;
+  if (unitId === 'spain_new_world') return idx < 4 ? 1 : idx < 9 ? 2 : 3;
   return null;
 }
 

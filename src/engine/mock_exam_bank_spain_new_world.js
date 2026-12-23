@@ -1,9 +1,9 @@
 /**
  * Paper 2 Option P1 (1HI0/P1): Spain and the ‘New World’, c1490–c1555
- * Unseen Additional Practice Question Bank across Lessons 1–12.
+ * Unseen Additional Practice Question Bank across Lessons 1–14.
  *
  * Strictly calibrated to:
- *  - Verbatim Pearson Edexcel 1HI0/P1 Specification Wording
+ *  - Verbatim Pearson Edexcel 1HI0/P1 Specification Wording & 2018–2024 Past-Paper Gaps
  *  - Zero duplication with `data/spain_new_world.json`
  *  - Locked `examiner_memory_bank.json` Paper 2P word budgets (zero parentheses in >=8m essays)
  */
@@ -42,14 +42,14 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of Columbus’s return stop in Lisbon in March 1493.',
+        questionText: 'Explain one consequence of the problems encountered during Columbus’s first voyage of 1492.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer: 'One consequence of Columbus stopping in Lisbon was an immediate diplomatic clash between Spain and Portugal over Atlantic claims. Hearing that Columbus claimed rich islands to the west, King John II argued they fell inside Portugal’s 1479 treaty zone and began preparing warships. Consequently, Pope Alexander VI stepped in during May 1493, leading straight to the 1494 Treaty of Tordesillas.',
         model_tiers: {
           tier_1m: { title: '1/4 Assertion', score: '1 / 4 Marks', level: 'Level 1 Bottom', text: 'One consequence of stopping in Lisbon was that Portugal became angry with Spain about the new islands Columbus found.', verdict: 'General assertion lacking King John II or 1493–94 treaties.' },
           tier_2m: { title: '2/4 Basic Knowledge', score: '2 / 4 Marks', level: 'Level 1 Top', text: 'One consequence of stopping in Lisbon was that King John II claimed the new islands belonged to Portugal and argued with Ferdinand and Isabella about ownership.', verdict: 'Good detail, add Pope Alexander VI and Tordesillas.' },
-          tier_4m: { title: '4/4 Grade 9 Exam ★', score: '4 / 4 Marks', level: 'Level 2 Top', badge: 'Edexcel Benchmark', text: 'One consequence of Columbus’s stop in Lisbon was an immediate diplomatic clash between Spain and Portugal over Atlantic claims. Hearing that Columbus claimed rich islands to the west, King John II argued they fell inside Portugal’s 1479 treaty zone and began preparing warships. Consequently, Pope Alexander VI stepped in during May 1493, leading straight to the 1494 Treaty of Tordesillas.', verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m.' },
+          tier_4m: { title: '4/4 Grade 9 Exam ★', score: '4 / 4 Marks', level: 'Level 2 Top', badge: 'Edexcel Benchmark', text: 'One consequence of Columbus stopping in Lisbon was an immediate diplomatic clash between Spain and Portugal over Atlantic claims. Hearing that Columbus claimed rich islands to the west, King John II argued they fell inside Portugal’s 1479 treaty zone and began preparing warships. Consequently, Pope Alexander VI stepped in during May 1493, leading straight to the 1494 Treaty of Tordesillas.', verdict: 'AO2 Level 2: 2m • AO1 Level 2: 2m.' },
         },
         pdfUrl: '',
         mockUrl: '',
@@ -65,7 +65,7 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
         type: '8-Mark Importance',
         marks: 8,
         targetMins: 12,
-        questionText: 'Explain the importance of the Treaty of Tordesillas (1494) for Spanish and Portuguese expansion.',
+        questionText: 'Explain the importance of the Treaty of Tordesillas (1494) for rivalry with Portugal and Spanish exploration.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer: 'First, the Treaty of Tordesillas was vital because it stopped open war between two Catholic rivals while giving Spain a free hand across most of the Americas. After Pope Alexander VI drew a line 100 leagues west of Cape Verde in 1493, King John II furiously threatened war. Moving the line to 370 leagues west in June 1494 gave Spain legal claim to the Caribbean, Mexico, and Peru without Portuguese interference. Consequently, Spain could pour ships and soldiers into conquering the mainland rather than guarding colonies against Portugal.<br><br>Second, the treaty mattered greatly for Portuguese expansion in both Africa and South America. Shifting the boundary 270 leagues further west gave Portuguese caravels plenty of safe ocean space to catch Atlantic winds rounding southern Africa toward Asian spice ports. By pure geographic surprise, when Portuguese sailors reached eastern Brazil in 1500, that territory fell straight onto Portugal’s side of the 1494 meridian. Therefore, the Treaty of Tordesillas shaped the map of South America permanently, leaving Brazil Portuguese-speaking while Spain dominated almost every neighbouring empire.',
@@ -80,7 +80,30 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
     ],
     lesson_6: [
       {
-        id: 'snw_l6_extra_q1',
+        id: 'snw_l6_extra_q3',
+        mockId: 'snw_p1_practice',
+        qCode: '3',
+        mockTitle: 'Edexcel-Style Option P1 Practice Station',
+        paperCode: 'Option P1 (1HI0/P1)',
+        type: '8-Mark Importance',
+        marks: 8,
+        targetMins: 12,
+        questionText: 'Explain the importance of Magellan’s voyage (1519–22) for Spanish exploration and trade.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'First, Magellan’s voyage was vital because it shattered old European maps and proved the true vast scale of the globe. Navigating the treacherous Strait of Magellan in 1520 proved South America could be rounded by sea, opening the Pacific Ocean to Spanish ships. Ninety-eight days of starvation and scurvy before reaching Guam showed Europe the Pacific was far wider than anyone had guessed. When Elcano brought Victoria back to Seville in September 1522, Spain became the first nation to prove the Earth could be circled by ship.<br><br>Second, the expedition mattered greatly for Spanish trade rivalry with Portugal and Asian claims. By loading cloves at Tidore in the Spice Islands, Elcano repaid the entire cost of the five-ship fleet despite losing 252 sailors. Furthermore, Magellan’s 1521 claim to the Philippines gave Spain a lasting Asian trading outpost, while the globe-spanning dispute triggered the 1529 Treaty of Zaragoza settling Pacific boundaries with Portugal.',
+        model_tiers: {
+          tier_2m: { title: '2/8 Simple Statement', score: '2 / 8 Marks', level: 'Level 1', text: 'Magellan’s voyage was important because his crew sailed around the whole world and proved it was round.', verdict: 'Basic outline without Guam, cloves, or Zaragoza.' },
+          tier_4m: { title: '4/8 Descriptive', score: '4 / 8 Marks', level: 'Level 2', text: 'Magellan sailed in 1519 with five ships, crossed the Strait of Magellan, and reached the Philippines in 1521 where he was killed. Elcano brought the Victoria home in 1522 loaded with cloves.', verdict: 'Good narrative; explain importance for maps and trade.' },
+          tier_8m: { title: '8/8 Grade 9 Exam ★', score: '8 / 8 Marks', level: 'Level 3 Top', badge: 'Edexcel Benchmark', text: 'First, Magellan’s voyage was vital because it shattered old European maps and proved the true vast scale of the globe. Navigating the treacherous Strait of Magellan in 1520 proved South America could be rounded by sea, opening the Pacific Ocean to Spanish ships. Ninety-eight days of starvation and scurvy before reaching Guam showed Europe the Pacific was far wider than anyone had guessed. When Elcano brought Victoria back to Seville in September 1522, Spain became the first nation to prove the Earth could be circled by ship.<br><br>Second, the expedition mattered greatly for Spanish trade rivalry with Portugal and Asian claims. By loading cloves at Tidore in the Spice Islands, Elcano repaid the entire cost of the five-ship fleet despite losing 252 sailors. Furthermore, Magellan’s 1521 claim to the Philippines gave Spain a lasting Asian trading outpost, while the globe-spanning dispute triggered the 1529 Treaty of Zaragoza settling Pacific boundaries with Portugal.', verdict: 'AO1 Level 3 + AO2 Level 3.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_7: [
+      {
+        id: 'snw_l7_extra_q1',
         mockId: 'snw_p1_practice',
         qCode: '1(b)',
         mockTitle: 'Edexcel-Style Option P1 Practice Station',
@@ -88,7 +111,7 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
         type: '4-Mark Consequence',
         marks: 4,
         targetMins: 5,
-        questionText: 'Explain one consequence of the Spanish and Tlaxcalan attack at Cholula in October 1519.',
+        questionText: 'Explain one consequence of Cortés’s expedition to Mexico in 1519 for Montezuma.',
         stimulus: [],
         sourceExtract: '',
         modelAnswer: 'One consequence of the attack at Cholula was that Emperor Montezuma grew deeply shocked and hesitated to attack Cortés before he reached Tenochtitlan. Killing roughly three thousand unarmed Cholulans inside the temple square sent a chilling warning along the mountain passes. Consequently, Cortés and his Tlaxcalan allies walked peacefully across the lake causeway into Tenochtitlan in November 1519.',
@@ -101,9 +124,55 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
         mockUrl: '',
       },
     ],
-    lesson_10: [
+    lesson_8: [
       {
-        id: 'snw_l10_extra_q1',
+        id: 'snw_l8_extra_q2_2022',
+        mockId: 'snw_p1_practice',
+        qCode: '2',
+        mockTitle: 'Edexcel-Style Option P1 Practice Station (2022 Past-Paper Focus)',
+        paperCode: 'Option P1 (1HI0/P1)',
+        type: '8-Mark Analytical Narrative',
+        marks: 8,
+        targetMins: 12,
+        questionText: 'Write a narrative account analysing Montezuma’s actions during the conquest of Mexico by Cortés, 1519–20.',
+        stimulus: ['Tenochtitlan', 'Catholic symbols'],
+        sourceExtract: '',
+        modelAnswer: 'Initially, in 1519, Emperor Montezuma chose cautious diplomacy instead of attacking Hernán Cortés on the Gulf coast. He sent envoys carrying feathered cloaks and gold gifts asking Cortés to turn back. However, the gleaming treasure excited Spanish greed and encouraged Cortés to march inland with Tlaxcalan allies. When Cortés reached Tenochtitlan in November 1519, Montezuma welcomed him peacefully with flowers and gold necklaces, housing the strangers inside a royal palace where they could be watched closely.<br><br>Consequently, this hospitality left Montezuma dangerously exposed. Within a week, Cortés seized him as a hostage, forcing the emperor to swear loyalty to King Charles I and surrender royal gold. Matters exploded when Cortés placed Catholic symbols—a wooden cross and a statue of the Virgin Mary—inside the sacred Great Temple and banned Aztec human sacrifice. Aztec priests and nobles grew furious at Montezuma’s apparent weakness.<br><br>When Pedro de Alvarado slaughtered unarmed dancers during the Toxcatl festival in May 1520, the city erupted in open revolt. Cortés forced Montezuma onto the palace rooftop to beg his angry people to stop fighting. Shortly afterwards Montezuma died—stoned by rebels according to Spanish accounts, or killed by Spaniards according to Aztec witnesses—directly triggering Spain’s disastrous retreat during La Noche Triste.',
+        model_tiers: {
+          tier_2m: { title: '2/8 Simple Statement', score: '2 / 8 Marks', level: 'Level 1', text: 'Montezuma let Cortés into Tenochtitlan peacefully. Later Spaniards put Catholic symbols in the temple and Montezuma died in the fighting.', verdict: 'Basic outline missing coastal envoys, hostage rule, and Toxcatl.' },
+          tier_4m: { title: '4/8 Descriptive', score: '4 / 8 Marks', level: 'Level 2', text: 'In 1519 Montezuma welcomed Cortés into Tenochtitlan and gave him a palace. Cortés then made him a hostage and put a cross and statue of the Virgin Mary in the Great Temple. In 1520 Alvarado attacked Aztecs at a festival and Montezuma died trying to calm the crowd.', verdict: 'Accurate facts; link each choice causally to the next.' },
+          tier_8m: { title: '8/8 Grade 9 Exam ★', score: '8 / 8 Marks', level: 'Level 3 Top', badge: 'Edexcel Benchmark', text: 'Initially, in 1519, Emperor Montezuma chose cautious diplomacy instead of attacking Hernán Cortés on the Gulf coast. He sent envoys carrying feathered cloaks and gold gifts asking Cortés to turn back. However, the gleaming treasure excited Spanish greed and encouraged Cortés to march inland with Tlaxcalan allies. When Cortés reached Tenochtitlan in November 1519, Montezuma welcomed him peacefully with flowers and gold necklaces, housing the strangers inside a royal palace where they could be watched closely.<br><br>Consequently, this hospitality left Montezuma dangerously exposed. Within a week, Cortés seized him as a hostage, forcing the emperor to swear loyalty to King Charles I and surrender royal gold. Matters exploded when Cortés placed Catholic symbols—a wooden cross and a statue of the Virgin Mary—inside the sacred Great Temple and banned Aztec human sacrifice. Aztec priests and nobles grew furious at Montezuma’s apparent weakness.<br><br>When Pedro de Alvarado slaughtered unarmed dancers during the Toxcatl festival in May 1520, the city erupted in open revolt. Cortés forced Montezuma onto the palace rooftop to beg his angry people to stop fighting. Shortly afterwards Montezuma died—stoned by rebels according to Spanish accounts, or killed by Spaniards according to Aztec witnesses—directly triggering Spain’s disastrous retreat during La Noche Triste.', verdict: 'AO2 Level 3: 4m • AO1 Level 3: 4m.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_9: [
+      {
+        id: 'snw_l9_extra_q3_2019',
+        mockId: 'snw_p1_practice',
+        qCode: '3',
+        mockTitle: 'Edexcel-Style Option P1 Practice Station (2019 Past-Paper Focus)',
+        paperCode: 'Option P1 (1HI0/P1)',
+        type: '8-Mark Importance',
+        marks: 8,
+        targetMins: 12,
+        questionText: 'Explain the importance of Cortés’s actions as Governor and Captain-General for Spanish control of Mexico, 1523–28.',
+        stimulus: [],
+        sourceExtract: '',
+        modelAnswer: 'First, Cortés’s actions as Governor and Captain-General were vital because he turned a ruined battlefield into a permanent Spanish colony. He immediately rebuilt Mexico City directly on top of Tenochtitlan’s rubble with grid streets, a central square, and a stone cathedral so no Aztec rival could reclaim the island capital. By handing out encomiendas to loyal soldiers and bringing European wheat, cattle, horses, and Spanish families across the Atlantic, Cortés ensured New Spain could feed itself and anchor royal control over central Mexico.<br><br>Second, Cortés reshaped Mexican religion and pushed Spain’s borders outward. Inviting twelve Franciscan friars in 1524 launched mass baptisms, destroyed Aztec temples, and burned sacred codices, binding millions culturally to Catholic Spain. Expeditions toward Honduras and Pacific ports also expanded territory before King Charles I grew worried about Cortés’s private power and installed a royal Audiencia in 1528. Consequently, Cortés laid the lasting political, economic, and religious foundations of New Spain.',
+        model_tiers: {
+          tier_2m: { title: '2/8 Simple Statement', score: '2 / 8 Marks', level: 'Level 1', text: 'Cortés was important as governor because he rebuilt Mexico City and brought priests to teach Christianity.', verdict: 'Basic outline missing encomiendas, crops, Franciscans, and 1528 Audiencia.' },
+          tier_4m: { title: '4/8 Descriptive', score: '4 / 8 Marks', level: 'Level 2', text: 'Between 1523 and 1528 Cortés rebuilt Mexico City, gave encomiendas to soldiers, and encouraged wheat and cattle farming. In 1524 twelve Franciscan friars arrived to convert Aztecs. In 1528 Spain replaced Cortés with royal judges.', verdict: 'Good facts; explain importance for permanent Spanish control.' },
+          tier_8m: { title: '8/8 Grade 9 Exam ★', score: '8 / 8 Marks', level: 'Level 3 Top', badge: 'Edexcel Benchmark', text: 'First, Cortés’s actions as Governor and Captain-General were vital because he turned a ruined battlefield into a permanent Spanish colony. He immediately rebuilt Mexico City directly on top of Tenochtitlan’s rubble with grid streets, a central square, and a stone cathedral so no Aztec rival could reclaim the island capital. By handing out encomiendas to loyal soldiers and bringing European wheat, cattle, horses, and Spanish families across the Atlantic, Cortés ensured New Spain could feed itself and anchor royal control over central Mexico.<br><br>Second, Cortés reshaped Mexican religion and pushed Spain’s borders outward. Inviting twelve Franciscan friars in 1524 launched mass baptisms, destroyed Aztec temples, and burned sacred codices, binding millions culturally to Catholic Spain. Expeditions toward Honduras and Pacific ports also expanded territory before King Charles I grew worried about Cortés’s private power and installed a royal Audiencia in 1528. Consequently, Cortés laid the lasting political, economic, and religious foundations of New Spain.', verdict: 'AO1 Level 3 + AO2 Level 3.' },
+        },
+        pdfUrl: '',
+        mockUrl: '',
+      },
+    ],
+    lesson_11: [
+      {
+        id: 'snw_l11_extra_q1',
         mockId: 'snw_p1_practice',
         qCode: '1(b)',
         mockTitle: 'Edexcel-Style Option P1 Practice Station',
@@ -124,9 +193,9 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
         mockUrl: '',
       },
     ],
-    lesson_12: [
+    lesson_14: [
       {
-        id: 'snw_l12_extra_q3',
+        id: 'snw_l14_extra_q3',
         mockId: 'snw_p1_practice',
         qCode: '3',
         mockTitle: 'Edexcel-Style Option P1 Practice Station',
@@ -137,11 +206,11 @@ export const MOCK_BANK_SPAIN_NEW_WORLD = {
         questionText: 'Explain the importance of the House of Trade and Council of the Indies for governing the Spanish Empire.',
         stimulus: [],
         sourceExtract: '',
-        modelAnswer: 'First, the House of Trade was vital for governing the empire because it gave Spain strict control over ships, maps, and treasure from 1503 onward. Every vessel sailing between Spain and the Americas had to pass through Seville, carry licensed pilots, and copy the secret Master Sea Chart. By taxing the royal fifth and organising armed convoys against pirates, the House of Trade cut smuggling and secured the money needed to run Spain’s vast colonies.<br><br>Second, the Council of the Indies mattered deeply because it kept political and legal authority firmly in the king’s hands despite the huge distance across the Atlantic. Created formally in 1524, the Council drafted colonial laws such as the 1542 New Laws, appointed royal Viceroys over New Spain and Peru, and sent inspectors called visitadores to check corrupt governors. Even though slow wooden ships delayed orders for months, working together with the House of Trade turned wild conquests into a lasting regulated empire.',
+        modelAnswer: 'First, the House of Trade was vital for governing the empire because it gave Spain strict control over ships, maps, and treasure from 1503 onward. Every vessel sailing between Spain and the Americas had to pass through Seville, carry licensed pilots, and copy secret sea charts. By taxing the royal fifth and organising armed flota convoys against pirates, the House of Trade cut smuggling and secured the money needed to run Spain’s vast colonies.<br><br>Second, the Council of the Indies mattered deeply because it kept political and legal authority firmly in the king’s hands despite the huge distance across the Atlantic. Created formally in 1524, the Council drafted colonial laws such as the 1542 New Laws, appointed royal Viceroys over New Spain and Peru, sent visitadores, and ran residencia reviews of governors when their terms ended. Even though slow wooden ships delayed orders for months, working together with the House of Trade turned wild conquests into a lasting regulated empire.',
         model_tiers: {
           tier_2m: { title: '2/8 Simple Statement', score: '2 / 8 Marks', level: 'Level 1', text: 'The House of Trade and Council of the Indies were important because they helped the king rule the colonies from Spain. They collected taxes on silver and passed new laws for America.', verdict: 'Basic point lacking dates, Seville, or Viceroys.' },
           tier_4m: { title: '4/8 Descriptive', score: '4 / 8 Marks', level: 'Level 2', text: 'The House of Trade opened in Seville in 1503 and inspected every ship going to America. It guarded maps and collected the royal fifth tax on gold and silver while organising convoys against pirates. The Council of the Indies started in 1524 and made laws for New Spain and Peru. It appointed Viceroys and sent inspectors called visitadores to review governors when their terms ended.', verdict: 'Accurate facts, link cleanly back to governing the empire.' },
-          tier_8m: { title: '8/8 Grade 9 Exam ★', score: '8 / 8 Marks', level: 'Level 3 Top', badge: 'Edexcel Benchmark', text: 'First, the House of Trade was vital for governing the empire because it gave Spain strict control over ships, maps, and treasure from 1503 onward. Every vessel sailing between Spain and the Americas had to pass through Seville, carry licensed pilots, and copy the secret Master Sea Chart. By taxing the royal fifth and organising armed convoys against pirates, the House of Trade cut smuggling and secured the money needed to run Spain’s vast colonies.<br><br>Second, the Council of the Indies mattered deeply because it kept political and legal authority firmly in the king’s hands despite the huge distance across the Atlantic. Created formally in 1524, the Council drafted colonial laws such as the 1542 New Laws, appointed royal Viceroys over New Spain and Peru, and sent inspectors called visitadores to check corrupt governors. Even though slow wooden ships delayed orders for months, working together with the House of Trade turned wild conquests into a lasting regulated empire.', verdict: 'AO1 Level 3 + AO2 Level 3.' },
+          tier_8m: { title: '8/8 Grade 9 Exam ★', score: '8 / 8 Marks', level: 'Level 3 Top', badge: 'Edexcel Benchmark', text: 'First, the House of Trade was vital for governing the empire because it gave Spain strict control over ships, maps, and treasure from 1503 onward. Every vessel sailing between Spain and the Americas had to pass through Seville, carry licensed pilots, and copy secret sea charts. By taxing the royal fifth and organising armed flota convoys against pirates, the House of Trade cut smuggling and secured the money needed to run Spain’s vast colonies.<br><br>Second, the Council of the Indies mattered deeply because it kept political and legal authority firmly in the king’s hands despite the huge distance across the Atlantic. Created formally in 1524, the Council drafted colonial laws such as the 1542 New Laws, appointed royal Viceroys over New Spain and Peru, sent visitadores, and ran residencia reviews of governors when their terms ended. Even though slow wooden ships delayed orders for months, working together with the House of Trade turned wild conquests into a lasting regulated empire.', verdict: 'AO1 Level 3 + AO2 Level 3.' },
         },
         pdfUrl: '',
         mockUrl: '',
