@@ -206,6 +206,17 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bGravelines\b/g, 'Grav-leen')
     .replace(/\bCROATOAN\b/g, 'Croatoan')
     .replace(/\bSecotan\b/g, 'Sek-o-tan')
+    // Paper 2 Anglo-Saxon & Norman England confirmed overrides (from lesson_1 pilot listen)
+    .replace(/\bfyrd\b/gi, 'ferd')
+    .replace(/\bthegns\b/gi, 'thanes')
+    .replace(/\bthegn’s\b/gi, 'thane’s')
+    .replace(/\bthegn's\b/gi, "thane's")
+    .replace(/\bthegn\b/gi, 'thane')
+    .replace(/\bceorls\b/gi, 'churls')
+    .replace(/\bceorl’s\b/gi, 'churl’s')
+    .replace(/\bceorl's\b/gi, "churl's")
+    .replace(/\bceorl\b/gi, 'churl')
+    .replace(/\bDomesday\b/g, 'Doomsday')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }

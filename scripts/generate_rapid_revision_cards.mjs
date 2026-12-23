@@ -109,6 +109,19 @@ const UNIT_CARD_META = {
       'KT 3': 'Later Developments in the West, c1876–\u206095',
     },
   },
+  anglo_saxon_norman: {
+    slug: 'anglo-saxon-norman-england',
+    shortTitle: 'Anglo-Saxon & Norman England',
+    coverImage: '/images/anglo_saxon_norman/unit_cover_bayeux_hastings_wide.jpg',
+    coverCaption: 'The Bayeux Tapestry (c.1070s): Duke William rallies mounted Norman knights and archers at the Battle of Hastings (Musée de la Tapisserie de Bayeux)',
+    accentHex: '#1b365d',
+    expectedPages: 14,
+    ktNames: {
+      'KT 1': 'Anglo-Saxon & Conquest, 1060–\u206066',
+      'KT 2': 'Securing the Kingdom, 1066–\u206087',
+      'KT 3': 'Norman England, 1066–\u206088',
+    },
+  },
 };
 
 function parseArgs(argv) {

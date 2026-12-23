@@ -84,6 +84,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/anglo_saxon_norman/anglo_saxon_norman_lesson_11_workbook.pdf",
   "/pdfs/anglo_saxon_norman/anglo_saxon_norman_lesson_12_workbook.pdf",
   "/pdfs/anglo_saxon_norman/anglo_saxon_norman_source_bibliography.pdf",
+  "/pdfs/anglo_saxon_norman_1min_revision_cards.pdf",
+  "/pdfs/anglo_saxon_norman_1min_revision_pack.pdf",
   "/pdfs/anglo_saxon_norman_mastery_pack_FULL.pdf",
   "/pdfs/anglo_saxon_norman_pupil_workbook.pdf",
   "/pdfs/anglo_saxon_norman_pupil_workbook_KT1.pdf",

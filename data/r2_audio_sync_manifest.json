@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T03:29:40.562Z",
+  "updatedAt": "2026-12-23T03:58:57.466Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273688,6 +273688,90 @@
       "bytes": 1011117,
       "mtimeMs": 1797995225351,
       "uploadedAt": "2026-12-23T03:29:40.562Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_5.mp3": {
+      "sha256": "99fe004e79a6e9c80a38c8d7f0bc661a15d4e9c4a8a1096aea6110c26e9683bf",
+      "md5": "06b5e11d9184c14c3aa7baed95747305",
+      "bytes": 832173,
+      "mtimeMs": 1797998220139,
+      "uploadedAt": "2026-12-23T03:58:57.389Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_10.mp3": {
+      "sha256": "977948ed5567f2e917a467f840acd8286eb9486c5ced529c4efa6322ff0e7efc",
+      "md5": "932eda0d7ef2773e48a897caa991f592",
+      "bytes": 885933,
+      "mtimeMs": 1797998263451,
+      "uploadedAt": "2026-12-23T03:58:57.394Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_11.mp3": {
+      "sha256": "3bbbff0e301ee895083a5c65eaa37ef4a6f64e59740c3adb654183c5cd0b25ed",
+      "md5": "449cfdc851e1ca526d2513d7c8a9d86d",
+      "bytes": 855597,
+      "mtimeMs": 1797998271969,
+      "uploadedAt": "2026-12-23T03:58:57.403Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_8.mp3": {
+      "sha256": "ed4cf73703ef5d08094e35033e845606a7313e723c3b7decea0f4f9097b53531",
+      "md5": "dab8c06ac95b41c80796513623ff9af5",
+      "bytes": 915117,
+      "mtimeMs": 1797998246112,
+      "uploadedAt": "2026-12-23T03:58:57.411Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_7.mp3": {
+      "sha256": "66ec81e85a9fd4decfe31bcf35100bf95ed38c30c61375108821c37e1e1180ef",
+      "md5": "5bb07f81541198cb5c2876bb180506f5",
+      "bytes": 857901,
+      "mtimeMs": 1797998237274,
+      "uploadedAt": "2026-12-23T03:58:57.419Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_2.mp3": {
+      "sha256": "afb1b17d9649291f8d0fc961c30111fb7a10538b80c3be314b3a356bcd31e6c1",
+      "md5": "fd4e64d87ea7816154c8f5d0bcd8108a",
+      "bytes": 862893,
+      "mtimeMs": 1797998195289,
+      "uploadedAt": "2026-12-23T03:58:57.423Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_4.mp3": {
+      "sha256": "07f1df2bb78cfc8a3d20dd3987ce3e71a2175eca659d442e6b02b4a1b6462018",
+      "md5": "fb49549f0a3a95142f66808e26d2d174",
+      "bytes": 820269,
+      "mtimeMs": 1797998211946,
+      "uploadedAt": "2026-12-23T03:58:57.425Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_9.mp3": {
+      "sha256": "9449923e7f4ec23ab8a786037a4b0b340c9af02c4a6d215ed7e4ad49a884216a",
+      "md5": "9c9b770e38cb77dbcb4b7ea7002a418e",
+      "bytes": 932781,
+      "mtimeMs": 1797998254861,
+      "uploadedAt": "2026-12-23T03:58:57.439Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_12.mp3": {
+      "sha256": "265a594c8a67702b1f707948b1e6e93c1d354ffcecb0a287cbf9b6124d734fee",
+      "md5": "1fb93abcc562df97feed4f3580bd6d91",
+      "bytes": 905517,
+      "mtimeMs": 1797998280732,
+      "uploadedAt": "2026-12-23T03:58:57.440Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_3.mp3": {
+      "sha256": "d1d9396f25a2acd35bb726e189553b3fae925b0b2e71d075d655223167461b67",
+      "md5": "7674f903d58daeb9138e7f62ed004632",
+      "bytes": 872877,
+      "mtimeMs": 1797998203718,
+      "uploadedAt": "2026-12-23T03:58:57.446Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_1.mp3": {
+      "sha256": "0bedc37c531083b8704076f09b6af058e1c48086174b5df7d5a559c07f51afcb",
+      "md5": "f0db407ac1592ff8fb9ffb86475357bf",
+      "bytes": 839853,
+      "mtimeMs": 1797998186889,
+      "uploadedAt": "2026-12-23T03:58:57.465Z"
+    },
+    "audio/rapid_recap/anglo_saxon_norman/rapid_map_lesson_6.mp3": {
+      "sha256": "a58b6a2aa5d8769e1268f062714c1a3425d278e9e6fb21c3bc600042e5c4ac70",
+      "md5": "43b0a87a5decc62b60a8c363e9f62a24",
+      "bytes": 907053,
+      "mtimeMs": 1797998228872,
+      "uploadedAt": "2026-12-23T03:58:57.466Z"
     }
   }
 }

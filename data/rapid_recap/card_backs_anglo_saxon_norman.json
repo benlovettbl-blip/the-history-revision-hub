@@ -1,0 +1,642 @@
+{
+  "unitId": "anglo_saxon_norman",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "60 royal silver mints",
+          "detail": "Only the king issued national laws and struck **silver pennies** across **sixty royal mints**, giving Anglo-Saxon England a remarkably strong currency.",
+          "link": "Trusted royal coinage powered trade and reliable tax collection nationwide."
+        },
+        {
+          "title": "Geld tax & fyrd army",
+          "detail": "Edward levied the nationwide **geld land tax** and summoned the **fyrd army**, taking one warrior from every five hides held.",
+          "link": "Central taxes and levies let kings defend England without foreign troops."
+        },
+        {
+          "title": "Writs & Witan council",
+          "detail": "Royal clerks sent wax-sealed **parchment writs** within days, while the **Witan council** of earls and bishops advised on war and succession.",
+          "link": "Fast orders paired with noble advice kept royal rule widely obeyed."
+        }
+      ],
+      [
+        {
+          "title": "40 shires & sheriffs",
+          "detail": "England divided into **forty shires** run by royal **sheriffs**, who enforced writs, collected rents, and oversaw monthly hundred or wapentake courts.",
+          "link": "Royal sheriffs checked great earls and carried commands into every shire."
+        },
+        {
+          "title": "Tithings & hue and cry",
+          "detail": "Every free male aged twelve joined a ten-man **tithing**; witnesses shouted the **hue and cry** to chase suspects immediately.",
+          "link": "Collective village duty policed crime cheaply without any paid police force."
+        },
+        {
+          "title": "Fixed wergild payments",
+          "detail": "Instead of endless blood feuds, killers paid **wergild fines**: **1,200 shillings** for a thegn, 200 for a ceorl, zero for slaves.",
+          "link": "Known royal compensation calmed revenge killings across tight rural communities."
+        }
+      ],
+      [
+        {
+          "title": "Thegns, ceorls & slaves",
+          "detail": "Around four to five thousand **warrior thegns** held five hides each; free **ceorls** chose lords while ten per cent lived enslaved.",
+          "link": "Ranked duties tied landholding directly to farming work and military service."
+        },
+        {
+          "title": "6,000 villages & burhs",
+          "detail": "Across **six thousand villages** growing wheat, barley, and wool, ten per cent lived inside fortified **burhs** like London, York, and Winchester.",
+          "link": "Prosperous market towns created rich wealth that attracted ambitious foreign invaders."
+        },
+        {
+          "title": "Church estates & relics",
+          "detail": "Bishops held vast estates and advised the **Witan**, while married parish priests revered **local relics** rather than Roman papal reforms.",
+          "link": "Strong Church ties aided order yet offered rivals an invasion pretext."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Godwins held £7,500 land",
+          "detail": "Harold became **Earl of Wessex (1053)**; by 1060 his brothers ruled key earldoms worth **£7,500 yearly** against £6,000 for Edward.",
+          "link": "Outspending the Crown made Harold the kingdom’s dominant political figure."
+        },
+        {
+          "title": "1064 embassy to Normandy",
+          "detail": "Shipwrecked in **Ponthieu (1064)** after sailing from Bosham, Harold was freed by **Duke William**, who welcomed him warmly at Rouen.",
+          "link": "Both sides later disputed why Harold crossed the Channel in 1064."
+        },
+        {
+          "title": "Sacred relic oath sworn",
+          "detail": "After fighting in Brittany, Harold placed his hands on **holy relics at Bayeux**, swearing to uphold **William’s claim** to England.",
+          "link": "Breaking a sacred oath let William brand Harold a dangerous oath-breaker."
+        }
+      ],
+      [
+        {
+          "title": "Rising against Tostig",
+          "detail": "In **October 1065**, Northumbrians seized York over **heavy geld taxes**, absent rule, Scottish raids, and murdered nobles Gospatric and Gamal.",
+          "link": "Regional anger exploded quickly against an unpopular southern outsider earl."
+        },
+        {
+          "title": "Morcar named new earl",
+          "detail": "Fearing civil war after meeting rebels at **Northampton**, Harold backed peace; Edward confirmed **Mercian noble Morcar** at Oxford.",
+          "link": "Replacing Tostig cooled rebellion briefly yet fractured Godwin family unity."
+        },
+        {
+          "title": "Tostig exiled (Nov 1065)",
+          "detail": "Banished by **1 November 1065**, bitter Tostig sailed to **Flanders** blaming Harold and plotting armed revenge across the North Sea.",
+          "link": "Turning a brother hostile gifted Norway a vengeful insider ally."
+        }
+      ],
+      [
+        {
+          "title": "Edward died 5 Jan 1066",
+          "detail": "Just after dedicating rebuilt stone **Westminster Abbey**, elderly **Edward the Confessor** died on 5 January 1066, shaking England.",
+          "link": "Sudden royal death opened an urgent race for the English throne."
+        },
+        {
+          "title": "Childless marriage",
+          "detail": "Edward and **Queen Edith** had **no children**, leaving Anglo-Saxon custom open to choosing the strongest leader rather than blood alone.",
+          "link": "Lacking a son broke smooth succession and tempted powerful foreign claimants."
+        },
+        {
+          "title": "Teen Edgar lacked power",
+          "detail": "Fourteen-year-old **Edgar Aethling** held royal blood without troops or estates; dying Edward commended Edith and England to **Harold’s protection**.",
+          "link": "Skipping a weak boy crowned Harold yet sparked rival invasions."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "William got papal banner",
+          "detail": "Citing Edward’s 1051 promise and Harold’s 1064 oath, **William of Normandy** won **Pope Alexander II’s** consecrated papal invasion banner.",
+          "link": "Papal blessing drew eager knights from across France into William’s fleet."
+        },
+        {
+          "title": "Hardrada’s 1038 treaty",
+          "detail": "Norwegian King **Harald Hardrada** claimed England via a **1038 treaty** between Magnus and Harthacnut, urged onward by exiled Tostig.",
+          "link": "A rival Scandinavian claim forced Harold to guard two opposite coasts."
+        },
+        {
+          "title": "6 Jan 1066 coronation",
+          "detail": "The **Witan** backed Harold’s coronation on **6 January 1066**, likely by Ealdred, before food ran out on 8 September.",
+          "link": "Short supplies left southern England exposed once Viking sails appeared."
+        }
+      ],
+      [
+        {
+          "title": "300 Viking ships landed",
+          "detail": "Sailing **300 warships** with about **9,000 warriors**, Hardrada and Tostig rowed up the Humber and Ouse towards York.",
+          "link": "Northern invasion struck days after Harold disbanded his southern watch."
+        },
+        {
+          "title": "Edwin & Morcar defeated",
+          "detail": "On **20 September 1066**, young earls left York’s walls with 5,000 men; Hardrada trapped them beside **River Ouse marshland**.",
+          "link": "Crushing northern troops removed two earls from England’s coming southern battle."
+        },
+        {
+          "title": "York surrendered 24 Sep",
+          "detail": "Hundreds drowned in the marsh at **Gate Fulford**; terrified **York surrendered hostages** and promised supplies four days later.",
+          "link": "Losing York forced King Harold onto a frantic march north."
+        }
+      ],
+      [
+        {
+          "title": "185-mile march in 5 days",
+          "detail": "Harold marched his housecarls **185 miles** north in five days, catching lightly armed Vikings without **chainmail shirts** beside the Derwent.",
+          "link": "Total surprise won Yorkshire yet exhausted England’s toughest royal soldiers."
+        },
+        {
+          "title": "Hardrada & Tostig slain",
+          "detail": "On **25 September 1066**, English troops broke Norway’s shield wall; **Hardrada and Tostig died**, and only 24 ships fled home.",
+          "link": "Ending Norway’s threat still killed irreplaceable elite housecarls in fierce combat."
+        },
+        {
+          "title": "William landed 28 Sep",
+          "detail": "Winds turned south on 27 September; **William’s 700 ships** landed unopposed at **Pevensey Bay** while Harold stood 250 miles away.",
+          "link": "Fortune gave William free time to fortify Sussex before Hastings."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "190-mile rush south",
+          "detail": "After **Stamford Bridge**, Harold rushed **190 miles south** to London, pausing barely five days while William torched Sussex villages.",
+          "link": "Extreme speed brought tired survivors onto Senlac Hill against fresh knights."
+        },
+        {
+          "title": "Refused Gyrth’s delay",
+          "detail": "Brother **Gyrth** urged waiting in London for archers and northern earls, yet Harold marched on **12 October** hoping for surprise.",
+          "link": "Ignoring caution deprived Harold of fresh troops and vital archer support."
+        },
+        {
+          "title": "Shield wall lacked bows",
+          "detail": "Around **7,000 infantry** held steep **Senlac Hill** swinging Danish axes beside fyrd spearmen, yet fielded almost no archers.",
+          "link": "A foot-only wall could resist charges but struggled to answer arrows."
+        }
+      ],
+      [
+        {
+          "title": "Helmet lifted to rally",
+          "detail": "When Breton troops fled shouting William had died, **William lifted his helmet** beside **Bishop Odo**, proving he still lived.",
+          "link": "Calm leadership stopped panic and rallied Normans to cut down pursuers."
+        },
+        {
+          "title": "2,000 mounted knights",
+          "detail": "Behind archers and infantry rode **2,000 armoured knights** with stirrups and couched lances, arranged in **three balanced divisions**.",
+          "link": "Mixed arms gave William far more tactical flexibility than foot infantry."
+        },
+        {
+          "title": "March forced surrender",
+          "detail": "After Hastings, William seized **Dover and Winchester’s treasury**, burning west to **Berkhamsted** until Edgar, Edwin, and Morcar submitted.",
+          "link": "Cutting London’s supplies turned battlefield victory into the English crown."
+        }
+      ],
+      [
+        {
+          "title": "Two feigned retreats",
+          "detail": "Turning panic into a trap, William ordered **two deliberate feigned retreats**, drawing eager English fyrd downhill onto **level ground**.",
+          "link": "Cunning retreats broke the shield wall without storming uphill into axes."
+        },
+        {
+          "title": "Plunging arrow volleys",
+          "detail": "As **Gyrth and Leofwine** fell, archers fired **high plunging arrows**, forcing tired defenders to lift shields above their heads.",
+          "link": "Exposed torsos let mounted Normans cut cleanly through shrinking English ranks."
+        },
+        {
+          "title": "Harold killed at dusk",
+          "detail": "After eight hours of battle on **14 October 1066**, Normans pierced **Harold’s banner** and slew him as survivors fled.",
+          "link": "Losing king and brothers ended organised English resistance in Sussex."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Berkhamsted oaths (1066)",
+          "detail": "Cut off in London, **Edgar Aethling**, Edwin, Morcar, and Archbishop Ealdred rode to **Berkhamsted** in December 1066 swearing loyal submission.",
+          "link": "Securing leading English oaths ended immediate resistance after Hastings without siege."
+        },
+        {
+          "title": "Crowned 25 Dec 1066",
+          "detail": "Anointed by **Ealdred on Christmas Day**, William swore to rule justly while nervous guards burned nearby houses mistaking cheers for **treason**.",
+          "link": "Sacred coronation gave legal power while showing Norman fear outside."
+        },
+        {
+          "title": "Hostages & land rewards",
+          "detail": "William confiscated **Godwin estates** for loyal barons, taxed England via geld, and took **earls as hostages** to Normandy in 1067.",
+          "link": "Land rewards pleased Normans while hostages kept English nobles temporarily quiet."
+        }
+      ],
+      [
+        {
+          "title": "Hereford to Chester",
+          "detail": "Splitting western Mercia, William granted **Hereford, Shrewsbury, and Chester** to trusted companions FitzOsbern, Roger de Montgomery, and **Hugh d’Avranches**.",
+          "link": "Loyal frontier barons sealed key river crossings against restless Welsh princes."
+        },
+        {
+          "title": "Zero geld & own courts",
+          "detail": "Marcher earls held every hide directly, paid **no geld tax**, kept full revenues for soldiers, and ran **private border courts**.",
+          "link": "Special tax freedom funded instant border defence without awaiting royal writs."
+        },
+        {
+          "title": "Unlicensed border forts",
+          "detail": "Unlike ordinary English earls, Marcher lords built **border castles** freely without **royal licence** to stop raids like Eadric the Wild’s.",
+          "link": "Rapid unlicensed fort-building turned volatile borderlands into heavily guarded Norman zones."
+        }
+      ],
+      [
+        {
+          "title": "500 forced-labour forts",
+          "detail": "Under **10,000 Normans** ruled two million English; using **forced local labour**, pioneers erected roughly five hundred castles across William’s reign.",
+          "link": "Widespread wooden fortresses multiplied the reach of tiny Norman occupation forces."
+        },
+        {
+          "title": "Motte, keep & bailey",
+          "detail": "Villagers dug deep ditches raising steep **earth mottes** topped by timber keeps, linked by bridges to **baileys** holding mounted knights.",
+          "link": "Simple earth-and-timber design gave fast protection and mobile cavalry striking power."
+        },
+        {
+          "title": "Houses cleared in towns",
+          "detail": "Unlike communal Saxon burhs, engineers cleared **166 houses in Lincoln** and 113 in Norwich so towering forts dominated English **town populations**.",
+          "link": "Intimidating private castles crushed urban defiance before uprisings could gather."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "Exeter & Countess Gytha",
+          "detail": "In early 1068, Harold’s mother **Countess Gytha** rallied Devon behind Exeter’s walls; an **18-day siege** forced surrender and Rougemont Castle.",
+          "link": "Local defiance ended fast because Exeter received no northern rebel backing."
+        },
+        {
+          "title": "Edwin & Morcar (1068)",
+          "detail": "Angered by shrinking earldoms and a **broken marriage promise**, Edwin and Morcar rebelled briefly before begging pardon at **Warwick Castle**.",
+          "link": "Faint-hearted earls collapsed quickly whenever William marched swiftly into Mercia."
+        },
+        {
+          "title": "Hereward at Ely 1070–71",
+          "detail": "Dispossessed by Norman Abbot Turold, **Hereward the Wake** defended marshy **Isle of Ely** until monks showed William secret paths.",
+          "link": "Isolated Fenland resistance ended once other English regions had surrendered."
+        }
+      ],
+      [
+        {
+          "title": "Cumin burned at Durham",
+          "detail": "In **January 1069**, outsider **Robert Cumin’s** soldiers looted Durham; angry townsfolk burned him inside the bishop’s house, triggering northern rebellion.",
+          "link": "Brutal Norman appointees provoked sharp local hatred across northern England."
+        },
+        {
+          "title": "3,000 killed in York",
+          "detail": "In September 1069, **Edgar Aethling**, Waltheof, and **Danish allies** wiped out 3,000 Normans in York while western revolts flared simultaneously.",
+          "link": "Briefly uniting Vikings and northern earls created William’s most dangerous crisis."
+        },
+        {
+          "title": "240 Danish ships paid",
+          "detail": "Danish **King Sweyn** sailed 240 warships up the Humber yet accepted **William’s silver** twice, abandoning Edgar and raiding Peterborough Abbey.",
+          "link": "Buying off foreign fleets left English rebels stranded without heavy armies."
+        }
+      ],
+      [
+        {
+          "title": "Winter marches & forts",
+          "detail": "William marched relentlessly through **winter mud**, planting castles at **Warwick, York, and Lincoln** plus Nottingham across restless English heartlands.",
+          "link": "Speed and permanent forts prevented rebels from regrouping safely anywhere."
+        },
+        {
+          "title": "Loyal English fyrd used",
+          "detail": "Outside **Exeter (1068)**, William called out the **English fyrd** alongside Norman knights, proving conquered Englishmen obeyed crowned royal authority.",
+          "link": "Loyal native troops stopped local risings spreading into nationwide war."
+        },
+        {
+          "title": "Mercy mixed with terror",
+          "detail": "William blinded an **Exeter hostage** yet spared plunder, paired cash bribes with winter force, and saw **Edwin slain** in 1071.",
+          "link": "Flexible harshness and forgiveness broke English resolve completely by 1071."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Humber to Tees burned",
+          "detail": "During winter **1069–70**, royal hunting bands fanned out from the **Humber to Tees**, crossing freezing Pennines into Cheshire and Staffordshire.",
+          "link": "Sweeping devastation aimed to deny rebels and Danes any northern refuge."
+        },
+        {
+          "title": "Seed-corn & oxen ruined",
+          "detail": "Soldiers burned villages and winter grain barns, slaughtered **cattle and plough-oxen**, smashed tools, and destroyed vital **spring seed-corn** across farms.",
+          "link": "Wrecking farming essentials turned one winter raid into lasting mass famine."
+        },
+        {
+          "title": "Over 100,000 feared dead",
+          "detail": "Chronicler **Orderic Vitalis** estimated over **100,000 starved**; Domesday (1086) recorded sixty per cent of Yorkshire still lay uncultivated wasta.",
+          "link": "Generational devastation ensured Yorkshire never dared rise against William again."
+        }
+      ],
+      [
+        {
+          "title": "4,000 thegns replaced",
+          "detail": "After each revolt, **forfeiture** stripped rebel estates; **over 4,000 English thegns** from 1066 fell down to rent-paying sub-tenants by 1086.",
+          "link": "Removing native landowners shattered the wealth needed to raise rebel armies."
+        },
+        {
+          "title": "190 tenants-in-chief",
+          "detail": "Domesday recorded roughly **190 tenants-in-chief** holding baronial honours directly from William, alongside **20% royal demesne** and 25% Church land.",
+          "link": "Putting huge blocks under trusted Normans cemented nationwide loyalty."
+        },
+        {
+          "title": "Under 5% English land",
+          "detail": "By 1086, **fewer than five** English tenants-in-chief remained, holding **under five per cent** of England’s total recorded land value.",
+          "link": "Total dispossession locked conquest permanently into English soil and law."
+        }
+      ],
+      [
+        {
+          "title": "King owned all land",
+          "detail": "Ending permanent Saxon **bookland**, Norman law ruled **William owned every acre**, granting land only conditionally in return for sworn service.",
+          "link": "Conditional ownership tied every baron’s wealth directly to obedient loyalty."
+        },
+        {
+          "title": "Reliefs & forfeiture",
+          "detail": "Heirs paid royal **cash reliefs** to inherit; childless estates reverted to the Crown, and any rebellion brought instant **land forfeiture**.",
+          "link": "Heavy financial penalties kept ambitious Norman barons wary of treason."
+        },
+        {
+          "title": "Crown-wearings & writs",
+          "detail": "Three yearly **crown-wearings** at Winchester, Westminster, and Gloucester joined **Latin writs** and re-stamped pennies displaying William’s crowned authority.",
+          "link": "Lawful majesty made disobedience appear both reckless and sinful nationwide."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Ralph, Roger & Waltheof",
+          "detail": "Norman lords **Ralph de Gael** and **Roger de Breteuil** resented smaller estates and sheriffs, recruiting England’s last Saxon earl, Waltheof.",
+          "link": "Resentment inside William’s own elite sparked England’s first Norman-led rebellion."
+        },
+        {
+          "title": "Wedding plot at Exning",
+          "detail": "Defying royal ban, Roger wed sister **Emma to Ralph** at **Exning (1075)**, plotting over wine to divide England into three kingdoms.",
+          "link": "A rash banquet pact lacked solid unity and depended on slow Danes."
+        },
+        {
+          "title": "Waltheof confessed plot",
+          "detail": "Uneasy **Earl Waltheof** lost his nerve quickly, confessing the plot to **Regent Lanfranc** before sailing to beg William’s mercy in Normandy.",
+          "link": "Early confession gave royal leaders time to trap both earls separately."
+        }
+      ],
+      [
+        {
+          "title": "Lanfranc excommunicated",
+          "detail": "When Roger rejected warnings, **Archbishop Lanfranc** formally **excommunicated him** and placed royal castellans on instant alert across the kingdom.",
+          "link": "Decisive regency isolated rebel earls spiritually and militarily without William present."
+        },
+        {
+          "title": "Fyrd blocked the Severn",
+          "detail": "English **Bishop Wulfstan** and **Sheriff Urse** rallied local fyrd to block the Severn, trapping Roger while Odo routed Ralph near Cambridge.",
+          "link": "Native English backing proved communities preferred royal peace to baronial war."
+        },
+        {
+          "title": "Norwich Castle besieged",
+          "detail": "Countess **Emma held Norwich** for three months seeking Danish rescue; **Prince Cnut’s 200 ships** arrived late, merely looting York Minster.",
+          "link": "Delayed Viking help failed to rescue either castle before defeat."
+        }
+      ],
+      [
+        {
+          "title": "Roger jailed for life",
+          "detail": "William blinded Bretons and stripped Ralph’s lands, yet sentenced **Roger de Breteuil** to **life imprisonment** rather than executing a Norman baron.",
+          "link": "Harsh penalties warned Norman nobles without breaking Norman noble execution taboos."
+        },
+        {
+          "title": "Waltheof beheaded (1076)",
+          "detail": "Under Saxon treason law, **Earl Waltheof** suffered beheading outside Winchester on **31 May 1076**, eliminating England’s final major Anglo-Saxon earl.",
+          "link": "Unequal punishment revealed strict hierarchy separating Norman and English elites."
+        },
+        {
+          "title": "Zero revolts 1076–87",
+          "detail": "Vacant earldoms boosted sheriffs, Cnut ended Viking raids, and **England saw zero revolts** from 1076 to 1087 while William guarded Normandy.",
+          "link": "Total internal security let William focus his later decade across France."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "190 tenants-in-chief",
+          "detail": "At the top of William’s **feudal hierarchy** stood roughly 190 lay and church **tenants-in-chief**, holding land directly from the Crown conditionally.",
+          "link": "Concentrating land among loyal elites transformed top-level power after 1066."
+        },
+        {
+          "title": "5,000 knights & homage",
+          "detail": "Barons knelt bareheaded swearing **homage** and owed **5,000 mounted knights**, each serving forty unpaid days yearly with horse, mail, and lance.",
+          "link": "Military quotas funded England’s army directly through controlled landholding obligations."
+        },
+        {
+          "title": "Labour service & forfeit",
+          "detail": "Free ceorls dropped from forty to **twelve per cent**; tied villeins owed unpaid **labour service**, while disloyal lords risked instant forfeiture.",
+          "link": "Conditional tenure and forced work tightened discipline from king down to village."
+        }
+      ],
+      [
+        {
+          "title": "Shrunk earls & regents",
+          "detail": "William dismantled giant **Saxon earldoms**, scattered barons’ estates, and governed absences abroad through loyal **regents** like Archbishop Lanfranc from 1075.",
+          "link": "Limiting earls blocked regional rivals while regents held central power steady."
+        },
+        {
+          "title": "Latin writs & combat",
+          "detail": "Royal writs switched from Old English to **Latin after 1070**, while Norman nobles settled land claims by **trial by combat**.",
+          "link": "Continental language and customs separated ruling Normans sharply from English subjects."
+        },
+        {
+          "title": "46-mark murdrum fine",
+          "detail": "Whenever a **Norman was secretly slain**, the entire local hundred owed a crushing **46-mark murdrum fine** unless delivering the killer.",
+          "link": "Heavy collective punishment intimidated communities into protecting Norman rulers strictly."
+        }
+      ],
+      [
+        {
+          "title": "Sheriffs ran the demesne",
+          "detail": "Keeping the Saxon **office of sheriff** while installing Normans, William charged sheriffs with policing writs, castles, and **royal demesne** farming.",
+          "link": "Reusing familiar offices masked harsher extraction across every English shire."
+        },
+        {
+          "title": "Tithings & hue and cry",
+          "detail": "Rural villagers still answered to monthly **hundred courts**, ten-man **tithings**, and the hue and cry exactly as under Edward.",
+          "link": "Unchanged local policing kept everyday village life steady and predictable."
+        },
+        {
+          "title": "Geld tax & PAXS pennies",
+          "detail": "William raised England’s lucrative **geld land tax** higher than before and struck uniform silver **PAXS pennies** across royal mints.",
+          "link": "Preserving Saxon money and tax systems enriched Norman kings massively."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Stigand replaced (1070)",
+          "detail": "Papal legates deposed pluralist **Stigand in 1070**, appointing **Lanfranc at Canterbury**; by 1080 kindly Wulfstan stood as the lone Saxon bishop.",
+          "link": "Normanising senior clergy replaced uncertain English leaders with loyal reformers."
+        },
+        {
+          "title": "Separate Church courts",
+          "detail": "Lanfranc banned **simony and clerical marriage**, plus nepotism, asserting Canterbury’s primacy and shifting moral trials into **separate Church courts** by 1076.",
+          "link": "Clearer Church discipline improved clergy standards while aligning England with Rome."
+        },
+        {
+          "title": "Stone cathedrals built",
+          "detail": "After the **1075 Council of London**, rural sees shifted to towns like **Lincoln and Old Sarum**, building towering Romanesque stone cathedrals.",
+          "link": "Massive stone architecture stamped Norman spiritual and political dominance permanently."
+        }
+      ],
+      [
+        {
+          "title": "King chose all bishops",
+          "detail": "Holding **25% of English land**, bishops and abbots owed royal knight quotas; **William personally chose** every senior English prelate appointed.",
+          "link": "Hand-picking bishops ensured vital Church estates faithfully backed royal power."
+        },
+        {
+          "title": "Papal letters vetted",
+          "detail": "William barred **papal letters**, synod decrees, and excommunications of barons unless approved directly by the **English king** beforehand.",
+          "link": "Royal vetting prevented outside popes interfering inside domestic Norman government."
+        },
+        {
+          "title": "Refused Pope’s fealty",
+          "detail": "When **Pope Gregory VII** demanded fealty in 1080, William paid traditional **Peter’s Pence** yet firmly refused swearing feudal obedience.",
+          "link": "Standing firm defended royal sovereignty without losing vital papal friendship."
+        }
+      ],
+      [
+        {
+          "title": "French & Latin ruled",
+          "detail": "**Latin** replaced Old English in charters and writs while **Anglo-Norman French** ruled castles, pushing English into an unwritten peasant tongue.",
+          "link": "Sharp linguistic division reinforced elite distance above conquered rural families."
+        },
+        {
+          "title": "Primogeniture & chivalry",
+          "detail": "Barons kept estates intact via **primogeniture**, flaunted stone keeps and falconry, and practised **chivalry** by ransoming wealthy noble prisoners.",
+          "link": "Distinct aristocratic customs built lasting unity across the conquering warrior elite."
+        },
+        {
+          "title": "Bishop Odo’s career",
+          "detail": "Half-brother **Bishop Odo** held **22 shires**, commissioned the Bayeux Tapestry, yet faced arrest in 1082 as secular Earl of Kent.",
+          "link": "Even England’s second-richest lord could not outgrow William’s royal authority."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "18% placed under Forest",
+          "detail": "William placed roughly **18% of England** under royal Forest law, clearing thirty settlements around Hampshire’s **New Forest** near 1079.",
+          "link": "Expanding private royal hunting zones pushed kingship onto barons’ local estates."
+        },
+        {
+          "title": "Venison & vert protected",
+          "detail": "Forest rules guarded **venison (deer and boar)** and **vert (trees feeding them)**, barring villagers from carrying bows, felling wood, or unclipped dogs.",
+          "link": "Strict bans stripped poor families of vital pasture, timber, and game."
+        },
+        {
+          "title": "Blinding for deer crime",
+          "detail": "Killing royal deer brought **blinding or castration**, while heavy **Forest fines** collected beside sheriffs poured silver straight into Winchester’s treasury.",
+          "link": "Brutal penalties raised royal cash while fuelling deep resentment among chroniclers."
+        }
+      ],
+      [
+        {
+          "title": "Gloucester order (1085)",
+          "detail": "Facing **King Knut IV’s** Danish invasion threat in 1085, William ordered an exact **wealth survey** at Gloucester over Christmas 1085.",
+          "link": "Urgent invasion danger sparked Europe’s most detailed medieval government audit."
+        },
+        {
+          "title": "7 circuits & mixed jury",
+          "detail": "Seven circuits quizzed sworn juries of three Frenchmen and **three Englishmen** in hundred courts, omitting **London, Winchester, Durham**, and Northumberland.",
+          "link": "Mixed juries gave English villagers an equal voice verifying manor claims."
+        },
+        {
+          "title": "Max geld & clamores",
+          "detail": "Clerks cancelled unfair exemptions, calculated **maximum geld taxes**, and settled land grabs inside **clamores appendices** with zero legal appeal.",
+          "link": "Final Latin records locked down Norman finance and property rights permanently."
+        }
+      ],
+      [
+        {
+          "title": "Mapped every manor lord",
+          "detail": "Even after mutineers killed **Knut IV (July 1086)**, Domesday mapped exact owners, ploughs, and **1066 versus 1086** values.",
+          "link": "Complete estate maps revealed how many troops England could safely feed."
+        },
+        {
+          "title": "Checked knight quotas",
+          "detail": "Royal clerks compared manor wealth directly against promised **knight quotas**, exposing any baron hiding estates to dodge **military service**.",
+          "link": "Accurate audits stopped mighty tenants-in-chief cheating their royal army obligations."
+        },
+        {
+          "title": "Oath of Salisbury (1086)",
+          "detail": "On **1 August 1086** at Old Sarum, major landholders and **sub-tenant knights** swore direct loyalty to William above their own lords.",
+          "link": "Direct oaths sealed feudal obedience before William departed for Normandy."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "Harsh, pious & greedy",
+          "detail": "Hardened after **Val-ès-Dunes (1047)**, William heard **Mass daily** and kept peace yet drew condemnation for stark cruelty, greed, and stubborn pride.",
+          "link": "Unwillingness to share authority kept order yet poisoned his own family."
+        },
+        {
+          "title": "Robert revolt (1077–80)",
+          "detail": "Given zero castles or cash, **Robert Curthose** rebelled after **L’Aigle’s water prank (1077)**, backed by France’s Philip I and Queen Matilda.",
+          "link": "Father-son rivalry broke Norman unity across three bitter campaigning years."
+        },
+        {
+          "title": "Unhorsed at Gerberoy",
+          "detail": "At **Gerberoy (January 1079)**, Robert wounded and unhorsed his **unrecognised father** before Matilda reconciled them uneasily in 1080.",
+          "link": "Deep resentment lingered behind every decision surrounding William’s approaching death."
+        }
+      ],
+      [
+        {
+          "title": "William died 9 Sep 1087",
+          "detail": "Wounded against his saddle burning **Mantes (July 1087)**, William died at **Rouen**, confessing Yorkshire cruelties and reluctantly freeing Bishop Odo.",
+          "link": "Chaotic death and looting abruptly removed the Conqueror’s iron grip."
+        },
+        {
+          "title": "Disputed 1087 succession",
+          "detail": "Robert got Normandy by custom, **William Rufus** won England via Lanfranc’s letter, and youngest son Henry received **£5,000 silver**.",
+          "link": "Dividing cross-Channel realms forced wealthy barons into an impossible loyalty split."
+        },
+        {
+          "title": "6 of 10 barons rebelled",
+          "detail": "At **Easter 1088**, freed Bishop Odo rallied six of ten richest barons, fortifying Pevensey and **Rochester Castle** for Duke Robert.",
+          "link": "Fearing halved estates, top barons tried replacing Rufus with softer Robert."
+        }
+      ],
+      [
+        {
+          "title": "Lanfranc & Wulfstan aid",
+          "detail": "Loyal **Lanfranc and Bishop Wulfstan** backed Rufus, while royal diplomacy secretly peeled **Roger de Montgomery** away from Odo’s camp.",
+          "link": "Church legitimacy and split barons weakened rebel unity right from Easter."
+        },
+        {
+          "title": "Fyrd promised fair laws",
+          "detail": "Calling out the **English fyrd** on pain of nithing, Rufus promised **lower taxes** and eased Forests while sailors sank Robert’s force.",
+          "link": "Strong English manpower and loyal fleets trapped rebel castles along Kent."
+        },
+        {
+          "title": "Odo banished from Kent",
+          "detail": "**Robert never sailed** from Normandy; Rufus starved **Pevensey** in six weeks, captured Rochester, and banished Odo forever amid fyrd jeers.",
+          "link": "Crushing 1088 proved Rufus could hold England firmly without Normandy."
+        }
+      ]
+    ]
+  }
+}
