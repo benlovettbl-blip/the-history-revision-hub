@@ -162,6 +162,20 @@ const UNIT_PACK_META = {
       'KT 4': 'Reactions & End of Vietnam War, 1969–\u206075',
     },
   },
+  russia_soviet_union: {
+    slug: 'russia-soviet-union-1917-41',
+    shortTitle: 'Russia & the Soviet Union, 1917–41',
+    coverImage: '/images/russia_soviet_union/unit_cover_russia_wide.jpg',
+    coverCaption: 'Peace demonstration carrying banners across snowy Petrograd, 17 December 1917 (Edward Alsworth Ross, 1921, Public Domain)',
+    accentHex: '#7f1d1d',
+    expectedPages: 20,
+    ktNames: {
+      'KT 1': 'The Revolutions of 1917',
+      'KT 2': 'The Bolsheviks in Power, 1917–\u206024',
+      'KT 3': 'Stalin’s Rise & Dictatorship, 1924–\u206041',
+      'KT 4': 'Economic & Social Changes, 1924–\u206041',
+    },
+  },
 };
 
 function parseArgs(argv) {

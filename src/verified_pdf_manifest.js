@@ -2188,6 +2188,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/russia_soviet_union/russia_soviet_union_lesson_16_workbook.pdf",
   "/pdfs/russia_soviet_union/russia_soviet_union_mastery_pack_FULL.pdf",
   "/pdfs/russia_soviet_union/russia_soviet_union_source_bibliography.pdf",
+  "/pdfs/russia_soviet_union_1min_revision_cards.pdf",
+  "/pdfs/russia_soviet_union_1min_revision_pack.pdf",
   "/pdfs/russia_soviet_union_28p_master_textbook.pdf",
   "/pdfs/russia_soviet_union_mastery_pack_FULL.pdf",
   "/pdfs/russia_soviet_union_mastery_pack_KT1.pdf",

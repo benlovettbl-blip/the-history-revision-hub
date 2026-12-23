@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T05:34:32.145Z",
+  "updatedAt": "2026-12-23T06:15:38.321Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "24c2412c51c79d446695807a34b5d652b67be8d059f95cd786cb1c302244e1f4",
@@ -17180,6 +17180,20 @@
       "bytes": 2482312,
       "mtimeMs": 1798002628947,
       "uploadedAt": "2026-12-23T05:34:32.145Z"
+    },
+    "pdfs/russia_soviet_union_1min_revision_pack.pdf": {
+      "sha256": "6c766aa605c9c9f9e4d9f2c7cf401b8d5ee6e7114812a047e447349b4382cd49",
+      "md5": "53379e05dbabf875edd0705ea7111639",
+      "bytes": 1659597,
+      "mtimeMs": 1798006496327,
+      "uploadedAt": "2026-12-23T06:15:38.228Z"
+    },
+    "pdfs/russia_soviet_union_1min_revision_cards.pdf": {
+      "sha256": "6361da3d37aba00ed9f7b472ce16d181ac3ac940a2cf92767ef7d01e06d141e0",
+      "md5": "84379595e33208fbd4fc64b3b1e429b1",
+      "bytes": 2335368,
+      "mtimeMs": 1798006502191,
+      "uploadedAt": "2026-12-23T06:15:38.320Z"
     }
   }
 }

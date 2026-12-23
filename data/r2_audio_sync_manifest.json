@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T05:34:31.205Z",
+  "updatedAt": "2026-12-23T06:15:37.701Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -274052,6 +274052,118 @@
       "bytes": 839085,
       "mtimeMs": 1798003183998,
       "uploadedAt": "2026-12-23T05:34:31.205Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_1.mp3": {
+      "sha256": "eb0a6d343684f5084886fa635cb967ca63014936ef19e1b8b40fcc2e4dda38ec",
+      "md5": "0b95788312c635dd87f8648fdeb68859",
+      "bytes": 1044909,
+      "mtimeMs": 1798005198471,
+      "uploadedAt": "2026-12-23T06:15:37.560Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_4.mp3": {
+      "sha256": "72fae4500c53c71cf88f3c56122aa71470be8326d50db701479acd49d8973f9a",
+      "md5": "51b597c4c9334ffa1f09396de08f7978",
+      "bytes": 1031469,
+      "mtimeMs": 1798005109100,
+      "uploadedAt": "2026-12-23T06:15:37.574Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_4.mp3": {
+      "sha256": "cc218130fa067e07d3d26f09196530d3458a6daecb13bb39f012ec73d3c63915",
+      "md5": "56ff2233ae5b31146c217dc9d79d054d",
+      "bytes": 1147053,
+      "mtimeMs": 1798005510187,
+      "uploadedAt": "2026-12-23T06:15:37.587Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_1.mp3": {
+      "sha256": "80949cafb009673e456bd35e818019304c91aee5475f12070e47610d65aac2eb",
+      "md5": "b251d1e6042d9cf05ecb20c3cc871b25",
+      "bytes": 990765,
+      "mtimeMs": 1798004899300,
+      "uploadedAt": "2026-12-23T06:15:37.592Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_3.mp3": {
+      "sha256": "ac9bd3b7d249dbae99a40277943b3c974fb56246e6bf3aac0c53bfdd17b98d04",
+      "md5": "b08aa3243df21852fc624501e5b2e0b3",
+      "bytes": 1120941,
+      "mtimeMs": 1798005401382,
+      "uploadedAt": "2026-12-23T06:15:37.613Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_3.mp3": {
+      "sha256": "b54478b64a9defe32027d4ec99b8a40a28844a4f0dc149797ee0c05da67852a0",
+      "md5": "68003109b55a2ee86247495f80ddabce",
+      "bytes": 978861,
+      "mtimeMs": 1798005039654,
+      "uploadedAt": "2026-12-23T06:15:37.613Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_1_2.mp3": {
+      "sha256": "e432c85e724b279e684ddb14d633301137219ff61e49bdea75d93e76a616e3d1",
+      "md5": "e382750d12788cd38ce760fc4ca0739e",
+      "bytes": 1003437,
+      "mtimeMs": 1798004969100,
+      "uploadedAt": "2026-12-23T06:15:37.616Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_3.mp3": {
+      "sha256": "c50cffa9577dd210b1a733c47acb805b243126302b765dfec3c903d977361ef6",
+      "md5": "1bd817d83f2a168b99671887b1d684cc",
+      "bytes": 1196973,
+      "mtimeMs": 1798005836123,
+      "uploadedAt": "2026-12-23T06:15:37.638Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_2_2.mp3": {
+      "sha256": "a335fe68732619b29eef73378f23842f817b9364aa0beb390201fa3b8db0717d",
+      "md5": "53c056225d8fcabdca36adbbb649c48b",
+      "bytes": 1017645,
+      "mtimeMs": 1798005300787,
+      "uploadedAt": "2026-12-23T06:15:37.639Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_1.mp3": {
+      "sha256": "4485c7b615a33dedae620446e2bd316f4267c668e1696550718a1d807f8d43da",
+      "md5": "05b5e159f40e1d52954efe0d6e964815",
+      "bytes": 1118253,
+      "mtimeMs": 1798006051858,
+      "uploadedAt": "2026-12-23T06:15:37.652Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_2.mp3": {
+      "sha256": "40aecb3d6828c41fa5728514b381d0aa160ad3f664a52b6a2d814d65acfa5b50",
+      "md5": "ad61368877322962cf3d68509199cd62",
+      "bytes": 1160877,
+      "mtimeMs": 1798006161200,
+      "uploadedAt": "2026-12-23T06:15:37.653Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_2.mp3": {
+      "sha256": "bf214c0628480394b18196c020a24abd29c49f1692187b3c4705521dcbfc3d95",
+      "md5": "b3cbdf534842618fa713b65d1dc1d4b6",
+      "bytes": 1146285,
+      "mtimeMs": 1798005721313,
+      "uploadedAt": "2026-12-23T06:15:37.653Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_3.mp3": {
+      "sha256": "45456bc947568814d996472626c55d836105e3c34cfb516db37ad3f5005de884",
+      "md5": "25a41d72530d73f45c538e5d49bac9df",
+      "bytes": 1209645,
+      "mtimeMs": 1798006281648,
+      "uploadedAt": "2026-12-23T06:15:37.653Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_4.mp3": {
+      "sha256": "9ba23a6bfd55d9dde1ef117177cfa14491776f11b40c7cac2b3f6ed0cb72d04d",
+      "md5": "b55644a488b89804acfb9f21da30eb0b",
+      "bytes": 1104813,
+      "mtimeMs": 1798005945618,
+      "uploadedAt": "2026-12-23T06:15:37.654Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_4_4.mp3": {
+      "sha256": "17d955188c42a3be1e57d4ce9fea55dc8d7feedd174437641340e313132d09a8",
+      "md5": "edfe50dcfe35c8233bedb63564d9a67a",
+      "bytes": 1150509,
+      "mtimeMs": 1798006399834,
+      "uploadedAt": "2026-12-23T06:15:37.660Z"
+    },
+    "audio/rapid_recap/russia_soviet_union/rapid_map_lesson_3_1.mp3": {
+      "sha256": "899880f0653b8225a1a1af744cde13803efdbc2aa14cb2b62f39747db2661e6d",
+      "md5": "5a063383f65a1ce5dbdf3e8077ac23e8",
+      "bytes": 1061037,
+      "mtimeMs": 1798005615625,
+      "uploadedAt": "2026-12-23T06:15:37.701Z"
     }
   }
 }

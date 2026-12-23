@@ -1,0 +1,854 @@
+{
+  "unitId": "russia_soviet_union",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1_1": [
+      [
+        {
+          "title": "5m+ casualties (1916)",
+          "detail": "Defeats at **Tannenberg and Masurian Lakes** showed Russia's outdated army. By December 1916, over **five million men** were dead, wounded, or captured.",
+          "link": "Heavy losses shattered military morale and turned exhausted troops against tsarist rule."
+        },
+        {
+          "title": "Commander-in-chief 1915",
+          "detail": "Against cabinet warnings, **Nicholas II** took army command at Mogilev in **August 1915**. He lacked training while leaving Petrograd government adrift.",
+          "link": "Personal command made every retreat and casualty list blame the Tsar directly."
+        },
+        {
+          "title": "Severe shell shortages",
+          "detail": "Poor railways left recruits lacking **boots, rifles, and shells**. Some infantry waited for fallen comrades to drop weapons before attacking.",
+          "link": "Supply failures deepened hatred of corrupt royal officials inside front-line trenches."
+        }
+      ],
+      [
+        {
+          "title": "15m peasants conscripted",
+          "detail": "Between 1915 and 1917, the army drafted **15 million peasants** and **two million horses**. Villages lacked hands to sow or harvest crops.",
+          "link": "Empty farms worsened food shortages and sharpened rural opposition to the war."
+        },
+        {
+          "title": "Prices rose 300% (1917)",
+          "detail": "Printing paper roubles made **living costs treble** while wages lagged behind. Peasants hoarded grain instead of selling it for **worthless money**.",
+          "link": "Runaway inflation broke city-village trade and starved working families of bread."
+        },
+        {
+          "title": "145k struck (Jan 1917)",
+          "detail": "Coal and flour deliveries to Petrograd nearly halved on clogged tracks. Freezing dawn queues drove **145,000 workers** out on **January 1917 strikes**.",
+          "link": "Hunger protests showed angry workers stood ready to challenge the monarchy."
+        }
+      ],
+      [
+        {
+          "title": "German-born Tsarina",
+          "detail": "While Nicholas stayed at Mogilev, **Tsarina Alexandra** ran domestic affairs. Her **German birth** sparked ugly rumours of treason during wartime.",
+          "link": "Distrust of the Tsarina weakened royal legitimacy across ordinary crowds and nobles."
+        },
+        {
+          "title": "Rasputin's court sway",
+          "detail": "Alexandra trusted Siberian mystic **Rasputin** to help young Alexei's haemophilia. Rumours of his sway enraged **soldiers and nobles** before his murder.",
+          "link": "Scandal humiliated the Romanov name and alienated once-loyal aristocratic elites."
+        },
+        {
+          "title": "Duma calls ignored",
+          "detail": "Nicholas stubbornly defended **complete autocracy** despite State Duma demands for a responsible cabinet. He refused **peaceful reform** even as queues grew.",
+          "link": "Blocking parliament left frustrated opponents viewing revolution as their only option."
+        }
+      ]
+    ],
+    "lesson_1_2": [
+      [
+        {
+          "title": "30k locked out (22 Feb)",
+          "detail": "After wage demands at **Petrograd's Putilov steelworks**, bosses locked out **30,000 skilled workers** on 22 February 1917 into freezing streets.",
+          "link": "Locking out angry metalworkers poured organised strikers into the tense capital."
+        },
+        {
+          "title": "Women's Day (23 Feb)",
+          "detail": "Strict **bread rationing** sparked protests on International Women's Day, 23 February 1917. Nearly **90,000 textile and metalworkers** marched demanding bread.",
+          "link": "Women's fury ignited the peaceful march that spiralled into full revolution."
+        },
+        {
+          "title": "200,000+ general strike",
+          "detail": "By **24–25 February 1917**, trams stopped and printing halted as 200,000 workers struck. Even **Cossack horsemen** declined brutal charges.",
+          "link": "Near-total paralysis showed tsarist police could no longer control Petrograd streets."
+        }
+      ],
+      [
+        {
+          "title": "40 shot on 26 Feb 1917",
+          "detail": "Obeying the Tsar's telegram, **General Khabalov** ordered rifle fire on Nevsky Prospekt. Troops killed roughly **forty unarmed demonstrators** on Sunday.",
+          "link": "Spilling civilian blood shocked barracks and turned anger into cold fury."
+        },
+        {
+          "title": "Volynsky Regiment mutiny",
+          "detail": "That night, sergeants in the **Volynsky Regiment** refused firing orders and shot their officer next morning. They marched to rally **neighbouring barracks**.",
+          "link": "One regiment's rebellion broke military discipline right across the Petrograd Garrison."
+        },
+        {
+          "title": "170,000 soldiers joined",
+          "detail": "Soon **66,000 and then 170,000** troops mutinied and opened the **Peter and Paul Fortress**. Workers gained thousands of rifles and ammunition.",
+          "link": "Losing the garrison stripped Nicholas of the only force protecting his crown."
+        }
+      ],
+      [
+        {
+          "title": "Tsar absent at Mogilev",
+          "detail": "Four hundred miles south at **Mogilev**, Nicholas brushed off warnings as street disorder. He failed to realise **Khabalov's command** had collapsed.",
+          "link": "Distance blinded the Tsar during the critical days when action mattered most."
+        },
+        {
+          "title": "Duma & Soviet formed",
+          "detail": "Twelve **State Duma deputies** defied dismissal inside the Tauride Palace. Another wing elected the revived **Petrograd Soviet** of workers and soldiers.",
+          "link": "Twin rival authorities immediately filled the power gap left by tsarist collapse."
+        },
+        {
+          "title": "Abdicated at Pskov 2 Mar",
+          "detail": "Railway workers blocked his train, forcing Nicholas into **Pskov**. Generals backed Duma envoys, so he **abdicated on 2 March**.",
+          "link": "Mikhail refusing the throne next day ended three centuries of Romanov rule."
+        }
+      ]
+    ],
+    "lesson_1_3": [
+      [
+        {
+          "title": "Unelected Duma cabinet",
+          "detail": "Formed on **2 March 1917** under Prince Lvov and Alexander Kerensky, unelected landlords led ministers. They abolished the **Okhrana** yet lacked public mandate.",
+          "link": "Ordinary Russians distrusted wealthy unelected ministers to solve urgent hunger and war."
+        },
+        {
+          "title": "Dual Control with Soviet",
+          "detail": "Under **Dual Control**, ministers shared Petrograd with the elected Petrograd Soviet. Workers trusted Soviet deputies, who controlled **railways and factories**.",
+          "link": "Divided rule left ministers unable to govern without Soviet permission."
+        },
+        {
+          "title": "Soviet Order Number 1",
+          "detail": "Passed on **1 March 1917**, Order Number One formed soldier committees guarding weapons. Troops obeyed ministers only after **Soviet approval**.",
+          "link": "Losing army obedience removed the government's real authority from day one."
+        }
+      ],
+      [
+        {
+          "title": "Kept fighting Germany",
+          "detail": "Relying on **British and French loans**, ministers stayed in the war. Leaking Foreign Minister **Milyukov's victory note** sparked angry April street riots.",
+          "link": "Continuing a hated war drove exhausted soldiers away from the cabinet."
+        },
+        {
+          "title": "Delayed land transfers",
+          "detail": "Ministers told peasants to await an elected **Constituent Assembly** for land. War chaos stalled voting, so villagers burned manors and **seized estates**.",
+          "link": "Caution cost peasant loyalty while spreading rural disorder across the empire."
+        },
+        {
+          "title": "June Offensive: 400k",
+          "detail": "War Minister **Kerensky's June 1917 Offensive** in Galicia collapsed against German troops. Around **400,000 Russians** fell, triggering mass unit desertions.",
+          "link": "Military catastrophe wrecked Kerensky's authority on both left and right."
+        }
+      ],
+      [
+        {
+          "title": "Kornilov coup (27 Aug)",
+          "detail": "New commander **General Lavr Kornilov** sent Cossack troops toward Petrograd on **27 August 1917**. He aimed to crush the Soviet and restore order.",
+          "link": "A right-wing coup exposed how desperately weak the Provisional Government had grown."
+        },
+        {
+          "title": "40,000 rifles handed out",
+          "detail": "Panicking, Kerensky freed jailed **Bolshevik leaders** and handed **40,000 rifles** to Red Guard workers. Railwaymen blocked Kornilov's troop trains.",
+          "link": "Arming Red Guards gave Lenin's followers weapons they kept for October."
+        },
+        {
+          "title": "Bolsheviks hailed heroes",
+          "detail": "Kornilov's plot collapsed peacefully through **socialist agitators** and worker defiance. Kerensky looked **double-dealing and weak** beside armed Bolshevik defenders.",
+          "link": "The crisis destroyed moderate credibility and boosted Bolshevik strength before autumn."
+        }
+      ]
+    ],
+    "lesson_1_4": [
+      [
+        {
+          "title": "Sealed train (3 Apr)",
+          "detail": "German officials sent exiled **Vladimir Lenin** home across Europe in a sealed train. He reached **Finland Station** on 3 April 1917.",
+          "link": "Lenin's return gave the cautious Bolshevik Party urgent revolutionary direction."
+        },
+        {
+          "title": "Peace, Bread and Land",
+          "detail": "Next day Lenin's **April Theses** demanded immediate peace, peasant land, and **Soviet power**. Clear slogans rejected capitalist ministers across Petrograd.",
+          "link": "Direct promises won over tired crowds ignored by slow coalition politicians."
+        },
+        {
+          "title": "Recovered post-July Days",
+          "detail": "After **20,000 Kronstadt sailors** rose prematurely in July 1917, troops jailed Trotsky and Lenin fled. Yet Bolshevik growth jumped **tenfold by September**.",
+          "link": "Surviving July left Bolsheviks holding both Petrograd and Moscow Soviet majorities."
+        }
+      ],
+      [
+        {
+          "title": "Lenin's 10–2 coup vote",
+          "detail": "Returning in disguise, **Lenin** rejected cautious Zinoviev and Kamenev on 10 October 1917. He forced a **10–2 vote** for armed seizure.",
+          "link": "Lenin's timing pushed Bolsheviks to strike before rivals united against them."
+        },
+        {
+          "title": "Trotsky MRC (9 Oct)",
+          "detail": "Petrograd Soviet chair **Leon Trotsky** set up the **Military Revolutionary Committee** on 9 October. It claimed defence duty against advancing Germans.",
+          "link": "Trotsky's legal cover won garrison soldiers smoothly over to the coup."
+        },
+        {
+          "title": "Seized key points 24 Oct",
+          "detail": "Using Kerensky's press ban as trigger on **24 October**, calm Red Guards took bridges, banks, and phone hubs. **Trams and cafés** ran normally.",
+          "link": "Quiet efficiency gave Bolsheviks city control with very little early fighting."
+        }
+      ],
+      [
+        {
+          "title": "Kerensky fled 25 Oct",
+          "detail": "At dawn on **25 October 1917**, Kerensky fled Petrograd in a borrowed **American Embassy car**. Front-line units refused to rescue his cabinet.",
+          "link": "His escape left ministers leaderless and hopeless inside the besieged capital."
+        },
+        {
+          "title": "Tiny palace guard left",
+          "detail": "Only military cadets and the **Women's Death Battalion** guarded the **Winter Palace**. After cruiser Aurora's blank shot, Red Guards arrested ministers.",
+          "link": "Weak defence confirmed nobody still wanted to die for the cabinet."
+        },
+        {
+          "title": "Rivals left Congress",
+          "detail": "Moderate **Mensheviks and Socialist Revolutionaries** stormed out of the Soviet Congress in protest. Trotsky mocked them entering the **dustbin of history**.",
+          "link": "Their walkout let Lenin declare Bolshevik government with official Soviet backing."
+        }
+      ]
+    ],
+    "lesson_2_1": [
+      [
+        {
+          "title": "Decree on Peace (1917)",
+          "detail": "New cabinet **Sovnarkom** issued early decrees in November–December 1917. The **Decree on Peace** demanded an immediate armistice without conquered territory.",
+          "link": "Calling for peace instantly appealed to exhausted Russian front-line soldiers."
+        },
+        {
+          "title": "Decree on Land (1917)",
+          "detail": "Lenin's **Decree on Land** legalised peasant seizures of **noble, Crown, and Church** estates without compensation. It matched popular Socialist Revolutionary slogans.",
+          "link": "Granting land quickly kept rural villagers quiet while Bolsheviks secured cities."
+        },
+        {
+          "title": "8-hour day & equality",
+          "detail": "Factory workers gained an **eight-hour day**, workshop committees, and unemployment insurance. Decrees ended noble titles and promised **women legal equality**.",
+          "link": "Delivering real gains won vital working-class support inside Petrograd and Moscow."
+        }
+      ],
+      [
+        {
+          "title": "Cheka formed (Dec 1917)",
+          "detail": "On **7 December 1917**, Lenin created the Cheka secret police under **Felix Dzerzhinsky**. It hunted counter-revolutionaries completely outside normal courts.",
+          "link": "Unchecked secret policing let Bolsheviks crush critics quickly without fair trials."
+        },
+        {
+          "title": "Kadets & presses banned",
+          "detail": "Within days of October, Sovnarkom shut hostile newspapers and banned the liberal **Kadet Party**. Only junior **Left Socialist Revolutionaries** briefly entered office.",
+          "link": "Silencing rival voices prevented peaceful opposition from uniting against Lenin."
+        },
+        {
+          "title": "Assembly closed Jan 1918",
+          "detail": "Peasants gave Socialist Revolutionaries **370 seats** to 175 Bolshevik seats in November 1917. On **5 January 1918**, guards shot twelve marchers and locked doors.",
+          "link": "Shutting Russia's elected assembly destroyed multi-party democracy within weeks."
+        }
+      ],
+      [
+        {
+          "title": "Signed 3 March 1918",
+          "detail": "After Trotsky walked out of talks, **German armies** pushed swiftly east. Lenin forced his divided party to sign Brest-Litovsk on **3 March 1918**.",
+          "link": "Harsh peace bought vital breathing space to save Bolshevik survival."
+        },
+        {
+          "title": "Lost 34% pop, 89% coal",
+          "detail": "Russia surrendered **Poland, Finland, and Ukraine** plus Baltic lands. It lost 34% of people, 54% of industry, and **89% of coal**.",
+          "link": "Losing key grain and coal regions crippled Russia's economy immediately."
+        },
+        {
+          "title": "Left SRs & Allies mad",
+          "detail": "Angry **Left Socialist Revolutionaries** resigned and shot the German ambassador. **Britain and France** condemned freeing German troops for the Western Front.",
+          "link": "Bitter domestic and Allied outrage helped fuel the coming Civil War."
+        }
+      ]
+    ],
+    "lesson_2_2": [
+      [
+        {
+          "title": "Held Moscow & Petrograd",
+          "detail": "The Reds held Russia's central heartland including **Moscow, Petrograd**, main arms factories, and **central railway hubs**. Short inner lines sped troop moves.",
+          "link": "Controlling factories and rails gave Reds supply advantages across every front."
+        },
+        {
+          "title": "5m-strong Red Army",
+          "detail": "From March 1918, **Leon Trotsky** rebuilt Red Guards into a five-million-strong conscript Red Army. His fortified **armoured train** rallied crisis fronts.",
+          "link": "Disciplined organisation turned shaky militias into a reliable winning army."
+        },
+        {
+          "title": "50k ex-tsarist officers",
+          "detail": "Defying angry Bolsheviks, Trotsky hired **50,000 former tsarist officers** for skill. Political commissars shadowed them while Moscow held **families hostage**.",
+          "link": "Strict supervision delivered experienced leadership without risking White betrayal."
+        }
+      ],
+      [
+        {
+          "title": "Split rival White armies",
+          "detail": "Generals **Kolchak, Denikin, and Yudenich** fought separately across Siberia, south Russia, and Estonia. They wanted conflicting futures from **tsardom to republic**.",
+          "link": "Bitter disunity stopped White armies attacking Moscow together at once."
+        },
+        {
+          "title": "Restored old landlords",
+          "detail": "White armies looted villages, carried out **anti-Jewish pogroms**, and returned seized land to **former landlords**. Peasants feared losing everything they gained.",
+          "link": "Social blindness destroyed peasant support that White generals desperately needed."
+        },
+        {
+          "title": "Greens resisted both",
+          "detail": "Independent peasant armies called **Greens** fought Reds and Whites to protect grain and sons. Regional **nationalists** also battled across Ukraine and Poland.",
+          "link": "Rival local rebellions stretched White control and deepened Civil War chaos."
+        }
+      ],
+      [
+        {
+          "title": "UK, US, France & Japan",
+          "detail": "Britain, France, Japan, and the **United States** sent weapons, cash, and troops to Whites. They aimed to guard **port supplies** and curb communism.",
+          "link": "Outside interference complicated fighting yet failed to deliver decisive force."
+        },
+        {
+          "title": "Troops withdrew by 1920",
+          "detail": "War-weary **Western soldiers** refused major offensives after Germany surrendered. Most foreign units **withdrew by 1920**, abandoning supplies Reds captured.",
+          "link": "Early retreat left Whites exposed and short of reliable heavy backing."
+        },
+        {
+          "title": "Helped Red propaganda",
+          "detail": "Foreign armies let Lenin portray **Bolsheviks as patriotic defenders** repelling foreign invaders. Whites looked like **puppets of outside powers**.",
+          "link": "Allied meddling handed the Reds a powerful propaganda boost at home."
+        }
+      ]
+    ],
+    "lesson_2_3": [
+      [
+        {
+          "title": "Tsar killed (July 1918)",
+          "detail": "As **Czech Legion troops** neared Yekaterinburg, Moscow approved killing Nicholas II on 16–17 July 1918. Family and four servants died in **Ipatiev House**.",
+          "link": "Executing the Romanovs removed any monarchist symbol Whites could rally behind."
+        },
+        {
+          "title": "Lenin shot (Aug 1918)",
+          "detail": "Six weeks later, **Fanny Kaplan** shot and wounded Lenin in Moscow. Petrograd Cheka chief **Uritsky** was also killed, sparking fierce revenge.",
+          "link": "Assassination plots justified sweeping state terror against every suspect group."
+        },
+        {
+          "title": "140,000 shot by Cheka",
+          "detail": "Under **Felix Dzerzhinsky**, the Red Terror jailed priests, strikers, and 'class enemies' without trial. Squads shot roughly **140,000 victims** by 1922.",
+          "link": "Fear crushed dissent and hardened Bolshevik rule around unchecked secret police."
+        }
+      ],
+      [
+        {
+          "title": "Factories nationalised",
+          "detail": "To feed troops during summer 1918, **War Communism** nationalised factories, banned strikes, and imposed class rationing. Money collapsed as **private trade** ended.",
+          "link": "Total state control pushed dwindling supplies straight into Red Army hands."
+        },
+        {
+          "title": "Forced grain seizures",
+          "detail": "Armed **prodrazverstka squads** raided villages taking grain and seed corn by force. Furious peasants **killed cattle** and hid remaining crops.",
+          "link": "Grain raids destroyed incentives to farm and sparked deep rural hatred."
+        },
+        {
+          "title": "5m died in 1921 famine",
+          "detail": "Sowing halved just before severe **1921 Volga drought** struck Russia. Catastrophic famine killed five million people, fuelling **strikes and Tambov unrest**.",
+          "link": "Mass starvation proved War Communism could not survive after Civil War."
+        }
+      ],
+      [
+        {
+          "title": "16k sailors (Mar 1921)",
+          "detail": "In **March 1921**, 16,000 Kronstadt sailors mutinied demanding secret Soviet votes and Soviets without Bolsheviks. **50,000 troops** stormed the island base.",
+          "link": "Revolt by former heroes forced Lenin to reconsider hated War Communism."
+        },
+        {
+          "title": "Politburo & Ban (1921)",
+          "detail": "Real authority shifted into the **five-member Politburo**. At the 1921 Tenth Party Congress, Lenin passed a **Ban on Factions** silencing open splits.",
+          "link": "Tight central rules crushed internal criticism and aided later dictatorship."
+        },
+        {
+          "title": "USSR created (Dec 1922)",
+          "detail": "The **USSR** formally formed in **December 1922**, uniting Ukraine, Belarus, and Transcaucasia. Moscow held defence, foreign policy, and secret policing.",
+          "link": "Nominal equality masked tight central Communist Party rule from Moscow."
+        }
+      ]
+    ],
+    "lesson_2_4": [
+      [
+        {
+          "title": "Fixed tax replaced raids",
+          "detail": "From **March 1921**, Lenin's NEP ended forced grain seizures. Peasants paid a smaller fixed tax, selling surplus produce legally for **private profit**.",
+          "link": "Cash incentives persuaded angry farmers to plant fields again immediately."
+        },
+        {
+          "title": "Harvests hit 72m tonnes",
+          "detail": "Grain recovered from **37 million tonnes** in 1921 to **72 million tonnes** by 1925. Urban cafés reopened and city starvation finally eased.",
+          "link": "Rapid farm recovery stabilised Bolshevik rule after years of deadly famine."
+        },
+        {
+          "title": "Nepmen & small shops",
+          "detail": "Workshops under **twenty workers** went private under traders called Nepmen. Meanwhile, Moscow kept heavy industry, banks, and **railways state-owned**.",
+          "link": "Mixed trade restored daily goods yet angered veterans wanting pure socialism."
+        }
+      ],
+      [
+        {
+          "title": "Easy divorce & abortion",
+          "detail": "New family codes offered **civil marriage**, easy divorce, and legal abortion in 1920. **Zhenotdel**, led by Kollontai, trained female rights delegates.",
+          "link": "Bold legal reforms lifted women's rights far ahead of tsarist rule."
+        },
+        {
+          "title": "Likbez literacy campaign",
+          "detail": "Commissar **Anatoly Lunacharsky** scrapped fees and launched Likbez (1919) against illiteracy. Rabfaks aided workers while **Young Pioneers** recruited youth.",
+          "link": "Spreading reading skills helped citizens learn trades and Communist ideas."
+        },
+        {
+          "title": "Agitprop & Eisenstein",
+          "detail": "Mobile **Agitprop film vans** screened Sergei Eisenstein's dramas across villages. Poets like **Mayakovsky** designed bold murals promoting socialist pride.",
+          "link": "Experimental cinema turned art into persuasive outreach for illiterate crowds."
+        }
+      ],
+      [
+        {
+          "title": "1923 Scissors Crisis",
+          "detail": "Slow state factories made tools cost far more than **cheap grain** by 1923. Peasants held back sales until Moscow **lowered factory prices**.",
+          "link": "Uneven growth showed NEP could still stall trade between farms and towns."
+        },
+        {
+          "title": "Women hit by job cuts",
+          "detail": "Unemployment under the NEP struck **female workers hardest**, while postcard divorces abandoned mothers. Conservative **Central Asian villages** resisted unveiling violently.",
+          "link": "Traditional attitudes and poverty meant daily life lagged behind equality laws."
+        },
+        {
+          "title": "Glavlit censored books",
+          "detail": "From **1922**, Moscow built Glavlit to censor manuscripts, plays, and articles. Authorities also **deported critical intellectuals** abroad despite lively art.",
+          "link": "Tight censorship proved cultural freedom stopped whenever writers challenged Party rule."
+        }
+      ]
+    ],
+    "lesson_3_1": [
+      [
+        {
+          "title": "Testament hidden (1924)",
+          "detail": "Lenin's **Political Testament** warned Stalin held dangerous power and urged his removal. Because it criticised **Trotsky, Kamenev, and Zinoviev** too, leaders suppressed it.",
+          "link": "Hiding Lenin's warning saved Stalin's post during his most vulnerable moment."
+        },
+        {
+          "title": "General Secretary role",
+          "detail": "Mocked as **Comrade Card-Index**, Stalin quietly used General Secretary powers to appoint regional bosses. Loyal officials chose **Party Congress delegates**.",
+          "link": "Controlling jobs and appointments handed Stalin reliable majorities across crucial votes."
+        },
+        {
+          "title": "500k Lenin Enrolment",
+          "detail": "After January 1924, Stalin recruited **500,000 new workers** via the **Lenin Enrolment**. Grateful newcomers backed practical Stalin over intellectual rivals.",
+          "link": "Packing the Party reshaped meetings decisively behind Stalin's rising leadership."
+        }
+      ],
+      [
+        {
+          "title": "Trotsky looked arrogant",
+          "detail": "Red Army hero **Leon Trotsky** seemed aloof and arrogant. Having joined late in 1917, Stalin exposed his old **1913 letters**.",
+          "link": "Image flaws made Party members distrust Trotsky before votes even began."
+        },
+        {
+          "title": "Missed Lenin's funeral",
+          "detail": "Stalin handed **Trotsky the wrong date** for Lenin's **January 1924 funeral**. Trotsky stayed away while Stalin stood prominently beside the coffin.",
+          "link": "Missing the funeral damaged Trotsky severely as Stalin posed as loyal heir."
+        },
+        {
+          "title": "Ban on Factions trapped",
+          "detail": "When Trotsky joined Kamenev and Zinoviev in **1926 United Opposition**, Stalin used 1921 Ban on Factions. Street protests led to **1927 expulsions**.",
+          "link": "Breaking Party unity rules let Stalin remove rivals legally and cleanly."
+        }
+      ],
+      [
+        {
+          "title": "Socialism in One Country",
+          "detail": "Stalin unveiled **Socialism in One Country** in late 1924, opposing Trotsky's **Permanent Revolution**. Tired Russians preferred building a strong homeland alone.",
+          "link": "Appealing to national pride beat rivals' risky calls for foreign revolutions."
+        },
+        {
+          "title": "Backed NEP then turned",
+          "detail": "First Stalin joined **Bukharin** defending the NEP against left-wing rivals. Once the **1928 grain crisis** struck, he flipped toward rapid industry.",
+          "link": "Shifting positions destroyed left and right rivals one group at a time."
+        },
+        {
+          "title": "Bukharin out (1928–29)",
+          "detail": "Branding **Bukharin, Rykov, and Tomsky** soft Right Deviationists, Stalin's packed Secretariat ousted them by **1929**. December marked Stalin's sole leadership.",
+          "link": "Flexible tactics plus patronage finished Stalin's climb to absolute dictatorship."
+        }
+      ]
+    ],
+    "lesson_3_2": [
+      [
+        {
+          "title": "Kirov shot (1 Dec 1934)",
+          "detail": "Leningrad boss **Sergei Kirov** won fewer negative ballots than Stalin at 1934's Congress. His **1 December 1934 murder** triggered emergency arrest decrees.",
+          "link": "Kirov's death handed Stalin the pretext to launch lethal Party purges."
+        },
+        {
+          "title": "Show trials (1936–38)",
+          "detail": "Three **Moscow Show Trials** ran from August 1936 to March 1938. Prosecutor **Andrei Vyshinsky** screamed insults while defendants confessed bizarre foreign plots.",
+          "link": "Public theatre blamed enemies and scared millions into total silent obedience."
+        },
+        {
+          "title": "Old Bolsheviks executed",
+          "detail": "**Kamenev and Zinoviev** died in 1936; managers fell in 1937; Nikolai Bukharin died in 1938. Torture and **family threats** forced scripted confessions.",
+          "link": "Wiping out Lenin's allies removed anyone recalling warnings against Stalin."
+        }
+      ],
+      [
+        {
+          "title": "Yezhov led NKVD (1936)",
+          "detail": "Judging **Yagoda** too soft, Stalin appointed fanatic Nikolai Yezhov over the NKVD in September 1936. Terror surged into the **Yezhovshchina** peak.",
+          "link": "Placing a ruthless boss over secret police turned suspicion into mass murder."
+        },
+        {
+          "title": "Order 00447 kill quotas",
+          "detail": "**NKVD Order 00447** set regional arrest and shooting quotas for 'anti-Soviet elements'. Three-man **troikas** signed death lists in seconds without trials.",
+          "link": "Fixed targets forced police to invent traitors across every town and farm."
+        },
+        {
+          "title": "Black Maria arrests",
+          "detail": "Families kept **packed suitcases** ready for midnight knocks and black Black Maria vans. Roughly **700,000 citizens** were shot during 1937–38 alone.",
+          "link": "Random night terror shattered trust between neighbours, workmates, and families."
+        }
+      ],
+      [
+        {
+          "title": "35,000 officers purged",
+          "detail": "Between May 1937 and late 1938, NKVD teams purged **35,000 military officers**. Untrained junior captains jumped quickly into **empty senior commands**.",
+          "link": "Removing skilled leaders weakened Soviet forces drastically before 1941 war."
+        },
+        {
+          "title": "3 of 5 Marshals killed",
+          "detail": "Moderniser **Marshal Mikhail Tukhachevsky** was tortured and shot in June 1937. Overall, Stalin killed three of five Marshals and all **eight Admirals**.",
+          "link": "Destroying top planners ruined tank and defence readiness against Nazi Germany."
+        },
+        {
+          "title": "Gulag camps (Kolyma)",
+          "detail": "Survivors entered brutal **Gulag labour camps** across Kolyma gold mines, Vorkuta coal pits, and Belomor Canal. Winter deaths hit **twenty per cent**.",
+          "link": "Camps mixed forced construction labour with permanent terror over free workers."
+        }
+      ]
+    ],
+    "lesson_3_3": [
+      [
+        {
+          "title": "Pravda & Glavlit censors",
+          "detail": "State papers **Pravda and Izvestia** printed only Moscow's line while Glavlit checked books and plays. **Loudspeakers** buried famines and train disasters.",
+          "link": "Total media control kept Soviet citizens trapped inside one official story."
+        },
+        {
+          "title": "500 of 50k churches left",
+          "detail": "Backing the **Militant Godless League**, Stalin dynamited Moscow's grand Christ the Saviour Cathedral in 1931. Only **500 Orthodox churches** survived.",
+          "link": "Destroying churches attacked traditional loyalties competing with Communist Party obedience."
+        },
+        {
+          "title": "80k priests jailed/shot",
+          "detail": "Persecution hit **Christians, Muslims, and Jews**, jailing or shooting 80,000 priests. Yet the hidden **1937 census** showed over half stayed believers.",
+          "link": "Fear emptied public buildings without destroying deep private religious faith."
+        }
+      ],
+      [
+        {
+          "title": "Socialist realism (1932)",
+          "detail": "From **April 1932**, state unions enforced socialist realism led by **Maxim Gorky**. Artists had to show cheerful workers achieving glowing targets.",
+          "link": "Banning gritty truth turned books and paintings into bright propaganda posters."
+        },
+        {
+          "title": "Worker & Kolkhoz Woman",
+          "detail": "Sculptor **Vera Mukhina's** giant steel Worker and Kolkhoz Woman towered over **1937's Paris Exhibition**. It raised hammer and sickle proudly.",
+          "link": "Heroic public art inspired pride while masking hunger and fear at home."
+        },
+        {
+          "title": "Critics like Mandelstam",
+          "detail": "Writers rejecting official praise risked fatal punishment. Critical poet **Osip Mandelstam** was arrested and died en route to a **Siberian Gulag camp**.",
+          "link": "Eliminating daring poets guaranteed artists served Moscow's message without question."
+        }
+      ],
+      [
+        {
+          "title": "Promised secret ballots",
+          "detail": "Drafted by **Bukharin** in December 1936, the charter promised **universal suffrage, secret ballots**, healthcare, pensions, and free speech on paper.",
+          "link": "Glossy clauses impressed Western anti-fascists watching Stalin during the 1930s."
+        },
+        {
+          "title": "Supreme Soviet created",
+          "detail": "Voters elected a new two-chamber **Supreme Soviet**, yet ballots offered **only one approved candidate**. Real choices never reached Soviet polling booths.",
+          "link": "Stage-managed elections gave dictatorship the polite appearance of popular backing."
+        },
+        {
+          "title": "Article 126 one-party",
+          "detail": "**Article 126** protected the Communist Party as the sole 'leading core'. Claiming free press or fair trials risked instant **NKVD arrest**.",
+          "link": "Legal dictatorship hid firmly behind democratic phrases throughout Stalin's reign."
+        }
+      ]
+    ],
+    "lesson_3_4": [
+      [
+        {
+          "title": "Named 'Great Leader'",
+          "detail": "Posters hailed Stalin as **Great Leader** and Best Friend of Children, echoing the old **Little Father Tsar**. Many blamed harsh local bosses instead.",
+          "link": "Father-figure imagery turned political dictatorship into personal emotional loyalty."
+        },
+        {
+          "title": "Stalingrad & airbrushing",
+          "detail": "Cities like **Stalingrad** bore Stalin's name while photo airbrushers rubbed dead rivals out of images. Librarians sliced **Trotsky and Bukharin** from books.",
+          "link": "Erasing purged leaders stopped youth learning any rival history of 1917."
+        },
+        {
+          "title": "1938 Short Course (40m)",
+          "detail": "Stalin's **1938 Short Course** textbook sold forty million copies. It painted Lenin and Stalin **side by side** while labelling rivals foreign spies.",
+          "link": "Rigid scripture locked every classroom inside one official version of history."
+        }
+      ],
+      [
+        {
+          "title": "87% literacy by 1939",
+          "detail": "From **1931–35**, Stalin restored exams, uniforms, and homework. Expanding primary schools pushed adult **literacy above 87%** by 1939 alongside maths quotas.",
+          "link": "Real reading gains tied young people's futures directly to Stalin's rule."
+        },
+        {
+          "title": "10m+ Komsomol (1940)",
+          "detail": "Ages 10–15 joined **Young Pioneers**; older youths entered Komsomol, topping **ten million by 1940**. Clubs offered camps and technical college routes.",
+          "link": "Combining leisure with careers pulled millions cheerfully into Party discipline."
+        },
+        {
+          "title": "Pavlik Morozov legend",
+          "detail": "Press worshipped **Pavlik Morozov**, allegedly killed in 1932 after reporting his **grain-hoarding father**. Schools praised Party duty above family bonds.",
+          "link": "Youth propaganda taught children to spy on adults suspected of disloyalty."
+        }
+      ],
+      [
+        {
+          "title": "Article 58: 10 yrs Gulag",
+          "detail": "Telling one political joke risked **ten years** in a Gulag under **Article 58**. Families whispered quietly whenever neighbours disappeared overnight.",
+          "link": "Self-censorship silenced complaints before organised resistance could ever form."
+        },
+        {
+          "title": "Promoted loyal workers",
+          "detail": "Technical colleges and **empty purged offices** promoted eager workers into engineer and boss posts. Many welcomed rising **career opportunities** under Stalin.",
+          "link": "Rewarding loyalty bought genuine support among rising young Soviet elites."
+        },
+        {
+          "title": "Diaries show mixed views",
+          "detail": "Opened **1930s student diaries** show sincere pride in dams and mourning Kirov. Other hidden pages recorded bitter anger over **shortages and arrests**.",
+          "link": "Private doubts survived beneath rallies, proving propaganda never persuaded everyone."
+        }
+      ]
+    ],
+    "lesson_4_1": [
+      [
+        {
+          "title": "NEP grain crisis (1928)",
+          "detail": "By **1928**, slow NEP grain sales could not feed factory cities or fund Western machine imports. Stalin ended private farming for **state control**.",
+          "link": "Meeting urgent city targets drove Stalin's brutal shift into collective farming."
+        },
+        {
+          "title": "90%+ farmland by 1937",
+          "detail": "**25,000 urban activists** and OGPU police forced peasants into giant kolkhozes. By 1937, over **90% of Soviet farmland** operated collectively.",
+          "link": "Coercion wiped out family farming while forcing peasants under state quotas."
+        },
+        {
+          "title": "2,500 MTS depots",
+          "detail": "Moscow ran **2,500 Machine Tractor Stations** renting scarce tractors for steep fees. Embedded **political officers** watched harvests closely across districts.",
+          "link": "Tractor stations doubled as both farm hubs and strict Party policing posts."
+        }
+      ],
+      [
+        {
+          "title": "Liquidated as a class",
+          "detail": "In **December 1929**, Stalin ordered **kulaks liquidated** as a class. Owning just two cows or a tin roof condemned hardworking villagers.",
+          "link": "Blurring the kulak label terrorised entire communities into signing collective papers."
+        },
+        {
+          "title": "1.8m deported by train",
+          "detail": "OGPU squads shot resisters and crammed **1.8 million people** onto cattle trains bound for **Siberia and Kazakhstan** without warm winter clothes.",
+          "link": "Forced exile devastated innocent families and emptied productive farming villages."
+        },
+        {
+          "title": "Best farm skills lost",
+          "detail": "Deported families were often Russia's **most skilled grain growers**. Inexperienced **urban activists** struggled to run giant new collective farms.",
+          "link": "Removing experienced farmers crippled yields right when cities needed extra bread."
+        }
+      ],
+      [
+        {
+          "title": "Horses & cattle halved",
+          "detail": "Rather than surrender stock unpaid, angry peasants butchered animals. **Horses halved** to 16 million while **sheep fell two-thirds** during 1929–33.",
+          "link": "Destroying plough animals worsened shortages and hurt harvests for years ahead."
+        },
+        {
+          "title": "1932–33 Ukraine famine",
+          "detail": "During **Holodomor (1932–33)**, Moscow kept impossible quotas on blacklisted villages. Law of Five Ears punished picking fallen wheat with **shooting**.",
+          "link": "Unbending quotas turned poor yields into deliberate, catastrophic rural starvation."
+        },
+        {
+          "title": "Up to 7m died (4m Ukr.)",
+          "detail": "**NKVD troops** cordoned railways while ships exported wheat overseas for machines. Up to seven million died, around **four million in Ukraine**.",
+          "link": "Enforced exports proved Stalin valued industrial cash above millions of peasant lives."
+        }
+      ]
+    ],
+    "lesson_4_2": [
+      [
+        {
+          "title": "Coal quadrupled to 166m",
+          "detail": "Guided by **Gosplan**, three Five-Year Plans (1928–41) drove raw output. Soviet coal quadrupled from 35 million to **166 million tonnes** by 1940.",
+          "link": "Huge energy gains lifted the USSR into Europe's second-largest industrial power."
+        },
+        {
+          "title": "Steel hit 18m tonnes",
+          "detail": "Heavy industry expanded rapidly as **steel hit 18m tonnes** and electricity grew tenfold. Third Plan switched hard into **tanks and aircraft**.",
+          "link": "Building steel and arms prepared Soviet survival ahead of 1941 invasion."
+        },
+        {
+          "title": "Magnitogorsk & dams",
+          "detail": "Iconic **Magnitogorsk steelworks**, Kuznetsk mines, and Dnieproges dam sprang from steppe. Factories east of the **Urals** sat safely from early bombers.",
+          "link": "Shifting industry east protected crucial war production when Germany attacked."
+        }
+      ],
+      [
+        {
+          "title": "Stakhanov cut 102t coal",
+          "detail": "In **August 1935**, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes in six hours — fourteen times normal quota — aided secretly by **helpers**.",
+          "link": "Staged record feats let Moscow pressure ordinary factories into faster work."
+        },
+        {
+          "title": "Medals & Moscow flats",
+          "detail": "Heroic **Stakhanovites** received medals, cash bonuses, and rare **Moscow flats**. Newspapers praised them as models driving socialist modernisation.",
+          "link": "Rewarding record-breakers divided shopfloors between stars and tired coworkers."
+        },
+        {
+          "title": "Targets raised up to 30%",
+          "detail": "**Gosplan** raised baseline factory quotas up to 30% after record shifts. Furious miners earned identical pay and sometimes **smashed Stakhanovites' tools**.",
+          "link": "Higher targets squeezed workers harder without matching improvements in wages."
+        }
+      ],
+      [
+        {
+          "title": "Poor goods & fake books",
+          "detail": "Judged by raw weight, mills cast **brittle tractors** and huge unusable bolts. Terrified bosses **faked output books** to dodge sabotage arrests.",
+          "link": "Chasing tonnage figures concealed poor quality and wasted scarce raw steel."
+        },
+        {
+          "title": "25,000 died at Belomor",
+          "detail": "Over **126,000 Gulag prisoners** hacked frozen rock to dig the Belomor Canal in twenty months. **25,000 perished** on a shallow waterway.",
+          "link": "Forced labour paid shocking human prices for flawed prestige megaprojects."
+        },
+        {
+          "title": "Clothes & soap scarce",
+          "detail": "Focusing on steel starved shops of **shoes, clothes, and soap**. Meanwhile, **1937–38 purges** removed experienced engineers during urgent rearmament.",
+          "link": "Heavy growth left daily consumer needs and factory expertise badly neglected."
+        }
+      ]
+    ],
+    "lesson_4_3": [
+      [
+        {
+          "title": "Doctors x3 (1928–40)",
+          "detail": "Between **1928 and 1940**, Soviet doctors tripled across booming cities while full employment wiped out **1920s dole queues** completely.",
+          "link": "Growing clinics and steady jobs delivered real progress for urban families."
+        },
+        {
+          "title": "Hospital beds doubled",
+          "detail": "Expanding city clinics **doubled hospital beds** and slashed deadly typhus and cholera. Workers also gained cheap cinema and **Crimean health passes**.",
+          "link": "State healthcare and leisure softened harsh working weeks inside major towns."
+        },
+        {
+          "title": "Moscow Metro (May 1935)",
+          "detail": "Opened **May 1935**, marble Moscow Metro stations glowed with chandeliers as **Palaces for the People**. Even cramped tenants shared genuine pride.",
+          "link": "Grand public transport gave tired commuters visible rewards for tough sacrifice."
+        }
+      ],
+      [
+        {
+          "title": "Cramped kommunalki flats",
+          "detail": "As **twenty million peasants** entered cities, families crammed into kommunalki sharing one stove and toilet. **Magnitogorsk** workers lived in mud barracks.",
+          "link": "Funding steel mills ahead of flats kept urban crowding miserable through 1941."
+        },
+        {
+          "title": "Internal passports 1932",
+          "detail": "In **December 1932**, Moscow forced urban workers to hold internal passports. From 1938, bosses kept **labour books** blocking workers quitting jobs.",
+          "link": "Paper controls stopped free movement and tied workers tightly to factories."
+        },
+        {
+          "title": "Late 20 mins = prison",
+          "detail": "Strikes stayed banned and dole pay ended in **1930**. By June 1940, seven-day shifts brought criminal prison terms for being **20 minutes late**.",
+          "link": "Tough workplace punishments kept ordinary life harsh despite fuller employment."
+        }
+      ],
+      [
+        {
+          "title": "No passports for farmers",
+          "detail": "Collective farmers were **denied 1932 internal passports**, trapping families legally on the kolkhoz. Most districts lacked **electricity or paved roads** in 1940.",
+          "link": "Travel bans made Soviet villagers trapped second-class citizens behind town workers."
+        },
+        {
+          "title": "Leftover grain pay only",
+          "detail": "Villagers earned **zero fixed wages**, sharing only leftover grain after quotas and tractor fees. Families relied on **half-acre garden plots**.",
+          "link": "Low rural income left countryside living far tougher than industrial cities."
+        },
+        {
+          "title": "Elite dachas & clinics",
+          "detail": "After attacking equal pay in **1931**, nomenklatura officials enjoyed cars, country dachas, Kremlin clinics, and **curtained closed stores** hiding butter.",
+          "link": "Privilege created stark inequality despite claims of a classless Soviet state."
+        }
+      ]
+    ],
+    "lesson_4_4": [
+      [
+        {
+          "title": "13m+ working women 1940",
+          "detail": "Five-Year Plan shortages lifted paid female workers from under 3 million to **over 13 million** by 1940, including star **Pasha Angelina**.",
+          "link": "Independent factory wages opened major new freedoms beyond old rural roles."
+        },
+        {
+          "title": "43% of industrial jobs",
+          "detail": "Women swept into formerly male trades, filling **43% of Soviet industry**. Yet bosses still paid **lower wages** inside textile or cleaning roles.",
+          "link": "Huge job entry shifted society even while uneven pay persisted daily."
+        },
+        {
+          "title": "79% of Soviet doctors",
+          "detail": "Expanding medical colleges transformed careers until women made up **79% of Soviet doctors** by **1940**, serving booming urban hospital clinics.",
+          "link": "Professional progress demonstrated genuine expansion far beyond pre-1917 female options."
+        }
+      ],
+      [
+        {
+          "title": "Zhenotdel closed (1930)",
+          "detail": "Worried by street orphans and falling birth rates, Stalin abolished **Zhenotdel in 1930**. Women lost their sole **Party rights lobby**.",
+          "link": "Closing Zhenotdel opened the way for Stalin's conservative Great Retreat."
+        },
+        {
+          "title": "Abortion banned (1936)",
+          "detail": "**June 1936 Family Code** outlawed abortion and hiked divorce fees from 50 to 300 roubles. Poor crèches created an exhausting **double burden**.",
+          "link": "Harsh laws forced women to juggle factory shifts and unpaid housework alone."
+        },
+        {
+          "title": "Male-only Politburo",
+          "detail": "Women held under **15% of Party membership** and 19% of ceremonial seats. Politburo, NKVD, and Red Army chiefs stayed **completely male**.",
+          "link": "Real Soviet power never passed to women despite proud equality posters."
+        }
+      ],
+      [
+        {
+          "title": "Russian compulsory 1938",
+          "detail": "Ending Lenin's **Korenizatsiya** tolerance, Stalin jailed Ukrainian writers, shut Yiddish schools, and made Russian compulsory in every republic in **1938**.",
+          "link": "Forced Russification crushed local cultural autonomy promised inside the USSR."
+        },
+        {
+          "title": "172,000 Koreans deported",
+          "detail": "Fearing Japanese spies in **autumn 1937**, NKVD trains deported 172,000 Soviet Koreans east to **Kazakhstan and Uzbekistan**. Thousands died that winter.",
+          "link": "Wholesale exile punished loyal border families purely for ethnic heritage."
+        },
+        {
+          "title": "110,000 Poles shot",
+          "detail": "**NKVD National Operations** (1937–38) shot over **110,000 ethnic Poles** plus Germans and Finns. Later 400,000 Baltic and Polish families went east.",
+          "link": "Ethnic terror destroyed minority rights far beyond political opposition by 1941."
+        }
+      ]
+    ]
+  }
+}
