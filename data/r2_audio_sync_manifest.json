@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T06:49:28.409Z",
+  "updatedAt": "2026-12-23T07:30:43.431Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -274276,6 +274276,153 @@
       "bytes": 751917,
       "mtimeMs": 1798007907655,
       "uploadedAt": "2026-12-23T06:49:28.408Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_1_2.mp3": {
+      "sha256": "d9ff0657d8d604abb658fee25162a47b8b7bc75dd2b05e4400eb372dd871bfa5",
+      "md5": "b59a60fcadfd381568503d2b375bce49",
+      "bytes": 883629,
+      "mtimeMs": 1798009162658,
+      "uploadedAt": "2026-12-23T07:30:43.181Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_1_3.mp3": {
+      "sha256": "c30d2db7a13cf6fa2524ae5093617209b9c649bf0f53a506875bcb94b7f05256",
+      "md5": "00965ea354e9276d8bda6ac258e69af8",
+      "bytes": 974253,
+      "mtimeMs": 1798009255180,
+      "uploadedAt": "2026-12-23T07:30:43.186Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_2_1.mp3": {
+      "sha256": "5bd13642bdddbfcb64b81737ecbd7ceeb1ec6e2b1903bd574e1052aa7a3b4d2a",
+      "md5": "0a8c94d5a47364ae5f2e52b208eb176d",
+      "bytes": 972333,
+      "mtimeMs": 1798009439110,
+      "uploadedAt": "2026-12-23T07:30:43.207Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_3_1.mp3": {
+      "sha256": "150973892c15988f1f976128158e666962142ba2968ac6e147e34c4b90fbe43f",
+      "md5": "87bc6fc91bb20167da592974065f08d4",
+      "bytes": 961581,
+      "mtimeMs": 1798009815510,
+      "uploadedAt": "2026-12-23T07:30:43.222Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_1_4.mp3": {
+      "sha256": "e0ef6a57df32b2a30518627c30db77687f8aeb0066ba025d32dd8b0a13bab995",
+      "md5": "86cfa5f5ee57a27d7fb6599d2a2514a0",
+      "bytes": 838701,
+      "mtimeMs": 1798009349510,
+      "uploadedAt": "2026-12-23T07:30:43.252Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_4_4.mp3": {
+      "sha256": "1cc7a83d7b29a4f148130c90df166bd469c7ec9e80d001a82aba107450840ec2",
+      "md5": "2a802416039aaaabfa0b06aeb2ba5f95",
+      "bytes": 1007661,
+      "mtimeMs": 1798010501292,
+      "uploadedAt": "2026-12-23T07:30:43.256Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_4_1.mp3": {
+      "sha256": "3642d5ed38442c8bb5498892fb17b0cef1f65eb4867f438cc35fa8c199b3a8d2",
+      "md5": "bcb4815c3078e82f3983a0bd485787f1",
+      "bytes": 981549,
+      "mtimeMs": 1798010202766,
+      "uploadedAt": "2026-12-23T07:30:43.257Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_2_3.mp3": {
+      "sha256": "97c5910d9217caadb8ea94ea8f3ddf23c6631734ce2141f8d80c5f33340eab31",
+      "md5": "b1666894b542f7b59d2c9d79eab35424",
+      "bytes": 920493,
+      "mtimeMs": 1798009627950,
+      "uploadedAt": "2026-12-23T07:30:43.258Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_1_1.mp3": {
+      "sha256": "38519732d4a3993257a46fbfb27dbaa1d48ef3decf681975169550cd61a1aad2",
+      "md5": "5f0411747b9a6effe3ec81ff37924e53",
+      "bytes": 922797,
+      "mtimeMs": 1798009067408,
+      "uploadedAt": "2026-12-23T07:30:43.262Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_4_2.mp3": {
+      "sha256": "e3ef6455f385a4fdef710d9d2bf243696905c4c5a5dff5d9c9f915316b8273e6",
+      "md5": "0413bb0a94843447706c611ed187488c",
+      "bytes": 1054125,
+      "mtimeMs": 1798010300858,
+      "uploadedAt": "2026-12-23T07:30:43.274Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_2_2.mp3": {
+      "sha256": "265433c716c4b4d1fa046527ca95cb107615145ceed247cbf4c5f5d2d74d1f10",
+      "md5": "978f898bcdbacb9273853ea61044dcd3",
+      "bytes": 899757,
+      "mtimeMs": 1798009535857,
+      "uploadedAt": "2026-12-23T07:30:43.277Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_3_2.mp3": {
+      "sha256": "3e71530095df87ebbde1638b8f0a90b1c3e822bd593faed3370612a620270820",
+      "md5": "cd692e3e47ed5b3091666f815fd6996b",
+      "bytes": 1041453,
+      "mtimeMs": 1798009911698,
+      "uploadedAt": "2026-12-23T07:30:43.286Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_2_4.mp3": {
+      "sha256": "6d8dad95b0a436a99d48089ab882c691ad7343759e85eed310ddb8652ce87259",
+      "md5": "8347ec82c9169346e4b6666f788e18d1",
+      "bytes": 940077,
+      "mtimeMs": 1798009721427,
+      "uploadedAt": "2026-12-23T07:30:43.293Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_3_3.mp3": {
+      "sha256": "6fdd86c20548735517a65b83e63175015296f79a5e0edbe3a4c201f9d4b364d0",
+      "md5": "d50e1b1c267ce78eefc9677286bd2080",
+      "bytes": 973485,
+      "mtimeMs": 1798010013232,
+      "uploadedAt": "2026-12-23T07:30:43.330Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_3_4.mp3": {
+      "sha256": "2f25404f72bfe56b91ec6bc1a799441429a0a391d983b042bfa3dd514714a6ee",
+      "md5": "bb9f1e7fbea6378976378c6156092c27",
+      "bytes": 945837,
+      "mtimeMs": 1798010108836,
+      "uploadedAt": "2026-12-23T07:30:43.331Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_5_2.mp3": {
+      "sha256": "b696eda031462edd49eedcd06e3c655f221cd467b0342ade43130ae9e102c1f3",
+      "md5": "7b6b26993b3ef9d4700d598e53bc48b2",
+      "bytes": 874413,
+      "mtimeMs": 1798010683841,
+      "uploadedAt": "2026-12-23T07:30:43.364Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_4_3.mp3": {
+      "sha256": "f71aa7dd5e116fb43eae4908b1ef8b75d4de7ce958de75ce583cfc1c74b88fd1",
+      "md5": "48e2e0853421f0696971181fd17d89d3",
+      "bytes": 1009197,
+      "mtimeMs": 1798010402228,
+      "uploadedAt": "2026-12-23T07:30:43.367Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_5_3.mp3": {
+      "sha256": "0d1c22dabaf291cd947e16849ba7457146e646ef280a7458e73aa2eae2c80cbf",
+      "md5": "055244de960f3e3b92aa3b4646066e09",
+      "bytes": 969261,
+      "mtimeMs": 1798010773881,
+      "uploadedAt": "2026-12-23T07:30:43.367Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_5_4.mp3": {
+      "sha256": "465922f03f34debdcbc00a585bea98825eb42ab922190681ef10105ee8905508",
+      "md5": "bf3b4f2c38fd3cbfe6c3e02b8e3432e8",
+      "bytes": 833325,
+      "mtimeMs": 1798010866644,
+      "uploadedAt": "2026-12-23T07:30:43.406Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_5_5.mp3": {
+      "sha256": "64e0567c8ce39273f169dfcb05bdc5150ce7f1e6caf8189b977dd68bc82e1190",
+      "md5": "ba38b650c813314b4741fc5886c0e624",
+      "bytes": 932781,
+      "mtimeMs": 1798010955309,
+      "uploadedAt": "2026-12-23T07:30:43.414Z"
+    },
+    "audio/rapid_recap/crime_punishment/rapid_map_lesson_5_1.mp3": {
+      "sha256": "b7ce45eda124adf81efc71129fed65b50a9ea6896c2b0e9dab06a67e20b3556e",
+      "md5": "b283ebef3c8b2ab8163073cb00623641",
+      "bytes": 883629,
+      "mtimeMs": 1798010596126,
+      "uploadedAt": "2026-12-23T07:30:43.431Z"
     }
   }
 }

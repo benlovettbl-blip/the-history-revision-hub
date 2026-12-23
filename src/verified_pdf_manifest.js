@@ -665,6 +665,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/crime_punishment/crime_punishment_lesson_19_workbook.pdf",
   "/pdfs/crime_punishment/crime_punishment_lesson_20_workbook.pdf",
   "/pdfs/crime_punishment/crime_punishment_source_bibliography.pdf",
+  "/pdfs/crime_punishment_1min_revision_cards.pdf",
+  "/pdfs/crime_punishment_1min_revision_pack.pdf",
   "/pdfs/crime_punishment_mastery_pack_FULL.pdf",
   "/pdfs/crime_punishment_mock_a.pdf",
   "/pdfs/crime_punishment_mock_a_mark_scheme.pdf",

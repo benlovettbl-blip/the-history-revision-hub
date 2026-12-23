@@ -222,6 +222,9 @@ function applyTtsPronunciations(text = '') {
     .replace(/£118,840\b/g, 'one hundred and eighteen thousand eight hundred and forty pounds')
     .replace(/\bminute\s+books\b/gi, 'minit books')
     .replace(/\bminute\s+book\b/gi, 'minit book')
+    // Paper 1 Crime & Punishment confirmed override (Chirp 3 read German W -> "Vergild" on lesson_1_1 pilot listen)
+    .replace(/\bWergild\b/g, 'Were-gild')
+    .replace(/\bwergild\b/g, 'were-gild')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }

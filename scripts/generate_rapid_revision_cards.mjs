@@ -190,6 +190,21 @@ const UNIT_CARD_META = {
       'KT 4': 'Life in Mao’s China, 1949–\u206076',
     },
   },
+  crime_punishment: {
+    slug: 'crime-and-punishment',
+    shortTitle: 'Crime & Punishment',
+    coverImage: '/images/crime_punishment/kt5_old_bailey_courtroom_19c.jpg',
+    coverCaption: 'The Old Bailey (Central Criminal Court), hand-coloured aquatint by Rowlandson & Pugin, 1808 (Public Domain)',
+    accentHex: '#1e293b',
+    expectedPages: 24,
+    ktNames: {
+      'KT 1': 'Medieval England, c1000–\u2060c1500',
+      'KT 2': 'Early Modern, c1500–\u2060c1700',
+      'KT 3': '18th & 19th Century, c1700–\u2060c1900',
+      'KT 4': 'Modern Britain, c1900–\u2060present',
+      'KT 5': 'Whitechapel, c1870–\u2060c1900',
+    },
+  },
 };
 
 function parseArgs(argv) {
