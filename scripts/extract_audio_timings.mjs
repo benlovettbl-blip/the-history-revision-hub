@@ -227,7 +227,16 @@ export function buildUnitLessonTimingsJson(rootDir, unitId) {
 
   const raw = JSON.parse(fs.readFileSync(unitJsonPath, 'utf8'));
   const lessons = (raw.data || raw).lessons || [];
-  const timings = {};
+  const outPath = path.join(audioDir, 'timings.json');
+  let timings = {};
+  if (fs.existsSync(outPath)) {
+    try {
+      const existing = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+      if (existing && typeof existing === 'object') timings = existing;
+    } catch (_) {
+      timings = {};
+    }
+  }
   let count = 0;
 
   for (const lesson of lessons) {
@@ -248,7 +257,6 @@ export function buildUnitLessonTimingsJson(rootDir, unitId) {
     });
   }
 
-  const outPath = path.join(audioDir, 'timings.json');
   fs.writeFileSync(outPath, JSON.stringify(timings, null, 2) + '\n', 'utf8');
   return count;
 }

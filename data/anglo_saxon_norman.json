@@ -1805,11 +1805,11 @@
           "theme_heading": "Rising Against Tostig & Exile",
           "act_title": "Stage 4: Rising Against Tostig & Exile — Why did the 1065 rising against Tostig end in his exile?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> In October 1065, Godwin unity shattered during the <strong>rising against Tostig</strong> in Northumbria. As a southern Wessex Saxon ruling Anglo-Danish lords, Tostig spent months away at court and ignored Scottish raids. Worse still, he imposed steep geld taxes and had northern nobles Gospatric and Gamal murdered. Two hundred armed rebels seized York, slew Tostig’s guards, and invited Mercian noble <strong>Morcar</strong> to become earl.",
+            "<span class=\"para-ref\">[4.1]</span> In October 1065, Godwin unity shattered during the <strong>rising against Tostig</strong> in Northumbria. As a southern Wessex Saxon ruling Anglo-Danish lords, Tostig spent months away at court and ignored Scottish raids. Worse still, he imposed steep geld taxes and had northern nobles Gospatric and Gamal murdered. Two hundred armed rebels seized York, slew Tostig’s guards, and invited Mercian noble <strong>Morcar</strong> to become earl. As a southern outsider ignoring northern <strong>Danelaw</strong> laws, he swiftly provoked fury.",
             "<span class=\"para-ref\">[4.2]</span> Furious at this defiance, ailing King Edward ordered an army raised. Yet Harold met the rebels at Northampton and saw that civil war against Northumbria and Mercia would wreck England. Accepting rebel terms at Oxford, Edward confirmed Morcar and ordered Tostig’s <strong>exile</strong> by 1 November 1065. Convinced Harold had betrayed him for northern support, Tostig sailed to Flanders plotting revenge."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1065, Godwin unity shattered during the <strong>rising against Tostig</strong> in Northumbria. A southern Wessex earl ruling Anglo-Danish lords, Tostig stayed away at court, ignored Scottish raids, levied steep geld taxes, and had nobles Gospatric and Gamal murdered. Two hundred rebels seized York, slew Tostig’s guards, and invited Mercian noble <strong>Morcar</strong> to rule them.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Furious, ailing King Edward ordered an army raised. Yet Harold met the rebels at Northampton and saw civil war against Northumbria and Mercia would wreck England. Accepting rebel terms at Oxford, Edward confirmed Morcar and ordered Tostig’s <strong>exile</strong> by 1 November 1065. Feeling betrayed, Tostig sailed to Flanders plotting revenge.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1065, Godwin unity shattered during the <strong>rising against Tostig</strong> in Northumbria. A southern Wessex earl ruling Anglo-Danish lords, Tostig stayed away at court, ignored Scottish raids, levied steep geld taxes, and had nobles Gospatric and Gamal murdered. Two hundred rebels seized York, slew Tostig’s guards, and invited Mercian noble <strong>Morcar</strong> to rule them.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Furious, ailing King Edward ordered an army raised. Yet Harold met the rebels at Northampton and saw civil war against Northumbria and Mercia would wreck England. Accepting rebel terms at Oxford, Edward confirmed Morcar and ordered Tostig’s <strong>exile</strong> by 1 November 1065. Feeling betrayed, Tostig sailed to Flanders plotting revenge.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1065, Godwin unity shattered during the <strong>rising against Tostig</strong> in Northumbria. As a southern Wessex Saxon ruling Anglo-Danish lords, Tostig spent months away at court and ignored Scottish raids. Worse still, he imposed steep geld taxes and had northern nobles Gospatric and Gamal murdered. Two hundred armed rebels seized York, slew Tostig’s guards, and invited Mercian noble <strong>Morcar</strong> to become earl. As a southern outsider ignoring northern <strong>Danelaw</strong> laws, he swiftly provoked fury.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Furious at this defiance, ailing King Edward ordered an army raised. Yet Harold met the rebels at Northampton and saw that civil war against Northumbria and Mercia would wreck England. Accepting rebel terms at Oxford, Edward confirmed Morcar and ordered Tostig’s <strong>exile</strong> by 1 November 1065. Convinced Harold had betrayed him for northern support, Tostig sailed to Flanders plotting revenge.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> In October 1065, Godwin unity shattered during the <strong>rising against Tostig</strong> in Northumbria. As a southern Wessex Saxon ruling Anglo-Danish lords, Tostig spent months away at court and ignored Scottish raids. Worse still, he imposed steep geld taxes and had northern nobles Gospatric and Gamal murdered. Two hundred armed rebels seized York, slew Tostig’s guards, and invited Mercian noble <strong>Morcar</strong> to become earl. As a southern outsider ignoring northern <strong>Danelaw</strong> laws, he swiftly provoked fury.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Furious at this defiance, ailing King Edward ordered an army raised. Yet Harold met the rebels at Northampton and saw that civil war against Northumbria and Mercia would wreck England. Accepting rebel terms at Oxford, Edward confirmed Morcar and ordered Tostig’s <strong>exile</strong> by 1 November 1065. Convinced Harold had betrayed him for northern support, Tostig sailed to Flanders plotting revenge.</p>",
           "level_4": "Northumbrians rebelled against Tostig in October 1065 over heavy taxes, southern laws, Scottish raids, and murdered northern nobles; Harold refused to fight a civil war for him, forcing Tostig into angry exile.",
           "isReversed": true,
           "concept_widget": {
@@ -1957,7 +1957,7 @@
           "trigger": "Heavy Geld & Noble Murders, uniting Northumbria against Tostig.",
           "desc": "rising against Tostig • Morcar • exile • 1065",
           "connective": "Turned Harold’s own brother into a bitter enemy seeking foreign invasion fleets in Flanders and Norway.",
-          "prose_hash": "a199a60c13"
+          "prose_hash": "3010ded829"
         },
         {
           "stage": 5,
@@ -2030,7 +2030,7 @@
             "desc": "rising against Tostig • Morcar • exile • 1065",
             "connective": "Turned Harold’s own brother into a bitter enemy seeking foreign invasion fleets in Flanders and Norway.",
             "question": "Why did the 1065 rising against Tostig end in his exile?",
-            "prose_hash": "a199a60c13"
+            "prose_hash": "3010ded829"
           },
           {
             "step": 5,
@@ -2727,6 +2727,65 @@
                 "verdict": "Level 4 (16/16) — Sustained evaluative judgement comparing trigger, underlying tensions, and political outcome with precise B1 evidence."
               }
             }
+          },
+          {
+            "tariff": "12 marks",
+            "type": "12-mark",
+            "marks": 12,
+            "question": "Explain why there was an uprising against Tostig in 1065. [12 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2022 Q2): You may use • Northumbria • taxation. Add a third factor such as Tostig’s murders, Scottish raids, or Harold Godwinson’s choice not to fight.",
+            "examiner_tip": "Highlight why northern thegns hated being ruled by a southern outsider who ignored Danelaw customs AND taxed them heavily.",
+            "model": "<p>One reason why there was an uprising against Tostig in 1065 was his ruthless rule over Northumbria as a southern outsider. Appointed in 1055, Tostig ignored proud northern Danelaw laws and local traditions that valued independence from southern lords. Instead of governing with local consent, he imposed harsh justice and failed to stop devastating Scottish raids while away hunting with King Edward in the south. Therefore, there was an uprising against Tostig because Northumbria rejected a southern earl who disrespected local custom and failed to protect them.</p><p>A second reason why there was an uprising against Tostig was heavy taxation. Northumbria was poorer and harder to farm than southern Wessex, yet Tostig demanded steep geld taxes that crippled ordinary thegns and farmers. Collecting heavy payments while failing to defend the northern frontier convinced locals they were paying purely to enrich Godwin ambitions rather than safeguard their homes. Therefore, taxation pushed angry northern taxpayers to join the revolt and march straight on York in October 1065.</p><p>A third reason why the uprising escalated was Tostig’s murderous abuse of power against leading northern rivals. Accused of arranging the killing of Gospatric at the royal court and murdering Gamal inside York, Tostig destroyed trust across the noble class. Crucially, when rebels quickly demanded Earl Morcar replace Tostig, his own brother Harold Godwinson sided with the north to prevent civil war before King Edward’s death, sealing Tostig’s exile abroad. Therefore, brutal murders and political isolation ensured the 1065 uprising succeeded quickly and humiliated the House of Godwin.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Simple Points",
+                "score": "4 / 12 Marks",
+                "level": "Level 2 Bottom",
+                "text": "There was an uprising against Tostig in 1065 because he taxed Northumbria heavily and came from the wealthy south, so northern nobles did not trust him or his harsh southern followers at all. He also ordered the murder of rival northern nobles, abused his legal and royal authority, and failed to protect the north from violent violent Scottish raids and looting.",
+                "verdict": "AO2 Level 1–2 (2 marks) • AO1 Level 1–2 (2 marks). Brief descriptive points lacking developed causal explanation."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed (2 Aspects)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 Top",
+                "text": "<p>One reason there was an uprising against Tostig in 1065 was his clash with Northumbrian customs and heavy taxes. Tostig came from the wealthy southern House of Godwin and did not respect proud northern Danelaw traditions that had governed Northumbria for generations. When he imposed steep geld taxes across the poorer earldom despite northern poverty and danger, local thegns felt exploited by an arrogant southern outsider who refused to govern with their consent.</p><p>A second reason was Tostig’s brutal abuse of power and murder of local nobles. Instead of winning northern loyalty through fair justice and reliable defence against Scottish raids, Tostig abused his authority to crush rivals, ordering the killing of northern noble Gospatric at the royal court and assassinating Gamal along with other leading thegns inside York itself. Turning violent against respected northern families united rebels rapidly, driving them to seize York, kill Tostig’s housecarls, and demand Earl Morcar as their new ruler in October 1065, ending Tostig’s power in northern England for good.</p>",
+                "verdict": "AO2 Level 3 (4 marks) • AO1 Level 3 (4 marks). Strong explanation across two factors; add a third distinct aspect to unlock Level 4."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>One reason why there was an uprising against Tostig in 1065 was his ruthless rule over Northumbria as a southern outsider. Appointed in 1055, Tostig ignored proud northern Danelaw laws and local traditions that valued independence from southern lords. Instead of governing with local consent, he imposed harsh justice and failed to stop devastating Scottish raids while away hunting with King Edward in the south. Therefore, there was an uprising against Tostig because Northumbria rejected a southern earl who disrespected local custom and failed to protect them.</p><p>A second reason why there was an uprising against Tostig was heavy taxation. Northumbria was poorer and harder to farm than southern Wessex, yet Tostig demanded steep geld taxes that crippled ordinary thegns and farmers. Collecting heavy payments while failing to defend the northern frontier convinced locals they were paying purely to enrich Godwin ambitions rather than safeguard their homes. Therefore, taxation pushed angry northern taxpayers to join the revolt and march straight on York in October 1065.</p><p>A third reason why the uprising escalated was Tostig’s murderous abuse of power against leading northern rivals. Accused of arranging the killing of Gospatric at the royal court and murdering Gamal inside York, Tostig destroyed trust across the noble class. Crucially, when rebels quickly demanded Earl Morcar replace Tostig, his own brother Harold Godwinson sided with the north to prevent civil war before King Edward’s death, sealing Tostig’s exile abroad. Therefore, brutal murders and political isolation ensured the 1065 uprising succeeded quickly and humiliated the House of Godwin.</p>",
+                "verdict": "AO2 Level 4 (6 marks) • AO1 Level 4 (6 marks). Three distinct PEEL paragraphs with rich SFD and clear wrap-up Links."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 PEEL Paragraphs (Point -> Evidence -> Explain -> Link Back)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One reason why there was an uprising against Tostig in 1065 was...",
+                "A second reason was heavy taxation across Northumbria, because...",
+                "A third reason was Tostig’s murder of local rivals and Harold’s response..."
+              ],
+              "connectives_label": "Causal Links",
+              "connectives_bank": [
+                "One reason why",
+                "This meant that",
+                "Therefore",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Danelaw customs",
+                "Southern outsider",
+                "Geld taxation",
+                "Gospatric & Gamal",
+                "Scottish raids",
+                "Earl Morcar",
+                "Harold Godwinson"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -7472,10 +7531,10 @@
           "act_title": "Stage 2: Revolt of Earls Edwin and Morcar — Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?",
           "paragraphs": [
             "<span class=\"para-ref\">[2.1]</span> Scarcely had Exeter quietened when the revolt of Earls <strong>Edwin and Morcar</strong> broke out in summer <strong>1068</strong>. Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms shrinking fast. Marcher earls took western Mercia, Gospatric bought northern Northumbria, and William broke his promise to let Edwin marry his daughter.",
-            "<span class=\"para-ref\">[2.2]</span> Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln."
+            "<span class=\"para-ref\">[2.2]</span> Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln. Heavy <strong>geld taxation</strong> pushed northern earls further into revolt."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Scarcely had Exeter quietened when the revolt of Earls <strong>Edwin and Morcar</strong> broke out in summer <strong>1068</strong>. Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms shrinking fast. Marcher earls took western Mercia, Gospatric bought northern Northumbria, and William broke his promise to let Edwin marry his daughter.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Scarcely had Exeter quietened when the revolt of Earls <strong>Edwin and Morcar</strong> broke out in summer <strong>1068</strong>. Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms shrinking fast. Marcher earls took western Mercia, Gospatric bought northern Northumbria, and William broke his promise to let Edwin marry his daughter.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Scarcely had Exeter quietened when the revolt of Earls <strong>Edwin and Morcar</strong> broke out in summer <strong>1068</strong>. Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms shrinking fast. Marcher earls took western Mercia, Gospatric bought northern Northumbria, and William broke his promise to let Edwin marry his daughter.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln. Heavy <strong>geld taxation</strong> pushed northern earls further into revolt.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Scarcely had Exeter quietened when the revolt of Earls <strong>Edwin and Morcar</strong> broke out in summer <strong>1068</strong>. Kept as virtual prisoners throughout 1067, both brothers returned home to find their earldoms shrinking fast. Marcher earls took western Mercia, Gospatric bought northern Northumbria, and William broke his promise to let Edwin marry his daughter.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Slipping away from court, the brothers rallied Welsh prince Bleddyn, Eadric the Wild, Gospatric, and young Edgar Aethling. William marched rapidly northward and built <strong>Warwick Castle</strong> straight across Edwin’s Mercian heartland. Edwin and Morcar immediately lost nerve and begged pardon, while Edgar fled to Scotland and William planted castles at Nottingham, York, and Lincoln. Heavy <strong>geld taxation</strong> pushed northern earls further into revolt.</p>",
           "level_4": "Angry over lost lands, harsh taxes, and William breaking a promise to let Edwin marry his daughter, Edwin and Morcar rebelled in 1068, yet surrendered immediately when William built Warwick Castle and marched rapidly toward York.",
           "isReversed": true,
           "concept_widget": {
@@ -7622,7 +7681,7 @@
           "trigger": "Shrinking Earldoms & Broken Marriage Promise, driving Edwin and Morcar from court.",
           "desc": "revolt of Earls Edwin and Morcar • Warwick • York castle",
           "connective": "Proved rapid royal castle-building along the march north could collapse half-hearted noble revolts without a single pitched battle.",
-          "prose_hash": "bd35877bf5"
+          "prose_hash": "eaf34f3515"
         },
         {
           "stage": 3,
@@ -7701,7 +7760,7 @@
             "desc": "revolt of Earls Edwin and Morcar • Warwick • York castle",
             "connective": "Proved rapid royal castle-building along the march north could collapse half-hearted noble revolts without a single pitched battle.",
             "question": "Why did the 1068 revolt of Earls Edwin and Morcar collapse fast?",
-            "prose_hash": "bd35877bf5"
+            "prose_hash": "eaf34f3515"
           },
           {
             "step": 3,
@@ -8425,6 +8484,65 @@
                 "verdict": "Level 4 (16/16) — Sustained comparative criteria comparing 1069 against 1068 and 1070–71 with precise B1 evidence."
               }
             }
+          },
+          {
+            "tariff": "16 marks",
+            "type": "16-mark",
+            "marks": 16,
+            "question": "‘The main reason for the revolt of Earls Edwin and Morcar in 1068 was the loss of their land.’ How far do you agree? Explain your answer. [16 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (Nov 2021 Q3): You may use • earldoms • taxation. Balance shrinking earldoms against heavy geld taxation, broken marriage promises, and Norman castles.",
+            "examiner_tip": "Explain clearly WHY loss of land mattered to Edwin & Morcar (status, loyalty, wealth) and weigh it explicitly against taxation and castle building.",
+            "model": "<p>The shrinking of their lands was a powerful cause of the 1068 revolt, yet it was not the sole main reason on its own. Measured by what pushed both brothers and wider northern communities into open rebellion simultaneously, the combined threat of losing land, status, and control under heavy Norman taxation and castle building mattered most.</p><p>First, shrinking earldoms clearly drove Edwin and Morcar to distrust William. Although both brothers kept titles after submitting in late 1066, William cut Mercia down in size, created strong Marcher earldoms on the Welsh frontier, and gave key lands around York to Norman allies. Worse still, William broke his personal promise to marry his daughter to Earl Edwin, signalling the brothers were losing favour fast. Therefore, fear of steadily losing both land and rank strongly encouraged Edwin and Morcar to rebel in 1068.</p><p>Second, heavy taxation caused fierce anger far beyond the brothers’ own halls. William levied crushing geld taxes across England during 1067–68 to pay off mercenaries and fund his return to Normandy. Taxing war-weary shires ruthlessly convinced English lords and townsmen that submission bought exploitation rather than peace. Therefore, resentment over steep taxation broadened support for rebellion and convinced Edwin and Morcar others would back them.</p><p>Third, aggressive Norman castle building and loss of local justice sparked daily humiliation. Normans seized land to throw up timber motte-and-bailey castles inside towns such as Warwick and York, housing foreign troops who bullied English villagers and enforced Norman rule. Watching Bishop Odo and William FitzOsbern take harsh control while William stayed away in Normandy persuaded angry earls that peaceful loyalty was hopeless. Therefore, land loss combined with foreign occupation pushed the brothers into open revolt.</p><p>Overall, while shrinking earldoms sparked Edwin and Morcar’s personal anger, heavy geld taxation and intimidating Norman castles were equally crucial in driving widespread backing for the 1068 rebellion. Land loss lit the spark, yet William’s wider harsh rule fed the fire right across northern England and encouraged rebels to unite.</p>",
+            "model_tiers": {
+              "tier_5m": {
+                "title": "5/16 Simple / One-Sided",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2",
+                "text": "Edwin and Morcar rebelled together in 1068 because William took away parts of their land and made their earldoms much smaller than before. That made both proud brothers furious and far less powerful across northern England. However, heavy royal taxes and intimidating new Norman castles also annoyed English nobles and broken royal promises helped cause the 1068 revolt right across northern England.",
+                "verdict": "AO2 Level 1–2 (3 marks) • AO1 Level 1–2 (2 marks). Simple assertion on one side with limited detail."
+              },
+              "tier_10m": {
+                "title": "10/16 Balanced (L3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3",
+                "text": "<p>The loss of land and power was certainly a strong trigger for the revolt of Earls Edwin and Morcar in 1068. William reduced Edwin’s Mercia in size, carved out powerful border earldoms along the Welsh March under Norman allies, and broke his earlier promise to let Edwin marry his daughter. Feeling downgraded and deeply insecure beside William’s continental followers, the brothers feared losing every estate and title they had kept after submitting in late 1066.</p><p>However, heavy taxation and aggressive Norman castle building also played major roles right across the wider kingdom. Returning from Normandy, William raised steep geld taxes to reward his victorious followers and drain English resistance, provoking fierce anger among townspeople, peasants, and nobles alike. Meanwhile, Norman lords built threatening motte-and-bailey castles that crushed local freedom, demolished English homes, intimidated locals, and seized valuable surrounding estates. Together, resentment over steep taxes, lost status, broken marriage promises, intimidating castles, and harsh foreign occupation pushed Edwin and Morcar to flee court, abandon peace with William, and rally angry northern rebels into open war during 1068, proving wider discontent helped trigger revolt.</p>",
+                "verdict": "AO2 Level 3 (6 marks) • AO1 Level 3 (4 marks). Sound detail across both sides; needs 3 separate PEELs and sustained criteria."
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 Exam ★",
+                "score": "16 / 16 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>The shrinking of their lands was a powerful cause of the 1068 revolt, yet it was not the sole main reason on its own. Measured by what pushed both brothers and wider northern communities into open rebellion simultaneously, the combined threat of losing land, status, and control under heavy Norman taxation and castle building mattered most.</p><p>First, shrinking earldoms clearly drove Edwin and Morcar to distrust William. Although both brothers kept titles after submitting in late 1066, William cut Mercia down in size, created strong Marcher earldoms on the Welsh frontier, and gave key lands around York to Norman allies. Worse still, William broke his personal promise to marry his daughter to Earl Edwin, signalling the brothers were losing favour fast. Therefore, fear of steadily losing both land and rank strongly encouraged Edwin and Morcar to rebel in 1068.</p><p>Second, heavy taxation caused fierce anger far beyond the brothers’ own halls. William levied crushing geld taxes across England during 1067–68 to pay off mercenaries and fund his return to Normandy. Taxing war-weary shires ruthlessly convinced English lords and townsmen that submission bought exploitation rather than peace. Therefore, resentment over steep taxation broadened support for rebellion and convinced Edwin and Morcar others would back them.</p><p>Third, aggressive Norman castle building and loss of local justice sparked daily humiliation. Normans seized land to throw up timber motte-and-bailey castles inside towns such as Warwick and York, housing foreign troops who bullied English villagers and enforced Norman rule. Watching Bishop Odo and William FitzOsbern take harsh control while William stayed away in Normandy persuaded angry earls that peaceful loyalty was hopeless. Therefore, land loss combined with foreign occupation pushed the brothers into open revolt.</p><p>Overall, while shrinking earldoms sparked Edwin and Morcar’s personal anger, heavy geld taxation and intimidating Norman castles were equally crucial in driving widespread backing for the 1068 rebellion. Land loss lit the spark, yet William’s wider harsh rule fed the fire right across northern England and encouraged rebels to unite.</p>",
+                "verdict": "AO2 Level 4 (10 marks) • AO1 Level 4 (6 marks). Clear thesis, three separate PEELs, sustained criteria, and balanced verdict."
+              }
+            },
+            "scaffolding": {
+              "acronym": "Thesis -> 3 Separate PEELs -> Weighed Conclusion (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Overall, shrinking earldoms were a major trigger in 1068, yet the main reason was...",
+                "First, reduced earldoms and broken promises angered Edwin and Morcar because...",
+                "Second, heavy geld taxation widened revolt because...",
+                "Third, Norman castles and harsh lordship convinced rebels..."
+              ],
+              "connectives_label": "Evaluation Links",
+              "connectives_bank": [
+                "On the other hand",
+                "More significantly",
+                "Consequently",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Shrinking Mercia",
+                "Marcher earldoms",
+                "Broken marriage promise",
+                "Heavy geld taxation",
+                "Motte-and-bailey castles",
+                "Odo & FitzOsbern"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -11755,11 +11873,11 @@
           "theme_heading": "Knight Service & Peasant Labour Service",
           "act_title": "Stage 2: Knight Service & Peasant Labour Service — What linked forty-day knight duty to peasant week-work?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Across England, tenants-in-chief owed quotas totalling roughly 5,000 <strong>knights</strong>, including warriors supplied by monasteries like Abingdon and Ely. Under <strong>knight service</strong>, each knight bought expensive warhorses, chainmail hauberk, helm, and lance at personal cost. Every knight owed the Crown <strong>forty days</strong> of unpaid campaign or castle-guard duty each year.",
-            "<span class=\"para-ref\">[2.2]</span> Feeding those knights reshaped the rural <strong>economy</strong> through unpaid <strong>labour service</strong>. Free Anglo-Saxon ceorls fell from forty per cent to twelve per cent as lords squeezed peasants into tied <strong>villeins</strong> and bordars. Peasants performed two or three days of unpaid week-work on the lord’s manor, while enslaved thralls dropped by a quarter."
+            "<span class=\"para-ref\">[2.1]</span> Supporting roughly 5,000 <strong>knights</strong> under <strong>knight service</strong> reshaped lordship, with each knight buying warhorse, chainmail, helm, and lance and owing <strong>forty days</strong> of unpaid guard or campaign duty. Cross-Channel <strong>trade</strong> swung away from Scandinavia towards Normandy and Flanders, enriching southern coastal ports even while war briefly hurt northern towns.",
+            "<span class=\"para-ref\">[2.2]</span> Feeding those lords altered <strong>village life</strong> and the rural <strong>economy</strong> through unpaid <strong>labour service</strong>. Daily open-field farming continued across England. Yet free Anglo-Saxon ceorls plunged from forty per cent to twelve per cent as lords turned them into tied <strong>villeins</strong> owing heavier rents, while enslaved thralls fell by a quarter."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Across England, tenants-in-chief owed quotas totalling roughly 5,000 <strong>knights</strong>, including warriors supplied by monasteries like Abingdon and Ely. Under <strong>knight service</strong>, each knight bought expensive warhorses, chainmail hauberk, helm, and lance at personal cost. Every knight owed the Crown <strong>forty days</strong> of unpaid campaign or castle-guard duty each year.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Feeding those knights reshaped the rural <strong>economy</strong> through unpaid <strong>labour service</strong>. Free Anglo-Saxon ceorls fell from forty per cent to twelve per cent as lords squeezed peasants into tied <strong>villeins</strong> and bordars. Peasants performed two or three days of unpaid week-work on the lord’s manor, while enslaved thralls dropped by a quarter.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Across England, tenants-in-chief owed quotas totalling roughly 5,000 <strong>knights</strong>, including warriors supplied by monasteries like Abingdon and Ely. Under <strong>knight service</strong>, each knight bought expensive warhorses, chainmail hauberk, helm, and lance at personal cost. Every knight owed the Crown <strong>forty days</strong> of unpaid campaign or castle-guard duty each year.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Feeding those knights reshaped the rural <strong>economy</strong> through unpaid <strong>labour service</strong>. Free Anglo-Saxon ceorls fell from forty per cent to twelve per cent as lords squeezed peasants into tied <strong>villeins</strong> and bordars. Peasants performed two or three days of unpaid week-work on the lord’s manor, while enslaved thralls dropped by a quarter.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Supporting roughly 5,000 <strong>knights</strong> under <strong>knight service</strong> reshaped lordship, with each knight buying warhorse, chainmail, helm, and lance and owing <strong>forty days</strong> of unpaid guard or campaign duty. Cross-Channel <strong>trade</strong> swung away from Scandinavia towards Normandy and Flanders, enriching southern coastal ports even while war briefly hurt northern towns.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Feeding those lords altered <strong>village life</strong> and the rural <strong>economy</strong> through unpaid <strong>labour service</strong>. Daily open-field farming continued across England. Yet free Anglo-Saxon ceorls plunged from forty per cent to twelve per cent as lords turned them into tied <strong>villeins</strong> owing heavier rents, while enslaved thralls fell by a quarter.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Supporting roughly 5,000 <strong>knights</strong> under <strong>knight service</strong> reshaped lordship, with each knight buying warhorse, chainmail, helm, and lance and owing <strong>forty days</strong> of unpaid guard or campaign duty. Cross-Channel <strong>trade</strong> swung away from Scandinavia towards Normandy and Flanders, enriching southern coastal ports even while war briefly hurt northern towns.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Feeding those lords altered <strong>village life</strong> and the rural <strong>economy</strong> through unpaid <strong>labour service</strong>. Daily open-field farming continued across England. Yet free Anglo-Saxon ceorls plunged from forty per cent to twelve per cent as lords turned them into tied <strong>villeins</strong> owing heavier rents, while enslaved thralls fell by a quarter.</p>",
           "level_4": "Tenants-in-chief supplied roughly 5,000 knights owing forty days of unpaid knight service and castle guard a year, funded by unfree villeins and bordars performing two to three days of weekly labour service on their lord’s manor.",
           "isReversed": true,
           "image": "/images/anglo_saxon_norman/l09_b3_portchester_castle_keep.jpg",
@@ -11879,7 +11997,7 @@
           "trigger": "Expensive Warhorses & Hauberks, funded by tied peasant week-work.",
           "desc": "knights • knight service • labour service • villeins",
           "connective": "Gave William 5,000 elite mounted warriors unpaid for forty days while squeezing free ceorls into tied villeins.",
-          "prose_hash": "1e2861b112"
+          "prose_hash": "04dc529a07"
         },
         {
           "stage": 3,
@@ -11958,7 +12076,7 @@
             "desc": "knights • knight service • labour service • villeins",
             "connective": "Gave William 5,000 elite mounted warriors unpaid for forty days while squeezing free ceorls into tied villeins.",
             "question": "What linked forty-day knight duty to peasant week-work?",
-            "prose_hash": "1e2861b112"
+            "prose_hash": "04dc529a07"
           },
           {
             "step": 3,
@@ -12680,6 +12798,65 @@
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise B1 evidence with unmistakable bookend links."
               }
             }
+          },
+          {
+            "tariff": "16 marks",
+            "type": "16-mark",
+            "marks": 16,
+            "question": "‘The Norman Conquest brought major changes to English society and the economy.’ How far do you agree? Explain your answer. [16 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (Nov 2021 Q4): You may use • trade • village life. Compare real change (French elite, land transfer, ceorls->villeins, trade pivot to Normandy) with daily farming continuity.",
+            "examiner_tip": "Always split society/elite vs ordinary village farming life so your criteria weigh WHO experienced major change vs continuity.",
+            "model": "<p>The Norman Conquest brought profound changes to English society and wealth at the top, yet everyday working life in most villages showed strong continuity. Measured by who held land, power, and freedom, change was immense; measured by daily farming routines, change was far more limited.</p><p>First, the feudal system transformed elite landownership and peasant freedom dramatically. Norman barons replaced almost every Anglo-Saxon earl and thegn, holding land from William in return for roughly 5,000 mounted knights owing forty days of knight service. Below them, freedom shrank sharply as independent Anglo-Saxon ceorls plummeted from forty per cent to twelve per cent of the population, squeezed into tied villeins performing two or three days of unpaid week-work each week. Therefore, across social rank and personal liberty, Norman rule delivered unmistakable major change.</p><p>Second, trade and town life shifted noticeably after 1066. Overseas trade pivoted away from Scandinavia toward Normandy and Flanders, boosting southern Channel ports such as Dover and Southampton as Norman merchants settled in English boroughs. At the same time, warfare, castle clearances in towns like York and Lincoln, and heavy rents temporarily damaged northern prosperity, though enslaved thralls dropped by a quarter under Norman influence. Therefore, trading links and urban patterns experienced real economic reshaping.</p><p>Third, however, ordinary village life and farming methods showed striking continuity. Roughly ninety per cent of English people remained villagers ploughing the same open strips, sowing the same barley and wheat, and paying tithes to the same local parish church. William also retained shires, hundreds, silver pennies, and sheriffs to collect taxes efficiently rather than rebuilding society from scratch. Therefore, while their lords spoke French and charged heavier dues, peasants’ daily work across the fields barely altered.</p><p>Overall, the Norman Conquest brought major change to who owned England, redirected overseas trade toward Normandy, and pushed many free peasants down into villeinage. Yet for ordinary village labour and local administration, continuity remained surprisingly strong beneath new Norman masters right across rural England and its ancient shires for generations.</p>",
+            "model_tiers": {
+              "tier_5m": {
+                "title": "5/16 Simple / One-Sided",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2",
+                "text": "The Norman Conquest changed English society because Normans replaced Anglo-Saxon lords and built castles everywhere across the country. Many free peasants became villeins working harder for new French masters. However, most ordinary villagers still farmed the same open fields using the same tools and paid taxes just like before 1066, showing strong everyday continuity in ordinary rural village life and farming work.",
+                "verdict": "AO2 Level 1–2 (3 marks) • AO1 Level 1–2 (2 marks). Simple assertion on one side with limited detail."
+              },
+              "tier_10m": {
+                "title": "10/16 Balanced (L3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3",
+                "text": "<p>The Norman Conquest certainly brought dramatic changes to elite society, overseas trade, and rural status. Under the feudal system, almost all Anglo-Saxon earls and thegns lost their estates to roughly 200 Norman tenants-in-chief serving knight service. Lower down the manor, free Anglo-Saxon ceorls fell sharply from forty per cent to twelve per cent as Norman lords forced peasants into tied villeins owing heavy unpaid week-work, labour dues, and rents each week, while cross-Channel trade shifted steadily away from Scandinavia toward Normandy and Flanders, enriching southern coastal ports.</p><p>However, in everyday village life and working routines there was notable continuity after 1066. Over ninety per cent of people stayed in rural villages following the same seasonal farming calendar of ploughing, sowing, and harvesting open fields. Anglo-Saxon law courts, shires, hundreds, sheriffs, and silver pennies stayed in regular use so King William could collect royal taxes efficiently across every shire. Consequently, while ownership and lordship transformed dramatically at the top, basic seasonal agricultural village life still looked very familiar to ordinary English peasants across the English countryside for decades after the Conquest.</p>",
+                "verdict": "AO2 Level 3 (6 marks) • AO1 Level 3 (4 marks). Sound detail across both sides; needs 3 separate PEELs and sustained criteria."
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 Exam ★",
+                "score": "16 / 16 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>The Norman Conquest brought profound changes to English society and wealth at the top, yet everyday working life in most villages showed strong continuity. Measured by who held land, power, and freedom, change was immense; measured by daily farming routines, change was far more limited.</p><p>First, the feudal system transformed elite landownership and peasant freedom dramatically. Norman barons replaced almost every Anglo-Saxon earl and thegn, holding land from William in return for roughly 5,000 mounted knights owing forty days of knight service. Below them, freedom shrank sharply as independent Anglo-Saxon ceorls plummeted from forty per cent to twelve per cent of the population, squeezed into tied villeins performing two or three days of unpaid week-work each week. Therefore, across social rank and personal liberty, Norman rule delivered unmistakable major change.</p><p>Second, trade and town life shifted noticeably after 1066. Overseas trade pivoted away from Scandinavia toward Normandy and Flanders, boosting southern Channel ports such as Dover and Southampton as Norman merchants settled in English boroughs. At the same time, warfare, castle clearances in towns like York and Lincoln, and heavy rents temporarily damaged northern prosperity, though enslaved thralls dropped by a quarter under Norman influence. Therefore, trading links and urban patterns experienced real economic reshaping.</p><p>Third, however, ordinary village life and farming methods showed striking continuity. Roughly ninety per cent of English people remained villagers ploughing the same open strips, sowing the same barley and wheat, and paying tithes to the same local parish church. William also retained shires, hundreds, silver pennies, and sheriffs to collect taxes efficiently rather than rebuilding society from scratch. Therefore, while their lords spoke French and charged heavier dues, peasants’ daily work across the fields barely altered.</p><p>Overall, the Norman Conquest brought major change to who owned England, redirected overseas trade toward Normandy, and pushed many free peasants down into villeinage. Yet for ordinary village labour and local administration, continuity remained surprisingly strong beneath new Norman masters right across rural England and its ancient shires for generations.</p>",
+                "verdict": "AO2 Level 4 (10 marks) • AO1 Level 4 (6 marks). Clear thesis, three separate PEELs, sustained criteria, and balanced verdict."
+              }
+            },
+            "scaffolding": {
+              "acronym": "Thesis -> 3 Separate PEELs -> Weighed Conclusion (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Overall, Norman rule caused major change in ownership and status, yet in village life...",
+                "First, the feudal system transformed society because...",
+                "Second, trade and urban life shifted after 1066 because...",
+                "Third, however, ordinary village farming showed continuity because..."
+              ],
+              "connectives_label": "Evaluation Links",
+              "connectives_bank": [
+                "On the other hand",
+                "More significantly",
+                "Consequently",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Feudal system",
+                "Ceorls to villeins",
+                "Forty days knight service",
+                "Normandy & Flanders trade",
+                "Thralls fell by a quarter",
+                "Open-field continuity"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },

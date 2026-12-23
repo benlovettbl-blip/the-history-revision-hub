@@ -1169,6 +1169,28 @@ function loadHashManifest(manifestPath) {
   }
 }
 
+let _cachedR2AudioKeys = null;
+function loadR2AudioKeys() {
+  if (_cachedR2AudioKeys) return _cachedR2AudioKeys;
+  _cachedR2AudioKeys = new Set();
+  const r2ManifestPath = path.join(ROOT, 'data', 'r2_audio_sync_manifest.json');
+  if (fs.existsSync(r2ManifestPath)) {
+    try {
+      const r2 = JSON.parse(fs.readFileSync(r2ManifestPath, 'utf8'));
+      const files = r2.files || r2;
+      if (files && typeof files === 'object') {
+        for (const k of Object.keys(files)) _cachedR2AudioKeys.add(k);
+      }
+    } catch (_) {}
+  }
+  return _cachedR2AudioKeys;
+}
+
+function isClipCachedOnDiskOrR2(outMp3Path, r2RelKey) {
+  if (fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 1500) return true;
+  return loadR2AudioKeys().has(r2RelKey);
+}
+
 function saveHashManifest(manifestPath, data) {
   fs.mkdirSync(path.dirname(manifestPath), { recursive: true });
   const payload = JSON.stringify(data, null, 2) + '\n';
@@ -1324,9 +1346,10 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
 
       for (const clip of expectedClips) {
         const outMp3Path = path.join(sheetAudioDir, `${clip.id}.mp3`);
+        const r2RelKey = `audio/visual_sheets/${unitId}/${clip.id}.mp3`;
         const contentHash = sha256(`${persona.key}::${clip.text}`);
         const prevEntry = sheetHashes.clips[clip.id];
-        const mp3Exists = fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 1500;
+        const mp3Exists = isClipCachedOnDiskOrR2(outMp3Path, r2RelKey);
 
         // Preserve unchanged pre-existing Visual Story Sheet MP3s on initial manifest bootstrap
         if (isFirstSheetHashInit && !forceAudio && mp3Exists) {
@@ -1408,9 +1431,10 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
         totalProseBlocks++;
         const blockKey = `${lesson.id}_b${idx + 1}`;
         const outMp3Path = path.join(lessonAudioDir, `${blockKey}.mp3`);
+        const r2RelKey = `audio/lessons/${unitId}/${blockKey}.mp3`;
         const contentHash = sha256(`${persona.key}::${spokenText}`);
         const prev = lessonHashes.blocks[blockKey];
-        const mp3Exists = fs.existsSync(outMp3Path) && fs.statSync(outMp3Path).size > 1500;
+        const mp3Exists = isClipCachedOnDiskOrR2(outMp3Path, r2RelKey);
 
         if (!forceAudio && mp3Exists && prev && prev.hash === contentHash) {
           cachedProseBlocks++;

@@ -4501,10 +4501,10 @@
           "theme_heading": "The Israeli Law of Return & Demographic Surge",
           "act": 5,
           "act_title": "Stage 5: The Israeli Law of Return & Demographic Surge — How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line.</p>",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.",
-            "<span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire."
+            "<span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.",
+            "<span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line."
           ],
           "sources": [
             {
@@ -4542,7 +4542,7 @@
           "image_alt": "Rows of canvas tents at the Beit Lid maabara immigrant transit camp in Israel in 1950",
           "caption": "Canvas tents stretching across the Beit Lid ma’abara (immigrant transit camp) in 1950, where tens of thousands of Holocaust survivors and Mizrahi Jewish refugees lived under strict rationing as the July 1950 Law of Return doubled Israel’s Jewish population.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate to Israel and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise within hours.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing while dispossessed refugees watched from just across the ceasefire wire.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To strengthen the fragile state, Israel’s Knesset passed the landmark **Law of Return** on 5 July 1950. Every Jewish person worldwide gained the legal right to immigrate and claim citizenship. Ben-Gurion paired open immigration with compulsory IDF service and reserve duty so vulnerable frontier settlements could mobilise fast. Between 1951 and 1954, cross-border *fedayeen* raids from Jordan and Gaza sparked harsh Israeli reprisals, such as the **Qibya** raid of October 1953.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> State airlifts such as **Operation Magic Carpet** from Yemen and Iraq doubled the Jewish population from 650,000 to over **1.4 million** citizens by 1952. Newcomers endured rationing inside crowded canvas transit camps called <em>ma’abarot</em>. Vital **US aid** to Israel, including a $100 million Export-Import Bank loan, funded housing and frontier farms while dispossessed refugees watched from just across the armistice line.</p>",
           "concept_widget": {
             "layout": "ripple",
             "placement": "post_stage_5",
@@ -5060,6 +5060,65 @@
             ],
             "inWorkbook": true,
             "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-narrative",
+            "marks": 8,
+            "question": "Write a narrative account analysing the key developments in Israel in the years 1949–54. You may use: • territorial gains • the IDF. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2023 Q2): You may use • territory • the IDF. Link 1949 armistice borders -> 1950 Law of Return & US aid -> IDF reserves & 1951–54 fedayeen raids / Qibya.",
+            "examiner_tip": "Stay strictly inside taught CME facts (no untaught Tripartite Declaration!): link borders, mass immigration, US Export-Import loan, IDF reserves, and Qibya 1953.",
+            "model": "<p>Developments in Israel began with the 1949 armistice agreements, which left the young state holding roughly 78 per cent of former Mandate Palestine instead of the smaller territory proposed by the UN in 1947. Yet those ceasefire lines were long, winding, and surrounded by hostile neighbours who refused to recognise Israel’s existence, creating an urgent need for both people and defence.</p><p>Consequently, Prime Minister David Ben-Gurion rapidly expanded the population and economy between 1950 and 1952. In July 1950 the Knesset passed the Law of Return, giving every Jewish person worldwide the legal right to citizenship. State airlifts such as Operation Magic Carpet brought hundreds of thousands of immigrants from Yemen and Iraq, doubling the Jewish population from 650,000 to over 1.4 million by 1952. Vital US aid, including a $100 million Export-Import Bank loan, helped house newcomers living in rationed ma’abarot camps and turn vulnerable frontier zones into working farms.</p><p>As a result, growing border settlements increasingly relied on the IDF for security against cross-border Palestinian fedayeen raids from Jordan and Gaza between 1951 and 1954. Combining compulsory service with rapid citizen reserves, the IDF answered attacks with punishing reprisals such as the October 1953 raid on Qibya. By 1954, territorial gains, mass immigration, US finance, and an assertive IDF had hardened Israel into a resilient yet heavily militarised state.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Sequence",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "After the 1949 armistice agreements, Israel kept extra territory captured during the 1948 war. In July 1950 it passed the Law of Return and grew rapidly with US loans and waves of immigrants. Meanwhile, the IDF protected long borders against cross-border raids from Jordan and Gaza.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic sequence with limited specific knowledge."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive Narrative",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "The 1949 armistice agreements ended the first Arab-Israeli war and left Israel controlling 78 per cent of former Mandate Palestine, far more territory than the UN partition plan offered. To secure this new homeland, Israel passed the Law of Return in July 1950, welcoming Jewish immigrants worldwide through airlifts such as Operation Magic Carpet and doubling the Jewish population by 1952. Newcomers lived in crowded canvas ma’abarot camps while a $100 million US Export-Import Bank loan helped fund housing and frontier farms. Alongside economic survival, Ben-Gurion relied on compulsory IDF service and citizen reserves to defend long ceasefire lines, launching harsh reprisals such as Qibya in October 1953 against cross-border fedayeen raids across its borders.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Accurate chronological events needing tighter causal links."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Developments in Israel began with the 1949 armistice agreements, which left the young state holding roughly 78 per cent of former Mandate Palestine instead of the smaller territory proposed by the UN in 1947. Yet those ceasefire lines were long, winding, and surrounded by hostile neighbours who refused to recognise Israel’s existence, creating an urgent need for both people and defence.</p><p>Consequently, Prime Minister David Ben-Gurion rapidly expanded the population and economy between 1950 and 1952. In July 1950 the Knesset passed the Law of Return, giving every Jewish person worldwide the legal right to citizenship. State airlifts such as Operation Magic Carpet brought hundreds of thousands of immigrants from Yemen and Iraq, doubling the Jewish population from 650,000 to over 1.4 million by 1952. Vital US aid, including a $100 million Export-Import Bank loan, helped house newcomers living in rationed ma’abarot camps and turn vulnerable frontier zones into working farms.</p><p>As a result, growing border settlements increasingly relied on the IDF for security against cross-border Palestinian fedayeen raids from Jordan and Gaza between 1951 and 1954. Combining compulsory service with rapid citizen reserves, the IDF answered attacks with punishing reprisals such as the October 1953 raid on Qibya. By 1954, territorial gains, mass immigration, US finance, and an assertive IDF had hardened Israel into a resilient yet heavily militarised state.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Three linked chronological phases with both stimulus points plus own knowledge."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Developments in Israel began in 1949 when the armistice agreements left...",
+                "To populate and fund those new borders, Ben-Gurion passed the Law of Return, leading to...",
+                "As cross-border raids rose between 1951 and 1954, the IDF responded by..."
+              ],
+              "connectives_label": "Causal Narrative Links",
+              "connectives_bank": [
+                "This led directly to",
+                "As a result",
+                "Consequently",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "1949 armistice agreements",
+                "Law of Return (1950)",
+                "Operation Magic Carpet",
+                "ma’abarot",
+                "$100m US loan",
+                "IDF reserves",
+                "Qibya (1953)"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -6664,13 +6723,13 @@
         {
           "title": "The Gaza Raid",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.",
+            "<span class=\"para-ref\">[1.1]</span> Resentment against British influence and defeat in 1948 ignited Egypt’s **Free Officers Revolution** in July 1952, forcing the **abdication of King Farouk**. General Muhammad Naguib led briefly before ambitious colonel **Gamal Abdel Nasser** took full control in 1954 and championed Egypt’s **leadership of the Arab world** through bold Pan-Arabism. Pressing Britain to quit its Suez bases, Nasser also backed Palestinian *fedayeen* guerrilla raids from Egyptian-held Gaza into southern Israel.",
             "<span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft."
           ],
           "act": 1,
           "act_title": "Stage 1: The Gaza Raid — How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
           "theme_heading": "The Gaza Raid",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Resentment against British influence and defeat in 1948 ignited Egypt’s **Free Officers Revolution** in July 1952, forcing the **abdication of King Farouk**. General Muhammad Naguib led briefly before ambitious colonel **Gamal Abdel Nasser** took full control in 1954 and championed Egypt’s **leadership of the Arab world** through bold Pan-Arabism. Pressing Britain to quit its Suez bases, Nasser also backed Palestinian *fedayeen* guerrilla raids from Egyptian-held Gaza into southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
           "sources": [
             {
               "id": "cme_l4_source_a",
@@ -6718,7 +6777,7 @@
               "story_bridge": "Study this secret Israeli raid diagram alongside Egypt's reaction to see why Operation Black Arrow convinced Nasser he needed modern arms."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In 1954, ambitious colonel **Gamal Abdel Nasser** took power in Cairo and asserted Egypt’s leadership of the Arab world through bold **Pan-Arabism**. He championed Arab political, cultural, and economic unity free from Western colonial control. Pressing Britain to quit its Suez bases, Nasser also allowed Palestinian <em>fedayeen</em> guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Resentment against British influence and defeat in 1948 ignited Egypt’s **Free Officers Revolution** in July 1952, forcing the **abdication of King Farouk**. General Muhammad Naguib led briefly before ambitious colonel **Gamal Abdel Nasser** took full control in 1954 and championed Egypt’s **leadership of the Arab world** through bold Pan-Arabism. Pressing Britain to quit its Suez bases, Nasser also backed Palestinian *fedayeen* guerrilla raids from Egyptian-held Gaza into southern Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Israeli leaders resolved to answer cross-border raids with overwhelming force. On 28 February 1955, Israeli paratroopers launched **Operation Black Arrow**, a major Israeli attack on Gaza that killed **38 Egyptian soldiers**. The bloody strike exposed Egypt’s military weakness and stung Nasser’s pride before his officers. He concluded that Cairo urgently needed modern tanks and jet aircraft.</p>",
           "image": "/images/cme_nasser_1956.jpg",
           "image_alt": "Portrait photograph of Egyptian President Gamal Abdel Nasser in 1956 during his rise as champion of Pan-Arabism.",
           "caption": "Egyptian President Gamal Abdel Nasser in 1956. His bold Pan-Arab leadership and backing for cross-border fedayeen raids from Gaza brought Egypt into escalating confrontation with Israel and Britain."
@@ -6945,13 +7004,13 @@
         {
           "title": "US Ultimatum & British Retreat",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington threatened to block IMF loans and collapse the pound unless Britain halted immediately. Faced with financial ruin, Eden called a ceasefire on **6 November 1956**.",
-            "<span class=\"para-ref\">[5.2]</span> By March 1957, US pressure forced invading troops out as **UNEF** (United Nations Emergency Force) deployed along the border. Simultaneously, the **Straits of Tiran** reopened to Israeli shipping. Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s Middle Eastern empire broken."
+            "<span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.",
+            "<span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963."
           ],
           "act": 5,
           "act_title": "Stage 5: US Ultimatum & British Retreat — How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
           "theme_heading": "US Ultimatum & British Retreat",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington threatened to block IMF loans and collapse the pound unless Britain halted immediately. Faced with financial ruin, Eden called a ceasefire on **6 November 1956**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, US pressure forced invading troops out as **UNEF** (United Nations Emergency Force) deployed along the border. Simultaneously, the **Straits of Tiran** reopened to Israeli shipping. Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s Middle Eastern empire broken.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963.</p>",
           "sources": [
             {
               "id": "cme_l4_source_e",
@@ -6984,7 +7043,7 @@
           "image_alt": "Yugoslav and Swedish soldiers of the United Nations Emergency Force (UNEF) patrolling the Sinai desert on 15 January 1957",
           "caption": "Yugoslav and Swedish peacekeepers of the newly created United Nations Emergency Force (UNEF) patrolling the Sinai Peninsula on 15 January 1957, deployed to police the Egyptian–Israeli frontier and reopen the Straits of Tiran after US financial pressure forced Anglo-French and Israeli withdrawal.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that his allies had deceived him during the Soviet crushing of Hungary. Washington threatened to block IMF loans and collapse the pound unless Britain halted immediately. Faced with financial ruin, Eden called a ceasefire on **6 November 1956**.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By March 1957, US pressure forced invading troops out as **UNEF** (United Nations Emergency Force) deployed along the border. Simultaneously, the **Straits of Tiran** reopened to Israeli shipping. Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s Middle Eastern empire broken.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Instead of restoring imperial power, the secret plot provoked furious superpower anger. US President **Dwight D. Eisenhower** was outraged that allies deceived him while Soviet tanks crushed Hungary. Washington threatened to block IMF loans and collapse the pound, forcing Eden’s ceasefire on **6 November 1956**. By March 1957, invading troops withdrew as **UNEF** deployed along the border and the **Straits of Tiran** reopened to Israeli shipping.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Turning military defeat into political triumph, Nasser kept the canal and united Egypt and Syria in February 1958 into the **United Arab Republic** (UAR), leaving Britain’s empire broken. Even after Syrian officers broke away in 1961, Nasser’s *Voice of the Arabs* radio and Egyptian troops backing Yemen’s 1962 civil war kept Middle Eastern tensions high into 1963.</p>"
         }
       ],
       "draw_tasks": [],
@@ -7336,6 +7395,122 @@
             ],
             "inWorkbook": true,
             "examiner_tip": "Write 3 chronological paragraphs in the third person (never first-person diary style) linked by explicit causal connectives (\"this led to\", \"consequently\"). Cover at least 3 aspects of content using own knowledge beyond the two stimulus points. Note: Paper 2 awards 0 SPaG marks."
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-narrative",
+            "marks": 8,
+            "question": "Write a narrative account analysing the key events in relations between Israel and Egypt in the years 1949–56. You may use: • Egypt and the Suez Canal • Israeli attack on Gaza. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (June 2024 Q2): You may use • the abdication of King Farouk of Egypt (1952) • the Suez Canal. Open with the July 1952 Free Officers Revolution -> Nasser & Gaza 1955 -> Czech arms -> Suez nationalisation & Oct 1956 invasion.",
+            "examiner_tip": "Explicitly link HOW Farouk’s 1952 abdication brought Nasser to power, triggering Gaza raids, Operation Black Arrow, the Czech arms deal, and Suez.",
+            "model": "<p>Relations between Israel and Egypt shifted sharply following Egypt’s July 1952 Free Officers Revolution, which forced the abdication of King Farouk amid anger at British influence and Egypt’s 1948 defeat. General Muhammad Naguib led briefly before ambitious colonel Gamal Abdel Nasser took full control in 1954. Promoting Pan-Arabism across the region, Nasser demanded Britain quit its Suez bases and allowed Palestinian fedayeen guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p>Those cross-border raids triggered a turning point in February 1955 when Israeli paratroopers launched Operation Black Arrow into Gaza, killing 38 Egyptian soldiers. Humiliated before his own officers, Nasser concluded Egypt urgently needed modern armour and aircraft. When Western states refused, he signed the September 1955 Czech arms deal with the Soviet bloc, alarming Israel and angering Washington. Consequently, in July 1956 the USA withdrew promised funding for the Aswan High Dam.</p><p>As a result, Nasser retaliated on 26 July 1956 by nationalising the Suez Canal, seizing toll revenues and closing key routes to Britain’s dismay. Secretly joining Britain and France in the Protocol of Sèvres, Israel invaded Sinai on 29 October 1956 to smash fedayeen bases and reopen the Straits of Tiran. Although Israeli troops swept across Sinai, furious US financial pressure forced an Allied ceasefire on 6 November 1956 and UNEF troops onto the border.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Sequence",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "In July 1952 King Farouk of Egypt abdicated after the Free Officers Revolution, and Nasser later took power in 1954. Tension grew after Israel attacked Gaza in 1955, and Nasser later nationalised the Suez Canal in 1956, leading Israel, Britain, and France to invade Egypt.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic sequence with limited specific knowledge."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive Narrative",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "Relations between Israel and Egypt began turning sharper after the July 1952 Free Officers Revolution forced the abdication of King Farouk. By 1954 Gamal Abdel Nasser controlled Cairo, promoted Pan-Arabism, pressed Britain to leave Suez, and backed fedayeen raids from Gaza into Israel. In reply, Israeli paratroopers launched Operation Black Arrow in February 1955, killing 38 Egyptian soldiers and convincing Nasser to buy Soviet-bloc weapons via the Czech arms deal. After America cancelled Aswan High Dam funding in July 1956, Nasser nationalised the Suez Canal. Secretly allied with Britain and France at Sèvres, Israel invaded Sinai in October 1956 before urgent US financial pressure forced a ceasefire in November and ended the fighting across Egypt and Sinai.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Accurate chronological events needing tighter causal links."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Relations between Israel and Egypt shifted sharply following Egypt’s July 1952 Free Officers Revolution, which forced the abdication of King Farouk amid anger at British influence and Egypt’s 1948 defeat. General Muhammad Naguib led briefly before ambitious colonel Gamal Abdel Nasser took full control in 1954. Promoting Pan-Arabism across the region, Nasser demanded Britain quit its Suez bases and allowed Palestinian fedayeen guerrillas in Egyptian-held Gaza to raid southern Israel.</p><p>Those cross-border raids triggered a turning point in February 1955 when Israeli paratroopers launched Operation Black Arrow into Gaza, killing 38 Egyptian soldiers. Humiliated before his own officers, Nasser concluded Egypt urgently needed modern armour and aircraft. When Western states refused, he signed the September 1955 Czech arms deal with the Soviet bloc, alarming Israel and angering Washington. Consequently, in July 1956 the USA withdrew promised funding for the Aswan High Dam.</p><p>As a result, Nasser retaliated on 26 July 1956 by nationalising the Suez Canal, seizing toll revenues and closing key routes to Britain’s dismay. Secretly joining Britain and France in the Protocol of Sèvres, Israel invaded Sinai on 29 October 1956 to smash fedayeen bases and reopen the Straits of Tiran. Although Israeli troops swept across Sinai, furious US financial pressure forced an Allied ceasefire on 6 November 1956 and UNEF troops onto the border.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Three linked chronological phases with both stimulus points plus own knowledge."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Relations changed dramatically in July 1952 when the Free Officers forced King Farouk to abdicate...",
+                "Escalating Gaza raids led directly to Operation Black Arrow in February 1955, which...",
+                "Consequently, after losing Aswan Dam funding, Nasser nationalised the Suez Canal in July 1956..."
+              ],
+              "connectives_label": "Causal Narrative Links",
+              "connectives_bank": [
+                "This led directly to",
+                "As a result",
+                "Consequently",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "Free Officers Revolution (July 1952)",
+                "King Farouk",
+                "Gamal Abdel Nasser",
+                "Operation Black Arrow (1955)",
+                "Czech arms deal",
+                "Suez Canal (1956)",
+                "Protocol of Sèvres"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of Nasser for increasing tension in the Middle East between 1955 and 1963. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2025 Q3a): Cover BOTH 1955–56 escalation (Czech arms, Suez Canal, Pan-Arabism) AND 1958–63 rivalry (United Arab Republic 1958–61, Voice of the Arabs, Yemen 1962).",
+            "examiner_tip": "Never stop at 1956! Make paragraph 2 clearly cover 1958–63 so the entire date span of the question is answered.",
+            "model": "<p>Nasser was important first because his foreign policy between 1955 and 1957 dragged Cold War superpower rivalry straight into the Arab-Israeli conflict and triggered the Suez War. Stung by Israel’s Operation Black Arrow raid on Gaza, he signed the September 1955 Czech arms deal with Moscow’s bloc, ending Western control over Middle Eastern weapons supplies. When the USA cancelled Aswan High Dam aid, Nasser nationalised the Suez Canal in July 1956, provoking the secret Protocol of Sèvres and the October 1956 invasion by Israel, Britain, and France. Although military defeat looked humiliating, US intervention left Nasser politically triumphant across the Arab world.</p><p>He was also important because between 1958 and 1963 he kept Arab governments deeply divided and wary of revolutionary change. Uniting Egypt and Syria into the United Arab Republic in February 1958 alarmed conservative monarchies in Jordan, Iraq, and Saudi Arabia, who feared Egyptian-backed coups. Even after Syrian officers broke away from the UAR in 1961, Nasser’s Voice of the Arabs radio urged Arab crowds to defy Western allies, while Egyptian troops intervened in Yemen’s civil war in 1962. Consequently, Nasser kept both Arab rivals and Israel locked in suspicion well into the 1960s.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "Nasser increased tension in the Middle East because he bought Communist weapons in 1955 and nationalised the Suez Canal in 1956, which caused a major war. He also united Egypt and Syria into the United Arab Republic and stirred up Arab nationalism on anti-Western radio broadcasts.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple statement with thin detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "First, Nasser dramatically raised regional and Cold War tension between 1955 and 1956. By signing the Czech arms deal in September 1955 after Operation Black Arrow, he brought Soviet weapons into the Middle East for the first time, frightening Israel and Western powers. His nationalisation of the Suez Canal in July 1956 then sparked the October 1956 invasion by Israel, Britain, and France. Second, Nasser kept tension alive between 1958 and 1963 by turning Suez into a Pan-Arabist triumph. He formed the United Arab Republic with Syria in February 1958, broadcast anti-Western messages through Voice of the Arabs radio, and sent troops into Yemen’s 1962 civil war.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand accurately; needs a second developed impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Nasser was important first because his foreign policy between 1955 and 1957 dragged Cold War superpower rivalry straight into the Arab-Israeli conflict and triggered the Suez War. Stung by Israel’s Operation Black Arrow raid on Gaza, he signed the September 1955 Czech arms deal with Moscow’s bloc, ending Western control over Middle Eastern weapons supplies. When the USA cancelled Aswan High Dam aid, Nasser nationalised the Suez Canal in July 1956, provoking the secret Protocol of Sèvres and the October 1956 invasion by Israel, Britain, and France. Although military defeat looked humiliating, US intervention left Nasser politically triumphant across the Arab world.</p><p>He was also important because between 1958 and 1963 he kept Arab governments deeply divided and wary of revolutionary change. Uniting Egypt and Syria into the United Arab Republic in February 1958 alarmed conservative monarchies in Jordan, Iraq, and Saudi Arabia, who feared Egyptian-backed coups. Even after Syrian officers broke away from the UAR in 1961, Nasser’s Voice of the Arabs radio urged Arab crowds to defy Western allies, while Egyptian troops intervened in Yemen’s civil war in 1962. Consequently, Nasser kept both Arab rivals and Israel locked in suspicion well into the 1960s.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts tightly tied to the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, Nasser drove tension higher between 1955 and 1957 because his Czech arms deal and Suez move...",
+                "Second, between 1958 and 1963 Nasser kept regional rivalry intense because the UAR..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Czech arms deal (1955)",
+                "Suez Canal (1956)",
+                "United Arab Republic (1958–61)",
+                "Voice of the Arabs",
+                "Yemen civil war (1962)",
+                "Conservative monarchies"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -23337,13 +23512,13 @@
         {
           "title": "Israel-Jordan Peace Treaty & Oslo II",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.",
-            "<span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left 60% of the West Bank—including Jewish settlements—under full Israeli control."
+            "<span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.",
+            "<span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control."
           ],
           "act": 4,
           "act_title": "Stage 4: Israel-Jordan Peace Treaty & Oslo II — What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "theme_heading": "Israel-Jordan Peace Treaty & Oslo II",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
           "sources": [
             {
               "id": "cme_l13_source_d",
@@ -23400,7 +23575,7 @@
           "image": "/images/cme_plate_israel_jordan_treaty_1994.jpg",
           "image_alt": "King Hussein of Jordan, US President Bill Clinton, and Israeli Prime Minister Yitzhak Rabin at the signing of the Israel–Jordan Peace Treaty in October 1994",
           "caption": "Israeli Prime Minister Yitzhak Rabin (left), US President Bill Clinton (centre), and Jordan’s King Hussein (right) wave at the Arava border crossing on 26 October 1994 after signing the Israel–Jordan Peace Treaty—making Jordan the second Arab state after Egypt to normalise relations with Israel.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan moved quickly to turn quiet contacts into open peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border and water disputes, it made Jordan only the second Arab state to make peace with Israel.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three distinct administrative categories: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Once the **Palestinian National Authority** (PNA / PA) began governing parts of Gaza and the West Bank, Jordan turned quiet contacts into formal peace. On 26 October 1994, Yitzhak Rabin and King Hussein signed the **Israel-Jordan Peace Treaty** at the Arava border crossing. Settling border lines and Jordan River water sharing, it offered trade, diplomatic ties, and security for Israel’s longest border, though peace remained cool without a wider Palestinian settlement.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> In September 1995, Rabin and Arafat signed the Interim Agreement (**Oslo II**) in Washington, dividing the West Bank into three administrative zones: **Areas A, B, and C**. Palestinian officials ran Area A cities and shared Area B villages. By contrast, **Area C** left roughly 73% of the West Bank—including Jewish settlements—under full Israeli control.</p>",
           "stage_hook_map": {
             "id": "cme-l11-oslo-areas-map",
             "title": "The 1993–1995 Oslo Accords: Gaza & West Bank Areas A, B & C",
@@ -24307,6 +24482,63 @@
                 "Write 2 clear PEEL paragraphs (~95–115w each) focusing strictly on importance/impact rather than retelling the whole event."
               ]
             }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of the Israel-Jordan Peace Treaty (1994) for attempts to find a lasting peace in the Middle East. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2025 Q3c): Explain (1) Arava border & Jordan River water settlement securing Israel’s longest frontier and (2) limits — King Hussein signed while wider Palestinian final-status issues stayed unsolved.",
+            "examiner_tip": "Keep a balanced analytical eye: show BOTH why it was a genuine breakthrough AND why it fell short of a comprehensive lasting peace.",
+            "model": "<p>The Israel-Jordan Peace Treaty of October 1994 was important first because it widened Arab diplomatic recognition of Israel and secured Israel’s longest border. Signed at the Arava border crossing by Prime Minister Yitzhak Rabin and King Hussein, it made Jordan only the second Arab state after Egypt to end the state of war with Israel. By clearly fixing shared borders, resolving bitter disputes over scarce Jordan River water, and opening trade and embassy links, the agreement removed the danger of major war along Israel’s eastern flank and reinforced momentum created by the 1993 Oslo Accords.</p><p>It was also important because its cautious aftermath exposed the real limits of partial state-to-state peace deals without a full Palestinian settlement. King Hussein signed partly to restore Western aid and protect Jordan’s economy, yet huge numbers of Jordanian citizens remained of Palestinian descent and deeply distrusted Israeli settlement building in the West Bank. Consequently, even though official borders stayed peaceful after 1994, ties remained cool rather than warmly accepted on the streets. The treaty proved bilateral agreements could stabilise borders, while lasting Middle Eastern peace still depended on resolving Palestinian refugees, Jerusalem, and statehood.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Israel-Jordan Peace Treaty of 1994 was important because Jordan became only the second Arab country after Egypt to make official peace with Israel. It settled border lines and scarce water disputes and helped bring cautious hope for wider peace after the 1993 Oslo Accords.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple statement with thin detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "Signed on 26 October 1994 at the Arava border crossing by Yitzhak Rabin and King Hussein, the treaty made Jordan only the second Arab nation after Egypt to recognise Israel formally. This was important because it settled long-running border disputes and agreed shared access to scarce Jordan River water, turning Israel’s longest eastern frontier into a quiet zone open to trade and diplomacy. However, the treaty also revealed clear limits on wider peace. Because Palestinian final-status questions over Jerusalem, borders, and refugees remained unresolved under Oslo, many ordinary Jordanians stayed hostile, keeping ties with Israel cool and formal rather than warm across wider society and everyday politics.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand accurately; needs a second developed impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The Israel-Jordan Peace Treaty of October 1994 was important first because it widened Arab diplomatic recognition of Israel and secured Israel’s longest border. Signed at the Arava border crossing by Prime Minister Yitzhak Rabin and King Hussein, it made Jordan only the second Arab state after Egypt to end the state of war with Israel. By clearly fixing shared borders, resolving bitter disputes over scarce Jordan River water, and opening trade and embassy links, the agreement removed the danger of major war along Israel’s eastern flank and reinforced momentum created by the 1993 Oslo Accords.</p><p>It was also important because its cautious aftermath exposed the real limits of partial state-to-state peace deals without a full Palestinian settlement. King Hussein signed partly to restore Western aid and protect Jordan’s economy, yet huge numbers of Jordanian citizens remained of Palestinian descent and deeply distrusted Israeli settlement building in the West Bank. Consequently, even though official borders stayed peaceful after 1994, ties remained cool rather than warmly accepted on the streets. The treaty proved bilateral agreements could stabilise borders, while lasting Middle Eastern peace still depended on resolving Palestinian refugees, Jerusalem, and statehood.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts tightly tied to the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, the Israel-Jordan Peace Treaty of 1994 was important because it broadened Arab recognition...",
+                "Second, the treaty highlighted real limits on lasting peace because many Jordanians..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Arava border crossing (Oct 1994)",
+                "Yitzhak Rabin",
+                "King Hussein",
+                "Jordan River water",
+                "Second Arab state",
+                "Cool peace limits"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -27441,7 +27673,7 @@
         "Backed the creation of the PLO at the January 1964 Cairo Summit to keep Palestinian activism under Arab state supervision.",
         "Expelled UNEF peacekeepers from Sinai and closed the Straits of Tiran in May 1967, triggering the disastrous Six-Day War and the 1969–70 War of Attrition."
       ],
-      "significance": "Towered over Arab politics for fifteen years as the voice of anti-colonial Pan-Arabism, though his 1967 miscalculation cost Egypt the Sinai Peninsula and fatally weakened secular Arab nationalism.",
+      "significance": "Towered over Arab politics for fifteen years as the voice of anti-colonial Pan-Arabism, though his 1967 miscalculation cost Egypt the Sinai Peninsula and fatally weakened secular Arab nationalism. He rose through the July 1952 Free Officers coup that forced King Farouk’s abdication, then fuelled regional rivalry after 1958 through the UAR until its 1961 split and Egypt’s 1962 Yemen intervention.",
       "image": "/units/cme_new/assets/card_nasser.png"
     },
     {

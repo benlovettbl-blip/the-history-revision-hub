@@ -52,8 +52,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1939 Nazi-Soviet Pact with the 1941 Grand Alliance—Hitler broke that pact by invading, pushing Stalin alongside Britain and America.",
-        "prose_hash": "1d2c8714ab",
-        "prose_fp": "5dc0f2c0",
+        "prose_hash": "c732b2d0b4",
+        "prose_fp": "53a69014",
         "question_hash": "b059b6e1dc"
       },
       {
@@ -203,8 +203,8 @@
           }
         ],
         "watch_out": "Roosevelt never attended Potsdam—he died in April 1945, meaning anti-communist Harry S. Truman led US negotiations alongside Attlee and Stalin.",
-        "prose_hash": "a7b6e90e34",
-        "prose_fp": "a4e4845a",
+        "prose_hash": "50d06e5dde",
+        "prose_fp": "88358659",
         "question_hash": "0f8b77cece"
       },
       {
@@ -446,8 +446,8 @@
           }
         ],
         "watch_out": "Distinguish the two halves of containment: the March 1947 Truman Doctrine set the political pledge, while June’s Marshall Plan supplied recovery billions.",
-        "prose_hash": "a4c9705771",
-        "prose_fp": "1e30b9e2",
+        "prose_hash": "d2e04e76e0",
+        "prose_fp": "db1cca6b",
         "question_hash": "59fdecdf1d"
       },
       {
@@ -495,8 +495,8 @@
           }
         ],
         "watch_out": "Never confuse Cominform and Comecon—Cominform enforced political and ideological obedience from 1947, whereas Comecon coordinated Eastern Bloc state economies from 1949.",
-        "prose_hash": "ffc7e2c30d",
-        "prose_fp": "d69b6e30",
+        "prose_hash": "f7e2d8ed64",
+        "prose_fp": "56ce597c",
         "question_hash": "90299f4091"
       }
     ],
@@ -1032,8 +1032,8 @@
           }
         ],
         "watch_out": "Do not confuse the 1948 and 1958 Berlin crises—Stalin blockaded land routes in 1948, whereas Khrushchev issued a diplomatic ultimatum in 1958.",
-        "prose_hash": "ebba384210",
-        "prose_fp": "3b426933",
+        "prose_hash": "b9a06cceb3",
+        "prose_fp": "708c209a",
         "question_hash": "9d7b8f7c0f"
       },
       {
@@ -1081,8 +1081,8 @@
           }
         ],
         "watch_out": "Camp David in September 1959 actually improved relations temporarily—it was the May 1960 Paris Summit that collapsed following the U-2 spy-plane incident.",
-        "prose_hash": "bf3ae158eb",
-        "prose_fp": "12051f50",
+        "prose_hash": "9b9e76df10",
+        "prose_fp": "0297a1ad",
         "question_hash": "65427f09a0"
       },
       {
@@ -1328,8 +1328,8 @@
           }
         ],
         "watch_out": "US Army troops did not land at the Bay of Pigs—Brigade 2506 were CIA-trained Cuban exiles, though Moscow knew Washington backed them.",
-        "prose_hash": "b2092285b0",
-        "prose_fp": "b84a0709",
+        "prose_hash": "176ba5feeb",
+        "prose_fp": "1d21b282",
         "question_hash": "be963eb93f"
       },
       {
@@ -1337,15 +1337,15 @@
         "passage": [
           {
             "hint": "14 October photographs",
-            "bullet": "American U-2 spy plane photographed Soviet medium-range missile sites at San Cristóbal within 10-minute strike range"
+            "bullet": "American U-2 spy photographs revealed Soviet nuclear missile sites in Cuba under construction at San Cristóbal"
           },
           {
             "hint": "Agonising ExComm choices",
-            "bullet": "Airstrikes or invasion risked nuclear war, whereas diplomatic protest alone left Cuban missiles operational"
+            "bullet": "ExComm faced a dangerous trap: attacking risked killing Soviet troops and triggering nuclear war, while diplomacy left missiles live"
           },
           {
             "hint": "22 October television address",
-            "bullet": "Kennedy raised forces to DEFCON 2 and ordered a 500-mile naval quarantine around Cuba"
+            "bullet": "Kennedy’s 22 October television address raised forces to DEFCON 2 and ordered a 500-mile quarantine around Cuba"
           },
           {
             "hint": "Freighters turn back",
@@ -1377,8 +1377,8 @@
           }
         ],
         "watch_out": "Kennedy deliberately chose the word quarantine rather than blockade because under international law a peacetime blockade counted as an act of war.",
-        "prose_hash": "f8e67db7f2",
-        "prose_fp": "aa0b25ca",
+        "prose_hash": "a9ebc0cacd",
+        "prose_fp": "1ae70aab",
         "question_hash": "f27c5c293f"
       },
       {
@@ -1475,8 +1475,8 @@
           }
         ],
         "watch_out": "The 1963 Limited Test Ban Treaty did not ban underground blasts or scrap weapons—it stopped tests only in space, air, and underwater.",
-        "prose_hash": "f0162c13f7",
-        "prose_fp": "3036be63",
+        "prose_hash": "505a0fcace",
+        "prose_fp": "c74624b5",
         "question_hash": "31dbbaee0d"
       }
     ],
@@ -2065,8 +2065,8 @@
           }
         ],
         "watch_out": "SALT 1 stands for Strategic Arms Limitation Talks, not reduction—it froze launcher totals while leaving multi-warhead MIRVs completely unrestricted.",
-        "prose_hash": "9a89f2a7ea",
-        "prose_fp": "8a81a73d",
+        "prose_hash": "1a857d32e9",
+        "prose_fp": "277318b8",
         "question_hash": "dbc2f70f33"
       },
       {
@@ -2431,7 +2431,7 @@
           },
           {
             "hint": "Computing & cost gap",
-            "bullet": "Lacking advanced microchips and supercomputers, Moscow knew competing in space weapons would bankrupt the USSR"
+            "bullet": "Lagging in computers, Soviet bankruptcy fears pushed Mikhail Gorbachev toward urgent arms-reduction talks in 1985"
           }
         ],
         "context": [
@@ -2455,12 +2455,12 @@
           },
           {
             "badge": "ECONOMIC TRAP",
-            "stem": "Because Soviet industry lagged badly in ____________ and supercomputers, trying to match America in space risked ____________."
+            "stem": "Because Soviet industry lagged badly in ____________, trying to match America in space risked ____________ and pushed Gorbachev toward arms-reduction talks."
           }
         ],
         "watch_out": "Star Wars did not put working space lasers into orbit in 1983—it was an unbuilt research plan, yet cost fears shook the Kremlin.",
-        "prose_hash": "336b9f37c6",
-        "prose_fp": "6cc72821",
+        "prose_hash": "bacdf0238b",
+        "prose_fp": "cbd9defc",
         "question_hash": "5ef8696947"
       }
     ],

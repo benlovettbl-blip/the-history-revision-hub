@@ -429,11 +429,11 @@
           "theme_heading": "Ideological Rivals in a Marriage of Convenience",
           "act_title": "Stage 1: Ideological Rivals in a Marriage of Convenience — Why was the 1941 Grand Alliance built on fragile foundations?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. Until then, deep ideological differences had split Britain and the USA from Moscow. Western **capitalism** rested on free votes, private firms, and liberty. Soviet **communism** meant one-party rule under Joseph Stalin with a state-run economy. Old scars lingered from Western troops fighting on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Together with Pearl Harbor, Hitler’s attack forged the **Grand Alliance** between future superpowers. US aid helped, yet Stalin feared allies delayed a **Second Front** in France to bleed Moscow.</p>"
+            "<span class=\"para-ref\">[1.1]</span> When Hitler launched Operation Barbarossa into the USSR in June 1941, Winston Churchill vowed Britain would back the Devil against him. Until then, deep ideological differences split Britain and America from Moscow. Western **capitalism** meant free votes and private firms, while Soviet **communism** meant one-party rule under Joseph Stalin. Old scars lingered from Western military intervention on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact.",
+            "<span class=\"para-ref\">[1.2]</span> Together with Pearl Harbor, Barbarossa forged the **Grand Alliance** between future superpowers. American **Lend-Lease** supplies helped Soviet factories endure huge losses, and victory at **Stalingrad** in 1943 turned the tide. Even so, Stalin resented allies delaying a **Second Front** in France to bleed Moscow."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. Until then, deep ideological differences had split Britain and the USA from Moscow. Western **capitalism** rested on free votes, private firms, and liberty. Soviet **communism** meant one-party rule under Joseph Stalin with a state-run economy. Old scars lingered from Western troops fighting on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Together with Pearl Harbor, Hitler’s attack forged the **Grand Alliance** between future superpowers. US aid helped, yet Stalin feared allies delayed a **Second Front** in France to bleed Moscow.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. Until then, deep ideological differences had split Britain and the USA from Moscow. Western **capitalism** rested on free votes, private firms, and liberty. Soviet **communism** meant one-party rule under Joseph Stalin with a state-run economy. Old scars lingered from Western troops fighting on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Together with Pearl Harbor, Hitler’s attack forged the **Grand Alliance** between future superpowers. US aid helped, yet Stalin feared allies delayed a **Second Front** in France to bleed Moscow.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When Hitler launched Operation Barbarossa into the USSR in June 1941, Winston Churchill vowed Britain would back the Devil against him. Until then, deep ideological differences split Britain and America from Moscow. Western **capitalism** meant free votes and private firms, while Soviet **communism** meant one-party rule under Joseph Stalin. Old scars lingered from Western military intervention on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Together with Pearl Harbor, Barbarossa forged the **Grand Alliance** between future superpowers. American **Lend-Lease** supplies helped Soviet factories endure huge losses, and victory at **Stalingrad** in 1943 turned the tide. Even so, Stalin resented allies delaying a **Second Front** in France to bleed Moscow.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When Hitler launched Operation Barbarossa into the USSR in June 1941, Winston Churchill vowed Britain would back the Devil against him. Until then, deep ideological differences split Britain and America from Moscow. Western **capitalism** meant free votes and private firms, while Soviet **communism** meant one-party rule under Joseph Stalin. Old scars lingered from Western military intervention on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Together with Pearl Harbor, Barbarossa forged the **Grand Alliance** between future superpowers. American **Lend-Lease** supplies helped Soviet factories endure huge losses, and victory at **Stalingrad** in 1943 turned the tide. Even so, Stalin resented allies delaying a **Second Front** in France to bleed Moscow.</p>",
           "concept_widget": {
             "discussion_prompt": "Did fighting the Axis powers heal ideological distrust in 1941, or only hide it?",
             "layout": "clash",
@@ -605,11 +605,11 @@
           "image_alt": "British Prime Minister Clement Attlee, US President Harry S. Truman, and Soviet leader Joseph Stalin seated in wicker armchairs at the Potsdam Conference, July–August 1945",
           "caption": "Clement Attlee, Harry S. Truman, and Joseph Stalin at the Potsdam Conference in July–August 1945, after Attlee replaced Churchill and Truman adopted a tougher line toward Moscow.",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed-out Berlin for July **1945**’s **Potsdam Conference**. The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist **Harry S. Truman** in the White House. Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Allies confirmed the four zones, war-crimes trials, and Poland’s **Oder–Neisse line**, yet tempers flared fast. Truman confronted Stalin over arrests of Polish leaders and blocked heavy **reparations** from western Germany, fearing poverty would push Germans toward communism. Each power took payments from its own zone.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed Berlin for July **1945**’s **Potsdam Conference**. The faces had changed sharply: Roosevelt had died in April, putting blunt, anti-communist **Harry S. Truman** in the White House. Mid-summit, Clement Attlee defeated Churchill in Britain’s election and sat beside Truman and Stalin, while America secretly tested its first atomic bomb.",
+            "<span class=\"para-ref\">[4.2]</span> Allies confirmed four occupation zones, Nazi war-crimes trials, and Poland’s **Oder–Neisse line**, yet arguments exploded fast. Truman challenged Stalin over arrests of non-Communist Polish leaders and blocked heavy **reparations** from western Germany, fearing economic ruin would drive Germans toward communism. Each power instead took payments from its own zone."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed-out Berlin for July **1945**’s **Potsdam Conference**. The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist **Harry S. Truman** in the White House. Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Allies confirmed the four zones, war-crimes trials, and Poland’s **Oder–Neisse line**, yet tempers flared fast. Truman confronted Stalin over arrests of Polish leaders and blocked heavy **reparations** from western Germany, fearing poverty would push Germans toward communism. Each power took payments from its own zone.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed-out Berlin for July **1945**’s **Potsdam Conference**. The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist **Harry S. Truman** in the White House. Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Allies confirmed the four zones, war-crimes trials, and Poland’s **Oder–Neisse line**, yet tempers flared fast. Truman confronted Stalin over arrests of Polish leaders and blocked heavy **reparations** from western Germany, fearing poverty would push Germans toward communism. Each power took payments from its own zone.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed Berlin for July **1945**’s **Potsdam Conference**. The faces had changed sharply: Roosevelt had died in April, putting blunt, anti-communist **Harry S. Truman** in the White House. Mid-summit, Clement Attlee defeated Churchill in Britain’s election and sat beside Truman and Stalin, while America secretly tested its first atomic bomb.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Allies confirmed four occupation zones, Nazi war-crimes trials, and Poland’s **Oder–Neisse line**, yet arguments exploded fast. Truman challenged Stalin over arrests of non-Communist Polish leaders and blocked heavy **reparations** from western Germany, fearing economic ruin would drive Germans toward communism. Each power instead took payments from its own zone.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed Berlin for July **1945**’s **Potsdam Conference**. The faces had changed sharply: Roosevelt had died in April, putting blunt, anti-communist **Harry S. Truman** in the White House. Mid-summit, Clement Attlee defeated Churchill in Britain’s election and sat beside Truman and Stalin, while America secretly tested its first atomic bomb.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Allies confirmed four occupation zones, Nazi war-crimes trials, and Poland’s **Oder–Neisse line**, yet arguments exploded fast. Truman challenged Stalin over arrests of non-Communist Polish leaders and blocked heavy **reparations** from western Germany, fearing economic ruin would drive Germans toward communism. Each power instead took payments from its own zone.</p>"
         },
         {
           "act": 5,
@@ -653,7 +653,7 @@
             }
           ],
           "model_sentence": "Although Hitler’s 1941 invasion forged the <strong>Grand Alliance</strong>, deep ideological clashes between <strong>capitalism</strong> and <strong>communism</strong> and delays over a <strong>Second Front</strong> bred lasting suspicion.",
-          "prose_hash": "4807cb14b0"
+          "prose_hash": "8ad912b980"
         },
         {
           "step": 2,
@@ -731,7 +731,7 @@
             }
           ],
           "model_sentence": "With Germany defeated and anti-communist President <strong>Harry S. Truman</strong> replacing Roosevelt at <strong>Potsdam</strong>, bitter disputes erupted over Stalin’s Communist regime in <strong>Poland</strong> and German <strong>reparations</strong>.",
-          "prose_hash": "708456a127"
+          "prose_hash": "0b5bcfcda6"
         },
         {
           "step": 5,
@@ -775,7 +775,7 @@
             "connective": "To resolve tensions over the Second Front, the Big Three met in person for the first time in November 1943...",
             "exam_link": "Q2 Narrative: Opening baseline showing why the Grand Alliance relied on a shared enemy.",
             "question": "Why was the 1941 Grand Alliance built on fragile foundations?",
-            "prose_hash": "4807cb14b0"
+            "prose_hash": "8ad912b980"
           },
           {
             "step": 2,
@@ -817,7 +817,7 @@
             "connective": "Behind Truman’s tougher stance at Potsdam stood a secret new American super-weapon...",
             "exam_link": "Q2 Narrative: Turning point where leadership changes and Nazi defeat ended wartime compromise.",
             "question": "What caused relations to sour at the Potsdam Conference in July 1945?",
-            "prose_hash": "708456a127"
+            "prose_hash": "0b5bcfcda6"
           },
           {
             "step": 5,
@@ -1546,6 +1546,65 @@
                 "Nuclear Monopoly"
               ]
             }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-narrative",
+            "marks": 8,
+            "question": "Write a narrative account analysing the key events in relations between the USA and the Soviet Union in the years 1941–45. You may use: • the Grand Alliance • the Potsdam Conference. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2025 Q2): Link June 1941 Barbarossa & Lend-Lease -> Tehran & Yalta compromise -> Potsdam breakdown in July 1945.",
+            "examiner_tip": "Explain HOW Hitler’s defeat removed the common enemy holding the Grand Alliance together, causing Yalta agreements to unravel at Potsdam.",
+            "model": "<p>Relations began in 1941 when Hitler’s Operation Barbarossa and the Pearl Harbor attack forced capitalist America, Britain, and the Communist Soviet Union into the Grand Alliance against Germany. American Lend-Lease aid helped keep Soviet armies fighting through turning points such as Stalingrad in 1943. Even so, deep suspicion lingered over pre-war clashes and Stalin’s belief that Western allies delayed opening a Second Front in France to bleed the Red Army dry.</p><p>As defeat of Germany approached, wartime summits briefly preserved cooperation. At Tehran in 1943 and Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed to divide Germany into four zones, establish the United Nations, and allow free elections across Eastern Europe. Yet Poland already divided them because Stalin wanted friendly Communist neighbours to stop another invasion from the West.</p><p>Once Germany surrendered in May 1945, the common enemy disappeared and alliance unity collapsed swiftly at the Potsdam Conference in July 1945. Roosevelt’s death brought blunt anti-communist Harry S. Truman into the White House, while Clement Attlee replaced Churchill mid-summit. Truman confronted Stalin over arrests of non-Communist Polish leaders, blocked heavy industrial reparations from western Germany, and kept America’s atomic bomb test secret, turning fragile wartime partners into bitter, deeply suspicious Cold War rivals across the world right across Europe.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Sequence",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "In 1941 Britain, the USA, and the Soviet Union formed the Grand Alliance to defeat Hitler. American Lend-Lease aid helped the Red Army fight back, and leaders met at Tehran and Yalta. However, by the Potsdam Conference in July 1945 trust had broken down sharply over Germany and Poland.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic sequence with limited specific knowledge."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive Narrative",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In June 1941 Hitler invaded the Soviet Union and Japan attacked Pearl Harbor, uniting capitalist America, Britain, and Communist Russia in the Grand Alliance. American Lend-Lease supplies aided Soviet armies at Stalingrad in 1943, though Stalin resented delays in opening a Second Front in France. At Tehran in 1943 and Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed to divide Germany and hold free elections in Eastern Europe and the divided world beyond. However, once Germany surrendered in May 1945, their common enemy disappeared. At Potsdam in July 1945, blunt new President Truman clashed with Stalin over Poland and reparations while secretly testing the atomic bomb, starting Cold War mistrust across Europe and shaping decades of deep rivalry between both superpowers. // decades of deep rivalry between both superpowers.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Accurate chronological events needing tighter causal links."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Relations began in 1941 when Hitler’s Operation Barbarossa and the Pearl Harbor attack forced capitalist America, Britain, and the Communist Soviet Union into the Grand Alliance against Germany. American Lend-Lease aid helped keep Soviet armies fighting through turning points such as Stalingrad in 1943. Even so, deep suspicion lingered over pre-war clashes and Stalin’s belief that Western allies delayed opening a Second Front in France to bleed the Red Army dry.</p><p>As defeat of Germany approached, wartime summits briefly preserved cooperation. At Tehran in 1943 and Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed to divide Germany into four zones, establish the United Nations, and allow free elections across Eastern Europe. Yet Poland already divided them because Stalin wanted friendly Communist neighbours to stop another invasion from the West.</p><p>Once Germany surrendered in May 1945, the common enemy disappeared and alliance unity collapsed swiftly at the Potsdam Conference in July 1945. Roosevelt’s death brought blunt anti-communist Harry S. Truman into the White House, while Clement Attlee replaced Churchill mid-summit. Truman confronted Stalin over arrests of non-Communist Polish leaders, blocked heavy industrial reparations from western Germany, and kept America’s atomic bomb test secret, turning fragile wartime partners into bitter, deeply suspicious Cold War rivals across the world right across Europe.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Three linked chronological phases covering both stimulus points plus own knowledge."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "US-Soviet relations changed in 1941 when the Grand Alliance...",
+                "Cooperation peaked at Tehran and Yalta, yet tensions remained because...",
+                "Once Germany surrendered, the Potsdam Conference in July 1945 saw..."
+              ],
+              "connectives_label": "Causal Narrative Links",
+              "connectives_bank": [
+                "This led directly to",
+                "As a result",
+                "Consequently",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "Operation Barbarossa (1941)",
+                "Lend-Lease",
+                "Stalingrad (1943)",
+                "Second Front",
+                "Yalta (Feb 1945)",
+                "Potsdam (July 1945)",
+                "Atomic bomb"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -2022,11 +2081,11 @@
           "image_alt": "West German street sign displaying the European Recovery Programme shield reading Hier hilft der Marshallplan beside an industrial building",
           "caption": "A West German reconstruction billboard (\"Hier hilft der Marshallplan\") advertising European Recovery Programme investment across Western Europe.",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. At first, Congress baulked at the bill. Then Communists seized **Czechoslovakia** in February 1948, and minister Jan Masaryk plunged to his death. Shocked, Congress backed over $13 billion, rising to $17 billion, for 16 Western states.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall invited all Europe, yet states had to open their books and trade freely with America. Calling it \"**dollar imperialism**\" meant to pull **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from attending Paris talks.</p>"
+            "<span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. Congress first baulked at the bill, until Communists seized **Czechoslovakia** in February 1948 and minister Jan Masaryk plunged to his death. Shocked, Congress approved over $13 billion, later rising, for 16 Western states, with **Britain and France** receiving the largest shares.",
+            "<span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. At first, Congress baulked at the bill. Then Communists seized **Czechoslovakia** in February 1948, and minister Jan Masaryk plunged to his death. Shocked, Congress backed over $13 billion, rising to $17 billion, for 16 Western states.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall invited all Europe, yet states had to open their books and trade freely with America. Calling it \"**dollar imperialism**\" meant to pull **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from attending Paris talks.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. At first, Congress baulked at the bill. Then Communists seized **Czechoslovakia** in February 1948, and minister Jan Masaryk plunged to his death. Shocked, Congress backed over $13 billion, rising to $17 billion, for 16 Western states.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall invited all Europe, yet states had to open their books and trade freely with America. Calling it \"**dollar imperialism**\" meant to pull **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from attending Paris talks.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. Congress first baulked at the bill, until Communists seized **Czechoslovakia** in February 1948 and minister Jan Masaryk plunged to his death. Shocked, Congress approved over $13 billion, later rising, for 16 Western states, with **Britain and France** receiving the largest shares.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Walking through bombed cities where hunger fed Communist votes, US Secretary George Marshall launched his **Marshall Plan** in June 1947. Congress first baulked at the bill, until Communists seized **Czechoslovakia** in February 1948 and minister Jan Masaryk plunged to his death. Shocked, Congress approved over $13 billion, later rising, for 16 Western states, with **Britain and France** receiving the largest shares.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Marshall aid revived Western factories, boosted US trade, and rebuilt living standards across **Western Europe**. Yet recipients had to open their books and trade freely. Calling it \"**dollar imperialism**\" aimed at pulling **Eastern Europe** from Moscow, Stalin banned Poland and Czechoslovakia from joining.</p>"
         },
         {
           "act": 5,
@@ -2034,11 +2093,11 @@
           "theme_heading": "Stalin’s Counter-Bloc: Cominform & Comecon",
           "act_title": "Stage 5: Stalin’s Counter-Bloc: Cominform & Comecon — In what ways did Cominform and Comecon tighten Soviet control over Eastern Europe?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Determined to block Western cash across **Eastern Europe**, Stalin called Communist chiefs together in September 1947 to launch **Cominform**. Through it, Moscow tightened orders over foreign Communist parties and drove French and Italian strikes against US aid. When Marshal Tito’s **Yugoslavia** defied Kremlin orders, Cominform cast it out in 1948.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In January 1949, Moscow added **Comecon** to pull **Eastern Bloc** trade inward. Instead of pouring in billions like America, Comecon tied member economies to Soviet needs, assigning Bulgarian farms and Czech plants while barring Western trade. Two camps faced off across Berlin.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Determined to block Western cash across **Eastern Europe**, Stalin united Communist leaders in September 1947 inside **Cominform**. It enforced Moscow’s orders over foreign parties and sparked French and Italian strikes against Marshall aid. When Marshal Tito’s **Yugoslavia** defied Kremlin discipline, Cominform expelled it in 1948.",
+            "<span class=\"para-ref\">[5.2]</span> In January 1949, Moscow added **Comecon** to rival US dollars across the **Eastern Bloc**. Joining the USSR with Poland, Czechoslovakia, Hungary, Romania, and Bulgaria, it replaced free trade with central planning locked to Soviet needs. Each country specialised, like Bulgarian farming or Czech industry, while barring Western trade."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Determined to block Western cash across **Eastern Europe**, Stalin called Communist chiefs together in September 1947 to launch **Cominform**. Through it, Moscow tightened orders over foreign Communist parties and drove French and Italian strikes against US aid. When Marshal Tito’s **Yugoslavia** defied Kremlin orders, Cominform cast it out in 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In January 1949, Moscow added **Comecon** to pull **Eastern Bloc** trade inward. Instead of pouring in billions like America, Comecon tied member economies to Soviet needs, assigning Bulgarian farms and Czech plants while barring Western trade. Two camps faced off across Berlin.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Determined to block Western cash across **Eastern Europe**, Stalin called Communist chiefs together in September 1947 to launch **Cominform**. Through it, Moscow tightened orders over foreign Communist parties and drove French and Italian strikes against US aid. When Marshal Tito’s **Yugoslavia** defied Kremlin orders, Cominform cast it out in 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In January 1949, Moscow added **Comecon** to pull **Eastern Bloc** trade inward. Instead of pouring in billions like America, Comecon tied member economies to Soviet needs, assigning Bulgarian farms and Czech plants while barring Western trade. Two camps faced off across Berlin.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Determined to block Western cash across **Eastern Europe**, Stalin united Communist leaders in September 1947 inside **Cominform**. It enforced Moscow’s orders over foreign parties and sparked French and Italian strikes against Marshall aid. When Marshal Tito’s **Yugoslavia** defied Kremlin discipline, Cominform expelled it in 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In January 1949, Moscow added **Comecon** to rival US dollars across the **Eastern Bloc**. Joining the USSR with Poland, Czechoslovakia, Hungary, Romania, and Bulgaria, it replaced free trade with central planning locked to Soviet needs. Each country specialised, like Bulgarian farming or Czech industry, while barring Western trade.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Determined to block Western cash across **Eastern Europe**, Stalin united Communist leaders in September 1947 inside **Cominform**. It enforced Moscow’s orders over foreign parties and sparked French and Italian strikes against Marshall aid. When Marshal Tito’s **Yugoslavia** defied Kremlin discipline, Cominform expelled it in 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In January 1949, Moscow added **Comecon** to rival US dollars across the **Eastern Bloc**. Joining the USSR with Poland, Czechoslovakia, Hungary, Romania, and Bulgaria, it replaced free trade with central planning locked to Soviet needs. Each country specialised, like Bulgarian farming or Czech industry, while barring Western trade.</p>",
           "stage_hook_map": {
             "id": "cw-l2-iron-curtain-satellites-map",
             "title": "The Iron Curtain, Marshall Plan & Soviet Satellite Bloc (1946–49)",
@@ -2252,7 +2311,7 @@
             }
           ],
           "model_sentence": "Shocked into action by the <strong>February 1948 Czechoslovak coup</strong>, Congress funded the <strong>Marshall Plan</strong> with over <strong>$13 billion</strong>, which Stalin denounced as <strong>dollar imperialism</strong> and banned satellites from taking.",
-          "prose_hash": "3154557846"
+          "prose_hash": "f00658cbd0"
         },
         {
           "step": 5,
@@ -2278,7 +2337,7 @@
             }
           ],
           "model_sentence": "Stalin created <strong>Cominform</strong> in 1947 to enforce ideological obedience—expelling Tito’s <strong>Yugoslavia</strong>—and added <strong>Comecon</strong> in January 1949 to bind <strong>Eastern Bloc</strong> economies tightly to Moscow.",
-          "prose_hash": "9144789b62"
+          "prose_hash": "a0a9ab3f88"
         }
       ],
       "causal_domino_spine": {
@@ -2339,7 +2398,7 @@
             "connective": "Having barred his satellites from Western aid, Stalin built rival political and economic institutions...",
             "exam_link": "Q3 Importance: Accelerated Western European recovery while provoking Stalin’s counter-institutions.",
             "question": "Why did Stalin forbid Eastern Europe from accepting Marshall Plan aid?",
-            "prose_hash": "3154557846"
+            "prose_hash": "f00658cbd0"
           },
           {
             "step": 5,
@@ -2353,7 +2412,7 @@
             "connective": "That economic clash immediately collided at the sharpest fault-line in Europe: four-zone Berlin.",
             "exam_link": "Q1 Consequence: Eliminated independent paths to socialism (except Yugoslavia) and locked Eastern trade to the USSR.",
             "question": "In what ways did Cominform and Comecon tighten Soviet control over Eastern Europe?",
-            "prose_hash": "9144789b62"
+            "prose_hash": "a0a9ab3f88"
           }
         ]
       },
@@ -3086,6 +3145,63 @@
                 "Rival Economic Blocs"
               ]
             }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of Comecon (1949) for the development of the Cold War. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2025 Q3a): Explain (1) economic locking of Eastern Europe into Moscow’s bloc vs Marshall Aid and (2) permanent division of Europe into two rival economic camps.",
+            "examiner_tip": "Always name member states (USSR, Poland, Czechoslovakia, Hungary, Romania, Bulgaria) and contrast Comecon directly with the 1947 Marshall Plan.",
+            "model": "<p>Comecon was important first because it gave Moscow tight economic control over its Eastern European satellite states as a direct reply to the 1947 Marshall Plan. Formed in January 1949, it bound the USSR together with Poland, Czechoslovakia, Hungary, Romania, and Bulgaria inside one Soviet-run system. Rather than pouring billions of dollars into Europe like America, Comecon replaced free market trade with central planning tailored to Soviet priorities, making Bulgaria focus on agriculture and Czechoslovakia on heavy industry while banning Western imports and loans.</p><p>It was also important because it deepened the permanent division of Europe into two hostile Cold War blocs. Alongside Cominform in 1947, Comecon ensured satellite governments relied entirely on Moscow for fuel, markets, and economic survival, sharply reducing any chance of Eastern states drifting west after Yugoslavia’s 1948 expulsion. Appearing just months before NATO formed in April 1949, Comecon proved the rivalry between capitalism and communism was clearly no longer just a German dispute over Berlin, firmly turning the Iron Curtain into a stark, hardened economic wall across Europe across the entire continent for over forty tense Cold War years across the continent.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "Comecon was important for the Cold War because Stalin created it in 1949 to stop Eastern European countries taking US Marshall Aid. It tied Eastern Bloc countries like Poland and Hungary tightly to Soviet trade and split Europe into two separate economic and political camps.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple statement with thin detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "Set up by Stalin in January 1949, Comecon linked the economies of the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria into one Soviet-led economic bloc across Eastern Europe. This was important because it answered the US Marshall Plan directly, barring Eastern states from trading freely with Western Europe or accepting dollar loans. Instead of pouring in cash like America, Comecon enforced central planning tied tightly to Soviet needs and Communist control, assigning rigid economic roles such as Bulgarian farming and Czech heavy manufacturing. Consequently, Europe hardened into two rival economic and political camps, locking satellite states under tighter Moscow control and deepening bitter Cold War division right after the Berlin Blockade crisis ended.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand accurately; needs a second developed impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Comecon was important first because it gave Moscow tight economic control over its Eastern European satellite states as a direct reply to the 1947 Marshall Plan. Formed in January 1949, it bound the USSR together with Poland, Czechoslovakia, Hungary, Romania, and Bulgaria inside one Soviet-run system. Rather than pouring billions of dollars into Europe like America, Comecon replaced free market trade with central planning tailored to Soviet priorities, making Bulgaria focus on agriculture and Czechoslovakia on heavy industry while banning Western imports and loans.</p><p>It was also important because it deepened the permanent division of Europe into two hostile Cold War blocs. Alongside Cominform in 1947, Comecon ensured satellite governments relied entirely on Moscow for fuel, markets, and economic survival, sharply reducing any chance of Eastern states drifting west after Yugoslavia’s 1948 expulsion. Appearing just months before NATO formed in April 1949, Comecon proved the rivalry between capitalism and communism was clearly no longer just a German dispute over Berlin, firmly turning the Iron Curtain into a stark, hardened economic wall across Europe across the entire continent for over forty tense Cold War years across the continent.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts tightly tied to the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, Comecon was important because it countered the Marshall Plan by...",
+                "Second, Comecon deepened the Cold War because it locked Europe into..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "January 1949",
+                "Poland, Hungary, Romania, Bulgaria",
+                "Central planning",
+                "Marshall Plan rival",
+                "Economic division",
+                "Iron Curtain"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -6692,11 +6808,11 @@
           "theme_heading": "The East German Refugee Crisis & Brain Drain",
           "act_title": "Stage 1: The East German Refugee Crisis & Brain Drain — Why did Khrushchev issue his Berlin Ultimatum in November 1958?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany (GDR), turning Marshall Plan West Berlin into an irresistible escape hatch.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** saw 2.7 to 3 million citizens leave East Germany, draining young doctors, teachers, and engineers in a crippling \"brain drain\". On 27 November 1958, Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to quit and leave West Berlin a demilitarised \"free city\".</p>"
+            "<span class=\"para-ref\">[1.1]</span> Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany, turning West Berlin into an irresistible escape hatch.",
+            "<span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** drained 2.7 to 3 million citizens, including vital doctors and engineers in a crippling \"brain drain\". On 27 November 1958, Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to quit West Berlin and leave it a demilitarised \"free city\"."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany (GDR), turning Marshall Plan West Berlin into an irresistible escape hatch.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** saw 2.7 to 3 million citizens leave East Germany, draining young doctors, teachers, and engineers in a crippling \"brain drain\". On 27 November 1958, Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to quit and leave West Berlin a demilitarised \"free city\".</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany (GDR), turning Marshall Plan West Berlin into an irresistible escape hatch.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** saw 2.7 to 3 million citizens leave East Germany, draining young doctors, teachers, and engineers in a crippling \"brain drain\". On 27 November 1958, Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to quit and leave West Berlin a demilitarised \"free city\".</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany, turning West Berlin into an irresistible escape hatch.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** drained 2.7 to 3 million citizens, including vital doctors and engineers in a crippling \"brain drain\". On 27 November 1958, Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to quit West Berlin and leave it a demilitarised \"free city\".</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany, turning West Berlin into an irresistible escape hatch.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Between 1949 and 1961, this **refugee problem** drained 2.7 to 3 million citizens, including vital doctors and engineers in a crippling \"brain drain\". On 27 November 1958, Nikita Khrushchev issued his **Berlin Ultimatum**, giving Western troops six months to quit West Berlin and leave it a demilitarised \"free city\".</p>",
           "stage_hook_map": {
             "id": "cw-l5-berlin-wall-sectors-map",
             "title": "Divided Berlin, The Refugee Crisis & Construction of the Berlin Wall (1958–63)",
@@ -6806,11 +6922,11 @@
           "image_alt": "Captured American CIA U-2 reconnaissance pilot Francis Gary Powers standing in his high-altitude flight suit while in Soviet custody, May 1960",
           "caption": "Captured CIA pilot Francis Gary Powers in Soviet custody after a surface-to-air missile shot down his U-2 reconnaissance aircraft on 1 May 1960, wrecking the Paris Summit.",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Neither power wanted nuclear war over Berlin, opening two years of **summit meetings** from 1959 to 1961. Ministers made zero deal at Geneva in May 1959. Yet warm fireside talks at Eisenhower’s September 1959 **Camp David Summit** got Khrushchev to drop his six-month deadline and meet again in Paris.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> High over the USSR on 1 May 1960, a Soviet missile downed an American **U-2** spy plane flown by Francis Gary Powers. After America blamed a stray weather flight, Khrushchev showed Powers alive with spy photos. When Eisenhower refused an apology at the May 1960 **Paris Summit**, Khrushchev walked out.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Neither superpower wanted nuclear war over Berlin, opening two years of **summit meetings** from 1959 to 1961. At **Geneva** in May 1959, foreign ministers clashed over German reunification and Berlin’s future without signing a deal, yet talks broke the deadlock. Warm fireside meetings at Eisenhower’s September 1959 **Camp David Summit** then persuaded Khrushchev to drop his six-month deadline.",
+            "<span class=\"para-ref\">[2.2]</span> High over the USSR on 1 May 1960, a Soviet missile shot down an American **U-2** spy plane flown by Francis Gary Powers. After America blamed a stray weather flight, Khrushchev showed Powers alive with spy photos. When Eisenhower refused to apologise at the **Paris Summit**, Khrushchev walked out."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Neither power wanted nuclear war over Berlin, opening two years of **summit meetings** from 1959 to 1961. Ministers made zero deal at Geneva in May 1959. Yet warm fireside talks at Eisenhower’s September 1959 **Camp David Summit** got Khrushchev to drop his six-month deadline and meet again in Paris.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> High over the USSR on 1 May 1960, a Soviet missile downed an American **U-2** spy plane flown by Francis Gary Powers. After America blamed a stray weather flight, Khrushchev showed Powers alive with spy photos. When Eisenhower refused an apology at the May 1960 **Paris Summit**, Khrushchev walked out.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Neither power wanted nuclear war over Berlin, opening two years of **summit meetings** from 1959 to 1961. Ministers made zero deal at Geneva in May 1959. Yet warm fireside talks at Eisenhower’s September 1959 **Camp David Summit** got Khrushchev to drop his six-month deadline and meet again in Paris.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> High over the USSR on 1 May 1960, a Soviet missile downed an American **U-2** spy plane flown by Francis Gary Powers. After America blamed a stray weather flight, Khrushchev showed Powers alive with spy photos. When Eisenhower refused an apology at the May 1960 **Paris Summit**, Khrushchev walked out.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Neither superpower wanted nuclear war over Berlin, opening two years of **summit meetings** from 1959 to 1961. At **Geneva** in May 1959, foreign ministers clashed over German reunification and Berlin’s future without signing a deal, yet talks broke the deadlock. Warm fireside meetings at Eisenhower’s September 1959 **Camp David Summit** then persuaded Khrushchev to drop his six-month deadline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> High over the USSR on 1 May 1960, a Soviet missile shot down an American **U-2** spy plane flown by Francis Gary Powers. After America blamed a stray weather flight, Khrushchev showed Powers alive with spy photos. When Eisenhower refused to apologise at the **Paris Summit**, Khrushchev walked out.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Neither superpower wanted nuclear war over Berlin, opening two years of **summit meetings** from 1959 to 1961. At **Geneva** in May 1959, foreign ministers clashed over German reunification and Berlin’s future without signing a deal, yet talks broke the deadlock. Warm fireside meetings at Eisenhower’s September 1959 **Camp David Summit** then persuaded Khrushchev to drop his six-month deadline.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> High over the USSR on 1 May 1960, a Soviet missile shot down an American **U-2** spy plane flown by Francis Gary Powers. After America blamed a stray weather flight, Khrushchev showed Powers alive with spy photos. When Eisenhower refused to apologise at the **Paris Summit**, Khrushchev walked out.</p>"
         },
         {
           "act": 3,
@@ -6905,7 +7021,7 @@
             }
           ],
           "model_sentence": "To halt the crippling <strong>\"brain drain\"</strong> of millions of skilled East Germans fleeing through prosperous <strong>West Berlin</strong>, <strong>Khrushchev</strong> issued his <strong>November 1958 Berlin Ultimatum</strong> demanding Western troops withdraw within six months.",
-          "prose_hash": "07d5bed7be"
+          "prose_hash": "e10f28e38d"
         },
         {
           "step": 2,
@@ -6931,7 +7047,7 @@
             }
           ],
           "model_sentence": "Although <strong>Camp David</strong> eased tensions in 1959, shooting down <strong>Francis Gary Powers</strong>’s <strong>U-2</strong> spy plane on 1 May 1960 exposed US cover-ups and led Khrushchev to walk out of the <strong>Paris Summit</strong> when Eisenhower refused to apologise.",
-          "prose_hash": "4a80c2a5a7"
+          "prose_hash": "5881771c61"
         },
         {
           "step": 3,
@@ -7027,7 +7143,7 @@
             "connective": "Refusing to abandon West Berlin yet keen to avoid nuclear war, Western leaders opened summit negotiations...",
             "exam_link": "Q1 Consequence / Q2 Narrative: Explains the underlying economic and ideological trigger of the 1958–61 Berlin Crisis.",
             "question": "Why did Khrushchev issue his Berlin Ultimatum in November 1958?",
-            "prose_hash": "07d5bed7be"
+            "prose_hash": "e10f28e38d"
           },
           {
             "step": 2,
@@ -7041,7 +7157,7 @@
             "connective": "When young John F. Kennedy entered the White House in 1961, Khrushchev decided to test his nerve...",
             "exam_link": "Q2 Narrative: Pivotal breakdown showing why promising 1959 Camp David diplomacy collapsed in May 1960.",
             "question": "How did the May 1960 U-2 crisis wreck summit diplomacy?",
-            "prose_hash": "4a80c2a5a7"
+            "prose_hash": "5881771c61"
           },
           {
             "step": 3,
@@ -7868,6 +7984,63 @@
             },
             "inWorkbook": false,
             "workbook_badge": "Extra Exam Practice • Official Spec Target"
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of Khrushchev’s Berlin ultimatum (1958) for relations between the USA and the Soviet Union. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2024 Q3b): Explain (1) how the 6-month deadline triggered the 1959–61 summits (Geneva, Camp David, Paris, Vienna) and (2) how failure led directly to the Berlin Wall (Aug 1961).",
+            "examiner_tip": "Show the full causal chain: 1958 Ultimatum -> 1959 Geneva & Camp David -> 1960 U-2 & Paris collapse -> 1961 Vienna -> Berlin Wall.",
+            "model": "<p>Khrushchev’s Berlin ultimatum of November 1958 was important first because it forced both superpowers into a tense round of diplomacy that tested whether peace could hold over Germany. Demanding Western troops quit West Berlin within six months to become a demilitarised free city, Khrushchev tried to halt the crippling loss of nearly three million East Germans fleeing west. The ultimatum pushed leaders into the 1959–61 summits: Geneva broke the freeze, and warm talks at Camp David persuaded Khrushchev to suspend his deadline, briefly raising hopes of détente before the May 1960 U-2 crisis ruined the Paris Summit.</p><p>It was also important because its eventual failure drove superpower tension to a dangerous new peak and reshaped the Cold War map. When Khrushchev revived his deadline at the June 1961 Vienna Summit and young President Kennedy refused to yield, East German refugee numbers surged past 20,000 a week. Consequently, Khrushchev approved building the Berlin Wall in August 1961, permanently dividing families and triggering tank standoffs at Checkpoint Charlie. Even though the Wall ended open war threats over West Berlin, it cemented bitter mistrust and became the Cold War’s starkest symbol.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "Khrushchev’s Berlin ultimatum of 1958 was important because it demanded Western troops leave West Berlin within six months. This scared the USA, forced four big summit meetings between 1959 and 1961, and eventually led straight to the building of the Berlin Wall in August 1961.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple statement with thin detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "Issued on 27 November 1958, Khrushchev’s Berlin ultimatum gave Britain, France, and the USA six months to quit West Berlin and make it a demilitarised free city. This was important because it tried to halt East Germany’s crippling and embarrassing refugee brain drain and forced superpowers straight into urgent talks. Although Geneva in 1959 reached no deal, Camp David persuaded Khrushchev to drop his deadline until the May 1960 U-2 spy plane wrecked Paris. When Kennedy stood firm at Vienna in June 1961, tensions peaked and Khrushchev backed East Germany building the Berlin Wall in August 1961 to seal the border permanently across the divided city of Berlin.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand accurately; needs a second developed impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Khrushchev’s Berlin ultimatum of November 1958 was important first because it forced both superpowers into a tense round of diplomacy that tested whether peace could hold over Germany. Demanding Western troops quit West Berlin within six months to become a demilitarised free city, Khrushchev tried to halt the crippling loss of nearly three million East Germans fleeing west. The ultimatum pushed leaders into the 1959–61 summits: Geneva broke the freeze, and warm talks at Camp David persuaded Khrushchev to suspend his deadline, briefly raising hopes of détente before the May 1960 U-2 crisis ruined the Paris Summit.</p><p>It was also important because its eventual failure drove superpower tension to a dangerous new peak and reshaped the Cold War map. When Khrushchev revived his deadline at the June 1961 Vienna Summit and young President Kennedy refused to yield, East German refugee numbers surged past 20,000 a week. Consequently, Khrushchev approved building the Berlin Wall in August 1961, permanently dividing families and triggering tank standoffs at Checkpoint Charlie. Even though the Wall ended open war threats over West Berlin, it cemented bitter mistrust and became the Cold War’s starkest symbol.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts tightly tied to the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, Khrushchev’s 1958 Berlin ultimatum mattered because it forced urgent summit talks...",
+                "Second, the failure to settle the ultimatum caused relations to worsen sharply because..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "27 November 1958",
+                "Free city demand",
+                "Geneva & Camp David (1959)",
+                "U-2 & Paris (1960)",
+                "Vienna Summit (1961)",
+                "Berlin Wall (Aug 1961)"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -8308,11 +8481,11 @@
           "image_alt": "Captured CIA-trained Brigade 2506 Cuban exile fighters in camouflage fatigues and handcuffs lined up under armed Cuban guard after the failed Bay of Pigs landing, April 1961",
           "caption": "Captured CIA-backed Brigade 2506 exile prisoners under Cuban military guard in April 1961, after Castro’s forces crushed the Bay of Pigs landing within 72 hours.",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s **Bay of Pigs** under a covert plot inherited from Eisenhower. Kennedy had hoped exiles would spark a revolt without US blame. Within 72 hours the landing collapsed: Kennedy withheld US planes, Cubans rallied behind Castro, and 20,000 troops pinned the exiles on the beach.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Humiliated in Washington, Kennedy pushed Castro closer to Moscow. Declaring Cuba **Communist** (Marxist-Leninist) in December 1961, Castro asked for Soviet protection. In May 1962, Khrushchev secretly agreed to plant nuclear **missiles** on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) landed on Cuba’s **Bay of Pigs** under a covert Eisenhower-era plot. Kennedy hoped exiles would spark revolt without US blame, yet withheld air cover. Within 72 hours, Castro’s troops crushed them, humiliating Washington and convincing Khrushchev Kennedy looked weak before Vienna.",
+            "<span class=\"para-ref\">[2.2]</span> US trade retaliation and this covert attack drove Castro toward Soviet military protection. Declaring Cuba **Communist** (Marxist-Leninist) in December 1961, Castro asked Moscow for help. In May 1962, Khrushchev secretly agreed to place nuclear **missiles** on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s **Bay of Pigs** under a covert plot inherited from Eisenhower. Kennedy had hoped exiles would spark a revolt without US blame. Within 72 hours the landing collapsed: Kennedy withheld US planes, Cubans rallied behind Castro, and 20,000 troops pinned the exiles on the beach.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Humiliated in Washington, Kennedy pushed Castro closer to Moscow. Declaring Cuba **Communist** (Marxist-Leninist) in December 1961, Castro asked for Soviet protection. In May 1962, Khrushchev secretly agreed to plant nuclear **missiles** on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s **Bay of Pigs** under a covert plot inherited from Eisenhower. Kennedy had hoped exiles would spark a revolt without US blame. Within 72 hours the landing collapsed: Kennedy withheld US planes, Cubans rallied behind Castro, and 20,000 troops pinned the exiles on the beach.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Humiliated in Washington, Kennedy pushed Castro closer to Moscow. Declaring Cuba **Communist** (Marxist-Leninist) in December 1961, Castro asked for Soviet protection. In May 1962, Khrushchev secretly agreed to plant nuclear **missiles** on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) landed on Cuba’s **Bay of Pigs** under a covert Eisenhower-era plot. Kennedy hoped exiles would spark revolt without US blame, yet withheld air cover. Within 72 hours, Castro’s troops crushed them, humiliating Washington and convincing Khrushchev Kennedy looked weak before Vienna.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> US trade retaliation and this covert attack drove Castro toward Soviet military protection. Declaring Cuba **Communist** (Marxist-Leninist) in December 1961, Castro asked Moscow for help. In May 1962, Khrushchev secretly agreed to place nuclear **missiles** on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) landed on Cuba’s **Bay of Pigs** under a covert Eisenhower-era plot. Kennedy hoped exiles would spark revolt without US blame, yet withheld air cover. Within 72 hours, Castro’s troops crushed them, humiliating Washington and convincing Khrushchev Kennedy looked weak before Vienna.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> US trade retaliation and this covert attack drove Castro toward Soviet military protection. Declaring Cuba **Communist** (Marxist-Leninist) in December 1961, Castro asked Moscow for help. In May 1962, Khrushchev secretly agreed to place nuclear **missiles** on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.</p>"
         },
         {
           "act": 3,
@@ -8320,11 +8493,11 @@
           "theme_heading": "U-2 Discovery & Kennedy’s Naval Quarantine",
           "act_title": "Stage 3: U-2 Discovery & Kennedy’s Naval Quarantine — What options did Kennedy weigh after U-2 photos in October 1962?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the **Cuban Missile Crisis**. Calling his top team, ExComm, Kennedy faced two traps. Air strikes or invasion risked killing Soviet troops and starting nuclear war, while talk left missiles live.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, a grim Kennedy told TV viewers and put forces on DEFCON 2. He ordered a 500-mile naval \"**quarantine**\" around Cuba, dodging the word blockade since a blockade meant war. On 24 October, Soviet missile ships stopped and turned back.</p>"
+            "<span class=\"para-ref\">[3.1]</span> Over breakfast on 16 October 1962, aides placed U-2 spy photos from two days before on Kennedy’s desk. They revealed Soviet **nuclear missile sites in Cuba** under construction at San Cristóbal, sparking the **Cuban Missile Crisis**. Calling his top team, ExComm, Kennedy faced a trap: attacking risked killing Soviet troops and triggering nuclear war, while diplomacy left missiles live.",
+            "<span class=\"para-ref\">[3.2]</span> On 22 October 1962, **Kennedy’s television address** warned the world and placed US forces on DEFCON 2. He ordered a 500-mile naval \"**quarantine**\" around Cuba, avoiding the word blockade because that meant war. On 24 October, approaching Soviet missile ships halted and turned back."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the **Cuban Missile Crisis**. Calling his top team, ExComm, Kennedy faced two traps. Air strikes or invasion risked killing Soviet troops and starting nuclear war, while talk left missiles live.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, a grim Kennedy told TV viewers and put forces on DEFCON 2. He ordered a 500-mile naval \"**quarantine**\" around Cuba, dodging the word blockade since a blockade meant war. On 24 October, Soviet missile ships stopped and turned back.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk. Soviet nuclear launch pads sat at San Cristóbal, sparking the **Cuban Missile Crisis**. Calling his top team, ExComm, Kennedy faced two traps. Air strikes or invasion risked killing Soviet troops and starting nuclear war, while talk left missiles live.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, a grim Kennedy told TV viewers and put forces on DEFCON 2. He ordered a 500-mile naval \"**quarantine**\" around Cuba, dodging the word blockade since a blockade meant war. On 24 October, Soviet missile ships stopped and turned back.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over breakfast on 16 October 1962, aides placed U-2 spy photos from two days before on Kennedy’s desk. They revealed Soviet **nuclear missile sites in Cuba** under construction at San Cristóbal, sparking the **Cuban Missile Crisis**. Calling his top team, ExComm, Kennedy faced a trap: attacking risked killing Soviet troops and triggering nuclear war, while diplomacy left missiles live.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, **Kennedy’s television address** warned the world and placed US forces on DEFCON 2. He ordered a 500-mile naval \"**quarantine**\" around Cuba, avoiding the word blockade because that meant war. On 24 October, approaching Soviet missile ships halted and turned back.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Over breakfast on 16 October 1962, aides placed U-2 spy photos from two days before on Kennedy’s desk. They revealed Soviet **nuclear missile sites in Cuba** under construction at San Cristóbal, sparking the **Cuban Missile Crisis**. Calling his top team, ExComm, Kennedy faced a trap: attacking risked killing Soviet troops and triggering nuclear war, while diplomacy left missiles live.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 22 October 1962, **Kennedy’s television address** warned the world and placed US forces on DEFCON 2. He ordered a 500-mile naval \"**quarantine**\" around Cuba, avoiding the word blockade because that meant war. On 24 October, approaching Soviet missile ships halted and turned back.</p>",
           "stage_hook_map": {
             "id": "cw-l6-cuban-missile-crisis-map",
             "title": "The Cuban Missile Crisis: Missile Ranges & US Naval Quarantine",
@@ -8475,11 +8648,11 @@
           "theme_heading": "The Hotline, Nuclear Treaties & Long-Term Consequences",
           "act_title": "Stage 5: The Hotline, Nuclear Treaties & Long-Term Consequences — In what ways did the 1962 crisis improve superpower relations by 1968?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war during the **1962** Cuban Missile Crisis, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in air, sea, and space.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Next came the 1967 **Outer Space Treaty** and 1968 **Nuclear Non-Proliferation Treaty**, halting atomic spread to new states. Because the Turkish swap stayed secret, Kennedy won praise while angry Kremlin rivals ousted Khrushchev in October 1964, leaving Eastern Europe tense.</p>"
+            "<span class=\"para-ref\">[5.1]</span> Having stared into nuclear war in **1962**, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in the air, sea, and outer space, while leaving underground tests legal.",
+            "<span class=\"para-ref\">[5.2]</span> Arms talks continued with two treaties. The 1967 **Outer Space Treaty** barred nuclear weapons from orbit and the Moon, while the 1968 **Nuclear Non-Proliferation Treaty** stopped atomic spread to new states. Secret Turkish swap details kept Kennedy popular, while angry Kremlin rivals ousted Khrushchev in October 1964."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war during the **1962** Cuban Missile Crisis, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in air, sea, and space.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Next came the 1967 **Outer Space Treaty** and 1968 **Nuclear Non-Proliferation Treaty**, halting atomic spread to new states. Because the Turkish swap stayed secret, Kennedy won praise while angry Kremlin rivals ousted Khrushchev in October 1964, leaving Eastern Europe tense.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war during the **1962** Cuban Missile Crisis, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in air, sea, and space.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Next came the 1967 **Outer Space Treaty** and 1968 **Nuclear Non-Proliferation Treaty**, halting atomic spread to new states. Because the Turkish swap stayed secret, Kennedy won praise while angry Kremlin rivals ousted Khrushchev in October 1964, leaving Eastern Europe tense.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war in **1962**, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in the air, sea, and outer space, while leaving underground tests legal.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Arms talks continued with two treaties. The 1967 **Outer Space Treaty** barred nuclear weapons from orbit and the Moon, while the 1968 **Nuclear Non-Proliferation Treaty** stopped atomic spread to new states. Secret Turkish swap details kept Kennedy popular, while angry Kremlin rivals ousted Khrushchev in October 1964.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Having stared into nuclear war in **1962**, both capitals built safer crisis rails. In June 1963, engineers opened a direct Moscow–Washington \"**hotline**\" link so leaders could speak fast. That August, the USA, USSR, and Britain signed the **Limited Test Ban Treaty**, banning nuclear blasts in the air, sea, and outer space, while leaving underground tests legal.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Arms talks continued with two treaties. The 1967 **Outer Space Treaty** barred nuclear weapons from orbit and the Moon, while the 1968 **Nuclear Non-Proliferation Treaty** stopped atomic spread to new states. Secret Turkish swap details kept Kennedy popular, while angry Kremlin rivals ousted Khrushchev in October 1964.</p>",
           "image": "/images/gcse_cold_war/kt2/cw_l6_b4_kennedy_signing_test_ban_treaty_1963.jpg",
           "image_alt": "Colour White House photograph of President John F. Kennedy seated at a mahogany Treaty Room desk signing the Limited Nuclear Test Ban Treaty surrounded by Vice President Lyndon B. Johnson and US Senators on 7 October 1963",
           "caption": "President John F. Kennedy ratifying the Limited Test Ban Treaty in the White House Treaty Room on 7 October 1963, four months after establishing the Moscow–Washington \"hotline\"."
@@ -8536,7 +8709,7 @@
             }
           ],
           "model_sentence": "When Castro’s troops crushed the CIA-backed <strong>Bay of Pigs</strong> landing in <strong>April 1961</strong>, the humiliation strengthened Castro and pushed him to accept <strong>Khrushchev</strong>’s secret nuclear missiles to deter America and match US missiles in <strong>Turkey</strong>.",
-          "prose_hash": "f766689c6c"
+          "prose_hash": "9811e78b51"
         },
         {
           "step": 3,
@@ -8562,7 +8735,7 @@
             }
           ],
           "model_sentence": "After <strong>U-2</strong> photos exposed Soviet missile bases on <strong>14 October 1962</strong>, <strong>Kennedy</strong> and <strong>ExComm</strong> rejected immediate invasion in favour of a <strong>500-mile naval quarantine</strong>, prompting Soviet missile ships to turn back on 24 October.",
-          "prose_hash": "916f23199e"
+          "prose_hash": "be49248420"
         },
         {
           "step": 4,
@@ -8614,7 +8787,7 @@
             }
           ],
           "model_sentence": "Fear of nuclear catastrophe in <strong>1962</strong> improved <strong>superpower relations</strong> via the 1963 <strong>Hotline</strong>, <strong>Limited Test Ban Treaty</strong>, 1967 <strong>Outer Space Treaty</strong>, and <strong>1968 Nuclear Non-Proliferation Treaty</strong>, even as Khrushchev was ousted in 1964.",
-          "prose_hash": "472afa248a"
+          "prose_hash": "571607e860"
         }
       ],
       "causal_domino_spine": {
@@ -8646,7 +8819,7 @@
             "connective": "Five months later, high-altitude American cameras caught the secret missile sites before completion...",
             "exam_link": "Q1 Consequence / Q3 Importance: Pivotal US failure that directly caused Soviet nuclear deployment on Cuba.",
             "question": "How did the April 1961 Bay of Pigs fiasco backfire on Kennedy?",
-            "prose_hash": "f766689c6c"
+            "prose_hash": "9811e78b51"
           },
           {
             "step": 3,
@@ -8660,7 +8833,7 @@
             "connective": "Yet missiles already ashore in Cuba were still racing toward launch readiness...",
             "exam_link": "Q2 Narrative: Crucial calibrated response avoiding immediate invasion while halting further Soviet warhead deliveries.",
             "question": "What options did Kennedy weigh after U-2 photos in October 1962?",
-            "prose_hash": "916f23199e"
+            "prose_hash": "be49248420"
           },
           {
             "step": 4,
@@ -8688,7 +8861,7 @@
             "connective": "While superpower nuclear relations stabilised, Eastern European discontent soon erupted in Czechoslovakia in 1968...",
             "exam_link": "Q3 Importance: Transformed superpower relations from brinkmanship to treaty-based nuclear restraint (1963–68).",
             "question": "In what ways did the 1962 crisis improve superpower relations by 1968?",
-            "prose_hash": "472afa248a"
+            "prose_hash": "571607e860"
           }
         ]
       },
@@ -9471,6 +9644,63 @@
               ]
             },
             "inWorkbook": true
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of attempts to control nuclear weapons in the years 1963–68 for relations between the superpowers. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2025 Q3b): Cover ALL THREE treaties — Limited Test Ban Treaty (Aug 1963), Outer Space Treaty (1967), Nuclear Non-Proliferation Treaty (1968) — plus Hotline (June 1963).",
+            "examiner_tip": "Balance genuine relaxation/trust-building after Cuba against clear limits (underground testing continued, stockpiles kept growing).",
+            "model": "<p>Attempts to control nuclear weapons between 1963 and 1968 were important first because they lowered the immediate risk of accidental nuclear war after the 1962 Cuban Missile Crisis. Opening the direct Moscow-Washington Hotline in June 1963 prevented dangerous communication delays in future emergencies. Soon after, the August 1963 Limited Test Ban Treaty united the USA, USSR, and Britain in banning nuclear blasts in the atmosphere, underwater, and in space, proving rivals could negotiate real limits on testing rather than simply expanding the arms race unchecked.</p><p>They were also important because wider agreements between 1967 and 1968 built lasting habits of cooperation that paved the way for 1970s détente. The 1967 Outer Space Treaty banned placing nuclear weapons in orbit or on the Moon, keeping the space race safely clear of deadly atomic threats and missiles, while the 1968 Nuclear Non-Proliferation Treaty pledged nuclear powers not to pass atomic weapons to non-nuclear states. Although underground explosions continued and neither superpower cut existing nuclear missile stockpiles yet, these three treaties stabilised superpower ties and showed both sides accepted mutual survival mattered more than unchecked nuclear rivalry and constant Cold War brinkmanship.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "Attempts to control nuclear weapons between 1963 and 1968 were important because both sides had nearly started nuclear war in Cuba in 1962. Treaties like the Limited Test Ban Treaty, Outer Space Treaty, and Nuclear Non-Proliferation Treaty made relations calmer and safer across the 1960s.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Simple statement with thin detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "Shocked by coming close to nuclear war during the 1962 Cuban Missile Crisis, the USA and USSR built new safeguards between 1963 and 1968. First, the June 1963 Hotline let leaders speak rapidly during emergencies, and the August 1963 Limited Test Ban Treaty banned nuclear blasts in the air, sea, and space, easing public fears of fallout. Second, the 1967 Outer Space Treaty barred nuclear arms from orbit and the Moon, while the 1968 Nuclear Non-Proliferation Treaty stopped nuclear states spreading atomic weapons to other nations. Together, these deals built vital trust ahead of 1970s détente, even though underground tests and huge warhead stockpiles continued.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand accurately; needs a second developed impact."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>Attempts to control nuclear weapons between 1963 and 1968 were important first because they lowered the immediate risk of accidental nuclear war after the 1962 Cuban Missile Crisis. Opening the direct Moscow-Washington Hotline in June 1963 prevented dangerous communication delays in future emergencies. Soon after, the August 1963 Limited Test Ban Treaty united the USA, USSR, and Britain in banning nuclear blasts in the atmosphere, underwater, and in space, proving rivals could negotiate real limits on testing rather than simply expanding the arms race unchecked.</p><p>They were also important because wider agreements between 1967 and 1968 built lasting habits of cooperation that paved the way for 1970s détente. The 1967 Outer Space Treaty banned placing nuclear weapons in orbit or on the Moon, keeping the space race safely clear of deadly atomic threats and missiles, while the 1968 Nuclear Non-Proliferation Treaty pledged nuclear powers not to pass atomic weapons to non-nuclear states. Although underground explosions continued and neither superpower cut existing nuclear missile stockpiles yet, these three treaties stabilised superpower ties and showed both sides accepted mutual survival mattered more than unchecked nuclear rivalry and constant Cold War brinkmanship.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts tightly tied to the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, arms-control steps in 1963–68 mattered because they cut the risk of accidental war after Cuba...",
+                "Second, the 1967 and 1968 treaties improved superpower relations long term because..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Hotline (June 1963)",
+                "Limited Test Ban Treaty (Aug 1963)",
+                "Outer Space Treaty (1967)",
+                "Non-Proliferation Treaty (1968)",
+                "Underground limit",
+                "Bridge to détente"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -13380,11 +13610,11 @@
           "image_alt": "US President Richard Nixon and Soviet General Secretary Leonid Brezhnev seated at a white table in St Vladimir Hall in the Kremlin signing the SALT 1 agreements on 26 May 1972",
           "caption": "US President Richard Nixon and Soviet leader Leonid Brezhnev signing the SALT 1 agreements in the Grand Kremlin Palace, Moscow, on 26 May 1972.",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed **SALT 1**, their first nuclear arms cap. Under the **Anti-Ballistic Missile (ABM) Treaty**, each power kept just two missile shields guarding one city and one base. A five-year deal also froze land and submarine missile launchers.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Their **Basic Principles Agreement** pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile tubes, not warheads. It left **MIRVs**, single missiles holding many warheads, totally unchecked so warheads kept rising through the 1970s.</p>"
+            "<span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed **SALT 1**, their first nuclear arms cap. Under the **Anti-Ballistic Missile (ABM) Treaty**, each side kept just two missile shields guarding one city and one base. A five-year freeze locked US launchers at 1,054 land and 656 submarine tubes, against 1,618 and 740 for the USSR.",
+            "<span class=\"para-ref\">[2.2]</span> Their **Basic Principles Agreement** pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile launchers, not warheads. It left **MIRVs**, single missiles holding several warheads, totally unchecked, so total warheads kept climbing through the 1970s."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed **SALT 1**, their first nuclear arms cap. Under the **Anti-Ballistic Missile (ABM) Treaty**, each power kept just two missile shields guarding one city and one base. A five-year deal also froze land and submarine missile launchers.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Their **Basic Principles Agreement** pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile tubes, not warheads. It left **MIRVs**, single missiles holding many warheads, totally unchecked so warheads kept rising through the 1970s.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed **SALT 1**, their first nuclear arms cap. Under the **Anti-Ballistic Missile (ABM) Treaty**, each power kept just two missile shields guarding one city and one base. A five-year deal also froze land and submarine missile launchers.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Their **Basic Principles Agreement** pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile tubes, not warheads. It left **MIRVs**, single missiles holding many warheads, totally unchecked so warheads kept rising through the 1970s.</p>"
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed **SALT 1**, their first nuclear arms cap. Under the **Anti-Ballistic Missile (ABM) Treaty**, each side kept just two missile shields guarding one city and one base. A five-year freeze locked US launchers at 1,054 land and 656 submarine tubes, against 1,618 and 740 for the USSR.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Their **Basic Principles Agreement** pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile launchers, not warheads. It left **MIRVs**, single missiles holding several warheads, totally unchecked, so total warheads kept climbing through the 1970s.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed **SALT 1**, their first nuclear arms cap. Under the **Anti-Ballistic Missile (ABM) Treaty**, each side kept just two missile shields guarding one city and one base. A five-year freeze locked US launchers at 1,054 land and 656 submarine tubes, against 1,618 and 740 for the USSR.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Their **Basic Principles Agreement** pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile launchers, not warheads. It left **MIRVs**, single missiles holding several warheads, totally unchecked, so total warheads kept climbing through the 1970s.</p>"
         },
         {
           "act": 3,
@@ -13484,7 +13714,7 @@
             }
           ],
           "model_sentence": "In <strong>SALT 1</strong> (May 1972), <strong>Nixon</strong> and <strong>Brezhnev</strong> capped defensive systems at two <strong>ABM sites</strong> and froze <strong>ICBM/SLBM</strong> launchers for five years, yet left multi-warhead <strong>MIRVs</strong> unrestricted.",
-          "prose_hash": "635553cf5f"
+          "prose_hash": "55f2a887e7"
         },
         {
           "step": 3,
@@ -13594,7 +13824,7 @@
             "connective": "Building on Moscow’s diplomatic breakthrough, superpower trade and space cooperation expanded...",
             "exam_link": "Q3 Importance: First strategic arms limit stabilising deterrence while exposing the MIRV loophole.",
             "question": "What did Nixon and Brezhnev agree and leave out in SALT 1 in 1972?",
-            "prose_hash": "635553cf5f"
+            "prose_hash": "55f2a887e7"
           },
           {
             "step": 3,
@@ -15009,11 +15239,11 @@
           "theme_heading": "Star Wars (SDI) & Soviet Economic Strain",
           "act_title": "Stage 5: Star Wars (SDI) & Soviet Economic Strain — What caused Reagan’s 1983 Strategic Defence Initiative to alarm Moscow?",
           "paragraphs": [
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 23 March 1983, Reagan shocked Moscow with his **Strategic Defence Initiative** (SDI), dubbed \"**Star Wars**\" by newsmen. Breaking from Mutually Assured Destruction, SDI planned space lasers in orbit to shoot Soviet missiles down before they hit America. That space shield bypassed the 1972 ABM Treaty and shook Moscow’s nuclear balance.</p>",
-            "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ailing Soviet chiefs **Yuri Andropov** and Konstantin Chernenko, who succeeded Brezhnev after 1982, feared Star Wars would hand America a deadly first strike. Lagging badly in microchips, the tired Soviet economy faced **economic bankruptcy**, opening the door to deep reform.</p>"
+            "<span class=\"para-ref\">[5.1]</span> On 23 March 1983, Reagan shocked Moscow with his **Strategic Defence Initiative** (SDI), nicknamed \"**Star Wars**\" by newsmen. Breaking from Mutually Assured Destruction, SDI planned space lasers to shoot Soviet missiles down in orbit. That shield threatened the 1972 ABM Treaty and shook Moscow’s nuclear balance.",
+            "<span class=\"para-ref\">[5.2]</span> Ailing Soviet chiefs **Yuri Andropov** and Konstantin Chernenko feared Star Wars handed America a deadly first strike. Lagging badly in computers, the tired Soviet economy faced **economic bankruptcy**. When reformist Mikhail Gorbachev arrived in 1985, fear of an unaffordable space race pushed him to seek urgent arms-reduction talks with Reagan."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 23 March 1983, Reagan shocked Moscow with his **Strategic Defence Initiative** (SDI), dubbed \"**Star Wars**\" by newsmen. Breaking from Mutually Assured Destruction, SDI planned space lasers in orbit to shoot Soviet missiles down before they hit America. That space shield bypassed the 1972 ABM Treaty and shook Moscow’s nuclear balance.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ailing Soviet chiefs **Yuri Andropov** and Konstantin Chernenko, who succeeded Brezhnev after 1982, feared Star Wars would hand America a deadly first strike. Lagging badly in microchips, the tired Soviet economy faced **economic bankruptcy**, opening the door to deep reform.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 23 March 1983, Reagan shocked Moscow with his **Strategic Defence Initiative** (SDI), dubbed \"**Star Wars**\" by newsmen. Breaking from Mutually Assured Destruction, SDI planned space lasers in orbit to shoot Soviet missiles down before they hit America. That space shield bypassed the 1972 ABM Treaty and shook Moscow’s nuclear balance.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ailing Soviet chiefs **Yuri Andropov** and Konstantin Chernenko, who succeeded Brezhnev after 1982, feared Star Wars would hand America a deadly first strike. Lagging badly in microchips, the tired Soviet economy faced **economic bankruptcy**, opening the door to deep reform.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 23 March 1983, Reagan shocked Moscow with his **Strategic Defence Initiative** (SDI), nicknamed \"**Star Wars**\" by newsmen. Breaking from Mutually Assured Destruction, SDI planned space lasers to shoot Soviet missiles down in orbit. That shield threatened the 1972 ABM Treaty and shook Moscow’s nuclear balance.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ailing Soviet chiefs **Yuri Andropov** and Konstantin Chernenko feared Star Wars handed America a deadly first strike. Lagging badly in computers, the tired Soviet economy faced **economic bankruptcy**. When reformist Mikhail Gorbachev arrived in 1985, fear of an unaffordable space race pushed him to seek urgent arms-reduction talks with Reagan.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 23 March 1983, Reagan shocked Moscow with his **Strategic Defence Initiative** (SDI), nicknamed \"**Star Wars**\" by newsmen. Breaking from Mutually Assured Destruction, SDI planned space lasers to shoot Soviet missiles down in orbit. That shield threatened the 1972 ABM Treaty and shook Moscow’s nuclear balance.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Ailing Soviet chiefs **Yuri Andropov** and Konstantin Chernenko feared Star Wars handed America a deadly first strike. Lagging badly in computers, the tired Soviet economy faced **economic bankruptcy**. When reformist Mikhail Gorbachev arrived in 1985, fear of an unaffordable space race pushed him to seek urgent arms-reduction talks with Reagan.</p>",
           "image": "/images/gcse_cold_war/kt3/cw_l10_b4_sdi_laser_satellite_1984.jpg",
           "image_alt": "Official 1984 US Department of Defense Strategic Defence Initiative concept artwork showing an orbiting space-based laser battle station firing an interceptor beam above Earth",
           "caption": "Official 1984 US Department of Defense concept artwork for Ronald Reagan’s Strategic Defence Initiative (SDI / \"Star Wars\"), depicting an orbital laser satellite designed to intercept Soviet ICBMs in space."
@@ -15148,7 +15378,7 @@
             }
           ],
           "model_sentence": "<strong>Reagan</strong>’s March <strong>1983 Strategic Defence Initiative</strong> alarmed <strong>Moscow</strong> because a space laser shield threatened to neutralise <strong>MAD</strong> while bankrupting the computer-lagging Soviet economy.",
-          "prose_hash": "bc37a9b881"
+          "prose_hash": "fbb7f0df05"
         }
       ],
       "causal_domino_spine": {
@@ -15222,7 +15452,7 @@
             "connective": "By 1985, economic exhaustion forced a new Soviet leader, Mikhail Gorbachev, to rethink the Cold War completely.",
             "exam_link": "Q3 Importance: Shifted the nuclear balance technologically and exposed terminal Soviet economic weakness.",
             "question": "What caused Reagan’s 1983 Strategic Defence Initiative to alarm Moscow?",
-            "prose_hash": "bc37a9b881"
+            "prose_hash": "fbb7f0df05"
           }
         ]
       },

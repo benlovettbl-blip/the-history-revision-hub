@@ -559,8 +559,8 @@
           }
         ],
         "watch_out": "Puritans opposed the settlement’s ceremony from within Protestantism, yet they never plotted to assassinate Elizabeth because her heir was Catholic Mary Stuart.",
-        "prose_hash": "e9d92162e4",
-        "prose_fp": "601a2b10",
+        "prose_hash": "c173267c43",
+        "prose_fp": "193e98de",
         "question_hash": "3b9e288836"
       },
       {
@@ -1133,7 +1133,7 @@
       },
       {
         "stage": 5,
-        "prose_hash": "f0c7fd08ea",
+        "prose_hash": "99699bf50e",
         "question_hash": "e1814dd27c",
         "passage": [
           {
@@ -1178,7 +1178,7 @@
           }
         ],
         "watch_out": "Mary’s execution did not start war with Spain—both kingdoms were already fighting in the Netherlands from 1585, though her death sped up invasion.",
-        "prose_fp": "df6fdc9e"
+        "prose_fp": "07ac7f26"
       }
     ],
     "lesson_2_2": [
@@ -1403,8 +1403,8 @@
           }
         ],
         "watch_out": "Once William of Orange died and Antwerp fell in 1585, indirect English loans could no longer stop Spanish victory.",
-        "prose_hash": "3f8e6e90b1",
-        "prose_fp": "2211bff2",
+        "prose_hash": "d844a1e3e9",
+        "prose_fp": "e82de882",
         "question_hash": "de71b140b6"
       }
     ],

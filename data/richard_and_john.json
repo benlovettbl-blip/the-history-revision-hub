@@ -556,11 +556,11 @@
           "theme_heading": "The Role & Influence of the Church",
           "act_title": "Stage 5: The Role & Influence of the Church — Why was the medieval Church so influential across English life and government?",
           "paragraphs": [
-            "<span class=\"para-ref\">[5.1]</span> Beyond castles stood an even taller pillar of medieval life: the <strong>role</strong> and <strong>influence</strong> of the <strong>Church</strong>. From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, and pilgrimages. Monasteries and cathedrals owned around a fifth of England’s farmland, making bishops and abbots mighty feudal barons who owed knight service just like secular earls.",
-            "<span class=\"para-ref\">[5.2]</span> Clergy also staffed royal government because almost nobody outside the Church could read and write Latin. Archbishops such as <strong>Hubert Walter</strong> ran England’s treasury and courts as royal ministers. Yet churchmen ultimately owed obedience to the Pope in Rome, leaving an explosive fault-line whenever a king’s commands clashed with papal authority."
+            "<span class=\"para-ref\">[5.1]</span> Beyond castles stood an even taller pillar of medieval life: the <strong>role</strong> and <strong>influence</strong> of the <strong>Church</strong>. From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, tithes, and pilgrimages. Villages relied on monasteries and priests for charity, schooling, and shelter, while separate <strong>church courts</strong> judged clergy crimes and moral offences such as swearing, broken vows, and unpaid tithes. Owning roughly a fifth of England’s farmland, bishops and abbots were also mighty feudal barons.",
+            "<span class=\"para-ref\">[5.2]</span> Clergy staffed royal government too, because almost nobody outside the Church could read and write Latin. Archbishops such as <strong>Hubert Walter</strong> ran England’s treasury and royal courts as trusted ministers. Yet churchmen ultimately owed obedience to the Pope in Rome, leaving an explosive fault-line whenever a king’s commands clashed with papal authority."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Beyond castles stood an even taller pillar of medieval life: the <strong>role</strong> and <strong>influence</strong> of the <strong>Church</strong>. From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, and pilgrimages. Monasteries and cathedrals owned around a fifth of England’s farmland, making bishops and abbots mighty feudal barons who owed knight service just like secular earls.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Clergy also staffed royal government because almost nobody outside the Church could read and write Latin. Archbishops such as <strong>Hubert Walter</strong> ran England’s treasury and courts as royal ministers. Yet churchmen ultimately owed obedience to the Pope in Rome, leaving an explosive fault-line whenever a king’s commands clashed with papal authority.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Beyond castles stood an even taller pillar of medieval life: the <strong>role</strong> and <strong>influence</strong> of the <strong>Church</strong>. From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, and pilgrimages. Monasteries and cathedrals owned around a fifth of England’s farmland, making bishops and abbots mighty feudal barons who owed knight service just like secular earls.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Clergy also staffed royal government because almost nobody outside the Church could read and write Latin. Archbishops such as <strong>Hubert Walter</strong> ran England’s treasury and courts as royal ministers. Yet churchmen ultimately owed obedience to the Pope in Rome, leaving an explosive fault-line whenever a king’s commands clashed with papal authority.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Beyond castles stood an even taller pillar of medieval life: the <strong>role</strong> and <strong>influence</strong> of the <strong>Church</strong>. From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, tithes, and pilgrimages. Villages relied on monasteries and priests for charity, schooling, and shelter, while separate <strong>church courts</strong> judged clergy crimes and moral offences such as swearing, broken vows, and unpaid tithes. Owning roughly a fifth of England’s farmland, bishops and abbots were also mighty feudal barons.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Clergy staffed royal government too, because almost nobody outside the Church could read and write Latin. Archbishops such as <strong>Hubert Walter</strong> ran England’s treasury and royal courts as trusted ministers. Yet churchmen ultimately owed obedience to the Pope in Rome, leaving an explosive fault-line whenever a king’s commands clashed with papal authority.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Beyond castles stood an even taller pillar of medieval life: the <strong>role</strong> and <strong>influence</strong> of the <strong>Church</strong>. From birth until burial, every English person feared Hell and sought salvation through parish priests, prayers, tithes, and pilgrimages. Villages relied on monasteries and priests for charity, schooling, and shelter, while separate <strong>church courts</strong> judged clergy crimes and moral offences such as swearing, broken vows, and unpaid tithes. Owning roughly a fifth of England’s farmland, bishops and abbots were also mighty feudal barons.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Clergy staffed royal government too, because almost nobody outside the Church could read and write Latin. Archbishops such as <strong>Hubert Walter</strong> ran England’s treasury and royal courts as trusted ministers. Yet churchmen ultimately owed obedience to the Pope in Rome, leaving an explosive fault-line whenever a king’s commands clashed with papal authority.</p>",
           "level_4": "The Church controlled roughly one-fifth of England’s land, educated almost every royal clerk, shaped daily belief in Heaven and Hell, and answered ultimately to the Pope in Rome.",
           "isReversed": false,
           "image": "/images/richard_and_john/l01_b5_monks_scriptorium_ms.jpg",
@@ -647,7 +647,7 @@
           "trigger": "Monastic Wealth and Literacy, making clergy indispensable royal ministers.",
           "desc": "role and influence • Church • bishops • monasteries • Heaven and Hell",
           "connective": "Bound everyday parish life to royal administration, ensuring any quarrel between Crown and Pope shook the whole realm.",
-          "prose_hash": "8eb370507f"
+          "prose_hash": "180185113c"
         }
       ],
       "causal_domino_spine": {
@@ -717,7 +717,7 @@
             "desc": "role and influence • Church • bishops • monasteries • Heaven and Hell",
             "connective": "Bound everyday parish life to royal administration, ensuring any quarrel between Crown and Pope shook the whole realm.",
             "question": "Why was the medieval Church so influential across English life and government?",
-            "prose_hash": "8eb370507f"
+            "prose_hash": "180185113c"
           }
         ]
       },
@@ -1431,6 +1431,65 @@
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs with precise Option B2 knowledge, third-factor depth, and unmistakable PEEL bookend links."
               }
             }
+          },
+          {
+            "tariff": "12 marks",
+            "type": "12-mark",
+            "marks": 12,
+            "question": "Explain why the Church was important in people’s lives between 1189 and 1216. [12 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (June 2024 Q2): You may use • the parish priest • church courts. Add a third factor such as monastic wealth, charity, schooling, or royal government.",
+            "examiner_tip": "Keep 3 crisp PEEL paragraphs (no separate conclusion) and explicitly end each paragraph echoing why the Church was important in people’s lives.",
+            "model": "<p>One reason why the Church was important in people’s lives between 1189 and 1216 was the daily role of the parish priest. In an age when almost everyone feared Hell and Purgatory, ordinary villagers relied on their local priest for baptism, marriage, Sunday Mass, confession, and last rites. Collecting a tenth of harvests as tithes, priests also preached Bible stories to illiterate congregations in Latin and English, promising salvation to obedient Christians. Therefore, the Church was important in people’s lives because the parish priest shaped every milestone from birth until death.</p><p>A second reason why the Church was important was the authority of separate church courts over moral life and legal disputes. Church courts tried clergy charged with crimes under benefit of clergy, shielding priests from harsher royal hangings, and punished laypeople for swearing, adultery, drunkenness, and unpaid tithes. Courts imposed fines, public penance, or excommunication, which barred offenders from church burial and community trust. Therefore, the Church was important in people’s lives because church courts controlled everyday conduct and justice far beyond church doors.</p><p>A third reason why the Church was important was its vast social and political reach through monasteries and royal government. Owning roughly a fifth of England’s farmland, monasteries provided charity, hospitals, shelter for travellers, and Latin schooling when few others could read or write. Because clergy were literate, archbishops like Hubert Walter also ran England’s treasury and courts for absent kings. Therefore, the Church was important in people’s lives because it delivered welfare, learning, and daily government alongside spiritual hope.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Simple Points",
+                "score": "4 / 12 Marks",
+                "level": "Level 2 Bottom",
+                "text": "The Church was important in medieval England because parish priests led church services every Sunday, baptised babies, married couples, and preached Bible stories explaining how ordinary people could reach Heaven and avoid Hell. Separate church courts also punished clergy and laypeople who swore, committed adultery, or broke church rules. Finally, rich monasteries gave food, charity, shelter, and basic schooling when local families faced poverty or sickness.",
+                "verdict": "AO2 Level 1–2 (2 marks) • AO1 Level 1–2 (2 marks). Brief descriptive points lacking developed causal links."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed (2 Aspects)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 Top",
+                "text": "<p>One reason the Church was important in people’s lives was the daily guidance of the parish priest. Most medieval villagers feared Hell and Purgatory deeply and relied on their local priest for baptisms, weddings, Sunday Mass, confession, and last rites before death. Without these vital sacraments, ordinary families believed their souls risked eternal punishment after dying. Therefore, the parish priest made the Church central to every human milestone from birth to death.</p><p>A second reason was the authority of separate church courts over morality, daily conduct, and local justice. Church courts tried clergy accused of serious crimes under benefit of clergy, shielding them from harsher royal hangings, and punished laypeople for swearing, adultery, gambling, or failing to pay their tenth-share tithes. Bishops could order fines, public penance, or excommunication, cutting sinners off from proper church burial, salvation, and community trust. Consequently, church courts shaped everyday behaviour right across medieval England, showing how deeply religious power touched ordinary villagers beyond Sunday prayers and weekly parish Mass.</p>",
+                "verdict": "AO2 Level 3 (4 marks) • AO1 Level 3 (4 marks). Strong explanation across two factors; capped at 8/12 without a third distinct aspect and wrap-up links."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>One reason why the Church was important in people’s lives between 1189 and 1216 was the daily role of the parish priest. In an age when almost everyone feared Hell and Purgatory, ordinary villagers relied on their local priest for baptism, marriage, Sunday Mass, confession, and last rites. Collecting a tenth of harvests as tithes, priests also preached Bible stories to illiterate congregations in Latin and English, promising salvation to obedient Christians. Therefore, the Church was important in people’s lives because the parish priest shaped every milestone from birth until death.</p><p>A second reason why the Church was important was the authority of separate church courts over moral life and legal disputes. Church courts tried clergy charged with crimes under benefit of clergy, shielding priests from harsher royal hangings, and punished laypeople for swearing, adultery, drunkenness, and unpaid tithes. Courts imposed fines, public penance, or excommunication, which barred offenders from church burial and community trust. Therefore, the Church was important in people’s lives because church courts controlled everyday conduct and justice far beyond church doors.</p><p>A third reason why the Church was important was its vast social and political reach through monasteries and royal government. Owning roughly a fifth of England’s farmland, monasteries provided charity, hospitals, shelter for travellers, and Latin schooling when few others could read or write. Because clergy were literate, archbishops like Hubert Walter also ran England’s treasury and courts for absent kings. Therefore, the Church was important in people’s lives because it delivered welfare, learning, and daily government alongside spiritual hope.</p>",
+                "verdict": "AO2 Level 4 (6 marks) • AO1 Level 4 (6 marks). Three distinct PEEL paragraphs with rich SFD and clear wrap-up question-word Links."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 PEEL Paragraphs (Point -> Evidence -> Explain -> Link Back)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One reason why the Church was important in people’s lives was...",
+                "A second reason was the power of church courts, which...",
+                "A third reason was the Church’s wealth and social role through..."
+              ],
+              "connectives_label": "Causal Links",
+              "connectives_bank": [
+                "One reason why",
+                "This meant that",
+                "Therefore",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Parish priest",
+                "Sacraments & salvation",
+                "Tithes",
+                "Church courts",
+                "Benefit of clergy",
+                "Excommunication",
+                "Monastic charity"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -1867,11 +1926,11 @@
           "theme_heading": "King John’s Disputed Claim & Coup",
           "act_title": "Stage 4: King John’s Disputed Claim & Coup — Why was John’s claim to the throne weaker than his brother Richard’s?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> When a crossbow bolt killed Richard outside Châlus in April 1199, no simple succession rule settled the Angevin crown. Unlike Richard, younger brother John held no clean <strong>claim to the throne</strong>. Their late middle brother Geoffrey had left a twelve-year-old son, <strong>Prince Arthur of Brittany</strong>, whom Anjou and French nobles claimed as rightful heir.",
-            "<span class=\"para-ref\">[4.2]</span> Once again, raw political speed decided how <strong>power was secured</strong>. Eighty-year-old Eleanor of Aquitaine rallied southern France for her sole surviving son John, while Richard’s deathbed bequest named John heir. In England, Archbishop Hubert Walter and William Marshal persuaded reluctant barons at Northampton to back experienced John over a Breton boy, crowning him at Westminster in May 1199."
+            "<span class=\"para-ref\">[4.1]</span> When a crossbow bolt killed Richard outside Châlus in April 1199, no simple rule settled the Angevin crown. Unlike Richard, younger brother John held no clean <strong>claim to the throne</strong>. Their late brother Geoffrey had left a twelve-year-old son, <strong>Prince Arthur of Brittany</strong>, whom Anjou and French nobles backed as rightful heir.",
+            "<span class=\"para-ref\">[4.2]</span> Raw political speed decided how <strong>power was secured</strong>. Eighty-year-old Eleanor of Aquitaine rallied southern France for John, while Richard’s deathbed bequest named him heir. In England, Hubert Walter and William Marshal persuaded barons at Northampton to crown John in May 1199. Next, under the May 1200 <strong>Treaty of Le Goulet</strong>, John paid Philip II twenty thousand marks relief so France formally abandoned Arthur’s rival claim."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When a crossbow bolt killed Richard outside Châlus in April 1199, no simple succession rule settled the Angevin crown. Unlike Richard, younger brother John held no clean <strong>claim to the throne</strong>. Their late middle brother Geoffrey had left a twelve-year-old son, <strong>Prince Arthur of Brittany</strong>, whom Anjou and French nobles claimed as rightful heir.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Once again, raw political speed decided how <strong>power was secured</strong>. Eighty-year-old Eleanor of Aquitaine rallied southern France for her sole surviving son John, while Richard’s deathbed bequest named John heir. In England, Archbishop Hubert Walter and William Marshal persuaded reluctant barons at Northampton to back experienced John over a Breton boy, crowning him at Westminster in May 1199.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When a crossbow bolt killed Richard outside Châlus in April 1199, no simple succession rule settled the Angevin crown. Unlike Richard, younger brother John held no clean <strong>claim to the throne</strong>. Their late middle brother Geoffrey had left a twelve-year-old son, <strong>Prince Arthur of Brittany</strong>, whom Anjou and French nobles claimed as rightful heir.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Once again, raw political speed decided how <strong>power was secured</strong>. Eighty-year-old Eleanor of Aquitaine rallied southern France for her sole surviving son John, while Richard’s deathbed bequest named John heir. In England, Archbishop Hubert Walter and William Marshal persuaded reluctant barons at Northampton to back experienced John over a Breton boy, crowning him at Westminster in May 1199.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When a crossbow bolt killed Richard outside Châlus in April 1199, no simple rule settled the Angevin crown. Unlike Richard, younger brother John held no clean <strong>claim to the throne</strong>. Their late brother Geoffrey had left a twelve-year-old son, <strong>Prince Arthur of Brittany</strong>, whom Anjou and French nobles backed as rightful heir.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Raw political speed decided how <strong>power was secured</strong>. Eighty-year-old Eleanor of Aquitaine rallied southern France for John, while Richard’s deathbed bequest named him heir. In England, Hubert Walter and William Marshal persuaded barons at Northampton to crown John in May 1199. Next, under the May 1200 <strong>Treaty of Le Goulet</strong>, John paid Philip II twenty thousand marks relief so France formally abandoned Arthur’s rival claim.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> When a crossbow bolt killed Richard outside Châlus in April 1199, no simple rule settled the Angevin crown. Unlike Richard, younger brother John held no clean <strong>claim to the throne</strong>. Their late brother Geoffrey had left a twelve-year-old son, <strong>Prince Arthur of Brittany</strong>, whom Anjou and French nobles backed as rightful heir.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Raw political speed decided how <strong>power was secured</strong>. Eighty-year-old Eleanor of Aquitaine rallied southern France for John, while Richard’s deathbed bequest named him heir. In England, Hubert Walter and William Marshal persuaded barons at Northampton to crown John in May 1199. Next, under the May 1200 <strong>Treaty of Le Goulet</strong>, John paid Philip II twenty thousand marks relief so France formally abandoned Arthur’s rival claim.</p>",
           "level_4": "John faced a disputed claim in 1199 because his twelve-year-old nephew Prince Arthur—son of John’s late elder brother Geoffrey—had a stronger hereditary right in Anjou, forcing John to rely on Richard’s deathbed backing and English baronial choice.",
           "isReversed": true,
           "image": "/images/richard_and_john/unit_cover_richard_john_ms.jpg",
@@ -1962,7 +2021,7 @@
           "trigger": "Rival Nephew Claim, dividing the Angevin lands between John and young Arthur.",
           "desc": "John as king • claim to the throne • secured power • Archbishop Walter",
           "connective": "Split Anjou, Maine, and Touraine away from England and Normandy from day one of John’s rule.",
-          "prose_hash": "592e5dc85b"
+          "prose_hash": "d74bd1d51b"
         },
         {
           "stage": 5,
@@ -2035,7 +2094,7 @@
             "desc": "John as king • claim to the throne • secured power • Archbishop Walter",
             "connective": "Split Anjou, Maine, and Touraine away from England and Normandy from day one of John’s rule.",
             "question": "Why was John’s claim to the throne weaker than his brother Richard’s?",
-            "prose_hash": "592e5dc85b"
+            "prose_hash": "d74bd1d51b"
           },
           {
             "step": 5,
@@ -6026,11 +6085,11 @@
           "theme_heading": "Crusader Motives Across English Ranks",
           "act_title": "Stage 4: Crusader Motives Across English Ranks — Why did English lords, knights, and ordinary sailors join the crusade?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> Asking historians <strong>why they went</strong> uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. In a world terrified of Hell, rescuing Christ’s empty tomb under a papal indulgence felt like supreme Christian love and priceless soul insurance.",
-            "<span class=\"para-ref\">[4.2]</span> Earthly pressures reinforced that faith, pulling knights, squires, and grooms east alongside their earl or bishop. Meanwhile, crusader vows legally froze interest on mortgaged debts back in England. Hard-pressed knights could thus ride out while coastal sailors and foot archers took steady royal wages and dreamed of chivalric glory."
+            "<span class=\"para-ref\">[4.1]</span> Asking historians <strong>why they went</strong> uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. Terrified of Hell, medieval Christians saw rescuing Christ’s empty tomb under a papal indulgence as priceless soul insurance. It promised to wipe away sins earned in violent feudal warfare.",
+            "<span class=\"para-ref\">[4.2]</span> Earthly rewards reinforced that faith, pulling knights, squires, and grooms east alongside their earl or bishop. Crusader vows legally froze interest on mortgaged debts back in England, while nobles and foot soldiers also hoped for rich <strong>plunder</strong>, ransom cash, and Outremer estates once Muslim cities fell. Meanwhile, coastal sailors and archers took steady royal wages and dreamed of chivalric glory."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Asking historians <strong>why they went</strong> uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. In a world terrified of Hell, rescuing Christ’s empty tomb under a papal indulgence felt like supreme Christian love and priceless soul insurance.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Earthly pressures reinforced that faith, pulling knights, squires, and grooms east alongside their earl or bishop. Meanwhile, crusader vows legally froze interest on mortgaged debts back in England. Hard-pressed knights could thus ride out while coastal sailors and foot archers took steady royal wages and dreamed of chivalric glory.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Asking historians <strong>why they went</strong> uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. In a world terrified of Hell, rescuing Christ’s empty tomb under a papal indulgence felt like supreme Christian love and priceless soul insurance.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Earthly pressures reinforced that faith, pulling knights, squires, and grooms east alongside their earl or bishop. Meanwhile, crusader vows legally froze interest on mortgaged debts back in England. Hard-pressed knights could thus ride out while coastal sailors and foot archers took steady royal wages and dreamed of chivalric glory.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Asking historians <strong>why they went</strong> uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. Terrified of Hell, medieval Christians saw rescuing Christ’s empty tomb under a papal indulgence as priceless soul insurance. It promised to wipe away sins earned in violent feudal warfare.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Earthly rewards reinforced that faith, pulling knights, squires, and grooms east alongside their earl or bishop. Crusader vows legally froze interest on mortgaged debts back in England, while nobles and foot soldiers also hoped for rich <strong>plunder</strong>, ransom cash, and Outremer estates once Muslim cities fell. Meanwhile, coastal sailors and archers took steady royal wages and dreamed of chivalric glory.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Asking historians <strong>why they went</strong> uncovers deeply tangled human motives. Above every other reason towered sincere religious faith. Terrified of Hell, medieval Christians saw rescuing Christ’s empty tomb under a papal indulgence as priceless soul insurance. It promised to wipe away sins earned in violent feudal warfare.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Earthly rewards reinforced that faith, pulling knights, squires, and grooms east alongside their earl or bishop. Crusader vows legally froze interest on mortgaged debts back in England, while nobles and foot soldiers also hoped for rich <strong>plunder</strong>, ransom cash, and Outremer estates once Muslim cities fell. Meanwhile, coastal sailors and archers took steady royal wages and dreamed of chivalric glory.</p>",
           "level_4": "English crusaders went primarily for religious salvation and forgiveness of sins, alongside noble chivalry and family duty, papal freezes on debt interest, and regular silver wages or plunder for ordinary soldiers.",
           "isReversed": true,
           "concept_widget": {
@@ -6147,7 +6206,7 @@
           "trigger": "Faith in papal indulgences alongside feudal lordship, paused debt interest, and army wages.",
           "desc": "why they went • religious salvation • chivalry • wages • family loyalty",
           "connective": "Moved barons, retainers, and ordinary sailors to march east for salvation, silver pay, and glory.",
-          "prose_hash": "a40d54ca9c"
+          "prose_hash": "01cedb22db"
         },
         {
           "stage": 5,
@@ -6220,7 +6279,7 @@
             "desc": "why they went • religious salvation • chivalry • wages • family loyalty",
             "connective": "Moved barons, retainers, and ordinary sailors to march east for salvation, silver pay, and glory.",
             "question": "Why did English lords, knights, and ordinary sailors join the crusade?",
-            "prose_hash": "a40d54ca9c"
+            "prose_hash": "01cedb22db"
           },
           {
             "step": 5,
@@ -9992,11 +10051,11 @@
           "theme_heading": "Competing Aims: Richard, John & Philip II",
           "act_title": "Stage 1: Competing Aims: Richard, John & Philip II — What were the competing aims of Richard, John, and Philip II in Normandy?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Landing in Normandy in May 1194, Richard fought five relentless years to recover every border town seized during his captivity. At heart lay the <strong>competing aims</strong> of Richard and John and Philip II in Normandy. French King <strong>Philip II</strong> felt trapped inside Paris by Plantagenet provinces; his goal was breaking Angevin power and conquering the Seine Valley.",
-            "<span class=\"para-ref\">[1.2]</span> Richard’s aim was simple: yield not one inch of his father’s empire, hammering Philip at Fréteval (1194) and Gisors (1198). Yet John first tried diplomacy in 1199 facing Prince Arthur and empty coffers. Under the May 1200 Treaty of Le Goulet, John paid twenty thousand marks relief, before his rash marriage to Isabella of Angoulême gave Philip a legal excuse to invade."
+            "<span class=\"para-ref\">[1.1]</span> Landing in Normandy in May 1194, Richard fought five relentless years to recover lost border castles such as <strong>Gisors</strong> and the Vexin frontier. John had ceded those lands while plotting with France during Richard’s captivity. At heart lay the <strong>competing aims</strong> of Richard and John and Philip II in Normandy. French King <strong>Philip II</strong> felt trapped inside Paris by Plantagenet provinces; his goal was breaking Angevin power and conquering the Seine Valley.",
+            "<span class=\"para-ref\">[1.2]</span> Richard yielded not one inch, hammering Philip at Fréteval in 1194 and Gisors in 1198. John first tried diplomacy in the May 1200 Treaty of Le Goulet, paying twenty thousand marks relief. Yet John soon snatched <strong>Isabella of Angoulême</strong>, already betrothed to <strong>Hugh IX of Lusignan</strong>. Outraged, the <strong>Lusignan family</strong> appealed to overlord Philip II, handing France a legal excuse to summon John and invade Normandy."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Landing in Normandy in May 1194, Richard fought five relentless years to recover every border town seized during his captivity. At heart lay the <strong>competing aims</strong> of Richard and John and Philip II in Normandy. French King <strong>Philip II</strong> felt trapped inside Paris by Plantagenet provinces; his goal was breaking Angevin power and conquering the Seine Valley.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Richard’s aim was simple: yield not one inch of his father’s empire, hammering Philip at Fréteval (1194) and Gisors (1198). Yet John first tried diplomacy in 1199 facing Prince Arthur and empty coffers. Under the May 1200 Treaty of Le Goulet, John paid twenty thousand marks relief, before his rash marriage to Isabella of Angoulême gave Philip a legal excuse to invade.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Landing in Normandy in May 1194, Richard fought five relentless years to recover every border town seized during his captivity. At heart lay the <strong>competing aims</strong> of Richard and John and Philip II in Normandy. French King <strong>Philip II</strong> felt trapped inside Paris by Plantagenet provinces; his goal was breaking Angevin power and conquering the Seine Valley.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Richard’s aim was simple: yield not one inch of his father’s empire, hammering Philip at Fréteval (1194) and Gisors (1198). Yet John first tried diplomacy in 1199 facing Prince Arthur and empty coffers. Under the May 1200 Treaty of Le Goulet, John paid twenty thousand marks relief, before his rash marriage to Isabella of Angoulême gave Philip a legal excuse to invade.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Landing in Normandy in May 1194, Richard fought five relentless years to recover lost border castles such as <strong>Gisors</strong> and the Vexin frontier. John had ceded those lands while plotting with France during Richard’s captivity. At heart lay the <strong>competing aims</strong> of Richard and John and Philip II in Normandy. French King <strong>Philip II</strong> felt trapped inside Paris by Plantagenet provinces; his goal was breaking Angevin power and conquering the Seine Valley.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Richard yielded not one inch, hammering Philip at Fréteval in 1194 and Gisors in 1198. John first tried diplomacy in the May 1200 Treaty of Le Goulet, paying twenty thousand marks relief. Yet John soon snatched <strong>Isabella of Angoulême</strong>, already betrothed to <strong>Hugh IX of Lusignan</strong>. Outraged, the <strong>Lusignan family</strong> appealed to overlord Philip II, handing France a legal excuse to summon John and invade Normandy.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Landing in Normandy in May 1194, Richard fought five relentless years to recover lost border castles such as <strong>Gisors</strong> and the Vexin frontier. John had ceded those lands while plotting with France during Richard’s captivity. At heart lay the <strong>competing aims</strong> of Richard and John and Philip II in Normandy. French King <strong>Philip II</strong> felt trapped inside Paris by Plantagenet provinces; his goal was breaking Angevin power and conquering the Seine Valley.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Richard yielded not one inch, hammering Philip at Fréteval in 1194 and Gisors in 1198. John first tried diplomacy in the May 1200 Treaty of Le Goulet, paying twenty thousand marks relief. Yet John soon snatched <strong>Isabella of Angoulême</strong>, already betrothed to <strong>Hugh IX of Lusignan</strong>. Outraged, the <strong>Lusignan family</strong> appealed to overlord Philip II, handing France a legal excuse to summon John and invade Normandy.</p>",
           "level_4": "Philip II aimed to expel the Plantagenets and take Normandy’s rich ports and Seine trade; Richard aimed to hold every ancestral castle by relentless war; and John aimed initially to buy uneasy peace through the 1200 Treaty of Le Goulet.",
           "isReversed": false,
           "image": "/images/richard_and_john/ki_philip_ii_augustus.jpg",
@@ -10124,7 +10183,7 @@
           "trigger": "Capetian Drive to the Sea, challenging Plantagenet encirclement of Paris.",
           "desc": "competing aims • Richard and John and Philip II in Normandy • Le Goulet",
           "connective": "Made the narrow Seine valley between Paris and Rouen Europe’s hottest medieval battleground.",
-          "prose_hash": "dd7068c6a1"
+          "prose_hash": "208c240ce0"
         },
         {
           "stage": 2,
@@ -10206,7 +10265,7 @@
             "desc": "competing aims • Richard and John and Philip II in Normandy • Le Goulet",
             "connective": "Made the narrow Seine valley between Paris and Rouen Europe’s hottest medieval battleground.",
             "question": "What were the competing aims of Richard, John, and Philip II in Normandy?",
-            "prose_hash": "dd7068c6a1"
+            "prose_hash": "208c240ce0"
           },
           {
             "step": 2,
@@ -11145,6 +11204,64 @@
               }
             },
             "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on King Richard I failed to recapture Jerusalem during the Third Crusade (1191… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
+          },
+          {
+            "tariff": "12 marks",
+            "type": "12-mark",
+            "marks": 12,
+            "question": "Explain why Normandy was lost in 1204. [12 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (Nov 2020 Q2): You may use • the Lusignan family • castles of Normandy. Add a third factor such as John’s weak leadership, lack of money, or Philip II’s strength.",
+            "examiner_tip": "Explain HOW Hugh IX of Lusignan’s appeal handed Philip II a legal weapon to declare John’s French lands forfeit — do not just retell John’s marriage!",
+            "model": "<p>One reason why Normandy was lost in 1204 was King John’s quarrel with the powerful Lusignan family. In August 1200, John rashly married Isabella of Angoulême, who was already betrothed to Hugh IX of Lusignan, without paying fair compensation. As John’s vassals, the Lusignan family appealed directly to John’s feudal overlord, King Philip II of France. When John refused Philip’s court summons in 1202, Philip legally declared John’s French lands forfeit and launched a war backed by aggrieved nobles. Therefore, Normandy was lost in 1204 because the Lusignan dispute handed Philip the perfect legal weapon to invade.</p><p>A second reason why Normandy was lost was the capture of the key castles of Normandy by French armies. Philip used growing wealth and modern siege engines to knock out border strongholds guarding the Seine Valley. Most decisively, his army surrounded Richard’s fortress of Chateau Gaillard in September 1203, starving the garrison and breaching the inner keep through sapping and artillery by March 1204. Once that linchpin fell, Rouen surrendered without relief and defensive lines crumbled. Therefore, Normandy was lost in 1204 because losing the castles of Normandy left the whole duchy undefended.</p><p>A third reason why Normandy was lost was King John’s own failures of leadership and finance. Rumours surrounding the murder of Prince Arthur in 1203 disgusted loyalist barons, driving key lords to desert to Philip. Meanwhile, heavy inflation, Richard’s ransom debts, and baronial resentment over taxes drained John’s war chest, forcing him to sail back to England in December 1203 while his defenders ran short of relief. Therefore, Normandy was lost in 1204 because John’s political mistakes and empty treasury prevented him from rescuing the duchy.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Simple Points",
+                "score": "4 / 12 Marks",
+                "level": "Level 2 Bottom",
+                "text": "Normandy was lost in 1204 because King John angered the powerful Lusignan family by marrying Isabella of Angoulême, who was already promised to Hugh IX of Lusignan, so they asked the King of France for help. King Philip II also captured important castles of Normandy such as Chateau Gaillard after a long siege. Finally, John lacked enough money and loyal barons to save his lands.",
+                "verdict": "AO2 Level 1–2 (2 marks) • AO1 Level 1–2 (2 marks). Brief descriptive points lacking developed causal links."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed (2 Aspects)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 Top",
+                "text": "<p>One reason Normandy was lost in 1204 was King John’s foolish clash with the powerful Lusignan family in 1200. John married Isabella of Angoulême even though she was already betrothed to Hugh IX of Lusignan, then refused to compensate the family fairly. Angered by this insult, the Lusignans appealed to John’s feudal overlord, King Philip II of France. This gave Philip a strong legal excuse to summon John to Paris, declare his French lands forfeit when John refused to attend, and launch a justified invasion across Normandy backed by angry local lords.</p><p>A second reason was the capture of the great castles of Normandy. Philip II seized key border fortresses along the Seine Valley and besieged Richard’s mighty Chateau Gaillard from September 1203 to March 1204 using mining tunnels, starving blockade lines, and heavy stone-throwing engines. Once Chateau Gaillard fell after six months, the road straight to Rouen lay open and Norman defences collapsed completely without timely rescue from England or royal armies waiting across the Channel.</p>",
+                "verdict": "AO2 Level 3 (4 marks) • AO1 Level 3 (4 marks). Strong explanation across two factors; capped at 8/12 without a third distinct aspect and wrap-up links."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>One reason why Normandy was lost in 1204 was King John’s quarrel with the powerful Lusignan family. In August 1200, John rashly married Isabella of Angoulême, who was already betrothed to Hugh IX of Lusignan, without paying fair compensation. As John’s vassals, the Lusignan family appealed directly to John’s feudal overlord, King Philip II of France. When John refused Philip’s court summons in 1202, Philip legally declared John’s French lands forfeit and launched a war backed by aggrieved nobles. Therefore, Normandy was lost in 1204 because the Lusignan dispute handed Philip the perfect legal weapon to invade.</p><p>A second reason why Normandy was lost was the capture of the key castles of Normandy by French armies. Philip used growing wealth and modern siege engines to knock out border strongholds guarding the Seine Valley. Most decisively, his army surrounded Richard’s fortress of Chateau Gaillard in September 1203, starving the garrison and breaching the inner keep through sapping and artillery by March 1204. Once that linchpin fell, Rouen surrendered without relief and defensive lines crumbled. Therefore, Normandy was lost in 1204 because losing the castles of Normandy left the whole duchy undefended.</p><p>A third reason why Normandy was lost was King John’s own failures of leadership and finance. Rumours surrounding the murder of Prince Arthur in 1203 disgusted loyalist barons, driving key lords to desert to Philip. Meanwhile, heavy inflation, Richard’s ransom debts, and baronial resentment over taxes drained John’s war chest, forcing him to sail back to England in December 1203 while his defenders ran short of relief. Therefore, Normandy was lost in 1204 because John’s political mistakes and empty treasury prevented him from rescuing the duchy.</p>",
+                "verdict": "AO2 Level 4 (6 marks) • AO1 Level 4 (6 marks). Three distinct PEEL paragraphs with rich SFD and clear wrap-up question-word Links."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 PEEL Paragraphs (Point -> Evidence -> Explain -> Link Back)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One reason why Normandy was lost in 1204 was King John’s clash with the Lusignan family...",
+                "A second reason was Philip II’s capture of the castles of Normandy...",
+                "A third reason was John’s own weak leadership and shortage of money..."
+              ],
+              "connectives_label": "Causal Links",
+              "connectives_bank": [
+                "One reason why",
+                "This meant that",
+                "Therefore",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Hugh IX of Lusignan",
+                "Isabella of Angoulême",
+                "Philip II feudal summons",
+                "Chateau Gaillard (1203–04)",
+                "Rouen",
+                "Prince Arthur murder rumours"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -11540,11 +11657,11 @@
           "theme_heading": "The Papal Interdict Falls on England",
           "act_title": "Stage 2: The Papal Interdict Falls on England — How did the 1208 Interdict affect everyday life across England?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Determined to break royal defiance, <strong>Pope Innocent III</strong> laid an <strong>Interdict</strong> on England and Wales in March 1208. Across thousands of parishes, church bells stopped ringing and altar candles stayed unlit. Regular Sunday Mass, public weddings, and church-door funerals abruptly halted for more than five years.",
-            "<span class=\"para-ref\">[2.2]</span> To pious medieval villagers, the implications for everyday life felt terrifying. Only emergency infant baptisms and dying confessions remained allowed, while corpses had to be laid silently in unconsecrated ditches or hedgerows. Many families genuinely feared loved ones’ souls risked eternal torment unless their stubborn king submitted to Rome."
+            "<span class=\"para-ref\">[2.1]</span> Determined to break royal defiance, <strong>Pope Innocent III</strong> laid an <strong>Interdict</strong> on England and Wales in March 1208. Across thousands of parishes, church bells fell silent and altar candles stayed unlit. Regular Sunday Mass, public weddings, church-door funerals, and joyful <strong>Holy Days</strong> such as Christmas and Easter celebrations abruptly halted for more than five years.",
+            "<span class=\"para-ref\">[2.2]</span> To pious medieval villagers, the implications for everyday life felt terrifying. Only emergency infant baptisms and dying confessions remained allowed, while corpses had to be buried silently in unconsecrated ditches or hedgerows. Missing prayers, saints’ festivals, and proper burials left families genuinely fearing loved ones’ souls risked eternal torment unless their stubborn king submitted to Rome."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined to break royal defiance, <strong>Pope Innocent III</strong> laid an <strong>Interdict</strong> on England and Wales in March 1208. Across thousands of parishes, church bells stopped ringing and altar candles stayed unlit. Regular Sunday Mass, public weddings, and church-door funerals abruptly halted for more than five years.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To pious medieval villagers, the implications for everyday life felt terrifying. Only emergency infant baptisms and dying confessions remained allowed, while corpses had to be laid silently in unconsecrated ditches or hedgerows. Many families genuinely feared loved ones’ souls risked eternal torment unless their stubborn king submitted to Rome.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined to break royal defiance, <strong>Pope Innocent III</strong> laid an <strong>Interdict</strong> on England and Wales in March 1208. Across thousands of parishes, church bells stopped ringing and altar candles stayed unlit. Regular Sunday Mass, public weddings, and church-door funerals abruptly halted for more than five years.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To pious medieval villagers, the implications for everyday life felt terrifying. Only emergency infant baptisms and dying confessions remained allowed, while corpses had to be laid silently in unconsecrated ditches or hedgerows. Many families genuinely feared loved ones’ souls risked eternal torment unless their stubborn king submitted to Rome.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined to break royal defiance, <strong>Pope Innocent III</strong> laid an <strong>Interdict</strong> on England and Wales in March 1208. Across thousands of parishes, church bells fell silent and altar candles stayed unlit. Regular Sunday Mass, public weddings, church-door funerals, and joyful <strong>Holy Days</strong> such as Christmas and Easter celebrations abruptly halted for more than five years.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To pious medieval villagers, the implications for everyday life felt terrifying. Only emergency infant baptisms and dying confessions remained allowed, while corpses had to be buried silently in unconsecrated ditches or hedgerows. Missing prayers, saints’ festivals, and proper burials left families genuinely fearing loved ones’ souls risked eternal torment unless their stubborn king submitted to Rome.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Determined to break royal defiance, <strong>Pope Innocent III</strong> laid an <strong>Interdict</strong> on England and Wales in March 1208. Across thousands of parishes, church bells fell silent and altar candles stayed unlit. Regular Sunday Mass, public weddings, church-door funerals, and joyful <strong>Holy Days</strong> such as Christmas and Easter celebrations abruptly halted for more than five years.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To pious medieval villagers, the implications for everyday life felt terrifying. Only emergency infant baptisms and dying confessions remained allowed, while corpses had to be buried silently in unconsecrated ditches or hedgerows. Missing prayers, saints’ festivals, and proper burials left families genuinely fearing loved ones’ souls risked eternal torment unless their stubborn king submitted to Rome.</p>",
           "level_4": "During the Interdict, parish church bells fell silent, regular Mass and public weddings stopped, and the dead could not be buried in consecrated churchyards—leaving ordinary families terrified for their souls.",
           "isReversed": true,
           "image": "/images/richard_and_john/l09_b2_medieval_church_bell_tower.jpg",
@@ -11641,7 +11758,7 @@
           "trigger": "John’s refusal to admit Stephen Langton after repeated papal warnings.",
           "desc": "Interdict • implications for everyday life • closed churches",
           "connective": "Silenced church bells across the realm to turn anxious English Christians against their king.",
-          "prose_hash": "862c87bd4a"
+          "prose_hash": "f4776ceffc"
         },
         {
           "stage": 3,
@@ -11720,7 +11837,7 @@
             "desc": "Interdict • implications for everyday life • closed churches",
             "connective": "Silenced church bells across the realm to turn anxious English Christians against their king.",
             "question": "How did the 1208 Interdict affect everyday life across England?",
-            "prose_hash": "862c87bd4a"
+            "prose_hash": "f4776ceffc"
           },
           {
             "step": 3,
@@ -12475,6 +12592,64 @@
                 "verdict": "Level 4 (12/12) — Three analytical PEEL paragraphs combining precise Option B2 evidence with unmistakable PEEL bookend links."
               }
             }
+          },
+          {
+            "tariff": "12 marks",
+            "type": "12-mark",
+            "marks": 12,
+            "question": "Explain why the Interdict of 1208–13 affected everyday life in England. [12 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (Sample Q2): You may use • burials • Holy Days. Add a third factor such as weddings/Mass/baptisms or fear of Hell & political strain.",
+            "examiner_tip": "Connect each religious ban to how ordinary medieval villagers actually felt emotionally and socially — not just listing church rules.",
+            "model": "<p>One reason why the Interdict of 1208–13 affected everyday life was the halt to proper Christian burials. Across England and Wales, Pope Innocent III barred clergy from burying the dead in consecrated churchyards or ringing church bells. Grieving families had to lay relatives silently in unconsecrated ditches, fields, or hedgerows without prayers for their souls. Because devout medieval villagers believed proper burial aided entry to Heaven, many feared their loved ones risked eternal torment. Therefore, the Interdict deeply affected everyday life by turning bereavement into lasting spiritual terror.</p><p>A second reason why the Interdict affected everyday life was the suspension of Holy Days and parish festivals. Ordinary peasants laboured six days a week on manorial land and looked forward to Christmas, Easter, and local saints’ days as vital breaks for rest, worship, fairs, and community celebration. Under the Interdict, altars stood bare and candles remained unlit, cancelling familiar feasts and processions across five long years. Therefore, the Interdict affected everyday life by stripping away the joy, rhythm, and unity of the medieval calendar.</p><p>A third reason why the Interdict affected everyday life was the loss of regular sacraments alongside growing fear of royal punishment. Sunday Mass and public church weddings ceased, leaving only emergency infant baptisms and hasty confessions for the dying. Meanwhile, King John seized church lands and taxed clergy harshly, dragging local communities into a bitter feud between Crown and Rome until John surrendered in 1213. Therefore, the Interdict affected everyday life by unsettling salvation itself while squeezing ordinary English parishes between king and Pope.</p>",
+            "model_tiers": {
+              "tier_4m": {
+                "title": "4/12 Simple Points",
+                "score": "4 / 12 Marks",
+                "level": "Level 2 Bottom",
+                "text": "The Interdict of 1208 affected everyday life because priests stopped proper Christian burials in churchyards, leaving grieving families terrified that dead relatives might not reach Heaven. Joyful Holy Days like Christmas, Easter, and saints’ feast days were cancelled so villages lost their main breaks and celebrations. Regular Sunday Mass and public weddings also stopped across England and Wales for more than five long years.",
+                "verdict": "AO2 Level 1–2 (2 marks) • AO1 Level 1–2 (2 marks). Brief descriptive points lacking developed causal links."
+              },
+              "tier_8m": {
+                "title": "8/12 Developed (2 Aspects)",
+                "score": "8 / 12 Marks",
+                "level": "Level 3 Top",
+                "text": "<p>One reason the Interdict affected everyday life was the ban on Christian burials in consecrated ground across England and Wales. Church bells fell completely silent, altar candles remained unlit, and corpses could not be laid beside family ancestors inside parish churchyards. Instead, grieving relatives had to bury loved ones quietly inside unconsecrated ditches, roadsides, or hedgerows without prayers for their souls. In a devout society deeply frightened of Hell and judgement after death, this left ordinary families terrified that their dead faced eternal torment unless King John surrendered to Rome.</p><p>A second reason was the sudden cancellation of religious Holy Days throughout the medieval year. Ordinary peasants laboured hard across manorial fields six days a week and depended on Christmas, Easter, and saints’ feast days for rest, feasting, markets, and shared parish pride. Losing these familiar celebrations broke the rhythm of village life and drained comfort and joy from harsh rural routines for more than five years, leaving whole communities anxious, frightened, and deeply unsettled.</p>",
+                "verdict": "AO2 Level 3 (4 marks) • AO1 Level 3 (4 marks). Strong explanation across two factors; capped at 8/12 without a third distinct aspect and wrap-up links."
+              },
+              "tier_12m": {
+                "title": "12/12 Grade 9 Exam ★",
+                "score": "12 / 12 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>One reason why the Interdict of 1208–13 affected everyday life was the halt to proper Christian burials. Across England and Wales, Pope Innocent III barred clergy from burying the dead in consecrated churchyards or ringing church bells. Grieving families had to lay relatives silently in unconsecrated ditches, fields, or hedgerows without prayers for their souls. Because devout medieval villagers believed proper burial aided entry to Heaven, many feared their loved ones risked eternal torment. Therefore, the Interdict deeply affected everyday life by turning bereavement into lasting spiritual terror.</p><p>A second reason why the Interdict affected everyday life was the suspension of Holy Days and parish festivals. Ordinary peasants laboured six days a week on manorial land and looked forward to Christmas, Easter, and local saints’ days as vital breaks for rest, worship, fairs, and community celebration. Under the Interdict, altars stood bare and candles remained unlit, cancelling familiar feasts and processions across five long years. Therefore, the Interdict affected everyday life by stripping away the joy, rhythm, and unity of the medieval calendar.</p><p>A third reason why the Interdict affected everyday life was the loss of regular sacraments alongside growing fear of royal punishment. Sunday Mass and public church weddings ceased, leaving only emergency infant baptisms and hasty confessions for the dying. Meanwhile, King John seized church lands and taxed clergy harshly, dragging local communities into a bitter feud between Crown and Rome until John surrendered in 1213. Therefore, the Interdict affected everyday life by unsettling salvation itself while squeezing ordinary English parishes between king and Pope.</p>",
+                "verdict": "AO2 Level 4 (6 marks) • AO1 Level 4 (6 marks). Three distinct PEEL paragraphs with rich SFD and clear wrap-up question-word Links."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 PEEL Paragraphs (Point -> Evidence -> Explain -> Link Back)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One reason why the Interdict affected everyday life was the ban on proper Christian burials...",
+                "A second reason was the suspension of Holy Days and village festivals...",
+                "A third reason was the loss of daily sacraments and conflict with King John..."
+              ],
+              "connectives_label": "Causal Links",
+              "connectives_bank": [
+                "One reason why",
+                "This meant that",
+                "Therefore",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Pope Innocent III",
+                "March 1208 – July 1213",
+                "Unconsecrated ditches",
+                "Holy Days",
+                "Sunday Mass & weddings",
+                "Eternal torment"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -15584,11 +15759,11 @@
           "theme_heading": "Hastily Crowning Young Henry III at Gloucester",
           "act_title": "Stage 3: Hastily Crowning Young Henry III at Gloucester — How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Delay meant certain defeat while French troops held London and Westminster Abbey’s ancient regalia. Barely nine days after burying John at Worcester, loyalist barons rushed to safe western <strong>Gloucester Abbey</strong>.",
-            "<span class=\"para-ref\">[3.2]</span> On 28 October 1216, bishops placed Queen Isabella’s plain golden circlet upon terrified nine-year-old <strong>Henry III</strong>. Papal Legate Guala presided personally beside the altar as Henry renewed England’s papal homage, binding Catholic Europe behind the boy-king against Prince Louis."
+            "<span class=\"para-ref\">[3.1]</span> Delay meant certain defeat while French Prince Louis and rebel barons held London, Westminster Abbey, and England’s ancient royal regalia. With many northern and eastern lords still backing Louis, crowning a helpless nine-year-old boy seemed dangerously fragile beside an experienced adult prince. Barely nine days after burying John at Worcester, loyalist barons rushed west to safe <strong>Gloucester Abbey</strong>.",
+            "<span class=\"para-ref\">[3.2]</span> On 28 October 1216, bishops placed Queen Isabella’s plain golden circlet upon terrified young <strong>Henry III</strong>. Papal Legate Guala presided beside the altar as Henry renewed England’s papal homage, binding Catholic Europe behind the boy-king. Appointing veteran knight <strong>William Marshal</strong> as regent then gave uncertain barons a trusted English leader, draining support from Louis."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Delay meant certain defeat while French troops held London and Westminster Abbey’s ancient regalia. Barely nine days after burying John at Worcester, loyalist barons rushed to safe western <strong>Gloucester Abbey</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 28 October 1216, bishops placed Queen Isabella’s plain golden circlet upon terrified nine-year-old <strong>Henry III</strong>. Papal Legate Guala presided personally beside the altar as Henry renewed England’s papal homage, binding Catholic Europe behind the boy-king against Prince Louis.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Delay meant certain defeat while French troops held London and Westminster Abbey’s ancient regalia. Barely nine days after burying John at Worcester, loyalist barons rushed to safe western <strong>Gloucester Abbey</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 28 October 1216, bishops placed Queen Isabella’s plain golden circlet upon terrified nine-year-old <strong>Henry III</strong>. Papal Legate Guala presided personally beside the altar as Henry renewed England’s papal homage, binding Catholic Europe behind the boy-king against Prince Louis.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Delay meant certain defeat while French Prince Louis and rebel barons held London, Westminster Abbey, and England’s ancient royal regalia. With many northern and eastern lords still backing Louis, crowning a helpless nine-year-old boy seemed dangerously fragile beside an experienced adult prince. Barely nine days after burying John at Worcester, loyalist barons rushed west to safe <strong>Gloucester Abbey</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 28 October 1216, bishops placed Queen Isabella’s plain golden circlet upon terrified young <strong>Henry III</strong>. Papal Legate Guala presided beside the altar as Henry renewed England’s papal homage, binding Catholic Europe behind the boy-king. Appointing veteran knight <strong>William Marshal</strong> as regent then gave uncertain barons a trusted English leader, draining support from Louis.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Delay meant certain defeat while French Prince Louis and rebel barons held London, Westminster Abbey, and England’s ancient royal regalia. With many northern and eastern lords still backing Louis, crowning a helpless nine-year-old boy seemed dangerously fragile beside an experienced adult prince. Barely nine days after burying John at Worcester, loyalist barons rushed west to safe <strong>Gloucester Abbey</strong>.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 28 October 1216, bishops placed Queen Isabella’s plain golden circlet upon terrified young <strong>Henry III</strong>. Papal Legate Guala presided beside the altar as Henry renewed England’s papal homage, binding Catholic Europe behind the boy-king. Appointing veteran knight <strong>William Marshal</strong> as regent then gave uncertain barons a trusted English leader, draining support from Louis.</p>",
           "level_4": "With rebel London holding Westminster Abbey and crown jewels lost, royalists rushed nine-year-old Henry to Gloucester Cathedral on 28 October 1216, crowned him with his mother’s gold circlet before Papal Legate Guala, and tied his throne straight to Rome.",
           "isReversed": false,
           "image": "/images/richard_and_john/l12_b3_henry_iii_coronation_1216_ms.jpg",
@@ -15682,7 +15857,7 @@
           "trigger": "Need to crown a lawful English king immediately before Prince Louis claimed the throne.",
           "desc": "succession • Gloucester Abbey • Henry III • Papal Legate Guala",
           "connective": "Established a consecrated Christian boy-king whose rights Rome and English law stood sworn to defend.",
-          "prose_hash": "5abefc1dff"
+          "prose_hash": "56d1fca55b"
         },
         {
           "stage": 4,
@@ -15758,7 +15933,7 @@
             "desc": "succession • Gloucester Abbey • Henry III • Papal Legate Guala",
             "connective": "Established a consecrated Christian boy-king whose rights Rome and English law stood sworn to defend.",
             "question": "How did loyalists quickly secure young Henry III’s coronation at Gloucester Abbey?",
-            "prose_hash": "5abefc1dff"
+            "prose_hash": "56d1fca55b"
           },
           {
             "step": 4,
@@ -16631,6 +16806,65 @@
               }
             },
             "examiner_tip": "Paper 2B 12-Mark Causation: Write three focused causal paragraphs on English barons rebelled against King John in 1215 (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
+          },
+          {
+            "tariff": "16 marks",
+            "type": "16-mark",
+            "marks": 16,
+            "question": "‘A child’s young age was the main problem facing the succession after King John’s death in 1216.’ How far do you agree? Explain your answer. [16 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2020 Q3/4): \"Henry III’s young age was the main problem facing the succession after King John’s death in 1216.\" You may use • William Marshal • Prince Louis. Balance Henry’s minority (age 9) against Louis’s military occupation of London & rebel barons.",
+            "examiner_tip": "Establish your clear criteria in line 1 (e.g. military threat vs long-term minority weakness) and keep all 3 PEEL paragraphs cleanly separated before your conclusion.",
+            "model": "<p>Henry III’s age was undoubtedly a severe weakness in October 1216, yet it was not the single greatest problem facing the succession. Judging by immediate danger to the Plantagenet throne, the presence of an adult French rival occupying London posed a sharper crisis than having a nine-year-old heir, because loyalist leaders swiftly solved the weakness of minority rule.</p><p>First, Henry III’s young age clearly created serious dangers for royal authority. Medieval kingship demanded a warrior monarch able to lead knights, judge disputes, and reward barons firmly. Aged only nine, Henry could do none of these tasks, and loyalists had to improvise a rushed coronation at Gloucester Abbey using his mother’s golden circlet on 28 October 1216. Without a strong adult hand, barons might easily drift away seeking protection elsewhere. Therefore, Henry’s youth remained a major problem for securing long-term stability in 1216.</p><p>Second, the military threat from Prince Louis of France was arguably far more urgent. Invited by rebel barons to depose John, Louis already controlled London, Westminster Abbey, the Cinque Ports, and southern castles across England. Supported by skilled French knights and rebel lords, Louis offered an experienced adult alternative ready to seize the entire kingdom immediately. Therefore, Louis’s invasion threatened to end the Angevin line before Henry III could even grow up.</p><p>Third, the deep divisions among English barons after Magna Carta made restoring order exceptionally hard. Yet loyalist leaders such as William Marshal and Papal Legate Guala turned the tide decisively. By renewing England’s papal homage, reissuing a shortened Magna Carta in November 1216, and defeating French forces at Lincoln and Sandwich in 1217, Marshal united English barons around the boy-king and removed Louis’s support. Therefore, smart regency leadership neutralised the crisis of minority rule faster than force alone could defeat rebellion.</p><p>Overall, while Henry’s age posed a genuine weakness in 1216, Prince Louis’s occupation of London and rebel baronial backing represented the main immediate threat. Once William Marshal and Guala supplied trusted leadership and restored Magna Carta, Henry’s youth ceased to be fatal and English unity returned.</p>",
+            "model_tiers": {
+              "tier_5m": {
+                "title": "5/16 Simple / One-Sided",
+                "score": "5 / 16 Marks",
+                "level": "Level 1–2",
+                "text": "Henry III was only nine years old when King John died in October 1216, so he could not lead armies, hold courts, or rule England himself. That was a serious problem because medieval barons wanted a strong adult king to protect them. However, Prince Louis of France had already captured London and had powerful rebel English barons fighting beside his French knights.",
+                "verdict": "AO2 Level 1–2 (3 marks) • AO1 Level 1–2 (2 marks). Generalised assertion on one side with limited detail."
+              },
+              "tier_10m": {
+                "title": "10/16 Balanced (L3)",
+                "score": "10 / 16 Marks",
+                "level": "Level 3",
+                "text": "<p>Henry III’s young age was certainly a serious problem after King John died in October 1216. Being just nine years old, Henry could not command knights in battle, dispense royal justice personally, or control ambitious barons who had already fought his father. Royalists had to rush his coronation at Gloucester Abbey with his mother’s plain golden circlet on 28 October 1216 because rebel forces controlled Westminster Abbey and the crown jewels, risking more barons deserting a helpless child for an adult rival who promised strong leadership and peace.</p><p>However, the presence of Prince Louis of France was arguably an even greater immediate danger to the dynasty. Invited across the Channel in 1216, rebel barons helped French troops capture London, Winchester, the royal treasury, and vital southern ports across eastern England. If Louis had kept English rebels united behind his claim, the Plantagenet dynasty could have fallen completely regardless of Henry’s youth. Thankfully, experienced regent William Marshal renewed papal homage, reissued a shortened Magna Carta, and rallied loyalist knights, showing trusted adult leadership could partly overcome the danger of Henry’s young age in 1216.</p>",
+                "verdict": "AO2 Level 3 (6 marks) • AO1 Level 3 (4 marks). Sound factual detail across both sides; needs 3 separate PEEL aspects and sustained criteria."
+              },
+              "tier_16m": {
+                "title": "16/16 Grade 9 Exam ★",
+                "score": "16 / 16 Marks",
+                "level": "Level 4 Top (Pearson Exam Standard)",
+                "text": "<p>Henry III’s age was undoubtedly a severe weakness in October 1216, yet it was not the single greatest problem facing the succession. Judging by immediate danger to the Plantagenet throne, the presence of an adult French rival occupying London posed a sharper crisis than having a nine-year-old heir, because loyalist leaders swiftly solved the weakness of minority rule.</p><p>First, Henry III’s young age clearly created serious dangers for royal authority. Medieval kingship demanded a warrior monarch able to lead knights, judge disputes, and reward barons firmly. Aged only nine, Henry could do none of these tasks, and loyalists had to improvise a rushed coronation at Gloucester Abbey using his mother’s golden circlet on 28 October 1216. Without a strong adult hand, barons might easily drift away seeking protection elsewhere. Therefore, Henry’s youth remained a major problem for securing long-term stability in 1216.</p><p>Second, the military threat from Prince Louis of France was arguably far more urgent. Invited by rebel barons to depose John, Louis already controlled London, Westminster Abbey, the Cinque Ports, and southern castles across England. Supported by skilled French knights and rebel lords, Louis offered an experienced adult alternative ready to seize the entire kingdom immediately. Therefore, Louis’s invasion threatened to end the Angevin line before Henry III could even grow up.</p><p>Third, the deep divisions among English barons after Magna Carta made restoring order exceptionally hard. Yet loyalist leaders such as William Marshal and Papal Legate Guala turned the tide decisively. By renewing England’s papal homage, reissuing a shortened Magna Carta in November 1216, and defeating French forces at Lincoln and Sandwich in 1217, Marshal united English barons around the boy-king and removed Louis’s support. Therefore, smart regency leadership neutralised the crisis of minority rule faster than force alone could defeat rebellion.</p><p>Overall, while Henry’s age posed a genuine weakness in 1216, Prince Louis’s occupation of London and rebel baronial backing represented the main immediate threat. Once William Marshal and Guala supplied trusted leadership and restored Magna Carta, Henry’s youth ceased to be fatal and English unity returned.</p>",
+                "verdict": "AO2 Level 4 (10 marks) • AO1 Level 4 (6 marks). Clear thesis, three separate PEEL paragraphs, sustained criteria, and balanced final verdict."
+              }
+            },
+            "scaffolding": {
+              "acronym": "Thesis -> 3 Separate PEELs -> Weighed Conclusion (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Overall, while Henry III’s young age created real risks, the main problem in 1216 was...",
+                "First, Henry’s youth weakened kingship because...",
+                "Second, Prince Louis posed an even sharper threat because...",
+                "Third, baronial divisions persisted until William Marshal..."
+              ],
+              "connectives_label": "Evaluation Links",
+              "connectives_bank": [
+                "On the other hand",
+                "More significantly",
+                "Consequently",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Henry III aged nine",
+                "Gloucester Abbey (28 Oct 1216)",
+                "Prince Louis of France",
+                "London & Westminster Abbey",
+                "William Marshal",
+                "Papal Legate Guala"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },

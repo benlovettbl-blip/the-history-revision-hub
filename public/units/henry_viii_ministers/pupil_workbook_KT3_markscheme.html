@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Teacher Mark Scheme & WAGOLLs — Henry VIII & his Ministers KT3 Pupil Workbook</title>
   <style>
-    @import url('/fonts/app-fonts.css');
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
     * { box-sizing: border-box; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; }
     body { margin: 0 auto; padding: 24px; background: #f8fafc; color: #0f172a; max-width: 940px; }
     .banner { background: linear-gradient(135deg, #065f46 0%, #047857 100%); color: #ffffff; padding: 22px 26px; border-radius: 10px; margin-bottom: 20px; }
@@ -130,7 +130,7 @@
       </div>
       <div class="q-title">Defender of the Faith, the Break with Rome, Oaths &amp; Treason Laws, 1521–34</div>
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Question (Page 2):</strong> Why did Pope Leo X’s ‘Defender of the Faith’ break permanently with Rome by 1534, and how did Cromwell enforce obedience?
+        <strong>Enquiry Question (Page 2):</strong> Why did Henry break with Rome by 1534, and how did Cromwell enforce obedience?
       </div>
 
       
@@ -347,7 +347,7 @@
 
       <div class="wagoll-para" style="border-left-color: #047857;">
         <div class="wagoll-para-tag" style="color: #047857;">Paragraph 3 — Further Criteria</div>
-        <p>By contrast, core sacramental beliefs and Sunday liturgy remained stubbornly Catholic because ‘Defender of the Faith’ Henry detested Lutheran heresy. In 1537 the Bishops’ Book restored all seven sacraments, and in June 1539 Henry personally backed the fierce Act of Six Articles (‘the whip with six strings’). Denying transubstantiation carried mandatory burning, clerical celibacy forced even Archbishop Cranmer to send his secret German wife Margarete abroad, and auricular confession, private Masses, and the Latin Mass continued across all nine thousand parishes. As a result, core Catholic beliefs remained firmly preserved under Henry VIII, proving the English Church had not been completely transformed.</p>
+        <p>By contrast, core sacramental beliefs and Sunday liturgy remained stubbornly Catholic because ‘Defender of the Faith’ Henry detested Lutheran heresy. In 1537 the Bishops’ Book restored all seven sacraments, and in June 1539 Henry personally backed the fierce Act of Six Articles, nicknamed ‘the whip with six strings’. Denying transubstantiation carried mandatory burning, clerical celibacy forced even Archbishop Cranmer to send his secret German wife Margarete abroad, and auricular confession, private Masses, and the Latin Mass continued across all nine thousand parishes. As a result, core Catholic beliefs remained firmly preserved under Henry VIII, proving the English Church had not been completely transformed.</p>
       </div>
 
       <div class="wagoll-para" style="border-left-color: #047857;">
@@ -364,7 +364,7 @@
       </div>
       <div class="q-title">The Dissolution of the Monasteries — Role, Commissions, Beneficiaries &amp; Losers, 1535–40</div>
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Question (Page 6):</strong> Why did Henry and Cromwell dissolve over 800 monasteries in five years, and who gained or lost when the abbeys fell?
+        <strong>Enquiry Question (Page 6):</strong> Why did Henry dissolve over 800 monasteries, and who gained or lost most?
       </div>
 
       
@@ -549,7 +549,7 @@
       </div>
       <div class="q-title">The Pilgrimage of Grace, 1536–37 — Lincolnshire, Yorkshire, Robert Aske &amp; Norfolk</div>
       <div style="font-size: 0.88rem; color: #334155; margin-bottom: 10px;">
-        <strong>Enquiry Question (Page 10):</strong> Why did 40,000 northerners rise in autumn 1536, how close did they come to victory, and how did Henry and Norfolk crush them?
+        <strong>Enquiry Question (Page 10):</strong> Why did 40,000 northerners rise in 1536, and how did Henry crush them?
       </div>
 
       
@@ -868,9 +868,10 @@
       for (var i = 0; i < wraps.length; i++) {
         var wrap = wraps[i];
         var chosen = 0.72;
+        var maxH = Number(wrap.getAttribute('data-p1-max-h')) || 995;
         for (var s = 1.12; s >= 0.72; s -= 0.015) {
           wrap.style.setProperty('--p1-s', s.toFixed(3));
-          if (wrap.getBoundingClientRect().height <= 995) {
+          if (wrap.getBoundingClientRect().height <= maxH) {
             chosen = s;
             break;
           }

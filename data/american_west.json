@@ -2763,6 +2763,65 @@
               ]
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-narrative",
+            "marks": 8,
+            "question": "Write a narrative account analysing the key events of the Donner Party expedition in 1846–47. You may use: • a shortcut • snow blizzards. [8 marks]",
+            "prompt": "Link departure errors in spring 1846 -> Hastings Cutoff shortcut delay -> Sierra Nevada snow blizzards and survival crisis.",
+            "examiner_tip": "Explain WHY each mistake worsened the next: leaving late compressed their schedule, so the untested shortcut trapped them behind early snowstorms.",
+            "model": "<p>The Donner Party expedition began badly in spring 1846 because poor preparation and a late departure from Independence, Missouri left little margin before winter. Travelling with heavy wagons, elderly relatives, and young children, brothers George and Jacob Donner fell steadily behind schedule along the Oregon Trail across the Plains. Their slow pace left them vulnerable to any unexpected delay on the mountain crossing ahead.</p><p>By the time they reached Fort Bridger, the lateness forced a fatal gamble. They left the proven trail to take Lansford Hastings’ untested shortcut, the Hastings Cutoff, south of the Great Salt Lake. Because Hastings had never driven wagons across that route, the party wasted a vital month hacking through mountain brush, crossing dry salt flats, and losing oxen and wagons. That lost month turned a tough autumn crossing into a desperate race against early winter.</p><p>As a result, fierce snow blizzards arrived just as the exhausted migrants climbed the Sierra Nevada mountains in late 1846, blocking the pass with deep snowdrifts. Trapped for months at Donner Pass with almost no food left, nearly half of the eighty-one pioneers froze or starved, while desperate survivors turned to eating the dead before rescue parties reached them in 1847. News of the disaster warned later migrants to leave earlier and keep strictly to proven trails.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Sequence",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Donner Party set out late for California in spring 1846 with heavy wagons and little experience of overland travel. At Fort Bridger they left the Oregon Trail to take a shortcut called the Hastings Cutoff across mountains and salt desert. That detour cost them weeks, so heavy snow blizzards trapped the group in the Sierra Nevada mountains, where nearly half froze or starved to death.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic chronological start and end with limited specific knowledge."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive Narrative",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "George and Jacob Donner set off late from Independence, Missouri in spring 1846 with heavy wagons, elderly relatives, and young children, quickly falling behind other migrant trains. Reaching Fort Bridger behind schedule, they left the proven Oregon Trail to follow Lansford Hastings’ untested shortcut south of the Great Salt Lake. Clearing thick mountain brush, crossing dry salt flats, and abandoning broken wagons cost them a full month. Consequently, early snow blizzards struck as the exhausted group climbed the Sierra Nevada mountains in late autumn 1846. Deep snowdrifts trapped eighty-one pioneers at Donner Pass with shrinking rations. Nearly half died of cold and starvation, and desperate survivors ate the dead before rescue parties reached them in spring 1847.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Accurate chronological steps needing tighter causal links between events."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The Donner Party expedition began badly in spring 1846 because poor preparation and a late departure from Independence, Missouri left little margin before winter. Travelling with heavy wagons, elderly relatives, and young children, brothers George and Jacob Donner fell steadily behind schedule along the Oregon Trail across the Plains. Their slow pace left them vulnerable to any unexpected delay on the mountain crossing ahead.</p><p>By the time they reached Fort Bridger, the lateness forced a fatal gamble. They left the proven trail to take Lansford Hastings’ untested shortcut, the Hastings Cutoff, south of the Great Salt Lake. Because Hastings had never driven wagons across that route, the party wasted a vital month hacking through mountain brush, crossing dry salt flats, and losing oxen and wagons. That lost month turned a tough autumn crossing into a desperate race against early winter.</p><p>As a result, fierce snow blizzards arrived just as the exhausted migrants climbed the Sierra Nevada mountains in late 1846, blocking the pass with deep snowdrifts. Trapped for months at Donner Pass with almost no food left, nearly half of the eighty-one pioneers froze or starved, while desperate survivors turned to eating the dead before rescue parties reached them in 1847. News of the disaster warned later migrants to leave earlier and keep strictly to proven trails.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Three linked chronological phases covering both stimulus points plus own knowledge."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "The Donner Party ran into danger from the start in 1846 because...",
+                "Behind schedule at Fort Bridger, they gambled on the Hastings Cutoff, which led to...",
+                "Consequently, when snow blizzards struck the Sierra Nevada..."
+              ],
+              "connectives_label": "Causal Narrative Links",
+              "connectives_bank": [
+                "This led directly to",
+                "As a result",
+                "Consequently",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "Independence, Missouri (1846)",
+                "Fort Bridger",
+                "Hastings Cutoff",
+                "Great Salt Lake",
+                "Sierra Nevada",
+                "Donner Pass",
+                "Snow blizzards"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -3145,11 +3204,11 @@
           "theme_heading": "Boomtown Growth, Claim Jumping & Camp Violence",
           "act_title": "Stage 1: Boomtown Growth, Claim Jumping & Camp Violence — What caused intense lawlessness in early California mining camps?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> When the 1849 Gold Rush transformed sleepy valleys into instant tent cities, lawlessness in early towns and settlements erupted almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated **mining camps** without families, churches, or jails. After back-breaking days panning icy streams, miners packed **saloons** and gambling halls where cheap whisky, card cheats, and pistol disputes turned arguments into shootings.",
-            "<span class=\"para-ref\">[1.2]</span> Fierce competition over scarce gold-bearing creek beds fuelled **claim jumping**, where armed newcomers stole a prospector’s staked plot once surface **gold dust** ran thin. When easy pan-mining declined by 1851–52, white miners scapegoated **Chinese** and Mexican prospectors. Lawmakers imposed California’s punitive Foreign Miners’ Tax and driving minority miners off rich claims through racist mob violence."
+            "<span class=\"para-ref\">[1.1]</span> When the 1849 Gold Rush turned quiet valleys into instant tent towns, lawlessness in early towns and settlements broke out almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated **mining camps** without families, churches, or jails. After long days panning icy streams, miners packed **saloons** and gambling halls where cheap whisky, card cheats, and pistol disputes turned arguments into shootings.",
+            "<span class=\"para-ref\">[1.2]</span> Fierce rivalry over shrinking gold creeks fuelled **claim jumping**, as armed newcomers stole staked plots once surface **gold dust** ran thin. When easy panning faded by 1851–52, white miners blamed **Chinese** and Mexican prospectors. Lawmakers passed California’s harsh Foreign Miners’ Tax and mobs drove minority miners off rich claims with racist violence."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the 1849 Gold Rush transformed sleepy valleys into instant tent cities, lawlessness in early towns and settlements erupted almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated **mining camps** without families, churches, or jails. After back-breaking days panning icy streams, miners packed **saloons** and gambling halls where cheap whisky, card cheats, and pistol disputes turned arguments into shootings.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fierce competition over scarce gold-bearing creek beds fuelled **claim jumping**, where armed newcomers stole a prospector’s staked plot once surface **gold dust** ran thin. When easy pan-mining declined by 1851–52, white miners scapegoated **Chinese** and Mexican prospectors. Lawmakers imposed California’s punitive Foreign Miners’ Tax and driving minority miners off rich claims through racist mob violence.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the 1849 Gold Rush transformed sleepy valleys into instant tent cities, lawlessness in early towns and settlements erupted almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated **mining camps** without families, churches, or jails. After back-breaking days panning icy streams, miners packed **saloons** and gambling halls where cheap whisky, card cheats, and pistol disputes turned arguments into shootings.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fierce competition over scarce gold-bearing creek beds fuelled **claim jumping**, where armed newcomers stole a prospector’s staked plot once surface **gold dust** ran thin. When easy pan-mining declined by 1851–52, white miners scapegoated **Chinese** and Mexican prospectors. Lawmakers imposed California’s punitive Foreign Miners’ Tax and driving minority miners off rich claims through racist mob violence.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the 1849 Gold Rush turned quiet valleys into instant tent towns, lawlessness in early towns and settlements broke out almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated **mining camps** without families, churches, or jails. After long days panning icy streams, miners packed **saloons** and gambling halls where cheap whisky, card cheats, and pistol disputes turned arguments into shootings.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fierce rivalry over shrinking gold creeks fuelled **claim jumping**, as armed newcomers stole staked plots once surface **gold dust** ran thin. When easy panning faded by 1851–52, white miners blamed **Chinese** and Mexican prospectors. Lawmakers passed California’s harsh Foreign Miners’ Tax and mobs drove minority miners off rich claims with racist violence.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> When the 1849 Gold Rush turned quiet valleys into instant tent towns, lawlessness in early towns and settlements broke out almost overnight. Tens of thousands of young, armed, unmarried men crowded into isolated **mining camps** without families, churches, or jails. After long days panning icy streams, miners packed **saloons** and gambling halls where cheap whisky, card cheats, and pistol disputes turned arguments into shootings.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fierce rivalry over shrinking gold creeks fuelled **claim jumping**, as armed newcomers stole staked plots once surface **gold dust** ran thin. When easy panning faded by 1851–52, white miners blamed **Chinese** and Mexican prospectors. Lawmakers passed California’s harsh Foreign Miners’ Tax and mobs drove minority miners off rich claims with racist violence.</p>",
           "stage_hook_map": {
             "id": "aw-l3-kt1-trails-boomtowns-map",
             "title": "KT 1 Cartographic Overview: Overland Trails, Boomtowns & the 1851 Frontier",
@@ -3378,7 +3437,7 @@
             }
           ],
           "model_sentence": "Isolated male boomtowns filled with guns and <strong>saloons</strong> suffered rampant <strong>claim jumping</strong> and racist mob attacks against <strong>Chinese</strong> and Mexican prospectors.",
-          "prose_hash": "72c9607dc1"
+          "prose_hash": "26003c2ca5"
         },
         {
           "step": 2,
@@ -3500,7 +3559,7 @@
             "connective": "Yet territorial authorities lacked the manpower to police hundreds of scattered camps...",
             "exam_link": "Q1 Consequence: Shows how Gold Rush demographics directly bred claim jumping and racial violence.",
             "question": "What caused intense lawlessness in early California mining camps?",
-            "prose_hash": "72c9607dc1"
+            "prose_hash": "26003c2ca5"
           },
           {
             "step": 2,
@@ -5856,6 +5915,64 @@
                 "Use explicit causal link phrases between stages so every event drives the next."
               ]
             }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of the Indian Appropriations Act (1851) for the ways of life of Indigenous peoples of the Plains. [8 marks]",
+            "prompt": "Explain (1) how Congress shifted policy toward bounded reservations and (2) how rations and schooling undermined nomadic hunting and independence.",
+            "examiner_tip": "Keep 1851 distinct from the Fort Laramie Treaty of September 1851: the Appropriations Act (February 1851) funded moving nations onto bounded reservations.",
+            "model": "<p>The Indian Appropriations Act of February 1851 was important first because it broke the idea of one vast, permanent Indigenous homeland on the Plains. Congress voted $100,000 to concentrate displaced nations in Indian Territory and Minnesota onto smaller, clearly bounded reservations supervised by federal agents. That opened surrounding grassland to white migration while turning independent nations into groups watched by Washington officials. It also set the model for later treaties that kept shrinking Indigenous hunting ranges across the entire West whenever settlers, miners, or railway companies demanded more land.</p><p>It was also important because shrinking reservation borders damaged traditional nomadic ways of life and opened the door to assimilation. Once bands could no longer follow migrating buffalo herds freely across large ranges, food became scarcer and families grew dependent on government annuity rations. Inside those fixed boundaries, US agents introduced farming programmes, white clothing, and schools meant to turn Indigenous hunters into settled Christian farmers. Even when rations arrived late or rotted, families were forbidden to leave to hunt, setting the pattern for tighter federal control, hunger, and severe cultural loss across the later 1860s and 1870s.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Indian Appropriations Act of 1851 was important because it moved Indigenous peoples onto smaller areas of land called reservations. Living inside fixed borders meant families could no longer follow migrating buffalo herds freely across the Great Plains. As a result, traditional nomadic hunting was undermined and Indigenous nations began to depend on government food rations and officials to survive.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic statement with limited historical detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "Passed by Congress in February 1851, the Indian Appropriations Act voted $100,000 to place Indigenous nations in Indian Territory and Minnesota onto smaller, clearly marked reservations overseen by federal agents. This was important because it ended the older idea of one vast Permanent Indian Frontier where nations could govern themselves beyond white settlement. Once borders shrank, traditional nomadic buffalo hunting became far harder and food supplies grew unreliable, pushing families to depend on government annuity rations. Inside these reservations, federal schools and farming plans also tried to weaken Indigenous beliefs and turn hunters into settled Christian farmers, beginning decades of growing federal control over everyday Plains life and tribal freedom.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand of importance accurately; needs a second developed consequence for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The Indian Appropriations Act of February 1851 was important first because it broke the idea of one vast, permanent Indigenous homeland on the Plains. Congress voted $100,000 to concentrate displaced nations in Indian Territory and Minnesota onto smaller, clearly bounded reservations supervised by federal agents. That opened surrounding grassland to white migration while turning independent nations into groups watched by Washington officials. It also set the model for later treaties that kept shrinking Indigenous hunting ranges across the entire West whenever settlers, miners, or railway companies demanded more land.</p><p>It was also important because shrinking reservation borders damaged traditional nomadic ways of life and opened the door to assimilation. Once bands could no longer follow migrating buffalo herds freely across large ranges, food became scarcer and families grew dependent on government annuity rations. Inside those fixed boundaries, US agents introduced farming programmes, white clothing, and schools meant to turn Indigenous hunters into settled Christian farmers. Even when rations arrived late or rotted, families were forbidden to leave to hunt, setting the pattern for tighter federal control, hunger, and severe cultural loss across the later 1860s and 1870s.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts clearly tied to the exact focus in the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, the Indian Appropriations Act (1851) was important because it shifted US policy from...",
+                "Second, the Act badly damaged Plains ways of life because shrinking borders meant..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "February 1851",
+                "$100,000",
+                "Permanent Indian Frontier",
+                "Reservations",
+                "Federal Indian agents",
+                "Federal rations",
+                "Assimilation"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -6268,11 +6385,11 @@
           "theme_heading": "Living on the Plains & the Timber Culture Act (1873)",
           "act_title": "Stage 3: Living on the Plains & the Timber Culture Act (1873) — How did homesteaders adapt housing and use the 1873 Timber Culture Act?",
           "paragraphs": [
-            "<span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.",
-            "<span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm. Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims."
+            "<span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick grass-root bricks to build **sod houses**. They burned twisted hay or dried buffalo chips for fuel. Warm in blizzards, earthen roofs still leaked muddy water after storms. They hid fleas, mice, and snakes, while scarce water spread typhoid fever.",
+            "<span class=\"para-ref\">[3.2]</span> Congress saw that 160 dry acres could not feed a Plains farm. So in 1873 it passed the **Timber Culture Act (1873)** as one of its attempts at solutions to problems faced by homesteaders. Settlers won an extra **160 acres** free by planting **40 acres of trees**, later lowered to ten. Trees cut wind, held soil, and supplied wood. Claims covered 16 million acres, yet drought killed saplings and speculators cheated."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm, Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick bricks of matted grass roots to build insulated **sod houses**, burning twisted hay or dried buffalo chips for cooking fuel. Although warm in winter blizzards, earthen roofs leaked muddy water after storms and harboured fleas, mice, and rattlesnakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Recognising that 160 dry acres could not sustain a Plains farm, Congress passed the **Timber Culture Act (1873)** as one of several attempts at solutions to problems faced by homesteaders. Settlers received an extra **160 acres** free if they planted **40 acres of trees** (later reduced to ten) to act as windbreaks and supply timber. Even so, drought killed millions of saplings and speculators abused claims.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick grass-root bricks to build **sod houses**. They burned twisted hay or dried buffalo chips for fuel. Warm in blizzards, earthen roofs still leaked muddy water after storms. They hid fleas, mice, and snakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Congress saw that 160 dry acres could not feed a Plains farm. So in 1873 it passed the **Timber Culture Act (1873)** as one of its attempts at solutions to problems faced by homesteaders. Settlers won an extra **160 acres** free by planting **40 acres of trees**, later lowered to ten. Trees cut wind, held soil, and supplied wood. Claims covered 16 million acres, yet drought killed saplings and speculators cheated.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Arriving on treeless prairies, pioneer families cut thick grass-root bricks to build **sod houses**. They burned twisted hay or dried buffalo chips for fuel. Warm in blizzards, earthen roofs still leaked muddy water after storms. They hid fleas, mice, and snakes, while scarce water spread typhoid fever.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Congress saw that 160 dry acres could not feed a Plains farm. So in 1873 it passed the **Timber Culture Act (1873)** as one of its attempts at solutions to problems faced by homesteaders. Settlers won an extra **160 acres** free by planting **40 acres of trees**, later lowered to ten. Trees cut wind, held soil, and supplied wood. Claims covered 16 million acres, yet drought killed saplings and speculators cheated.</p>",
           "concept_widget": {
             "cards": [
               {
@@ -6440,7 +6557,7 @@
             }
           ],
           "model_sentence": "Families built turf <strong>sod houses</strong> and claimed 160 extra acres under the <strong>Timber Culture Act (1873)</strong> by planting <strong>40 acres of trees</strong>.",
-          "prose_hash": "1dfdfe1c41"
+          "prose_hash": "430234ce4e"
         },
         {
           "step": 4,
@@ -6538,7 +6655,7 @@
             "connective": "Factory inventions carried west by train provided the decisive breakthrough...",
             "exam_link": "Q1 Consequence: Expanded farm sizes to 320 acres despite poor tree survival in dry western counties.",
             "question": "How did homesteaders adapt housing and use the 1873 Timber Culture Act?",
-            "prose_hash": "1dfdfe1c41"
+            "prose_hash": "430234ce4e"
           },
           {
             "step": 4,
@@ -7227,6 +7344,180 @@
               ]
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-narrative",
+            "marks": 8,
+            "question": "Write a narrative account analysing the developments in the spread of the railroad network in the years c1862–75. You may use: • the Pacific Railroad Act (1862) • immigration. [8 marks]",
+            "prompt": "Link Pacific Railroad Act (1862) funding -> immigrant labour building Promontory Summit (1869) -> railroad land sales & branch lines spreading across the Plains by 1875.",
+            "examiner_tip": "Cover BOTH pre-1869 construction AND post-1869 network spread (Kansas Pacific to Abilene, Santa Fe toward Dodge City, land bureaus recruiting European migrants).",
+            "model": "<p>The spread of the railroad network began with the Pacific Railroad Act of 1862, which Lincoln signed once Southern states left Congress. By awarding the Union Pacific and Central Pacific companies $16,000 to $48,000 per mile in federal loans plus vast chequerboard land grants, the law removed the financial risk of building across empty Plains and steep mountain ranges. This also set off a fierce building race, since every completed mile earned more loans and free acreage.</p><p>Those generous subsidies immediately pulled huge waves of immigration into track construction. Up to 12,000 Chinese workers blasted dangerous nitroglycerine tunnels through the Sierra Nevada snows for the Central Pacific, while Irish immigrants and Civil War veterans pushed Union Pacific tracks across Nebraska and Wyoming. Consequently, the two lines met at Promontory Summit, Utah in 1869, completing the First Transcontinental Railroad.</p><p>Completion quickly triggered a wider network across the Plains between 1869 and 1875. Rail bureaus sold 200 million acres of land grants by advertising in Germany, Scandinavia, and Britain, offering credit loans and fast rail travel straight to new stations. Meanwhile, lines such as the Kansas Pacific and Santa Fe reached cow towns like Abilene and Dodge City, turning isolated prairie into linked farms, supply depots, and booming cattle markets by 1875.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Sequence",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Pacific Railroad Act of 1862 gave loans and free land to two companies to build tracks across America. Thousands of Chinese and Irish immigrants came to do the hard construction work, helping join the rails at Promontory Summit in 1869. Afterward, railroad firms sold cheap land to European settlers and built branch lines across the Plains by 1875.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic chronological start and end with limited specific knowledge."
+              },
+              "tier_4m": {
+                "title": "4/8 Descriptive Narrative",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In 1862, President Lincoln signed the Pacific Railroad Act, awarding huge loans and land grants to the Union Pacific and Central Pacific companies. Those subsidies drew waves of immigration into track building. Up to 12,000 Chinese workers blasted Sierra Nevada tunnels for the Central Pacific, while Irish immigrants and ex-soldiers pushed Union Pacific rails across Nebraska. Consequently, both lines joined at Promontory Summit in Utah in May 1869, creating the First Transcontinental Railroad. Completion sparked wider growth between 1869 and 1875 as railroad land bureaus advertised cheap grant plots across Europe and Britain. New branch lines such as the Kansas Pacific to Abilene turned empty prairie into linked farming and cattle towns across the West.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Accurate chronological steps needing tighter causal links between events."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The spread of the railroad network began with the Pacific Railroad Act of 1862, which Lincoln signed once Southern states left Congress. By awarding the Union Pacific and Central Pacific companies $16,000 to $48,000 per mile in federal loans plus vast chequerboard land grants, the law removed the financial risk of building across empty Plains and steep mountain ranges. This also set off a fierce building race, since every completed mile earned more loans and free acreage.</p><p>Those generous subsidies immediately pulled huge waves of immigration into track construction. Up to 12,000 Chinese workers blasted dangerous nitroglycerine tunnels through the Sierra Nevada snows for the Central Pacific, while Irish immigrants and Civil War veterans pushed Union Pacific tracks across Nebraska and Wyoming. Consequently, the two lines met at Promontory Summit, Utah in 1869, completing the First Transcontinental Railroad.</p><p>Completion quickly triggered a wider network across the Plains between 1869 and 1875. Rail bureaus sold 200 million acres of land grants by advertising in Germany, Scandinavia, and Britain, offering credit loans and fast rail travel straight to new stations. Meanwhile, lines such as the Kansas Pacific and Santa Fe reached cow towns like Abilene and Dodge City, turning isolated prairie into linked farms, supply depots, and booming cattle markets by 1875.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Three linked chronological phases covering both stimulus points plus own knowledge."
+              }
+            },
+            "scaffolding": {
+              "acronym": "3 Aspects • Beginning -> Middle -> Outcome (0 SPaG)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "Railroad expansion began in 1862 when Lincoln signed the Pacific Railroad Act, which...",
+                "This federal backing fuelled mass immigration to build the line, leading directly to...",
+                "Once Promontory Summit joined the coasts in 1869, railroads spread across the Plains by..."
+              ],
+              "connectives_label": "Causal Narrative Links",
+              "connectives_bank": [
+                "This led directly to",
+                "As a result",
+                "Consequently",
+                "This meant that"
+              ],
+              "vocab_bank": [
+                "Pacific Railroad Act (1862)",
+                "Union Pacific",
+                "Central Pacific",
+                "12,000 Chinese workers",
+                "Promontory Summit (1869)",
+                "200 million acres",
+                "Kansas Pacific / Abilene"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of the Timber Culture Act (1873) for the settlement of the Plains. [8 marks]",
+            "prompt": "Explain (1) how doubling land to 320 acres tackled the dry Plains size limit and (2) why trees/windbreaks helped yet drought and fraud limited results.",
+            "examiner_tip": "Compare 1873 directly to the 1862 Homestead Act: 160 dry acres often failed, so another 160 free acres drew millions of acres of new claims.",
+            "model": "<p>The Timber Culture Act of 1873 was important first because it tackled a major flaw of the 1862 Homestead Act on the dry Plains. Under the 1862 rules, 160 acres of low-rainfall grassland often could not yield enough grain or pasture to sustain a farming family through bad harvests. By offering an extra 160 acres free to settlers who planted 40 acres of trees, later lowered to ten, Congress doubled available family acreage. That drew claims across 16 million acres and helped push permanent white settlement deeper into western Kansas, Nebraska, and Dakota Territory.</p><p>It was also important because tree planting directly addressed the Plains’ harsh shortage of wood and natural shelter. Mature rows of trees formed windbreaks that slowed fierce prairie dust storms, trapped winter snow to boost soil moisture, and promised future timber for fences, farm repairs, and cooking fuel. Even though summer droughts killed vast numbers of saplings and wealthy land speculators cheated the rules to build private estates, the law still proved Washington would adapt land policy to keep families farming the treeless Plains. As a result, more homesteaders stayed long enough to establish lasting rural communities across the region.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Timber Culture Act of 1873 was important for Plains settlement because it offered settlers an extra 160 acres of free land if they agreed to plant trees on part of it. This doubled the size of many family farms from the 1862 Homestead Act limit and gave pioneers hope of wood for fuel and shelter on the treeless Plains.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic statement with limited historical detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "By the early 1870s, homesteaders realised that 160 dry acres on the Great Plains was too small to feed a family reliably. Congress passed the Timber Culture Act of 1873 to solve that problem. It offered an extra 160 acres free if settlers planted 40 acres of trees, later reduced to ten acres. Growing trees acted as windbreaks, held scarce soil moisture, and promised future timber for building, fencing, and cooking fuel. Consequently, settlers claimed over 16 million acres across Kansas, Nebraska, and Dakota, even though severe droughts killed millions of saplings and rich speculators used loopholes to grab cheap prairie land for private resale.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand of importance accurately; needs a second developed consequence for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The Timber Culture Act of 1873 was important first because it tackled a major flaw of the 1862 Homestead Act on the dry Plains. Under the 1862 rules, 160 acres of low-rainfall grassland often could not yield enough grain or pasture to sustain a farming family through bad harvests. By offering an extra 160 acres free to settlers who planted 40 acres of trees, later lowered to ten, Congress doubled available family acreage. That drew claims across 16 million acres and helped push permanent white settlement deeper into western Kansas, Nebraska, and Dakota Territory.</p><p>It was also important because tree planting directly addressed the Plains’ harsh shortage of wood and natural shelter. Mature rows of trees formed windbreaks that slowed fierce prairie dust storms, trapped winter snow to boost soil moisture, and promised future timber for fences, farm repairs, and cooking fuel. Even though summer droughts killed vast numbers of saplings and wealthy land speculators cheated the rules to build private estates, the law still proved Washington would adapt land policy to keep families farming the treeless Plains. As a result, more homesteaders stayed long enough to establish lasting rural communities across the region.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts clearly tied to the exact focus in the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, the Timber Culture Act (1873) mattered for Plains settlement because 160 acres under the Homestead Act...",
+                "Second, the tree-planting rule mattered because treeless prairies lacked..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Homestead Act (1862)",
+                "Extra 160 acres",
+                "40 acres -> 10 acres",
+                "Windbreaks",
+                "16 million acres",
+                "Drought",
+                "Land speculators"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of the settlement changes of the early 1860s for the settlement of the Plains. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2020 Q3): \"Explain the importance of the American Civil War for settlement in the West.\" Explain (1) how Southern secession let Congress pass the 1862 Homestead and Pacific Railroad Acts and (2) how post-war veterans, freed Black Americans, and beef demand drove migration.",
+            "examiner_tip": "Notice the 1862 timing: Southern states had blocked northern free-soil farms and northern rail routes before seceding in 1861.",
+            "model": "<p>The American Civil War was important first because Southern secession broke a long deadlock inside Congress over how to settle the West. Before 1861, Southern states blocked laws supporting free family farms and northern railroad routes because they wanted new territories opened to slavery instead. Once Southern lawmakers left, President Lincoln swiftly signed both the Homestead Act of 1862 and the Pacific Railroad Act of 1862, unlocking free 160-acre claims and federal rail subsidies that turned the Plains into a settled corridor. Without the war, those vital settlement laws would have remained stalled for years.</p><p>It was also important because the war’s end in 1865 pushed thousands of people and huge new industries westward. Demobilised Union and Confederate veterans sought fresh starts on cheap Homestead or railroad plots, while freed Black Americans later moved west in the 1879 Exoduster wave to escape Southern terror and poverty. Meanwhile, returning Texans found five million roaming Longhorns worth $40 a head in hungry northern cities, sparking long cattle drives, railhead cow towns like Abilene, and faster permanent settlement across the entire Plains region in just one short decade.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Civil War was important for settlement because once Southern states left Congress, lawmakers passed new land and railway laws in 1862. After fighting ended in 1865, thousands of former soldiers, European migrants, and formerly enslaved Black Americans headed west looking for cheap farms, freedom, and work, while northern demand for beef grew rapidly.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic statement with limited historical detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "During the American Civil War, Southern states walked out of the US Congress, ending years of deadlock over western land. Northern lawmakers swiftly passed the Homestead Act of 1862 and the Pacific Railroad Act of 1862, offering free 160-acre farm plots and federal backing for transcontinental railways across the Plains. Once the war ended in 1865, unemployed Union and Confederate veterans sought fresh starts on western farms, later joined by formerly enslaved Black Americans seeking freedom from Southern violence and sharecropping debt. Meanwhile, returning Texans found millions of roaming Longhorn cattle worth huge sums in northern cities, sparking long cattle drives and booming new railhead settlements.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand of importance accurately; needs a second developed consequence for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The American Civil War was important first because Southern secession broke a long deadlock inside Congress over how to settle the West. Before 1861, Southern states blocked laws supporting free family farms and northern railroad routes because they wanted new territories opened to slavery instead. Once Southern lawmakers left, President Lincoln swiftly signed both the Homestead Act of 1862 and the Pacific Railroad Act of 1862, unlocking free 160-acre claims and federal rail subsidies that turned the Plains into a settled corridor. Without the war, those vital settlement laws would have remained stalled for years.</p><p>It was also important because the war’s end in 1865 pushed thousands of people and huge new industries westward. Demobilised Union and Confederate veterans sought fresh starts on cheap Homestead or railroad plots, while freed Black Americans later moved west in the 1879 Exoduster wave to escape Southern terror and poverty. Meanwhile, returning Texans found five million roaming Longhorns worth $40 a head in hungry northern cities, sparking long cattle drives, railhead cow towns like Abilene, and faster permanent settlement across the entire Plains region in just one short decade.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts clearly tied to the exact focus in the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, the Civil War transformed western settlement because Southern secession allowed...",
+                "Second, when the fighting ended in 1865, settlement surged because..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Southern secession",
+                "Homestead Act (1862)",
+                "Pacific Railroad Act (1862)",
+                "Demobilised veterans",
+                "Exodusters",
+                "Texas Longhorns"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -7624,11 +7915,11 @@
           "theme_heading": "Goodnight-Loving (1866), Joseph McCoy & Abilene (1867)",
           "act_title": "Stage 2: Goodnight-Loving (1866), Joseph McCoy & Abilene (1867) — How did Goodnight, Loving, and McCoy unlock new cattle markets?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Three entrepreneurs pioneered the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, **Charles Goodnight** and Oliver Loving bypassed eastern farmers altogether by blazing the **Goodnight-Loving Trail** west across arid New Mexico. They sold beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner, while inventing the mobile **chuckwagon** kitchen.",
-            "<span class=\"para-ref\">[2.2]</span> In 1867, Illinois livestock dealer **Joseph McCoy** spotted that the **Kansas Pacific Railroad** passed through tiny **Abilene**, Kansas just west of the Texas fever quarantine line. McCoy built stockyards holding 3,000 cattle, a Drovers Hotel, and advertised south along the Chisholm Trail. Over 1.5 million cattle shipped east from Abilene between 1867 and 1872, launching the \"Beef Bonanza\"."
+            "<span class=\"para-ref\">[2.1]</span> Three entrepreneurs shaped the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, **Charles Goodnight** and Oliver Loving bypassed hostile eastern farmers by blazing the **Goodnight-Loving Trail** west across dry New Mexico. Using the mobile **chuckwagon** kitchen, they proved Texas cattle could reach new western markets, selling beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner.",
+            "<span class=\"para-ref\">[2.2]</span> In 1867, Illinois livestock dealer **Joseph McCoy** saw that the **Kansas Pacific Railroad** ran through tiny **Abilene**, Kansas just west of the quarantine line. He built stockyards for 3,000 cattle plus the Drovers Hotel and advertised south along the Chisholm Trail. By linking cattle trails to eastbound rails, Abilene shipped **1.5 million cattle** between 1867 and 1872 and sparked the \"Beef Bonanza\"."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three entrepreneurs pioneered the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, **Charles Goodnight** and Oliver Loving bypassed eastern farmers altogether by blazing the **Goodnight-Loving Trail** west across arid New Mexico. They sold beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner, while inventing the mobile **chuckwagon** kitchen.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1867, Illinois livestock dealer **Joseph McCoy** spotted that the **Kansas Pacific Railroad** passed through tiny **Abilene**, Kansas just west of the Texas fever quarantine line. McCoy built stockyards holding 3,000 cattle, a Drovers Hotel, and advertised south along the Chisholm Trail. Over 1.5 million cattle shipped east from Abilene between 1867 and 1872, launching the \"Beef Bonanza\".</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three entrepreneurs pioneered the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, **Charles Goodnight** and Oliver Loving bypassed eastern farmers altogether by blazing the **Goodnight-Loving Trail** west across arid New Mexico. They sold beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner, while inventing the mobile **chuckwagon** kitchen.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1867, Illinois livestock dealer **Joseph McCoy** spotted that the **Kansas Pacific Railroad** passed through tiny **Abilene**, Kansas just west of the Texas fever quarantine line. McCoy built stockyards holding 3,000 cattle, a Drovers Hotel, and advertised south along the Chisholm Trail. Over 1.5 million cattle shipped east from Abilene between 1867 and 1872, launching the \"Beef Bonanza\".</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three entrepreneurs shaped the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, **Charles Goodnight** and Oliver Loving bypassed hostile eastern farmers by blazing the **Goodnight-Loving Trail** west across dry New Mexico. Using the mobile **chuckwagon** kitchen, they proved Texas cattle could reach new western markets, selling beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1867, Illinois livestock dealer **Joseph McCoy** saw that the **Kansas Pacific Railroad** ran through tiny **Abilene**, Kansas just west of the quarantine line. He built stockyards for 3,000 cattle plus the Drovers Hotel and advertised south along the Chisholm Trail. By linking cattle trails to eastbound rails, Abilene shipped **1.5 million cattle** between 1867 and 1872 and sparked the \"Beef Bonanza\".</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Three entrepreneurs shaped the roles of Iliff, McCoy and Goodnight alongside the increasing use of the railroad network. In 1866, **Charles Goodnight** and Oliver Loving bypassed hostile eastern farmers by blazing the **Goodnight-Loving Trail** west across dry New Mexico. Using the mobile **chuckwagon** kitchen, they proved Texas cattle could reach new western markets, selling beef directly to US Army forts and starving Navajo and Apache reservations at Fort Sumner.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In 1867, Illinois livestock dealer **Joseph McCoy** saw that the **Kansas Pacific Railroad** ran through tiny **Abilene**, Kansas just west of the quarantine line. He built stockyards for 3,000 cattle plus the Drovers Hotel and advertised south along the Chisholm Trail. By linking cattle trails to eastbound rails, Abilene shipped **1.5 million cattle** between 1867 and 1872 and sparked the \"Beef Bonanza\".</p>",
           "image": "/images/american_west/l06_p3_abilene_cattle_shipping.jpg",
           "image_alt": "Alexander Gardner 1867 photograph of Joseph McCoy’s three-storey Drovers Hotel beside the Kansas Pacific cattle shipping tracks at Abilene, Kansas",
           "caption": "Joseph McCoy’s Drovers Hotel and stockyard cattle shipping depot at Abilene, Kansas (photographed by Alexander Gardner, 1867, Library of Congress, LCCN 2004682071)."
@@ -7801,7 +8092,7 @@
             }
           ],
           "model_sentence": "While Charles Goodnight blazed the 1866 <strong>Goodnight-Loving Trail</strong> west, <strong>Joseph McCoy</strong> turned <strong>Abilene</strong> into a railhead shipping <strong>1.5 million cattle</strong> up the Chisholm Trail.",
-          "prose_hash": "526913657c"
+          "prose_hash": "f260a787e6"
         },
         {
           "step": 3,
@@ -7911,7 +8202,7 @@
             "connective": "Soon John Iliff showed ranchers they did not even need to drive cattle from Texas every spring...",
             "exam_link": "Q3 Importance: McCoy + railroads connected Texas supply to Chicago meatpacking demand.",
             "question": "How did Goodnight, Loving, and McCoy unlock new cattle markets?",
-            "prose_hash": "526913657c"
+            "prose_hash": "f260a787e6"
           },
           {
             "step": 3,
@@ -8689,6 +8980,63 @@
                 "Support it with exact facts and show how it led to wider impact (50–70 words)."
               ]
             }
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of Goodnight’s role in the growth of the cattle industry. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2024 Q3): \"Explain the importance of the Goodnight-Loving Trail (1866) for Texas cattle ranchers.\" Explain (1) how it bypassed hostile eastern farmers and Texas fever quarantine laws and (2) how it opened profitable new US Army and reservation markets plus trail innovations.",
+            "examiner_tip": "Contrast Goodnight–Loving (going west to Fort Sumner, New Mexico) directly with the failed 1866 Sedalia drive into Missouri.",
+            "model": "<p>The Goodnight-Loving Trail was important first because it saved Texas cattle ranchers from total commercial deadlock in 1866. When drovers tried walking cheap $4 Texas Longhorns north toward Sedalia, Missouri, armed homesteaders turned herds back because Texas fever ticks killed local farm stock. By blazing a western route across arid New Mexico, Charles Goodnight and Oliver Loving bypassed eastern quarantine laws completely and kept Texas beef moving to paying buyers. Other ranchers swiftly copied the western route, proving that northern hostility could not trap Texas herds forever.</p><p>It was also important because it opened lucrative non-railroad markets and pioneered trail methods copied across the industry. At Fort Sumner, New Mexico, Goodnight and Loving sold whole herds directly to US Army forts and federal agents feeding Navajo and Apache reservations, proving western cattle drives could turn huge profits before railroads reached Texas. Meanwhile, Goodnight’s invention of the mobile chuckwagon kitchen let small twelve-man crews cook, carry medicine, and stay organised across months on the trail. Those steady western contracts later fed the growth of Colorado and Wyoming ranches, laying the groundwork for the northern open-range Beef Bonanza.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Goodnight-Loving Trail of 1866 was important because it allowed Texas ranchers to drive huge herds west into New Mexico instead of east into Missouri. There they sold beef for good profits to US Army forts and starving reservations at Fort Sumner, proving Texas cattle could still reach paying customers.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic statement with limited historical detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In 1866, Texas ranchers struggled to sell millions of roaming Longhorns because Missouri farmers blocked cattle drives to protect local livestock from ticks spreading Texas fever. Charles Goodnight and Oliver Loving solved this crisis by driving their herd west across arid New Mexico along the Goodnight-Loving Trail. This bypassed hostile eastern quarantine zones completely and saved their trade. At Fort Sumner, they sold beef profitably to US Army forts and federal agents feeding Navajo and Apache reservations. Goodnight also invented the chuckwagon mobile kitchen, which helped small cowboy crews cook, carry supplies, store medicine, and survive long western cattle drives across dry open prairie grassland.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand of importance accurately; needs a second developed consequence for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The Goodnight-Loving Trail was important first because it saved Texas cattle ranchers from total commercial deadlock in 1866. When drovers tried walking cheap $4 Texas Longhorns north toward Sedalia, Missouri, armed homesteaders turned herds back because Texas fever ticks killed local farm stock. By blazing a western route across arid New Mexico, Charles Goodnight and Oliver Loving bypassed eastern quarantine laws completely and kept Texas beef moving to paying buyers. Other ranchers swiftly copied the western route, proving that northern hostility could not trap Texas herds forever.</p><p>It was also important because it opened lucrative non-railroad markets and pioneered trail methods copied across the industry. At Fort Sumner, New Mexico, Goodnight and Loving sold whole herds directly to US Army forts and federal agents feeding Navajo and Apache reservations, proving western cattle drives could turn huge profits before railroads reached Texas. Meanwhile, Goodnight’s invention of the mobile chuckwagon kitchen let small twelve-man crews cook, carry medicine, and stay organised across months on the trail. Those steady western contracts later fed the growth of Colorado and Wyoming ranches, laying the groundwork for the northern open-range Beef Bonanza.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts clearly tied to the exact focus in the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, the Goodnight-Loving Trail rescued Texas ranchers in 1866 because eastern farmers...",
+                "Second, the trail was important for ranchers long term because it opened..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Texas fever quarantine",
+                "Sedalia, Missouri",
+                "Charles Goodnight & Oliver Loving",
+                "Fort Sumner, New Mexico",
+                "US Army & reservations",
+                "Chuckwagon"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -10579,11 +10927,11 @@
           "theme_heading": "Railroads, Cattle & Gold Prospecting Disrupt Plains Life",
           "act_title": "Stage 1: Railroads, Cattle & Gold Prospecting Disrupt Plains Life — How did railroads, cattle, and gold rushes threaten Plains nations?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples shattered traditional self-sufficiency. Transcontinental tracks sliced right through buffalo migration corridors, noisy locomotives scattered herds, and railroads brought commercial **hide hunters** onto the Plains. Simultaneously, open-range cattle devoured prairie grass across Cheyenne, Comanche, and Arapaho hunting lands.",
-            "<span class=\"para-ref\">[1.2]</span> Repeated gold strikes triggered massive treaty violations. When prospectors found gold in **Montana** in 1862–63, John Bozeman blazed the **Bozeman Trail** straight across Lakota hunting grounds protected by the 1851 Fort Laramie Treaty. Meanwhile, US government policy towards Indigenous peoples relied on the continued use of reservations, where corrupt agents withheld rations."
+            "<span class=\"para-ref\">[1.1]</span> Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples broke traditional Plains life. Trains sliced through buffalo migration routes, scared herds away, and carried commercial **hide hunters** west. From 1866 to 1876, vast Texas **cattle drives** and open-range ranches also crossed Indigenous hunting grounds. Longhorn herds devoured scarce river grass, spread cattle disease, disrupted buffalo feeding, and pushed Cheyenne, Comanche, and Arapaho bands closer to hunger and reservation rations.",
+            "<span class=\"para-ref\">[1.2]</span> Repeated gold strikes brought even faster treaty breaches. When miners found gold in **Montana** in 1862–63, John Bozeman cut the **Bozeman Trail** right across Lakota hunting grounds protected by the 1851 Fort Laramie Treaty. Meanwhile, US government policy towards Indigenous peoples relied on the continued use of reservations, where corrupt agents withheld vital food supplies."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples shattered traditional self-sufficiency. Transcontinental tracks sliced right through buffalo migration corridors, noisy locomotives scattered herds, and railroads brought commercial **hide hunters** onto the Plains. Simultaneously, open-range cattle devoured prairie grass across Cheyenne, Comanche, and Arapaho hunting lands.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Repeated gold strikes triggered massive treaty violations. When prospectors found gold in **Montana** in 1862–63, John Bozeman blazed the **Bozeman Trail** straight across Lakota hunting grounds protected by the 1851 Fort Laramie Treaty. Meanwhile, US government policy towards Indigenous peoples relied on the continued use of reservations, where corrupt agents withheld rations.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples shattered traditional self-sufficiency. Transcontinental tracks sliced right through buffalo migration corridors, noisy locomotives scattered herds, and railroads brought commercial **hide hunters** onto the Plains. Simultaneously, open-range cattle devoured prairie grass across Cheyenne, Comanche, and Arapaho hunting lands.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Repeated gold strikes triggered massive treaty violations. When prospectors found gold in **Montana** in 1862–63, John Bozeman blazed the **Bozeman Trail** straight across Lakota hunting grounds protected by the 1851 Fort Laramie Treaty. Meanwhile, US government policy towards Indigenous peoples relied on the continued use of reservations, where corrupt agents withheld rations.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples broke traditional Plains life. Trains sliced through buffalo migration routes, scared herds away, and carried commercial **hide hunters** west. From 1866 to 1876, vast Texas **cattle drives** and open-range ranches also crossed Indigenous hunting grounds. Longhorn herds devoured scarce river grass, spread cattle disease, disrupted buffalo feeding, and pushed Cheyenne, Comanche, and Arapaho bands closer to hunger and reservation rations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Repeated gold strikes brought even faster treaty breaches. When miners found gold in **Montana** in 1862–63, John Bozeman cut the **Bozeman Trail** right across Lakota hunting grounds protected by the 1851 Fort Laramie Treaty. Meanwhile, US government policy towards Indigenous peoples relied on the continued use of reservations, where corrupt agents withheld vital food supplies.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Between 1862 and 1875, the impact of railroads, the cattle industry and gold prospecting on Indigenous peoples broke traditional Plains life. Trains sliced through buffalo migration routes, scared herds away, and carried commercial **hide hunters** west. From 1866 to 1876, vast Texas **cattle drives** and open-range ranches also crossed Indigenous hunting grounds. Longhorn herds devoured scarce river grass, spread cattle disease, disrupted buffalo feeding, and pushed Cheyenne, Comanche, and Arapaho bands closer to hunger and reservation rations.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Repeated gold strikes brought even faster treaty breaches. When miners found gold in **Montana** in 1862–63, John Bozeman cut the **Bozeman Trail** right across Lakota hunting grounds protected by the 1851 Fort Laramie Treaty. Meanwhile, US government policy towards Indigenous peoples relied on the continued use of reservations, where corrupt agents withheld vital food supplies.</p>",
           "stage_hook_map": {
             "id": "aw-l8-era2-plains-wars-map",
             "title": "KT 2 Cartographic Overview: Little Crow (1862), Sand Creek (1864), Red Cloud (1866–68) & the 1868 Reservation",
@@ -10803,7 +11151,7 @@
             }
           ],
           "model_sentence": "Railroads carried <strong>hide hunters</strong>, cattle devoured grass, the <strong>Bozeman Trail</strong> breached Lakota treaty lands for Montana gold, and corrupt <strong>reservations</strong> bred starvation.",
-          "prose_hash": "57f3534e28"
+          "prose_hash": "6eb9d6bd3c"
         },
         {
           "step": 2,
@@ -10925,7 +11273,7 @@
             "connective": "In Minnesota in summer 1862, reservation starvation sparked the first major uprising...",
             "exam_link": "Q3 Importance: Synthesises railroads, cattle, and gold prospecting impacts on Indigenous ways of life.",
             "question": "How did railroads, cattle, and gold rushes threaten Plains nations?",
-            "prose_hash": "57f3534e28"
+            "prose_hash": "6eb9d6bd3c"
           },
           {
             "step": 2,
@@ -11898,6 +12246,61 @@
                 "Support it with exact facts and show how it led to wider impact (50–70 words)."
               ]
             }
+          },
+          {
+            "tariff": "4 marks",
+            "type": "4-mark",
+            "marks": 4,
+            "question": "Explain one consequence of the growth of the cattle industry in the years 1866–76 for Indigenous peoples of the Plains. [4 marks]",
+            "prompt": "Link expanding Texas trail drives & open-range ranches -> destroyed prairie grass / disrupted buffalo herds -> hunger & pressure onto reservations.",
+            "examiner_tip": "Keep the focus strictly on Indigenous peoples of the Plains between 1866 and 1876—do not drift into cowboys or the 1886–87 winter.",
+            "model": "<p>One consequence of the growth of the cattle industry in 1866–76 was severe damage to Indigenous food supplies and hunting grounds. Vast Texas trail drives and northern open-range ranches pushed millions of Longhorns across Cheyenne, Comanche, and Arapaho lands, devouring scarce river grass and spreading cattle disease. This disrupted migrating buffalo herds, leaving Plains bands facing hunger and pushing them steadily toward dependence on reservation rations.</p>",
+            "model_tiers": {
+              "tier_1m": {
+                "title": "1/4 Simple Point",
+                "score": "1 / 4 Marks",
+                "level": "Level 1 Bottom",
+                "text": "One consequence of the growth of the cattle industry was that Plains Indians had less food to hunt.",
+                "verdict": "AO1 Level 1 (0–1 mark) • AO2 Level 1 (0–1 mark). Valid consequence identified without developed supporting detail."
+              },
+              "tier_2m": {
+                "title": "2/4 Basic Support",
+                "score": "2 / 4 Marks",
+                "level": "Level 1 Top",
+                "text": "One consequence was that huge herds of Texas cattle ate the prairie grass along trails, leaving less grazing for the buffalo herds that Plains nations depended on for food.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Consequence supported with one relevant fact, needing fuller explanation of the outcome."
+              },
+              "tier_4m": {
+                "title": "4/4 Grade 9 Exam ★",
+                "score": "4 / 4 Marks",
+                "level": "Level 2 Top (Pearson Exam Standard)",
+                "text": "<p>One consequence of the growth of the cattle industry in 1866–76 was severe damage to Indigenous food supplies and hunting grounds. Vast Texas trail drives and northern open-range ranches pushed millions of Longhorns across Cheyenne, Comanche, and Arapaho lands, devouring scarce river grass and spreading cattle disease. This disrupted migrating buffalo herds, leaving Plains bands facing hunger and pushing them steadily toward dependence on reservation rations.</p>",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Crisp single consequence backed by exact facts and clear causal explanation."
+              }
+            },
+            "scaffolding": {
+              "acronym": "1 Clear Consequence -> Specific Fact -> Causal Result (4m)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "One consequence of the growth of the cattle industry in 1866–76 for Indigenous peoples was..."
+              ],
+              "connectives_label": "Consequence Links",
+              "connectives_bank": [
+                "One consequence was",
+                "As a result",
+                "This meant that",
+                "Consequently"
+              ],
+              "vocab_bank": [
+                "Long drives",
+                "Open-range ranches",
+                "River grass",
+                "Buffalo herds",
+                "Reservation rations"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -12280,11 +12683,11 @@
           "theme_heading": "Mass-Produced Farm Technology & New Methods After 1876",
           "act_title": "Stage 1: Mass-Produced Farm Technology & New Methods After 1876 — How did improved machines and methods transform Plains farming after 1876?",
           "paragraphs": [
-            "<span class=\"para-ref\">[1.1]</span> After 1876, changes in farming: the impact of new technology and new farming methods turned struggling sod plots into vast commercial wheat farms. Factory mass production slashed the price of **all-metal wind pumps** whose self-oiling steel blades pumped groundwater day and night without manual tending. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.",
-            "<span class=\"para-ref\">[1.2]</span> New horse-drawn machinery multiplied how much land one family could cultivate. Warriors won it by riding **sulky ploughs**, mechanical seed drills, and Cyrus McCormick’s **twine-knotter mechanical reaper-binders** harvested grain at five times hand speed. Combined with **dry farming**, drought-hardy Turkey Red wheat. Meanwhile, the 1877 Desert Land Act offering 640 cheap arid acres if irrigated, Plains cereal output soared."
+            "<span class=\"para-ref\">[1.1]</span> After 1876, changes in farming, driven by the impact of new technology and new farming methods, turned struggling sod plots into big commercial wheat farms. Factory production slashed the price of **all-metal wind pumps** whose self-oiling steel blades drew groundwater day and night without hand cranking. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.",
+            "<span class=\"para-ref\">[1.2]</span> New horse-drawn machines multiplied how much land one family could farm. Settlers ploughed wider fields using riding **sulky ploughs** and mechanical seed drills, while Cyrus McCormick’s **twine-knotter reaper-binders** cut grain at five times hand speed. Paired with **dry farming**, hardy Turkey Red wheat, and the 1877 Desert Land Act offering 640 dry acres if irrigated, Plains grain output soared."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After 1876, changes in farming: the impact of new technology and new farming methods turned struggling sod plots into vast commercial wheat farms. Factory mass production slashed the price of **all-metal wind pumps** whose self-oiling steel blades pumped groundwater day and night without manual tending. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> New horse-drawn machinery multiplied how much land one family could cultivate. Warriors won it by riding **sulky ploughs**, mechanical seed drills, and Cyrus McCormick’s **twine-knotter mechanical reaper-binders** harvested grain at five times hand speed. Combined with **dry farming**, drought-hardy Turkey Red wheat. Meanwhile, the 1877 Desert Land Act offering 640 cheap arid acres if irrigated, Plains cereal output soared.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After 1876, changes in farming: the impact of new technology and new farming methods turned struggling sod plots into vast commercial wheat farms. Factory mass production slashed the price of **all-metal wind pumps** whose self-oiling steel blades pumped groundwater day and night without manual tending. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> New horse-drawn machinery multiplied how much land one family could cultivate. Warriors won it by riding **sulky ploughs**, mechanical seed drills, and Cyrus McCormick’s **twine-knotter mechanical reaper-binders** harvested grain at five times hand speed. Combined with **dry farming**, drought-hardy Turkey Red wheat. Meanwhile, the 1877 Desert Land Act offering 640 cheap arid acres if irrigated, Plains cereal output soared.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After 1876, changes in farming, driven by the impact of new technology and new farming methods, turned struggling sod plots into big commercial wheat farms. Factory production slashed the price of **all-metal wind pumps** whose self-oiling steel blades drew groundwater day and night without hand cranking. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> New horse-drawn machines multiplied how much land one family could farm. Settlers ploughed wider fields using riding **sulky ploughs** and mechanical seed drills, while Cyrus McCormick’s **twine-knotter reaper-binders** cut grain at five times hand speed. Paired with **dry farming**, hardy Turkey Red wheat, and the 1877 Desert Land Act offering 640 dry acres if irrigated, Plains grain output soared.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After 1876, changes in farming, driven by the impact of new technology and new farming methods, turned struggling sod plots into big commercial wheat farms. Factory production slashed the price of **all-metal wind pumps** whose self-oiling steel blades drew groundwater day and night without hand cranking. Meanwhile, cheaper **double-strand barbed wire** fenced hundreds of thousands of prairie acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> New horse-drawn machines multiplied how much land one family could farm. Settlers ploughed wider fields using riding **sulky ploughs** and mechanical seed drills, while Cyrus McCormick’s **twine-knotter reaper-binders** cut grain at five times hand speed. Paired with **dry farming**, hardy Turkey Red wheat, and the 1877 Desert Land Act offering 640 dry acres if irrigated, Plains grain output soared.</p>",
           "image": "/images/american_west/l09_p1_mechanical_reaper_harvest.jpg",
           "image_alt": "Archival photograph of a multi-horse team pulling a mechanical reaper grain binder harvesting wheat across western plains",
           "caption": "A horse team pulling a mechanical reaper-binder cutting and tying wheat sheaves (OSU Special Collections / No Restrictions), enabling families to harvest 320-acre Plains farms."
@@ -12295,11 +12698,11 @@
           "theme_heading": "Overstocking, the Winter of 1886–87 & the End of the Open Range",
           "act_title": "Stage 2: Overstocking, the Winter of 1886–87 & the End of the Open Range — Why did the winter of 1886–87 end open-range cattle ranching?",
           "paragraphs": [
-            "<span class=\"para-ref\">[2.1]</span> Meanwhile, dramatic changes in the cattle industry destroyed the unfenced Beef Bonanza. Between 1880 and 1885, greedy eastern and British investors **overstocked** northern pastures so heavily that grass eroded and beef prices slumped. A scorching summer drought in 1886 withered prairie streams, leaving millions of weakened cattle facing the catastrophic **winter of 1886–87**.",
-            "<span class=\"para-ref\">[2.2]</span> From November 1886, howling blizzards and temperatures plunging to **-55°C** buried grass beneath rock-hard ice crusts across Montana, Wyoming, and Dakota in the **\"Great Die-Up\"**. Drifting cattle piled against barbed-wire fences and froze in thousands. Their attack wiped out at least **15% to 50%** of northern herds, bankrupting cattle barons, and forcing the end of the open range."
+            "<span class=\"para-ref\">[2.1]</span> Meanwhile, dramatic changes in the cattle industry broke the unfenced Beef Bonanza. Between 1880 and 1885, eastern and British investors **overstocked** northern pastures so heavily that grass eroded and beef prices fell. A scorching summer drought in 1886 dried up prairie streams, leaving millions of weakened cattle facing the brutal **winter of 1886–87**.",
+            "<span class=\"para-ref\">[2.2]</span> From November 1886, howling blizzards and temperatures dropping to **-55°C** buried grass under hard ice crusts across Montana, Wyoming, and Dakota in the **\"Great Die-Up\"**. Drifting cattle piled against barbed-wire fences and froze in thousands. That deadly freeze wiped out **15% to 50%** of northern herds, ruined cattle barons, and forced the end of the open range."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Meanwhile, dramatic changes in the cattle industry destroyed the unfenced Beef Bonanza. Between 1880 and 1885, greedy eastern and British investors **overstocked** northern pastures so heavily that grass eroded and beef prices slumped. A scorching summer drought in 1886 withered prairie streams, leaving millions of weakened cattle facing the catastrophic **winter of 1886–87**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> From November 1886, howling blizzards and temperatures plunging to **-55°C** buried grass beneath rock-hard ice crusts across Montana, Wyoming, and Dakota in the **\"Great Die-Up\"**. Drifting cattle piled against barbed-wire fences and froze in thousands. Their attack wiped out at least **15% to 50%** of northern herds, bankrupting cattle barons, and forcing the end of the open range.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Meanwhile, dramatic changes in the cattle industry destroyed the unfenced Beef Bonanza. Between 1880 and 1885, greedy eastern and British investors **overstocked** northern pastures so heavily that grass eroded and beef prices slumped. A scorching summer drought in 1886 withered prairie streams, leaving millions of weakened cattle facing the catastrophic **winter of 1886–87**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> From November 1886, howling blizzards and temperatures plunging to **-55°C** buried grass beneath rock-hard ice crusts across Montana, Wyoming, and Dakota in the **\"Great Die-Up\"**. Drifting cattle piled against barbed-wire fences and froze in thousands. Their attack wiped out at least **15% to 50%** of northern herds, bankrupting cattle barons, and forcing the end of the open range.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Meanwhile, dramatic changes in the cattle industry broke the unfenced Beef Bonanza. Between 1880 and 1885, eastern and British investors **overstocked** northern pastures so heavily that grass eroded and beef prices fell. A scorching summer drought in 1886 dried up prairie streams, leaving millions of weakened cattle facing the brutal **winter of 1886–87**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> From November 1886, howling blizzards and temperatures dropping to **-55°C** buried grass under hard ice crusts across Montana, Wyoming, and Dakota in the **\"Great Die-Up\"**. Drifting cattle piled against barbed-wire fences and froze in thousands. That deadly freeze wiped out **15% to 50%** of northern herds, ruined cattle barons, and forced the end of the open range.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Meanwhile, dramatic changes in the cattle industry broke the unfenced Beef Bonanza. Between 1880 and 1885, eastern and British investors **overstocked** northern pastures so heavily that grass eroded and beef prices fell. A scorching summer drought in 1886 dried up prairie streams, leaving millions of weakened cattle facing the brutal **winter of 1886–87**.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> From November 1886, howling blizzards and temperatures dropping to **-55°C** buried grass under hard ice crusts across Montana, Wyoming, and Dakota in the **\"Great Die-Up\"**. Drifting cattle piled against barbed-wire fences and froze in thousands. That deadly freeze wiped out **15% to 50%** of northern herds, ruined cattle barons, and forced the end of the open range.</p>",
           "image": "/images/american_west/l09_p2_russell_smoking_cattle_1912.jpg",
           "image_alt": "Charles M. Russell painting Smoking Cattle Out of the Breaks showing cowboys driving cattle across rugged Montana range country",
           "caption": "Montana cowboy artist Charles M. Russell’s painting Smoking Cattle Out of the Breaks (Public Domain); Russell personally sketched starving steers during the 1886–87 Great Die-Up."
@@ -12427,7 +12830,7 @@
             }
           ],
           "model_sentence": "Cheaper barbed wire, self-oiling <strong>all-metal wind pumps</strong>, <strong>twine-knotter mechanical reaper-binders</strong>, dry farming, and the <strong>1877 Desert Land Act</strong> turned Plains farms into commercial grain producers.",
-          "prose_hash": "dc702397fb"
+          "prose_hash": "12ce7b7116"
         },
         {
           "step": 2,
@@ -12453,7 +12856,7 @@
             }
           ],
           "model_sentence": "After ranches <strong>overstocked</strong> eroding pastures and 1886 drought struck, <strong>-55°C</strong> blizzards in the <strong>winter of 1886–87</strong> killed <strong>15% to 50%</strong> of herds, ending the open range.",
-          "prose_hash": "e6851e2bd6"
+          "prose_hash": "a1875ab72b"
         },
         {
           "step": 3,
@@ -12549,7 +12952,7 @@
             "connective": "At the same time, reckless over-expansion pushed open-range cattle ranching toward catastrophe...",
             "exam_link": "Q3 Importance: Explains how late-century factory technology consolidated Plains settlement.",
             "question": "How did improved machines and methods transform Plains farming after 1876?",
-            "prose_hash": "dc702397fb"
+            "prose_hash": "12ce7b7116"
           },
           {
             "step": 2,
@@ -12563,7 +12966,7 @@
             "connective": "Surviving ranchers had no choice but to copy homesteaders’ fences and windmills...",
             "exam_link": "Q1 Consequence: Bankrupted open-range barons and forced smaller fenced ranching.",
             "question": "Why did the winter of 1886–87 end open-range cattle ranching?",
-            "prose_hash": "e6851e2bd6"
+            "prose_hash": "a1875ab72b"
           },
           {
             "step": 3,
@@ -14659,6 +15062,63 @@
               ]
             },
             "spag_marks": 0
+          },
+          {
+            "tariff": "8 marks",
+            "type": "8-mark-importance",
+            "marks": 8,
+            "question": "Explain the importance of Billy the Kid and western lawlessness for law and order in the West. [8 marks]",
+            "prompt": "Real Edexcel Past-Paper Focus (2024 Q3): \"Explain the importance of the Lincoln County War (1878) for law enforcement in the West.\" Explain (1) how it exposed corrupt local sheriffs siding with wealthy monopoly rings and (2) why weak territorial control let vigilante gangs and famous outlaws like Billy the Kid flourish.",
+            "examiner_tip": "Focus on what the 1878 feud PROVED about western law enforcement—not just retelling Billy the Kid’s biography.",
+            "model": "<p>The Lincoln County War of 1878 was important first because it exposed how easily wealthy business rings could corrupt local western law enforcement. In New Mexico Territory, Irish monopoly bosses Lawrence Murphy and James Dolan controlled local stores, lucrative Army cattle contracts, and county Sheriff William Brady. When their side murdered rival English rancher John Tunstall, the county sheriff failed to act as an impartial law officer. That breakdown convinced ordinary ranchers and workers that official courts existed only to serve rich bosses rather than deliver fair justice.</p><p>It was also important because it revealed how hard it was for weak territorial law officers to end armed faction feuds once vengeance replaced the courts. Tunstall’s armed Regulators, including Billy the Kid, fought a five-month private war and ambushed Sheriff Brady, sheltered by local Mexican-American families who deeply distrusted the Anglo monopoly. Even after the main fighting stopped, law enforcement still depended on a single determined county officer, newly elected Sheriff Pat Garrett, tracking Billy until July 1881. The crisis proved federal and territorial justice struggled to control vast, remote frontier regions long after the Civil War ended.</p>",
+            "model_tiers": {
+              "tier_2m": {
+                "title": "2/8 Simple Statement",
+                "score": "2 / 8 Marks",
+                "level": "Level 1 Top",
+                "text": "The Lincoln County War of 1878 was important for law enforcement because it showed how weak and corrupt local sheriffs could be in the West. Wealthy cattle bosses controlled the county sheriff, so rival men turned to private revenge killings instead of trusting courts. The violence also turned teenage gunman Billy the Kid into a famous outlaw.",
+                "verdict": "AO1 Level 1 (1 mark) • AO2 Level 1 (1 mark). Basic statement with limited historical detail."
+              },
+              "tier_4m": {
+                "title": "4/8 Explained Impact",
+                "score": "4 / 8 Marks",
+                "level": "Level 2",
+                "text": "In Lincoln County, New Mexico in 1878, rival businessmen fought bitterly over lucrative government cattle contracts. Irish monopoly bosses Lawrence Murphy and James Dolan dominated local trade and controlled county Sheriff William Brady. After Brady backed the murder of rival English rancher John Tunstall, Tunstall’s gunmen, including teenage cowboy Billy the Kid, formed the Regulators and ambushed Brady in revenge. This exposed how easily wealthy rings could buy local law officers and turn justice into private warfare. Weak territorial authorities failed to stop the feud quickly, leaving newly elected Sheriff Pat Garrett to hunt Billy the Kid until 1881 across vast remote desert cattle country.",
+                "verdict": "AO1 Level 2 (2 marks) • AO2 Level 2 (2 marks). Explains one strand of importance accurately; needs a second developed consequence for Level 3."
+              },
+              "tier_8m": {
+                "title": "8/8 Grade 9 Exam ★",
+                "score": "8 / 8 Marks",
+                "level": "Level 3 Top (Pearson Exam Standard)",
+                "text": "<p>The Lincoln County War of 1878 was important first because it exposed how easily wealthy business rings could corrupt local western law enforcement. In New Mexico Territory, Irish monopoly bosses Lawrence Murphy and James Dolan controlled local stores, lucrative Army cattle contracts, and county Sheriff William Brady. When their side murdered rival English rancher John Tunstall, the county sheriff failed to act as an impartial law officer. That breakdown convinced ordinary ranchers and workers that official courts existed only to serve rich bosses rather than deliver fair justice.</p><p>It was also important because it revealed how hard it was for weak territorial law officers to end armed faction feuds once vengeance replaced the courts. Tunstall’s armed Regulators, including Billy the Kid, fought a five-month private war and ambushed Sheriff Brady, sheltered by local Mexican-American families who deeply distrusted the Anglo monopoly. Even after the main fighting stopped, law enforcement still depended on a single determined county officer, newly elected Sheriff Pat Garrett, tracking Billy until July 1881. The crisis proved federal and territorial justice struggled to control vast, remote frontier regions long after the Civil War ended.</p>",
+                "verdict": "AO1 Level 3 (4 marks) • AO2 Level 3 (4 marks). Two distinct, well-evidenced impacts clearly tied to the exact focus in the stem."
+              }
+            },
+            "scaffolding": {
+              "acronym": "2 Developed Impacts (Point -> Evidence -> Why It Mattered)",
+              "button_label": "Starters & Word Bank",
+              "sentence_starters": [
+                "First, the Lincoln County War mattered for law enforcement because it exposed...",
+                "Second, the feud revealed the weakness of territorial policing because..."
+              ],
+              "connectives_label": "Significance Links",
+              "connectives_bank": [
+                "This was important because",
+                "Furthermore",
+                "Consequently",
+                "As a result"
+              ],
+              "vocab_bank": [
+                "Murphy & Dolan (\"the House\")",
+                "Sheriff William Brady",
+                "John Tunstall",
+                "Regulators / Billy the Kid",
+                "Mexican-American shelter",
+                "Sheriff Pat Garrett (1881)"
+              ]
+            },
+            "inWorkbook": false,
+            "spag_marks": 0
           }
         ]
       },
@@ -16506,11 +16966,11 @@
           "theme_heading": "Changing Government Attitudes & the Dawes Act (8 February 1887)",
           "act_title": "Stage 4: Changing Government Attitudes & the Dawes Act (8 February 1887) — What did the 1887 Dawes Act aim to achieve—and what went wrong?",
           "paragraphs": [
-            "<span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Native Americans\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.",
-            "<span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900."
+            "<span class=\"para-ref\">[4.1]</span> By the mid-1880s, shifting ideas showed the significance of changing government attitudes to Indigenous peoples. Land-hungry westerners joined eastern Christian reformers who claimed shared reservations caused poverty and blocked assimilation. On 8 February 1887, Congress passed **the Dawes Act (1887)**, splitting shared tribal land into private farms like a Homestead Act for Indigenous families. Heads of families got **160 acres**, single adults got **80 acres**, and orphans got 40 acres.",
+            "<span class=\"para-ref\">[4.2]</span> Anyone who took a private plot and left tribal rule was promised **US citizenship** after twenty-five years. All leftover land was marked **\"surplus\"** and sold to white settlers and railroads. Yet 160 dry, stony acres could not support farming without cash or tools, so poor families sold plots cheaply once rules eased. Indigenous land plunged from **138 million acres** in 1887 to under half that by 1900."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Indigenous peoples\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, significance: changing government attitudes to Indigenous peoples united land-hungry westerners with eastern Christian reformers (\"Friends of the Indians\") who argued communal reservations bred poverty and blocked assimilation. On 8 February 1887 Congress passed **the Dawes Act (1887)**—a \"Homestead Act for Indigenous peoples\"—breaking up communal tribal reservations into individual private plots. **160 acres** per family head, **80 acres** for single adults, and 40 acres for orphans.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Any Indigenous person accepting an allotment and leaving tribal allegiance was promised **US citizenship** after twenty-five years. Meanwhile, all remaining reservation land was declared **\"surplus\"** and sold to white settlers and railroads. Because 160 stony, un-irrigated acres could not sustain farming without capital, destitute families sold out cheaply once protections eased. Indigenous landholdings plunged from **138 million acres in 1887** to under half that by 1900.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, shifting ideas showed the significance of changing government attitudes to Indigenous peoples. Land-hungry westerners joined eastern Christian reformers who claimed shared reservations caused poverty and blocked assimilation. On 8 February 1887, Congress passed **the Dawes Act (1887)**, splitting shared tribal land into private farms like a Homestead Act for Indigenous families. Heads of families got **160 acres**, single adults got **80 acres**, and orphans got 40 acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Anyone who took a private plot and left tribal rule was promised **US citizenship** after twenty-five years. All leftover land was marked **\"surplus\"** and sold to white settlers and railroads. Yet 160 dry, stony acres could not support farming without cash or tools, so poor families sold plots cheaply once rules eased. Indigenous land plunged from **138 million acres** in 1887 to under half that by 1900.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> By the mid-1880s, shifting ideas showed the significance of changing government attitudes to Indigenous peoples. Land-hungry westerners joined eastern Christian reformers who claimed shared reservations caused poverty and blocked assimilation. On 8 February 1887, Congress passed **the Dawes Act (1887)**, splitting shared tribal land into private farms like a Homestead Act for Indigenous families. Heads of families got **160 acres**, single adults got **80 acres**, and orphans got 40 acres.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Anyone who took a private plot and left tribal rule was promised **US citizenship** after twenty-five years. All leftover land was marked **\"surplus\"** and sold to white settlers and railroads. Yet 160 dry, stony acres could not support farming without cash or tools, so poor families sold plots cheaply once rules eased. Indigenous land plunged from **138 million acres** in 1887 to under half that by 1900.</p>",
           "concept_widget": {
             "cards": [
               {
@@ -16688,7 +17148,7 @@
             }
           ],
           "model_sentence": "Breaking communal reservations into <strong>160 acres</strong> per family with promised <strong>US citizenship</strong>, the <strong>Dawes Act (1887)</strong> sold off <strong>\"surplus\"</strong> land—costing nations half their 138 million acres by 1900.",
-          "prose_hash": "ab4f459e7f"
+          "prose_hash": "06f85e3c3a"
         },
         {
           "step": 5,
@@ -16774,7 +17234,7 @@
             "connective": "By 1895 the frontier was closed, yet Indigenous voices refused to be silenced...",
             "exam_link": "Q3 Importance: Landmark shift from communal reservations to individual allotment and mass land loss.",
             "question": "What did the 1887 Dawes Act aim to achieve—and what went wrong?",
-            "prose_hash": "ab4f459e7f"
+            "prose_hash": "06f85e3c3a"
           },
           {
             "step": 5,
