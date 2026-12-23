@@ -8277,6 +8277,320 @@ export const UNIT_RELIC_COLLECTIONS = {
       },
     ],
   },
+  spain_new_world: {
+    unitId: 'spain_new_world',
+    title: 'The Unexpected Museum: Six Objects Across Two Worlds',
+    subtitle:
+      'Examine six physical artefacts—never shown in your lesson spreads—to test whether Spain built its American empire through daring and steel alone, or through Indigenous worlds, trade tools, and silver extraction.',
+    era: 'c1490–c1555',
+    keyStage: 'GCSE',
+    curatorDebate: {
+      title: 'Settle the Historian’s Debate: What Really Built Spain’s American Empire (c1490–c1555)?',
+      prompt:
+        'Using the six unseen physical objects across this unit rather than conquistador letters and royal chronicles alone, pair one object that supports each claim below—then write your own Curator’s Plaque.',
+      writtenRecordsTerm: 'conquistador letters and royal chronicles',
+      claimA: {
+        label: 'Claim A · European Navigation, Steel & Royal Power',
+        text: 'Spain built its empire primarily from outside—using ocean-going navigation tools, steel weapons, royal mint marks, and imperial wealth extracted straight back to Seville.',
+      },
+      claimB: {
+        label: 'Claim B · Complex Indigenous Worlds & Adaptation',
+        text: 'The Americas were never empty wilderness—Taino, Aztec, and Inca societies possessed sophisticated craft, agriculture, and diplomacy, shaping and surviving conquest far more than Spanish boasts admit.',
+      },
+      synthesis:
+        'Royal chronicles make 1490–1555 look like a simple Spanish march, yet six physical objects reveal two complex worlds colliding: a carved Taino zemí exposes deep Caribbean spiritual life; a heavy open-spoke bronze astrolabe reveals both European skill and longitude limits; a volcanic Aztec maize goddess honours the harvests feeding Tenochtitlan; a lacquered Inca kero vessel preserves Andean diplomacy and survival; a gilded parade morion tests the myth of steel invincibility; and a Potosí silver eight-reales coin shows the global bullion boom funded by Andean labour.',
+    },
+    exhibits: [
+      {
+        id: 'snw_01',
+        tier: 1,
+        lessonIndex: 2,
+        name: 'Carved Taino Ceremonial Figure (Zemí) with Shell Inlay',
+        date: 'c1000–1500 CE',
+        lessonLink: 'KT 1.3 · Tainos, Caribs, Gold & Tordesillas (1494)',
+        accreditationCue: 'Complete KT 1.3 Quick Check (60%+) or Exam Practice',
+        image: 'images/spain_new_world/museum/museum_01_taino_zemi.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (CC0)',
+        mysteryClues: [
+          { label: 'Headpiece', value: 'Flat circular saucer carved above the brow, designed to hold sacred ceremonial snuff' },
+          { label: 'Inlay', value: 'Crisp white marine shell teeth carefully set inside dark polished tropical hardwood' },
+          { label: 'Survival', value: 'Rare wooden survival preserved in dry caves after colonial destruction' },
+        ],
+        mysteryPrompt:
+          'Look closely at the polished round dish perched atop the head and the crisp white shell teeth inlaid into dark wood. What does this pre-1492 carving challenge about Columbus’s journal descriptions of Taino villages?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A European trade gift brought ashore by sailors in 1492',
+            isMatch: false,
+            note: 'Carved from dense Caribbean hardwood with marine shell teeth, this pre-contact sculpture belonged wholly to Taino spiritual life.',
+          },
+          {
+            id: 'b',
+            text: 'A sacred Taino zemí honouring ancestor spirits before contact',
+            isMatch: true,
+            note: 'Spot on — carved long before Columbus landed, Taino zemís held cohoba snuff on the crown dish during ceremonies guiding chiefs’ decisions.',
+          },
+          {
+            id: 'c',
+            text: 'A Spanish tax marker stamped for gold tribute payments across Hispaniola',
+            isMatch: false,
+            note: 'Columbus’s 1494 gold tribute used small stamped copper tags around the neck—never monumental wooden ancestor sculptures.',
+          },
+        ],
+        placard:
+          'Carved from dense tropical hardwood before 1492 and finished with crisp white shell teeth, this Taino zemí supported a flat dish holding cohoba snuff during sacred ceremonies. Spanish writers often portrayed islanders as simple people needing European rule—yet intricate master carvings prove Taino communities led rich spiritual, artistic, and political lives before Columbus arrived.',
+        revealHeading: 'What Columbus’s Journal Misses',
+        revealsWhatChroniclesMiss:
+          'Columbus dismissed Taino hosts as ‘good servants’ ready to obey Spain, whereas skilled hardwood carving reveals organised spiritual authority across the islands.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving zemí reveals artistry and religious belief before 1492—it cannot record exact Taino population numbers or military resistance after Spanish tribute began.',
+        whyItMatters:
+          'Restores pre-contact Caribbean civilisation alongside early Spanish accounts in KT1.',
+      },
+      {
+        id: 'snw_02',
+        tier: 2,
+        lessonIndex: 1,
+        name: 'Open-Wheel Bronze Mariner’s Astrolabe',
+        date: '16th–17th Century Type',
+        lessonLink: 'KT 1.2 · Columbus’s First Voyage (1492) & La Navidad',
+        accreditationCue: 'Complete KT 1.2 Quick Check (60%+) or Exam Practice',
+        image: 'images/spain_new_world/museum/museum_02_mariner_astrolabe.jpg',
+        archive: 'Western Australian Maritime Museum (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Shape', value: 'Thick cast-bronze wheel cut hollow with open gaps between heavy spokes' },
+          { label: 'Pointer', value: 'Pivoting metal sighting arm (alidade) pinned across the centre ring' },
+          { label: 'Limit', value: 'Measured north–south latitude from the sun, never east–west longitude' },
+        ],
+        mysteryPrompt:
+          'Notice how thick and hollow this corroded brass wheel is—with huge open gaps instead of a solid engraved plate. Why did Atlantic and Pacific captains rely on this exact cut-out shape?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'A decorative ship steering wheel prized by mutinous crews aboard ship',
+            isMatch: false,
+            note: 'At roughly 18 cm across, it fitted easily in one hand to sight the noon sun—far too small to steer a wooden caravel.',
+          },
+          {
+            id: 'b',
+            text: 'A royal wax seal press built to stamp papal treaty parchment quickly',
+            isMatch: false,
+            note: 'Treaties used flat wax seal matrices, never a rotating bronze sighting bar built to measure solar angles at sea.',
+          },
+          {
+            id: 'c',
+            text: 'A wind-pierced bronze sighting wheel measuring latitude at sea',
+            isMatch: true,
+            note: 'Spot on — storm gusts tore thin palace plates out of sailors’ hands, so heavy hollow bronze kept latitude readings steadier on pitching decks.',
+          },
+        ],
+        placard:
+          'Recovered from the shipwreck of the Vergulde Draeck, this cast-bronze mariner’s astrolabe shows the rugged open-wheel design Iberian navigators carried across Atlantic and Pacific routes after the 1490s. Heavy bronze stayed steady on rolling decks while hollow spokes prevented trade winds from tipping the angle—helping measure latitude, though east–west longitude stayed dangerously guesswork.',
+        revealHeading: 'What Voyage Logs Miss',
+        revealsWhatChroniclesMiss:
+          'Shipboard journals boast of confident discovery, whereas heavy wind-pierced bronze shows both how clever Renaissance sailors were and how terrifying open-ocean uncertainty felt.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'This surviving instrument comes from a later Dutch East Indiaman wreck, illustrating the type used by Iberian fleets—not an object physically carried aboard Columbus’s Niña.',
+        whyItMatters:
+          'Explains how Renaissance sailing tools made Atlantic crossings possible—yet left distance errors that misled Columbus and Magellan.',
+      },
+      {
+        id: 'snw_03',
+        tier: 3,
+        lessonIndex: 6,
+        name: 'Aztec Volcanic Basalt Sculpture of Maize Deity (Chicomecoatl)',
+        date: 'c1450–1521 CE',
+        lessonLink: 'KT 2.3 · Cortés’s Expedition to Mexico (1519) & Tlaxcalans',
+        accreditationCue: 'Complete KT 2.3 Quick Check (60%+) or Exam Practice',
+        image: 'images/spain_new_world/museum/museum_03_aztec_maize_deity.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (CC0)',
+        mysteryClues: [
+          { label: 'Hands', value: 'Right hand grips two thick rounded ears of corn beside her belt' },
+          { label: 'Headdress', value: 'Tall rectangular pleated headdress accented with carved side rosettes' },
+          { label: 'Material', value: 'Dense grey volcanic basalt carved smoothly without iron chisels' },
+        ],
+        mysteryPrompt:
+          'Look closely at the twin rounded objects held tightly in her right hand below a towering pleated stone headdress. What core pillar of Tenochtitlan’s power does this goddess celebrate?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'Steel cannonballs seized during Spanish beach landings near Veracruz',
+            isMatch: false,
+            note: 'Carved in the late Aztec Empire long before iron weapons arrived, the rounded shapes are double ears of ripe maize corn.',
+          },
+          {
+            id: 'b',
+            text: 'Gold ingots mined inside Mexico for Charles I’s distant European wars',
+            isMatch: false,
+            note: 'Aztecs prized featherwork, jade, and reliable food harvests far higher than European-style gold coin hoards.',
+          },
+          {
+            id: 'c',
+            text: 'Ripe ears of maize feeding Tenochtitlan’s city',
+            isMatch: true,
+            note: 'Spot on — Chicomecoatl honoured the rich maize harvests grown on chinampa lake beds that fed a city larger than London or Seville.',
+          },
+        ],
+        placard:
+          'Chiselled from hard volcanic basalt without iron tools, this late Aztec statue depicts Chicomecoatl—Seven Serpent—goddess of ripe maize. Dressed in a tall pleated headdress with rosettes, she clutches twin ears of corn reflecting the chinampa farming system that fed Tenochtitlan’s huge urban population—until the 1521 lake blockade cut canoe food deliveries off.',
+        revealHeading: 'What Conquistador Gold Tales Miss',
+        revealsWhatChroniclesMiss:
+          'Cortés’s letters obsessed over glittering gold rooms, whereas carving a maize goddess in volcanic stone reveals that disciplined farming sustained the Aztec Empire.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A civic maize sculpture illustrates Aztec agriculture and faith—it cannot explain the bitter tribute rivalries that pushed Tlaxcalan allies to join Cortés.',
+        whyItMatters:
+          'Anchors Tenochtitlan’s strength in chinampa food engineering—showing why cutting supply canoes broke the 1521 siege.',
+      },
+      {
+        id: 'snw_04',
+        tier: 4,
+        lessonIndex: 9,
+        name: 'Polychrome Lacquered Wooden Inca Kero (Feline Head)',
+        date: '16th Century',
+        lessonLink: 'KT 3.1 · Contact with the Incas (1528), Civil War & Pizarro',
+        accreditationCue: 'Complete KT 3.1 Quick Check (60%+) or Exam Practice',
+        image: 'images/spain_new_world/museum/museum_04_inca_kero.jpg',
+        archive: 'Museo de América, Madrid (CC0)',
+        mysteryClues: [
+          { label: 'Form', value: 'Hollow drinking vessel sculpted as a snarling feline jaguar or puma head' },
+          { label: 'Surface', value: 'Glossy red, black, and white plant-resin lacquer circling the lower rim' },
+          { label: 'Survival', value: 'Wood escaped Spanish melting furnaces that destroyed gold goblets' },
+        ],
+        mysteryPrompt:
+          'Stare past the painted fangs down to the bold black-and-white geometric band wrapping the base. Why did Inca lords drink maize beer from paired wooden cups like this before Pizarro arrived?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'To seal alliances, hospitality, and mit’a duties',
+            isMatch: true,
+            note: 'Spot on — Inca emperors shared maize beer toasts from paired keros with regional chiefs, holding twelve million subjects together through reciprocity.',
+          },
+          {
+            id: 'b',
+            text: 'To test water for smallpox during mountain sieges',
+            isMatch: false,
+            note: 'Andean people had zero prior knowledge of European smallpox until germs raced south along Inca roads around 1527.',
+          },
+          {
+            id: 'c',
+            text: 'To melt silver ore inside high Potosí smelting huts after 1545',
+            isMatch: false,
+            note: 'Lacquered hardwood would char instantly over refining fires; keros were prestige ritual cups, not mining crucibles.',
+          },
+        ],
+        placard:
+          'Sculpted from dense wood and coated in vivid plant-resin mopa-mopa lacquer, this feline-head Inca kero (quero) belonged to sacred Andean ceremony. Emperors drank chicha maize beer from paired keros with local nobles to cement loyalty and mit’a labour obligations. Because Spanish conquerors melted down gold cups instead of wood, keros survived and carried Inca artistry deep into the colonial era.',
+        revealHeading: 'What Ransom Inventories Miss',
+        revealsWhatChroniclesMiss:
+          'Spanish clerks weighed Inca vessels solely as melted gold bars at Cajamarca, whereas wooden keros preserve how diplomacy and mutual duty bound Andean society.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A surviving ceremonial cup shows royal culture and survival—it cannot capture the deadly split between Atahuallpa and Huascar during civil war.',
+        whyItMatters:
+          'Shows both the sophistication of the pre-conquest Inca state and how Andean identity endured beyond 1532.',
+      },
+      {
+        id: 'snw_05',
+        tier: 5,
+        lessonIndex: 7,
+        name: 'Etched and Gilded Steel Morion Helmet',
+        date: 'Late 16th Century',
+        lessonLink: 'KT 2.4 · The Fall of Tenochtitlan (1521) & Surrender',
+        accreditationCue: 'Complete KT 2.4 Quick Check (60%+) or Exam Practice',
+        image: 'images/spain_new_world/museum/museum_05_spanish_morion.jpg',
+        archive: 'The Metropolitan Museum of Art, New York (CC0)',
+        mysteryClues: [
+          { label: 'Shape', value: 'High arched central steel fin sweeping sharply into pointed front and back brims' },
+          { label: 'Finish', value: 'Gilded etched bands and brass rosette rivets decorating the skull' },
+          { label: 'Date Check', value: 'Mainly popular after 1550 for guards, not early 1519 marches' },
+        ],
+        mysteryPrompt:
+          'Look closely at the towering gilded fin and gleaming brass rivets. Why should historians be cautious before picturing Cortés’s 1519 soldiers wearing helmets exactly like this one?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'It was hammered inside Tenochtitlan from silver bullion',
+            isMatch: false,
+            note: 'Forged from European steel with etched gold decoration, this helmet shows European parade armoury rather than Andean metallurgy.',
+          },
+          {
+            id: 'b',
+            text: 'Ornate morions peaked after 1550, not on 1519 marches',
+            isMatch: true,
+            note: 'Spot on — later art froze the morion as the conquest icon, yet early marches relied heavily on lighter steel caps, quilted Indigenous cotton, and thousands of allies.',
+          },
+          {
+            id: 'c',
+            text: 'Tall steel combs shielded soldiers completely from deadly smallpox',
+            isMatch: false,
+            note: 'European armies survived smallpox through earlier childhood exposure—never because of helmet design.',
+          },
+        ],
+        placard:
+          'Hammered from steel with etched gold bands and brass rosette rivets, this late sixteenth-century morion shaped the classic image of Spanish conquistadors. Its sweeping comb deflected downward strikes while leaving ears clear for orders. Yet historians note early expeditions like Cortés’s and Pizarro’s wore plainer helmets—and often swapped roasting steel for quilted Indigenous cotton armour.',
+        revealHeading: 'What Popular Paintings Exaggerate',
+        revealsWhatChroniclesMiss:
+          'Heroic later paintings make gleaming steel appear unbeatable, whereas dating real armour proves steel alone never won Mexico or Peru.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'A parade-grade royal guard helmet illustrates European metalcraft and status—not what ordinary exhausted foot soldiers actually wore during lake sieges.',
+        whyItMatters:
+          'Helps students evaluate visual reliability and avoid simplistic ‘steel won everything’ exam answers.',
+      },
+      {
+        id: 'snw_06',
+        tier: 6,
+        lessonIndex: 12,
+        name: 'Potosí Mint Silver 8-Reales Coin (“Piece of Eight”)',
+        date: 'c1621–1665 (Successor Minting)',
+        lessonLink: 'KT 3.4 · Potosí & Zacatecas (1545–46) & La Paz (1548)',
+        accreditationCue: 'Complete KT 3.4 Quick Check (60%+) or Exam Practice',
+        image: 'images/spain_new_world/museum/museum_06_potosi_8_reales.jpg',
+        archive: 'Wikimedia Commons (CC BY-SA 4.0)',
+        mysteryClues: [
+          { label: 'Mintmark', value: 'Crisp stamped letter ‘P’ on the left arm of the cross marking Potosí mint' },
+          { label: 'Arms', value: 'Quartered castles of Castile and lions of León around a Jerusalem cross' },
+          { label: 'Weight', value: 'Heavy ~27g solid silver disc accepted from London to China' },
+        ],
+        mysteryPrompt:
+          'Spot the bold capital ‘P’ resting beside Castile’s castles and León’s lions on this hammered silver disc. Why did coins carrying this mark simultaneously enrich and weaken Spain?',
+        hypotheses: [
+          {
+            id: 'a',
+            text: 'It fuelled global trade yet sparked Spanish inflation',
+            isMatch: true,
+            note: 'Spot on — trusted worldwide, pieces of eight nonetheless drove rising prices inside Spain and flowed straight out to foreign war bankers.',
+          },
+          {
+            id: 'b',
+            text: 'It was banned across Europe under the 1494 Treaty of Tordesillas',
+            isMatch: false,
+            note: 'Tordesillas divided discovery zones in 1494; European, Ottoman, and Asian merchants eagerly accepted pure Potosí silver.',
+          },
+          {
+            id: 'c',
+            text: 'It replaced maize, potatoes, and cattle across Mexico and Peru',
+            isMatch: false,
+            note: 'Maize, potatoes, cattle, and sugar sustained colonies daily; silver coins financed global trade and crown debt.',
+          },
+        ],
+        placard:
+          'Hammered at the Potosí mint (mintmark ‘P’, assayer ‘E’) under Philip IV from ore first struck in 1545, this heavy 8-reales coin carried Castile’s castles and León’s lions around a Jerusalem cross. Extracted through brutal mit’a drafts and toxic mercury refining, Potosí silver became the first global currency—yet triggered inflation and drained wealth into foreign war loans.',
+        revealHeading: 'What Treasure Fleet Lists Miss',
+        revealsWhatChroniclesMiss:
+          'Seville shipping ledgers celebrate towering bullion totals, whereas tracing one ‘P’-stamped coin exposes both Andean human cost and Spain’s inflation trap.',
+        limitHeading: 'What This Object Can’t Prove',
+        evidenceLimit:
+          'Struck under Philip IV in the seventeenth century, this coin shows Potosí’s lasting global legacy—not the exact earliest 1545–55 cob dies.',
+        whyItMatters:
+          'Unifies KT3 by linking Cerro Rico mines, forced mit’a labour, global trade, and Spain’s fragile economy inside a single pocket-sized disc.',
+      },
+    ],
+  },
   ...KS2_UNIT_RELIC_COLLECTIONS,
 };
 

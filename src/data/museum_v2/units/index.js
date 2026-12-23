@@ -32,6 +32,7 @@ import { MEDIEVAL_WORLD_CONNECTED_CURATED } from './medieval_world_connected.js'
 import { MONARCHY_RELIGION_POWER_CURATED } from './monarchy_religion_power.js';
 import { POST_WAR_BRITAIN_CURATED } from './post_war_britain.js';
 import { SECOND_BRITISH_EMPIRE_CURATED } from './second_british_empire.js';
+import { SPAIN_NEW_WORLD_CURATED } from './spain_new_world.js';
 import { THE_SHOAH_CURATED } from './the_shoah.js';
 import { US_CIVIL_RIGHTS_CURATED } from './us_civil_rights.js';
 import { WATER_AND_SANITATION_CURATED } from './water_and_sanitation.js';
@@ -67,6 +68,7 @@ export const ALL_UNIT_CURATED = {
   ...MONARCHY_RELIGION_POWER_CURATED,
   ...POST_WAR_BRITAIN_CURATED,
   ...SECOND_BRITISH_EMPIRE_CURATED,
+  ...SPAIN_NEW_WORLD_CURATED,
   ...THE_SHOAH_CURATED,
   ...US_CIVIL_RIGHTS_CURATED,
   ...WATER_AND_SANITATION_CURATED,

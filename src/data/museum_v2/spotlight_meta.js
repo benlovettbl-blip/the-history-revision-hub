@@ -346,6 +346,24 @@ export const MUSEUM_SPOTLIGHT_META = {
   "pwb_06": {
     "hook": "A penny tin badge that helped unite Welsh pit villages and London Pride."
   },
+  "snw_01": {
+    "hook": "Sacred Taino wood carving used to speak with ancestors long before Columbus landed."
+  },
+  "snw_02": {
+    "hook": "Heavy open-wheeled bronze instrument built to resist gale winds on rolling ocean decks."
+  },
+  "snw_03": {
+    "hook": "Volcanic stone goddess clutching double ears of maize—heart of Tenochtitlan’s food supply."
+  },
+  "snw_04": {
+    "hook": "Painted royal Inca wooden vessel combining fierce feline jaws with durable tree-resin lacquer."
+  },
+  "snw_05": {
+    "hook": "Iconic sweeping steel helmet engineered to deflect downward blows—not stop bullets."
+  },
+  "snw_06": {
+    "hook": "Potosí-stamped silver ‘piece of eight’—the world’s first truly global trading coin."
+  },
   "ks2ww2_01": {
     "hook": "One folded card handed to every door in Britain in September 1939."
   },

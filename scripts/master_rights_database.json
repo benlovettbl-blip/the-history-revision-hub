@@ -131841,7 +131841,7 @@
       "key_stage": "GCSE (Key Stage 4)",
       "exam_board": "Pearson Edexcel GCSE (9–1) History (1HI0/P1)",
       "total_lessons": 12,
-      "total_sources": 72,
+      "total_sources": 102,
       "sources": [
         {
           "lesson_num": 1,
@@ -133186,6 +133186,90 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
           "asset_path": "/images/spain_new_world/maps/snw_map_08_silver_corridor_1545.svg"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "Unexpected Museum — KT 1.3",
+          "source_id": "Museum snw_01",
+          "artifact_title": "Taino Ceremonial Deity Figure (Zemí) with Shell Inlay",
+          "date": "c1000–1500 CE",
+          "creator": "Taino master carver (Hispaniola)",
+          "repository": "The Metropolitan Museum of Art, New York",
+          "accession_id": "MET DT1258 / File:Deity Figure (Zemí) MET DT1258.jpg",
+          "rights_status": "CC0 1.0 Public Domain Dedication (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Deity_Figure_(Zem%C3%AD)_MET_DT1258.jpg",
+          "asset_path": "/images/spain_new_world/museum/museum_01_taino_zemi.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "Unexpected Museum — KT 1.2",
+          "source_id": "Museum snw_02",
+          "artifact_title": "Bronze Mariner’s Astrolabe from the Vergulde Draeck Wreck",
+          "date": "17th century (16th-century Iberian type)",
+          "creator": "European navigational instrument maker",
+          "repository": "Western Australian Maritime Museum / Wikimedia Commons",
+          "accession_id": "File:WA Maritime Museum - Joy of Museums - Mariner's Astrolabe from the Vergulde Draeck.jpg",
+          "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:WA_Maritime_Museum_-_Joy_of_Museums_-_Mariner%27s_Astrolabe_from_the_Vergulde_Draeck.jpg",
+          "asset_path": "/images/spain_new_world/museum/museum_02_mariner_astrolabe.jpg"
+        },
+        {
+          "lesson_num": 7,
+          "lesson_title": "Unexpected Museum — KT 2.3",
+          "source_id": "Museum snw_03",
+          "artifact_title": "Aztec Basalt Sculpture of Maize Deity (Chicomecoatl)",
+          "date": "c1450–1521 CE",
+          "creator": "Mexica / Aztec sculptor (Central Mexico)",
+          "repository": "The Metropolitan Museum of Art, New York",
+          "accession_id": "MET 226328 / File:Maize Deity (Chicomecoatl) MET 226328.jpg",
+          "rights_status": "CC0 1.0 Public Domain Dedication (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Maize_Deity_(Chicomecoatl)_MET_226328.jpg",
+          "asset_path": "/images/spain_new_world/museum/museum_03_aztec_maize_deity.jpg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "Unexpected Museum — KT 3.1",
+          "source_id": "Museum snw_04",
+          "artifact_title": "Polychrome Wooden Inca Kero (Feline Head Ceremonial Beaker)",
+          "date": "16th century",
+          "creator": "Andean master craftsman (Peru)",
+          "repository": "Museo de América, Madrid / Wikimedia Commons",
+          "accession_id": "File:Quero inca cabeza felino madera policromada 001.JPG",
+          "rights_status": "CC0 1.0 Public Domain Dedication (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Quero_inca_cabeza_felino_madera_policromada_001.JPG",
+          "asset_path": "/images/spain_new_world/museum/museum_04_inca_kero.jpg"
+        },
+        {
+          "lesson_num": 8,
+          "lesson_title": "Unexpected Museum — KT 2.4",
+          "source_id": "Museum snw_05",
+          "artifact_title": "Etched and Gilded Steel Morion Helmet (16th Century)",
+          "date": "late 16th century",
+          "creator": "European armourer",
+          "repository": "The Metropolitan Museum of Art, New York",
+          "accession_id": "MET 14.25.643 / File:Morion MET 14.25.643 006mar2015.jpg",
+          "rights_status": "CC0 1.0 Public Domain Dedication (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Morion_MET_14.25.643_006mar2015.jpg",
+          "asset_path": "/images/spain_new_world/museum/museum_05_spanish_morion.jpg"
+        },
+        {
+          "lesson_num": 13,
+          "lesson_title": "Unexpected Museum — KT 3.4",
+          "source_id": "Museum snw_06",
+          "artifact_title": "Potosí Mint Silver 8-Reales Coin (Philip IV, Mintmark P, Assayer E)",
+          "date": "c1621–1665",
+          "creator": "Casa de la Moneda, Potosí",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:8 reales Potosi.jpg",
+          "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:8_reales_Potosi.jpg",
+          "asset_path": "/images/spain_new_world/museum/museum_06_potosi_8_reales.jpg"
         }
       ]
     }

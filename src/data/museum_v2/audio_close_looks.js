@@ -12503,5 +12503,263 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "What brand-new things in your town today would never appear on a map from two hundred years ago?"
       }
     ]
+  },
+  "snw_01": {
+    "audio": "/audio/museum_tours/snw_01.mp3?v=e0459da1",
+    "durationSec": 46.34,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "The Offering Canopy",
+        "startSec": 0,
+        "endSec": 15.45,
+        "scale": 2,
+        "originX": 50,
+        "originY": 18,
+        "spotlight": null,
+        "text": "Perched straight atop this carved hardwood head rests a smooth flat dish. During sacred Taino ceremonies, chiefs inhaled cohoba snuff from canopies like this to seek guidance from ancestor spirits."
+      },
+      {
+        "id": "b2",
+        "label": "Inlaid Shell Teeth",
+        "startSec": 16.2,
+        "endSec": 29.28,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 40,
+        "spotlight": null,
+        "text": "Check the sharp white teeth glowing against dark polished wood—inlaid neatly from carved marine shell long before European iron chisels ever reached Hispaniola."
+      },
+      {
+        "id": "b3",
+        "label": "Shaping History Before 1492",
+        "startSec": 30.03,
+        "endSec": 45.82,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Columbus wrote as though Caribbean islanders had little of value. This rare cave survivor proves Taino societies built skilled, ordered spiritual worlds centuries before Spain arrived."
+      }
+    ]
+  },
+  "snw_02": {
+    "audio": "/audio/museum_tours/snw_02.mp3?v=0f49bde8",
+    "durationSec": 38.11,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Hollow Cast Spokes",
+        "startSec": 0,
+        "endSec": 12.28,
+        "scale": 2,
+        "originX": 48,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Notice the wide hollow windows cut right through thick bronze. On storm-tossed ocean decks, fierce trade winds tore solid brass plates out of navigators’ hands."
+      },
+      {
+        "id": "b2",
+        "label": "Rotating Sighting Arm",
+        "startSec": 13.03,
+        "endSec": 25.19,
+        "scale": 2.1,
+        "originX": 50,
+        "originY": 58,
+        "spotlight": null,
+        "text": "Lining up the noon sun along this central pivoting arm told captains roughly how far north or south they sailed—yet east-west longitude stayed deadly guesswork."
+      },
+      {
+        "id": "b3",
+        "label": "Clever Tools, Big Mistakes",
+        "startSec": 25.94,
+        "endSec": 37.59,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "That single blind spot explains how Columbus misjudged the route to Asia—and why Magellan stared across an empty Pacific for ninety-eight starving days."
+      }
+    ]
+  },
+  "snw_03": {
+    "audio": "/audio/museum_tours/snw_03.mp3?v=a642af57",
+    "durationSec": 40.45,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Towering Pleated Headdress",
+        "startSec": 0,
+        "endSec": 12.62,
+        "scale": 2,
+        "originX": 50,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Carved cleanly from grey volcanic basalt with zero iron tools, this pleated headdress crowned Chicomecoatl—Mexica goddess of ripe harvest corn."
+      },
+      {
+        "id": "b2",
+        "label": "Twin Ears of Maize",
+        "startSec": 13.37,
+        "endSec": 28.17,
+        "scale": 2.25,
+        "originX": 30,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Focus down on her right hand gripping two heavy rounded ears of maize. Gold caught Spanish eyes, yet reliable lake-garden corn really built Tenochtitlan’s power."
+      },
+      {
+        "id": "b3",
+        "label": "Why Starvation Won",
+        "startSec": 28.92,
+        "endSec": 39.93,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Once Spanish gunboats blocked maize canoes across Lake Texcoco in 1521, cutting food mattered just as deeply as cannon fire."
+      }
+    ]
+  },
+  "snw_04": {
+    "audio": "/audio/museum_tours/snw_04.mp3?v=77b496cc",
+    "durationSec": 40.81,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Fierce Feline Jaws",
+        "startSec": 0,
+        "endSec": 13.19,
+        "scale": 2,
+        "originX": 50,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Carved from dense Andean hardwood and sealed in glossy plant lacquer, snarling fangs turned this royal drinking vessel into an emblem of mountain authority."
+      },
+      {
+        "id": "b2",
+        "label": "Geometric Collar Ring",
+        "startSec": 13.94,
+        "endSec": 26.72,
+        "scale": 2.15,
+        "originX": 50,
+        "originY": 80,
+        "spotlight": null,
+        "text": "Around the base circle bold white-and-black Inca patterns. Emperors shared maize beer from paired keros to seal alliances and labour duty across twelve million subjects."
+      },
+      {
+        "id": "b3",
+        "label": "What Escaped the Furnace",
+        "startSec": 27.47,
+        "endSec": 40.29,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Spanish raiders melted gold cups into bars straight away—yet painted wooden keros survived inside homes, preserving Andean identity deep into colonial rule."
+      }
+    ]
+  },
+  "snw_05": {
+    "audio": "/audio/museum_tours/snw_05.mp3?v=ba4a17d7",
+    "durationSec": 38.21,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Sweeping Steel Comb",
+        "startSec": 0,
+        "endSec": 11.5,
+        "scale": 2,
+        "originX": 50,
+        "originY": 28,
+        "spotlight": null,
+        "text": "This high curved steel fin deflected downward blows while brass rosettes and gold etching broadcast wealth and royal rank across parade squares."
+      },
+      {
+        "id": "b2",
+        "label": "Myth Versus Reality",
+        "startSec": 12.25,
+        "endSec": 25.37,
+        "scale": 1.95,
+        "originX": 44,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Yet helmets this ornate peaked mainly after 1550. Early conquistadors in Mexico and Peru often traded roasting steel for lighter quilted Indigenous cotton."
+      },
+      {
+        "id": "b3",
+        "label": "Beyond Steel Alone",
+        "startSec": 26.12,
+        "endSec": 37.69,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Remember the lesson behind the shine: steel frightened enemies at first, yet alliances and disease really tipped two giant empires."
+      }
+    ]
+  },
+  "snw_06": {
+    "audio": "/audio/museum_tours/snw_06.mp3?v=82f9e0b7",
+    "durationSec": 40.05,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Mintmark P for Potosí",
+        "startSec": 0,
+        "endSec": 14.69,
+        "scale": 2.25,
+        "originX": 22,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Spot that crisp capital P tucked beside Castile’s castle. It stamps this heavy silver disc straight from Potosí—fed by Cerro Rico ore dug under harsh Andean labour."
+      },
+      {
+        "id": "b2",
+        "label": "Castles, Lions & Cross",
+        "startSec": 15.44,
+        "endSec": 26.88,
+        "scale": 1.95,
+        "originX": 52,
+        "originY": 48,
+        "spotlight": null,
+        "text": "Quartered royal crests guaranteed pure silver weight so merchants from London to Manila accepted Spanish pieces of eight without melting them down."
+      },
+      {
+        "id": "b3",
+        "label": "Wealth That Weakened",
+        "startSec": 27.63,
+        "endSec": 39.53,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Global trade ran on silver like this—yet flooding Europe with coins spiked Spanish prices while draining bullion straight into foreign war loans."
+      }
+    ]
   }
 };
