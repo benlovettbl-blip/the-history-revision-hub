@@ -96,6 +96,19 @@ const UNIT_CARD_META = {
       'KT 3': 'The End of the Cold War, 1970–\u206091',
     },
   },
+  american_west: {
+    slug: 'american-west',
+    shortTitle: 'The American West',
+    coverImage: '/images/american_west/unit_cover_promontory_1869.jpg',
+    coverCaption: 'Union Pacific and Central Pacific engineers meet at Promontory Summit, Utah, 10 May 1869 (Andrew J. Russell, Yale University Libraries)',
+    accentHex: '#7c2d12',
+    expectedPages: 14,
+    ktNames: {
+      'KT 1': 'Early Settlement of the West, c1835–\u206062',
+      'KT 2': 'Development of the Plains, c1862–\u206076',
+      'KT 3': 'Later Developments in the West, c1876–\u206095',
+    },
+  },
 };
 
 function parseArgs(argv) {

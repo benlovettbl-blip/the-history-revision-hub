@@ -1,0 +1,642 @@
+{
+  "unitId": "american_west",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "Bands of 30–50 families",
+          "detail": "Plains nations such as the **Lakota Sioux** and Cheyenne split into mobile bands of **30 to 50 families** to hunt efficiently.",
+          "link": "Small bands moved fast and fed everyone across wide, changing prairie seasons."
+        },
+        {
+          "title": "Chiefs led by wisdom",
+          "detail": "Bands chose **chiefs** for wisdom and generosity, not birthright. **Council elders** talked until consensus, so independent warriors rejected unpopular treaties.",
+          "link": "Flexible leadership kept trust strong, yet baffled US officials expecting one ruler."
+        },
+        {
+          "title": "Zero-waste buffalo hunt",
+          "detail": "On treeless grasslands, women used **every buffalo part** for tipis, pemmican, sinew, and dung fuel, leaving only **the heart** behind.",
+          "link": "Total reliance on migrating herds tied Plains survival tightly to buffalo numbers."
+        }
+      ],
+      [
+        {
+          "title": "Wakan Tanka Great Spirit",
+          "detail": "Lakota families revered **Wakan Tanka**, the Great Spirit, teaching that rocks, rivers, eagles, and humans shared **one sacred circle**.",
+          "link": "Spiritual unity linked daily survival closely to respect for the natural world."
+        },
+        {
+          "title": "No private land owning",
+          "detail": "Believing people came from **Mother Earth** and returned at death, Plains nations refused to **buy, fence, or plough** sacred ground.",
+          "link": "Communal land beliefs collided directly with white settlers demanding private farm plots."
+        },
+        {
+          "title": "Pahá Sápa held sacred",
+          "detail": "The Lakota honoured **Pahá Sápa**, called the Black Hills by white Americans, as the **sacred spiritual centre** where creation began.",
+          "link": "Treating Pahá Sápa as priceless made later gold rushes impossible to settle peacefully."
+        }
+      ],
+      [
+        {
+          "title": "Wealth held in horses",
+          "detail": "Personal status grew through **horse herds** vital for hunting and raids, yet respected chiefs **gave horses away** to poor families.",
+          "link": "Sharing wealth strengthened band loyalty instead of rewarding selfish individual hoarding."
+        },
+        {
+          "title": "Counting coup top honour",
+          "detail": "Warriors earned highest honour by **counting coup**—riding close to tap an armed foe and **escaping unharmed** during swift skirmishes.",
+          "link": "Bravery meant returning alive rather than conquering ground through heavy battlefield losses."
+        },
+        {
+          "title": "Small, low-death raids",
+          "detail": "Losing even one hunter risked a band's winter food, so **short mobile raids** avoided mass battles until **total winter wars** arrived.",
+          "link": "Gentlemanly raid rules left bands shocked by US Army attacks on villages."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Oregon Trail from 1836",
+          "detail": "Mountain men mapped **South Pass** through the Rockies, opening the **Oregon Trail** in 1836 for five-month wheeled wagon crossings.",
+          "link": "A practical mountain pass turned risky exploration into steady family migration."
+        },
+        {
+          "title": "1837 crash pushed east",
+          "detail": "The **1837 financial crash** shut eastern banks, destroyed jobs, and crowded farms, pushing families to seek **cheap Oregon land**.",
+          "link": "Hard times at home made a dangerous 3,200-kilometre journey feel worth risking."
+        },
+        {
+          "title": "Manifest Destiny (1845)",
+          "detail": "Coined in **1845** by John O'Sullivan, **Manifest Destiny** claimed God wanted white Americans to settle the entire continent westwards.",
+          "link": "Religious belief helped migrants excuse crossing and seizing Indigenous Plains homelands."
+        }
+      ],
+      [
+        {
+          "title": "Donner Party (1846–47)",
+          "detail": "Leaving late, the **Donner Party** took the untested **Hastings Cutoff**, trapping 81 migrants in Sierra snow where nearly half died.",
+          "link": "Fatal shortcut mistakes proved poor planning could turn wagon journeys deadly."
+        },
+        {
+          "title": "Mormon migration 1846–47",
+          "detail": "After **Joseph Smith's murder**, Brigham Young drilled wagon groups at **Winter Quarters**, guiding thousands safely along the Mormon Trail.",
+          "link": "Strict leadership showed disciplined teamwork could overcome harsh desert trail dangers."
+        },
+        {
+          "title": "Salt Lake irrigation",
+          "detail": "In dry **Salt Lake Valley**, Young abolished private water rights, dug shared **irrigation ditches**, and funded poor European converts' travel.",
+          "link": "Shared planning built a lasting settlement where isolated families quickly struggled."
+        }
+      ],
+      [
+        {
+          "title": "1849 California Gold",
+          "detail": "James Marshall's **January 1848** strike at **Sutter's Mill** unleashed the 1849 Gold Rush, pulling wealth-seekers across land and sea.",
+          "link": "Instant gold wealth sped up western migration far faster than farming alone."
+        },
+        {
+          "title": "100,000 Forty-Niners",
+          "detail": "Around **100,000 Forty-Niners** arrived from eastern states, Europe, China, and Latin America, lifting California's population to **300,000 by 1855**.",
+          "link": "Massive migration hastened 1850 statehood and poured wagon traffic across Plains lands."
+        },
+        {
+          "title": "Plains bypassed to 1862",
+          "detail": "Scarce timber, **tough sod roots**, locusts, and drought led pioneers to treat the Plains as a **corridor to cross** until 1862.",
+          "link": "Early settlers bypassed central grasslands until steel tools and railroads arrived."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "Young armed men crowded",
+          "detail": "Instant **1849 mining camps** packed young, armed, unmarried men beside whisky saloons without **families, churches, or jails** to keep calm.",
+          "link": "Explosive male boomtowns turned minor card arguments into frequent pistol shootings."
+        },
+        {
+          "title": "Claim jumping rose fast",
+          "detail": "When easy surface **gold dust** ran low, armed newcomers committed **claim jumping**, stealing rival prospectors' staked creek plots overnight.",
+          "link": "Fierce greed over shrinking gold sparked violence where no police patrolled."
+        },
+        {
+          "title": "Minorities driven out",
+          "detail": "By **1851–52**, white miners scapegoated minority rivals through California's **Foreign Miners' Tax** and violent mobs clearing rich claims.",
+          "link": "Racist lawlessness drove skilled Chinese and Mexican prospectors out of diggings."
+        }
+      ],
+      [
+        {
+          "title": "3 judges & 1 US Marshal",
+          "detail": "Washington named only **three federal judges** and **one US Marshal** per huge territory, leaving vast mountains almost unpoliced.",
+          "link": "Tiny legal teams could never control rapid mining growth across rugged distances."
+        },
+        {
+          "title": "Slow horseback messaging",
+          "detail": "Before the **1861 telegraph**, slow **horseback mail** left mining camps weeks from capitals, letting bandits escape across county borders.",
+          "link": "Communication delays left sheriffs unable to track mobile gangs in time."
+        },
+        {
+          "title": "Corrupt, low-paid lawmen",
+          "detail": "County **sheriffs** earned poor fees mainly collecting taxes, tempting some officers into **saloon bribes** instead of chasing armed criminals.",
+          "link": "Weakly funded officials lost public trust and opened space for mob justice."
+        }
+      ],
+      [
+        {
+          "title": "Open-air miners' courts",
+          "detail": "Remote camps elected **miners' courts** to log claim borders and run quick trials using **whipping, banishment, or hanging** instead of jails.",
+          "link": "Rough local courts kept basic claim order yet failed to ensure fairness."
+        },
+        {
+          "title": "SF Vigilance 1851 & 1856",
+          "detail": "Merchants formed **San Francisco Vigilance Committees** against Sydney Ducks gangs, fielding **6,000 armed men** at Fort Gunnybags in 1856.",
+          "link": "Powerful citizen groups crushed gangs while openly overruling elected city officials."
+        },
+        {
+          "title": "No fair vigilante trial",
+          "detail": "Acting above the law, **vigilante mobs** denied proper legal **due process** and frequently lynched innocent Mexican and Chinese residents.",
+          "link": "Self-appointed justice traded gang terror for dangerous prejudice and unchecked violence."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "1834 Indian Frontier law",
+          "detail": "The **1834 Trade Act** drew a **Permanent Indian Frontier** along the 95th meridian, promising Indigenous nations the Plains forever.",
+          "link": "Washington initially tried separating white settlers and Native nations by law."
+        },
+        {
+          "title": "1846 Oregon & 1848 West",
+          "detail": "America gained **Oregon in 1846** and Southwest lands from **Mexico in 1848**, putting US territory beyond the Great Plains.",
+          "link": "Continental expansion wrecked the border meant to keep white migrants out."
+        },
+        {
+          "title": "Trails split the Plains",
+          "detail": "Needing routes to Pacific gold, Washington encouraged **wagon columns** across the Plains, **felling cottonwoods**, splitting herds, and spreading cholera.",
+          "link": "Mass traffic damaged grass and buffalo supplies, turning calm trails into friction."
+        }
+      ],
+      [
+        {
+          "title": "1851 Appropriations Act",
+          "detail": "In **February 1851**, Congress passed the **Indian Appropriations Act**, shifting policy from one vast country toward bounded reservations.",
+          "link": "Federal law began shrinking Indigenous territory to clear land for white settlement."
+        },
+        {
+          "title": "$100k reservation fund",
+          "detail": "Congress voted **$100,000** to place displaced nations in **Indian Territory** and Minnesota onto fixed plots under federal agents.",
+          "link": "Funding confined families inside smaller areas surrounded by eager incoming settlers."
+        },
+        {
+          "title": "Farms & ration control",
+          "detail": "Officials used **mission schools** to push farming while shrinking hunts forced communities to rely on **government food rations**.",
+          "link": "Losing self-sufficiency handed federal agents harsh control over daily survival."
+        }
+      ],
+      [
+        {
+          "title": "First Fort Laramie 1851",
+          "detail": "Around **10,000 Plains people** gathered at Horse Creek in **September 1851** to map tribal territories alongside white trail routes.",
+          "link": "English-only wording and single-chief rules clashed sharply with flexible band life."
+        },
+        {
+          "title": "Safe trail, $50k annuity",
+          "detail": "Nations promised **safe wagon passage** and forts in exchange for fixed borders and **$50,000 yearly annuities** protecting hunting grounds.",
+          "link": "Treaty terms traded vital access roads for food promises rarely kept."
+        },
+        {
+          "title": "Senate cut 50 yrs to 10",
+          "detail": "Without Indigenous consent, the **US Senate** slashed annuity payments from **50 years to 10**, before 1858 Pike's Peak gold breached borders.",
+          "link": "Secret cuts and trespassers destroyed Indigenous trust in US treaty promises."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "Pacific Railroad 1862",
+          "detail": "Signed by **Abraham Lincoln**, the **1862 Pacific Railroad Act** chartered Union and Central Pacific lines using federal loans and huge land grants.",
+          "link": "Government backing unlocked cross-continent rail building across harsh mountains and open prairie."
+        },
+        {
+          "title": "Promontory Summit 1869",
+          "detail": "Backed by up to **12,000 Chinese workers** and Irish crews, both lines met at **Promontory Summit, Utah** in May 1869.",
+          "link": "Completion cut coast-to-coast travel from dangerous months down to barely one week."
+        },
+        {
+          "title": "200m acres sold by rail",
+          "detail": "Railroad land bureaus advertised across Europe and America, selling **200 million acres** near depots alongside **cheap fares**, credit, and seed loans.",
+          "link": "More settlers bought convenient railroad plots than claimed remote free homestead land."
+        }
+      ],
+      [
+        {
+          "title": "Homestead Act 1862 ($10)",
+          "detail": "Lincoln's **1862 Homestead Act** let citizens, single women, immigrants, and freed people file **$10 claims** for Plains farms free of slavery.",
+          "link": "Cheap federal entry drew huge waves of hopeful migrant families onto grassland."
+        },
+        {
+          "title": "160 acres after 5 years",
+          "detail": "Families earned ownership of **160 acres** after five years of farming, yet setup cost nearly **$1,000** and over half abandoned dry plots.",
+          "link": "Six million acres settled by 1876, though arid western soil needed bigger farms."
+        },
+        {
+          "title": "Timber Culture Act 1873",
+          "detail": "Congress offered **160 extra acres** for planting **40 acres of trees** (later cut to ten), aiming for windbreaks, firewood, and moisture.",
+          "link": "Drought killed millions of saplings while wealthy speculators abused dummy land claims."
+        }
+      ],
+      [
+        {
+          "title": "Steel sod-buster plough",
+          "detail": "John Deere and James Oliver built heavy **steel ploughs** slicing tangled grass roots without snapping, replacing weak eastern **cast-iron blades**.",
+          "link": "Durable steel tools finally broke prairie sod open for large wheat harvests."
+        },
+        {
+          "title": "Glidden barbed wire 1874",
+          "detail": "Patented in **November 1874**, Joseph Glidden's cheap twisted **barbed wire** fenced crops against roaming cattle without scarce wooden fence rails.",
+          "link": "Affordable fencing stopped stray herds trampling precious family grain crops each summer."
+        },
+        {
+          "title": "Wind pumps & dry farming",
+          "detail": "Daniel Halladay's **wind pumps** raised deep water while **dry farming** and hardy Turkey Red wheat trapped moisture across freezing winters.",
+          "link": "Practical water and soil methods turned harsh dry grassland into productive farmland."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "$4 Texas to $40 north",
+          "detail": "Five million **Texas Longhorns** roamed home worth barely $4 each in 1865, while hungry northern cities paid **$40 per steer**.",
+          "link": "That tenfold price gap launched massive cattle drives northwards across the Plains."
+        },
+        {
+          "title": "Goodnight-Loving Trail",
+          "detail": "In **1866**, Charles Goodnight and Oliver Loving drove herds west past angry farmers to **forts and reservations**, inventing the chuckwagon.",
+          "link": "Western trails dodged quarantine bans while opening steady military and agency markets."
+        },
+        {
+          "title": "McCoy's Abilene (1867)",
+          "detail": "Joseph McCoy built **3,000-head stockyards** at Abilene on the **Kansas Pacific Railroad**, shipping over 1.5 million steers east by 1872.",
+          "link": "Linking southern trails to rail hubs sparked the booming post-war Beef Bonanza."
+        }
+      ],
+      [
+        {
+          "title": "John Iliff open range",
+          "detail": "From 1861, **John Iliff** proved cattle could fatten year-round on free northern **open range**, ending reliance on exhausting Texas drives.",
+          "link": "Northern ranches cut transport risk by raising beef directly beside buyer markets."
+        },
+        {
+          "title": "26,000 Colorado steers",
+          "detail": "Grazing **26,000 steers** along Colorado's South Platte River, Iliff won lucrative beef contracts feeding **Denver miners**, rail crews, and agencies.",
+          "link": "Huge local herds proved open-range ranching paid faster than small farming plots."
+        },
+        {
+          "title": "Herefords & fridge cars",
+          "detail": "Crossbreeding meatier **Hereford bulls** with **refrigerated railcars** drew eastern and Scottish investors across Wyoming and Montana ranches during the 1870s.",
+          "link": "Rich foreign money expanded vast beef empires across former buffalo hunting lands."
+        }
+      ],
+      [
+        {
+          "title": "~1 in 4 cowboys Black",
+          "detail": "Around **a quarter of drovers** were Black cowboys like **Nat Love** riding beside Mexican vaqueros for $25–$30 monthly on three-month drives.",
+          "link": "Tough multi-racial crews built the cattle industry behind mythologised white film legends."
+        },
+        {
+          "title": "Trails to ranch hands",
+          "detail": "As open ranches spread, cowboys shifted from seasonal trail drovers into year-round **bunkhouse hands** branding calves, mowing hay, and **mending wire**.",
+          "link": "Disciplined ranch rules banned drinking and ended the wild long-drive era permanently."
+        },
+        {
+          "title": "Barbed wire vs rustling",
+          "detail": "Homesteaders strung **barbed wire** across trails and moved **quarantine lines** west, while cattle barons accused smallholders of rustling unbranded calves.",
+          "link": "Night-time fence cutting escalated bitter disputes between rich ranchers and ordinary farmers."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "Hell on Wheels camps",
+          "detail": "Temporary **end-of-track camps** packed saloons, gambling tents, and tricksters beside newly paid workers in **Cheyenne and Laramie** before permanent courts arrived.",
+          "link": "Rapid rail growth outpaced police presence, breeding heavy drinking and regular shootings."
+        },
+        {
+          "title": "Bear River Smith gun ban",
+          "detail": "In **1870**, Marshal **Thomas 'Bear River' Smith** enforced Abilene's strict gun ban mostly using his fists before being shot serving a warrant.",
+          "link": "Calm, firm rule enforcement outperformed wild pistol duels in keeping streets peaceful."
+        },
+        {
+          "title": "Wild Bill fired in 1871",
+          "detail": "Famous gunfighter **Wild Bill Hickok** gambled heavily in saloons and accidentally **shot dead his deputy**, leading Abilene to ban cattle in 1872.",
+          "link": "Reckless gunfighters damaged public confidence and accelerated bans on rowdy drovers."
+        }
+      ],
+      [
+        {
+          "title": "Reno & James train gangs",
+          "detail": "Mobile bands like the **Reno Gang** and **James-Younger Gang** robbed payroll safes and escaped across borders beyond county sheriffs' power.",
+          "link": "New trains created tempting targets that outdated local county policing couldn't stop."
+        },
+        {
+          "title": "Pinkerton Agency tracked",
+          "detail": "Railroads hired Allan **Pinkerton's detectives** using telegraphs, spies, and mugshots nationwide, though a **1875 farm blast** sparked fierce local anger.",
+          "link": "Private agencies crossed state borders swiftly yet sometimes provoked sympathy for outlaws."
+        },
+        {
+          "title": "Parker & Bass Reeves",
+          "detail": "From 1875, Federal Judge **Isaac Parker** ran 200 marshals; formerly enslaved **Bass Reeves** spoke three Native languages and caught 3,000+ felons.",
+          "link": "Federal authority closed outlaw safe havens far better than private gun-for-hire posses."
+        }
+      ],
+      [
+        {
+          "title": "Dodge City Dead Line",
+          "detail": "Dodge City drew a **Dead Line** along the Santa Fe tracks banning firearms northwards while containing **wild saloons** safely to the south.",
+          "link": "Smart zoning protected family shops while preserving profitable cattle shipping revenues."
+        },
+        {
+          "title": "Saloon tax paid deputies",
+          "detail": "Taxing southern saloons funded full-time deputies including **Wyatt Earp** and **Bat Masterson**, reducing reliance on crooked, low-paid volunteers.",
+          "link": "Steady civic funding gave cow towns professional officers answerable to town councils."
+        },
+        {
+          "title": "Families shut wild yards",
+          "detail": "Settled **homesteader families**, churches, and temperance voters outnumbered drovers, electing councils that built **brick courthouses** and shut noisy cattle yards.",
+          "link": "Growing communities anchored lasting law where temporary marshals alone struggled."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Little Crow's War (1862)",
+          "detail": "Crop failure and delayed **Civil War annuities** starved **7,000 Santee Dakota**; trader Myrick's 'eat grass' insult ignited fighting under Little Crow.",
+          "link": "Broken food vows pushed desperate reservation families into deadly armed revolt."
+        },
+        {
+          "title": "38 Dakota men hanged",
+          "detail": "After **600 settlers died**, President Lincoln commuted 265 sentences yet approved hanging **38 Dakota men** at Mankato before expelling survivors.",
+          "link": "Mass execution signalled Washington's harsh punishment for any armed Indigenous resistance."
+        },
+        {
+          "title": "Sand Creek Massacre 1864",
+          "detail": "Despite **Chief Black Kettle** flying US and white truce flags, **Chivington's 700 militia** killed over 150 mostly women and children.",
+          "link": "Betraying truce flags persuaded Plains warriors that peaceful deals meant death."
+        }
+      ],
+      [
+        {
+          "title": "Bozeman Trail forts",
+          "detail": "After Montana gold strikes, **John Bozeman** blazed a trail across Lakota treaty land, defended by **three new US forts** built during talks.",
+          "link": "Ignoring the 1851 treaty directly triggered furious unified Plains resistance."
+        },
+        {
+          "title": "Red Cloud's War 1866–68",
+          "detail": "Uniting **3,000 warriors**, Red Cloud besieged forts; **Crazy Horse** lured Captain Fetterman's 81 troopers into a fatal ambush in December 1866.",
+          "link": "Decisive military pressure forced Washington to abandon expensive Bozeman Trail forts."
+        },
+        {
+          "title": "2nd Fort Laramie (1868)",
+          "detail": "Washington burned its forts and created the **Great Sioux Reservation** covering sacred **Pahá Sápa**, though Sitting Bull refused to sign.",
+          "link": "Sioux victory paused war briefly while non-treaty bands stayed outside reservation lines."
+        }
+      ],
+      [
+        {
+          "title": "Grant Peace Policy 1869",
+          "detail": "President Grant named Seneca general **Ely Parker** and **Quaker agents**, yet warned bands outside reservation borders risked instant army attack.",
+          "link": "Well-meant reforms still backed harsh military force against non-reservation nations."
+        },
+        {
+          "title": "1871 ended treaty making",
+          "detail": "In **1871**, Congress stopped recognising Indigenous nations as **independent treaty powers**, while hide hunters and cattle ate away tribal food.",
+          "link": "Legal shifts stripped Native sovereignty right as railroads squeezed hunting grounds."
+        },
+        {
+          "title": "Custer gold breach 1874",
+          "detail": "Leading **1,000 troops** into sacred Pahá Sápa, **George Custer** confirmed gold; miners flooded in and Washington demanded surrender by January 1876.",
+          "link": "Chasing gold shattered the 1868 promise and ignited the final Great Sioux War."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "All-metal wind & reapers",
+          "detail": "Mass production slashed costs of **all-metal wind pumps**, sulky ploughs, and McCormick **reaper-binders**, cutting prairie grain five times faster than hand labour.",
+          "link": "Better farm machinery let single families cultivate vast dry acres profitably."
+        },
+        {
+          "title": "Overstocked open range",
+          "detail": "Between **1880 and 1885**, greedy eastern and British investors **overstocked northern pastures**, eroding grass and crashing beef prices before 1886 drought struck.",
+          "link": "Overcrowded herds entered harsh winter dangerously weak without spare grazing grass."
+        },
+        {
+          "title": "Winter 1886–87 Die-Up",
+          "detail": "From **November 1886**, **−55°C blizzards** locked grass under ice, freezing 15% to 50% of northern herds against wire fences and bankrupting barons.",
+          "link": "Catastrophic losses forced smaller fenced ranches growing hay and raising Herefords."
+        }
+      ],
+      [
+        {
+          "title": "Reconstruction ends 1877",
+          "detail": "After federal troops left the South in **1877**, formerly enslaved families faced **Klan terror**, rigged sharecropping debt, and harsh racial segregation.",
+          "link": "Losing southern protection pushed thousands to seek safety and farmland westward."
+        },
+        {
+          "title": "Pap Singleton led Kansas",
+          "detail": "Former cabinetmaker **Benjamin 'Pap' Singleton** promoted Black farming colonies in free-soil Kansas, helping establish independent **Nicodemus in 1877**.",
+          "link": "Dedicated leadership turned desperate flight into organised settlement and land ownership."
+        },
+        {
+          "title": "40,000 Exodusters (1879)",
+          "detail": "In **1879**, over **40,000 Exodusters** travelled north to Kansas during yellow fever scares, relying on Governor St. John's Freedmen's Relief Association.",
+          "link": "Despite false free-farm rumours and poverty, lasting Black Kansas communities endured."
+        }
+      ],
+      [
+        {
+          "title": "1889 first Oklahoma run",
+          "detail": "On **22 April 1889**, cannon fire launched **50,000 settlers** into unassigned Indian Territory, clashing with illegal 'Sooners' crossing borders early.",
+          "link": "Hungry white lobbyists rapidly carved up land earlier stripped from Native nations."
+        },
+        {
+          "title": "1890 frontier closed",
+          "detail": "In **1890**, the **US Census Bureau** declared continuous white settlement left no unbroken frontier line anywhere across American western maps.",
+          "link": "Closing the frontier ended the long myth of endless empty western land."
+        },
+        {
+          "title": "1893 Land Rush (100,000)",
+          "detail": "On **16 September 1893**, 100,000 settlers raced across eight million acres of the **Cherokee Outlet**, completing the huge Oklahoma Land Rush.",
+          "link": "Final runs extinguished Native territorial independence across the central Great Plains."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "Murphy-Dolan monopoly",
+          "detail": "In **1878 Lincoln County**, New Mexico bosses **Lawrence Murphy** and James Dolan controlled cattle contracts alongside corrupt Sheriff William Brady.",
+          "link": "When rich monopolies controlled sheriffs, rival English rancher John Tunstall faced murder."
+        },
+        {
+          "title": "Billy the Kid Regulators",
+          "detail": "Teenager Henry McCarty, **Billy the Kid**, joined Tunstall's armed **Regulators**, ambushing Sheriff Brady during a bloody five-month range feud.",
+          "link": "Unfair local courts pushed angry employees into violent private revenge squads."
+        },
+        {
+          "title": "Pat Garrett shot (1881)",
+          "detail": "Protected by poor **Mexican-American families**, Billy evaded arrest until Sheriff **Pat Garrett** tracked and shot him dead at Fort Sumner in July 1881.",
+          "link": "Billy's outlaw legend reflected widespread anger against corrupt Anglo cattle rings."
+        }
+      ],
+      [
+        {
+          "title": "Earps vs Sheriff Behan",
+          "detail": "In silver-rich **Tombstone**, Republican mine owners backed **Marshal Virgil Earp**, while Democrat Sheriff Johnny Behan sided with Clanton and McLaury ranchers.",
+          "link": "Competing political camps split law enforcement directly down violent economic lines."
+        },
+        {
+          "title": "OK Corral (26 Oct 1881)",
+          "detail": "Confronting the Cowboys over gun bans, **Virgil, Wyatt, Morgan Earp** and Doc Holliday fired 30 bullets, killing **Billy Clanton** and both McLaurys.",
+          "link": "A thirty-second shootout inflamed rural hatred rather than bringing steady town peace."
+        },
+        {
+          "title": "Illegal vendetta ride",
+          "detail": "After ambushers maimed Virgil and murdered **Morgan Earp**, Wyatt abandoned lawful arrest to launch an **illegal vendetta ride** across Arizona.",
+          "link": "Revenge killings proved sworn deputies quickly broke laws inside divided boomtowns."
+        }
+      ],
+      [
+        {
+          "title": "WSGA hired 22 gunmen",
+          "detail": "After hanging **Ella Watson in 1889**, wealthy **WSGA barons** raised $100,000, hiring 22 Texas gunmen to eliminate 70 rival locals.",
+          "link": "Rich ranchers used terror and cut telegraphs to crush struggling smallholders."
+        },
+        {
+          "title": "Nate Champion KC siege",
+          "detail": "On **9 April 1892**, **Nate Champion** held 50 Invaders off writing a final diary, giving Sheriff Red Angus time to trap them.",
+          "link": "Champion's stand let 300 citizens besiege Invaders until US Cavalry rescued barons."
+        },
+        {
+          "title": "Rigged trial freed all",
+          "detail": "Politicians moved trials to **Cheyenne** and delayed cases until **Johnson County** ran dry of cash, freeing every baron without conviction.",
+          "link": "Public horror over Watson and Champion ended cattle barons' gunpoint power forever."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "Rosebud stopped Crook",
+          "detail": "On **17 June 1876**, **Crazy Horse** led 1,000 Lakota and Cheyenne warriors halting General Crook at the Rosebud without Custer knowing.",
+          "link": "Blocking Crook's column removed vital backup right before Custer attacked alone."
+        },
+        {
+          "title": "Little Bighorn 25 June",
+          "detail": "Along **Greasy Grass** on **25 June 1876**, overconfident Lt-Col. Custer refused Gatling guns and split 600 troopers into three wings.",
+          "link": "Attacking early against 2,000 alerted warriors turned cavalry arrogance into disaster."
+        },
+        {
+          "title": "Custer & 210 killed",
+          "detail": "Chief **Gall** halted Reno while **Crazy Horse** flanked Custer with repeating Winchesters against jamming carbines, killing Custer and 210 troopers.",
+          "link": "Total defeat stunned centenary America and ended patience for peaceful policy."
+        }
+      ],
+      [
+        {
+          "title": "2,500 extra US cavalry",
+          "detail": "Shocked during **1876 centenary** celebrations, Congress funded **2,500 extra cavalry**, built Yellowstone forts, and put agencies under military rule.",
+          "link": "Public outrage turned one Indigenous victory into overwhelming US military retaliation."
+        },
+        {
+          "title": "1877 sell-or-starve cut",
+          "detail": "General **Nelson Miles** hunted bands through freezing winter snow before Washington used **'sell or starve'** ration cuts to force surrender.",
+          "link": "Starving families in winter broke resistance far faster than summer battles."
+        },
+        {
+          "title": "Pahá Sápa seized (1877)",
+          "detail": "Forced to submit in **1877**, Lakota lost sacred **Pahá Sápa** and Powder River; Crazy Horse was bayoneted while Sitting Bull fled north.",
+          "link": "Military backlash permanently stripped the Sioux of their holiest ancestral homeland."
+        }
+      ],
+      [
+        {
+          "title": "Ghost Dance hope (1890)",
+          "detail": "When drought, **slashed rations**, and six split reservations starved Lakota in 1890, Paiute prophet **Wovoka** preached peaceful Ghost Dance renewal.",
+          "link": "Desperate spiritual prayers alarmed nervous agents who feared armed religious revolt."
+        },
+        {
+          "title": "Sitting Bull shot 15 Dec",
+          "detail": "At dawn on **15 December 1890**, Agent McLaughlin sent **43 agency police** to arrest Sitting Bull, who died amid panicked gunfire.",
+          "link": "Killing Sitting Bull sent terrified bands fleeing through snow toward Pine Ridge."
+        },
+        {
+          "title": "Wounded Knee: 250+ dead",
+          "detail": "On 29 December 1890, Custer's old **7th Cavalry** fired Hotchkiss cannon at Chief Spotted Elk's band, killing **250 to 300 Lakota**.",
+          "link": "Mass slaughter of women and children ended armed Plains resistance forever."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "1871 hide-tanning method",
+          "detail": "In **1871**, Pennsylvania tanners turned buffalo hides into **industrial leather drive-belts** worth $3, unleashing hunters carrying .50-calibre Sharps rifles.",
+          "link": "Industrial factory demand drove rapid commercial slaughter across open grasslands."
+        },
+        {
+          "title": "Southern herd gone 1875",
+          "detail": "Backed by railroads out of **Dodge City**, professional white hide hunters killed up to 100 daily, wiping out **southern herds by 1875**.",
+          "link": "Leaving skinned carcasses rotting removed food and shelter from southern nations."
+        },
+        {
+          "title": "Northern herd gone 1883",
+          "detail": "Cheered by Generals **Sheridan and Sherman**, Northern Pacific tracks erased **northern herds by 1883**, collapsing 25 million down to hundreds.",
+          "link": "Losing buffalo ended free nomadic hunting faster than any cavalry charge."
+        }
+      ],
+      [
+        {
+          "title": "Rations bypassed chiefs",
+          "detail": "Agents handed **poor beef and flour** directly to individual family heads, stopping **traditional chiefs** from supporting widows or rewarding hunters.",
+          "link": "Economic dependency intentionally shattered consensus leadership across every reservation."
+        },
+        {
+          "title": "1883 Sun Dance banned",
+          "detail": "The 1883 **Code of Indian Offences** outlawed the **Sun Dance**, vision quests, and medicine men using Agency Police and reservation courts.",
+          "link": "Criminalising sacred customs severed young people from Wakan Tanka and heritage."
+        },
+        {
+          "title": "Carlisle boarding school",
+          "detail": "From **1879**, Captain Pratt's **Carlisle School** cut sacred braids, enforced uniforms, gave English names, and beat pupils speaking Native languages.",
+          "link": "Forced schooling aimed to erase Indigenous identity across an entire generation."
+        }
+      ],
+      [
+        {
+          "title": "Dawes Act (8 Feb 1887)",
+          "detail": "Uniting **Christian reformers** and land-hungry westerners, the **1887 Dawes Act** split communal tribal reservations into individual private allotments.",
+          "link": "Lawmakers tried forcing communal nations into isolated American-style private farming."
+        },
+        {
+          "title": "160-acre family plots",
+          "detail": "Allotments gave **160 acres** per family head, 80 per single adult, and 40 per orphan, promising **US citizenship** after twenty-five years.",
+          "link": "Dry stony plots lacked water or capital, leaving families deep in debt."
+        },
+        {
+          "title": "138m acres cut in half",
+          "detail": "Leftover **'surplus' land** went straight to white buyers, plunging Indigenous holdings from **138 million acres** in 1887 below half by 1900.",
+          "link": "Allotments stripped tribal wealth while survivors like Sarah Winnemucca fought injustice."
+        }
+      ]
+    ]
+  }
+}

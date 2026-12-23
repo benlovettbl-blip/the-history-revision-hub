@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T02:57:05.025Z",
+  "updatedAt": "2026-12-23T03:29:40.562Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -273604,6 +273604,90 @@
       "bytes": 994221,
       "mtimeMs": 1797994034984,
       "uploadedAt": "2026-12-23T02:57:05.025Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_10.mp3": {
+      "sha256": "d34233561b2d150c629db0fb2ac79167450254cd99b6b5573706d3e6cce28836",
+      "md5": "f82e1e0eb799a6c7348369cf40426e58",
+      "bytes": 1150893,
+      "mtimeMs": 1797996236715,
+      "uploadedAt": "2026-12-23T03:29:40.434Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_2.mp3": {
+      "sha256": "c402f0541178dd1c88ab00194c07578d289fdffb020632643d1bf85219190ac6",
+      "md5": "4a9f50786251989fa0b3f3cf4bacd666",
+      "bytes": 1107117,
+      "mtimeMs": 1797995122712,
+      "uploadedAt": "2026-12-23T03:29:40.457Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_1.mp3": {
+      "sha256": "5ccdd36015c53440e760b61cec475f5f003c253c4884824cd14474c057d5ac5d",
+      "md5": "1026574a215d02a4b763cb3622bd08c3",
+      "bytes": 960429,
+      "mtimeMs": 1797995025717,
+      "uploadedAt": "2026-12-23T03:29:40.459Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_12.mp3": {
+      "sha256": "0cf6abd598053fd77bd59b90d3f8df771702778aeab3f795a93de50f81e9b719",
+      "md5": "c9a8aa63836fe43d6e0ac3b9aea608f5",
+      "bytes": 1167405,
+      "mtimeMs": 1797996454306,
+      "uploadedAt": "2026-12-23T03:29:40.476Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_5.mp3": {
+      "sha256": "1d3a3a96d3a104862f1a2d3e8a19df342623ee2e7023b37dce8f4b6b560f2fa8",
+      "md5": "93f4d1155d1392d7498824b3c125cbbe",
+      "bytes": 1113645,
+      "mtimeMs": 1797995437637,
+      "uploadedAt": "2026-12-23T03:29:40.477Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_9.mp3": {
+      "sha256": "c564a568d9a03b0a131dab6d06e247dde007a86425e43a422cbd5ddac07a6727",
+      "md5": "e6174b3c457a44dd19952b7dc994976f",
+      "bytes": 1163565,
+      "mtimeMs": 1797996119721,
+      "uploadedAt": "2026-12-23T03:29:40.480Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_11.mp3": {
+      "sha256": "ec5c38dbe1ec350c12a1ed0221918df213abb287a1b3fc2ba21f839b739b9fac",
+      "md5": "9039b911fa8dc1126a443c2a513dce79",
+      "bytes": 1157037,
+      "mtimeMs": 1797996345716,
+      "uploadedAt": "2026-12-23T03:29:40.488Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_8.mp3": {
+      "sha256": "c9fc4c5cf07530391b6eeeca2cb44063faf8a97fce331b0990998b54ec373dc0",
+      "md5": "d562a0b2d6cbf5be44025313b90749d2",
+      "bytes": 1205037,
+      "mtimeMs": 1797996007541,
+      "uploadedAt": "2026-12-23T03:29:40.488Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_7.mp3": {
+      "sha256": "ebb71210d90dbf2ad272b68464cc78ec40da99337b15777dd9bdaa5967a9fb09",
+      "md5": "8721127ea8fa915f9dfb22f93793ac90",
+      "bytes": 1099437,
+      "mtimeMs": 1797995899536,
+      "uploadedAt": "2026-12-23T03:29:40.511Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_6.mp3": {
+      "sha256": "8058a51487e120a97d9508abd9dce5e04addb16e4d5638e2dfab6d74f642044c",
+      "md5": "a170723161c90ef7425ba1f8f2d076ed",
+      "bytes": 1101357,
+      "mtimeMs": 1797995544726,
+      "uploadedAt": "2026-12-23T03:29:40.524Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_4.mp3": {
+      "sha256": "f9f2db756be57548cd49bc7af469302716c29485d3f3607b5effa27b719af9f4",
+      "md5": "9df20ae3de889719de3d22782e411154",
+      "bytes": 1104429,
+      "mtimeMs": 1797995327624,
+      "uploadedAt": "2026-12-23T03:29:40.530Z"
+    },
+    "audio/rapid_recap/american_west/rapid_map_lesson_3.mp3": {
+      "sha256": "bf77ce8a6d86001fce1d840f511570ba1e8988bc8eb36b690df059f2c9464d86",
+      "md5": "a0122c28258d923d5ee50d005418772b",
+      "bytes": 1011117,
+      "mtimeMs": 1797995225351,
+      "uploadedAt": "2026-12-23T03:29:40.562Z"
     }
   }
 }

@@ -22,7 +22,7 @@ const RECAP_DIR = path.join(ROOT, 'data', 'rapid_recap');
 
 const BANNED_META_RE = /\b(Edexcel|AQA|OCR|iGCSE|IGCSE|Paper\s*[123]|4-mark|8-mark|12-mark|16-mark|Pass\s*1|Pass\s*2|Chip:)\b/i;
 
-const US_SPELLING_RE = /\b(organiz\w*|mobiliz\w*|stabiliz\w*|steriliz\w*|neutraliz\w*|centraliz\w*|terroriz\w*|demilitariz\w*|nationaliz\w*|recogniz\w*|emphasiz\w*|realiz\w*|industrializ\w*|radicaliz\w*|militariz\w*|coloniz\w*|moderniz\w*|color\w*|favor\w*|honors?\b|honored\b|honoring\b|labors?\b|labored\b|laboring\b|laborers?\b|neighbor\w*|program\b|center\b|defense\b)\b/i;
+const US_SPELLING_RE = /\b(organiz\w*|mobiliz\w*|stabiliz\w*|steriliz\w*|neutraliz\w*|centraliz\w*|terroriz\w*|demilitariz\w*|nationaliz\w*|recogniz\w*|emphasiz\w*|realiz\w*|industrializ\w*|radicaliz\w*|militariz\w*|coloniz\w*|moderniz\w*|color(?!ado\b)\w*|favor\w*|honors?\b|honored\b|honoring\b|labors?\b|labored\b|laboring\b|laborers?\b|neighbor\w*|program\b|center\b|defense\b)\b/i;
 
 const BOILERPLATE_RE = /\b(played a (key|crucial|major|vital) role|this was important because|changed society forever|had a huge impact|was very important|in conclusion|overall this shows|helped to change history)\b/i;
 

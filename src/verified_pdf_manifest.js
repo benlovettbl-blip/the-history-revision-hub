@@ -47,6 +47,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/american_west/american_west_lesson_11_workbook.pdf",
   "/pdfs/american_west/american_west_lesson_12_workbook.pdf",
   "/pdfs/american_west/american_west_source_bibliography.pdf",
+  "/pdfs/american_west_1min_revision_cards.pdf",
+  "/pdfs/american_west_1min_revision_pack.pdf",
   "/pdfs/american_west_mastery_pack_FULL.pdf",
   "/pdfs/american_west_pupil_workbook.pdf",
   "/pdfs/american_west_pupil_workbook_KT1.pdf",

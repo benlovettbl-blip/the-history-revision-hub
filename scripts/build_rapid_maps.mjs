@@ -205,7 +205,9 @@ function applyTtsPronunciations(text = '') {
     // Paper 2 Early Elizabethan England pronunciations (no 2-letter 'Ee-'/'-ee'/'Ca-' splits)
     .replace(/\bGravelines\b/g, 'Grav-leen')
     .replace(/\bCROATOAN\b/g, 'Croatoan')
-    .replace(/\bSecotan\b/g, 'Sek-o-tan');
+    .replace(/\bSecotan\b/g, 'Sek-o-tan')
+    // Speak "c1850" as "circa 1850" instead of spelling "C"
+    .replace(/\bc(\d{4})\b/g, 'circa $1');
 }
 
 function synthChirp3Batch(rawBeats, cacheDir, tmpDir) {
