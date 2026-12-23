@@ -1482,6 +1482,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/maos_china/maos_china_textbook_kt2.pdf",
   "/pdfs/maos_china/maos_china_textbook_kt3.pdf",
   "/pdfs/maos_china/maos_china_textbook_kt4.pdf",
+  "/pdfs/maos_china_1min_revision_cards.pdf",
+  "/pdfs/maos_china_1min_revision_pack.pdf",
   "/pdfs/maos_china_28p_master_textbook.pdf",
   "/pdfs/maos_china_mastery_pack_FULL.pdf",
   "/pdfs/maos_china_mastery_pack_KT1.pdf",

@@ -176,6 +176,20 @@ const UNIT_CARD_META = {
       'KT 4': 'Economic & Social Changes, 1924–\u206041',
     },
   },
+  maos_china: {
+    slug: 'maos-china-1945-1976',
+    shortTitle: 'Mao’s China, 1945–76',
+    coverImage: '/images/maos_china/l01_banner_civil_war_nanjing.jpg',
+    coverCaption: 'People’s Liberation Army troops on the roof of the Presidential Palace, Nanjing, April 1949 (Zou Jiandong, Public Domain)',
+    accentHex: '#8b1e1e',
+    expectedPages: 18,
+    ktNames: {
+      'KT 1': 'Establishing Communist Rule, 1945–\u206059',
+      'KT 2': 'Economic Policy, 1949–\u206065',
+      'KT 3': 'The Cultural Revolution, 1966–\u206076',
+      'KT 4': 'Life in Mao’s China, 1949–\u206076',
+    },
+  },
 };
 
 function parseArgs(argv) {

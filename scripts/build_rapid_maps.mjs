@@ -166,6 +166,7 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bUAR\b/g, 'U A R')
     .replace(/\bPFLP\b/g, 'P F L P')
     .replace(/\b1,500\b/g, 'fifteen hundred')
+    .replace(/\b1,400\b/g, 'fourteen hundred')
     // Paper 1 Medicine & Western Front pronunciations (avoid 2-letter 'Ee-'/'-ee'/'Ca-' syllables Chirp 3 spells out!)
     .replace(/\bCambrai\b/g, 'Kam-bray')
     .replace(/\bArras\b/g, 'Arr-us')

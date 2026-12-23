@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T06:15:37.701Z",
+  "updatedAt": "2026-12-23T06:49:28.409Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -274164,6 +274164,118 @@
       "bytes": 1061037,
       "mtimeMs": 1798005615625,
       "uploadedAt": "2026-12-23T06:15:37.701Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_12.mp3": {
+      "sha256": "37f234e183e321419d062e83f21e45a2e7572b16aa0e454a23b96aa28a9a1aa1",
+      "md5": "692a92684e1a965319346678ec0f4be8",
+      "bytes": 780717,
+      "mtimeMs": 1798008072130,
+      "uploadedAt": "2026-12-23T06:49:28.162Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_6.mp3": {
+      "sha256": "67489a70c6d5a45d5e98007acd7dbd20d121533e80d46d5eaee77f9b56ad7fce",
+      "md5": "34ca438019418b80fe6f6df7e590f993",
+      "bytes": 791469,
+      "mtimeMs": 1798007579185,
+      "uploadedAt": "2026-12-23T06:49:28.171Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_5.mp3": {
+      "sha256": "7ae04fb986e48c0b0c40a5478b3941e377f34783ea6208216d3d1fde512676ea",
+      "md5": "ccb8d737da3dfcf80f80f960ed6ed335",
+      "bytes": 809517,
+      "mtimeMs": 1798007494852,
+      "uploadedAt": "2026-12-23T06:49:28.186Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_8.mp3": {
+      "sha256": "345518917e85fdc6021d566e69a5c3872a52d5f02a4c114c2e1ce6ac5be7ad8d",
+      "md5": "dc195a3a06ee8b5009a2a1f6846478b2",
+      "bytes": 809517,
+      "mtimeMs": 1798007746859,
+      "uploadedAt": "2026-12-23T06:49:28.187Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_3.mp3": {
+      "sha256": "0df12ada29e84b4a79f1bcb8158add97f25611ef8f2a495537e9ad1f33d1f8f3",
+      "md5": "0b6038f6d79234492c2f7240e0d9fd7b",
+      "bytes": 786861,
+      "mtimeMs": 1798007331122,
+      "uploadedAt": "2026-12-23T06:49:28.200Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_13.mp3": {
+      "sha256": "bdcb700f58006cd55838e3e679c08b8f39034b8be0acc03996286dd0892e94c9",
+      "md5": "18e10030868ef7fa11f72298bcbc94c1",
+      "bytes": 801069,
+      "mtimeMs": 1798008154801,
+      "uploadedAt": "2026-12-23T06:49:28.206Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_9.mp3": {
+      "sha256": "90d40c961d2604c9acc1d4f58bd7dd48f76df58dfbfd3d18b753716070854734",
+      "md5": "2650d3d39486c6c98545331696649037",
+      "bytes": 722733,
+      "mtimeMs": 1798007828857,
+      "uploadedAt": "2026-12-23T06:49:28.208Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_7.mp3": {
+      "sha256": "26729fd622018e73ad51968f2d1a396ab684108c8ec32de78a7605ccff47326f",
+      "md5": "d9dbd171bdc1b4447ff6d146638d7152",
+      "bytes": 776493,
+      "mtimeMs": 1798008489917,
+      "uploadedAt": "2026-12-23T06:49:28.208Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_15.mp3": {
+      "sha256": "a9e878b4dbcef0636aa77c3fd70afad7d2a8ed26c85ecc5c037916c3cadc65fa",
+      "md5": "1399329e177200ff9eb3a1f480825ac3",
+      "bytes": 791085,
+      "mtimeMs": 1798008320858,
+      "uploadedAt": "2026-12-23T06:49:28.221Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_4.mp3": {
+      "sha256": "d561c1942e0d354a8def73c4dad3cfa32b258548ebf2a44314c47acf4beb9012",
+      "md5": "330d00a2fccdfab172607ceb15c90695",
+      "bytes": 758445,
+      "mtimeMs": 1798007413515,
+      "uploadedAt": "2026-12-23T06:49:28.236Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_2.mp3": {
+      "sha256": "ee8f0dbe93783eb58fcb6c2f917556b9a0b4994b19ec40cd060c28cc5d1390c0",
+      "md5": "aa8710ad1dd1d46931c09298d607b2e8",
+      "bytes": 764589,
+      "mtimeMs": 1798007274418,
+      "uploadedAt": "2026-12-23T06:49:28.273Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_14.mp3": {
+      "sha256": "34699d83e71ccc94a37446f8a29a293a34b846afaab40ceb603c0d0415b6e9d3",
+      "md5": "7bfa39b631a1d9d050a285a29f18df29",
+      "bytes": 809901,
+      "mtimeMs": 1798008238040,
+      "uploadedAt": "2026-12-23T06:49:28.296Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_11.mp3": {
+      "sha256": "f8f0f17c714175c1b7a5360d5e0d209a38317b917092622e9b980fc9e3e7151a",
+      "md5": "712259a70dcb5cb15ccc6a5c5cb9bf30",
+      "bytes": 803373,
+      "mtimeMs": 1798007988971,
+      "uploadedAt": "2026-12-23T06:49:28.318Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_1.mp3": {
+      "sha256": "e2d37cfe6c47c3fc3aed9a2a54e4dbee2783caacc0bcd71d2257e29104f1218e",
+      "md5": "481081b32af2ab7d655de5857a9ec3b4",
+      "bytes": 705453,
+      "mtimeMs": 1798007220895,
+      "uploadedAt": "2026-12-23T06:49:28.318Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_16.mp3": {
+      "sha256": "845258b946502d51993b53dda0b1b97acabdfdc7d06749622ffc53a1dcde7802",
+      "md5": "dbf94d6cf103b25b4e7a26fa411507b3",
+      "bytes": 780333,
+      "mtimeMs": 1798008410849,
+      "uploadedAt": "2026-12-23T06:49:28.329Z"
+    },
+    "audio/rapid_recap/maos_china/rapid_map_lesson_10.mp3": {
+      "sha256": "6aaf0e8abd9bb8ae6d2ccc37d7ea12468ef462ef7f61ea05172a86768868eb56",
+      "md5": "2488137d8fc826f5f4e1ac6df79825fc",
+      "bytes": 751917,
+      "mtimeMs": 1798007907655,
+      "uploadedAt": "2026-12-23T06:49:28.408Z"
     }
   }
 }

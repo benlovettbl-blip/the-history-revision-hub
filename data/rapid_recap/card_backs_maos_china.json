@@ -1,0 +1,854 @@
+{
+  "unitId": "maos_china",
+  "schemaVersion": "v1-card-backs-1to1",
+  "lessons": {
+    "lesson_1": [
+      [
+        {
+          "title": "1947 Yan'an retreat",
+          "detail": "When Nationalist divisions seized **Yan'an** in March 1947, Mao avoided pitched battles. His mobile retreats stretched **Guomindang supply lines** along fragile northern railways.",
+          "link": "Trading empty towns kept Communist forces alive until they could strike back."
+        },
+        {
+          "title": "Peasant land handouts",
+          "detail": "Across liberated northern villages, Communist cadres took **landlords' fields** and handed plots to poor peasants. Over **three million recruits** joined or supported Mao's armies.",
+          "link": "Fairer land access won deep village loyalty that Chiang Kai-shek never matched."
+        },
+        {
+          "title": "Five million helpers",
+          "detail": "During major 1948–49 campaigns, **five million peasant cart-pushers** hauled grain, shells, and stretchers for Communist troops. Ordinary farmers built bridges and passed army messages.",
+          "link": "Peasant teamwork kept Communist armies fed and armed through decisive winter sieges."
+        }
+      ],
+      [
+        {
+          "title": "Lin Biao in Manchuria",
+          "detail": "Commander **Lin Biao** cut railway links across Manchuria by November 1948. His **People's Liberation Army** wiped out 470,000 trapped Nationalist troops inside isolated cities.",
+          "link": "Capturing Manchuria's industries and guns tipped the military balance decisively toward Mao."
+        },
+        {
+          "title": "Huaihai encirclement",
+          "detail": "Between November 1948 and **January 1949**, Communist encirclements crushed over **half a million** Guomindang soldiers near Huaihai. Captured artillery matched Nationalist firepower.",
+          "link": "Defeat at Huaihai shattered Chiang's finest divisions and cleared the road south."
+        },
+        {
+          "title": "Mass troop surrenders",
+          "detail": "Starving **Nationalist conscripts**, often forced to fight at gunpoint, deserted in whole regiments. Many swapped uniforms immediately to fight inside Mao's **winning armies**.",
+          "link": "Collapsing morale handed Communist commanders extra soldiers and American weapons without bloodshed."
+        }
+      ],
+      [
+        {
+          "title": "Runaway hyperinflation",
+          "detail": "Chiang's treasury printed vast floods of paper money to fund war bills. By late **1948**, rice prices **doubled within days**, wiping out family savings.",
+          "link": "Hyperinflation turned middle-class shoppers and factory workers sharply against Nationalist rule."
+        },
+        {
+          "title": "City strikes & protests",
+          "detail": "Factory strikes and **student peace marches** shook Shanghai, Nanjing, and Beiping throughout 1948. Workers reduced to barter demanded an **end to war**.",
+          "link": "Mounting city protests undermined Chiang's grip behind his own front lines."
+        },
+        {
+          "title": "Police street crackdowns",
+          "detail": "Guomindang **secret police** answered peaceful rallies with mass arrests and street executions. Meanwhile, disciplined Communist soldiers paid for food and **refused to loot**.",
+          "link": "Brutal crackdowns destroyed Chiang's urban support and made Communist takeover look safer."
+        }
+      ]
+    ],
+    "lesson_2": [
+      [
+        {
+          "title": "Held three top posts",
+          "detail": "By **1954**, Mao chaired the Communist Party, led the **Central People's Government**, and commanded China's armed forces. Few rivals could challenge three posts together.",
+          "link": "Combining Party, state, and army roles handed Mao unmatched personal authority."
+        },
+        {
+          "title": "Peasant revolution line",
+          "detail": "Mao adapted Marxism to China by treating **poor rural peasants** as revolution's driving force. He also demanded **continuous struggle** to keep officials honest.",
+          "link": "Fitting communist ideas to rural China made Mao look like a wise leader."
+        },
+        {
+          "title": "Korean War prestige",
+          "detail": "Overruling cautious advisers in **1950**, Mao sent Chinese volunteers into Korea. Holding **United States forces** to a stalemate cemented his image as unbeatable.",
+          "link": "Success abroad silenced hesitant colleagues and deepened loyalty across army ranks."
+        }
+      ],
+      [
+        {
+          "title": "1949 CPPCC united front",
+          "detail": "In **September 1949**, the CPPCC brought non-Communists like **Soong Ching-ling** together to pass the Common Programme. Small allied parties filled minor advisory posts.",
+          "link": "Showing national unity reassured wary citizens while Communist chiefs kept true power."
+        },
+        {
+          "title": "1954 Constitution",
+          "detail": "China's **1954 Constitution** set up an elected National People's Congress alongside formal courts. On paper, citizens gained **equal rights** under a written national law.",
+          "link": "Formal state institutions gave Communist rule respectability without limiting top leaders."
+        },
+        {
+          "title": "Politburo ruled policy",
+          "detail": "Real laws, budgets, and military orders stayed locked inside Mao's tiny **Politburo Standing Committee**. Senior Party secretaries ran **six regional committees**, courts, and police.",
+          "link": "Hiding real choices inside the Politburo secured tight one-party control nationwide."
+        }
+      ],
+      [
+        {
+          "title": "Ten million CCP members",
+          "detail": "Party membership climbed from **4.5 million** in 1949 past six million, soon reaching **ten million**. Ambitious youth joined the Communist Youth League to advance.",
+          "link": "Recruiting a mass party built loyal eyes inside every factory and village."
+        },
+        {
+          "title": "Danwei controlled life",
+          "detail": "Every workplace **danwei** issued ration cards, housing, marriage permits, and travel passes. **Street committees** watched neighbours' daily visitors inside crowded city alleys.",
+          "link": "Controlling basic daily needs forced ordinary citizens to obey local Party officials."
+        },
+        {
+          "title": "Democratic centralism",
+          "detail": "Members spoke briefly before **Politburo leaders** decided policy. Lower branches owed **total obedience**, shown when Gao Gang fell in 1954.",
+          "link": "Democratic centralism stopped internal arguments from turning into organised political opposition."
+        }
+      ]
+    ],
+    "lesson_3": [
+      [
+        {
+          "title": "1951 terror regulations",
+          "detail": "New **February 1951** laws authorised the death penalty for vaguely defined **counter-revolutionary crimes**. Local police swiftly arrested former Nationalist officials, gang leaders, and spies.",
+          "link": "Sweeping legal powers turned fear into an everyday tool of Communist government."
+        },
+        {
+          "title": "Stadium mass trials",
+          "detail": "Town squares and packed stadiums hosted loud **mass accusation rallies** broadcast by loudspeakers. Prisoners were paraded publicly and **shot before horrified neighbours**.",
+          "link": "Public spectacle scared bystanders into silence and discouraged any thought of rebellion."
+        },
+        {
+          "title": "700,000+ shot dead",
+          "detail": "Mao approved execution quotas reaching **one per thousand residents** in parts of China. At least **700,000 people** died and over a million entered camps.",
+          "link": "Brutal killing wiped out armed anti-Communist gangs across southern towns and villages."
+        }
+      ],
+      [
+        {
+          "title": "Hit graft, waste, sloth",
+          "detail": "Launched in late **1951**, the Three Antis attacked **corruption, waste, and bureaucracy**. Party chiefs feared wealthy cities like Shanghai were tempting honest rural cadres.",
+          "link": "Targeting inner weakness kept the Party's growing state machine clean and obedient."
+        },
+        {
+          "title": "Targeted Party & army",
+          "detail": "Investigators questioned officials inside **government ministries**, army units, and local Party offices. Colleagues attended tense **criticism meetings** confessing minor bribes or sloppy work.",
+          "link": "Pressuring insiders ensured loyal discipline before launching bigger socialist economic plans."
+        },
+        {
+          "title": "Two veterans shot (1952)",
+          "detail": "A **February 1952** stadium trial condemned Hebei officials **Liu Qingshan** and Zhang Zishan. Both veterans were shot for stealing flood funds.",
+          "link": "Executing veteran heroes warned junior bureaucrats nobody escaped Beijing's strict rules."
+        }
+      ],
+      [
+        {
+          "title": "450,000 firms checked",
+          "detail": "Starting in **January 1952**, the Five Antis investigated over **450,000 private businesses** across Shanghai, Beijing, and Tianjin for bribery, tax evasion, and theft.",
+          "link": "Mass inspections shattered the independence of China's surviving urban business class."
+        },
+        {
+          "title": "Workers audited bosses",
+          "detail": "Shop clerks, factory workers, and **Youth League squads** checked company ledgers and ran harsh street trials. Humiliated, **hundreds of Shanghai owners** died by suicide.",
+          "link": "Turning workers against bosses broke private employers' authority inside city factories."
+        },
+        {
+          "title": "Heavy fines & takeover",
+          "detail": "Massive fines filled state coffers for the **Korean War** and bankrupted private companies. Surviving owners stayed only as **salaried managers** under Party committees.",
+          "link": "Crushing private profits left Chinese cities ready for full state socialist control."
+        }
+      ]
+    ],
+    "lesson_4": [
+      [
+        {
+          "title": "1956 Hungary revolt fear",
+          "detail": "After **Nikita Khrushchev** attacked Stalin and the **1956 Hungarian Uprising** shook Eastern Europe, Mao worried rigid bureaucrats were angering ordinary Chinese citizens.",
+          "link": "Fear of foreign-style riots pushed Mao to test limited open debate."
+        },
+        {
+          "title": "Invited gentle feedback",
+          "detail": "Under **hundred flowers**, Mao asked writers, teachers, and scientists to spot minor office flaws without challenging **Communist leadership**.",
+          "link": "He expected polite suggestions that would shame lazy officials and boost loyalty."
+        },
+        {
+          "title": "Contradictions speech",
+          "detail": "Nervous thinkers stayed quiet until Mao's **February 1957** speech promised gentle discussion of **'contradictions among the people'**. Zhou Enlai and Liu Shaoqi doubted him.",
+          "link": "Reassuring promises convinced cautious experts to lower their guard and speak boldly."
+        }
+      ],
+      [
+        {
+          "title": "Dazibao wall posters",
+          "detail": "In **May 1957**, Peking University students covered brick walls with bold **dazibao big-character posters**. Their 'Democracy Wall' sparked noisy rallies and nationwide campus debates.",
+          "link": "Open posters turned cautious feedback into a fast-spreading wave of public protest."
+        },
+        {
+          "title": "Rigged vote complaints",
+          "detail": "Critics attacked **Party censorship**, blind Soviet copying, rigged elections, and unqualified cadres running colleges. Outspoken voices accused leaders of **betraying ordinary citizens**.",
+          "link": "Challenging Communist Party rule crossed the line Mao never meant anyone to pass."
+        },
+        {
+          "title": "Qin emperor jibes",
+          "detail": "One bold lecturer compared Communist control to **ancient Qin emperors**, stinging Mao deeply. By **June 1957**, state papers branded critics dangerous 'poisonous weeds'.",
+          "link": "Personal insults triggered Mao's abrupt U-turn from open debate to fierce repression."
+        }
+      ],
+      [
+        {
+          "title": "Five per cent quota",
+          "detail": "Mao ordered **Deng Xiaoping** to lead the **Anti-Rightist purge** in June 1957. Committees faced quotas exposing five per cent of staff.",
+          "link": "Fixed quotas forced fearful bosses to punish innocent colleagues to stay safe."
+        },
+        {
+          "title": "500,000 sent to camps",
+          "detail": "Half a million **teachers, writers, and engineers** lost their jobs and faced years inside harsh rural labour camps. Independent journals closed permanently.",
+          "link": "Mass exile broke educated resistance and taught intellectuals never to trust promises."
+        },
+        {
+          "title": "Ding Ling & Lin Zhao",
+          "detail": "Acclaimed writer **Ding Ling** and student **Lin Zhao** suffered brutal struggle meetings, public confessions, and dismissal. University places soon favoured loyalty over exam grades.",
+          "link": "Crushing brave voices left experts terrified to criticise impossible Great Leap targets."
+        }
+      ]
+    ],
+    "lesson_5": [
+      [
+        {
+          "title": "1950 Agrarian Reform Law",
+          "detail": "Before 1949, ten per cent of families owned **seventy per cent** of farmland. Passed in **June 1950**, this law targeted landlord power nationwide.",
+          "link": "Ending feudal rents aimed to raise harvests and win rural backing permanently."
+        },
+        {
+          "title": "Speak Bitterness trials",
+          "detail": "Young Communist work teams led tense village **Speak Bitterness meetings**. Peasants denounced cruel rents, burnt old deeds, and killed **one to two million** landlords.",
+          "link": "Class conflict tied ordinary villagers to Beijing so Chiang could never return."
+        },
+        {
+          "title": "40% farmland shared out",
+          "detail": "Roughly **forty per cent** of China's farmland, plus tools and animals, passed to **three hundred million** poor peasants. Richer peasants stayed safe temporarily.",
+          "link": "Handing out land won huge goodwill, though tiny plots produced modest harvests."
+        }
+      ],
+      [
+        {
+          "title": "Mutual Aid Teams (1951)",
+          "detail": "Six to ten neighbouring families joined voluntary **Mutual Aid Teams**. Villagers shared oxen, tools, and harvest labour while keeping **individual family deeds**.",
+          "link": "Small-scale teamwork improved farm work gently without upsetting cautious peasant owners."
+        },
+        {
+          "title": "Lower-stage APCs (1953)",
+          "detail": "From **1953**, Beijing encouraged **lower-stage cooperatives** pooling thirty to fifty farms. Farmers earned dividends for both daily work and the land shared.",
+          "link": "Paying rent inside cooperatives encouraged gradual sharing instead of sudden seizure."
+        },
+        {
+          "title": "Kept private land deeds",
+          "detail": "By **1955**, fewer than **fifteen per cent** of peasants had joined voluntarily. Prosperous farmers clung to private plots and resisted state grain targets.",
+          "link": "Slow voluntary sign-up frustrated Mao and ended gentle persuasion by summer 1955."
+        }
+      ],
+      [
+        {
+          "title": "1955 compulsory orders",
+          "detail": "Cities building factories needed bigger grain taxes to buy **Soviet machinery**. In **July 1955**, Mao attacked cautious officials and demanded compulsory collectivisation.",
+          "link": "Mao's impatience overruled moderate warnings and forced rapid rural change nationwide."
+        },
+        {
+          "title": "Higher-stage APCs (1956)",
+          "detail": "Officials pushed villages into giant **Higher-Stage cooperatives** holding two to three hundred homes. They ended private land rent and paid **work-points only**.",
+          "link": "Taking back deeds won six years earlier quietly destroyed peasant enthusiasm."
+        },
+        {
+          "title": "95% collectivised fast",
+          "detail": "Within eighteen months, over **ninety-five per cent** of rural households worked inside collectives. Change brought **far less bloodshed** than Stalin's 1930s Soviet purge.",
+          "link": "Fast state control secured grain taxes briefly, yet sparked silent village anger."
+        }
+      ]
+    ],
+    "lesson_6": [
+      [
+        {
+          "title": "1950 Sino-Soviet Treaty",
+          "detail": "Blocked by Western nations, China turned to Moscow under the **1950 Sino-Soviet Treaty**. Beijing gained roughly **$300 million** in repayable interest-bearing loans.",
+          "link": "Soviet loans funded modern factories yet created heavy debt repaid with grain."
+        },
+        {
+          "title": "156 major USSR projects",
+          "detail": "Over **ten thousand Soviet engineers** arrived with blueprints for **156 heavy industrial projects**, including Manchuria's Anshan Steel mill and northern oil refineries.",
+          "link": "Expert foreign designs let China build heavy plants impossible using local skills."
+        },
+        {
+          "title": "88% into heavy industry",
+          "detail": "Copying **Stalin's command model**, planners poured **eighty-eight per cent** of investment into coal, steel, iron, power, and machine tools instead of clothes.",
+          "link": "Heavy focus aimed to build weapons and self-reliance after the Korean War."
+        }
+      ],
+      [
+        {
+          "title": "Steel hit 5.35m tonnes",
+          "detail": "From **1.35 million tonnes** in 1952, steel beat its target and reached **5.35 million tonnes** by 1957. Industry jumped sharply.",
+          "link": "Triple steel output transformed China into a rising heavy industrial nation."
+        },
+        {
+          "title": "Coal topped 130m tonnes",
+          "detail": "Coal mining surged past **130 million tonnes**, beating the **113 million** plan goal. New motor works in Changchun also rolled out China's first lorries.",
+          "link": "Abundant coal and transport fuelled new power stations across northern cities."
+        },
+        {
+          "title": "Wuhan bridge (1957)",
+          "detail": "Completed in **1957**, the double-deck **Wuhan Yangtze River Bridge** carried trains across China's widest river for the first time. City wages rose one third.",
+          "link": "Linking north and south rails unified national trade and boosted urban pride."
+        }
+      ],
+      [
+        {
+          "title": "Soap & cloth shortages",
+          "detail": "Pouring cash into steel starved everyday factories. Ordinary families queued for **cotton cloth, soap**, and cooking oil while **basic consumer goods** stayed scarce.",
+          "link": "Rising steel numbers hid tight shopping shortages for ordinary urban households."
+        },
+        {
+          "title": "Farms grew only 4% yr",
+          "detail": "Factory cities swelled by **forty million** people, yet farm output crept up barely **four per cent yearly**. Grain lagged badly behind industrial growth.",
+          "link": "Weak farming threatened city food supplies and slowed future industrial spending."
+        },
+        {
+          "title": "Poor quality fake stats",
+          "detail": "Chasing raw tonnage quotas, nervous factory bosses hid **shoddy steel** and inflated official numbers. Growing **Soviet loan repayments** also annoyed Mao deeply.",
+          "link": "Sluggish bureaucracy and defects pushed Mao toward his impatient 1958 Great Leap."
+        }
+      ]
+    ],
+    "lesson_7": [
+      [
+        {
+          "title": "26,000 People's Communes",
+          "detail": "Beijing merged 750,000 cooperatives into **26,000 giant People's Communes** holding up to **25,000 people**. Military-style brigades replaced smaller family farming teams.",
+          "link": "Giant communes stopped local farmers making sensible choices for their own fields."
+        },
+        {
+          "title": "Free canteens & no plots",
+          "detail": "Families surrendered **private garden plots** and cooking pots to eat inside **free communal canteens**. Nurseries freed parents for giant canal and dam projects.",
+          "link": "Abolishing private plots killed effort and emptied village grain stores recklessly."
+        },
+        {
+          "title": "Lysenkoism & Four Pests",
+          "detail": "Cadres enforced **Lysenkoism**, deep-ploughing and cramming seeds too closely so crops choked. Killing **sparrows** let locusts and insects devour ripening harvests.",
+          "link": "Crank science wrecked grain yields right when China needed every extra sack."
+        }
+      ],
+      [
+        {
+          "title": "Fake bumper grain stats",
+          "detail": "Terrified of being tagged **Rightists**, local officials invented record grain harvests. Believing fake numbers, Beijing seized **seed grain** needed for next year's crops.",
+          "link": "Dishonest reports blinded leaders and turned falling yields into deadly starvation."
+        },
+        {
+          "title": "Peng Dehuai purged",
+          "detail": "At the **July 1959 Lushan Conference**, Defence Minister **Peng Dehuai** wrote politely warning Mao of hunger. Mao raged and replaced him with Lin Biao.",
+          "link": "Punishing honest advice terrified leaders into pushing doomed policies even harder."
+        },
+        {
+          "title": "1,400 experts pulled",
+          "detail": "In **1960**, furious Soviet leader **Nikita Khrushchev** withdrew 1,400 specialists and tore up factory blueprints. Beijing still exported grain to pay debts.",
+          "link": "Losing foreign experts while exporting food worsened collapse inside starving regions."
+        }
+      ],
+      [
+        {
+          "title": "1959–61 floods & drought",
+          "detail": "Severe **droughts and floods** struck Chinese farmland between **1959 and 1961**. Bad weather ruined fragile fields already hurt by neglected autumn harvests.",
+          "link": "Poor weather deepened shortages, though political mistakes caused far worse death."
+        },
+        {
+          "title": "Militias trapped hungry",
+          "detail": "Armed **militia cordons** blocked starving peasants from leaving provinces like **Henan, Anhui, and Sichuan**. Desperate families boiled tree bark, wild grass, and clay.",
+          "link": "Trapping villagers inside empty counties stopped hungry people reaching food elsewhere."
+        },
+        {
+          "title": "30–45 million deaths",
+          "detail": "Historians estimate between **thirty and forty-five million** Chinese died prematurely during **1958–62**. Backyard furnaces had wasted scarce coal making brittle junk iron.",
+          "link": "The Great Famine exposed the terrible human cost of Mao's unchecked utopia."
+        }
+      ]
+    ],
+    "lesson_8": [
+      [
+        {
+          "title": "Seven Thousand Cadres",
+          "detail": "In **January 1962**, Beijing gathered **seven thousand officials** to confront economic collapse. Idle city workers lacked coal and cotton after three famine years.",
+          "link": "Admitting failure publicly opened the door to urgent practical economic reforms."
+        },
+        {
+          "title": "70% man-made blame",
+          "detail": "Head of State **Liu Shaoqi** blamed **man-made errors**—seventy per cent of the disaster—for the Great Famine rather than weather alone.",
+          "link": "Blaming bad policy humiliated Mao and strengthened pragmatists demanding quick change."
+        },
+        {
+          "title": "Mao stepped back (1962)",
+          "detail": "Unwilling to resign, Mao withdrew to the **'Second Line'**, handing daily economic control to **Liu Shaoqi, Deng Xiaoping**, and economist Chen Yun.",
+          "link": "Stepping back let practical leaders repair farming and factories without slogans."
+        }
+      ],
+      [
+        {
+          "title": "Canteens shut forever",
+          "detail": "Reformers closed **communal canteens permanently** and shrank communes to roughly one third their 1958 size. Work returned to **thirty-household production teams**.",
+          "link": "Ending forced dining stopped grain waste and gave small villages control again."
+        },
+        {
+          "title": "Private plots restored",
+          "detail": "Households regained **private plots**, pigs, and chickens, selling extra food at **reopened rural markets**. Parts of Anhui even leased whole fields to families.",
+          "link": "Letting families keep surplus lifted grain output above 1957 levels by 1965."
+        },
+        {
+          "title": "Black-or-white cat line",
+          "detail": "Party Secretary **Deng Xiaoping** defended profit incentives with his **good cat** slogan: whether black or white, it catches mice.",
+          "link": "Pragmatic thinking rescued starving villages yet planted bitter tension with Mao."
+        }
+      ],
+      [
+        {
+          "title": "25,000 workshops closed",
+          "detail": "Liu, Deng, and **Chen Yun** shut **25,000 loss-making workshops** after Soviet advisers left. Twenty million extra urban migrants returned to help countryside farms.",
+          "link": "Cutting wasteful plants saved coal and strengthened China's recovering farm labour."
+        },
+        {
+          "title": "Wage bonuses returned",
+          "detail": "Inside surviving factories, **trained engineers** replaced noisy Party slogans. Strict bookkeeping and **piece-rate wage bonuses** rewarded skilled workers producing higher quality.",
+          "link": "Rewarding skill restored real industrial output while sparking Mao's capitalist fears."
+        },
+        {
+          "title": "Daqing Oilfield (1965)",
+          "detail": "Huge reserves at the **Daqing Oilfield** brought oil self-sufficiency by **1965**. Scientists also tested China's first atomic bomb in October 1964.",
+          "link": "New domestic energy and technology proved China survived without Soviet blueprints."
+        }
+      ]
+    ],
+    "lesson_9": [
+      [
+        {
+          "title": "Dead ancestor complaint",
+          "detail": "Forced onto the Second Line, Mao complained **Deng Xiaoping** treated him like a **dead ancestor** at Politburo meetings by 1965.",
+          "link": "Feeling sidelined inside Beijing fed Mao's determination to reclaim full control."
+        },
+        {
+          "title": "Private plots hit Mao",
+          "detail": "Seeing **private garden plots**, village markets, and factory wage bonuses convinced Mao China was sliding back toward **treasonable capitalism**.",
+          "link": "Economic recovery looked like ideological betrayal to Mao's revolutionary ideals."
+        },
+        {
+          "title": "Bypassed Party rivals",
+          "detail": "Unable to command cautious Beijing ministries, Mao allied with **Lin Biao's army** and **Jiang Qing's Shanghai circle** outside normal Party rules.",
+          "link": "Building rival power bases let Mao launch an attack from outside Beijing."
+        }
+      ],
+      [
+        {
+          "title": "Socialist Education",
+          "detail": "Launched in **1962–63**, Mao's **Socialist Education Movement** sent students and cadres into villages to fight corruption and revive pure communist faith.",
+          "link": "Mao wanted young citizens tested by real class struggle like earlier fighters."
+        },
+        {
+          "title": "Reform of education",
+          "detail": "Mao condemned stiff city universities favouring **officials' children** through exam cramming instead of teaching **peasant labour values** across China.",
+          "link": "Suspicion of unfair schooling set up his later shutdown of all colleges."
+        },
+        {
+          "title": "Fear of Soviet copying",
+          "detail": "Horrified by **Nikita Khrushchev's Soviet reforms**, Mao worried wealthy managers and bureaucrats would ruin communism in China just like Moscow.",
+          "link": "Soviet fear drove Mao's urgent crusade for permanent ideological purification."
+        }
+      ],
+      [
+        {
+          "title": "Wu Han's Hai Rui play",
+          "detail": "In **November 1965**, Mao attacked historian **Wu Han's** play 'Hai Rui Dismissed from Office', claiming it secretly defended purged Peng Dehuai.",
+          "link": "Turning a play into treason gave Mao an opening to purge Beijing leaders."
+        },
+        {
+          "title": "May 16th Circular (1966)",
+          "detail": "Backed by **Lin Biao's troops**, Mao passed the **May Sixteenth Circular** purging Beijing Mayor Peng Zhen and launching the Cultural Revolution Group.",
+          "link": "That circular created radical committees strong enough to challenge top ministers."
+        },
+        {
+          "title": "Bombard the Headquarters",
+          "detail": "In **August 1966**, Mao wrote **'Bombard the Headquarters'**, accusing unnamed chiefs of crushing students. Days later, Liu fell behind Lin Biao.",
+          "link": "Mao's shock poster turned elite politics into open nationwide youth rebellion."
+        }
+      ]
+    ],
+    "lesson_10": [
+      [
+        {
+          "title": "11m at 8 mass rallies",
+          "detail": "Between **August and November 1966**, **eleven million teenagers** waved Little Red Books at eight giant rallies inside Beijing's Tiananmen Square.",
+          "link": "Worshipping Mao together filled students with fierce energy to obey his orders."
+        },
+        {
+          "title": "Free trains & no school",
+          "detail": "Beijing **shut schools completely** and gave students **free train tickets** nationwide. Freed from homework, teenagers roamed China spreading radical rebellion.",
+          "link": "No classes and free travel turned restless youths into huge roaming crowds."
+        },
+        {
+          "title": "To rebel is justified",
+          "detail": "When **Song Binbin** pinned a Red Guard armband on Mao, youths eagerly adopted his thrilling slogan: **'To rebel is justified!'** across cities.",
+          "link": "Mao's permission encouraged teenagers to defy teachers, parents, and local bosses."
+        }
+      ],
+      [
+        {
+          "title": "Jan 1967 Shanghai Storm",
+          "detail": "Urged on by **Jiang Qing**, radicals seized Shanghai's Party committee during the **January Storm of 1967**, sparking takeovers across Chinese provinces.",
+          "link": "Toppling veteran mayors broke normal government order across much of China."
+        },
+        {
+          "title": "Jet-plane struggle mobs",
+          "detail": "Victims tagged **'black elements'** endured midnight raids, painful **'jet-plane' crouching** poses, heavy placards, and brass-belt beatings inside schoolyards nationwide.",
+          "link": "Unchecked public torture frightened innocent citizens into total silent obedience."
+        },
+        {
+          "title": "Lao She driven to death",
+          "detail": "Beloved Beijing novelist **Lao She** drowned himself after savage **Red Guard beatings** during Red August 1966. Thousands of teachers died too.",
+          "link": "Personal tragedies showed how quickly political slogans became deadly street violence."
+        }
+      ],
+      [
+        {
+          "title": "Rival Red Guard gangs",
+          "detail": "Once teachers fell, **Red Guard factions** fought each other fiercely. Senior officials' **'Bloodline' groups** clashed bitterly with rebellious working-class youths.",
+          "link": "Competing claims of loyalty turned one movement into warring street gangs."
+        },
+        {
+          "title": "Army depots raided",
+          "detail": "Factions broke into **People's Liberation Army depots** stealing rifles, machine guns, and even artillery. Rival teenagers formed heavily armed local militias.",
+          "link": "Real weapons turned noisy campus arguments into deadly urban gunfire."
+        },
+        {
+          "title": "Wuhan July 1967 clashes",
+          "detail": "Bloody street battles rocked **Chongqing, Guangzhou, and Wuhan** in July 1967, while Beijing mobs attacked foreign embassies. Cities grew ungovernable.",
+          "link": "Spreading civil chaos forced Mao to summon soldiers to halt the anarchy."
+        }
+      ]
+    ],
+    "lesson_11": [
+      [
+        {
+          "title": "60% top CCP purged",
+          "detail": "Over **sixty per cent** of senior Party officials lost posts during purges. **Army-backed Revolutionary Committees** replaced elected provincial governments across China.",
+          "link": "Smashing the civilian Party left army generals holding unusual daily power."
+        },
+        {
+          "title": "Liu died in cell (1969)",
+          "detail": "Tagged **'China's Khrushchev'**, Head of State **Liu Shaoqi** faced beatings, expulsion in 1968, and agonising death inside an isolation cell in 1969.",
+          "link": "Destroying China's President proved no senior official was safe from purges."
+        },
+        {
+          "title": "Lin Biao crash (1971)",
+          "detail": "Named Mao's heir at the **1969 Ninth Congress**, **Lin Biao** faced coup accusations and died crashing in Mongolia in 1971.",
+          "link": "Mao's heir dying as a traitor shattered public belief in Party slogans."
+        }
+      ],
+      [
+        {
+          "title": "Colleges shut 4 years",
+          "detail": "Universities shut for **four years**, and entrance exams stayed banned until **1977**. Later courses favoured class labels over exam scores.",
+          "link": "Closing colleges halted training for future scientists, surgeons, and engineers."
+        },
+        {
+          "title": "130m missed schooling",
+          "detail": "Roughly **130 million pupils** missed regular primary or secondary lessons during the turmoil. Classrooms spent hours chanting **Mao's quotations** instead.",
+          "link": "Years of lost lessons lowered basic literacy and technical skill nationwide."
+        },
+        {
+          "title": "Lost Generation formed",
+          "detail": "Deprived of teachers, exams, and steady study, teenagers became China's scarred **Lost Generation**. Millions also faced years exiled to **poor rural villages**.",
+          "link": "Social damage outlasted the purges and slowed China's recovery for decades."
+        }
+      ],
+      [
+        {
+          "title": "Output fell 14% (1967)",
+          "detail": "Clogged railways hauling free Red Guards, stalled coal mines, and radical strikes dragged **industrial output** down nearly **fourteen per cent** in 1967.",
+          "link": "Political chaos hit factories hard right when China needed modern growth."
+        },
+        {
+          "title": "Experts swept floors",
+          "detail": "Skilled engineers and managers were mocked as **stinking ninth-category** intellectuals. Radicals removed technicians from labs to **sweep floors**.",
+          "link": "Banishing experts stalled machinery, cut quality, and halted new inventions."
+        },
+        {
+          "title": "Grain stayed steady",
+          "detail": "Unlike 1958's famine, **grain harvests stayed steady** because Zhou Enlai protected **1962 production teams**. However, banned markets kept rural incomes flat.",
+          "link": "Keeping basic teams intact saved villages from repeating Great Famine starvation."
+        }
+      ]
+    ],
+    "lesson_12": [
+      [
+        {
+          "title": "1968 PLA took campuses",
+          "detail": "In mid-1968, soldiers disarmed fighting factions at **Tsinghua University**. Army officers chaired **Revolutionary Committees** to restore factory discipline swiftly.",
+          "link": "Army force ended street fighting once teenagers had smashed Mao's rivals."
+        },
+        {
+          "title": "Border clash fears",
+          "detail": "Dangerous **Soviet border skirmishes** along China's northern frontier worried Beijing in 1968–69. Leaders refused to leave China weak during **foreign threats**.",
+          "link": "External danger hurried Mao's decision to end domestic Red Guard chaos."
+        },
+        {
+          "title": "17m zhiqing sent rural",
+          "detail": "From **December 1968**, Mao's countryside campaign exiled **seventeen million youths** to distant frontier farms without urban city residency permits.",
+          "link": "Emptying restless cities calmed streets while silently disillusioning young exiles."
+        }
+      ],
+      [
+        {
+          "title": "1972 Nixon Beijing visit",
+          "detail": "After Lin Biao's crash, **Zhou Enlai** gained influence and welcomed **President Richard Nixon** to Beijing in February 1972, ending isolation.",
+          "link": "Opening ties abroad steadied China's economy and strengthened moderate leaders."
+        },
+        {
+          "title": "Deng returned (1973–74)",
+          "detail": "Dying of cancer, Zhou convinced Mao to recall **Deng Xiaoping** in **1973–74** as First Vice-Premier to restore steady government administration.",
+          "link": "Returning Deng placed a practical organiser back inside Beijing's leadership."
+        },
+        {
+          "title": "Four Modernisations",
+          "detail": "Deng championed Zhou's **Four Modernisations**, reviving **agriculture and industry** alongside defence and science. Radical propagandists attacked these plans fiercely.",
+          "link": "Modern plans pointed China toward reform despite radical resistance until 1976."
+        }
+      ],
+      [
+        {
+          "title": "Mao died (9 Sept 1976)",
+          "detail": "Five months after **two million mourners** honoured Zhou at Tiananmen, Mao died on **9 September 1976**, leaving Hua Guofeng in charge.",
+          "link": "Mao's death removed the personal shield protecting China's radical faction."
+        },
+        {
+          "title": "Gang of Four arrested",
+          "detail": "On **6 October 1976**, Chairman **Hua Guofeng** worked with veteran marshals to arrest Jiang Qing and her Shanghai allies bloodlessly.",
+          "link": "One swift bloodless strike ended ten chaotic years of Cultural Revolution."
+        },
+        {
+          "title": "Deng won by 1978",
+          "detail": "Joyful Beijing crowds waved **four crabs** mocking the fallen Gang. Within **two years**, Deng Xiaoping outmanoeuvred Hua to start China's opening.",
+          "link": "Deng's victory replaced Maoist turmoil with lasting modern economic reform."
+        }
+      ]
+    ],
+    "lesson_13": [
+      [
+        {
+          "title": "Loudspeakers & posters",
+          "detail": "Through **Chen Boda's propaganda office**, the People's Daily, village blackboards, vivid posters, and **street-corner loudspeakers** broadcast identical Party slogans every day.",
+          "link": "Constant simple messaging taught even illiterate villagers exactly what Beijing wanted believed."
+        },
+        {
+          "title": "BBC jammed & Xinhua",
+          "detail": "Beijing shut private publishers, **jammed BBC** and Voice of America radio, and replaced independent news with state **Xinhua News Agency** reports.",
+          "link": "Blocking foreign voices stopped citizens checking official claims against outside facts."
+        },
+        {
+          "title": "1bn Little Red Books",
+          "detail": "Spread by **Lin Biao** from 1964, over **one billion copies** of Mao's Little Red Book circulated. Citizens bowed before portraits and wore badges.",
+          "link": "Treating Mao like a living god turned doubt into unthinkable disloyalty."
+        }
+      ],
+      [
+        {
+          "title": "Self-criticism sessions",
+          "detail": "Weekly **study meetings** forced workmates and neighbours into harsh **criticism and self-criticism**. Everyone had to confess hidden political doubts aloud before peers.",
+          "link": "Forced confessions trained people to repeat Party slogans automatically without questioning."
+        },
+        {
+          "title": "Secret dang'an dossiers",
+          "detail": "Confidential **dang'an personal dossiers** tracked family class labels and loyalty reports from youth. One bad note could ruin jobs, housing, and **rations**.",
+          "link": "Fear of harming children's futures kept whole families quietly obedient."
+        },
+        {
+          "title": "Danwei & street watches",
+          "detail": "Work units controlled travel and marriage permits while **street committees**, often retired women, checked daily visitors and **residency passes** inside alleys.",
+          "link": "Close local watching stopped angry neighbours organising even tiny protests privately."
+        }
+      ],
+      [
+        {
+          "title": "1,000+ prison camps",
+          "detail": "Formalised under **1954 regulations**, China's **laogai** network grew past one thousand camps, mines, and barren farms across Qinghai and Xinjiang.",
+          "link": "Remote camps locked labelled enemies far away from everyday towns and families."
+        },
+        {
+          "title": "10m inmates at peak",
+          "detail": "Up to **ten million inmates** filled camps at peak, including landlords, clergy, rightists, and dissidents. Critics like **Lin Zhao** suffered severe punishment.",
+          "link": "Mass imprisonment proved nobody escaped retribution after questioning official policy."
+        },
+        {
+          "title": "14-hour forced labour",
+          "detail": "Starving prisoners endured **fourteen-hour shifts**, beatings, freezing barracks, and **weekly thought-reform confessions** while digging cheap coal and crops for the state.",
+          "link": "Brutal camps frightened society into silence while supplying free state labour."
+        }
+      ]
+    ],
+    "lesson_14": [
+      [
+        {
+          "title": "Foot binding banned",
+          "detail": "Condemning old Confucian rules, Communist squads banned painful **foot binding**, child betrothals, concubines, and **bride-buying** across towns and villages after 1949.",
+          "link": "Outlawing harsh traditions removed physical barriers blocking girls from school and work."
+        },
+        {
+          "title": "1950 Marriage Law",
+          "detail": "Passed on **1 May 1950**, this law ended arranged marriages, set minimum ages at **twenty and eighteen**, and gave equal divorce and property rights.",
+          "link": "New legal rights helped women challenge male authority inside Chinese homes."
+        },
+        {
+          "title": "400,000 divorce bids",
+          "detail": "During **1951 alone**, over **400,000 divorce petitions** poured in from trapped wives. Fierce rural male backlash forced Beijing to slow drives in 1953.",
+          "link": "Strong uptake showed real demand, while backlash revealed tough rural limits."
+        }
+      ],
+      [
+        {
+          "title": "Women 30% urban jobs",
+          "detail": "By **1976**, women filled roughly **thirty per cent** of China's urban workforce, up from eight per cent in 1949. Posters praised Iron Girls.",
+          "link": "Earning wages gave city women financial independence rare before Communist rule."
+        },
+        {
+          "title": "Danwei gave nurseries",
+          "detail": "City **danwei work units** supplied flats, **childcare crèches**, pensions, and ration coupons directly to earners, replacing traditional grandparents as family providers.",
+          "link": "Practical workplace childcare helped mothers stay in factories and offices longer."
+        },
+        {
+          "title": "1958 mess halls failed",
+          "detail": "Giant **1958 communes** replaced private home kitchens with **communal mess halls** and nurseries. Famine and morale collapse forced private cooking back by 1961.",
+          "link": "Failed canteens proved collectives could not erase family kitchens overnight."
+        }
+      ],
+      [
+        {
+          "title": "8 vs 10 work-points",
+          "detail": "Inside rural communes, women routinely received only **eight daily work-points** while men earned **ten** for identical farm work. Textile mills paid less too.",
+          "link": "Lower pay proved old ideas of male superiority survived under Mao's slogans."
+        },
+        {
+          "title": "Under 13% CCP female",
+          "detail": "Despite equality posters and **Jiang Qing's** rise, fewer than **thirteen per cent** of Communist Party members were women. Men held top jobs.",
+          "link": "Real political decision-making stayed overwhelmingly in male hands throughout 1949–76."
+        },
+        {
+          "title": "Full-time double burden",
+          "detail": "After **1961**, mothers worked exhausting full shifts in fields or mills before doing **evening cooking, cleaning**, and childcare alone inside family homes.",
+          "link": "Carrying paid work plus home chores left true equality far unfinished."
+        }
+      ]
+    ],
+    "lesson_15": [
+      [
+        {
+          "title": "500+ symbols simplified",
+          "detail": "With **eighty per cent** of peasants illiterate in 1949, **Zhou Youguang's** committee simplified over five hundred characters and standardised Putonghua Mandarin.",
+          "link": "Easier written characters helped ordinary farmers read instructions and Party posters."
+        },
+        {
+          "title": "1958 Hanyu Pinyin",
+          "detail": "Adopted formally in **1958**, **Hanyu Pinyin** spelled Chinese speech using familiar Roman letters so beginners could sound out words immediately.",
+          "link": "Phonetic spelling speeded up adult reading classes across factories and villages."
+        },
+        {
+          "title": "Literacy 20% to 70%",
+          "detail": "Free primary schools and **winter peasant night classes** tripled enrolments by 1957. National literacy leaped from **twenty per cent** to nearly seventy per cent.",
+          "link": "Mass schooling reshaped daily opportunity across towns and countryside under Mao."
+        }
+      ],
+      [
+        {
+          "title": "1m+ barefoot doctors",
+          "detail": "After Mao mocked the **'Ministry of Urban Gentlemen'** in 1965, brigades trained over **one million barefoot doctors** mixing antibiotics, sanitation, and acupuncture.",
+          "link": "Basic local clinics brought everyday treatment straight into neglected rural villages."
+        },
+        {
+          "title": "Mass hygiene campaigns",
+          "detail": "Nationwide **Patriotic Hygiene Campaigns** targeted flies, rats, and dirty ditches alongside **smallpox vaccinations**, clean wells, and snail-fever drives across China.",
+          "link": "Low-cost public hygiene halted deadly outbreaks before patients ever needed hospitals."
+        },
+        {
+          "title": "Lifespan 35 to 65 yrs",
+          "detail": "Average Chinese **life expectancy** jumped from **thirty-five years** in 1949 to nearly sixty-five by 1976, while infant deaths halved.",
+          "link": "Doubling lifespans nearly stood as one of Mao's clearest measurable social gains."
+        }
+      ],
+      [
+        {
+          "title": "1966 exam ban",
+          "detail": "Fearing **'bourgeois experts'**, Beijing cancelled **university entrance exams** in June 1966 and shut colleges. Reopened 1970 courses favoured peasant class labels.",
+          "link": "Ending merit exams cut China off from skilled engineers, teachers, and researchers."
+        },
+        {
+          "title": "100m+ missed lessons",
+          "detail": "Over **one hundred million youths** lost normal schooling during Cultural Revolution turmoil. Degrees shrank to **three years** spent farming and chanting quotes.",
+          "link": "Educational collapse undid earlier gains and scarred China's Lost Generation."
+        },
+        {
+          "title": "Medical colleges shut",
+          "detail": "After 1966, purges closed **medical colleges** and humiliated surgeons, leaving barefoot doctors without **surgical skill**. Famine censorship hid starvation deaths.",
+          "link": "Attacking experts showed serious limits inside Mao's otherwise impressive health reforms."
+        }
+      ]
+    ],
+    "lesson_16": [
+      [
+        {
+          "title": "Old operas & halls hit",
+          "detail": "Marxists saw **Peking operas** about emperors and rural **lineage halls** as feudal landlord tools teaching obedience. Campaigns banned old dramas and razed halls.",
+          "link": "Attacking old culture aimed to break family memories rivalling Party loyalty."
+        },
+        {
+          "title": "1966 Four Olds raids",
+          "detail": "During the **1966 Four Olds** frenzy, Red Guards burnt classical scrolls, smashed porcelain, and banned **Shakespeare, Mozart**, and delicate landscape paintings.",
+          "link": "Violent raids erased centuries of art to leave blank space for slogans."
+        },
+        {
+          "title": "Jiang Qing's 8 operas",
+          "detail": "Mao's wife **Jiang Qing** tightly ran **Eight Model Operas**, such as 'The Red Detachment of Women', celebrating heroic workers.",
+          "link": "Replacing diverse art with slogans turned entertainment into constant political training."
+        }
+      ],
+      [
+        {
+          "title": "Qufu temple vandalised",
+          "detail": "Condemning **Confucianism** for teaching obedience to elders, Red Guards smashed Qufu's **Temple of Confucius** in 1966. Mao later ran a 1973–74 anti-Confucius drive.",
+          "link": "Targeting Confucius weakened respect for elders and traditional social rank."
+        },
+        {
+          "title": "Tibet monasteries hit",
+          "detail": "Land Reform seized Buddhist and Daoist farmland, calling both **feudal superstition**. After the **1959 Tibetan uprising**, Beijing crushed monasteries brutally across Tibet.",
+          "link": "Smashing temples stripped monks of wealth, land, and local community power."
+        },
+        {
+          "title": "Ancestor tablets smashed",
+          "detail": "Officials attacked private **incense burning** and wooden **spirit tablets** honouring dead ancestors, urging families to hang framed Mao portraits on home altars instead.",
+          "link": "Even quiet family rituals looked threatening if they divided devotion from Mao."
+        }
+      ],
+      [
+        {
+          "title": "Missionaries expelled",
+          "detail": "Treating Christianity as **Western imperialism** during the 1950 Korean War, Beijing **expelled foreign missionaries**, shut church schools, and seized mission property swiftly.",
+          "link": "Cutting foreign links ended overseas influence inside China's Christian communities."
+        },
+        {
+          "title": "Three-Self church rule",
+          "detail": "Chinese Christians faced pressure to join **Three-Self Patriotic** committees cutting Vatican ties. Defiant priests entered **laogai camps**, and Red Guards burnt Bibles.",
+          "link": "State control drove surviving believers underground into quiet hidden house meetings."
+        },
+        {
+          "title": "Xinjiang mosques shut",
+          "detail": "Fearing **Uyghur and Hui** identity across western borders, Red Guards shut mosques, **burnt Qurans**, and forced pork farming after 1966. Hidden prayer endured.",
+          "link": "Border fears sharpened repression, though private faith survived until Mao's death."
+        }
+      ]
+    ]
+  }
+}

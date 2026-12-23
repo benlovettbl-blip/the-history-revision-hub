@@ -15,7 +15,7 @@
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
@@ -28,6 +28,7 @@ export const RAPID_MAP_COUNTS = {
   henry_viii_ministers: 12,
   usa: 16,
   russia_soviet_union: 16,
+  maos_china: 16,
 };
 export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
@@ -41,6 +42,7 @@ export const RAPID_REVISION_PACK_PDFS = {
   henry_viii_ministers: '/pdfs/henry_viii_ministers_1min_revision_pack.pdf',
   usa: '/pdfs/usa_1min_revision_pack.pdf',
   russia_soviet_union: '/pdfs/russia_soviet_union_1min_revision_pack.pdf',
+  maos_china: '/pdfs/maos_china_1min_revision_pack.pdf',
 };
 export const RAPID_REVISION_CARDS_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
@@ -54,6 +56,7 @@ export const RAPID_REVISION_CARDS_PDFS = {
   henry_viii_ministers: '/pdfs/henry_viii_ministers_1min_revision_cards.pdf',
   usa: '/pdfs/usa_1min_revision_cards.pdf',
   russia_soviet_union: '/pdfs/russia_soviet_union_1min_revision_cards.pdf',
+  maos_china: '/pdfs/maos_china_1min_revision_cards.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {
