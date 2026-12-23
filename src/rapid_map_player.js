@@ -15,24 +15,27 @@
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
   edexcel_medicine: 27,
   eee: 12,
+  gcse_cold_war: 12,
 };
 export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
   cme_new: '/pdfs/cme_new_1min_revision_pack.pdf',
   edexcel_medicine: '/pdfs/edexcel_medicine_1min_revision_pack.pdf',
   eee: '/pdfs/eee_1min_revision_pack.pdf',
+  gcse_cold_war: '/pdfs/gcse_cold_war_1min_revision_pack.pdf',
 };
 export const RAPID_REVISION_CARDS_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
   cme_new: '/pdfs/cme_new_1min_revision_cards.pdf',
   edexcel_medicine: '/pdfs/edexcel_medicine_1min_revision_cards.pdf',
   eee: '/pdfs/eee_1min_revision_cards.pdf',
+  gcse_cold_war: '/pdfs/gcse_cold_war_1min_revision_cards.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {

@@ -83,6 +83,19 @@ const UNIT_PACK_META = {
       'KT 3': 'Age of Exploration & Society, 1558–\u206088',
     },
   },
+  gcse_cold_war: {
+    slug: 'superpower-relations-cold-war',
+    shortTitle: 'Superpower Relations & the Cold War',
+    coverImage: '/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg',
+    coverCaption: 'A crane lifts a slab from the Berlin Wall beside the Brandenburg Gate, 21 December 1989 (US Air Force)',
+    accentHex: '#1b365d',
+    expectedPages: 16,
+    ktNames: {
+      'KT 1': 'Origins of the Cold War, 1941–\u206058',
+      'KT 2': 'Cold War Crises, 1958–\u206070',
+      'KT 3': 'The End of the Cold War, 1970–\u206091',
+    },
+  },
 };
 
 function parseArgs(argv) {
