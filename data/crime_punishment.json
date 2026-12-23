@@ -6385,8 +6385,8 @@
             "<span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically after 1534. Breaking with Rome, **King Henry VIII** declared himself Supreme Head of the Church of England.",
             "<span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer **Anne Askew** was racked in the Tower and **burned at the stake** for heresy in 1546."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically after 1534. Breaking with Rome, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically after 1534. Breaking with Rome, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically during the **English Reformation**. Breaking with Rome in **1534**, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across early modern England, everyday **crimes against the person** and property such as petty theft changed little from medieval villages. By contrast, **crimes against authority** expanded dramatically during the **English Reformation**. Breaking with Rome in **1534**, **King Henry VIII** declared himself Supreme Head of the Church of England.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Once the monarch led both state and Church, **heresy** against the ruler’s religion fused closely with **treason**. Rejecting Henry’s Royal Supremacy cost Catholic Sir Thomas More his head for treason in 1535. Meanwhile, Protestant reformer Anne Askew was racked in the Tower and **burned at the stake** for heresy in 1546.</p>",
           "isReversed": false,
           "image": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
           "image_alt": "1548 woodcut showing Anne Askew and three fellow Protestants bound to stakes inside a crowded ring at Smithfield",
@@ -6428,7 +6428,7 @@
             "cards": [
               {
                 "badge": "From 1534",
-                "summary": "Claimed Royal Supremacy; executed Catholic Thomas More for treason (1535) and burned Protestant Anne Askew (1546).",
+                "summary": "Claimed Royal Supremacy during the English Reformation; executed Thomas More (1535) and burned Anne Askew (1546).",
                 "title": "Henry VIII"
               },
               {
@@ -6452,7 +6452,7 @@
             "eyebrow": "Tudor Religious Rollercoaster",
             "title": "How Four Tudor Monarchs Redefined Heresy and Treason",
             "placement": "post_stage_5",
-            "prose_hash": "7e6a03bff459"
+            "prose_hash": "90f6082f8212"
           },
           "pair_bridge": "Edward VI civic charter vs Marian heresy burnings"
         },
@@ -6553,7 +6553,7 @@
             }
           ],
           "model_sentence": "After Henry VIII’s Break with Rome in <strong>1534</strong>, religious <strong>heresy</strong> fused closely with political <strong>treason</strong> among crimes against authority.",
-          "prose_hash": "86b363c5c6"
+          "prose_hash": "de2a88d908"
         },
         {
           "step": 2,
@@ -6675,7 +6675,7 @@
             "connective": "Across the next three reigns, sudden swings in royal faith trapped ordinary believers...",
             "exam_link": "Verbatim Spec Terms: \"crimes against the person, property and authority (incl. heresy and treason)\".",
             "question": "Why did Henry VIII’s Break with Rome fuse heresy and treason?",
-            "prose_hash": "86b363c5c6"
+            "prose_hash": "de2a88d908"
           },
           {
             "step": 2,
@@ -7352,7 +7352,7 @@
               "Queen Mary I and Queen Elizabeth I"
             ],
             "prompt": "Write three analytical PEEL paragraphs: (1) 1534 Act of Supremacy fusing Church headship with royal obedience (Thomas More & Anne Askew), (2) Mid-Tudor \"religious rollercoaster\" under Edward VI and Mary I (283 burnings, Foxe’s Book of Martyrs), and (3) External foreign Catholic threats after the 1570 Papal Bull (seminary/Jesuit priests, recusancy fines, Margaret Clitherow, 1605 Plot).",
-            "examiner_tip": "Bring in Anne Askew (1546), Edward VI’s Protestant Prayer Book, Foxe’s Book of Martyrs (1563), the 1570 Papal Bull, £20 recusancy fines, and Jesuit priest-hunters as your independent own knowledge!",
+            "examiner_tip": "Bring in Anne Askew (1546), Edward VI’s Protestant Prayer Book, Foxe’s Book of Martyrs (1563), the 1570 Papal Bull, £20 recusancy fines, and Jesuit priest-hunters as your independent own knowledge! June 2025 Q4 stimulus match: \"the Reformation\" and \"the Gunpowder Plot (1605)\" — link Henry VIII’s 1534 Break with Rome directly to heresy fusing with high treason.",
             "model": "<p>First, heresy and treason became prominent crimes against authority because Henry VIII’s 1534 Break with Rome fused religious belief with political loyalty to the monarch. By making himself Supreme Head of the Church of England, Henry turned any challenge to royal doctrine into an attack on his crown. Consequently, Henry beheaded Catholic Sir Thomas More for treason in 1535 while burning Protestant reformer Anne Askew for heresy in 1546. Therefore, Henry VIII’s Break with Rome directly made heresy and treason leading crimes against royal authority.</p><p>Second, rapid religious reversals between 1547 and 1558 repeatedly criminalised ordinary subjects’ faith during the Tudor \"religious rollercoaster\". Boy-king Edward VI, who ruled from 1547 to 1553, abolished the Latin Mass, smashed stone altars, and enforced an English Book of Common Prayer. When Catholic Queen Mary I took the throne in 1553, she revived medieval heresy laws and burned 283 Protestants—including Archbishop Cranmer and working weavers—at the stake, later immortalised in John Foxe’s 1563 Book of Martyrs. As a result, sharp changes between Protestant and Catholic monarchs kept heresy and treason at the centre of Tudor justice.</p><p>Finally, international plots after 1570 pushed Queen Elizabeth I’s Parliament to treat Catholic priests as political traitors rather than simple heretics. Although Elizabeth’s 1559 Religious Settlement began with small twelve-penny recusancy fines, the Pope’s 1570 excommunication and Catholic plots around Mary, Queen of Scots alarmed MPs. Parliament raised recusancy fines to £20 a month in 1581 and declared Jesuit priests—plus lay harbourers like Margaret Clitherow—guilty of high treason, executing around 180 people. Consequently, foreign threats made heresy and treason prominent crimes against authority.</p>",
             "model_tiers": {
               "tier_4m": {
@@ -10088,7 +10088,7 @@
             "inWorkbook": true,
             "question": "Q3. Explain one way in which transportation to North America in the seventeenth century was similar to medieval Sanctuary and abjuring the realm. [4 marks]",
             "prompt": "Identify ONE clear similarity (permanently removing felons overseas from England as an alternative to immediate hanging) -> medieval detail (40-day Sanctuary followed by barefoot walk to port to abjure the realm forever) -> 17th-century detail (reprieved felons from c1615 shipped across the Atlantic to Virginia/Maryland for 7–14 years under pain of death if they returned early).",
-            "examiner_tip": "Focus on the shared penal mechanism—physical removal / exile overseas sparing the offender from the English gallows.",
+            "examiner_tip": "Focus on the shared penal mechanism—physical removal / exile overseas sparing the offender from the English gallows. June 2024 Q4 stimulus match: link \"colonies in North America\" (Virginia and Maryland, c1615–1776) with the 1851 \"discovery of gold in Australia\" to trace why transportation changed.",
             "model": "One striking similarity was that both mechanisms permanently removed convicted or confessed felons overseas from England as an alternative to execution on the gallows, backed by death if they returned illegally. In medieval England, a fugitive claiming forty days of Sanctuary could escape hanging by swearing before the coroner to abjure the realm from an assigned port forever. Similarly, from c1615 in early modern England, royal judges reprieved thousands of capital thieves by transporting them across the Atlantic to Virginia and Maryland for seven or fourteen years under pain of death if they returned early.",
             "model_tiers": {
               "tier_1m": {
@@ -17108,7 +17108,7 @@
             "inWorkbook": true,
             "question": "Q3. Explain one way in which convict transportation in the late eighteenth and nineteenth centuries (1787–1868) differed from transportation in early modern England (c1615–1776). [4 marks]",
             "prompt": "Identify ONE clear difference (destination & state-run penal colonies/hulks vs private tobacco-merchant indentured sales, OR reasons why each ended) -> North America detail (c1615–1776, 50,000–80,000 sold privately to Virginia/Maryland tobacco planters; ended by 1776 US War of Independence) -> Australia detail (1787–1868, 160,000+ sent via Thames hulks to state-founded penal colonies in NSW/Tasmania; ended by settler protests, 1851 gold rush & new UK prisons like Pentonville).",
-            "examiner_tip": "Contrasting WHY each ended (1776 American rebellion vs 1850s settler protests/gold rush/Pentonville) or HOW each operated wins full 4/4 marks cleanly!",
+            "examiner_tip": "Contrasting WHY each ended (1776 American rebellion vs 1850s settler protests/gold rush/Pentonville) or HOW each operated wins full 4/4 marks cleanly! June 2024 Q4 stimulus match: explicitly name both \"colonies in North America\" (ended 1776) and the \"discovery of gold in Australia\" (1851) as turning points in transportation.",
             "model": "One major difference was how convicts were managed on arrival and why each system ended. In early modern transportation to North America (c1615–1776), roughly 50,000 to 80,000 convicts were sold by private captains as indentured labourers on Virginia and Maryland tobacco plantations until the 1776 War of American Independence closed those colonies. In contrast, transportation to Australia (1787–1868) shipped over 160,000 convicts from river hulks to state-built penal settlements like New South Wales, ending in 1868 after settler protests, the 1851 gold rush, and new prisons like Pentonville.",
             "model_tiers": {
               "tier_1m": {
@@ -24969,8 +24969,8 @@
             "<span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.",
             "<span class=\"para-ref\">[5.2]</span> Meanwhile, Eastern European exiles brought **socialism** and **anarchism** to the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Eastern European exiles brought **socialism** and **anarchism** to the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, Eastern European exiles brought **socialism** and **anarchism** to the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, the **Social Democratic Federation** (SDF) and Eastern European exiles spread **socialism** and **anarchism** across the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Overcrowding and job scarcity ignited fierce **resentment** between long-settled Londoners, Irish labourers, and newly arrived Jewish tailors. Desperate refugees accepted tiny wages inside Jewish masters’ **sweatshops**, angering local workers who blamed immigrants for undercut pay and rising rents. Religious friction flared too: observant Jews rested on the Saturday **Sabbath** and worked on Sundays, clashing with Christian trading rules.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Meanwhile, the **Social Democratic Federation** (SDF) and Eastern European exiles spread **socialism** and **anarchism** across the East End. Radicals published the Yiddish paper <em>Arbeter Fraint</em> (Worker’s Friend) and met at the **Berner Street** club, alarming Conservative ministers and police chiefs. Rising xenophobia boiled over into street **attacks on Jewish people**, especially in autumn 1888 when newspapers claimed no \"Englishman\" could commit the Ripper murders.</p>",
           "isReversed": false,
           "concept_widget": {
             "discussion_prompt": "Did economic competition or newspaper sensationalism play the larger role in sparking 1888 anti-Jewish violence?",
@@ -24985,7 +24985,7 @@
                 "title": "Sweatshop Wages & Rising Rents"
               },
               {
-                "detail": "Sunday trading, Yiddish paper Arbeter Fraint, and the Berner Street club alarmed ministers and locals.",
+                "detail": "Sunday trading, the Social Democratic Federation (SDF), Arbeter Fraint, and the Berner Street club alarmed ministers and locals.",
                 "horizon": "Cultural & Political Friction",
                 "title": "Sabbath Clashes & Radical Clubs"
               },
@@ -24995,7 +24995,7 @@
                 "title": "Xenophobia & Anti-Jewish Attacks"
               }
             ],
-            "prose_hash": "53bf8f68d1c2"
+            "prose_hash": "ea9a95bca505"
           }
         }
       ],
@@ -25128,7 +25128,7 @@
             }
           ],
           "model_sentence": "Sweatshop rivalry, Saturday <strong>Sabbath</strong> differences, and fear of <strong>Arbeter Fraint</strong> radicals fuelled ugly <strong>attacks on Jewish people</strong>.",
-          "prose_hash": "8dba7e2a30"
+          "prose_hash": "8cce3bf517"
         }
       ],
       "causal_domino_spine": {
@@ -25202,7 +25202,7 @@
             "connective": "Managing all these social, ethnic, and political flashpoints fell onto the stretched shoulders of H Division...",
             "exam_link": "Connects KT5.2 migration directly to KT5.3 \"violent demonstrations and attacks on Jewish people\" + radicalism.",
             "question": "In what ways did migration and sweatshops spark street tensions?",
-            "prose_hash": "8dba7e2a30"
+            "prose_hash": "8cce3bf517"
           }
         ]
       },
@@ -25819,7 +25819,7 @@
                 "answer": "One feature of Irish migration and political tension in Whitechapel was that thousands of Irish families worked casual shifts at the London Docks while Special Branch monitored suspected Fenian Irish nationalists and foreign anarchist clubs in the East End."
               }
             ],
-            "examiner_tip": "Pair one feature of Irish settlement or East End radicalism with one supporting detail on London Docks labour or Special Branch surveillance.",
+            "examiner_tip": "Pair one feature of Irish settlement or East End radicalism with one supporting detail on London Docks labour or Special Branch surveillance. 2023 Q1 stimulus match: for \"the growth of socialism in Whitechapel\", cite the Social Democratic Federation (SDF), the Berner Street club, and the Yiddish paper Arbeter Fraint.",
             "model": "<p>One feature of Irish migration and tension was Irish families working casual London Docks shifts while Special Branch (founded 1883) monitored suspected Fenian nationalists after 1881–85 London bombings.</p>",
             "scaffolding": {
               "acronym": "2 Features × (1 Clear Characteristic + 1 Specific Fact) • 5m",

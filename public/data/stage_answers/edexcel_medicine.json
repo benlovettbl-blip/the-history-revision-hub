@@ -310,7 +310,7 @@
         "context": [
           {
             "hint": "Twin classical backing",
-            "bullet": "Endorsed by classical tradition and Galen with Church approval → carried unchallenged intellectual prestige across Christendom"
+            "bullet": "Originated by Hippocrates and expanded by Galen with Church approval → carried unchallenged prestige across Christendom"
           },
           {
             "hint": "Unfalsifiable flexibility",
@@ -328,12 +328,12 @@
           },
           {
             "badge": "ENDURING PRESTIGE",
-            "stem": "Backed by ancient Greek tradition and ____________, humoral theory could explain every symptom and went unquestioned for centuries."
+            "stem": "Backed by ____________ and expanded by ____________, humoral theory could explain every symptom for centuries."
           }
         ],
         "watch_out": "Medieval belief in the Four Humours was rational, not foolish—sufferers genuinely observed blood, phlegm, and vomit changing during fevers and winter chills.",
-        "prose_hash": "d4ea41a6a9",
-        "prose_fp": "2a54f59a",
+        "prose_hash": "72edf1e4fa",
+        "prose_fp": "e714ccd7",
         "question_hash": "5732bbec5e"
       },
       {
@@ -932,7 +932,7 @@
         "passage": [
           {
             "hint": "Channel merchant shipping",
-            "bullet": "Merchant cog from Gascony anchored at Melcombe Regis in June 1348 → brought hidden Yersinia pestis across the Channel"
+            "bullet": "Merchant cog from Gascony anchored at Melcombe Regis in June 1348 → brought hidden plague bacteria across the Channel"
           },
           {
             "hint": "Hidden cargo parasites",
@@ -967,9 +967,9 @@
             "stem": "Because port officials suspected ____________ rather than insects, coastal and river barges spread plague unchecked to ____________."
           }
         ],
-        "watch_out": "Rats did not transmit plague directly through rat bites—parasitic Oriental rat fleas drank infected rat blood and injected Yersinia pestis into humans.",
-        "prose_hash": "fc26b82199",
-        "prose_fp": "33f12fa6",
+        "watch_out": "Rats did not transmit plague directly through rat bites—parasitic Oriental rat fleas drank infected rat blood and injected plague bacteria into humans.",
+        "prose_hash": "14ee308feb",
+        "prose_fp": "2969c047",
         "question_hash": "35c342e20a"
       },
       {
@@ -1022,7 +1022,7 @@
         "passage": [
           {
             "hint": "Wrong causal targets",
-            "bullet": "Healers blamed divine wrath and miasma rather than Yersinia pestis → aimed every remedy at the wrong cause"
+            "bullet": "Healers blamed divine wrath and miasma rather than plague bacteria → aimed every remedy at the wrong cause"
           },
           {
             "hint": "Septic folk poultices",
@@ -1036,7 +1036,7 @@
         "context": [
           {
             "hint": "Galenic blind spot",
-            "bullet": "Ancient texts contained no cure for Yersinia pestis yet governed training → trapped physicians in useless humoral routines"
+            "bullet": "Ancient texts contained no cure for plague bacteria yet governed training → trapped physicians in useless humoral routines"
           },
           {
             "hint": "Six centuries pre-antibiotics",
@@ -1058,8 +1058,8 @@
           }
         ],
         "watch_out": "Strapping a plucked live hen to a bubo followed medieval logic trying to draw poison out, yet it worsened deadly bacterial blood poisoning.",
-        "prose_hash": "a012589a5b",
-        "prose_fp": "ae75810f",
+        "prose_hash": "212196e5ee",
+        "prose_fp": "04ea7499",
         "question_hash": "824e97f9e7"
       },
       {
@@ -2116,7 +2116,7 @@
         "passage": [
           {
             "hint": "Invisible bacterial cause",
-            "bullet": "Doctors had no knowledge of Yersinia pestis or rat fleas → clung to miasma and divine wrath"
+            "bullet": "Doctors had no knowledge of plague bacteria or rat fleas → clung to miasma and divine wrath"
           },
           {
             "hint": "Theory versus cure gap",
@@ -2156,8 +2156,8 @@
           }
         ],
         "watch_out": "Avoid arguing that Vesalius or Harvey improved 1665 plague treatment—their anatomical breakthroughs dealt with body structure, not infectious bacteria.",
-        "prose_hash": "1945b4d2e0",
-        "prose_fp": "01735c10",
+        "prose_hash": "a846ed4f55",
+        "prose_fp": "5d79b71e",
         "question_hash": "e1249b1bc9"
       },
       {
@@ -2228,7 +2228,7 @@
         "context": [
           {
             "hint": "True bacterial vector",
-            "bullet": "Rat fleas regurgitated Yersinia pestis into human bites → killing predators worsened the true biological vector"
+            "bullet": "Rat fleas regurgitated plague bacteria into human bites → killing predators worsened the true biological vector"
           },
           {
             "hint": "Deep-rooted miasma belief",
@@ -4362,7 +4362,7 @@
     "lesson_4_5": [
       {
         "stage": 1,
-        "prose_hash": "b1db391e56",
+        "prose_hash": "ce569e1a51",
         "question_hash": "c9c7146178",
         "passage": [
           {
@@ -4380,8 +4380,8 @@
         ],
         "context": [
           {
-            "hint": "Wartime tobacco rations",
-            "bullet": "Free soldier cigarette rations in both World Wars normalised mass smoking → fuelled post-1950 lung cancer rates"
+            "hint": "1950 smoking link",
+            "bullet": "In 1950 Richard Doll and Austin Bradford Hill proved heavy smoking caused lung cancer → Britain’s deadliest cancer"
           },
           {
             "hint": "1950 epidemiological proof",
@@ -4403,7 +4403,7 @@
           }
         ],
         "watch_out": "Do not blame late diagnosis solely on NHS equipment—the biological lack of lung pain receptors hides early tumours before patients feel ill.",
-        "prose_fp": "8b80ef68"
+        "prose_fp": "98a786e1"
       },
       {
         "stage": 2,
@@ -4728,7 +4728,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "e019c67891",
+        "prose_hash": "6ce260729c",
         "question_hash": "cbf8a19dd7",
         "passage": [
           {
@@ -4737,7 +4737,7 @@
           },
           {
             "hint": "Thompson’s Cave 700 beds",
-            "bullet": "RAMC engineers built Thompson’s Cave 800 yards behind the front → held 700 beds, theatres, and wards"
+            "bullet": "RAMC engineers built Thompson’s Cave ahead of the Battle of Arras in April 1917 → held 700 beds and theatres"
           },
           {
             "hint": "Electric light & water",
@@ -4769,7 +4769,7 @@
           }
         ],
         "watch_out": "Sheltered inside Thompson’s Cave beneath Arras, 700 hospital beds ran with electric lights and piped water safely below German shellfire.",
-        "prose_fp": "62343697"
+        "prose_fp": "812d344b"
       },
       {
         "stage": 5,
@@ -5409,7 +5409,7 @@
       },
       {
         "stage": 4,
-        "prose_hash": "5f69d6ac3d",
+        "prose_hash": "5acad42891",
         "question_hash": "eb98d646ac",
         "passage": [
           {
@@ -5418,7 +5418,7 @@
           },
           {
             "hint": "Forward military nurses",
-            "bullet": "RAMC doctors worked alongside trained QAIMNS nurses and VAD assistants → comforted patients and ran theatres"
+            "bullet": "RAMC doctors worked alongside trained QAIMNS military nurses and VAD volunteer nurses → comforted patients and ran theatres"
           },
           {
             "hint": "Three-way triage sorting",
@@ -5450,7 +5450,7 @@
           }
         ],
         "watch_out": "Casualty Clearing Stations were the furthest forward units where female QAIMNS nurses worked and surgeons performed urgent life-saving operations.",
-        "prose_fp": "30f4c63d"
+        "prose_fp": "9794e688"
       },
       {
         "stage": 5,
@@ -5731,7 +5731,7 @@
         "passage": [
           {
             "hint": "Direct tubing impossibility",
-            "bullet": "1914 person-to-person transfusions required donor and patient linked side by side → impossible inside shelled frontline posts"
+            "bullet": "Building on Karl Landsteiner’s 1901 blood groups, 1914 direct transfusions linked donor and patient → impossible in shelled posts"
           },
           {
             "hint": "Rapid external clotting",
@@ -5767,8 +5767,8 @@
           }
         ],
         "watch_out": "Do not confuse Landsteiner and Lewisohn—Landsteiner found ABO blood groups in 1901, while Lewisohn’s 1915 citrate stopped clotting.",
-        "prose_hash": "37043e27b5",
-        "prose_fp": "b4d5c69b",
+        "prose_hash": "12f9520ded",
+        "prose_fp": "ad6b1931",
         "question_hash": "84d6e2e4ef"
       },
       {

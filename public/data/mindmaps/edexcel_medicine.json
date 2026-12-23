@@ -175,12 +175,12 @@
               {
                 "id": "kt1_1_s2",
                 "tier": 3,
-                "label": "Four Humours & Galen's Influence",
+                "label": "Four Humours: Hippocrates & Galen",
                 "dateChip": "c1250–1500",
                 "lessonIndex": 1,
                 "stageIndex": 1,
                 "searchTerm": "Four Humours",
-                "gloss": "Rational explanations centred on the Theory of the Four Humours and Galen's Theory of Opposites, whose enduring influence dominated medieval England.",
+                "gloss": "Rational explanations originated by Hippocrates (Four Humours) and expanded by Galen (Theory of Opposites), whose enduring influence dominated medieval England.",
                 "children": [
                   {
                     "id": "kt1_1_s2_c1",
@@ -1043,18 +1043,18 @@
                     "label": "Ignorance of Rat-Flea Bacteria",
                     "lessonIndex": 4,
                     "stageIndex": 1,
-                    "searchTerm": "Yersinia pestis",
-                    "gloss": "Unaware of Yersinia pestis bacteria; Missed black rats and fleas.",
+                    "searchTerm": "plague bacteria",
+                    "gloss": "Unaware of plague bacteria bacteria; Missed black rats and fleas.",
                     "forTheme": "Science",
                     "children": [
                       {
                         "id": "kt1_3_s1_f1_t1",
                         "tier": 5,
-                        "label": "Unaware of Yersinia pestis bacteria",
+                        "label": "Unaware of plague bacteria bacteria",
                         "lessonIndex": 4,
                         "stageIndex": 1,
-                        "searchTerm": "Yersinia pestis",
-                        "gloss": "Unaware of Yersinia pestis bacteria"
+                        "searchTerm": "plague bacteria",
+                        "gloss": "Unaware of plague bacteria bacteria"
                       },
                       {
                         "id": "kt1_3_s1_f1_t2",
@@ -1062,7 +1062,7 @@
                         "label": "Missed black rats and fleas",
                         "lessonIndex": 4,
                         "stageIndex": 1,
-                        "searchTerm": "Yersinia pestis",
+                        "searchTerm": "plague bacteria",
                         "gloss": "Missed black rats and fleas"
                       }
                     ]
@@ -3806,7 +3806,7 @@
                     "id": "kt4_1_s2_c1",
                     "tier": 4,
                     "tag": "Change",
-                    "label": "Doll & Hill Linked Smoking to Cancer",
+                    "label": "Doll & Bradford Hill Linked Smoking to Cancer (1950)",
                     "lessonIndex": 16,
                     "stageIndex": 3,
                     "searchTerm": "smoking",

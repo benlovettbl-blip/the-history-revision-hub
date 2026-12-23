@@ -594,7 +594,7 @@
                     "id": "kt2_1_s1_c1",
                     "tier": 4,
                     "tag": "Cause",
-                    "label": "Reformation Swings Fused Heresy & Treason",
+                    "label": "English Reformation Fused Heresy & Treason (1534)",
                     "lessonIndex": 4,
                     "lessonId": "lesson_2_1",
                     "stageIndex": 0,
@@ -2320,17 +2320,17 @@
                     "lessonId": "lesson_5_2",
                     "stageIndex": 3,
                     "searchTerm": "Jewish",
-                    "gloss": "Fenian & socialist fears; post-1881 pogroms; Job rivalry & language sparked Jewish attacks.",
+                    "gloss": "Fenian, Social Democratic Federation (SDF) & socialist fears; post-1881 pogroms; Job rivalry & language sparked Jewish attacks.",
                     "children": [
                       {
                         "id": "kt5_1_s2_q1_t1",
                         "tier": 5,
-                        "label": "Fenian & socialist fears; post-1881 pogroms",
+                        "label": "Fenian, SDF & socialist fears; post-1881 pogroms",
                         "lessonIndex": 17,
                         "lessonId": "lesson_5_2",
                         "stageIndex": 3,
                         "searchTerm": "Jewish",
-                        "gloss": "Fenian & socialist fears; post-1881 pogroms"
+                        "gloss": "Fenian, SDF & socialist fears; post-1881 pogroms"
                       },
                       {
                         "id": "kt5_1_s2_q1_t2",

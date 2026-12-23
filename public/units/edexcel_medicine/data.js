@@ -2653,7 +2653,7 @@ export default {
           "id": "block_2",
           "decimal": "[1.2.2]",
           "title": "The Four Humours and Humoral Equilibrium",
-          "text": "<p><span class=\"para-ref\">[2.1]</span> At the heart of medieval medicine stood the **Theory of the Four Humours**, started in ancient Greece and built up by Galen. It taught that every body held four fluids: **blood**, phlegm, yellow bile, and **black bile**. Good health needed all four balanced, linking body fluids to air, fire, water, and earth.</p><p><span class=\"para-ref\">[2.2]</span> Doctors thought a person's mix shifted with age, food, and the seasons. Cold, wet winters caused extra **phlegm** and chest coughs, while hot summers raised **yellow bile** and fevers. Seeing nosebleeds, vomit, and winter mucus at sickbeds made this theory look true.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> At the heart of medieval medicine stood the **Theory of the Four Humours**, started in ancient Greece by **Hippocrates** and built up by Galen. It taught that every body held four fluids: **blood**, phlegm, yellow bile, and **black bile**. Good health needed all four balanced, linking body fluids to air, fire, water, and earth.</p><p><span class=\"para-ref\">[2.2]</span> Doctors thought a person's mix shifted with age, food, and the seasons. Cold, wet winters caused extra **phlegm** and chest coughs, while hot summers raised **yellow bile** and fevers. Seeing nosebleeds, vomit, and winter mucus at sickbeds made this theory look true.</p>",
           "theme_heading": "The Four Humours and Humoral Equilibrium",
           "sources": [
             {
@@ -2688,7 +2688,7 @@ export default {
           ],
           "act": 2,
           "theme": "The Four Humours and Humoral Equilibrium",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> At the heart of medieval medicine stood the **Theory of the Four Humours**, started in ancient Greece and built up by Galen. It taught that every body held four fluids: **blood**, phlegm, yellow bile, and **black bile**. Good health needed all four balanced, linking body fluids to air, fire, water, and earth.</p><p><span class=\"para-ref\">[2.2]</span> Doctors thought a person's mix shifted with age, food, and the seasons. Cold, wet winters caused extra **phlegm** and chest coughs, while hot summers raised **yellow bile** and fevers. Seeing nosebleeds, vomit, and winter mucus at sickbeds made this theory look true.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> At the heart of medieval medicine stood the **Theory of the Four Humours**, started in ancient Greece by **Hippocrates** and built up by Galen. It taught that every body held four fluids: **blood**, phlegm, yellow bile, and **black bile**. Good health needed all four balanced, linking body fluids to air, fire, water, and earth.</p><p><span class=\"para-ref\">[2.2]</span> Doctors thought a person's mix shifted with age, food, and the seasons. Cold, wet winters caused extra **phlegm** and chest coughs, while hot summers raised **yellow bile** and fevers. Seeing nosebleeds, vomit, and winter mucus at sickbeds made this theory look true.</p>",
           "image": "/images/med_svg_four_humours_wheel.svg",
           "caption": "Diagram of the classical Theory of the Four Humours (Blood, Phlegm, Yellow Bile, and Black Bile), pairing each bodily fluid with its season, element, and hot/cold/wet/dry qualities.",
           "image_caption": "Diagram of the classical Theory of the Four Humours (Blood, Phlegm, Yellow Bile, and Black Bile), pairing each bodily fluid with its season, element, and hot/cold/wet/dry qualities."
@@ -2835,7 +2835,7 @@ export default {
               {
                 "badge": "Body Fluids",
                 "title": "The Four Humours",
-                "summary": "Doctors blamed sickness on unbalanced blood, phlegm, yellow bile, or black bile shifting with seasons."
+                "summary": "Originated by Hippocrates, doctors blamed sickness on unbalanced blood, phlegm, yellow bile, or black bile."
               },
               {
                 "badge": "Galen's Rules",
@@ -2854,7 +2854,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did ideas like the Four Humours and miasma seem completely logical to educated medieval doctors?",
-            "prose_hash": "c075d0cd96ce"
+            "prose_hash": "87097e2307a9"
           }
         }
       ],
@@ -3266,7 +3266,7 @@ export default {
           "dates": "Four Humours",
           "question": "Why did humoral theory seem logical to medieval people?",
           "questionHeading": "Why did humoral theory seem logical to medieval people?",
-          "prose_hash": "3b10d9e277",
+          "prose_hash": "7d8fce2a64",
           "theme": "Four Humours"
         },
         {
@@ -3400,7 +3400,7 @@ export default {
             "desc": "Classical scholars formulated the Theory of the Four Humours (Blood, Phlegm, Yellow Bile, Black Bile), linking each fluid to elements, seasons, and temperaments.",
             "connective": "Provided an all-encompassing logical explanation for health and illness, convincing medieval society that disease arose from internal fluid imbalance.",
             "question": "Why did humoral theory seem logical to medieval people?",
-            "prose_hash": "3b10d9e277",
+            "prose_hash": "7d8fce2a64",
             "theme": "Four Humours",
             "dates": "Four Humours"
           },
@@ -3618,7 +3618,7 @@ export default {
             "marks": 12,
             "spag_marks": 0,
             "inWorkbook": true,
-            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was little change in medicine in England during the medieval period (… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was little change in medicine in England during the medieval period (… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question. Always pair Hippocrates (originator of the Theory of the Four Humours and bedside observation) with Galen (Theory of Opposites and Church backing) when explaining medieval continuity."
           }
         ]
       },
@@ -8199,7 +8199,7 @@ export default {
           "id": "block_1",
           "decimal": "[1.5.1]",
           "title": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying *Yersinia pestis* bacteria hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p><span class=\"para-ref\">[1.2]</span> As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting **London** by autumn 1348.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying deadly **plague bacteria** hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p><span class=\"para-ref\">[1.2]</span> As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting **London** by autumn 1348.</p>",
           "image": "/images/medieval_trading_cog_ship.jpg",
           "image_alt": "Illuminated medieval manuscript miniature depicting high-sided fourteenth-century European merchant cogs sailing across coastal waters",
           "caption": "Fourteenth-Century Merchant Cogs (Medieval Illuminated Manuscript, c. 1350): High-sided trading vessels carrying Gascon wine, grain, and wool unknowingly brought plague-infected black rats and fleas across the English Channel to Melcombe Regis in June 1348.",
@@ -8211,7 +8211,7 @@ export default {
           ],
           "act": 1,
           "theme": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying *Yersinia pestis* bacteria hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p><span class=\"para-ref\">[1.2]</span> As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting **London** by autumn 1348.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying deadly **plague bacteria** hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p><span class=\"para-ref\">[1.2]</span> As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting **London** by autumn 1348.</p>",
           "stage_hook_map": {
             "id": "med-kt1-black-death-spread-1347-50-map",
             "title": "Arrival & Spread of the Black Death: Europe to Medieval Britain (1347–50)",
@@ -8347,7 +8347,7 @@ export default {
           "id": "block_3",
           "decimal": "[1.5.3]",
           "title": "Desperate Cures & Bloodletting",
-          "text": "<p><span class=\"para-ref\">[3.1]</span> Medieval **responses** and **approaches to treatment** during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while **cutting open buboes** with dirty knives caused fatal blood poisoning.</p><p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop *Yersinia pestis*.</p>",
+          "text": "<p><span class=\"para-ref\">[3.1]</span> Medieval **responses** and **approaches to treatment** during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while **cutting open buboes** with dirty knives caused fatal blood poisoning.</p><p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop the plague bacteria.</p>",
           "theme_heading": "Desperate Cures & Bloodletting",
           "sources": [
             {
@@ -8410,7 +8410,7 @@ export default {
           ],
           "act": 3,
           "theme": "Desperate Cures & Bloodletting",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Medieval **responses** and **approaches to treatment** during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while **cutting open buboes** with dirty knives caused fatal blood poisoning.</p><p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop *Yersinia pestis*.</p>",
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Medieval **responses** and **approaches to treatment** during the Black Death failed completely because nobody knew about germs. Blaming God's wrath and bad air instead, healers targeted the wrong cause. Village healers strapped live plucked hens or dried toads onto sores, while **cutting open buboes** with dirty knives caused fatal blood poisoning.</p><p><span class=\"para-ref\">[3.2]</span> Rich patients fared no better under university doctors, whose fierce **bloodletting** only weakened dying bodies. Nobles swallowed **crushed jewels** in vinegar or costly theriac while barefoot **flagellants** whipped themselves in market streets. Rich lords and poor ploughmen died alike because no cure could stop the plague bacteria.</p>",
           "image": "/images/med_stage_cupping_bloodletting.jpg",
           "caption": "Medieval Physician Performing Phlebotomy (Aldobrandino of Siena, Li Livres dou Santé, late 13th Century): Illuminated inside a gold-leaf initial 'D', a medieval practitioner lances a patient's median cubital vein over a catch-basin—a desperate humoral remedy that weakened Black Death sufferers.",
           "image_alt": "Late thirteenth-century illuminated initial from Aldobrandino of Siena showing a medieval physician bleeding a patient's arm into a bowl",
@@ -8527,7 +8527,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did early town quarantine rules accidentally worsen Black Death deaths inside medieval English homes?",
-            "prose_hash": "0f7508aa84a2"
+            "prose_hash": "6e1980f4a970"
           }
         }
       ],
@@ -8907,7 +8907,7 @@ export default {
           "dates": "June 1348",
           "question": "How did trade routes unwittingly bring the plague to England?",
           "questionHeading": "How did trade routes unwittingly bring the plague to England?",
-          "prose_hash": "6597df5230"
+          "prose_hash": "1f760340be"
         },
         {
           "step": 2,
@@ -8971,7 +8971,7 @@ export default {
           "dates": "Winter 1348",
           "question": "Why were medical treatments completely useless against the plague?",
           "questionHeading": "Why were medical treatments completely useless against the plague?",
-          "prose_hash": "efc2716018"
+          "prose_hash": "b25a4aea8b"
         },
         {
           "step": 4,
@@ -9053,7 +9053,7 @@ export default {
             "desc": "In late June 1348, a merchant cog from Gascony carrying wine casks docked at Melcombe Regis in Dorset, carrying black rats infested with Xenopsylla cheopis fleas.",
             "connective": "Unwittingly introduced Yersinia pestis into southern England, spreading like wildfire along trade roads toward Bristol, Gloucester, and London.",
             "question": "How did trade routes unwittingly bring the plague to England?",
-            "prose_hash": "6597df5230"
+            "prose_hash": "1f760340be"
           },
           {
             "step": 2,
@@ -9079,7 +9079,7 @@ export default {
             "desc": "Helpless physicians and barber-surgeons lanced blackened buboes with hot knives, strapped live plucked hens to sores, and prescribed expensive emerald potions.",
             "connective": "Failed completely to cure patients, often causing fatal secondary septic shock while accelerating the spread of infection among desperate families.",
             "question": "Why were medical treatments completely useless against the plague?",
-            "prose_hash": "efc2716018"
+            "prose_hash": "b25a4aea8b"
           },
           {
             "step": 4,
@@ -17759,7 +17759,7 @@ export default {
         },
         {
           "theme": "Supernatural Fears and Humoral Continuity (1665)",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Across **1665**, **continuity** in **prevention, treatment and care** showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of *Yersinia pestis* bacteria or rat fleas, Londoners still blamed God's anger and **miasma** (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p><p><span class=\"para-ref\">[2.2]</span> Although Vesalius and Harvey had reshaped anatomy, care **within the community** and in **hospitals** offered no cure for deadly fevers. Plague doctors wore herb-stuffed **beaked masks** and sold herbal **pomanders**, while folk healers strapped plucked live pigeons onto swollen buboes.</p>",
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Across **1665**, **continuity** in **prevention, treatment and care** showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of plague bacteria or rat fleas, Londoners still blamed God's anger and **miasma** (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p><p><span class=\"para-ref\">[2.2]</span> Although Vesalius and Harvey had reshaped anatomy, care **within the community** and in **hospitals** offered no cure for deadly fevers. Plague doctors wore herb-stuffed **beaked masks** and sold herbal **pomanders**, while folk healers strapped plucked live pigeons onto swollen buboes.</p>",
           "image": "/images/plague_doctor_schnabel.jpg",
           "image_alt": "Seventeenth-century German satirical copperplate engraving Doctor Schnabel von Rom by Paul Fürst (1656) showing a plague physician in a beaked mask stuffed with aromatic herbs",
           "caption": "The Beaked Plague Doctor (\"Doctor Schnabel von Rom\", copperplate engraving by Paul Fürst, Nuremberg, 1656): European plague physicians wore waxed leather robes, glass eyepieces, and a long leather beak packed with dried lavender, spices, and theriac to filter out supposed miasmic vapours.",
@@ -17792,7 +17792,7 @@ export default {
               "story_bridge": "Read the Royal College of Physicians' 1665 rules for pitch fires, vinegar herbs, and live chickens to verify how little plague cures had changed since 1348."
             }
           ],
-          "text": "<p><span class=\"para-ref\">[2.1]</span> Across **1665**, **continuity** in **prevention, treatment and care** showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of *Yersinia pestis* bacteria or rat fleas, Londoners still blamed God's anger and **miasma** (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p><p><span class=\"para-ref\">[2.2]</span> Although Vesalius and Harvey had reshaped anatomy, care **within the community** and in **hospitals** offered no cure for deadly fevers. Plague doctors wore herb-stuffed **beaked masks** and sold herbal **pomanders**, while folk healers strapped plucked live pigeons onto swollen buboes.</p>",
+          "text": "<p><span class=\"para-ref\">[2.1]</span> Across **1665**, **continuity** in **prevention, treatment and care** showed how closely everyday medicine still matched the Middle Ages. Knowing nothing of plague bacteria or rat fleas, Londoners still blamed God's anger and **miasma** (bad air). Frightened citizens read bright comets and eclipses as warnings of God's wrath.</p><p><span class=\"para-ref\">[2.2]</span> Although Vesalius and Harvey had reshaped anatomy, care **within the community** and in **hospitals** offered no cure for deadly fevers. Plague doctors wore herb-stuffed **beaked masks** and sold herbal **pomanders**, while folk healers strapped plucked live pigeons onto swollen buboes.</p>",
           "theme_heading": "Supernatural Fears and Humoral Continuity (1665)",
           "title": "Supernatural Fears and Humoral Continuity (1665)",
           "act": 2,
@@ -18697,7 +18697,7 @@ export default {
           "dates": "Summer 1665",
           "question": "Why did citizens in London still rely on miasma, pomanders, and pigeons?",
           "questionHeading": "Why did citizens in London still rely on miasma, pomanders, and pigeons?",
-          "prose_hash": "e07676c3b2"
+          "prose_hash": "623696a4b5"
         },
         {
           "step": 3,
@@ -18824,7 +18824,7 @@ export default {
             "desc": "Without knowledge of Yersinia pestis or rat fleas, doctors wore bird masks, burned street pitch, carried pomanders, and strapped live plucked chickens to buboes.",
             "connective": "Proved that 150 years of Renaissance anatomical discovery had produced zero change in understanding epidemic causation or effective clinical therapy.",
             "question": "Why did citizens in London still rely on miasma, pomanders, and pigeons?",
-            "prose_hash": "e07676c3b2"
+            "prose_hash": "623696a4b5"
           },
           {
             "step": 3,
@@ -20596,7 +20596,7 @@ export default {
             "marks": 12,
             "spag_marks": 0,
             "inWorkbook": true,
-            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was rapid progress in understanding the causes of disease in the peri… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question."
+            "examiner_tip": "Paper 1 12-Mark Causation: Write three focused causal paragraphs on there was rapid progress in understanding the causes of disease in the peri… (using the two bullet prompts plus one extra factor of your own), closing every paragraph with a clear link back to the question. June 2025 Q4 note: on \"Explain why Pasteur’s Germ Theory (1861) led to changes in medicine\", link 1861 directly to Pasteur’s 1879–85 vaccines (chicken cholera, anthrax, rabies), Koch’s microbes, and Lister’s antiseptics."
           }
         ]
       },
@@ -24553,17 +24553,17 @@ export default {
         },
         {
           "stage": 5,
-          "question": "Who enforced strict hygiene, discipline, and compassionate care over trainee nurses at St Thomas'?",
-          "q": "Who enforced strict hygiene, discipline, and compassionate care over trainee nurses at St Thomas'?",
+          "question": "Who trained nurses in strict ward hygiene, feeding, and patient care at St Thomas'?",
+          "q": "Who trained nurses in strict ward hygiene, feeding, and patient care at St Thomas'?",
           "options": [
-            "Professional disciplined matrons",
+            "Trained Nightingale matrons",
             "Guild barber-surgeons",
             "Poor Law vaccination officers",
             "University Latin professors"
           ],
-          "answer": "Professional disciplined matrons",
-          "a": "Professional disciplined matrons",
-          "explanation": "Trainee nurses underwent a year of practical and scientific instruction under disciplined hospital matrons."
+          "answer": "Trained Nightingale matrons",
+          "a": "Trained Nightingale matrons",
+          "explanation": "Trainee nurses learned strict ward hygiene, feeding, and patient care under trained Nightingale matrons at St Thomas' Hospital."
         },
         {
           "stage": 5,
@@ -36419,7 +36419,7 @@ export default {
           "act": 1,
           "title": "The Diagnostic Challenge",
           "theme_heading": "The Diagnostic Challenge",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Driven by mass **cigarette smoking**, **lung cancer** became Britain's deadliest cancer and a central focus in the fight against **lung cancer** today. Spotting tumours early was very hard because spongy lung tissue holds few **pain nerves**. Growing tumours caused no early chest pain for months.</p><p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> In **1950**, **Richard Doll** and **Austin Bradford Hill** proved heavy **cigarette smoking** caused **lung cancer**, making it Britain's deadliest cancer. Spotting tumours early remained very hard because spongy lung tissue holds few **pain nerves**, so growing tumours caused no early chest pain for months.</p><p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>",
           "sources": [
             {
               "id": "source_b_doll_hill_bmj_1950",
@@ -36445,7 +36445,7 @@ export default {
               "story_bridge": "Read Doll and Bradford Hill's 1950 BMJ study to link Britain's soaring cigarette habits directly to tumours hidden silently inside painless lung tissue."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Driven by mass **cigarette smoking**, **lung cancer** became Britain's deadliest cancer and a central focus in the fight against **lung cancer** today. Spotting tumours early was very hard because spongy lung tissue holds few **pain nerves**. Growing tumours caused no early chest pain for months.</p><p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> In **1950**, **Richard Doll** and **Austin Bradford Hill** proved heavy **cigarette smoking** caused **lung cancer**, making it Britain's deadliest cancer. Spotting tumours early remained very hard because spongy lung tissue holds few **pain nerves**, so growing tumours caused no early chest pain for months.</p><p><span class=\"para-ref\">[1.2]</span> Early wheezing and tiredness felt like a mild smoker's cough, so people waited months before seeing a GP. When coughed blood finally sent patients for help, **Stage 3 or 4** diagnosis came too late because the cancer had already spread to **lymph glands** and other organs.</p>",
           "theme": "The Diagnostic Challenge",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Driven by mass **cigarette smoking**, **lung cancer** became Britain's deadliest cancer and a central focus in the fight against **lung cancer** today. Spotting tumours early was very hard because spongy lung tissue holds few **pain nerves**. Growing tumours caused no early chest pain for months.</p>",
@@ -37155,7 +37155,7 @@ export default {
           "dates": "The Smoking Epidemic",
           "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
           "questionHeading": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
-          "prose_hash": "8e324853b7",
+          "prose_hash": "473bd3766f",
           "theme": "The Smoking Epidemic"
         },
         {
@@ -37305,7 +37305,7 @@ export default {
             "question": "Why do scarce lung pain receptors cause late Stage 3 or 4 diagnosis?",
             "trigger": "Because the lungs contain few pain-sensing nerves, early tumours rarely cause symptoms until cancer has metastasised, while standard 2D chest X-rays often missed small nodules.",
             "desc": "Because the lungs contain few pain-sensing nerves, early tumours rarely cause symptoms until cancer has metastasised, while standard 2D chest X-rays often missed small nodules.",
-            "prose_hash": "8e324853b7",
+            "prose_hash": "473bd3766f",
             "theme": "The Smoking Epidemic",
             "dates": "The Smoking Epidemic"
           },
@@ -37490,7 +37490,7 @@ export default {
             "marks": 16,
             "spag_marks": 4,
             "inWorkbook": true,
-            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"Government action was the main reason for progress in combating lung cancer…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement."
+            "examiner_tip": "Paper 1 Evaluative Essay (16 + 4 SPaG): Test \"Government action was the main reason for progress in combating lung cancer…\" directly against two alternative factors across the named period, weighing relative importance throughout before giving a decisive final judgement. Include Richard Doll and Austin Bradford Hill’s 1950 study proving the smoking–lung cancer link alongside government laws (2007 smoking ban, 2015 cars with children, 2016 plain packs)."
           }
         ]
       },
@@ -38503,7 +38503,7 @@ export default {
           "act": 4,
           "title": "Arras Underground Hospital: Thompson’s Cave (1916–1917)",
           "theme_heading": "Arras Underground Hospital: Thompson’s Cave (1916–1917)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p><p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras**. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p><p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras** ahead of the **Battle of Arras** in April 1917. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -38530,7 +38530,7 @@ export default {
               "story_bridge": "Read this 1917 medical officer's account of Thompson's Cave to contrast Arras's dry electric-lit chalk wards with flooded Flanders mud."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p><p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras**. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p><p><span class=\"para-ref\">[4.2]</span> Inside **Thompson's Cave**, 800 yards behind the front line, army teams built the **underground hospital at Arras** ahead of the **Battle of Arras** in April 1917. Bombproof chambers held 700 beds, clean operating rooms, waiting wards, and a mortuary. Supplied with **electric lighting** and piped running water, surgeons treated critical casualties cleanly beneath the battlefield.</p>",
           "theme": "Arras Underground Hospital: Thompson’s Cave (1916–1917)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Further south in northern France, dry **chalk hills** around **Arras** gave engineers far firmer ground than flooded Flanders clay. While mud dugouts collapsed in heavy rain, solid white chalk let miners carve deep underground tunnels and rooms safe from German shells bursting overhead.</p>",
@@ -39051,7 +39051,7 @@ export default {
           "questionHeading": "Why did Thompson’s Cave give Arras surgeons safer working conditions?",
           "para_ref": "[4.1–4.2]",
           "paraRef": "[4.1–4.2]",
-          "prose_hash": "3926eefaf2",
+          "prose_hash": "c1f4bf687a",
           "theme": "Arras Underground",
           "dates": "Arras Underground"
         },
@@ -39152,7 +39152,7 @@ export default {
             "desc": "In late 1916, New Zealand and British miners connected ancient Roman chalk quarries beneath Arras, constructing Thompson’s Cave—a massive underground medical complex.",
             "connective": "Fitted with electric lighting, piped running water, and 700 hospital beds directly beneath enemy artillery range, providing dry, clean surgical operating conditions before the 1917 battle.",
             "question": "Why did Thompson’s Cave give Arras surgeons safer working conditions?",
-            "prose_hash": "3926eefaf2",
+            "prose_hash": "c1f4bf687a",
             "theme": "Arras Underground",
             "dates": "Arras Underground",
             "summary": "Thompson’s Cave beneath Arras provided 700 bombproof beds with electricity and running water for surgeons."
@@ -39273,7 +39273,7 @@ export default {
                 "answer": "One feature of the terrain in the Ypres Salient was its low-lying clay soil and high water table, which meant heavy shelling destroyed drainage ditches and turned shell craters into deep pools of liquid mud."
               }
             ],
-            "examiner_tip": "Name one clear physical feature of the Ypres Salient terrain, then add one specific Western Front detail explaining why it hindered movement or caused flooding.",
+            "examiner_tip": "Name one clear physical feature of the Ypres Salient terrain, then add one specific Western Front detail explaining why it hindered movement or caused flooding. High-mark Western Front geography examples include Hill 60, Hooge, Passchendaele Ridge, and the underground hospital opened for the Battle of Arras (April 1917).",
             "model": "<p>One feature of the Ypres Salient was its low-lying clay soil and high water table, so artillery shells shattered drainage ditches and turned craters into deep pools of liquid mud.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",
@@ -44572,7 +44572,7 @@ export default {
           "act": 4,
           "title": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
           "theme_heading": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
-          "text": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
+          "text": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, **VAD** volunteer nurses, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
           "isReversed": true,
           "sources": [
             {
@@ -44602,7 +44602,7 @@ export default {
               "story_bridge": "Read a surgical sister's 1917 account from Remy Siding to trace how three-way CCS triage directed urgent abdominal and fracture cases straight to operating tables."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, **VAD** volunteer nurses, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p><p><span class=\"para-ref\">[4.2]</span> Doctors at the CCS ran strict **three-way triage**, sorting arrivals into walking wounded, minor cases returning to duty, and urgent emergencies needing **life-saving surgery**. Operating close to the front stopped deadly wound infections before men travelled any further.</p>",
           "theme": "Casualty Clearing Stations & Surgical Triage (1914–1918)",
           "paragraphs": [
             "<p><span class=\"para-ref\">[4.1]</span> Seven to twelve miles behind the front near railway lines stood the **Casualty Clearing Station** (CCS). Staffed by RAMC surgeons, trained **QAIMNS military nurses**, and **FANY** volunteer drivers and helpers, each CCS held up to a thousand men. Nurses comforted shocked patients, watched for infection, and prepared operating rooms round the clock.</p>",
@@ -44760,7 +44760,7 @@ export default {
                 "rank": "Stage 3",
                 "title": "Casualty Clearing Stations (CCS)",
                 "badge": "Up to 1,000 Men",
-                "role": "RAMC surgeons, QAIMNS nurses, and FANY helpers ran three-way triage and urgent life-saving frontline surgery."
+                "role": "RAMC surgeons, QAIMNS nurses, VAD volunteers, and FANY helpers ran three-way triage and urgent surgery."
               },
               {
                 "rank": "Stage 4",
@@ -44770,7 +44770,7 @@ export default {
               }
             ],
             "discussion_prompt": "Why did Casualty Clearing Stations become the most decisive stage for saving badly wounded soldiers?",
-            "prose_hash": "3b900ce636df"
+            "prose_hash": "d34e8ad0a3f7"
           }
         }
       ],
@@ -45254,7 +45254,7 @@ export default {
           "questionHeading": "How did Casualty Clearing Stations use triage and nurses to save urgent cases?",
           "para_ref": "[4.1–4.2]",
           "paraRef": "[4.1–4.2]",
-          "prose_hash": "ddefe3d6b8",
+          "prose_hash": "5d0559b55b",
           "theme": "Casualty Clearing",
           "dates": "Casualty Clearing"
         },
@@ -45349,7 +45349,7 @@ export default {
             "question": "How did Casualty Clearing Stations use triage and nurses to save urgent cases?",
             "trigger": "Positioned 7–12 miles back beside railway sidings out of ordinary shell range, CCS hubs sorted arrivals via 3-way triage and performed urgent debridement, X-rays, and blood transfusions before fatal gas gangrene set in.",
             "desc": "Positioned 7–12 miles back beside railway sidings out of ordinary shell range, CCS hubs sorted arrivals via 3-way triage and performed urgent debridement, X-rays, and blood transfusions before fatal gas gangrene set in.",
-            "prose_hash": "ddefe3d6b8",
+            "prose_hash": "5d0559b55b",
             "theme": "Casualty Clearing",
             "dates": "Casualty Clearing",
             "summary": "Near railheads, CCS units used three-way triage, treated minor wounds, and stabilised emergency life-threatening cases with trained nurses."
@@ -45456,7 +45456,7 @@ export default {
                 "verdict": "AO1 (4/4 marks: 2m each across 1a and 1b). Each part pairs one clear feature with one precise supporting detail."
               }
             },
-            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of a casualty clearing station on the Western Front. plus one specific historical fact (around 55–70 words total)."
+            "examiner_tip": "Paper 1 Q1 (4 marks = 2 × 2m): Write 1(a) and 1(b) cleanly separated—each needs one distinct feature of a casualty clearing station on the Western Front. plus one specific historical fact (around 55–70 words total). Name Voluntary Aid Detachment (VAD) volunteer nurses alongside QAIMNS military nurses and FANY drivers when answering on RAMC and nursing support."
           },
           {
             "tariff": "2 Marks (3 Mins)",
@@ -48561,7 +48561,7 @@ export default {
           "act": 1,
           "title": "Blood-Loss Shock & Sodium Citrate",
           "theme_heading": "Blood-Loss Shock & Sodium Citrate",
-          "text": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In **1914**, early **blood transfusions** were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
+          "text": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. Building on **Karl Landsteiner**'s **1901** discovery of **blood groups**, doctors in **1914** still relied on risky direct **blood transfusions** linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
           "sources": [
             {
               "id": "med_l26_source_anticoagulation",
@@ -48593,7 +48593,7 @@ export default {
               "story_bridge": "Read Richard Lewisohn's 1915 clinical paper to see how adding sodium citrate ended vein-to-vein donor stitching and let medics bottle blood safely."
             }
           ],
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In **1914**, early **blood transfusions** were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. Building on **Karl Landsteiner**'s **1901** discovery of **blood groups**, doctors in **1914** still relied on risky direct **blood transfusions** linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p><p><span class=\"para-ref\">[1.2]</span> Lifesaving advances in the **storage of blood** began in **1915**. Belgian doctor Albert Hustin and American doctor **Richard Lewisohn** tested clot-stoppers. Lewisohn proved **sodium citrate** stopped clotting safely, letting medics collect donor blood in bottles for later use.</p>",
           "theme": "Blood-Loss Shock & Sodium Citrate",
           "paragraphs": [
             "<p><span class=\"para-ref\">[1.1]</span> Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin. In **1914**, early **blood transfusions** were rare because doctors used direct tubes linking a live donor beside the wounded man. Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time.</p>",
@@ -49218,7 +49218,7 @@ export default {
           "questionHeading": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
           "para_ref": "[1.1–1.2]",
           "paraRef": "[1.1–1.2]",
-          "prose_hash": "72016101aa"
+          "prose_hash": "c0802fb2bb"
         },
         {
           "step": 2,
@@ -49364,7 +49364,7 @@ export default {
             "desc": "Before 1914, blood transfusions required connecting donor and patient arm-to-arm with rubber tubes because blood coagulated into solid clots within minutes of leaving the human body.",
             "connective": "Belgian doctor Albert Hustin discovered that adding non-toxic sodium citrate prevented clotting, allowing blood to be collected in advance and administered indirectly via glass funnels.",
             "question": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?",
-            "prose_hash": "72016101aa"
+            "prose_hash": "c0802fb2bb"
           },
           {
             "step": 2,
@@ -49519,7 +49519,7 @@ export default {
                 "answer": "One feature of Captain Oswald Robertson’s blood bank at the Battle of Cambrai (1917) was storing 22 units of universal Group O blood mixed with sodium citrate and glucose in insulated ice chests, keeping blood ready to transfuse for up to 28 days."
               }
             ],
-            "examiner_tip": "Name Oswald Robertson’s storage innovation at Cambrai (1917) and support it with one fact about sodium citrate, glucose, ice chests, or 28-day storage.",
+            "examiner_tip": "Name Oswald Robertson’s storage innovation at Cambrai (1917) and support it with one fact about sodium citrate, glucose, ice chests, or 28-day storage. Link early-twentieth-century context (Karl Landsteiner’s 1901 ABO blood groups and Geoffrey Keynes’s portable transfusion kit) to Oswald Robertson’s 1917 Cambrai blood bank.",
             "model": "<p>One feature of Oswald Robertson’s 1917 Cambrai blood bank was storing 22 units of universal Group O blood in citrate-glucose solution inside insulated ice chests for up to 28 days.</p>",
             "scaffolding": {
               "acronym": "Q1(a) [2m] + Q1(b) [2m] + Q1(c) [2m] • 1 Feature + 1 Specific Fact Each • 7m",

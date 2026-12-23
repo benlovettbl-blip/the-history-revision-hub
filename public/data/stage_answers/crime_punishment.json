@@ -913,13 +913,13 @@
     "lesson_2_1": [
       {
         "stage": 1,
-        "prose_hash": "24d2849fc6",
-        "prose_fp": "b69d5042",
+        "prose_hash": "323e4bea07",
+        "prose_fp": "4fc792c1",
         "question_hash": "4b4b2031cc",
         "passage": [
           {
             "hint": "Henry breaks with Rome",
-            "bullet": "In 1534 King Henry VIII declared himself head of the Church of England → expanded crimes against authority"
+            "bullet": "During the English Reformation in 1534, Henry VIII broke with Rome → expanded crimes against authority"
           },
           {
             "hint": "Heresy meets treason",
@@ -4044,8 +4044,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "46ecbde920",
-        "prose_fp": "794baea2",
+        "prose_hash": "f8fe6ffde1",
+        "prose_fp": "600f7287",
         "question_hash": "f2b4d4f330",
         "passage": [
           {
@@ -4054,7 +4054,7 @@
           },
           {
             "hint": "Sabbath and club fears",
-            "bullet": "Saturday Sabbath rest and Sunday trading clashed with Christian rules → Berner Street socialist clubs alarmed police chiefs"
+            "bullet": "The Social Democratic Federation, Berner Street club, and Sabbath clashes → alarmed police chiefs and stoked tension"
           },
           {
             "hint": "1888 anti-Jewish street attacks",

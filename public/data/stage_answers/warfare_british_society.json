@@ -140,8 +140,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "150279b0c3",
-        "prose_fp": "b4b7308c",
+        "prose_hash": "e7270748e5",
+        "prose_fp": "0fae7255",
         "question_hash": "4f5b57d934",
         "passage": [
           {
@@ -150,7 +150,7 @@
           },
           {
             "hint": "Fighting on foot",
-            "bullet": "Commanders told knights to dismount beside archers and billmen → steel plate replaced chainmail against arrows"
+            "bullet": "At the Battle of Crécy in 1346, dismounted knights fought beside archers → steel plate replaced chainmail against arrows"
           },
           {
             "hint": "New scouting roles",
@@ -277,13 +277,13 @@
       },
       {
         "stage": 2,
-        "prose_hash": "5c6385a082",
-        "prose_fp": "31fc325b",
+        "prose_hash": "ac0c130274",
+        "prose_fp": "0fb6e4a8",
         "question_hash": "4f9ff41f9e",
         "passage": [
           {
             "hint": "Written army contracts",
-            "bullet": "After 1327 kings signed written indentures with noble captains → hired fixed bands of archers and knights"
+            "bullet": "After 1327 kings signed written indentures with noble captains → hired contract armies and paid mercenaries"
           },
           {
             "hint": "Double daily wages",
@@ -2228,8 +2228,8 @@
       },
       {
         "stage": 5,
-        "prose_hash": "ea71b07941",
-        "prose_fp": "dbe8ab5e",
+        "prose_hash": "5e66d44435",
+        "prose_fp": "5a3cfe35",
         "question_hash": "b990a12321",
         "passage": [
           {
@@ -2238,7 +2238,7 @@
           },
           {
             "hint": "Camp scandal exposed",
-            "bullet": "Emily Hobhouse exposed burned Boer farms and camps holding 115,000 civilians → around 28,000 died of disease"
+            "bullet": "Emily Hobhouse exposed burned Boer farms and concentration camps holding 115,000 civilians → around 28,000 died of disease"
           },
           {
             "hint": "Shocking fitness crisis",
@@ -3545,8 +3545,8 @@
       },
       {
         "stage": 4,
-        "prose_hash": "eedbb0cdbb",
-        "prose_fp": "d1918fa1",
+        "prose_hash": "15e548eaad",
+        "prose_fp": "60ba4768",
         "question_hash": "a4e216e572",
         "passage": [
           {
@@ -3559,7 +3559,7 @@
           },
           {
             "hint": "Heavy Iraqi death toll",
-            "bullet": "179 British troops and 100,000+ Iraqis died → bitter six-year occupation scarred southern Basra until 2009"
+            "bullet": "179 British troops killed, far below 19,240 Somme Day One dead → over 100,000 Iraqis died during occupation"
           }
         ],
         "context": [
@@ -3682,8 +3682,8 @@
       },
       {
         "stage": 2,
-        "prose_hash": "6db6e87131",
-        "prose_fp": "dab3e7b4",
+        "prose_hash": "e94b0a222c",
+        "prose_fp": "4ba7e667",
         "question_hash": "7b7a534494",
         "passage": [
           {
@@ -4136,17 +4136,17 @@
       },
       {
         "stage": 2,
-        "prose_hash": "3cf0200e58",
-        "prose_fp": "d41aa3e0",
-        "question_hash": "a76b6df69c",
+        "prose_hash": "eb2b2a37f9",
+        "prose_fp": "225ba945",
+        "question_hash": "2470c70960",
         "passage": [
           {
             "hint": "5,000 under warehouse arches",
             "bullet": "Up to 5,000 Stepney locals packed the Fruit and Wool Exchange cellar → trusted thick concrete over crumbling street sheds"
           },
           {
-            "hint": "Mickey and Doris Davis",
-            "bullet": "Bombed-out optician Mickey Davis and wife Doris raised funds → added a clean clinic, canteen, and tiered bunks"
+            "hint": "Mickey and Doris Davies",
+            "bullet": "Bombed-out optician Mickey Davies and wife Doris raised funds → added a clean clinic, canteen, and tiered bunks"
           },
           {
             "hint": "Model for government rules",
@@ -4160,7 +4160,7 @@
           },
           {
             "hint": "Ticketed orderly safety",
-            "bullet": "Mickey Davis printed entry tickets and set clear hygiene rules → turned a dark basement into a respected refuge"
+            "bullet": "Mickey Davies printed entry tickets and set clear hygiene rules → turned a dark basement into a respected refuge"
           }
         ],
         "stems": [
@@ -4635,8 +4635,8 @@
       },
       {
         "stage": 3,
-        "prose_hash": "3cd6652dc7",
-        "prose_fp": "60ec9a4e",
+        "prose_hash": "454ccc8ca2",
+        "prose_fp": "43344f67",
         "question_hash": "77e5356290",
         "passage": [
           {
@@ -4817,13 +4817,13 @@
       },
       {
         "stage": 2,
-        "prose_hash": "c9d8fc84d2",
-        "prose_fp": "8d8d4c14",
+        "prose_hash": "5972c9108c",
+        "prose_fp": "38348cf3",
         "question_hash": "7c3f70b210",
         "passage": [
           {
-            "hint": "Staged milkman grit",
-            "bullet": "Ministry of Information posters and Fred Morley’s staged milkman photo → turned everyday endurance into patriotic duty"
+            "hint": "Active wartime slogans",
+            "bullet": "Ministry of Information used slogans like London Can Take It and Your Courage → turned grit into patriotic duty"
           },
           {
             "hint": "Upbeat cinema newsreels",
@@ -4836,18 +4836,18 @@
         ],
         "context": [
           {
-            "hint": "Keep Calm stayed stored",
-            "bullet": "Keep Calm and Carry On posters were printed for invasion emergencies → stayed mostly locked in warehouses during 1940"
+            "hint": "Posed grit caught mood",
+            "bullet": "Fred Morley posed an assistant in a milkman’s coat over real ruins → newspapers loved publishing upbeat calm"
           },
           {
-            "hint": "Posed photo caught reality",
-            "bullet": "Fred Morley posed an assistant in a milkman’s coat over real ruins → newspapers loved publishing upbeat calm"
+            "hint": "Upbeat public slogans",
+            "bullet": "Active slogans like London Can Take It rallied city morale → Keep Calm stayed stored for emergencies"
           }
         ],
         "stems": [
           {
-            "badge": "STAGED BRAVERY",
-            "stem": "Ministry of Information campaigns promoted Keep Calm and Carry On while ____________ posed a cheerful ____________ over rubble."
+            "badge": "ACTIVE SLOGANS",
+            "stem": "Ministry of Information campaigns promoted ____________ while Fred Morley posed a cheerful ____________ over rubble."
           },
           {
             "badge": "CINEMA HEROES",

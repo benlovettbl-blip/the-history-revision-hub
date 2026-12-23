@@ -237,7 +237,7 @@
                 "lessonIndex": 1,
                 "stageIndex": 0,
                 "searchTerm": "Medieval feudal army",
-                "gloss": "Knights owed forty days of unpaid service via feudal duties or paid scutage shield-money, while Commissioners of Array picked reluctant peasants who often deserted early. Using scutage cash and parliament taxes, kings signed written indentures paying captains and archers steady daily wages so armies stayed disciplined abroad all year.",
+                "gloss": "Knights owed forty days of unpaid service via feudal duties or paid scutage shield-money, while Commissioners of Array picked reluctant peasants who often deserted early. Using scutage cash and parliament taxes, kings signed written indentures hiring contract armies and mercenaries on steady daily wages so armies stayed disciplined abroad all year.",
                 "children": [
                   {
                     "id": "kt1_2_l2a_c1",
@@ -1611,7 +1611,7 @@
                       {
                         "id": "kt3_2_l10b_c3_t2",
                         "tier": 5,
-                        "label": "Hobhouse exposed 28,000 Boer camp deaths",
+                        "label": "Hobhouse exposed 28,000 Boer concentration camp deaths",
                         "lessonIndex": 9,
                         "stageIndex": 4,
                         "searchTerm": "Jingoism to Shock: Newspaper Reporting in the Boer War",
@@ -2755,7 +2755,7 @@
                     "id": "kt5_1_l19_c3",
                     "tier": 4,
                     "tag": "Follow-Up",
-                    "label": "Mickey’s Shelter Pressure → Better Rest Centres",
+                    "label": "Mickey Davies’ Shelter Pressure → Better Rest Centres",
                     "lessonIndex": 18,
                     "stageIndex": 4,
                     "searchTerm": "air-raid precautions",
@@ -3009,7 +3009,7 @@
                 "lessonIndex": 21,
                 "stageIndex": 0,
                 "searchTerm": "Nature & purpose of the Blitz",
-                "gloss": "Unable to smash RAF Fighter Command ahead of Operation Sealion invasion, Germany launched the 1940–41 Blitz to wreck East End ports and terrify Londoners into begging for peace—and returned with V1/V2 vengeance bombs in 1944 to punish Britain. Britain’s Ministry of Information shaped attitudes through uplifting \"Carry On London\" posters, staged photos like the calm London milkman walking past rubble, upbeat radio talks, and self-censored cinema newsreels.",
+                "gloss": "Unable to smash RAF Fighter Command ahead of Operation Sealion invasion, Germany launched the 1940–41 Blitz to wreck East End ports and terrify Londoners into begging for peace—and returned with V1/V2 vengeance bombs in 1944 to punish Britain. Britain’s Ministry of Information shaped attitudes through uplifting \"London Can Take It\" and \"Your Courage\" posters, staged photos like the calm London milkman walking past rubble, upbeat radio talks, and self-censored cinema newsreels.",
                 "children": [
                   {
                     "id": "kt5_2_l22a_c1",
