@@ -1818,7 +1818,7 @@
               {
                 "date": "1065",
                 "title": "Northern Anger at Tostig",
-                "detail": "Away at court, Tostig ignored Scottish raids, imposed steep geld, and murdered Gospatric and Gamal.",
+                "detail": "Southern outsider Tostig ignored Danelaw customs and Scottish raids, levied steep geld, and murdered Gospatric and Gamal.",
                 "hinge": "Fury boiled over into armed rebellion in York"
               },
               {
@@ -1843,7 +1843,7 @@
             "eyebrow": "Causal Chain of Crisis",
             "title": "The Rising Against Tostig (October–November 1065)",
             "placement": "stage",
-            "prose_hash": "a199a60c1386"
+            "prose_hash": "3010ded8298d"
           }
         },
         {
@@ -1889,7 +1889,7 @@
             "outcome": "With war clouds gathering across two seas, no peaceful compromise remained possible.",
             "title": "Succession Claims on 5 January 1066: English Custom vs Norman Claim",
             "placement": "post_stage_5",
-            "prose_hash": "e6d344869691"
+            "prose_hash": "9725ff04c457"
           },
           "pair_bridge": "English deathbed biography vs Norman funeral tapestry"
         }
@@ -7545,7 +7545,7 @@
             "placement": "stage",
             "bands": [
               {
-                "detail": "Losing western Mercia to Marcher earls, northern Northumbria to Gospatric, and a promised royal marriage, the brothers rebelled.",
+                "detail": "Shrinking earldoms, a broken marriage promise, and heavy geld taxation pushed Edwin and Morcar into revolt.",
                 "horizon": "Immediate Spark",
                 "title": "Humiliated Earls Flee Court"
               },
@@ -7560,7 +7560,7 @@
                 "title": "Northern Castle Chain Planted"
               }
             ],
-            "prose_hash": "bd35877bf57f"
+            "prose_hash": "eaf34f3515c1"
           }
         },
         {
@@ -7624,7 +7624,7 @@
             "eyebrow": "Key Topic 2 Synthesis • 1068–71",
             "rows": [
               {
-                "a": "Gytha defended Devon, Edwin and Morcar hesitated, and Eadric fought border feuds.",
+                "a": "Heavy geld angered regions, yet Edwin and Morcar hesitated while Gytha and Eadric fought separately.",
                 "b": "William led rapid winter campaigns in person across every season.",
                 "criterion": "Leadership"
               },
@@ -7646,7 +7646,7 @@
             "outcome": "Rebel division gave William isolated targets to defeat one by one.",
             "title": "Why Anglo-Saxon Resistance Failed",
             "placement": "post_stage_5",
-            "prose_hash": "e612c8fd548b"
+            "prose_hash": "4abc74afe897"
           }
         }
       ],
@@ -11856,13 +11856,13 @@
               {
                 "rank": "Tier 4",
                 "title": "Villeins, Bordars and Thralls",
-                "role": "Worked lords’ manors two to three days weekly; free ceorls fell to twelve per cent.",
+                "role": "Daily open-field farming continued, yet free ceorls fell to twelve per cent as trade swung to Normandy.",
                 "badge": "Peasant Base"
               }
             ],
             "title": "The Feudal Hierarchy",
             "placement": "post_stage_5",
-            "prose_hash": "8964afa0c957"
+            "prose_hash": "c051a04bee9b"
           }
         },
         {

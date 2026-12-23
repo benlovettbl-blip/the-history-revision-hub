@@ -4223,7 +4223,7 @@
             "connective": "The demographic consolidation of Israel and ongoing border tensions set the stage for escalating confrontation with Egypt...",
             "exam_link": "Q3 Explain the Importance: Crucial for understanding how demographic growth and military conscription secured Israel’s survival.",
             "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-            "prose_hash": "4f29540794"
+            "prose_hash": "b3dd615548"
           }
         ]
       },
@@ -4562,11 +4562,11 @@
               {
                 "horizon": "Long-Term Legacy",
                 "title": "Law of Return and Camps",
-                "detail": "The 1950 Law of Return doubled Israel's population past 1.4 million beside permanent UNRWA camps."
+                "detail": "The 1950 Law of Return, US loan, and IDF reprisals such as Qibya (1953) shaped Israel beside UNRWA camps."
               }
             ],
             "discussion_prompt": "Why did the 1949 Rhodes armistices end open fighting without bringing lasting peace to the region?",
-            "prose_hash": "ffdfb1f5360d"
+            "prose_hash": "355271ae9ea6"
           }
         }
       ],
@@ -5852,7 +5852,7 @@
           "dates": "1950–1954",
           "question": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
           "questionHeading": "How did the Law of Return (1950), conscription, and US aid consolidate Israel?",
-          "prose_hash": "4f29540794"
+          "prose_hash": "b3dd615548"
         }
       ],
       "slug": "kt1.2-1948-war-aftermath",
@@ -6651,7 +6651,7 @@
             "connective": "Blocked from buying weapons by Western powers, Nasser turned directly to the Communist Eastern Bloc...",
             "exam_link": "Q1 Consequence: Convinced Nasser to buy Soviet weapons, which brought Cold War rivalries directly into the Middle East conflict.",
             "question": "How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
-            "prose_hash": "9add9d8d52"
+            "prose_hash": "5241e41552"
           },
           {
             "step": 2,
@@ -6715,7 +6715,7 @@
             "connective": "UN peacekeepers kept the border peaceful for a decade, until rising Arab nationalism triggered the 1967 crisis...",
             "exam_link": "Q1 Consequence: Ended British imperial dominance in the Middle East and made Nasser the undisputed hero of Arab nationalism.",
             "question": "How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
-            "prose_hash": "0cacb7bacc"
+            "prose_hash": "9766bf100b"
           }
         ]
       },
@@ -7958,7 +7958,7 @@
           "questionHeading": "How did Israel’s Gaza raid humiliate Nasser and escalate border hostility?",
           "para_ref": "[4.2]",
           "paraRef": "[4.2]",
-          "prose_hash": "9add9d8d52"
+          "prose_hash": "5241e41552"
         },
         {
           "step": 2,
@@ -8070,7 +8070,7 @@
           "questionHeading": "How did US pressure force retreat, deploy UNEF, and lead to the UAR (1958)?",
           "para_ref": "[4.6]",
           "paraRef": "[4.6]",
-          "prose_hash": "0cacb7bacc"
+          "prose_hash": "9766bf100b"
         }
       ],
       "slug": "kt1.3-suez-crisis",
@@ -23250,7 +23250,7 @@
             "connective": "Territorial compromises provoked violent anger from extremists on both fringes...",
             "exam_link": "Q1 Consequence: Secured Israel’s eastern frontier with Jordan and established the three administrative zones in the West Bank.",
             "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-            "prose_hash": "61d1fb47c1"
+            "prose_hash": "769cc67663"
           },
           {
             "step": 5,
@@ -25224,7 +25224,7 @@
           "dates": "1994–Sept 1995",
           "question": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
           "questionHeading": "What did the 1994 Jordan Treaty and Oslo II (Areas A, B, and C) establish?",
-          "prose_hash": "61d1fb47c1"
+          "prose_hash": "769cc67663"
         },
         {
           "step": 5,

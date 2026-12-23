@@ -6409,7 +6409,7 @@ export default {
               },
               {
                 "badge": "Harsh Climate",
-                "summary": "Mennonites brought winter-hardy Turkey Red wheat, while the 1873 Timber Culture Act backed windbreaks.",
+                "summary": "Turkey Red wheat survived winters; the 1873 Timber Culture Act sparked 16 million acres of tree claims.",
                 "title": "Turkey Red Wheat & Trees"
               }
             ],
@@ -6418,7 +6418,7 @@ export default {
             "eyebrow": "Prairie Farming Solutions (1862–76)",
             "title": "How Laws, Inventions & New Crops Tamed Plains Farming",
             "placement": "post_stage_5",
-            "prose_hash": "e12033665710"
+            "prose_hash": "996448e91d70"
           }
         },
         {
@@ -11024,7 +11024,7 @@ export default {
               {
                 "date": "1862",
                 "title": "Little Crow’s War",
-                "detail": "Starvation and withheld annuities triggered Dakota raids; troops hanged 38 at Mankato.",
+                "detail": "Cattle drives, Montana gold, and withheld annuities triggered Dakota raids; troops hanged 38 at Mankato.",
                 "hinge": "Exposed deadly reservation corruption."
               },
               {
@@ -11049,7 +11049,7 @@ export default {
             "eyebrow": "1860s Plains Wars",
             "title": "How Three 1860s Conflicts Escalated Resistance",
             "placement": "post_stage_5",
-            "prose_hash": "c0dc8e0546db"
+            "prose_hash": "958c60b346b2"
           }
         },
         {
@@ -16990,7 +16990,7 @@ export default {
               },
               {
                 "badge": "Territorial • 1887",
-                "summary": "Breaking reservations into 160-acre private plots sold ‘surplus’ land, cutting holdings from 138 million acres.",
+                "summary": "Private 160-acre plots sold ‘surplus’ land, cutting Indigenous holdings from 138 million acres to under half.",
                 "title": "The Dawes Act Breakup"
               }
             ],
@@ -16999,7 +16999,7 @@ export default {
             "eyebrow": "Mechanisms of Destruction (1871–87)",
             "title": "Four Forces Breaking Plains Ways of Life",
             "placement": "stage",
-            "prose_hash": "4b4ee961dc66"
+            "prose_hash": "8e2d2d2c4cdd"
           }
         },
         {

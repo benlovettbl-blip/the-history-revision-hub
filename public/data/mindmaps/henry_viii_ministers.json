@@ -1409,6 +1409,15 @@
                         "stageIndex": 0,
                         "searchTerm": "Cleves",
                         "gloss": "Cromwell gambled on German Cleves marriage"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t3",
+                        "tier": 5,
+                        "label": "Jan 1539 Treaty of Toledo barred English alliance",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Treaty of Toledo",
+                        "gloss": "Francis I and Charles V agreed in January 1539 not to form separate pacts with England, driving Cleves diplomacy."
                       }
                     ]
                   },

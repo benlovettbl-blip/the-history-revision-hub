@@ -210,6 +210,15 @@
                         "stageIndex": 4,
                         "searchTerm": "influence",
                         "gloss": "Shaped daily belief; answered to Pope in Rome"
+                      },
+                      {
+                        "id": "kt1_1_s2_c3_t3",
+                        "tier": 5,
+                        "label": "Church courts tried clergy & moral offences",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "church courts",
+                        "gloss": "Separate church courts judged clergy crimes and moral offences such as swearing, broken vows, and unpaid tithes."
                       }
                     ]
                   }
@@ -1409,6 +1418,15 @@
                         "stageIndex": 0,
                         "searchTerm": "Philip II",
                         "gloss": "Seine valley became Europe’s key war zone"
+                      },
+                      {
+                        "id": "kt2_4_s1_c1_t3",
+                        "tier": 5,
+                        "label": "Hugh IX of Lusignan appealed to Philip II",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Lusignan family",
+                        "gloss": "John wed Isabella of Angoulême, betrothed to Hugh IX of Lusignan, whose appeal let Philip II invade Normandy."
                       }
                     ]
                   },

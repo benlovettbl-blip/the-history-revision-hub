@@ -5225,7 +5225,7 @@
           ],
           "questionHeading": "How did Archbishop Parker defeat Puritan defiance over vestments?",
           "heading": "How did Archbishop Parker defeat Puritan defiance over vestments?",
-          "prose_hash": "c5bde18fd0",
+          "prose_hash": "d9e7d57a49",
           "theme": "Vestments Crisis"
         },
         {
@@ -5414,7 +5414,7 @@
             "desc": "surplice • Matthew Parker • Book of Advertisements",
             "connective": "Archbishop Compulsory Clergy Surplices enforced surplices, leading thirty-seven London ministers to resign.",
             "question": "How did Archbishop Parker defeat Puritan defiance over vestments?",
-            "prose_hash": "c5bde18fd0",
+            "prose_hash": "d9e7d57a49",
             "theme": "Vestments Crisis"
           },
           {
@@ -9821,7 +9821,7 @@
           ],
           "questionHeading": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
           "heading": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
-          "prose_hash": "404f63edeb"
+          "prose_hash": "f25850894c"
         }
       ],
       "causal_domino_spine": {
@@ -9891,7 +9891,7 @@
             "desc": "Fotheringhay Castle • 8 February 1587 • crimson martyrdom",
             "connective": "Executed Mary under the Act for the Queen’s Safety, removing the Catholic claimant but enraging Philip II.",
             "question": "Why was Mary’s 1587 execution at Fotheringhay Castle so significant?",
-            "prose_hash": "404f63edeb"
+            "prose_hash": "f25850894c"
           }
         ]
       },
@@ -11702,7 +11702,7 @@
             }
           ],
           "questionHeading": "Why had rivalry with Spain reached the brink of open war by 1585?",
-          "prose_hash": "7fbe60c18c"
+          "prose_hash": "f0a0bd81df"
         }
       ],
       "causal_domino_spine": {
@@ -11757,7 +11757,7 @@
             "cause": "Duke of Parma",
             "event": "William of Orange",
             "consequence": "With William of Orange assassinated in 1584 and the Duke of Parma capturing Antwerp in 1585, indirect English aid collapsed and left Elizabeth facing direct intervention.",
-            "prose_hash": "7fbe60c18c"
+            "prose_hash": "f0a0bd81df"
           }
         ]
       },

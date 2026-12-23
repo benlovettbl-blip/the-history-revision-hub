@@ -459,10 +459,10 @@ export default {
               "a": "USA & Britain (Capitalism)",
               "b": "USSR (Communism)"
             },
-            "outcome": "Hitler’s June 1941 invasion and Pearl Harbor forged this fragile coalition.",
+            "outcome": "Barbarossa (June 1941), Lend-Lease, Stalingrad (1943), and Pearl Harbor forged this fragile coalition.",
             "title": "Capitalism vs Communism in the Grand Alliance",
             "placement": "stage",
-            "prose_hash": "82ec5bfd8b9e"
+            "prose_hash": "06f449b11774"
           }
         },
         {
@@ -2188,7 +2188,7 @@ export default {
               {
                 "rank": "Economy",
                 "title": "Comecon (Jan 1949)",
-                "role": "Integrated Eastern Bloc economies around Soviet priorities rather than injecting billions.",
+                "role": "Bound the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria into central planning locked to Moscow.",
                 "badge": "Trade Wall"
               },
               {
@@ -2200,7 +2200,7 @@ export default {
             ],
             "title": "How Stalin Built the Eastern Bloc (1947–49)",
             "placement": "stage",
-            "prose_hash": "8dc2314eee9d"
+            "prose_hash": "c37c052c7128"
           },
           "image": "/images/cold_war/soviet_election_poster_1946.jpg",
           "caption": "Official 1946 Soviet state poster hailing Stalin as 'our teacher, our father, our leader', reflecting Moscow’s drive for strict ideological loyalty across its Eastern Bloc.",
@@ -6899,14 +6899,14 @@ export default {
               {
                 "date": "27 Nov 1958",
                 "title": "Khrushchev’s Berlin Ultimatum",
-                "detail": "Nikita Khrushchev gave Western troops six months to leave and make West Berlin a demilitarised ‘free city’."
+                "detail": "Nikita Khrushchev gave Western troops six months to quit and turn West Berlin into a demilitarised ‘free city’."
               }
             ],
             "layout": "domino",
             "eyebrow": "Berlin Flashpoint",
             "title": "From Refugee ‘Brain Drain’ to the Berlin Ultimatum",
             "placement": "stage",
-            "prose_hash": "5b42301f0d35"
+            "prose_hash": "d80f8b63be88"
           },
           "image": "/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg",
           "caption": "Crowds of West Berliners and vehicles gathered before the Brandenburg Gate in August 1961 as the open border between East and West Berlin closed.",
@@ -8578,12 +8578,12 @@ export default {
               },
               {
                 "badge": "Rejected",
-                "summary": "Targeted San Cristóbal launch sites directly, but risked killing Soviet troops and nuclear war.",
+                "summary": "Attacking nuclear missile sites in Cuba risked killing Soviet troops and triggering full nuclear war.",
                 "title": "Airstrikes & Invasion"
               },
               {
                 "badge": "Chosen • 22 Oct",
-                "summary": "Raised readiness to DEFCON 2 and halted ships without declaring a legal blockade.",
+                "summary": "Kennedy’s 22 October television address raised DEFCON 2 and ordered a 500-mile naval quarantine.",
                 "title": "500-Mile Naval ‘Quarantine’"
               },
               {
@@ -8597,7 +8597,7 @@ export default {
             "eyebrow": "Crisis Choices",
             "title": "14–24 October 1962: Kennedy’s ExComm Options",
             "placement": "stage",
-            "prose_hash": "4f9f6d5ecf6a"
+            "prose_hash": "5aa245ee0247"
           },
           "pair_bridge": "Naval quarantine patrol vs U-2 missile discovery",
           "image": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",

@@ -991,7 +991,7 @@ function buildCmeHtml() {
     }
 
     .masthead-title {
-      font-size: 7.2pt;
+      font-size: 7.6pt;
       font-weight: 800;
       letter-spacing: 0.10em;
       color: #ffffff;
@@ -1001,7 +1001,7 @@ function buildCmeHtml() {
     .masthead-badge {
       background: rgba(255, 255, 255, 0.15);
       color: #ffffff;
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       padding: 1.5px 6px;
       border-radius: 2px;
@@ -1020,7 +1020,7 @@ function buildCmeHtml() {
       background: rgba(255, 255, 255, 0.15);
       color: #e2e8f0;
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       letter-spacing: 0.08em;
       padding: 1.5px 8px;
@@ -1059,7 +1059,7 @@ function buildCmeHtml() {
 
     .cover-hero-img-box {
       width: 100%;
-      height: 144mm;
+      height: 136mm;
       overflow: hidden;
     }
 
@@ -1073,7 +1073,7 @@ function buildCmeHtml() {
 
     .cover-hero-caption {
       font-family: var(--font-sans);
-      font-size: 6.0pt;
+      font-size: 7.5pt;
       color: #94a3b8;
       background: #0b1329;
       padding: 3px 8px;
@@ -1105,7 +1105,7 @@ function buildCmeHtml() {
 
     .cover-synopsis-badge {
       font-family: var(--font-sans);
-      font-size: 6.6pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--cme-navy);
       text-transform: uppercase;
@@ -1114,7 +1114,7 @@ function buildCmeHtml() {
 
     .cover-synopsis-tag {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: var(--cme-terracotta);
       letter-spacing: 0.04em;
@@ -1142,7 +1142,7 @@ function buildCmeHtml() {
       border-radius: 3px;
       padding: 4.5px 14px;
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       color: #cbd5e1;
       white-space: nowrap;
       margin-bottom: 2.5mm;
@@ -1703,7 +1703,7 @@ function buildCmeHtml() {
       background: #f8fafc;
       border: 1px solid #cbd5e1;
       border-left: 3px solid var(--cme-navy);
-      padding: 2.5mm 3.5mm;
+      padding: 1.8mm 2.8mm;
       border-radius: 2px;
       break-inside: avoid;
       margin-bottom: 3mm;
@@ -1767,7 +1767,7 @@ function buildCmeHtml() {
 
     .qtm-title-group p {
       font-family: var(--font-sans);
-      font-size: 6.8pt;
+      font-size: 7.5pt;
       color: var(--cme-terracotta);
       font-weight: 700;
       text-transform: uppercase;
@@ -1777,7 +1777,7 @@ function buildCmeHtml() {
 
     .qtm-badge {
       font-family: var(--font-sans);
-      font-size: 6.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: #ffffff;
       background: var(--cme-navy);
@@ -1794,7 +1794,7 @@ function buildCmeHtml() {
       padding: 2mm 3.5mm;
       border-radius: 2px;
       font-family: var(--font-sans);
-      font-size: 6.4pt;
+      font-size: 7.5pt;
       line-height: 1.35;
       color: #334155;
       margin-bottom: 2.2mm;
@@ -1808,7 +1808,7 @@ function buildCmeHtml() {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       grid-template-rows: repeat(3, 1fr);
-      gap: 3.5mm 12px;
+      gap: 2.2mm 10px;
       flex: 1;
       min-height: 0;
     }
@@ -1818,7 +1818,7 @@ function buildCmeHtml() {
       border: 1px solid #cbd5e1;
       border-top: 2.5px solid var(--cme-navy);
       border-radius: 3px;
-      padding: 2.5mm 3.5mm;
+      padding: 1.8mm 2.8mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -1835,7 +1835,7 @@ function buildCmeHtml() {
 
     .quiz-card-title {
       font-family: var(--font-display);
-      font-size: 7.2pt;
+      font-size: 7.5pt;
       font-weight: 800;
       color: var(--cme-navy);
       letter-spacing: 0.04em;
@@ -1843,7 +1843,7 @@ function buildCmeHtml() {
 
     .quiz-card-range {
       font-family: var(--font-sans);
-      font-size: 5.6pt;
+      font-size: 7.5pt;
       font-weight: 700;
       color: #64748b;
     }
@@ -1861,8 +1861,8 @@ function buildCmeHtml() {
       display: flex;
       align-items: baseline;
       gap: 3px;
-      font-size: 6.4pt;
-      line-height: 1.22;
+      font-size: 7.5pt;
+      line-height: 1.13;
       color: #1e293b;
     }
 

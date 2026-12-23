@@ -6110,9 +6110,9 @@
                 "title": "Debt Freeze & Pay"
               },
               {
-                "badge": "Honour",
-                "summary": "Alongside faith and pay, warriors rode east dreaming of battlefield prowess and chivalric glory.",
-                "title": "Chivalric Glory"
+                "badge": "Gain & Honour",
+                "title": "Plunder, Estates & Glory",
+                "summary": "Alongside faith and pay, crusaders sought rich plunder, ransom cash, Outremer estates, and chivalric glory."
               }
             ],
             "discussion_prompt": "Could a medieval knight fight for both soul salvation and steady pay without feeling hypocritical?",
@@ -6120,7 +6120,7 @@
             "eyebrow": "Crusader Motivation",
             "title": "Four Reasons English Ranks Joined the Crusade",
             "placement": "stage",
-            "prose_hash": "a40d54ca9cd4"
+            "prose_hash": "01cedb22dbf4"
           }
         },
         {
@@ -10143,7 +10143,7 @@
             "placement": "post_stage_5",
             "bands": [
               {
-                "detail": "After Arthur's disappearance and John's December 1203 retreat, French climbers stormed Chateau Gaillard on 6 March 1204.",
+                "detail": "After Hugh IX of Lusignan’s appeal and John’s 1203 retreat, French troops stormed Chateau Gaillard in March 1204.",
                 "horizon": "Trigger (1203–04)",
                 "title": "Chateau Gaillard Falls"
               },
@@ -10163,7 +10163,7 @@
                 "title": "Relentless Reconquest Taxes"
               }
             ],
-            "prose_hash": "0b4fada85ed2"
+            "prose_hash": "63b13ce0183c"
           },
           "pair_bridge": "Rouen's French trade charter vs Caen's open gates"
         }
