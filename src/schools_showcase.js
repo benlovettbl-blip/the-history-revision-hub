@@ -720,10 +720,10 @@ export function renderSchoolsShowcase(options = {}) {
       tag: `Secondary Heads of Department & MATs • ${secondaryCount} Courses (${ks3Routes.length} KS3 + ${gcseRoutes.length} GCSE)`,
       title: 'Cut department workload without sacrificing subject rigour',
       pain: `Stop stitching together mismatched worksheets before every term. Align KS3 and GCSE (${edexcelRoutes.length} Edexcel, ${aqaRoutes.length} AQA, ${ocrRoutes.length} OCR) around verified museum archives, printable booklets, and page-matched Teacher Copies.`,
-      thumb: '/images/schools_showcase/sample_gcse_edexcel_weimar_spread.webp',
+      thumb: '/images/schools_showcase/sample_gcse_edexcel_weimar_trio_spread.webp',
       thumbContain: true,
-      thumbAlt: 'Double-page GCSE Edexcel Weimar Republic Lesson 1 spread with structured notes and 12-mark Explain Why task',
-      thumbCaption: 'Sample: Edexcel GCSE Weimar & Nazi Germany Lesson 1 spread (paired with Teacher Copy & mock bank).',
+      thumbAlt: 'Edexcel GCSE Weimar & Nazi Germany Lesson 1 workbook spread paired with a full-colour duplex A5 1-Min Revision Card',
+      thumbCaption: 'Sample: Edexcel GCSE Weimar Lesson 1 workbook spread paired with a duplex A5 1-Min Revision Card (monochrome test front + colour explained back).',
       primaryPdf: { url: weimarSheetPdf, label: 'Open Weimar L1 PDF' },
       secondaryAction: {
         href: '/weimar-nazi-germany/',

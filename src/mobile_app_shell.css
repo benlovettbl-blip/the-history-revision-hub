@@ -183,10 +183,11 @@
     display: none !important;
   }
 
-  /* Auto-hide bottom bar during active Arcade gameplay, Guided Revision Focus Tunnel, Step Into, or iOS virtual keyboard */
+  /* Auto-hide bottom bar during active Arcade gameplay, Guided Revision Focus Tunnel, Step Into, /schools/, or iOS virtual keyboard */
   body.hh-arcade-playing #hh-mobile-bottom-nav,
   body.hh-guided-focus-open #hh-mobile-bottom-nav,
   body.hh-si-overlay-open #hh-mobile-bottom-nav,
+  body.hh-schools-view #hh-mobile-bottom-nav,
   body.hh-keyboard-open #hh-mobile-bottom-nav {
     display: none !important;
   }
@@ -265,14 +266,26 @@
     transition: none !important;
   }
 
-  body.hh-has-bottom-nav:not(.hh-arcade-playing) .app-body,
-  body.hh-has-bottom-nav:not(.hh-arcade-playing) #main-content {
+  body.hh-has-bottom-nav:not(.hh-arcade-playing):not(.hh-schools-view) .app-body,
+  body.hh-has-bottom-nav:not(.hh-arcade-playing):not(.hh-schools-view) #main-content {
     padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important;
   }
 
-  body.hh-has-bottom-nav .app-global-footer {
+  body.hh-schools-view .app-body,
+  body.hh-schools-view #main-content {
+    padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px)) !important;
+  }
+
+  body.hh-has-bottom-nav:not(.hh-schools-view) .app-global-footer {
     padding: 16px 14px calc(88px + env(safe-area-inset-bottom, 0px)) !important;
     margin-top: 24px !important;
+    font-size: 0.69rem !important;
+    line-height: 1.4 !important;
+  }
+
+  body.hh-schools-view .app-global-footer {
+    padding: 16px 14px calc(24px + env(safe-area-inset-bottom, 0px)) !important;
+    margin-top: 12px !important;
     font-size: 0.69rem !important;
     line-height: 1.4 !important;
   }

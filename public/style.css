@@ -859,7 +859,8 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
 }
 
 @media (min-width: 933px) {
-  .app-header.is-unit-overview #header-back-btn {
+  .app-header.is-unit-overview #header-back-btn,
+  body.hh-schools-view #header-back-btn {
     display: none !important;
   }
 }

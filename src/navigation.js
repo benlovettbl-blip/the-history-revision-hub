@@ -1909,6 +1909,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       if (viewName !== 'arcade') {
         document.body.classList.remove('hh-arcade-playing', 'cc-fullscreen-body-lock');
       }
+      document.body.classList.toggle('hh-schools-view', viewName === 'schools');
     }
   }
 
