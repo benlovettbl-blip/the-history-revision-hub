@@ -47,6 +47,7 @@ const ACCENTS = {
   aqa_conflict_asia: '#1e3a5f',
   aqa_migration_empires: '#0f284e',
   cme_new: '#0c4a6e',
+  spain_new_world: '#9a3412',
   edexcel_medicine: '#4c1d95',
   eee: '#6b1d2f',
   weimar_nazi_germany: '#7f1d1d',

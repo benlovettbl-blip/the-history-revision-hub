@@ -6666,6 +6666,134 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonIndex": 5
     }
   },
+  "spain_new_world": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Key Topic 1 Booklet (16p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Key Topic 2 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_12_workbook.pdf"
+    },
+    "lesson_13": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 12,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_13_workbook.pdf"
+    },
+    "lesson_14": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Key Topic 3 Booklet (20p)",
+      "unitId": "spain_new_world",
+      "lessonIndex": 13,
+      "lessonPdf": "/pdfs/spain_new_world/spain_new_world_lesson_14_workbook.pdf"
+    }
+  },
   "the_shoah": {
     "lesson_1": {
       "page": 2,

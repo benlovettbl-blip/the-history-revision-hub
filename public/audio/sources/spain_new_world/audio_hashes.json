@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_5_sA": {
+      "hash": "115006c97325dcf9",
+      "bytes": 75597,
+      "voiceKey": "female_historian",
+      "badge": "Bartolomé de las Casas Recording…",
+      "updatedAt": "2026-12-23T15:54:28.844Z"
+    },
+    "lesson_5_sE": {
+      "hash": "bd21119385bacee6",
+      "bytes": 73485,
+      "voiceKey": "female_historian",
+      "badge": "Peter Martyr on Rumours of a Gol…",
+      "updatedAt": "2026-12-23T15:54:29.072Z"
+    },
+    "lesson_6_sC": {
+      "hash": "be0d93c697befe24",
+      "bytes": 70509,
+      "voiceKey": "female_historian",
+      "badge": "Chief Lapulapu’s Defiance at Mac…",
+      "updatedAt": "2026-12-23T15:54:29.506Z"
+    },
+    "lesson_6_sE": {
+      "hash": "e8537791e0eeb995",
+      "bytes": 69357,
+      "voiceKey": "female_historian",
+      "badge": "Reference Map (1494)",
+      "updatedAt": "2026-12-23T15:54:29.711Z"
+    },
+    "lesson_7_sA": {
+      "hash": "dd6860662fae7c65",
+      "bytes": 73773,
+      "voiceKey": "female_historian",
+      "badge": "Bernal Díaz del Castillo’s First…",
+      "updatedAt": "2026-12-23T15:54:30.162Z"
+    },
+    "lesson_7_sC": {
+      "hash": "ba1d05c69136e267",
+      "bytes": 77133,
+      "voiceKey": "female_historian",
+      "badge": "Tlaxcalan Chronicle",
+      "updatedAt": "2026-12-23T15:54:30.874Z"
+    },
+    "lesson_7_sE": {
+      "hash": "de91f098c2bd51b4",
+      "bytes": 65133,
+      "voiceKey": "female_historian",
+      "badge": "Nahua Account of Cholula",
+      "updatedAt": "2026-12-23T15:54:31.081Z"
+    },
+    "lesson_8_sA": {
+      "hash": "52b5d15b623a4a29",
+      "bytes": 61965,
+      "voiceKey": "female_historian",
+      "badge": "Anales de Tlatelolco (1528)",
+      "updatedAt": "2026-12-23T15:54:31.524Z"
+    },
+    "lesson_8_sC": {
+      "hash": "10ac3ddd2ef9197e",
+      "bytes": 64077,
+      "voiceKey": "female_historian",
+      "badge": "Bernal Díaz on La Noche Triste (…",
+      "updatedAt": "2026-12-23T15:54:31.729Z"
+    },
+    "lesson_9_sA": {
+      "hash": "5673865324efe5e9",
+      "bytes": 66669,
+      "voiceKey": "female_historian",
+      "badge": "Indigenous Nahua Petition in Cod…",
+      "updatedAt": "2026-12-23T15:54:32.165Z"
+    },
+    "lesson_9_sC": {
+      "hash": "b503e708151eacb6",
+      "bytes": 63789,
+      "voiceKey": "female_historian",
+      "badge": "Cortés’s Ordinance for New Spain…",
+      "updatedAt": "2026-12-23T15:54:32.368Z"
+    },
+    "lesson_11_sE": {
+      "hash": "c85377193dd27990",
+      "bytes": 73389,
+      "voiceKey": "female_historian",
+      "badge": "Royal Notice on Lima’s Founding…",
+      "updatedAt": "2026-12-23T15:54:33.529Z"
+    },
+    "lesson_12_sC": {
+      "hash": "394ba604a45a7dea",
+      "bytes": 62061,
+      "voiceKey": "female_historian",
+      "badge": "Petition from Spanish Settlers i…",
+      "updatedAt": "2026-12-23T15:54:33.935Z"
+    },
+    "lesson_12_sE": {
+      "hash": "e2d7e1c1462d7bba",
+      "bytes": 33261,
+      "voiceKey": "female_historian",
+      "badge": "Colonial Saying Reported to Roya…",
+      "updatedAt": "2026-12-23T15:54:34.096Z"
+    },
+    "lesson_13_sA": {
+      "hash": "bd6598635e36988c",
+      "bytes": 83853,
+      "voiceKey": "female_historian",
+      "badge": "Pedro Cieza de León Describing P…",
+      "updatedAt": "2026-12-23T15:54:34.549Z"
+    },
+    "lesson_13_sC": {
+      "hash": "1a4e010db18dd46b",
+      "bytes": 75021,
+      "voiceKey": "female_historian",
+      "badge": "Founding Act of Our Lady of Peac…",
+      "updatedAt": "2026-12-23T15:54:34.768Z"
+    },
+    "lesson_13_sE": {
+      "hash": "c4b6c27f23c97a53",
+      "bytes": 78477,
+      "voiceKey": "female_historian",
+      "badge": "Reference Plate",
+      "updatedAt": "2026-12-23T15:54:34.988Z"
+    },
+    "lesson_3_sA": {
+      "hash": "2d8263a2977d4913",
+      "bytes": 69357,
+      "voiceKey": "female_historian",
+      "badge": "Treaty of Tordesillas Clause",
+      "updatedAt": "2026-12-23T15:54:35.721Z"
+    },
+    "lesson_3_sC": {
+      "hash": "f2e1246f7d43139c",
+      "bytes": 74541,
+      "voiceKey": "female_historian",
+      "badge": "Friar Ramón Pané on Taino Belief…",
+      "updatedAt": "2026-12-23T15:54:35.938Z"
+    },
+    "lesson_3_sE": {
+      "hash": "bf8fa4c70b5d6898",
+      "bytes": 61197,
+      "voiceKey": "female_historian",
+      "badge": "Portuguese Ambassador’s Report A…",
+      "updatedAt": "2026-12-23T15:54:36.134Z"
+    },
+    "lesson_4_sA": {
+      "hash": "2cf158071f22d5b9",
+      "bytes": 68013,
+      "voiceKey": "female_historian",
+      "badge": "Columbus’s Letter From Chains to…",
+      "updatedAt": "2026-12-23T15:54:36.578Z"
+    },
+    "lesson_4_sC": {
+      "hash": "c11c2cf010efffed",
+      "bytes": 74829,
+      "voiceKey": "female_historian",
+      "badge": "Royal Charter of the House of Tr…",
+      "updatedAt": "2026-12-23T15:54:36.794Z"
+    },
+    "lesson_4_sE": {
+      "hash": "f9937390c893d0e3",
+      "bytes": 75405,
+      "voiceKey": "female_historian",
+      "badge": "Royal Census Note on Hispaniola…",
+      "updatedAt": "2026-12-23T15:54:37.011Z"
+    },
+    "lesson_14_sA": {
+      "hash": "bff3ab56a545e43e",
+      "bytes": 67149,
+      "voiceKey": "female_historian",
+      "badge": "Spanish Complaints Against Risin…",
+      "updatedAt": "2026-12-23T15:54:37.823Z"
+    },
+    "lesson_14_sE": {
+      "hash": "a639cada38f27d9b",
+      "bytes": 84717,
+      "voiceKey": "female_historian",
+      "badge": "Nicolás Monardes on Goods from t…",
+      "updatedAt": "2026-12-23T15:54:38.074Z"
+    },
+    "lesson_1_sB": {
+      "hash": "664a472496acf085",
+      "bytes": 74829,
+      "voiceKey": "female_historian",
+      "badge": "Columbus’s Letter to the Monarch…",
+      "updatedAt": "2026-12-23T15:54:38.622Z"
+    },
+    "lesson_1_sC": {
+      "hash": "0a90cc535dd6740e",
+      "bytes": 70893,
+      "voiceKey": "female_historian",
+      "badge": "Spanish Royal Order to the Town…",
+      "updatedAt": "2026-12-23T15:54:38.841Z"
+    },
+    "lesson_1_sE": {
+      "hash": "5a67a2e52fe7200b",
+      "bytes": 72813,
+      "voiceKey": "female_historian",
+      "badge": "The Known World Before Columbus…",
+      "updatedAt": "2026-12-23T15:54:39.052Z"
+    },
+    "lesson_2_sA": {
+      "hash": "051330bd54c54b60",
+      "bytes": 60621,
+      "voiceKey": "female_historian",
+      "badge": "Columbus’s Journal on the False…",
+      "updatedAt": "2026-12-23T15:54:39.548Z"
+    },
+    "lesson_2_sC": {
+      "hash": "78643701629e7338",
+      "bytes": 74637,
+      "voiceKey": "female_historian",
+      "badge": "Chief Guacanagarí’s Help at the…",
+      "updatedAt": "2026-12-23T15:54:39.827Z"
+    },
+    "lesson_2_sE": {
+      "hash": "6f9e8ec37ad3f976",
+      "bytes": 59853,
+      "voiceKey": "female_historian",
+      "badge": "Columbus’s Letter to Luis de San…",
+      "updatedAt": "2026-12-23T15:54:40.048Z"
+    },
+    "lesson_9_sE": {
+      "hash": "8d9f6e912dd4e05c",
+      "bytes": 65517,
+      "voiceKey": "female_historian",
+      "badge": "Codex Kingsborough Tribute Recor…",
+      "updatedAt": "2026-12-23T15:54:40.476Z"
+    },
+    "lesson_10_sA": {
+      "hash": "920e822cfc022260",
+      "bytes": 65901,
+      "voiceKey": "female_historian",
+      "badge": "Guaman Poma de Ayala on Inca Jus…",
+      "updatedAt": "2026-12-23T15:54:40.950Z"
+    },
+    "lesson_10_sC": {
+      "hash": "92fc08d3344f3851",
+      "bytes": 65037,
+      "voiceKey": "female_historian",
+      "badge": "Pedro Cieza de León on the Death…",
+      "updatedAt": "2026-12-23T15:54:41.155Z"
+    },
+    "lesson_10_sE": {
+      "hash": "ef33aef2cd65543f",
+      "bytes": 68397,
+      "voiceKey": "female_historian",
+      "badge": "Andean Testimony on the Civil Wa…",
+      "updatedAt": "2026-12-23T15:54:41.370Z"
+    },
+    "lesson_11_sA": {
+      "hash": "b4bd015d00efa55a",
+      "bytes": 70989,
+      "voiceKey": "female_historian",
+      "badge": "Titu Cusi Yupanqui (Son of Manco…",
+      "updatedAt": "2026-12-23T15:54:41.840Z"
+    },
+    "lesson_11_sC": {
+      "hash": "a51ba5b178387de1",
+      "bytes": 74541,
+      "voiceKey": "female_historian",
+      "badge": "Pedro Pizarro on Melting Atahual…",
+      "updatedAt": "2026-12-23T15:54:42.059Z"
+    },
+    "lesson_1_sA": {
+      "hash": "dd8d72d66a17db9c",
+      "bytes": 87789,
+      "voiceKey": "male_historian",
+      "badge": "The Capitulations of Santa Fe (1…",
+      "updatedAt": "2026-12-23T15:54:42.336Z"
+    },
+    "lesson_1_sD": {
+      "hash": "fb5c49c8643fc8ee",
+      "bytes": 70797,
+      "voiceKey": "male_historian",
+      "badge": "Account of Luis de Santángel’s P…",
+      "updatedAt": "2026-12-23T15:54:42.551Z"
+    },
+    "lesson_2_sB": {
+      "hash": "4aa51543e8709ce3",
+      "bytes": 71469,
+      "voiceKey": "male_historian",
+      "badge": "Columbus’s Journal on Landing in…",
+      "updatedAt": "2026-12-23T15:54:42.781Z"
+    },
+    "lesson_2_sD": {
+      "hash": "958af92ce942ee98",
+      "bytes": 85389,
+      "voiceKey": "male_historian",
+      "badge": "Modern Reconstruction of Taino O…",
+      "updatedAt": "2026-12-23T15:54:43.038Z"
+    },
+    "lesson_3_sB": {
+      "hash": "f03331926a8d4060",
+      "bytes": 52173,
+      "voiceKey": "male_historian",
+      "badge": "Dr Diego Álvarez Chanca on the C…",
+      "updatedAt": "2026-12-23T15:54:43.241Z"
+    },
+    "lesson_3_sD": {
+      "hash": "1dd779e26d029877",
+      "bytes": 63021,
+      "voiceKey": "male_historian",
+      "badge": "Bartolomé de las Casas on the Go…",
+      "updatedAt": "2026-12-23T15:54:43.447Z"
+    },
+    "lesson_4_sB": {
+      "hash": "1da248e7e16ab6f2",
+      "bytes": 70221,
+      "voiceKey": "male_historian",
+      "badge": "Antonio de Montesinos’s Advent S…",
+      "updatedAt": "2026-12-23T15:54:43.652Z"
+    },
+    "lesson_4_sD": {
+      "hash": "a12436dab0165db4",
+      "bytes": 54477,
+      "voiceKey": "male_historian",
+      "badge": "The Laws of Burgos (December 1512)",
+      "updatedAt": "2026-12-23T15:54:43.844Z"
+    },
+    "lesson_14_sD": {
+      "hash": "88387142f733814a",
+      "bytes": 63981,
+      "voiceKey": "male_historian",
+      "badge": "Rules of the House of Trade",
+      "updatedAt": "2026-12-23T15:57:14.123Z"
+    },
+    "lesson_5_sB": {
+      "hash": "137526ec3424c1d2",
+      "bytes": 77037,
+      "voiceKey": "male_historian",
+      "badge": "Las Casas on the Caonao Massacre…",
+      "updatedAt": "2026-12-23T15:57:17.415Z"
+    },
+    "lesson_5_sC": {
+      "hash": "932c55bdfb91cba2",
+      "bytes": 64941,
+      "voiceKey": "male_historian",
+      "badge": "Letter from Diego Velázquez to K…",
+      "updatedAt": "2026-12-23T15:57:17.611Z"
+    },
+    "lesson_5_sD": {
+      "hash": "76e46e935ac177d8",
+      "bytes": 67437,
+      "voiceKey": "male_historian",
+      "badge": "Balboa’s Proclamation on the Pac…",
+      "updatedAt": "2026-12-23T15:57:17.827Z"
+    },
+    "lesson_6_sA": {
+      "hash": "25cf3e4d3054a7b5",
+      "bytes": 64557,
+      "voiceKey": "male_historian",
+      "badge": "Royal Contract Between King Char…",
+      "updatedAt": "2026-12-23T15:57:18.046Z"
+    },
+    "lesson_6_sB": {
+      "hash": "c4fcf4d2c6db3275",
+      "bytes": 67533,
+      "voiceKey": "male_historian",
+      "badge": "Antonio Pigafetta’s Diary of the…",
+      "updatedAt": "2026-12-23T15:57:18.272Z"
+    },
+    "lesson_6_sD": {
+      "hash": "c13b47fabbedf389",
+      "bytes": 58797,
+      "voiceKey": "male_historian",
+      "badge": "Juan Sebastián Elcano’s Letter t…",
+      "updatedAt": "2026-12-23T15:57:18.475Z"
+    },
+    "lesson_7_sB": {
+      "hash": "1f03878dd0bb325d",
+      "bytes": 62157,
+      "voiceKey": "male_historian",
+      "badge": "Florentine Codex",
+      "updatedAt": "2026-12-23T15:57:18.692Z"
+    },
+    "lesson_7_sD": {
+      "hash": "067615a8431f0db7",
+      "bytes": 52269,
+      "voiceKey": "male_historian",
+      "badge": "Cortés’s Second Letter to King C…",
+      "updatedAt": "2026-12-23T15:57:18.899Z"
+    },
+    "lesson_8_sB": {
+      "hash": "b8b70e477855139b",
+      "bytes": 63213,
+      "voiceKey": "male_historian",
+      "badge": "Florentine Codex on Smallpox in…",
+      "updatedAt": "2026-12-23T15:57:20.090Z"
+    },
+    "lesson_8_sD": {
+      "hash": "c495e3ff5e6be5e9",
+      "bytes": 75117,
+      "voiceKey": "male_historian",
+      "badge": "Contrasting Accounts of Montezum…",
+      "updatedAt": "2026-12-23T15:57:20.296Z"
+    },
+    "lesson_8_sE": {
+      "hash": "bf57ddcd5ea2be56",
+      "bytes": 62445,
+      "voiceKey": "male_historian",
+      "badge": "Cortés’s Third Letter on Destroy…",
+      "updatedAt": "2026-12-23T15:57:20.486Z"
+    },
+    "lesson_9_sB": {
+      "hash": "9cc0b69222987fc0",
+      "bytes": 59469,
+      "voiceKey": "male_historian",
+      "badge": "Franciscan Friar Toribio Motolin…",
+      "updatedAt": "2026-12-23T15:57:20.674Z"
+    },
+    "lesson_9_sD": {
+      "hash": "a648144267d2774a",
+      "bytes": 69069,
+      "voiceKey": "male_historian",
+      "badge": "Royal Report on Panama City & No…",
+      "updatedAt": "2026-12-23T15:57:20.876Z"
+    },
+    "lesson_10_sB": {
+      "hash": "fc73a6c2bc7d7c4a",
+      "bytes": 72237,
+      "voiceKey": "male_historian",
+      "badge": "Ruiz & Pizarro’s Discovery of th…",
+      "updatedAt": "2026-12-23T15:57:21.094Z"
+    },
+    "lesson_10_sD": {
+      "hash": "b81eb33067db7d3e",
+      "bytes": 64941,
+      "voiceKey": "male_historian",
+      "badge": "Capitulation of Toledo",
+      "updatedAt": "2026-12-23T15:57:21.328Z"
+    },
+    "lesson_11_sB": {
+      "hash": "66214a4c035367e3",
+      "bytes": 72813,
+      "voiceKey": "male_historian",
+      "badge": "Francisco de Jerez on the Ambush…",
+      "updatedAt": "2026-12-23T15:57:21.556Z"
+    },
+    "lesson_11_sD": {
+      "hash": "64978efba9dfdef1",
+      "bytes": 69933,
+      "voiceKey": "male_historian",
+      "badge": "Spanish Account of the Siege of…",
+      "updatedAt": "2026-12-23T15:57:28.396Z"
+    },
+    "lesson_12_sA": {
+      "hash": "9858845d0c578325",
+      "bytes": 70029,
+      "voiceKey": "male_historian",
+      "badge": "Bartolomé de las Casas Before th…",
+      "updatedAt": "2026-12-23T15:57:28.600Z"
+    },
+    "lesson_12_sB": {
+      "hash": "27a45a0e8650528b",
+      "bytes": 67725,
+      "voiceKey": "male_historian",
+      "badge": "Extract from the New Laws of Nov…",
+      "updatedAt": "2026-12-23T15:57:28.800Z"
+    },
+    "lesson_12_sD": {
+      "hash": "042cfcad0d99c377",
+      "bytes": 69837,
+      "voiceKey": "male_historian",
+      "badge": "Andean Testimony of Felipe Guama…",
+      "updatedAt": "2026-12-23T15:57:29.000Z"
+    },
+    "lesson_13_sB": {
+      "hash": "45a426032bc1af8c",
+      "bytes": 70509,
+      "voiceKey": "male_historian",
+      "badge": "Felipe Guaman Poma on Miners Ins…",
+      "updatedAt": "2026-12-23T15:57:29.207Z"
+    },
+    "lesson_13_sD": {
+      "hash": "7d6a5c990da8f969",
+      "bytes": 71085,
+      "voiceKey": "male_historian",
+      "badge": "Royal Mint Accountant Report on…",
+      "updatedAt": "2026-12-23T15:57:29.425Z"
+    },
+    "lesson_14_sB": {
+      "hash": "7336eeddd0760f35",
+      "bytes": 55437,
+      "voiceKey": "male_historian",
+      "badge": "Martin de Azpilcueta Explaining…",
+      "updatedAt": "2026-12-23T15:57:29.635Z"
+    },
+    "lesson_14_sC": {
+      "hash": "1573abfaabbe39c3",
+      "bytes": 62157,
+      "voiceKey": "male_historian",
+      "badge": "Royal Asiento Licence Record",
+      "updatedAt": "2026-12-23T15:57:29.857Z"
+    }
+  }
+}

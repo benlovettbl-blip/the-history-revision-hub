@@ -77,8 +77,9 @@ function renderStandardFrontCover({
   const isCME = unitId === 'cme_new';
   const isGcseColdWar = unitId === 'gcse_cold_war';
   const isAmericanWest = unitId === 'american_west';
+  const isSpainNewWorld = unitId === 'spain_new_world';
 
-  if (isCME || isEee || isGcseColdWar || isAmericanWest) {
+  if (isCME || isEee || isGcseColdWar || isAmericanWest || isSpainNewWorld) {
     let canonicalSpec = specBox;
     if (UNIT_SPEC_MAP[unitId]) {
       try {
@@ -118,6 +119,14 @@ function renderStandardFrontCover({
                   ? 'lesson_9'
                   : 'lesson_1'
             }`
+          : isSpainNewWorld
+            ? `https://historystep.co.uk/?view=lessons&unit=spain_new_world&lesson=${
+                keyTopicNum === 2
+                  ? 'lesson_5'
+                  : keyTopicNum === 3
+                    ? 'lesson_10'
+                    : 'lesson_1'
+              }`
           : `https://historystep.co.uk/?view=lessons&unit=cme_new&lesson=${
             keyTopicNum === 2
               ? 'kt2.1-water-wars'
@@ -143,7 +152,9 @@ function renderStandardFrontCover({
           ? 'Why did this moment mark a decisive turning point in US–Soviet superpower relations?'
           : isAmericanWest
             ? 'What does this source reveal about how migration, technology, and federal policy transformed the Great Plains?'
-            : 'Why did this moment become a defining turning point in the Middle East conflict?');
+            : isSpainNewWorld
+              ? 'What does this source reveal about how conquest, resistance, and empire reshaped Spain and the Americas?'
+              : 'Why did this moment become a defining turning point in the Middle East conflict?');
 
     // Flatten official Pearson Edexcel subtopics + points into a crisp Personal Learning Checklist
     const allSubtopics = canonicalSpec.subtopics || [];
@@ -153,7 +164,7 @@ function renderStandardFrontCover({
       0,
     );
     const totalTableRows = allSubtopics.length + totalSpecRows;
-    const isVeryDensePlc = (isGcseColdWar || isAmericanWest) && totalSpecChars >= 800;
+    const isVeryDensePlc = (isGcseColdWar || isAmericanWest || isSpainNewWorld) && totalSpecChars >= 800;
     const isDensePlc = totalSpecRows >= 10 || totalTableRows >= 14;
     const plcRowPad = isVeryDensePlc ? '1.3px 6px' : isEee && isDensePlc ? '1.8px 7px' : isDensePlc ? '2.2px 7px' : '3.2px 9px';
     const plcFont = isVeryDensePlc ? '7.55pt' : isDensePlc ? '7.85pt' : '9.0pt';
@@ -202,14 +213,18 @@ function renderStandardFrontCover({
         ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: Superpower Relations and the Cold War, 1941–91'
         : isAmericanWest
           ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: The American West, c1835–c1895'
-          : 'For Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
+          : isSpainNewWorld
+            ? 'For Edexcel GCSE (9–1) History &bull; Paper 2: Spain and the ‘New World’, c1490–c1555'
+            : 'For Edexcel GCSE (9–1) History &bull; Paper 2: Conflict in the Middle East, 1945–95';
     const paperHeaderRight = isEee
       ? 'Option B4 (1HI0/B4)'
       : isGcseColdWar
         ? 'Option P4 (1HI0/P4)'
         : isAmericanWest
           ? 'Option P3 (1HI0/P3)'
-          : 'Option P5 (1HI0/P5)';
+          : isSpainNewWorld
+            ? 'Option P1 (1HI0/P1)'
+            : 'Option P5 (1HI0/P5)';
     const detailsHeading = isEee
       ? '3 Details to Spot in This Source:'
       : '3 Details to Spot in This Photograph:';
@@ -1245,9 +1260,10 @@ function renderStandardBackCover({
   const isEEE = unitId === 'eee';
   const isGcseColdWar = unitId === 'gcse_cold_war';
   const isAmericanWest = unitId === 'american_west';
+  const isSpainNewWorld = unitId === 'spain_new_world';
   const isColdWar = unitId === 'cold_war';
 
-  if (isCME || isEEE || isGcseColdWar || isAmericanWest) {
+  if (isCME || isEEE || isGcseColdWar || isAmericanWest || isSpainNewWorld) {
     const parentQuizCount = isCME ? 10 : 20;
     const parentQuizHeaderTitle = isCME
       ? 'Lesson Focus, Parent 10-Question Quiz &amp; Teacher Comments'

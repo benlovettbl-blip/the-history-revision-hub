@@ -110,6 +110,12 @@ const UNIT_SPEC_MAP = {
     titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P3',
     defaultCols: 3,
   },
+  spain_new_world: {
+    file: 'paper2_p1_spain_new_world.json',
+    code: '1HI0/P1',
+    titlePrefix: 'Hub GCSE Topic Checklist • Aligned to Edexcel Option P1',
+    defaultCols: 3,
+  },
 };
 
 /**

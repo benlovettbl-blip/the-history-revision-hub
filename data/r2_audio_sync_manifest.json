@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T15:04:15.357Z",
+  "updatedAt": "2026-12-23T15:57:52.181Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -274731,6 +274731,1784 @@
       "bytes": 1361709,
       "mtimeMs": 1798016165992,
       "uploadedAt": "2026-12-23T09:39:23.472Z"
+    },
+    "audio/lessons/spain_new_world/lesson_1_b1.mp3": {
+      "sha256": "a553dadf0dc7c36ac353e23ef934e0ad29c5987e8f846b3eb449654ea426dfaf",
+      "md5": "cf2653f149cd64c9caad12f0d996b435",
+      "bytes": 227085,
+      "mtimeMs": 1798040965692,
+      "uploadedAt": "2026-12-23T15:57:48.520Z"
+    },
+    "audio/lessons/spain_new_world/lesson_1_b4.mp3": {
+      "sha256": "1c330862af2426cddc5b77fd685feac20018077b1e9f2d9000534fab93989055",
+      "md5": "5c376a15fd131a14cf2d1f33e2c81c42",
+      "bytes": 193965,
+      "mtimeMs": 1798040967271,
+      "uploadedAt": "2026-12-23T15:57:48.528Z"
+    },
+    "audio/lessons/spain_new_world/lesson_11_b1.mp3": {
+      "sha256": "a3f89641d22fd5636b3f008cfbc0e531eb413b62660da01f5c7fedbc60f6dda5",
+      "md5": "edd7dd0e05cba4fce1614fe33a57291e",
+      "bytes": 238797,
+      "mtimeMs": 1798041080066,
+      "uploadedAt": "2026-12-23T15:57:48.533Z"
+    },
+    "audio/lessons/spain_new_world/lesson_10_prologue.mp3": {
+      "sha256": "abae1413e0a21ebffec7ec258f8f6e7eab554897aa66454df7a2a9ca3252a308",
+      "md5": "e71953624bc6bb07acf9af3078d2125d",
+      "bytes": 100461,
+      "mtimeMs": 1798041280731,
+      "uploadedAt": "2026-12-23T15:57:48.537Z"
+    },
+    "audio/lessons/spain_new_world/lesson_11_b2.mp3": {
+      "sha256": "8c308f1f0d1de802c391f9e5bf647d972fb03a5c01dc0c713c5d7a05c190736b",
+      "md5": "ea7797464ec7b7525ffdd446df01b6fd",
+      "bytes": 204141,
+      "mtimeMs": 1798041080478,
+      "uploadedAt": "2026-12-23T15:57:48.548Z"
+    },
+    "audio/lessons/spain_new_world/lesson_10_b3.mp3": {
+      "sha256": "28d82abb6642b5333480786b6ad3072e07bedaf2ff918152efad181134cc01d9",
+      "md5": "224f8e570181bb40fdb5185f9acd5beb",
+      "bytes": 202029,
+      "mtimeMs": 1798041078293,
+      "uploadedAt": "2026-12-23T15:57:48.551Z"
+    },
+    "audio/lessons/spain_new_world/lesson_10_b2.mp3": {
+      "sha256": "f87cf5e22aed5453a1d41e4884eb93494db48c219be57e0b736a8f24a8f7e18c",
+      "md5": "a6f62479df29eca17c577c3368351a28",
+      "bytes": 217101,
+      "mtimeMs": 1798041077268,
+      "uploadedAt": "2026-12-23T15:57:48.554Z"
+    },
+    "audio/lessons/spain_new_world/lesson_11_b4.mp3": {
+      "sha256": "fcc9ebca07f7f6d19d2cf538f4fb6c26db088aea977da99f26f0b30df86d7369",
+      "md5": "4cbe09ff4aa557f00b69a1ec303754af",
+      "bytes": 204333,
+      "mtimeMs": 1798041108855,
+      "uploadedAt": "2026-12-23T15:57:48.565Z"
+    },
+    "audio/lessons/spain_new_world/lesson_1_prologue.mp3": {
+      "sha256": "3fce40a646734cf0acd9ddc04b2b38d43bfb4ae3acccb51d12c5805931120d02",
+      "md5": "f2b2e3b4e001a98544bf0f2d987e7b1d",
+      "bytes": 86925,
+      "mtimeMs": 1798041278389,
+      "uploadedAt": "2026-12-23T15:57:48.576Z"
+    },
+    "audio/lessons/spain_new_world/lesson_10_b5.mp3": {
+      "sha256": "af8e723699399cc0e28d3d116382046ea4f91938fa39f84276dddba64b657c57",
+      "md5": "b5a5ef10713d8e57ff1d010a4ea7d0aa",
+      "bytes": 214221,
+      "mtimeMs": 1798041079629,
+      "uploadedAt": "2026-12-23T15:57:48.582Z"
+    },
+    "audio/lessons/spain_new_world/lesson_10_b4.mp3": {
+      "sha256": "80628ce964c9693d1414dbbaeec39c3fe46cbbc0911d4ff8c9b1fc9af81ef130",
+      "md5": "940803a623201d23e764300e45361dad",
+      "bytes": 233421,
+      "mtimeMs": 1798041079235,
+      "uploadedAt": "2026-12-23T15:57:48.584Z"
+    },
+    "audio/lessons/spain_new_world/lesson_1_b3.mp3": {
+      "sha256": "b7661c3961d71c67d903feb6539b1b9804aa8931d321663aeadc6a021babde9a",
+      "md5": "e5bb46b95e633c061c3186b9dfb284a9",
+      "bytes": 197517,
+      "mtimeMs": 1798040966777,
+      "uploadedAt": "2026-12-23T15:57:48.608Z"
+    },
+    "audio/lessons/spain_new_world/lesson_1_b5.mp3": {
+      "sha256": "22a1c4913a248d17ee6faefd1fe3beddd384555d8fd27a1b8d086745327fb772",
+      "md5": "34886ef341db7dabc462e86591ef1be0",
+      "bytes": 195117,
+      "mtimeMs": 1798040967709,
+      "uploadedAt": "2026-12-23T15:57:48.621Z"
+    },
+    "audio/lessons/spain_new_world/lesson_10_b1.mp3": {
+      "sha256": "9d4e102e424085d8da155d52be3e25aae0fa752ffb46c7c2263eb497b752b82c",
+      "md5": "48e7d6cc14122c8926e9d9d783ee328a",
+      "bytes": 191277,
+      "mtimeMs": 1798041076782,
+      "uploadedAt": "2026-12-23T15:57:48.627Z"
+    },
+    "audio/lessons/spain_new_world/lesson_1_b2.mp3": {
+      "sha256": "63495e07dc90444258f8984da82520f93fc81300a3ddb669e650375e7dd37e0a",
+      "md5": "555583eaa099dc729f4d150fe392f059",
+      "bytes": 195981,
+      "mtimeMs": 1798040966181,
+      "uploadedAt": "2026-12-23T15:57:48.634Z"
+    },
+    "audio/lessons/spain_new_world/lesson_11_b3.mp3": {
+      "sha256": "d8f6eed1adc33c5a278bc0b7c19d0b9d8b865333619c55e4cb11f794d44f87e9",
+      "md5": "ec696c6cf55681bc8f168422737f28a1",
+      "bytes": 200973,
+      "mtimeMs": 1798041108457,
+      "uploadedAt": "2026-12-23T15:57:48.668Z"
+    },
+    "audio/lessons/spain_new_world/lesson_12_b2.mp3": {
+      "sha256": "2e24a6923ba21796e019f6d50daa847d16e83b9dc41026e1d2c45bddf9da55f2",
+      "md5": "848ab5c62b92361eb9372d20cd372ae1",
+      "bytes": 214029,
+      "mtimeMs": 1798041110040,
+      "uploadedAt": "2026-12-23T15:57:48.684Z"
+    },
+    "audio/lessons/spain_new_world/lesson_11_prologue.mp3": {
+      "sha256": "4a82c9ad68f910d472afaacc2aaceba739479d1f1539e5aef7b5272d95d2b5b2",
+      "md5": "4c5dca6b74b0c2800dad92d39919fd09",
+      "bytes": 100557,
+      "mtimeMs": 1798041281610,
+      "uploadedAt": "2026-12-23T15:57:48.687Z"
+    },
+    "audio/lessons/spain_new_world/lesson_12_b1.mp3": {
+      "sha256": "194c108dbfccb3f057f596e3469c388b04d3bb495f26545cde0a048b5075741f",
+      "md5": "356f09a529e53c350493ef8fa03688d6",
+      "bytes": 223821,
+      "mtimeMs": 1798041109654,
+      "uploadedAt": "2026-12-23T15:57:48.700Z"
+    },
+    "audio/lessons/spain_new_world/lesson_13_b1.mp3": {
+      "sha256": "d2b879d5a1bc651abcf53a465cfad45714c78b5d3873e92c1dbdc6eadda8388f",
+      "md5": "84fdcf8a192ea7fca115b9aeab87f444",
+      "bytes": 206157,
+      "mtimeMs": 1798041111681,
+      "uploadedAt": "2026-12-23T15:57:48.716Z"
+    },
+    "audio/lessons/spain_new_world/lesson_12_prologue.mp3": {
+      "sha256": "d02edf7703f3bba6a197aa287f46b428ea1749993d33c59a2e739891f405361f",
+      "md5": "afa0ebcae3000e39d27671de2e42c84f",
+      "bytes": 62253,
+      "mtimeMs": 1798041273724,
+      "uploadedAt": "2026-12-23T15:57:48.720Z"
+    },
+    "audio/lessons/spain_new_world/lesson_12_b3.mp3": {
+      "sha256": "938c32241fa9a343cfeeaefbc4e80465afefdffcc95caf46b91d0eff06dfac61",
+      "md5": "cd587b7312a4d7c975b6eaed2b3874ec",
+      "bytes": 211053,
+      "mtimeMs": 1798041110451,
+      "uploadedAt": "2026-12-23T15:57:48.722Z"
+    },
+    "audio/lessons/spain_new_world/lesson_12_b4.mp3": {
+      "sha256": "6c4368b021443048182c1c632834c9a8266239154c8049575d34d25c63bd4eac",
+      "md5": "22ef6d3f7e35b4b5bc96bab14818aace",
+      "bytes": 221421,
+      "mtimeMs": 1798041110870,
+      "uploadedAt": "2026-12-23T15:57:48.724Z"
+    },
+    "audio/lessons/spain_new_world/lesson_13_b3.mp3": {
+      "sha256": "0bccb695724140c01a6d4f2b7f9e21c24b8f69a0583deec714f3795bb9002851",
+      "md5": "929f24441688914e0138da7f8a27e12b",
+      "bytes": 222093,
+      "mtimeMs": 1798041113124,
+      "uploadedAt": "2026-12-23T15:57:48.731Z"
+    },
+    "audio/lessons/spain_new_world/lesson_11_b5.mp3": {
+      "sha256": "90ed652e3b2fa7cc20f3056ec302bfdc222bf4c29f4b97725ccd9b146bdca9bd",
+      "md5": "950892b10934871035dbb1e168c8fe77",
+      "bytes": 218637,
+      "mtimeMs": 1798041109249,
+      "uploadedAt": "2026-12-23T15:57:48.747Z"
+    },
+    "audio/lessons/spain_new_world/lesson_13_b2.mp3": {
+      "sha256": "df8b2d42a02911f72501db94fbf773a18fd2d7355832668955be3829cd8a532c",
+      "md5": "a7923d4a2ee42154b8d269e59672b1d9",
+      "bytes": 211149,
+      "mtimeMs": 1798041112253,
+      "uploadedAt": "2026-12-23T15:57:48.750Z"
+    },
+    "audio/lessons/spain_new_world/lesson_13_prologue.mp3": {
+      "sha256": "55091af68baf4b17d72d220027e379cb2a2252b3212d5dd3f30f69d4a8ecc1dc",
+      "md5": "6945e106ac34519f9e01220e46e8262e",
+      "bytes": 77421,
+      "mtimeMs": 1798041274313,
+      "uploadedAt": "2026-12-23T15:57:48.764Z"
+    },
+    "audio/lessons/spain_new_world/lesson_13_b5.mp3": {
+      "sha256": "01277a96ce955161b14e4a0d2a2ccfde57c5c605a6a275a47f505e15528f4d97",
+      "md5": "2525f6c605e18ae37648ad790bd8f756",
+      "bytes": 194445,
+      "mtimeMs": 1798041114245,
+      "uploadedAt": "2026-12-23T15:57:48.774Z"
+    },
+    "audio/lessons/spain_new_world/lesson_13_b4.mp3": {
+      "sha256": "2dffb398c6df6cd98117234167d2fc08bf5433384b24c5b8f9be2dfd3425d53f",
+      "md5": "eac5606b45a33baf5f9ad8ae564298e4",
+      "bytes": 202797,
+      "mtimeMs": 1798041113844,
+      "uploadedAt": "2026-12-23T15:57:48.781Z"
+    },
+    "audio/lessons/spain_new_world/lesson_14_b2.mp3": {
+      "sha256": "9a727a17bbfef76311fab24e1f6b8b0ffcf4ef5bfc69b5707283c6074b503d27",
+      "md5": "25e9a268f9bcefdd0de985f90f426716",
+      "bytes": 210477,
+      "mtimeMs": 1798041115082,
+      "uploadedAt": "2026-12-23T15:57:48.820Z"
+    },
+    "audio/lessons/spain_new_world/lesson_14_b4.mp3": {
+      "sha256": "0ff76d54b2d4135062b3db70abe17d2d427ccb2a5d83ccdaefccf50f1eb2edfd",
+      "md5": "ef317c981bf958ca8f6ba5c4a8afdb1b",
+      "bytes": 200205,
+      "mtimeMs": 1798041094108,
+      "uploadedAt": "2026-12-23T15:57:48.833Z"
+    },
+    "audio/lessons/spain_new_world/lesson_14_b1.mp3": {
+      "sha256": "97449f4b85b5458e0f8399f4a2162c30b9da089edec87a4852702aa0399f5787",
+      "md5": "ced349238d0c2f0b430e16f25ee694a0",
+      "bytes": 197517,
+      "mtimeMs": 1798041114649,
+      "uploadedAt": "2026-12-23T15:57:48.847Z"
+    },
+    "audio/lessons/spain_new_world/lesson_14_prologue.mp3": {
+      "sha256": "9cdadcb1540354939f955d43516e15e4e1243518351340a92be7cef24b7569a6",
+      "md5": "a49cb44d0c2e286411b15ad70a7fe748",
+      "bytes": 88557,
+      "mtimeMs": 1798041277575,
+      "uploadedAt": "2026-12-23T15:57:48.869Z"
+    },
+    "audio/lessons/spain_new_world/lesson_2_b4.mp3": {
+      "sha256": "5091cd9cb8d3728e850a6fada11a8758793f0e68b91b1a929479a71a17699c1c",
+      "md5": "b53a7eea518e19d7e6c91312216f9585",
+      "bytes": 178413,
+      "mtimeMs": 1798040973833,
+      "uploadedAt": "2026-12-23T15:57:48.875Z"
+    },
+    "audio/lessons/spain_new_world/lesson_12_b5.mp3": {
+      "sha256": "b79455a96aa7c9f03ab44fd276e3ac654ecc3d4400b59af43c2f2974411ab79c",
+      "md5": "120b90bbea4ac6969258ea6846f7b349",
+      "bytes": 232365,
+      "mtimeMs": 1798041111277,
+      "uploadedAt": "2026-12-23T15:57:48.878Z"
+    },
+    "audio/lessons/spain_new_world/lesson_2_b5.mp3": {
+      "sha256": "eaa47f9d6925ebfaf778df46a157e9af24a02066e3bfb409b39788eb36cb3cc9",
+      "md5": "0c2beb8780db4644c0462d760285bfbb",
+      "bytes": 190029,
+      "mtimeMs": 1798040974213,
+      "uploadedAt": "2026-12-23T15:57:48.883Z"
+    },
+    "audio/lessons/spain_new_world/lesson_14_b3.mp3": {
+      "sha256": "605816bba3aed465ec060da07e4cea1aae5e898575424059a64283485b6eedd2",
+      "md5": "6eecd2a29d64b49f47ad1e9597ba3286",
+      "bytes": 239469,
+      "mtimeMs": 1798041093645,
+      "uploadedAt": "2026-12-23T15:57:48.887Z"
+    },
+    "audio/lessons/spain_new_world/lesson_2_prologue.mp3": {
+      "sha256": "4fdf11303cedc646f5daa307c45b4fbb20f3ad0500544cd947dde3a55af535ff",
+      "md5": "f5ec5de8f43b7bd3afbae45cc76b28c9",
+      "bytes": 84141,
+      "mtimeMs": 1798041279294,
+      "uploadedAt": "2026-12-23T15:57:48.891Z"
+    },
+    "audio/lessons/spain_new_world/lesson_2_b1.mp3": {
+      "sha256": "a97b1430ab1f6c7e68ebb966fe9ab17a7bdda313acc4cc8f6c2a615876bc35f9",
+      "md5": "2d07d2c41e17e465176e9c5b9c095308",
+      "bytes": 176877,
+      "mtimeMs": 1798040968168,
+      "uploadedAt": "2026-12-23T15:57:48.915Z"
+    },
+    "audio/lessons/spain_new_world/lesson_3_b2.mp3": {
+      "sha256": "c344db2676d4a1953753cbb218058e9683f992e001663012baab4f80958cbe5e",
+      "md5": "41d495e0af9cb9c4a9a5f4de42e7afc3",
+      "bytes": 214413,
+      "mtimeMs": 1798040975021,
+      "uploadedAt": "2026-12-23T15:57:48.917Z"
+    },
+    "audio/lessons/spain_new_world/lesson_2_b2.mp3": {
+      "sha256": "ca6682453be83374124dd0c888f1366be9ecb2831b08bab4afb027a19e1ff8c6",
+      "md5": "e22abae49b7247b78024585f646e5980",
+      "bytes": 184173,
+      "mtimeMs": 1798040968560,
+      "uploadedAt": "2026-12-23T15:57:48.928Z"
+    },
+    "audio/lessons/spain_new_world/lesson_2_b3.mp3": {
+      "sha256": "47287b2ca9d58197edd0ef605c299588354facf965576f22d1f36afcc16f2b25",
+      "md5": "5275bd247593dee10131e5c73b839908",
+      "bytes": 197229,
+      "mtimeMs": 1798040973480,
+      "uploadedAt": "2026-12-23T15:57:48.942Z"
+    },
+    "audio/lessons/spain_new_world/lesson_3_b1.mp3": {
+      "sha256": "3937df3b1351a6ed081d3c6753f66ec59cf4ec8cfcd370d06822fde216a70d5d",
+      "md5": "9c8c337983e9568a155bc2e6c74546d2",
+      "bytes": 205965,
+      "mtimeMs": 1798040974602,
+      "uploadedAt": "2026-12-23T15:57:48.945Z"
+    },
+    "audio/lessons/spain_new_world/lesson_14_b5.mp3": {
+      "sha256": "3584e434e113adcb031bc9f7e4824cd150e200a2f1d6620f980bb1829fd30850",
+      "md5": "c41c0ce2cca9f9fed5b067977652ed6c",
+      "bytes": 226701,
+      "mtimeMs": 1798041094599,
+      "uploadedAt": "2026-12-23T15:57:48.951Z"
+    },
+    "audio/lessons/spain_new_world/lesson_3_b3.mp3": {
+      "sha256": "d67b9babe395f7d26371052d8b31910ba782e4c87eaf7c13a108c969eeaa06fd",
+      "md5": "b96aa5d14f5a66732e52f6f05fd10ebd",
+      "bytes": 196461,
+      "mtimeMs": 1798040975394,
+      "uploadedAt": "2026-12-23T15:57:48.959Z"
+    },
+    "audio/lessons/spain_new_world/lesson_3_b4.mp3": {
+      "sha256": "bd58cd717d2fa5f7d634f238299eeca7a7e24a4b9a31078af3b9d397352f1151",
+      "md5": "511c00dd9f3ec3058982cc6a05c6d9cd",
+      "bytes": 221421,
+      "mtimeMs": 1798040975860,
+      "uploadedAt": "2026-12-23T15:57:48.984Z"
+    },
+    "audio/lessons/spain_new_world/lesson_3_prologue.mp3": {
+      "sha256": "9991c5c9a3c2bce214350e0b82a8e1d6ef2ed7704992444462096694da9791fb",
+      "md5": "b124c055cb2b2271b845e87ae7b905cf",
+      "bytes": 96909,
+      "mtimeMs": 1798041275498,
+      "uploadedAt": "2026-12-23T15:57:49.000Z"
+    },
+    "audio/lessons/spain_new_world/lesson_4_b4.mp3": {
+      "sha256": "79ad75f3c0e003cd465de86f53c66c63b7617222715d00206d24e52cbfa1d793",
+      "md5": "97662282776edb96eb9f4fb7a841e7cf",
+      "bytes": 196941,
+      "mtimeMs": 1798040978195,
+      "uploadedAt": "2026-12-23T15:57:49.009Z"
+    },
+    "audio/lessons/spain_new_world/lesson_4_b2.mp3": {
+      "sha256": "1ab7378209adad5ab708b617899b94fee9549b90996f44ff15f95f04e696748c",
+      "md5": "a9589fb10b128cf84ee869e419f00135",
+      "bytes": 216333,
+      "mtimeMs": 1798040977170,
+      "uploadedAt": "2026-12-23T15:57:49.029Z"
+    },
+    "audio/lessons/spain_new_world/lesson_4_b1.mp3": {
+      "sha256": "e14749c1a801c1061e98672de1c84bb0b5c22d19a198fb338540f84d9e8a1c59",
+      "md5": "791736e551c34da95ac12b93a30bd8a2",
+      "bytes": 220077,
+      "mtimeMs": 1798040976727,
+      "uploadedAt": "2026-12-23T15:57:49.032Z"
+    },
+    "audio/lessons/spain_new_world/lesson_4_b3.mp3": {
+      "sha256": "ef4f0f2deaa80f3e4d215243edd4ea82d2f53d74884523e282d18c5274182a1e",
+      "md5": "e4821f1f59a99c72bd90ffdc19ce4b93",
+      "bytes": 212877,
+      "mtimeMs": 1798040977627,
+      "uploadedAt": "2026-12-23T15:57:49.035Z"
+    },
+    "audio/lessons/spain_new_world/lesson_4_b5.mp3": {
+      "sha256": "35166db2d8c70df693b31a2b624bf8f5b32efa599e4ac8b81b26229aa6cddc0b",
+      "md5": "b6a86624642f1863c8ce60a7d2db35bd",
+      "bytes": 212397,
+      "mtimeMs": 1798040978721,
+      "uploadedAt": "2026-12-23T15:57:49.046Z"
+    },
+    "audio/lessons/spain_new_world/lesson_4_prologue.mp3": {
+      "sha256": "6b212c92862907e2bef286ea8f04f2243b4769e5646053a6804c7bc92feafc28",
+      "md5": "61ccadfb788ad9bc6ca54e9b3499f5c8",
+      "bytes": 76269,
+      "mtimeMs": 1798041276349,
+      "uploadedAt": "2026-12-23T15:57:49.065Z"
+    },
+    "audio/lessons/spain_new_world/lesson_3_b5.mp3": {
+      "sha256": "f2469d8cffc1d8b0976fef5920828da188f907281e3b8cca6614e39238481c7e",
+      "md5": "9622b9b2b1743d12226a565694839b78",
+      "bytes": 205101,
+      "mtimeMs": 1798040976260,
+      "uploadedAt": "2026-12-23T15:57:49.071Z"
+    },
+    "audio/lessons/spain_new_world/lesson_5_b1.mp3": {
+      "sha256": "f1fd5a72535ea165dbdfa3f5424a2c8f077679afc664cfa7389f96c5862e20e2",
+      "md5": "069c59fbff825e02c1a29e4d3f4af601",
+      "bytes": 220749,
+      "mtimeMs": 1798040979287,
+      "uploadedAt": "2026-12-23T15:57:49.084Z"
+    },
+    "audio/lessons/spain_new_world/lesson_5_b2.mp3": {
+      "sha256": "ebaa68532b3c99a3b5e18bf046ade36a476b7ac0e50bc73202368eb298d731ba",
+      "md5": "36d46cadc99503d9018fd520850e9b30",
+      "bytes": 214509,
+      "mtimeMs": 1798040979853,
+      "uploadedAt": "2026-12-23T15:57:49.097Z"
+    },
+    "audio/lessons/spain_new_world/lesson_6_b1.mp3": {
+      "sha256": "209619e2a13bedce19329442d0735f343bb54b0aa1d29ecd0274d76f37b7783c",
+      "md5": "dc9d0911e70b1c4904444923630a6c98",
+      "bytes": 208749,
+      "mtimeMs": 1798041064236,
+      "uploadedAt": "2026-12-23T15:57:49.110Z"
+    },
+    "audio/lessons/spain_new_world/lesson_5_b3.mp3": {
+      "sha256": "3337b82357847113c8a04a5c440d01472787e661e854d1a48f23c8b63b6394f7",
+      "md5": "e919caaf1b89d07001aec41ef9b6024d",
+      "bytes": 204429,
+      "mtimeMs": 1798041062992,
+      "uploadedAt": "2026-12-23T15:57:49.112Z"
+    },
+    "audio/lessons/spain_new_world/lesson_5_prologue.mp3": {
+      "sha256": "802f70e40db1c80156f06d696e8fbb5b2c1c2fec603dbac66d8c3c33d51f6470",
+      "md5": "913a912f397ae63eac868c2a307ad281",
+      "bytes": 76077,
+      "mtimeMs": 1798041268600,
+      "uploadedAt": "2026-12-23T15:57:49.139Z"
+    },
+    "audio/lessons/spain_new_world/lesson_6_b4.mp3": {
+      "sha256": "73083b5d3b70f23b3361335f9689e574cbd8ca7ad9d5cb00f85da3bd1d818b9b",
+      "md5": "97b64c9863d7ce4237ad02e99d3b4337",
+      "bytes": 211245,
+      "mtimeMs": 1798041065486,
+      "uploadedAt": "2026-12-23T15:57:49.151Z"
+    },
+    "audio/lessons/spain_new_world/lesson_6_b2.mp3": {
+      "sha256": "6f311c755b887e919385398cb9fde77b12f87bcc3bb0594f4fd3c8c2fdfc5558",
+      "md5": "9feecfbdd2aff1f32fc88c5838df8b33",
+      "bytes": 219789,
+      "mtimeMs": 1798041064655,
+      "uploadedAt": "2026-12-23T15:57:49.165Z"
+    },
+    "audio/lessons/spain_new_world/lesson_5_b5.mp3": {
+      "sha256": "6ac1d4b33cfd13ac95131c640c3bdfd2145031ff0e14f292e4066e8137d14320",
+      "md5": "054ca726133f6f60750936d106f1b8cc",
+      "bytes": 218541,
+      "mtimeMs": 1798041063847,
+      "uploadedAt": "2026-12-23T15:57:49.167Z"
+    },
+    "audio/lessons/spain_new_world/lesson_6_b3.mp3": {
+      "sha256": "4a6d58c12fd0cec194f8e9169cc153b64eb36b108313e6e16ac41d499355e18b",
+      "md5": "f34e3701363b17cd8b88640c548b5472",
+      "bytes": 203277,
+      "mtimeMs": 1798041065077,
+      "uploadedAt": "2026-12-23T15:57:49.168Z"
+    },
+    "audio/lessons/spain_new_world/lesson_6_prologue.mp3": {
+      "sha256": "697346d8800e0b509c3481771d84267cd2a6dce6cb412561022f09a453917412",
+      "md5": "2d1a4bbd4407f8ebe933b63abfe7a1e1",
+      "bytes": 68589,
+      "mtimeMs": 1798041269286,
+      "uploadedAt": "2026-12-23T15:57:49.172Z"
+    },
+    "audio/lessons/spain_new_world/lesson_7_b1.mp3": {
+      "sha256": "130731afe92c136f715376bbff06f43192abf41566093f45e84135b999054d58",
+      "md5": "e9b32c151c0079f1178accb72363f909",
+      "bytes": 193677,
+      "mtimeMs": 1798041066262,
+      "uploadedAt": "2026-12-23T15:57:49.185Z"
+    },
+    "audio/lessons/spain_new_world/lesson_7_b2.mp3": {
+      "sha256": "2ad0486e590135b144abcea01221e37208ece7ed45c3d844ed12af47da2e7d6c",
+      "md5": "7b6d53d8c8b61af7ed3a92c41d815acd",
+      "bytes": 209133,
+      "mtimeMs": 1798041067073,
+      "uploadedAt": "2026-12-23T15:57:49.187Z"
+    },
+    "audio/lessons/spain_new_world/lesson_7_b3.mp3": {
+      "sha256": "b51154f45a39fc58c49bee447ad5e6fb048f0f952a1310eeb96e093564ccc231",
+      "md5": "6b5427ae5ea6d7349a256a13fa260f64",
+      "bytes": 212301,
+      "mtimeMs": 1798041067649,
+      "uploadedAt": "2026-12-23T15:57:49.225Z"
+    },
+    "audio/lessons/spain_new_world/lesson_7_prologue.mp3": {
+      "sha256": "0f38cb3b509bc3096c34f5a320873122657b0ea3011da41365302d2d35f9c0e3",
+      "md5": "eb34c9031429628c25a1561efdc1ab35",
+      "bytes": 87117,
+      "mtimeMs": 1798041269936,
+      "uploadedAt": "2026-12-23T15:57:49.236Z"
+    },
+    "audio/lessons/spain_new_world/lesson_8_b2.mp3": {
+      "sha256": "b14bc373f1a532c35ceac26256927c918179c848e516f834b340804a0dcd1bac",
+      "md5": "9755421be2ebc187eb4e291e417ae4c6",
+      "bytes": 210957,
+      "mtimeMs": 1798041070482,
+      "uploadedAt": "2026-12-23T15:57:49.253Z"
+    },
+    "audio/lessons/spain_new_world/lesson_7_b5.mp3": {
+      "sha256": "1ec8f7262d219daa86f264886900e485b1f5bd5667f31ca5662ae61a9f853801",
+      "md5": "d9ac429edd1c94a29830b584d7ddf2ca",
+      "bytes": 236685,
+      "mtimeMs": 1798041069683,
+      "uploadedAt": "2026-12-23T15:57:49.258Z"
+    },
+    "audio/lessons/spain_new_world/lesson_6_b5.mp3": {
+      "sha256": "85ff125428f5a5b955aa9602e2d40ca782404621dc80c9da59aa4daf1a70ce4b",
+      "md5": "18ada42cae299cdbd56beff2cd620de2",
+      "bytes": 198957,
+      "mtimeMs": 1798041065854,
+      "uploadedAt": "2026-12-23T15:57:49.276Z"
+    },
+    "audio/lessons/spain_new_world/lesson_8_b1.mp3": {
+      "sha256": "f8fe884363b3ba090b0db8d016820cccf94006f0ef0e5abc87aa698e47e1f4f8",
+      "md5": "d010880f5645f790e4f340d7cbf83c74",
+      "bytes": 220749,
+      "mtimeMs": 1798041070093,
+      "uploadedAt": "2026-12-23T15:57:49.280Z"
+    },
+    "audio/lessons/spain_new_world/lesson_7_b4.mp3": {
+      "sha256": "ce73a2b9dfe3361534c2edc8912c8137d439df1301373a6ade7493e6f7dcc862",
+      "md5": "9154c965126c3851b37a985b96e07eed",
+      "bytes": 201453,
+      "mtimeMs": 1798041068640,
+      "uploadedAt": "2026-12-23T15:57:49.282Z"
+    },
+    "audio/lessons/spain_new_world/lesson_8_b3.mp3": {
+      "sha256": "a96c7d48e4f13a05be4ee74fa3047954cb742a3706f7754a9703a27d6835ef1a",
+      "md5": "d84d6955dbcfcbb6d9700ba2eb51a379",
+      "bytes": 198381,
+      "mtimeMs": 1798041073678,
+      "uploadedAt": "2026-12-23T15:57:49.292Z"
+    },
+    "audio/lessons/spain_new_world/lesson_5_b4.mp3": {
+      "sha256": "16c543f0ef7bf7c3e048134f56dc8a577e6a96a43041af2f5eb271ae56c7774b",
+      "md5": "9a427c5ff42106dd04cc690b8546c154",
+      "bytes": 210189,
+      "mtimeMs": 1798041063441,
+      "uploadedAt": "2026-12-23T15:57:49.298Z"
+    },
+    "audio/lessons/spain_new_world/lesson_8_b5.mp3": {
+      "sha256": "c900b58cf6c12ea7c3cf516d2042decdbf6955d0932d3ac5dc8c62ac2419c516",
+      "md5": "e3a41a0d2c3679a2c52e89f91021794d",
+      "bytes": 212109,
+      "mtimeMs": 1798041074444,
+      "uploadedAt": "2026-12-23T15:57:49.304Z"
+    },
+    "audio/lessons/spain_new_world/lesson_8_b4.mp3": {
+      "sha256": "e993580c35701e56edb20347462e64fa30fe723012c900c860cd27177e4514d9",
+      "md5": "a76816892ec316f268f3031c2b088a24",
+      "bytes": 215469,
+      "mtimeMs": 1798041074069,
+      "uploadedAt": "2026-12-23T15:57:49.310Z"
+    },
+    "audio/lessons/spain_new_world/lesson_8_prologue.mp3": {
+      "sha256": "b9c383b894f82cba099da8c9e98c0b9c80df9845b55f1d7374018a51aab406d4",
+      "md5": "a41b6841b0aaa2c073eb68e8a7682158",
+      "bytes": 97101,
+      "mtimeMs": 1798041271316,
+      "uploadedAt": "2026-12-23T15:57:49.314Z"
+    },
+    "audio/lessons/spain_new_world/lesson_9_b2.mp3": {
+      "sha256": "ecff6444e57ca203f3f7d597e36ec2f4125e30bb9b1575378dad7a5c584c122d",
+      "md5": "8b46499ce5b4029c74427352d04c270f",
+      "bytes": 216429,
+      "mtimeMs": 1798041075229,
+      "uploadedAt": "2026-12-23T15:57:49.331Z"
+    },
+    "audio/lessons/spain_new_world/lesson_9_b1.mp3": {
+      "sha256": "25e81b9dce916627502b90aed923131c894ec84bf1cec723aa156f9fcd562f7e",
+      "md5": "bf481ebae068cbb53c85f1b6cd877118",
+      "bytes": 214317,
+      "mtimeMs": 1798041074843,
+      "uploadedAt": "2026-12-23T15:57:49.331Z"
+    },
+    "audio/lessons/spain_new_world/lesson_9_b3.mp3": {
+      "sha256": "72c26a2e38d11faebd06f6dbd268bb401133a2420d12207763702b995c99cd03",
+      "md5": "9aea6cf895c42a0d9578d3f5b59800a9",
+      "bytes": 212301,
+      "mtimeMs": 1798041075609,
+      "uploadedAt": "2026-12-23T15:57:49.339Z"
+    },
+    "audio/lessons/spain_new_world/lesson_9_b4.mp3": {
+      "sha256": "a611fbd4020b726e2476eceb276183a03395082496293a61393ea4cf19280ba9",
+      "md5": "c00c9de4c469c924b2e0e781aff8825e",
+      "bytes": 225069,
+      "mtimeMs": 1798041076014,
+      "uploadedAt": "2026-12-23T15:57:49.358Z"
+    },
+    "audio/lessons/spain_new_world/lesson_9_b5.mp3": {
+      "sha256": "7e0af2ec51d8239f822306ed5493c83b59e8c84df6a9f5aed5dec240bb5af588",
+      "md5": "19a9e89c80555dba5c46598aafa11fce",
+      "bytes": 206445,
+      "mtimeMs": 1798041076385,
+      "uploadedAt": "2026-12-23T15:57:49.383Z"
+    },
+    "audio/lessons/spain_new_world/lesson_9_prologue.mp3": {
+      "sha256": "bebb73534dfa3bae038cc7ee1a95b9e2e4cae3634af0d7ed3c42971417c1cc40",
+      "md5": "54957fb0f453803e8224fabe3c5b1117",
+      "bytes": 84237,
+      "mtimeMs": 1798041271955,
+      "uploadedAt": "2026-12-23T15:57:49.404Z"
+    },
+    "audio/lessons/spain_new_world/timings.json": {
+      "sha256": "8a930e4952a78dccbb7cf611431aa7e9f3d4f4371a910b431fb7cd7859f76fe8",
+      "md5": "739e6a88fa3f4c8e7b5e937ba32747b6",
+      "bytes": 29019,
+      "mtimeMs": 1798041450873,
+      "uploadedAt": "2026-12-23T15:57:49.463Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_s4.mp3": {
+      "sha256": "5dad172e5f5dac1ae882b42039288b60f5b730c16b9ea7fb9a6ac5da5a69ac4c",
+      "md5": "3dc5e83d2977c4c9591687cfe48d6e1e",
+      "bytes": 34509,
+      "mtimeMs": 1798040871179,
+      "uploadedAt": "2026-12-23T15:57:49.999Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_s3.mp3": {
+      "sha256": "36913093df6e2bac35c47bd8690e88b440cc8f0c17f8e36b3801eb91eaec6bf4",
+      "md5": "d303d2d4166d7a2a75426cf5b1919f09",
+      "bytes": 34221,
+      "mtimeMs": 1798040872229,
+      "uploadedAt": "2026-12-23T15:57:50.001Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_s6.mp3": {
+      "sha256": "d1f3042d79775498b84e5c32765bcd6fc4d3e32c3b5551412e8d7528ddb68866",
+      "md5": "0a5d05705ba08e5b80f8675fb1af2216",
+      "bytes": 33549,
+      "mtimeMs": 1798040871526,
+      "uploadedAt": "2026-12-23T15:57:50.023Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_takeaway.mp3": {
+      "sha256": "2b65f9a2d80b985ca80630b47613c6a48376beebf080d1d32a75ae38ecaaf0a5",
+      "md5": "94ec308bbab872ed9d37898732278e51",
+      "bytes": 43053,
+      "mtimeMs": 1798040871706,
+      "uploadedAt": "2026-12-23T15:57:50.036Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_s1.mp3": {
+      "sha256": "b727b44653a8424adeb6a89a712b14462da11b35a2364fc3428b4163b2cd610b",
+      "md5": "39a1be9eea47967e5885b17ca6c460a9",
+      "bytes": 52653,
+      "mtimeMs": 1798040873135,
+      "uploadedAt": "2026-12-23T15:57:50.037Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_s4.mp3": {
+      "sha256": "33a1a5c159a1bba75f6e02804acb3801b70aaf9615e481f4f0b564743e539c9d",
+      "md5": "dc33b0f5668a0f390560412dd2e4cf4a",
+      "bytes": 33549,
+      "mtimeMs": 1798040872391,
+      "uploadedAt": "2026-12-23T15:57:50.039Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_s5.mp3": {
+      "sha256": "6e626703bacef9523a87db4a5fc315b44782fb399a51f36fcf9f3cd9921b51e7",
+      "md5": "b3425714ec1094f281b9b27c0e71de69",
+      "bytes": 36045,
+      "mtimeMs": 1798040871352,
+      "uploadedAt": "2026-12-23T15:57:50.043Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_takeaway.mp3": {
+      "sha256": "61f1b010e227e4b285c97bb3b172fa15af7aa8153024b39e9b39024b4025e6e1",
+      "md5": "ceabd5a1571f85db8acc944f4e04659c",
+      "bytes": 40077,
+      "mtimeMs": 1798040872928,
+      "uploadedAt": "2026-12-23T15:57:50.044Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_s1.mp3": {
+      "sha256": "1f895396d1dac5295eaa4dfa31c74eeb76d5cbd3b44102969132587e8b23912c",
+      "md5": "50fe63445a8b944e17a1a22dc1c0d630",
+      "bytes": 52845,
+      "mtimeMs": 1798040871890,
+      "uploadedAt": "2026-12-23T15:57:50.049Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_s1.mp3": {
+      "sha256": "93e7aa8090a661e58418d676146261b9c33970547d73e3db1d16fd9b79c590ed",
+      "md5": "602b1ee55645ced4f6d5a01fa32e177a",
+      "bytes": 64461,
+      "mtimeMs": 1798040870650,
+      "uploadedAt": "2026-12-23T15:57:50.051Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_s2.mp3": {
+      "sha256": "ebdf7f501d2af1d3bdbfcc3d721f143ad3148578ade91800cea351451e1b4346",
+      "md5": "f8851908de522d79c5822c3c04180817",
+      "bytes": 36525,
+      "mtimeMs": 1798040870844,
+      "uploadedAt": "2026-12-23T15:57:50.053Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_s2.mp3": {
+      "sha256": "3862bdf5c2d6e01be0fe19f19e1c5eaacde1a98e0f41d87b4bc7fa906959b09a",
+      "md5": "0e53ec76ff9078dc3fdd4b662b8a6522",
+      "bytes": 33165,
+      "mtimeMs": 1798040882189,
+      "uploadedAt": "2026-12-23T15:57:50.061Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_s2.mp3": {
+      "sha256": "4d27ceda96c413d319c141f719eab51305cbffd48df1c9748873bd3558020fb3",
+      "md5": "6fd567d6181353764cd21d466d796beb",
+      "bytes": 40653,
+      "mtimeMs": 1798040872064,
+      "uploadedAt": "2026-12-23T15:57:50.069Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_s5.mp3": {
+      "sha256": "d7aad79701d0458287b96ca0217d42f6b75ffd002ea8e3374267fb758386c6f1",
+      "md5": "e026c0b69de5f9cf2fc151eefd776ed6",
+      "bytes": 37389,
+      "mtimeMs": 1798040872564,
+      "uploadedAt": "2026-12-23T15:57:50.071Z"
+    },
+    "audio/visual_sheets/spain_new_world/l01_s3.mp3": {
+      "sha256": "35a275b998959d42b1de31533df42a8cd02532c7f7b2ce450da6b9967f306e68",
+      "md5": "8fa9771023552cf901b70269f636ea30",
+      "bytes": 33357,
+      "mtimeMs": 1798040871005,
+      "uploadedAt": "2026-12-23T15:57:50.082Z"
+    },
+    "audio/visual_sheets/spain_new_world/l02_s6.mp3": {
+      "sha256": "2f48af6ed8067f09ed51732354773332e182e073239e48ebfb36afad307c864f",
+      "md5": "54d34f48406e6bb77d275dad53e8344e",
+      "bytes": 29037,
+      "mtimeMs": 1798040872726,
+      "uploadedAt": "2026-12-23T15:57:50.090Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_takeaway.mp3": {
+      "sha256": "869336274367c7e1acac78a9100bb3c48dae1b07a2056cd6b3f92cec454dc7a7",
+      "md5": "b4c747c269afb697753a2dc85fe27dc7",
+      "bytes": 42957,
+      "mtimeMs": 1798040883142,
+      "uploadedAt": "2026-12-23T15:57:50.153Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_s5.mp3": {
+      "sha256": "4421e240b70f96ea19e82b5eed55b5a4ab6e9bdafae737b5af4975949d203f8a",
+      "md5": "4343c39e81dfae36d9d2d3f1686e7a55",
+      "bytes": 34989,
+      "mtimeMs": 1798040882702,
+      "uploadedAt": "2026-12-23T15:57:50.158Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_s1.mp3": {
+      "sha256": "fe1b0c82b7a6253eb9665275827efa47a96cc6b82200e19b052a1eef15a5087f",
+      "md5": "a93bede20c3f35a4870bad7294600fa3",
+      "bytes": 51597,
+      "mtimeMs": 1798040883342,
+      "uploadedAt": "2026-12-23T15:57:50.163Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_s6.mp3": {
+      "sha256": "9233785789d33188de2b1dfabc86dfe3d45d2e370585e6610eb2c7c146cfa0db",
+      "md5": "73ea9fab19c0238b8622c1d38057daef",
+      "bytes": 29133,
+      "mtimeMs": 1798040884178,
+      "uploadedAt": "2026-12-23T15:57:50.168Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_s3.mp3": {
+      "sha256": "cc3a247f0433aa3bff221e005a07cbee7d1fd054566811c15360716eefd106b6",
+      "md5": "486cc7214c30e7b2d1c337b6e9dedf92",
+      "bytes": 29517,
+      "mtimeMs": 1798040883661,
+      "uploadedAt": "2026-12-23T15:57:50.171Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_s2.mp3": {
+      "sha256": "61147a10f165159e7c9ba4c07553d87b5a0ff09394e90bed8f789d544c859b9b",
+      "md5": "70e78343b028d5f96e9dfe6b2b441a46",
+      "bytes": 31149,
+      "mtimeMs": 1798040883507,
+      "uploadedAt": "2026-12-23T15:57:50.174Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_s5.mp3": {
+      "sha256": "a2725df2a8c0fda1ee24f272e8b9a0339a5519f697dbdd3048d7263fa8934cb6",
+      "md5": "c7d6041cc880e2c2560e49c3766ab99a",
+      "bytes": 33069,
+      "mtimeMs": 1798040884015,
+      "uploadedAt": "2026-12-23T15:57:50.183Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_s3.mp3": {
+      "sha256": "4f9345839255c5a1226424e7fd6c0433519b4871452d8321def6f1c44e1f1a09",
+      "md5": "5cc9d6b853df24437a87dd4e53c0f92d",
+      "bytes": 32877,
+      "mtimeMs": 1798040882362,
+      "uploadedAt": "2026-12-23T15:57:50.192Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_s1.mp3": {
+      "sha256": "57817ad82ce8c549f7a8212575d3caa8ae0baeaf64c9bf840b7d58c4f9f7abfe",
+      "md5": "4804f791e82f7089f49baf4a52a4e05f",
+      "bytes": 53997,
+      "mtimeMs": 1798040884549,
+      "uploadedAt": "2026-12-23T15:57:50.195Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_s4.mp3": {
+      "sha256": "7fae24d7b4057310ee8a65175fbf2ffc662c324d337e4467be805de5142ef04a",
+      "md5": "4794216791c395eaf066b1f1b823e55c",
+      "bytes": 30669,
+      "mtimeMs": 1798040882533,
+      "uploadedAt": "2026-12-23T15:57:50.199Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_s4.mp3": {
+      "sha256": "03751641f2288e7ba9e9ea8910947d4ebb082b06f84ab454ba63b4ad7263a0e6",
+      "md5": "69ff9aefea95ffd46c47a0b6f2676af8",
+      "bytes": 26061,
+      "mtimeMs": 1798040874583,
+      "uploadedAt": "2026-12-23T15:57:50.206Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_takeaway.mp3": {
+      "sha256": "cf1dd3211bc023113a723968f14c53d5eec524241c62c1b08879f1f51bcb6adc",
+      "md5": "726ba2f7dd9346dc309b493fb288533f",
+      "bytes": 38637,
+      "mtimeMs": 1798040884358,
+      "uploadedAt": "2026-12-23T15:57:50.209Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_s2.mp3": {
+      "sha256": "c583337ed4a4a2e1009e68252f04dbc059668558208fb1ea59474c74b5b9ad33",
+      "md5": "e9f6df362b6e8cb1285f3f5d3f78bacc",
+      "bytes": 37485,
+      "mtimeMs": 1798040884723,
+      "uploadedAt": "2026-12-23T15:57:50.210Z"
+    },
+    "audio/visual_sheets/spain_new_world/l04_s4.mp3": {
+      "sha256": "e8ec1fe7eaa1f65ffc5220404e029befa938f478d2384db4cafcb421c9476ceb",
+      "md5": "8d340c63e0234474cd2520d14564d449",
+      "bytes": 48429,
+      "mtimeMs": 1798040883846,
+      "uploadedAt": "2026-12-23T15:57:50.234Z"
+    },
+    "audio/visual_sheets/spain_new_world/l03_s6.mp3": {
+      "sha256": "3cfd3b891ba4d43043973182b2e717706033f1c9e99fb9795cbdec6662705fd4",
+      "md5": "b09faf09acf08f670cb7ebdb8046945c",
+      "bytes": 29325,
+      "mtimeMs": 1798040882932,
+      "uploadedAt": "2026-12-23T15:57:50.241Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_s3.mp3": {
+      "sha256": "c388297d61b5d9794c815288237c09eaf2f373eb6c47105a30992cdeec5a6353",
+      "md5": "9d28276b373e0928423cc8b58c12f039",
+      "bytes": 28557,
+      "mtimeMs": 1798040874418,
+      "uploadedAt": "2026-12-23T15:57:50.246Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_s6.mp3": {
+      "sha256": "d2554d5247abb53ee8e548115db9c17432ec9a0fedaeea16948d093f36f8c23d",
+      "md5": "af3b134c625ac6112b7179c7cac69b8a",
+      "bytes": 30861,
+      "mtimeMs": 1798040874906,
+      "uploadedAt": "2026-12-23T15:57:50.282Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_takeaway.mp3": {
+      "sha256": "6fb5ed4a00170bd4d35df746aa996c513a239e10544ce953fd46b39e1916cf43",
+      "md5": "58e4e535adaded2b03bb7e820644ccbd",
+      "bytes": 37389,
+      "mtimeMs": 1798040875074,
+      "uploadedAt": "2026-12-23T15:57:50.283Z"
+    },
+    "audio/visual_sheets/spain_new_world/l05_s5.mp3": {
+      "sha256": "2be34db1b86644ad420ff7a482d6f56ca42a8cb5b2cde9f9cfa33bb2cbdfb8a0",
+      "md5": "56b9ebb0862db1adf0bd04be5fcf0ec9",
+      "bytes": 29805,
+      "mtimeMs": 1798040874746,
+      "uploadedAt": "2026-12-23T15:57:50.287Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_s2.mp3": {
+      "sha256": "5d10f83f44b893b799c1253abc3c7840c1c46e5ae84905d0531cfbe7b669d443",
+      "md5": "3692f1be9fb99ad6ee3d3be53dcbd240",
+      "bytes": 28173,
+      "mtimeMs": 1798040875454,
+      "uploadedAt": "2026-12-23T15:57:50.301Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_s3.mp3": {
+      "sha256": "316f1e362c5b6dd6d722cfc2499dac78e47530025ce5a3bf07c9deef7b5ed3f1",
+      "md5": "fbcd608b5fa27d3d12e9c8eab1b21dc1",
+      "bytes": 30573,
+      "mtimeMs": 1798040875626,
+      "uploadedAt": "2026-12-23T15:57:50.310Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_s1.mp3": {
+      "sha256": "98cec73cad7bfc058cdc7c3cb422d0d7f6a31355bc1bf77dc768c9d0cc802b50",
+      "md5": "4257469f0f2fdd76f9cf0275241e4526",
+      "bytes": 55629,
+      "mtimeMs": 1798040875273,
+      "uploadedAt": "2026-12-23T15:57:50.318Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_s4.mp3": {
+      "sha256": "8ed1e393d12bdadb170a752f40a8556629b19ffb8c8247586dd348acdf16ac1a",
+      "md5": "d348b5ed188e3d350c4a6b3480a8a5bf",
+      "bytes": 27213,
+      "mtimeMs": 1798040875783,
+      "uploadedAt": "2026-12-23T15:57:50.321Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_s6.mp3": {
+      "sha256": "49de064ffadd79cbff1621bb122084ad62eb694acc30a284227455b316d55e32",
+      "md5": "45afde50c56e81578b6b35cafc429f43",
+      "bytes": 29133,
+      "mtimeMs": 1798040876105,
+      "uploadedAt": "2026-12-23T15:57:50.323Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_takeaway.mp3": {
+      "sha256": "d605d3d8c78a26ab7bde2ef80fa43d81c6c3c08f5d09bf69b5361df3aebea70b",
+      "md5": "a5674c9a50a0338f79d7ed34c9731868",
+      "bytes": 51213,
+      "mtimeMs": 1798040876280,
+      "uploadedAt": "2026-12-23T15:57:50.325Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_s2.mp3": {
+      "sha256": "db953ef1c9a30d4d8d9f196b41669bb29c88c685e0fc4ca47e123c9d8a08bc5f",
+      "md5": "e946d561b7e83eed01794980b13de5a1",
+      "bytes": 30189,
+      "mtimeMs": 1798040876664,
+      "uploadedAt": "2026-12-23T15:57:50.341Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_s6.mp3": {
+      "sha256": "d334e71623194b5516df8656188f37741e3b07d94acb68b2e72b60b67f5a52f6",
+      "md5": "bdf452e3fe343340631f915b8b7fd0bf",
+      "bytes": 26445,
+      "mtimeMs": 1798040878608,
+      "uploadedAt": "2026-12-23T15:57:50.357Z"
+    },
+    "audio/visual_sheets/spain_new_world/l06_s5.mp3": {
+      "sha256": "80ca94b2a6a255ebb2d2b4ace1be9e3c74061c20303a7796ef1c395ba5089909",
+      "md5": "258c9de16756a4d9c00ab2df796fc2bb",
+      "bytes": 32781,
+      "mtimeMs": 1798040875946,
+      "uploadedAt": "2026-12-23T15:57:50.358Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_s3.mp3": {
+      "sha256": "882a94126f917ef66d6bdb8d69b01efce820e15ae3cdd9dbe32f481a047ce60c",
+      "md5": "6b9216bcd99688649ecab7b008b1396f",
+      "bytes": 33357,
+      "mtimeMs": 1798040876840,
+      "uploadedAt": "2026-12-23T15:57:50.365Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_s5.mp3": {
+      "sha256": "9d814b7982874b491147ef9636fbb581ed3553e44851570f782f1f989d09363b",
+      "md5": "af07301d084b7e86d29e9232e87a6d59",
+      "bytes": 31437,
+      "mtimeMs": 1798040878447,
+      "uploadedAt": "2026-12-23T15:57:50.369Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_s4.mp3": {
+      "sha256": "6d659b913668daeb3a7e63813a6cff49aaaf6a0e98223625964fcc083ae7ec90",
+      "md5": "573336a068bed741cb3d4d5670e3e318",
+      "bytes": 25677,
+      "mtimeMs": 1798040878284,
+      "uploadedAt": "2026-12-23T15:57:50.373Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_s1.mp3": {
+      "sha256": "14cc8ca210eeab15f8153e679fcf5c89cca5f2d42c4439fc2ecbc23656d80492",
+      "md5": "dd75ef05b6e5aa2e18d101f40a451f82",
+      "bytes": 56589,
+      "mtimeMs": 1798040876494,
+      "uploadedAt": "2026-12-23T15:57:50.392Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_s1.mp3": {
+      "sha256": "8ab8555f10793b841c1a0f86291fa0ea134c2313677defd76bc2914f54a0152e",
+      "md5": "e5daaf050610fb704e6ff07cce90447c",
+      "bytes": 53613,
+      "mtimeMs": 1798040878987,
+      "uploadedAt": "2026-12-23T15:57:50.407Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_s2.mp3": {
+      "sha256": "1d90da7bd2df7b078f2e1b8f36b38f0e75c1a325c7cd7bda6e33d3aa02cdc720",
+      "md5": "dfab088381d045d441ac823bbed150c9",
+      "bytes": 29421,
+      "mtimeMs": 1798040879149,
+      "uploadedAt": "2026-12-23T15:57:50.409Z"
+    },
+    "audio/visual_sheets/spain_new_world/l07_takeaway.mp3": {
+      "sha256": "00438e979f81dd9545ede6aec0c72c0d346a68fee7d4de4fffc5585a438a39a0",
+      "md5": "8648017f21b771723d5dc7d9eb44d94a",
+      "bytes": 38637,
+      "mtimeMs": 1798040878773,
+      "uploadedAt": "2026-12-23T15:57:50.431Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_s6.mp3": {
+      "sha256": "f956c8b8c23d06ab98e0eb96d6cc9481c93cedf9a1817adb7b7d6bddb14f2001",
+      "md5": "2e62adb709a43eaed25b64f8856ccd2e",
+      "bytes": 30957,
+      "mtimeMs": 1798040879819,
+      "uploadedAt": "2026-12-23T15:57:50.436Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_s4.mp3": {
+      "sha256": "d1f0a2d56adae18fc1b45d661e75a6a1e46c4448c569b552cbbdc631fc3928f4",
+      "md5": "43abc026a380e792e53b062adf4744bc",
+      "bytes": 41517,
+      "mtimeMs": 1798040879490,
+      "uploadedAt": "2026-12-23T15:57:50.438Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_s3.mp3": {
+      "sha256": "a3067d800fd612ef39bcabe5881f8385f67945f3e8c7eefc2a5e5dfbe74c37c0",
+      "md5": "2e5050a3cd6408d6e1744d247694be78",
+      "bytes": 25677,
+      "mtimeMs": 1798040879309,
+      "uploadedAt": "2026-12-23T15:57:50.442Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_s1.mp3": {
+      "sha256": "792d876af9f4af42c80d9f4f3277a1d140bf7f8ef78ffb763d5beb1b392d834c",
+      "md5": "d98df3c26aa8a6906c83b6ccb94c6233",
+      "bytes": 52653,
+      "mtimeMs": 1798040880191,
+      "uploadedAt": "2026-12-23T15:57:50.457Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_s2.mp3": {
+      "sha256": "ae0759470a0a581dc01b800d1f6d09e0072ecbadcf1f21674f4540199b0e59a0",
+      "md5": "b02e8d6f523c83b5c8095e55471ca174",
+      "bytes": 35181,
+      "mtimeMs": 1798040880353,
+      "uploadedAt": "2026-12-23T15:57:50.474Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_takeaway.mp3": {
+      "sha256": "16ae6c8d65deb9f0037e1b149e2bd91cf0a064d7c441cedeedd7f4971b0360bb",
+      "md5": "ba02436691adbc598b414a570a612d90",
+      "bytes": 43245,
+      "mtimeMs": 1798040879998,
+      "uploadedAt": "2026-12-23T15:57:50.480Z"
+    },
+    "audio/visual_sheets/spain_new_world/l08_s5.mp3": {
+      "sha256": "871dc72da612379fa6f8ab09ef37e68964c833307329ceedb4cdd647a1f16c39",
+      "md5": "311fc3fc17de16fc8030969dd9b8f16b",
+      "bytes": 33165,
+      "mtimeMs": 1798040879658,
+      "uploadedAt": "2026-12-23T15:57:50.484Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_s3.mp3": {
+      "sha256": "c379bdce18259c9a0071e5dfb06beb128d063f6d7edb6e751e097f0e9bfc18db",
+      "md5": "925c26cbd456428bed4cd54343afe4b2",
+      "bytes": 37773,
+      "mtimeMs": 1798040880530,
+      "uploadedAt": "2026-12-23T15:57:50.505Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_s4.mp3": {
+      "sha256": "59470ea841759bd488a5e9a3fd7a56e2f8104e9b01b100c683112075120cd47b",
+      "md5": "cb394691aa11e74e1bb311f2d14bb159",
+      "bytes": 30189,
+      "mtimeMs": 1798040880703,
+      "uploadedAt": "2026-12-23T15:57:50.509Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_takeaway.mp3": {
+      "sha256": "0fe0674b5de5d8dca55cb13ec9370c063f4704cd7659449d8ce82c4feda36ad1",
+      "md5": "d7b6b17ee94794c5ed21dcbe07e96d6f",
+      "bytes": 36429,
+      "mtimeMs": 1798040948441,
+      "uploadedAt": "2026-12-23T15:57:50.527Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_s5.mp3": {
+      "sha256": "ebf1af1622b01e696402ffd8bfaacb1ec3deb2036364ee8dfb4e6fba56875305",
+      "md5": "a4300a2bd14e8fad1071f6eba19a1a87",
+      "bytes": 29613,
+      "mtimeMs": 1798040948078,
+      "uploadedAt": "2026-12-23T15:57:50.535Z"
+    },
+    "audio/visual_sheets/spain_new_world/l09_s6.mp3": {
+      "sha256": "18c056288c7e901a1cd3e51a992ceef6a218100d67eb3183315bd3d61f073b84",
+      "md5": "73e52baeeaf5daf3873c7cd37c3db6cc",
+      "bytes": 27117,
+      "mtimeMs": 1798040948258,
+      "uploadedAt": "2026-12-23T15:57:50.549Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_s2.mp3": {
+      "sha256": "49e7e9cc7016843e07df9b43c3bc1f7b23db679e3da524887d640f12cd1ee732",
+      "md5": "613d867bd77cb195568976afceaddc36",
+      "bytes": 32301,
+      "mtimeMs": 1798040948804,
+      "uploadedAt": "2026-12-23T15:57:50.554Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_s1.mp3": {
+      "sha256": "166e8c0af65892cedad955f4d2c0e20bf708c6719afd04dd3df1154deb48c57f",
+      "md5": "bde6968288102332bf2995d84111f9c2",
+      "bytes": 58029,
+      "mtimeMs": 1798040948638,
+      "uploadedAt": "2026-12-23T15:57:50.560Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_s5.mp3": {
+      "sha256": "64963965b0c6b76abeb9c9cbed6cff154bd56ddd1ada62e4135371f5b2e44860",
+      "md5": "af51c78e574925845000ce97c61efa39",
+      "bytes": 37581,
+      "mtimeMs": 1798040949287,
+      "uploadedAt": "2026-12-23T15:57:50.563Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_takeaway.mp3": {
+      "sha256": "bc5c7bc7f01cf3a294f99fb4be9600ddb3e319ab55990dfd80554a37b219e289",
+      "md5": "22e5bce1ed5400f8961b0a47eef7d41d",
+      "bytes": 45357,
+      "mtimeMs": 1798040949648,
+      "uploadedAt": "2026-12-23T15:57:50.579Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_s4.mp3": {
+      "sha256": "dfa7a2e3d51ea0732f3fcda905ecb4c48f4ba2250db9e7370101645ad98231b9",
+      "md5": "c20f7185bd9a6c1b888d059a18fec4bb",
+      "bytes": 24813,
+      "mtimeMs": 1798040949116,
+      "uploadedAt": "2026-12-23T15:57:50.580Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_s1.mp3": {
+      "sha256": "283c666c2760959a78e4c990355142811dc125ff4967aedef1ea72c6d51c3c99",
+      "md5": "720d8b4aa9ecad2686153e6ce4e8cb75",
+      "bytes": 41997,
+      "mtimeMs": 1798040949839,
+      "uploadedAt": "2026-12-23T15:57:50.584Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_s6.mp3": {
+      "sha256": "a7c7715a557c94307929bf5b86ec6246f1cab2e3ae776adc25f24d1a7cfe3d88",
+      "md5": "792ba85220a4d17cf635c6306e9efe38",
+      "bytes": 31245,
+      "mtimeMs": 1798040949462,
+      "uploadedAt": "2026-12-23T15:57:50.585Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_s2.mp3": {
+      "sha256": "ab2c94c5e7dcded777cf51b12447c4df5e454314fd3a4408781348d9589fb482",
+      "md5": "23288f09936e7a52b87a8f59faee987c",
+      "bytes": 29421,
+      "mtimeMs": 1798040950017,
+      "uploadedAt": "2026-12-23T15:57:50.608Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_s3.mp3": {
+      "sha256": "6689a202f09182e145def27cbaf587cbc83e614d6829b6aa25847a115de1eefb",
+      "md5": "2a52f92954ca0d253a05c3a5bd831838",
+      "bytes": 34797,
+      "mtimeMs": 1798040950182,
+      "uploadedAt": "2026-12-23T15:57:50.609Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_s4.mp3": {
+      "sha256": "46a359915e310c4c7cab31eabaa5de6d3d528332c9d8ba0ae3e52c8ac10680c9",
+      "md5": "012d13996bdf939e3490b9657a819776",
+      "bytes": 32685,
+      "mtimeMs": 1798040950351,
+      "uploadedAt": "2026-12-23T15:57:50.623Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_s6.mp3": {
+      "sha256": "0716e2f4107dda9003dba183bab884fdca60f4f639fd656fbca14aae18283a88",
+      "md5": "85f7aeab20f5a1eb29764c8ef55ddb22",
+      "bytes": 29901,
+      "mtimeMs": 1798040941922,
+      "uploadedAt": "2026-12-23T15:57:50.635Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_takeaway.mp3": {
+      "sha256": "8c4165c286daed108785bcace086d4aa4483ddfc9beeab7fffeba2d5623ad28c",
+      "md5": "0a9ff5dbcc1726724e4629c593842b23",
+      "bytes": 36237,
+      "mtimeMs": 1798040942114,
+      "uploadedAt": "2026-12-23T15:57:50.638Z"
+    },
+    "audio/visual_sheets/spain_new_world/l10_s3.mp3": {
+      "sha256": "003a8ad80de8cbc7c4d3c8096b72d419d21f7880995b17e5700c8cc42e2cb0fe",
+      "md5": "791cf1be8b511eb372bb8c98344a8840",
+      "bytes": 29709,
+      "mtimeMs": 1798040948955,
+      "uploadedAt": "2026-12-23T15:57:50.646Z"
+    },
+    "audio/visual_sheets/spain_new_world/l11_s5.mp3": {
+      "sha256": "20f3e2be1d5455df6389fa8755f0b66d3c755252c2b51de4c00d3e521962e9d4",
+      "md5": "d4121517294d2c5c8d33556b45b610f8",
+      "bytes": 28557,
+      "mtimeMs": 1798040950522,
+      "uploadedAt": "2026-12-23T15:57:50.658Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_s1.mp3": {
+      "sha256": "27cb3ea7ace99df180caff3fa1194705f8db517b177bc4f847d0d34035cabb94",
+      "md5": "c67802f47a24900c5e48882bd082899c",
+      "bytes": 46797,
+      "mtimeMs": 1798040942304,
+      "uploadedAt": "2026-12-23T15:57:50.660Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_takeaway.mp3": {
+      "sha256": "63e33424ab595d36b1329781ee312f7aa19caa569718c827444a859462ceea1d",
+      "md5": "a130df704e9dd72a9c47af292b049c83",
+      "bytes": 38925,
+      "mtimeMs": 1798040943766,
+      "uploadedAt": "2026-12-23T15:57:50.689Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_s5.mp3": {
+      "sha256": "102a9c79e611e9e012c8a0f6089aed8819be25d5a176f37483cb4fb47165f3c8",
+      "md5": "f1e8a2aa3e1102d991a70dfa8d9c7454",
+      "bytes": 28653,
+      "mtimeMs": 1798040943360,
+      "uploadedAt": "2026-12-23T15:57:50.690Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_s3.mp3": {
+      "sha256": "0a7571c3c2b9b1dc4529ac42ac86b0020e671fa798c96f82a2c98db08c05898d",
+      "md5": "18558259a1633c5597b019566973a636",
+      "bytes": 29325,
+      "mtimeMs": 1798040942706,
+      "uploadedAt": "2026-12-23T15:57:50.697Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_s1.mp3": {
+      "sha256": "3a7ab39ca89a5f04f0cbb773a156167196e61388d6cedcad4d3b1df64ac52e81",
+      "md5": "8bcdcc079fbdcee8824eb98f28cbbed1",
+      "bytes": 49677,
+      "mtimeMs": 1798040943969,
+      "uploadedAt": "2026-12-23T15:57:50.701Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_s2.mp3": {
+      "sha256": "86c5b823aedcb92e3a5a3859afcc2403bda907b344335b352fcb37cf42ea88d2",
+      "md5": "e66c50d77d0b263310f5c77f933993f1",
+      "bytes": 27693,
+      "mtimeMs": 1798040942497,
+      "uploadedAt": "2026-12-23T15:57:50.707Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_s4.mp3": {
+      "sha256": "3c17a5392736465e8fb5a397d8d47226a17a9fb81950ba1cdb95dbc49f231846",
+      "md5": "0d610c858818929ba3ce94e8c9222403",
+      "bytes": 29997,
+      "mtimeMs": 1798040942991,
+      "uploadedAt": "2026-12-23T15:57:50.708Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_s2.mp3": {
+      "sha256": "7822b0487612c189fe5d86ad30ebaacabcd4082a001f49dd16d7ff7b5300f307",
+      "md5": "09c7b2a67c420282a1f34c9d3b984fb8",
+      "bytes": 32013,
+      "mtimeMs": 1798040944140,
+      "uploadedAt": "2026-12-23T15:57:50.710Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_s3.mp3": {
+      "sha256": "7166bc499f97a141d3ed4d12899fb79426c9d6f1b9d9855a6a6f378b61df2be2",
+      "md5": "5c11815c327bc450df80c08a55b8107a",
+      "bytes": 29421,
+      "mtimeMs": 1798040944308,
+      "uploadedAt": "2026-12-23T15:57:50.718Z"
+    },
+    "audio/visual_sheets/spain_new_world/l12_s6.mp3": {
+      "sha256": "f7eb9634bcdea6fe608561b7d70f7d02cd917cb5cf8ad887f311cd7a00971271",
+      "md5": "817b41fd75155c7b8f7139bec40a0049",
+      "bytes": 33645,
+      "mtimeMs": 1798040943559,
+      "uploadedAt": "2026-12-23T15:57:50.718Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_s5.mp3": {
+      "sha256": "fe7af1a924f98d4387b960b5cadb10ccd99f4bd34033b6c650c0e1b567309acd",
+      "md5": "6314b38c45fdf62932ce9d4c7b0fdc34",
+      "bytes": 28173,
+      "mtimeMs": 1798040944678,
+      "uploadedAt": "2026-12-23T15:57:50.743Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_s4.mp3": {
+      "sha256": "bf4b227dd83bb20219adeb1e8db5c37d3e1620fbf5384679efdc68bc3db50fe6",
+      "md5": "ec22aa6879427b1b5a78432699c65ad8",
+      "bytes": 29229,
+      "mtimeMs": 1798040944489,
+      "uploadedAt": "2026-12-23T15:57:50.746Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_s2.mp3": {
+      "sha256": "e5131f2a4bb327e93d3af502c3efe8f3a48a5255dcf09234abed35435cf2226c",
+      "md5": "841c2a8790909ad95b78e4533400722a",
+      "bytes": 31917,
+      "mtimeMs": 1798040964436,
+      "uploadedAt": "2026-12-23T15:57:50.782Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_s6.mp3": {
+      "sha256": "94364cb496c5501c555ae9803babd4badbf7ab67a4df4c1385c7dffbc9d6fc44",
+      "md5": "a0cde919857da01e6ae3ff1705593bc0",
+      "bytes": 32877,
+      "mtimeMs": 1798040944887,
+      "uploadedAt": "2026-12-23T15:57:50.786Z"
+    },
+    "audio/visual_sheets/spain_new_world/l13_takeaway.mp3": {
+      "sha256": "371347b2af3951d9207f4eb1d2ad405ef51b0d17ac7a41f440dd19d5f6515d2f",
+      "md5": "fe70b6bc86b13ec7c58adeab0fae8254",
+      "bytes": 41229,
+      "mtimeMs": 1798040964088,
+      "uploadedAt": "2026-12-23T15:57:50.792Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_s1.mp3": {
+      "sha256": "ea188a74fd7693ac9e75e42e02d82fc217ce02b61b6394dab22de33534e2485b",
+      "md5": "fbaaa99d9c03bb86a03feed6d72454ea",
+      "bytes": 50733,
+      "mtimeMs": 1798040964274,
+      "uploadedAt": "2026-12-23T15:57:50.805Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_s3.mp3": {
+      "sha256": "9fbeeada72343badb5c4abc7cbf567b289b3c544c3abaab758768e175aacee1a",
+      "md5": "2f42f7d500ad307ea29b3f6271f88691",
+      "bytes": 33933,
+      "mtimeMs": 1798040964605,
+      "uploadedAt": "2026-12-23T15:57:50.817Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_s5.mp3": {
+      "sha256": "c628d40eeae281616f5ce0baa7ce7e20e38a02f4cd6eef7a4473fc591e788838",
+      "md5": "b00cb6da5070e21ad272ee448036da16",
+      "bytes": 29133,
+      "mtimeMs": 1798040964941,
+      "uploadedAt": "2026-12-23T15:57:50.832Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_takeaway.mp3": {
+      "sha256": "68c20d1aa920b48f2c1d10a505f404d6512ac958f2a3ebe988d0896360c7ecd2",
+      "md5": "295267323753bcb1073fce2e7d3b6041",
+      "bytes": 39981,
+      "mtimeMs": 1798040965272,
+      "uploadedAt": "2026-12-23T15:57:50.843Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_s6.mp3": {
+      "sha256": "da1186077f5b9c893b8a0a7f076eb677d22cb375db07fbf1593cfe0acd5968f5",
+      "md5": "53bf8f8ba46a9682519ae053e52fcf5f",
+      "bytes": 28365,
+      "mtimeMs": 1798040965108,
+      "uploadedAt": "2026-12-23T15:57:50.857Z"
+    },
+    "audio/visual_sheets/spain_new_world/l14_s4.mp3": {
+      "sha256": "ca920be53d98155bb8622887d6134689008b729e4da9388aac92d999dfa5fd19",
+      "md5": "8e32a01becbca406eea77768d0692836",
+      "bytes": 32685,
+      "mtimeMs": 1798040964770,
+      "uploadedAt": "2026-12-23T15:57:50.866Z"
+    },
+    "audio/sources/spain_new_world/lesson_12_sA.mp3": {
+      "sha256": "82776d912f4fbcf429677d066a07da96b341b5e5d1ddbad2c44b810ca25ca6ee",
+      "md5": "c51c2932f370274c62ce1a330e2d8936",
+      "bytes": 70029,
+      "mtimeMs": 1798041448581,
+      "uploadedAt": "2026-12-23T15:57:51.402Z"
+    },
+    "audio/sources/spain_new_world/lesson_10_sB.mp3": {
+      "sha256": "2d307a49a6bb53fe3bb2ac9d4acc44d15e5ea369dd11a23d41cdb98a654ee6da",
+      "md5": "26a71d674aefcfd4f441e16a2cb75113",
+      "bytes": 72237,
+      "mtimeMs": 1798041441086,
+      "uploadedAt": "2026-12-23T15:57:51.415Z"
+    },
+    "audio/sources/spain_new_world/lesson_1_sD.mp3": {
+      "sha256": "53d496c95509900b6dd8d911799ecf97641970728f54f1038ddad99ce58276a7",
+      "md5": "7523126a30198270727c9ac82e1f4558",
+      "bytes": 70797,
+      "mtimeMs": 1798041282543,
+      "uploadedAt": "2026-12-23T15:57:51.423Z"
+    },
+    "audio/sources/spain_new_world/lesson_10_sD.mp3": {
+      "sha256": "2bf556752feaec5ab1c3811f7bcd41d2888a2e69cf362f01d49126795132ffaa",
+      "md5": "d03591dd59f51e8b2f7c0d52fb8e6fe0",
+      "bytes": 64941,
+      "mtimeMs": 1798041441322,
+      "uploadedAt": "2026-12-23T15:57:51.425Z"
+    },
+    "audio/sources/spain_new_world/lesson_10_sE.mp3": {
+      "sha256": "12d0e24943c90f9e31de81f22e682cfb4371a0d8780db838896fc0095a343ec6",
+      "md5": "3e9c34bf42c1d9268dcc56cea1026e11",
+      "bytes": 68397,
+      "mtimeMs": 1798041281359,
+      "uploadedAt": "2026-12-23T15:57:51.426Z"
+    },
+    "audio/sources/spain_new_world/lesson_10_sC.mp3": {
+      "sha256": "1cdd8ac9665d663eeac682492238b7a7a5b6bd58168dd3077ac3070a0f844f87",
+      "md5": "e9287fe209dfcd413d5b8996642b4883",
+      "bytes": 65037,
+      "mtimeMs": 1798041281146,
+      "uploadedAt": "2026-12-23T15:57:51.430Z"
+    },
+    "audio/sources/spain_new_world/lesson_11_sD.mp3": {
+      "sha256": "ac43764f9ecb185621a13755da289709da5520e2f6d696d31ad2c92fb2068703",
+      "md5": "da43bb9729f469a7f33ad6fd8f97dae0",
+      "bytes": 69933,
+      "mtimeMs": 1798041448376,
+      "uploadedAt": "2026-12-23T15:57:51.432Z"
+    },
+    "audio/sources/spain_new_world/lesson_11_sB.mp3": {
+      "sha256": "49ed951c5195fe129ea3c34d33a935bf4a9962623a635bb478cf723a52dd531b",
+      "md5": "cf25ff2d263d012b267ff1053476e94b",
+      "bytes": 72813,
+      "mtimeMs": 1798041441545,
+      "uploadedAt": "2026-12-23T15:57:51.435Z"
+    },
+    "audio/sources/spain_new_world/lesson_11_sE.mp3": {
+      "sha256": "6a471b98dd3afdce9f6a5083fb47686162b9ad27228ce74667c4924455d54089",
+      "md5": "db49bab737cbd76dfe22adbe9609a182",
+      "bytes": 73389,
+      "mtimeMs": 1798041273522,
+      "uploadedAt": "2026-12-23T15:57:51.437Z"
+    },
+    "audio/sources/spain_new_world/lesson_1_sB.mp3": {
+      "sha256": "f9aa915d902eea73f578afefb0b6c6a55704fb1b5d78cd21151475a8c7d6dc1a",
+      "md5": "231ad7f4db105dcc957db5a7e82d8534",
+      "bytes": 74829,
+      "mtimeMs": 1798041278611,
+      "uploadedAt": "2026-12-23T15:57:51.440Z"
+    },
+    "audio/sources/spain_new_world/lesson_11_sC.mp3": {
+      "sha256": "bceaf11df0fbff311433ee1890c5e069664049f6259a015cc70ad9461bef988d",
+      "md5": "cd73ccb54a02b58cfadfddac29c63714",
+      "bytes": 74541,
+      "mtimeMs": 1798041282049,
+      "uploadedAt": "2026-12-23T15:57:51.442Z"
+    },
+    "audio/sources/spain_new_world/lesson_1_sA.mp3": {
+      "sha256": "1baef15ef8d5c966b7e961f3ab547f879a0745179b0dec372c38a590d65fae4d",
+      "md5": "20bf5ac24ba9733637468d633352b04a",
+      "bytes": 87789,
+      "mtimeMs": 1798041282326,
+      "uploadedAt": "2026-12-23T15:57:51.449Z"
+    },
+    "audio/sources/spain_new_world/lesson_1_sE.mp3": {
+      "sha256": "6417ee10ca07d6c93e82f32f0e27f6c6b25c3e1779cba5bcfbdda5dfac8efb69",
+      "md5": "28e8e4d7afa11f253bddfd0295acb7c9",
+      "bytes": 72813,
+      "mtimeMs": 1798041279041,
+      "uploadedAt": "2026-12-23T15:57:51.469Z"
+    },
+    "audio/sources/spain_new_world/lesson_1_sC.mp3": {
+      "sha256": "9c05dda25cc199920d605ff00de6f973433aa7bc9c7479aae06ca532e89a54a7",
+      "md5": "e20722521cc8843125143454da4eb420",
+      "bytes": 70893,
+      "mtimeMs": 1798041278826,
+      "uploadedAt": "2026-12-23T15:57:51.470Z"
+    },
+    "audio/sources/spain_new_world/lesson_10_sA.mp3": {
+      "sha256": "7a2918e9f64dda3d1121ef3566830fdeb9a77d15a8b507bca14306a0fb801be3",
+      "md5": "3707bf9030013b6bbed05d31c831bb18",
+      "bytes": 65901,
+      "mtimeMs": 1798041280941,
+      "uploadedAt": "2026-12-23T15:57:51.481Z"
+    },
+    "audio/sources/spain_new_world/lesson_12_sC.mp3": {
+      "sha256": "1c3cc86e5c54a6aa41035188e257b6feb0486b8007d7a3fe68b8b66d556a843f",
+      "md5": "e9f2f619e08b589bef2bcf936f909cde",
+      "bytes": 62061,
+      "mtimeMs": 1798041273924,
+      "uploadedAt": "2026-12-23T15:57:51.540Z"
+    },
+    "audio/sources/spain_new_world/lesson_12_sB.mp3": {
+      "sha256": "b525cef1610bd961080de14aef856fd16986527cab56b2241705949a94d852c2",
+      "md5": "6b262e6500ffc15f7751ede018d23a70",
+      "bytes": 67725,
+      "mtimeMs": 1798041448791,
+      "uploadedAt": "2026-12-23T15:57:51.552Z"
+    },
+    "audio/sources/spain_new_world/lesson_13_sC.mp3": {
+      "sha256": "e3035758fce6cf59b18b11ec0e0bd8e008dc1f454056b535e0903764541aa345",
+      "md5": "8043cc343ab79ebebb431af4f6412fe5",
+      "bytes": 75021,
+      "mtimeMs": 1798041274758,
+      "uploadedAt": "2026-12-23T15:57:51.564Z"
+    },
+    "audio/sources/spain_new_world/lesson_13_sD.mp3": {
+      "sha256": "9cabfde6d1ae6c0b13c7c7a5253ffc06f007a34e9bdf89a0e03e357cd6eed6c9",
+      "md5": "30ba95c7a1c683ef2cf427a0a23425c7",
+      "bytes": 71085,
+      "mtimeMs": 1798041449418,
+      "uploadedAt": "2026-12-23T15:57:51.571Z"
+    },
+    "audio/sources/spain_new_world/lesson_13_sE.mp3": {
+      "sha256": "c719ed3e86938a86f03da56d5fe2f7182ed18d1c055c20beec6264b668b94372",
+      "md5": "93ee867d1585f8818e67acf1f7231aa3",
+      "bytes": 78477,
+      "mtimeMs": 1798041274973,
+      "uploadedAt": "2026-12-23T15:57:51.575Z"
+    },
+    "audio/sources/spain_new_world/lesson_13_sB.mp3": {
+      "sha256": "c3606259fe11c5b61e9a31813a2c7ac4c7f1568b582112bce8d5f2a945f40040",
+      "md5": "595017b8889c89913a2bb8939d5bf2ba",
+      "bytes": 70509,
+      "mtimeMs": 1798041449195,
+      "uploadedAt": "2026-12-23T15:57:51.577Z"
+    },
+    "audio/sources/spain_new_world/lesson_12_sE.mp3": {
+      "sha256": "c9a8376257e51cb5cbd5795d8c6589dee38bf4269719808b35234a528664adbe",
+      "md5": "4359d88f82ea21b3779b175da57b8a9a",
+      "bytes": 33261,
+      "mtimeMs": 1798041274087,
+      "uploadedAt": "2026-12-23T15:57:51.580Z"
+    },
+    "audio/sources/spain_new_world/lesson_14_sB.mp3": {
+      "sha256": "f137adcc33d6cdc232f76e78ec63e61e2e7bb5a676fe9dd721ce9330b1183ee6",
+      "md5": "de4ef8c37c5ad056131a3d4545328a04",
+      "bytes": 55437,
+      "mtimeMs": 1798041449626,
+      "uploadedAt": "2026-12-23T15:57:51.586Z"
+    },
+    "audio/sources/spain_new_world/lesson_14_sD.mp3": {
+      "sha256": "a058575d14603de6d0e9915c64ae3e510de4e72f86ebfb8bf3aead9513da10d9",
+      "md5": "01fe32f19745b74396d012186fcbd00f",
+      "bytes": 63981,
+      "mtimeMs": 1798041434117,
+      "uploadedAt": "2026-12-23T15:57:51.606Z"
+    },
+    "audio/sources/spain_new_world/lesson_14_sE.mp3": {
+      "sha256": "e58117e07781cd79ee5b2639154e7b95602cd3ef20a41b2e2516ed39c1702c55",
+      "md5": "e17d5540502499418addaa05628dadee",
+      "bytes": 84717,
+      "mtimeMs": 1798041278063,
+      "uploadedAt": "2026-12-23T15:57:51.609Z"
+    },
+    "audio/sources/spain_new_world/lesson_14_sA.mp3": {
+      "sha256": "ddfda4525e1ba18583b9430becd253290a4441416bd83ba8ea82cf4e53915462",
+      "md5": "38c9fecd732f6998f9e90bfb6cdf6d54",
+      "bytes": 67149,
+      "mtimeMs": 1798041277813,
+      "uploadedAt": "2026-12-23T15:57:51.612Z"
+    },
+    "audio/sources/spain_new_world/lesson_12_sD.mp3": {
+      "sha256": "d39904bb0f95ac1ea1519cb3fd34229bd59099ac60bc4dde5c2a50ed3de5a41a",
+      "md5": "56e510a7f454238b154194a27b4f3ce9",
+      "bytes": 69837,
+      "mtimeMs": 1798041448988,
+      "uploadedAt": "2026-12-23T15:57:51.619Z"
+    },
+    "audio/sources/spain_new_world/lesson_2_sA.mp3": {
+      "sha256": "e614921c109584c52bece14a83f7b634d83c6be76b01e0d30287abb1fc6d4075",
+      "md5": "2dfc30b96a816efca9dd6dff2188cd17",
+      "bytes": 60621,
+      "mtimeMs": 1798041279539,
+      "uploadedAt": "2026-12-23T15:57:51.639Z"
+    },
+    "audio/sources/spain_new_world/lesson_14_sC.mp3": {
+      "sha256": "85f202a1ede69456dddd66427cab3f9d77979d1f7ed8aefd529a62a8b95ed04d",
+      "md5": "d0452205aeecb43c8c5babc07f3fc941",
+      "bytes": 62157,
+      "mtimeMs": 1798041449848,
+      "uploadedAt": "2026-12-23T15:57:51.643Z"
+    },
+    "audio/sources/spain_new_world/lesson_13_sA.mp3": {
+      "sha256": "ffe068c95149574ce66da138482d9410148b389dcba18d521c77b97d76c6010e",
+      "md5": "35a9fed2230c01e0ceda3114d2da0925",
+      "bytes": 83853,
+      "mtimeMs": 1798041274539,
+      "uploadedAt": "2026-12-23T15:57:51.655Z"
+    },
+    "audio/sources/spain_new_world/lesson_2_sD.mp3": {
+      "sha256": "ffd2688303a260b1477ff4533453ee0a9c3d002f8d03364be5bb88317a291670",
+      "md5": "8044d2fe8e88dc9911d428b07656ad51",
+      "bytes": 85389,
+      "mtimeMs": 1798041283027,
+      "uploadedAt": "2026-12-23T15:57:51.685Z"
+    },
+    "audio/sources/spain_new_world/lesson_3_sA.mp3": {
+      "sha256": "3bdaa65add8569f133bbf8aa9afa6e75b5cfe105a6fa3b046ce6826ba4543a3f",
+      "md5": "7d036d7799c78ec055469f41d8158e87",
+      "bytes": 69357,
+      "mtimeMs": 1798041275710,
+      "uploadedAt": "2026-12-23T15:57:51.700Z"
+    },
+    "audio/sources/spain_new_world/lesson_3_sC.mp3": {
+      "sha256": "e5020d57beb4556ad0407cd9e7063074a85f94307d8a0ee54db4fb16a47ef761",
+      "md5": "f66bdbce176e3ebd24f9bd67607d721e",
+      "bytes": 74541,
+      "mtimeMs": 1798041275928,
+      "uploadedAt": "2026-12-23T15:57:51.705Z"
+    },
+    "audio/sources/spain_new_world/lesson_3_sD.mp3": {
+      "sha256": "d4e1ed2d1cf9b365406128d078e902459aea8958036e376306bc129711f11a92",
+      "md5": "0ec1338c86e5f2bf2869f24d875dc2d3",
+      "bytes": 63021,
+      "mtimeMs": 1798041283438,
+      "uploadedAt": "2026-12-23T15:57:51.710Z"
+    },
+    "audio/sources/spain_new_world/lesson_2_sC.mp3": {
+      "sha256": "618bd6c52efd0a8302263c7dbaf1150d6ba6f528481c27821ae86334148f7bd7",
+      "md5": "d66c5cdca63ce0a38534266aae394e38",
+      "bytes": 74637,
+      "mtimeMs": 1798041279807,
+      "uploadedAt": "2026-12-23T15:57:51.716Z"
+    },
+    "audio/sources/spain_new_world/lesson_2_sB.mp3": {
+      "sha256": "5b35ed7ca4a13cd17618ba5178bfd78303cdbd05a7e7d5b998f9bf675afa9319",
+      "md5": "73cb8e931e7b0948963cb9139da8f50b",
+      "bytes": 71469,
+      "mtimeMs": 1798041282763,
+      "uploadedAt": "2026-12-23T15:57:51.724Z"
+    },
+    "audio/sources/spain_new_world/lesson_4_sA.mp3": {
+      "sha256": "ef56ccbaee6431fa7e3998344595816f3f0dde65c75dedff926815e124f71a5d",
+      "md5": "6b569d6822ab4b66aef7e8b7be7f4d6c",
+      "bytes": 68013,
+      "mtimeMs": 1798041276568,
+      "uploadedAt": "2026-12-23T15:57:51.726Z"
+    },
+    "audio/sources/spain_new_world/lesson_2_sE.mp3": {
+      "sha256": "30942a0375a4aca1e79be8299e10f8fd810f4a595f29242b253c70ec85dc077f",
+      "md5": "fe8292d3e94587f3ec38800aed98c534",
+      "bytes": 59853,
+      "mtimeMs": 1798041280036,
+      "uploadedAt": "2026-12-23T15:57:51.742Z"
+    },
+    "audio/sources/spain_new_world/lesson_4_sC.mp3": {
+      "sha256": "b67d12bb4480d028a2319f02218cba158d189c159e9fff2795afd776312fbd6f",
+      "md5": "9139313398de99f3f94cc67045bf7b21",
+      "bytes": 74829,
+      "mtimeMs": 1798041276786,
+      "uploadedAt": "2026-12-23T15:57:51.745Z"
+    },
+    "audio/sources/spain_new_world/lesson_4_sB.mp3": {
+      "sha256": "e9cdc4531fa40e205cf09d0d1a25df769a73eee6386a875da1d181d79871bdbc",
+      "md5": "0c8c0ce3ad21abf45797867b1b1488ab",
+      "bytes": 70221,
+      "mtimeMs": 1798041283638,
+      "uploadedAt": "2026-12-23T15:57:51.753Z"
+    },
+    "audio/sources/spain_new_world/lesson_3_sE.mp3": {
+      "sha256": "053ee0caab0558fd4e5f574c1be209663c7702e5abe843b71dfff8b984a2a311",
+      "md5": "cc3a3d19710e27e39ad5a86ba84971cd",
+      "bytes": 61197,
+      "mtimeMs": 1798041276127,
+      "uploadedAt": "2026-12-23T15:57:51.757Z"
+    },
+    "audio/sources/spain_new_world/lesson_4_sE.mp3": {
+      "sha256": "00298ec98bf6e4aaa1ade16bd1da1f91b106aba6c6af8d3956626cc6d48eb50f",
+      "md5": "bc73bac8b52c2cc444a3534f5f5e3266",
+      "bytes": 75405,
+      "mtimeMs": 1798041277003,
+      "uploadedAt": "2026-12-23T15:57:51.771Z"
+    },
+    "audio/sources/spain_new_world/lesson_4_sD.mp3": {
+      "sha256": "22a93167966ccd50d437fd812e66a96fe6d4b4d7a28c69345daf809829fb7899",
+      "md5": "691ffc8f38514c0317271bbdd3c4599f",
+      "bytes": 54477,
+      "mtimeMs": 1798041283827,
+      "uploadedAt": "2026-12-23T15:57:51.778Z"
+    },
+    "audio/sources/spain_new_world/lesson_3_sB.mp3": {
+      "sha256": "ceaf6fad041ba86059d194a09b788d6b3f09ce31f3561823dc30f0de9638da9c",
+      "md5": "917c2ff0e566ef1de4c36438a0a98c75",
+      "bytes": 52173,
+      "mtimeMs": 1798041283233,
+      "uploadedAt": "2026-12-23T15:57:51.787Z"
+    },
+    "audio/sources/spain_new_world/lesson_5_sB.mp3": {
+      "sha256": "4843bef4cbb95c2b3130de4e15147e391ac07d07c6b61153bde0110ecef2ed30",
+      "md5": "5a7f54956867d14a4a894f568880ad7f",
+      "bytes": 77037,
+      "mtimeMs": 1798041437410,
+      "uploadedAt": "2026-12-23T15:57:51.810Z"
+    },
+    "audio/sources/spain_new_world/lesson_5_sA.mp3": {
+      "sha256": "77dcfad9be666c2ea8fcad57e33c9dfe0a95d6b7ee0582271c9b00f83dbfcf99",
+      "md5": "f18579f3458fad12f21bdef9a893d4cf",
+      "bytes": 75597,
+      "mtimeMs": 1798041268836,
+      "uploadedAt": "2026-12-23T15:57:51.813Z"
+    },
+    "audio/sources/spain_new_world/lesson_6_sA.mp3": {
+      "sha256": "1a98887c9f597ac0f411ee63d5717bf99f4523ef01c99c8d9cbd474e2c47600c",
+      "md5": "f526951241e7ae5b90ec4d841e957789",
+      "bytes": 64557,
+      "mtimeMs": 1798041438034,
+      "uploadedAt": "2026-12-23T15:57:51.816Z"
+    },
+    "audio/sources/spain_new_world/lesson_5_sD.mp3": {
+      "sha256": "4f3e5c2dcc50bea45d1f060c4f0587870d6876df8569e70df4d1732115d2b47c",
+      "md5": "f2dc1388243e05b0c64a4f9e44462b59",
+      "bytes": 67437,
+      "mtimeMs": 1798041437813,
+      "uploadedAt": "2026-12-23T15:57:51.820Z"
+    },
+    "audio/sources/spain_new_world/lesson_5_sE.mp3": {
+      "sha256": "77783d7775e24ed304a2b00cf835409e775e681f8bf917f7c28baec426493028",
+      "md5": "a616559570e9b65d9269447a15f76f90",
+      "bytes": 73485,
+      "mtimeMs": 1798041269059,
+      "uploadedAt": "2026-12-23T15:57:51.823Z"
+    },
+    "audio/sources/spain_new_world/lesson_5_sC.mp3": {
+      "sha256": "239a673b87ba79ea6d132350986e3e5111416b2559064495ea6f34107a4cf936",
+      "md5": "a3e71667ed43b46f84d6ca8e08b9fef5",
+      "bytes": 64941,
+      "mtimeMs": 1798041437606,
+      "uploadedAt": "2026-12-23T15:57:51.832Z"
+    },
+    "audio/sources/spain_new_world/lesson_6_sC.mp3": {
+      "sha256": "c3e5635f08e06b2453dfba7a27964b592e3a15baccdc3655922824ba14cfd558",
+      "md5": "a0ae9700c104c4f9557be64382f80ebf",
+      "bytes": 70509,
+      "mtimeMs": 1798041269497,
+      "uploadedAt": "2026-12-23T15:57:51.891Z"
+    },
+    "audio/sources/spain_new_world/lesson_6_sD.mp3": {
+      "sha256": "a251e564e2cf6546fe0c6fffc43639f2dc14d0e263cf9ab32e1ff016897c1547",
+      "md5": "f58eb65af96c196daaed621c49265e53",
+      "bytes": 58797,
+      "mtimeMs": 1798041438469,
+      "uploadedAt": "2026-12-23T15:57:51.895Z"
+    },
+    "audio/sources/spain_new_world/lesson_6_sE.mp3": {
+      "sha256": "41590e9d3a958d3666f1160767895545875fd9ba86ad4f911e66e8adbf062c36",
+      "md5": "65d9c66b459c80219570cd6ea752701f",
+      "bytes": 69357,
+      "mtimeMs": 1798041269697,
+      "uploadedAt": "2026-12-23T15:57:51.897Z"
+    },
+    "audio/sources/spain_new_world/lesson_7_sD.mp3": {
+      "sha256": "ba124fcc93cc693e448d646ea5076b19aaf2d46e83ba3d0e96faa19058be12ce",
+      "md5": "ab2936be6d8a0de8600cba23f47c4a2c",
+      "bytes": 52269,
+      "mtimeMs": 1798041438892,
+      "uploadedAt": "2026-12-23T15:57:51.899Z"
+    },
+    "audio/sources/spain_new_world/lesson_7_sA.mp3": {
+      "sha256": "c55b446969b988bc78bd3834270e5312c1ceb6306afa04c856eaf2d6bd9b4e88",
+      "md5": "87ced1d5c2a38216eb969f70b63bc510",
+      "bytes": 73773,
+      "mtimeMs": 1798041270154,
+      "uploadedAt": "2026-12-23T15:57:51.908Z"
+    },
+    "audio/sources/spain_new_world/lesson_7_sE.mp3": {
+      "sha256": "df26e5f0f7e47e2211c049ab52aa4074875b72f5c0177c7234f528fddfedd049",
+      "md5": "cb1616a4e4d251723a6d05303ad1e93b",
+      "bytes": 65133,
+      "mtimeMs": 1798041271073,
+      "uploadedAt": "2026-12-23T15:57:51.910Z"
+    },
+    "audio/sources/spain_new_world/lesson_11_sA.mp3": {
+      "sha256": "99633d3c1a0e66b005a134e2bddc4d4944d9592cfe2c5ba09ba2bb68439b2656",
+      "md5": "3b8b3c8b808cd5e811f5ef977864ddc1",
+      "bytes": 70989,
+      "mtimeMs": 1798041281829,
+      "uploadedAt": "2026-12-23T15:57:51.921Z"
+    },
+    "audio/sources/spain_new_world/lesson_7_sC.mp3": {
+      "sha256": "a2cf757fe65812e949dcfa41ccc597835378ab44a01ac9984f5301ea4a2fb6ef",
+      "md5": "54c45f15c930681d32dd9b20fc781b06",
+      "bytes": 77133,
+      "mtimeMs": 1798041270863,
+      "uploadedAt": "2026-12-23T15:57:51.932Z"
+    },
+    "audio/sources/spain_new_world/lesson_7_sB.mp3": {
+      "sha256": "c669f07140241012b3e7c334edd717854e820fb9058a69001302b9a81e017d77",
+      "md5": "692dd26c05c01b3dc7f7a5ff00262676",
+      "bytes": 62157,
+      "mtimeMs": 1798041438685,
+      "uploadedAt": "2026-12-23T15:57:51.936Z"
+    },
+    "audio/sources/spain_new_world/lesson_8_sE.mp3": {
+      "sha256": "600b6b74d479f04313713250837b38dd4016c85e9578d4b5a14d1eab6febf0ba",
+      "md5": "6123791d2b180a21df6f2e3174f67cfa",
+      "bytes": 62445,
+      "mtimeMs": 1798041440481,
+      "uploadedAt": "2026-12-23T15:57:51.957Z"
+    },
+    "audio/sources/spain_new_world/lesson_8_sA.mp3": {
+      "sha256": "da7d2f23dc8d00abb484d22a4447bd14d3b52b1dd0d9a0e86d7c79b6e82b1f32",
+      "md5": "5beb5c1656548f7164ffe519e021ed18",
+      "bytes": 61965,
+      "mtimeMs": 1798041271514,
+      "uploadedAt": "2026-12-23T15:57:51.958Z"
+    },
+    "audio/sources/spain_new_world/lesson_9_sA.mp3": {
+      "sha256": "8d446a969ab1c074b2a0e93608432be8337ce4c654278f2e97bea5e8555352d5",
+      "md5": "2b50238d19994cf20082bfbe2ea698b2",
+      "bytes": 66669,
+      "mtimeMs": 1798041272155,
+      "uploadedAt": "2026-12-23T15:57:51.960Z"
+    },
+    "audio/sources/spain_new_world/lesson_8_sD.mp3": {
+      "sha256": "aa41adadf91bae0f7629deb55d08ff869d971f3206ccbc2ebcb056dd57b85a3a",
+      "md5": "c957bb7a383ab0bc902eae746024283d",
+      "bytes": 75117,
+      "mtimeMs": 1798041440292,
+      "uploadedAt": "2026-12-23T15:57:51.966Z"
+    },
+    "audio/sources/spain_new_world/lesson_8_sB.mp3": {
+      "sha256": "a2e57c1e1673fb273affe0599de3303a39bc3e1e83e170418dcbe1fdc82519ef",
+      "md5": "24b84f23fc98f597130321207da3c12d",
+      "bytes": 63213,
+      "mtimeMs": 1798041440081,
+      "uploadedAt": "2026-12-23T15:57:51.970Z"
+    },
+    "audio/sources/spain_new_world/lesson_9_sB.mp3": {
+      "sha256": "391994050827153777842b0738a121527e10a1c13de0a08128de87cd8c4d77ca",
+      "md5": "da34552644f93c644fbaa65cf3ba562d",
+      "bytes": 59469,
+      "mtimeMs": 1798041440655,
+      "uploadedAt": "2026-12-23T15:57:52.014Z"
+    },
+    "audio/sources/spain_new_world/lesson_8_sC.mp3": {
+      "sha256": "0552c8e5f11a3ffcf874a58fcf9ff966e8eefd37670711ca620311ca7232c459",
+      "md5": "e9c32cf467dce171a9869b5c10efd8ec",
+      "bytes": 64077,
+      "mtimeMs": 1798041271716,
+      "uploadedAt": "2026-12-23T15:57:52.015Z"
+    },
+    "audio/sources/spain_new_world/timings.json": {
+      "sha256": "efe8adc5afb4c6471cca441850b839282b49e35a502b1f3917e934e56cf337c7",
+      "md5": "12c3ac2c4f08b67cb70a5501f8814670",
+      "bytes": 9998,
+      "mtimeMs": 1798041455236,
+      "uploadedAt": "2026-12-23T15:57:52.043Z"
+    },
+    "audio/sources/spain_new_world/lesson_9_sD.mp3": {
+      "sha256": "c99164a93df3159dd59ec56dda846c4bad5487ab7f844d129b64f8f95c3cf932",
+      "md5": "51275b7eb5586e7436c97f204a132d0c",
+      "bytes": 69069,
+      "mtimeMs": 1798041440866,
+      "uploadedAt": "2026-12-23T15:57:52.045Z"
+    },
+    "audio/sources/spain_new_world/lesson_9_sC.mp3": {
+      "sha256": "f6839d5123d58841df2c6b666055f162966232405320eba9ed1169826cdcd19a",
+      "md5": "5aa08985d0d6b90ad2d0a76ee6511ea8",
+      "bytes": 63789,
+      "mtimeMs": 1798041272348,
+      "uploadedAt": "2026-12-23T15:57:52.074Z"
+    },
+    "audio/sources/spain_new_world/lesson_9_sE.mp3": {
+      "sha256": "f808717306130c7e8b05bc2d025aeef5f2198598e92e189901caec4cfed52cbf",
+      "md5": "966cc9325772b5f2bbf549a462f300e6",
+      "bytes": 65517,
+      "mtimeMs": 1798041280461,
+      "uploadedAt": "2026-12-23T15:57:52.076Z"
+    },
+    "audio/sources/spain_new_world/lesson_6_sB.mp3": {
+      "sha256": "b3a3625c3074a4bf94b54c6dad840ede304d6b3e254038388d91c890fd83748a",
+      "md5": "16800029907ac40db271159189827a62",
+      "bytes": 67533,
+      "mtimeMs": 1798041438268,
+      "uploadedAt": "2026-12-23T15:57:52.180Z"
     }
   }
 }

@@ -65,6 +65,7 @@ const ALL_SECONDARY_UNITS = [
   'medieval_world_connected',
   // GCSE Units
   'american_west',
+  'spain_new_world',
   'anglo_saxon_norman',
   'henry_viii_ministers',
   'migrants_britain',
@@ -394,6 +395,22 @@ const UNIT_META = {
       'Structures all twelve canonical enquiries across both Route A (Chronological) and Route B (4-Strand Thematic: Indigenous Peoples, Migration & Settlement, Ranching & Cattle, Law, Order & Conflict), spanning Plains ways of life, trails, Mormons, 1849 Gold Rush, 1851 Treaties, railroads, homesteading, cattle ranching, cow towns, Plains Wars, Little Bighorn, Wounded Knee, buffalo extermination, and the 1887 Dawes Act.',
     safeguardingDefault:
       'Terminology & Multi-Perspective Balance: Use Pearson’s updated official phrasing ("Indigenous peoples of the Plains") alongside specific nation names (Lakota Sioux, Cheyenne, Arapaho, Santee Dakota) and dual-named sacred sites (Pahá Sápa / Black Hills, Greasy Grass / Little Bighorn, Čhaŋkpé Ópi / Wounded Knee). Teach Sand Creek and Wounded Knee with solemn historical dignity and zero classroom roleplay.',
+  },
+  spain_new_world: {
+    stage: 'GCSE',
+    cohortBadge: 'Pearson Edexcel GCSE (9–1) • Paper 2 Period Study Option P1 (1HI0/P1)',
+    accent: '#9a3412',
+    accentDark: '#431407',
+    accentSoft: '#fff7ed',
+    accentBorder: '#fdba74',
+    curriculumFocus:
+      'Pearson Edexcel GCSE (9–1) History Paper 2 Option P1: Spain and the ‘New World’, c1490–c1555 (KT1 Spain reaches the Americas c1490–1512; KT2 The conquistadors 1513–c1528; KT3 The Spanish Empire c1528–c1555).',
+    disciplinaryThreads:
+      'Paper 2 Period Study Tariffs: Q1 Two Consequences (2×4m = 8m), Q2 Analytical Narrative Account (8m), and Q3 Explain the Importance of X for Y (2×8m = 16m).',
+    summaryFallback:
+      'Structures fourteen balanced canonical enquiries (KT1: 4 | KT2: 5 | KT3: 5) spanning Granada, Columbus, Tainos & Caribs, Tordesillas (1494), Santo Domingo, Laws of Burgos, Cuba & Hatuey, Balboa, Magellan & Philippines, Cortés, Malintzin & Tlaxcala, Catholic symbols & Tenochtitlan, New Spain & Panama, Inca civil war, Cajamarca, Siege of Cuzco, Viceroys, Las Casas & New Laws (1542), Potosí & Zacatecas, La Paz (1548), inflation, slavery, and imperial government.',
+    safeguardingDefault:
+      'Multi-Perspective Balance & Dignity: Foreground Indigenous voices and chronicles (Taino, Carib, Tlaxcalan Lienzo de Tlaxcala, Florentine Codex, Anales de Tlatelolco, Guaman Poma) alongside Spanish accounts. Separate Mexico (Cortés / Aztecs) from Peru (Pizarro / Incas) explicitly, and teach colonial massacres, smallpox, forced labour, and transatlantic slavery with solemn historical accuracy.',
   },
   cme_new: {
     stage: 'GCSE',
