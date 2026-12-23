@@ -1,0 +1,290 @@
+{
+  "unitId": "spain_new_world",
+  "id": "spain_new_world_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "spain_new_world_unit_cover"
+  ],
+  "title": "Spain and the ‘New World’ — The Big Story (c1490–c1555)",
+  "eyebrow": "EDEXCEL GCSE PAPER 2 • c1490–c1555",
+  "image": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
+  "credit": "Archival plates, codices & Indigenous chronicles: Wikimedia Commons Public Domain (Francisco Pradilla 1882, John Vanderlyn 1847, Cantino Planisphere 1502, Capitulations of Santa Fe 1492, Waldseemüller 1507, Abraham Ortelius 1589, Florentine Codex, Lienzo de Tlaxcala, Codex Kingsborough, Felipe Guaman Poma de Ayala c1615, Juan Gómez de Trasmonte 1628, Juan Lepiani, New Laws 1542, Cieza de León 1553, Braun & Hogenberg Seville 1588); CC BY-SA 4.0 aerial reconstruction of Tenochtitlan & Sacsayhuamán photograph",
+  "coldOpenSec": 2.6,
+  "actSwellSec": 0.95,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.8,
+  "openingTitle": {
+    "eyebrow": "EDEXCEL GCSE PAPER 2 • c1490–c1555",
+    "title": "Spain and the ‘New World’",
+    "subtitle": "From Granada’s surrender to Potosí’s silver mountain: How did a small European kingdom conquer two empires—and at what human cost?"
+  },
+  "closingTitle": {
+    "eyebrow": "SPAIN AND THE ‘NEW WORLD’ • c1490–c1555",
+    "title": "What truly built Spain’s American empire—steel and daring, Indigenous alliances, disease, or silver?",
+    "tagline": "Three Key Topics • c1490–c1555 • You Decide"
+  },
+  "scorePrompt": "Create a 108-second strictly instrumental Renaissance Iberian and Andean documentary trailer score tracing Spain’s Atlantic voyages, conquest of the Aztec and Inca empires, and the Potosí silver boom (c1490–1555). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh modern synth braaams. Three-act dynamic arc in D minor: Act 1 (0:00–0:24) opens spacious and mysterious at 70 BPM with nylon-string Spanish vihuela/acoustic guitar arpeggios, warm bowed solo cello, and soft airy wooden quena flute harmonics; Act 2 (0:24–1:16) builds urgent historical momentum across Atlantic crossings, Tenochtitlan, and Andean campaigns with crisp frame-drum pulses, rhythmic cello ostinatos, and driving guitar strumming rising to 92 BPM; Act 3 (1:16–1:48) drops percussion cleanly to near-silence before a solemn, mournful solo viola and sustained low strings settle onto a stark open-fifth final chord. Mixed gently with warm low-mid clarity for voiceover.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & FINAL LESSON DEBATE • 60-SECOND TURN & TALK",
+    "question": "Before we open Key Topic 1: What decided the fate of the Americas between 1490 and 1555—Spanish daring, horses, and steel, Indigenous alliances against rival empires, devastating Old World diseases, or the flood of Potosí silver?",
+    "tip": "Pick one turning point you just glimpsed—the 1492 Capitulations of Santa Fe, the Lienzo de Tlaxcala alliance, the smallpox folio, or the silver veins of Cerro Rico—and share your 60-second instinct across all three Key Topics.",
+    "bookendNote": "Day 1: lock in your instinct. Final lesson: replay this trailer and test how your verdict changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1",
+        "title": "Spanish Exploration, c1490–c1512"
+      },
+      {
+        "index": 4,
+        "num": "KT2",
+        "title": "The Reach of Spanish Power, c1510–c1528"
+      },
+      {
+        "index": 9,
+        "num": "KT3",
+        "title": "The Spanish Empire, c1528–c1555"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Granada, 1492",
+      "eraBadge": "SPAIN c1490 • RECONQUISTA",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l01_banner_granada_1492.jpg",
+      "objectPosition": "66% 42%",
+      "startScale": 2.02,
+      "scale": 1.68,
+      "originX": 66,
+      "originY": 42,
+      "pauseAfterSec": 0.08,
+      "text": "Granada, January 1492. After eight centuries of warfare, Queen Isabella and King Ferdinand take the keys to the last Muslim stronghold in Spain—and gamble on one rejected sailor.",
+      "ttsText": "Granada, January fourteen ninety-two. After eight centuries of warfare, Queen Isabella and King Ferdinand take the keys to the last Muslim stronghold in Spain—and gamble on one rejected sailor."
+    },
+    {
+      "id": "b2",
+      "label": "2. Not an Empty World",
+      "eraBadge": "TENOCHTITLAN & THE AMERICAS",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with lively conviction, clear steady broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/unit_cover_spain_new_world.jpg",
+      "objectPosition": "58% 52%",
+      "scale": 1.04,
+      "originX": 58,
+      "originY": 52,
+      "isPullBack": true,
+      "pauseAfterSec": 0.14,
+      "text": "Spanish ships sailed west expecting Asian spices. Instead they collided with sovereign worlds—island farmers, vast trading cities on shining lakes, and towering Andean highways stretching thousands of miles."
+    },
+    {
+      "id": "b3",
+      "label": "3. Dividing the Globe",
+      "eraBadge": "ATLANTIC & TORDESILLAS • 1492–94",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across oceans and treaties, steady warm broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l03_banner_cantino_map.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l02_banner_columbus_1492.jpg",
+          "label": "Columbus Lands • 1492",
+          "objectPosition": "60% 42%"
+        },
+        {
+          "image": "/images/spain_new_world/l03_banner_cantino_map.jpg",
+          "label": "Cantino Planisphere • 1502",
+          "objectPosition": "28% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.72,
+      "text": "Within two years of Columbus’s landing in the Caribbean, the 1494 Treaty of Tordesillas carved an imaginary line down the Atlantic—splitting an entire continent between Spain and Portugal.",
+      "ttsText": "Within two years of Columbus’s landing in the Caribbean, the fourteen ninety-four Treaty of Tor-de-see-yas carved an imaginary line down the Atlantic—splitting an entire continent between Spain and Portugal."
+    },
+    {
+      "id": "b4",
+      "label": "4. Cuba to the Pacific",
+      "eraBadge": "MAINLAND PUSH • 1511–22",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "crisp, incisive British female archivist tracing early Caribbean conquest and Pacific daring at a brisk engaging pace, steady normal broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+          "label": "Caribbean Fortifications",
+          "objectPosition": "50% 46%"
+        },
+        {
+          "image": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
+          "label": "Magellan’s Victoria • Ortelius 1589",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "From brutal campaigns in Cuba and Balboa’s dash across Panama to Magellan’s surviving ship Victoria circling the globe, Spain turned isolated islands into a launchpad for two continents."
+    },
+    {
+      "id": "b5",
+      "label": "5. Alliances in Mexico",
+      "eraBadge": "AZTEC HEARTLAND • 1519",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "crisp, energetic British documentary narrator with rising momentum, steady normal broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l06_banner_cortes_montezuma.jpg",
+          "label": "Cortés Enters Mexico • 1519",
+          "objectPosition": "48% 52%"
+        },
+        {
+          "image": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
+          "label": "Lienzo de Tlaxcala Alliance",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "Five hundred Spaniards did not topple the mighty Aztec Empire alone. Guided by translator Malintzin, Hernán Cortés forged ruthless alliances with Tlaxcalan rivals determined to break Mexica rule.",
+      "ttsText": "Five hundred Spaniards did not topple the mighty Aztec Empire alone. Guided by translator Malintzin, Hernán Cortés forged ruthless alliances with Tlaxcalan rivals determined to break Mexica rule."
+    },
+    {
+      "id": "b6",
+      "label": "6. Siege of Tenochtitlan",
+      "eraBadge": "FALL OF AN EMPIRE • 1520–21",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "urgent, commanding British female archivist narrating desperate lake warfare and epidemic collapse, steady normal broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
+          "label": "Lake Texcoco Causeways • 1521",
+          "objectPosition": "52% 46%"
+        },
+        {
+          "image": "/images/spain_new_world/l07_p3_brigantines_texcoco.jpg",
+          "label": "Florentine Codex Siege",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.12,
+      "text": "Driven out in blood during La Noche Triste, Cortés rebuilt armed boats on Lake Texcoco—starving out a proud city already ravaged by smallpox until Tenochtitlan fell in 1521.",
+      "ttsText": "Driven out in blood during La Noh-chay Trees-tay, Cortés rebuilt armed boats on Lake Texcoco—starving out a proud city already ravaged by smallpox until Tenochtitlan fell in fifteen twenty-one."
+    },
+    {
+      "id": "b7",
+      "label": "7. Cajamarca & Cuzco",
+      "eraBadge": "INCA PERU • 1528–37",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "focused, tense British documentary narrator sweeping south into the Andes, steady normal broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
+          "label": "Ambush at Cajamarca • 1532",
+          "objectPosition": "48% 48%"
+        },
+        {
+          "image": "/images/spain_new_world/l10_p3_siege_cuzco_guaman.jpg",
+          "label": "Manco Inca at Cuzco • Guaman Poma",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "hard",
+      "pauseAfterSec": 0.1,
+      "text": "South in the Andes, civil war shattered Inca unity before Francisco Pizarro struck. With just 168 men, he ambushed Emperor Atahuallpa at Cajamarca—yet Manco Inca’s warriors fought back fiercely across Cuzco.",
+      "ttsText": "South in the Andes, civil war shattered Inca unity before Francisco Pizarro struck. With just one hundred and sixty-eight men, he ambushed Emperor Atahuallpa at Cajamarca—yet Manco Inca’s warriors fought back fiercely across Cuzco."
+    },
+    {
+      "id": "b8",
+      "label": "8. The Human Reckoning",
+      "eraBadge": "ENCOMIENDA & NEW LAWS • 1512–42",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "calm, hushed, intensely solemn British female archivist slowing down over near-silence with quiet dignity, clear steady broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l04_p2_smallpox_florentine_codex.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l04_p2_smallpox_florentine_codex.jpg",
+          "label": "Smallpox • Florentine Codex",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/spain_new_world/l08_p2_encomienda_codex_kingsborough.jpg",
+          "label": "Encomienda Abuse • Codex Kingsborough",
+          "objectPosition": "50% 35%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "dip-black",
+      "scoreDrop": true,
+      "pauseAfterSec": 0.78,
+      "text": "Behind every royal crest stood immense suffering. Smallpox tore through families with no immunity, forced encomienda labour crushed communities, and Bartolomé de las Casas begged Spain’s king to pass the 1542 New Laws.",
+      "ttsText": "Behind every royal crest stood immense suffering. Smallpox tore through families with no immunity, forced encomienda labour crushed communities, and Bartolomé de las Casas begged Spain’s king to pass the fifteen forty-two New Laws."
+    },
+    {
+      "id": "b9",
+      "label": "9. Mountain of Silver",
+      "eraBadge": "POTOSÍ & SEVILLE • 1545–55",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "commanding, incisive British documentary narrator revealing global silver wealth and fragile royal power, steady energetic broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
+      "compareImages": [
+        {
+          "image": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
+          "label": "Cerro del Potosí • 1553 Woodcut",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        },
+        {
+          "image": "/images/spain_new_world/l12_banner_seville_port.jpg",
+          "label": "Port of Seville • 1588",
+          "objectPosition": "50% 50%",
+          "fit": "contain"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.22,
+      "text": "Then in 1545, miners uncovered mountains of silver at Potosí. Galleons poured treasure into Seville—yet European wars, rising prices, and crushing debts left Spain asking whether empire truly made it strong.",
+      "ttsText": "Then in fifteen forty-five, miners uncovered mountains of silver at Potosí. Galleons poured treasure into Seville—yet European wars, rising prices, and crushing debts left Spain asking whether empire truly made it strong."
+    },
+    {
+      "id": "b10",
+      "label": "10. The Big Question",
+      "eraBadge": "c1490–c1555 • YOU DECIDE",
+      "speaker": "The Big Enquiry",
+      "voiceKey": "female_historian",
+      "style": "resonant, deliberate British BBC documentary narrator delivering the final big question with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.48,
+      "scale": 1,
+      "originX": 50,
+      "originY": 48,
+      "cutMode": "crossfade",
+      "scoreGain": 0.14,
+      "isPullBack": true,
+      "text": "From Granada in 1492 to Potosí’s silver fleets of 1555—what built Spain’s American empire more: daring and steel, Indigenous alliances, epidemic disease, or the lure of silver? You decide.",
+      "ttsText": "From Granada in fourteen ninety-two to Potosí’s silver fleets of fifteen fifty-five—what built Spain’s American empire more: daring and steel, Indigenous alliances, epidemic disease, or the lure of silver? You decide."
+    }
+  ]
+}

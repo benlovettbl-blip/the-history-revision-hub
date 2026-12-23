@@ -1,0 +1,1435 @@
+{
+  "unitId": "spain_new_world",
+  "preserveExisting": true,
+  "tours": [
+    {
+      "id": "snw_l1_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_1_banner"
+      ],
+      "title": "The Surrender of Granada — End of the Reconquista (January 1492)",
+      "eyebrow": "LESSON SCENE SETTER • GRANADA, SPAIN, JANUARY 1492",
+      "image": "/images/spain_new_world/l01_banner_granada_1492.jpg",
+      "credit": "Francisco Pradilla Ortiz, La rendición de Granada (1882) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with atmospheric historical intrigue and poised documentary clarity",
+      "watchQuestion": "Notice the armed riders and the hilltop fortress behind them: why might victory here push Isabella to risk backing an Atlantic gamble?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Boabdil Yields the Keys",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 48,
+          "text": "Mud splashes beneath the hooves of Boabdil’s black horse as he bows before the victors, surrendering the keys to the Alhambra high on the ridge."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowned Victors on Horseback",
+          "scale": 1.9,
+          "originX": 66,
+          "originY": 44,
+          "text": "Across the track sit King Ferdinand in crimson and Queen Isabella beneath a golden crown, surrounded by steel-clad veterans suddenly left without a war to fight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory Creates Restless Ambition",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Eight centuries of conquest ended in January 1492—yet an empty treasury and restless soldiers left Spain hunting urgently for a daring new frontier."
+        }
+      ]
+    },
+    {
+      "id": "snw_l1_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_1_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "l01_p3_columbus_negotiation"
+      ],
+      "title": "The Capitulations of Santa Fe — Columbus’s Royal Gamble (17 April 1492)",
+      "eyebrow": "ARCHIVAL MANUSCRIPT • SANTA FE, GRANADA, 1492",
+      "image": "/images/spain_new_world/l01_p3_columbus_negotiation.jpg",
+      "credit": "Capitulations of Santa Fe (17 April 1492), Archive of the Crown of Aragon • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with forensic archival precision and brisk narrative warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Five Bargained Clauses",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 42,
+          "text": "Down the left leaf run five tightly packed paragraphs written in Castilian, granting an unproven Genoese captain the titles of Admiral and Viceroy over any unknown seas."
+        },
+        {
+          "id": "b2",
+          "label": "2. Signed by King and Queen",
+          "scale": 2.25,
+          "originX": 64,
+          "originY": 24,
+          "text": "High on the right page sit two stark royal signatures—Yo el Rey and Yo la Reyna—pledging ten per cent of every future pearl, spice, and ounce of gold."
+        },
+        {
+          "id": "b3",
+          "label": "3. Low Cost, Vast Reward",
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 48,
+          "text": "Notice how cheaply the Crown secured the gamble: if Columbus drowned, Castile risked almost nothing; if he struck Asia, Spain outflanked Portugal overnight."
+        }
+      ]
+    },
+    {
+      "id": "snw_l2_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_2_banner"
+      ],
+      "title": "Landing in the Bahamas — Claiming San Salvador (12 October 1492)",
+      "eyebrow": "LESSON SCENE SETTER • CARIBBEAN SHORE, OCTOBER 1492",
+      "image": "/images/spain_new_world/l02_banner_columbus_1492.jpg",
+      "credit": "John Vanderlyn, Landing of Columbus (1847) • Architect of the Capitol / Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp critical distance, spotting empire-building staging",
+      "watchQuestion": "Look far to the right behind the palm trees: why did the painter push the islanders into the shadows while spotlighting Spain’s flag?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Banner Raised in Sand",
+          "scale": 1.95,
+          "originX": 66,
+          "originY": 48,
+          "text": "Bare sword lowered in his right hand, Columbus lifts the quartered banner of Castile and León high, claiming an island that already belonged to Taino communities."
+        },
+        {
+          "id": "b2",
+          "label": "2. Arms Before Hospitality",
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 54,
+          "text": "Halberds, swords, and a kneeling cabin boy fill the beach while three caravels shrink on the bright horizon—painted centuries later to cast invasion as destiny."
+        },
+        {
+          "id": "b3",
+          "label": "3. Watchers in the Trees",
+          "scale": 2.1,
+          "originX": 90,
+          "originY": 54,
+          "text": "Tucked beside the green fringe crouch wary islanders observing armed strangers step ashore—a silent reminder of whose voice European triumphal paintings erased."
+        }
+      ]
+    },
+    {
+      "id": "snw_l2_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_2_plate_4"
+      ],
+      "matchImageSubstrings": [
+        "l02_p4_la_navidad_woodcut"
+      ],
+      "title": "Insula Hyspana — Europe’s Earliest Printed View of Hispaniola (1493)",
+      "eyebrow": "PRINTED WOODCUT • BASEL EDITION OF COLUMBUS’S LETTER, 1493",
+      "image": "/images/spain_new_world/l02_p4_la_navidad_woodcut.jpg",
+      "credit": "Anonymous Basel woodcut from Christopher Columbus’s Epistola de insulis nuper inventis (1493) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with lively detective curiosity about early print errors",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Mediterranean Ship",
+          "scale": 1.9,
+          "originX": 46,
+          "originY": 74,
+          "text": "Ignore the sleek ocean caravel you might expect: this printer drew an old oared Mediterranean galley, proving European artists had no idea what crossed the Atlantic."
+        },
+        {
+          "id": "b2",
+          "label": "2. Imagined Gift Exchange",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 38,
+          "text": "On the sloping shore, naked islanders hand out rounded lumps of gold to bearded men rowing a small boat—broadcasting easy riches to hungry European readers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Selling the Next Voyage",
+          "scale": 1.18,
+          "originX": 50,
+          "originY": 44,
+          "text": "Stamped boldly across the top with red ink, Insula Hyspana turned one risky survival mission into Europe’s hottest gold-rush advert within a single year."
+        }
+      ]
+    },
+    {
+      "id": "snw_l3_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_3_banner"
+      ],
+      "title": "The Cantino Planisphere — Mapping a Divided Atlantic (1502)",
+      "eyebrow": "LESSON SCENE SETTER • SECRET PORTUGUESE WORLD CHART, 1502",
+      "image": "/images/spain_new_world/l03_banner_cantino_map.jpg",
+      "credit": "Cantino Planisphere (1502), Biblioteca Estense • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp cartographic wonder and quiet suspense",
+      "watchQuestion": "Follow the sharp blue vertical line slicing down the left ocean: what gave two rival kings the confidence to divide lands they had barely charted?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Treaty Line",
+          "scale": 2.1,
+          "originX": 20,
+          "originY": 46,
+          "text": "Cutting razor-straight from pole to pole on the left sits a dark blue meridian—the Treaty of Tordesillas boundary dividing Spanish and Portuguese claims across open sea.",
+          "ttsText": "Cutting razor-straight from pole to pole on the left sits a dark blue meridian—the Treaty of Tor-de-see-yas boundary dividing Spanish and Portuguese claims across open sea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Islands and Green Coasts",
+          "scale": 2.0,
+          "originX": 14,
+          "originY": 38,
+          "text": "West of the ink line huddle Cuba and Hispaniola beneath Castile’s castles; just east bulges Portugal’s newly spotted Brazilian coast, painted lush with green parrots."
+        },
+        {
+          "id": "b3",
+          "label": "3. Smuggled State Secret",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Smuggled out of Lisbon by an Italian spy in 1502, this map captures the exact moment European parchment redrew a populated planet without asking a single Indigenous nation."
+        }
+      ]
+    },
+    {
+      "id": "snw_l3_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "snw_l3_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l03_p4_treaty_tordesillas_doc"
+      ],
+      "title": "Papal Bull & Treaty Meridians — 1493, 1494 and 1529",
+      "eyebrow": "GUIDED MAP BRIEFING • GLOBAL DEMARCATION LINES",
+      "image": "/images/spain_new_world/l03_p4_treaty_tordesillas_doc.png",
+      "credit": "Modern cartographic diagram of colonial demarcation lines • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with analytical geographic precision, tracing shifting meridians",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pope’s Dashed Line",
+          "scale": 2.0,
+          "originX": 37,
+          "originY": 44,
+          "text": "Trace the dotted purple curve west of the Cape Verde Islands: Pope Alexander the Sixth’s 1493 bull pushed Portugal out of almost every Atlantic discovery."
+        },
+        {
+          "id": "b2",
+          "label": "2. Shifting West in 1494",
+          "scale": 2.15,
+          "originX": 34,
+          "originY": 62,
+          "text": "Sliding slightly further west sits the solid purple Tordesillas line—just enough shift for Portugal’s captains to later claim Brazil’s eastern shoulder in 1500.",
+          "ttsText": "Sliding slightly further west sits the solid purple Tor-de-see-yas line—just enough shift for Portugal’s captains to later claim Brazil’s eastern shoulder in fifteen hundred."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closing the Back Door",
+          "scale": 1.9,
+          "originX": 82,
+          "originY": 52,
+          "text": "Across the Pacific runs a green line drawn in 1529 at Zaragoza—settling the spice islands once Magellan proved the two empires met on the far side of Earth."
+        }
+      ]
+    },
+    {
+      "id": "snw_l4_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_4_banner"
+      ],
+      "title": "Columbus Departs for the Indies — De Bry’s Engraving of 1492",
+      "eyebrow": "ARCHIVAL CONTEXT • EARLY CARIBBEAN EXPEDITION RECORD",
+      "image": "/images/spain_new_world/l04_banner_santo_domingo.jpg",
+      "credit": "Theodor de Bry, America Part IV engraving (1594) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with measured, reflective documentary gravitas",
+      "watchQuestion": "Contrast the calm harbour farewell in the foreground with the crowded boats loading behind: what problems followed when settlers reached the islands?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Taking Royal Leave",
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 60,
+          "text": "Hat held low, Columbus steps away from King Ferdinand and Queen Isabella beside the carved royal arms—a crisp farewell framed decades later by Flemish engraver Theodor de Bry."
+        },
+        {
+          "id": "b2",
+          "label": "2. Loading the Fleet",
+          "scale": 2.0,
+          "originX": 26,
+          "originY": 44,
+          "text": "Behind the monarchs, rowboats ferry armed men and crates out to waiting ships—marking the turn from small scouting voyages to permanent colonial governance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Distant Order, Island Reality",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "On paper royal authority looked orderly and stern; yet across thousands of miles of ocean, settlers soon resisted governors while Indigenous islanders bore catastrophic suffering."
+        }
+      ]
+    },
+    {
+      "id": "snw_l4_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_4_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "l04_p2_smallpox_florentine_codex"
+      ],
+      "title": "Smallpox Ravaging Indigenous Communities — Florentine Codex (c1570s)",
+      "eyebrow": "ARCHIVAL CONTEXT • NAHUA EYEWITNESS CODEX, BOOK XII",
+      "image": "/images/spain_new_world/l04_p2_smallpox_florentine_codex.jpg",
+      "credit": "Bernardino de Sahagún & Nahua artists, Florentine Codex, Book XII • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking quietly, respectfully, and with solemn dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Speaking Comfort",
+          "scale": 2.05,
+          "originX": 26,
+          "originY": 28,
+          "text": "In the upper left panel sits an elder woman beside a blistered patient; a tiny curved breath-scroll floats from her lips—offering calm words where medicine failed."
+        },
+        {
+          "id": "b2",
+          "label": "2. Too Weak to Rise",
+          "scale": 1.9,
+          "originX": 74,
+          "originY": 54,
+          "text": "Across the right, three sufferers lie wrapped tightly on woven reed mats covered head to toe in pustules, helpless against a virus unknown in the Americas before 1492."
+        },
+        {
+          "id": "b3",
+          "label": "3. Whole Families Collapsed",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Drawn decades later by Nahua artists who remembered the plague, these stark lines show why disease emptied entire towns before Spanish laws could protect anyone."
+        }
+      ]
+    },
+    {
+      "id": "snw_l5_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_5_banner"
+      ],
+      "title": "Guarding Spain’s Caribbean Sea-Lanes — Stone Bastion & Cannon",
+      "eyebrow": "LESSON SCENE SETTER • CUBA & THE CARIBBEAN GATEWAY",
+      "image": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
+      "credit": "Spanish coastal bastion fortress, Cuba • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with grounded architectural clarity and steady narrative energy",
+      "watchQuestion": "Scan the thick sloped walls and iron cannon aimed toward the open sea: why did Spain need heavily fortified islands before marching onto the mainland?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thick Sloped Ramparts",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 50,
+          "text": "Angled limestone walls drop steeply into a dry moat, built so enemy cannonballs would glance off harmlessly above Cuba’s vital sea harbour."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sea-Lane Sentry",
+          "scale": 2.1,
+          "originX": 78,
+          "originY": 56,
+          "text": "From this circular stone turret and weathered iron barrel below, Spanish garrisons watched the Caribbean channel linking Europe’s fleets to mainland ports."
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Stone West",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Once Diego Velázquez conquered Cuba between 1511 and 1514, fortified harbours like this supplied the ships, horses, and soldiers that soon invaded Mexico."
+        }
+      ]
+    },
+    {
+      "id": "snw_l5_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_5_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "l05_p5_hatuey_relief"
+      ],
+      "title": "Chief Hatuey — Defiance at the Stake in Eastern Cuba (1512)",
+      "eyebrow": "ARCHIVAL CONTEXT • COMMEMORATIVE BRONZE RELIEF, CUBA",
+      "image": "/images/spain_new_world/l05_p5_hatuey_relief.jpg",
+      "credit": "Hatuey commemorative bronze relief, Cuba • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with quiet, deeply respectful solemnity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cross Held Before Him",
+          "scale": 2.0,
+          "originX": 42,
+          "originY": 32,
+          "text": "Before kindling the brushwood, a Franciscan friar thrusts a wooden cross upwards, urging the Taino leader to accept baptism so his soul might reach Christian heaven."
+        },
+        {
+          "id": "b2",
+          "label": "2. Head Turned Away",
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 28,
+          "text": "Bound by thick rope across his wrists and ankles, Hatuey tilts his chin sharply away—recorded as refusing heaven if cruel Spanish settlers lived there too."
+        },
+        {
+          "id": "b3",
+          "label": "3. Symbol of Resistance",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Having fled Hispaniola to warn Cuba’s villages about Spanish gold-hunger, Hatuey became enduring proof that Caribbean conquest met fierce Indigenous refusal."
+        }
+      ]
+    },
+    {
+      "id": "snw_l6_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_6_banner"
+      ],
+      "title": "Magellan’s Ships Driving Through Unknown Seas (1519–22)",
+      "eyebrow": "LESSON SCENE SETTER • SOUTH ATLANTIC & PACIFIC VOYAGE",
+      "image": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
+      "credit": "Historical watercolour depicting Magellan’s fleet entering the strait • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with brisk maritime tension and vivid storytelling",
+      "watchQuestion": "Look at the tiny wooden ships facing icy squalls and uncharted peaks: why would five crews risk mutiny and starvation chasing a western strait?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crossed Sails in Heavy Swell",
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 54,
+          "text": "Timber planks pitch steeply beneath billowing sails marked with red crosses—wooden ships roughly thirty metres long plunging blindly into southern winter storms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Misty Peaks Ahead",
+          "scale": 2.0,
+          "originX": 78,
+          "originY": 58,
+          "text": "Far off the bow fade pale mountain ridges along a twisting strait where ice winds ripped masts, wrecked ships, and tempted starving crews to mutiny."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Spice Prize",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "One prize drove King Charles the First to back this Portuguese captain: proving a Spanish western route could snatch the priceless Moluccan clove trade from Portugal."
+        }
+      ]
+    },
+    {
+      "id": "snw_l6_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_6_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "l06_p2_ortelius_victoria"
+      ],
+      "title": "Victoria — Ortelius’s Map Engraving of the First Circumnavigation (1589)",
+      "eyebrow": "ENGRAVED MAP DETAIL • MARIS PACIFICI, 1589",
+      "image": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
+      "credit": "Abraham Ortelius, Maris Pacifici (1589) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with admiring Renaissance precision and sharp irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Guns Blazing in Triumph",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 64,
+          "text": "Smoke erupts cleanly from bow and stern cannons while crimson pennants stream backward—as though Magellan’s tiny ship Victoria crossed the Pacific effortlessly in glorious victory."
+        },
+        {
+          "id": "b2",
+          "label": "2. Named in Latin Verse",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 88,
+          "text": "Beneath the keel, Latin verse boasts that Victoria first encircled the orb by Magellan’s new strait—gliding straight past hunger, scurvy, and his death in the Philippines."
+        },
+        {
+          "id": "b3",
+          "label": "3. Eighteen Exhausted Survivors",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Out of 270 sailors and five ships that left Seville in 1519, only battered Victoria and eighteen European survivors limped home carrying precious cloves three years later."
+        }
+      ]
+    },
+    {
+      "id": "snw_l7_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_7_banner"
+      ],
+      "title": "Spanish Cavalry Meeting Indigenous Warriors — Mexico, 1519",
+      "eyebrow": "LESSON SCENE SETTER • CONQUEST OF MEXICO PAINTING",
+      "image": "/images/spain_new_world/l06_banner_cortes_montezuma.jpg",
+      "credit": "17th-century Conquest of Mexico oil painting • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with taut dramatic focus and balanced perspective",
+      "watchQuestion": "Look closely at the hilltop stone fort and the feathered warriors below: how did five hundred Spanish outsiders survive deep inside a hostile empire?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Steel Under Red Silk",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 52,
+          "text": "Armoured riders charge forward beneath a flaring crimson royal banner, steel helmets and horses towering into a dense crowd of Mexican warriors carrying feathered spears."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eagle & Jaguar Fighters",
+          "scale": 2.0,
+          "originX": 14,
+          "originY": 58,
+          "text": "At left surge Indigenous combatants painted crimson and green—proving Spanish success relied less on lone heroism than on fierce local rivalries tearing Mexico apart."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cross Above the Hill",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 24,
+          "text": "High on the summit stands a white-robed procession raising a cross outside a European castle—showing how later colonial painters recast messy politics as sacred conquest."
+        }
+      ]
+    },
+    {
+      "id": "snw_l7_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "snw_l7_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l06_p2_lienzo_tlaxcala_alliance"
+      ],
+      "title": "Lienzo de Tlaxcala — Indigenous Allies Marching With Cortés (c1552)",
+      "eyebrow": "TLAXCALAN PICTORIAL CHRONICLE • MEXICO, c1552",
+      "image": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
+      "credit": "Copy after the Lienzo de Tlaxcala (c1552) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp Indigenous-perspective insight and crisp pacing",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Proud Allied Lords",
+          "scale": 1.95,
+          "originX": 54,
+          "originY": 28,
+          "text": "Standing taller than the mounted Spaniard below march three Tlaxcalan lords bearing white plumes and patterned cloaks—drawn by Tlaxcalans themselves as sovereign partners, never conquered victims."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hidden Army Logistics",
+          "scale": 2.0,
+          "originX": 32,
+          "originY": 72,
+          "text": "Down the curving footprint trail trudges a local porter hauling a woven supply basket; without thousands of Tlaxcalan carriers and warriors, Cortés’s expedition would have starved."
+        },
+        {
+          "id": "b3",
+          "label": "3. Claiming Royal Credit",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Tlaxcala sent this painted cloth to Spain’s king in 1552 as proof of their decisive help—demanding tribute exemptions after helping crush their hated Aztec rivals."
+        }
+      ]
+    },
+    {
+      "id": "snw_l8_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_8_banner"
+      ],
+      "title": "Assault Across Lake Texcoco — The Fall of Tenochtitlan (1521)",
+      "eyebrow": "ARCHIVAL CONTEXT • SIEGE OF TENOCHTITLAN, 1521",
+      "image": "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
+      "credit": "Conquista de México por Cortés, 17th-century painting • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with steady, taut documentary gravitas",
+      "watchQuestion": "Spot the timbered boats beside the straight stone road: how did lake warfare and sheer starvation help reverse Spain’s 1520 retreat?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lake Brigantines Attack",
+          "scale": 2.05,
+          "originX": 22,
+          "originY": 62,
+          "text": "Wooden rowing boats lined with steel shields glide through lake reeds toward Mexica archers crouching in canoes—cutting off every drinking-water pipe and maize delivery entering the island."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowded Causeway Push",
+          "scale": 1.9,
+          "originX": 58,
+          "originY": 68,
+          "text": "Along the packed stone causeway surge Spanish lancers and tens of thousands of Indigenous allies beneath fluttering red flags, forcing defenders back metre by brutal metre."
+        },
+        {
+          "id": "b3",
+          "label": "3. Temple Smoke Above",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 24,
+          "text": "Dark smoke curls from the stepped summit of the Templo Mayor after eighty gruelling days of siege, plague, and thirst—ending the Aztec capital in August 1521."
+        }
+      ]
+    },
+    {
+      "id": "snw_l8_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_8_plate_4"
+      ],
+      "matchImageSubstrings": [
+        "l07_p3_brigantines_texcoco"
+      ],
+      "title": "Gunboats and Cannon on Lake Texcoco — Florentine Codex (c1570s)",
+      "eyebrow": "ARCHIVAL CONTEXT • NAHUA ACCOUNT OF THE 1521 SIEGE",
+      "image": "/images/spain_new_world/l07_p3_brigantines_texcoco.jpg",
+      "credit": "Bernardino de Sahagún & Nahua artists, Florentine Codex, Book XII • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with solemn forensic precision, honouring defenders’ courage",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Cannon Meets Arrow",
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 32,
+          "text": "Flames blast from long bronze barrels mounted inside two square Spanish boats, met mid-air by dense volleys of arrows fired back from slender Mexica canoes."
+        },
+        {
+          "id": "b2",
+          "label": "2. Breaching the Shore Wall",
+          "scale": 2.0,
+          "originX": 64,
+          "originY": 76,
+          "text": "Below, a wheeled land cannon pounds a ragged gap straight into the curving adobe wall where defenders huddle tightly around a courtyard shrine."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Worlds at Maximum Cost",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Without glossing over fear or blood, this Nahua ink drawing preserves equal courage on both sides—while showing how blockade artillery shattered an island fortress."
+        }
+      ]
+    },
+    {
+      "id": "snw_l9_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_9_banner"
+      ],
+      "title": "Rebuilding Tenochtitlan as Mexico City — Trasmonte’s View (1628)",
+      "eyebrow": "LESSON SCENE SETTER • NEW SPAIN BIRD’S-EYE MAP, 1628",
+      "image": "/images/spain_new_world/l08_banner_new_spain_mexico.jpg",
+      "credit": "Juan Gómez de Trasmonte, Forma y levantado de la ciudad de México (1628) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with poised urban-history curiosity and clarity",
+      "watchQuestion": "Look at the straight grid of streets laid right over the old lake island: what stayed Aztec underneath New Spain’s new stone capital?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Grid Over Sacred Ruins",
+          "scale": 2.0,
+          "originX": 30,
+          "originY": 48,
+          "text": "Crisp red-tiled squares stamp straight across the heart of Mexico City—raising a Catholic cathedral and royal palace directly above the levelled foundations of Tenochtitlan’s Templo Mayor."
+        },
+        {
+          "id": "b2",
+          "label": "2. Ancient Causeways Kept",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 76,
+          "text": "Yet trace the long stone dykes and freshwater aqueducts feeding the city: Spanish engineers relied heavily on Aztec waterworks that had sustained the island for generations."
+        },
+        {
+          "id": "b3",
+          "label": "3. Capital of a Colony",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "By 1528, Cortés had turned rubble into New Spain’s bustling hub—yet royal officials arriving from Madrid were already moving swiftly to replace the conquistador."
+        }
+      ]
+    },
+    {
+      "id": "snw_l9_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_9_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "l08_p2_encomienda_codex_kingsborough"
+      ],
+      "title": "Encomendero Abuse — Codex Kingsborough Legal Petition (c1550s)",
+      "eyebrow": "ARCHIVAL CONTEXT • INDIGENOUS TRIBUTE COMPLAINT, TEPETLAÓZTOC",
+      "image": "/images/spain_new_world/l08_p2_encomienda_codex_kingsborough.jpg",
+      "credit": "Codex Kingsborough (Tepetlaóztoc Memorial, c1550s) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet, sharp moral clarity and judicial dignity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Named in Ink",
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 26,
+          "text": "Scrawled near his black felt hat sits a Spanish surname—Espinosa—paired with a tiny Nahua picture-glyph of stone and reeds so judges knew exactly which official stood accused."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hair Grip and Blow",
+          "scale": 2.0,
+          "originX": 36,
+          "originY": 52,
+          "text": "In red cloak and tall leather boots, the encomendero drags a bleeding villager by the hair while swinging a club—exposing what royal protection meant on distant estates."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fighting Back in Court",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Communities did not suffer in silence: Tepetlaóztoc villagers paid scribes to draw pages like this inside a formal lawsuit demanding justice from Spain’s highest courts."
+        }
+      ]
+    },
+    {
+      "id": "snw_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_10_banner"
+      ],
+      "title": "Colonial Cuzco — Built Over the Inca Capital",
+      "eyebrow": "LESSON SCENE SETTER • PLAZA DE ARMAS, CUZCO, PERU",
+      "image": "/images/spain_new_world/l09_banner_inca_machu_cuzco.jpg",
+      "credit": "1650 Cuzco Earthquake painting, anonymous Cuzco School • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with atmospheric Andean depth and reflective clarity",
+      "watchQuestion": "Spot the royal coat of arms floating high above Cuzco’s square: how quickly could one battered Spanish column dominate such a vast mountain empire?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Imperial Crest Above",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 16,
+          "text": "High between misty peaks floats Spain’s royal shield of castles and lions, looking down over endless red-tiled blocks built directly on Cuzco’s ancient Inca stone foundations."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sacred Square Reordered",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 64,
+          "text": "Below, hundreds gather around a raised crucifix in the wide plaza during the 1650 earthquake—captured by a local painter showing colonial churches and shattered gables side by side."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fractured Before Pizarro",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "When Francisco Pizarro marched inland from Panama, this mountain heartland was already reeling from smallpox and a brutal civil war between rival Inca brothers."
+        }
+      ]
+    },
+    {
+      "id": "snw_l10_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_10_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "l09_p2_inca_quipu_guaman"
+      ],
+      "title": "Andean Quipu — Knotted Memory Without Written Paper",
+      "eyebrow": "ARCHIVAL ARTEFACT • INCA RECORD-KEEPING SYSTEM",
+      "image": "/images/spain_new_world/l09_p2_inca_quipu_guaman.jpg",
+      "credit": "Pre-Columbian Inca quipu knotted cord record • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with quiet intellectual wonder at Inca engineering",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Main Backbone Cord",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 28,
+          "text": "Curving across dark cloth runs one thick master cord holding dozens of twisted camelid and cotton threads—every shade of brown, cream, and indigo carrying exact meaning."
+        },
+        {
+          "id": "b2",
+          "label": "2. Knots as Numbers",
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 56,
+          "text": "Trace the tiny tied bumps clustered down each hanging string: knot shape, height, and spacing recorded grain harvests, llamas, soldiers, and labour tax across millions of subjects."
+        },
+        {
+          "id": "b3",
+          "label": "3. Sophisticated Empire",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "No alphabet was needed to govern the largest empire in the Americas; trained quipu readers ran storehouses stretching down the Andes long before Spain arrived."
+        }
+      ]
+    },
+    {
+      "id": "snw_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_11_banner"
+      ],
+      "title": "Ambush at Cajamarca — Capture of Emperor Atahuallpa (November 1532)",
+      "eyebrow": "ARCHIVAL CONTEXT • CAJAMARCA PLAZA, PERU, 1532",
+      "image": "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
+      "credit": "Juan Lepiani, Capture of Atahuallpa (c1920) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with taut, dignified documentary restraint",
+      "watchQuestion": "Notice the unarmed royal attendants pressed around the golden litter: how did surprise inside a walled square flip the balance against an army of thousands?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Emperor on the Litter",
+          "scale": 2.0,
+          "originX": 43,
+          "originY": 42,
+          "text": "Crowned in scarlet feathers above his panic-stricken bearers rides Emperor Atahuallpa—unarmed inside Cajamarca’s stone courtyard after expecting a formal diplomatic greeting."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cross, Steel & Cavalry",
+          "scale": 1.95,
+          "originX": 58,
+          "originY": 48,
+          "text": "To his left stands a Dominican friar gripping a cross banner; from the right lunges Pizarro on a black horse as gunfire and charging hooves shatter the square."
+        },
+        {
+          "id": "b3",
+          "label": "3. Victory Was Fragile",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Capturing one sacred ruler bought Peru fast—yet executing Atahuallpa after his gold ransom triggered years of fierce Inca rebellion led by Manco Inca."
+        }
+      ]
+    },
+    {
+      "id": "snw_l11_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context",
+      "matchSourceIds": [
+        "spain_new_world_lesson_11_plate_4"
+      ],
+      "matchImageSubstrings": [
+        "l10_p3_siege_cuzco_guaman"
+      ],
+      "title": "Manco Inca Sets Fire to Cuzco — Guaman Poma (c1615)",
+      "eyebrow": "ARCHIVAL CONTEXT • ANDEAN CHRONICLE, c1615",
+      "image": "/images/spain_new_world/l10_p3_siege_cuzco_guaman.jpg",
+      "credit": "Felipe Guaman Poma de Ayala, Nueva corónica y buen gobierno (c1615) • Royal Danish Library (Public Domain)",
+      "styleSuffix": "speaking with poised, balanced reverence for Andean testimony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Torch Beneath the Thatch",
+          "scale": 2.0,
+          "originX": 52,
+          "originY": 38,
+          "text": "Bold Spanish ink across the top announces Manco Inca torching Cuzco’s main hall—flames leaping directly up the wooden roof while feathered Andean commanders stand watch behind him."
+        },
+        {
+          "id": "b2",
+          "label": "2. Miracle Claimed Above",
+          "scale": 2.15,
+          "originX": 26,
+          "originY": 44,
+          "text": "Beside the fire, Guaman Poma carefully writes that God saved the wooden cross from burning—blending proud Inca resistance with Christian faith aimed at Spain’s king."
+        },
+        {
+          "id": "b3",
+          "label": "3. Nearly Pushed Out",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "With heated sling-stones burning roofs for months in 1536, Inca warriors trapped the invaders inside smoking ruins—proving conquest remained bitterly contested long after Cajamarca."
+        }
+      ]
+    },
+    {
+      "id": "snw_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_12_banner"
+      ],
+      "title": "Plaza Mayor of Mexico City — Order at the Colonial Heart",
+      "eyebrow": "LESSON SCENE SETTER • VICEREGAL CAPITAL, NEW SPAIN",
+      "image": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
+      "credit": "Vista de la Plaza Mayor de México, colonial-era oil painting • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp analytical poise and steady pacing",
+      "watchQuestion": "Contrast the ordered stone cathedral and palace square with the distant crown in Spain: how could a monarch enforce unpopular laws an ocean away?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Twin-Towered Authority",
+          "scale": 2.0,
+          "originX": 38,
+          "originY": 42,
+          "text": "Rising symmetrically behind the railed square stand the cathedral and viceregal offices—stone symbols meant to project royal majesty across a vast colonial population."
+        },
+        {
+          "id": "b2",
+          "label": "2. Everyday Imperial Life",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 78,
+          "text": "Across the dusty foreground pass muleteers hauling casks, uniformed guards, and townsfolk under green parasols—the mixed daily society ruled by distant decrees."
+        },
+        {
+          "id": "b3",
+          "label": "3. Encomiendas vs Crown Law",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "When reformers like Bartolomé de las Casas won royal laws banning Indigenous slavery, enraged settler lords across Peru and Mexico asked who really controlled these squares."
+        }
+      ]
+    },
+    {
+      "id": "snw_l12_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_12_plate_2"
+      ],
+      "matchImageSubstrings": [
+        "l11_p2_guaman_encomendero"
+      ],
+      "title": "The New Laws of the Indies — Printed Royal Title Page (1542)",
+      "eyebrow": "PRINTED ROYAL STATUTE • ALCALÁ DE HENARES, 1542",
+      "image": "/images/spain_new_world/l11_p2_guaman_encomendero.jpg",
+      "credit": "Title page of Leyes y ordenanças nueuamēte hechas (1542/43) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with sharp legal-history clarity and understated irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eagle of Global Rule",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 42,
+          "text": "A double-headed Habsburg eagle clutches Charles the Fifth’s European and American crests between the Pillars of Hercules—announcing imperial authority over two hemispheres."
+        },
+        {
+          "id": "b2",
+          "label": "2. Promised Protection",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 80,
+          "text": "Bold Gothic print below promises good treatment and preservation of Indigenous peoples, binding every governor, judge, and royal court across the Indies."
+        },
+        {
+          "id": "b3",
+          "label": "3. Law Meets Rebellion",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Yet ink cannot defeat armed settlers by itself: fury over abolishing inherited encomiendas ignited Gonzalo Pizarro’s bloody rebellion in Peru and forced the Crown to retreat."
+        }
+      ]
+    },
+    {
+      "id": "snw_l13_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_13_banner"
+      ],
+      "title": "Cerro Rico Rising Above Potosí — Mountain of Silver",
+      "eyebrow": "LESSON SCENE SETTER • UPPER PERU (MODERN BOLIVIA)",
+      "image": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+      "credit": "Panoramic view of Potosí and Cerro Rico, Bolivia • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with stark geological awe and measured realism",
+      "watchQuestion": "Look at that bare rust-red cone towering straight over the town: how could one remote freezing peak reshape world trade across four continents?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Rich Hill",
+          "scale": 1.95,
+          "originX": 52,
+          "originY": 24,
+          "text": "Four thousand metres up in thin Andean air rises Cerro Rico—the Rich Hill—stripped bare by five centuries of tunnelling into the richest silver veins ever struck."
+        },
+        {
+          "id": "b2",
+          "label": "2. Boomtown at the Foot",
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 74,
+          "text": "Right beneath its shadow pack red-tiled mint vaults, churches, and narrow stone streets—descended from a wild mining boomtown that rivalled London and Paris in size."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silver Built on Mita",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "After 1545, thousands of Andean miners hauled ore from freezing shafts under the harsh mit’a labour draft—minting wealth that financed wars across Europe and Asia.",
+          "ttsText": "After fifteen forty-five, thousands of Andean miners hauled ore from freezing shafts under the harsh mee-tah labour draft—minting wealth that financed wars across Europe and Asia."
+        }
+      ]
+    },
+    {
+      "id": "snw_l13_src",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_13_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "l13_p1_potosi_woodcut_1553"
+      ],
+      "title": "Cerro del Potosí — Cieza de León’s First Published View (1553)",
+      "eyebrow": "PRINTED WOODCUT • CRÓNICA DEL PERÚ, SEVILLE, 1553",
+      "image": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
+      "credit": "Pedro Cieza de León, Parte primera de la chrónica del Perú (1553) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with crisp curiosity about early newsprint wonders",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Four Named Veins",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 28,
+          "text": "Cutting steeply down the cone run four labelled cracks—Diego Centeno’s, the Tin Vein, Mendieta’s, and Oñate’s—showing excited Spanish readers exactly where silver broke through the rock."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tiny Parish Towns",
+          "scale": 2.0,
+          "originX": 56,
+          "originY": 68,
+          "text": "Below the zigzag trails cluster San Francisco and Santa Bárbara churches amidst huts packed shoulder to shoulder—built barely eight years after Diego Huallpa’s 1545 discovery."
+        },
+        {
+          "id": "b3",
+          "label": "3. Silver Mania in Print",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Printed in Seville while Spain’s treasuries overflowed, this woodcut spread news of endless Andean silver—hiding the toxic mercury fumes and brutal labour deep inside the mountain."
+        }
+      ]
+    },
+    {
+      "id": "snw_l14_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "spain_new_world_lesson_14_banner"
+      ],
+      "title": "Waldseemüller’s World Map — Naming ‘America’ (1507)",
+      "eyebrow": "LESSON SCENE SETTER • TWELVE-SHEET WORLD MAP, 1507",
+      "image": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
+      "credit": "Martin Waldseemüller, Universalis Cosmographia (1507) • Library of Congress (Public Domain)",
+      "styleSuffix": "speaking with sweeping historical perspective and clear narrative poise",
+      "watchQuestion": "Compare the ancient globe at top left with the brand-new sliver at far left: how did American silver permanently remake Spain’s place in this wider world?",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Old World, New Hemisphere",
+          "scale": 1.95,
+          "originX": 46,
+          "originY": 18,
+          "text": "At top left sits ancient geographer Ptolemy beside Europe and Africa; opposite gazes Amerigo Vespucci over a brand-new hemisphere nobody in Europe had pictured twenty years earlier."
+        },
+        {
+          "id": "b2",
+          "label": "2. First Label ‘America’",
+          "scale": 2.05,
+          "originX": 14,
+          "originY": 56,
+          "text": "Printed vertically along the slender western continent appears one new word—America—marking a separate landmass beyond Asia where silver fleets would soon gather."
+        },
+        {
+          "id": "b3",
+          "label": "3. Global Curse or Cure?",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "By 1555 this wider ocean wired Spain into a global economy—yet flooding Europe with bullion drove soaring prices, foreign debt, and relentless imperial wars."
+        }
+      ]
+    },
+    {
+      "id": "snw_l14_src",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": [
+        "spain_new_world_lesson_14_plate_4"
+      ],
+      "matchImageSubstrings": [
+        "l12_banner_seville_port"
+      ],
+      "title": "Port of Seville — Spain’s Inland Treasure Funnel (1588)",
+      "eyebrow": "ENGRAVED CITY PANORAMA • CIVITATES ORBIS TERRARUM, 1588",
+      "image": "/images/spain_new_world/l12_banner_seville_port.jpg",
+      "credit": "Georg Braun & Frans Hogenberg, Seville (1588) • Wikimedia Commons (Public Domain)",
+      "styleSuffix": "speaking with lively economic-history clarity and crisp storytelling",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inland River Chokepoint",
+          "scale": 2.0,
+          "originX": 50,
+          "originY": 62,
+          "text": "Cutting through the panorama winds the Guadalquivir River, packed thick with masts outside the Torre del Oro—miles inland so Atlantic pirates could never raid Spain’s silver vaults directly."
+        },
+        {
+          "id": "b2",
+          "label": "2. Monopolising Every Cargo",
+          "scale": 1.95,
+          "originX": 56,
+          "originY": 44,
+          "text": "Inside those ringed medieval walls stood the House of Trade and soaring Cathedral, funnelling every licensed bar of silver, hide, and cochineal dye through one crown monopoly.",
+          "ttsText": "Inside those ringed medieval walls stood the House of Trade and soaring Cathedral, funnelling every licensed bar of silver, hide, and cotch-in-eel dye through one crown monopoly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rich Port, Passing Wealth",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Look at Seville’s booming roofs—yet most American treasure rolled straight out past those walls to pay foreign bankers funding Charles the Fifth’s wars."
+        }
+      ]
+    },
+    {
+      "id": "snw_l1_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l1_src_b"],
+      "title": "Columbus’s Journal Prologue (1492) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Journal prologue of Christopher Columbus, 1492, preserved by Bartolomé de las Casas",
+      "styleSuffix": "speaking concisely with forensic archival warmth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Motive Behind the Faith",
+          "text": "Columbus ties his voyage straight to finishing the war in Granada, pitching conversion as a royal crusade. Notice who kept this copy alive: reformer Bartolomé de las Casas, decades later—reminding us why Columbus emphasised faith alongside gold when writing directly to Queen Isabella."
+        }
+      ]
+    },
+    {
+      "id": "snw_l2_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l2_src_b"],
+      "title": "Columbus’s Landfall Entry (12 October 1492) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Journal entry of Christopher Columbus, 12 October 1492 (Las Casas copy)",
+      "styleSuffix": "speaking concisely with sharp critical clarity",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Servants on Day One",
+          "text": "Catch that chill sentence on his very first afternoon ashore: generous hosts offering parrots and cotton spears immediately became ‘good servants’ in Columbus’s eyes. Written to impress Spain’s monarchs, his journal exposes how unequal conquest began long before the first fort went up."
+        }
+      ]
+    },
+    {
+      "id": "snw_l5_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l5_src_d"],
+      "title": "Balboa’s Pacific Proclamation (1513) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Notarised proclamation by Andrés de Valderrábano, 29 September 1513",
+      "styleSuffix": "speaking concisely with understated historical irony",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ritual Over Reality",
+          "text": "Balboa waded knee-deep into unknown surf while a legal clerk wrote down every word, claiming an entire ocean Spain had not even sailed across. Legal paperwork let rival conquistadors prove loyalty to Castile—even after marching through Indigenous territory without permission."
+        }
+      ]
+    },
+    {
+      "id": "snw_l6_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l6_src_a"],
+      "title": "Charles I’s Contract With Magellan (1518) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Royal capitulation signed at Valladolid, March 1518",
+      "styleSuffix": "speaking concisely with crisp diplomatic insight",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Treaty Loophole",
+          "text": "Read the careful legal phrasing: Charles ordered Magellan to find spices ‘inside Our own half’ of the ocean line agreed with Portugal. This contract reveals royal strategy clearly—beating Lisbon to Asian cloves without sparking an open European war."
+        }
+      ]
+    },
+    {
+      "id": "snw_l8_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l8_src_e"],
+      "title": "Cortés’s Third Letter (1522) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Hernán Cortés, Third Letter to Charles I, 15 May 1522",
+      "styleSuffix": "speaking quietly and incisively with historical restraint",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Turning Canals Into Roads",
+          "text": "Cortés writes flatly about smashing every house into Lake Texcoco so cavalry could charge across solid ground. Remember his audience: Charles the Fifth was judging whether to reward a rebel captain—so Cortés frames brutal destruction as disciplined military necessity."
+        }
+      ]
+    },
+    {
+      "id": "snw_l9_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l9_src_c"],
+      "title": "Cortés’s Settler Ordinance (1524) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Hernán Cortés, Ordinances for New Spain, March 1524",
+      "styleSuffix": "speaking concisely with analytical precision",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Holding Territory Permanently",
+          "text": "Every encomendero had to keep horses and swords ready while planting European wheat and vines within eighteen months. This single rule shows New Spain shifting rapidly from gold-raiding camp to a permanent armed colony built to feed Spanish settlers."
+        }
+      ]
+    },
+    {
+      "id": "snw_l10_src_a_tour",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "matchSourceIds": ["snw_l10_src_a"],
+      "matchImageSubstrings": ["l10_p4_sacsayhuaman_cuzco"],
+      "title": "Sacsayhuamán — Mortar-Free Inca Stonework Above Cuzco",
+      "eyebrow": "ARCHAEOLOGICAL SITE • CUZCO, PERU",
+      "image": "/images/spain_new_world/l10_p4_sacsayhuaman_cuzco.jpg",
+      "credit": "Megalithic Inca stone terrace walls at Sacsayhuamán, Cuzco • Wikimedia Commons (CC BY-SA 4.0)",
+      "styleSuffix": "speaking with quiet awe at Andean engineering skill",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tight Interlocking Blocks",
+          "scale": 2.0,
+          "originX": 46,
+          "originY": 56,
+          "text": "Examine the zig-zag seams where multi-ton limestone blocks lock together with zero mortar—carved so accurately that centuries of Andean earthquakes could barely shift a joint."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smaller Colonial Rebuild",
+          "scale": 2.05,
+          "originX": 18,
+          "originY": 44,
+          "text": "Notice the rough loose cobbles patched into the gap on the left: Spanish builders who dismantled much of Sacsayhuamán never matched the strength of the original Inca masonry."
+        },
+        {
+          "id": "b3",
+          "label": "3. Organised Labour Power",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Hauling boulders like these demanded vast food stores and coordinated labour—backing Guaman Poma’s memory of an orderly Inca empire far stronger than Pizarro expected."
+        }
+      ]
+    },
+    {
+      "id": "snw_l11_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l11_src_b"],
+      "title": "Francisco de Jerez on Cajamarca (1534) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Francisco de Jerez, Verdadera relación de la conquista del Perú (1534)",
+      "styleSuffix": "speaking calmly with critical source scrutiny",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Eyewitness Spin",
+          "text": "Jerez served as Pizarro’s own secretary, turning a carefully planned trap inside a walled courtyard into divine justice after Atahuallpa dropped the Bible. Notice the telling silence: he never asks how unarmed attendants could possibly attack steel cavalry."
+        }
+      ]
+    },
+    {
+      "id": "snw_l12_src_note",
+      "mode": "written_utility_note",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "ctaLabel": "Historian’s Note",
+      "matchSourceIds": ["snw_l12_src_a"],
+      "title": "Bartolomé de las Casas (1542) — Historian’s Margin Note",
+      "eyebrow": "HISTORIAN’S MARGIN NOTE • WRITTEN SOURCE",
+      "credit": "Bartolomé de las Casas, memorial presented to Emperor Charles V, 1542",
+      "styleSuffix": "speaking with poised moral seriousness and balance",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Urgent Moral Advocacy",
+          "text": "Once an encomendero himself, Las Casas sharpened his language like a courtroom lawyer—calling colonists ‘ravenous wolves’ to shock Charles the Fifth into banning forced labour. That passion pushed the New Laws through, though historians test his population estimates carefully."
+        }
+      ]
+    },
+    {
+      "id": "snw_l13_src_a_tour",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "matchSourceIds": ["snw_l13_src_a"],
+      "matchImageSubstrings": ["l13_p3_potosi_cerro_rico_view"],
+      "title": "Cerro Rico Over Colonial Potosí — High-Altitude Silver Hub",
+      "eyebrow": "ARCHAEOLOGICAL VIEW • POTOSÍ, UPPER PERU",
+      "image": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
+      "credit": "View of Cerro Rico rising behind colonial rooftops of Potosí • Wikimedia Commons (CC BY-SA 3.0)",
+      "styleSuffix": "speaking with atmospheric precision about geography and wealth",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Barren High Summit",
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 28,
+          "text": "Not a single tree grows on these rust-stained slopes exposed to freezing Andean winds—matching Cieza de León’s 1553 surprise that Europe’s richest city rose in such harsh air."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mint Roofs Below",
+          "scale": 1.9,
+          "originX": 54,
+          "originY": 78,
+          "text": "Beneath thick tiled vaults stacked right below the mine shafts, workers refined silver bars and stamped coins destined to sail from Lima via Panama all the way to Seville."
+        },
+        {
+          "id": "b3",
+          "label": "3. Magnet of Global Trade",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "Because nothing grew on this ridge, mule trains hauled wool, wine, coca, and European cloth uphill daily—turning remote Potosí into a roaring crossroads of global empires."
+        }
+      ]
+    }
+  ]
+}
