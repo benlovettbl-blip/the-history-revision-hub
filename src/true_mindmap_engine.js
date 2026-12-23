@@ -3730,11 +3730,40 @@ export async function mountTrueMindMapStudio(
     </div>
   `;
 
+const PUBLISHED_SPEC_TREE_UNITS = new Set([
+  'american_west',
+  'anglo_saxon_norman',
+  'cme_new',
+  'crime_punishment',
+  'edexcel_medicine',
+  'eee',
+  'gcse_cold_war',
+  'henry_viii_ministers',
+  'maos_china',
+  'migrants_britain',
+  'richard_and_john',
+  'russia_soviet_union',
+  'usa',
+  'warfare_british_society',
+  'weimar_nazi_germany',
+]);
+
+function hasPublishedSpecTree(unitId) {
+  const id = String(unitId || '').trim();
+  return (
+    PUBLISHED_SPEC_TREE_UNITS.has(id) ||
+    id.startsWith('aqa_') ||
+    id.startsWith('ocr_') ||
+    id.startsWith('cie_') ||
+    id.startsWith('igcse_edexcel_')
+  );
+}
+
   const [loadedMap, loadedSpecTree] = await Promise.all([
     loadMindMapSingleSource(unitId, fallbackSpecTree),
     fallbackSpecTree
       ? Promise.resolve(fallbackSpecTree)
-      : typeof fetch === 'function'
+      : hasPublishedSpecTree(unitId) && typeof fetch === 'function'
         ? fetch(`/data/spec_trees/${encodeURIComponent(unitId)}.json`)
             .then((r) => (r.ok ? r.json() : null))
             .catch(() => null)

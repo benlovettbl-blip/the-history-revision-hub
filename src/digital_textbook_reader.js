@@ -2966,7 +2966,7 @@ export async function renderDigitalReaderView(param, targetContainer = null) {
 
         <!-- Center: Current Spread Title & Pagination -->
         <div style="display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 0; flex: 1 1 160px;">
-          <div id="reader-spread-badge" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.04em;">
+          <div id="reader-spread-badge" style="font-size: 0.68rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: clamp(160px, 28vw, 440px);">
             Loading Textbook...
           </div>
           <div id="reader-spread-title" style="font-size: 0.86rem; font-weight: 800; color: #ffffff; letter-spacing: -0.01em; max-width: clamp(160px, 26vw, 420px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
@@ -3611,9 +3611,10 @@ function renderSpreadInIframe(preloadedBundle = null) {
     </html>
   `;
 
-  iframe.srcdoc = iframeDocHtml;
-
-  iframe.onload = () => {
+  let settled = false;
+  const onIframeReady = () => {
+    if (settled) return;
+    settled = true;
     try {
       const doc = iframe.contentDocument;
       if (doc) {
@@ -3648,6 +3649,20 @@ function renderSpreadInIframe(preloadedBundle = null) {
       }
     } catch (e) {}
   };
+
+  // Bind onload BEFORE assigning srcdoc so fast/cached loads can never race past the handler
+  iframe.onload = onIframeReady;
+  iframe.srcdoc = iframeDocHtml;
+
+  // Fallback reveal if onload is delayed by an external stylesheet/asset after DOM is ready
+  setTimeout(() => {
+    if (settled) return;
+    try {
+      if (iframe.contentDocument && iframe.contentDocument.querySelector('.page-card')) {
+        onIframeReady();
+      }
+    } catch (e) {}
+  }, 3000);
 }
 
 /**

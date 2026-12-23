@@ -112,6 +112,35 @@ function getBoardLabels(unitId) {
   };
 }
 
+const PUBLISHED_SPEC_TREE_UNITS = new Set([
+  'american_west',
+  'anglo_saxon_norman',
+  'cme_new',
+  'crime_punishment',
+  'edexcel_medicine',
+  'eee',
+  'gcse_cold_war',
+  'henry_viii_ministers',
+  'maos_china',
+  'migrants_britain',
+  'richard_and_john',
+  'russia_soviet_union',
+  'usa',
+  'warfare_british_society',
+  'weimar_nazi_germany',
+]);
+
+function hasPublishedSpecTree(unitId) {
+  const id = String(unitId || '').trim();
+  return (
+    PUBLISHED_SPEC_TREE_UNITS.has(id) ||
+    id.startsWith('aqa_') ||
+    id.startsWith('ocr_') ||
+    id.startsWith('cie_') ||
+    id.startsWith('igcse_edexcel_')
+  );
+}
+
 /**
  * Loads `/data/spec_trees/<unitId>.json` with an automatic resilient fallback synthesized
  * from `unitData.lessons` if offline or mid-build.
@@ -123,16 +152,18 @@ export async function loadUnitSpecTree(rawUnitId) {
     return specTreeCache.get(unitId);
   }
 
-  try {
-    const resp = await fetch(`/data/spec_trees/${unitId}.json`);
-    if (resp.ok) {
-      const json = await resp.json();
-      if (json && Array.isArray(json.keyTopics) && json.keyTopics.length > 0) {
-        specTreeCache.set(unitId, json);
-        return json;
+  if (hasPublishedSpecTree(unitId)) {
+    try {
+      const resp = await fetch(`/data/spec_trees/${unitId}.json`);
+      if (resp.ok) {
+        const json = await resp.json();
+        if (json && Array.isArray(json.keyTopics) && json.keyTopics.length > 0) {
+          specTreeCache.set(unitId, json);
+          return json;
+        }
       }
-    }
-  } catch (e) {}
+    } catch (e) {}
+  }
 
   // Fallback synthesis from canonical unit lessons so UI never breaks
   const unitData = (await ensureUnitLoaded(unitId)) || {};
