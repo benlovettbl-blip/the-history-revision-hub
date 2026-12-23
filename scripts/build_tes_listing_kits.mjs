@@ -34,6 +34,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const puppeteer = require('puppeteer');
 const sharp = require('sharp');
+const { PDFDocument } = require('pdf-lib');
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -42,7 +43,17 @@ const DEFAULT_OUT = 'G:\\My Drive\\HistoryStep Exports\\tes';
 const DEFAULT_PREVIEWS = path.join(ROOT, 'temp_backups', 'tes_previews');
 const R2_BASE = 'https://media.historystep.co.uk/pdfs';
 
-// Locked catalogue & pricing (1 free flagship + 14 paid, all >= £3.50 to clear TES £3.00 20p-fee cliff)
+// Locked catalogue & pricing (all 15 full units PAID >= £3.50; dedicated FREE KT 1 Taster built via --taster)
+const YOUTUBE_PREVIEWS = {
+  gcse_cold_war: 'https://www.youtube.com/watch?v=GczuegcBbPo',
+  crime_punishment: 'https://www.youtube.com/watch?v=G2KXkliKve0',
+  edexcel_medicine: 'https://www.youtube.com/watch?v=kuzvcWvJu_4',
+  eee: 'https://www.youtube.com/watch?v=s9x-Rmr4P4M',
+  anglo_saxon_norman: 'https://www.youtube.com/watch?v=Lk0I7kr23to',
+  weimar_nazi_germany: 'https://www.youtube.com/watch?v=sMnk7NWd1g4',
+  cme_new: 'https://www.youtube.com/watch?v=5v6O2MzhT3k',
+};
+
 const CATALOGUE = {
   gcse_cold_war: {
     seoSlug: 'Cold-War-1941-91',
@@ -51,9 +62,9 @@ const CATALOGUE = {
     paperLabel: 'PAPER 2 (P4)',
     paperGroup: 'paper2_period',
     tesTitle: 'GCSE History Cold War 1941–91 | 1-Min Revision Trio: Pack, A5 Cards & QR Audio',
-    isFree: true,
-    priceGbp: 0,
-    licence: 'CC BY-ND 4.0 (NoDerivatives)',
+    isFree: false,
+    priceGbp: 3.5,
+    licence: 'Teaching Resource Licence',
     tesTopics: [
       { top: 'Contemporary history (1901 – Present Day)', sub: 'Cold War' },
       { top: 'Historical skills and investigation', sub: null },
@@ -319,9 +330,9 @@ const BUNDLES = [
     id: 'paper2_period_bundle',
     slug: 'gcse-history-paper-2-period-studies-bundle',
     title: 'GCSE History Paper 2 Period Bundle | Cold War, American West & Middle East',
-    priceGbp: 5.99,
+    priceGbp: 7.99,
     units: ['gcse_cold_war', 'american_west', 'cme_new'],
-    summary: '3 Edexcel 1HI0 Paper 2 Period Studies — Cold War (free sample included), American West, and Conflict in the Middle East (40 cards, 360 card backs, 98 printable PDF pages + free QR studio audio).',
+    summary: 'All 3 Edexcel 1HI0 Paper 2 Period Studies — Superpower Relations & the Cold War, American West, and Conflict in the Middle East (40 cards, 360 card backs, 98 printable PDF pages + free QR studio audio).',
   },
   {
     id: 'paper2_british_depth_bundle',
@@ -352,9 +363,11 @@ const BUNDLES = [
 const URL_LEAK = /https?:\/\/|www\.|\.co\.uk\b|\.com\b|\.org\b/i;
 
 function parseArgs(argv) {
-  const out = { units: [], all: false, outDir: DEFAULT_OUT, previewsDir: DEFAULT_PREVIEWS, pdfSource: 'r2' };
+  const out = { units: [], all: false, taster: false, updateMaster: false, outDir: DEFAULT_OUT, previewsDir: DEFAULT_PREVIEWS, pdfSource: 'r2' };
   for (const a of argv) {
     if (a === '--all') out.all = true;
+    else if (a === '--taster') out.taster = true;
+    else if (a === '--update-master') out.updateMaster = true;
     else if (a.startsWith('--unit=')) out.units.push(a.slice(7).trim());
     else if (a.startsWith('--out=')) out.outDir = a.slice(6).trim().replace(/^["']|["']$/g, '');
     else if (a.startsWith('--previews=')) out.previewsDir = a.slice(11).trim().replace(/^["']|["']$/g, '');
@@ -919,7 +932,7 @@ async function main() {
           headline: `1-Min Revision Pack — ${shortClean}`,
           rightTag: `A4 or A3 Saddle-Stitch · ${packMeta.expectedPages} Pages`,
           leftLabel: 'How to Use & Contents Index',
-          leftTag: '12 Topics + Page Guide',
+          leftTag: `${n} Topics + Page Guide`,
           leftGreen: false,
           rightLabel: 'Structured Recall Sheet',
           rightTagPill: 'QR Audio + Verdict',
@@ -957,6 +970,7 @@ async function main() {
       await page.screenshot({ path: path.join(unitOutDir, '03_preview_cards.png'), type: 'png' });
 
       // 4) listing.md & tes_manifest.json
+      const youtubePreviewUrl = YOUTUBE_PREVIEWS[unitId] || null;
       const listingMd = [
         `# ${shortClean} — TES Upload Listing Kit`,
         '',
@@ -973,6 +987,11 @@ async function main() {
         `- **Licence:** ${cfg.licence}`,
         `- **Price:** ${cfg.isFree ? '£0.00 (FREE)' : `£${cfg.priceGbp.toFixed(2)}`}`,
         '',
+        ...(youtubePreviewUrl ? [
+          '## Video Preview (TES Step 2 "Add a video")',
+          `- ${youtubePreviewUrl}`,
+          '',
+        ] : []),
         '## Categories & Metadata',
         '- **Resource Type:** Assessment and revision',
         '- **Main Age Range:** 14-16',
@@ -1017,6 +1036,7 @@ async function main() {
         isFree: cfg.isFree,
         priceGbp: cfg.priceGbp,
         licence: cfg.licence,
+        youtubePreviewUrl,
         coverImage: '01_cover_thumbnail.png',
         files: [
           { seoFilename: packSeoName, bytes: packPdfBuf.length, pages: packMeta.expectedPages, previewImage: '02_preview_pack.png' },
@@ -1029,13 +1049,49 @@ async function main() {
       masterUnits.push(manifest);
       console.log(`✅ Built [${unitId}] -> ${unitOutDir} (${cfg.isFree ? 'FREE' : `£${cfg.priceGbp.toFixed(2)}`}, title=${cfg.tesTitle.length}c, pack=${(packPdfBuf.length / 1048576).toFixed(2)}MB, cards=${(cardsPdfBuf.length / 1048576).toFixed(2)}MB)`);
     }
+
+    // Build dedicated FREE Cold War KT 1 Taster kit when requested (--taster or --all)
+    if (args.taster || args.all) {
+      await buildColdWarKt1Taster({ page, fontCss, args, packMeta: packMetas.gcse_cold_war, rights });
+    }
   } finally {
     await browser.close();
   }
 
-  // Write master manifests if building all units
-  if (args.all) {
-    const unitMap = Object.fromEntries(masterUnits.map((u) => [u.unitId, u]));
+  // Write/update master manifests & sync YouTube URLs on existing Drive manifests
+  if (args.all || args.updateMaster) {
+    // Load all 15 unit manifests from Drive (preserving unchanged units when --unit was used)
+    const allUnitManifests = [];
+    for (const [uid, pm] of Object.entries(packMetas)) {
+      const uDir = path.join(args.outDir, pm.slug);
+      const mPath = path.join(uDir, 'tes_manifest.json');
+      if (!fs.existsSync(mPath)) continue;
+      const m = JSON.parse(fs.readFileSync(mPath, 'utf8'));
+      const ytUrl = YOUTUBE_PREVIEWS[uid] || null;
+      if (ytUrl && m.youtubePreviewUrl !== ytUrl) {
+        m.youtubePreviewUrl = ytUrl;
+        fs.writeFileSync(mPath, JSON.stringify(m, null, 2), 'utf8');
+        const lPath = path.join(uDir, 'listing.md');
+        if (fs.existsSync(lPath)) {
+          let md = fs.readFileSync(lPath, 'utf8');
+          if (!md.includes('## Video Preview')) {
+            md = md.replace(
+              '## Categories & Metadata',
+              `## Video Preview (TES Step 2 "Add a video")\n- ${ytUrl}\n\n## Categories & Metadata`,
+            );
+            fs.writeFileSync(lPath, md, 'utf8');
+          }
+        }
+      }
+      allUnitManifests.push(m);
+    }
+
+    const tasterManifestPath = path.join(args.outDir, 'cold-war-kt1-free-taster', 'tes_manifest.json');
+    const tasterManifest = fs.existsSync(tasterManifestPath)
+      ? JSON.parse(fs.readFileSync(tasterManifestPath, 'utf8'))
+      : null;
+
+    const unitMap = Object.fromEntries(allUnitManifests.map((u) => [u.unitId, u]));
     const enrichedBundles = BUNDLES.map((b) => {
       const listValue = Number(b.units.reduce((acc, uid) => acc + (unitMap[uid]?.priceGbp || 0), 0).toFixed(2));
       const savingPct = listValue > 0 ? Math.round(((listValue - b.priceGbp) / listValue) * 100) : 0;
@@ -1057,15 +1113,16 @@ async function main() {
       generatedAt: new Date().toISOString(),
       pdfSource: args.pdfSource,
       totals: {
-        units: masterUnits.length,
-        freeUnits: masterUnits.filter((u) => u.isFree).length,
-        paidUnits: masterUnits.filter((u) => !u.isFree).length,
-        cards: masterUnits.reduce((a, b) => a + b.stats.cards, 0),
-        cardBacks: masterUnits.reduce((a, b) => a + b.stats.cardBacks, 0),
-        totalPages: masterUnits.reduce((a, b) => a + b.stats.totalPages, 0),
-        totalListValueGbp: Number(masterUnits.reduce((a, b) => a + b.priceGbp, 0).toFixed(2)),
+        paidUnits: allUnitManifests.filter((u) => !u.isFree).length,
+        freeTasters: tasterManifest ? 1 : 0,
+        units: allUnitManifests.length,
+        cards: allUnitManifests.reduce((a, b) => a + b.stats.cards, 0),
+        cardBacks: allUnitManifests.reduce((a, b) => a + b.stats.cardBacks, 0),
+        totalPages: allUnitManifests.reduce((a, b) => a + b.stats.totalPages, 0),
+        totalListValueGbp: Number(allUnitManifests.reduce((a, b) => a + b.priceGbp, 0).toFixed(2)),
       },
-      units: masterUnits,
+      freeTaster: tasterManifest,
+      units: allUnitManifests,
       bundles: enrichedBundles,
     };
     fs.writeFileSync(path.join(args.outDir, 'CATALOGUE_MASTER_MANIFEST.json'), JSON.stringify(masterJson, null, 2), 'utf8');
@@ -1073,7 +1130,7 @@ async function main() {
     const bundleMd = [
       '# HistoryStep — TES Native Bundles Setup Guide',
       '',
-      '> Create these 5 native TES bundles inside **Resource Management → Create a bundle** *after* publishing the 15 individual unit listings. All bundles satisfy TES’s `2–20` resource cap and `>= 2` paid-item requirement.',
+      '> Create these 5 native TES bundles inside **Resource Management → Create a bundle** *after* publishing the 15 paid individual unit listings. All 15 full units are paid (>= £3.50); the standalone **Cold War KT 1 Free Taster** sits outside bundles as a free lead magnet. All bundles satisfy TES’s `2–20` resource cap and `>= 2` paid-item requirement.',
       '',
       '---',
       '',
@@ -1090,8 +1147,408 @@ async function main() {
       ].join('\n')),
     ].join('\n');
     fs.writeFileSync(path.join(args.outDir, 'BUNDLES_GUIDE.md'), bundleMd, 'utf8');
-    console.log(`📦 Master manifests written to ${args.outDir}`);
+    console.log(`📦 Master manifests synced to ${args.outDir} (${allUnitManifests.length} paid units, list £${masterJson.totals.totalListValueGbp.toFixed(2)}, freeTaster=${Boolean(tasterManifest)})`);
   }
+}
+
+function buildTasterFrontPagesHtml({ fontCss, kind, coverUri }) {
+  const isPack = kind === 'pack';
+  const badgeTop = isPack ? 'FREE KT 1 TASTER · 1-MIN REVISION PACK' : 'FREE KT 1 TASTER · DOUBLE-SIDED A5 CARDS';
+  const subtitle = isPack
+    ? '4 recall blurt sheets, Key Facts & Why It Mattered, Verdict unpackers & QR studio audio — Pages 1–8.'
+    : '4 double-sided A5 flashcards (36 explained card backs) & QR studio audio — 1 straight horizontal cut.';
+  const stat1 = isPack ? ['4', 'REVISION SHEETS'] : ['4 Cards', 'DOUBLE-SIDED A5'];
+  const stat2 = isPack ? ['8 Pages', 'A3 SADDLE-STITCH'] : ['6 Pages', 'A4 DUPLEX DECK'];
+  const stat3 = isPack ? ['QR Audio', 'ON EVERY SHEET'] : ['1 Cut', 'FLIP ON LONG EDGE'];
+  const p2Title = isPack ? 'HOW TO USE & KT 1 CONTENTS' : 'PRINT GUIDE & KT 1 CARD INDEX';
+  const p2FootLeft = isPack ? '1-Min Revision Pack (KT 1 Free Taster) · Page 2 of 8' : 'A5 Revision Cards (KT 1 Free Taster) · Page 2 of 6';
+
+  const ktRows = [
+    ['KT 1.1', 'Why Did Wartime Summits Split Allies?', isPack ? 'p.3' : 'Card 1 · p.3–4'],
+    ['KT 1.2', 'How Did 1946–48 Divide Europe?', isPack ? 'p.4' : 'Card 2 · p.3–4'],
+    ['KT 1.3', 'How Did Berlin Lock Two Blocs?', isPack ? 'p.5' : 'Card 3 · p.5–6'],
+    ['KT 1.4', 'Why Did Hungary’s 1956 Rising Fail?', isPack ? 'p.6' : 'Card 4 · p.5–6'],
+  ];
+
+  return `<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+${fontCss}
+@page { size: 210mm 297mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', sans-serif; color: #0f172a; background: #ffffff; }
+.page { width: 210mm; height: 297mm; position: relative; page-break-after: always; display: flex; flex-direction: column; overflow: hidden; }
+.page:last-child { page-break-after: auto; }
+.cv-bar {
+  background: #0C2340; color: #ffffff; padding: 5.5mm 10mm;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 8.5pt; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.cv-bar .tag { background: #047857; color: #ffffff; padding: 1.2mm 3mm; border-radius: 99px; font-size: 7.4pt; letter-spacing: 0.08em; }
+.cv-body { flex: 1; padding: 10mm 11mm 8mm; display: flex; flex-direction: column; gap: 6mm; }
+.cv-kicker { font-size: 8.2pt; font-weight: 800; letter-spacing: 0.1em; color: #047857; text-transform: uppercase; }
+.cv-h1 { font-family: 'Lora', serif; font-size: 27pt; font-weight: 700; line-height: 1.1; color: #0C2340; }
+.cv-sub { font-size: 10pt; line-height: 1.45; color: #334155; }
+.cv-img-box {
+  border: 0.8pt solid #cbd5e1; border-radius: 2.5mm; padding: 3mm;
+  background: #f8fafc; display: flex; flex-direction: column; align-items: center; gap: 2mm;
+}
+.cv-img-box img { width: 100%; height: 108mm; object-fit: cover; border-radius: 1.5mm; }
+.cv-cap { font-family: 'Lora', serif; font-style: italic; font-size: 7.8pt; color: #475569; text-align: center; }
+.cv-kt {
+  border: 1pt solid #0f172a; border-radius: 2mm; padding: 4mm 5mm; background: #ffffff;
+}
+.cv-kt-k { font-size: 7.2pt; font-weight: 800; color: #047857; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.5mm; }
+.cv-kt-t { font-family: 'Lora', serif; font-size: 13pt; font-weight: 700; color: #0C2340; }
+.cv-kt-s { font-size: 8.5pt; color: #475569; margin-top: 1.2mm; }
+.cv-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  border: 1pt solid #0f172a; border-radius: 2mm; overflow: hidden;
+}
+.cv-stat { padding: 3.5mm; text-align: center; border-right: 0.8pt solid #cbd5e1; }
+.cv-stat:last-child { border-right: none; }
+.cv-stat-n { font-family: 'Lora', serif; font-size: 14pt; font-weight: 700; color: #0C2340; }
+.cv-stat-l { font-size: 7pt; font-weight: 800; letter-spacing: 0.07em; color: #475569; margin-top: 1mm; }
+.cv-fields { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 6mm; margin-top: auto; padding-top: 2mm; font-size: 8.5pt; font-weight: 700; color: #0f172a; }
+.cv-field { border-bottom: 0.8pt solid #0f172a; padding-bottom: 1.5mm; }
+.cv-foot {
+  border-top: 1.2pt solid #0C2340; padding: 4.5mm 11mm;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 8pt; color: #334155;
+}
+.cv-foot strong { color: #0C2340; }
+.cv-ed { border: 0.9pt solid #0f172a; border-radius: 1.5mm; padding: 1.4mm 3mm; font-size: 7.4pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+
+/* Page 2 */
+.p2-head {
+  background: #0C2340; color: #ffffff; padding: 4.5mm 11mm;
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 8pt; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;
+}
+.p2-body { flex: 1; padding: 10mm 11mm 8mm; display: flex; flex-direction: column; gap: 7mm; }
+.how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.how-box { border: 1pt solid #0f172a; border-radius: 2mm; padding: 3.5mm 4mm; }
+.how-n { font-size: 13pt; font-weight: 900; color: #0C2340; margin-bottom: 1mm; }
+.how-t { font-size: 8.8pt; font-weight: 800; color: #0f172a; margin-bottom: 1.2mm; }
+.how-p { font-size: 7.9pt; line-height: 1.4; color: #334155; }
+.tbl { width: 100%; border-collapse: collapse; margin-top: 2mm; }
+.tbl th { border-bottom: 1.4pt solid #0f172a; padding: 2.5mm 2mm; text-align: left; font-size: 7.4pt; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; }
+.tbl th:last-child, .tbl td:last-child { text-align: right; }
+.tbl td { border-bottom: 0.7pt solid #cbd5e1; padding: 4.5mm 2mm; font-size: 9.8pt; }
+.tbl td.k { font-weight: 800; width: 18mm; color: #0C2340; }
+.upsell {
+  margin-top: auto; border: 1.2pt solid #0C2340; border-left: 5pt solid #047857;
+  background: #f8fafc; border-radius: 2mm; padding: 5mm 6mm;
+}
+.upsell-h { font-family: 'Lora', serif; font-size: 12pt; font-weight: 700; color: #0C2340; margin-bottom: 1.8mm; }
+.upsell-p { font-size: 8.6pt; line-height: 1.48; color: #334155; }
+.p2-foot {
+  border-top: 0.8pt solid #0f172a; margin: 0 11mm 7mm; padding-top: 2mm;
+  display: flex; justify-content: space-between; font-size: 7.2pt; font-weight: 600; color: #334155;
+}
+</style></head><body>
+  <div class="page">
+    <div class="cv-bar"><span>HISTORYSTEP</span><span class="tag">${badgeTop}</span></div>
+    <div class="cv-body">
+      <div class="cv-kicker">GCSE History · Free Classroom Sample (KT 1 Only)</div>
+      <div class="cv-h1">Origins of the Cold War,<br>1941–58</div>
+      <div class="cv-sub">${subtitle}</div>
+      <div class="cv-img-box">
+        <img src="${coverUri}" alt="Cold War Cover">
+        <div class="cv-cap">A crane lifts a slab from the Berlin Wall beside the Brandenburg Gate, 21 December 1989 (US Air Force, Public Domain)</div>
+      </div>
+      <div class="cv-kt">
+        <div class="cv-kt-k">Included Inside This Free Taster</div>
+        <div class="cv-kt-t">KT 1: Origins of the Cold War, 1941–58 (4 ${isPack ? 'Revision Sheets' : 'Duplex A5 Cards'})</div>
+        <div class="cv-kt-s">Try KT 1 free with your class — including scannable QR codes linking to free, no-login British studio audio &amp; Hide &amp; Blurt mode.</div>
+      </div>
+      <div class="cv-stats">
+        <div class="cv-stat"><div class="cv-stat-n">${stat1[0]}</div><div class="cv-stat-l">${stat1[1]}</div></div>
+        <div class="cv-stat"><div class="cv-stat-n">${stat2[0]}</div><div class="cv-stat-l">${stat2[1]}</div></div>
+        <div class="cv-stat"><div class="cv-stat-n">${stat3[0]}</div><div class="cv-stat-l">${stat3[1]}</div></div>
+      </div>
+      <div class="cv-fields">
+        <div class="cv-field">Name</div>
+        <div class="cv-field">Class</div>
+        <div class="cv-field">Teacher</div>
+      </div>
+    </div>
+    <div class="cv-foot">
+      <div><strong>Issued by The History Department</strong><br>Free KT 1 classroom sample · CC BY-ND 4.0 (NoDerivatives)</div>
+      <div class="cv-ed">${isPack ? 'A4 / A3 EDITION' : 'A5 CUT DECK'}</div>
+    </div>
+  </div>
+  <div class="page">
+    <div class="p2-head"><span>HISTORYSTEP · ${p2Title}</span><span>Origins of the Cold War, 1941–58</span></div>
+    <div class="p2-body">
+      <div class="how-grid">
+        <div class="how-box">
+          <div class="how-n">1</div>
+          <div class="how-t">${isPack ? 'Blurt from memory' : 'Print duplex & cut'}</div>
+          <div class="how-p">${isPack ? 'Turn Hide & Blurt ON (or pause the audio). Jot 3 core facts and explain why each mattered before checking.' : 'Print A4 double-sided, Flip on Long Edge. Slice once along the dashed cut guide to get 4 crisp A5 cards.'}</div>
+        </div>
+        <div class="how-box">
+          <div class="how-n">2</div>
+          <div class="how-t">${isPack ? 'Green-pen check' : 'Test from the Front'}</div>
+          <div class="how-p">${isPack ? 'Scan each sheet QR code to open the exact 1-Min Recap audio. Reveal each side and fix gaps in green.' : 'Read the enquiry question and recall all 3 core facts + your verdict aloud before flipping the card over.'}</div>
+        </div>
+        <div class="how-box">
+          <div class="how-n">3</div>
+          <div class="how-t">${isPack ? 'Verdict & 2 clues' : 'Check all 9 points'}</div>
+          <div class="how-p">${isPack ? 'Pick your strongest verdict, write one Or argue line, then unpack 2 Going Deeper clues on screen.' : 'Flip to the colour-coded Back to verify every bolded anchor fact and causal link 1-to-1 — zero waffle.'}</div>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:8pt;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#0C2340;margin-bottom:2mm;">Contents — Key Topic 1 (4 of 12 Cold War Topics)</div>
+        <table class="tbl">
+          <thead><tr><th>Topic</th><th>Revision Question</th><th>Page</th></tr></thead>
+          <tbody>
+            ${ktRows.map(([k, q, p]) => `<tr><td class="k">${k}</td><td>${q}</td><td><strong>${p}</strong></td></tr>`).join('')}
+          </tbody>
+        </table>
+      </div>
+      <div class="upsell">
+        <div class="upsell-h">Enjoyed This Free KT 1 Sample?</div>
+        <div class="upsell-p">
+          The <strong>complete Cold War 1-Min Revision Trio</strong> in the <strong>HistoryStep TES shop</strong> adds <strong>KT 2 (Cold War Crises, 1958–70)</strong> and <strong>KT 3 (End of the Cold War, 1970–91)</strong> — giving you all <strong>12 recall sheets, 12 duplex A5 cards, 108 explained card backs, and 30 printable pages</strong>.<br><br>
+          Paper 1, Paper 2, Paper 3, and the <strong>Complete 15-Unit GCSE Bundle (251 cards / 2,259 card backs)</strong> are also available in the HistoryStep TES shop.
+        </div>
+      </div>
+    </div>
+    <div class="p2-foot"><span>The History Department</span><span>${p2FootLeft}</span></div>
+  </div>
+</body></html>`;
+}
+
+async function buildColdWarKt1Taster({ page, fontCss, args, packMeta, rights }) {
+  const rEntry = findRightsEntry(rights, packMeta.coverImage);
+  if (!rEntry || rEntry.commercial_use_permitted !== true) {
+    throw new Error('KT 1 Taster cover rights check failed');
+  }
+  const tasterOutDir = path.join(args.outDir, 'cold-war-kt1-free-taster');
+  fs.mkdirSync(tasterOutDir, { recursive: true });
+
+  // Fetch live R2 full Cold War PDFs
+  const fullPackBuf = await fetchPdfBuffer('gcse_cold_war', 'pack', args.pdfSource);
+  const fullCardsBuf = await fetchPdfBuffer('gcse_cold_war', 'cards', args.pdfSource);
+
+  const bgFile = path.join(ROOT, 'public', packMeta.coverImage.replace(/^\//, ''));
+  const bgBuf = await sharp(bgFile).resize({ width: 1600, withoutEnlargement: true }).toBuffer();
+  const bgUri = `data:image/jpeg;base64,${bgBuf.toString('base64')}`;
+
+  // Render clean 2-page KT 1 Taster front covers (no URLs!) & screenshot Page 1/2 PNGs for previews
+  const tmpCoverScreenshots = {};
+  const frontPdfBuffers = {};
+  for (const kind of ['pack', 'cards']) {
+    await page.setViewport({ width: 794, height: 1123, deviceScaleFactor: 2 });
+    await page.setContent(buildTasterFrontPagesHtml({ fontCss, kind, coverUri: bgUri }), { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    const pagesEls = await page.$$('.page');
+    tmpCoverScreenshots[`${kind}_p1`] = `data:image/png;base64,${(await pagesEls[0].screenshot({ type: 'png' })).toString('base64')}`;
+    tmpCoverScreenshots[`${kind}_p2`] = `data:image/png;base64,${(await pagesEls[1].screenshot({ type: 'png' })).toString('base64')}`;
+    frontPdfBuffers[kind] = Buffer.from(await page.pdf({
+      format: 'A4',
+      printBackground: true,
+      preferCSSPageSize: true,
+      margin: { top: '0mm', right: '0mm', bottom: '0mm', left: '0mm' },
+    }));
+  }
+
+  // Merge: [Taster p1-2] + verbatim live R2 KT 1 pages
+  const packFrontDoc = await PDFDocument.load(frontPdfBuffers.pack);
+  const fullPackDoc = await PDFDocument.load(fullPackBuf);
+  const tasterPackDoc = await PDFDocument.create();
+  tasterPackDoc.setTitle('HistoryStep — Cold War KT 1 Free Taster (1-Min Revision Pack, 8p)');
+  for (const pg of await tasterPackDoc.copyPages(packFrontDoc, [0, 1])) tasterPackDoc.addPage(pg);
+  // Verbatim KT 1.1..1.4 (idx 2..5) + Re-Test List (idx 14) + Back Cover (idx 15) = 8 pages total
+  for (const pg of await tasterPackDoc.copyPages(fullPackDoc, [2, 3, 4, 5, 14, 15])) tasterPackDoc.addPage(pg);
+  const tasterPackBytes = Buffer.from(await tasterPackDoc.save());
+
+  const cardsFrontDoc = await PDFDocument.load(frontPdfBuffers.cards);
+  const fullCardsDoc = await PDFDocument.load(fullCardsBuf);
+  const tasterCardsDoc = await PDFDocument.create();
+  tasterCardsDoc.setTitle('HistoryStep — Cold War KT 1 Free Taster (Duplex A5 Cards, 6p)');
+  for (const pg of await tasterCardsDoc.copyPages(cardsFrontDoc, [0, 1])) tasterCardsDoc.addPage(pg);
+  // Verbatim KT 1.1/1.2 Front+Back (idx 2,3) + KT 1.3/1.4 Front+Back (idx 4,5) = 6 pages total
+  for (const pg of await tasterCardsDoc.copyPages(fullCardsDoc, [2, 3, 4, 5])) tasterCardsDoc.addPage(pg);
+  const tasterCardsBytes = Buffer.from(await tasterCardsDoc.save());
+
+  const packSeoName = 'GCSE-History-Cold-War-KT1-Free-Taster-1Min-Revision-Pack-8p-QR-Audio.pdf';
+  const cardsSeoName = 'GCSE-History-Cold-War-KT1-Free-Taster-Duplex-A5-Revision-Cards-6p.pdf';
+  fs.writeFileSync(path.join(tasterOutDir, packSeoName), tasterPackBytes);
+  fs.writeFileSync(path.join(tasterOutDir, cardsSeoName), tasterCardsBytes);
+
+  // Render TES 1600x1200 cover & preview collages
+  await page.setViewport({ width: 1600, height: 1200, deviceScaleFactor: 1 });
+  const p3Path = path.join(args.previewsDir, 'pack', 'gcse_cold_war_p03.png');
+  const c3Path = path.join(args.previewsDir, 'cards', 'gcse_cold_war_cards_p03.png');
+  const c4Path = path.join(args.previewsDir, 'cards', 'gcse_cold_war_cards_p04.png');
+  const packSheetUri = await sanitizePreviewPngDataUri(p3Path, 'pack_inner');
+  const cardFrontUri = await sanitizePreviewPngDataUri(c3Path, 'cards_duplex');
+  const cardBackUri = await sanitizePreviewPngDataUri(c4Path, 'cards_duplex');
+  const cardBackTopUri = await sanitizePreviewPngDataUri(c4Path, 'cards_top_crop');
+
+  const tasterCfg = {
+    displayTitle: 'Origins of the<br>Cold War',
+    years: '1941–1958 · Free KT 1 Taster',
+    paperLabel: 'PAPER 2 (P4)',
+    isFree: true,
+    titleSizePx: 62,
+  };
+  await page.setContent(
+    renderCoverHtml({
+      fontCss,
+      cfg: tasterCfg,
+      packMeta: { expectedPages: 8, accentHex: packMeta.accentHex },
+      cardMeta: { expectedPages: 6 },
+      data: { lessons: new Array(4).fill({}) },
+      bgUri,
+      packCoverUri: tmpCoverScreenshots.pack_p1,
+      packSheetUri,
+      cardBackTopUri,
+    }).replace('FREE SAMPLE TRIO', 'FREE KT 1 TASTER').replace('GCSE History &nbsp;·&nbsp; 1-Min Revision Trio', 'Try Our Revision Trio Free &nbsp;·&nbsp; Key Topic 1'),
+    { waitUntil: 'load' },
+  );
+  await page.evaluate(() => document.fonts.ready);
+  await page.screenshot({ path: path.join(tasterOutDir, '01_cover_thumbnail.png'), type: 'png' });
+
+  await page.setContent(
+    renderSplitPreviewHtml({
+      fontCss,
+      headline: 'Free KT 1 Taster — Cold War Revision Pack (8p)',
+      rightTag: '4 Blurt Sheets · Origins 1941–58',
+      leftLabel: 'How to Use & KT 1 Contents',
+      leftTag: '4 Topics + Page Guide',
+      leftGreen: false,
+      rightLabel: 'Structured Recall Sheet',
+      rightTagPill: 'QR Audio + Verdict',
+      rightGreen: true,
+      leftUri: tmpCoverScreenshots.pack_p2,
+      rightUri: packSheetUri,
+      footLeft: '4 KT 1 Revision Sheets · 8 Monochrome Pages · Free Classroom Sample',
+      footRight: 'Free QR British Studio Audio · No Login · Zero Cookies',
+    }),
+    { waitUntil: 'load' },
+  );
+  await page.evaluate(() => document.fonts.ready);
+  await page.screenshot({ path: path.join(tasterOutDir, '02_preview_pack.png'), type: 'png' });
+
+  await page.setContent(
+    renderSplitPreviewHtml({
+      fontCss,
+      headline: 'Free KT 1 Taster — Duplex A5 Revision Cards (6p)',
+      rightTag: 'Print Duplex · Flip Long Edge · 1 Cut',
+      leftLabel: 'Card Front (Active Recall)',
+      leftTag: '3 Core Facts + Verdict',
+      leftGreen: false,
+      rightLabel: 'Card Back (1-to-1 Explained)',
+      rightTagPill: 'All 9 Points Unpacked',
+      rightGreen: true,
+      leftUri: cardFrontUri,
+      rightUri: cardBackUri,
+      footLeft: '4 Double-Sided A5 Cards · 36 Explained Card Backs · 6 A4 Pages',
+      footRight: 'Free QR British Studio Audio · No Login · Zero Cookies',
+    }),
+    { waitUntil: 'load' },
+  );
+  await page.evaluate(() => document.fonts.ready);
+  await page.screenshot({ path: path.join(tasterOutDir, '03_preview_cards.png'), type: 'png' });
+
+  const tesTitle = 'FREE GCSE History Cold War KT1 Taster (1941–58) | Revision Pack, A5 Cards & Audio';
+  const snippet = 'Free GCSE History Cold War KT1 (1941–58) taster: 4 recall blurt sheets (8p), 4 duplex A5 flashcards (36 explained backs, 6p) & free QR studio audio.';
+  const desc = [
+    snippet,
+    '',
+    '**FREE KEY TOPIC 1 TASTER (CC BY-ND 4.0)** — Trial the HistoryStep 1-Min Revision Trio format with your classes before choosing the full 12-card Cold War Trio or Paper 2 / Complete 15-Unit GCSE bundles in our Tes shop.',
+    '',
+    '### What Is Included (2 Print-Ready PDFs · 14 Pages Total)',
+    '- **1-Min Revision Pack — KT 1 Taster (8 pages, A4 or A3 saddle-stitch):** Taster cover, How-to-Use & KT 1 index, **4 monochrome recall sheets** (*KEY FACTS*, *WHY IT MATTERED*, *MY VERDICT*, *GOING DEEPER — Pick 2 to Unpack*), Re-Test List, and Back Cover.',
+    '- **Double-Sided A5 Revision Cards — KT 1 Taster (6 A4 pages · 4 duplex cards):** Print double-sided (Flip on Long Edge) with **1 straight horizontal cut** per sheet. **Front:** monochrome active recall (3 core facts + verdict + *Or argue* counter). **Back:** colour-coded 1-to-1 card explaining **all 36 KT 1 points**.',
+    '',
+    '### Key Topic 1 Lessons Included',
+    '- **KT 1.1:** Why Did Wartime Summits Split Allies? (Tehran, Yalta, Potsdam)',
+    '- **KT 1.2:** How Did 1946–48 Divide Europe? (Telegrams, Truman Doctrine, Marshall Plan, Cominform)',
+    '- **KT 1.3:** How Did Berlin Lock Two Blocs? (Berlin Blockade, Airlift, NATO, Warsaw Pact)',
+    '- **KT 1.4:** Why Did Hungary’s 1956 Rising Fail?',
+    '',
+    '### Free QR Studio Audio & Hide & Blurt Mode',
+    'Every sheet and flashcard includes a scannable QR code opening a **free, no-login, zero-cookie** interactive player with **two-voice British studio audio** and **Hide & Blurt** mode (*Cued* and *Full Blank*).',
+    '',
+    '### Want KT 2 (Crises) & KT 3 (End of Cold War)?',
+    'Upgrade to the full **Superpower Relations & the Cold War (1941–91) 1-Min Revision Trio** (£3.50) in the HistoryStep Tes shop for all **12 recall sheets, 12 duplex A5 cards, 108 explained backs, and 30 pages** — or save 50% with the Complete 15-Unit GCSE Mega-Bundle.',
+    '',
+    '### Keywords',
+    'FREE GCSE History, Cold War, Origins of the Cold War, Yalta, Potsdam, Berlin Airlift, Hungary 1956, Edexcel P4, Active Recall, Blurt Revision, Flashcards, Audio Revision.',
+    '',
+    '*Published independently by HistoryStep ("The History Department"). All archival cover artwork is verified public domain / commercial-cleared.*',
+  ].join('\n');
+
+  if (tesTitle.length > 100) throw new Error(`Taster title > 100 chars: ${tesTitle.length}`);
+  if (URL_LEAK.test(tesTitle) || URL_LEAK.test(desc)) throw new Error('URL leak in KT 1 taster copy!');
+
+  const ytUrl = YOUTUBE_PREVIEWS.gcse_cold_war;
+  const manifest = {
+    unitId: 'gcse_cold_war_kt1_taster',
+    slug: 'cold-war-kt1-free-taster',
+    shortTitle: 'Cold War KT 1 Free Taster (1941–58)',
+    paperLabel: 'PAPER 2 (P4)',
+    title: tesTitle,
+    titleLength: tesTitle.length,
+    googleSnippet: snippet,
+    descriptionMarkdown: desc,
+    resourceType: 'Assessment and revision',
+    ageRange: '14-16',
+    curriculum: 'English',
+    curriculumType: 'GCSE',
+    awardingBody: 'Edexcel',
+    mainSubject: 'History',
+    topics: [
+      { top: 'Contemporary history (1901 – Present Day)', sub: 'Cold War' },
+      { top: 'Historical skills and investigation', sub: null },
+    ],
+    isFree: true,
+    priceGbp: 0,
+    licence: 'CC BY-ND 4.0 (NoDerivatives)',
+    youtubePreviewUrl: ytUrl,
+    coverImage: '01_cover_thumbnail.png',
+    files: [
+      { seoFilename: packSeoName, bytes: tasterPackBytes.length, pages: 8, previewImage: '02_preview_pack.png' },
+      { seoFilename: cardsSeoName, bytes: tasterCardsBytes.length, pages: 6, previewImage: '03_preview_cards.png' },
+    ],
+    stats: { cards: 4, cardBacks: 36, packPages: 8, cardPages: 6, totalPages: 14 },
+  };
+  fs.writeFileSync(path.join(tasterOutDir, 'tes_manifest.json'), JSON.stringify(manifest, null, 2), 'utf8');
+
+  const listingMd = [
+    '# Cold War KT 1 Free Taster — TES Upload Listing Kit',
+    '',
+    `## Title (${tesTitle.length} / 100 chars)`,
+    '```',
+    tesTitle,
+    '```',
+    '',
+    `## Google Snippet Check (First 155 chars)`,
+    `> ${snippet.slice(0, 155)} (${snippet.length} chars)`,
+    '',
+    '## Licence & Price',
+    '- **Mode:** Share for free',
+    '- **Licence:** CC BY-ND 4.0 (NoDerivatives)',
+    '- **Price:** £0.00 (FREE)',
+    '',
+    '## Video Preview (TES Step 2 "Add a video")',
+    `- ${ytUrl}`,
+    '',
+    '## Files & Custom Previews',
+    `1. \`${packSeoName}\` (${(tasterPackBytes.length / 1048576).toFixed(2)} MB, 8p) → custom preview: \`02_preview_pack.png\``,
+    `2. \`${cardsSeoName}\` (${(tasterCardsBytes.length / 1048576).toFixed(2)} MB, 6p) → custom preview: \`03_preview_cards.png\``,
+    '3. **Cover Image:** `01_cover_thumbnail.png` (1600×1200, 4:3)',
+    '',
+    '## Description (Paste as Markdown)',
+    '',
+    desc,
+    '',
+  ].join('\n');
+  fs.writeFileSync(path.join(tasterOutDir, 'listing.md'), listingMd, 'utf8');
+  console.log(`✅ Built [cold-war-kt1-free-taster] -> ${tasterOutDir} (FREE, 8p+6p, title=${tesTitle.length}c)`);
 }
 
 main().catch((err) => {
