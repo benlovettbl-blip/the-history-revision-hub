@@ -15,7 +15,7 @@
 
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
 
-export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain']);
+export const RAPID_MAP_UNITS = new Set(['weimar_nazi_germany', 'cme_new', 'edexcel_medicine', 'eee', 'gcse_cold_war', 'american_west', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'usa', 'russia_soviet_union', 'maos_china', 'crime_punishment', 'migrants_britain', 'warfare_british_society']);
 export const RAPID_MAP_COUNTS = {
   weimar_nazi_germany: 23,
   cme_new: 16,
@@ -31,6 +31,7 @@ export const RAPID_MAP_COUNTS = {
   maos_china: 16,
   crime_punishment: 21,
   migrants_britain: 21,
+  warfare_british_society: 23,
 };
 export const RAPID_REVISION_PACK_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_pack.pdf',
@@ -47,6 +48,7 @@ export const RAPID_REVISION_PACK_PDFS = {
   maos_china: '/pdfs/maos_china_1min_revision_pack.pdf',
   crime_punishment: '/pdfs/crime_punishment_1min_revision_pack.pdf',
   migrants_britain: '/pdfs/migrants_britain_1min_revision_pack.pdf',
+  warfare_british_society: '/pdfs/warfare_british_society_1min_revision_pack.pdf',
 };
 export const RAPID_REVISION_CARDS_PDFS = {
   weimar_nazi_germany: '/pdfs/weimar_nazi_germany_1min_revision_cards.pdf',
@@ -63,6 +65,7 @@ export const RAPID_REVISION_CARDS_PDFS = {
   maos_china: '/pdfs/maos_china_1min_revision_cards.pdf',
   crime_punishment: '/pdfs/crime_punishment_1min_revision_cards.pdf',
   migrants_britain: '/pdfs/migrants_britain_1min_revision_cards.pdf',
+  warfare_british_society: '/pdfs/warfare_british_society_1min_revision_cards.pdf',
 };
 
 export function getRapidMapCount(unitId, fallback = 16) {

@@ -220,6 +220,21 @@ const UNIT_PACK_META = {
       'KT 5': 'Notting Hill, c1948–\u2060c1970',
     },
   },
+  warfare_british_society: {
+    slug: 'warfare-british-society',
+    shortTitle: 'Warfare & British Society',
+    coverImage: '/images/warfare_british_society/unit_cover_warfare_british_society.jpg',
+    coverCaption: 'St Paul’s Cathedral standing intact amidst cleared Blitz rubble in London, 1944 (IWM TR 1693, Crown Copyright Expired / Public Domain)',
+    accentHex: '#1e293b',
+    expectedPages: 28,
+    ktNames: {
+      'KT 1': 'Medieval Warfare, c1250–\u2060c1500',
+      'KT 2': 'Early Modern, c1500–\u2060c1700',
+      'KT 3': '18th & 19th Century, c1700–\u2060c1900',
+      'KT 4': 'Modern Warfare, c1900–\u2060present',
+      'KT 5': 'London WWII, 1939–\u206045',
+    },
+  },
 };
 
 function parseArgs(argv) {

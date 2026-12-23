@@ -231,6 +231,14 @@ function applyTtsPronunciations(text = '') {
     .replace(/\b4,500\b/g, 'four thousand five hundred')
     .replace(/\b18\.5\s+per\s+cent\b/gi, 'eighteen point five percent')
     .replace(/\bayahs\b/gi, 'ah-yahs')
+    // Paper 1 Warfare & British Society confirmed overrides (from lesson_2, lesson_14, lesson_15, lesson_18 listens)
+    .replace(/\bmurage\b/gi, 'myoor-idge')
+    .replace(/\b16,500\b/g, 'sixteen thousand five hundred')
+    .replace(/\b57,470\b/g, 'fifty-seven thousand four hundred and seventy')
+    .replace(/\b1,300\b/g, 'one thousand three hundred')
+    .replace(/\b3,500\b/g, 'three thousand five hundred')
+    .replace(/\bV1\b/g, 'V one')
+    .replace(/\bV2\b/g, 'V two')
     // Speak "c1850" as "circa 1850" instead of spelling "C"
     .replace(/\bc(\d{4})\b/g, 'circa $1');
 }

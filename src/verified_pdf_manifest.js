@@ -2363,6 +2363,8 @@ export const VERIFIED_PDFS = new Set([
   "/pdfs/warfare_british_society/warfare_british_society_lesson_21_workbook.pdf",
   "/pdfs/warfare_british_society/warfare_british_society_lesson_22_workbook.pdf",
   "/pdfs/warfare_british_society/warfare_british_society_source_bibliography.pdf",
+  "/pdfs/warfare_british_society_1min_revision_cards.pdf",
+  "/pdfs/warfare_british_society_1min_revision_pack.pdf",
   "/pdfs/warfare_british_society_london_ww2_retrieval_answer_key.pdf",
   "/pdfs/warfare_british_society_london_ww2_retrieval_companion.pdf",
   "/pdfs/warfare_british_society_mastery_pack_FULL.pdf",

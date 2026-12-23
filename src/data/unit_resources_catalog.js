@@ -5643,6 +5643,26 @@ export const UNIT_RESOURCES_CATALOG = {
         svgUrl: '/images/warfare_british_society/atlas/wb_atlas_era_5_london_ww2_1939_45.svg',
       },
     ],
+    rapidRevisionPack: {
+      title: 'Warfare & British Society 1-Min Revision Pack (28p)',
+      label: '1-Min Revision Pack',
+      pages: '28 Pages',
+      desc: 'Saddle-stitch A3/A4 pupil revision pack covering all 23 1-Min Recaps with Key Facts & Why It Mattered blurt sheets, Verdict & Going Deeper unpackers, progress tracker, and per-page audio QR codes.',
+      htmlUrl: '/pdfs/warfare_british_society_1min_revision_pack.pdf',
+      pdfUrl: '/pdfs/warfare_british_society_1min_revision_pack.pdf',
+      downloadName: 'GCSE_Warfare_and_British_Society_1Min_Revision_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    rapidRevisionCards: {
+      title: 'Warfare & British Society 1-Min Revision Cards (26p)',
+      label: '1-Min Revision Cards',
+      pages: '26 Pages',
+      desc: '23 double-sided A5 print-and-cut cards plus 1 Bonus Self-Test Card (1 horizontal cut on A4 card). Front: 3 core facts, verdict & counter-argument with QR audio. Back: all 9 points explained with key specifics & links.',
+      htmlUrl: '/pdfs/warfare_british_society_1min_revision_cards.pdf',
+      pdfUrl: '/pdfs/warfare_british_society_1min_revision_cards.pdf',
+      downloadName: 'GCSE_Warfare_and_British_Society_1Min_Revision_Cards.pdf',
+      printSpec: PRINT_SPEC_A5_CARDS,
+    },
   },
 
   henry_viii_ministers: {

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-23T08:30:51.144Z",
+  "updatedAt": "2026-12-23T09:39:23.472Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -274570,6 +274570,167 @@
       "bytes": 1242669,
       "mtimeMs": 1798012690785,
       "uploadedAt": "2026-12-23T08:30:51.144Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_10.mp3": {
+      "sha256": "f8eb59c7c6912c6f3688f00a0b68dd869e7c116a945a406d1480cc8c9ab1fce2",
+      "md5": "730aa20073e416b8d97e0900d83062c9",
+      "bytes": 1456557,
+      "mtimeMs": 1798016294959,
+      "uploadedAt": "2026-12-23T09:39:23.105Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_22.mp3": {
+      "sha256": "608669234ed7fd4a6dcf94b8ea54cc84938650a0eba2759db29c30ab5a995e88",
+      "md5": "cb5b892ff23898f1759ec7ffff6cef90",
+      "bytes": 1395501,
+      "mtimeMs": 1798018608866,
+      "uploadedAt": "2026-12-23T09:39:23.110Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_23.mp3": {
+      "sha256": "a8701b6097ace38c297e30bd32e3ab43b3bb20c79a81cfac7bed4c9caf3e63aa",
+      "md5": "387490c44814a1189dfda24ddf55deec",
+      "bytes": 1295277,
+      "mtimeMs": 1798018011095,
+      "uploadedAt": "2026-12-23T09:39:23.117Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_1.mp3": {
+      "sha256": "388850e35db089721451536257f9178cb36a126c98c4e5f0fe21d7df95e83a68",
+      "md5": "e1a2b26f21d58484d1ae7f7ebaeef11c",
+      "bytes": 1153581,
+      "mtimeMs": 1798015191443,
+      "uploadedAt": "2026-12-23T09:39:23.124Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_16.mp3": {
+      "sha256": "0405b78cd6f6d83be5a75fd0cba04be471d1ac259a9814f1a1a09853505027a5",
+      "md5": "5ea0f497ed66c3510600ebf0c62dbd14",
+      "bytes": 1465005,
+      "mtimeMs": 1798017096858,
+      "uploadedAt": "2026-12-23T09:39:23.131Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_14.mp3": {
+      "sha256": "c6ac9974682efd025c852006475a8c51a7125952c56e83baa21cbf16e5c13cbf",
+      "md5": "88065c6efc2685282bc0e97627fbb85e",
+      "bytes": 1567917,
+      "mtimeMs": 1798018261337,
+      "uploadedAt": "2026-12-23T09:39:23.144Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_21.mp3": {
+      "sha256": "a3ea16088e1e2814bcdaa70dd4dadd3b5c20030207205f3e1a1549cec9979326",
+      "md5": "240203861c85f9805face23ea28639f5",
+      "bytes": 1292589,
+      "mtimeMs": 1798017761124,
+      "uploadedAt": "2026-12-23T09:39:23.152Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_17.mp3": {
+      "sha256": "cb9d81f206385db4d67e0b2591246a581b61291e2c83edd76c65dc97fcba9b8d",
+      "md5": "2d52e5820a54c9db1bbffbe7384e74cd",
+      "bytes": 1447725,
+      "mtimeMs": 1798017231296,
+      "uploadedAt": "2026-12-23T09:39:23.162Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_12.mp3": {
+      "sha256": "7481349c08f3f4cb7ff009bfc95962d1776da306bfc1444e50a0438441bde5e1",
+      "md5": "79f65da3b0775ab108237618fcb22218",
+      "bytes": 1450413,
+      "mtimeMs": 1798016561120,
+      "uploadedAt": "2026-12-23T09:39:23.162Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_15.mp3": {
+      "sha256": "3043980a728200a0c836660918e1bb0dbda7e2b9a68b4d25e649d3b8e000d801",
+      "md5": "4a940abe861709bc0588a2930380c141",
+      "bytes": 1414317,
+      "mtimeMs": 1798018376751,
+      "uploadedAt": "2026-12-23T09:39:23.164Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_11.mp3": {
+      "sha256": "2666b408c91ccaa8eb6a615aff715cf4ccc2d55560d0a700e4d7720eb7c86cd9",
+      "md5": "0ffefaf4748eecf107dc9e438326daea",
+      "bytes": 1370925,
+      "mtimeMs": 1798016430842,
+      "uploadedAt": "2026-12-23T09:39:23.164Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_18.mp3": {
+      "sha256": "7dc6db80280f7d71438f10a22b8c2d4bd74765e9d6444b27e9d4721caf6df5a1",
+      "md5": "6005eb8b40745e66610e8ac8ffbe2aed",
+      "bytes": 1467693,
+      "mtimeMs": 1798018498381,
+      "uploadedAt": "2026-12-23T09:39:23.180Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_19.mp3": {
+      "sha256": "392c1d772bc64e784970a082256baae433e0c2b3cc723d468e3d9b3c8535f82e",
+      "md5": "5d866f1352d7c71221b9b364bcbf0aac",
+      "bytes": 1393197,
+      "mtimeMs": 1798017500691,
+      "uploadedAt": "2026-12-23T09:39:23.193Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_2.mp3": {
+      "sha256": "228e7ab2a1756462459f175f93bb60ed792378543ccdef7f561da26cb13ed627",
+      "md5": "f264170dc8c334306e3b87df4ee30bde",
+      "bytes": 1358253,
+      "mtimeMs": 1798018155420,
+      "uploadedAt": "2026-12-23T09:39:23.272Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_20.mp3": {
+      "sha256": "ff17a5a5a24e4bfab476a5e51c5f0443341d866e9cf1de7b35127ab788c83e97",
+      "md5": "423b00f19f153eb725a6fcbbe7ddb136",
+      "bytes": 1395885,
+      "mtimeMs": 1798017629798,
+      "uploadedAt": "2026-12-23T09:39:23.282Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_13.mp3": {
+      "sha256": "e6b6300190126f0f7358bc2eb33fc074a6658f4b8bf28f575dce21379700eb53",
+      "md5": "597c8592108725a03cfe0b15692d7e0c",
+      "bytes": 1440813,
+      "mtimeMs": 1798016692250,
+      "uploadedAt": "2026-12-23T09:39:23.355Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_4.mp3": {
+      "sha256": "73d02329a3b7714625b1dde8162e4193aeac291dd080d8d55caf606606f0556a",
+      "md5": "10e7c8511d260588f1f81072b0b3a2dc",
+      "bytes": 1322157,
+      "mtimeMs": 1798015551265,
+      "uploadedAt": "2026-12-23T09:39:23.393Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_5.mp3": {
+      "sha256": "40d0da6ed638b043ae8cc7292743e276c666bbe9bb3d258451623ed3beb7625c",
+      "md5": "2144e33ed370b6a3dc7cca7724f38df4",
+      "bytes": 1317549,
+      "mtimeMs": 1798015678344,
+      "uploadedAt": "2026-12-23T09:39:23.422Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_7.mp3": {
+      "sha256": "02bb7431c532e9730830be4f8263ffe33cf0c8ffddbf02bf6c98b8d14285eca1",
+      "md5": "cf871919504dff7315b79bd986df8426",
+      "bytes": 1327917,
+      "mtimeMs": 1798015914462,
+      "uploadedAt": "2026-12-23T09:39:23.423Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_6.mp3": {
+      "sha256": "70251a6ffbeaa64b1502ccf2a661c6914cd47b93387e100d81d46035bba20313",
+      "md5": "4558a4fbd001dd906183bfde12e2dbaa",
+      "bytes": 1231533,
+      "mtimeMs": 1798015797489,
+      "uploadedAt": "2026-12-23T09:39:23.438Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_8.mp3": {
+      "sha256": "eba270b760e16cfb4940fb9081052a758fc3367bf4f12ca9466f8152ddf0e5cb",
+      "md5": "4eeaaa6dc20ee8f963594d451546d1d7",
+      "bytes": 1351341,
+      "mtimeMs": 1798016038040,
+      "uploadedAt": "2026-12-23T09:39:23.445Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_3.mp3": {
+      "sha256": "17911e02b5fc8ae68b6767dc68946f77227328653af6fe73725908d5ca1447a6",
+      "md5": "998f00da65cea172b3c3fcc3fae63148",
+      "bytes": 1311021,
+      "mtimeMs": 1798015429039,
+      "uploadedAt": "2026-12-23T09:39:23.463Z"
+    },
+    "audio/rapid_recap/warfare_british_society/rapid_map_lesson_9.mp3": {
+      "sha256": "bb3e85e8faaa7f13f60b4bc4b527f8aca5ff45e0ede91b6c89861b57b89d704e",
+      "md5": "2a9474b520aace97848b26aee35cb5cd",
+      "bytes": 1361709,
+      "mtimeMs": 1798016165992,
+      "uploadedAt": "2026-12-23T09:39:23.472Z"
     }
   }
 }
