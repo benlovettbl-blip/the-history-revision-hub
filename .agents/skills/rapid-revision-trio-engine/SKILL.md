@@ -32,7 +32,7 @@ description: Canonical publishing standard, Paper 1/2/3 lens matrix, anti-boiler
 4. **Zero Boilerplate Ban:** Reject vague filler phrases in both `boostDetails` and `card_backs`:
    - *Banned:* `played a key/crucial/major/vital role`, `this was important because`, `changed society forever`, `had a huge impact`, `was very important`, `in conclusion`, `overall this shows`, `helped to change history`.
    - Every `detail` and `link` MUST name concrete historical people, dates, laws, institutions, figures, or causal mechanisms grounded verbatim in `data/<unitId>.json` and the unit's specification JSON.
-5. **TTS Number & Proper-Noun Safety:** Put pronunciation fixes in `applyTtsPronunciations()` inside `scripts/build_rapid_maps.mjs` (never mutate displayed card text solely for TTS). Example: `"Resolution 242"` → `"Resolution two four two"`; `"Menachem Begin"` → `"Menachem Bay-gin"`. For Paper 1, add/verify overrides for `Ypres`, `Cambrai`, `Arras`, `Vesalius`, `Salvarsan 606`, `Carrel-Dakin`, `debridement`, `RAMC`, `FANY`, `Florey`, `Sydenham`, and Roman numerals.
+5. **TTS Number, Proper-Noun & Cover-Wrap Safety:** Test **natural British Chirp 3 pronunciation on pilots first** before adding overrides in `applyTtsPronunciations()` inside `scripts/build_rapid_maps.mjs` (never mutate displayed card text solely for TTS, and never use 2-letter `Ee-`/`-ee`/`Ca-` phonetic splits). Add overrides only for confirmed mispronunciations (e.g. `"Resolution 242"` → `"Resolution two four two"`, `"Gravelines"` → `"Grav-leen"`, `"CROATOAN"` → `"Croatoan"`, `"Secotan"` → `"Sek-o-tan"`, plus verified Paper 1 overrides). On 3-column cover `ktNames`, insert a word joiner `\u2060` after en-dashes (`1569–\u206088`) so 2-digit closing years never orphan onto a new line.
 
 ---
 
@@ -44,7 +44,7 @@ Keep every card board-neutral while matching the thinking pupils actually need o
 |---|---|---|---|---|
 | **Paper 3 — Modern Depth** | Weimar, USA | `causation`, `change_continuity` | `Role →` / `★ Decisive →` | Weigh competing causes & evaluate depth of change / strength vs limits. |
 | **Paper 2 — Period Study** | Middle East, Superpower, American West | `narrative`, `consequence`, `importance` | `Link →` / `★ Turning Point →` · `Impact →` / `★ Key Impact →` · `Shift →` / `★ Biggest Shift →` | Sequence turning points, separate short/long consequences, weigh significance. |
-| **Paper 2 — British Depth** | Early Elizabethan England | `causation`, `change_continuity`, `importance` | Match lens above | Key factors, limits of control, religious/political/social shifts. |
+| **Paper 2 — British Depth** | Early Elizabethan England | `causation`, `change_continuity`, `importance` | Match lens above | **Reserve `change_continuity` strictly for topics where mocks or the spec explicitly test extent of change** (e.g. education/leisure, changing attitudes & policies towards the poor). Default political, religious-settlement, and crisis topics to `causation` so every card serves 2×2m Features (9 chips + backs), 12m `Explain why` (3 columns + `WHY IT MATTERED`), and 16m `How far do you agree?` (`VERDICT` + `OR ARGUE:`). |
 | **Paper 1B — Thematic Study** (`c1250–present`) | Medicine KT 1–4 | `change_continuity` (`CHANGE VS CONTINUITY + VERDICT`), `causation` (`3 FACTORS + VERDICT`) | `Change →` / `★ Biggest Shift →` (change win) or `★ Continuity →` / `★ Main Continuity` (continuity win) · `Role →` / `★ Decisive →` | Contrast genuine breakthroughs against stubborn limits/continuity; anchor factors in *Individuals & Institutions*, *Science & Technology*, and *Attitudes in Society*. Weave cross-period epidemic/era comparisons (*Black Death 1348 → Great Plague 1665 → Cholera 1854*) into `→` links and `counter` lines. |
 | **Paper 1A — Historic Environment** (`1914–18`) | Medicine KT 5 Western Front | `features` (`3 KEY FEATURES + BIGGEST CHALLENGE` or `3 BREAKTHROUGHS + BIGGEST IMPACT`) | `Feature →` / `★ Biggest Challenge →` (or `Impact →` / `★ Key Impact →`) | **Do NOT force artificial essay causation.** Prioritise exact trench/medical features, own knowledge for source utility, and exact national/local source types (*RAMC War Diaries*, *Admission & Discharge Registers*, *CCS records*, *The Lancet / BMJ*, *personal diaries*). Include **1 dedicated `KT 5.7` Sources & Follow-Up Enquiries card** so Section A Topic 2 reaches 100% verbatim spec coverage cleanly. |
 
@@ -110,7 +110,7 @@ Keep every card board-neutral while matching the thinking pupils actually need o
 - `chips`: exact length `3`, each `<= 24` chars (bread-and-butter AO1 anchor facts).
 - `judgementLine`: `<= 48` chars.
 - `boost`: exact length `3` (when present), each `<= 28` chars.
-- `boostDetails`: exact length `3` (when present), each `{ title, detail, link }` non-empty.
+- `boostDetails`: exact length `3` (when present), each `{ title, detail, link }` non-empty. **`Going Deeper` unpacks the main GCSE points plainly** for Grades 5–9: calm, student-writable English (`12–16` words/sentence avg, **hard cap `<= 22` words/sentence**), zero A-Level/journalist jargon or anachronisms, and **strict 1-to-1 alignment** between `boost[k]` and `boostDetails[k]` (all enforced by `scripts/audit_rapid_recap_quality.mjs`).
 - `judgement.winningNodeIndex`: integer `0..2`.
 - `judgement.counter`: MUST NOT begin with `"Or argue:"` (the UI/print layer supplies the prefix).
 
@@ -148,7 +148,7 @@ Keep every card board-neutral while matching the thinking pupils actually need o
 Never author 20+ lessons in one mega-pass. Follow these 5 waves in order:
 
 ### Wave 0 — Prep & 1-Lesson Pilot (Pause for Sign-Off!)
-1. Read `data/<unitId>.json`, `public/data/specifications/<specFile>.json`, and 1 exemplar lesson from `data/rapid_recap/weimar_nazi_germany.json` + `data/rapid_recap/card_backs_weimar_nazi_germany.json`.
+1. Read `data/<unitId>.json`, `public/data/specifications/<specFile>.json`, **all unit mock papers** (`public/units/<unitId>/*mock*.html`, `*notebook*.html`, `*minimock*.html` plus `exam_practice` prompts), and 1 exemplar lesson from `data/rapid_recap/weimar_nazi_germany.json` + `data/rapid_recap/card_backs_weimar_nazi_germany.json`. Ground every proposed lens in how that exact topic is actually examined.
 2. Present the complete lesson & lens map (noting any gap-closer cards needed for 100% verbatim spec lock, e.g. `KT 5.7` Sources).
 3. Add any new lens footer labels, 5-KT Pack/Card metadata support, and `applyTtsPronunciations()` overrides in:
    - `scripts/build_rapid_maps.mjs`
