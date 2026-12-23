@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-22T22:35:44.337Z",
+  "updatedAt": "2026-12-23T01:20:07.019Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -272377,15 +272377,15 @@
       "sha256": "f96615c47b5f7f8b23b8550c8fe5e737fb4d1fa8b80502f75ce4e7a7be46efcc",
       "md5": "6ddcb2d402baa9e672eff49c4919abbb",
       "bytes": 611373,
-      "mtimeMs": 1797944917329,
+      "mtimeMs": 1797987066133,
       "uploadedAt": "2026-12-22T13:38:33.397Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_4.mp3": {
-      "sha256": "b5252cf915f9ddab26934f7fe73d7faab93c00f82f777a75a07e54549302bb90",
-      "md5": "8303de154bb0234157935ee037c7e191",
-      "bytes": 546092,
-      "mtimeMs": 1797868735022,
-      "uploadedAt": "2026-12-22T13:38:33.382Z"
+      "sha256": "04b1572c61f6e534302021083f85c09377c03609a801bc1fa10f7835d5fbac91",
+      "md5": "77fe1045ee2f0ecf05c7fda1c063261f",
+      "bytes": 536877,
+      "mtimeMs": 1797988693968,
+      "uploadedAt": "2026-12-23T01:20:06.934Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_2.mp3": {
       "sha256": "8351dd2be65f84e693694b42deea021d31dc4a1f371480c22c6c098bff0b0394",
@@ -272412,7 +272412,7 @@
       "sha256": "3e33cc3771e001b855986740af5eb3eb051f6ab4e41c883d5be28934be0c78ad",
       "md5": "3955f7eaacec950e6cdb48783c936707",
       "bytes": 644397,
-      "mtimeMs": 1797945736068,
+      "mtimeMs": 1797988363549,
       "uploadedAt": "2026-12-22T13:38:33.428Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_1.mp3": {
@@ -272437,11 +272437,11 @@
       "uploadedAt": "2026-12-22T13:38:33.502Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_4_1.mp3": {
-      "sha256": "ee55cdca2d16fb1e882de9a91f068a094ef6d4d278019d404649a23a3a53bd36",
-      "md5": "6a18cbcb05c36061c0bb6c3261cf6a11",
-      "bytes": 556460,
-      "mtimeMs": 1797869296511,
-      "uploadedAt": "2026-12-22T13:38:33.500Z"
+      "sha256": "26cd1f26754366d997ca41835b1bf8bb1152d17ae4e460740e61ba74f64184bd",
+      "md5": "08e4773a719323c879c11ba522d0955f",
+      "bytes": 552621,
+      "mtimeMs": 1797988599771,
+      "uploadedAt": "2026-12-23T01:20:06.848Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_4.mp3": {
       "sha256": "b6f19e4b0df0bafe2c1f432043677228dd5f7fde3963f50b7bae3b0af42d11c0",
@@ -272454,15 +272454,15 @@
       "sha256": "2eef6d3da09cd00c8328628a8b04185175cde7a1a52309fb4c8db7b67aacbaad",
       "md5": "d2d8c8d10d0ac9690b0870747f3a1e2e",
       "bytes": 598317,
-      "mtimeMs": 1797945283836,
+      "mtimeMs": 1797988226549,
       "uploadedAt": "2026-12-22T13:38:33.397Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_3.mp3": {
-      "sha256": "b8e8717dd7e4c7d65c7125ebb2c28031cffedee9ffa75110e3d49f7841ac1491",
-      "md5": "f25c754013e809121c2b6b56cc9ada73",
-      "bytes": 627500,
-      "mtimeMs": 1797868679624,
-      "uploadedAt": "2026-12-22T13:38:33.350Z"
+      "sha256": "e8f92b27a2d202f57e27ca58eed63e205e43d1780a87c8747d3147d3d8842d47",
+      "md5": "8a768b114be40497a03128f29543cd03",
+      "bytes": 621357,
+      "mtimeMs": 1797987575961,
+      "uploadedAt": "2026-12-23T01:20:06.839Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_3_4.mp3": {
       "sha256": "4d7d1431463ca73b920ec8831b35834c0160a8e8bbce5da1d311ab7f46453b93",
@@ -272612,18 +272612,18 @@
       "uploadedAt": "2026-12-22T01:31:14.323Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_1.mp3": {
-      "sha256": "1936600ac4fe5824283e057bbd202d02232abe057c5227d7c0514a4b72c8f2c8",
-      "md5": "7454f365a0d776f2b21ad07a7acdadf7",
-      "bytes": 675885,
-      "mtimeMs": 1797943221223,
-      "uploadedAt": "2026-12-22T13:38:33.183Z"
+      "sha256": "e688640e29ddf1d01d9fcc18a3a655b401d42b615c14995304d7d95f7366fa3f",
+      "md5": "3c5d64cacdc744f7a81e34f519b35c14",
+      "bytes": 678189,
+      "mtimeMs": 1797986952171,
+      "uploadedAt": "2026-12-23T01:20:07.018Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_3.mp3": {
-      "sha256": "0e202242a6ec35713a7024eebc8e32e74aac1d84071170f5e6171c76b7595d70",
-      "md5": "082866c0512ff0d33824d9a845269166",
-      "bytes": 625965,
-      "mtimeMs": 1797943613074,
-      "uploadedAt": "2026-12-22T13:38:33.128Z"
+      "sha256": "3fe28e40d26743f7f5b623bb438f27afbe9bd565c3eb114fcdd6456f89dad8b1",
+      "md5": "2d2e98dddf94e81f1e915d9b948c61c5",
+      "bytes": 680109,
+      "mtimeMs": 1797987634814,
+      "uploadedAt": "2026-12-23T01:20:06.916Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_8.mp3": {
       "sha256": "d6126e09976a5566dfdddf4f16903a2f91211e1586d97d03b192f26479df9ead",
@@ -272636,7 +272636,7 @@
       "sha256": "01bf65cfeb8592984321aeb3b8f408cda29829f914a5aaad1a126fbe5802794a",
       "md5": "86e021a6eaeceee31d11c874182de902",
       "bytes": 677421,
-      "mtimeMs": 1797946617694,
+      "mtimeMs": 1797987964886,
       "uploadedAt": "2026-12-22T13:38:33.172Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_0.mp3": {
@@ -272650,7 +272650,7 @@
       "sha256": "5c68e926bac7466e1c440f469d2da7148af14cb7108106bdb753590bebb69e00",
       "md5": "a7294f6d3082ee6e75e0f2a06ef6e66c",
       "bytes": 658221,
-      "mtimeMs": 1797943859526,
+      "mtimeMs": 1797988074516,
       "uploadedAt": "2026-12-22T13:38:33.115Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_11.mp3": {
@@ -272664,22 +272664,22 @@
       "sha256": "82d055a227c36bd2e9cb5a3381acbee10fe6224ab07408a1db7a4ab7e1a16cb8",
       "md5": "b81abeebad5d088c6c08d52b47a9e497",
       "bytes": 682029,
-      "mtimeMs": 1797939627427,
+      "mtimeMs": 1797987829255,
       "uploadedAt": "2026-12-22T13:38:33.136Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_7.mp3": {
-      "sha256": "0d93a4a056b6a8df73fe6809aa7040e48eec66d26e87a472e20784965f18475c",
-      "md5": "52ada602ac164e189acb2a272eec8f09",
-      "bytes": 679725,
-      "mtimeMs": 1797943985711,
-      "uploadedAt": "2026-12-22T13:38:33.190Z"
+      "sha256": "389b7dbfd19e5997d3ee7d5c047c343ca1c46d9bbbe9841c8e111e307695a64d",
+      "md5": "89114d251a627e326de889efd869ce86",
+      "bytes": 689325,
+      "mtimeMs": 1797988322492,
+      "uploadedAt": "2026-12-23T01:20:06.804Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_12.mp3": {
-      "sha256": "2f2beb94a9ab1d959844b96546521fbbd4c069152ce5d2f23054a856731be808",
-      "md5": "93e09824a5968675c407f7ba3df75cf5",
-      "bytes": 699309,
-      "mtimeMs": 1797944502622,
-      "uploadedAt": "2026-12-22T13:38:33.150Z"
+      "sha256": "92e16c6daf7924457862b46a6ffe633eab6d4b540ce5ef0722d5c4842235e64d",
+      "md5": "0dcb750491ebe098c739bd6bd3b0b43c",
+      "bytes": 716973,
+      "mtimeMs": 1797988488828,
+      "uploadedAt": "2026-12-23T01:20:06.875Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_9.mp3": {
       "sha256": "f3d34a032eec201ae420c5b6885266e116507e0753859e406732e7e835791e19",
@@ -272696,24 +272696,24 @@
       "uploadedAt": "2026-12-22T13:38:33.063Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_2.mp3": {
-      "sha256": "b352ec3cf5040b32908b089fe82f2eb4b728c3c2e392ca457c505280d5da3cbe",
-      "md5": "0710186336b658f0a3ec4c252591ff65",
-      "bytes": 679725,
-      "mtimeMs": 1797943478487,
-      "uploadedAt": "2026-12-22T13:38:33.223Z"
+      "sha256": "7ed1247e068ce603777c840f7032ee070811c157653fafe8d20f9303f53b9eae",
+      "md5": "924a143cd7f51bf3d20b621d9487bd92",
+      "bytes": 716589,
+      "mtimeMs": 1797987397640,
+      "uploadedAt": "2026-12-23T01:20:06.903Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_1_1b.mp3": {
       "sha256": "05bec8777a2145bafeb9bbb67e9a88875f171d3e773e97ffdaec31c4c69e303b",
       "md5": "014efb02f556cbdf278adf45a4c51187",
       "bytes": 633261,
-      "mtimeMs": 1797944641065,
+      "mtimeMs": 1797986905314,
       "uploadedAt": "2026-12-22T13:38:33.255Z"
     },
     "audio/rapid_recap/cme_new/rapid_map_lesson_2a.mp3": {
       "sha256": "1c5dfcc8e4ac881bda7731cd64cabf7a204dc147463bbc3082654246864722b6",
       "md5": "756336952d72872ec81c5d81ca5fdbac",
       "bytes": 715437,
-      "mtimeMs": 1797943346355,
+      "mtimeMs": 1797987115245,
       "uploadedAt": "2026-12-22T13:38:33.071Z"
     },
     "audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_2b.mp3": {
@@ -273280,7 +273280,7 @@
       "sha256": "e83608ecee34ae245ba63b8caaa096d410f0521e4ef8af386ab0f72dadfd6f4a",
       "md5": "33f216e8d5bc10e5bc6df70734652f41",
       "bytes": 868269,
-      "mtimeMs": 1797960231996,
+      "mtimeMs": 1797987320973,
       "uploadedAt": "2026-12-22T18:13:58.310Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_1_5.mp3": {
@@ -273329,7 +273329,7 @@
       "sha256": "3c67eea7c9883c1d45fb545b26546614d3630849298daa005ef3c38c834ff3c6",
       "md5": "5badc8efb3729a2129c8b639a36d1a7e",
       "bytes": 852525,
-      "mtimeMs": 1797971670196,
+      "mtimeMs": 1797987100436,
       "uploadedAt": "2026-12-22T20:52:58.401Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_2_3.mp3": {
@@ -273350,7 +273350,7 @@
       "sha256": "6b55714ebb830b280dca331634e7e077632406ee674716f2e22dfcf48256ae65",
       "md5": "41503397c3e7f73e390690b6ddceadd0",
       "bytes": 887085,
-      "mtimeMs": 1797962967229,
+      "mtimeMs": 1797987500831,
       "uploadedAt": "2026-12-22T18:13:58.443Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_3.mp3": {
@@ -273361,11 +273361,11 @@
       "uploadedAt": "2026-12-22T18:13:58.489Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_2.mp3": {
-      "sha256": "e69b4e955607ec87f5ab75e1de598a61db7a542703cff69e767d940c9c9194eb",
-      "md5": "c052af5c701123602821357750de61a5",
-      "bytes": 853677,
-      "mtimeMs": 1797961633236,
-      "uploadedAt": "2026-12-22T18:13:58.534Z"
+      "sha256": "6dad6ce2793d8dd4be7e8e09fc22e4dfdf7c74c54d5ae1bd6582f23e0362b319",
+      "md5": "07837a216fd2384a6de1c8d2688f8ed2",
+      "bytes": 870573,
+      "mtimeMs": 1797987834484,
+      "uploadedAt": "2026-12-23T01:20:06.847Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_6.mp3": {
       "sha256": "ca4a11df62954571c74836655fe84363409e4d0cc633f3e6cee5f8736489c797",
@@ -273389,11 +273389,11 @@
       "uploadedAt": "2026-12-22T18:13:58.550Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_7.mp3": {
-      "sha256": "712ff339cd5de76502d4cedf13092edc0df635c53c77860059d8ad0c234466eb",
-      "md5": "8ff3739806fbe8b1c9f778fab5007861",
-      "bytes": 919341,
-      "mtimeMs": 1797972694917,
-      "uploadedAt": "2026-12-22T18:13:58.564Z"
+      "sha256": "88edcd719486a53e24a954d121ff8ad7827c7f5aeef866a0095f1b941b61a68d",
+      "md5": "1690b0a3bee608b42d17405d932561ec",
+      "bytes": 920877,
+      "mtimeMs": 1797988048742,
+      "uploadedAt": "2026-12-23T01:20:06.863Z"
     },
     "audio/rapid_recap/edexcel_medicine/rapid_map_lesson_4_5.mp3": {
       "sha256": "729f92ff6ac4b8076335de249d21df7bb66717bcbd5772dc368b308f2caf460e",
@@ -273434,7 +273434,7 @@
       "sha256": "58d0b71dcb75fe503dba2acbb0ae0ec57735c34a9e2ba80c8893f0c2345021fb",
       "md5": "f6993fd31b1466b7bfcf5ef6a646947e",
       "bytes": 811437,
-      "mtimeMs": 1797971892123,
+      "mtimeMs": 1797986921276,
       "uploadedAt": "2026-12-22T18:13:58.929Z"
     },
     "audio/rapid_recap/eee/rapid_map_lesson_1_2.mp3": {

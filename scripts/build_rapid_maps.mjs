@@ -163,6 +163,8 @@ function applyTtsPronunciations(text = '') {
     .replace(/\bMenachem\s+Begin\b/gi, 'Menachem Bay-gin')
     .replace(/\bBegin's\b/g, "Bay-gin's")
     .replace(/\bBegin\b/g, 'Bay-gin')
+    .replace(/\bUAR\b/g, 'U A R')
+    .replace(/\bPFLP\b/g, 'P F L P')
     .replace(/\b1,500\b/g, 'fifteen hundred')
     // Paper 1 Medicine & Western Front pronunciations (avoid 2-letter 'Ee-'/'-ee'/'Ca-' syllables Chirp 3 spells out!)
     .replace(/\bCambrai\b/g, 'Kam-bray')
@@ -727,7 +729,7 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
       } else {
         footerBarSvg = `
         <rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="10" fill="#080E1A" fill-opacity="0.65" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="6 5"/>
-        <text x="${bx + 16}" y="${by + 24}" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#475569">JUDGEMENT PASS NEXT</text>`;
+        <text x="${bx + 16}" y="${by + 24}" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2" fill="#475569">VERDICT COMING UP</text>`;
       }
 
       nodesSvg.push(`<g opacity="${op}">
@@ -775,7 +777,7 @@ function buildMindMapStageSvg(lesson, stageIdx, activeChipsShown = 3) {
     verdictSvg = `<g opacity="0.88">
       <rect x="${cardX}" y="998" width="${cardW}" height="10" rx="5" fill="#1E293B"/>
       <rect x="${cardX}" y="998" width="${barFillW}" height="10" rx="5" fill="#FCC934"/>
-      <text x="${cardX}" y="1036" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#94A3B8">PASS 1: FACTS  •  PASS 2: JUDGEMENT</text>
+      <text x="${cardX}" y="1036" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.5" fill="#94A3B8">STEP 1: KEY FACTS  •  STEP 2: WEIGH &amp; VERDICT</text>
     </g>`;
   }
 
