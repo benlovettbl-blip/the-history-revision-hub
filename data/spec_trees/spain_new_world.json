@@ -1,0 +1,322 @@
+{
+  "unitId": "spain_new_world",
+  "optionCode": "1HI0/P1",
+  "paperLabel": "Paper 2 · Booklet P (Period Study)",
+  "courseTitle": "Spain and the ‘New World’, c1490–c1555",
+  "examDateBoundary": "c1490–c1555",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Pre-1490 Reconquista and Portuguese African voyages provide background context only; Edexcel Option P1 examines c1490–c1555.",
+  "rescueTop10": [
+    {
+      "year": "1492 (Jan–Oct)",
+      "event": "Fall of Granada, Santa Fe Contract & First Voyage",
+      "significance": "Ended the Reconquista, unlocked Isabella’s sponsorship, and brought Columbus to the Bahamas, Cuba, and La Navidad."
+    },
+    {
+      "year": "1494 (June)",
+      "event": "Treaty of Tordesillas",
+      "significance": "Moved the Atlantic dividing line to 370 leagues west of Cape Verde, avoiding war with Portugal and later giving Portugal Brazil."
+    },
+    {
+      "year": "1496–1512",
+      "event": "Santo Domingo, Smallpox & Imperial Policy",
+      "significance": "Stone royal capital, Seville House of Trade (1503), slave imports, Montesinos’s sermon (1511), and Laws of Burgos (1512)."
+    },
+    {
+      "year": "1511–14",
+      "event": "Conquest of Cuba & Balboa Claims the Pacific (1513)",
+      "significance": "Cuba became Spain’s launchpad to Mexico; Balboa proved America sat between two vast oceans."
+    },
+    {
+      "year": "1519–22",
+      "event": "Magellan’s Voyage & Panama City Founded (1519)",
+      "significance": "Panama linked Pacific to Caribbean; Magellan claimed the Philippines (1521) before Elcano circled Earth (1522)."
+    },
+    {
+      "year": "1519",
+      "event": "Cortés, Malintzin & the Tlaxcalan Alliance",
+      "significance": "Scuttling ships, translation, and thousands of Tlaxcalan warriors carried Cortés into Montezuma’s Tenochtitlan."
+    },
+    {
+      "year": "1520–21",
+      "event": "La Noche Triste, Smallpox & Fall of Tenochtitlan",
+      "significance": "600+ Spaniards died in June 1520 before smallpox (~40% loss), 13 brigantines, and 50,000 allies forced Cuauhtémoc’s surrender."
+    },
+    {
+      "year": "1523–28",
+      "event": "New Spain & the Council of the Indies (1524)",
+      "significance": "Mexico City rose over Tenochtitlan, friars destroyed temples, and royal judges replaced Cortés in 1528."
+    },
+    {
+      "year": "1528–37",
+      "event": "Inca Civil War, Cajamarca (1532) & Siege of Cuzco (1536–37)",
+      "significance": "Smallpox killed Huayna Capac; civil war split Atahuallpa and Huascar; Pizarro ambushed Atahuallpa before Manco Inca rebelled."
+    },
+    {
+      "year": "1542–48",
+      "event": "New Laws (1542), Potosí & Zacatecas Silver, La Paz (1548)",
+      "significance": "Las Casas won partial protections while giant silver mines triggered inflation, European war debts, and La Paz’s founding."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt1",
+      "number": 1,
+      "title": "Key topic 1: Spain reaches the Americas, c1490–1512",
+      "dateFence": "c1490–1512",
+      "outsideFenceWarning": "Keep strictly inside c1490–1512: do NOT include Cortés (1519) or Pizarro (1532).",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Spanish exploration",
+          "dateFence": "c1490–1512",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "text": "Spain c1490: the crusading spirit & foreign ambitions",
+              "lessonIndex": 0
+            },
+            {
+              "id": "kt1_1_a2",
+              "text": "Columbus’s attempts to gain sponsorship; Queen Isabella: her desire to spread Christianity & sponsorship of Columbus",
+              "lessonIndex": 0
+            },
+            {
+              "id": "kt1_1_a3",
+              "text": "Columbus’s first voyage of 1492 & the problems encountered",
+              "lessonIndex": 0
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Columbus reaches the Americas",
+          "dateFence": "c1490–1512",
+          "linkedLessonIndices": [
+            1,
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "text": "Columbus’s actions: exploration of the Bahamas & the Caribbean; foundation of La Navidad",
+              "lessonIndex": 1
+            },
+            {
+              "id": "kt1_2_a2",
+              "text": "Impact of contact with Indigenous peoples: the discovery of gold, relations with the Tainos & Caribs",
+              "lessonIndex": 1
+            },
+            {
+              "id": "kt1_2_a3",
+              "text": "Impact of rivalry with Portugal & the Treaty of Tordesillas (1494)",
+              "lessonIndex": 2
+            }
+          ]
+        },
+        {
+          "id": "kt1_3",
+          "code": "1.3",
+          "title": "Spanish claims in the Caribbean",
+          "dateFence": "c1490–1512",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt1_3_a1",
+              "text": "Columbus’s later voyages & his role as governor in the Spanish settlement; establishment of the Spanish colony at Santo Domingo (1496)",
+              "lessonIndex": 2
+            },
+            {
+              "id": "kt1_3_a2",
+              "text": "Effects of Spanish settlement: treatment of Indigenous peoples, effects of smallpox",
+              "lessonIndex": 3
+            },
+            {
+              "id": "kt1_3_a3",
+              "text": "Development of an imperial policy in relation to the Caribbean: the regulation of further exploration, the establishment of a monopoly on trade, the extension of Spanish authority & the use of slavery; Catholic missionaries",
+              "lessonIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt2",
+      "number": 2,
+      "title": "Key topic 2: The conquistadors, 1513–c1528",
+      "dateFence": "1513–c1528",
+      "outsideFenceWarning": "Keep strictly inside 1513–c1528: do NOT include Pizarro’s Cajamarca ambush (1532) or Potosí (1545).",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "The start of an empire",
+          "dateFence": "1513–c1528",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "text": "Balboa’s claim of Spanish authority over the Pacific (1513)",
+              "lessonIndex": 4
+            },
+            {
+              "id": "kt2_1_a2",
+              "text": "Conquest of Cuba",
+              "lessonIndex": 4
+            },
+            {
+              "id": "kt2_1_a3",
+              "text": "Voyage of Magellan & Spanish claim to the Philippines",
+              "lessonIndex": 4
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The conquest of Mexico",
+          "dateFence": "1513–c1528",
+          "linkedLessonIndices": [
+            5,
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "text": "Cortes’s expedition to Mexico in 1519",
+              "lessonIndex": 5
+            },
+            {
+              "id": "kt2_2_a2",
+              "text": "Key events of the Spanish conquest of Mexico; Montezuma, the war between Aztecs & Tlaxcalans",
+              "lessonIndex": 5
+            },
+            {
+              "id": "kt2_2_a3",
+              "text": "Capture of Tenochtitlan & the Aztec surrender",
+              "lessonIndex": 6
+            }
+          ]
+        },
+        {
+          "id": "kt2_3",
+          "code": "2.3",
+          "title": "Impact of Spain in the Americas",
+          "dateFence": "1513–c1528",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt2_3_a1",
+              "text": "Cortes’s actions as Governor & Captain-General of New Spain (1523–28)",
+              "lessonIndex": 6
+            },
+            {
+              "id": "kt2_3_a2",
+              "text": "Consequences of the Spanish invasion for the Aztecs",
+              "lessonIndex": 7
+            },
+            {
+              "id": "kt2_3_a3",
+              "text": "Founding & significance of a Spanish base at Panama",
+              "lessonIndex": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt3",
+      "number": 3,
+      "title": "Key topic 3: The Spanish Empire c1528–c1555",
+      "dateFence": "c1528–c1555",
+      "outsideFenceWarning": "Keep strictly inside c1528–c1555: do NOT include events after 1555 such as the Spanish Armada (1588).",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Pizarro and the conquest of the Incas",
+          "dateFence": "c1528–c1555",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "text": "Contact with the Incas (1528); death of Huayna Capac",
+              "lessonIndex": 8
+            },
+            {
+              "id": "kt3_1_a2",
+              "text": "Voyage of Pizarro (1530) & war between Atahuallpa & Huascar",
+              "lessonIndex": 8
+            },
+            {
+              "id": "kt3_1_a3",
+              "text": "Key events of the Spanish conquest of Peru: the Battle of Cajamarca & the capture of Atahuallpa, the revolt of the Incas, the siege of Cuzco (1536–37); impact of the conquest",
+              "lessonIndex": 8
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Expansion of empire",
+          "dateFence": "c1528–c1555",
+          "linkedLessonIndices": [
+            9,
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "text": "Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542)",
+              "lessonIndex": 9
+            },
+            {
+              "id": "kt3_2_a2",
+              "text": "Significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548)",
+              "lessonIndex": 9
+            }
+          ]
+        },
+        {
+          "id": "kt3_3",
+          "code": "3.3",
+          "title": "Impact of the 'New World' on Spain",
+          "dateFence": "c1528–c1555",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt3_3_a1",
+              "text": "Significance: gold & silver for the Spanish economy & to support Spain’s European empire",
+              "lessonIndex": 10
+            },
+            {
+              "id": "kt3_3_a2",
+              "text": "Impact on Spain of the slave trade & goods from the Americas",
+              "lessonIndex": 11
+            },
+            {
+              "id": "kt3_3_a3",
+              "text": "Government of the Spanish Empire: House of Trade & Council of the Indies",
+              "lessonIndex": 11
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

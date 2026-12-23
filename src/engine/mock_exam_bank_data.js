@@ -8,6 +8,7 @@ import { MOCK_BANK_RUSSIA_SOVIET_UNION } from './mock_exam_bank_russia_soviet_un
 import { MOCK_BANK_MAOS_CHINA } from './mock_exam_bank_maos_china.js';
 import { MOCK_BANK_COLD_WAR } from './mock_exam_bank_cold_war.js';
 import { MOCK_BANK_AMERICAN_WEST } from './mock_exam_bank_american_west.js';
+import { MOCK_BANK_SPAIN_NEW_WORLD } from './mock_exam_bank_spain_new_world.js';
 import { MOCK_BANK_ANGLO_SAXON_NORMAN } from './mock_exam_bank_anglo_saxon_norman.js';
 import { MOCK_BANK_RICHARD_AND_JOHN } from './mock_exam_bank_richard_and_john.js';
 import { MOCK_BANK_HENRY_VIII_MINISTERS } from './mock_exam_bank_henry_viii_ministers.js';
@@ -22,6 +23,7 @@ export const UNIT_LESSON_MOCK_QUESTIONS = {
   ...MOCK_BANK_MAOS_CHINA,
   ...MOCK_BANK_COLD_WAR,
   ...MOCK_BANK_AMERICAN_WEST,
+  ...MOCK_BANK_SPAIN_NEW_WORLD,
   ...MOCK_BANK_ANGLO_SAXON_NORMAN,
   ...MOCK_BANK_RICHARD_AND_JOHN,
   ...MOCK_BANK_HENRY_VIII_MINISTERS,

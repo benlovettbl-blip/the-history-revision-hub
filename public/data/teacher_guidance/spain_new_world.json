@@ -1,0 +1,358 @@
+{
+  "unit_id": "spain_new_world",
+  "unit_overview": {
+    "curriculum_focus": "Pearson Edexcel GCSE (9–1) History Paper 2 Option P1: Spain and the ‘New World’, c1490–c1555 (1HI0/P1).",
+    "disciplinary_threads": "Consequences (2×4m = 8m), Analytical Narrative Causation (8m), and Importance (2×8m = 16m).",
+    "non_specialist_summary": "Option P1 traces Spain’s leap from finishing the Reconquista in 1492 to ruling the Caribbean, Mexico, Peru, and Pacific trade routes by c1555. Teach strictly chronologically from KT1 to KT3 so pupils keep Columbus, Cortés/Aztecs/Mexico, and Pizarro/Incas/Peru crystal clear. Use phonetic guides for tough names so Year 10–11 confidence stays high."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT 1.1: Spain c1490, Queen Isabella & Sponsorship of Columbus — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why might peace inside Spain actually push its monarchs toward overseas war?",
+      "guidance": "Open Option P1 by busting the flat-earth myth: Europe’s scholars rejected Columbus because his distance estimate was too short, not because they thought ships would fall off the world. Build two enduring threads straight away: Spain’s post-Granada crusading spirit and intense rivalry with Portugal.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Spain c1490, Queen Isabella & Sponsorship of Columbus.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Drafted weeks after Granada fell, the Capitulations show Spain risking status and future income rather than upfront cash. Class Discussion: Why would monarchs who were short of money promise Columbus a tenth of unknown riches?",
+        "Source B": "Columbus framed the voyage as the next chapter of a holy crusade. Class Discussion: Was spreading Christianity Isabella’s true main motive, or did gold and rivalry with Portugal matter just as much?",
+        "Source C": "This legal order reveals the financial caution behind Spain’s famous voyage. Class Discussion: What does the tiny size of this investment tell us about whether Isabella expected Columbus to fail?",
+        "Source D": "Written by Columbus’s own son, this account highlights court politics. Class Discussion: Would Ferdinand and Isabella have said yes if Columbus had not threatened to visit the King of France next?",
+        "Source E": "No educated European scholar in 1492 thought ships would fall off a flat earth. Class Discussion: Why is it important to teach that scholars rejected Columbus’s maths, not the idea of a round earth?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT 1.2: Columbus’s First Voyage (1492) & La Navidad — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why was the return wind loop as important as reaching land?",
+      "guidance": "Highlight how accidental Spain’s first foothold really was: Columbus never planned to found a permanent base on Hispaniola in 1492. Only the wreck of the Santa María and Chief Guacanagarí’s rescue created La Navidad.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Columbus’s First Voyage (1492) & La Navidad.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice that Columbus kept accurate figures for himself while misleading his men. Class Discussion: Did keeping two logbooks make Columbus a clever leader or an untrustworthy captain?",
+        "Source B": "A vital multi-perspective clue: European curiosity sat beside colonial entitlement from the very first afternoon. Class Discussion: Why does Columbus note \"good servants\" so soon after receiving gifts?",
+        "Source C": "Indigenous generosity saved Spanish lives, yet historians note Guacanagarí also hoped Spanish metal weapons might help him against rival chiefs. Class Discussion: Why do textbooks too often portray Indigenous leaders only as helpless victims?",
+        "Source D": "No written Taino diary survives from 1492, so archaeology recovers Indigenous life directly. Class Discussion: What clues can buried pots and bones reveal that a Spanish captain would ignore?",
+        "Source E": "Within months, news of the voyage raced across Europe. Class Discussion: Why did Columbus keep claiming he had found Asia even without finding Chinese cities?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT 1.3: Tainos, Caribs, Gold & the Treaty of Tordesillas (1494) — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why did Spanish writers exaggerate Carib raids?",
+      "guidance": "Use this lesson to examine two huge misconceptions: (1) the \"gentle Taino vs cannibal Carib\" split served Spanish legal interests, and (2) Tordesillas was ignored by England and France while totally excluding Indigenous owners.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Tainos, Caribs, Gold & the Treaty of Tordesillas (1494).",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how precise the 370-league measurement sounded despite inaccurate longitude tools. Class Discussion: Why did Spain and Portugal obey this line when England and France ignored it?",
+        "Source B": "Modern archaeologists still debate how widespread ritual cannibalism actually was. Class Discussion: How could calling an enemy a cannibal help a settler make money?",
+        "Source C": "Ironically, Pané preserved Taino culture while helping missionaries replace it. Class Discussion: Why is Pané’s book one of our rarest windows into Taino beliefs?",
+        "Source D": "Las Casas wrote later to persuade Spain’s king to protect Indigenous peoples. Class Discussion: Does his reforming goal stop Source D from being useful evidence about gold tribute?",
+        "Source E": "Without knowing Brazil existed, King John II drove a brilliant bargain. Class Discussion: Who got the better deal in 1494—Spain or Portugal?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT 1.4: Santo Domingo (1496), Smallpox & Caribbean Imperial Policy — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why do good explorers not always make good governors?",
+      "guidance": "Close Key Topic 1 by showing the huge pivot from 1492 private exploration to 1503 royal empire. Every pillar of Spanish imperial rule—Seville monopoly, licences, encomiendas, slavery, and missionary pushback—began in the Caribbean before Cortés ever saw Mexico.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Santo Domingo (1496), Smallpox & Caribbean Imperial Policy.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Isabella freed Columbus from chains in Spain, yet never restored his political governorship. Class Discussion: Does Source A suggest Columbus misunderstood governing a colony?",
+        "Source B": "Hearing this sermon helped spark Bartolomé de las Casas’s lifelong fight for Indigenous rights. Class Discussion: Why was it rare for a European friar in 1511 to defend Indigenous people this boldly?",
+        "Source C": "Only one licensed port meant huge profits for Seville merchants and tight royal oversight. Class Discussion: What hidden problem did forcing every ship through one port create?",
+        "Source D": "Colonial law in the 1500s often looked kinder in Spain than on distant islands. Class Discussion: Why was it so hard for a king in Spain to control settlers in Santo Domingo?",
+        "Source E": "Even cautious modern estimates show a catastrophic drop in one generation. Class Discussion: Which cause killed faster—Spanish weapons or invisible germs like smallpox?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT 2.1: Balboa, Cuba & Magellan’s Voyage to the Philippines — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why did Hatuey flee Hispaniola to warn Cuba?",
+      "guidance": "Connect the dots geographically for pupils: Cuba → Mexico (Cortés) AND Panama → Peru (Pizarro) AND Strait of Magellan → Philippines. This stops Key Topic 2 feeling like random explorer biographies.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Balboa, Cuba & Magellan’s Voyage to the Philippines.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "A vital Indigenous voice of defiance during Cuba’s conquest. Class Discussion: Why did Hatuey’s warning make Cuba’s conquest so memorable?",
+        "Source B": "Notice how ceremony and paperwork travelled hand in hand with swords. Class Discussion: Why did Spain act as though shouting on one beach meant owning a whole ocean?",
+        "Source C": "Without Pigafetta’s notebook, almost nothing detailed about Magellan’s ordeal would survive. Class Discussion: What kept eighteen men sailing onward when most died?",
+        "Source D": "Lapulapu is still celebrated in the Philippines as an early hero resisting foreign rule. Class Discussion: Why did Magellan underestimate Chief Lapulapu’s defenders?",
+        "Source E": "The cargo of cloves actually covered the cost of the whole expedition. Class Discussion: Was Magellan’s voyage a success for Spain or mostly a costly lesson?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT 2.2: Cortés’s Expedition to Mexico (1519) & Tlaxcalans — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "What legal trick did founding Veracruz solve?",
+      "guidance": "Smash the single biggest misconception in world history right here: 500 Spaniards did NOT conquer millions of Aztecs through magic or steel alone. Put Malintzin and Tlaxcala at the centre of the story—and anchor \"Cortés = Aztecs = Mexico\" to prevent Pizarro mix-ups later.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Cortés’s Expedition to Mexico (1519) & Tlaxcalans.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "A classic contrast between proud Spanish conquerors and awe at Indigenous engineering. Class Discussion: Why does Díaz remember Tenochtitlan so vividly fifty years later?",
+        "Source B": "Malintzin is sometimes unfairly blamed as a traitor, yet she was sold into slavery long before meeting Cortés. Class Discussion: Was Malintzin a survivor using sharp intelligence or a villain?",
+        "Source C": "This source turns the myth of \"500 Spaniards alone\" completely upside down. Class Discussion: Could Cortés have reached Tenochtitlan without Tlaxcala?",
+        "Source D": "A textbook example of why we always check who a letter is written to. Class Discussion: Why is \"Cortés burned his boats\" slightly inaccurate compared to his own words?",
+        "Source E": "Comparing Spanish and Nahua sources is the heart of good history. Class Discussion: Why did Tlaxcalans take such fierce revenge inside Cholula?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT 2.3: The Fall of Tenochtitlan (1521) & Aztec Surrender — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why was greedy gold-carrying fatal during La Noche Triste?",
+      "guidance": "This lesson flips the \"inevitable conquest\" myth on its head: on 30 June 1520 Aztec warriors nearly wiped out Cortés! Use Source D to model weighing clashing eyewitness claims about Montezuma’s death.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in The Fall of Tenochtitlan (1521) & Aztec Surrender.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "One of the most haunting eyewitness poems in world history. Class Discussion: Why is a poem like Source A important alongside battle maps and soldier diaries?",
+        "Source B": "Notice the sharp difference between Spanish silence on disease and Nahua focus on it. Class Discussion: Why did Cortés write very little about smallpox in his letters?",
+        "Source C": "Díaz often criticised newcomers while praising Cortés’s original veterans. Class Discussion: Does greed explain La Noche Triste, or was Aztec strategy the real reason?",
+        "Source D": "When two eyewitness traditions clash, historians examine motive and audience. Class Discussion: Which story sounds more likely given what happened next?",
+        "Source E": "Aztec warriors turned their city into a brilliant urban fortress. Class Discussion: What does Source E show about the cost of winning at all costs?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT 2.4: New Spain (1523–28), Aztec Aftermath & Base at Panama — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why did King Charles I replace Cortés in 1528?",
+      "guidance": "Pair Mexico’s aftermath with Panama’s founding to pivot smoothly from Key Topic 2 into Key Topic 3. Remind pupils of Spain’s repeating habit: conqueror wins big → King rewards briefly → King sends royal judges to take control back (Columbus 1500, Cortés 1528).",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in New Spain (1523–28), Aztec Aftermath & Base at Panama.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "A superb counterbalance showing Indigenous peoples navigating new colonial courts. Class Discussion: Why does Source A show Aztec culture did not simply vanish?",
+        "Source B": "Notice Motolinía celebrates conversion while hinting at the brutal labour required. Class Discussion: What message did replacing temples send to surviving Aztecs?",
+        "Source C": "Like Columbus before him, Cortés soon lost royal trust because he grew too powerful. Class Discussion: Why did King Charles I still remove Cortés in 1528?",
+        "Source D": "Disease killed Spanish sailors and enslaved workers alike along the Panama trail. Class Discussion: Why didn’t Spain move its Pacific base somewhere cooler?",
+        "Source E": "This manuscript is housed in the British Museum today. Class Discussion: Why were complaints painted in traditional Aztec style rather than only in Spanish words?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT 3.1: Contact with the Incas (1528), Civil War & Pizarro (1530) — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "How did Inca roads help both Incas and smallpox?",
+      "guidance": "Drill the #1 Edexcel P1 examiner warning here: \"Cortés = Aztecs = Mexico; Pizarro = Incas = Peru.\" Use the Clash organiser to lock Atahuallpa vs Huascar clearly so pupils never blur Key Topic 2 and Key Topic 3.",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Contact with the Incas (1528), Civil War & Pizarro (1530).",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Keep in mind Guaman Poma romanticised the past to argue for fairer Spanish governance. Class Discussion: Does nostalgia make Source A useless, or still valuable?",
+        "Source B": "Many people forget the Incas traded along the Pacific coast in large ocean rafts. Class Discussion: Why was finding Tumbes so different from early Caribbean islands?",
+        "Source C": "Disease killed the ruler before a single Spanish soldier entered the highlands. Class Discussion: Could Pizarro have conquered Peru if Huayna Capac had lived?",
+        "Source D": "A neat parallel to Columbus’s Santa Fe contract—ambition and unequal rewards bred conflict. Class Discussion: Was Pizarro unfair to his partner Almagro?",
+        "Source E": "Like Cortés in Mexico, Pizarro walked straight into a deeply divided empire. Class Discussion: Compare how Aztec enemies and Inca enemies helped both conquistadors."
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT 3.2: Cajamarca, Inca Revolt & Siege of Cuzco (1532–37) — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why did Spaniards claim Atahuallpa dropping the Bible justified attacking?",
+      "guidance": "Note the quick typo guard: always verify years read 1537 (never 1937!) during checks. Emphasise how rapidly Inca tactics evolved between 1532 (stunned at Cajamarca) and 1536 (red-hot stones + anti-cavalry pits at Cuzco).",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Cajamarca, Inca Revolt & Siege of Cuzco (1532–37).",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Notice how directly Source A refutes claims that Incas passively accepted Spanish rule. Class Discussion: How did Spanish arrogance nearly cost them Peru in 1536?",
+        "Source B": "Always watch for words like \"Christians are attacked\" when only one side carried steel and guns. Class Discussion: Was Cajamarca a battle or an ambush?",
+        "Source C": "Think about how much Andean craftsmanship vanished inside those 1533 furnaces. Class Discussion: Why was melting art into bars easier to divide and tax?",
+        "Source D": "Tactical adaptation matters enormously in military history. Class Discussion: Why did Cuzco still hold out for ten months?",
+        "Source E": "Just as Mexico City replaced Tenochtitlan, Lima shifted Peru’s centre of gravity. Class Discussion: How would moving the capital affect Andean communities?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT 3.3: Viceroys, Encomiendas, New Laws (1542) & Silver — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why did the crown want hereditary encomiendas abolished?",
+      "guidance": "Connect the tension directly: 1542 New Laws tried to protect Indigenous peoples → 1545–46 Potosí/Zacatecas made forced labour hugely profitable → 1548 La Paz locked in crown control. Pair Source C (Spanish excitement) against Source D (Guaman Poma’s horror).",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Viceroys, Encomiendas, New Laws (1542) & Silver.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "Las Casas also later deeply regretted suggesting enslaved Africans to replace Indigenous workers. Class Discussion: Why was Las Casas still a remarkably brave critic in 1542?",
+        "Source B": "Protecting people and strengthening royal power often travelled hand in hand. Class Discussion: Which mattered more to Charles I—justice or controlling settlers?",
+        "Source C": "Potosí briefly held more people than London or Madrid! Class Discussion: What hidden human cost is missing from Cieza’s description of bustling markets?",
+        "Source D": "Comparing Source C and Source D reveals both faces of Spain’s silver boom. Class Discussion: Why was adapting the Inca mit’a so profitable for Spain?",
+        "Source E": "La Paz still serves as Bolivia’s seat of government today. Class Discussion: Why did Spain prefer towns along silver roads over scattered jungle forts?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT 3.4: Impact on Spain — Gold, Silver, Slavery & Government — aligned to Pearson Edexcel 1HI0/P1 (Paper 2 Period Study: 8m Consequences, 8m Analytical Narrative, 16m Importance).",
+      "discussion_question": "Why did silver leak straight out of Spain to rival nations?",
+      "guidance": "Finish Option P1 with the classic \"Spain’s silver paradox\": how could the empire receiving the world’s richest silver fleets end up deeply in debt with shrinking workshops by 1555? Drill House of Trade vs Council of the Indies one last time!",
+      "misconceptions": [
+        {
+          "misconception": "Confusing Cortés, Aztecs, and Mexico (KT2) with Pizarro, Incas, and Peru (KT3).",
+          "correction": "Drill the clear split every lesson: Cortés = Aztecs = Tenochtitlan (Mexico); Pizarro = Incas = Cuzco (Peru)."
+        },
+        {
+          "misconception": "Thinking five hundred Spaniards defeated millions alone through steel and guns.",
+          "correction": "Foreground Malintzin, thousands of Tlaxcalan allies, civil war divisions, and virgin-soil smallpox epidemics."
+        },
+        {
+          "misconception": "Writing descriptive stories on Q2 (8m) or Q3 (8m) without causal links or links back to Y.",
+          "correction": "Insist on explicit cause-and-effect bridges on Q2 and end-of-paragraph links back to the question focus on Q3."
+        }
+      ],
+      "send_adaptation": "Use the phonetic pronunciation glossary for Spanish, Nahuatl, and Quechua names. Project the Visual Story Sheet alongside the Concept Widget Stepper before tackling extended writing.",
+      "stretch_challenge": "Evaluate whether disease, Indigenous alliances, leadership, or royal policy mattered most in Impact on Spain — Gold, Silver, Slavery & Government.",
+      "safeguarding_impartiality": null,
+      "source_context": {
+        "Source A": "A superb antidote to assuming \"more silver automatically meant richer citizens\". Class Discussion: Who actually benefitted most from Spain’s silver boom?",
+        "Source B": "Scholars at Salamanca University noticed rising Seville prices firsthand. Class Discussion: Why didn’t King Charles I simply slow down silver imports?",
+        "Source C": "Make sure pupils remember the human cost behind Seville’s growing wealth. Class Discussion: How did the crown justify granting asiento licences after the 1542 New Laws?",
+        "Source D": "Contrast House of Trade (shipping/trade) with Council of the Indies (laws/Viceroys). Class Discussion: Why do students often confuse these two institutions in exams?",
+        "Source E": "Before 1492, Italy had no tomatoes and Ireland had no potatoes! Class Discussion: Which American import changed Europe most over the long run—silver or crops?"
+      }
+    }
+  }
+}

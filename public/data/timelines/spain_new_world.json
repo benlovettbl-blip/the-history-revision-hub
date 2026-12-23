@@ -1,0 +1,888 @@
+{
+  "unitId": "spain_new_world",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Spain and the ‘New World’, c1490–c1555",
+  "eyebrow": "EDEXCEL GCSE OPTION P1 (PAPER 2P) • CHRONOLOGICAL & 4-STRAND THEMATIC TIMELINE • 24 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Impact & Significance",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [
+    {
+      "id": "exploration",
+      "label": "Voyages & Pacific Routes"
+    },
+    {
+      "id": "indigenous",
+      "label": "Indigenous Worlds & Resistance"
+    },
+    {
+      "id": "law_empire",
+      "label": "Crown Law & Government"
+    },
+    {
+      "id": "silver_trade",
+      "label": "Silver, Trade & Spain"
+    }
+  ],
+  "eras": [
+    {
+      "id": "kt1",
+      "code": "KT 1",
+      "badge": "KEY TOPIC 1",
+      "pillLabel": "KT 1: Americas (c1490–1512)",
+      "title": "Key Topic 1: Spain reaches the Americas, c1490–1512",
+      "color": "#9a3412",
+      "accent": "#c2410c",
+      "softBg": "#fff7ed",
+      "softBorder": "#fed7aa"
+    },
+    {
+      "id": "kt2",
+      "code": "KT 2",
+      "badge": "KEY TOPIC 2",
+      "pillLabel": "KT 2: Conquistadors (1513–c1528)",
+      "title": "Key Topic 2: The conquistadors, 1513–c1528",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "kt3",
+      "code": "KT 3",
+      "badge": "KEY TOPIC 3",
+      "pillLabel": "KT 3: Spanish Empire (c1528–c1555)",
+      "title": "Key Topic 3: The Spanish Empire, c1528–c1555",
+      "color": "#065f46",
+      "accent": "#059669",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    }
+  ],
+  "milestones": [
+    {
+      "num": 1,
+      "id": "spain_new_world_ms_1",
+      "era": "kt1",
+      "stream": "exploration",
+      "date": "Jan 1492",
+      "shortDate": "Jan 1492",
+      "shortTitle": "Fall of Granada",
+      "title": "Fall of Granada Ends the Reconquista",
+      "specTag": "KT 1.1 • Crusading Spirit",
+      "enquiryQuestion": "Why did ending the Reconquista open Spain’s Atlantic ambitions?",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/spain_new_world/l01_banner_granada_1492.jpg",
+      "imageCaption": "Fall of Granada Ends the Reconquista (Jan 1492) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Centuries of war trained Spanish nobles to seek honour, land, and faith overseas.",
+      "turningPoint": "Granada surrenders in January 1492, ending the Reconquista.",
+      "impact": "Thousands of soldiers and the crown looked across the Atlantic for new glory.",
+      "bridgeToNext": "At the same time, Spain watched a rival kingdom pull ahead at sea...",
+      "keyAgents": [
+        "Queen Isabella",
+        "King Ferdinand"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reconquista",
+          "definition": "The centuries-long war in which Christian kingdoms pushed Muslim rulers out of Spain, ending with Granada’s fall in January 1492."
+        },
+        {
+          "term": "Granada",
+          "definition": "The last Muslim kingdom in southern Spain, whose surrender in January 1492 freed Ferdinand and Isabella to sponsor voyages."
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "id": "spain_new_world_ms_2",
+      "era": "kt1",
+      "stream": "exploration",
+      "date": "Apr 1492",
+      "shortDate": "Apr 1492",
+      "shortTitle": "Santa Fe Contract",
+      "title": "Queen Isabella Sponsors Columbus",
+      "specTag": "KT 1.1 • Sponsorship",
+      "enquiryQuestion": "Why did Isabella back Columbus after earlier refusals?",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l01_p3_columbus_negotiation.jpg",
+      "imageCaption": "Queen Isabella Sponsors Columbus (Apr 1492) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "She wanted to spread Christianity and feared losing glory to France.",
+      "turningPoint": "Isabella signs the Capitulations of Santa Fe in April 1492.",
+      "impact": "Columbus won the title Admiral of the Ocean Sea and a tenth of all profits.",
+      "bridgeToNext": "Within four months, the bargain became real wood and canvas...",
+      "keyAgents": [
+        "Queen Isabella",
+        "Luis de Santángel"
+      ],
+      "keyTerms": [
+        {
+          "term": "Queen Isabella",
+          "definition": "Catholic Queen of Castile who wanted to spread Christianity and finally sponsored Columbus’s 1492 voyage."
+        },
+        {
+          "term": "Capitulations of Santa Fe",
+          "definition": "The April 1492 royal contract granting Columbus titles, governorship, and a tenth of all wealth found on his voyage."
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "id": "spain_new_world_ms_3",
+      "era": "kt1",
+      "stream": "exploration",
+      "date": "Aug–Sept 1492",
+      "shortDate": "Aug 1492",
+      "shortTitle": "First Voyage Sails",
+      "title": "Columbus Leaves Palos & Crosses the Atlantic",
+      "specTag": "KT 1.2 • Crossing Problems",
+      "enquiryQuestion": "How did rudder repairs and trade winds challenge the fleet?",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/spain_new_world/l02_p1_caravel_1492.jpg",
+      "imageCaption": "Columbus Leaves Palos & Crosses the Atlantic (Aug–Sept 1492) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Westward trade winds blew nonstop with no sign of turning.",
+      "turningPoint": "Broken rudder slows repairs in the Canary Islands.",
+      "impact": "Crew fear grew fast as the ships left Europe behind.",
+      "bridgeToNext": "Fear quickly hardened into talk of rebellion on deck...",
+      "keyAgents": [
+        "Christopher Columbus",
+        "Palos Crew"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trade winds",
+          "definition": "Steady winds blowing from east to west near the equator that carried Columbus swiftly toward the Caribbean in 1492."
+        },
+        {
+          "term": "Mutiny",
+          "definition": "An open rebellion by sailors against their captain to seize control of a ship and turn it around."
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "id": "spain_new_world_ms_4",
+      "era": "kt1",
+      "stream": "exploration",
+      "date": "12 Oct 1492",
+      "shortDate": "Oct 1492",
+      "shortTitle": "Bahamas Landfall",
+      "title": "Landfall in the Bahamas & Caribbean",
+      "specTag": "KT 1.2 • First Contact",
+      "enquiryQuestion": "Why did Columbus believe Guanahani stood near Asia?",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/spain_new_world/l02_banner_columbus_1492.jpg",
+      "imageCaption": "Landfall in the Bahamas & Caribbean (12 Oct 1492) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Columbus assumed these islands sat off the coast of Asia.",
+      "turningPoint": "Fleet reaches Guanahani (San Salvador), Cuba, and Hispaniola.",
+      "impact": "He claimed inhabited islands for Spain and searched eagerly for gold.",
+      "bridgeToNext": "Then a careless night watch wrecked his flagship...",
+      "keyAgents": [
+        "Christopher Columbus",
+        "Taino Hosts"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bahamas",
+          "definition": "The chain of low coral islands where Columbus first landed on 12 October 1492, calling Guanahani San Salvador."
+        },
+        {
+          "term": "Hispaniola",
+          "definition": "The large Caribbean island (modern Haiti and Dominican Republic) where Columbus founded La Navidad."
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "id": "spain_new_world_ms_5",
+      "era": "kt1",
+      "stream": "indigenous",
+      "date": "25 Dec 1492",
+      "shortDate": "Dec 1492",
+      "shortTitle": "La Navidad Built",
+      "title": "Wreck of Santa María & Fort La Navidad",
+      "specTag": "KT 1.2 • First Outpost",
+      "enquiryQuestion": "Why was Chief Guacanagarí vital to Spain’s first fort?",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l02_p4_la_navidad_woodcut.jpg",
+      "imageCaption": "Wreck of Santa María & Fort La Navidad (25 Dec 1492) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Niña could not carry every sailor back to Spain.",
+      "turningPoint": "Santa María strikes a reef on Christmas Eve 1492.",
+      "impact": "Timber from the wreck built La Navidad, Spain’s first American fort.",
+      "bridgeToNext": "Now Columbus had to survive the winter ocean home...",
+      "keyAgents": [
+        "Chief Guacanagarí",
+        "39 Sailors"
+      ],
+      "keyTerms": [
+        {
+          "term": "La Navidad",
+          "definition": "Spain’s first outpost in the Americas, built on Hispaniola from timbers of the wrecked Santa María on Christmas Day 1492."
+        },
+        {
+          "term": "Guacanagarí",
+          "definition": "The Taino chief in northern Hispaniola who rescued cargo from the wrecked Santa María and allowed La Navidad to be built."
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "id": "spain_new_world_ms_6",
+      "era": "kt1",
+      "stream": "indigenous",
+      "date": "Nov 1493",
+      "shortDate": "1493",
+      "shortTitle": "Gold & La Navidad Fall",
+      "title": "Discovery of Gold & Destruction of La Navidad",
+      "specTag": "KT 1.3 • Caribbean Contact",
+      "enquiryQuestion": "How did gold fever shatter peaceful early trade?",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/spain_new_world/l03_p2_taino_gold_de_bry.jpg",
+      "imageCaption": "Discovery of Gold & Destruction of La Navidad (Nov 1493) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Spaniards stole gold and abused Taino communities.",
+      "turningPoint": "Columbus returns in 1493 to find La Navidad burned to ashes.",
+      "impact": "Columbus built La Isabela and forced gold searches inland.",
+      "bridgeToNext": "Demanding constant gold quickly crushed local farming...",
+      "keyAgents": [
+        "Chief Caonabó",
+        "1,200 Settlers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tainos",
+          "definition": "Indigenous farming peoples living across Hispaniola, Cuba, and Jamaica who initially welcomed Columbus’s crews."
+        },
+        {
+          "term": "Caonabó",
+          "definition": "The Taino chief who attacked and destroyed Spain’s fort at La Navidad in 1493 after Spanish abuses."
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "id": "spain_new_world_ms_7",
+      "era": "kt1",
+      "stream": "law_empire",
+      "date": "7 Jun 1494",
+      "shortDate": "1494",
+      "shortTitle": "Treaty of Tordesillas",
+      "title": "Treaty of Tordesillas Divides the Atlantic",
+      "specTag": "KT 1.3 • Rival Portugal",
+      "enquiryQuestion": "Why did Spain and Portugal shift the line 370 leagues west?",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/spain_new_world/l03_p4_treaty_tordesillas_doc.png",
+      "imageCaption": "Treaty of Tordesillas Divides the Atlantic (7 Jun 1494) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Both nations sought clear sea lanes without fighting each other.",
+      "turningPoint": "Treaty moves the meridian 370 leagues west of Cape Verde.",
+      "impact": "Spain claimed most of the Americas while Portugal later secured Brazil.",
+      "bridgeToNext": "Spain now turned to building a lasting colony at Santo Domingo...",
+      "keyAgents": [
+        "Spain",
+        "Portugal",
+        "Pope Alexander VI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Treaty of Tordesillas",
+          "definition": "The June 1494 treaty between Spain and Portugal dividing the Atlantic 370 leagues west of the Cape Verde Islands."
+        },
+        {
+          "term": "League",
+          "definition": "An old sea measurement equal to roughly three nautical miles (about 5.5 kilometres)."
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "id": "spain_new_world_ms_8",
+      "era": "kt1",
+      "stream": "law_empire",
+      "date": "1496–1502",
+      "shortDate": "1496",
+      "shortTitle": "Santo Domingo Founded",
+      "title": "Santo Domingo & Direct Royal Governors",
+      "specTag": "KT 1.4 • Lasting Colony",
+      "enquiryQuestion": "Why did Santo Domingo replace Columbus’s private rule?",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/spain_new_world/l04_p1_santo_domingo_cathedral.jpg",
+      "imageCaption": "Santo Domingo & Direct Royal Governors (1496–1502) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "It had a deep safe harbour, fresh water, and crown courts.",
+      "turningPoint": "Santo Domingo is founded in 1496 and rebuilt in stone after 1502.",
+      "impact": "It became Spain’s lasting launchpad for wider conquest.",
+      "bridgeToNext": "Yet growth came at a devastating human cost...",
+      "keyAgents": [
+        "Bartholomew Columbus",
+        "Nicolás de Ovando"
+      ],
+      "keyTerms": [
+        {
+          "term": "Santo Domingo",
+          "definition": "Founded in 1496 on Hispaniola, Spain’s first permanent stone city, capital, and naval base in the Americas."
+        },
+        {
+          "term": "Smallpox",
+          "definition": "A deadly Old World virus brought by Europeans that devastated Indigenous peoples who had no natural immunity."
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "id": "spain_new_world_ms_9",
+      "era": "kt1",
+      "stream": "law_empire",
+      "date": "1503",
+      "shortDate": "1503",
+      "shortTitle": "House of Trade Opens",
+      "title": "Seville House of Trade & Monopoly Policy",
+      "specTag": "KT 1.4 • Imperial Policy",
+      "enquiryQuestion": "How did Seville tighten Spain’s grip on gold and ships?",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l12_banner_seville_port.jpg",
+      "imageCaption": "Seville House of Trade & Monopoly Policy (1503) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Kings feared smuggling, rogue captains, and falling tax gold.",
+      "turningPoint": "Crown opens the House of Trade in Seville (1503) and licences ships.",
+      "impact": "Trade monopoly, royal judges, and slavery became official policy.",
+      "bridgeToNext": "Inside Santo Domingo’s churches, friars began fighting back...",
+      "keyAgents": [
+        "Crown Officials",
+        "Seville Merchants"
+      ],
+      "keyTerms": [
+        {
+          "term": "Monopoly on trade",
+          "definition": "A royal law giving one port or group sole control—forcing all American trade through Seville’s House of Trade."
+        },
+        {
+          "term": "House of Trade",
+          "definition": "Set up in Seville in 1503 to licence ships, guard sea maps, register passengers, and tax American trade."
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "id": "spain_new_world_ms_10",
+      "era": "kt1",
+      "stream": "indigenous",
+      "date": "1511–12",
+      "shortDate": "1512",
+      "shortTitle": "Laws of Burgos",
+      "title": "Montesinos’s Sermon & Laws of Burgos",
+      "specTag": "KT 1.4 • Missionaries",
+      "enquiryQuestion": "Why did settlers ignore Spain’s first protective laws?",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/spain_new_world/l04_p4_las_casas_devastation.jpg",
+      "imageCaption": "Montesinos’s Sermon & Laws of Burgos (1511–12) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Distance from Spain let encomienda owners ignore royal checks.",
+      "turningPoint": "Montesinos’s 1511 sermon sparks the Laws of Burgos (1512).",
+      "impact": "Abuses continued as conquistadors sailed onward to Cuba and Panama.",
+      "bridgeToNext": "Those licensed expeditions now pushed into the wider Americas...",
+      "keyAgents": [
+        "Antonio de Montesinos",
+        "King Ferdinand"
+      ],
+      "keyTerms": [
+        {
+          "term": "Catholic missionaries",
+          "definition": "Franciscan and Dominican friars sent to convert Indigenous peoples to Christianity and sometimes challenge settler cruelty."
+        },
+        {
+          "term": "Laws of Burgos",
+          "definition": "The 1512 royal laws ordering fairer treatment and Christian teaching for Tainos, though widely ignored by settlers."
+        }
+      ]
+    },
+    {
+      "num": 11,
+      "id": "spain_new_world_ms_11",
+      "era": "kt2",
+      "stream": "indigenous",
+      "date": "1511–14",
+      "shortDate": "1511–14",
+      "shortTitle": "Conquest of Cuba",
+      "title": "Velázquez Conquers Cuba; Hatuey Resists",
+      "specTag": "KT 2.1 • Launchpad",
+      "enquiryQuestion": "Why did Cuba become Spain’s springboard to Mexico?",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/spain_new_world/l05_p2_cuba_map_16th.jpg",
+      "imageCaption": "Velázquez Conquers Cuba; Hatuey Resists (1511–14) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Gold on Hispaniola was running low.",
+      "turningPoint": "Velázquez conquers Cuba despite Hatuey’s fierce resistance.",
+      "impact": "Cuba became Spain’s springboard toward Mexico.",
+      "bridgeToNext": "Further south in Panama, another bold leader crossed the jungle...",
+      "keyAgents": [
+        "Diego Velázquez",
+        "Chief Hatuey"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hatuey",
+          "definition": "A Taino chief who fled Hispaniola to warn Cuba against Spanish rule and led resistance until executed in 1512."
+        },
+        {
+          "term": "Diego Velázquez",
+          "definition": "The Spanish governor who led the 1511 conquest of Cuba and later backed early expeditions to Mexico."
+        }
+      ]
+    },
+    {
+      "num": 12,
+      "id": "spain_new_world_ms_12",
+      "era": "kt2",
+      "stream": "exploration",
+      "date": "Sept 1513",
+      "shortDate": "1513",
+      "shortTitle": "Balboa Sees Pacific",
+      "title": "Balboa Claims the Pacific Ocean",
+      "specTag": "KT 2.1 • Two Oceans",
+      "enquiryQuestion": "How did Balboa disprove Columbus’s Asian geography?",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/spain_new_world/l05_p1_waldseemuller_1507.jpg",
+      "imageCaption": "Balboa Claims the Pacific Ocean (Sept 1513) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Local leaders spoke of a great western sea and rich southern realms.",
+      "turningPoint": "Balboa crosses Panama and claims the Pacific Ocean in 1513.",
+      "impact": "Spain claimed legal rights over an entire second ocean.",
+      "bridgeToNext": "That single view shattered Columbus’s old maps...",
+      "keyAgents": [
+        "Vasco Núñez de Balboa",
+        "Indigenous Guides"
+      ],
+      "keyTerms": [
+        {
+          "term": "Vasco Núñez de Balboa",
+          "definition": "The Spanish explorer who crossed Panama in 1513, sighted the Pacific Ocean, and claimed it for Spain."
+        },
+        {
+          "term": "Pacific Ocean",
+          "definition": "The vast western ocean Balboa sighted from Panama in September 1513, proving America was separate from Asia."
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "id": "spain_new_world_ms_13",
+      "era": "kt2",
+      "stream": "law_empire",
+      "date": "Aug 1519",
+      "shortDate": "1519",
+      "shortTitle": "Panama City Founded",
+      "title": "Spanish Base Founded at Panama",
+      "specTag": "KT 2.4 • Crossroads",
+      "enquiryQuestion": "Why was Panama vital for Peru and treasure ships?",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l08_p3_panama_viejo_ruins.jpg",
+      "imageCaption": "Spanish Base Founded at Panama (Aug 1519) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Spain needed a harbour straight on the Pacific coast.",
+      "turningPoint": "Panama City founded in 1519, linked to Nombre de Dios.",
+      "impact": "A paved mule trail tied Pacific and Caribbean trade.",
+      "bridgeToNext": "Soon ships built in Panama pointed straight south to Peru...",
+      "keyAgents": [
+        "Pedrarias Dávila"
+      ],
+      "keyTerms": [
+        {
+          "term": "Panama",
+          "definition": "Spain’s Pacific base founded in August 1519 that launched Peru expeditions and moved treasure across the jungle."
+        },
+        {
+          "term": "Nombre de Dios",
+          "definition": "The Caribbean harbour linked to Panama City by mule track where treasure ships loaded for Seville."
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "id": "spain_new_world_ms_14",
+      "era": "kt2",
+      "stream": "exploration",
+      "date": "1519–22",
+      "shortDate": "1519–22",
+      "shortTitle": "Magellan & Philippines",
+      "title": "Magellan Claims Philippines; Victoria Circles Globe",
+      "specTag": "KT 2.1 • Global Sea",
+      "enquiryQuestion": "What did Elcano prove despite Magellan’s death at Mactan?",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
+      "imageCaption": "Magellan Claims Philippines; Victoria Circles Globe (1519–22) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "The ocean was vastly wider than anyone in Europe predicted.",
+      "turningPoint": "Five ships pass the southern strait into the Pacific.",
+      "impact": "Starvation killed dozens of sailors before land appeared.",
+      "bridgeToNext": "At last the surviving ships reached island kingdoms in Asia...",
+      "keyAgents": [
+        "Ferdinand Magellan",
+        "Chief Lapulapu",
+        "Juan Sebastián Elcano"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ferdinand Magellan",
+          "definition": "Portuguese captain sailing for Spain (1519–21) who crossed the Pacific and claimed the Philippines."
+        },
+        {
+          "term": "Philippines",
+          "definition": "Pacific island chain claimed for Spain by Magellan in March 1521, where Chief Lapulapu killed him at Mactan."
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "id": "spain_new_world_ms_15",
+      "era": "kt2",
+      "stream": "indigenous",
+      "date": "Sept 1519",
+      "shortDate": "Sept 1519",
+      "shortTitle": "Tlaxcalan Alliance",
+      "title": "Cortés Allies with Tlaxcala Against Aztecs",
+      "specTag": "KT 2.2 • Allies",
+      "enquiryQuestion": "Why were Malintzin and Tlaxcalans essential in 1519?",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
+      "imageCaption": "Cortés Allies with Tlaxcala Against Aztecs (Sept 1519) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Decades of Aztec war trapped Tlaxcala without salt or cotton.",
+      "turningPoint": "Tlaxcala allies with Cortés after bitter battles.",
+      "impact": "Cortés gained thousands of vital Indigenous warriors.",
+      "bridgeToNext": "Together, Spaniards and Tlaxcalans struck a sacred Aztec city...",
+      "keyAgents": [
+        "Hernán Cortés",
+        "Malintzin",
+        "Tlaxcalans"
+      ],
+      "keyTerms": [
+        {
+          "term": "Tlaxcalans",
+          "definition": "Bitter mountain rivals of the Aztecs who allied with Cortés in 1519 and supplied thousands of warriors."
+        },
+        {
+          "term": "Malintzin",
+          "definition": "Also called Doña Marina; an enslaved Indigenous woman whose Maya and Nahuatl skills made her Cortés’s vital translator."
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "id": "spain_new_world_ms_16",
+      "era": "kt2",
+      "stream": "indigenous",
+      "date": "Nov 1519",
+      "shortDate": "Nov 1519",
+      "shortTitle": "Entry to Tenochtitlan",
+      "title": "Montezuma Welcomes Cortés into Tenochtitlan",
+      "specTag": "KT 2.2 • Capital",
+      "enquiryQuestion": "Why did Montezuma greet strangers peacefully?",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/spain_new_world/l06_banner_cortes_montezuma.jpg",
+      "imageCaption": "Montezuma Welcomes Cortés into Tenochtitlan (Nov 1519) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "The Aztec emperor favoured cautious diplomacy over open street war.",
+      "turningPoint": "Montezuma welcomes Cortés into Tenochtitlan in November 1519.",
+      "impact": "Cortés stood peacefully inside the empire’s capital—ready to strike.",
+      "bridgeToNext": "Within days, polite welcomes turned into hostage drama and war...",
+      "keyAgents": [
+        "Montezuma",
+        "Hernán Cortés"
+      ],
+      "keyTerms": [
+        {
+          "term": "Montezuma",
+          "definition": "Emperor of the Aztec Empire in 1519, who ruled Tenochtitlan and initially welcomed Cortés with diplomatic gifts."
+        },
+        {
+          "term": "Tenochtitlan",
+          "definition": "The vast Aztec island capital on Lake Texcoco, home to around 200,000 people with canals, causeways, and temples."
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "id": "spain_new_world_ms_17",
+      "era": "kt2",
+      "stream": "indigenous",
+      "date": "30 Jun 1520",
+      "shortDate": "Jun 1520",
+      "shortTitle": "La Noche Triste",
+      "title": "Temple Massacre & La Noche Triste",
+      "specTag": "KT 2.3 • Setback",
+      "enquiryQuestion": "Why did over 600 Spaniards die fleeing Tenochtitlan?",
+      "lessonIndex": 6,
+      "stageNum": 2,
+      "imageUrl": "/images/spain_new_world/l07_p2_noche_triste.jpg",
+      "imageCaption": "Temple Massacre & La Noche Triste (30 Jun 1520) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Aztecs cut the causeways and ambushed retreating soldiers.",
+      "turningPoint": "Temple slaughter causes revolt; Montezuma dies; 600+ Spaniards perish.",
+      "impact": "Cortés fled battered to Tlaxcala.",
+      "bridgeToNext": "At the very moment Aztecs won, smallpox struck...",
+      "keyAgents": [
+        "Pedro de Alvarado",
+        "Aztec Warriors"
+      ],
+      "keyTerms": [
+        {
+          "term": "La Noche Triste",
+          "definition": "The “Night of Sorrows” (30 June 1520) when Aztecs drove Cortés from Tenochtitlan, killing over 600 Spaniards."
+        },
+        {
+          "term": "Pedro de Alvarado",
+          "definition": "Cortés’s brutal lieutenant whose massacre during the Toxcatl festival sparked the 1520 uprising."
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "id": "spain_new_world_ms_18",
+      "era": "kt2",
+      "stream": "indigenous",
+      "date": "13 Aug 1521",
+      "shortDate": "Aug 1521",
+      "shortTitle": "Tenochtitlan Falls",
+      "title": "Smallpox, Lake Siege & Aztec Surrender",
+      "specTag": "KT 2.3 • Surrender",
+      "enquiryQuestion": "How did disease, allies, and brigantines end Aztec rule?",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg",
+      "imageCaption": "Smallpox, Lake Siege & Aztec Surrender (13 Aug 1521) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Tenochtitlan could no longer feed or defend its people.",
+      "turningPoint": "Cuauhtémoc is captured on 13 August 1521.",
+      "impact": "The Aztec Empire ended and New Spain was born.",
+      "bridgeToNext": "Next came the hard task of ruling a shattered empire...",
+      "keyAgents": [
+        "Cuauhtémoc",
+        "Cortés",
+        "Tlaxcalans"
+      ],
+      "keyTerms": [
+        {
+          "term": "Brigantines",
+          "definition": "Thirteen flat-bottomed Spanish warships carried in pieces over the mountains to win Lake Texcoco in 1521."
+        },
+        {
+          "term": "Cuauhtémoc",
+          "definition": "The final Aztec emperor, who defended Tenochtitlan fiercely until surrendering on 13 August 1521."
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "id": "spain_new_world_ms_19",
+      "era": "kt2",
+      "stream": "law_empire",
+      "date": "1523–28",
+      "shortDate": "1523–28",
+      "shortTitle": "New Spain Built",
+      "title": "Cortés Governs New Spain & Council Formed",
+      "specTag": "KT 2.4 • Crown Order",
+      "enquiryQuestion": "How did Cortés rebuild Mexico before royal judges took over?",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/spain_new_world/l08_banner_new_spain_mexico.jpg",
+      "imageCaption": "Cortés Governs New Spain & Council Formed (1523–28) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Mexico sent rich treasure and promised loyal expansion.",
+      "turningPoint": "Charles I appoints Cortés Governor of New Spain.",
+      "impact": "Mexico City rose over Tenochtitlan with encomiendas and Spanish farms.",
+      "bridgeToNext": "Missionaries soon reshaped belief while kings watched Cortés closely...",
+      "keyAgents": [
+        "Hernán Cortés",
+        "Twelve Franciscans"
+      ],
+      "keyTerms": [
+        {
+          "term": "New Spain",
+          "definition": "The vast Spanish colony created over the former Aztec Empire in Mexico, ruled from Mexico City."
+        },
+        {
+          "term": "Mexico City",
+          "definition": "The Spanish colonial capital built directly atop the flattened ruins of Aztec Tenochtitlan."
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "id": "spain_new_world_ms_20",
+      "era": "kt3",
+      "stream": "indigenous",
+      "date": "1527–32",
+      "shortDate": "1528–32",
+      "shortTitle": "Inca Crisis & Civil War",
+      "title": "Huayna Capac’s Death & Inca Civil War",
+      "specTag": "KT 3.1 • Divided Peru",
+      "enquiryQuestion": "Why was Peru vulnerable when Pizarro sailed in 1530?",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l09_p3_inca_civil_war_guaman.jpg",
+      "imageCaption": "Huayna Capac’s Death & Inca Civil War (1527–32) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Two rival factions tore cities and armies apart for years.",
+      "turningPoint": "Atahuallpa (Quito) defeats Huascar (Cuzco) in 1532.",
+      "impact": "Victorious Atahuallpa ruled a bitter, tired, divided realm.",
+      "bridgeToNext": "At that exact weak moment, 168 Spaniards marched up the road...",
+      "keyAgents": [
+        "Huayna Capac",
+        "Atahuallpa",
+        "Huascar"
+      ],
+      "keyTerms": [
+        {
+          "term": "Huayna Capac",
+          "definition": "The powerful Inca emperor whose sudden death from smallpox around 1527 triggered civil war."
+        },
+        {
+          "term": "Atahuallpa",
+          "definition": "Ruler of northern Quito who defeated his brother Huascar in 1532 just before facing Pizarro at Cajamarca."
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "id": "spain_new_world_ms_21",
+      "era": "kt3",
+      "stream": "indigenous",
+      "date": "16 Nov 1532",
+      "shortDate": "Nov 1532",
+      "shortTitle": "Battle of Cajamarca",
+      "title": "Ambush at Cajamarca & Atahuallpa’s Ransom",
+      "specTag": "KT 3.2 • Ambush",
+      "enquiryQuestion": "How did 168 Spaniards capture the Inca emperor?",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/spain_new_world/l10_banner_cajamarca_1532.jpg",
+      "imageCaption": "Ambush at Cajamarca & Atahuallpa’s Ransom (16 Nov 1532) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Hidden cavalry and cannons shocked mostly unarmed attendants.",
+      "turningPoint": "Pizarro ambushes Atahuallpa inside Cajamarca plaza.",
+      "impact": "With the emperor captive, Inca armies hesitated to attack.",
+      "bridgeToNext": "Inside prison, Atahuallpa tried buying freedom with treasure...",
+      "keyAgents": [
+        "Francisco Pizarro",
+        "Atahuallpa"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Cajamarca",
+          "definition": "Pizarro’s November 1532 ambush inside Cajamarca’s plaza where 168 Spaniards captured Emperor Atahuallpa."
+        },
+        {
+          "term": "Ransom Room",
+          "definition": "The stone chamber Atahuallpa offered to fill once with gold and twice with silver in 1532–33 to buy his freedom."
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "id": "spain_new_world_ms_22",
+      "era": "kt3",
+      "stream": "indigenous",
+      "date": "1536–37",
+      "shortDate": "1536–37",
+      "shortTitle": "Siege of Cuzco",
+      "title": "Manco Inca’s Revolt & Siege of Cuzco",
+      "specTag": "KT 3.2 • Resistance",
+      "enquiryQuestion": "How did Inca fighters nearly expel Spain from Peru?",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l10_p3_siege_cuzco_guaman.jpg",
+      "imageCaption": "Manco Inca’s Revolt & Siege of Cuzco (1536–37) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Incas used red-hot stones, pits, and stolen horses effectively.",
+      "turningPoint": "190 Spaniards survive a ten-month siege until Almagro relieves Cuzco.",
+      "impact": "Manco withdrew to Vilcabamba while Spanish rule narrowly held.",
+      "bridgeToNext": "Victorious Spaniards immediately turned swords on each other...",
+      "keyAgents": [
+        "Manco Inca",
+        "Diego de Almagro"
+      ],
+      "keyTerms": [
+        {
+          "term": "Manco Inca",
+          "definition": "Young brother of Huascar installed as a puppet ruler before escaping to lead the massive 1536–37 revolt."
+        },
+        {
+          "term": "Siege of Cuzco",
+          "definition": "The ten-month 1536–37 encirclement where Manco Inca’s army burned thatched roofs and nearly defeated 190 Spaniards."
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "id": "spain_new_world_ms_23",
+      "era": "kt3",
+      "stream": "law_empire",
+      "date": "Nov 1542",
+      "shortDate": "1542",
+      "shortTitle": "New Laws Passed",
+      "title": "Viceroys, Las Casas & the New Laws (1542)",
+      "specTag": "KT 3.3 • Reform",
+      "enquiryQuestion": "Why did the New Laws trigger revolt in Peru?",
+      "lessonIndex": 10,
+      "stageNum": 2,
+      "imageUrl": "/images/spain_new_world/l11_p2_guaman_encomendero.jpg",
+      "imageCaption": "Viceroys, Las Casas & the New Laws (1542) (Nov 1542) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Las Casas exposed terrible abuses across the Indies.",
+      "turningPoint": "New Laws (1542) ban new slavery and hereditary encomiendas.",
+      "impact": "Settlers feared losing their estates and wealth overnight.",
+      "bridgeToNext": "Across Peru, angry encomienda owners grabbed their swords...",
+      "keyAgents": [
+        "Bartolomé de las Casas",
+        "Charles I",
+        "Gonzalo Pizarro"
+      ],
+      "keyTerms": [
+        {
+          "term": "New Laws",
+          "definition": "The November 1542 royal laws banning new Indigenous slavery and ending hereditary encomiendas."
+        },
+        {
+          "term": "Viceroys",
+          "definition": "Trusted Spanish nobles appointed to rule huge colonies like New Spain and Peru directly in the king’s name."
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "id": "spain_new_world_ms_24",
+      "era": "kt3",
+      "stream": "silver_trade",
+      "date": "1545–48",
+      "shortDate": "1545–48",
+      "shortTitle": "Potosí & La Paz",
+      "title": "Silver Strikes in Bolivia & Mexico; La Paz (1548)",
+      "specTag": "KT 3.3 • Silver Boom",
+      "enquiryQuestion": "How did Potosí, Zacatecas, and La Paz reshape the empire?",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
+      "imageCaption": "Silver Strikes in Bolivia & Mexico; La Paz (1548) (1545–48) — commercial-cleared archival plate (Wikimedia Commons).",
+      "catalyst": "Giant mountain veins dwarfed early Caribbean river gold.",
+      "turningPoint": "Silver discovered at Potosí (1545) and Zacatecas (1546).",
+      "impact": "Spain relied on deadly mit’a labour to mine global silver.",
+      "bridgeToNext": "To guard silver trains leaving Bolivia, Spain built a new city...",
+      "keyAgents": [
+        "Alonso de Mendoza",
+        "Andean Miners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Potosí",
+          "definition": "The giant silver mountain (Cerro Rico) discovered in Upper Peru (Bolivia) in 1545."
+        },
+        {
+          "term": "La Paz",
+          "definition": "Highland Bolivian city founded in October 1548 to celebrate peace and guard the Potosí silver trail."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2862 @@
+{
+  "unitId": "spain_new_world",
+  "schemaVersion": "v9-5ring-twigs",
+  "optionCode": "1HI0/P1",
+  "paperType": "Paper 2P",
+  "paperLabel": "Paper 2 · Booklet P (Period Study)",
+  "courseTitle": "Spain and the ‘New World’, c1490–c1555",
+  "examDateBoundary": "c1490–c1555",
+  "disclaimer": "Aligned to Pearson Edexcel GCSE (9–1) History (1HI0). Independent educational resource — not endorsed by Pearson.",
+  "contextBoundaryNote": "Pre-1490 Reconquista provides background context only; Edexcel Option P1 examines c1490–c1555.",
+  "root": {
+    "id": "root",
+    "tier": 0,
+    "label": "Spain & New World, c1490–55",
+    "subLabel": "Edexcel Option P1",
+    "dateChip": "c1490–55",
+    "gloss": "Sixty-five years from Granada and Columbus to Tenochtitlan, Cajamarca, Potosí silver, and Spain’s imperial government.",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#9a3412",
+        "label": "KT1: Americas 1490–1512",
+        "dateChip": "c1490–1512",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Tordesillas",
+        "gloss": "Key topic 1: Spain reaches the Americas, c1490–1512 — Spain c1490: the crusading spirit & foreign ambitions; Columbus’s attempts to gain sponsorship; Queen Isabella: her desire to spread Christianity & sponsorship of Columbus; Columbus’s first voyage of 1492 & the problems encountered; Columbus’s actions: exploration of the Bahamas & the Caribbean; foundation of La Navidad; Impact of contact with Indigenous peoples: the discovery of gold, relations with the Tainos & Caribs; Impact of rivalry with Portugal & the Treaty of Tordesillas (1494); Columbus’s later voyages & his role as governor in the Spanish settlement; establishment of the Spanish colony at Santo Domingo (1496); Effects of Spanish settlement: treatment of Indigenous peoples, effects of smallpox; Development of an imperial policy in relation to the Caribbean: the regulation of further exploration, the establishment of a monopoly on trade, the extension of Spanish authority & the use of slavery; Catholic missionaries",
+        "children": [
+          {
+            "id": "kt1_1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Spain c1490, Queen Isabella & Spon",
+            "dateChip": "c1490–92",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Reconquista",
+            "gloss": "KT 1.1: Spain c1490: the crusading spirit & foreign ambitions; Columbus’s attempts to gain sponsorship; Queen Isabella: her desire to spread Christianity & sponsorship of Columbus",
+            "children": [
+              {
+                "id": "kt1_1_s1",
+                "tier": 3,
+                "label": "Spain in c1490 and the Reconquista",
+                "dateChip": "c1490–92",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Reconquista",
+                "gloss": "Spain in c1490 and the Reconquista: Granada surrenders in January 1492, ending the Reconquista.",
+                "children": [
+                  {
+                    "id": "kt1_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Centuries of war trained Spanish nobles",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Reconquista",
+                    "gloss": "Centuries of war trained Spanish nobles to seek honour, land, and faith overseas.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Reconquista · Granada · crusading spirit",
+                        "lessonIndex": 0,
+                        "stageIndex": 0,
+                        "searchTerm": "Reconquista",
+                        "gloss": "Q1 Consequence: End of Reconquista freed royal focus and soldiers for overseas ventures."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Thousands of soldiers and the crown",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Granada",
+                    "gloss": "Thousands of soldiers and the crown looked across the Atlantic for new glory."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s2",
+                "tier": 3,
+                "label": "Foreign Ambitions and Rival Portug",
+                "dateChip": "1488–92",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Portugal",
+                "gloss": "Foreign Ambitions and Rival Portugal: Dias rounds southern Africa in 1488, opening Portugal’s path to Asia.",
+                "children": [
+                  {
+                    "id": "kt1_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Ottoman taxes blocked cheap land trade",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Portugal",
+                    "gloss": "Ottoman taxes blocked cheap land trade and treaties barred Spain from African routes.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Portugal · foreign ambitions · spices",
+                        "lessonIndex": 0,
+                        "stageIndex": 1,
+                        "searchTerm": "Portugal",
+                        "gloss": "Q3 Importance: Rivalry with Portugal made western exploration urgent for Spain."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain urgently needed a different route",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "foreign ambitions",
+                    "gloss": "Spain urgently needed a different route to Asian gold and spices."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s3",
+                "tier": 3,
+                "label": "Columbus’s Failed Attempts for Spo",
+                "dateChip": "1484–91",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Christopher Columbus",
+                "gloss": "Columbus’s Failed Attempts for Sponsorship: Columbus claims Asia lies just 3,000 miles west of the Canaries.",
+                "children": [
+                  {
+                    "id": "kt1_1_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "His distance estimate was far too",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Christopher Columbus",
+                    "gloss": "His distance estimate was far too short, scholars advised kings to refuse.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Christopher Columbus · sponsorship · King John II",
+                        "lessonIndex": 0,
+                        "stageIndex": 2,
+                        "searchTerm": "Christopher Columbus",
+                        "gloss": "Q2 Narrative: Shows why backing Columbus looked reckless until 1492."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Portugal, England, France, and Spain rejected",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "sponsorship",
+                    "gloss": "Portugal, England, France, and Spain rejected him repeatedly before 1492."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s4",
+                "tier": 3,
+                "label": "Queen Isabella’s Faith and Final S",
+                "dateChip": "Apr 1492",
+                "lessonIndex": 0,
+                "stageIndex": 3,
+                "searchTerm": "Queen Isabella",
+                "gloss": "Queen Isabella’s Faith and Final Sponsorship: Isabella signs the Capitulations of Santa Fe in April 1492.",
+                "children": [
+                  {
+                    "id": "kt1_1_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "She wanted to spread Christianity and",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "Queen Isabella",
+                    "gloss": "She wanted to spread Christianity and feared losing glory to France.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Queen Isabella · spread Christianity · Capitulations of Santa Fe",
+                        "lessonIndex": 0,
+                        "stageIndex": 3,
+                        "searchTerm": "Queen Isabella",
+                        "gloss": "Q3 Importance: Isabella’s faith and Santángel’s warning unlocked Spain’s empire."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Columbus won the title Admiral of",
+                    "lessonIndex": 0,
+                    "stageIndex": 3,
+                    "searchTerm": "spread Christianity",
+                    "gloss": "Columbus won the title Admiral of the Ocean Sea and a tenth of all profits."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_1_s5",
+                "tier": 3,
+                "label": "Why 1492 Changed Spain’s Destiny",
+                "dateChip": "Aug 1492",
+                "lessonIndex": 0,
+                "stageIndex": 4,
+                "searchTerm": "Palos",
+                "gloss": "Why 1492 Changed Spain’s Destiny: Ninety men sail west from Palos on 3 August 1492.",
+                "children": [
+                  {
+                    "id": "kt1_1_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Palos paid a royal fine with",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Palos",
+                    "gloss": "Palos paid a royal fine with two ships while bankers funded the flagship.",
+                    "children": [
+                      {
+                        "id": "kt1_1_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Palos · Santa María · Atlantic",
+                        "lessonIndex": 0,
+                        "stageIndex": 4,
+                        "searchTerm": "Palos",
+                        "gloss": "Bridge to KT 1.2: Leads straight to the problems of the 1492 crossing."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_1_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain risked very little cash to",
+                    "lessonIndex": 0,
+                    "stageIndex": 4,
+                    "searchTerm": "Santa María",
+                    "gloss": "Spain risked very little cash to launch the voyage that transformed world history."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "Columbus’s First Voyage (1492) & L",
+            "dateChip": "Aug–Sept 1492",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Trade winds",
+            "gloss": "KT 1.2: Columbus’s first voyage of 1492 & the problems encountered; Columbus’s actions: exploration of the Bahamas & the Caribbean; foundation of La Navidad",
+            "children": [
+              {
+                "id": "kt1_2_s1",
+                "tier": 3,
+                "label": "Leaving Palos and Early Ship Probl",
+                "dateChip": "Aug–Sept 1492",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "first voyage of 1492",
+                "gloss": "Leaving Palos and Early Ship Problems: Broken rudder slows repairs in the Canary Islands.",
+                "children": [
+                  {
+                    "id": "kt1_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Westward trade winds blew nonstop with",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "first voyage of 1492",
+                    "gloss": "Westward trade winds blew nonstop with no sign of turning.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "first voyage of 1492 · Canary Islands · trade winds",
+                        "lessonIndex": 1,
+                        "stageIndex": 0,
+                        "searchTerm": "first voyage of 1492",
+                        "gloss": "Q1 Consequence: Shows why technical and wind hazards threatened the mission."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Crew fear grew fast as the",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Canary Islands",
+                    "gloss": "Crew fear grew fast as the ships left Europe behind."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s2",
+                "tier": 3,
+                "label": "Fear, Deception, and Near-Mutiny a",
+                "dateChip": "Sept–Oct 1492",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "mutiny",
+                "gloss": "Fear, Deception, and Near-Mutiny at Sea: Columbus keeps two logbooks and promises to turn back in three days.",
+                "children": [
+                  {
+                    "id": "kt1_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Rations shrank and compass needles drifted",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "mutiny",
+                    "gloss": "Rations shrank and compass needles drifted off north.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "mutiny · two logbooks · compasses",
+                        "lessonIndex": 1,
+                        "stageIndex": 1,
+                        "searchTerm": "mutiny",
+                        "gloss": "Q2 Narrative: Explains how Columbus held the expedition together."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "He bought just enough time to",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "two logbooks",
+                    "gloss": "He bought just enough time to reach land."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s3",
+                "tier": 3,
+                "label": "Exploring the Bahamas and the Cari",
+                "dateChip": "Oct–Dec 1492",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Bahamas",
+                "gloss": "Exploring the Bahamas and the Caribbean: Fleet reaches Guanahani (San Salvador), Cuba, and Hispaniola.",
+                "children": [
+                  {
+                    "id": "kt1_2_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Columbus assumed these islands sat off",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Bahamas",
+                    "gloss": "Columbus assumed these islands sat off the coast of Asia.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Bahamas · Caribbean · Hispaniola",
+                        "lessonIndex": 1,
+                        "stageIndex": 2,
+                        "searchTerm": "Bahamas",
+                        "gloss": "Q3 Importance: Opened Spanish claims across the Caribbean."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "He claimed inhabited islands for Spain",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Caribbean",
+                    "gloss": "He claimed inhabited islands for Spain and searched eagerly for gold."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s4",
+                "tier": 3,
+                "label": "Shipwreck and the Foundation of La",
+                "dateChip": "Dec 1492",
+                "lessonIndex": 1,
+                "stageIndex": 3,
+                "searchTerm": "La Navidad",
+                "gloss": "Shipwreck and the Foundation of La Navidad: Santa María strikes a reef on Christmas Eve 1492.",
+                "children": [
+                  {
+                    "id": "kt1_2_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Niña could not carry every sailor",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "La Navidad",
+                    "gloss": "Niña could not carry every sailor back to Spain.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "La Navidad · Santa María · Guacanagarí",
+                        "lessonIndex": 1,
+                        "stageIndex": 3,
+                        "searchTerm": "La Navidad",
+                        "gloss": "Q1 Consequence: Shipwreck unintentionally created Spain’s first settlement."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Timber from the wreck built La",
+                    "lessonIndex": 1,
+                    "stageIndex": 3,
+                    "searchTerm": "Santa María",
+                    "gloss": "Timber from the wreck built La Navidad, Spain’s first American fort."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_2_s5",
+                "tier": 3,
+                "label": "The Perilous Return to Spain",
+                "dateChip": "Jan–Mar 1493",
+                "lessonIndex": 1,
+                "stageIndex": 4,
+                "searchTerm": "westerly winds",
+                "gloss": "The Perilous Return to Spain: Columbus sails north into westerlies and lands at Lisbon then Palos.",
+                "children": [
+                  {
+                    "id": "kt1_2_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mapping the return wind loop proved",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "westerly winds",
+                    "gloss": "Mapping the return wind loop proved two-way Atlantic voyages worked.",
+                    "children": [
+                      {
+                        "id": "kt1_2_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "westerly winds · Lisbon · Asia",
+                        "lessonIndex": 1,
+                        "stageIndex": 4,
+                        "searchTerm": "westerly winds",
+                        "gloss": "Bridge to KT 1.3: Sets up contact with Tainos, Caribs, and Portugal."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_2_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain launched larger fleets and Portugal",
+                    "lessonIndex": 1,
+                    "stageIndex": 4,
+                    "searchTerm": "Lisbon",
+                    "gloss": "Spain launched larger fleets and Portugal rushed to defend its claims."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "Tainos, Caribs, Gold & the Treaty ",
+            "dateChip": "1492–95",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Tainos",
+            "gloss": "KT 1.3: Impact of contact with Indigenous peoples: the discovery of gold, relations with the Tainos & Caribs; impact of rivalry with Portugal & the Treaty of Tordesillas (1494)",
+            "children": [
+              {
+                "id": "kt1_3_s1",
+                "tier": 3,
+                "label": "Two Caribbean Peoples: Tainos and ",
+                "dateChip": "1492–95",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Tainos",
+                "gloss": "Two Caribbean Peoples: Tainos and Caribs: Spaniards meet welcoming Tainos and fiercely resisting Caribs.",
+                "children": [
+                  {
+                    "id": "kt1_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Rumours painted Caribs as cannibals outside",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Tainos",
+                    "gloss": "Rumours painted Caribs as cannibals outside Christian protection.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Tainos · Caribs · Indigenous peoples",
+                        "lessonIndex": 2,
+                        "stageIndex": 0,
+                        "searchTerm": "Tainos",
+                        "gloss": "Q3 Importance: Spanish stereotypes shaped colonial slavery rules."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain justified raids and enslavement against",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Caribs",
+                    "gloss": "Spain justified raids and enslavement against resisting peoples."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s2",
+                "tier": 3,
+                "label": "The Discovery of Gold and La Navid",
+                "dateChip": "Nov 1493",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "discovery of gold",
+                "gloss": "The Discovery of Gold and La Navidad’s Fall: Columbus returns in 1493 to find La Navidad burned to ashes.",
+                "children": [
+                  {
+                    "id": "kt1_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Spaniards stole gold and abused Taino",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "discovery of gold",
+                    "gloss": "Spaniards stole gold and abused Taino communities.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "discovery of gold · Caonabó · La Isabela",
+                        "lessonIndex": 2,
+                        "stageIndex": 1,
+                        "searchTerm": "discovery of gold",
+                        "gloss": "Q1 Consequence: Gold fever destroyed peaceful early contact."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Columbus built La Isabela and forced",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Caonabó",
+                    "gloss": "Columbus built La Isabela and forced gold searches inland."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s3",
+                "tier": 3,
+                "label": "Gold Tribute and Rising Violence",
+                "dateChip": "1494–96",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "hawk’s bell",
+                "gloss": "Gold Tribute and Rising Violence: Columbus enforces hawk’s-bell gold quotas every three months.",
+                "children": [
+                  {
+                    "id": "kt1_3_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Hispaniola held little surface gold, quotas",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "hawk’s bell",
+                    "gloss": "Hispaniola held little surface gold, quotas were impossible.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "hawk’s bell · copper tag · famine",
+                        "lessonIndex": 2,
+                        "stageIndex": 2,
+                        "searchTerm": "hawk’s bell",
+                        "gloss": "Q1 Consequence: Tribute caused flight, famine, and violent reprisals."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Tainos fled, cassava crops failed, and",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "copper tag",
+                    "gloss": "Tainos fled, cassava crops failed, and famine devastated villages."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s4",
+                "tier": 3,
+                "label": "Rivalry with Portugal and the Papa",
+                "dateChip": "May 1493",
+                "lessonIndex": 2,
+                "stageIndex": 3,
+                "searchTerm": "rivalry with Portugal",
+                "gloss": "Rivalry with Portugal and the Papal Bull: The Pope draws a line 100 leagues west of Cape Verde.",
+                "children": [
+                  {
+                    "id": "kt1_3_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Portugal claimed new islands broke the",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "rivalry with Portugal",
+                    "gloss": "Portugal claimed new islands broke the 1479 treaty.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "rivalry with Portugal · Pope Alexander VI · 100 leagues",
+                        "lessonIndex": 2,
+                        "stageIndex": 3,
+                        "searchTerm": "rivalry with Portugal",
+                        "gloss": "Q2 Narrative: Explains why Europe needed a new treaty in 1494."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "King John II rejected the Spanish-born",
+                    "lessonIndex": 2,
+                    "stageIndex": 3,
+                    "searchTerm": "Pope Alexander VI",
+                    "gloss": "King John II rejected the Spanish-born Pope’s line and threatened war."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_3_s5",
+                "tier": 3,
+                "label": "The Treaty of Tordesillas (June 14",
+                "dateChip": "Jun 1494",
+                "lessonIndex": 2,
+                "stageIndex": 4,
+                "searchTerm": "Treaty of Tordesillas",
+                "gloss": "The Treaty of Tordesillas (June 1494): Treaty moves the meridian 370 leagues west of Cape Verde.",
+                "children": [
+                  {
+                    "id": "kt1_3_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Both nations sought clear sea lanes",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "Treaty of Tordesillas",
+                    "gloss": "Both nations sought clear sea lanes without fighting each other.",
+                    "children": [
+                      {
+                        "id": "kt1_3_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Treaty of Tordesillas · 370 leagues · Brazil",
+                        "lessonIndex": 2,
+                        "stageIndex": 4,
+                        "searchTerm": "Treaty of Tordesillas",
+                        "gloss": "Bridge to KT 1.4: Sets the legal stage for permanent Spanish rule."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_3_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain claimed most of the Americas",
+                    "lessonIndex": 2,
+                    "stageIndex": 4,
+                    "searchTerm": "370 leagues",
+                    "gloss": "Spain claimed most of the Americas while Portugal later secured Brazil."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt1_4",
+            "code": "1.4",
+            "tier": 2,
+            "label": "Santo Domingo (1496), Smallpox & C",
+            "dateChip": "1493–1502",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Santo Domingo",
+            "gloss": "KT 1.4: Columbus’s later voyages & his role as governor in the Spanish settlement; establishment of the Spanish colony at Santo Domingo (1496); effects of Spanish settlement: treatment of Indigenous peoples, effects of smallpox; development of an imperial policy in relation to the Caribbean: regulation of further exploration, monopoly on trade, extension of Spanish authority & use of slavery; Catholic missionaries",
+            "children": [
+              {
+                "id": "kt1_4_s1",
+                "tier": 3,
+                "label": "Columbus’s Later Voyages and Weak ",
+                "dateChip": "1493–1502",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "later voyages",
+                "gloss": "Columbus’s Later Voyages and Weak Governorship: Bobadilla arrests Columbus and sends him home in chains in 1500.",
+                "children": [
+                  {
+                    "id": "kt1_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Settlers rebelled against his harsh hangings",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "later voyages",
+                    "gloss": "Settlers rebelled against his harsh hangings and favouritism.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "later voyages · role as governor · chains",
+                        "lessonIndex": 3,
+                        "stageIndex": 0,
+                        "searchTerm": "later voyages",
+                        "gloss": "Q1 Consequence: Ended Columbus’s private grip over colonial rule."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "The Spanish crown took direct control",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "role as governor",
+                    "gloss": "The Spanish crown took direct control of Hispaniola."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s2",
+                "tier": 3,
+                "label": "The Colony at Santo Domingo (1496)",
+                "dateChip": "1496–1502",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Santo Domingo",
+                "gloss": "The Colony at Santo Domingo (1496): Santo Domingo is founded in 1496 and rebuilt in stone after 1502.",
+                "children": [
+                  {
+                    "id": "kt1_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "It had a deep safe harbour,",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Santo Domingo",
+                    "gloss": "It had a deep safe harbour, fresh water, and crown courts.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Santo Domingo · Spanish colony · Ovando",
+                        "lessonIndex": 3,
+                        "stageIndex": 1,
+                        "searchTerm": "Santo Domingo",
+                        "gloss": "Q3 Importance: Santo Domingo anchored Spain’s empire in America."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "It became Spain’s lasting launchpad for",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Spanish colony",
+                    "gloss": "It became Spain’s lasting launchpad for wider conquest."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s3",
+                "tier": 3,
+                "label": "Mistreatment, Forced Labour, and S",
+                "dateChip": "1496–1514",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "treatment of Indigenous peoples",
+                "gloss": "Mistreatment, Forced Labour, and Smallpox: Forced mining and smallpox sweep across Hispaniola.",
+                "children": [
+                  {
+                    "id": "kt1_4_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Tainos had zero immunity to Old",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "treatment of Indigenous peoples",
+                    "gloss": "Tainos had zero immunity to Old World germs.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "treatment of Indigenous peoples · smallpox · encomiendas",
+                        "lessonIndex": 3,
+                        "stageIndex": 2,
+                        "searchTerm": "treatment of Indigenous peoples",
+                        "gloss": "Q1 Consequence: Smallpox and overwork triggered slave raids and African trafficking."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Population collapsed to around 30,000 by",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "smallpox",
+                    "gloss": "Population collapsed to around 30,000 by 1514."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s4",
+                "tier": 3,
+                "label": "Building Spain’s Caribbean Imperia",
+                "dateChip": "1503–12",
+                "lessonIndex": 3,
+                "stageIndex": 3,
+                "searchTerm": "imperial policy",
+                "gloss": "Building Spain’s Caribbean Imperial Policy: Crown opens the House of Trade in Seville (1503) and licences ships.",
+                "children": [
+                  {
+                    "id": "kt1_4_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Kings feared smuggling, rogue captains, and",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "imperial policy",
+                    "gloss": "Kings feared smuggling, rogue captains, and falling tax gold.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "imperial policy · monopoly on trade · use of slavery",
+                        "lessonIndex": 3,
+                        "stageIndex": 3,
+                        "searchTerm": "imperial policy",
+                        "gloss": "Q2 Narrative: Shows how Spain moved from chaos to regulated empire."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Trade monopoly, royal judges, and slavery",
+                    "lessonIndex": 3,
+                    "stageIndex": 3,
+                    "searchTerm": "monopoly on trade",
+                    "gloss": "Trade monopoly, royal judges, and slavery became official policy."
+                  }
+                ]
+              },
+              {
+                "id": "kt1_4_s5",
+                "tier": 3,
+                "label": "Catholic Missionaries and the Laws",
+                "dateChip": "1511–12",
+                "lessonIndex": 3,
+                "stageIndex": 4,
+                "searchTerm": "Catholic missionaries",
+                "gloss": "Catholic Missionaries and the Laws of Burgos (1512): Montesinos’s 1511 sermon sparks the Laws of Burgos (1512).",
+                "children": [
+                  {
+                    "id": "kt1_4_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Distance from Spain let encomienda owners",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Catholic missionaries",
+                    "gloss": "Distance from Spain let encomienda owners ignore royal checks.",
+                    "children": [
+                      {
+                        "id": "kt1_4_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Catholic missionaries · Montesinos · Laws of Burgos",
+                        "lessonIndex": 3,
+                        "stageIndex": 4,
+                        "searchTerm": "Catholic missionaries",
+                        "gloss": "Bridge to KT 2.1: Sets up Cuba, Balboa, and Magellan."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt1_4_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Abuses continued as conquistadors sailed onward",
+                    "lessonIndex": 3,
+                    "stageIndex": 4,
+                    "searchTerm": "Montesinos",
+                    "gloss": "Abuses continued as conquistadors sailed onward to Cuba and Panama."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "right",
+        "color": "#1e3a8a",
+        "label": "KT2: Conquistadors 1513–28",
+        "dateChip": "1513–c1528",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "Tenochtitlan",
+        "gloss": "Key topic 2: The conquistadors, 1513–c1528 — Balboa’s claim of Spanish authority over the Pacific (1513); Conquest of Cuba; Voyage of Magellan & Spanish claim to the Philippines; Cortes’s expedition to Mexico in 1519; Key events of the Spanish conquest of Mexico; Montezuma, the war between Aztecs & Tlaxcalans; Capture of Tenochtitlan & the Aztec surrender; Cortes’s actions as Governor & Captain-General of New Spain (1523–28); Consequences of the Spanish invasion for the Aztecs; Founding & significance of a Spanish base at Panama",
+        "children": [
+          {
+            "id": "kt2_1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Balboa, Cuba & Magellan’s Voyage t",
+            "dateChip": "1511–14",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Hatuey",
+            "gloss": "KT 2.1: Balboa’s claim of Spanish authority over the Pacific (1513); conquest of Cuba; voyage of Magellan & Spanish claim to the Philippines",
+            "children": [
+              {
+                "id": "kt2_1_s1",
+                "tier": 3,
+                "label": "The Conquest of Cuba (1511–14)",
+                "dateChip": "1511–14",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "conquest of Cuba",
+                "gloss": "The Conquest of Cuba (1511–14): Velázquez conquers Cuba despite Hatuey’s fierce resistance.",
+                "children": [
+                  {
+                    "id": "kt2_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Gold on Hispaniola was running low.",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "conquest of Cuba",
+                    "gloss": "Gold on Hispaniola was running low.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "conquest of Cuba · Hatuey · Diego Velázquez",
+                        "lessonIndex": 4,
+                        "stageIndex": 0,
+                        "searchTerm": "conquest of Cuba",
+                        "gloss": "Q1 Consequence: Cuba directly launched Cortés’s 1519 expedition."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Cuba became Spain’s springboard toward Mexico.",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Hatuey",
+                    "gloss": "Cuba became Spain’s springboard toward Mexico."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s2",
+                "tier": 3,
+                "label": "Crossing Panama to the Pacific (15",
+                "dateChip": "Sept 1513",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Balboa",
+                "gloss": "Crossing Panama to the Pacific (1513): Balboa crosses Panama and claims the Pacific Ocean in 1513.",
+                "children": [
+                  {
+                    "id": "kt2_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Local leaders spoke of a great",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Balboa",
+                    "gloss": "Local leaders spoke of a great western sea and rich southern realms.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Balboa · Panama · Pacific Ocean",
+                        "lessonIndex": 4,
+                        "stageIndex": 1,
+                        "searchTerm": "Balboa",
+                        "gloss": "Q2 Narrative: Proved the Americas were not the edge of Asia."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain claimed legal rights over an",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Panama",
+                    "gloss": "Spain claimed legal rights over an entire second ocean."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s3",
+                "tier": 3,
+                "label": "Why Balboa’s Claim Mattered",
+                "dateChip": "1513–19",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Spanish authority",
+                "gloss": "Why Balboa’s Claim Mattered: Spain accepts America sits between two vast oceans.",
+                "children": [
+                  {
+                    "id": "kt2_1_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Columbus’s western Asian claim was finally",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Spanish authority",
+                    "gloss": "Columbus’s western Asian claim was finally disproved.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Spanish authority · separate continent · Peru",
+                        "lessonIndex": 4,
+                        "stageIndex": 2,
+                        "searchTerm": "Spanish authority",
+                        "gloss": "Q3 Importance: Pointed Spain toward both Peru and the Spice Islands."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spanish eyes turned south to Peru",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "separate continent",
+                    "gloss": "Spanish eyes turned south to Peru and west toward a sea strait."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s4",
+                "tier": 3,
+                "label": "The Voyage of Magellan (1519–21)",
+                "dateChip": "1519–21",
+                "lessonIndex": 4,
+                "stageIndex": 3,
+                "searchTerm": "voyage of Magellan",
+                "gloss": "The Voyage of Magellan (1519–21): Five ships pass the southern strait into the Pacific.",
+                "children": [
+                  {
+                    "id": "kt2_1_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "The ocean was vastly wider than",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "voyage of Magellan",
+                    "gloss": "The ocean was vastly wider than anyone in Europe predicted.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "voyage of Magellan · Strait of Magellan · Pacific",
+                        "lessonIndex": 4,
+                        "stageIndex": 3,
+                        "searchTerm": "voyage of Magellan",
+                        "gloss": "Q2 Narrative: Links Spain’s Caribbean start to global sea routes."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Starvation killed dozens of sailors before",
+                    "lessonIndex": 4,
+                    "stageIndex": 3,
+                    "searchTerm": "Strait of Magellan",
+                    "gloss": "Starvation killed dozens of sailors before land appeared."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_1_s5",
+                "tier": 3,
+                "label": "The Philippines and First Circumna",
+                "dateChip": "1521–22",
+                "lessonIndex": 4,
+                "stageIndex": 4,
+                "searchTerm": "Philippines",
+                "gloss": "The Philippines and First Circumnavigation: Magellan claims the Philippines (1521), dies at Mactan, and Elcano sails home.",
+                "children": [
+                  {
+                    "id": "kt2_1_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Elcano kept pushing west on the",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Philippines",
+                    "gloss": "Elcano kept pushing west on the Victoria with cloves.",
+                    "children": [
+                      {
+                        "id": "kt2_1_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Philippines · Lapulapu · Victoria",
+                        "lessonIndex": 4,
+                        "stageIndex": 4,
+                        "searchTerm": "Philippines",
+                        "gloss": "Bridge to KT 2.2: Connects Cuba directly to Cortés landing in 1519."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_1_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Eighteen survivors reached Seville, proving Earth’s",
+                    "lessonIndex": 4,
+                    "stageIndex": 4,
+                    "searchTerm": "Lapulapu",
+                    "gloss": "Eighteen survivors reached Seville, proving Earth’s true scale."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "Cortés’s Expedition to Mexico (151",
+            "dateChip": "Feb–Apr 1519",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Hernán Cortés",
+            "gloss": "KT 2.2: Cortes’s expedition to Mexico in 1519; key events of the Spanish conquest of Mexico; Montezuma, the war between Aztecs & Tlaxcalans",
+            "children": [
+              {
+                "id": "kt2_2_s1",
+                "tier": 3,
+                "label": "Cortés’s Rebel Expedition to Mexic",
+                "dateChip": "Feb–Apr 1519",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Cortes’s expedition",
+                "gloss": "Cortés’s Rebel Expedition to Mexico (1519): Cortés leaves Cuba illegally, founds Veracruz, and scuttles his ships.",
+                "children": [
+                  {
+                    "id": "kt2_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Velázquez tried to stop him and",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Cortes’s expedition",
+                    "gloss": "Velázquez tried to stop him and soldiers wanted to sail home.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Cortes’s expedition · Veracruz · scuttled his ships",
+                        "lessonIndex": 5,
+                        "stageIndex": 0,
+                        "searchTerm": "Cortes’s expedition",
+                        "gloss": "Q1 Consequence: Scuttling ships forced total commitment."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "His 500 men had to march",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Veracruz",
+                    "gloss": "His 500 men had to march inland to conquer or die."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s2",
+                "tier": 3,
+                "label": "Malintzin and the Aztec Empire",
+                "dateChip": "Spring 1519",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Malintzin",
+                "gloss": "Malintzin and the Aztec Empire: Malintzin translates Maya and Nahuatl for Cortés.",
+                "children": [
+                  {
+                    "id": "kt2_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "She understood Aztec tribute rules and",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Malintzin",
+                    "gloss": "She understood Aztec tribute rules and local resentments.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Malintzin · Aztec Empire · Montezuma",
+                        "lessonIndex": 5,
+                        "stageIndex": 1,
+                        "searchTerm": "Malintzin",
+                        "gloss": "Q3 Importance: Essential intelligence and diplomacy."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Cortés learned how to divide Montezuma’s",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Aztec Empire",
+                    "gloss": "Cortés learned how to divide Montezuma’s enemies."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s3",
+                "tier": 3,
+                "label": "The War Between Aztecs and Tlaxcal",
+                "dateChip": "Sept 1519",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Aztecs",
+                "gloss": "The War Between Aztecs and Tlaxcalans: Tlaxcala allies with Cortés after bitter battles.",
+                "children": [
+                  {
+                    "id": "kt2_2_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Decades of Aztec war trapped Tlaxcala",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Aztecs",
+                    "gloss": "Decades of Aztec war trapped Tlaxcala without salt or cotton.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Aztecs · Tlaxcalans · alliance",
+                        "lessonIndex": 5,
+                        "stageIndex": 2,
+                        "searchTerm": "Aztecs",
+                        "gloss": "Q3 Importance: Tlaxcalans made conquest mathematically possible."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Cortés gained thousands of vital Indigenous",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Tlaxcalans",
+                    "gloss": "Cortés gained thousands of vital Indigenous warriors."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s4",
+                "tier": 3,
+                "label": "Warning Terror at Cholula (October",
+                "dateChip": "Oct 1519",
+                "lessonIndex": 5,
+                "stageIndex": 3,
+                "searchTerm": "Cholula",
+                "gloss": "Warning Terror at Cholula (October 1519): Roughly 3,000 Cholulans are killed inside the temple square.",
+                "children": [
+                  {
+                    "id": "kt2_2_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Cortés claimed an ambush plot and",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "Cholula",
+                    "gloss": "Cortés claimed an ambush plot and wanted to deter resistance.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Cholula · terror · Montezuma",
+                        "lessonIndex": 5,
+                        "stageIndex": 3,
+                        "searchTerm": "Cholula",
+                        "gloss": "Q2 Narrative: Explains why Aztec defences paused before Nov 1519."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Montezuma hesitated to strike on the",
+                    "lessonIndex": 5,
+                    "stageIndex": 3,
+                    "searchTerm": "terror",
+                    "gloss": "Montezuma hesitated to strike on the mountain passes."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_2_s5",
+                "tier": 3,
+                "label": "Meeting Montezuma in Tenochtitlan",
+                "dateChip": "Nov 1519",
+                "lessonIndex": 5,
+                "stageIndex": 4,
+                "searchTerm": "Tenochtitlan",
+                "gloss": "Meeting Montezuma in Tenochtitlan: Montezuma welcomes Cortés into Tenochtitlan in November 1519.",
+                "children": [
+                  {
+                    "id": "kt2_2_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "The Aztec emperor favoured cautious diplomacy",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Tenochtitlan",
+                    "gloss": "The Aztec emperor favoured cautious diplomacy over open street war.",
+                    "children": [
+                      {
+                        "id": "kt2_2_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Tenochtitlan · Montezuma · November 1519",
+                        "lessonIndex": 5,
+                        "stageIndex": 4,
+                        "searchTerm": "Tenochtitlan",
+                        "gloss": "Bridge to KT 2.3: Sets up the fall of Tenochtitlan."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_2_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Cortés stood peacefully inside the empire’s",
+                    "lessonIndex": 5,
+                    "stageIndex": 4,
+                    "searchTerm": "Montezuma",
+                    "gloss": "Cortés stood peacefully inside the empire’s capital—ready to strike."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "The Fall of Tenochtitlan (1521) & ",
+            "dateChip": "Nov 1519–May 1520",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Pedro de Alvarado",
+            "gloss": "KT 2.3: Capture of Tenochtitlan & the Aztec surrender",
+            "children": [
+              {
+                "id": "kt2_3_s1",
+                "tier": 3,
+                "label": "Montezuma Taken Hostage (November ",
+                "dateChip": "Nov 1519–May 1520",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Montezuma",
+                "gloss": "Montezuma Taken Hostage (November 1519): Cortés captures Montezuma and leaves to beat Narváez.",
+                "children": [
+                  {
+                    "id": "kt2_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Controlling the emperor kept Aztec warriors",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Montezuma",
+                    "gloss": "Controlling the emperor kept Aztec warriors from striking.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Montezuma · Narváez · Pedro de Alvarado",
+                        "lessonIndex": 6,
+                        "stageIndex": 0,
+                        "searchTerm": "Montezuma",
+                        "gloss": "Q2 Narrative: Sets the fuse for the June 1520 uprising."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spanish troops held power yet split",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Narváez",
+                    "gloss": "Spanish troops held power yet split into two fronts."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s2",
+                "tier": 3,
+                "label": "Temple Massacre and La Noche Trist",
+                "dateChip": "May–Jun 1520",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "La Noche Triste",
+                "gloss": "Temple Massacre and La Noche Triste (June 1520): Temple slaughter causes revolt; Montezuma dies; 600+ Spaniards perish.",
+                "children": [
+                  {
+                    "id": "kt2_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Aztecs cut the causeways and ambushed",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "La Noche Triste",
+                    "gloss": "Aztecs cut the causeways and ambushed retreating soldiers.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "La Noche Triste · Toxcatl · gold",
+                        "lessonIndex": 6,
+                        "stageIndex": 1,
+                        "searchTerm": "La Noche Triste",
+                        "gloss": "Q1 Consequence: Proved Aztecs could defeat Spain militarily."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Cortés fled battered to Tlaxcala.",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Toxcatl",
+                    "gloss": "Cortés fled battered to Tlaxcala."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s3",
+                "tier": 3,
+                "label": "The Invisible Killer: Smallpox Hit",
+                "dateChip": "Autumn 1520",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "smallpox",
+                "gloss": "The Invisible Killer: Smallpox Hits Tenochtitlan: Smallpox kills ~40% of the city and Emperor Cuitláhuac.",
+                "children": [
+                  {
+                    "id": "kt2_3_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Aztecs had zero immunity against Old",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "smallpox",
+                    "gloss": "Aztecs had zero immunity against Old World disease.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "smallpox · Cuitláhuac · 40 per cent",
+                        "lessonIndex": 6,
+                        "stageIndex": 2,
+                        "searchTerm": "smallpox",
+                        "gloss": "Q3 Importance: Disease crippled the city’s ability to resist."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "City defence and leadership collapsed before",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Cuitláhuac",
+                    "gloss": "City defence and leadership collapsed before the siege."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s4",
+                "tier": 3,
+                "label": "The Siege and Capture of Tenochtit",
+                "dateChip": "Spring 1521",
+                "lessonIndex": 6,
+                "stageIndex": 3,
+                "searchTerm": "capture of Tenochtitlan",
+                "gloss": "The Siege and Capture of Tenochtitlan (1521): 13 brigantines and 50,000+ allies cut food and aqueduct water.",
+                "children": [
+                  {
+                    "id": "kt2_3_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Holding the lake denied Aztecs canoe",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "capture of Tenochtitlan",
+                    "gloss": "Holding the lake denied Aztecs canoe supplies and reinforcements.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "capture of Tenochtitlan · brigantines · aqueduct",
+                        "lessonIndex": 6,
+                        "stageIndex": 3,
+                        "searchTerm": "capture of Tenochtitlan",
+                        "gloss": "Q2 Narrative: Combined land, water, and starvation tactics."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Starvation and rubble warfare trapped survivors",
+                    "lessonIndex": 6,
+                    "stageIndex": 3,
+                    "searchTerm": "brigantines",
+                    "gloss": "Starvation and rubble warfare trapped survivors in Tlatelolco."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_3_s5",
+                "tier": 3,
+                "label": "Cuauhtémoc and the Aztec Surrender",
+                "dateChip": "Aug 1521",
+                "lessonIndex": 6,
+                "stageIndex": 4,
+                "searchTerm": "Aztec surrender",
+                "gloss": "Cuauhtémoc and the Aztec Surrender (August 1521): Cuauhtémoc is captured on 13 August 1521.",
+                "children": [
+                  {
+                    "id": "kt2_3_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Tenochtitlan could no longer feed or",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Aztec surrender",
+                    "gloss": "Tenochtitlan could no longer feed or defend its people.",
+                    "children": [
+                      {
+                        "id": "kt2_3_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Aztec surrender · Cuauhtémoc · Tlatelolco",
+                        "lessonIndex": 6,
+                        "stageIndex": 4,
+                        "searchTerm": "Aztec surrender",
+                        "gloss": "Bridge to KT 2.4: Leads straight to New Spain (1523–28)."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_3_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "The Aztec Empire ended and New",
+                    "lessonIndex": 6,
+                    "stageIndex": 4,
+                    "searchTerm": "Cuauhtémoc",
+                    "gloss": "The Aztec Empire ended and New Spain was born."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt2_4",
+            "code": "2.4",
+            "tier": 2,
+            "label": "New Spain (1523–28), Aztec Afterma",
+            "dateChip": "1522–28",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "New Spain",
+            "gloss": "KT 2.4: Cortes’s actions as Governor & Captain-General of New Spain (1523–28); consequences of the Spanish invasion for the Aztecs; founding & significance of a Spanish base at Panama",
+            "children": [
+              {
+                "id": "kt2_4_s1",
+                "tier": 3,
+                "label": "Cortés as Governor of New Spain (1",
+                "dateChip": "1522–28",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Governor and Captain-General",
+                "gloss": "Cortés as Governor of New Spain (1523–28): Charles I appoints Cortés Governor of New Spain.",
+                "children": [
+                  {
+                    "id": "kt2_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Mexico sent rich treasure and promised",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Governor and Captain-General",
+                    "gloss": "Mexico sent rich treasure and promised loyal expansion.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Governor and Captain-General · New Spain · Mexico City",
+                        "lessonIndex": 7,
+                        "stageIndex": 0,
+                        "searchTerm": "Governor and Captain-General",
+                        "gloss": "Q3 Importance: Turned conquest into permanent royal settlement."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Mexico City rose over Tenochtitlan with",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "New Spain",
+                    "gloss": "Mexico City rose over Tenochtitlan with encomiendas and Spanish farms."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s2",
+                "tier": 3,
+                "label": "Replacing Aztec Gods and Expanding",
+                "dateChip": "1524–28",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Catholic missionaries",
+                "gloss": "Replacing Aztec Gods and Expanding Control: Twelve Franciscans arrive (1524); crown removes Cortés (1528).",
+                "children": [
+                  {
+                    "id": "kt2_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Spain feared Cortés growing too rich",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Catholic missionaries",
+                    "gloss": "Spain feared Cortés growing too rich and independent.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Catholic missionaries · Franciscan · 1528",
+                        "lessonIndex": 7,
+                        "stageIndex": 1,
+                        "searchTerm": "Catholic missionaries",
+                        "gloss": "Q1 Consequence: Repeated Columbus’s pattern of royal takeover."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Royal judges took direct command of",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Franciscan",
+                    "gloss": "Royal judges took direct command of New Spain."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s3",
+                "tier": 3,
+                "label": "Consequences of the Spanish Invasi",
+                "dateChip": "1521–28",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "consequences of the Spanish invasion",
+                "gloss": "Consequences of the Spanish Invasion for the Aztecs: Smallpox, taxes, and temple destruction hit central Mexico.",
+                "children": [
+                  {
+                    "id": "kt2_4_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Encomienda owners demanded heavy silver and",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "consequences of the Spanish invasion",
+                    "gloss": "Encomienda owners demanded heavy silver and food labour.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "consequences of the Spanish invasion · smallpox · Nahuatl",
+                        "lessonIndex": 7,
+                        "stageIndex": 2,
+                        "searchTerm": "consequences of the Spanish invasion",
+                        "gloss": "Q1 Consequence: Tracks social, religious, and economic fallout."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Millions died, yet Nahuatl and blended",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "smallpox",
+                    "gloss": "Millions died, yet Nahuatl and blended traditions endured."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s4",
+                "tier": 3,
+                "label": "Founding of the Spanish Base at Pa",
+                "dateChip": "1519",
+                "lessonIndex": 7,
+                "stageIndex": 3,
+                "searchTerm": "Panama",
+                "gloss": "Founding of the Spanish Base at Panama (1519): Panama City founded in 1519, linked to Nombre de Dios.",
+                "children": [
+                  {
+                    "id": "kt2_4_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Spain needed a harbour straight on",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Panama",
+                    "gloss": "Spain needed a harbour straight on the Pacific coast.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Panama · Pedrarias · Nombre de Dios",
+                        "lessonIndex": 7,
+                        "stageIndex": 3,
+                        "searchTerm": "Panama",
+                        "gloss": "Q3 Importance: Solved the transport barrier between two oceans."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "A paved mule trail tied Pacific",
+                    "lessonIndex": 7,
+                    "stageIndex": 3,
+                    "searchTerm": "Pedrarias",
+                    "gloss": "A paved mule trail tied Pacific and Caribbean trade."
+                  }
+                ]
+              },
+              {
+                "id": "kt2_4_s5",
+                "tier": 3,
+                "label": "Why Panama Was Vital to Spain’s Em",
+                "dateChip": "1519–28",
+                "lessonIndex": 7,
+                "stageIndex": 4,
+                "searchTerm": "significance",
+                "gloss": "Why Panama Was Vital to Spain’s Empire: Panama becomes Spain’s shipyard and treasure gateway.",
+                "children": [
+                  {
+                    "id": "kt2_4_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Ships left Panama straight for South",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "significance",
+                    "gloss": "Ships left Panama straight for South America’s Pacific coast.",
+                    "children": [
+                      {
+                        "id": "kt2_4_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "significance · Incas · treasure crossroads",
+                        "lessonIndex": 7,
+                        "stageIndex": 4,
+                        "searchTerm": "significance",
+                        "gloss": "Bridge to KT 3.1: Launches Pizarro’s expeditions to Peru."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt2_4_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "It enabled the conquest of Peru",
+                    "lessonIndex": 7,
+                    "stageIndex": 4,
+                    "searchTerm": "Incas",
+                    "gloss": "It enabled the conquest of Peru and silver shipments to Seville."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#065f46",
+        "label": "KT3: Empire 1528–55",
+        "dateChip": "c1528–c1555",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "Cajamarca",
+        "gloss": "Key topic 3: The Spanish Empire c1528–c1555 — Contact with the Incas (1528); death of Huayna Capac; Voyage of Pizarro (1530) & war between Atahuallpa & Huascar; Key events of the Spanish conquest of Peru: the Battle of Cajamarca & the capture of Atahuallpa, the revolt of the Incas, the siege of Cuzco (1536–37); impact of the conquest; Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542); Significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548); Significance: gold & silver for the Spanish economy & to support Spain’s European empire; Impact on Spain of the slave trade & goods from the Americas; Government of the Spanish Empire: House of Trade & Council of the Indies",
+        "children": [
+          {
+            "id": "kt3_1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Contact with the Incas (1528), Civ",
+            "dateChip": "c1490–1527",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Incas",
+            "gloss": "KT 3.1: Contact with the Incas (1528); death of Huayna Capac; voyage of Pizarro (1530) & war between Atahuallpa & Huascar",
+            "children": [
+              {
+                "id": "kt3_1_s1",
+                "tier": 3,
+                "label": "The Mighty Inca Empire in the Ande",
+                "dateChip": "c1490–1527",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Incas",
+                "gloss": "The Mighty Inca Empire in the Andes: Incas unite 10 million people with stone roads, quipu, and mit’a.",
+                "children": [
+                  {
+                    "id": "kt3_1_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Centralised control kept Cuzco wealthy and",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Incas",
+                    "gloss": "Centralised control kept Cuzco wealthy and stable.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Incas · Cuzco · quipu",
+                        "lessonIndex": 8,
+                        "stageIndex": 0,
+                        "searchTerm": "Incas",
+                        "gloss": "Q3 Importance: Centralised rule meant seizing one king broke the chain."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "One emperor controlled everything—a strength and",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Cuzco",
+                    "gloss": "One emperor controlled everything—a strength and a fatal weakness."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s2",
+                "tier": 3,
+                "label": "First Contact with the Incas (1528",
+                "dateChip": "1524–28",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "contact with the Incas",
+                "gloss": "First Contact with the Incas (1528): Thirteen followers cross Pizarro’s line and reach Tumbes in 1528.",
+                "children": [
+                  {
+                    "id": "kt3_1_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Gold ornaments proved rumours of a",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "contact with the Incas",
+                    "gloss": "Gold ornaments proved rumours of a rich southern realm were true.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "contact with the Incas · Tumbes · Francisco Pizarro",
+                        "lessonIndex": 8,
+                        "stageIndex": 1,
+                        "searchTerm": "contact with the Incas",
+                        "gloss": "Q2 Narrative: Explains why Spain backed Peru after 1528."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Pizarro sailed straight to Spain for",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Tumbes",
+                    "gloss": "Pizarro sailed straight to Spain for a royal charter."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s3",
+                "tier": 3,
+                "label": "Smallpox and the Death of Huayna C",
+                "dateChip": "c1527–28",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "death of Huayna Capac",
+                "gloss": "Smallpox and the Death of Huayna Capac: Smallpox kills Emperor Huayna Capac and his chosen heir.",
+                "children": [
+                  {
+                    "id": "kt3_1_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Andean peoples had zero immunity against",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "death of Huayna Capac",
+                    "gloss": "Andean peoples had zero immunity against Old World disease.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "death of Huayna Capac · smallpox · heir",
+                        "lessonIndex": 8,
+                        "stageIndex": 2,
+                        "searchTerm": "death of Huayna Capac",
+                        "gloss": "Q1 Consequence: Double royal death triggered devastating civil war."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "No undisputed living emperor remained to",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "smallpox",
+                    "gloss": "No undisputed living emperor remained to keep peace."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s4",
+                "tier": 3,
+                "label": "Civil War: Atahuallpa vs Huascar",
+                "dateChip": "c1529–32",
+                "lessonIndex": 8,
+                "stageIndex": 3,
+                "searchTerm": "Atahuallpa",
+                "gloss": "Civil War: Atahuallpa vs Huascar: Atahuallpa (Quito) defeats Huascar (Cuzco) in 1532.",
+                "children": [
+                  {
+                    "id": "kt3_1_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Two rival factions tore cities and",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Atahuallpa",
+                    "gloss": "Two rival factions tore cities and armies apart for years.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Atahuallpa · Huascar · civil war",
+                        "lessonIndex": 8,
+                        "stageIndex": 3,
+                        "searchTerm": "Atahuallpa",
+                        "gloss": "Q3 Importance: Civil war handed Pizarro local enemies as allies."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Victorious Atahuallpa ruled a bitter, tired,",
+                    "lessonIndex": 8,
+                    "stageIndex": 3,
+                    "searchTerm": "Huascar",
+                    "gloss": "Victorious Atahuallpa ruled a bitter, tired, divided realm."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_1_s5",
+                "tier": 3,
+                "label": "The Voyage of Pizarro (1530)",
+                "dateChip": "1530–32",
+                "lessonIndex": 8,
+                "stageIndex": 4,
+                "searchTerm": "voyage of Pizarro",
+                "gloss": "The Voyage of Pizarro (1530): Pizarro sails from Panama in 1530 and climbs toward Cajamarca.",
+                "children": [
+                  {
+                    "id": "kt3_1_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Royal backing from Toledo (1529) gave",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "voyage of Pizarro",
+                    "gloss": "Royal backing from Toledo (1529) gave him official authority.",
+                    "children": [
+                      {
+                        "id": "kt3_1_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "voyage of Pizarro · 168 Spanish soldiers · Cajamarca",
+                        "lessonIndex": 8,
+                        "stageIndex": 4,
+                        "searchTerm": "voyage of Pizarro",
+                        "gloss": "Bridge to KT 3.2: Sets up the Battle of Cajamarca (1532)."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_1_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "168 Spaniards faced an emperor guarded",
+                    "lessonIndex": 8,
+                    "stageIndex": 4,
+                    "searchTerm": "168 Spanish soldiers",
+                    "gloss": "168 Spaniards faced an emperor guarded by 80,000 warriors."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "Cajamarca, Inca Revolt & Siege of ",
+            "dateChip": "Nov 1532",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Battle of Cajamarca",
+            "gloss": "KT 3.2: Key events of the Spanish conquest of Peru: Battle of Cajamarca & capture of Atahuallpa, revolt of the Incas, siege of Cuzco (1536–37); impact of the conquest",
+            "children": [
+              {
+                "id": "kt3_2_s1",
+                "tier": 3,
+                "label": "The Battle of Cajamarca (16 Novemb",
+                "dateChip": "Nov 1532",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Battle of Cajamarca",
+                "gloss": "The Battle of Cajamarca (16 November 1532): Pizarro ambushes Atahuallpa inside Cajamarca plaza.",
+                "children": [
+                  {
+                    "id": "kt3_2_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Hidden cavalry and cannons shocked mostly",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Battle of Cajamarca",
+                    "gloss": "Hidden cavalry and cannons shocked mostly unarmed attendants.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Battle of Cajamarca · capture of Atahuallpa · cannons",
+                        "lessonIndex": 9,
+                        "stageIndex": 0,
+                        "searchTerm": "Battle of Cajamarca",
+                        "gloss": "Q2 Narrative: Key turning point opening Peru."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "With the emperor captive, Inca armies",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "capture of Atahuallpa",
+                    "gloss": "With the emperor captive, Inca armies hesitated to attack."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s2",
+                "tier": 3,
+                "label": "The Ransom Room and Atahuallpa’s D",
+                "dateChip": "1532–33",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "ransom",
+                "gloss": "The Ransom Room and Atahuallpa’s Death: Spaniards melt ransom treasure then execute Atahuallpa (July 1533).",
+                "children": [
+                  {
+                    "id": "kt3_2_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Pizarro feared rescue armies and charged",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "ransom",
+                    "gloss": "Pizarro feared rescue armies and charged him with treason.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "ransom · gold and silver · July 1533",
+                        "lessonIndex": 9,
+                        "stageIndex": 1,
+                        "searchTerm": "ransom",
+                        "gloss": "Q1 Consequence: Execution left a furious power vacuum."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Peru’s supreme ruler was dead and",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "gold and silver",
+                    "gloss": "Peru’s supreme ruler was dead and Cuzco stood open."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s3",
+                "tier": 3,
+                "label": "Manco Inca and the Revolt of the I",
+                "dateChip": "1533–36",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "revolt of the Incas",
+                "gloss": "Manco Inca and the Revolt of the Incas (1536): Abused puppet ruler Manco escapes Cuzco and raises 100,000 fighters.",
+                "children": [
+                  {
+                    "id": "kt3_2_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Pizarro’s brothers humiliated him and robbed",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "revolt of the Incas",
+                    "gloss": "Pizarro’s brothers humiliated him and robbed sacred temples.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "revolt of the Incas · Manco Inca · 1536",
+                        "lessonIndex": 9,
+                        "stageIndex": 2,
+                        "searchTerm": "revolt of the Incas",
+                        "gloss": "Q3 Importance: Shows fierce ongoing Inca resistance."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Massive Inca revolt erupted across the",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Manco Inca",
+                    "gloss": "Massive Inca revolt erupted across the Andes."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s4",
+                "tier": 3,
+                "label": "The Ten-Month Siege of Cuzco (1536",
+                "dateChip": "1536–37",
+                "lessonIndex": 9,
+                "stageIndex": 3,
+                "searchTerm": "siege of Cuzco",
+                "gloss": "The Ten-Month Siege of Cuzco (1536–37): 190 Spaniards survive a ten-month siege until Almagro relieves Cuzco.",
+                "children": [
+                  {
+                    "id": "kt3_2_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Incas used red-hot stones, pits, and",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "siege of Cuzco",
+                    "gloss": "Incas used red-hot stones, pits, and stolen horses effectively.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "siege of Cuzco · Sacsayhuamán · Almagro",
+                        "lessonIndex": 9,
+                        "stageIndex": 3,
+                        "searchTerm": "siege of Cuzco",
+                        "gloss": "Q2 Narrative: Explains why conquest took years, not one day."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Manco withdrew to Vilcabamba while Spanish",
+                    "lessonIndex": 9,
+                    "stageIndex": 3,
+                    "searchTerm": "Sacsayhuamán",
+                    "gloss": "Manco withdrew to Vilcabamba while Spanish rule narrowly held."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_2_s5",
+                "tier": 3,
+                "label": "Impact of the Conquest on Peru",
+                "dateChip": "1535–41",
+                "lessonIndex": 9,
+                "stageIndex": 4,
+                "searchTerm": "impact of the conquest",
+                "gloss": "Impact of the Conquest on Peru: Lima founded (1535); Almagro killed (1538); Pizarro assassinated (1541).",
+                "children": [
+                  {
+                    "id": "kt3_2_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Toledo’s unequal rewards sparked civil war",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "impact of the conquest",
+                    "gloss": "Toledo’s unequal rewards sparked civil war among Spaniards.",
+                    "children": [
+                      {
+                        "id": "kt3_2_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "impact of the conquest · Lima · Almagro",
+                        "lessonIndex": 9,
+                        "stageIndex": 4,
+                        "searchTerm": "impact of the conquest",
+                        "gloss": "Bridge to KT 3.3: Leads straight to Viceroys, Las Casas, and New Laws."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_2_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain sent royal Viceroys and New",
+                    "lessonIndex": 9,
+                    "stageIndex": 4,
+                    "searchTerm": "Lima",
+                    "gloss": "Spain sent royal Viceroys and New Laws to restore order."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "Viceroys, Encomiendas, New Laws (1",
+            "dateChip": "1535–42",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Viceroys",
+            "gloss": "KT 3.3: Viceroys & encomiendas in the Spanish Empire; Las Casas & New Laws (1542); significance: discovery of silver in Bolivia & in Mexico; foundation of La Paz (1548)",
+            "children": [
+              {
+                "id": "kt3_3_s1",
+                "tier": 3,
+                "label": "Viceroys and Encomiendas in the Em",
+                "dateChip": "1535–42",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Viceroys",
+                "gloss": "Viceroys and Encomiendas in the Empire: Charles I names Viceroys over New Spain (1535) and Peru (1542).",
+                "children": [
+                  {
+                    "id": "kt3_3_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Conquistadors fought civil wars and abused",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Viceroys",
+                    "gloss": "Conquistadors fought civil wars and abused encomienda workers.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Viceroys · encomiendas · New Spain",
+                        "lessonIndex": 10,
+                        "stageIndex": 0,
+                        "searchTerm": "Viceroys",
+                        "gloss": "Q3 Importance: Anchored royal control over vast continents."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Direct royal nobles replaced private conqueror",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "encomiendas",
+                    "gloss": "Direct royal nobles replaced private conqueror rule."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s2",
+                "tier": 3,
+                "label": "Las Casas and the New Laws (1542)",
+                "dateChip": "1542",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Las Casas",
+                "gloss": "Las Casas and the New Laws (1542): New Laws (1542) ban new slavery and hereditary encomiendas.",
+                "children": [
+                  {
+                    "id": "kt3_3_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Las Casas exposed terrible abuses across",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Las Casas",
+                    "gloss": "Las Casas exposed terrible abuses across the Indies.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Las Casas · New Laws · encomiendas",
+                        "lessonIndex": 10,
+                        "stageIndex": 1,
+                        "searchTerm": "Las Casas",
+                        "gloss": "Q1 Consequence: Sparked major colonial pushback and partial reform."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Settlers feared losing their estates and",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "New Laws",
+                    "gloss": "Settlers feared losing their estates and wealth overnight."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s3",
+                "tier": 3,
+                "label": "Rebellion in Peru and Weak Enforce",
+                "dateChip": "1544–48",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Gonzalo Pizarro",
+                "gloss": "Rebellion in Peru and Weak Enforcement: Gonzalo Pizarro kills Peru’s Viceroy (1546) before losing in 1548.",
+                "children": [
+                  {
+                    "id": "kt3_3_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Settlers refused to surrender forced labour.",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Gonzalo Pizarro",
+                    "gloss": "Settlers refused to surrender forced labour.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Gonzalo Pizarro · 1546 · watered down",
+                        "lessonIndex": 10,
+                        "stageIndex": 2,
+                        "searchTerm": "Gonzalo Pizarro",
+                        "gloss": "Q2 Narrative: Shows distance limited Spain’s ability to enforce reform."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Crown crushed the revolt yet watered",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "1546",
+                    "gloss": "Crown crushed the revolt yet watered down inheritance limits."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s4",
+                "tier": 3,
+                "label": "Silver Strikes in Bolivia and Mexi",
+                "dateChip": "1545–46",
+                "lessonIndex": 10,
+                "stageIndex": 3,
+                "searchTerm": "silver",
+                "gloss": "Silver Strikes in Bolivia and Mexico (1545–46): Silver discovered at Potosí (1545) and Zacatecas (1546).",
+                "children": [
+                  {
+                    "id": "kt3_3_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Giant mountain veins dwarfed early Caribbean",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "silver",
+                    "gloss": "Giant mountain veins dwarfed early Caribbean river gold.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "silver · Bolivia · Mexico",
+                        "lessonIndex": 10,
+                        "stageIndex": 3,
+                        "searchTerm": "silver",
+                        "gloss": "Q3 Importance: Transformed Spain into Europe’s richest silver power."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain relied on deadly mit’a labour",
+                    "lessonIndex": 10,
+                    "stageIndex": 3,
+                    "searchTerm": "Bolivia",
+                    "gloss": "Spain relied on deadly mit’a labour to mine global silver."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_3_s5",
+                "tier": 3,
+                "label": "The Foundation of La Paz (1548)",
+                "dateChip": "Oct 1548",
+                "lessonIndex": 10,
+                "stageIndex": 4,
+                "searchTerm": "foundation of La Paz",
+                "gloss": "The Foundation of La Paz (1548): La Paz founded in October 1548 along the Potosí trail.",
+                "children": [
+                  {
+                    "id": "kt3_3_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Spain wanted peace marked and silver",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "foundation of La Paz",
+                    "gloss": "Spain wanted peace marked and silver convoys guarded.",
+                    "children": [
+                      {
+                        "id": "kt3_3_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "foundation of La Paz · Potosí · 1548",
+                        "lessonIndex": 10,
+                        "stageIndex": 4,
+                        "searchTerm": "foundation of La Paz",
+                        "gloss": "Bridge to KT 3.4: Connects silver straight into Seville and Charles V."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_3_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Secured Andean silver flowing to Lima,",
+                    "lessonIndex": 10,
+                    "stageIndex": 4,
+                    "searchTerm": "Potosí",
+                    "gloss": "Secured Andean silver flowing to Lima, Panama, and Seville."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kt3_4",
+            "code": "3.4",
+            "tier": 2,
+            "label": "Impact on Spain — Gold, Silver, Sl",
+            "dateChip": "1503–55",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Inflation",
+            "gloss": "KT 3.4: Significance: gold & silver for the Spanish economy & to support Spain’s European empire; impact on Spain of the slave trade & goods from the Americas; government of the Spanish Empire: House of Trade & Council of the Indies",
+            "children": [
+              {
+                "id": "kt3_4_s1",
+                "tier": 3,
+                "label": "Gold, Silver, and Spain’s Inflatio",
+                "dateChip": "1503–55",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "gold and silver",
+                "gloss": "Gold, Silver, and Spain’s Inflation Trap: Floods of American gold and silver trigger sharp inflation.",
+                "children": [
+                  {
+                    "id": "kt3_4_s1_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Too many coins chased scarce Spanish",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "gold and silver",
+                    "gloss": "Too many coins chased scarce Spanish goods.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s1_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "gold and silver · Spanish economy · inflation",
+                        "lessonIndex": 11,
+                        "stageIndex": 0,
+                        "searchTerm": "gold and silver",
+                        "gloss": "Q1 Consequence: Treasure weakened Spain’s domestic industry."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s1_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spanish workshops shrank as elites bought",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Spanish economy",
+                    "gloss": "Spanish workshops shrank as elites bought foreign imports."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s2",
+                "tier": 3,
+                "label": "Funding Spain’s European Empire an",
+                "dateChip": "1519–55",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "European empire",
+                "gloss": "Funding Spain’s European Empire and Wars: Silver secures bank loans to fight France, Ottomans, and Protestants.",
+                "children": [
+                  {
+                    "id": "kt3_4_s2_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Wars cost more than mines produced.",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "European empire",
+                    "gloss": "Wars cost more than mines produced.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s2_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "European empire · Charles V · debt",
+                        "lessonIndex": 11,
+                        "stageIndex": 1,
+                        "searchTerm": "European empire",
+                        "gloss": "Q3 Importance: Silver sustained Habsburg armies across Europe."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s2_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "By 1555 Spain stood rich in",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Charles V",
+                    "gloss": "By 1555 Spain stood rich in fame yet trapped in debt."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s3",
+                "tier": 3,
+                "label": "The Slave Trade and Goods from the",
+                "dateChip": "1502–55",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "slave trade",
+                "gloss": "The Slave Trade and Goods from the Americas: Spain sells asiento slave licences and imports potatoes, maize, cocoa.",
+                "children": [
+                  {
+                    "id": "kt3_4_s3_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Indigenous deaths drove plantation labour demand.",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "slave trade",
+                    "gloss": "Indigenous deaths drove plantation labour demand.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s3_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "slave trade · goods from the Americas · asiento",
+                        "lessonIndex": 11,
+                        "stageIndex": 2,
+                        "searchTerm": "slave trade",
+                        "gloss": "Q3 Importance: Linked Spain to global crops and African slavery."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s3_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Seville thrived while enslaved Africans endured",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "goods from the Americas",
+                    "gloss": "Seville thrived while enslaved Africans endured brutal crossings."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s4",
+                "tier": 3,
+                "label": "Government: House of Trade (Sevill",
+                "dateChip": "1503–55",
+                "lessonIndex": 11,
+                "stageIndex": 3,
+                "searchTerm": "House of Trade",
+                "gloss": "Government: House of Trade (Seville): House of Trade (1503) taxes the royal fifth and organises convoys.",
+                "children": [
+                  {
+                    "id": "kt3_4_s4_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Spain feared smuggling and rival pirate",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "House of Trade",
+                    "gloss": "Spain feared smuggling and rival pirate raids.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s4_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "House of Trade · Seville · royal fifth",
+                        "lessonIndex": 11,
+                        "stageIndex": 3,
+                        "searchTerm": "House of Trade",
+                        "gloss": "Q3 Importance: Centralised taxation and shipping safety."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s4_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Seville monopolised American trade and navigation.",
+                    "lessonIndex": 11,
+                    "stageIndex": 3,
+                    "searchTerm": "Seville",
+                    "gloss": "Seville monopolised American trade and navigation."
+                  }
+                ]
+              },
+              {
+                "id": "kt3_4_s5",
+                "tier": 3,
+                "label": "Government: Council of the Indies ",
+                "dateChip": "1524–55",
+                "lessonIndex": 11,
+                "stageIndex": 4,
+                "searchTerm": "Council of the Indies",
+                "gloss": "Government: Council of the Indies (1524): Council (1524) drafts laws, appoints Viceroys, and sends inspectors.",
+                "children": [
+                  {
+                    "id": "kt3_4_s5_c1",
+                    "tier": 4,
+                    "tag": "Cause",
+                    "label": "Distance made rogue colonies hard to",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "Council of the Indies",
+                    "gloss": "Distance made rogue colonies hard to rule from Spain.",
+                    "children": [
+                      {
+                        "id": "kt3_4_s5_m1",
+                        "tier": 5,
+                        "badge": "G8–9",
+                        "label": "Council of the Indies · Viceroys · 1524",
+                        "lessonIndex": 11,
+                        "stageIndex": 4,
+                        "searchTerm": "Council of the Indies",
+                        "gloss": "Full Course Synthesis: Links KT1, KT2 & KT3 cleanly to c1555."
+                      }
+                    ]
+                  },
+                  {
+                    "id": "kt3_4_s5_c2",
+                    "tier": 4,
+                    "tag": "Result",
+                    "label": "Spain created the first global sea",
+                    "lessonIndex": 11,
+                    "stageIndex": 4,
+                    "searchTerm": "Viceroys",
+                    "gloss": "Spain created the first global sea empire—envied by all rivals."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

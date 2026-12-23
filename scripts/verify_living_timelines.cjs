@@ -30,6 +30,7 @@ const ALL_CURATED_TIMELINE_UNITS = [
   'aqa_migration_empires',
   'aqa_conflict_asia',
   'american_west',
+  'spain_new_world',
   'anglo_saxon_norman',
   'aqa_america_opportunity',
   'aqa_cold_war',

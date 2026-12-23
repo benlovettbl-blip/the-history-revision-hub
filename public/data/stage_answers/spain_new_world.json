@@ -1,0 +1,2730 @@
+{
+  "unit_id": "spain_new_world",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "fac18fc88b",
+        "prose_fp": "25b4ca52",
+        "question_hash": "fe1a9a581f",
+        "passage": [
+          {
+            "hint": "Reconquista",
+            "bullet": "In 1490, Spain was not yet one single country → key turning point"
+          },
+          {
+            "hint": "Granada",
+            "bullet": "Queen Isabella ruled Castile and King Ferdinand ruled Aragon, uniting their crowns through marriage → shaped next step"
+          },
+          {
+            "hint": "crusading spirit",
+            "bullet": "Centuries of frontier fighting forged a fierce crusading spirit across Spain → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "c1490–92",
+            "bullet": "KT 1.1 event → tied straight into c1490–92"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In c1490–92, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "dbc8a12372",
+        "prose_fp": "48116c3c",
+        "question_hash": "46cc8106f1",
+        "passage": [
+          {
+            "hint": "Portugal",
+            "bullet": "Spain’s foreign ambitions grew from fear of falling behind Portugal → key turning point"
+          },
+          {
+            "hint": "foreign ambitions",
+            "bullet": "Portuguese sailors had already crept down the African coast seeking gold, enslaved workers, and a → shaped next step"
+          },
+          {
+            "hint": "spices",
+            "bullet": "Overland spice routes through the Middle East were controlled by Ottoman Turks and cost huge → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1488–92",
+            "bullet": "KT 1.1 event → tied straight into 1488–92"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1488–92, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "23f4d6837d",
+        "prose_fp": "f8daf28a",
+        "question_hash": "7166d91f72",
+        "passage": [
+          {
+            "hint": "Christopher Columbus",
+            "bullet": "Christopher Columbus was a skilled sailor born in Genoa, Italy → key turning point"
+          },
+          {
+            "hint": "sponsorship",
+            "bullet": "He believed Asia lay just 3,000 miles west of the Canary Islands → shaped next step"
+          },
+          {
+            "hint": "King John II",
+            "bullet": "Between 1484 and 1491, Columbus faced rejection everywhere → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1484–91",
+            "bullet": "KT 1.1 event → tied straight into 1484–91"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1484–91, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "7e13798b6c",
+        "prose_fp": "75b25fe1",
+        "question_hash": "8485dae3eb",
+        "passage": [
+          {
+            "hint": "Queen Isabella",
+            "bullet": "Two things changed everything in early 1492 → key turning point"
+          },
+          {
+            "hint": "spread Christianity",
+            "bullet": "Granada fell, freeing Spain’s monarchs to take a bold gamble → shaped next step"
+          },
+          {
+            "hint": "Capitulations of Santa",
+            "bullet": "His royal treasurer, Luis de Santángel, urged Isabella to pay the small cost of three → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Apr 1492",
+            "bullet": "KT 1.1 event → tied straight into Apr 1492"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Apr 1492, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "cb0752c5a9",
+        "prose_fp": "e21b4fc5",
+        "question_hash": "08fb3f37de",
+        "passage": [
+          {
+            "hint": "Palos",
+            "bullet": "The monarchs did not even pay the full cost directly from Castile’s empty purse → key turning point"
+          },
+          {
+            "hint": "Santa María",
+            "bullet": "They forced the southern port town of Palos to supply two light caravels, the Niña → shaped next step"
+          },
+          {
+            "hint": "Atlantic",
+            "bullet": "On 3 August 1492, ninety men and boys sailed past the river bar of Palos → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Aug 1492",
+            "bullet": "KT 1.1 event → tied straight into Aug 1492"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Aug 1492, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "3c72f3f101",
+        "prose_fp": "1c94d063",
+        "question_hash": "58da883a3e",
+        "passage": [
+          {
+            "hint": "first voyage of",
+            "bullet": "Columbus’s first voyage of 1492 ran into serious problems encountered within days → key turning point"
+          },
+          {
+            "hint": "Canary Islands",
+            "bullet": "The Pinta broke its rudder, forcing the fleet to stop for repairs in the Canary → shaped next step"
+          },
+          {
+            "hint": "trade winds",
+            "bullet": "Once they left the Canaries in September, the trade winds blew firmly westward day after → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Aug–Sept 1492",
+            "bullet": "KT 1.2 event → tied straight into Aug–Sept 1492"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Aug–Sept 1492, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "bd98087dcf",
+        "prose_fp": "403d1d30",
+        "question_hash": "369ddf8b4c",
+        "passage": [
+          {
+            "hint": "mutiny",
+            "bullet": "By late September, food stocks shrank and drinking water turned sour → key turning point"
+          },
+          {
+            "hint": "two logbooks",
+            "bullet": "Compasses shifted slightly away from true north, panicking the pilots → shaped next step"
+          },
+          {
+            "hint": "compasses",
+            "bullet": "To keep control, Columbus kept two logbooks → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sept–Oct 1492",
+            "bullet": "KT 1.2 event → tied straight into Sept–Oct 1492"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Sept–Oct 1492, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "1e554263d9",
+        "prose_fp": "7ec67031",
+        "question_hash": "d97bd450ef",
+        "passage": [
+          {
+            "hint": "Bahamas",
+            "bullet": "Two hours after midnight on 12 October 1492, a lookout cried land → key turning point"
+          },
+          {
+            "hint": "Caribbean",
+            "bullet": "Columbus stepped ashore on an island in the Bahamas called Guanahani by its Taino people → shaped next step"
+          },
+          {
+            "hint": "Hispaniola",
+            "bullet": "Still certain he stood near Asia, Columbus sailed onward through the Caribbean → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Oct–Dec 1492",
+            "bullet": "KT 1.2 event → tied straight into Oct–Dec 1492"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Oct–Dec 1492, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "63fe9580bb",
+        "prose_fp": "f4cc3540",
+        "question_hash": "42169c9d36",
+        "passage": [
+          {
+            "hint": "La Navidad",
+            "bullet": "Disaster struck on Christmas Eve, December 1492 → key turning point"
+          },
+          {
+            "hint": "Santa María",
+            "bullet": "Exhausted sailors left a young cabin boy at the wheel of the Santa María → shaped next step"
+          },
+          {
+            "hint": "Guacanagarí",
+            "bullet": "The Niña was far too small to carry every man back across the Atlantic → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Dec 1492",
+            "bullet": "KT 1.2 event → tied straight into Dec 1492"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Dec 1492, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1334372db3",
+        "prose_fp": "881829dd",
+        "question_hash": "e3eb980043",
+        "passage": [
+          {
+            "hint": "westerly winds",
+            "bullet": "In January 1493, Columbus steered the Niña and Pinta north to catch the westerly winds → key turning point"
+          },
+          {
+            "hint": "Lisbon",
+            "bullet": "Fierce winter storms nearly sank both ships, forcing an emergency stop in Portuguese Lisbon → shaped next step"
+          },
+          {
+            "hint": "Asia",
+            "bullet": "Columbus reached Palos in March 1493 carrying parrots, cotton, small gold ornaments, and captured Taino → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Jan–Mar 1493",
+            "bullet": "KT 1.2 event → tied straight into Jan–Mar 1493"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Jan–Mar 1493, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "6b5f89890a",
+        "prose_fp": "40a86b58",
+        "question_hash": "241db87770",
+        "passage": [
+          {
+            "hint": "Tainos",
+            "bullet": "Contact with Indigenous peoples brought Spain into two main Caribbean groups → key turning point"
+          },
+          {
+            "hint": "Caribs",
+            "bullet": "The Tainos lived in large farming villages on Hispaniola, Cuba, and Jamaica → shaped next step"
+          },
+          {
+            "hint": "Indigenous peoples",
+            "bullet": "Further south lived the Caribs, skilled sea raiders who fiercely resisted Spanish landings → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1492–95",
+            "bullet": "KT 1.3 event → tied straight into 1492–95"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1492–95, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "1f4d5b8347",
+        "prose_fp": "d5f3d44c",
+        "question_hash": "a9e60bfc01",
+        "passage": [
+          {
+            "hint": "discovery of gold",
+            "bullet": "The discovery of gold turned peaceful trade into open conflict → key turning point"
+          },
+          {
+            "hint": "Caonabó",
+            "bullet": "In 1492, Columbus saw small gold nose rings and ornaments worn by Taino leaders → shaped next step"
+          },
+          {
+            "hint": "La Isabela",
+            "bullet": "When seventeen Spanish ships arrived back at Hispaniola, La Navidad was gone → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Nov 1493",
+            "bullet": "KT 1.3 event → tied straight into Nov 1493"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Nov 1493, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "3482e3c666",
+        "prose_fp": "446ddea9",
+        "question_hash": "2b0d750561",
+        "passage": [
+          {
+            "hint": "hawk’s bell",
+            "bullet": "Columbus ordered every Taino person over age fourteen to deliver a hawk’s bell full of → key turning point"
+          },
+          {
+            "hint": "copper tag",
+            "bullet": "Those who paid wore a stamped copper tag around their necks → shaped next step"
+          },
+          {
+            "hint": "famine",
+            "bullet": "Because Hispaniola held very little river gold, the quotas were impossible to meet → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1494–96",
+            "bullet": "KT 1.3 event → tied straight into 1494–96"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1494–96, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b185787160",
+        "prose_fp": "e6d72a01",
+        "question_hash": "32de0aa425",
+        "passage": [
+          {
+            "hint": "rivalry with Portugal",
+            "bullet": "Back in Europe, rivalry with Portugal flared dangerously after Columbus stopped in Lisbon → key turning point"
+          },
+          {
+            "hint": "Pope Alexander VI",
+            "bullet": "King John II argued that the new islands fell south of the Canary line agreed → shaped next step"
+          },
+          {
+            "hint": "100 leagues",
+            "bullet": "To stop war between two Catholic powers, Pope Alexander VI stepped in during May 1493 → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "May 1493",
+            "bullet": "KT 1.3 event → tied straight into May 1493"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In May 1493, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "90cb3ecc51",
+        "prose_fp": "066584aa",
+        "question_hash": "e02c770f26",
+        "passage": [
+          {
+            "hint": "Treaty of Tordesillas",
+            "bullet": "Spanish and Portuguese diplomats met at Tordesillas to negotiate without the Pope → key turning point"
+          },
+          {
+            "hint": "370 leagues",
+            "bullet": "On 7 June 1494 they signed the Treaty of Tordesillas → shaped next step"
+          },
+          {
+            "hint": "Brazil",
+            "bullet": "Portugal gained space to sail safely around Africa and, by surprise in 1500, claimed Brazil → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Jun 1494",
+            "bullet": "KT 1.3 event → tied straight into Jun 1494"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Jun 1494, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "364e1492d3",
+        "prose_fp": "5cf7e41f",
+        "question_hash": "26882087df",
+        "passage": [
+          {
+            "hint": "later voyages",
+            "bullet": "Columbus made later voyages in 1493, 1498, and 1502 → key turning point"
+          },
+          {
+            "hint": "role as governor",
+            "bullet": "He reached South America in 1498 and Central America in 1502, yet never accepted he → shaped next step"
+          },
+          {
+            "hint": "chains",
+            "bullet": "Spanish settlers wanted instant riches, not building towns or farming → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1493–1502",
+            "bullet": "KT 1.4 event → tied straight into 1493–1502"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1493–1502, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9cc5abc50d",
+        "prose_fp": "f06e7ad0",
+        "question_hash": "5edf747254",
+        "passage": [
+          {
+            "hint": "Santo Domingo",
+            "bullet": "Meanwhile, Columbus’s brother Bartholomew led the establishment of the Spanish colony at Santo Domingo in → key turning point"
+          },
+          {
+            "hint": "Spanish colony",
+            "bullet": "Unlike damp, sickly La Isabela, Hispaniola’s sunny southern coast offered a safe harbour, fresh river → shaped next step"
+          },
+          {
+            "hint": "Ovando",
+            "bullet": "After 1502, royal governor Nicolás de Ovando arrived with 2,500 settlers and rebuilt Santo Domingo → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1496–1502",
+            "bullet": "KT 1.4 event → tied straight into 1496–1502"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1496–1502, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "4d277b4da7",
+        "prose_fp": "8952b43a",
+        "question_hash": "1dc9cdaa94",
+        "passage": [
+          {
+            "hint": "treatment of Indigenous",
+            "bullet": "The effects of Spanish settlement hit the treatment of Indigenous peoples hard under early colonial → key turning point"
+          },
+          {
+            "hint": "smallpox",
+            "bullet": "Settlers received encomiendas, grants of Taino villages forced to mine gold and grow food without → shaped next step"
+          },
+          {
+            "hint": "encomiendas",
+            "bullet": "Even deadlier were European germs, especially smallpox → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1496–1514",
+            "bullet": "KT 1.4 event → tied straight into 1496–1514"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1496–1514, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "fa5a17b581",
+        "prose_fp": "625c47fc",
+        "question_hash": "7ee29c74d6",
+        "passage": [
+          {
+            "hint": "imperial policy",
+            "bullet": "Ferdinand and Isabella built a clear imperial policy to keep the Caribbean under royal control → key turning point"
+          },
+          {
+            "hint": "monopoly on trade",
+            "bullet": "First came the regulation of further exploration, so every captain needed a crown licence and → shaped next step"
+          },
+          {
+            "hint": "use of slavery",
+            "bullet": "Third, royal governors marked the extension of Spanish authority, replacing Columbus’s private rule with crown → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1503–12",
+            "bullet": "KT 1.4 event → tied straight into 1503–12"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1503–12, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "311b31b652",
+        "prose_fp": "2b57c998",
+        "question_hash": "5ea1586748",
+        "passage": [
+          {
+            "hint": "Catholic missionaries",
+            "bullet": "Alongside soldiers sailed Catholic missionaries—Franciscan and Dominican friars sent to baptise Indigenous peoples → key turning point"
+          },
+          {
+            "hint": "Montesinos",
+            "bullet": "In December 1511, Dominican friar Antonio de Montesinos stunned Santo Domingo’s settlers from the church → shaped next step"
+          },
+          {
+            "hint": "Laws of Burgos",
+            "bullet": "His sermon shocked Spain’s king → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1511–12",
+            "bullet": "KT 1.4 event → tied straight into 1511–12"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1511–12, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "110f9a3e8e",
+        "prose_fp": "6b246c07",
+        "question_hash": "09c484309d",
+        "passage": [
+          {
+            "hint": "conquest of Cuba",
+            "bullet": "By 1511, gold on Hispaniola was running low → key turning point"
+          },
+          {
+            "hint": "Hatuey",
+            "bullet": "Governor Diego Columbus sent Diego Velázquez with 300 men to begin the conquest of Cuba → shaped next step"
+          },
+          {
+            "hint": "Diego Velázquez",
+            "bullet": "Fleeing Hispaniola, Taino chief Hatuey united Cuban fighters and fought back with hit-and-run raids → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1511–14",
+            "bullet": "KT 2.1 event → tied straight into 1511–14"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1511–14, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "697ea00302",
+        "prose_fp": "f7f56581",
+        "question_hash": "b104bb50ae",
+        "passage": [
+          {
+            "hint": "Balboa",
+            "bullet": "Meanwhile, settlers searched Central America for a sea lane to Asia → key turning point"
+          },
+          {
+            "hint": "Panama",
+            "bullet": "In 1510, Vasco Núñez de Balboa escaped debts on Hispaniola by hiding in a barrel → shaped next step"
+          },
+          {
+            "hint": "Pacific Ocean",
+            "bullet": "In September 1513, Balboa led 190 Spaniards and hundreds of Indigenous guides across dense jungle → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sept 1513",
+            "bullet": "KT 2.1 event → tied straight into Sept 1513"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Sept 1513, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "516e7ac2de",
+        "prose_fp": "c8200d80",
+        "question_hash": "9ef4874255",
+        "passage": [
+          {
+            "hint": "Spanish authority",
+            "bullet": "Balboa’s 1513 Pacific claim proved once and for all that Columbus was wrong → key turning point"
+          },
+          {
+            "hint": "separate continent",
+            "bullet": "America was not the edge of Asia → shaped next step"
+          },
+          {
+            "hint": "Peru",
+            "bullet": "Balboa also began building ships on the Pacific coast to search southward for the golden → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1513–19",
+            "bullet": "KT 2.1 event → tied straight into 1513–19"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1513–19, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6c1b15cd75",
+        "prose_fp": "9aa60d39",
+        "question_hash": "c23cb449e7",
+        "passage": [
+          {
+            "hint": "voyage of Magellan",
+            "bullet": "Determined to reach Asia’s Spice Islands from the west, Ferdinand Magellan sailed for Spain in → key turning point"
+          },
+          {
+            "hint": "Strait of Magellan",
+            "bullet": "Magellan was Portuguese, yet Spain’s king backed him to claim spices inside Spain’s Tordesillas half → shaped next step"
+          },
+          {
+            "hint": "Pacific",
+            "bullet": "After surviving storms, mutiny, and freezing winters near Argentina, Magellan found the narrow Strait of → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1519–21",
+            "bullet": "KT 2.1 event → tied straight into 1519–21"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1519–21, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "f8c6084dc6",
+        "prose_fp": "2047a4fc",
+        "question_hash": "f0a292f65e",
+        "passage": [
+          {
+            "hint": "Philippines",
+            "bullet": "In March 1521, Magellan’s starving fleet reached islands later named the Philippines → key turning point"
+          },
+          {
+            "hint": "Lapulapu",
+            "bullet": "He converted several local rulers and made a Spanish claim to the Philippines for King → shaped next step"
+          },
+          {
+            "hint": "Victoria",
+            "bullet": "Spanish captain Juan Sebastián Elcano took command of the last leaky ship, the Victoria → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1521–22",
+            "bullet": "KT 2.1 event → tied straight into 1521–22"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1521–22, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "9c1c2f0222",
+        "prose_fp": "66cf339b",
+        "question_hash": "7678d0020a",
+        "passage": [
+          {
+            "hint": "Cortes’s expedition",
+            "bullet": "In 1519, Hernán Cortés led Cortes’s expedition to Mexico straight from Cuba → key turning point"
+          },
+          {
+            "hint": "Veracruz",
+            "bullet": "Governor Velázquez had grown suspicious of Cortés’s ambition and cancelled his command → shaped next step"
+          },
+          {
+            "hint": "scuttled his ships",
+            "bullet": "Landing on the Gulf coast, Cortés founded Veracruz → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Feb–Apr 1519",
+            "bullet": "KT 2.2 event → tied straight into Feb–Apr 1519"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Feb–Apr 1519, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9a69e46555",
+        "prose_fp": "a6203235",
+        "question_hash": "61d39247ac",
+        "passage": [
+          {
+            "hint": "Malintzin",
+            "bullet": "Before marching inland, Cortés received twenty enslaved women as gifts from local chiefs → key turning point"
+          },
+          {
+            "hint": "Aztec Empire",
+            "bullet": "Among them was Malintzin, whom Spaniards called Doña Marina → shaped next step"
+          },
+          {
+            "hint": "Montezuma",
+            "bullet": "Through Malintzin, Cortés learned the key events and weak spots of the Aztec Empire → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Spring 1519",
+            "bullet": "KT 2.2 event → tied straight into Spring 1519"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Spring 1519, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "92c4d3b61e",
+        "prose_fp": "8e704604",
+        "question_hash": "32434ce2ae",
+        "passage": [
+          {
+            "hint": "Aztecs",
+            "bullet": "Inland stood Tlaxcala, a proud mountain state trapped in a bitter war between Aztecs and → key turning point"
+          },
+          {
+            "hint": "Tlaxcalans",
+            "bullet": "For decades, Aztec armies surrounded Tlaxcala, blocking salt and cotton while seizing prisoners for temple → shaped next step"
+          },
+          {
+            "hint": "alliance",
+            "bullet": "Then Tlaxcalan leaders saw a golden chance → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Sept 1519",
+            "bullet": "KT 2.2 event → tied straight into Sept 1519"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Sept 1519, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8eb026df92",
+        "prose_fp": "13949b3e",
+        "question_hash": "276bf129d2",
+        "passage": [
+          {
+            "hint": "Cholula",
+            "bullet": "Next, Cortés marched into Cholula, a sacred city loyal to Montezuma → key turning point"
+          },
+          {
+            "hint": "terror",
+            "bullet": "Warned by Malintzin and Tlaxcalan scouts of a suspected ambush, Cortés invited thousands of unarmed → shaped next step"
+          },
+          {
+            "hint": "Montezuma",
+            "bullet": "Roughly 3,000 Cholulans were killed in hours before the city was burned → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Oct 1519",
+            "bullet": "KT 2.2 event → tied straight into Oct 1519"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Oct 1519, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "e209d05355",
+        "prose_fp": "0d5d15f3",
+        "question_hash": "4d7fc23f1f",
+        "passage": [
+          {
+            "hint": "Tenochtitlan",
+            "bullet": "In November 1519, Cortés and his Tlaxcalan allies walked down a wide stone causeway across → key turning point"
+          },
+          {
+            "hint": "Montezuma",
+            "bullet": "Spaniards were stunned by pyramids, gleaming canals, and markets bigger than Seville → shaped next step"
+          },
+          {
+            "hint": "November 1519",
+            "bullet": "Emperor Montezuma greeted Cortés peacefully with flowers and gold necklaces, housing the strangers inside his → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Nov 1519",
+            "bullet": "KT 2.2 event → tied straight into Nov 1519"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Nov 1519, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "57cbd5b0aa",
+        "prose_fp": "f4b15d26",
+        "question_hash": "a94132c5de",
+        "passage": [
+          {
+            "hint": "Montezuma",
+            "bullet": "Barely a week after entering Tenochtitlan, Cortés seized Emperor Montezuma as a hostage → key turning point"
+          },
+          {
+            "hint": "Narváez",
+            "bullet": "He falsely blamed him for an Aztec attack near Veracruz → shaped next step"
+          },
+          {
+            "hint": "Pedro de Alvarado",
+            "bullet": "Then a fresh threat pulled Cortés away in May 1520 → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Nov 1519–May 1520",
+            "bullet": "KT 2.3 event → tied straight into Nov 1519–May 1520"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Nov 1519–May 1520, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4949ee02cf",
+        "prose_fp": "c7e4e50f",
+        "question_hash": "2735af0752",
+        "passage": [
+          {
+            "hint": "La Noche Triste",
+            "bullet": "While Cortés was away, Pedro de Alvarado panicked during the sacred Toxcatl festival and slaughtered → key turning point"
+          },
+          {
+            "hint": "Toxcatl",
+            "bullet": "The city exploded in fury → shaped next step"
+          },
+          {
+            "hint": "gold",
+            "bullet": "Trapped without food or water, Cortés fled on the night of 30 June 1520, remembered → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "May–Jun 1520",
+            "bullet": "KT 2.3 event → tied straight into May–Jun 1520"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In May–Jun 1520, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "50a45e65f1",
+        "prose_fp": "f6ebd4ea",
+        "question_hash": "23ce245627",
+        "passage": [
+          {
+            "hint": "smallpox",
+            "bullet": "Cortés retreated to Tlaxcala to recover → key turning point"
+          },
+          {
+            "hint": "Cuitláhuac",
+            "bullet": "Right then, an unseen weapon broke Aztec power → shaped next step"
+          },
+          {
+            "hint": "40 per cent",
+            "bullet": "New emperor Cuitláhuac, who had driven Spain out during La Noche Triste, died of smallpox → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Autumn 1520",
+            "bullet": "KT 2.3 event → tied straight into Autumn 1520"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Autumn 1520, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "347e855a35",
+        "prose_fp": "f4949f70",
+        "question_hash": "24a4e393a7",
+        "passage": [
+          {
+            "hint": "capture of Tenochtitlan",
+            "bullet": "In spring 1521, Cortés launched the final capture of Tenochtitlan → key turning point"
+          },
+          {
+            "hint": "brigantines",
+            "bullet": "He marched back with 900 Spaniards and over 50,000 Indigenous allies, led by Tlaxcala → shaped next step"
+          },
+          {
+            "hint": "aqueduct",
+            "bullet": "The lake fleet crushed Aztec war canoes while Spanish troops smashed the city’s freshwater aqueduct → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Spring 1521",
+            "bullet": "KT 2.3 event → tied straight into Spring 1521"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Spring 1521, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "e9a1e8d84a",
+        "prose_fp": "c288c17e",
+        "question_hash": "664b756b3f",
+        "passage": [
+          {
+            "hint": "Aztec surrender",
+            "bullet": "The last young Aztec emperor, Cuauhtémoc, refused every offer to yield → key turning point"
+          },
+          {
+            "hint": "Cuauhtémoc",
+            "bullet": "Men, women, and children fought fiercely across burning causeways until starving families crowded into one → shaped next step"
+          },
+          {
+            "hint": "Tlatelolco",
+            "bullet": "On 13 August 1521, a Spanish brigantine intercepted Cuauhtémoc’s canoe and forced the final Aztec → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Aug 1521",
+            "bullet": "KT 2.3 event → tied straight into Aug 1521"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Cortes fought Aztecs in Mexico → separate from Pizarro in Peru"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Aug 1521, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "a18bf22779",
+        "prose_fp": "e05785e4",
+        "question_hash": "be06a1754e",
+        "passage": [
+          {
+            "hint": "Governor and Captain-General",
+            "bullet": "Amazed by the treasure sent home, King Charles I forgave Cortés for sailing illegally from → key turning point"
+          },
+          {
+            "hint": "New Spain",
+            "bullet": "He named him Governor and Captain-General of New Spain from 1523 to 1528 → shaped next step"
+          },
+          {
+            "hint": "Mexico City",
+            "bullet": "To keep restless Spanish soldiers loyal, Cortés handed out encomiendas, giving villages forced to pay → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1522–28",
+            "bullet": "KT 2.4 event → tied straight into 1522–28"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1522–28, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "1ef52fa246",
+        "prose_fp": "a9ef7a79",
+        "question_hash": "dc1e3b64d0",
+        "passage": [
+          {
+            "hint": "Catholic missionaries",
+            "bullet": "As Governor and Captain-General, Cortés invited Catholic missionaries to convert Mexico’s peoples, starting with twelve → key turning point"
+          },
+          {
+            "hint": "Franciscan",
+            "bullet": "Friars tore down Aztec temples, burned sacred painted books, and baptised millions, while teaching Spanish → shaped next step"
+          },
+          {
+            "hint": "1528",
+            "bullet": "Cortés also pushed exploration far beyond central Mexico into Honduras and coastal Pacific ports → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1524–28",
+            "bullet": "KT 2.4 event → tied straight into 1524–28"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1524–28, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "1d14b666ae",
+        "prose_fp": "22c228a6",
+        "question_hash": "cecdf5eb67",
+        "passage": [
+          {
+            "hint": "consequences of the",
+            "bullet": "The consequences of the Spanish invasion for the Aztecs were devastating → key turning point"
+          },
+          {
+            "hint": "smallpox",
+            "bullet": "Smallpox and new fevers kept sweeping central Mexico, wiping out millions over the next fifty → shaped next step"
+          },
+          {
+            "hint": "Nahuatl",
+            "bullet": "Ordinary families worked harder than ever under Spanish encomiendas, mining silver and farming wheat for → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1521–28",
+            "bullet": "KT 2.4 event → tied straight into 1521–28"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1521–28, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "1c102e10b6",
+        "prose_fp": "e32f7f06",
+        "question_hash": "a5a157fa58",
+        "passage": [
+          {
+            "hint": "Panama",
+            "bullet": "While Cortés marched into Mexico, Governor Pedrarias Dávila shifted focus to the narrow land bridge → key turning point"
+          },
+          {
+            "hint": "Pedrarias",
+            "bullet": "In August 1519, right after executing Balboa, Pedrarias founded Panama City on the Pacific coast—the → shaped next step"
+          },
+          {
+            "hint": "Nombre de Dios",
+            "bullet": "The site sat close to a swampy yet vital overland trail linking the Pacific port → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1519",
+            "bullet": "KT 2.4 event → tied straight into 1519"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1519, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0b7a88f6d4",
+        "prose_fp": "98513fa3",
+        "question_hash": "7443ed0e1a",
+        "passage": [
+          {
+            "hint": "significance",
+            "bullet": "The founding and significance of a base at Panama reshaped the entire Americas → key turning point"
+          },
+          {
+            "hint": "Incas",
+            "bullet": "First, Panama became the shipyard and launchpad for every southern expedition searching for the golden → shaped next step"
+          },
+          {
+            "hint": "treasure crossroads",
+            "bullet": "Second, Panama became the great treasure crossroads of the Spanish Empire → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1519–28",
+            "bullet": "KT 2.4 event → tied straight into 1519–28"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1519–28, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "bbd0db7d98",
+        "prose_fp": "e5acf2fb",
+        "question_hash": "441b2a02a9",
+        "passage": [
+          {
+            "hint": "Incas",
+            "bullet": "Remember the key exam rule: Hernán Cortés fought the Aztecs in Mexico, while Francisco Pizarro → key turning point"
+          },
+          {
+            "hint": "Cuzco",
+            "bullet": "Stretched across the high Andes mountains, the Inca Empire ruled roughly ten million people from → shaped next step"
+          },
+          {
+            "hint": "quipu",
+            "bullet": "Without wheels, iron, or written records, Inca rulers built over 25,000 miles of stone roads, → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "c1490–1527",
+            "bullet": "KT 3.1 event → tied straight into c1490–1527"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In c1490–1527, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c1414217f7",
+        "prose_fp": "beb2b1a3",
+        "question_hash": "c0777f04ef",
+        "passage": [
+          {
+            "hint": "contact with the",
+            "bullet": "Sailing from Panama in 1524 and 1526, Francisco Pizarro struggled through swamps, hunger, and storms → key turning point"
+          },
+          {
+            "hint": "Tumbes",
+            "bullet": "When ordered back to Panama in 1527, legend says he drew a line in the → shaped next step"
+          },
+          {
+            "hint": "Francisco Pizarro",
+            "bullet": "Their gamble paid off in 1528 with Spain’s first contact with the Incas at the → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1524–28",
+            "bullet": "KT 3.1 event → tied straight into 1524–28"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1524–28, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f2c9e234cd",
+        "prose_fp": "65745f22",
+        "question_hash": "25f9e88383",
+        "passage": [
+          {
+            "hint": "death of Huayna",
+            "bullet": "Even before Pizarro marched inland, Old World germs raced ahead of Spanish boots → key turning point"
+          },
+          {
+            "hint": "smallpox",
+            "bullet": "Around 1527, smallpox swept southward down Inca roads from Central America → shaped next step"
+          },
+          {
+            "hint": "heir",
+            "bullet": "Worst of all came the death of Huayna Capac, the powerful Inca emperor, along with → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "c1527–28",
+            "bullet": "KT 3.1 event → tied straight into c1527–28"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In c1527–28, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "04627d7317",
+        "prose_fp": "69012253",
+        "question_hash": "cd2c7f6af0",
+        "passage": [
+          {
+            "hint": "Atahuallpa",
+            "bullet": "Two rival half-brothers fought a fierce war between Atahuallpa and Huascar for the throne → key turning point"
+          },
+          {
+            "hint": "Huascar",
+            "bullet": "Huascar held the old capital Cuzco in the south, while Atahuallpa commanded veteran armies in → shaped next step"
+          },
+          {
+            "hint": "civil war",
+            "bullet": "By 1532, Atahuallpa’s generals finally defeated and captured Huascar → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "c1529–32",
+            "bullet": "KT 3.1 event → tied straight into c1529–32"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In c1529–32, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ec7c0b0fa9",
+        "prose_fp": "f16f0913",
+        "question_hash": "d55a4d5b89",
+        "passage": [
+          {
+            "hint": "voyage of Pizarro",
+            "bullet": "In Spain, Queen Isabella’s daughter backed Pizarro with the Capitulation of Toledo , naming him → key turning point"
+          },
+          {
+            "hint": "168 Spanish soldiers",
+            "bullet": "Returning to Panama, Pizarro launched the voyage of Pizarro southward with just 168 Spanish soldiers, → shaped next step"
+          },
+          {
+            "hint": "Cajamarca",
+            "bullet": "When he reached Tumbes in 1532, he found the golden city shattered by civil war—yet → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1530–32",
+            "bullet": "KT 3.1 event → tied straight into 1530–32"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1530–32, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "475de5fd20",
+        "prose_fp": "2866f4c9",
+        "question_hash": "6dd46c3cc4",
+        "passage": [
+          {
+            "hint": "Battle of Cajamarca",
+            "bullet": "The Battle of Cajamarca was a trap, not a fair battle → key turning point"
+          },
+          {
+            "hint": "capture of Atahuallpa",
+            "bullet": "Pizarro hid his 168 men, horses, and small cannons inside stone buildings around the town → shaped next step"
+          },
+          {
+            "hint": "cannons",
+            "bullet": "Spanish friar Vicente de Valverde stepped forward holding a Bible, demanding Atahuallpa obey Spain’s king → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Nov 1532",
+            "bullet": "KT 3.2 event → tied straight into Nov 1532"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Nov 1532, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "388a66bd69",
+        "prose_fp": "e1b9fd2c",
+        "question_hash": "ec599d5165",
+        "passage": [
+          {
+            "hint": "ransom",
+            "bullet": "Held prisoner, Atahuallpa quickly spotted Spanish greed → key turning point"
+          },
+          {
+            "hint": "gold and silver",
+            "bullet": "He offered to fill one large stone room once with gold and a smaller room → shaped next step"
+          },
+          {
+            "hint": "July 1533",
+            "bullet": "Even after receiving over six tons of gold and eleven tons of silver, Pizarro broke → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1532–33",
+            "bullet": "KT 3.2 event → tied straight into 1532–33"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1532–33, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c8e2b2bfa2",
+        "prose_fp": "4025156d",
+        "question_hash": "bb1ed63bef",
+        "passage": [
+          {
+            "hint": "revolt of the",
+            "bullet": "Pizarro marched straight into Cuzco in November 1533 and crowned Manco Inca, a young brother → key turning point"
+          },
+          {
+            "hint": "Manco Inca",
+            "bullet": "Spaniards expected him to obey quietly while they robbed temples, seized estates, and beat Andean → shaped next step"
+          },
+          {
+            "hint": "1536",
+            "bullet": "They badly misjudged him → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1533–36",
+            "bullet": "KT 3.2 event → tied straight into 1533–36"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1533–36, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "7741472336",
+        "prose_fp": "9ed07f0b",
+        "question_hash": "9d5c1beb0b",
+        "passage": [
+          {
+            "hint": "siege of Cuzco",
+            "bullet": "The siege of Cuzco nearly ended Spanish rule in Peru → key turning point"
+          },
+          {
+            "hint": "Sacsayhuamán",
+            "bullet": "Only 190 Spaniards and roughly 1,000 local allies were trapped inside the city → shaped next step"
+          },
+          {
+            "hint": "Almagro",
+            "bullet": "Inca fighters learned fast—using stolen horses, digging deep pits against cavalry, and seizing the fortress → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1536–37",
+            "bullet": "KT 3.2 event → tied straight into 1536–37"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1536–37, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "b592a1711a",
+        "prose_fp": "925bdf08",
+        "question_hash": "09a239cbee",
+        "passage": [
+          {
+            "hint": "impact of the",
+            "bullet": "The impact of the conquest reshaped Peru completely → key turning point"
+          },
+          {
+            "hint": "Lima",
+            "bullet": "Spaniards built Lima on the Pacific coast in 1535 as the new seat of power, → shaped next step"
+          },
+          {
+            "hint": "Almagro",
+            "bullet": "Meanwhile, greedy victors turned on each other → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1535–41",
+            "bullet": "KT 3.2 event → tied straight into 1535–41"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Pizarro fought Incas in Peru → separate from Cortes in Mexico"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1535–41, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "10599f369f",
+        "prose_fp": "93f4330d",
+        "question_hash": "e51421fb2b",
+        "passage": [
+          {
+            "hint": "Viceroys",
+            "bullet": "By 1542, Spain’s lands were too huge for conquistadors to rule alone → key turning point"
+          },
+          {
+            "hint": "encomiendas",
+            "bullet": "King Charles I created Viceroys—trusted Spanish nobles acting directly in the king’s place → shaped next step"
+          },
+          {
+            "hint": "New Spain",
+            "bullet": "Under them sat powerful settlers holding encomiendas in the Spanish Empire → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1535–42",
+            "bullet": "KT 3.3 event → tied straight into 1535–42"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1535–42, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "353dd2a61c",
+        "prose_fp": "19455b09",
+        "question_hash": "7fbf09f195",
+        "passage": [
+          {
+            "hint": "Las Casas",
+            "bullet": "The loudest voice for justice was Bartolomé de las Casas, a former encomienda holder who → key turning point"
+          },
+          {
+            "hint": "New Laws",
+            "bullet": "He travelled across the Atlantic begging King Charles I to stop cruelty and wrote his → shaped next step"
+          },
+          {
+            "hint": "encomiendas",
+            "bullet": "In November 1542, Charles I passed the New Laws → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1542",
+            "bullet": "KT 3.3 event → tied straight into 1542"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1542, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "448c9978a2",
+        "prose_fp": "0c213c11",
+        "question_hash": "aea225a5e1",
+        "passage": [
+          {
+            "hint": "Gonzalo Pizarro",
+            "bullet": "In Mexico, Viceroy Mendoza avoided war by quietly pausing the harshest New Laws → key turning point"
+          },
+          {
+            "hint": "1546",
+            "bullet": "In Peru, settlers exploded in fury → shaped next step"
+          },
+          {
+            "hint": "watered down",
+            "bullet": "Spain crushed Gonzalo in 1548, yet Charles I had already watered down the inheritance ban → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1544–48",
+            "bullet": "KT 3.3 event → tied straight into 1544–48"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1544–48, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e53b07bd38",
+        "prose_fp": "f9c44aa8",
+        "question_hash": "72047c6701",
+        "passage": [
+          {
+            "hint": "silver",
+            "bullet": "Right as the New Laws cooled, the discovery of silver in Bolivia and Mexico transformed → key turning point"
+          },
+          {
+            "hint": "Bolivia",
+            "bullet": "In 1545, miners uncovered colossal silver veins at Potosí in Upper Peru, modern Bolivia → shaped next step"
+          },
+          {
+            "hint": "Mexico",
+            "bullet": "The significance was staggering → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1545–46",
+            "bullet": "KT 3.3 event → tied straight into 1545–46"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1545–46, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "f5dbe6a1ee",
+        "prose_fp": "45004bf2",
+        "question_hash": "46cd13142f",
+        "passage": [
+          {
+            "hint": "foundation of La",
+            "bullet": "After crushing Gonzalo Pizarro’s revolt, royal commander Alonso de Mendoza ordered the foundation of La → key turning point"
+          },
+          {
+            "hint": "Potosí",
+            "bullet": "Named Our Lady of Peace to celebrate ending civil war between Spaniards, it sat in → shaped next step"
+          },
+          {
+            "hint": "1548",
+            "bullet": "Its real job was practical power and treasure → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "Oct 1548",
+            "bullet": "KT 3.3 event → tied straight into Oct 1548"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In Oct 1548, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "12588a1090",
+        "prose_fp": "0712a048",
+        "question_hash": "093bcea6fd",
+        "passage": [
+          {
+            "hint": "gold and silver",
+            "bullet": "The significance of American gold and silver for the Spanish economy cut both ways → key turning point"
+          },
+          {
+            "hint": "Spanish economy",
+            "bullet": "Vast shipments poured into Seville, making Spain look like Europe’s richest power → shaped next step"
+          },
+          {
+            "hint": "inflation",
+            "bullet": "Rich Spaniards bought cloth, tools, and luxuries from England, France, and Holland instead of building → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1503–55",
+            "bullet": "KT 3.4 event → tied straight into 1503–55"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1503–55, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f098028ff3",
+        "prose_fp": "0c7cb68f",
+        "question_hash": "0d00590cf2",
+        "passage": [
+          {
+            "hint": "European empire",
+            "bullet": "American gold and silver also existed to support Spain’s European empire → key turning point"
+          },
+          {
+            "hint": "Charles V",
+            "bullet": "As King Charles I of Spain and Holy Roman Emperor Charles V, he ruled Germany, → shaped next step"
+          },
+          {
+            "hint": "debt",
+            "bullet": "Royal treasure fleets guaranteed credit from foreign bankers in Germany and Italy → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1519–55",
+            "bullet": "KT 3.4 event → tied straight into 1519–55"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1519–55, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "a9850b9d6d",
+        "prose_fp": "5d4e0306",
+        "question_hash": "c5fdd8a1f0",
+        "passage": [
+          {
+            "hint": "slave trade",
+            "bullet": "The impact on Spain of the slave trade grew rapidly after 1500 → key turning point"
+          },
+          {
+            "hint": "goods from the",
+            "bullet": "Because Indigenous populations crashed from smallpox and overwork, Spain sold asiento licences letting traders ship → shaped next step"
+          },
+          {
+            "hint": "asiento",
+            "bullet": "Meanwhile, goods from the Americas reshaped European diets and medicine forever → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1502–55",
+            "bullet": "KT 3.4 event → tied straight into 1502–55"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1502–55, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "0a9d80ab78",
+        "prose_fp": "3258f640",
+        "question_hash": "2341683bdb",
+        "passage": [
+          {
+            "hint": "House of Trade",
+            "bullet": "The government of the Spanish Empire rested on two twin bodies inside Spain → key turning point"
+          },
+          {
+            "hint": "Seville",
+            "bullet": "The House of Trade, or Casa de Contratación, opened in Seville in 1503 to manage → shaped next step"
+          },
+          {
+            "hint": "royal fifth",
+            "bullet": "Because pirates and rivals hunted lone treasure ships, Spain also ordered vessels to sail in → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1503–55",
+            "bullet": "KT 3.4 event → tied straight into 1503–55"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1503–55, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "a619eefe56",
+        "prose_fp": "220e950c",
+        "question_hash": "d13b15be54",
+        "passage": [
+          {
+            "hint": "Council of the",
+            "bullet": "Beside it sat the Council of the Indies, created formally in 1524 to make laws, → key turning point"
+          },
+          {
+            "hint": "Viceroys",
+            "bullet": "It sent inspectors called visitadores and reviewed every governor’s record when his term ended → shaped next step"
+          },
+          {
+            "hint": "1524",
+            "bullet": "Between 1492 and 1555, Spain built the first vast European sea empire spanning the Caribbean, → lasting impact"
+          }
+        ],
+        "context": [
+          {
+            "hint": "1524–55",
+            "bullet": "KT 3.4 event → tied straight into 1524–55"
+          },
+          {
+            "hint": "Keep empires clear",
+            "bullet": "Crown control grew step by step → faith, gold, and law"
+          }
+        ],
+        "stems": [
+          {
+            "badge": "KEY FACT",
+            "stem": "In 1524–55, ____________ played a major role because ____________."
+          },
+          {
+            "badge": "LINK",
+            "stem": "This mattered directly for ____________ as it led to ____________."
+          },
+          {
+            "badge": "RESULT",
+            "stem": "By the end of this stage, ____________ had changed ____________."
+          }
+        ],
+        "watch_out": "Keep the name, date, and empire matched correctly so Mexico and Peru never get mixed up."
+      }
+    ]
+  }
+}

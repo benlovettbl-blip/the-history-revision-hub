@@ -66,6 +66,7 @@ const WAVES = {
   ],
   wave_4: [
     'american_west',
+    'spain_new_world',
     'anglo_saxon_norman',
     'crime_punishment',
     'gcse_cold_war',

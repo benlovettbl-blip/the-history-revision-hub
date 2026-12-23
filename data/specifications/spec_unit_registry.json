@@ -86,8 +86,7 @@
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
       "code": "P1",
       "specFile": "paper2_p1_spain_new_world.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "british_america": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
