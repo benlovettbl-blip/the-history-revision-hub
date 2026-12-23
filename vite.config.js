@@ -1921,7 +1921,7 @@ export default defineConfig({
             },
             {
               name: 'exam-bank-p2-period',
-              test: /src[\\/]engine[\\/](mock_exam_bank_american_west|mock_exam_bank_anglo_saxon_norman)\.js/,
+              test: /src[\\/]engine[\\/](mock_exam_bank_american_west|mock_exam_bank_anglo_saxon_norman|mock_exam_bank_spain_new_world)\.js/,
               priority: 82,
             },
             {

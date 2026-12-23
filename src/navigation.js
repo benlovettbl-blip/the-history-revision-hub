@@ -3158,6 +3158,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     ksLabel = 'AQA GCSE (8145)';
   } else if (
     unitId.startsWith('gcse_') ||
+    unitId === 'spain_new_world' ||
     unitId === 'american_west' ||
     unitId === 'anglo_saxon_norman' ||
     unitId === 'richard_and_john' ||

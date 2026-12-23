@@ -84,6 +84,14 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'Option 31 (1HI0/31)',
   },
   {
+    id: 'spain_new_world',
+    pillLabel: 'Spain & New World',
+    shortTitle: 'Spain and the ‘New World’',
+    fullTitle: 'Spain and the ‘New World’, c1490–c1555',
+    paperLabel: 'Paper 2 · Period Study',
+    optionCode: 'Option P1 (1HI0/P1)',
+  },
+  {
     id: 'american_west',
     pillLabel: 'American West',
     shortTitle: 'The American West',
@@ -468,6 +476,11 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Hitler’s Rise to Power, 1919–33',
     KT3: 'Nazi Control & Dictatorship, 1933–39',
     KT4: 'Life in Nazi Germany, 1933–39',
+  },
+  spain_new_world: {
+    KT1: 'Spain and the ‘New World’, c1490–1512',
+    KT2: 'The Conquistadors, 1511–1528',
+    KT3: 'The Spanish Empire, 1528–c1555',
   },
   american_west: {
     KT1: 'Early Settlement of the West, c1835–c1862',

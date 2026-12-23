@@ -316,7 +316,7 @@ function _getStructureStripRaw(questionObj, marks, unitId = '') {
   if (
     qType.includes('consequence') ||
     /explain (?:one|two) consequence/i.test(qText) ||
-    ((qNum.includes('1(A)') || qNum.includes('1(B)')) && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
+    ((qNum.includes('1(A)') || qNum.includes('1(B)')) && (unitId === 'cme_new' || unitId === 'spain_new_world' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>4-Mark Consequence PEE Structure Strip:</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 specification format: Single direct consequence with detailed historical causation.</div>
@@ -344,7 +344,7 @@ function _getStructureStripRaw(questionObj, marks, unitId = '') {
   if (
     qType.includes('narrative') ||
     /narrative account/i.test(qText) ||
-    (qNum === 'Q2' && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
+    (qNum === 'Q2' && (unitId === 'cme_new' || unitId === 'spain_new_world' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>8-Mark Narrative Account Structure Strip (Chronological &amp; Causal Flow):</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Period Study question format.</div>
@@ -360,7 +360,7 @@ function _getStructureStripRaw(questionObj, marks, unitId = '') {
   if (
     qType.includes('importance') ||
     /importance of/i.test(qText) ||
-    ((qNum.includes('3(A)') || qNum.includes('3(B)') || qNum === 'Q3') && (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
+    ((qNum.includes('3(A)') || qNum.includes('3(B)') || qNum === 'Q3') && (unitId === 'cme_new' || unitId === 'spain_new_world' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war'))
   ) {
     return `<strong>8-Mark Importance Question Structure Strip:</strong>
 <div style="font-size: 0.9rem; margin-top: 4px; color: #475569; font-style: italic;">Edexcel Paper 2 Period Study question format (no separate conclusion needed).</div>

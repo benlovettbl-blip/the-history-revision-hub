@@ -27,6 +27,8 @@ export function getCanonicalGcsePaperCode(unitId) {
   switch (unitId) {
     case 'cme_new':
       return 'Option P5 (1HI0/P5)';
+    case 'spain_new_world':
+      return 'Option P1 (1HI0/P1)';
     case 'american_west':
       return 'Option P3 (1HI0/P3)';
     case 'gcse_cold_war':

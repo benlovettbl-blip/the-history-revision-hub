@@ -5548,6 +5548,332 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "spain_new_world": {
+    "unitId": "spain_new_world",
+    "yearGroup": "GCSE (9–1)",
+    "keyStage": "GCSE",
+    "title": "Edexcel Paper 2 (Option P1): Spain and the ‘New World’, c1490–c1555",
+    "subtitle": "Exploration, Conquest of the Aztecs & Incas, Colonial Law, Potosí Silver & Imperial Spain (1HI0/P1)",
+    "overarchingEnquiry": "How and why did Spain build an American empire between c1490 and c1555, how did Indigenous nations respond, and how did Atlantic treasure reshape Spain?",
+    "textbookPdf": "/pdfs/spain_new_world_textbook.pdf",
+    "workbookPdf": "/pdfs/spain_new_world_pupil_workbook.pdf",
+    "deliveryRoutes": {
+      "routeA": {
+        "label": "Route A: Chronological Specification Spine (KT1 → KT2 → KT3)",
+        "sequence": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "rationale": "Recommended default for Paper 2 Q2 8-mark Analytical Narrative coherence across c1490–1512, 1511–28, and 1528–55."
+      },
+      "routeB": {
+        "label": "Route B: 4-Strand Thematic Delivery Sequence",
+        "strands": [
+          {
+            "strand": "Strand 1: Exploration, Voyages & Atlantic Geopolitics",
+            "lessons": [
+              1,
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "strand": "Strand 2: Indigenous Peoples, Conquest & Resistance",
+            "lessons": [
+              3,
+              7,
+              8,
+              10,
+              11
+            ]
+          },
+          {
+            "strand": "Strand 3: Colonial Law, Missionaries & Imperial Governance",
+            "lessons": [
+              4,
+              9,
+              12
+            ]
+          },
+          {
+            "strand": "Strand 4: Silver, Trade, Slavery & Economic Impact on Spain",
+            "lessons": [
+              13,
+              14
+            ]
+          }
+        ],
+        "rationale": "Ideal for departments tracing thematic causation across voyages, Indigenous resistance, colonial law, and economic impact before locking KT date-fences."
+      }
+    },
+    "enquiries": [
+      {
+        "num": 1,
+        "title": "KT 1.1: Spain c1490, Queen Isabella & Sponsorship of Columbus",
+        "enquiryQuestion": "Why did Queen Isabella agree to sponsor Columbus in 1492 after other rulers refused?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "The Capitulations of Santa Fe (17 April 1492); Columbus’s Letter to the Monarchs (Prologue to Journal, 1492); Spanish Royal Order to the Town of Palos (30 April 1492)",
+        "keyFigure": "Queen Isabella I & Christopher Columbus",
+        "figureRole": "Monarch of Castile & Genoese Navigator",
+        "thematicStrand": "Exploration, Voyages & Atlantic Geopolitics",
+        "vocabulary": [
+          "Reconquista",
+          "Crusading spirit",
+          "Granada",
+          "Queen Isabella",
+          "Capitulations of Santa Fe",
+          "Caravel"
+        ]
+      },
+      {
+        "num": 2,
+        "title": "KT 1.2: Columbus’s First Voyage (1492) & La Navidad",
+        "enquiryQuestion": "How did Columbus survive the 1492 crossing and found Spain’s first outpost in the Caribbean?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Columbus’s Journal on the False Logbook (9 September 1492); Columbus’s Journal on Landing in the Bahamas (12 October 1492); Chief Guacanagarí’s Help at the Wreck of the Santa María (25 December 1492)",
+        "keyFigure": "Christopher Columbus & Chief Guacanagarí",
+        "figureRole": "Navigator & Taino Cacique",
+        "thematicStrand": "Exploration, Voyages & Atlantic Geopolitics",
+        "vocabulary": [
+          "Trade winds",
+          "Mutiny",
+          "Bahamas",
+          "Hispaniola",
+          "La Navidad",
+          "Guacanagarí"
+        ]
+      },
+      {
+        "num": 3,
+        "title": "KT 1.3: Tainos, Caribs, Gold & the Treaty of Tordesillas (1494)",
+        "enquiryQuestion": "How did Spanish contact affect Caribbean peoples and divide the globe with Portugal?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Treaty of Tordesillas Clause (7 June 1494); Dr Diego Álvarez Chanca on the Caribs (1494); Friar Ramón Pané on Taino Beliefs (c1498)",
+        "keyFigure": "Caonabó & Pope Alexander VI",
+        "figureRole": "Taino Leader & Papal Arbiter",
+        "thematicStrand": "Indigenous Peoples, Conquest & Resistance",
+        "vocabulary": [
+          "Tainos",
+          "Caribs",
+          "Caonabó",
+          "Hawk’s bell",
+          "Treaty of Tordesillas",
+          "League"
+        ]
+      },
+      {
+        "num": 4,
+        "title": "KT 1.4: Santo Domingo (1496), Smallpox & Caribbean Imperial Policy",
+        "enquiryQuestion": "How did Spain take direct control of the Caribbean from Columbus by 1512?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Columbus’s Letter From Chains to Juana de la Torre (1500); Antonio de Montesinos’s Advent Sermon (December 1511); Royal Charter of the House of Trade in Seville (1503)",
+        "keyFigure": "Antonio de Montesinos & Bartolomé de las Casas",
+        "figureRole": "Dominican Friar & Advocate",
+        "thematicStrand": "Colonial Law, Missionaries & Imperial Governance",
+        "vocabulary": [
+          "Santo Domingo",
+          "Smallpox",
+          "Monopoly on trade",
+          "Catholic missionaries",
+          "Antonio de Montesinos",
+          "Laws of Burgos"
+        ]
+      },
+      {
+        "num": 5,
+        "title": "KT 2.1: Conquest of Cuba (1511–14) & Balboa’s Pacific Claim (1513)",
+        "enquiryQuestion": "How did conquering Cuba and claiming the Pacific launch Spain’s mainland empire?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Bartolomé de las Casas Recording Hatuey’s Last Words (1512); Las Casas on the Caonao Massacre (1513); Letter from Diego Velázquez to King Ferdinand (1514)",
+        "keyFigure": "Hatuey, Diego Velázquez & Vasco Núñez de Balboa",
+        "figureRole": "Taino Leader & Spanish Conquistadors",
+        "thematicStrand": "Exploration, Voyages & Atlantic Geopolitics",
+        "vocabulary": [
+          "Diego Velázquez",
+          "Hatuey",
+          "Caonao",
+          "Baracoa",
+          "Vasco Núñez de Balboa",
+          "Pedrarias Dávila"
+        ]
+      },
+      {
+        "num": 6,
+        "title": "KT 2.2: Magellan’s Voyage & the Claim to the Philippines (1519–22)",
+        "enquiryQuestion": "Why did Magellan’s voyage transform global geography despite costing 252 lives?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Royal Contract Between King Charles I and Magellan (1518); Antonio Pigafetta’s Diary of the Pacific Crossing (1521); Chief Lapulapu’s Defiance at Mactan (April 1521)",
+        "keyFigure": "Ferdinand Magellan & Chief Lapulapu",
+        "figureRole": "Navigator & Ruler of Mactan",
+        "thematicStrand": "Exploration, Voyages & Atlantic Geopolitics",
+        "vocabulary": [
+          "Ferdinand Magellan",
+          "Strait of Magellan",
+          "Scurvy",
+          "Philippines",
+          "Chief Lapulapu",
+          "Circumnavigation"
+        ]
+      },
+      {
+        "num": 7,
+        "title": "KT 2.3: Cortés’s Expedition to Mexico (1519) & Tlaxcalans",
+        "enquiryQuestion": "How did Cortés march 500 Spaniards into the heart of the mighty Aztec Empire?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Bernal Díaz del Castillo’s First Sight of Tenochtitlan (1519); Florentine Codex: Aztec View of Malintzin (c1555–77); Tlaxcalan Chronicle: The Lienzo de Tlaxcala (c1552)",
+        "keyFigure": "Malintzin, Montezuma II & Hernán Cortés",
+        "figureRole": "Nahua Interpreter, Mexica Emperor & Conquistador",
+        "thematicStrand": "Indigenous Peoples, Conquest & Resistance",
+        "vocabulary": [
+          "Hernán Cortés",
+          "Montezuma",
+          "Aztecs",
+          "Tlaxcalans",
+          "Malintzin",
+          "Tenochtitlan"
+        ]
+      },
+      {
+        "num": 8,
+        "title": "KT 2.4: The Fall of Tenochtitlan (1521) & Aztec Surrender",
+        "enquiryQuestion": "How did the Aztecs nearly defeat Cortés in 1520, yet surrender Tenochtitlan in 1521?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Anales de Tlatelolco: Aztec Lament (1528); Florentine Codex on Smallpox in Tenochtitlan (1520); Bernal Díaz on La Noche Triste (30 June 1520)",
+        "keyFigure": "Cuitláhuac, Cuauhtémoc & Hernán Cortés",
+        "figureRole": "Aztec Rulers & Conquistador",
+        "thematicStrand": "Indigenous Peoples, Conquest & Resistance",
+        "vocabulary": [
+          "Pedro de Alvarado",
+          "La Noche Triste",
+          "Cuitláhuac",
+          "Brigantines",
+          "Cuauhtémoc",
+          "Aqueduct"
+        ]
+      },
+      {
+        "num": 9,
+        "title": "KT 2.5: New Spain (1523–28), Aztec Aftermath & Base at Panama",
+        "enquiryQuestion": "How did Cortés rebuild Mexico into New Spain, and why did Panama become vital?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Indigenous Nahua Petition in Codex Osuna (1565); Franciscan Friar Toribio Motolinía on Tenochtitlan’s Ruins (1541); Cortés’s Ordinance for New Spain Settlers (1524)",
+        "keyFigure": "Hernán Cortés & Indigenous Nahua Leaders",
+        "figureRole": "Governor of New Spain & Nahua Petitioners",
+        "thematicStrand": "Colonial Law, Missionaries & Imperial Governance",
+        "vocabulary": [
+          "New Spain",
+          "Governor and Captain-General",
+          "Mexico City",
+          "Panama",
+          "Nombre de Dios",
+          "Encomienda"
+        ]
+      },
+      {
+        "num": 10,
+        "title": "KT 3.1: Contact with the Incas (1528), Civil War & Pizarro (1530)",
+        "enquiryQuestion": "Why was the mighty Inca Empire vulnerable when Pizarro sailed south from Panama in 1530?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Guaman Poma de Ayala on Inca Justice and Order (c1615); Ruiz & Pizarro’s Discovery of the Inca Raft at Sea (1526–28); Pedro Cieza de León on the Death of Huayna Capac (1553)",
+        "keyFigure": "Huayna Capac, Atahuallpa & Huascar",
+        "figureRole": "Inca Rulers & Civil War Rivals",
+        "thematicStrand": "Indigenous Peoples, Conquest & Resistance",
+        "vocabulary": [
+          "Incas",
+          "Quipu",
+          "Francisco Pizarro",
+          "Huayna Capac",
+          "Atahuallpa",
+          "Huascar"
+        ]
+      },
+      {
+        "num": 11,
+        "title": "KT 3.2: Cajamarca, Inca Revolt & Siege of Cuzco (1532–37)",
+        "enquiryQuestion": "How did 168 Spaniards capture Atahuallpa yet nearly lose Peru during the siege of Cuzco?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Titu Cusi Yupanqui (Son of Manco Inca) on Spanish Greed (1570); Francisco de Jerez on the Ambush at Cajamarca (1534); Pedro Pizarro on Melting Atahuallpa’s Ransom (1571)",
+        "keyFigure": "Atahuallpa, Manco Inca & Francisco Pizarro",
+        "figureRole": "Sapa Incas & Spanish Conquistador",
+        "thematicStrand": "Indigenous Peoples, Conquest & Resistance",
+        "vocabulary": [
+          "Battle of Cajamarca",
+          "Ransom Room",
+          "Manco Inca",
+          "Siege of Cuzco",
+          "Sacsayhuamán",
+          "Lima"
+        ]
+      },
+      {
+        "num": 12,
+        "title": "KT 3.3: Viceroys, Encomiendas, Las Casas & the New Laws (1542)",
+        "enquiryQuestion": "Why did Spain’s battle between profit and justice explode over the New Laws of 1542?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Bartolomé de las Casas Before the Royal Court (1542); Extract from the New Laws of November 1542; Petition from Spanish Settlers in Mexico City (1543)",
+        "keyFigure": "Bartolomé de las Casas & Antonio de Mendoza",
+        "figureRole": "Dominican Reformer & First Viceroy of New Spain",
+        "thematicStrand": "Colonial Law, Missionaries & Imperial Governance",
+        "vocabulary": [
+          "Viceroy",
+          "Antonio de Mendoza",
+          "Audiencia",
+          "New Laws",
+          "Gonzalo Pizarro",
+          "Pedro de la Gasca"
+        ]
+      },
+      {
+        "num": 13,
+        "title": "KT 3.4: Silver at Potosí & Zacatecas (1545–46) & La Paz (1548)",
+        "enquiryQuestion": "How did silver mines and the founding of La Paz transform Spain into a global empire?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Pedro Cieza de León Describing Potosí (1553); Felipe Guaman Poma on Miners Inside Potosí (c1615); Founding Act of Our Lady of Peace — La Paz (20 October 1548)",
+        "keyFigure": "Felipe Guaman Poma & Diego Huallpa",
+        "figureRole": "Andean Chronicler & Prospector of Potosí",
+        "thematicStrand": "Silver, Trade, Slavery & Economic Impact on Spain",
+        "vocabulary": [
+          "Potosí",
+          "Cerro Rico",
+          "Zacatecas",
+          "Quinto real",
+          "La Paz",
+          "Alonso de Mendoza"
+        ]
+      },
+      {
+        "num": 14,
+        "title": "KT 3.5: Impact on Spain — Gold, Silver, Slavery & Government",
+        "enquiryQuestion": "Did American treasure truly strengthen Spain, or quietly weaken its economy by c1555?",
+        "disciplinaryFocus": "Paper 2 Option P1 (Q1 2×4m Consequence, Q2 8m Narrative, Q3 2×8m Importance)",
+        "sources": "Spanish Complaints Against Rising Prices (Cortes of Castile, 1548); Martin de Azpilcueta Explaining Inflation (1556); Royal Asiento Licence Record (c1518–40)",
+        "keyFigure": "King Charles I / V & Martín de Azpilcueta",
+        "figureRole": "Spanish Monarch & Economist",
+        "thematicStrand": "Silver, Trade, Slavery & Economic Impact on Spain",
+        "vocabulary": [
+          "Inflation",
+          "Charles V",
+          "Asiento",
+          "Royal fifth",
+          "House of Trade",
+          "Council of the Indies"
+        ]
+      }
+    ]
+  },
   "american_west": {
     "unitId": "american_west",
     "yearGroup": "GCSE (9–1)",

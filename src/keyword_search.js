@@ -233,6 +233,7 @@ function getYearStageBadge(unitId) {
       'richard_and_john',
       'henry_viii_ministers',
       'eee',
+      'spain_new_world',
       'american_west',
       'gcse_cold_war',
       'russia_soviet_union',

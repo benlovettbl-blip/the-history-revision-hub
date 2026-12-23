@@ -32,6 +32,7 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'richard_and_john', title: 'King Richard I & King John (1189–1216)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'henry_viii_ministers', title: 'Henry VIII & his Ministers (1509–40)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'eee', title: 'Early Elizabethan England (1558–1588)', group: 'GCSE', track: 'edexcel_gcse' },
+  { id: 'spain_new_world', title: 'Spain & the ‘New World’ (c1490–c1555)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'american_west', title: 'The American West (c1835–c1895)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'gcse_cold_war', title: 'Superpower Relations & the Cold War (1941–1991)', group: 'GCSE', track: 'edexcel_gcse' },
   { id: 'cme_new', title: 'Conflict in the Middle East (1945–1995)', group: 'GCSE', track: 'edexcel_gcse' },

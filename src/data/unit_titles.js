@@ -262,6 +262,13 @@ export const UNIT_TITLE_REGISTRY = {
     stage: 'gcse',
     board: 'Edexcel',
   },
+  spain_new_world: {
+    paperPrefix: 'Paper 2',
+    title: 'Spain and the ‘New World’ (c1490–c1555)',
+    shortTitle: 'Spain and the ‘New World’',
+    stage: 'gcse',
+    board: 'Edexcel',
+  },
   gcse_cold_war: {
     paperPrefix: 'Paper 2',
     title: 'Superpower Relations & the Cold War (1941–1991)',

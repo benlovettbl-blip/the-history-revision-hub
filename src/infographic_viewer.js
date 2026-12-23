@@ -2514,7 +2514,7 @@ function extractTopicExamQuestions(lesson, unitId, item) {
   const rawQuestions = getNormalizedExamQuestions(lesson, unitId);
   const results = [];
 
-  if (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war') {
+  if (unitId === 'cme_new' || unitId === 'spain_new_world' || unitId === 'american_west' || unitId === 'gcse_cold_war') {
     // 1. Q1 Consequence [4m]
     const q1 = rawQuestions.find(
       (q) => q.type === '4-mark' || (q.tariff && q.tariff.toLowerCase().includes('4 mark'))

@@ -107,6 +107,7 @@ export const CANONICAL_ALL_THROUGH_UNITS = [
   { unitId: 'henry_viii_ministers', phase: 'GCSE', cohort: 'Paper 2B (Y10–11)', displayTitle: 'Henry VIII & his Ministers (1509–40)' },
   { unitId: 'migrants_britain', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Migrants in Britain (c800–Present & Notting Hill)' },
   { unitId: 'warfare_british_society', phase: 'GCSE', cohort: 'Paper 1 (Y10–11)', displayTitle: 'Warfare and British society (c1250–Present & London WWII)' },
+  { unitId: 'spain_new_world', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Spain and the ‘New World’ (c1490–c1555)' },
   { unitId: 'american_west', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'The American West (c1835–c1895)' },
   { unitId: 'gcse_cold_war', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Superpower Relations & Cold War (1941–1991)' },
   { unitId: 'cme_new', phase: 'GCSE', cohort: 'Paper 2P (Y10–11)', displayTitle: 'Conflict in the Middle East (1945–1995)' },
@@ -1394,6 +1395,37 @@ export const UNIT_THEMATIC_STRANDS = {
       color: '#15803d',
       trajectory: 'Exeter (1068), Edwin & Morcar, York & Hereward at Ely (1070–71) → Harrying of the North devastation → Revolt of the Earls (1075) & Bishop Odo’s 1088 rebellion (L6, L7, L8, L12)',
       lessonsCovered: [6, 7, 8, 12],
+    },
+  ],
+
+  spain_new_world: [
+    {
+      id: 'exploration_voyages_geopolitics',
+      title: 'Exploration, Voyages & Atlantic Geopolitics',
+      color: '#0369a1',
+      trajectory: 'Reconquista & Isabella’s 1492 sponsorship → Columbus’s Atlantic loop & La Navidad → Cuba, Balboa’s Pacific claim & Magellan’s circumnavigation (L1, L2, L5, L6)',
+      lessonsCovered: [1, 2, 5, 6],
+    },
+    {
+      id: 'indigenous_conquest_resistance',
+      title: 'Indigenous Peoples, Conquest & Resistance',
+      color: '#9a3412',
+      trajectory: 'Tainos, Caribs & Caonabó → Cortés, Malintzin & Tlaxcalan alliance in Tenochtitlan → Inca civil war, Cajamarca & Manco Inca’s Siege of Cuzco (L3, L7, L8, L10, L11)',
+      lessonsCovered: [3, 7, 8, 10, 11],
+    },
+    {
+      id: 'colonial_law_governance',
+      title: 'Colonial Law, Missionaries & Imperial Governance',
+      color: '#065f46',
+      trajectory: 'Santo Domingo, smallpox & Montesinos’s 1511 sermon → New Spain rebuilding & Panama → Viceroys, encomiendas, Las Casas & 1542 New Laws revolt (L4, L9, L12)',
+      lessonsCovered: [4, 9, 12],
+    },
+    {
+      id: 'silver_trade_impact_spain',
+      title: 'Silver, Trade, Slavery & Economic Impact on Spain',
+      color: '#1e3a8a',
+      trajectory: 'Potosí & Zacatecas silver discoveries (1545–46) & La Paz (1548) → asiento slave trade, House of Trade, Council of the Indies & Castilian inflation by c1555 (L13, L14)',
+      lessonsCovered: [13, 14],
     },
   ],
 

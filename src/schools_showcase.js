@@ -5,7 +5,7 @@
  *   Band 2: URL-synced Role Switcher (?for=secondary|primary|teacher|international|home-ed)
  *   Band 3: 3-tab micro-demo videos (preload="none") + 6 live feature proofs + white-label cover preview
  *   Band 4: Forwardable SLT, Ofsted & Privacy Approval Pack (real live links only)
- *   Band 5: Collapsed 75-course directory (<details>) + role-matched open-pilot card
+ *   Band 5: Collapsed 76-course directory (<details>) + role-matched open-pilot card
  */
 
 import './schools_showcase.css';
@@ -14,16 +14,16 @@ import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samp
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
-  lessons: 772,
-  pdfs: 2464,
-  audioTracks: 39247,
+  lessons: 786,
+  pdfs: 2503,
+  audioTracks: 39501,
   sourceTours: 2410,
   museumCloseLooks: 192,
   libraryStories: 173,
   plateTabs: 156,
-  registeredSources: 9401,
+  registeredSources: 9497,
   verifiedAssets: 4667,
-  keyPeopleUnits: 65,
+  keyPeopleUnits: 66,
   stepIntoTrips: 4,
   galleryArtworks: 64,
   trioUnits: 15,
@@ -1519,7 +1519,7 @@ export function renderSchoolsShowcase(options = {}) {
         </div>
       </section>
 
-      <!-- BAND 5: Collapsed 75-Course Directory + Open-Pilot Card -->
+      <!-- BAND 5: Collapsed 76-Course Directory + Open-Pilot Card -->
       <details id="schools-directory" class="schools-directory-details">
         <summary class="schools-directory-summary">
           <span class="schools-directory-summary-title">

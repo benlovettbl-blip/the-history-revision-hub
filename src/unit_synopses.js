@@ -704,6 +704,18 @@ export const unitSynopses = {
       'Buffalo Extermination, Dawes Act & Wounded Knee',
     ],
   },
+  spain_new_world: {
+    period: 'c1490 – c1555',
+    synopsis:
+      'Across sixty-five transformative years, Spain built the first global seaborne empire from Caribbean islands to the silver peaks of the Andes. Trace Columbus’s 1492 gamble, Taino and Carib encounters, smallpox, and the Treaty of Tordesillas; follow Balboa, Magellan, and Cortés’s Tlaxcalan alliance in the fall of Tenochtitlan; and evaluate Pizarro’s capture of Atahuallpa, Las Casas and the 1542 New Laws, silver at Potosí and Zacatecas, and how Atlantic treasure and the slave trade reshaped Spain itself.',
+    tags: [
+      'Columbus, Tainos & Treaty of Tordesillas (1494)',
+      'Cuba, Balboa & Magellan’s Circumnavigation',
+      'Cortés, Tlaxcalans & Fall of Tenochtitlan (1521)',
+      'Pizarro, Cajamarca & Siege of Cuzco (1532–37)',
+      'New Laws (1542), Potosí Silver & Impact on Spain',
+    ],
+  },
   gcse_cold_war: {
     period: '1941 – 1991',
     synopsis:
@@ -1125,6 +1137,8 @@ export const UNIT_HOME_HOOKS = {
     'Follow England’s transformation from Edward the Confessor’s wealthy shires to William the Conqueror’s castle-studded feudal kingdom. Examine 1066, the Harrying of the North, Norman Church reform, the Domesday Book, and the 1088 crisis.',
   american_west:
     'Explore the collision between Plains Indigenous ways of life and relentless US westward expansion across sixty years. Trace the Oregon Trail, railroads, cattle barons, homesteaders, Little Bighorn, and the closure of the frontier.',
+  spain_new_world:
+    'Trace Spain’s expansion from Columbus’s 1492 crossing to the silver mines of Potosí and Zacatecas. Weigh Taino, Aztec, and Inca perspectives alongside Cortés, Pizarro, Las Casas’s New Laws, and the price revolution in Spain.',
   gcse_cold_war:
     'Follow the breakdown of the wartime Grand Alliance into forty-five years of superpower tension across Berlin, Hungary, Cuba, and Prague. Trace 1970s Détente, Afghanistan, Gorbachev’s “New Thinking”, and the 1989–91 Soviet collapse.',
   cme_new:

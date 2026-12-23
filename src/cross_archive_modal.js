@@ -35,6 +35,7 @@ const SOLEMN_UNITS = new Set([
   'cme_new',
   'australia',
   'american_west',
+  'spain_new_world',
 ]);
 
 function readInitialIwbHold() {

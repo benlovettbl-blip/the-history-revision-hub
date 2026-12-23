@@ -49,6 +49,7 @@ const GCSE_UNIT_IDS = new Set([
   'igcse_edexcel_usa',
   'igcse_edexcel_medicine',
   'igcse_edexcel_ww1',
+  'spain_new_world',
   'american_west',
   'gcse_cold_war',
   'crime_punishment',

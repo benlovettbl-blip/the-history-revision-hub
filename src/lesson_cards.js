@@ -332,6 +332,7 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'maos_china' ||
     currentUnitId === 'eee' ||
     currentUnitId === 'usa' ||
+    currentUnitId === 'spain_new_world' ||
     currentUnitId === 'american_west' ||
     currentUnitId === 'anglo_saxon_norman' ||
     currentUnitId === 'richard_and_john' ||
@@ -947,6 +948,42 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/anglo_saxon_norman/l11_banner_great_domesday_book.jpg',
           bgPos: 'center 35%',
           enquiry: 'How did the feudal system, Church reform, Norman government, Domesday Book, and the 1088 succession reshape England?',
+        },
+      ];
+    } else if (
+      currentUnitId === 'spain_new_world' ||
+      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Spain and the'))
+    ) {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Spain and the ‘New World’, c1490–1512',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #7c2d12, #c2410c)',
+          border: '#ea580c',
+          image: '/images/spain_new_world/unit_cover_spain_new_world.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Why did Queen Isabella sponsor Columbus, and how did Caribbean contact reshape Indigenous life and Spanish rule by 1512?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: The Conquistadors, 1511–1528',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #2563eb)',
+          border: '#2563eb',
+          image: '/images/spain_new_world/l07_banner_fall_tenochtitlan.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Cuba, Balboa, Magellan, and Cortés’s Tlaxcalan alliance topple the Aztec Empire and build New Spain?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: The Spanish Empire, 1528–c1555',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #065f46, #0d9488)',
+          border: '#0d9488',
+          image: '/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Pizarro conquer Peru, why did the 1542 New Laws spark revolt, and how did Potosí silver transform Spain?',
         },
       ];
     } else if (

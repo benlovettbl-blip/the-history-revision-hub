@@ -387,6 +387,18 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'spain_new_world',
+    slug: 'gcse-spain-new-world-1490-1555',
+    aliases: ['edexcel-spain-new-world', 'spain-and-the-new-world-c1490-c1555'],
+    keyStage: 'GCSE (9–1)',
+    examBoard: 'Pearson Edexcel GCSE History (Paper 2 • Option P1)',
+    heading: 'Spain and the ‘New World’, c1490–c1555',
+    seoTitle: 'Edexcel GCSE Spain & the New World (1490–1555) | Notes & PDFs',
+    metaDescription:
+      'Free Edexcel GCSE revision notes, studio audio, maps & printable PDFs for Spain and the New World c1490–1555: Columbus, Cortés, Pizarro & Potosí.',
+    priority: '0.9',
+  },
+  {
     unitId: 'american_west',
     slug: 'gcse-american-west-1835-1895',
     aliases: ['edexcel-american-west', 'the-american-west-c1835-c1895'],

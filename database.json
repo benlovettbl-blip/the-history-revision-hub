@@ -1013568,8 +1013568,9 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates The Capitulations of Santa Fe (17 April 1492) in relation to Spain in c1490 and the Reconquista.",
-              "studio_voice_label": "The Capitulations of Santa Fe (1",
-              "image_caption": "Royal contract style used by Ferdinand and Isabella in 1492 overseas agreements."
+              "studio_voice_label": "The Capitulations of Santa Fe (1…",
+              "image_caption": "Royal contract style used by Ferdinand and Isabella in 1492 overseas agreements.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_1_sA.mp3"
             },
             {
               "id": "snw_l1_src_b",
@@ -1013592,10 +1013593,11 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: How Useful?",
               "story_bridge": "Source B illustrates Columbus’s Letter to the Monarchs (Prologue to Journal, 1492) in relation to Foreign Ambitions and Rival Portugal.",
-              "studio_voice_label": "Columbus’s Letter to the Monarch",
+              "studio_voice_label": "Columbus’s Letter to the Monarch…",
               "image": "/images/spain_new_world/portrait_isabella_i.jpg",
               "image_alt": "Portrait of Queen Isabella I of Castile",
-              "caption": "Queen Isabella I of Castile, joint monarch who backed Columbus’s 1492 voyage."
+              "caption": "Queen Isabella I of Castile, joint monarch who backed Columbus’s 1492 voyage.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_1_sB.mp3"
             },
             {
               "id": "snw_l1_src_c",
@@ -1013618,8 +1013620,9 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: Can We Trust It?",
               "story_bridge": "Source C illustrates Spanish Royal Order to the Town of Palos (30 April 1492) in relation to Columbus’s Failed Attempts for Sponsorship.",
-              "studio_voice_label": "Spanish Royal Order to the Town ",
-              "image_caption": "Early world cartography illustrating how scholars disagreed over westward distances to Asia."
+              "studio_voice_label": "Spanish Royal Order to the Town…",
+              "image_caption": "Early world cartography illustrating how scholars disagreed over westward distances to Asia.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_1_sC.mp3"
             },
             {
               "id": "snw_l1_src_d",
@@ -1013642,7 +1013645,8 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: What Can We Infer?",
               "story_bridge": "Source D illustrates Account of Luis de Santángel’s Persuasion (c1530s) in relation to Queen Isabella’s Faith and Final Sponsorship.",
-              "studio_voice_label": "Account of Luis de Santángel’s P"
+              "studio_voice_label": "Account of Luis de Santángel’s P…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_1_sD.mp3"
             },
             {
               "id": "snw_l1_src_e",
@@ -1013665,7 +1013669,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Map View: The Known World Before Columbus (1492) in relation to Why 1492 Changed Spain’s Destiny.",
-              "studio_voice_label": "Map View: The Known World Before"
+              "studio_voice_label": "The Known World Before Columbus…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_1_sE.mp3"
             }
           ],
           "vocab": [
@@ -1014310,9 +1014315,25 @@
               }
             ],
             "takeaway": "Victory at Granada, fear of Portugal, and Queen Isabella’s faith turned Columbus’s rejected maths into Spain’s Atlantic gamble.",
-            "spokenTakeaway": "Victory at Granada, fear of Portugal, and Queen Isabella’s faith turned Columbus’s rejected maths into Spain’s Atlantic gamble."
+            "spokenTakeaway": "Victory at Granada, fear of Portugal, and Queen Isabella’s faith turned Columbus’s rejected maths into Spain’s Atlantic gamble.",
+            "vocab": [
+              [
+                "Reconquista",
+                "The centuries-long war in which Christian kingdoms pushed Muslim rulers."
+              ],
+              [
+                "Crusading spirit",
+                "The strong religious belief among Spanish nobles that fighting to spread."
+              ],
+              [
+                "Granada",
+                "The last Muslim kingdom in southern Spain, whose surrender in January 1492."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_1_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_2",
@@ -1014635,7 +1014656,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Columbus’s Journal on the False Logbook (9 September 1492) in relation to Leaving Palos and Early Ship Problems.",
-              "studio_voice_label": "Columbus’s Journal on the False "
+              "studio_voice_label": "Columbus’s Journal on the False…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_2_sA.mp3"
             },
             {
               "id": "snw_l2_src_b",
@@ -1014658,11 +1014680,12 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: Can We Trust It?",
               "story_bridge": "Source B illustrates Columbus’s Journal on Landing in the Bahamas (12 October 1492) in relation to Fear, Deception, and Near-Mutiny at Sea.",
-              "studio_voice_label": "Columbus’s Journal on Landing in",
+              "studio_voice_label": "Columbus’s Journal on Landing in…",
               "image": "/images/spain_new_world/portrait_columbus.jpg",
               "image_alt": "Portrait of Christopher Columbus",
               "image_caption": "European cartographers mapped Columbus’s 1492 islands while still debating Asia’s distance.",
-              "caption": "Christopher Columbus, whose shipboard journal recorded landfall on 12 October 1492."
+              "caption": "Christopher Columbus, whose shipboard journal recorded landfall on 12 October 1492.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_2_sB.mp3"
             },
             {
               "id": "snw_l2_src_c",
@@ -1014685,7 +1014708,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: What Can We Infer?",
               "story_bridge": "Source C illustrates Chief Guacanagarí’s Help at the Wreck of the Santa María (25 December 1492) in relation to Exploring the Bahamas and the Caribbean.",
-              "studio_voice_label": "Chief Guacanagarí’s Help at the "
+              "studio_voice_label": "Chief Guacanagarí’s Help at the…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_2_sC.mp3"
             },
             {
               "id": "snw_l2_src_d",
@@ -1014708,8 +1014732,9 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: How Useful?",
               "story_bridge": "Source D illustrates Modern Reconstruction of Taino Oral & Archaeological Evidence in relation to Shipwreck and the Foundation of La Navidad.",
-              "studio_voice_label": "Modern Reconstruction of Taino O",
-              "image_caption": "Commercial-cleared archival evidence supporting Source D."
+              "studio_voice_label": "Modern Reconstruction of Taino O…",
+              "image_caption": "Commercial-cleared archival evidence supporting Source D.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_2_sD.mp3"
             },
             {
               "id": "snw_l2_src_e",
@@ -1014732,7 +1014757,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Columbus’s Letter to Luis de Santángel (February 1493) in relation to The Perilous Return to Spain.",
-              "studio_voice_label": "Columbus’s Letter to Luis de San"
+              "studio_voice_label": "Columbus’s Letter to Luis de San…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_2_sE.mp3"
             }
           ],
           "vocab": [
@@ -1015377,9 +1015403,25 @@
               }
             ],
             "takeaway": "Two logbooks held a scared crew together, and a Christmas wreck created Spain’s first outpost at La Navidad.",
-            "spokenTakeaway": "Two logbooks held a scared crew together, and a Christmas wreck created Spain’s first outpost at La Navidad."
+            "spokenTakeaway": "Two logbooks held a scared crew together, and a Christmas wreck created Spain’s first outpost at La Navidad.",
+            "vocab": [
+              [
+                "Trade winds",
+                "Steady winds blowing from east to west near the equator that carried."
+              ],
+              [
+                "Mutiny",
+                "An open rebellion by sailors against their captain to seize control of a."
+              ],
+              [
+                "Bahamas",
+                "The chain of low coral islands where Columbus first landed on 12 October."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_2_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_3",
@@ -1015698,7 +1015740,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Treaty of Tordesillas Clause (7 June 1494) in relation to Two Caribbean Peoples: Tainos and Caribs.",
-              "studio_voice_label": "Treaty of Tordesillas Clause (7 "
+              "studio_voice_label": "Treaty of Tordesillas Clause",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_3_sA.mp3"
             },
             {
               "id": "snw_l3_src_b",
@@ -1015721,7 +1015764,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: Can We Trust It?",
               "story_bridge": "Source B illustrates Dr Diego Álvarez Chanca on the Caribs (1494) in relation to The Discovery of Gold and La Navidad’s Fall.",
-              "studio_voice_label": "Dr Diego Álvarez Chanca on the C"
+              "studio_voice_label": "Dr Diego Álvarez Chanca on the C…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_3_sB.mp3"
             },
             {
               "id": "snw_l3_src_c",
@@ -1015744,8 +1015788,9 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: What Can We Infer?",
               "story_bridge": "Source C illustrates Friar Ramón Pané on Taino Beliefs (c1498) in relation to Gold Tribute and Rising Violence.",
-              "studio_voice_label": "Friar Ramón Pané on Taino Belief",
-              "image_caption": "Engraving showing the harsh human cost of Spanish gold demands on Hispaniola."
+              "studio_voice_label": "Friar Ramón Pané on Taino Belief…",
+              "image_caption": "Engraving showing the harsh human cost of Spanish gold demands on Hispaniola.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_3_sC.mp3"
             },
             {
               "id": "snw_l3_src_d",
@@ -1015768,7 +1015813,8 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: How Useful?",
               "story_bridge": "Source D illustrates Bartolomé de las Casas on the Gold Tribute (c1542) in relation to Rivalry with Portugal and the Papal Bull.",
-              "studio_voice_label": "Bartolomé de las Casas on the Go"
+              "studio_voice_label": "Bartolomé de las Casas on the Go…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_3_sD.mp3"
             },
             {
               "id": "snw_l3_src_e",
@@ -1015791,11 +1015837,12 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Portuguese Ambassador’s Report After Tordesillas (1494) in relation to The Treaty of Tordesillas (June 1494).",
-              "studio_voice_label": "Portuguese Ambassador’s Report A",
+              "studio_voice_label": "Portuguese Ambassador’s Report A…",
               "image": "/images/spain_new_world/l03_p4_treaty_tordesillas_doc.png",
               "image_alt": "Original parchment page of the Treaty of Tordesillas (7 June 1494)",
               "image_caption": "Sixteenth-century mapmakers drew Spain and Portugal’s treaty division across the Atlantic.",
-              "caption": "Surviving parchment text of the 1494 Treaty of Tordesillas dividing the Atlantic."
+              "caption": "Surviving parchment text of the 1494 Treaty of Tordesillas dividing the Atlantic.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_3_sE.mp3"
             }
           ],
           "vocab": [
@@ -1016439,9 +1016486,25 @@
               }
             ],
             "takeaway": "Gold greed shattered Caribbean peace while the 1494 Treaty of Tordesillas handed most of the Americas to Spain on paper.",
-            "spokenTakeaway": "Gold greed shattered Caribbean peace while the 1494 Treaty of Tordesillas handed most of the Americas to Spain on paper."
+            "spokenTakeaway": "Gold greed shattered Caribbean peace while the 1494 Treaty of Tordesillas handed most of the Americas to Spain on paper.",
+            "vocab": [
+              [
+                "Tainos",
+                "Indigenous farming peoples living across Hispaniola, Cuba, and Jamaica who."
+              ],
+              [
+                "Caribs",
+                "Indigenous seafaring peoples of the southern Caribbean whom Spanish."
+              ],
+              [
+                "Caonabó",
+                "The Taino chief who attacked and destroyed Spain’s fort at La Navidad in."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_3_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_4",
@@ -1016766,7 +1016829,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Columbus’s Letter From Chains to Juana de la Torre (1500) in relation to Columbus’s Later Voyages and Weak Governorship.",
-              "studio_voice_label": "Columbus’s Letter From Chains to"
+              "studio_voice_label": "Columbus’s Letter From Chains to…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_4_sA.mp3"
             },
             {
               "id": "snw_l4_src_b",
@@ -1016789,8 +1016853,9 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: What Can We Infer?",
               "story_bridge": "Source B illustrates Antonio de Montesinos’s Advent Sermon (December 1511) in relation to The Colony at Santo Domingo (1496).",
-              "studio_voice_label": "Antonio de Montesinos’s Advent S",
-              "image_caption": "Caribbean Taino communities traded and resisted from island villages before disease struck."
+              "studio_voice_label": "Antonio de Montesinos’s Advent S…",
+              "image_caption": "Caribbean Taino communities traded and resisted from island villages before disease struck.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_4_sB.mp3"
             },
             {
               "id": "snw_l4_src_c",
@@ -1016813,7 +1016878,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: How Useful?",
               "story_bridge": "Source C illustrates Royal Charter of the House of Trade in Seville (1503) in relation to Mistreatment, Forced Labour, and Smallpox.",
-              "studio_voice_label": "Royal Charter of the House of Tr"
+              "studio_voice_label": "Royal Charter of the House of Tr…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_4_sC.mp3"
             },
             {
               "id": "snw_l4_src_d",
@@ -1016836,8 +1016902,9 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Can We Trust It?",
               "story_bridge": "Source D illustrates The Laws of Burgos (December 1512) in relation to Building Spain’s Caribbean Imperial Policy.",
-              "studio_voice_label": "The Laws of Burgos (December 151",
-              "image_caption": "Seville’s bustling river port handled the royal trade monopoly run by the House of Trade from 1503."
+              "studio_voice_label": "The Laws of Burgos (December 1512)",
+              "image_caption": "Seville’s bustling river port handled the royal trade monopoly run by the House of Trade from 1503.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_4_sD.mp3"
             },
             {
               "id": "snw_l4_src_e",
@@ -1016860,7 +1016927,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Royal Census Note on Hispaniola (1514) in relation to Catholic Missionaries and the Laws of Burgos (1512).",
-              "studio_voice_label": "Royal Census Note on Hispaniola "
+              "studio_voice_label": "Royal Census Note on Hispaniola…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_4_sE.mp3"
             }
           ],
           "vocab": [
@@ -1017505,9 +1017573,25 @@
               }
             ],
             "takeaway": "Replacing Columbus with royal governors, Seville’s trade monopoly, and missionaries built Spain’s Caribbean empire blueprint.",
-            "spokenTakeaway": "Replacing Columbus with royal governors, Seville’s trade monopoly, and missionaries built Spain’s Caribbean empire blueprint."
+            "spokenTakeaway": "Replacing Columbus with royal governors, Seville’s trade monopoly, and missionaries built Spain’s Caribbean empire blueprint.",
+            "vocab": [
+              [
+                "Santo Domingo",
+                "Founded in 1496 on Hispaniola, Spain’s first permanent stone city,."
+              ],
+              [
+                "Smallpox",
+                "A deadly Old World virus brought by Europeans that devastated Indigenous."
+              ],
+              [
+                "Monopoly on trade",
+                "A royal law giving one port or group sole control—forcing all American."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_4_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_5",
@@ -1017826,8 +1017910,9 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Bartolomé de las Casas Recording Hatuey’s Last Words (1512) in relation to Velázquez Invades Cuba (1511).",
-              "studio_voice_label": "Bartolomé de las Casas Recording",
-              "image_caption": "Hatuey crossed from Hispaniola to Cuba in canoes to warn villages against Spanish gold greed."
+              "studio_voice_label": "Bartolomé de las Casas Recording…",
+              "image_caption": "Hatuey crossed from Hispaniola to Cuba in canoes to warn villages against Spanish gold greed.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_5_sA.mp3"
             },
             {
               "id": "snw_l5_src_b",
@@ -1017850,7 +1017935,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: Can We Trust This?",
               "story_bridge": "Source B illustrates Las Casas on the Caonao Massacre (1513) in relation to Hatuey’s Resistance and Caonao (1512–13).",
-              "studio_voice_label": "Las Casas on the Caonao Massacre"
+              "studio_voice_label": "Las Casas on the Caonao Massacre…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_5_sB.mp3"
             },
             {
               "id": "snw_l5_src_c",
@@ -1017873,7 +1017959,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: Why Was It Written?",
               "story_bridge": "Source C illustrates Letter from Diego Velázquez to King Ferdinand (1514) in relation to Towns, Encomiendas, and the Launchpad (1514).",
-              "studio_voice_label": "Letter from Diego Velázquez to K"
+              "studio_voice_label": "Letter from Diego Velázquez to K…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_5_sC.mp3"
             },
             {
               "id": "snw_l5_src_d",
@@ -1017896,11 +1017983,12 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Historical Significance",
               "story_bridge": "Source D illustrates Balboa’s Proclamation on the Pacific Shore (September 1513) in relation to Balboa Crosses Panama to the Pacific (1513).",
-              "studio_voice_label": "Balboa’s Proclamation on the Pac",
+              "studio_voice_label": "Balboa’s Proclamation on the Pac…",
               "image": "/images/spain_new_world/portrait_balboa.jpg",
               "image_alt": "Engraved portrait of Vasco Núñez de Balboa",
               "image_caption": "Ruins of Spain’s Pacific stone port on Panama’s coast following Balboa’s 1513 crossing.",
-              "caption": "Vasco Núñez de Balboa, first European to claim the Pacific shore in September 1513."
+              "caption": "Vasco Núñez de Balboa, first European to claim the Pacific shore in September 1513.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_5_sD.mp3"
             },
             {
               "id": "snw_l5_src_e",
@@ -1017923,7 +1018011,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: Linking Cause & Effect",
               "story_bridge": "Source E illustrates Peter Martyr on Rumours of a Golden Kingdom South of Panama (1515) in relation to Why Balboa’s 1513 Claim Mattered.",
-              "studio_voice_label": "Peter Martyr on Rumours of a Gol"
+              "studio_voice_label": "Peter Martyr on Rumours of a Gol…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_5_sE.mp3"
             }
           ],
           "vocab": [
@@ -1018520,7 +1018609,8 @@
                 "date": "1511",
                 "img": "/images/spain_new_world/l05_p2_cuba_map_16th.jpg",
                 "stat": "300 Men",
-                "html": "<strong>Diego Velázquez</strong> invaded Cuba and founded Baracoa."
+                "html": "<strong>Diego Velázquez</strong> invaded Cuba and founded Baracoa.",
+                "spoken": "Velázquez Invades. Diego Velázquez invaded Cuba and founded Baracoa."
               },
               {
                 "badge": "Stage 2",
@@ -1018528,7 +1018618,8 @@
                 "date": "1512–13",
                 "img": "/images/spain_new_world/l05_p5_hatuey_relief.jpg",
                 "stat": "Las Casas",
-                "html": "<strong>Hatuey</strong> burned (1512); Caonao massacre shocked Las Casas."
+                "html": "<strong>Hatuey</strong> burned (1512); Caonao massacre shocked Las Casas.",
+                "spoken": "Hatuey & Caonao. Hatuey burned (1512); Caonao massacre shocked Las Casas."
               },
               {
                 "badge": "Stage 3",
@@ -1018536,7 +1018627,8 @@
                 "date": "1514",
                 "img": "/images/spain_new_world/l04_p3_encomienda_de_bry.jpg",
                 "stat": "7 Towns",
-                "html": "<strong>Havana & Santiago</strong> supplied Mexico voyages."
+                "html": "<strong>Havana & Santiago</strong> supplied Mexico voyages.",
+                "spoken": "Cuba Launchpad. Havana & Santiago supplied Mexico voyages."
               },
               {
                 "badge": "Stage 4",
@@ -1018544,7 +1018636,8 @@
                 "date": "Sept 1513",
                 "img": "/images/spain_new_world/l05_p6_panama_isthmus_1850.jpg",
                 "stat": "South Sea",
-                "html": "<strong>Balboa</strong> claimed Spanish authority over the Pacific."
+                "html": "<strong>Balboa</strong> claimed Spanish authority over the Pacific.",
+                "spoken": "Balboa Crosses. Balboa claimed Spanish authority over the Pacific."
               },
               {
                 "badge": "Stage 5",
@@ -1018552,7 +1018645,8 @@
                 "date": "1513–19",
                 "img": "/images/spain_new_world/l05_banner_balboa_pacific.jpg",
                 "stat": "Peru Next",
-                "html": "America stood separate from Asia before <strong>Pedrarias</strong> killed Balboa."
+                "html": "America stood separate from Asia before <strong>Pedrarias</strong> killed Balboa.",
+                "spoken": "Two Oceans Proven. America stood separate from Asia before Pedrarias killed Balboa."
               },
               {
                 "badge": "Key Idea",
@@ -1018560,13 +1018654,30 @@
                 "date": "1511–19",
                 "img": "/images/spain_new_world/l05_banner_cuba_baracoa.jpg",
                 "stat": "Cuba + Panama",
-                "html": "<strong>Cuba</strong> launched Cortés to Mexico; <strong>Panama</strong> unlocked Peru."
+                "html": "<strong>Cuba</strong> launched Cortés to Mexico; <strong>Panama</strong> unlocked Peru.",
+                "spoken": "Two Gateways Opened. Cuba launched Cortés to Mexico; Panama unlocked Peru."
               }
             ],
             "takeaway": "Cuba launched Cortés to Mexico; Balboa’s Panama crossing opened the Pacific road to Magellan and Peru.",
-            "spokenTakeaway": "Cuba launched Cortés to Mexico, while Balboa’s Panama crossing opened the Pacific road to Magellan and Peru."
+            "spokenTakeaway": "Cuba launched Cortés to Mexico, while Balboa’s Panama crossing opened the Pacific road to Magellan and Peru.",
+            "vocab": [
+              [
+                "Diego Velázquez",
+                "Spanish soldier sent from Hispaniola in 1511 to conquer Cuba; later."
+              ],
+              [
+                "Hatuey",
+                "Taino chief who fled Hispaniola to warn Cuba against Spanish rule and led."
+              ],
+              [
+                "Caonao",
+                "Cuban Taino town where Spanish troops killed unarmed villagers in 1513,."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_5_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_6",
@@ -1018885,10 +1018996,11 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: Linking Cause & Effect",
               "story_bridge": "Source A illustrates Royal Contract Between King Charles I and Magellan (1518) in relation to Charles I Funds Magellan’s Fleet (1519).",
-              "studio_voice_label": "Royal Contract Between King Char",
+              "studio_voice_label": "Royal Contract Between King Char…",
               "image": "/images/spain_new_world/portrait_magellan.jpg",
               "image_alt": "Portrait of Ferdinand Magellan",
-              "caption": "Ferdinand Magellan, Portuguese captain contracted by Charles I to sail west in 1519."
+              "caption": "Ferdinand Magellan, Portuguese captain contracted by Charles I to sail west in 1519.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_6_sA.mp3"
             },
             {
               "id": "snw_l6_src_b",
@@ -1018911,7 +1019023,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: What Can We Infer?",
               "story_bridge": "Source B illustrates Antonio Pigafetta’s Diary of the Pacific Crossing (1521) in relation to Mutiny and the Strait of Magellan (1520).",
-              "studio_voice_label": "Antonio Pigafetta’s Diary of the"
+              "studio_voice_label": "Antonio Pigafetta’s Diary of the…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_6_sB.mp3"
             },
             {
               "id": "snw_l6_src_c",
@@ -1018934,8 +1019047,9 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: Multi-Perspective Voice",
               "story_bridge": "Source C illustrates Chief Lapulapu’s Defiance at Mactan (April 1521) in relation to Starvation Across the Pacific (1520–21).",
-              "studio_voice_label": "Chief Lapulapu’s Defiance at Mac",
-              "image_caption": "Magellan’s determination kept three battered ships pushing across 98 days of Pacific starvation."
+              "studio_voice_label": "Chief Lapulapu’s Defiance at Mac…",
+              "image_caption": "Magellan’s determination kept three battered ships pushing across 98 days of Pacific starvation.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_6_sC.mp3"
             },
             {
               "id": "snw_l6_src_d",
@@ -1018958,7 +1019072,8 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Historical Significance",
               "story_bridge": "Source D illustrates Juan Sebastián Elcano’s Letter to Charles I (September 1522) in relation to The Philippines and Mactan (1521).",
-              "studio_voice_label": "Juan Sebastián Elcano’s Letter t"
+              "studio_voice_label": "Juan Sebastián Elcano’s Letter t…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_6_sD.mp3"
             },
             {
               "id": "snw_l6_src_e",
@@ -1018981,10 +1019096,11 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: Reading Evidence",
               "story_bridge": "Source E illustrates Reference Map: Tordesillas (1494) & Zaragoza (1529) Lines in relation to Elcano, Cloves, and Global Impact (1522).",
-              "studio_voice_label": "Reference Map: Tordesillas (1494",
+              "studio_voice_label": "Reference Map (1494)",
               "image": "/images/spain_new_world/l06_p4_zaragoza_tordesillas_lines.jpg",
               "image_alt": "World diagram showing the 1493 Papal line, 1494 Tordesillas line, and 1529 Treaty of Zaragoza line",
-              "image_caption": "Demarcation lines showing why proving the Earth was round created a second dispute in the Pacific."
+              "image_caption": "Demarcation lines showing why proving the Earth was round created a second dispute in the Pacific.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_6_sE.mp3"
             }
           ],
           "vocab": [
@@ -1019580,7 +1019696,8 @@
                 "date": "Sept 1519",
                 "img": "/images/spain_new_world/l06_p2_ortelius_victoria.jpg",
                 "stat": "5 Ships",
-                "html": "<strong>Magellan</strong> sailed west around Portugal’s Tordesillas zone."
+                "html": "<strong>Magellan</strong> sailed west around Portugal’s Tordesillas zone.",
+                "spoken": "Charles I Funds Fleet. Magellan sailed west around Portugal’s Tordesillas zone."
               },
               {
                 "badge": "Stage 2",
@@ -1019588,7 +1019705,8 @@
                 "date": "1520",
                 "img": "/images/spain_new_world/l06_p1_strait_magellan_map.jpg",
                 "stat": "3 Left",
-                "html": "Crushed revolt at <strong>San Julián</strong>; crossed icy strait."
+                "html": "Crushed revolt at <strong>San Julián</strong>; crossed icy strait.",
+                "spoken": "Mutiny & Strait. Crushed revolt at San Julián ; crossed icy strait."
               },
               {
                 "badge": "Stage 3",
@@ -1019596,7 +1019714,8 @@
                 "date": "1520–21",
                 "img": "/images/spain_new_world/l05_p3_magellan_victoria.jpg",
                 "stat": "98 Days",
-                "html": "<strong>Scurvy</strong> killed 19+ before Guam saved the crew."
+                "html": "<strong>Scurvy</strong> killed 19+ before Guam saved the crew.",
+                "spoken": "Pacific Starvation. Scurvy killed 19+ before Guam saved the crew."
               },
               {
                 "badge": "Stage 4",
@@ -1019604,7 +1019723,8 @@
                 "date": "Apr 1521",
                 "img": "/images/spain_new_world/l05_p4_battle_mactan.jpg",
                 "stat": "Lapulapu",
-                "html": "Claimed <strong>Philippines</strong>; killed by Lapulapu at Mactan."
+                "html": "Claimed <strong>Philippines</strong>; killed by Lapulapu at Mactan.",
+                "spoken": "Philippines & Mactan. Claimed Philippines ; killed by Lapulapu at Mactan."
               },
               {
                 "badge": "Stage 5",
@@ -1019612,7 +1019732,8 @@
                 "date": "Sept 1522",
                 "img": "/images/spain_new_world/l06_p3_moluccas_map_blaeu.jpg",
                 "stat": "18 Survivors",
-                "html": "<strong>Victoria</strong> carried cloves home; Zaragoza settled 1529."
+                "html": "<strong>Victoria</strong> carried cloves home; Zaragoza settled 1529.",
+                "spoken": "Elcano Returns. Victoria carried cloves home; Zaragoza settled 1529."
               },
               {
                 "badge": "Key Idea",
@@ -1019620,13 +1019741,30 @@
                 "date": "1519–29",
                 "img": "/images/spain_new_world/l06_banner_magellan_strait.jpg",
                 "stat": "18 / 270",
-                "html": "<strong>Elcano</strong> proved Earth’s size; Spain kept the <strong>Philippines</strong>."
+                "html": "<strong>Elcano</strong> proved Earth’s size; Spain kept the <strong>Philippines</strong>.",
+                "spoken": "True Global Scale. Elcano proved Earth’s size; Spain kept the Philippines ."
               }
             ],
             "takeaway": "Despite 252 lost lives, Magellan and Elcano proved Earth’s huge scale and gave Spain a lasting claim to the Philippines.",
-            "spokenTakeaway": "Despite 252 lost lives, Magellan and Elcano proved Earth’s huge scale and gave Spain a lasting claim to the Philippines."
+            "spokenTakeaway": "Despite 252 lost lives, Magellan and Elcano proved Earth’s huge scale and gave Spain a lasting claim to the Philippines.",
+            "vocab": [
+              [
+                "Ferdinand Magellan",
+                "Portuguese captain hired by Spain in 1519 to find a western sea route to."
+              ],
+              [
+                "Strait of Magellan",
+                "Twisting, icy sea channel at South America’s southern tip linking the."
+              ],
+              [
+                "Scurvy",
+                "Deadly sickness caused by lack of vitamin C during long sea voyages."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_6_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_7",
@@ -1019949,7 +1020087,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Bernal Díaz del Castillo’s First Sight of Tenochtitlan (1519) in relation to Cortés’s Rebel Expedition to Mexico (1519).",
-              "studio_voice_label": "Bernal Díaz del Castillo’s First"
+              "studio_voice_label": "Bernal Díaz del Castillo’s First…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_7_sA.mp3"
             },
             {
               "id": "snw_l7_src_b",
@@ -1019972,10 +1020111,11 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: What Can We Infer?",
               "story_bridge": "Source B illustrates Florentine Codex: Aztec View of Malintzin (c1555–77) in relation to Malintzin and the Aztec Empire.",
-              "studio_voice_label": "Florentine Codex: Aztec View of ",
+              "studio_voice_label": "Florentine Codex",
               "image": "/images/spain_new_world/portrait_malintzin.jpg",
               "image_alt": "Historic illustration depicting Malintzin (Doña Marina), Maya–Nahuatl–Spanish interpreter and adviser",
-              "image_caption": "Malintzin translated between Cortés, Tlaxcalan leaders, and Montezuma’s envoys throughout 1519."
+              "image_caption": "Malintzin translated between Cortés, Tlaxcalan leaders, and Montezuma’s envoys throughout 1519.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_7_sB.mp3"
             },
             {
               "id": "snw_l7_src_c",
@@ -1019998,10 +1020138,11 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: How Useful?",
               "story_bridge": "Source C illustrates Tlaxcalan Chronicle: The Lienzo de Tlaxcala (c1552) in relation to The War Between Aztecs and Tlaxcalans.",
-              "studio_voice_label": "Tlaxcalan Chronicle: The Lienzo ",
+              "studio_voice_label": "Tlaxcalan Chronicle",
               "image": "/images/spain_new_world/l06_p2_lienzo_tlaxcala_alliance.jpg",
               "image_alt": "Panel from the Lienzo de Tlaxcala depicting the Tlaxcalan–Spanish alliance",
-              "caption": "The Lienzo de Tlaxcala (c1552) depicts Tlaxcalan leaders allying with Cortés against the Aztecs."
+              "caption": "The Lienzo de Tlaxcala (c1552) depicts Tlaxcalan leaders allying with Cortés against the Aztecs.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_7_sC.mp3"
             },
             {
               "id": "snw_l7_src_d",
@@ -1020024,10 +1020165,11 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Can We Trust It?",
               "story_bridge": "Source D illustrates Cortés’s Second Letter to King Charles I (1520) in relation to Warning Terror at Cholula (October 1519).",
-              "studio_voice_label": "Cortés’s Second Letter to King C",
+              "studio_voice_label": "Cortés’s Second Letter to King C…",
               "image": "/images/spain_new_world/portrait_montezuma.jpg",
               "image_alt": "Codex Mendoza folio depicting Emperor Montezuma II in royal cloak and turquoise crown",
-              "image_caption": "Montezuma balanced cautious diplomacy against Aztec fears of Cortés’s Tlaxcalan alliance."
+              "image_caption": "Montezuma balanced cautious diplomacy against Aztec fears of Cortés’s Tlaxcalan alliance.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_7_sD.mp3"
             },
             {
               "id": "snw_l7_src_e",
@@ -1020050,7 +1020192,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Nahua Account of Cholula (Florentine Codex, Book XII) in relation to Meeting Montezuma in Tenochtitlan.",
-              "studio_voice_label": "Nahua Account of Cholula (Floren"
+              "studio_voice_label": "Nahua Account of Cholula",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_7_sE.mp3"
             }
           ],
           "vocab": [
@@ -1020694,9 +1020837,25 @@
               }
             ],
             "takeaway": "Malintzin’s translation and Tlaxcalan fighters carried 500 rebel Spaniards into the heart of Montezuma’s empire.",
-            "spokenTakeaway": "Malintzin’s translation and Tlaxcalan fighters carried 500 rebel Spaniards into the heart of Montezuma’s empire."
+            "spokenTakeaway": "Malintzin’s translation and Tlaxcalan fighters carried 500 rebel Spaniards into the heart of Montezuma’s empire.",
+            "vocab": [
+              [
+                "Hernán Cortés",
+                "The ambitious Spanish captain who defied Cuba’s governor in 1519 to invade."
+              ],
+              [
+                "Montezuma",
+                "Emperor of the Aztec Empire in 1519, who ruled Tenochtitlan and initially."
+              ],
+              [
+                "Aztecs",
+                "The powerful empire ruling central Mexico from Tenochtitlan, collecting."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_7_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_8",
@@ -1021019,8 +1021178,9 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Anales de Tlatelolco: Aztec Lament (1528) in relation to Montezuma Taken Hostage (November 1519).",
-              "studio_voice_label": "Anales de Tlatelolco: Aztec Lame",
-              "image_caption": "Indigenous manuscript portrait of Montezuma II from the sixteenth-century Codex Mendoza."
+              "studio_voice_label": "Anales de Tlatelolco (1528)",
+              "image_caption": "Indigenous manuscript portrait of Montezuma II from the sixteenth-century Codex Mendoza.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_8_sA.mp3"
             },
             {
               "id": "snw_l8_src_b",
@@ -1021043,7 +1021203,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: How Useful?",
               "story_bridge": "Source B illustrates Florentine Codex on Smallpox in Tenochtitlan (1520) in relation to Temple Massacre and La Noche Triste (June 1520).",
-              "studio_voice_label": "Florentine Codex on Smallpox in "
+              "studio_voice_label": "Florentine Codex on Smallpox in…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_8_sB.mp3"
             },
             {
               "id": "snw_l8_src_c",
@@ -1021066,7 +1021227,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: What Can We Infer?",
               "story_bridge": "Source C illustrates Bernal Díaz on La Noche Triste (30 June 1520) in relation to The Invisible Killer: Smallpox Hits Tenochtitlan.",
-              "studio_voice_label": "Bernal Díaz on La Noche Triste ("
+              "studio_voice_label": "Bernal Díaz on La Noche Triste (…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_8_sC.mp3"
             },
             {
               "id": "snw_l8_src_d",
@@ -1021089,7 +1021251,8 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Can We Trust It?",
               "story_bridge": "Source D illustrates Contrasting Accounts of Montezuma’s Death (June 1520) in relation to The Siege and Capture of Tenochtitlan (1521).",
-              "studio_voice_label": "Contrasting Accounts of Montezum"
+              "studio_voice_label": "Contrasting Accounts of Montezum…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_8_sD.mp3"
             },
             {
               "id": "snw_l8_src_e",
@@ -1021112,10 +1021275,11 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Cortés’s Third Letter on Destroying Tenochtitlan (1522) in relation to Cuauhtémoc and the Aztec Surrender (August 1521).",
-              "studio_voice_label": "Cortés’s Third Letter on Destroy",
+              "studio_voice_label": "Cortés’s Third Letter on Destroy…",
               "image": "/images/spain_new_world/portrait_cuauhtemoc.jpg",
               "image_alt": "Historic portrait depicting Cuauhtémoc, the last independent Aztec emperor",
-              "image_caption": "Cuauhtémoc led Tenochtitlan’s final 75-day defence until captured in August 1521."
+              "image_caption": "Cuauhtémoc led Tenochtitlan’s final 75-day defence until captured in August 1521.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_8_sE.mp3"
             }
           ],
           "vocab": [
@@ -1021760,9 +1021924,25 @@
               }
             ],
             "takeaway": "After nearly losing on La Noche Triste, smallpox, 50,000 allies, and lake gunboats forced Tenochtitlan’s surrender.",
-            "spokenTakeaway": "After nearly losing on La Noche Triste, smallpox, 50,000 allies, and lake gunboats forced Tenochtitlan’s surrender."
+            "spokenTakeaway": "After nearly losing on La Noche Triste, smallpox, 50,000 allies, and lake gunboats forced Tenochtitlan’s surrender.",
+            "vocab": [
+              [
+                "Pedro de Alvarado",
+                "Cortés’s brutal lieutenant whose massacre during the Toxcatl festival."
+              ],
+              [
+                "La Noche Triste",
+                "The “Night of Sorrows” (30 June 1520) when Aztecs drove Cortés from."
+              ],
+              [
+                "Cuitláhuac",
+                "Aztec emperor who led victory on La Noche Triste before dying of smallpox."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_8_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_9",
@@ -1022082,7 +1022262,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Indigenous Nahua Petition in Codex Osuna (1565) in relation to Cortés as Governor of New Spain (1523–28).",
-              "studio_voice_label": "Indigenous Nahua Petition in Cod"
+              "studio_voice_label": "Indigenous Nahua Petition in Cod…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_9_sA.mp3"
             },
             {
               "id": "snw_l9_src_b",
@@ -1022105,8 +1022286,9 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: What Can We Infer?",
               "story_bridge": "Source B illustrates Franciscan Friar Toribio Motolinía on Tenochtitlan’s Ruins (1541) in relation to Replacing Aztec Gods and Expanding Control.",
-              "studio_voice_label": "Franciscan Friar Toribio Motolin",
-              "image_caption": "Indigenous manuscripts survived alongside Franciscan efforts to reshape Mexico after 1524."
+              "studio_voice_label": "Franciscan Friar Toribio Motolin…",
+              "image_caption": "Indigenous manuscripts survived alongside Franciscan efforts to reshape Mexico after 1524.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_9_sB.mp3"
             },
             {
               "id": "snw_l9_src_c",
@@ -1022129,10 +1022311,11 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: How Useful?",
               "story_bridge": "Source C illustrates Cortés’s Ordinance for New Spain Settlers (1524) in relation to Consequences of the Spanish Invasion for the Aztecs.",
-              "studio_voice_label": "Cortés’s Ordinance for New Spain",
+              "studio_voice_label": "Cortés’s Ordinance for New Spain…",
               "image": "/images/spain_new_world/portrait_cortes.jpg",
               "image_alt": "Portrait of Hernán Cortés",
-              "caption": "Hernán Cortés, governor of New Spain until Spain’s royal Audiencia replaced him in 1528."
+              "caption": "Hernán Cortés, governor of New Spain until Spain’s royal Audiencia replaced him in 1528.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_9_sC.mp3"
             },
             {
               "id": "snw_l9_src_d",
@@ -1022155,7 +1022338,8 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Can We Trust It?",
               "story_bridge": "Source D illustrates Royal Report on Panama City & Nombre de Dios (1520s) in relation to Founding of the Spanish Base at Panama (1519).",
-              "studio_voice_label": "Royal Report on Panama City & No"
+              "studio_voice_label": "Royal Report on Panama City & No…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_9_sD.mp3"
             },
             {
               "id": "snw_l9_src_e",
@@ -1022178,8 +1022362,9 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Codex Kingsborough Tribute Record (c1555) in relation to Why Panama Was Vital to Spain’s Empire.",
-              "studio_voice_label": "Codex Kingsborough Tribute Recor",
-              "image_caption": "Lush river swamps along the Isthmus of Panama made overland transport exhausting yet vital."
+              "studio_voice_label": "Codex Kingsborough Tribute Recor…",
+              "image_caption": "Lush river swamps along the Isthmus of Panama made overland transport exhausting yet vital.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_9_sE.mp3"
             }
           ],
           "vocab": [
@@ -1022823,9 +1023008,25 @@
               }
             ],
             "takeaway": "Cortés turned ruins into New Spain, while Panama built the ships and jungle road that unlocked Peru.",
-            "spokenTakeaway": "Cortés turned ruins into New Spain, while Panama built the ships and jungle road that unlocked Peru."
+            "spokenTakeaway": "Cortés turned ruins into New Spain, while Panama built the ships and jungle road that unlocked Peru.",
+            "vocab": [
+              [
+                "New Spain",
+                "The vast Spanish colony created over the former Aztec Empire in Mexico,."
+              ],
+              [
+                "Governor and Captain-General",
+                "The top royal military and political title granted to Cortés in 1522 to."
+              ],
+              [
+                "Mexico City",
+                "The Spanish colonial capital built directly atop the flattened ruins of."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_9_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_10",
@@ -1023144,10 +1023345,11 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Guaman Poma de Ayala on Inca Justice and Order (c1615) in relation to The Mighty Inca Empire in the Andes.",
-              "studio_voice_label": "Guaman Poma de Ayala on Inca Jus",
+              "studio_voice_label": "Guaman Poma de Ayala on Inca Jus…",
               "image": "/images/spain_new_world/l10_p4_sacsayhuaman_cuzco.jpg",
               "image_alt": "Massive fitted stone walls of Sacsayhuamán fortress overlooking Cuzco in Peru",
-              "image_caption": "Giant Inca masonry required zero wheels or iron yet stood firm against earthquakes and war."
+              "image_caption": "Giant Inca masonry required zero wheels or iron yet stood firm against earthquakes and war.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_10_sA.mp3"
             },
             {
               "id": "snw_l10_src_b",
@@ -1023170,7 +1023372,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: What Can We Infer?",
               "story_bridge": "Source B illustrates Ruiz & Pizarro’s Discovery of the Inca Raft at Sea (1526–28) in relation to First Contact with the Incas (1528).",
-              "studio_voice_label": "Ruiz & Pizarro’s Discovery of th"
+              "studio_voice_label": "Ruiz & Pizarro’s Discovery of th…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_10_sB.mp3"
             },
             {
               "id": "snw_l10_src_c",
@@ -1023193,7 +1023396,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: How Useful?",
               "story_bridge": "Source C illustrates Pedro Cieza de León on the Death of Huayna Capac (1553) in relation to Smallpox and the Death of Huayna Capac.",
-              "studio_voice_label": "Pedro Cieza de León on the Death"
+              "studio_voice_label": "Pedro Cieza de León on the Death…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_10_sC.mp3"
             },
             {
               "id": "snw_l10_src_d",
@@ -1023216,8 +1023420,9 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Can We Trust It?",
               "story_bridge": "Source D illustrates Capitulation of Toledo (26 July 1529) in relation to Civil War: Atahuallpa vs Huascar.",
-              "studio_voice_label": "Capitulation of Toledo (26 July ",
-              "image_caption": "Atahuallpa defeated Huascar just before marching toward Pizarro’s trap at Cajamarca."
+              "studio_voice_label": "Capitulation of Toledo",
+              "image_caption": "Atahuallpa defeated Huascar just before marching toward Pizarro’s trap at Cajamarca.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_10_sD.mp3"
             },
             {
               "id": "snw_l10_src_e",
@@ -1023240,10 +1023445,11 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Andean Testimony on the Civil War (c1570) in relation to The Voyage of Pizarro (1530).",
-              "studio_voice_label": "Andean Testimony on the Civil Wa",
+              "studio_voice_label": "Andean Testimony on the Civil Wa…",
               "image": "/images/spain_new_world/l09_p3_inca_civil_war_guaman.jpg",
               "image_alt": "Guaman Poma drawing of the Inca civil war between Atahuallpa and Huascar",
-              "caption": "Guaman Poma’s illustration of the Inca civil war that weakened Peru before 1532."
+              "caption": "Guaman Poma’s illustration of the Inca civil war that weakened Peru before 1532.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_10_sE.mp3"
             }
           ],
           "vocab": [
@@ -1023887,9 +1024093,25 @@
               }
             ],
             "takeaway": "Smallpox killed Huayna Capac, civil war split Atahuallpa and Huascar, and Pizarro marched in with just 168 men.",
-            "spokenTakeaway": "Smallpox killed Huayna Capac, civil war split Atahuallpa and Huascar, and Pizarro marched in with just 168 men."
+            "spokenTakeaway": "Smallpox killed Huayna Capac, civil war split Atahuallpa and Huascar, and Pizarro marched in with just 168 men.",
+            "vocab": [
+              [
+                "Incas",
+                "The vast Andean empire of roughly ten million people ruled from Cuzco."
+              ],
+              [
+                "Quipu",
+                "Inca knotted wool cords used by trained officials to count crops, taxes,."
+              ],
+              [
+                "Francisco Pizarro",
+                "The Spanish conquistador who sailed from Panama in 1530 to invade the Inca."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_10_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_11",
@@ -1024208,7 +1024430,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Titu Cusi Yupanqui (Son of Manco Inca) on Spanish Greed (1570) in relation to The Battle of Cajamarca (16 November 1532).",
-              "studio_voice_label": "Titu Cusi Yupanqui (Son of Manco"
+              "studio_voice_label": "Titu Cusi Yupanqui (Son of Manco…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_11_sA.mp3"
             },
             {
               "id": "snw_l11_src_b",
@@ -1024231,10 +1024454,11 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: Can We Trust It?",
               "story_bridge": "Source B illustrates Francisco de Jerez on the Ambush at Cajamarca (1534) in relation to The Ransom Room and Atahuallpa’s Death.",
-              "studio_voice_label": "Francisco de Jerez on the Ambush",
+              "studio_voice_label": "Francisco de Jerez on the Ambush…",
               "image": "/images/spain_new_world/portrait_pizarro.jpg",
               "image_alt": "Nineteenth-century portrait of Spanish conquistador Francisco Pizarro",
-              "image_caption": "Pizarro broke his promise after the ransom room was filled, executing Atahuallpa in July 1533."
+              "image_caption": "Pizarro broke his promise after the ransom room was filled, executing Atahuallpa in July 1533.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_11_sB.mp3"
             },
             {
               "id": "snw_l11_src_c",
@@ -1024257,10 +1024481,11 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: What Can We Infer?",
               "story_bridge": "Source C illustrates Pedro Pizarro on Melting Atahuallpa’s Ransom (1571) in relation to Manco Inca and the Revolt of the Incas (1536).",
-              "studio_voice_label": "Pedro Pizarro on Melting Atahual",
+              "studio_voice_label": "Pedro Pizarro on Melting Atahual…",
               "image": "/images/spain_new_world/portrait_atahuallpa.jpg",
               "image_alt": "Portrait of Inca Emperor Atahuallpa",
-              "caption": "Emperor Atahuallpa, captured at Cajamarca and executed despite filling the ransom room."
+              "caption": "Emperor Atahuallpa, captured at Cajamarca and executed despite filling the ransom room.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_11_sC.mp3"
             },
             {
               "id": "snw_l11_src_d",
@@ -1024283,10 +1024508,11 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: How Useful?",
               "story_bridge": "Source D illustrates Spanish Account of the Siege of Cuzco (1536) in relation to The Ten-Month Siege of Cuzco (1536–37).",
-              "studio_voice_label": "Spanish Account of the Siege of ",
+              "studio_voice_label": "Spanish Account of the Siege of…",
               "image": "/images/spain_new_world/l09_p1_inca_cuzco_guaman.jpg",
               "image_alt": "Sixteenth-century Andean drawing by Felipe Guaman Poma showing Inca Cuzco",
-              "image_caption": "Guaman Poma’s illustration preserves the ceremonial heart of Cuzco before and during Spanish rule."
+              "image_caption": "Guaman Poma’s illustration preserves the ceremonial heart of Cuzco before and during Spanish rule.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_11_sD.mp3"
             },
             {
               "id": "snw_l11_src_e",
@@ -1024309,7 +1024535,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Royal Notice on Lima’s Founding (January 1535) in relation to Impact of the Conquest on Peru.",
-              "studio_voice_label": "Royal Notice on Lima’s Founding "
+              "studio_voice_label": "Royal Notice on Lima’s Founding…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_11_sE.mp3"
             }
           ],
           "vocab": [
@@ -1024954,9 +1025181,25 @@
               }
             ],
             "takeaway": "Cajamarca seized Atahuallpa, yet Manco’s siege of Cuzco and Spanish civil wars forced crown intervention.",
-            "spokenTakeaway": "Cajamarca seized Atahuallpa, yet Manco’s siege of Cuzco and Spanish civil wars forced crown intervention."
+            "spokenTakeaway": "Cajamarca seized Atahuallpa, yet Manco’s siege of Cuzco and Spanish civil wars forced crown intervention.",
+            "vocab": [
+              [
+                "Battle of Cajamarca",
+                "Pizarro’s November 1532 ambush inside Cajamarca’s plaza where 168."
+              ],
+              [
+                "Ransom Room",
+                "The stone chamber Atahuallpa offered to fill once with gold and twice with."
+              ],
+              [
+                "Manco Inca",
+                "Young brother of Huascar installed as a puppet ruler before escaping to."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_11_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_12",
@@ -1025265,11 +1025508,12 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: Why Was It Written?",
               "story_bridge": "Source A illustrates Bartolomé de las Casas Before the Royal Court (1542) in relation to Viceroys Curb the Conquistadors.",
-              "studio_voice_label": "Bartolomé de las Casas Before th",
+              "studio_voice_label": "Bartolomé de las Casas Before th…",
               "image": "/images/spain_new_world/portrait_las_casas.jpg",
               "image_alt": "Portrait of Dominican friar Bartolomé de las Casas",
               "image_caption": "Peru’s first Viceroy tried to enforce the 1542 New Laws strictly and paid with his life.",
-              "caption": "Bartolomé de las Casas, whose 1542 arguments pushed Charles I to pass the New Laws."
+              "caption": "Bartolomé de las Casas, whose 1542 arguments pushed Charles I to pass the New Laws.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_12_sA.mp3"
             },
             {
               "id": "snw_l12_src_b",
@@ -1025292,7 +1025536,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: Reading Evidence",
               "story_bridge": "Source B illustrates Extract from the New Laws of November 1542 in relation to How the Encomienda System Worked.",
-              "studio_voice_label": "Extract from the New Laws of Nov"
+              "studio_voice_label": "Extract from the New Laws of Nov…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_12_sB.mp3"
             },
             {
               "id": "snw_l12_src_c",
@@ -1025315,7 +1025560,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: Multi-Perspective Voice",
               "story_bridge": "Source C illustrates Petition from Spanish Settlers in Mexico City (1543) in relation to Las Casas Campaigns for Justice.",
-              "studio_voice_label": "Petition from Spanish Settlers i"
+              "studio_voice_label": "Petition from Spanish Settlers i…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_12_sC.mp3"
             },
             {
               "id": "snw_l12_src_d",
@@ -1025338,8 +1025584,9 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: What Can We Infer?",
               "story_bridge": "Source D illustrates Andean Testimony of Felipe Guaman Poma de Ayala (c1615) in relation to The New Laws of November 1542.",
-              "studio_voice_label": "Andean Testimony of Felipe Guama",
-              "image_caption": "Las Casas’s books and lobbying helped push Emperor Charles V to sign the New Laws in 1542."
+              "studio_voice_label": "Andean Testimony of Felipe Guama…",
+              "image_caption": "Las Casas’s books and lobbying helped push Emperor Charles V to sign the New Laws in 1542.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_12_sD.mp3"
             },
             {
               "id": "snw_l12_src_e",
@@ -1025362,7 +1025609,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: Historical Significance",
               "story_bridge": "Source E illustrates Colonial Saying Reported to Royal Judges (1540s) in relation to Settler Revolt in Peru and Weak Laws (1544–48).",
-              "studio_voice_label": "Colonial Saying Reported to Roya"
+              "studio_voice_label": "Colonial Saying Reported to Roya…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_12_sE.mp3"
             }
           ],
           "vocab": [
@@ -1025957,7 +1026205,8 @@
                 "date": "1535–42",
                 "img": "/images/spain_new_world/l11_p1_antonio_de_mendoza.jpg",
                 "stat": "Crown Law",
-                "html": "<strong>Mendoza</strong> & Audiencias curbed wild conquerors."
+                "html": "<strong>Mendoza</strong> & Audiencias curbed wild conquerors.",
+                "spoken": "Viceroys Appointed. Mendoza & Audiencias curbed wild conquerors."
               },
               {
                 "badge": "Stage 2",
@@ -1025965,7 +1026214,8 @@
                 "date": "1500s–40s",
                 "img": "/images/spain_new_world/l11_p2_guaman_encomendero.jpg",
                 "stat": "Forced Work",
-                "html": "Settlers abused villages for tribute and unpaid toil."
+                "html": "Settlers abused villages for tribute and unpaid toil.",
+                "spoken": "Encomienda Reality. Settlers abused villages for tribute and unpaid toil."
               },
               {
                 "badge": "Stage 3",
@@ -1025973,7 +1026223,8 @@
                 "date": "1542",
                 "img": "/images/spain_new_world/l04_p4_las_casas_devastation.jpg",
                 "stat": "Moral Debate",
-                "html": "<strong>Las Casas</strong> exposed massacres directly to Charles I."
+                "html": "<strong>Las Casas</strong> exposed massacres directly to Charles I.",
+                "spoken": "Las Casas Lobbies. Las Casas exposed massacres directly to Charles I."
               },
               {
                 "badge": "Stage 4",
@@ -1025981,7 +1026232,8 @@
                 "date": "Nov 1542",
                 "img": "/images/spain_new_world/l12_p1_new_laws_1542.jpg",
                 "stat": "3 Rules",
-                "html": "Banned new slaves, unpaid work & inherited estates."
+                "html": "Banned new slaves, unpaid work & inherited estates.",
+                "spoken": "New Laws Passed. Banned new slaves, unpaid work & inherited estates."
               },
               {
                 "badge": "Stage 5",
@@ -1025989,7 +1026241,8 @@
                 "date": "1544–48",
                 "img": "/images/spain_new_world/l12_p2_gonzalo_pizarro.jpg",
                 "stat": "Beheaded",
-                "html": "<strong>Gonzalo Pizarro</strong> killed Viceroy; Gasca crushed 1548."
+                "html": "<strong>Gonzalo Pizarro</strong> killed Viceroy; Gasca crushed 1548.",
+                "spoken": "Peru Revolt. Gonzalo Pizarro killed Viceroy; Gasca crushed 1548."
               },
               {
                 "badge": "Key Idea",
@@ -1025997,13 +1026250,30 @@
                 "date": "1542–48",
                 "img": "/images/spain_new_world/l12_banner_new_spain_plaza.jpg",
                 "stat": "Distance Won",
-                "html": "Royal law freed thousands yet settlers forced weak <strong>enforcement</strong>."
+                "html": "Royal law freed thousands yet settlers forced weak <strong>enforcement</strong>.",
+                "spoken": "Profit vs Justice. Royal law freed thousands yet settlers forced weak enforcement ."
               }
             ],
             "takeaway": "Spain’s New Laws proved the Crown wanted justice and control—but Atlantic distance let settlers block full enforcement.",
-            "spokenTakeaway": "Spain’s New Laws proved the Crown wanted justice and control, but Atlantic distance let settlers block full enforcement."
+            "spokenTakeaway": "Spain’s New Laws proved the Crown wanted justice and control, but Atlantic distance let settlers block full enforcement.",
+            "vocab": [
+              [
+                "Viceroy",
+                "Senior Spanish noble appointed to govern Mexico or Peru directly in the."
+              ],
+              [
+                "Antonio de Mendoza",
+                "First Viceroy of New Spain (1535–50), praised for calm rule and avoiding."
+              ],
+              [
+                "Audiencia",
+                "Royal court of Spanish judges sent to check governors’ power and hear."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_12_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_13",
@@ -1026322,11 +1026592,12 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Pedro Cieza de León Describing Potosí (1553) in relation to Silver Strike at Potosí (1545).",
-              "studio_voice_label": "Pedro Cieza de León Describing P",
+              "studio_voice_label": "Pedro Cieza de León Describing P…",
               "image": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
               "image_alt": "Historical view of Cerro Rico towering above the silver town of Potosí",
               "image_caption": "Silver mined at Potosí and Zacatecas was stamped into trusted global Spanish coins.",
-              "caption": "The towering silver mountain Cerro Rico above Potosí in Upper Peru, modern Bolivia."
+              "caption": "The towering silver mountain Cerro Rico above Potosí in Upper Peru, modern Bolivia.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_13_sA.mp3"
             },
             {
               "id": "snw_l13_src_b",
@@ -1026349,7 +1026620,8 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: Multi-Perspective Voice",
               "story_bridge": "Source B illustrates Felipe Guaman Poma on Miners Inside Potosí (c1615) in relation to Silver Strikes in Mexico: Zacatecas (1546).",
-              "studio_voice_label": "Felipe Guaman Poma on Miners Ins"
+              "studio_voice_label": "Felipe Guaman Poma on Miners Ins…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_13_sB.mp3"
             },
             {
               "id": "snw_l13_src_c",
@@ -1026372,7 +1026644,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: Why Was It Written?",
               "story_bridge": "Source C illustrates Founding Act of Our Lady of Peace — La Paz (20 October 1548) in relation to The Human Cost: Mit’a and Mercury.",
-              "studio_voice_label": "Founding Act of Our Lady of Peac"
+              "studio_voice_label": "Founding Act of Our Lady of Peac…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_13_sC.mp3"
             },
             {
               "id": "snw_l13_src_d",
@@ -1026395,7 +1026668,8 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Historical Significance",
               "story_bridge": "Source D illustrates Royal Mint Accountant Report on the Quinto Real (1550s) in relation to The Foundation of La Paz (1548).",
-              "studio_voice_label": "Royal Mint Accountant Report on "
+              "studio_voice_label": "Royal Mint Accountant Report on…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_13_sD.mp3"
             },
             {
               "id": "snw_l13_src_e",
@@ -1026418,11 +1026692,12 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: Linking Cause & Effect",
               "story_bridge": "Source E illustrates Reference Plate: Silver Bar Extraction via Mercury (Patio Process) in relation to La Paz and the Silver Corridor.",
-              "studio_voice_label": "Reference Plate: Silver Bar Extr",
+              "studio_voice_label": "Reference Plate",
               "image": "/images/spain_new_world/l11_p3_potosi_painting_1758.jpg",
               "image_alt": "Eighteenth-century colonial painting of Potosí and its rich mountain processing yards",
               "image_caption": "Colonial view illustrating the massive scale of Potosí’s silver refining economy.",
-              "caption": "Colonial view of Potosí showing ore mills and silver extraction from Cerro Rico."
+              "caption": "Colonial view of Potosí showing ore mills and silver extraction from Cerro Rico.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_13_sE.mp3"
             }
           ],
           "vocab": [
@@ -1027017,7 +1027292,8 @@
                 "date": "1545",
                 "img": "/images/spain_new_world/l13_p1_potosi_woodcut_1553.jpg",
                 "stat": "100,000+",
-                "html": "Discovery of silver at <strong>Potosí</strong> in Bolivia."
+                "html": "Discovery of silver at <strong>Potosí</strong> in Bolivia.",
+                "spoken": "Potosí Strike. Discovery of silver at Potosí in Bolivia."
               },
               {
                 "badge": "Stage 2",
@@ -1027025,7 +1027301,8 @@
                 "date": "1546",
                 "img": "/images/spain_new_world/l13_p2_zacatecas_historic.jpg",
                 "stat": "Royal Fifth",
-                "html": "Silver strike in <strong>Mexico</strong> at Zacatecas grew roads and mints."
+                "html": "Silver strike in <strong>Mexico</strong> at Zacatecas grew roads and mints.",
+                "spoken": "Zacatecas Opens. Silver strike in Mexico at Zacatecas grew roads and mints."
               },
               {
                 "badge": "Stage 3",
@@ -1027033,7 +1027310,8 @@
                 "date": "1545–55",
                 "img": "/images/spain_new_world/l13_p4_patio_process_silver.jpg",
                 "stat": "Deadly Toil",
-                "html": "Forced <strong>mit’a</strong> and mercury fumes poisoned miners."
+                "html": "Forced <strong>mit’a</strong> and mercury fumes poisoned miners.",
+                "spoken": "Mit’a & Mercury. Forced mit’a and mercury fumes poisoned miners."
               },
               {
                 "badge": "Stage 4",
@@ -1027041,7 +1027319,8 @@
                 "date": "Oct 1548",
                 "img": "/images/spain_new_world/l11_p4_la_paz_historic.jpg",
                 "stat": "Peace City",
-                "html": "Foundation of <strong>La Paz</strong> sealed loyal Crown order."
+                "html": "Foundation of <strong>La Paz</strong> sealed loyal Crown order.",
+                "spoken": "La Paz Founded. Foundation of La Paz sealed loyal Crown order."
               },
               {
                 "badge": "Stage 5",
@@ -1027049,7 +1027328,8 @@
                 "date": "1548–55",
                 "img": "/images/spain_new_world/l13_p3_potosi_cerro_rico_view.jpg",
                 "stat": "To Seville",
-                "html": "Guarded llama trains linking <strong>Potosí</strong> to Pacific ships."
+                "html": "Guarded llama trains linking <strong>Potosí</strong> to Pacific ships.",
+                "spoken": "Silver Corridor. Guarded llama trains linking Potosí to Pacific ships."
               },
               {
                 "badge": "Key Idea",
@@ -1027057,13 +1027337,30 @@
                 "date": "1545–55",
                 "img": "/images/spain_new_world/l11_banner_potosi_cerro_rico.jpg",
                 "stat": "Quinto Real",
-                "html": "<strong>Potosí</strong>, Zacatecas & <strong>La Paz</strong> powered Madrid’s empire."
+                "html": "<strong>Potosí</strong>, Zacatecas & <strong>La Paz</strong> powered Madrid’s empire.",
+                "spoken": "Global Silver Engine. Potosí , Zacatecas & La Paz powered Madrid’s empire."
               }
             ],
             "takeaway": "Potosí and Zacatecas silver—guarded by La Paz—funded Spain’s European ambitions at a terrible human cost.",
-            "spokenTakeaway": "Potosí and Zacatecas silver, guarded by La Paz, funded Spain’s European ambitions at a terrible human cost."
+            "spokenTakeaway": "Potosí and Zacatecas silver, guarded by La Paz, funded Spain’s European ambitions at a terrible human cost.",
+            "vocab": [
+              [
+                "Potosí",
+                "High Andean silver boomtown in Upper Peru (modern Bolivia), founded after."
+              ],
+              [
+                "Cerro Rico",
+                "“Rich Mountain” towering above Potosí, holding the richest silver veins in."
+              ],
+              [
+                "Zacatecas",
+                "Major silver mining town opened in northern Mexico in 1546, expanding."
+              ]
+            ]
           },
-          "unitId": "spain_new_world"
+          "unitId": "spain_new_world",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_13_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         },
         {
           "id": "lesson_14",
@@ -1027386,7 +1027683,8 @@
               "target_stage": 1,
               "evidential_move": "Supports Stage 1: What Can We Infer?",
               "story_bridge": "Source A illustrates Spanish Complaints Against Rising Prices (Cortes of Castile, 1548) in relation to Gold, Silver, and Spain’s Inflation Trap.",
-              "studio_voice_label": "Spanish Complaints Against Risin"
+              "studio_voice_label": "Spanish Complaints Against Risin…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_14_sA.mp3"
             },
             {
               "id": "snw_l14_src_b",
@@ -1027409,8 +1027707,9 @@
               "target_stage": 2,
               "evidential_move": "Supports Stage 2: How Useful?",
               "story_bridge": "Source B illustrates Martin de Azpilcueta Explaining Inflation (1556) in relation to Funding Spain’s European Empire and Wars.",
-              "studio_voice_label": "Martin de Azpilcueta Explaining ",
-              "image_caption": "Imperial seal of Charles V (King Charles I of Spain), who funded European wars with American silver."
+              "studio_voice_label": "Martin de Azpilcueta Explaining…",
+              "image_caption": "Imperial seal of Charles V (King Charles I of Spain), who funded European wars with American silver.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_14_sB.mp3"
             },
             {
               "id": "snw_l14_src_c",
@@ -1027433,7 +1027732,8 @@
               "target_stage": 3,
               "evidential_move": "Supports Stage 3: What Can We Infer?",
               "story_bridge": "Source C illustrates Royal Asiento Licence Record (c1518–40) in relation to The Slave Trade and Goods from the Americas.",
-              "studio_voice_label": "Royal Asiento Licence Record (c1"
+              "studio_voice_label": "Royal Asiento Licence Record",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_14_sC.mp3"
             },
             {
               "id": "snw_l14_src_d",
@@ -1027456,8 +1027756,9 @@
               "target_stage": 4,
               "evidential_move": "Supports Stage 4: Can We Trust It?",
               "story_bridge": "Source D illustrates Rules of the House of Trade (Seville, 1503–43) in relation to Government: House of Trade (Seville).",
-              "studio_voice_label": "Rules of the House of Trade (Sev",
-              "image_caption": "Royal colonial mints stamped silver coins shipped onward to Seville’s House of Trade."
+              "studio_voice_label": "Rules of the House of Trade",
+              "image_caption": "Royal colonial mints stamped silver coins shipped onward to Seville’s House of Trade.",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_14_sD.mp3"
             },
             {
               "id": "snw_l14_src_e",
@@ -1027480,7 +1027781,8 @@
               "target_stage": 5,
               "evidential_move": "Supports Stage 5: What Changed?",
               "story_bridge": "Source E illustrates Nicolás Monardes on Goods from the Americas (1565) in relation to Government: Council of the Indies (1524).",
-              "studio_voice_label": "Nicolás Monardes on Goods from t"
+              "studio_voice_label": "Nicolás Monardes on Goods from t…",
+              "studio_audio": "/audio/sources/spain_new_world/lesson_14_sE.mp3"
             }
           ],
           "vocab": [
@@ -1028124,10 +1028426,26 @@
               }
             ],
             "takeaway": "Silver funded wars yet sparked inflation, while the House of Trade and Council of the Indies ran Spain’s global empire.",
-            "spokenTakeaway": "Silver funded wars yet sparked inflation, while the House of Trade and Council of the Indies ran Spain’s global empire."
+            "spokenTakeaway": "Silver funded wars yet sparked inflation, while the House of Trade and Council of the Indies ran Spain’s global empire.",
+            "vocab": [
+              [
+                "Inflation",
+                "A steep rise in everyday prices when too much silver and gold coin chases."
+              ],
+              [
+                "Charles V",
+                "King Charles I of Spain who also ruled the Holy Roman Empire, spending."
+              ],
+              [
+                "Asiento",
+                "A profitable royal licence sold by Spain allowing merchants to ship."
+              ]
+            ]
           },
           "unitId": "spain_new_world",
-          "banner_alt": "1507 Waldseemüller panoramic world map charting the newly reached Americas"
+          "banner_alt": "1507 Waldseemüller panoramic world map charting the newly reached Americas",
+          "prologue_audio": "/audio/lessons/spain_new_world/lesson_14_prologue.mp3",
+          "prologue_voice_label": "Studio Cold-Open · Historian"
         }
       ]
     }
