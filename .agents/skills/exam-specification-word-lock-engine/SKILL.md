@@ -91,3 +91,37 @@ node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-mindmap
 
 ### Step 6: Copyright & Non-Endorsement Attribution
 Display clear qualification alignment (`"Aligned to Pearson Edexcel GCSE (9–1) History (1HI0) — Independent educational resource, not endorsed by Pearson"`) while reorganising Atomic Specification Anchors into pedagogical checklists and radial rings.
+
+### Step 7: Real Past-Paper Stimulus Stress Test & Surgical Remediation Protocol
+*(Proven on the 7-unit Edexcel Paper 2 remediation — `ec32a9407` / `cfb00fe23`, Dec 2026 — mandatory for every exam-board audit across Paper 1, Paper 3, AQA 8145, OCR J198, CIE 0470, and Edexcel 4HI1.)*
+
+1. **Spec Word-Lock != Past-Paper Proof (Read-Only Phase 1 Audit First):**
+   - Passing `audit_gcse_spec_word_lock.cjs --strict` (`0` gaps) checks bold specification keywords only — it does **not** guarantee students can answer real exam-hall stimulus bullets or newly adjusted paper formats.
+   - Always run a **strictly READ-ONLY** Phase 1 audit against **real 2018–2025+ past-paper question stems and stimulus bullets** (including recent format changes such as Edexcel's June 2025 split Q1a/Q1b Consequences), classifying every item as:
+     - **RED (Missing Stimulus / Unanswerable):** A real past-paper prompt, stimulus bullet, or factual detail is absent from `lesson.narrative_blocks` (e.g., Paper 2 examples: `Treaty of Toledo`, `King Farouk`, `church courts`, `Lusignan family`, `Holy Days`, `Treaty of Joinville`, `vestments`).
+     - **AMBER (Thin / Crowded):** A standalone 8m, 12m, or 16m past-paper topic is compressed into `< 95w` or crammed alongside 2+ other major exam topics in one lesson.
+     - **GREEN (Exam-Ready):** Sufficient chronological, named-entity, and causal detail in student prose for full Level 3 / Level 4 marks.
+   - **Automated Hygiene Flag:** Treat any block `< 95w` as an AMBER risk flag and explicitly scan for **cross-block duplicate-stem / copy-paste glitches** (e.g., *"Warriors won it by riding sulky ploughs"*), writing the findings to `audits/<board>_past_paper_depth_audit.md` and pausing for user sign-off before editing any curriculum file.
+
+2. **Exam-Success Priority & R2-Aware Delta TTS (`AGENTS.md` §4.3):**
+   - Never rewrite finished Studio-voiced `narrative_blocks` solely to chase cosmetic FK / 3+syl metrics. However, **exam success and lesson quality ALWAYS override preserving old Studio audio** whenever a real past-paper stimulus gap, under-weight high-tariff block, or factual/copy-paste glitch is found.
+   - Preserve canonical lesson structure wherever gaps fit naturally inside existing blocks (avoid gratuitous lesson splits that break print workbooks, textbooks, and cross-unit links).
+   - Before synthesizing, pre-check with `--lessons-only --skip-tts` so only edited blocks delta-synthesize via per-block SHA-256 hashing (`audio_hashes.json`), and confirm `scripts/extract_audio_timings.mjs` merges onto existing `timings.json` (preserving R2 timings) and `scripts/sync_unit_studio_media.mjs` checks `data/r2_audio_sync_manifest.json`.
+
+3. **Mandatory 5-Gate Pre-TTS Order (Run ALL 5 Before Paying for Studio TTS):**
+   - Execute in strict order after editing `data/<unit_id>.json` and before calling `sync_unit_studio_media.mjs`:
+     1. `node scripts/audit_gcse_spec_word_lock.cjs <unit_id> --strict` (`0` narrative KT gaps)
+     2. `node scripts/audit_exam_question_spec_lock.cjs <unit_id> --strict` (`0` off-spec stems)
+     3. `node scripts/audit_model_calibration.cjs <unit_id> --strict` (strictly match `examiner_memory_bank.json`; **zero `(...)` parentheses** inside `>= 8m` essay models)
+     4. `node scripts/audit_donow_grounding.cjs` (every next-lesson Do Now retrieval token must survive any prose edit)
+     5. `node scripts/audit_readability.cjs <unit_id> --strict` (`0` readability/jargon violations)
+   - **Real Past-Paper Phrasing Rule:** Keep `q.question` spec-locked so `audit_exam_question_spec_lock.cjs` passes cleanly, and quote any verbatim real past-paper phrases that fall outside the bold spec JSON inside `q.prompt` and `q.examiner_tip`.
+
+4. **6-Surface Post-Edit Freshness Closeout (`verify_unit_freshness.cjs <unit_id>`):**
+   - Do not close a remediation wave until `node scripts/verify_unit_freshness.cjs <unit_id>` reports **`100% FRESH`** across all 6 downstream mirrors:
+     1. **Layer 2 `concept_widget` co-adaptation:** Update node wording and re-stamp the 12-char SHA-1 `prose_hash` whenever `narrative_blocks[i]` changes.
+     2. **Spotlight Stage Answers:** Update `public/data/stage_answers/<unit_id>.json` (concise bullets `<= 20w`, zero `()`).
+     3. **5-Ring Mind Maps:** Add newly remediated exam entities/pills and pass `audit_gcse_spec_word_lock.cjs <unit_id> --strict --include-mindmap`.
+     4. **Data Mirrors & Master DB:** Sync `public/data/<unit_id>.json`, `units/<unit_id>/data.js`, `public/units/<unit_id>/data.js`, `public/units/<unit_id>/data.json`, and run `node scripts/build_database.cjs`.
+     5. **Detached 28p Master Textbooks:** Recompile affected detached textbooks (`>= 7.5pt` cover/back legibility, `0px` overflow across `28/28` pages).
+     6. **Cloudflare R2 Syncs:** Run `npm run sync:audio:r2` and `npm run sync:pdfs:r2` whenever MP3s or PDFs change (`0` failed), plus `node scripts/verify_sanitization.cjs`, `npm run audit:security`, and `npm run build`.
