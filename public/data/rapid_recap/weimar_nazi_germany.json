@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 23,
-  "totalDurationSec": 907.5,
+  "totalDurationSec": 907.4,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -206,8 +206,8 @@
           "tag": "NOV 1918 REVOLT",
           "headline": "Kiel Mutiny & Kaiser Abdication",
           "chips": [
-            "Sailors mutinied (Nov)",
-            "Ebert led SPD govt",
+            "Kiel Mutiny (Nov 1918)",
+            "Ebert led new republic",
             "Army backed new state"
           ],
           "color": "#38BDF8",
@@ -805,7 +805,7 @@
           "tag": "HIDDEN FLAW",
           "headline": "Reliance on Short-Term US Loans",
           "chips": [
-            "Paid back fast",
+            "Recalled at short notice",
             "Risk of crash",
             "Fragile boom"
           ],
@@ -1613,14 +1613,15 @@
     },
     {
       "id": "lesson_2_3",
+      "lessonId": "lesson_2_3",
       "kt": "KT 2.3a",
       "title": "The Growth of Nazi Support, 1929–1932",
       "lens": "causation",
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Nazi Votes Explode (1929–32)?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_3.mp3",
-      "totalAudioDuration": 39.15,
-      "avgWpm": 147.1,
+      "totalAudioDuration": 38.76,
+      "avgWpm": 148.6,
       "nodes": [
         {
           "tag": "OCTOBER 1929",
@@ -1694,7 +1695,7 @@
           "chips": [
             "'Work and Bread'",
             "107 seats (1930)",
-            "230 seats (July '32)"
+            "230 seats (July 1932)"
           ],
           "color": "#FB7185",
           "judgementLine": "Amplified despair — couldn't create it",
@@ -1733,61 +1734,60 @@
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 4.052,
+          "dur": 4.058,
           "voiceEnd": 3.913,
           "spoken": "Why did Nazi votes explode between 1929 and 1932?"
         },
         {
           "stageIdx": 1,
-          "start": 4.052,
-          "dur": 6.29,
-          "voiceEnd": 6.15,
+          "start": 4.058,
+          "dur": 5.8,
+          "voiceEnd": 5.66,
           "spoken": "First, the Wall Street Crash left six million unemployed while Chancellor Brüning slashed wages and benefits."
         },
         {
           "stageIdx": 2,
-          "start": 10.342,
-          "dur": 6.23,
-          "voiceEnd": 6.09,
+          "start": 9.858,
+          "dur": 6.43,
+          "voiceEnd": 6.29,
           "spoken": "Second, rising Communist votes terrified business owners and farmers, pushing them toward uniformed SA order."
         },
         {
           "stageIdx": 3,
-          "start": 16.572,
-          "dur": 5.98,
-          "voiceEnd": 5.74,
+          "start": 16.288,
+          "dur": 5.9,
+          "voiceEnd": 5.66,
           "spoken": "Third, Goebbels aimed tailored promises at every class, lifting Nazis to two hundred and thirty seats."
         },
         {
           "stageIdx": 4,
-          "start": 22.552,
-          "dur": 3.905,
-          "voiceEnd": 3.765,
+          "start": 22.188,
+          "dur": 3.737,
+          "voiceEnd": 3.597,
           "spoken": "Verdict: the Depression drove the surge — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 26.457,
-          "dur": 3.739,
-          "voiceEnd": 3.599,
+          "start": 25.925,
+          "dur": 3.805,
+          "voiceEnd": 3.665,
           "spoken": "Mass unemployment drove millions away from Weimar's moderate parties."
         },
         {
           "stageIdx": 6,
-          "start": 30.197,
-          "dur": 4.417,
-          "voiceEnd": 4.277,
+          "start": 29.731,
+          "dur": 4.11,
+          "voiceEnd": 3.97,
           "spoken": "Communist fear pushed nervous voters toward the Nazis, after crisis hit."
         },
         {
           "stageIdx": 7,
-          "start": 34.614,
-          "dur": 4.539,
-          "voiceEnd": 4.399,
+          "start": 33.841,
+          "dur": 4.92,
+          "voiceEnd": 4.78,
           "spoken": "Propaganda had flopped in 1928; it only worked once Depression hit."
         }
-      ],
-      "lessonId": "lesson_2_3"
+      ]
     },
     {
       "id": "lesson_2_3b",
@@ -1975,8 +1975,8 @@
       "lensLabel": "3 CAUSES + VERDICT",
       "hookQuestion": "Why Did Hitler Become Chancellor in 1933?",
       "audioPath": "/audio/rapid_recap/weimar_nazi_germany/rapid_map_lesson_2_4.mp3",
-      "totalAudioDuration": 34.06,
-      "avgWpm": 153.2,
+      "totalAudioDuration": 34.38,
+      "avgWpm": 151.8,
       "nodes": [
         {
           "tag": "VOTER LEVERAGE",
@@ -2082,62 +2082,62 @@
         "badge": "VERDICT • KEY FACTOR",
         "winningNodeIndex": 2,
         "headline": "Papen's Deal Proved Decisive",
-        "sub": "How all 3 factors weighed to produce the outcome",
+        "sub": "Votes gave leverage — Papen's deal unlocked power",
         "counter": "Mass Nazi votes made any stable government impossible without Hitler inside."
       },
       "beats": [
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.348,
-          "voiceEnd": 3.208,
+          "dur": 3.28,
+          "voiceEnd": 3.14,
           "spoken": "Why did Hitler become Chancellor in January 1933?"
         },
         {
           "stageIdx": 1,
-          "start": 3.348,
-          "dur": 6.286,
-          "voiceEnd": 6.148,
+          "start": 3.28,
+          "dur": 5.99,
+          "voiceEnd": 5.85,
           "spoken": "First, even after losing thirty-four seats in November 1932, the Nazis were still the largest party."
         },
         {
           "stageIdx": 2,
-          "start": 9.633,
-          "dur": 4.987,
-          "voiceEnd": 4.828,
+          "start": 9.27,
+          "dur": 4.913,
+          "voiceEnd": 4.789,
           "spoken": "Second, General von Schleicher had no majority in parliament and could not pass laws."
         },
         {
           "stageIdx": 3,
-          "start": 14.621,
-          "dur": 5.423,
-          "voiceEnd": 5.177,
+          "start": 14.183,
+          "dur": 6.767,
+          "voiceEnd": 6.522,
           "spoken": "Third, von Papen convinced Hindenburg that conservatives could control Hitler with only three Nazi ministers."
         },
         {
           "stageIdx": 4,
-          "start": 20.044,
-          "dur": 3.771,
-          "voiceEnd": 3.627,
+          "start": 20.95,
+          "dur": 3.638,
+          "voiceEnd": 3.5,
           "spoken": "Verdict: Papen's deal proved decisive — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 23.815,
-          "dur": 3.193,
-          "voiceEnd": 3.058,
+          "start": 24.588,
+          "dur": 3.205,
+          "voiceEnd": 3.075,
           "spoken": "Votes gave Hitler leverage, but couldn't win power alone."
         },
         {
           "stageIdx": 6,
-          "start": 27.008,
-          "dur": 3.523,
-          "voiceEnd": 3.383,
+          "start": 27.793,
+          "dur": 3.057,
+          "voiceEnd": 2.917,
           "spoken": "Deadlock blocked rivals, yet Hindenburg still refused him."
         },
         {
           "stageIdx": 7,
-          "start": 30.531,
+          "start": 30.851,
           "dur": 3.533,
           "voiceEnd": 3.393,
           "spoken": "Only Papen's deal persuaded Hindenburg to finally appoint Hitler."
@@ -2169,7 +2169,7 @@
           "boost": [
             "Marinus van der Lubbe",
             "Article 48 decree signed",
-            "Banned KPD before vote"
+            "4,000+ KPD arrested"
           ],
           "boostDetails": [
             {
@@ -2179,13 +2179,13 @@
             },
             {
               "title": "Emergency Reichstag Fire Decree",
-              "detail": "On 28 February 1933, Hindenburg signed the Reichstag Fire Decree under Article 48. It suspended free speech and press freedom, letting police tap phones, open mail, ban rival meetings, and jail suspects without trial.",
-              "link": "It gave Hitler sweeping emergency powers that dismantled Weimar civil liberties almost overnight."
+              "detail": "On 28 February 1933, Hindenburg signed the Reichstag Fire Decree under Article 48. It suspended free speech and press freedom, letting police tap phones, ban meetings, and jail suspects without trial.",
+              "link": "This gave Hitler huge emergency powers that stripped away Weimar civil rights almost overnight."
             },
             {
               "title": "Mass Arrests of Communist Rivals",
-              "detail": "Backed by 50,000 SA men sworn in as extra police, officers arrested over four thousand Communist leaders and anti-Nazi writers within two days. Rival meetings were banned before Germany's March 1933 election.",
-              "link": "This rapid strike crippled left-wing opposition and paved Hitler's path to absolute control."
+              "detail": "50,000 SA men were sworn in as extra police and arrested over 4,000 Communist leaders within two days. Rival meetings and papers were banned before Germany's March 1933 election.",
+              "link": "This rapid crackdown crippled left-wing opposition and cleared Hitler's path to total control."
             }
           ]
         },
@@ -2217,8 +2217,8 @@
             },
             {
               "title": "Otto Wels and the Lone SPD Stand",
-              "detail": "Fooled by Hitler's false promises to protect Catholic schools, the Centre Party backed the bill. Only the Social Democrats stood firm, with Chairman Otto Wels delivering the sole speech opposing dictatorial rule.",
-              "link": "That brave vote failed to block Hitler from destroying Weimar democracy through legalised power."
+              "detail": "After Hitler promised to protect Catholic schools, the Centre Party voted for the Enabling Act. Only the 94 SPD MPs voted against it, and Otto Wels gave the sole speech opposing dictatorship.",
+              "link": "That brave stand failed to stop Hitler from ending Weimar democracy by legal vote."
             }
           ]
         },
@@ -2226,7 +2226,7 @@
           "tag": "SUMMER 1934",
           "headline": "Night of the Long Knives & Oath",
           "chips": [
-            "Röhm killed (Jun '34)",
+            "Röhm killed (June 1934)",
             "Hindenburg died",
             "Oath of allegiance"
           ],
@@ -2249,9 +2249,9 @@
               "link": "This fusion concentrated executive, legal, and supreme political authority inside one leader."
             },
             {
-              "title": "Unconditional Oath Seals Führer Rule",
-              "detail": "On 2 August 1934, Defence Minister Werner von Blomberg ordered every soldier and officer to swear unconditional loyalty to Adolf Hitler. Civil servants also took the oath, replacing loyalty to the constitution.",
-              "link": "It locked Germany's armed forces into personal obedience, completing Hitler's dictatorship in 1934."
+              "title": "90% Plebiscite Vote and Army Oath",
+              "detail": "In August 1934, roughly 90% of voters backed Hitler's new Führer title in a tightly controlled plebiscite. Defence Minister Blomberg also ordered every soldier to swear personal loyalty directly to Hitler.",
+              "link": "Together, the vote and army oath locked Germany under Hitler's total dictatorship."
             }
           ]
         }
@@ -2700,7 +2700,7 @@
           "judgementLine": "Blocked rival ideas — didn't win hearts",
           "boost": [
             "May 1933 Berlin burnings",
-            "1,600 papers shut down",
+            "Rival papers shut down",
             "Approved jazz ban lists"
           ],
           "boostDetails": [
@@ -2710,14 +2710,14 @@
               "link": "Public bonfires physically erased forbidden Weimar ideas before alternative viewpoints could challenge Nazi propaganda."
             },
             {
-              "title": "Press Censorship and Daily Orders",
-              "detail": "Goebbels established the Reich Chamber of Culture in September 1933 with seven branches, including the press. Nobody could print without a permit, Jews and leftists were banned, and editors obeyed daily headline orders.",
-              "link": "This control silenced critical journalism, feeding Germans a single approved version of every event."
+              "title": "Press Censorship and Shutting Papers",
+              "detail": "In September 1933, Goebbels set up the Reich Chamber of Culture to control news and print. Hundreds of rival papers were shut down, and surviving editors obeyed strict daily headline orders.",
+              "link": "This silenced critical news and fed Germans a single approved version of every event."
             },
             {
               "title": "Bans on Jazz and Degenerate Music",
-              "detail": "Under tight cultural censorship, jazz music and Bauhaus modernism were pushed out of German life. In May 1938, the Reich Chamber of Music staged its 'Entartete Musik' poster exhibition in Düsseldorf.",
-              "link": "Mocking foreign and modern styles trained citizens to reject cultural freedom as supposedly un-German."
+              "detail": "Under strict censorship, jazz music and Bauhaus styles were pushed out of German public life. In May 1938, the Reich Chamber of Music staged its 'Entartete Musik' exhibition in Düsseldorf.",
+              "link": "Mocking foreign and modern music trained citizens to reject creative freedom as harmful."
             }
           ]
         },
@@ -2759,7 +2759,7 @@
           "headline": "1936 Olympics & Art Controls",
           "chips": [
             "1936 Berlin Olympics",
-            "Signs taken down",
+            "Anti-Jewish signs hidden",
             "Art & architecture"
           ],
           "color": "#FB7185",

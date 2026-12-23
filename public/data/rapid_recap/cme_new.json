@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 16,
-  "totalDurationSec": 681.2,
+  "totalDurationSec": 688.7,
   "lessons": [
     {
       "id": "lesson_0",
@@ -129,7 +129,7 @@
         "winningNodeIndex": 0,
         "headline": "Balfour & Pledges Set the Divide",
         "sub": "Mandate tension and 1939 limits lit that fuse",
-        "counter": "Or argue 1930s Nazi persecution mattered most, turning competing claims into urgent survival."
+        "counter": "1930s Nazi persecution mattered most, turning competing claims into urgent survival."
       },
       "beats": [
         {
@@ -199,8 +199,8 @@
       "lensLabel": "3 STEPS + TURNING POINT",
       "hookQuestion": "Why Did Britain Quit Palestine (1947)?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_1.mp3",
-      "totalAudioDuration": 42.19,
-      "avgWpm": 150.8,
+      "totalAudioDuration": 42.31,
+      "avgWpm": 150.3,
       "nodes": [
         {
           "tag": "1945–1946",
@@ -259,7 +259,7 @@
             {
               "title": "SS Exodus Refugees Sent to Hamburg",
               "detail": "In July 1947, the Royal Navy intercepted the SS Exodus carrying roughly 4,500 Holocaust survivors toward Palestine without visas. Ernest Bevin ordered them returned to British-occupied Germany, where reporters filmed their forced removal at Hamburg.",
-              "link": "It wrecked Britain's global moral authority and exposed how untenable the Mandate had become."
+              "link": "It wrecked Britain's global standing and showed Britain could no longer keep control of Palestine."
             },
             {
               "title": "Post-War Debt and Bread Rationing",
@@ -286,7 +286,7 @@
           "boostDetails": [
             {
               "title": "UNSCOP Recommends Partition (1947)",
-              "detail": "Unable to reconcile rival Jewish and Arab demands, Britain handed Palestine to the United Nations in February 1947. Its special committee, UNSCOP, recommended partitioning Palestine into separate Arab and Jewish states with internationalised Jerusalem.",
+              "detail": "Unable to settle rival Jewish and Arab demands, Britain handed Palestine to the United Nations in February 1947. Its special committee, UNSCOP, advised splitting Palestine into separate Arab and Jewish states, with Jerusalem under international control.",
               "link": "This handover gave London an exit path from an impossible political and military deadlock."
             },
             {
@@ -307,61 +307,61 @@
         "winningNodeIndex": 1,
         "headline": "1947 Backlash Forced Britain Out",
         "sub": "King David shook rule — Exodus & debt broke it",
-        "counter": "Or argue the King David blast (July 1946) was the true turn, ending Haganah-Irgun unity."
+        "counter": "The King David blast (July 1946) was the true turn, ending Haganah-Irgun unity."
       },
       "beats": [
         {
           "stageIdx": 0,
           "start": 0,
-          "dur": 3.474,
-          "voiceEnd": 3.334,
-          "spoken": "How did Britain end its Palestine Mandate in 1947?"
+          "dur": 3.6,
+          "voiceEnd": 3.46,
+          "spoken": "Why did Britain end its Palestine Mandate in 1947?"
         },
         {
           "stageIdx": 1,
-          "start": 3.474,
+          "start": 3.6,
           "dur": 6.677,
           "voiceEnd": 6.552,
           "spoken": "First, Britain refused demands from Jews for open entry, sparking underground attacks peaking in the King David Hotel bombing."
         },
         {
           "stageIdx": 2,
-          "start": 10.152,
+          "start": 10.277,
           "dur": 6.78,
           "voiceEnd": 6.64,
           "spoken": "Second, the Sergeants Affair shocked Britain, while sending the SS Exodus refugees back ruined Britain's global image."
         },
         {
           "stageIdx": 3,
-          "start": 16.932,
+          "start": 17.057,
           "dur": 8.39,
           "voiceEnd": 8.15,
           "spoken": "Third, Britain passed Palestine to the UN; Resolution 181 proposed partition, accepted by Zionists but rejected by Arabs."
         },
         {
           "stageIdx": 4,
-          "start": 25.322,
+          "start": 25.447,
           "dur": 4.477,
           "voiceEnd": 4.337,
           "spoken": "Verdict: July 1947 was the turning point — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 29.799,
+          "start": 29.925,
           "dur": 3.985,
           "voiceEnd": 3.845,
           "spoken": "The King David blast killed ninety-one people and broke British confidence."
         },
         {
           "stageIdx": 6,
-          "start": 33.784,
+          "start": 33.91,
           "dur": 4.009,
           "voiceEnd": 3.869,
           "spoken": "Debt, backlash, and the Exodus scandal destroyed Britain's will to stay."
         },
         {
           "stageIdx": 7,
-          "start": 37.794,
+          "start": 37.919,
           "dur": 4.393,
           "voiceEnd": 4.253,
           "spoken": "Partition ended British rule yet immediately plunged Palestine into civil war."
@@ -391,7 +391,7 @@
           "color": "#38BDF8",
           "judgementLine": "Outgunned Israel clung to desperate lines",
           "boost": [
-            "US & USSR backed day 1",
+            "US & Soviet recognition",
             "No unified Arab command",
             "Short of tanks & jets"
           ],
@@ -399,7 +399,7 @@
             {
               "title": "US and Soviet Recognition on Day One",
               "detail": "On 14 May 1948, David Ben-Gurion proclaimed the independent State of Israel in Tel Aviv as British rule ended. Within hours, both American President Harry Truman and the Soviet Union formally recognised the new state.",
-              "link": "This swift diplomatic backing strengthened Israeli morale as five neighbouring armies prepared to attack."
+              "link": "This quick backing boosted Israeli morale as five neighbouring armies prepared to attack."
             },
             {
               "title": "Five Arab Armies Without One Command",
@@ -452,7 +452,7 @@
           "chips": [
             "Broke Egyptian lines",
             "4 Rhodes armistices",
-            "Iraq left unsigned"
+            "Armistices, not peace"
           ],
           "color": "#FB7185",
           "judgementLine": "Sealed battlefield win without real peace",
@@ -464,8 +464,8 @@
           "boostDetails": [
             {
               "title": "Ralph Bunche Chairs the Rhodes Talks",
-              "detail": "Between February and July 1949, acting UN mediator Ralph Bunche chaired separate bilateral talks on the island of Rhodes. His mediation ended open fighting, though Arab states still refused to sign formal peace treaties with Israel.",
-              "link": "This mediated process locked in Israel's battlefield gains through internationally monitored ceasefire agreements."
+              "detail": "Between February and July 1949, acting UN mediator Ralph Bunche chaired separate talks on the island of Rhodes. His work ended open fighting, though Arab states still refused to sign peace treaties with Israel.",
+              "link": "These talks ended the fighting and locked in Israel's gains through UN-watched ceasefire lines."
             },
             {
               "title": "Four Separate Armistices Signed",
@@ -485,7 +485,7 @@
         "winningNodeIndex": 1,
         "headline": "June Truce & Czech Arms Turned War",
         "sub": "Arab division helped — rearming sealed victory",
-        "counter": "Or argue disunity among the five invading Arab states mattered more than Czech rifles."
+        "counter": "Disunity among the five invading Arab states mattered more than Czech rifles."
       },
       "beats": [
         {
@@ -555,8 +555,8 @@
       "lensLabel": "3 CONSEQUENCES + KEY IMPACT",
       "hookQuestion": "What Followed the 1948–49 War?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_2.mp3",
-      "totalAudioDuration": 42.42,
-      "avgWpm": 152.7,
+      "totalAudioDuration": 44.73,
+      "avgWpm": 155.6,
       "nodes": [
         {
           "tag": "1949–1952",
@@ -628,9 +628,9 @@
           "tag": "1949 RHODES",
           "headline": "Green Line & Suez Blockade",
           "chips": [
-            "Israel held 78%",
-            "Egypt barred Suez",
-            "No peace treaties"
+            "Israel held 78% of land",
+            "Egypt barred Suez Canal",
+            "No peace; land divided"
           ],
           "color": "#FB7185",
           "judgementLine": "Froze conflict instead of solving it",
@@ -663,7 +663,7 @@
         "winningNodeIndex": 1,
         "headline": "Refugee Crisis Outlasted the Truce",
         "sub": "Israeli statehood & Al-Nakba defined the future",
-        "counter": "Or argue securing a permanent Israeli state (78% + US aid) reshaped the region most."
+        "counter": "Securing a permanent Israeli state (78% + US aid) reshaped the region most."
       },
       "beats": [
         {
@@ -690,34 +690,34 @@
         {
           "stageIdx": 3,
           "start": 17.12,
-          "dur": 7.08,
-          "voiceEnd": 6.84,
-          "spoken": "Third, territorial changes left Israel holding 78 percent along the Green Line, while Egypt shut the Suez Canal."
+          "dur": 9.39,
+          "voiceEnd": 9.15,
+          "spoken": "Third, territorial changes left Israel holding 78 percent along the Green Line, Jordan held the West Bank, and Egypt held Gaza and shut the Suez Canal."
         },
         {
           "stageIdx": 4,
-          "start": 24.2,
+          "start": 26.51,
           "dur": 4.08,
           "voiceEnd": 3.94,
           "spoken": "Verdict: the refugee crisis hit hardest — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 28.28,
+          "start": 30.59,
           "dur": 5.09,
           "voiceEnd": 4.95,
           "spoken": "Victory, US aid, and open immigration secured Israel's survival as a Jewish state."
         },
         {
           "stageIdx": 6,
-          "start": 33.37,
+          "start": 35.68,
           "dur": 4.025,
           "voiceEnd": 3.885,
           "spoken": "Barring refugees from returning created a grievance that shaped every decade."
         },
         {
           "stageIdx": 7,
-          "start": 37.395,
+          "start": 39.705,
           "dur": 5.029,
           "voiceEnd": 4.889,
           "spoken": "Armistices paused the fighting, leaving borders and Egypt relations locked in hostility."
@@ -733,8 +733,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "Why Did the 1956 Suez Crisis Matter?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_3.mp3",
-      "totalAudioDuration": 39.06,
-      "avgWpm": 152.1,
+      "totalAudioDuration": 42.45,
+      "avgWpm": 152.6,
       "nodes": [
         {
           "tag": "1955–JULY 1956",
@@ -807,8 +807,8 @@
           "headline": "US Pressure Broke UK Empire",
           "chips": [
             "US blocked UK loans",
-            "UNEF on Sinai border",
-            "1958 UAR formed"
+            "UN peacekeepers in Sinai",
+            "1958 Egypt–Syria union"
           ],
           "color": "#FB7185",
           "judgementLine": "Ended British clout, lifted Nasser high",
@@ -841,7 +841,7 @@
         "winningNodeIndex": 2,
         "headline": "Superpowers Replaced Old Empires",
         "sub": "US & USSR took over while Nasser won prestige",
-        "counter": "Or argue Nasser's prestige triumph and the UAR (1958) drove Arab nationalism until 1967."
+        "counter": "Nasser's prestige triumph and the UAR (1958) drove Arab nationalism until 1967."
       },
       "beats": [
         {
@@ -868,34 +868,34 @@
         {
           "stageIdx": 3,
           "start": 15.478,
-          "dur": 7.64,
-          "voiceEnd": 7.4,
-          "spoken": "Third, Eisenhower forced a ceasefire, lifting Nasser's Arab world leadership as Egypt and Syria formed the UAR in 1958."
+          "dur": 11.03,
+          "voiceEnd": 10.79,
+          "spoken": "Third, Eisenhower forced a ceasefire with UN peacekeepers in Sinai, lifting Nasser's Arab world leadership as Egypt and Syria formed the United Arab Republic, or UAR, in 1958."
         },
         {
           "stageIdx": 4,
-          "start": 23.118,
+          "start": 26.508,
           "dur": 3.797,
           "voiceEnd": 3.657,
           "spoken": "Verdict: superpower intervention mattered most — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 26.915,
+          "start": 30.305,
           "dur": 3.923,
           "voiceEnd": 3.793,
           "spoken": "Arms deals and nationalisation drew the Cold War straight into Cairo."
         },
         {
           "stageIdx": 6,
-          "start": 30.838,
+          "start": 34.228,
           "dur": 4.009,
           "voiceEnd": 3.869,
           "spoken": "The invasion opened the Straits of Tiran, yet exposed secret collusion."
         },
         {
           "stageIdx": 7,
-          "start": 34.848,
+          "start": 38.238,
           "dur": 4.213,
           "voiceEnd": 4.073,
           "spoken": "Washington's financial ultimatum broke British power and crowned Pan-Arabism."
@@ -970,7 +970,7 @@
             },
             {
               "title": "15 Jordanian Soldiers Killed at Samu",
-              "detail": "After a Fatah landmine killed three Israeli paratroopers, 4,000 Israeli troops with Centurion tanks and Mirage jets raided Jordanian-ruled Samu on 13 November 1966. Fierce daylight fighting killed fifteen Jordanian soldiers and flattened over 100 houses, a clinic, and a school.",
+              "detail": "On 13 November 1966, Israel raided Jordanian-ruled Samu after a Fatah landmine killed three Israeli paratroopers. Around 4,000 troops with Centurion tanks and Mirage jets flattened over 100 homes, a clinic, and a school. Fifteen Jordanian soldiers died in the daylight battle.",
               "link": "This showed Israel striking a pro-Western Arab neighbour heavily to force frontier policing."
             },
             {
@@ -984,7 +984,7 @@
           "tag": "7 APRIL 1967",
           "headline": "Six Syrian MiGs Shot Down",
           "chips": [
-            "Golan tractor clash",
+            "Golan border clash",
             "6 Syrian jets lost",
             "Jets over Damascus"
           ],
@@ -1019,7 +1019,7 @@
         "winningNodeIndex": 2,
         "headline": "April 1967 Air Battle Lit the Fuse",
         "sub": "Water & raids built anger — jets pulled Egypt in",
-        "counter": "Or argue Fatah's strategy of provoking Israeli reprisals made escalation unavoidable."
+        "counter": "Fatah's strategy of provoking Israeli reprisals made escalation unavoidable."
       },
       "beats": [
         {
@@ -1144,7 +1144,7 @@
             {
               "title": "Sharm el-Sheikh Closed the Gulf of Aqaba",
               "detail": "After UNEF departed, Egyptian paratroopers occupied Sharm el-Sheikh overlooking the Gulf of Aqaba. On 22 May 1967, Nasser closed the Straits of Tiran to Israeli shipping and oil tankers heading for Eilat.",
-              "link": "That blockade severed Israel’s southern sea route and crossed its explicit 1957 red line."
+              "link": "This blockade cut off Israel's southern sea route and broke the warning Israel gave in 1957."
             },
             {
               "title": "Cautious Diplomacy Failed to Reopen Straits",
@@ -1170,7 +1170,7 @@
           "judgementLine": "Left Israel feeling trapped on 3 fronts",
           "boost": [
             "Iraqi troops in Jordan",
-            "Levi Eshkol unity govt",
+            "Levi Eshkol unity cabinet",
             "Trenches dug in Tel Aviv"
           ],
           "boostDetails": [
@@ -1197,7 +1197,7 @@
         "winningNodeIndex": 1,
         "headline": "Closing Tiran Made War Likely",
         "sub": "USSR lit spark — blockade crossed red line",
-        "counter": "Or argue the false Soviet warning (13 May) started the whole fatal chain reaction."
+        "counter": "The false Soviet warning (13 May) started the whole fatal chain reaction."
       },
       "beats": [
         {
@@ -1308,7 +1308,7 @@
           "headline": "Land Tripled on Three Fronts",
           "chips": [
             "Sinai & Gaza Strip",
-            "East Jerusalem seized",
+            "West Bank & E. Jerusalem",
             "Golan Heights won"
           ],
           "color": "#F59E0B",
@@ -1354,8 +1354,8 @@
           "boostDetails": [
             {
               "title": "Hardline Syria Boycotted the Khartoum Summit",
-              "detail": "After losing the Golan Heights, Syria’s hardline leadership in Damascus boycotted the late August 1967 Khartoum summit. Eight Arab heads of state still attended Sudan’s capital and passed the uncompromising Three Noes resolution.",
-              "link": "This split showed military defeat hardened Arab anger instead of creating consensus for peace."
+              "detail": "After losing the Golan Heights, Syria’s hardline leadership in Damascus boycotted the late August 1967 Khartoum summit. Eight Arab heads of state still attended Sudan’s capital and passed the tough Three Noes resolution.",
+              "link": "This split showed military defeat hardened Arab anger instead of bringing Arab states together for peace."
             },
             {
               "title": "Gulf Subsidies Funded Arab Military Recovery",
@@ -1375,7 +1375,7 @@
         "winningNodeIndex": 2,
         "headline": "New Occupation Hardened the Divide",
         "sub": "Air power won fast — occupation lasted",
-        "counter": "Or argue Operation Focus proved decisive, removing Arab air cover in three hours."
+        "counter": "Operation Focus proved decisive, removing Arab air cover in three hours."
       },
       "beats": [
         {
@@ -1466,18 +1466,18 @@
           "boostDetails": [
             {
               "title": "Knesset Formally Annexed East Jerusalem",
-              "detail": "Within weeks of seizing the Old City on 7 June 1967, Israel’s parliament, the Knesset, formally annexed East Jerusalem. The UN General Assembly swiftly condemned that unilateral step as invalid under international law.",
-              "link": "That rapid annexation hardened territorial disputes and immediately narrowed room for post-war peace negotiations."
+              "detail": "Within weeks of seizing the Old City on 7 June 1967, Israel's parliament, the Knesset, formally annexed East Jerusalem. The UN General Assembly quickly condemned this takeover as invalid under international law.",
+              "link": "That quick annexation hardened the dispute over land and made post-war peace talks much harder."
             },
             {
               "title": "Israel Declared Jerusalem a Unified City",
-              "detail": "Acting immediately after June 1967, Levi Eshkol’s government declared East and West Jerusalem unified under Israeli law. Israeli leaders regarded the city as indivisible, whereas the United Nations rejected unilateral annexation as legally invalid.",
-              "link": "This clash over Jerusalem’s status created an enduring barrier blocking any comprehensive settlement."
+              "detail": "Right after June 1967, Levi Eshkol's government declared East and West Jerusalem one united city under Israeli law. Israeli leaders said it could not be split, while the United Nations rejected the takeover as illegal.",
+              "link": "This clash over Jerusalem created a lasting barrier that blocked any full peace deal."
             },
             {
               "title": "Families Displaced a Second Time Since 1948",
               "detail": "During the six-day fighting, between 300,000 and 350,000 Palestinian refugees fled across the River Jordan or into Syria. Many displaced families lost their homes and livelihoods for the second time since 1948.",
-              "link": "That fresh wave of displacement deepened Palestinian grievances and made quick reconciliation far harder."
+              "link": "That fresh wave of refugees deepened Palestinian anger and made quick peace far harder."
             }
           ]
         },
@@ -1505,7 +1505,7 @@
             {
               "title": "Translation Dispute Split Resolution 242",
               "detail": "Caradon omitted the word \"the\" before \"territories occupied\" in English, letting Israel claim room for defensible border adjustments. Arab governments cited the French text, des territoires occupés, as requiring withdrawal from all occupied territories.",
-              "link": "This ambiguity enabled both sides to accept the text while meaning completely different outcomes."
+              "link": "This unclear wording let both sides accept the text while expecting very different outcomes."
             },
             {
               "title": "PLO Rejected 'Refugee Problem' Wording",
@@ -1518,9 +1518,9 @@
           "tag": "1968 ONWARDS",
           "headline": "Consolidation & Settlements",
           "chips": [
-            "Allon Plan buffers",
+            "Jordan Valley buffers",
             "West Bank settlements",
-            "Suez sand rampart"
+            "Bar-Lev Line along Suez"
           ],
           "color": "#FB7185",
           "judgementLine": "Changed facts on ground, cut future land",
@@ -1553,7 +1553,7 @@
         "winningNodeIndex": 2,
         "headline": "Settlements Reshaped the Map",
         "sub": "Talks stalled while new towns hardened borders",
-        "counter": "Or argue UN Resolution 242's vague wording blocked peace before settlements grew."
+        "counter": "UN Resolution 242's vague wording blocked peace before settlements grew."
       },
       "beats": [
         {
@@ -1623,8 +1623,8 @@
       "lensLabel": "3 STEPS + TURNING POINT",
       "hookQuestion": "How Did Palestinian Resistance Shift?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_7.mp3",
-      "totalAudioDuration": 42.41,
-      "avgWpm": 148.6,
+      "totalAudioDuration": 43.02,
+      "avgWpm": 150.6,
       "nodes": [
         {
           "tag": "1968–1969",
@@ -1661,9 +1661,9 @@
         },
         {
           "tag": "SEPT 1970",
-          "headline": "Airplane Hijacks & 1970",
+          "headline": "Hijacks & Black September",
           "chips": [
-            "PFLP airplane hijacks",
+            "Dawson's Field hijacks",
             "Jordan crushed PLO",
             "Moved to Lebanon"
           ],
@@ -1678,11 +1678,11 @@
             {
               "title": "Habash and Khaled Led PFLP Hijackings",
               "detail": "Dr George Habash’s Marxist PFLP pioneered international aircraft hijackings to force refugee demands onto world television screens. On 6 September 1970, operatives including Leila Khaled hijacked four Western airliners, landing three at Dawson’s Field.",
-              "link": "This tactic internationalised the conflict sharply, aiming to pressure Europe into freeing jailed guerrillas."
+              "link": "This tactic put the conflict on world TV screens, aiming to pressure Europe into freeing jailed fighters."
             },
             {
               "title": "Militias Acted as a State Within Jordan",
-              "detail": "By mid-1970, armed Palestinian militias manned checkpoints in Amman, taxed residents, and clashed with royal Jordanian police. Outraged by Dawson’s Field, King Hussein feared these autonomous factions would overthrow his Hashemite throne.",
+              "detail": "By mid-1970, armed Palestinian militias manned checkpoints in Amman, taxed residents, and clashed with royal Jordanian police. Outraged by Dawson’s Field, King Hussein feared these armed groups would overthrow his royal rule in Jordan.",
               "link": "That rivalry provoked Black September in 1970, shattering the PLO’s base inside Jordan."
             },
             {
@@ -1731,7 +1731,7 @@
         "winningNodeIndex": 1,
         "headline": "Black September Redrew the Arena",
         "sub": "Moved the PLO north & sparked deadly retaliation",
-        "counter": "Or argue Munich (1972) was the bigger shift in global public attitudes to Palestine."
+        "counter": "Munich (1972) was the bigger shift in global public attitudes to Palestine."
       },
       "beats": [
         {
@@ -1751,41 +1751,41 @@
         {
           "stageIdx": 2,
           "start": 10.367,
-          "dur": 8.06,
-          "voiceEnd": 7.92,
-          "spoken": "Second, after PFLP airplane hijacks at Dawson's Field, King Hussein crushed the PLO in Black September, forcing it into Lebanon."
+          "dur": 8.669,
+          "voiceEnd": 8.529,
+          "spoken": "Second, after Popular Front, or PFLP, airplane hijacks at Dawson's Field, King Hussein crushed the PLO in Black September, forcing it into Lebanon."
         },
         {
           "stageIdx": 3,
-          "start": 18.428,
+          "start": 19.037,
           "dur": 7.299,
           "voiceEnd": 7.059,
           "spoken": "Third, Black September's terrorism at the Munich Olympics killed eleven Israelis, shifting international attitudes towards Palestine."
         },
         {
           "stageIdx": 4,
-          "start": 25.727,
+          "start": 26.336,
           "dur": 4.25,
           "voiceEnd": 4.11,
           "spoken": "Verdict: Black September was the turning point — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 29.977,
+          "start": 30.586,
           "dur": 3.737,
           "voiceEnd": 3.597,
           "spoken": "Karameh put armed guerrillas at the heart of Palestinian politics."
         },
         {
           "stageIdx": 6,
-          "start": 33.714,
+          "start": 34.323,
           "dur": 4.417,
           "voiceEnd": 4.277,
           "spoken": "Expulsion from Jordan shifted the entire conflict onto Israel's northern border."
         },
         {
           "stageIdx": 7,
-          "start": 38.131,
+          "start": 38.741,
           "dur": 4.277,
           "voiceEnd": 4.137,
           "spoken": "Munich horrified the West yet kept Palestinian statelessness on world screens."
@@ -1876,7 +1876,7 @@
           "chips": [
             "USSR urged caution",
             "Secret Syria war plan",
-            "Mobile SAMs ready"
+            "Mobile missile defence"
           ],
           "color": "#FB7185",
           "judgementLine": "Freed Egypt to fight for diplomacy",
@@ -1888,7 +1888,7 @@
           "boostDetails": [
             {
               "title": "Sadat Expelled 15,000 Soviet Advisers",
-              "detail": "Frustrated that Moscow valued superpower détente above helping Egypt retake Sinai, Sadat stunned Washington in July 1972. He expelled 15,000 Soviet military advisers and forged a secret limited war plan with Syria.",
+              "detail": "Frustrated that Moscow valued calmer Cold War relations above helping Egypt retake Sinai, Sadat stunned Washington in July 1972. He expelled 15,000 Soviet military advisers and forged a secret limited war plan with Syria.",
               "link": "This bold move cleared political obstacles so Sadat could prepare Egypt’s own secret offensive."
             },
             {
@@ -1909,7 +1909,7 @@
         "winningNodeIndex": 2,
         "headline": "1972 Shift Unlocked Limited War",
         "sub": "Attrition drained — expelling USSR cleared plan",
-        "counter": "Or argue Meir rejecting Sadat's 1971 offer left Egypt no diplomatic choice."
+        "counter": "Meir rejecting Sadat's 1971 offer left Egypt no diplomatic choice."
       },
       "beats": [
         {
@@ -2067,7 +2067,7 @@
             {
               "title": "OAPEC Oil Embargo Hit Western Economies",
               "detail": "On 17 October 1973, Arab oil ministers inside OAPEC cut production and embargoed Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation soon struck America and Europe.",
-              "link": "This oil weapon gave Arab capitals unprecedented diplomatic leverage over Washington after the fighting stopped."
+              "link": "This oil weapon gave Arab states real power to pressure Washington after the fighting stopped."
             },
             {
               "title": "Resolution 338 Revived Resolution 242 Talks",
@@ -2087,7 +2087,7 @@
         "winningNodeIndex": 2,
         "headline": "Oil Shock & Loss Opened Diplomacy",
         "sub": "Restored Arab pride, forced active US mediation",
-        "counter": "Or argue shattering Israeli overconfidence mattered most, forcing peace compromises."
+        "counter": "Shattering Israeli overconfidence mattered most, forcing peace compromises."
       },
       "beats": [
         {
@@ -2178,8 +2178,8 @@
           "boostDetails": [
             {
               "title": "Golan Buffer Zone with Syria (May 1974)",
-              "detail": "Alongside Sinai I and II with Egypt, Henry Kissinger brokered a May 1974 Golan buffer zone between Israel and Syria. Step-by-step bilateral troop pullbacks avoided a deadlocked multi-state conference.",
-              "link": "This early disengagement proved practical mediation could reduce regional tension before Egypt and Israel pursued peace."
+              "detail": "Alongside Sinai I and II with Egypt, Henry Kissinger arranged a May 1974 Golan buffer zone between Israel and Syria. Step-by-step deals between two sides at a time avoided a stalled multi-country conference.",
+              "link": "These early pullbacks showed peace talks could ease tension before Egypt and Israel sought a full deal."
             },
             {
               "title": "Suez Canal Reopened and Tolls Restored",
@@ -2187,9 +2187,9 @@
               "link": "These economic gains gave Sadat a powerful reason to keep negotiating rather than restart costly warfare."
             },
             {
-              "title": "Washington Sidelined Moscow in Diplomacy",
-              "detail": "After the 1973–74 oil crisis, Kissinger moved quickly to deepen US diplomatic involvement and sideline the USSR. Reopened canal revenues and later billions in annual US aid drew Egypt firmly toward Washington.",
-              "link": "That superpower shift anchored Egypt's diplomatic realignment and enabled US mediation of Egyptian-Israeli peace."
+              "title": "US Aid Replaced Soviet Backing",
+              "detail": "After the 1973–74 oil crisis, Kissinger moved quickly to deepen US talks and push out the USSR. Reopened canal fees and billions in yearly US aid replaced Soviet aid and pulled Egypt closer to Washington.",
+              "link": "This superpower shift moved Egypt toward America and opened the way for US-led peace talks."
             }
           ]
         },
@@ -2212,7 +2212,7 @@
             {
               "title": "January 1977 Bread Riots in Cairo",
               "detail": "Heavy military spending crushed Egypt's economy, forcing Sadat's government to cut food subsidies. Deadly January 1977 bread riots erupted across Cairo, underlining how urgently Egypt needed economic relief.",
-              "link": "This domestic crisis pushed Sadat to break diplomatic deadlock and seek peace with Israel directly."
+              "link": "This home crisis pushed Sadat to break the deadlock and seek peace with Israel directly."
             },
             {
               "title": "Begin's Return Visit to Ismailia (Dec 1977)",
@@ -2221,8 +2221,8 @@
             },
             {
               "title": "Two Separate Camp David Frameworks (1978)",
-              "detail": "The 17 September 1978 Camp David Accords split into two separate frameworks. One set clear terms for Egyptian-Israeli peace and Sinai withdrawal, while the second offered Palestinians five-year autonomy without resolving statehood or East Jerusalem.",
-              "link": "This separation secured a bilateral deal quickly while leaving core Palestinian issues dangerously unresolved."
+              "detail": "The 17 September 1978 Camp David Accords split into two separate plans. The first set clear terms for Egyptian-Israeli peace and Sinai withdrawal. The second offered Palestinians five years of limited self-rule, leaving statehood and East Jerusalem unsettled.",
+              "link": "Splitting the deal brought Egypt and Israel peace quickly, but left core Palestinian issues unsettled."
             }
           ]
         },
@@ -2255,7 +2255,7 @@
             {
               "title": "Israel's July 1980 Jerusalem Law",
               "detail": "In July 1980, Israel passed the Jerusalem Law declaring Jerusalem its complete and united capital. The measure inflamed international opinion and froze the promised Palestinian autonomy talks across the region.",
-              "link": "This deepened Arab anger at Egypt's separate peace and left broader regional reconciliation stalled."
+              "link": "This deepened Arab anger at Egypt's separate peace and left wider Arab-Israeli peace talks stalled."
             }
           ]
         }
@@ -2265,7 +2265,7 @@
         "winningNodeIndex": 1,
         "headline": "Jerusalem & Camp David Broke Taboo",
         "sub": "Kissinger warmed ties — 1977–78 sealed peace",
-        "counter": "Or argue Kissinger's shuttle diplomacy paved the path by shifting Egypt to the USA."
+        "counter": "Kissinger's shuttle diplomacy paved the path by shifting Egypt to the USA."
       },
       "beats": [
         {
@@ -2356,7 +2356,7 @@
           "boostDetails": [
             {
               "title": "Arafat's 'Olive Branch and Gun' UN Speech",
-              "detail": "Addressing the UN General Assembly on 13 November 1974, Yasser Arafat declared he carried both an olive branch and a freedom fighter's gun. He won UN observer status, yet Israelis distrusted the PLO Charter.",
+              "detail": "On 13 November 1974, Yasser Arafat spoke at the UN General Assembly. He said he carried an olive branch and a freedom fighter's gun. Arafat won UN observer status, yet Israelis still distrusted the PLO Charter.",
               "link": "This unresolved tension between diplomacy and armed struggle framed the escalating conflict inside Lebanon."
             },
             {
@@ -2443,7 +2443,7 @@
         "winningNodeIndex": 1,
         "headline": "Beirut & Sabra Redrew the Cost",
         "sub": "PLO left — moral damage & Hezbollah remained",
-        "counter": "Or argue expelling the PLO to Tunis mattered most, eventually pushing Arafat to diplomacy."
+        "counter": "Expelling the PLO to Tunis mattered most, eventually pushing Arafat to diplomacy."
       },
       "beats": [
         {
@@ -2601,12 +2601,12 @@
             {
               "title": "King Hussein Dropped West Bank Claim (1988)",
               "detail": "In July 1988, Jordan's King Hussein surrendered Jordan's territorial claim to the West Bank. His decision cleared a major diplomatic obstacle, opening the path for a proclaimed Palestinian state there.",
-              "link": "It helped shift diplomacy toward the PLO as the recognised voice for Palestinian self-determination."
+              "link": "It helped make the PLO the recognised voice for Palestinian independence."
             },
             {
               "title": "Geneva UN Session Speech (December 1988)",
               "detail": "At a special UN session in Geneva in December 1988, Arafat formally renounced terrorism and accepted UN Resolution 242. Having endorsed a two-state solution in November, he met Washington's conditions for dialogue.",
-              "link": "This diplomatic pivot prompted the USA to open official talks with the PLO for the first time."
+              "link": "This major change led the USA to open official talks with the PLO for the first time."
             },
             {
               "title": "Over 80 States Recognised Palestine (1989)",
@@ -2621,7 +2621,7 @@
         "winningNodeIndex": 2,
         "headline": "1988 UN Speech Opened Peace Talks",
         "sub": "Street protests forced diplomacy to begin",
-        "counter": "Or argue the TV images of children facing tanks mattered most by shifting Western opinion."
+        "counter": "The TV images of children facing tanks mattered most by shifting Western opinion."
       },
       "beats": [
         {
@@ -2691,8 +2691,8 @@
       "lensLabel": "3 WAYS IT MATTERED + VERDICT",
       "hookQuestion": "Why Did the Oslo Accords Matter?",
       "audioPath": "/audio/rapid_recap/cme_new/rapid_map_lesson_12.mp3",
-      "totalAudioDuration": 43.64,
-      "avgWpm": 147.1,
+      "totalAudioDuration": 44.75,
+      "avgWpm": 152.8,
       "nodes": [
         {
           "tag": "1991–1993",
@@ -2712,18 +2712,18 @@
           "boostDetails": [
             {
               "title": "Bush Co-Sponsored Madrid Summit (Oct 1991)",
-              "detail": "Wielding post-war leverage in October 1991, US President George H. W. Bush co-sponsored the Madrid Peace Conference with the USSR. It brought Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face.",
+              "detail": "After the 1991 Gulf War, US President George H. W. Bush pushed for regional peace talks. In October 1991, he co-hosted the Madrid Peace Conference with the USSR. It brought Israeli, Jordanian, Syrian, Lebanese, and Palestinian delegates face to face.",
               "link": "Although Madrid itself stalled, it broke a major barrier that opened the path toward Oslo."
             },
             {
               "title": "PLO Lost Crucial Gulf Arab Funding (1991)",
-              "detail": "After Iraq's Saddam Hussein invaded Kuwait, Arafat backed Baghdad against the US-led Gulf War coalition. That miscalculation severely weakened the PLO's standing and cost it vital financial support from Gulf states.",
-              "link": "This diplomatic isolation made Arafat far more willing to accept a phased compromise deal at Oslo."
+              "detail": "After Iraq's Saddam Hussein invaded Kuwait, Arafat backed Iraq against the US-led Gulf War alliance. That poor decision badly hurt the PLO's standing and cost it vital money from Gulf Arab states.",
+              "link": "Being cut off from key allies made Arafat far more willing to accept a step-by-step deal at Oslo."
             },
             {
               "title": "Yitzhak Rabin Replaced Shamir (June 1992)",
               "detail": "Likud Prime Minister Yitzhak Shamir had refused to yield occupied land during Madrid talks. In June 1992, Israeli voters elected Labour's Yitzhak Rabin, who pledged to halt settlements and negotiate interim peace.",
-              "link": "That leadership change unlocked the secret Norwegian backchannel that produced the 1993 Oslo breakthrough."
+              "link": "That leadership change unlocked the secret talks in Norway that produced the 1993 Oslo breakthrough."
             }
           ]
         },
@@ -2733,7 +2733,7 @@
           "chips": [
             "1993 handshake & PNA",
             "Israel-Jordan treaty",
-            "Area C: 73% Israeli"
+            "Areas A, B & C (73% C)"
           ],
           "color": "#F59E0B",
           "judgementLine": "First self-rule — core issues delayed",
@@ -2766,7 +2766,7 @@
           "chips": [
             "Hebron attack (1994)",
             "Hamas bus bombings",
-            "Rabin killed (Nov '95)"
+            "Rabin killed (Nov 1995)"
           ],
           "color": "#FB7185",
           "judgementLine": "Extremists on both sides stalled trust",
@@ -2789,7 +2789,7 @@
             {
               "title": "Yigal Amir Assassinated Rabin (4 Nov 1995)",
               "detail": "Leaving a packed Tel Aviv peace rally on 4 November 1995, Yitzhak Rabin was assassinated by right-wing Israeli extremist Yigal Amir. Opposed to ceding biblical land, Amir murdered Israel's leading peace advocate.",
-              "link": "His assassination dealt Oslo a devastating blow and left Israeli society deeply polarised over peace."
+              "link": "His murder dealt Oslo a terrible blow and left Israelis deeply divided over the peace process."
             }
           ]
         }
@@ -2799,7 +2799,7 @@
         "winningNodeIndex": 1,
         "headline": "Oslo Created Historic Self-Rule",
         "sub": "Broke taboo — core disputes & terror left open",
-        "counter": "Or argue Rabin's murder mattered most, fatally stalling Oslo's five-year timetable."
+        "counter": "Rabin's murder mattered most, fatally stalling Oslo's five-year timetable."
       },
       "beats": [
         {
@@ -2819,41 +2819,41 @@
         {
           "stageIdx": 2,
           "start": 11.431,
-          "dur": 9.158,
-          "voiceEnd": 9.018,
-          "spoken": "Second, Oslo I built the Palestinian National Authority, the 1994 Israel-Jordan peace treaty followed, and Oslo II split Area C."
+          "dur": 10.27,
+          "voiceEnd": 10.13,
+          "spoken": "Second, Oslo I built the Palestinian National Authority, the 1994 Israel-Jordan peace treaty followed, and Oslo II split the West Bank into Areas A, B, and C."
         },
         {
           "stageIdx": 3,
-          "start": 20.589,
+          "start": 21.701,
           "dur": 6.44,
           "voiceEnd": 6.2,
           "spoken": "Third, the Hebron mosque massacre, Hamas bus bombings, and Yitzhak Rabin's murder dealt a severe blow to peace."
         },
         {
           "stageIdx": 4,
-          "start": 27.029,
+          "start": 28.141,
           "dur": 4.83,
           "voiceEnd": 4.69,
           "spoken": "Verdict: mutual recognition and Oslo I mattered most — here's why."
         },
         {
           "stageIdx": 5,
-          "start": 31.859,
+          "start": 32.971,
           "dur": 3.873,
           "voiceEnd": 3.733,
           "spoken": "Secret talks in Norway built trust impossible beneath television lights."
         },
         {
           "stageIdx": 6,
-          "start": 35.733,
+          "start": 36.844,
           "dur": 4.101,
           "voiceEnd": 3.95,
           "spoken": "Self-rule began, yet Jerusalem, refugees, and borders stayed unsolved."
         },
         {
           "stageIdx": 7,
-          "start": 39.834,
+          "start": 40.946,
           "dur": 3.805,
           "voiceEnd": 3.665,
           "spoken": "Violence from extremists shattered public faith in lasting compromise."

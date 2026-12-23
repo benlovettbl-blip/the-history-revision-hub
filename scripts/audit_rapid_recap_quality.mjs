@@ -32,11 +32,61 @@ const MISCONCEPTION_RE = /\b(antibiotics?\s+(?:such as|like|including)\s+sulphon
 
 const AMBIGUOUS_MONTH_YEAR_RE = /\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\s+(?:0?[1-9]|[12]\d|3[01])\b/;
 
+const TWO_DIGIT_APOSTROPHE_YEAR_RE = /['’]\d{2}\b/;
+
+const PLACEHOLDER_VERDICT_RE = /\b(factors weighed to produce|produce the outcome|placeholder|tbd|todo)\b/i;
+
+const ORPHAN_OSLO_AREA_RE = /\bArea\s+[ABC]\b/;
+
 const NEGATIVE_POLARITY_RE = /\b(resist\w*|oppos\w*|fail\w*|stall\w*|delay\w*|block\w*)\b/i;
 
-const INFORMAL_SHORTHAND_RE = /\b(gov't|Qs)\b/;
+const INFORMAL_SHORTHAND_RE = /\b(gov't|govt|Qs|uni)\b/i;
+
+const ACRONYM_EXPANSION_MAP = {
+  PNA: /Palestinian National Authority/i,
+  UAR: /United Arab Republic/i,
+  UNEF: /peacekeeper|Emergency Force/i,
+  PFLP: /Popular Front/i,
+  NYDN: /Not Yet Diagnosed/i,
+  ADS: /Advanced Dressing Station/i,
+  CCS: /Casualty Clearing Station/i,
+  SAMs: /missile/i,
+};
 
 const GRAMMAR_SLIP_RE = /\bproven everyday\b/i;
+
+const ABOVE_GCSE_BOOST_RE = /\b(fifth column|structural economic|involuntary unemployment|covert aid|hostile interference|inflexible command|red line|red-coated troops|cushioned weak|wielding\s+\S+\s+leverage|diplomatic isolation|comprehensive settlement|unilateral(?:ly)?|bilateral|backstairs allies|rescuing him through intrigue|enduring barrier|miscalculation|entrenched|paradigm|geopolitical|hegemony|catalysed|precipitated|exacerbated|ramifications|asymmetric|polarised|factionalism)\b/i;
+
+const BOOST_STOP_WORDS = new Set([
+  'from','with','that','into','over','used','more','less','kept','sent','only','many','most','some','very','just',
+  'were','been','than','then','they','them','this','their','also','plus','still','first','after','under','about',
+  'made','when','what','both','each','every','other','being','there','where','have','will','would','could','should',
+  'left','back','down','away','near','long','high','full','main','real','poor','rich','good','best','open','came',
+  'took','gave','held','went','grew','fell','told','said','soon','time','year','years','days','life','home','town',
+  'land','rule','work','plan','role','fear',
+]);
+
+function splitBoostSentences(text = '') {
+  let s = String(text || '');
+  // Protect common abbreviations and single-letter initials (e.g. "George H. W. Bush", "St. Thomas'")
+  s = s
+    .replace(/\b(St|Dr|Mr|Mrs|Ms|No|Inc|Ltd|vs|c)\./gi, '$1__DOT__')
+    .replace(/\b([A-Z])\.(?=\s+[A-Z]\b|\s+[A-Z]\.)/g, '$1__DOT__');
+  return s.split(/[.!?]+/).map((p) => p.replace(/__DOT__/g, '.').trim()).filter(Boolean);
+}
+
+function checkBoostAlignment(chip = '', det = {}) {
+  const raw = String(chip || '').toLowerCase();
+  const toks = raw.replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/)
+    .filter((w) => (/^\d{2,4}$/.test(w)) || (w.length >= 4 && !BOOST_STOP_WORDS.has(w)));
+  if (!toks.length) return true;
+  const hay = `${det.title || ''} ${det.detail || ''}`.toLowerCase();
+  return toks.some((t) => {
+    if (hay.includes(t)) return true;
+    if (t.length >= 6 && hay.includes(t.slice(0, 5))) return true;
+    return false;
+  });
+}
 
 const VALID_IZE_ALLOWLIST = /^(size|sized|sizes|sizing|prize|prized|prizes|seize|seized|seizes|seizing|capsize|capsized|citizen|citizens|citizenry|horizon|horizons)$/i;
 
@@ -83,6 +133,10 @@ function checkTextQuality(text, label, errors, warnings) {
   if (mc) errors.push(`${label} MISCONCEPTION (${mc[0]}): ${s}`);
   const my = s.match(AMBIGUOUS_MONTH_YEAR_RE);
   if (my) errors.push(`${label} AMBIGUOUS MONTH-YY (${my[0]}): use 4-digit year e.g. ${my[0].split(/\s+/)[0]} 19${my[0].split(/\s+/)[1]} or (19${my[0].split(/\s+/)[1]}) — "${s}"`);
+  const ty = s.match(TWO_DIGIT_APOSTROPHE_YEAR_RE);
+  if (ty) errors.push(`${label} SHORT 2-DIGIT YEAR (${ty[0]}): use full 4-digit year — "${s}"`);
+  const pv = s.match(PLACEHOLDER_VERDICT_RE);
+  if (pv) errors.push(`${label} PLACEHOLDER META COPY (${pv[0]}): replace with historical takeaway — "${s}"`);
   const sh = s.match(INFORMAL_SHORTHAND_RE);
   if (sh) errors.push(`${label} INFORMAL SHORTHAND (${sh[0]}): "${s}"`);
   const gs = s.match(GRAMMAR_SLIP_RE);
@@ -212,7 +266,20 @@ function auditUnit(unitId, opts) {
             if (SPEC_PHRASE_CHIP_RE.test(chip.trim())) {
               errors.push(`${nCtx}.chips[${k}]: raw spec-phrase chip banned ("${chip}") — move spec wording to spoken and use a concrete AO1 fact`);
             }
+            if (ORPHAN_OSLO_AREA_RE.test(chip) && !/Areas?\s+A,\s*B/i.test(chip)) {
+              errors.push(`${nCtx}.chips[${k}]: orphaned single Oslo zone ("${chip}") — name the full Areas A, B & C set`);
+            }
             checkTextQuality(chip, `${nCtx}.chips[${k}]`, errors, warnings);
+          }
+        }
+        if (ORPHAN_OSLO_AREA_RE.test(String(n.spoken || '')) && !/Areas?\s+A,\s*B/i.test(String(n.spoken || ''))) {
+          errors.push(`${nCtx}.spoken: orphaned single Oslo zone without naming Areas A, B, and C — "${n.spoken}"`);
+        }
+        const nodeVisibleAndSpoken = `${(n.chips || []).join(' ')} ${n.headline || ''} ${n.spoken || ''}`;
+        const nodeAudioText = `${n.spoken || ''} ${n.judgementSpoken || ''}`;
+        for (const [ac, expRe] of Object.entries(ACRONYM_EXPANSION_MAP)) {
+          if (new RegExp(`\\b${ac}\\b`).test(nodeVisibleAndSpoken) && !expRe.test(nodeAudioText)) {
+            warnings.push(`${nCtx}: specialist acronym "${ac}" appears without being unpacked in spoken audio`);
           }
         }
 
@@ -240,6 +307,25 @@ function auditUnit(unitId, opts) {
                   errors.push(`${nCtx}.boostDetails[${k}].${f}: empty`);
                 } else {
                   checkTextQuality(bd[f], `${nCtx}.boostDetails[${k}].${f}`, errors, warnings);
+                  const ag = String(bd[f]).match(ABOVE_GCSE_BOOST_RE);
+                  if (ag) {
+                    errors.push(`${nCtx}.boostDetails[${k}].${f}: ABOVE-GCSE/ANACHRONISM (${ag[0]}): "${bd[f]}"`);
+                  }
+                }
+              }
+              for (const f of ['detail', 'link']) {
+                if (!String(bd[f] || '').trim()) continue;
+                for (const sent of splitBoostSentences(bd[f])) {
+                  const sw = wordCount(sent);
+                  if (sw > 22) {
+                    errors.push(`${nCtx}.boostDetails[${k}].${f}: sentence length ${sw} > 22w ("${sent}")`);
+                  }
+                }
+              }
+              if (Array.isArray(n.boost) && n.boost.length === 3) {
+                const chip = String(n.boost[k] || '');
+                if (!checkBoostAlignment(chip, bd)) {
+                  errors.push(`${nCtx}.boost[${k}] "${chip}" does not align with boostDetails[${k}] "${bd.title || ''}"`);
                 }
               }
             }
@@ -263,7 +349,11 @@ function auditUnit(unitId, opts) {
       checkTextQuality(j.sub, `${ctx}.judgement.sub`, errors, warnings);
       checkTextQuality(j.introSpoken, `${ctx}.judgement.introSpoken`, errors, warnings);
       if (j.counter !== undefined) {
-        const counter = String(j.counter || '').replace(/^\s*or\s+argue[,:]?\s+/i, '').trim();
+        const rawCounter = String(j.counter || '').trim();
+        if (/^or\s+argue\b/i.test(rawCounter)) {
+          errors.push(`${ctx}.judgement.counter: must NOT start with "Or argue" (UI/print supplies the prefix) — "${rawCounter}"`);
+        }
+        const counter = rawCounter.replace(/^\s*or\s+argue[,:]?\s+/i, '').trim();
         if (!counter) errors.push(`${ctx}.judgement.counter: empty after trimming prefix`);
         checkTextQuality(counter, `${ctx}.judgement.counter`, errors, warnings);
       }

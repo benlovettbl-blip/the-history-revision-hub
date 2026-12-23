@@ -10,7 +10,7 @@
   ],
   "voiceLabel": "2-Voice Studio British — Zero Music",
   "lessonCount": 27,
-  "totalDurationSec": 1437.6,
+  "totalDurationSec": 1438.8,
   "lessons": [
     {
       "id": "lesson_1_1",
@@ -979,7 +979,7 @@
           "headline": "Microscopes & Old Cures",
           "chips": [
             "Hooke's Micrographia",
-            "Leeuwenhoek saw germs",
+            "Saw tiny 'animalcules'",
             "Humours still ruled care"
           ],
           "color": "#FB7185",
@@ -1832,7 +1832,7 @@
           "chips": [
             "Lille beetroot drink",
             "Swan-neck flask (1861)",
-            "Pasteurisation heats"
+            "Pasteurisation (heating)"
           ],
           "color": "#F59E0B",
           "judgementLine": "Proved rot germs — not human disease",
@@ -1975,7 +1975,7 @@
           "headline": "Smallpox & Live Inoculation",
           "chips": [
             "40,000 deaths a year",
-            "Montagu brought (1721)",
+            "Lady Montagu (1721)",
             "2–3% died of variolation"
           ],
           "color": "#38BDF8",
@@ -3281,7 +3281,7 @@
           "chips": [
             "US funded giant plants",
             "2.3m D-Day doses (1944)",
-            "MRSA superbug warning"
+            "Resistant germ warning"
           ],
           "color": "#FB7185",
           "judgementLine": "Cash and war scaled discovery worldwide",
@@ -3737,8 +3737,8 @@
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Did Trench Conditions Cause Ill Health?",
       "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_2.mp3",
-      "totalAudioDuration": 53.3,
-      "avgWpm": 146.3,
+      "totalAudioDuration": 54.34,
+      "avgWpm": 145.7,
       "nodes": [
         {
           "tag": "COLD & WATER",
@@ -3872,34 +3872,34 @@
         {
           "stageIdx": 3,
           "start": 24.159,
-          "dur": 10.35,
-          "voiceEnd": 10.11,
-          "spoken": "Third, nonstop shelling triggered over eighty thousand shell-shock breakdowns, labelled NYDN at first before attitudes slowly shifted toward forward rest centres and Craiglockhart."
+          "dur": 11.394,
+          "voiceEnd": 11.136,
+          "spoken": "Third, nonstop shelling triggered over eighty thousand shell-shock breakdowns, labelled NYDN—Not Yet Diagnosed, Nervous—at first before care slowly shifted toward forward rest centres and Craiglockhart."
         },
         {
           "stageIdx": 4,
-          "start": 34.509,
+          "start": 35.553,
           "dur": 4.54,
           "voiceEnd": 4.4,
           "spoken": "Verdict: lice and filthy sanitation posed the hardest trench-illness challenge."
         },
         {
           "stageIdx": 5,
-          "start": 39.049,
+          "start": 40.093,
           "dur": 5.287,
           "voiceEnd": 5.147,
           "spoken": "Whale oil and twice-daily foot checks stopped mass winter amputations by 1917."
         },
         {
           "stageIdx": 6,
-          "start": 44.337,
+          "start": 45.38,
           "dur": 4.75,
           "voiceEnd": 4.61,
           "spoken": "Lice and flies spread sickness relentlessly through crowded dugouts and dirty rations."
         },
         {
           "stageIdx": 7,
-          "start": 49.087,
+          "start": 50.13,
           "dur": 4.213,
           "voiceEnd": 4.073,
           "spoken": "Commanders struggled to accept psychological trauma that left no visible wound behind."
@@ -4623,8 +4623,8 @@
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
       "hookQuestion": "How Do Historians Select & Judge Sources?",
       "audioPath": "/audio/rapid_recap/edexcel_medicine/rapid_map_lesson_5_7.mp3",
-      "totalAudioDuration": 57.39,
-      "avgWpm": 143.2,
+      "totalAudioDuration": 57.5,
+      "avgWpm": 145,
       "nodes": [
         {
           "tag": "NATIONAL SOURCES",
@@ -4751,41 +4751,41 @@
         {
           "stageIdx": 2,
           "start": 16.585,
-          "dur": 10.891,
-          "voiceEnd": 10.751,
-          "spoken": "Second, local source types include personal accounts in diaries and letters, photographs, hospital records like Admission and Discharge Registers and CCS records, and army statistics."
+          "dur": 11,
+          "voiceEnd": 10.86,
+          "spoken": "Second, local source types include personal accounts in diaries and letters, photographs, hospital records like Admission and Discharge Registers and Casualty Clearing Station records, and army statistics."
         },
         {
           "stageIdx": 3,
-          "start": 27.477,
+          "start": 27.585,
           "dur": 8.944,
           "voiceEnd": 8.696,
           "spoken": "Third, strong enquiries evaluate source strengths and limitations, formulate targeted follow-up questions, and select relevant archival sources for follow-up investigations."
         },
         {
           "stageIdx": 4,
-          "start": 36.421,
+          "start": 36.53,
           "dur": 5.79,
           "voiceEnd": 5.65,
           "spoken": "Verdict: evaluating limits and selecting the right archival source poses the biggest challenge."
         },
         {
           "stageIdx": 5,
-          "start": 42.211,
+          "start": 42.32,
           "dur": 5.029,
           "voiceEnd": 4.889,
           "spoken": "National records give broad official trends, yet censorship shaped newspapers and reports."
         },
         {
           "stageIdx": 6,
-          "start": 47.24,
+          "start": 47.349,
           "dur": 5.33,
           "voiceEnd": 5.19,
           "spoken": "Personal records expose real human conditions, though one unit cannot represent every sector."
         },
         {
           "stageIdx": 7,
-          "start": 52.57,
+          "start": 52.679,
           "dur": 4.821,
           "voiceEnd": 4.681,
           "spoken": "Vague enquiries fail unless every follow-up question matches a specific archival record."
