@@ -1996,7 +1996,7 @@
     },
     {
       "id": "lesson_17",
-      "kt": "KT 5.1",
+      "kt": "KT 5.1a",
       "title": "Post-War Notting Hill — Caribbean Arrival, HMOs, Peter Rachman, Bruce Kenrick & Portobello Road",
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
@@ -2120,7 +2120,7 @@
     },
     {
       "id": "lesson_18",
-      "kt": "KT 5.1",
+      "kt": "KT 5.1b",
       "title": "Caribbean Culture in Notting Hill — All Saints Road, Shebeens, Music & ‘Pardner’ Schemes",
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
@@ -2244,7 +2244,7 @@
     },
     {
       "id": "lesson_19",
-      "kt": "KT 5.1",
+      "kt": "KT 5.1c",
       "title": "Racism, Policing, the 1958 Notting Hill Riots, Kelso Cochrane & Mosley’s 1959 Campaign",
       "lens": "features",
       "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
@@ -2368,10 +2368,10 @@
     },
     {
       "id": "lesson_20",
-      "kt": "KT 5.1",
+      "kt": "KT 5.1d",
       "title": "Black Activism in Notting Hill — Claudia Jones, Carnival, Panthers & Mangrove Nine",
       "lens": "features",
-      "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
+      "lensLabel": "3 KEY FEATURES + BIGGEST IMPACT",
       "hookQuestion": "How Did Black Activism Reshape Notting Hill?",
       "hookSpoken": "What were the key features of Claudia Jones, Carnival, the British Black Panthers, and the Mangrove Nine?",
       "nodes": [
@@ -2482,7 +2482,7 @@
         }
       ],
       "judgement": {
-        "badge": "VERDICT • BIGGEST CHALLENGE",
+        "badge": "VERDICT • BIGGEST IMPACT",
         "winningNodeIndex": 2,
         "headline": "Mangrove Nine Exposed Police Racism in Court",
         "sub": "Gazette built unity — 1971 trial changed British law",
@@ -2495,7 +2495,7 @@
       "kt": "KT 5.2",
       "title": "Notting Hill Archival Sources & Follow-Up Enquiries (c1948–c1970)",
       "lens": "features",
-      "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
+      "lensLabel": "3 SOURCE GROUPS + KEY SKILL",
       "hookQuestion": "How Do Historians Select Notting Hill Sources?",
       "hookSpoken": "How do historians evaluate local and national sources and build targeted follow-up enquiries into Notting Hill?",
       "nodes": [
@@ -2606,7 +2606,7 @@
         }
       ],
       "judgement": {
-        "badge": "VERDICT • BIGGEST CHALLENGE",
+        "badge": "VERDICT • KEY SOURCE SKILL",
         "winningNodeIndex": 2,
         "headline": "Pairing Each Question to Its Best Archive",
         "sub": "Rich records exist — smart matching wins enquiries",

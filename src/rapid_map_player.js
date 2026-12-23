@@ -101,8 +101,17 @@ function getLensFooterLabels(lens, lesson = null) {
         return { normalTag: 'Change →', winTag: '★ Continuity →', winPill: '★ Main Continuity' };
       }
       return { normalTag: 'Change →', winTag: '★ Biggest Shift →', winPill: '★ Biggest Shift' };
-    case 'features':
+    case 'features': {
+      const q = String(lesson?.hookQuestion || '');
+      const metaStr = `${lesson?.judgement?.badge || ''} ${lesson?.lensLabel || ''}`;
+      if (/\bsources\b/i.test(q) || /\bsource\s+skill\b/i.test(metaStr)) {
+        return { normalTag: 'Source →', winTag: '★ Key Source Skill →', winPill: '★ Key Source Skill' };
+      }
+      if (/\bbiggest\s+impact\b|\bkey\s+impact\b/i.test(metaStr)) {
+        return { normalTag: 'Impact →', winTag: '★ Biggest Impact →', winPill: '★ Biggest Impact' };
+      }
       return { normalTag: 'Feature →', winTag: '★ Biggest Challenge →', winPill: '★ Biggest Challenge' };
+    }
     default:
       return { normalTag: 'Role →', winTag: '★ Decisive →', winPill: '★ Decisive' };
   }

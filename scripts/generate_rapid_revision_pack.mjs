@@ -36,10 +36,10 @@ const UNIT_PACK_META = {
     accentHex: '#1e293b',
     expectedPages: 28,
     ktNames: {
-      'KT 1': 'The Weimar Republic, 1918–29',
-      'KT 2': 'Hitler’s Rise to Power, 1919–33',
-      'KT 3': 'Nazi Control & Dictatorship, 1933–39',
-      'KT 4': 'Life in Nazi Germany, 1933–39',
+      'KT 1': 'The Weimar Republic, 1918–\u206029',
+      'KT 2': 'Hitler’s Rise to Power, 1919–\u206033',
+      'KT 3': 'Nazi Control & Dictatorship, 1933–\u206039',
+      'KT 4': 'Life in Nazi Germany, 1933–\u206039',
     },
   },
   cme_new: {
@@ -50,9 +50,9 @@ const UNIT_PACK_META = {
     accentHex: '#1b365d',
     expectedPages: 20,
     ktNames: {
-      'KT 1': 'Birth of the State of Israel, 1945–63',
-      'KT 2': 'The Escalating Conflict, 1963–73',
-      'KT 3': 'Attempts at a Solution, 1974–95',
+      'KT 1': 'Birth of the State of Israel, 1945–\u206063',
+      'KT 2': 'The Escalating Conflict, 1963–\u206073',
+      'KT 3': 'Attempts at a Solution, 1974–\u206095',
     },
   },
   edexcel_medicine: {
@@ -67,7 +67,7 @@ const UNIT_PACK_META = {
       'KT 2': 'Medical Renaissance, c1500–c1700',
       'KT 3': '18th & 19th Century, c1700–c1900',
       'KT 4': 'Modern Medicine, c1900–present',
-      'KT 5': 'The Western Front, 1914–18',
+      'KT 5': 'The Western Front, 1914–\u206018',
     },
   },
   eee: {
@@ -261,37 +261,63 @@ function extractKtGroup(kt = '') {
   return m ? m[1].replace(/\s+/g, ' ').toUpperCase() : 'KT 1';
 }
 
-function lensPrompts(lens = '') {
+function lensPrompts(lensOrLesson = '') {
+  const lesson = typeof lensOrLesson === 'object' && lensOrLesson !== null ? lensOrLesson : null;
+  const lens = lesson ? lesson.lens : lensOrLesson;
   switch (String(lens || '').toLowerCase()) {
     case 'consequence':
       return {
         pick: 'Biggest impact',
         counter: 'How could someone argue a different impact mattered more?',
+        rightColLabel: 'WHY IT MATTERED',
       };
     case 'narrative':
       return {
         pick: 'Key turning point',
         counter: 'How could someone argue a different step was the real turning point?',
+        rightColLabel: 'WHY IT MATTERED',
       };
     case 'importance':
       return {
         pick: 'Biggest shift',
         counter: 'How could someone defend a different reason it mattered?',
+        rightColLabel: 'WHY IT MATTERED',
       };
     case 'change_continuity':
       return {
         pick: 'Strongest judgement',
         counter: 'How could someone argue the opposite side of this debate?',
+        rightColLabel: 'WHY IT MATTERED',
       };
-    case 'features':
+    case 'features': {
+      const q = String(lesson?.hookQuestion || '');
+      const metaStr = `${lesson?.judgement?.badge || ''} ${lesson?.lensLabel || ''}`;
+      if (/\bsources\b/i.test(q) || /\bsource\s+skill\b/i.test(metaStr)) {
+        return {
+          pick: 'Key source skill',
+          counter: 'What might one archive miss without cross-checking another record?',
+          rightColLabel: 'USEFULNESS & LIMITS',
+          routineLine: '1. Jot 3 archive types · 2. Note usefulness & limits · 3. Pick your key skill & unpack 2 clues',
+        };
+      }
+      if (/\bbiggest\s+impact\b|\bkey\s+impact\b/i.test(metaStr)) {
+        return {
+          pick: 'Biggest impact',
+          counter: 'How could someone argue a different development mattered more?',
+          rightColLabel: 'WHY IT MATTERED',
+        };
+      }
       return {
         pick: 'Biggest challenge',
-        counter: 'How could someone argue a different feature mattered more?',
+        counter: 'How could someone argue a different challenge mattered more?',
+        rightColLabel: 'WHY IT MATTERED',
       };
+    }
     default:
       return {
         pick: 'Strongest factor',
         counter: 'How could someone defend a different factor?',
+        rightColLabel: 'WHY IT MATTERED',
       };
   }
 }
@@ -411,9 +437,6 @@ function renderInsideTracker({ data, meta, totalPages }) {
         <td class="tr-kt">${esc(l.kt)}</td>
         <td class="tr-q">${esc(l.hookQuestion)}</td>
         <td class="tr-pg">p.${sheetPage}</td>
-        <td class="tr-chk"><span class="sq"></span></td>
-        <td class="tr-chk"><span class="sq"></span></td>
-        <td class="tr-chk"><span class="sq"></span></td>
       </tr>`;
     })
     .join('');
@@ -421,7 +444,7 @@ function renderInsideTracker({ data, meta, totalPages }) {
   return `
   <section class="page verso tracker${compact ? ' is-compact' : ''}" data-page="2" data-kind="tracker">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; How To Use &amp; Progress Tracker</div>
+      <div class="brand">HistoryStep &middot; How To Use &amp; Contents</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
     </header>
 
@@ -437,7 +460,7 @@ function renderInsideTracker({ data, meta, totalPages }) {
         <div class="how-num">2</div>
         <div>
           <b>Green-pen check</b>
-          <p>Scan the sheet QR code to open the exact 1-Min Recap. Reveal each side, tick what you remembered, and fix gaps in green.</p>
+          <p>Scan the sheet QR code to open the exact 1-Min Recap. Reveal each side, check what you remembered, and fix gaps in green.</p>
         </div>
       </div>
       <div class="how-card">
@@ -456,16 +479,13 @@ function renderInsideTracker({ data, meta, totalPages }) {
     </div>
 
     <div class="tr-wrap">
-      <div class="sec-h">Contents &amp; Progress Tracker <span>${n} Revision Sheets &middot; Pages 3–${n + 2}</span></div>
+      <div class="sec-h">Contents <span>${n} Revision Sheets &middot; Pages 3–${n + 2}</span></div>
       <table class="tr-table">
         <thead>
           <tr>
-            <th>Topic</th>
+            <th class="th-kt">Topic</th>
             <th class="th-q">Revision Question</th>
-            <th>Page</th>
-            <th>Blurt</th>
-            <th>Checked</th>
-            <th>2 Clues</th>
+            <th class="th-pg">Page</th>
           </tr>
         </thead>
         <tbody>${rows}</tbody>
@@ -484,7 +504,9 @@ function renderSheet({ data, meta, lesson, index, totalPages }) {
   const side = pageNo % 2 === 1 ? 'recto' : 'verso';
   const lessonId = lesson.lessonId || lesson.id;
   const qrUrl = `https://historystep.co.uk/${meta.slug}/?recap=${encodeURIComponent(lessonId)}`;
-  const lp = lensPrompts(lesson.lens);
+  const lp = lensPrompts(lesson);
+  const rightColLabel = lp.rightColLabel || 'WHY IT MATTERED';
+  const routineLine = lp.routineLine || '1. Jot 3 facts · 2. Explain why each mattered · 3. Pick your verdict & unpack 2 clues';
 
   const rowsHtml = lesson.nodes
     .map(
@@ -503,7 +525,7 @@ function renderSheet({ data, meta, lesson, index, totalPages }) {
           <div class="line"><span class="ln-num">3.</span></div>
         </div>
         <div class="col-right">
-          <div class="col-lbl">WHY IT MATTERED</div>
+          <div class="col-lbl">${esc(rightColLabel)}</div>
           <div class="line"></div>
           <div class="line"></div>
           <div class="line"></div>
@@ -530,7 +552,7 @@ function renderSheet({ data, meta, lesson, index, totalPages }) {
       <div class="eq-left">
         <div class="eq-kicker">${esc(data.unitTitle)}</div>
         <h1 class="eq-title">${esc(lesson.hookQuestion)}</h1>
-        <div class="routine-line">1. Jot 3 facts &middot; 2. Explain why each mattered &middot; 3. Pick your verdict &amp; unpack 2 clues</div>
+        <div class="routine-line">${esc(routineLine)}</div>
       </div>
       <div class="eq-qr-box">
         <div class="eq-qr">${qrSvg(qrUrl)}</div>
@@ -1165,24 +1187,17 @@ function buildHtml({ data, meta, coverUri }) {
       letter-spacing: 0.05em;
       text-align: center;
     }
-    .tr-table th.th-q { text-align: left; }
+    .tr-table th.th-kt, .tr-table th.th-q { text-align: left; }
+    .tr-table th.th-pg { text-align: right; }
     .tr-table td {
       border-bottom: 0.6pt solid #000000;
       padding: 2.8mm 1.6mm;
       vertical-align: middle;
     }
     .tracker.is-compact .tr-table td { padding: 1.9mm 1.5mm; }
-    .tr-kt { font-weight: 800; white-space: nowrap; width: 17mm; }
+    .tr-kt { font-weight: 800; white-space: nowrap; width: 22mm; }
     .tr-q { font-family: 'Lora', Georgia, serif; font-weight: 600; }
-    .tr-pg { text-align: center; font-weight: 700; width: 13mm; white-space: nowrap; }
-    .tr-chk { text-align: center; width: 13mm; }
-    .sq {
-      display: inline-block;
-      width: 3.6mm;
-      height: 3.6mm;
-      border: 0.9pt solid #000000;
-      vertical-align: middle;
-    }
+    .tr-pg { text-align: right; font-weight: 700; width: 16mm; white-space: nowrap; }
 
     /* ---------- 1-Min Revision Sheet (User-Approved Design) ---------- */
     .sheet { gap: 2.4mm; }

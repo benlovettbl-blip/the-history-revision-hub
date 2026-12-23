@@ -3558,7 +3558,7 @@
       "kt": "KT 5.5",
       "title": "Whitechapel Archival Sources & Follow-Up Enquiries (c1870–c1900)",
       "lens": "features",
-      "lensLabel": "3 KEY FEATURES + BIGGEST CHALLENGE",
+      "lensLabel": "3 SOURCE GROUPS + KEY SKILL",
       "hookQuestion": "How Do Historians Select Whitechapel Sources?",
       "audioPath": "/audio/rapid_recap/crime_punishment/rapid_map_lesson_5_5.mp3",
       "totalAudioDuration": 58.23,
@@ -3665,7 +3665,7 @@
         }
       ],
       "judgement": {
-        "badge": "VERDICT • BIGGEST CHALLENGE",
+        "badge": "VERDICT • KEY SOURCE SKILL",
         "winningNodeIndex": 2,
         "headline": "Matching Exact Questions to Best Archives",
         "sub": "Records exist — pairing question to archive wins",

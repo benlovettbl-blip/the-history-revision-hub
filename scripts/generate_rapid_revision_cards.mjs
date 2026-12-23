@@ -36,10 +36,10 @@ const UNIT_CARD_META = {
     accentHex: '#1e293b',
     expectedPages: 26,
     ktNames: {
-      'KT 1': 'The Weimar Republic, 1918–29',
-      'KT 2': 'Hitler’s Rise to Power, 1919–33',
-      'KT 3': 'Nazi Control & Dictatorship, 1933–39',
-      'KT 4': 'Life in Nazi Germany, 1933–39',
+      'KT 1': 'The Weimar Republic, 1918–\u206029',
+      'KT 2': 'Hitler’s Rise to Power, 1919–\u206033',
+      'KT 3': 'Nazi Control & Dictatorship, 1933–\u206039',
+      'KT 4': 'Life in Nazi Germany, 1933–\u206039',
     },
   },
   cme_new: {
@@ -50,9 +50,9 @@ const UNIT_CARD_META = {
     accentHex: '#1b365d',
     expectedPages: 18,
     ktNames: {
-      'KT 1': 'Birth of the State of Israel, 1945–63',
-      'KT 2': 'The Escalating Conflict, 1963–73',
-      'KT 3': 'Attempts at a Solution, 1974–95',
+      'KT 1': 'Birth of the State of Israel, 1945–\u206063',
+      'KT 2': 'The Escalating Conflict, 1963–\u206073',
+      'KT 3': 'Attempts at a Solution, 1974–\u206095',
     },
   },
   edexcel_medicine: {
@@ -67,7 +67,7 @@ const UNIT_CARD_META = {
       'KT 2': 'Medical Renaissance, c1500–c1700',
       'KT 3': '18th & 19th Century, c1700–c1900',
       'KT 4': 'Modern Medicine, c1900–present',
-      'KT 5': 'The Western Front, 1914–18',
+      'KT 5': 'The Western Front, 1914–\u206018',
     },
   },
   eee: {
@@ -284,8 +284,17 @@ function getLensLabels(lens = '', lesson = null) {
         return { normalTag: 'CHANGE →', winTag: '★ CONTINUITY →', winPill: '★ MAIN CONTINUITY' };
       }
       return { normalTag: 'CHANGE →', winTag: '★ BIGGEST SHIFT →', winPill: '★ BIGGEST SHIFT' };
-    case 'features':
+    case 'features': {
+      const q = String(lesson?.hookQuestion || '');
+      const metaStr = `${lesson?.judgement?.badge || ''} ${lesson?.lensLabel || ''}`;
+      if (/\bsources\b/i.test(q) || /\bsource\s+skill\b/i.test(metaStr)) {
+        return { normalTag: 'SOURCE →', winTag: '★ KEY SOURCE SKILL →', winPill: '★ KEY SOURCE SKILL' };
+      }
+      if (/\bbiggest\s+impact\b|\bkey\s+impact\b/i.test(metaStr)) {
+        return { normalTag: 'IMPACT →', winTag: '★ BIGGEST IMPACT →', winPill: '★ BIGGEST IMPACT' };
+      }
       return { normalTag: 'FEATURE →', winTag: '★ BIGGEST CHALLENGE →', winPill: '★ BIGGEST CHALLENGE' };
+    }
     default:
       return { normalTag: 'ROLE →', winTag: '★ DECISIVE →', winPill: '★ DECISIVE' };
   }
@@ -420,9 +429,6 @@ function renderGuideIndex({ data, meta, totalPages }) {
         <td class="tr-kt">${esc(l.kt)}</td>
         <td class="tr-q">${esc(l.hookQuestion)}</td>
         <td class="tr-pg">p.${sheetFront} ${slot}</td>
-        <td class="tr-chk"><span class="sq"></span></td>
-        <td class="tr-chk"><span class="sq"></span></td>
-        <td class="tr-chk"><span class="sq"></span></td>
       </tr>`;
     })
     .join('');
@@ -430,7 +436,7 @@ function renderGuideIndex({ data, meta, totalPages }) {
   return `
   <section class="page guide${compact ? ' is-compact' : ''}" data-page="2" data-kind="guide">
     <header class="mini-bar">
-      <div class="brand">HistoryStep &middot; Print, Cut &amp; Self-Test Guide</div>
+      <div class="brand">HistoryStep &middot; Print, Cut &amp; Card Index</div>
       <div class="mini-right">${esc(meta.shortTitle)}</div>
     </header>
 
@@ -468,12 +474,9 @@ function renderGuideIndex({ data, meta, totalPages }) {
       <table class="tr-table">
         <thead>
           <tr>
-            <th>Topic</th>
+            <th class="th-kt">Topic</th>
             <th class="th-q">Card Question</th>
-            <th>Sheet / Slot</th>
-            <th>Box 1</th>
-            <th>Box 2</th>
-            <th>Box 3</th>
+            <th class="th-pg">Sheet / Slot</th>
           </tr>
         </thead>
         <tbody>${rows}</tbody>
@@ -913,14 +916,13 @@ function buildHtml({ data, meta, coverUri, sidecarLessons }) {
     .tr-table { width: 100%; border-collapse: collapse; font-size: 8.1pt; flex: 1; }
     .guide.is-compact .tr-table { font-size: 7.5pt; }
     .tr-table th { border-bottom: 1.1pt solid #000000; padding: 1.6mm 1.4mm; font-size: 6.7pt; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; text-align: center; }
-    .tr-table th.th-q { text-align: left; }
+    .tr-table th.th-kt, .tr-table th.th-q { text-align: left; }
+    .tr-table th.th-pg { text-align: right; }
     .tr-table td { border-bottom: 0.6pt solid #000000; padding: 2.5mm 1.4mm; vertical-align: middle; }
     .guide.is-compact .tr-table td { padding: 1.75mm 1.3mm; }
-    .tr-kt { font-weight: 800; white-space: nowrap; width: 17mm; }
+    .tr-kt { font-weight: 800; white-space: nowrap; width: 22mm; }
     .tr-q { font-family: 'Lora', Georgia, serif; font-weight: 600; }
-    .tr-pg { text-align: center; font-weight: 700; width: 22mm; white-space: nowrap; font-size: 7.3pt; }
-    .tr-chk { text-align: center; width: 12mm; }
-    .sq { display: inline-block; width: 3.4mm; height: 3.4mm; border: 0.9pt solid #000000; vertical-align: middle; }
+    .tr-pg { text-align: right; font-weight: 700; width: 24mm; white-space: nowrap; font-size: 7.3pt; }
     .footer { border-top: 0.7pt solid #000000; padding-top: 1.5mm; display: flex; justify-content: space-between; font-size: 6.9pt; font-weight: 600; flex-shrink: 0; }
 
     /* ---------- Duplex A4 Sheet = 2 x A5 Landscape Slots (Symmetric 6.5mm Margins) ---------- */
